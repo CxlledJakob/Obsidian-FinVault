@@ -19,6 +19,8 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Fundamentalanalyse im Futurehandel ist die Nutzung tatsächlicher und erwarteter Beziehungen von Angebot und Nachfrage, um Richtung und Ausmaß künftiger Preisänderungen vorherzusagen.
+- Weis nennt die Aufwärtstrendlinie über steigenden Unterstützungen Demand Line, weil sie den Punkt markiert, an dem der Kauf wiederholt auftaucht.
+- Die Abwärtstrendlinie über den Hochs nennt er Supply Line.
 
 ## Kernaussagen
 
@@ -359,6 +361,69 @@ aktualisiert: 2026-12-17
 - Fundamentalanalyse liefert Bedingungen, die bei günstiger Lage einen Einstieg auf der Long- oder Short-Seite nahelegen. Der Markt kann wegen der Angebots- und Nachfrageverhältnisse über- oder unterbewertet sein.
 - Fundamentale Daten geben kein Timing. Sie zeigen nur, dass die Bedingungen für einen späteren Einstieg reif sind; die tatsächliche Bewegung kann Monate nach diesem Signal ausbleiben.
 - Ein Fundamental-Setup kann Statistiken zur Sojabohnenernte und zur neuen Auslandsnachfrage sein, bei einer Aktie die Kundenakzeptanz eines neuen Produkts oder der Erfolg interner Kostensenkungen.
+- Erfolgreiches Tape Reading, von Weis auf das Chartlesen übertragen, ist nach Wyckoff ein Studium der Kraft.
+- Es verlangt zu beurteilen, welche Seite die größere Zugkraft hat, und den Mut, mit dieser Seite zu gehen.
+- In jedem Swing gibt es nach Wyckoff kritische Punkte, an denen das Gewicht einer Feder auf der einen oder der anderen Seite den unmittelbaren Trend bestimmen würde.
+- Wer diese Punkte erkennt, hat nach Wyckoff viel zu gewinnen und wenig zu verlieren.
+- Ein Apex zeigt, dass die Amplitude der Preisschwingungen bis zum Gleichgewicht von Angebot und Nachfrage verengt ist. Dieses Gleichgewicht hält nicht unbegrenzt und wird zerbrochen.
+- Die Richtungshinweise widersprechen sich oft, bis ein ungewöhnlicher Volumenschub oder eine Umkehr die Waage zu einer Seite kippt.
+- Ein matter Markt, der Rallys nicht hält oder auf bullische Nachrichten nicht reagiert, ist nach Wyckoff technisch schwach.
+- Ein baldiger Anstieg ist zu erwarten, wenn die Preise allmählich härten, Bärenangriffe keine nennenswerten Mengen lösen und die Kurse auf ungünstige Nachrichten nicht fallen.
+- Der Bruch mit hohem Volumen unter Unterstützungslinie G im Sojaöl zeigte, dass die Kraft des Verkaufs die Kraft des Kaufs überwunden hatte.
+- Zahlreiche Fehlausbrüche auf beiden Seiten einer Trading Range sind Tests der Stärke der gegnerischen Kräfte.
+- Volumen misst die Kraft. Diese Kraft von Kauf und Verkauf wird dem Ertrag, dem Kursgewinn oder -verlust, gegenübergestellt, um die dominante Seite und Zeichen eines bevorstehenden Trendwechsels zu bestimmen.
+- Die Formeln, steigender Preis mit steigendem Volumen sei bullisch, steigender Preis mit fallendem Volumen bärisch, fallender Preis mit steigendem Volumen bärisch und fallender Preis mit fallendem Volumen bullisch, sind zu simpel und nur grobe Leitlinien.
+- Preise steigen manchmal bei fallendem Volumen, weil weniger Trader gegen einen starken Aufwärtstrend wetten wollen. Preise fallen oft bei vermindertem Volumen, weil die Käufer zurückgewichen sind oder aufgegeben haben.
+- Rallys und Abverkäufe auf sehr schwerem Volumen können klimaktische oder stoppende Aktion anzeigen. Dieselben Bewegungen auf sehr niedrigem Volumen bedeuten oft Erschöpfung.
+- Viele Trends beginnen mit einem Volumenstoß, dem Antrieb der größeren Schwingung. Danach schwindet das Volumen oft.
+- Wyckoff vergleicht den Markt mit einem langsam drehenden Rad. Ob es weiterdreht, stillsteht oder umkehrt, hängt von den Kräften an Nabe und Lauffläche ab. Auch nach dem Kontakt behält es einen Impuls von der zuletzt dominierenden Kraft, bis es stehen bleibt oder anderen Einflüssen unterliegt.
+- Fehlende Abwärtsfolge nach drohenden Verkaufsbalken zeigt, dass die Nachfrage die Angebote aufnimmt und der Aufwärtstrend weiterläuft.
+- Das größte Volumen im Chart auf einer der weitesten Aufwärtsspannen, eingebettet in den steilsten kurzen Anstieg, signalisiert klimaktisches Verhalten und eine verwundbare Lage.
+- Das Publikum kauft neue Hochs bereitwillig und geht auf neuen Tiefs weniger gern short. Professionelles Kaufen ist auf einem Spring klarer zu erkennen, professionelles Verkaufen an der Spitze bleibt unter dem Kauf des Publikums verdeckt.
+- O’Neil: Was der Mehrheit hoch und riskant scheint, läuft gewöhnlich höher, und was niedrig und billig scheint, läuft gewöhnlich tiefer. Neue Hochs zu kaufen funktioniert in einem Bullenmarkt äußerst gut.
+- Livermore wird Käufer, sobald seine Aufzeichnungen einen Aufwärtstrend zeigen und eine Aktie nach einer normalen Reaktion ein neues Hoch in dieser Bewegung macht.
+- Ein Ausbruch mit enger Spanne spricht nicht von aggressiver Nachfrage, die einen Aufwärtstrend wieder aufnehmen kann.
+- Niedriges Volumen vor einem Upthrust kann fehlenden aggressiven Kauf zeigen und eher nach einer Stop-Jagd aussehen. Niedriges Volumen auf dem sekundären Test sagt, dass die Nachfrage erschöpft ist.
+- Der Overhead-Verkauf, den die Absorption an Hochs überwinden muss, besteht aus Long-Liquidation, Gewinnmitnahmen und neuem Short-Selling.
+- An den Tiefs stammt der Kauf aus Short-Eindeckung, Short-Liquidation und Bottom-Picking neuer Longs, und die Verkäufer müssen diesen Kauf überwinden.
+- Anhaltend schweres Volumen gegen ein Tief zeigt, dass das Angebot den Nachfragepunkt bearbeitet und der Bruch gewöhnlich bevorsteht.
+- Geben die Preise bei diesem Verkauf keinen weiteren Boden ab, fangen die großen Operatoren die Shorts; Wyckoff nannte das Bag-Holding.
+- Leichte Aufwärtsbewegung und aggressiver Kauf von Tag 12 bis 15 zeigen, dass die Nachfrage das Angebot überwunden hat und die Käufer die Kontrolle haben.
+- Ziehen Volumen und Tagesspannen auf dem Weg zum Hoch zusammen, ist die Nachfrage müde und die Aktie reif für eine Korrektur.
+- Ein großes Netto-Aufwärtsvolumen am Verkaufshöhepunkt sagt, dass Short-Eindeckung und neuer Kauf größer sind als die Long-Liquidation; an Tag 59 waren das 1,2 Millionen Aktien bei einem Gesamtvolumen über 45 Millionen.
+- Weite Spannen und schweres Volumen zeigen, dass das Angebot die Nachfrage überwunden hat.
+- Großer Aufwand, den Markt tiefer zu nehmen, bei einem Schluss in der Mitte der Bar, legt einen Spring nahe; scheitert er an der Angebotslinie, bleibt das Angebot dominant.
+- Ziehen die Käufer ihre Gebote zurück, fällt der Preis unter das Tief des niedervolumigen Secondary Test.
+- Humphrey Neill schrieb 1931, die Tape-Interpretation hänge von der Aktion des Volumens ab: das Volumen zeige Angebot und Nachfrage, der Preis bezeichne nur den Wert dieses Volumens.
+- Kauf- und Verkaufswellen folgen aufeinander, bis eine Seite die Oberhand gewinnt; beurteilt werden Aufwand, Ertrag dieses Aufwands und die Leichtigkeit der Bewegung.
+- Leichte Aufwärtsbewegung bei steigendem Volumen ist ein Sign of Strength und beginnt das Markup aus der Basis.
+- Der größte Aufwärtsumsatz des Charts, 1.700 Aktien auf einem Uptick, offenbart Nachfrage.
+- Ein Downtick, der den meisten Verkauf seit kurz nach der Eröffnung herauszieht, warnt, dass die Aktie beginnt, auf Angebot zu treffen; ob das Gewinnmitnahme ist, bleibt offen.
+- Das Publikum wird von Preisänderungen angezogen und analysiert die Aktion des Volumens nicht.
+- Nehmen Dauer, Länge und Volumen der Kaufwellen ab, ist eine Trendänderung möglich; dasselbe gilt, wenn Dauer, Größe und Volumen der Verkaufswellen zunehmen. Das ist eine Leitlinie, keine eiserne Regel.
+- Aufwärtswellen können bei fallendem Volumen weiterkriechen, solange Verkauf fehlt, bis Angebot auftaucht.
+- Humphrey Neill sagte, der Markt sei wabenartig mit Kauf- und Verkaufsaufträgen durchsetzt; ganze und halbe Zahlen sind bevorzugte Niveaus, deshalb zögern die Bonds um 10116, wo Shorts Gewinne mitnehmen und neue Longs kaufen.
+- Um 10:19 baut das Volumen weiter, obwohl kein Abwärtsfortschritt entsteht, und es ist bereits schwerer als auf der vorherigen Verkaufswelle.
+- Die Kaufwelle auf 10111 sagt nichts und ist am ehesten Gewinnmitnahme der Shorts; auf der Verkaufswelle nach 10108 erschien kein Angebot.
+- Bei 10115 erstarb der Markt auf vier Ticks in sechs Minuten, und die Käufer verschwanden, obwohl die letzte Abwärtswelle keine Verkäufer anzog und der Markt höher hätte laufen können.
+- Auf der ersten Abwärtswelle des Euro vom Hoch erscheinen 4100 Kontrakte, das größte Volumen bis dahin; die folgende Aufwärtswelle mit 1100 Kontrakten zeigt schwache Nachfrage und bot einen Short-Einstieg.
+- Beim Australischen Dollar nehmen Zeit, Länge und Volumen der drei Aufwärtswellen ab: 12, 36 und 6 Minuten, 10, 21 und 5 Pips, 1896, 2038 und 1305 Kontrakte.
+- Die kleine Spanne und das kleine Volumen der zweiten Abwärtswelle stellen Mai-Kupfer auf das Sprungbrett; die folgende Aufwärtswelle von 2,65 Cent in 55 Minuten spricht von starker Nachfrage, und auf der 10-Minuten-Reaktion erscheint kein Angebot.
+- Die nächste Aufwärtswelle gewinnt noch 1,25 Cent in 25 Minuten, aber das Volumen fällt scharf: das erste Zeichen nachlassender Nachfrage, danach dominieren die Verkäufer.
+- Über die nächsten 45 Minuten kriecht Kupfer nur 0,30 Cent höher, völliges Fehlen von Nachfrage und bei Wyckoff ein Sprungbrett vor dem Markdown.
+- Im S&P vom 6. Mai 2011 fehlen der Aufwärtswelle nach dem Hoch Leichtigkeit nach oben und Nachfrage.
+- U.S. Steel schloss nach dem Tief am 27. Oktober sieben Tage höher auf zusammen 91 Millionen Aktien, dem schwersten Aufwärtsvolumen seit Anfang März; die stark verminderten Wellenvolumen der drei Abwärtswellen in der Novemberkorrektur, besonders die 19-Millionen-Welle, zeigen fehlendes Angebot.
+- Das niedrige Wellenvolumen am neuen Hoch am ersten Handelstag im Januar 2011 zeigt keine Nachfrage und den Beginn einer mehrmonatigen Topformation.
+- Beim Gold schrumpft das Volumen der letzten Aufwärtswelle auf 2,0k; die nächsten zwei Abwärtswellen haben 5,9k und 5,1k, der Secondary Test 4,1k ohne neues Hoch, und die folgende Abwärtswelle mit 6,9k ist die größte im Chart.
+- Beim EURUSD erscheint auf dem Rücksetzer nach der ersten 3-Pip-Aufwärtswelle vom Tief um 22:51 kein Angebot; später erscheint Angebot auf der Abwärtswelle mit 1500, und die Nachfrage schrumpft auf 1300, während der Schub kürzer wird.
+- Bei der Fünfjahresnote werden die Abwärtsstrecken enger und die Zeiten kürzer, es fehlt die Leichtigkeit nach unten, und der Verkaufsdruck ist aufgezehrt; vom Tief rallyt der Markt 12 Ticks in 33 Minuten.
+- Die nächste Abwärtsbewegung nach dem Hoch deckt wenig Boden ab, doch 36 Minuten sind die größte Abwärtszeit und verlaufen ohne Fähigkeit zur Erholung; Wyckoff würde sagen, der Composite Operator stütze den Markt, um weitere Shorts aufzubauen.
+- Die größte Abwärtsbewegung der Tagessitzung dauerte danach nur 6 Minuten und antwortete auf eine bärische Treasury-Auktion.
+- Beim Silber erscheint Angebot zuerst an Punkt 1; an Punkt 3 sagen fehlendes Aufwärts-Follow-through und leichte Abwärtsbewegung, dass die Verkäufer stärker sind, und die Abwärtswelle an Punkt 6 löscht die bullische Geschichte aus.
+- Im Renko des Australischen Dollars nehmen 1270 Kontrakte in 21 Minuten den Preis nicht höher; die Verkäufer verkaufen zum Ask an Käufer, die aufzahlen, und auf dem nächsten Abwärts-Brick folgen 1979 Kontrakte in 22 Minuten.
+- Die erste große Abwärtswelle aus dem S&P-Top zog 189k Kontrakte in 78 Minuten und markierte den Beginn eines viel größeren Bruchs.
+- Ein 10-Cent-Abwärts-Brick von Union Pacific mit 128k um 11:54 Uhr übertraf das Volumen der 60-Cent-Aufwärtswelle mit 104k; das Wellenvolumen des Rückgangs übertraf die beiden vorherigen Aufwärtswellen zusammen.
+- Auf dem handgezeichneten Ein-Punkt-Chart stiegen zwei Abwärts-Bricks auf 182k und 102k, zusammen 286k in 63 Minuten, und die Verkäufer gewannen die Oberhand; der Rücksetzer von 9k zeigte völliges Fehlen von Verkaufsdruck.
 
 ## Funktionsweise
 
@@ -376,6 +441,14 @@ aktualisiert: 2026-12-17
 - Eine sofortige Rally, die fast 75 Prozent des Verlusts der drei vorangegangenen Tage auf vergleichsweise großem Volumen zurückholt, zeigt mehr Stärke als Schwäche.
 - Sehr kleines Volumen und eine sich verengende Preisspanne auf dem Dip zeigen ein fast vollständiges Austrocknen des Drucks und geben das Aufwärtssignal.
 - Die Volumenzunahme beim Start des Markups ist die Bereitschaft, alle Angebote nahe den früheren Rally-Hochs um 16 zu nehmen.
+- Im Aufwärtskanal liegt die Demand Line über den Tiefs, und eine parallele Supply Line liegt über einem dazwischenliegenden Hoch.
+- Scheitert der Bruch unter eine Unterstützung daran, eine Flut neuen Verkaufs auszulösen, erkennt der große Operator das Angebotsvakuum und kauft aggressiv. Daraus entsteht die schnelle Umkehr.
+- Rückgänge unter Unterstützung werden oft durch Stop-Loss-Verkauf verstärkt. Humphrey Neill schrieb, Märkte seien wabenartig mit Kauf- und Verkaufsaufträgen durchsetzt.
+- Ein Teil dieser Stop-Loss-Verkäufe glattstellt Longs, ein anderer Teil sind neue Shorts, die auf Schwäche in Erwartung eines größeren Rückgangs einsteigen. Bärische Gewinnzahlen oder Wirtschaftsdaten lösen solchen Verkauf oft aus.
+- Der Bruch kippt die Waage zugunsten der Verkäufer, und sie sollen den Vorteil nutzen. Bleibt das aus, kann man long gehen mit Stop unter dem Tief des Bruchs.
+- Geringes Volumen beim Unterschreiten der Unterstützung spiegelt fehlenden Verkaufsdruck und trägt zur kleinen Penetration bei.
+- Nimmt das Volumen ab, während der Abwärtsstoß kürzer wird, ermüden die Verkäufer. Eine Penetration auf niedrigem Volumen und mit geringem Abwärtsfortschritt sagt, dass das Angebot erschöpft ist.
+- Schwere Volumen an den Tiefpunkten bei schwindendem Abwärtsfortschritt heißen, dass auf tieferen Niveaus Nachfrage entsteht.
 
 ## Voraussetzungen
 
@@ -432,6 +505,28 @@ aktualisiert: 2026-12-17
 - Nach Gallacher sind die jährlichen Angebotsschwankungen die großen Beweger bei Mais. Mais aus den USA ist das Hauptfutter der Schweineproduktion, wird überwiegend im Inland verbraucht, und nur etwa 25 Prozent werden exportiert. Die Nachfrage ist ziemlich konstant, also bestimmen die Angebotsschwankungen den Wert.
 - Frühere schlechte Maismärkte wurden durch große Übertragslager aus früheren Ernten abgefedert. Ist dieser Übertrag historisch niedrig, kann eine schlechte Ernte die Preise auf sehr hohe Niveaus treiben. Die entscheidenden fundamentalen Setups für Mais sind der Übertrag und das Angebot der neuen Ernte.
 - Präzise Setups lassen sich aus Fundamentaldaten nur schwer gewinnen. Was bleibt, ist eine Tendenz, neutral, bullisch oder bärisch, aus Informationen, die je Markt verschieden sind. Das eigentliche Setup ist die Meinung, die man nach dem Ansehen der Daten bildet.
+- Im LVLT-Chart bis zum 26. Dezember 2003 stoppten die Käufer an zwei Punkten den Versuch der Verkäufer, die Preise nach unten zu treiben, und die Käufer blieben dominant.
+- Ein anhaltender Anstieg mit den meisten Schlüssen nahe den Tageshochs erzählt eine bullischere Geschichte als weites Ausschlagen und zeigt, dass die Aktie in starken Händen ist.
+- Auf 3b und 4a gleiten die Preise auf bescheidenem Volumen tiefer. Das niedrige Volumen zeigt wie die schwachen Schlüsse fehlende Nachfrage.
+- Das Volumen am Aufwärtstag 8b ist das zweitschwerste aller Aufwärtstage im Chart und reichte trotzdem nicht, den Widerstand der früheren Unterstützung zu brechen.
+- Der Aufwärtstrend im S&P hielt, weil die Käufer jeden Verkaufsaufwand überwanden: wann immer die Verkäufer die Preise drücken konnten, verloren sie die Chance, und es gab wenig oder keine Abwärtsfolge.
+- Tag 32 im Zucker hat das größte Volumen im Chart und die drittgrößte Spanne der Aufwärtstage. Vom Tief von Tag 30 zum Hoch von Tag 32 sind es 179 Punkte, der steilste Dreitageanstieg.
+- An Tag 36 kommen True Range, hohes Volumen und ein schwacher Schluss zusammen und erhöhen die Chance auf einen viel größeren Abwärtsmove.
+- Am 11. Dezember schwillt das Volumen von U.S. Steel auf den höchsten Stand seit April, bei 1,97 Punkten Spanne. Am 12. Dezember liegt es noch höher. Das kombinierte Volumen kann klimaktische Aktion oder den Beginn eines steileren Anstiegs anzeigen.
+- Am 24. Mai schloss QQQ stark über der unteren Grenze der Range. Hohes Volumen und starker Schluss zeigen, dass die Kraft des Kaufs die Kraft des Verkaufs überwunden hat.
+- Beim zweiten Kakao-Spring verloren die Verkäufer den Vorteil erneut, deshalb steht die Chance auf einen größeren Anstieg.
+- Das Austrocknen der Nachfrage an der Spitze der Eurodollar-Rally im März 2004 wird bedrohlicher, weil der Move das Hoch vom Juni 2003 bei 98,39 kaum überschritten hat.
+- Am 2. April 2004 löste ein bärischer Arbeitsmarktbericht einen spektakulären Abverkauf aus. Weil der Schluss vom Tief entfernt lag, wäre ein kurzer Rebound zu erwarten gewesen.
+- Am 31. März ließen die Käufer keine weitere Schwäche zu und die Preise schlossen stark. Am 1. April fehlte das Follow-through, der Kurs drehte und schloss am Tief der drei vorigen Sitzungen.
+- Die Verkäufer hatten den Kauf um das Tief vom 16. März absorbiert und die Oberhand gewonnen.
+- Am rechten Rand des Baumwollcharts absorbierten die Verkäufer den gesamten Kauf, und die Preise liefen weiter nach unten.
+- Gescheiterte Springs in der Topformation unterstrichen die wachsende Stärke der Verkäufer.
+- Die offen bärischen Fundamentaldaten gaben den Grund zum größeren bärischen Bild. Der bärische Arbeitsmarktbericht war der Anlass für den Abverkauf am 2. April.
+- Die Hochvolumen-Abverkäufe von Silver Wheaton am 11. und 12. April beweisen, dass die Verkäufer die Kontrolle übernommen haben. Bei U.S. Steel genügt der Schluss unter den Tiefs der vier vorigen Sitzungen, auch ohne scharf steigendes Volumen.
+- Der Ausverkauf vom S&P-Julihoch 2007 war ein gewaltiger Angebotsschub und damals das höchste Volumen in der Geschichte des Futures-Kontrakts.
+- Steigendes Volumen auf der Ausbruchsbar kann konstruktiv aussehen, doch engere Spanne und Lage des Schlusses setzen die bullische Lesart außer Kraft. Das höhere Volumen ist dann großer Aufwand mit kleinem Ertrag.
+- Das schwerste Stundenvolumen liegt normalerweise in der ersten Stunde. Am 3. Mai übersteigt bei Freeport das Volumen der zweiten Stunde das der ersten und setzt den Abwärtsmove in Gang.
+- Das schwerste Aufwärtsvolumen innerhalb der Freeport-Range in der ersten Stunde am 2. Mai ist ein gescheiterter Spring und großer Aufwand ohne Ertrag.
 
 ## Unterschiedliche Quellenpositionen
 

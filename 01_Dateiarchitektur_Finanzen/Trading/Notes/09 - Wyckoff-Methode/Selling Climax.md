@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Selling Climax
@@ -101,6 +101,13 @@ aktualisiert: 2026-12-15
 - Bei 42 Dollar wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung.
 - Nach der Rally vom Selling Climax von 42 auf knapp über 50 Dollar bei vergleichsweise schwerem Volumen entstand um 45 Dollar ein klassisches Wyckoff-Muster im Rhythmus Aktion, dann Test.
 - Auf die Selling-Climax-Aktion mit schwerem Volumen und weiter Preisspanne folgten erfolgreiche sekundäre Tests bei enger werdender Preisspanne und vermindertem Volumen auf den Rücksetzern knapp unter 50 Dollar.
+- Rallys und Abverkäufe auf sehr schwerem Volumen können klimaktische oder stoppende Aktion anzeigen. Dieselben Bewegungen auf sehr niedrigem Volumen bedeuten oft Erschöpfung.
+- Kauf in einem verkaufsgesättigten Markt bleibt oft unentdeckt und kann unter klimaktischem Volumen beginnen, während der schwache Schluss noch tiefere Preise warnt.
+- Wäre Wyckoff bei 10121 short gegangen, hätte er am klimaktischen Tief oder kurz danach Gewinne mitgenommen, sobald die Tendenz zu höheren Hochs erschien; für das größere Potenzial hätte er knapp über dem 50-Prozent-Retracement geschützt.
+- Die vorletzte Euro-Abwärtswelle legte 19 Pips in 4 Minuten zurück, dieselbe Strecke wie die vorige Welle in 16 Minuten; diese Geschwindigkeit ist klimaktische Aktion, weil gefangene Longs übereinander verkaufen.
+- Wer dort short ist, nimmt Gewinne mit oder zieht die Buy-Stops auf wenige Ticks an den letzten Print; Kaufkandidaten erwarten eine Short-Eindeckungsrally.
+- 22 Minuten nach dem letzten Tief handelte der Dezember-2012-Euro bei 1,3077.
+- Volumensprünge in der letzten Periode einer Welle zeigen die Schübe, die oft an Hochs und Tiefs von Wellen auftreten.
 
 ## Funktionsweise
 
@@ -157,6 +164,10 @@ aktualisiert: 2026-12-15
 - Aus den Summen von Preis und Volumen ließ sich schließen, dass Smart-Money-Käufer die Verkaufsangebote verängstigter Anleger überwältigten; der On-Balance-Volume-Index bestätigte das neue Dow-Tief nicht.
 - Nokias Rückgang wurde durch Selling Climax, Automatic Rally und Secondary Test im Juli und August 2004 gestoppt; die Folge half, eine kleine Akkumulationsbasis zu bilden, die den Preis zum Widerstand um 110 trug.
 - Bei der San Francisco Company lagen diese Zeichen an Punkt 4, und der Secondary Test an Punkt 8 bestätigte die Erschöpfung des Angebots gegen den Climax an Punkt 4.
+- Auf dem Tageschart von Schlumberger führte dieser Hochvolumensturz zu einer Aufwärtsumkehr und einer Rally an das obere Ende der Range. Der gesamte Verkauf dieser Woche wurde auf dem Rebound gelöscht.
+- Im Silber war das Volumen im August 1977 das niedrigste seit über einem Jahr, nachdem das Augusttief das Juniteif ausgewaschen hatte und der Monat in der Mitte der Spanne schloss. Das zeigte erschöpften Verkaufsdruck.
+- Bei Home Depot signalisierte das enorme Volumen bei 35 klimaktische Aktion, vier Tage nachdem die Aktie auf 51,12 gefallen war.
+- Auf 8a erreicht der Verkauf einen Höhepunkt. Der schwache Schluss warnt weiter vor tieferen Preisen. Unter diesem klimaktischen Volumen können Käufer begonnen haben.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -181,6 +192,15 @@ aktualisiert: 2026-12-15
 - In dieser Quelle ist ein Selling Climax erreicht, wenn nach einem langen Rückgang schweres Volumen den Preis nicht weiter nachgeben lässt; der Rückgang ist dann nahezu abgeschlossen, und die Akkumulation beginnt wahrscheinlich.
 - In diesem Text ist ein Selling Climax das Zeichen, dass ein Abwärtstrend stoppt: bei Micron fehlte er am Zielpunkt von 38 Dollar zusammen mit jeder Anzeige eines Stoppens, deshalb blieb der Leerverkauf bis acht Dollar tiefer offen.
 - In diesem Text ist der Selling Climax der Punkt, an dem sich ausweitende Spanne und Verkaufsdruck gewöhnlich kulminieren und schweres oder panisches Verkaufen des Publikums von größeren professionellen Interessen zu Preisen nahe einem Boden aufgenommen wird.
+- Weis nennt den klimaktischen Hochvolumenverkauf Anfang Dezember 1998 bei Schlumberger einen Selling Climax: der Stoß geht unter die Trading Range und dreht nach oben. Das zugehörige Wochenvolumen zum 4. Dezember ist das größte im Chart.
+- Weis fasst die letzten drei Tage des Rückgangs gemeinsam als Selling Climax, mit Verkürzung des Thrust am Ende.
+- Der Verkauf erreicht das Crescendo, wo das Volumen 45 Millionen Aktien übersteigt und zugleich ein Netto-Aufwärtsvolumen von 1,2 Millionen Aktien Short-Eindeckung und neuen Kauf größer macht als die Long-Liquidation.
+- Der Rückgang vom Hoch kehrt an den Punkt zurück, an dem die Aktie Anfang Dezember in einen steileren Trend gewechselt hat.
+- Können die Verkäufer die Preise nach dem Bruch der Unterstützung nicht unten halten und steigt das Volumen, ist die Nachfrage zurück.
+- Am Tief des Währungsverlaufs musste das Volumen klimaktisch sein, und das Paar erreichte innerhalb des Abwärtstrends eine überverkaufte Lage.
+- Kaufpunkte waren dieser Selling Climax und der Pullback an den beiden folgenden Tagen.
+- Die weiteste Aufwärts-True-Range seit dem letzten klimaktischen Aufwärtstager dreht den Trend.
+- Eine große Spanne mit schwerem Netto-Abwärtsvolumen nahe dem Boden des Abwärtskanals wirkt klimaktisch.
 
 ## Eigene Erkenntnisse
 

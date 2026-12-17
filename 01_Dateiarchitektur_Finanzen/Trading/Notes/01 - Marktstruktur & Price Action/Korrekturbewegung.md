@@ -248,6 +248,26 @@ aktualisiert: 2026-12-17
 - Je größer die erste Bewegung, desto größer ist die erwartete Rally oder Reaktion.
 - Ein Anstieg von 60 auf 70 ist keine Garantie, dass die nächste Bewegung nicht auf 50 führt.
 - Wer die Drehung für nur eine Reaktion hält oder für eine gesunde Zwischenreaktion in einem großen Bullenmarkt, lässt den bereits entstandenen Gewinn weiter schrumpfen.
+- Nach einem Ausbruch ist ein Rücksetzer zum Test normal. Bleibt die Korrektur flach und gibt niemandem einen billigeren Kauf auf Schwäche, bezeugt sie die Trendstärke und sperrt Kaufwillige aus.
+- Geringe bärische Verhaltensänderungen an neuen Hochs zeigen eine Korrektur an, nicht schon das Ende des größeren Anstiegs.
+- Als Korrektur gelesen sind Absorptionsbereiche gewöhnlich flach.
+- Sie bilden sich oft dort, wo die Preise zuletzt nach oben beschleunigt haben oder das Volumen scharf gestiegen ist.
+- Ein Positionstrader mit längerem Ausblick kann eine solche Korrektur aushalten, während Trader, die Wochen oder Monate früher gekauft haben, gewöhnlich liquidieren.
+- Die Korrektur vom Hoch testet die senkrechte Zone der vorherigen Beschleunigung, und die Unterstützung kann leicht über der früheren Widerstandslinie liegen.
+- Longs, die auf tieferen Niveaus gekauft haben, nehmen Gewinne mit, und Shorts, die ein mögliches Top wittern, erhöhen den Druck, den die Absorption überwinden muss.
+- Steigt der Markt über das Hoch der beiden vorherigen Kaufwellen, ist eine Korrektur irgendeines Grades im Gang.
+- Die Kaufwelle von 10105 gewann 7/32 in 36 Minuten auf 71 Ticks, scheiterte am 50-Prozent-Retracement des Falls von 10200 auf 10105 und am Widerstand 10116 bis 10115; das ist bisher eine typische Korrektur auf niedrigem Volumen im Abwärtstrend.
+- Korrekturen testen häufig die Zone, in der der Trend auf schwerem Volumen beschleunigte; nach der Seitwärtsphase zwischen 10115 und 10116 fiel der Markt 10/32 auf 10105, und die Rally kehrte dorthin zurück, wo die Verkäufer die Käufer überwältigt hatten.
+- Der steilere Abverkauf mit scharf steigendem Volumen ist entweder der Beginn eines viel größeren Sturzes oder ein Stopppunkt unbekannten Grades; das entscheidet nur die größere Preishistorie.
+- Aus der kleinen beobachteten Bewegung allein lässt sich nicht sagen, ob der Abverkauf Teil eines größeren Abwärtstrends, ein kurzes Washout in einem Aufwärtstrend oder Teil einer breiteren Trading Range ist.
+- Die kleinen, kurzlebigen Rallys im Abverkauf des Australischen Dollars vom Hoch dienen dazu, eine Short-Position aufzustocken oder einzusteigen, wenn der Top verpasst wurde; dasselbe gilt für die kleinen Korrekturen auf niedrigem Volumen in der vorangehenden Rally.
+- Auf dem Weg zum Tageshoch der Fünfjahresnote dauern die meisten Abwärtswellen 3 bis 9 Minuten; zwei Ausnahmen von 15 und 18 Minuten entsprechen nur dem minimalen Zwei-Tick-Reversal.
+- Die Abwärtsbewegung nach dem Hoch deckt wenig Boden ab, aber die 36 Minuten sind die größte Abwärtszeit und verlaufen ohne Erholung.
+- Beim S&P folgte auf Upthrust und Aufwand ohne Ertrag kein Rücksetzer auf niedrigem Volumen; der Markt fiel drei Punkte auf 187k Volumen, bevor eine kleine Korrektur auf 1452,50 kam.
+- Der Rücksetzer von 9k vor dem Lauf zum Tageshoch des handgezeichneten S&P-Charts zeigte keinerlei Verkaufsdruck und bot eine Kaufgelegenheit.
+- Hält Hecla den nächsten Rücksetzer über 4,45, können die größeren Counts später erfüllt werden.
+- Bei TVIX stellte der Rücksetzer auf niedrigem Volumen an Punkt 7 die Aktie auf das Sprungbrett.
+- Das Wellenvolumen der Abwärtsbewegung nach der klimaktischen S&P-Aufwärtswelle war kleiner als das Volumen im zweiten Brick dieser Aufwärtswelle.
 
 ## Funktionsweise
 
@@ -278,6 +298,7 @@ aktualisiert: 2026-12-17
 - Dieser Ablauf ist ein Retracement-Setup und nach der Meinung des Autors der beste Weg, Oszillatoren zu nutzen. Der Stop sitzt am Extrem der Gegenbewegung und kann sehr klein sein.
 - Der Channel-Breakout kann das Setup sein: nach dem Ausbruch auf einem Retracement einsteigen und danach einen weiteren Ausbruch auf einem kürzeren Zeitrahmen handeln.
 - Für ein Retracement-Setup mit Beschleunigung wird direkt nach dem Channel-Breakout eine Verlangsamung gesucht. Sobald sie in Beschleunigung umschlägt, liegt ein Signal mit engem Stop und potenziell sehr hohem R-Multiple.
+- Der Swing-Trader nimmt auf diese Korrekturhinweise Gewinne mit. Der Positionstrader lässt die Stops bei 30,51.
 
 ## Regeln und Kriterien
 
@@ -410,6 +431,12 @@ aktualisiert: 2026-12-17
 - Nach dieser Reaktion bleibt die technische Lage schwach: statt leicht zu rallyen, geht der Preis in eine enge Spanne, das Volumen schrumpft beim Rally-Versuch, und bei F liegt ein Apex oder toter Punkt. Drei 33er im Figure Chart sagen dann einen Dip zurück auf 30 voraus.
 - Für eine definitive Position 3 sollen Gründe für einen Rücksetzer von vorzugsweise 4 Punkten vorliegen, weil das ungefähr 10 Prozent Kursschwund erfüllt.
 - Abbildung 7-3 zeigt bei Anleihen einen klaren Ausbruch vom 23. bis 25. Juli, einen leichten Rücksetzer am 28. und 29. Juli und danach am 30. Juli einen Ausbruch auf ein neues Hoch mit sehr niedrigem Risiko. Ein noch besserer Einstieg kann intraday direkt nach dem ersten großen Ausbruch am 23. oder 24. Juli gelegen haben.
+- Nach dem 1. Dezember nehmen Longs drei Sitzungen Gewinne mit. Die flache Korrektur testet den Ausbruch nicht tief. Auch die zwei engen Tage nach dem 8. Dezember sind solche flachen Korrekturen.
+- Der 30. Dezember, größter Intraday-Bruch und größter Verlust an einem Inside Day, und der mögliche Upthrust am letzten Tag zeigen nur eine Korrektur. Der Abverkauf bodete neun Sitzungen später bei 33,19. Der größere Anstieg gipfelte im März 2004 bei 40,15.
+- Im Zucker gab die enge Spanne an Tag 35, gehalten auf Tag 24, den Käufern noch eine Chance. Erst Tag 36 und Tag 41 machten den größeren Abwärtsmove wahrscheinlich.
+- Weil der Eurodollar am 2. April vom Tief entfernt schloss, wäre ein kurzer Rebound zu erwarten gewesen. Die Tagesspannen verengten sich auf der folgenden Rally, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
+- Der Schluss am 29. April lässt im Baumwollchart eine Erholung zu, sie kann die Abwärtstrendlinie aber nicht durchstoßen.
+- Die Springs vom 10. Februar und 9. März werfen die Preise zurück an das Top der Trading Range AB. Der Spring vom Tief des 13. April testet nur die untere Linie der Range.
 
 ## Unterschiedliche Quellenpositionen
 

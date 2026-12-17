@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Spring
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Ein terminaler Shake-out ist eine schnelle oder steile Abwärtsbewegung am oder nahe dem Ende einer Vorbereitungsphase für einen Anstieg.
 - Ein Spring ist eine Preisbewegung unter das Unterstützungsniveau einer Trading Range, die schnell umkehrt und in die Range zurückläuft.
 - Ein Spring ist eine Aktion unter die Unterstützungsniveaus einer Trading Range und danach ein erfolgreicher Test auf kleinerer Preisspanne und niedrigerem Volumen.
+- Ein Spring ist nach Weis ein Fehlausbruch, der nach unten zeigt.
 
 ## Kernaussagen
 
@@ -55,6 +56,47 @@ aktualisiert: 2026-12-15
 - Ein einzelner bestandener Spring reicht nicht zum Aufstocken, wenn die Counts das Basisziel nicht bestätigen und das Chance-Risiko unter 3 zu 1 bleibt.
 - Auf der Kaufseite sind Springs entlang des Bodens einer Akkumulations-Trading-Range ein Auslöser der Wyckoff-Methode.
 - Punkt 1 diente dem Composite Man als Test, ob der Markt zum Anstieg bereit ist. Das Eindringen unter die frühere Unterstützung sollte eine Gefolgschaft öffentlicher Verkäufer anlocken.
+- Der Spring ist ein Handlungssignal, das in allen Zeiträumen funktioniert.
+- Er kann den Anstoß für einen kurzfristigen Pop von Daytradern geben oder der Auslöser für langfristige Kapitalgewinne sein.
+- Die Prüfung des Follow-through nach dem Durchstoßen von Unterstützung oder Widerstand schließt den Spring ein.
+- Eine springartige Aktion unter den Boden einer Trading Range hat bullisches Potenzial nur, solange das Tief dieser Aktion hält.
+- Ein kleiner Spring kann zugleich die Verkürzung des Abwärtsstoßes im gesamten Move sein. Vermindertes Volumen und ein Schluss über dem alten Tief sagen, dass der Verkaufsdruck verbraucht ist.
+- Upthrusts scheitern im Aufwärtstrend nicht selten, so wie Abwärtstrends mit gescheiterten Springs übersät sind.
+- Ein kleiner Abverkauf unter ein vorheriges Tief, der zurückgeholt wird, ist ein Spring und lässt einen weiteren Versuch nach oben zu.
+- Der Spring ist erst widerlegt, wenn die Aufwärtsfolge ausbleibt und der Schluss unter dem Tief des Vortags liegt.
+- Weis hält fest, dass sich mit Springs und Upthrusts der Lebensunterhalt verdienen lässt und dass das Signal in allen Zeitperioden wirkt, vom kurzfristigen Pop für Daytrader bis zum Auslöser langfristiger Kapitalgewinne.
+- Ein Spring ist ein Washout, die Penetration einer Trading Range oder eines Unterstützungsniveaus, die nicht durchläuft und zu einer Aufwärtsumkehr führt. Die Dauer der Range muss kein vorgeschriebenes Maß erfüllen.
+- Fehlendes Follow-through unter einer klaren Unterstützung erzeugt nur eine potenzielle Spring-Position und garantiert die Aufwärtsumkehr nicht. Wahrscheinlichkeit und Bedeutung kommen aus dem Preis-Volumen-Verhalten und dem weiteren Kontext.
+- Springs in einem Aufwärtstrend haben eine höhere Erfolgsquote. Scheitert ein potenzieller Spring im Abwärtstrend, gewinnen Short-Verkäufer Handelsinformation.
+- Der mögliche Gewinn eines Springs ist eine Funktion des zugrunde liegenden Trends, der Volatilität und der Point-and-Figure-Vorbereitung. Die Volatilität bestimmt oft die Größe der Umkehr, die Größe der Range das Ausmaß des Aufwärtsmoves.
+- Wyckoff schrieb nicht eigens über Springs, sondern über Test und Retest der Unterstützung. Bleibt nach dem gesteuerten Abverkauf die Flut neuen Verkaufs aus, kauft der große Operator das Angebotsvakuum aggressiv und erzeugt die schnelle Umkehr.
+- Die Kernidee von Spring, Upthrust und Shortening of the Thrust ist fehlendes Follow-through. SOT ist Momentumverlust, tritt auch aufwärts auf und wird auf Charts oft so abgekürzt.
+- Weis kennt keine bessere Handelsstrategie als den Spring. Er erzeugt kurzfristige Intraday-Trades und zündet viele langfristige Trends.
+- Für das Risikomanagement bietet er den Einstieg am Gefahrenpunkt, wo der Ausgang schnell feststeht und das Risiko minimal ist.
+- Fällt der Preis unter eine Unterstützung, weichen viele Trader aus Angst vor größerer Schwäche zurück. Der Profi achtet auf Zögern oder geringes Follow-through und nutzt die Lage. Wer den Spring versteht, kann wie ein Profi handeln, und das bringt ein gutes Jahreseinkommen.
+- Ein Upthrust kann wie ein Spring auf mehrere Arten entstehen, später erneut getestet werden, eine sehr schnelle Wendung im Trend oder ein großes Top sein und den Trade am Gefahrenpunkt mit dem kleinsten Risiko bieten.
+- Upthrusts sind für Weis schwerer zu handeln als Springs, weil das Publikum neue Hochs kauft und auf neuen Tiefs weniger gern short geht. Professionelles Kaufen ist auf dem Spring klarer, professionelles Verkaufen an der Spitze unter dem Publikumsverkauf verdeckt.
+- Auf Intraday-Charts geben Upthrust und Spring eine risikoarme Kante. Sie entstehen um die Linien, mit denen Trading Ranges gefasst werden, und hängen nicht immer an großer Volatilität.
+- Viele große Extremstellen des S&P wurden durch Springs und Upthrusts aufgelöst.
+- Die Absorptionsphase kann durch einen Spring aufgelöst werden.
+- Sehen Rallyversuche an einem Tief wie Springs aus, scheitern aber oder leben nur kurz, absorbieren die Verkäufer den Kauf.
+- Scheitern Springs am unteren Rand einer größeren Range wiederholt, absorbieren die Verkäufer die Käufer und fangen Trader, die jeden Aufwärtsversuch automatisch kaufen.
+- Gescheiterte Springs an Tiefs gehören neben dem Ausbleiben der Reaktion auf bedrohliche Preisaktion an Hochs zu den besten Absorptionsanzeichen.
+- Bag-Holding, also ausbleibende weitere Schwäche nach anhaltendem Verkauf gegen ein Tief, erzeugt sofort einen kaufbaren potenziellen Spring mit engem Stop unter dem Tief des Vortags.
+- Absorbieren die Verkäufer die Käufer an einem Tief, materialisieren die Springs nicht.
+- Ein Spring ohne starken Nachfrageschub, bei dem die Preise nur mit kleinem Volumen und engen Spannen nach oben treiben und am nächsten Open tiefer gappen, rechtfertigt den Short.
+- Einem Spring können drei Inside Days auf niedrigem Volumen folgen.
+- Die Unwilligkeit, nach dem letzten Test des Tiefs und der folgenden Rally tiefer zu gehen, stellt die Aktie auf das Sprungbrett für eine größere Aufwärtswelle.
+- Belege der Umkehr sind geringer Fortschritt unter der zweiten Stauzone, niedrigeres Volumen auf dem letzten Test, ein starker Volumenzuwachs auf dem Uptick, ein letzter Bruch, der keinen neuen Verkauf anzieht, und eine mühelose Rally.
+- Die Penetration der Unterstützung verschiebt den Vorteil nur kurz zu den Verkäufern; fehlt die Abwärtsfortsetzung und steigt der Preis in großen Schritten auf ein neues Hoch, liegt eine bullische Verhaltensänderung vor.
+- Die nächste schwere Abwärtswelle, hier 35 Ticks, war die schwerste seit dem Spring-Tief.
+- Trader verwechseln die Verkürzung des Schubs oft mit Springs und Upthrusts; der Name ist wenig wichtig.
+- Bei nur zwei Wellen mit kleinem Fortschritt in der zweiten kommt ein Spring oder Upthrust in Betracht; ideal ist niedriges Volumen, kleiner Fortschritt bei schwerem Volumen ist akzeptabel.
+- Im Zwei-Wellen-Muster von CLF erlebte die zweite Welle einen Spring statt einer Schubverkürzung.
+- Der Druck von Hecla unter die Unterstützung und die Umkehr in der Woche zum 25. Mai lässt sich als Spring lesen; danach steht die Aktie zehn Wochen in einer Spanne von 81 Cent auf dem Sprungbrett und wartet auf einen Katalysator.
+- Kleines Volumen und kleine Spanne der zweiten Abwärtswelle stellen Mai-Kupfer auf das Sprungbrett, einen idealen Ort für einen Long.
+- Völliges Fehlen von Nachfrage, 0,30 Cent in 45 Minuten, beschrieb Wyckoff als Sprungbrett vor dem Markdown.
+- Erscheint ein Spring, wird eine bullische Verhaltensänderung gesucht; lässt der Verkaufsdruck auf dem nächsten Rücksetzer nach, wird der Trade genommen und eng unter dem Extrem geschützt.
 
 ## Funktionsweise
 
@@ -68,12 +110,29 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Schrumpft das Volumen auf dem Rücksetzer vom Hoch von 10b, besteht eine Kaufgelegenheit mit geringem Risiko. Eine andere Strategie ist der Long auf einem Stop über dem Hoch von 10b.
+- In Tagesaufwärtstrends liegen Springs manchmal rechts an Korrekturen und dienen zum Aufstocken oder zum Einstieg nach Trendbeginn. Kleine Einsätze auf solche Springs haben dort die bessere Chance. Ein Gap fast bis zum Vortageshoch bei hochschießendem Volumen verstärkt die bullische Geschichte und funktioniert im Abwärtstrend selten.
+- Eine Strategie kauft den Rücksetzer nach der Hochvolumen-Rally vom Tief, oft eine flache Korrektur in die Spanne dieses Tages. Weitere Einstiege liegen in Absorptionszonen und auf Tests von Ausbrüchen.
+- Gescheiterte Springs im Abwärtstrend sind kurzlebig, locken Bodensucher in die Aufwärtsumkehr und lassen sich für Shorts nutzen.
 
 ## Regeln und Kriterien
 
+- Eine relativ kleine Penetration hat das richtige Aussehen. Der QQQ-Abverkauf am 4. April um 12,69 Punkte unter 101,00, 82 Prozent der Spanne von 15,44 Punkten, 14 Prozent unter dem Vortagsschluss und 12,5 Prozent unter dem Rangetief, schließt bei Rekordvolumen einen Spring aus, obwohl der Schluss über dem Tief vom 16. März lag, und kündigt größere Schwäche an.
+- Nicht alle Springs brauchen hohes Volumen. Geringes Volumen als fehlender Verkaufsdruck trägt zur kleinen Penetration bei. Nach einem Bruch auf hohem Volumen ist ein sekundärer Test wahrscheinlicher, nach niedrigem Volumen seltener. Ideal werden auf dem Test Spanne und Volumen kleiner, das Ideal ist nicht zwingend, und der Test kann höher halten.
+- Der Kauf sitzt am Gefahrenpunkt mit Stop unter dem Tief des Bruchs, wo das Risiko am kleinsten ist. Nicht jeder Breakdown wird in der Hoffnung auf eine Umkehr gekauft.
+- Ein bevorzugtes Setup ist ein Spring auf dem Pullback, der einen hochvolumigen Breakout testet.
+- Der Spring unter die Unterstützung, die in der senkrechten Ausbruchszone entstanden ist, begünstigt die bullische Umkehr, wenn sich die Preise danach verengt haben.
+- Springs nach den Tiefs können die Gewinne nur kurz leben lassen.
+- Der erste Schluss zurück über die Unterstützung und über dem Schluss des Vortags, bei deutlich niedrigerem Volumen als auf früheren Penetrationen, zeigt nachlassenden Verkaufsdruck.
+- Fehlt die Abwärtsfortsetzung, ist der Spring getestet; der Schutz-Verkaufsstop liegt knapp unter dem entscheidenden Niveau, im Beispiel knapp unter 6,75.
+- Einer der stärksten Springs ist ein Aufwärts-Gap nach einem zermürbenden Breakdown unter die Unterstützung.
+- Stockt der Spring und folgen zwei enge Spannen mit schlechten Schlüssen, ist das eine ideale Short-Gelegenheit.
+- Großer Aufwand nach unten bei einem Schluss in der Mitte der Bar legt einen Spring nahe; scheitert er an der Angebotslinie des Abwärtskanals, läuft der Markt weiter tiefer.
 
 ## Risiken und Grenzen
 
+- Der zweite Kakao-Spring unterbot das vorige Tief nur um einen Punkt, manchmal ist die zweite Penetration größer. Die Julirally brachte 450 Punkte und verlangte schnellen Kauf, die Mairally 175 Punkte ohne anhaltenden Trend. Mehrere Sojabohnen-Springs wurden von Aufwärtsumkehren eingeleitet, die zuerst keinen größeren Move zündeten. Die Maße gelten ab den endgültigen Startpunkten.
+- Der gescheiterte Spring vom 31. März bis 1. April schuf das unmittelbare technische Setup für tiefere Preise. Am 31. März war die Lage noch wie am 4. Dezember, 5. Januar und 4. März, die Käufer schlossen stark. Am 1. April fehlte das Follow-through, der Kurs schloss am Tief der drei vorigen Sitzungen, und die Verkäufer hatten den Kauf um das Tief vom 16. März absorbiert.
 
 ## Beispiele
 
@@ -86,9 +145,28 @@ aktualisiert: 2026-12-15
 - Schweres Volumen in den letzten Juliwochen und der ersten Augustwoche 2005 zeigte erheblichen bärischen Aufwand. Die Fortsetzung blieb aus und wurde von der Rally Ende August umgekehrt. Der sehr flache Rückgang bis Mitte September bei nachlassendem Volumen zeigte erschöpfte Bären und Bullen mit der Oberhand. Dort schien das Spring-Prinzip am Werk.
 - Ein Trader hätte das erste Drittel seiner Kapitalposition in der Nähe der Kurstiefs von Mitte September 2005 kaufen können. Eine schützende Verkaufs-Stop-Order muss wenige Punkte unter dem Kurstief von Punkt 1 liegen.
 - Als der Markt vom Tief bei Punkt 1 nach oben sprang, waren die mentalen Aufgaben eine Low-Risk-Idee, Stalking und dann Handlung.
+- Auf 7a wird der Boden der unmittelbaren Range durchstoßen und der Preis dreht nach oben. Die Lücke auf 7b löschte dieses Potenzial.
+- 10a ist auf einer Ebene ein kleiner Spring von 8a und im ganzen Abwärtsmove eine Verkürzung des Stoßes. Das Volumen ist das niedrigste eines Unterstützungsbruchs seit Beginn des Moves, der Schluss liegt über dem Tief von 8a.
+- An Tag 27 fiel der S&P unter die Tiefs der vorigen sechs Tage und drehte in die Trading Range zurück, die am Hoch von Tag 10 begann. Das Tief liegt im Kreuzungsbereich um 962. Zwei Tage später wurde der Spring mit vermindertem Volumen und einem Schluss deutlich über dem Tief getestet. An Tag 30 kehrte die Nachfrage mit Leichtigkeit nach oben und starkem Schluss zurück.
+- Der Abschwung läuft bis zum 5. August und endet mit einem Spring des Tiefs von Tag 27. Von dort steigen die Preise sechs Monate.
+- Am 21. November gaben der kleine Spring und die Lage des Schlusses dem NR4 eine zwingendere Geschichte.
+- Unter dem Tief von Zuckertag 3 entsteht ein Spring.
+- An Tag 40 schließt der Kontrakt nach dem Rutsch unter die Unterstützung nur 0,08 Punkte tiefer und nahe dem Hoch. Tag 41 hat keine Aufwärtsfolge und schließt unter dem Vortagestief.
+- Tag 3 bei U.S. Steel sieht wie ein Upthrust aus und scheitert: am nächsten Tag lückt die Aktie fast über dieses Hoch.
+- Fünf Sojabohnen-Springs gewannen 6,36 Dollar in 16 Monaten, 3,87 in 7, 6,32 in 21, 2,31 in 9 und 6,39 in 27 Monaten. Der Spring vom Tief 2006 gewann 11,39 Dollar in 22 Monaten und brach die gezeigte Spanne. Ein Dollar Sojabohnen entspricht 5.000 Dollar je Kontrakt.
+- Die Preisaktion der Sojabohnen von 1999 bis Januar 2002 unter dem Tief von 1975 ist ein terminaler Shakeout am Ende einer langen Range über längere Zeit und löst oft eine mehrjährige Spanne in einen viel größeren Aufwärtstrend auf. Das Auslöschen der Rally 2004 diente als sekundärer Test.
+- Der Dow hielt vom ersten Lauf auf 1000 im Jahr 1966 sechzehn Jahre in einer Range mit Springs, Upthrusts, einem terminalen Shakeout und einem Apex. Der Spring im August 1982, mit dem höchsten Monatsvolumen bis dahin und dem Überschreiten der Hochs der vorigen elf Monate, leitete einen einmaligen Bullenmarkt ein. Vor diesem Monat hatte das NYSE-Tagesvolumen nie 100 Millionen Aktien erreicht, in dem Monat an fünf Tagen.
+- Viele Springs liefern nur Schwünge von 1 bis 10 Tagen. Mehrjährige Ranges enthalten Zwischenanstiege ohne großen Ausbruch. Springs und Upthrusts sind seltener als Doppelhochs und Doppeltiefs.
+- Hohes Volumen über den Eurodollar-Aufwärtstrend zeigte anhaltenden Verkauf, jeder Spring löste sich schnell in die nächste Range auf, und bullischer wäre der stetige Anstieg mit Käufern in voller Kontrolle gewesen. Zu lesen sind Spanne, Schluss und Volumen im Kontext der Linien und der größeren Zeitrahmen. Preisenge auf dem Monatschart ist besonders wichtig.
+- Die Topformation im Baumwollmarkt von Januar bis April 2004 ist von gescheiterten Springs geprägt, die die wachsende Verkäuferstärke zeigen.
+- Die Springs vom 10. Februar und 9. März werfen die Preise an das Top der Range AB zurück. Der Spring vom Tief des 13. April testet nur die untere Linie.
+- Der Abverkauf am 29. April ist zu tief, um als Spring zu gelten.
+- Bei Freeport ist das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai ein gescheiterter Spring und zusammen mit dem Stoß vom 29. April ein sekundärer Test des Upthrusts vom 28. April.
+- Nach dem gescheiterten dritten Spring unter dem August-Tief fiel U.S. Steel in den folgenden Monaten 90 Dollar, nachdem vom Juni-Hoch 2008 schon in etwa 20 Tagen über 60 Dollar abgegeben worden waren.
 
 ## Unterschiedliche Quellenpositionen
 
+- Den Begriff Spring prägte Bob Evans; Wyckoff hat ihn nie benutzt, und Weis hält ihn dennoch für sehr hilfreich.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Ice
@@ -26,6 +26,9 @@ aktualisiert: 2026-12-15
 - Nach dem Bruch folgen Versuche, wieder darüber zu kommen; zwei solche Chancen erzeugen eine bullische Spring-Situation, und scheitern beide, folgt die Markdown-Phase.
 - Gelingt die Rückkehr nicht, kehrt das Eis die Rolle um und wirkt als Widerstand.
 - Der schützende Stop eines späteren Longs wird unter das Niveau gelegt, das nach dem Sprung wieder als Haltung dient.
+- Im modernen Wyckoff-Kurs heißt die Unterstützungslinie über dem Boden einer Trading Range Ice Line, nach dem Eis eines zugefrorenen Teichs. Wyckoff selbst benutzte diesen Begriff nicht.
+- Unterstützungslinien am Boden jeder Trading Range, vom Jahreschart bis zum Stundenchart, lassen sich als Eislinie lesen.
+- Nach dem Bruch folgen Versuche, von unter der Eislinie wieder anzusteigen. Bleibt der Anstieg aus, bleibt die Linie der Bezug für die weitere Interaktion.
 
 ## Funktionsweise
 
@@ -48,6 +51,13 @@ aktualisiert: 2026-12-15
 - Der Bruch um 425 im August 2000 auf extrem weiter Spanne und enormem Volumen war das Fallen durch das Eis.
 - Danach wirkte dasselbe Eis als Widerstand, und die zwei Rallyes stoppten am zweiten und dritten Last Point of Supply.
 - Nach dem kleinen Sprung lag der Stop unter etwa 95, nach dem großen Creek knapp unter 100 bei einem Long um 110 bis 115.
+- Der Kakaokurs 1977 bis 2000 interagiert wiederholt mit früheren Unterstützungs- oder Eislinien.
+- Im Sojaöl diente Linie G zwischen den beiden Hochs als kleine Eislinie. Zahlreiche Rallys von unterhalb G ergaben keinen anhaltenden Anstieg.
+- Der QQQ fiel am 3. April mit sich weitender Spanne und steigendem Volumen durch die Eislinie über dem Tief vom 16. März und unter das Januarhoch. Die Käufer trieben den Kurs noch am selben Tag über die Eislinie. Der Bruch von 32 Punkten vom Hoch des 24. März blieb offen bärisch.
+- Die folgende QQQ-Rally lief auf niedrigem Volumen und holte weniger als 50 Prozent des Rückgangs zurück. Die Abwärtsumkehr am 10. April beendete sie, und der Kurs verlor in fünf Tagen 29 Punkte.
+- In 16 Tagen verlor der QQQ 35 Prozent seines Wertes. Tempo und Ausmaß kündigten den großen Trendwechsel an. Die Interaktion mit der Eislinie dauerte nach dem abgeschlossenen Gipfel noch sechs Monate.
+- Dieselbe Metapher gilt für die Linie über dem Januartief des QQQ. Der Anstieg vom Tief 2009 stoppte 2012 an dieser Linie, und langfristig soll sie in allen Nasdaq-Indizes eine bedeutende Rolle spielen.
+- Der Wochenschluss zum 1. September 2000 hielt über dem Eis. Fehlende Folge und die Abwärtsumkehr der Folgewoche zeigten die Dominanz der Verkäufer.
 
 ## Unterschiedliche Quellenpositionen
 

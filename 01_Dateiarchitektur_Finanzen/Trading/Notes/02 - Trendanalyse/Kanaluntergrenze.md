@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Kanaluntergrenze
@@ -47,6 +47,12 @@ aktualisiert: 2026-12-15
 - Die untere Kanallinie ist EMA minus Kanalkoeffizient mal EMA.
 - Unter der unteren Kanallinie ist der Markt unterbewertet. Die Linie zeigt, wo die Bären erschöpft sind.
 - An der unteren Linie stehen die Bullen mit dem Rücken zur Wand und wehren die Bären ab.
+- Die untere Grenze des Aufwärtskanals ist die Demand Line über den Tiefs.
+- Sie wird nicht durch die Preisbewegung hindurch zum zweiten Ankerpunkt gezogen.
+- Nach dem Bruch unter die Demand Line zeigt der Charakter der folgenden Rallye, ob der Aufwärtstrend wieder aufgenommen wird.
+- Erholt sich der Preis und läuft zu neuen Hochs, sprechen die Chancen für die Fortsetzung; scheitert der letzte Versuch, die Oberseite zu erreichen, ist das das Ende.
+- Eine zweite Parallele kann den ursprünglichen Winkel halten, wenn eine neu durch spätere Tiefs gelegte Linie zu flach würde.
+- Die untere Parallele eines Reverse-Kanals kann später Unterstützung geben.
 
 ## Voraussetzungen
 
@@ -77,6 +83,11 @@ aktualisiert: 2026-12-15
 - Auf dem Figure Chart von American Tobacco B ist m-n eine Oversold-Position-Line für den Rückgang M-N.
 - An der Support Line M-Q hielt der Dip auf 35 7/8 (U) mit sofortigem Rebound und Schluss am Hoch; die Linie zeigte im Voraus, wo neue Nachfrage zu suchen war und wo diese Reaktion enden sollte.
 - Beispiele für Support Lines durch zwei aufeinanderfolgende Reaktionstiefs sind A-C, E-G und N-P; das Oversold-Beispiel ist K-M, wobei K die erste Unterstützung zwischen den Hochs J und L ist.
+- Am 10-Jahres-Note brachen die Preise bei Punkt 3 leicht unter die Linie und erholten sich schnell zu einem neuen Hoch.
+- Im April fielen die Live-Cattle-Preise auf die Demand Line und drehten nach oben; das war die größte Rallye innerhalb der Abwärtsbewegung.
+- Sobald der Kontrakt unter 90 Cent brach, wurde der passende Abwärtskanal erkennbar.
+- Beim Dow wäre eine Linie über dem Tief 2003 und dem Tief im Oktober 2005 zu flach; die zweite Parallele am Tief 2005 hält den Winkel des Anstiegs ab 2003.
+- Die Parallele A' im Live-Cattle-Quartalschart über dem Tief von 1996 läuft durch einen Teil der Preise, weil sie eine Parallele und keine Startlinie ist, und sie konnte erst nach dem Hoch 2003 gezogen werden; der Markt respektierte sie dennoch häufig.
 
 ## Unterschiedliche Quellenpositionen
 

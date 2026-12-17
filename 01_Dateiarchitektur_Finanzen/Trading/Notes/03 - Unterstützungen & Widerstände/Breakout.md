@@ -146,6 +146,47 @@ aktualisiert: 2026-12-17
 - Einen großen Trend gibt es nicht ohne Channel-Breakout. Wird ein Signal verpasst, kommen bei einem gültigen Trend fortlaufend neue Einstiegssignale.
 - Der Erfolg der Turtles hing nach der Anmerkung viel stärker von ihrem Position-Sizing-Algorithmus ab als davon, dass sie ein Channel-Breakout-System handelten.
 - Turtle Soup ist eine geschützte Einstiegstechnik und beruht auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
+- Werden die Grenzen einer Trading Range durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Nach Breakouts testen die Preise diese Zonen oft erneut.
+- Tests von Breakouts gehören mit Springs, Upthrusts und Absorption zu den Wendepunkten, die als Handlungssignale dienen.
+- Das beschriebene Verhalten gilt auf allen Charts, unabhängig vom Zeitrahmen, und für Trading Ranges jeder Größe, nicht nur an Tops oder Böden.
+- Trends brauchen Ausbrüche, um fortzubestehen, doch viele scheitern.
+- Der Durchstoß einer Trendlinie an sich garantiert wenig; was ihm vorausging und wie er geschah, sagt mehr.
+- Eine Rallye über die Oberseite eines Aufwärtskanals ist oft eine bessere Overbought-Anzeige als die meisten mathematischen Werkzeuge.
+- Ein Move über oder unter eine Reverse-Trendlinie markiert oft das Ende eines Swings, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Trading Ranges lösen sich unter anderem durch einen falschen Breakout auf.
+- Den Ausbruch zu kaufen oder den Breakdown zu verkaufen erhöht das Risiko und macht für einen Whipsaw verwundbar.
+- Der Ausbruch aus dem vierjährigen Silber-Apex begann lustlos: ein Monat mit enger Spanne, danach ein weiterer Monat seitwärts, ohne senkrechten Liftoff und ohne die Panikkäufe, die Wyckoff Hypodermics nennt.
+- In mehrdeutigen Lagen am Apex bestimmt meist das Verhalten vor dem Apex das Ergebnis.
+- Nach dem Anstieg über das Hoch von 2000 ließ sich Kakao kaufen. In den nächsten zwei Jahren stiegen die Preise um über 200 Prozent.
+- Crabel testete Käufe und Verkäufe von Opening-Range-Breakouts nach Kombinationen enger Tage, um die Natur der Märkte zu bestimmen, nicht als fertiges Handelssystem.
+- Der 2Bar NR trendet in Richtung des Ausbruchs, unabhängig vom übergeordneten Trend. Beim 3Bar NR besteht am Folgetag die Tendenz, intraday zu trenden, und der Gesamttrend beeinflusst die Fortsetzung zwei bis fünf Tage danach.
+- Der Primärtrend übersteuert alle anderen Teile des Marktkontexts aus Trend, Price Action, Mustern und Unterstützung oder Widerstand.
+- Immer auf der Hut sein, wenn der Markt über frühere Hochs läuft und die Spanne sich verengt.
+- Leichtigkeit nach oben auf dem Ausbruch über ein vorheriges Hoch, gefolgt von einer flachen Korrektur statt eines tiefen Tests, bezeugt Stärke.
+- Inside Days sind nach Crabel Vorläufer von Trendaktion. Eine Folge enger Tage ist kein 3Bar NR, wenn innerhalb der letzten 20 Tage bereits drei engere Tage liegen.
+- Viele Trades liegen an den Rändern von Trading Ranges. Manche führen zu anhaltenden Moves, andere sind kurzlebig.
+- Nach den sekundären Tests auf den QQQ- und Caterpillar-Charts stiegen die Preise um 22 beziehungsweise 4 Dollar. Keiner der Springs lag am Boden eines großen Rückgangs: QQQ innerhalb einer größeren Topformation, Caterpillar in einer ungelösten Topformation.
+- Ein Move über eine vorherige Widerstandslinie ist ein potenzieller Upthrust. Der Anstieg über das vorige Hoch ist oft nicht die entscheidende Preisaktion. Die kumulierten Bars davor und besonders danach erzählen die Geschichte.
+- Wegen der Gefahr eines Upthrusts kauft Weis Ausbrüche ungern. Livermore und die Investor’s Business Daily kaufen neue Hochs im laufenden Aufwärtstrend, und das funktioniert im Bullenmarkt äußerst gut.
+- Ein Ausbruch mit enger Spanne spricht nicht von aggressiver Nachfrage. Solche Narrow-Range-Breakouts sind immer misstrauisch zu betrachten.
+- Ob der Test oder die Penetration eines Hochs zum Breakout oder zur Abwärtsumkehr führt, hängt teils vom Stil ab: der kurzfristige Trader nimmt den Gewinn, der Positionstrader mit längerem Ausblick kann eine Korrektur aushalten.
+- An der rechten Seite eines Absorptionsbereichs führt das Pressen gegen die Widerstandslinie, ohne Boden preiszugeben, zum Breakout.
+- Fehlt nach einem Ausbruch die sofortige Aufwärtsfortsetzung, ist das kein automatisches Short, solange jeder Rücksetzer höher hält und die Rücksetzer flacher werden.
+- Ein Pullback an der Spitze einer Range kann als Absorption oder als Test des Breakouts gelesen werden; Weis bevorzugt im gezeigten Fall die Lesart als Test des Ausbruchs.
+- In Wyckoffs 13-Tage-Range des New-York-Times-Durchschnitts von 50 Aktien gegen das Januarhoch 1931 überschritt der Preis dieses Hoch erst mit dem Breakout an der rechten Seite.
+- Der Bruch unter das Tief der ersten seitlichen Zone um 85 zur Eröffnung beschleunigt den Abwärtstrend.
+- Der Bruch unter 83 1/4 bringt zunächst nur geringen weiteren Abwärtsfortschritt.
+- Die Unwilligkeit, nach achtzehn Preisänderungen in enger Range tiefer zu laufen, stellt die Aktie auf das Sprungbrett; die Welle beginnt mit 1.200 Aktien bei 83 1/2 und läuft ohne Unterbrechung bis 84.
+- Auf diesem Breakout werden 4.500 Aktien aufgenommen; leichte Aufwärtsbewegung bei steigendem Volumen ist das Sign of Strength, das das Markup aus der Basis beginnt.
+- Fehlt nach der Penetration der Unterstützung die Abwärtsfortsetzung und steigt der Preis in großen Schritten auf ein neues Hoch, kauft der Tape Reader.
+- Hält der Markt nach dem Anstieg über dem vorigen Hoch, ohne eine billige Einstiegsgelegenheit zu geben, läuft die Rally treppenartig weiter.
+- Der erste Versuch, über den nächsten Viertelpunkt zu stoßen, wird gehemmt, weil Longs dort typischerweise Gewinne mitnehmen; ist diese Mitnahme absorbiert, steigt der Preis mit nur einem Downtick.
+- Wer den S&P regelmäßig handelt, ist bei jedem neuen Hoch oder Tief auf einen Whipsaw gefasst.
+- Am 6. Mai 2011 wurde die Widerstandslinie bei 1349,50 wenige Stunden später durchstoßen, das Volumen erreichte den höchsten Stand aller vorherigen Aufwärtswellen, und der Kontrakt schien am Beginn einer größeren Rally.
+- Bei einem Ausbruch auf schwerem Volumen zeigt niedriges Volumen im Rücksetzer einen erfolgreichen Test, und der Trend sollte fortsetzen; der Stop liegt unmittelbar unter oder über dem Pivot des Rücksetzers.
+- Bei Newmont schleudert ein Kaufschub die Aktie über das Frühhoch; die erste Abwärtswelle von diesem Hoch ist die größte seit dem Bruch über das Morgenhoch und hat das größte Abwärtsvolumen seit dem Tief um 11:00 Uhr, zusammen das Ende der Tagesrally.
+- Hecla hob stark aus der Trading Range ab und gipfelte auf der letzten gezeigten Aufwärtsbewegung bei 6,94, nur 20 Cent unter dem Ziel des Counts AB.
 
 ## Funktionsweise
 
@@ -360,6 +401,14 @@ aktualisiert: 2026-12-17
 - Wyckoff riet, nicht auf Ausbrüchen zu kaufen, sondern den Rücksetzer-Test abzuwarten. Ein ausgelöstes Trendfolgesignal wird gewöhnlich von einem Rücksetzer gefolgt, mindestens innerhalb des Tages, und dieser Rücksetzer kann ein Einstieg mit niedrigem Risiko sein.
 - Bei einem Inside Day, dessen Spanne zusätzlich die engste der vorangegangenen X Tage ist, ist ein Ausbruch in beide Richtungen typischerweise ein gutes kurzfristiges Muster.
 - Bei O’Neil gehört zum Buchstaben N auch, dass die Aktie ein neues Hoch erreicht hat. Dieses neue Hoch kann der Auslöser des Einstiegs sein und nicht nur ein Setup.
+- Nach dem Durchstoßen von Unterstützung oder Widerstand ist auf Follow-through oder auf sein Ausbleiben zu achten; Springs und Upthrusts gehören zu dieser Prüfung.
+- Ein bevorzugtes Setup ist ein Spring auf dem Pullback, der einen Breakout testet.
+- Das Setup beginnt mit einem hochvolumigen, beschleunigten Breakout über eine Widerstandslinie.
+- Vom ersten Hoch des Breakouts korrigiert der Preis in die senkrechte Ausbruchszone, in der die Nachfrage das Angebot überwunden hat, und dort entsteht eine neue Unterstützung.
+- Ein Spring dieser Unterstützungslinie begünstigt die bullische Umkehr, wenn sich die Preise danach verengt haben.
+- Der Rückgang vom Hoch des Breakouts zum neu entstandenen Tief ist ein Test des hochvolumigen Ausbruchs.
+- Hochvolumen und eine Outside-Range kurz nach dem Gap über den Widerstand warnen vor klimaktischer Aktion, und der Aufwärtsmove kann nur kurz leben.
+- Ein Schluss über den Hochs der letzten fünf Tage auf großem Netto-Aufwärtsvolumen löst die Seitwärtsphase bullisch auf.
 
 ## Risiken und Grenzen
 
@@ -437,6 +486,35 @@ aktualisiert: 2026-12-17
 - William O’Neil steigt auf dem Preisausbruch aus einer Konsolidierung ein, die zwischen 7 Wochen und 15 Monaten gedauert hat. Die häufigsten Muster sind Cup and Handle und der Ausbruch aus einer langen Basis, daneben Untertasse mit Henkel, Doppelboden und Doppelbasis.
 - Getestet wurde mit einer Million Dollar Startkapital, einem Korb aus 10 Rohstoffen, in den Jahren 1981 bis 1991. Alle Futures-Zahlen dieses Kapitels beruhen auf diesem selben 55/21-Tage-Breakout, denselben Rohstoffen und denselben Jahren. Zwischen den Tabellen ändert sich nur das Position-Sizing-Modell.
 - Mit einem Kontrakt je festem Dollarbetrag bricht das System bei einem Kontrakt je 20.000 Dollar Equity zusammen. Bei 30.000 Dollar müsste man einen Drawdown von 80 Prozent aushalten. Um einen Drawdown von 50 Prozent zu vermeiden, braucht man mindestens 70.000 Dollar.
+- Im LVLT-Chart wurde die Widerstandslinie über dem Hoch vom 25. September am 14. Oktober durchstoßen, am höchsten Schluss; am nächsten Tag drückten die Verkäufer die Preise zurück in die Range.
+- Das Hoch am 27. Oktober im S&P lag über dem Reverse-Trendkanal und führte zu einem Ausverkauf von 142 Punkten.
+- U.S. Steel brach im April 2008 aus, gewann in zwei Monaten fast 70 Dollar je Aktie und lag über jedem normalen Aufwärtskanal; nach der Rallye über die Reverse-Trendlinie im Juni 2008 endete der Aufwärtstrend.
+- Der senkrechte Anstieg des Live Cattle im Jahr 2011 schob die Preise über die Reverse-Trendlinie, die über den Hochs von 1993 bis 2003 liegt.
+- Im Sojaöl war Punkt 1 ein Fehlausbruch über Linie C: der Markt rallyte über den Widerstand, schloss aber unter der Linie und nahe dem Tagestief. Zwei Tage später zeigte die enge Spanne ermüdete Nachfrage.
+- Sojaöl drehte 2001 über das Hoch von 2000 und schloss nahe der Mitte der Spanne. Das stellte den Markt auf das Sprungbrett für einen viel größeren Anstieg. Bis Anfang 2004 liefen die Preise in den Bereich von 34 Cent und verdoppelten sich bis zum Hoch 2008 bei 71 Cent noch einmal.
+- Bei Home Depot brach Tag 9 unter die Spanne von 16 Tagen ohne Folgeverkauf. Tag 13 testete dieses Tief mit Schluss am Tief. Tag 15 rallyte über die Spanne und gab am Schluss nach. Am letzten Tag schloss der Kurs unter dem Tief von Bar 15.
+- Shorts bei Home Depot werden am Schluss oder zur Eröffnung des Folgetags eröffnet, der Stop liegt über dem Hoch von Tag 15. Am nächsten Tag fiel die Aktie auf 51,12 und vier Tage später auf 35, wo enormes Volumen klimaktische Aktion anzeigte.
+- Bei Schlumberger sagt der Chart, an Tag 8 long zu gehen und unter dem Tief von Tag 4 zu schützen. Die Eröffnung bei 25 am 3. März stieß eine Rally bis 44 an.
+- Dem kleinen Ausbruch im Kakao 1997 fehlte die Aufwärtsfolge.
+- Bei U.S. Steel sind verengte Spannen und schrumpfendes Volumen in den letzten vier Tagen des Rückgangs der ideale Test des Ausbruchs über 22. Longs zur Eröffnung des nächsten Tages, Stop knapp unter 20,95, dem Tief der Balken, an denen die Nachfrage das Angebot überwand. Die letzten drei Tage sind ein 3Bar NR. Gehandelt wird eine festgelegte Punktzahl über oder unter der Opening Range. Der bullische Grundtrend bevorzugt den Long.
+- Die Spanne von 1,64 Punkten am 1. Dezember ist die Leichtigkeit nach oben auf dem Ausbruch über das Novemberhoch.
+- Der Ausbruch des S&P über die Trading Range war ein Upthrust. An Tag 19 fiel der Markt unter die Tiefs der zwei Vortage und löschte einen großen Teil der Gewinne von Tag 16.
+- Die Spanne von 1,64 Punkten am 1. Dezember liegt auf dem Ausbruch über das Novemberhoch von U.S. Steel. Drei Sitzungen nehmen Longs Gewinne mit. Ein Rücksetzer zum Test wäre normal. Die flache Korrektur verweigert ihn.
+- Am 8. Dezember lückt die Aktie fast über das Hoch des möglichen Upthrust-Tages und läuft mit einer True Range von 1,99 Punkten und festem Schluss. Am 11. Dezember wird der Trend mit 1,97 Punkten und dem höchsten Volumen seit April wieder aufgenommen. Beide engen Tage danach halten auf dem Hoch vom 8. Dezember.
+- Am 15. Dezember lückt die Aktie erneut, True Range 1,26 Punkte, die viertgrößte seit dem 21. November.
+- Im Sojabohnen-Quartalschart erzeugten fünf Springs Gewinne von 6,36 Dollar in 16 Monaten, 3,87 Dollar in 7 Monaten, 6,32 Dollar in 21 Monaten, 2,31 Dollar in 9 Monaten und 6,39 Dollar in 27 Monaten. Ein späterer Spring vom Tief 2006 gewann 11,39 Dollar in 22 Monaten und war ein großer Ausbruch der gezeigten Spanne. Ein Dollar Sojabohnen entspricht 5.000 Dollar je Kontrakt.
+- Vor 1999 lagen alle diese Springs innerhalb der Grenze aus dem Tief 1975 und dem Hoch 1977. Das Hoch von 1973 wurde erst im Anstieg 2008 auf 16,63 erneut getestet.
+- Der Dow-Spring im August 1982 ging mit dem bis dahin höchsten Monatsvolumen der Börse einher. Die Monatsspanne war die zweitgrößte aller früheren Aufwärtsmonate, übertroffen nur vom Januar 1976. Der Liftoff überstieg die Hochs der vorigen elf Monate. Der Oktober 1982 hatte die größte Spanne aller früheren Auf- oder Abwärtsmonate.
+- Bei Deere folgte auf den Bruch mit niedrigem Volumen hohes Volumen am Aufwärtstag und am sekundären Test des nächsten Tages, danach stieg die Aktie schnell über das Junihoch. Der Rücksetzer Anfang August testete den Ausbruch, an dem die Nachfrage das Angebot überwunden hatte.
+- Der Eurodollar-Ausbruch am 11. Dezember war kurzlebig und traf am nächsten Tag Widerstand. Die neue Range DE lag im Wesentlichen auf BC und größtenteils in der Preisspanne des Ausbruchs vom 11. und 12. Dezember.
+- Am 11. Februar reichte das weiter hohe Volumen, um aus der Trading Range FG auszubrechen. Wie nach den Rallys vom 11. Dezember und 9. Januar werden die Spannen enger, sobald das Aufwärtsmomentum ermüdet.
+- Der Move hat das Hoch vom Juni 2003 bei 98,39 kaum überschritten. Das Austrocknen der Nachfrage an der Spitze der Rally im März 2004 wird dadurch bedrohlicher.
+- Der verkürzte Stoß über dem Hoch vom 10. Januar stellte die Möglichkeit, dass der letzte Ausbruch ein Upthrust der Range AB war. Am 18. Februar schloss der Kontrakt nahe dem Tagestief und warf die Möglichkeit auf, dass FG einen Upthrust erfahren hat.
+- Am 8. April hätten bei Silver Wheaton die engere Spanne und die Lage des Schlusses Verdacht auf einen potenziellen Upthrust geweckt. Der Schluss am 11. April liegt unter den Tiefs vom 8. und 7. April und löscht den Ausbruch.
+- Bei U.S. Steel überstieg das Gap am 15. Februar das Januarhoch bei 61,18. Das Volumen stieg passend. Die Outside-Abwärtsumkehr am 18. Februar ist der bärische Verhaltenswechsel, der Short-Stop liegt unmittelbar über dem Hoch des Vortags.
+- Acht potenzielle Upthrusts liegen auf dem monatlichen Cash-S&P. Fünf davon waren Outside-Abwärtsumkehren. Die Nummern 1, 4 und 8 waren die Ausnahmen. Beim achten verengte sich die Spanne, und der Schluss lag weit unter dem Hoch.
+- Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 ohne Follow-through und ohne schweren Volumenstoß. Zuerst kam nur eine kleine Reaktion.
+- Bei Freeport warnt am 26. April ein leicht neues Hoch bei engen Stundenspannen und relativ niedrigem Volumen. Am 28. April schloss die Aktie auf dem höchsten Preis, die Gewinne waren bis Tagesende weggefegt.
 
 ## Unterschiedliche Quellenpositionen
 

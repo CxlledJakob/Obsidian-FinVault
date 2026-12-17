@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Trendlinien-Retest
@@ -24,6 +24,10 @@ aktualisiert: 2026-12-13
 - Nach einer Verletzung wird die Trendlinie verlängert, um künftige Unterstützungs- oder Widerstandsniveaus zu suchen.
 - Eine verlängerte Linie kann große Bedeutung haben; kehrt der Preis zu ihr zurück, kehrt sich ihre frühere Rolle um, Unterstützung wird Widerstand und umgekehrt.
 - Ein einzelner Fehlausbruch, im Beispiel der Rechtspfeil am Gipfel 1987, erhöht die Bedeutung, weil der Preis über der Linie nicht halten konnte; zu viele solche Brüche würden sie senken.
+- Berührungspunkte sind Stellen, an denen Rallyes an der Trendlinie haltmachen, und sie erhöhen die Gültigkeit der Linie.
+- Nach dem Bruch unter die Demand Line entscheidet der Charakter der folgenden Rallye: neue Hochs begünstigen die Fortsetzung, ein knapp scheiternder letzter Versuch das Ende.
+- Eine Achsenlinie wird oft über mehrere Wochen oder Monate immer wieder angelaufen; die letzte Rallye eines Tops oder der letzte Abschwung eines Bodens liegt häufig daran.
+- Die Achsenlinie allein ist kein Kauf- oder Verkaufssignal; das Preis-Volumen-Verhalten um sie herum macht sie bedeutsam.
 
 ## Funktionsweise
 
@@ -42,6 +46,11 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Die Aufwärtstrendlinie am 10-Jahres-Note über den Tiefs vom 4. November und vom 5. Dezember stützte drei weitere Korrekturen.
+- Die zwei Februar-Rallyes 2006 testeten den Breakdown unter der Linie A, die im Januar gestützt und im Februar zweimal widerstanden hatte.
+- Im LVLT-Beispiel stützt die Linie, deren zweiter Anker bei Punkt 2 liegt, später bei Punkt 3.
+- Im Agnico-Eagle-Chart ist der Anstieg ab Unterstützungslinie E der letzte Versuch, sich von unterhalb der Achse D zu erholen.
+- Im unbenannten Reverse-Aufwärtskanal fand der Ausverkauf vom Hoch auf der unteren Parallelen C' Unterstützung.
 
 ## Unterschiedliche Quellenpositionen
 

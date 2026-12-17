@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Marktstruktur
@@ -53,6 +53,15 @@ aktualisiert: 2026-12-13
 - Die Peak-and-Trough-Analyse ist ein grundlegendes Werkzeug der technischen Analyse, das nicht unterschätzt und zusammen mit anderen Werkzeugen im Weight-of-the-Evidence-Ansatz verwendet werden soll.
 - Die Prinzipien der Peak-and-Trough-Progression gelten für jedes Wertpapier in jedem Zeitrahmen, auch auf einem 5-Minuten-Balkenchart.
 - Der säkulare Trend bestimmt die Eigenschaften des Primärtrends, und der Primärtrend bestimmt die Eigenschaften des Intermediate-Trends.
+- Große Trades lassen sich an jedem Chartpunkt fangen, erscheinen aber häufiger an den Rändern von Trading Ranges.
+- Trading Ranges haben keine festen Muster; die Preise können sich auf vielerlei Art winden, bevor eine Range aufgelöst wird.
+- Gegenstand ist die Dynamik der Trading Ranges, nicht ihre geometrische Form.
+- Im Allgemeinen sind sie rechteckig, mit Pendeln zwischen oberer und unterer Grenze, oder sie rollen sich zu Apexen ein.
+- Entwickeln sie sich über viele Monate oder Jahre, weiten sie ihre Grenzen oft aus und enthalten zahlreiche kleinere Ranges.
+- Trends bestehen aus einzelnen Ranges; die Wendepunkte treten hervor, wenn Unterstützung und Widerstand wiederholt gerahmt werden.
+- Diese Wendepunkte sind Springs, Upthrusts, Absorption und Tests von Breakouts oder Breakdowns, und sie dienen als Handlungssignale.
+- Ein Chart ohne Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Das Verhalten gilt auf allen Charts, unabhängig von ihrem Zeitrahmen.
 
 ## Funktionsweise
 
@@ -83,6 +92,7 @@ aktualisiert: 2026-12-13
 - Die an einem Preis verbrachte Zeit ist relativ zur Dauer der Pit-Session zu lesen und verändert die Beurteilung.
 - Auch wenn Value höher entsteht, kann das Profil strukturelle Schwäche und nachlassendes Momentum zeigen.
 - Punkte struktureller Schwäche werden oft noch in derselben oder in der folgenden Session wieder besucht.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
 
 ## Risiken und Grenzen
 

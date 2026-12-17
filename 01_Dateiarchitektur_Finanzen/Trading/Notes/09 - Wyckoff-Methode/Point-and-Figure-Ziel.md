@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Point-and-Figure-Ziel
@@ -84,6 +84,34 @@ aktualisiert: 2026-12-15
 - Der Point-and-Figure-Chart des Euro/US-Dollar und Wyckoffs Gesetz von Ursache und Wirkung orientieren auf die lange Frist und helfen, im Einklang mit dem Primärtrend zu handeln.
 - Der Euro/Dollar-Chart zeigt eine Basis um 90 und einen Figure-Chart-Count bis 137,00; der Kurs erreichte 136,25, bevor der Preistrend drehte.
 - Um diese Stelle wird das Life Cycle Model of Crowd Behavior über den Count gelegt.
+- Der mögliche Gewinn eines Springs hängt vom zugrunde liegenden Trend, von der Marktvolatilität und von der Point-and-Figure-Vorbereitung ab.
+- Vorbereitung meint den Umfang der Kongestion auf einem Point-and-Figure-Chart, aus dem sich Preisprojektionen bilden lassen.
+- Die Größe der Trading Range kann das Ausmaß des Aufwärtsmoves bestimmen, den der Spring erzeugt. Die Volatilität bestimmt oft die Größe der Aufwärtsumkehr.
+- Die zwei wichtigsten Aspekte sind die Wahl von Boxgröße und Reversal und das Finden einer Congestion-Linie für die Projektion.
+- Wyckoffs Arbeitspferd war der 1-Punkt-Chart in Dollar je Aktie aus jedem Preiswechsel; bei heutiger Volatilität entstehen die meisten Charts aus Schlüssen verschiedener Zeitperioden.
+- Ein Count nach oben wird immer von einem Preistief gemacht, ein Count nach unten von einem Preishoch.
+- Weis zählt vom Punkt, an dem die Bewegung ernsthaft beginnt, und zerlegt den Count in Phasen, beginnend mit der konservativsten; gezählt wird bis zu einer Wand, an der die Preise beschleunigten.
+- Manche Trader messen sofort die ganze Spanne und erwarten den maximalen Count; die Projektionen bleiben Leitlinien und haben eine unheimliche Treffgenauigkeit.
+- Sieben enge Säulen des FXB-1-mal-1 entlang 154 projizieren 161; vier Phasen reichen von mindestens 7 Punkten auf 161 bis höchstens 21 Punkten auf 175, der Durchschnitt der vier Ziele liegt bei 168,75.
+- Elf Säulen über der Linie 164 verlangten einen Rückgang auf 153, den die Aktie einen Monat später erreichte; in 4 der 11 Säulen wurde nicht gehandelt, und nach mehr als 7 Dollar Fall unter diese Congestion war ein größerer Count fällig.
+- Der 4-mal-3-Chart des Cash-S&P projizierte die fünfmonatige Congestion an 1344, von Februar bis Juli 2011, auf 1100 und verfehlte das tatsächliche Tief nur um acht Punkte.
+- 17 Säulen über 1160 ergeben, zur Linie addiert, das Ziel 1484; addiert zum Tiefpunkt der Count-Zone entsteht das weniger extreme Ziel 1424.
+- Point and Figure filtert die Daten auf den weiteren Rahmen, indem Reversal und Datenfeld wie ein Mikroskop auf größte Klarheit gestellt werden.
+- Bei Hecla ist eine 25-Cent-Box etwa 6 Prozent des Kurses; neun Säulen über 4,25 ergeben (9 mal 0,25) plus 4,25 gleich 6,50, was zur seitlich verbrachten Zeit nicht im Verhältnis steht.
+- Ein Chart aus Tagesschlüssen filtert Intraday-Hochs und -Tiefs; das Januartief 2012 von Hecla fehlt deshalb, und jeder solche Chart hat dasselbe Problem.
+- Der 0,05-mal-3-Chart aus Stundenschlüssen erzeugt drei Phasenziele von 7,15, 8,50 und 11,20.
+- Der Count über 4,45 zerfällt in AB von Anfang August bis Ende Juni, AC bis zum Breakdown am 10. April und AD bis zum Tief vom 11. Januar 2012; Hecla gipfelte bei 6,94, 20 Cent unter dem Ziel von AB.
+- Abbildung 9.3 ist der 1:1- oder 1-Punkt-Typ, Abbildung 9.12 das 1:3- oder 3-Punkt-Reversal, Abbildung 9.2 das seltenere Verhältnis 1:2.
+- Weis sucht zuerst Preisenge; statt Pfund-Futures schien ein Long im ETF FXB für ein steueraufgeschobenes Konto risikoarm, weil keine Kontrakte gerollt werden, und der Anstieg vom Tief 154,52 am 10. August rechtfertigte ihn.
+- Hält Hecla auf dem nächsten Rücksetzer über 4,45, können die größeren Counts später erfüllt werden; der letzte gezeigte Lauf gipfelte bei 6,94, 20 Cent unter dem Ziel von Count AB.
+- 19 Boxen der Fünfjahresnote projizieren einen Rückgang auf 11713,25; erfüllt wurde das konservative Ziel 11715,25, gerechnet vom Tageshoch.
+- Der Chart nutzt eine Box von einem Viertel 32stel, 0,0078125, und ein doppelt so großes Reversal, 0,015625, aus 3-Minuten-Schlüssen; die Dauer jeder Säule ist eingezeichnet.
+- Die Congestion des Dezember-2012-Silbers entlang 34,51 auf dem 0,01-mal-3-Chart aus 1-Minuten-Schlüssen projizierte 33,85; vor dem Schluss stand der Kontrakt bei 33,92.
+- Renko kann wie Point and Figure zählen: neun Wellen vom Tief an Punkt 3 mal 0,20, addiert zu 39,80, ergeben das Ziel 41,60.
+- Senkrecht aufgetragene Renko-Bricks lassen die Congestion-Linien besser hervortreten und dienen der Projektion, wie weit der Preis laufen kann.
+- Der 0,25-mal-3-Chart des S&P zählt über 1455,25 einen Rückgang auf 1436,50, 1,5 Punkte über dem Schlusstief.
+- Die Congestion über 1218,75, wo 9k Volumen erschien, projizierte 1223,75, einen Punkt unter dem Hoch.
+- Übernachtdaten blähen die Minuten je Säule; die angepasste Skala kappt die größeren Lesungen, damit die Tagessitzung lesbar bleibt.
 
 ## Funktionsweise
 
@@ -153,6 +181,18 @@ aktualisiert: 2026-12-15
 - Horizontale Counts werden in einen untertassenförmigen Boden und ein kuppelförmiges Top eingepasst: die erste Linie nahe den Tiefs ist das Minimum, die nächste innerhalb der Range das wahrscheinliche Ziel, und der Rücksetzer nach dem Jump oder gültigen Ausbruch ist der höchste und am wenigsten konservative Count.
 - Im Merrill-Lynch-Beispiel ergab der Count entlang 72 Dollar auf dem Ein-Punkt-Reversal-Chart 27 Punkte und ein Aufwärtsziel von 92 bis 99 Dollar.
 - Bei Engelhard ist die Abwärtswirkung die entlang 59 Dollar gemessene Ursache; die Punkte A bis E sind Niveaus, an denen auf mögliches Stoppen zu achten ist.
+- Wyckoffs Volume-Figure-Chart ist wie ein Point-and-Figure-Chart gebaut und kann für Preisprojektionen benutzt werden.
+- Gezählt wird die Zahl der Kästchen oder Trades entlang einer Stauzone, multipliziert mit der Reversal-Einheit.
+- Beim Chart 1/8 mal 1/8 wird die Kästchenzahl mit 1/8 multipliziert; bei einem 1-mal-3-Chart wird die Länge der Stauzone mit 3 multipliziert.
+- Die Zählung läuft von rechts nach links: 24 Kästchen ab dem letzten Downtick auf der Linie 83 3/8 ergeben 24 mal 1/8 gleich 3, und 3 plus 83 3/8 gleich 86 3/8.
+- Point-and-Figure-Counts sind rein mechanisch, haben keine magischen Kräfte, treffen manchmal punktgenau und scheitern andere Male kläglich.
+- Kein Trade darf allein wegen eines Point-and-Figure-Counts eröffnet werden; die Counts sind Potenzial.
+- Stauzonen bilden theoretisch die Menge an Ursache oder Vorbereitung ab, die für einen möglichen Move aufgebaut wurde.
+- Sind die Counts erfüllt, kann ein Daytrader oder Swingtrader die Schutzstops anpassen, Teilgewinne nehmen oder wachsamer auf Endaktion achten.
+- Ist die Reversal größer als die Box, enthält jede Spalte mehr als ein Plot; genannt sind 1 mal 2, 1 mal 3, 1 mal 6, 2 mal 8, 2 mal 6, 5 mal 15 und 100 mal 300.
+- Beim Verhältnis eins zu eins darf keine Spalte nur eine einzelne Zahl, ein einzelnes X oder ein einzelnes O enthalten; Wyckoffs Neuerung legt Uptick und Downtick in dieselbe Spalte.
+- Sieben Plots entlang 85 5/8 zielten auf einen Rückgang nach 84 3/4 und wurden leicht überschritten.
+- Wyckoff bezog sich in seiner Lesart dieses Charts weder auf das Aufstocken noch auf die Point-and-Figure-Counts.
 
 ## Risiken und Grenzen
 

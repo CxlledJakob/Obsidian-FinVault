@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Down Volume
@@ -36,6 +36,11 @@ aktualisiert: 2026-12-13
 - Beschränkt man die Sortierung auf die fallenden Tage und trennt sehr schwache von weniger schwachen Märkten, unterscheiden sich die Muster oft von denen der steigenden Tage.
 - Tage mit fallendem Volumen lassen sich mit 0 codieren und Tage mit steigendem Volumen mit 1.
 - Die Folgerendite lässt sich dann danach trennen, ob der heutige Anstieg oder der heutige Rückgang auf steigendem oder auf fallendem Volumen lag.
+- Hohes Volumen an den Tagen unmittelbar nach einem Hoch signalisiert Angebot.
+- Schweres Volumen, leichte Abwärtsbewegung und ein starker Anstieg des Netto-Abwärtsvolumens zeigen, dass Longs fliehen.
+- Selbst am Crescendo des Verkaufs, hier über 45 Millionen Aktien an Tag 59, kann das Netto-Aufwärtsvolumen von 1,2 Millionen Aktien größer sein als die Long-Liquidation, weil Short-Eindeckung und neuer Kauf dazukommen.
+- Bleibt auf kleinen Abwärtsbars das Netto-Abwärtsvolumen schwer und fehlt die Fähigkeit zur Rally, bleibt der Verkaufsdruck im Markt.
+- Das schwerste Abwärtsvolumen seit dem Spring-Tief, hier 35 Ticks auf der nächsten Abwärtswelle, verstärkt die klimaktische Lesart am unteren Ende.
 
 ## Funktionsweise
 

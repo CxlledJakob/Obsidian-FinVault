@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Aufwärtstrend
@@ -198,6 +198,29 @@ aktualisiert: 2026-12-15
 - Der Aufwärtstrend zwischen A und H wird durch die Trendlinie entlang der unteren Scheitel bei C und E genauer abgegrenzt.
 - Ein Figure Chart, der von etwa 50 links unten nach etwa 85 rechts oben im Zickzack steigt, kann die Punkte A und B verbinden.
 - Ein Trend bleibt in Kraft, bis definite Zeichen das Ende zeigen; häufiger als die sofortige Umkehr ist der Übergang in eine seitliche Trading Range, der später die Fortsetzung oder die Umkehr folgt.
+- Ein Aufwärtstrend hält, wenn die Käufer wiederholt jeden Verkaufsaufwand überwinden und die Verkäufer ihre Chancen auf Abwärtsfolge verlieren.
+- Eine enge Preisspanne auf dem Lauf zu neuen Hochs ist nicht zu missachten, weil sie oft zu Schwäche führt.
+- Aufwärtstrends enden nach Wyckoff, wenn die Verkaufswellen in Zeit und Strecke zunehmen oder die Kaufwellen sich verkürzen.
+- Die große Mehrheit bullischer Liftoffs tritt nach Weis' Erfahrung im Aufwärtstrend auf. Eine statistische Untersuchung dazu hat er nicht gemacht. Upthrusts scheitern im Aufwärtstrend nicht selten, so wie Abwärtstrends mit gescheiterten Springs übersät sind.
+- Eine flache Korrektur, die keinen billigeren Kauf auf Schwäche zulässt, bezeugt die Stärke des Aufwärtstrends. Flache Korrekturen sperren Kaufwillige aus.
+- Der Aufwärtstrend verlängert sich, wenn drohende Abwärtsbalken keine größere Schwäche erzeugen.
+- Die große Mehrheit bullischer Liftoffs liegt nach Weis' Erfahrung im Aufwärtstrend. Es gibt keine Garantie, aber die Verhaltensfolge begünstigt die Fortsetzung. Upthrusts scheitern dort nicht selten.
+- Springs in einem Aufwärtstrend haben eine höhere Erfolgsquote.
+- In täglichen Aufwärtstrends erscheinen Springs manchmal an der rechten Seite von Korrekturen und dienen dazu, Longs aufzustocken oder nach Trendbeginn einzusteigen.
+- Kleine Einsätze auf kleinere Springs haben in einem Aufwärtstrend eine größere Erfolgschance.
+- Ein Gap nach oben fast bis zum Hoch des Vortags bei hochschießendem Volumen verstärkt im Aufwärtstrend die bullische Geschichte: Kaufwillige müssen aufzahlen, und andere kommen nicht mehr hinein.
+- Hohes Volumen über den ganzen Aufwärtstrend zeigt anhaltenden Verkauf, der absorbiert werden muss, bevor der Trend weiterläuft. Bullischer ist ein stetiger, mahlender Aufwärtstrend, in dem die Käufer die volle Kontrolle haben.
+- Springs und Upthrusts sind statistisch weniger häufig als Doppelhochs und Doppeltiefs. Es gibt viele Aufwärtstrends über sechs oder zwölf Monate ohne jeden Spring.
+- Vermeintliche Upthrusts in einem Aufwärtstrend gehen selten auf. In einem Abwärtstrend haben Upthrusts über das Hoch einer früheren Korrektur eine größere Trefferwahrscheinlichkeit.
+- Neue Hochs zu kaufen, eine Säule der Investor’s Business Daily, funktioniert in einem Bullenmarkt äußerst gut. Livermore kauft, sobald die Aktie im Aufwärtstrend nach einer normalen Reaktion ein neues Hoch macht.
+- O’Neil: Was hoch und riskant scheint, läuft gewöhnlich höher, was niedrig und billig scheint, gewöhnlich tiefer. Contrarian gegen einen etablierten Trend kann desaströs enden.
+- Wegen der Upthrust-Gefahr kauft Weis Ausbrüche nicht bereitwillig.
+- An Rekordhochs wird die Volatilität gewöhnlich größer als in vielen Monaten. Ein Upthrust auf dem Stundenchart kann dann einen Abwärtsmove erzeugen, der größer ist als die Spanne des vorigen Jahres, wie bei Silber 2011.
+- Aufwärtstrends enthalten zahlreiche bedrohliche Preisbars, die keine größere Schwäche erzeugen.
+- Die Preise können ohne seitliche Absorption die Wall of Worry hinaufsteigen, Käufer aussperren, die auf eine Korrektur warten, und sich von Shorts nähren, während die Volatilität niedrig bleibt.
+- Eine weit gespannte Bar mit hohem Volumen stoppt diese levitierende Aufwärtsbewegung vorübergehend.
+- Die Angebotslinie eines normalen Aufwärtskanals kann zweimal als Widerstand dienen.
+- Drei aufeinanderfolgende Hochs mit sich verkürzendem Aufwärtsschub zeigen das Nachlassen des Schubs innerhalb des Anstiegs.
 
 ## Funktionsweise
 
@@ -236,6 +259,7 @@ aktualisiert: 2026-12-15
 - Die Wartezonen für Rücksetzer sind notorisch voll. Ein tiefer Rücksetzer kann der Beginn einer Umkehr sein.
 - Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. Gute Einstiege sind in der Range viel wichtiger, weil dort das Gewinnpotenzial begrenzt ist.
 - Im Trendfolgen werden kleinere Positionen mit weiteren Stops genommen.
+- Eine Strategie kauft auf dem Rücksetzer nach der Hochvolumen-Rally vom Tief. Oft sind das flache Korrekturen in die Spanne des Hochvolumen-Tages, im Eurodollar nach dem 5. Dezember, dem 2. Januar und dem 6. Februar.
 
 ## Regeln und Kriterien
 
@@ -401,6 +425,22 @@ aktualisiert: 2026-12-15
 - Erfüllt der Durchschnitt das Mai-Hoch bei 54, sagen die weniger als normale Reaktion auf 51 und das kurze Zögern dort im Voraus, dass er das höhere Ziel 63 bis 64 versuchen wird.
 - Wird die Anzeige durch den Anstieg auf 66 überschritten, warnen das geringe Angebot und die starke Stützung, sichtbar an kurzer Dauer und geringem Ausmaß der Reaktionen, einen weiteren Anstieg zu erwarten.
 - Über dem Niveau 90 lagen Hochs und Tiefs der Swings nacheinander höher und ermutigten zum weiteren Handel auf der Long-Seite.
+- Vom Tief am 21. November 2003 ist die steilste Phase des Dow-Anstiegs. Nach dem Außen-Abwärtsreversal am 2. Januar 2004 löschte der Folgetag die Schwäche. Über die nächsten acht Sitzungen rallyte der Dow 340 Punkte, mühsamer als im Dezember. Die Intraday-Rally am 21. Januar umspannte 153 Punkte, die größte in mehreren Monaten.
+- Am 11. Februar gewann der Dow 174 Punkte vom Tief, schloss am Hoch und machte ein neues Jahreshoch. Die Rally stockte danach fünf Sitzungen.
+- U.S. Steel machte sechs Sitzungen in Folge höhere Hochs, Tiefs und Schlüsse. Am 1. Dezember weitete sich die Spanne auf 1,64 Punkte, die größte seit dem 30. Oktober mit einer True Range von 1,97, auf dem Ausbruch über das Novemberhoch.
+- Die flache Korrektur nach diesem Ausbruch gibt niemandem einen billigeren Kauf auf Schwäche und bezeugt die Trendstärke.
+- Crabel definiert den Marktkontext als Trend, Price Action, Muster und Unterstützung oder Widerstand. Der Trend ist primär und übersteuert die übrigen Teile.
+- U.S. Steel machte sechs Sitzungen höhere Hochs, Tiefs und Schlüsse. Am 1. Dezember weitete sich die Spanne auf 1,64 Punkte auf dem Ausbruch über das Novemberhoch. Der steilere Kanal wird über die Tiefs vom 11. Dezember bei 28,11 und vom 17. Dezember gezogen.
+- Am 29. Dezember erreicht eine weitere Spanne von 1,97 Punkten die Obergrenze des Aufwärtskanals. Danach läuft der Kurs fünf Sitzungen seitwärts und hält über dem vorherigen Hoch. Die Änderungen zeigen nur eine Korrektur. Der Abverkauf bodete neun Sitzungen später bei 33,19. Der größere Anstieg gipfelte im März 2004 bei 40,15.
+- Eine große Basis von November 2000 bis März 2003 ergab über den Point-and-Figure-Count einen maximalen Anstieg auf 43.
+- Im Zucker hielten die drohenden Tage 2, 13, 17, 21, 24 und 26 den Anstieg am Leben, weil die Abwärtsfolge fehlte. Am Schluss von Tag 34 ist der Markt verwundbar.
+- Der Eurodollar-Aufwärtstrend von November 2003 bis März 2004 antwortete auf einen Spring nach dem anderen mit großer Leichtigkeit der Aufwärtsbewegung und steigendem Volumen. Wegen des hohen Volumens löste sich jeder Spring schnell auf und führte in die nächste Trading Range.
+- Der Dow-Spring im August 1982 leitete einen einmaligen Bullenmarkt ein. Das Einrollen der Preise in einen Apex half, die Rally zu entfesseln, und einige längerfristige Preiszyklen machten 1982 ein Tief.
+- Deere folgte dem wichtigen Tief vom März 2003 in einen geordneten Aufwärtstrend von etwa einem Jahr, ohne vorher klimaktisches Volumen, ein Shortening of the Thrust, eine Umkehr oder eine Oversold-Lage zu zeigen. Die Aktie erreichte im April 2004 37,47.
+- Der 60-Monats-Anstieg des Cash-S&P vom Tief im Oktober 2002 war mit Upthrusts übersät, die nur kurzlebige Rückgänge oder Seitwärtsphasen brachten. Die längerfristigen Folgen der ersten sechs waren null, obwohl sie Gewinne brachten.
+- Golds Abwärtsumkehr im Dezember 2009 von 1240 war kein Upthrust des Hochs vom März 2008 bei 1040, sondern das Top einer Rally im Aufwärtstrend.
+- Der Kupferanstieg im Februar 2011 bis an das Top des Aufwärtskanals und über das vorige Hoch beendete den Aufwärtstrend nicht.
+- Auf dem Fünf-Minuten-Chart war der zugrunde liegende Bullentrend zu stark, um aus dem falschen Upthrust einen größeren Abschwung werden zu lassen.
 
 ## Unterschiedliche Quellenpositionen
 

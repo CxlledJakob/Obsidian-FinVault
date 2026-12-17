@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Lower High
@@ -73,6 +73,10 @@ aktualisiert: 2026-12-15
 - Sinkende Hochs auf den Rallys, seit das Niveau 18 erreicht wurde, legen nahe, dass die Aktie in einem Abwärtstrend sein kann, hervorgerufen durch die Distribution in der Spanne 17–18.
 - Eine kleine Erholung zu einem geringfügig tieferen Hoch auf abnehmendem Volumen bestätigt die Erwartung eines Rücksetzers und sagt, dass die Nachfrage um die Rallyhochs abstirbt.
 - Vom 18. bis 23. März verzeichnet die Aktie dagegen eine Serie anhaltend steigender Unterstützungen und steigender Hochs mit höheren Schlüssen.
+- Die Kaufwelle des Tages lief auf ein tieferes Hoch, netto nur 3/32, bei nachlassendem Volumen, und die Kaufkraft war müde.
+- Innerhalb der Rally von 10105 war die letzte Kaufwelle das erste Ausbleiben eines höheren Hochs; danach verschwanden die Käufer bei 10115.
+- Die Kaufwelle nach dem Verkaufstief bei 10110 brauchte 32 Minuten für 4/32 auf demselben Volumen wie die letzte Verkaufswelle und erreichte das Hoch bei 10115 nicht.
+- Die dritte Aufwärtswelle des Australischen Dollars ab 13:15 Uhr EST misst 5 Pips in 6 Minuten gegen 21 Pips in 36 Minuten auf der Welle davor.
 
 ## Funktionsweise
 
@@ -97,6 +101,9 @@ aktualisiert: 2026-12-15
 - Das fallende Dreieck auf dem Fünf-Minuten-Chart zeigte die tieferen Hochs über einem klar definierten Boden.
 - Im Microsoft-Pennant auf dem Monatschart kämpfte die Aktie mit tieferen Hochs nach oben und war zugleich nicht bereit zu fallen.
 - Im Facebook-Chart war der Abwärtstrend durch zwei tiefere Hochs, markiert als 2 und 4, zusammen mit drei tieferen Tiefs definiert.
+- Auf dem Baumwollchart liegt eine Serie tieferer Tiefs und Hochs um die Achsenlinien A und C.
+- Der Dezember-2004-Kontrakt gipfelte bei 71 Cent. Der Rebound aus 62,50 erreichte im Januar 2004 nur 69,96.
+- Die Springs vom 10. Februar und 9. März reichen bis zum Top der Range AB, der Spring vom 13. April testet nur noch die untere Linie.
 
 ## Unterschiedliche Quellenpositionen
 

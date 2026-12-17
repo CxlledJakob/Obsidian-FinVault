@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Breakdown
@@ -50,6 +50,34 @@ aktualisiert: 2026-12-15
 - Diese bärische Aktion, in der das Angebot klar die Kontrolle hat, wird als Sign of Weakness bezeichnet.
 - Bei Micron überlief der tatsächliche Preis die Abwärtsziele; am Stop-Look-and-Listen-Punkt von 38 Dollar waren Preis und Volumen der Rally so schwach, dass weder ein Stoppen des Abwärtstrends noch ein Selling Climax vorlag.
 - Der Leerverkauf konnte deshalb über den Zielpunkt hinaus gehalten werden, bis acht Dollar tiefer bei Punkt C die Belege für den Ausstieg vorlagen.
+- Werden die Grenzen einer Trading Range durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Nach Breakdowns testen die Preise diese Zonen oft erneut.
+- Tests von Breakdowns gehören mit Springs, Upthrusts und Absorption zu den Wendepunkten, die als Handlungssignale dienen.
+- Das beschriebene Verhalten gilt auf allen Charts, unabhängig vom Zeitrahmen, und für Trading Ranges jeder Größe, nicht nur an Tops oder Böden.
+- Trading Ranges sind horizontale Muster und lösen sich auf drei Arten: durch langes Seitwärts, das die hartnäckigsten Longs ermüdet, durch einen Apex bis zum Gleichgewicht oder durch einen falschen Breakout oder Breakdown.
+- Der Durchstoß einer Trendlinie an sich garantiert wenig; was ihm vorausging und wie er geschah, sagt mehr.
+- Erholt sich der Preis nach dem Bruch unter die Demand Line eines Aufwärtskanals und läuft zu neuen Hochs, sprechen die Chancen für die Wiederaufnahme des Aufwärtstrends.
+- Scheitert der letzte Versuch, die Oberseite des Aufwärtskanals wieder zu erreichen, markiert das das Ende.
+- Ein Bruch mit Leichtigkeit nach unten, schwachem Schluss und großem Volumen unter der Unterstützung zeigt, dass die Verkaufskraft die Kaufkraft überwunden hat.
+- Ohne Folgeverkauf bleibt ein Bruch unter eine Range unbestätigt. Kleben die Preise danach am Tief, steigen die Chancen auf ein Washout oder einen scharfen Abwärtsmove.
+- Der Bruch unter die Achsenlinie, die über das Hoch von Tag 4 gezogen ist, fängt die Longs, die über dieser Linie gekauft haben.
+- Spätere Tests dieser Linie an den Tagen 35, 43 und 48 zeigten starke Eröffnungen und schwache Schlüsse.
+- Ein großer Breakdown, hier Tag 49, muss von schwerem Volumen begleitet gewesen sein.
+- Tage, die den Rückgang vorübergehend an einer früheren Tieflinie stoppen, können trotzdem größere Schwäche ankündigen.
+- Hat die Rally den Breakdown-Punkt getestet und zeigt keine Bereitschaft, höher weiterzulaufen, beginnt die leichte Abwärtsbewegung erneut.
+- Der Abverkauf beschleunigt, nachdem die Ease of Movement auf den Abwärtstagen eingesetzt hat.
+- Bei einem Bruch oder Ausbruch auf schwerem Volumen wird der Charakter des Rücksetzers beobachtet; niedriges Volumen ist ein erfolgreicher Test, und der Trend sollte wiederaufnehmen.
+- Der Stop liegt dann unmittelbar unter oder über dem Pivot des Rücksetzers.
+- Bei Tennant brechen die Verkäufer auf der letzten Abwärtswelle die Unterstützungslinie, es gibt kein Abwärts-Follow-through, und die Preise rallyen zügig.
+- Bei Hecla drückte die Schwäche im April und Mai die Preise unter eine Unterstützungslinie, bevor die Aufwärtsumkehr in der Woche zum 25. Mai als Spring gelesen werden kann.
+- Der Count AC auf dem 0,05-mal-3-Chart von Hecla reicht nach links bis zum Breakdown am 10. April.
+- Bei Boeing stoppten nach dem Bruch der Linie durch das Tief der ersten Abwärtswelle zwei kleine Rallys an dieser Linie.
+- Nach dem Bruch unter das Tief von Punkt 4 ergießt sich beim Silber der Verkauf und nimmt die Preise in sehr wenig Zeit tiefer.
+- Die Congestion entlang 34,51 projizierte einen Rückgang auf 33,85; vor dem Schluss erreichte der Dezember-Silber 33,92.
+- Fällt der S&P unter das Tief der vorherigen Abwärtswelle bei 1454,50, lautet die Botschaft Short; der Abverkauf unter 1455 sagte, der Würfel sei gefallen und sofortiges Handeln geboten.
+- Der Count über 1455,25 projizierte 1436,50, 1,5 Punkte über dem Schlusstief.
+- Die größte Abwärtsbewegung der Tagessitzung der Fünfjahresnote dauerte nur 6 Minuten und antwortete auf eine bärische Treasury-Auktion.
+- 19 Boxen über der Linie projizieren 11713,25; erfüllt wurde das konservative, vom Tageshoch gerechnete Ziel 11715,25.
 
 ## Funktionsweise
 
@@ -63,6 +91,7 @@ aktualisiert: 2026-12-15
 - Der Nachteil war, dass die Stops ziemlich weit lagen. Nach einem Tag mit weiter Range legt ein Stop über dem Hoch dieses Tages entweder viel Geld ins Risiko oder verkleinert die Position.
 - War der Tag vor dem Bruch sehr eng, legt ein Stop direkt über seinem Hoch den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
 - Die Breakout-Technik bleibt gültig, Elder nutzt sie aber selten.
+- Shorts auf einem Stop unter Tag 18 werden mit einem Stop über dem Hoch von Tag 17 geschützt. Der Stop wird danach auf das Hoch von Tag 19 gesenkt.
 
 ## Regeln und Kriterien
 
@@ -83,6 +112,19 @@ aktualisiert: 2026-12-15
 - Die Short-Order liegt einen Tick unter dem Tief des letzten Balkens. Sobald der Markt nach unten dreht, wird man auf der Short-Seite eingestoppt.
 - Läuft die Rally weiter, wird diese Verkaufsorder täglich angehoben.
 - Die abgebildete Short-Signallage lautet EMA-Durchdringung oder Abwärtsausbruch.
+- Nach dem Durchstoßen von Unterstützung oder Widerstand ist auf Follow-through oder auf sein Ausbleiben zu achten; Springs und Upthrusts gehören zu dieser Prüfung.
+- Bricht der Markt unter eine klar definierte Unterstützung und läuft nicht nach, steht er in einer potenziellen Spring-Position. Fehlendes Follow-through macht die Aufwärtsumkehr möglich, garantiert sie aber nicht.
+- Es gibt keine präzise Größenregel für den Abverkauf, der als Spring gilt. Eine relativ kleine Penetration hat das richtige Aussehen.
+- Liegt der erste Bruch auf hohem Volumen, besteht die Neigung zu einem sekundären Test. Springs nach einem Bruch auf niedrigem Volumen werden seltener getestet.
+- Nicht jeder Breakdown wird in der Hoffnung auf eine Umkehr gekauft.
+- Der Bruch kippt die Waage zugunsten der Verkäufer. Nutzen sie den Vorteil nicht, kann man long gehen mit einem Stop unter dem Tief des Bruchs. Das ist Kauf am Gefahrenpunkt, wo das Risiko am kleinsten ist.
+- Das Anschmiegen der Preise an das Tief einer Trading Range führt gewöhnlich zum Breakdown.
+- Anhaltend schweres Volumen gegen das Tief sagt gewöhnlich, dass der Bruch bevorsteht.
+- Bricht die Unterstützung nach längerer Absorption am Tief, ist ein scharfer Abverkauf zu erwarten.
+- Spätere Rallys zum Test dieses Breakdowns bieten oft ausgezeichnete Short-Gelegenheiten, und Weis zählt den Test eines Breakdowns zu den besten Stellen, um Trades zu finden.
+- Schweres Volumen und eine weite Spanne machen es nahezu sicher, dass ein früheres Tief durchschlagen wird.
+- Halten die Preise danach elf Sitzungen innerhalb der Spanne dieser Abwärtsbar, ohne weiteren Abwärtsfortschritt, ist der Bruch noch nicht vollzogen.
+- Auf der Reflexrally zum Test des vorherigen Breakdowns verengt sich die Spanne und das Volumen fällt scharf.
 
 ## Risiken und Grenzen
 
@@ -96,6 +138,27 @@ aktualisiert: 2026-12-15
 - Auf dem nächsten Abwärtsstoß, Periode 7, lässt die Aktivität nach, weil der Preis sich dem Tief vom 24. August nähert und der Fall vom Frühhoch sehr steil war. Erwartet wird eine technische Rally, indem Floor-Trader die am Morgen verkauften Shorts decken.
 - Danach fällt der Index auf 390, erholt sich, verteilt erneut um 415 bis 419, bricht auf 399 und steigt angeschoben auf ein zweites Top bei 417, von dem der mittlere Abwärtstrend bis 321 läuft.
 - Am 3. und 4. September misslingt der Versuch, den Markt durch die kritischen Unterstützungen vom 28. und 29. August nach unten zu treiben, weil auf den Abwärtswellen keine Liquidierung guter Qualität erscheint.
+- Im LVLT-Chart bis zum 26. Dezember 2003 weigerten sich die Preise am 24. Oktober und am 17. November, nach unten zu brechen, nachdem die Käufer den Rückgang jeweils gestoppt hatten.
+- Die kleine Range im Juli und August 2003 und der Ausverkauf am 17. November führten nach einem falschen Breakdown zu einer bullischen Umkehr.
+- Im Agnico-Eagle-Stundenchart stützt die kleinere Range BC den Markt nicht; der Breakdown zur Unterstützungslinie D führt zu einer letzten Rallye zurück in die größere Range.
+- Die zwei Rallyes im Februar 2006 am Bond-Chart waren Tests des Breakdowns unter der Linie A.
+- Im Live-Cattle-Chart war der offene Bruch durch den Boden der Range ein Hinweis, dass die Preise nach unten drehten.
+- Am 10-Jahres-Note wird das bärische Verhalten vor dem Breakdown am 25. Januar aus dem Chart lesbar; zwei Monate später fiel der Kontrakt unter 10524.
+- Die volatile Range AB im S&P nach dem Tief im August 2011 wurde durch einen Vorstoß auf neue Tiefs und eine Aufwärtsumkehr aufgelöst, nachdem die Reverse-Trendlinie im fallenden Keil gebrochen war.
+- Auf 3a ist der Bruch unter die Unterstützung mit weiter Spanne, schwachem Schluss und großem Volumen für sich bärisch.
+- Die springartige Aktion auf 7a hatte bullisches Potenzial nur, solange das Tief von 7a hielt. Eine bärische Übernachtentwicklung öffnete 7b mit scharfer Abwärtslücke unter das vorherige Tief.
+- Tag 23 im S&P schloss unter der unteren Grenze der Trading Range. Ohne sofortigen Folgeverkauf konnte der Markt nicht von der Gefahrenstelle wegrallyen. Die Tage 24 bis 26 hielten in der Spanne von Tag 23.
+- Der Bruch vom Hoch von Tag 10 zum Tief von Tag 11 war der größte Zweitage-Rückgang in über drei Monaten.
+- Bei U.S. Steel verlangte der Breakdown am Tag nach dem NR7 weitere Schwäche. In den letzten vier Tagen des Rückgangs verengen sich die Spannen und das Volumen schrumpft, das ideale Verhalten auf dem Test eines Ausbruchs.
+- Die QQQ-Spanne vom 10. bis 16. März umfasste 15,44 Punkte. Der Abverkauf am 4. April fiel 12,69 Punkte unter 101,00, das sind 82 Prozent der Spanne. Allein die Größe schließt einen Spring aus, obwohl der Schluss über dem Tief vom 16. März lag.
+- Am Tief des 4. April hatte QQQ 14 Prozent zum Vortagsschluss und 12,5 Prozent unter dem Tief der Trading Range verloren. Volumen und Preisspanne waren damals Rekord und kündigen wesentlich größere Schwäche an.
+- Der spätere Bruch unter 78 brachte am tiefsten Punkt 7 Prozent Kursverlust. Am 23. Mai schloss die Aktie wieder unter der Range nahe dem Tagestief, am 24. Mai stark über der unteren Grenze.
+- Caterpillar fiel am 10. März 2004 um 1,38 Punkte oder 3,6 Prozent unter das Februartief, mit Leichtigkeit der Abwärtsbewegung, schwachem Schluss und starkem Volumenanstieg. Am Tagesende hatten die Verkäufer die Kontrolle.
+- Am 6. August 2003 durchstieß IBM den Boden einer zweimonatigen Trading Range und schloss deutlich über dem Tagestief, auf einem Preis gleich dem Boden der Spanne, ohne Volumenanstieg. Der versuchte Bruch war ein Fehlschlag.
+- Der Eurodollar brach am 2. Januar mit Leichtigkeit, das winzige Volumen sprach für ein Auswaschen schwacher Longs. Am 2. April folgte auf einen bärischen Arbeitsmarktbericht ein spektakulärer Abverkauf, und über die nächsten drei Monate fiel der Kontrakt 100 Punkte.
+- Der Abverkauf im Baumwollchart am 29. April ist zu tief, um als Spring zu gelten.
+- Der gescheiterte Spring vom 31. März bis 1. April schuf das unmittelbare technische Setup für tiefere Eurodollar-Preise.
+- Nach der Rally mit verengten Tagesspannen fiel der Eurodollar-Kontrakt über die nächsten drei Monate 100 Punkte.
 
 ## Unterschiedliche Quellenpositionen
 

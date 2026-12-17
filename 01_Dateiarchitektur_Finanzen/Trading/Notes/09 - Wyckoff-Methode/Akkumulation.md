@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Akkumulation
@@ -184,6 +184,23 @@ aktualisiert: 2026-12-15
 - Die S-förmige Kurve des Life Cycle Model of Crowd Behavior passt auf die Wyckoff-Phasen Akkumulation, Markup, Distribution und Markdown und gibt ihnen ein wissenschaftliches Fundament.
 - Der Composite Man steigt ein, um Schnäppchen von den öffentlichen Verkäufern aufzunehmen, die glauben, die Preise würden viel tiefer fallen, und die deshalb eilig abgeben; das zeigte sich in den Charts Euro/US-Dollar und Australischer Dollar/US-Dollar.
 - Im Wyckoff-Akkumulationsschema sind die Einstiege ideal der Secondary Test, das Backup to the Edge of the Creek oder der Last Point of Support nach dem Ausbruch nach oben am Ende der Trading Range.
+- Die gebündelten 6.300 Aktien entlang 83 und 82 7/8, zusammen mit der Weigerung, nach zwei Tests des Tiefs Boden abzugeben, gelten nach der Rally auf 83 1/4 als mögliche Akkumulation im Rahmen eines einzigen Handelstags.
+- Dieselbe Menge zwischen 83 und 82 7/8 kann als kleine Akkumulation gelesen werden, während die 8.300 Aktien über 85 3/8 als Distribution gelten.
+- Die Unwilligkeit, nach der engen Range tiefer zu laufen, stellt die Aktie auf das Sprungbrett für die größere Aufwärtswelle, mit der das Markup aus der Basis beginnt.
+- Composite Operator ist Wyckoffs Gattungsbegriff für Insider und Pools, die verdienen, indem sie Aktien in Vorbereitung eines Kampagnentrades akkumulieren oder verteilen.
+- Am Hecla-Chart hätte Wyckoff erklärt, der Composite Operator habe die Aktie über acht Monate akkumuliert.
+- Die großen Operatoren drückten die Preise im April unter die Trading Range, um zu sehen, wie viel Angebot sich herausziehen ließ.
+- Der Anstieg um 50 Cent an Punkt 1 war der größte Gewinn seit dem Februarhoch und spiegelte Nachfrage; der nächste Rücksetzer holte 50 Prozent dieser Aufwärtsbewegung nicht zurück.
+- Am Anstieg zu Punkt 3 verkürzte sich der Aufwärtsschub, weil Gebote zurückgezogen wurden.
+- Zwischen den Punkten 4 und 6 versuchte der Composite Operator, einen Deckel auf der Aktie zu halten, um seine Linie zu vervollständigen.
+- Ab dem Tief an Punkt 6 lag die Aktie in starken Händen: die Volatilität hörte auf und der Preis stieg stetig.
+- Weis bezweifelt solche Kräfte nicht, aber ihre Aktivitäten sind nicht der Fokus seiner Aufmerksamkeit.
+- Bei TVIX unterstreichen die Abwärts-Bricks 1, 3 und 6 mit schwerem Abwärtsvolumen und langer Abwärtszeit Akkumulation; Wyckoff schrieb über diese Art von Akkumulation statt über ein starres, vorgefertigtes Modell.
+- An Punkt 3 verbrachte die Aktie 20 Minuten, während das Volumen auf 200k anschwoll, und rallyte dann 60 Cent.
+- An Punkt 6 lag das Volumen über 250k in 90 Minuten, und die Aktie weigerte sich, tiefer zu laufen.
+- Der Rücksetzer auf niedrigem Volumen an Punkt 7 stellte TVIX auf das Sprungbrett.
+- Dieselbe Botschaft haben die 15- und 18-Minuten-Rücksetzer der Fünfjahresnote, die nur dem minimalen Zwei-Tick-Reversal entsprechen: jemand kaufte.
+- Hält Hecla auf dem nächsten Rücksetzer über 4,45, können die größeren Counts aus der achtmonatigen Vorbereitung später erfüllt werden.
 
 ## Funktionsweise
 
@@ -283,6 +300,14 @@ aktualisiert: 2026-12-15
 ## Unterschiedliche Quellenpositionen
 
 - Manche erkennen die Sprungbrett-Lage nur am Bruch durch eine alte Widerstands- oder Unterstützungslinie; Wyckoff setzt den Beginn an den Boden einer Akkumulationsspanne oder in die oberen Niveaus einer Verteilungsspanne.
+- Wyckoff hat nach Weis nie eine solche Deutung von Akkumulation und Distribution entworfen.
+- Die Modelle von Akkumulation und Distribution wurden nach Wyckoffs Tod ergänzt.
+- Wenn Wyckoff diese Begriffe nannte, dann meist im Blick auf Point-and-Figure-Charts und nie mit festen Bestandteilen.
+- Akkumulation und Distribution werden heute als Verhalten gelehrt, das sich auf Balkencharts mit Volumen zeigt.
+- Weis hält die Modelle für ein Werk der früheren Mitarbeiter Wyckoffs, geschaffen, um dem Kurs mehr Bestimmtheit zu geben.
+- Weis sucht Trades auf den Charts, statt zu klären, ob Akkumulation oder Distribution vorliegt.
+- Zu starke Bindung an solche Verhaltensmuster führt nach Weis zu starrem Denken; die Muster werden zu Schablonen, in die die Preisbewegung gestopft wird.
+- Das Lesen von Charts ist nach Weis grau und verlangt einen offenen Blick statt eines fest vorgefassten Ideals.
 
 ## Eigene Erkenntnisse
 

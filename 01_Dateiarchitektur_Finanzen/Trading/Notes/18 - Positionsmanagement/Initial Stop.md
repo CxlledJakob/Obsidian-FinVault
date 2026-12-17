@@ -40,6 +40,14 @@ aktualisiert: 2026-12-17
 - Der anfängliche Stop ist das Worst-Case-Risiko, die Einheit R. Die meisten Verluste liegen wahrscheinlich bei etwa 0,5 R, weil der Ausstieg mit dem Markt und mit der Zeit nachgezogen wird.
 - Die meisten Leute glauben, beim Kauf von 100 Aktien zu 48 Dollar stünden die gesamten 4.800 Dollar auf dem Spiel. Das stimmt nicht, wenn klar ist, wann ausgestiegen wird, und der Ausstieg auch ausgeführt werden kann.
 - Ein kleines R ermöglicht sehr große R-Multiple-Gewinne, macht einen Verlust im einzelnen Trade aber viel wahrscheinlicher und senkt die Zuverlässigkeit des Einstiegs.
+- Der Short am Downtick auf 10126 um 10:04 wird über 10200 geschützt.
+- Wer das größere Potenzial eines angenommenen Shorts von 10121 hält, schützt knapp über dem 50-Prozent-Retracement: etwa 10118 aus dem gefilterten Fall von 10200 auf 10105, präzise 10119 aus Hoch 10201 und Tief 10105.
+- Das seitliche Hin und Her zwischen 10116 und 10115 von 10:28 bis 10:44 kann den Stop über diesem Regal aufnehmen, weil dort auf der Korrektur Widerstand erwartet wird.
+- Im S&P vom 6. Mai 2011 kann der Short eintreten, sobald die Welle eine Umkehr von 0,50 Punkten zeigt; das Risiko zum vorherigen Hoch beträgt nur 0,75 Punkte oder 37,50 Dollar je Kontrakt.
+- Nach einem Spring oder Upthrust liegt der Schutz eng unter oder über dem Extrem.
+- Nach einem erfolgreichen Test eines Ausbruchs oder Bruchs auf schwerem Volumen liegt der Stop unmittelbar unter oder über dem Pivot des Rücksetzers.
+- Die bullische Verhaltensänderung im EURUSD wird mit einem Sell-Stop unter dem Tief um 22:51 geschützt.
+- Bei Newmont werden die Longs vom Tief mit Stops unter dem Tief der dritten Welle geschützt.
 
 ## Funktionsweise
 
@@ -55,6 +63,22 @@ aktualisiert: 2026-12-17
 - Das Risiko je Einheit lässt sich als Differenz zwischen Einstiegspreis und initialem Schutzstoppreis definieren.
 - Langfristig muss der Markt nicht den ganzen Tag beobachtet werden. Stops oder Optionen können die Position schützen, und die Stop-Orders für den nächsten Tag gehen an den Broker.
 - Kommt der Stop dazu, sinkt die Zuverlässigkeit, weil ein Teil der profitablen Trades wahrscheinlich mit Verlust ausgestoppt wird.
+- Im Kakao ging Weis am 20. Mai nach der Gap-Eröffnung über dem Hoch des Vortags sofort long und schützte knapp unter dem unveränderten Niveau.
+- Bei Caterpillar konnte ein aggressiver Trader zur nächsten Eröffnung long gehen, mit Stop unter 36,26.
+- Nach dem QQQ-Test vom 26. Mai geht man zur nächsten Eröffnung long und schützt unter dem Tief dieses Tages.
+- Beim Eurodollar geht man long, sobald der Kontrakt zwei Tage nach dem 7. November nach oben drückt, mit Stop unter dem unmittelbaren Tief.
+- Bei Deere lag der Long-Stop unter dem Tief vom 29. Mai, Einstieg am 30. Mai oder 2. Juni.
+- Der Short auf den möglichen Upthrust bekommt den Stop unmittelbar über dem Hoch vom 23. Januar.
+- Wieder aufgebaute Longs bekommen einen Stop knapp unter 97,80, der Absorptionszone. Wer short bleiben will, zieht die Stops wenigstens auf Break-even nach.
+- Die Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April wird über dem Hoch vom 31. März geschützt.
+- Die Short-Position ließ sich am Schluss des 1. April oder an der Eröffnung des 2. April aufbauen, mit Stop-Schutz über dem Hoch vom 31. März.
+- Für das Risikomanagement bietet der Spring einen Einstieg am Gefahrenpunkt, an dem der Ausgang schnell feststeht und das Risiko minimal ist.
+- Der Upthrust bietet wie der Spring eine Handelsgelegenheit am Gefahrenpunkt, wo das Risiko am kleinsten ist.
+- Bei U.S. Steel liegt der Short-Stop unmittelbar über dem Hoch des Vortags der Outside-Abwärtsumkehr vom 18. Februar.
+- Solange das Risiko vernünftig ist, kann ein wendiger Daytrader vom Abtasten potenzieller Upthrusts leben. Die Trades von der Umkehr um 13:55 oder vom sekundären Test bei 1205,75 wurden reich belohnt.
+- Nimmt der Verkaufsdruck auf dem Retest der Unterstützung keine Fahrt auf, sagt die Vorsicht, die Short-Position zu schließen.
+- Scheitert der Aufwärts-Brick des Australischen Dollars, liegen die Buy-Stops knapp über dem Hoch des letzten Aufwärts-Bricks; in etwa 90 Minuten erreichte der Kontrakt 1,0103.
+- Fällt der S&P unter 1454,50, das Tief der vorherigen Abwärtswelle, lautet die Botschaft, short zu gehen.
 
 ## Regeln und Kriterien
 
@@ -154,6 +178,10 @@ aktualisiert: 2026-12-17
 - Dollarstops legen vorab fest, wie viel Dollar man zu verlieren bereit ist. Sie sind schlecht vorhersagbar, weil Außenstehende den Einstieg und damit einen Stop 1.500 oder 1.000 Dollar entfernt kaum erraten. Liegen sie jenseits der Maximum Adverse Excursion, werden sie sehr gute Stops: die wahrscheinliche Excursion in Dollar bestimmen und den Stop ein Stück dahinter setzen.
 - Ein prozentualer Retracement-Stop, etwa Kauf bei 30 Dollar und Verkauf bei 10 Prozent Retracement auf 27 Dollar, ebenso 10 Dollar auf 9 und 100 Dollar auf 90, ist in Ordnung, wenn er auf einer Analyse der Maximum Adverse Excursion beruht. Eine aus der Luft gegriffene Zahl kann viel möglichen Gewinn wegwerfen.
 - Ein weiter Stop ist kein großes Risiko, wenn die Positionsgröße klein oder minimal ist. Wirkt schon die kleinste Einheit mit diesem Risiko wie viel Geld, sollte das Instrument nicht gehandelt werden, weil es keine gute Gelegenheit ist oder das Konto unterkapitalisiert ist.
+- Scheitert der Bruch, liegt der Long-Stop unter dem Tief des Bruchs. Das ist der Kauf am Gefahrenpunkt, wo das Risiko am kleinsten ist.
+- Nach der Outside-Upward-Reversal, die die Tiefs der beiden vorigen Bars penetriert und auf dem bisherigen Höchststand schließt, wird long gegangen und der Schutzstop unter das Tief dieser Bar gelegt.
+- Ein potenzieller Spring nach Bag-Holding wird mit engem Stop unter dem Tief des Vortags gekauft.
+- Der Short ist gerechtfertigt, sobald die Preise am folgenden Open tiefer gappen, nachdem ein Spring ohne Nachfrageschub nur mit kleinem Volumen und engen Spannen nach oben getrieben ist.
 
 ## Risiken und Grenzen
 

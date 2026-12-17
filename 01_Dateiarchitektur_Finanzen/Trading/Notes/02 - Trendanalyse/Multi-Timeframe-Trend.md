@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Multi-Timeframe-Trend
@@ -216,6 +216,21 @@ aktualisiert: 2026-12-15
 - Kleine Zyklen von 5 Prozent oder weniger im DJIA bringen ungefähr 15 bis 20 Gelegenheiten im Kalenderjahr.
 - Kleine Zyklen sind meist Oszillationen um einen Zwischentrend; entweder hat der Zwischentrend über Buy-and-hold Vorrang, oder der kleine Zyklus wird genutzt, um um eine Kernposition des Zwischentrends zu handeln.
 - Point-and-Figure-Chart und das Gesetz von Ursache und Wirkung geben die langfristige Orientierung, damit im Einklang mit dem Primärtrend gehandelt wird.
+- Der mögliche Gewinn eines Springs auf einem Fünf-Minuten- oder Monatschart ist eine Funktion des zugrunde liegenden Trends, der Marktvolatilität und der Point-and-Figure-Vorbereitung.
+- Die Dauer der Trading Range muss kein vorgeschriebenes Maß erfüllen. Vier Tage Anleihedaten sind auf dem Fünf-Minuten-Chart der Tagessitzung 320 Preisbars, und ein Washout dieser Spanne ist eine handelbare Lage.
+- Der Spring kann den Anstoß für einen kurzfristigen Pop geben, den Daytrader spielen, oder den Katalysator für langfristige Kapitalgewinne.
+- Zu lesen sind Preisspanne, Lage des Schlusses und Volumen, im Kontext der Linien und der größeren Zeitrahmen.
+- Monatscharts werden wie Tagescharts gelesen, mit Schwerpunkt auf Spanne, Lage des Schlusses und Volumen. Preisenge ist besonders bedeutsam, wenn sie auf Monatscharts erscheint.
+- Springs in einem Aufwärtstrend haben eine höhere Erfolgsquote. Scheitert ein potenzieller Spring in einem Abwärtstrend, gewinnen Short-Verkäufer nützliche Information.
+- Die Volatilität bestimmt oft die Größe der Aufwärtsumkehr eines Springs. Die Größe der Trading Range kann das Ausmaß des Aufwärtsmoves bestimmen.
+- Erscheint eine Schubverkürzung, wird das größere Bild geprüft; selten der Wochen- oder Monatschart, aber die Lage auf dem Tageschart.
+- Eine Rally über das Hoch einer Dreimonats-Trading-Range mit Umkehr nach unten macht den möglichen Upthrust zur übergeordneten Überlegung; ein Long aus einer späteren Verkürzung des Abwärtsschubs wird vermieden oder schnell geschlossen, wenn die Antwort schwächer wird.
+- Wellen aus beliebigen Zeitperioden zeigen Läufe über viele Tage, und ihr Volumen erzählt eine klarere Geschichte als der Stunden- oder Tageschart.
+- Intraday-Preisbars geben gemischte Botschaften; ihr Ausblenden erleichtert es, eine Position zu halten, die sonst vorzeitig geschlossen würde.
+- Zwei Wellenlinien verschiedener Größe, 7 Pip und 3 Pip im EURUSD oder 0,50 und 1,25 Punkte im S&P, liegen übereinander; die kleinere Welle gibt feinere Hinweise für einen Trade mit geringerem Risiko.
+- Am 5. September 2012 lagen zwischen Hoch und Tief neun 1,25-Punkt-Wellen in einem dreistündigen S&P-Rückgang; Pfeile auf den 0,50-Punkt-Wellen markierten Angebot oder schwache Nachfrage.
+- Weis filtert so viele Daten wie möglich und spezialisiert sich für das Intraday-Geschäft oft auf eine Aktie oder einen Markt; die Feinstruktur zeigt ein 100-Tick-Bar.
+- Die Enge des Pfunds auf dem Tages-Fortsetzungs-Chart von August 2012 bis September 2011 reicht auf dem Monatschart bis 2009.
 
 ## Funktionsweise
 
@@ -455,6 +470,9 @@ aktualisiert: 2026-12-15
 - Die Phase, in der der kurze gegen den noch positiven langen Durchschnitt drehte, die Trendwende, brachte in der Tabelle minus 2,2 Prozent an 39 Tagen, 15 Prozent der Tage. Der Fließtext nennt minus 2,4 Prozent.
 - Steve Notis zeigte in einem Artikel in Futures magazine, wie er das Directional System als erste Leinwand des Triple Screen nutzte. Der Grundsatz ist derselbe: die meisten Trendfolger taugen, solange der Wochentrend zuerst gelesen wird und Tagestrades nur in dieser Richtung gesucht werden.
 - Steigt der 30-Minuten-Trend von AMZN, markiert ein Fall des 2-Bar-Force-Index unter null auf dem 5-Minuten-Chart eine Welle gegen den Strom und eine Gelegenheit, zu einem tieferen Preis zu kaufen.
+- Der scheinbar kleine Tages-Spring bei Union Pacific im März 2000 wusch auf dem Monatschart das Tief vom August 1998 aus und war damit ein Spring viel größeren Grades. Die sechsmonatige Range von April bis September 2000 war der sekundäre Test dieses größeren Springs.
+- Im September 2000 war die Preisspanne die kleinste in fünf Jahren, der Verkauf war erschöpft, und die Aktie stand auf dem Springboard für einen viel größeren Anstieg.
+- Viele Springs erzeugen schnelle Trades für Schwünge von 1 bis 10 Tagen, ohne größere Moves auszulösen. Mehrjährige Trading Ranges enthalten oft zahlreiche Springs mit hochprofitablen Zwischenanstiegen, ohne je einen großen Ausbruch zu erzeugen.
 
 ## Unterschiedliche Quellenpositionen
 

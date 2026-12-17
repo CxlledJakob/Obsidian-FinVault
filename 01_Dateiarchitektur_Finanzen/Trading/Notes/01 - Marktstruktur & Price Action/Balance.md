@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Balance
@@ -70,6 +70,9 @@ aktualisiert: 2026-12-15
 - Am Ende von Periode 6 steht der Markt völlig still und liegt auf dem Scharnier. Der Stillstand warnt vor einem Wechsel. Alles hängt davon ab, ob eine Seite eine Gefolgschaft weckt, durch Bruch der Unterstützung oder durch Stoß durch das Vormittagshoch.
 - Die fünf Führer schwingen nach dem Tief vom 21. Juli, auf dem Rebound nach der Distributionskampagne des Sommers 1933, zwischen 409 und 419, direkt unter den Julitops.
 - Vom 25. bis 28. August flacht die Preisbewegung ab oder läuft seitwärts, die Aktion ist fiebrig bei vergleichsweise hoher Aktivität, und auf relativ schwerem Volumen fehlt der Fortschritt.
+- Linien zeigen Preise, die sich zu einem Gleichgewichtspunkt aufwickeln, dem Apex.
+- Kakao trat im Jahr 2000 knapp unter dem Tief von 1992 und der langfristigen Aufwärtstrendlinie auf der Stelle und bildete die engste Jahresspanne seit 1971.
+- Neun Monate Pump-Aktion in den Bonds von August 2002 bis April 2003 markierten den Beginn einer fünfjährigen Trading Range.
 
 ## Funktionsweise
 

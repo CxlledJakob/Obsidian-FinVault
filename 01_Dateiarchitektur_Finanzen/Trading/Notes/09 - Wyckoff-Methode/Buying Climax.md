@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Buying Climax
@@ -92,6 +92,15 @@ aktualisiert: 2026-12-15
 - Dieselbe Eröffnung mit Preliminary Supply und Buying Climax kann auch eine Distribution nach einem Bullenmarkt-Anstieg sein, sodass die Climax-Regel allein beide Fälle nicht trennt.
 - Bei der San Francisco Company begann die Seitwärtsphase an Punkt 19 mit einem Buying Climax, der auf mögliche Reakkumulation vor der Wiederaufnahme oder auf Distribution und Trendumkehr hinwies.
 - Der Händler rechnete daraufhin das Aufwärtsziel von 49 Dollar neu und wartete diese Unterbrechung ab, statt sie sofort als Fortsetzung zu handeln.
+- Der senkrechte Preisanstieg von Boeing Ende April 2011 trug alle Merkmale eines Buying Climax, doch das tatsächliche Volumen signalisierte das Angebot auf der ersten Abwärtswelle nicht.
+- Das Wellenvolumen zeigte dort den größten Verkaufsdruck seit Mitte Dezember 2010, gefolgt von einem Secondary Test des Hochs auf niedrigem Volumen.
+- Das bärische Wellenvolumen machte den Trade mühelos; die saubere Linie durch das Tief der ersten Abwärtswelle hielt nach dem Bruch zwei kleine Rallys auf.
+- Volumenschübe im kumulierten Histogramm erscheinen oft an den Hochs und Tiefs von Wellen, wie in der letzten Periode der 6-Minuten-Aufwärtswelle des Australischen Dollars zum Hoch.
+- Der Lauf der Fünfjahresnote zum Tageshoch über 24 Minuten war die längste Zeit jeder Aufwärtswelle seit dem Tief und hatte mit Sicherheit klimaktisches Volumen.
+- Im 4-Punkt-Renko des S&P erschien ein Viertel des Wellenvolumens von 4,74 Millionen Kontrakten im zweiten Brick, dem eigentlichen Beweger, und noch einmal im letzten Brick, der die Stopping-Aktion signalisierte.
+- Nach dieser klimaktischen Aktion hätten Gewinne genommen werden sollen, sobald ein Abwärts-Brick entstand; zwischen diesen beiden Bricks wurden 28 Punkte erfasst.
+- Das Wellenvolumen der folgenden Abwärtsbewegung war kleiner als das Volumen allein im zweiten Brick der Aufwärtswelle.
+- Auf dem handgezeichneten Ein-Punkt-Chart stieg das Brick-Volumen am Tageshoch auf 79k, die größte Lesung im Chart.
 
 ## Funktionsweise
 
@@ -112,6 +121,7 @@ aktualisiert: 2026-12-15
 ## Anwendung im Trading
 
 - Nach einem schnellen Fall ist eine sofortige Umkehr unwahrscheinlich. Wahrscheinlicher sind Pause, kurzer Anstieg und erneuter Abverkauf, deshalb wird beim ersten Hammer nicht eingestiegen.
+- Droht ein Verkauf unter das Tief der zwei Klimax-Tage, werden die Long-Stops auf 28,09 angehoben.
 
 ## Regeln und Kriterien
 
@@ -141,6 +151,8 @@ aktualisiert: 2026-12-15
 - Die Schübe vom 7. und 22. Oktober können sich als kleinere Buying Climaxes erweisen; die nächsten ein oder zwei Tage geben die Antwort.
 - Punkt A, die Hochvolumen-Kulmination des Anstiegs vom Niveau 60 auf 76, wurde als vorläufiger Buying Climax markiert.
 - Punkt C war der erfolgreiche Secondary Test: Spread und Volumen der Rally vom Reaktionstief 71 zurück auf 76 waren erheblich enger und leichter als auf dem früheren Anstieg von 60 auf 78, die Nachfrage war im Stoß nach A verbraucht.
+- Bei U.S. Steel ist das Volumen am 11. Dezember das höchste seit April, bei 1,97 Punkten Spanne, und am 12. Dezember noch höher. Ein Verkauf unter das Tief dieser zwei Tage bei 28,11 könnte den Aufwärtstrend bedrohen. Dieselbe Volumenausweitung kann auch der Beginn eines steileren Anstiegs sein.
+- Im Zucker signalisiert Tag 32 klimaktisches Verhalten: größtes Volumen im Chart, drittgrößte Aufwärtsspanne, und 179 Punkte vom Tief von Tag 30 zum Hoch von Tag 32, der steilste Dreitageanstieg.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -163,6 +175,17 @@ aktualisiert: 2026-12-15
 - In dieser Quelle ist ein Buying Climax das Ende einer Welle intensiven Kaufens und oft mit überkauften Zuständen verbunden; das relative Volumen weitet sich, der Preisindex rückt aber nicht im selben Maß vor, weil die Gegenseite mit Kraft eintritt.
 - In dieser Quelle ist ein Buying Climax der Hochvolumen-Höhepunkt einer scharfen Aufwärtsbewegung und wird als vorläufig markiert, bis der folgende Secondary Test ihn beweist oder widerlegt.
 - In diesem Text ist der Buying Climax der Punkt, an dem sich ausweitende Spanne und Kaufkraft kulminieren und schweres oder dringendes Kaufen des Publikums von größeren professionellen Interessen zu Preisen nahe einem Top bedient wird.
+- Weis liest das kombinierte Volumen zweier aufeinanderfolgender Hochvolumen-Aufwärtstage an einem Overbought-Punkt im Aufwärtskanal als möglichen Buying Climax, nicht als Kauf der Insider am Boden eines Abwärtstrends.
+- Weis nennt den Buying Climax an Tag 47 das Ende des Anstiegs: das Volumen war das schwerste in sechs Monaten, und die Spanne war die größte seit Dezember 2008.
+- Hohes Volumen an den beiden folgenden Tagen signalisiert Angebot.
+- Eine enge Spanne mit wenig Volumen, aber dem bisher größten Netto-Aufwärtsvolumen, deutet Weis als Short-Eindeckung und schwache Longs, die die Aktie noch höher sehen.
+- Eine sehr große Spanne mit schwerem Volumen kann ein Zeichen von Schwäche oder klimaktische Aktion sein; wenig Abwärtsfortsetzung danach lässt den Markt sich stabilisieren.
+- Steiler Anstiegswinkel, 5.200 Aktien auf der senkrechten Aufwärtsbewegung und eine überkaufte Lage jenseits der Angebotslinie ergeben klimaktische Aktion.
+- 2.300 dieser 5.200 Aktien wurden über 86 gehandelt und zeigen, dass die Aktie beginnt, auf Verkauf zu treffen.
+- Verkürzt sich der Aufwärtsschub und steigt das Volumen, hier 4.400 Aktien für nur 3/8 Punkt bis 86 7/8, hat der Preis Verkauf angetroffen.
+- Wyckoff notierte, dass 10.000 Aktien bei 86 1/2 und darüber gehandelt wurden, bevor die Korrektur auf 86 1/8 lief.
+- Ein letzter Kauf von 300 Aktien am Hoch, bevor die Preise 1 1/8 Punkte fallen, beendet den Versuch der Käufer, den Verkauf zu absorbieren.
+- Gewinne der zweiten Kaufstaffel werden nach dieser letzten Rally genommen, wenn Stopp-Aktion und überkaufte Lage im Aufwärtskanal zusammenkommen.
 
 ## Eigene Erkenntnisse
 

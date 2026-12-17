@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Upthrust
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Ein schneller Upthrust auf ein neues Hoch, der bei schwerem Umsatz nicht gehalten wird, ist charakteristisch für Distribution. Der Volumenschub kann klimaktisch sein.
 - Ein Thrust ist die Umkehrung eines Shake-out.
 - Ein Upthrust ist das Gegenteil eines Spring: eine Preisbewegung über das Widerstandsniveau einer Trading Range, die schnell umkehrt und in die Range zurückläuft.
+- Ein Upthrust ist nach Weis ein Fehlausbruch, der nach oben zeigt.
 
 ## Kernaussagen
 
@@ -55,6 +56,46 @@ aktualisiert: 2026-12-15
 - Auf der Verkaufsseite liefert das Upthrust-Prinzip den Einstieg in einen Short nahe der Oberkante einer Trading Range der Distribution.
 - Am unteren Rand eines Distributionsmusters kommen der Breakdown und sein Test hinzu, und das Bestehen der neun Verkaufstests ist ein weiterer Short-Punkt.
 - Fallende Hochs in einer horizontalen Trading Range sind zwingende Evidenz, dass die Distribution des Composite Man Erfolg hat.
+- Der Upthrust ist ein Handlungssignal, das in allen Zeiträumen funktioniert.
+- Die Prüfung des Follow-through nach dem Durchstoßen von Unterstützung oder Widerstand schließt den Upthrust ein.
+- Immer auf der Hut sein, wenn der Markt über frühere Hochs läuft und die Spanne sich verengt. Die engen Spannen können einen Upthrust anzeigen. Dagegen ist abzuwägen, ob auf dem Retest des Widerstands Absorption läuft.
+- Upthrusts scheitern im Aufwärtstrend nicht selten.
+- Eine Rally über die Hochs mehrerer Vortage, die unverändert nahe dem eigenen Tief schließt, warnt vor einem Upthrust. Im Aufwärtstrend scheitern solche Upthrusts nicht selten und werden von einer Lücke nach oben abgelöst.
+- Ein leichtes neues Hoch, das die Gewinne nicht hält, ist ein möglicher Upthrust und kann für sich nur eine Korrektur anzeigen, wenn die übrigen Änderungen gering bleiben.
+- Die Kernidee von Springs, Upthrusts und Shortening of the Thrust ist fehlendes Follow-through. Shortening of the Thrust tritt auch auf Aufwärtsbewegungen auf.
+- Springs und Upthrusts sind statistisch weniger häufig als Doppeltops und Doppeltiefs. Mit beiden lässt sich nach Weis der Lebensunterhalt verdienen.
+- Ein Upthrust ist ein gescheiterter Bruch über eine vorherige Widerstandslinie ohne Follow-through. Er kann auf mehrere Arten entstehen, später getestet werden, eine schnelle Wendung im Trend oder ein großes Top sein und bietet den Trade am Gefahrenpunkt mit dem kleinsten Risiko.
+- Weis findet Upthrusts schwerer zu handeln als Springs, weil das Publikum neue Hochs kauft und auf neuen Tiefs weniger gern short geht. Professionelles Verkaufen an der Spitze bleibt unter diesem Kauf verdeckt.
+- Wegen dieser Gefahr kauft Weis Ausbrüche ungern. Livermore kauft im Aufwärtstrend das neue Hoch nach einer normalen Reaktion, und das funktioniert im Bullenmarkt äußerst gut. Contrarian gegen den etablierten Trend kann desaströs enden.
+- Der Trend entscheidet. Vermeintliche Upthrusts im Aufwärtstrend gehen selten auf. Im Abwärtstrend über dem Hoch einer früheren Korrektur ist die Wahrscheinlichkeit größer.
+- Die erste Voraussetzung ist ein vorheriges Hoch mit Widerstandslinie. Der Move darüber ist nur potenziell. Oft entscheiden die Bars davor und besonders danach. Eine präzise Größe gibt es nicht. 10 bis 15 Prozent neues Hoch scheint eine vernünftige Obergrenze.
+- Ein Upthrust ist Endaktion, nicht zwingend ein dauerhaftes oder terminales Hoch.
+- Upthrusts gibt es in jeder Zeitperiode. An Rekordhochs ist die Volatilität gewöhnlich größer als in vielen Monaten, und ein Stunden-Upthrust kann einen Abwärtsmove größer als die Spanne des vorigen Jahres erzeugen. Auf Wochencharts stehen sie am klarsten. Wochen- und Monatscharts führen zu größeren Abwärtstrends als Tagescharts, auf denen oft nur eine Korrektur entsteht.
+- In der Topformation können mehrere Upthrusts dem Markdown vorausgehen. Hält der Markt danach am Widerstand, ist Absorption zu prüfen.
+- Narrow-Range-Breakouts sprechen nicht von aggressiver Nachfrage und sind immer misstrauisch zu betrachten.
+- Kleinere Upthrusts während der Absorption erzeugen keinen Breakdown.
+- Was wie ein Upthrust aussieht, kann Teil eines Absorptionsbereichs sein; die Unterscheidung braucht feine Hinweise.
+- Absorbieren die Käufer die Verkäufer, können Upthrusts auftreten, ohne eine Abwärtsbewegung zu erzeugen.
+- Drei aufeinanderfolgende Hochs veranschaulichen die Verkürzung des Aufwärtsschubs.
+- Ein Tag mit sprunghaftem Volumen und schwachem Schluss sieht wie ein Upthrust aus; fehlt danach die Abwärtsfortsetzung, haben die Verkäufer ihren Vorteil nicht genutzt.
+- Die schwersten Volumen der Range auf den zwei Abwärtstagen und die Unfähigkeit, zwei Erholungen auszunutzen, gaben der Upthrust-Lesart Gewicht und führten zu einem Abverkauf von 60 Punkten.
+- Schwäche und fehlende Fortsetzung nach einem leichten neuen Hoch mit verengter Spanne warnen vor einem Upthrust, und frisches Angebot schlägt am nächsten Tag ein.
+- Eine Morgen-Trading-Range kann durch einen Upthrust in der Periode unmittelbar vor der nächsten Bar aufgelöst werden.
+- Der Upthrust mit schwacher Nachfrage am letzten Hoch geht dem hochvolumigen Bruch voraus, auf dem das Angebot die Nachfrage überwindet.
+- Zwölf Tage erfolgloser Absorption durch Overhead-Angebot enden im scharfen Abschwung, nachdem der Upthrust frisches Angebot gezeigt hat.
+- Beim Kupfer verdreifacht sich das Wellenvolumen im dritten 5-Minuten-Bar der Rally über das vorherige Hoch, und die Preise schließen deutlich unter dem Hoch; das ist ein möglicher Upthrust.
+- Im S&P vom 6. Mai fehlt der nächsten Aufwärtswelle jede Leichtigkeit nach oben und jede Nachfrage, bei möglichem Upthrust auf der vorherigen Welle; das Risiko zum vorherigen Hoch ist 0,75 Punkte oder 37,50 Dollar je Kontrakt.
+- Trader verwechseln die Schubverkürzung oft mit Springs und Upthrusts; der Name ist wenig wichtig.
+- Bei nur zwei Wellen mit kleinem Fortschritt in der zweiten kommt ein Upthrust in Betracht, ideal auf niedrigem Volumen; kleiner Fortschritt bei schwerem Volumen ist akzeptabel.
+- Eine Rally über das Hoch einer Dreimonatsrange mit Umkehr nach unten macht den möglichen Upthrust zur übergeordneten Überlegung.
+- Auf dem 100-Tick-Chart des Juni-2012-S&P mit 0,75-Punkt-Welle ist der Upthrust auf niedrigem Volumen am Hoch zusammen mit der Verkürzung des Abwärtsschubs das wichtigste Verhalten.
+- Nach einem Upthrust wird eine bärische Verhaltensänderung gesucht; lässt der Kaufdruck auf dem nächsten Rücksetzer nach, wird der Trade genommen und eng über dem Extrem geschützt.
+- Nach dem Upthrust dauert die Abwärtsdrehung des S&P auf dem 0,25-mal-3-Chart 35 Minuten, die größte Abwärtszeit seit Eröffnung der Tagessitzung, gelesen als Volumen; die nächste Aufwärtsbewegung dauerte vier Minuten.
+- Fällt der S&P unter 1454,50, ist die Botschaft Short.
+- Auf dem 0,75-Punkt-Wellenchart ist die bärische Verhaltensänderung der Upthrust zusammen mit großem Aufwand ohne Ertrag: 59k, das schwerste Wellenvolumen bis dahin, und nur ein halber Punkt über dem vorherigen Hoch.
+- Darauf folgte kein Rücksetzer auf niedrigem Volumen; der Markt fiel drei Punkte auf 187k, bevor eine kleine Korrektur auf 1452,50 kam.
+- Der Abverkauf unter das vorherige Tief bei 1455 sagte, der Würfel sei gefallen und sofortiges Handeln geboten.
+- Auf dem 5-Minuten-Chart stehen Upthrust und Schubverkürzung klar, der Schluss des letzten Bars zum Hoch zeigt Verkauf, aber das Volumen steigt nicht.
 
 ## Funktionsweise
 
@@ -65,9 +106,12 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Shorts unter Tag 18, zunächst geschützt über dem Hoch von Tag 17, werden mit dem Stop auf das Hoch von Tag 19 nachgezogen. Longs ziehen die Stops unter das Tief von Tag 18.
 
 ## Regeln und Kriterien
 
+- Bei etwa 60 Dollar ist ein neues Hoch von 18 Cent selten ein Upthrust, eher ein sekundärer Test oder ein Doppeltop. Ein bruchteiliges neues Hoch bei einer Aktie von 2 Dollar kann einer sein.
+- Der Schluss unter den Tiefs der vorigen Sitzungen kann den Upthrust belegen, auch ohne scharf steigendes Volumen. Ein Schluss unter dem Tief der Ausbruchsbar und der Bar davor löscht den Ausbruch.
 
 ## Risiken und Grenzen
 
@@ -79,9 +123,35 @@ aktualisiert: 2026-12-15
 - Publikum und Boardrooms hatten den Bruch als Sieg gelesen. Die klügeren Bullen und die gewitzten Bären geben dort alles ab, was diese Käufer noch nehmen.
 - Am 19. September wird die Eröffnungsausbeulung sofort an einem tieferen Top gestoppt. Dieser Upthrust trifft auf eine Flut von Angeboten, sichtbar an der anhaltend hohen Aktivität der Abwärtswelle in Periode 2, und beendet den Anstieg.
 - Diese Upthrusts sind Einzelheiten der Bandaktion, die am zusammengesetzten Durchschnitt allein nicht erkennbar sind. Über dem Buchstaben B wirkt der Durchschnitt nur wie ein neues Hoch um 109.
+- Bei Home Depot folgte auf den winzigen Upthrust der zweiten Aprilwoche 2000 eine große Abwärtsumkehr.
+- Dem kleinen Upthrust des Julihochs 2000 folgte in der zweiten Augustwoche eine Abwärtsumkehr auf dem größten Tagesvolumen.
+- Zur bärischen Wochen-Geschichte gehören außerdem der senkrechte Anstieg in den ersten zwei Dezemberwochen 1999 mit dem schwersten Volumen der zweiten Woche seit dem Tief 1998, der größte Abwärtswochen seit Jahren in der ersten Januarwoche 2000 mit dem schwersten Abwärtsvolumen seit diesem Tief, die leichte Aufwärtsbewegung Mitte März, deren Schlüsse Ärger ankündigen, und die Mai-Unterstützung auf der Widerstandslinie von April bis Juli 1999.
+- Der kleine Upthrust in der 16-Tage-Spanne erhöht im bärischen Wochenkontext die Wahrscheinlichkeit eines Breakdowns. Shorts werden am Schluss oder zur nächsten Eröffnung eröffnet, der Stop liegt über dem Hoch von Tag 15.
+- Die Rally nach 1b stieß über das Hoch von 1a und drehte bärisch nach unten. Schweres Volumen unterstreicht diesen Upthrust auf 2a.
+- Im S&P legen die engen Spannen nach Tag 16 und 17 einen Upthrust nahe. An Tag 19 fällt der Markt unter die Tiefs der zwei Vortage und löscht einen großen Teil der Gewinne von Tag 16. Der Ausbruch über die Range war ein Upthrust.
+- Am 19. Februar schoben die Käufer den Dow auf ein bruchteiliges neues Hoch, und der Schluss lag nahe dem Tagestief. Cash-S&P und Russell 2000 rallyten am 5. März auf ihre Jahreshöchststände. Die Abwärtsumkehr am 8. März war der Upthrust.
+- Bei U.S. Steel rallyt Tag 3 über die Hochs der vier vorigen Sitzungen und schließt unverändert nahe dem Tief der Spanne. Das warnt vor einem Upthrust. Am nächsten Tag lückt die Aktie fast über dieses Hoch und läuft mit einer True Range von 1,99 Punkten. Im Aufwärtstrend scheitern solche Upthrusts nicht selten.
+- Tag 3 bei U.S. Steel rallyt über die Hochs der vier vorigen Sitzungen und schließt unverändert nahe dem Tief. Am 8. Dezember lückt die Aktie fast über dieses Hoch, mit einer True Range von 1,99 Punkten. Das gleicht im Bild dem Dow vom 19. Februar, dessen Gesamtverhalten dort aber nach unten zeigte.
+- Der letzte Tag im Chart macht ein leichtes neues Hoch und hält es nicht. Zusammen mit dem 30. Dezember, dem größten Intraday-Bruch und dem größten Verlust an einem Inside Day, zeigt das nur eine Korrektur.
+- Im Zucker rahmen die sich verkürzenden Hochs bei 20,29, 21,14, 23,05 und 23,99 und die Reverse-Trendlinie über Tag 2 und Tag 21 das Ende des Anstiegs. Tag 32 ist klimaktisch.
+- Die Verengung der Spanne am 17. November im Bereich des Bruchs vom 3. Oktober erzeugte einen potenziellen Upthrust der Trading Range BC. Vollendet war er erst am 21. November, und er führte zum Test des Springs.
+- Der verkürzte Stoß über dem Hoch vom 10. Januar und die Abwärtsumkehr stellten einen möglichen Upthrust der Range AB. Der Swing-Trader nimmt Gewinne, der aktive Trader geht short mit Stop unmittelbar über dem 23. Januar.
+- Der Hochvolumen-Bruch mit weiter Spanne am 28. Januar macht diesen Upthrust plausibler. Schwacher Schluss und großes Volumen sprechen für weitere Schwäche. Am 29. Januar senken enge Spanne, Schluss in der Mitte und das höchste Volumen die bärische Erwartung.
+- Am 18. Februar schloss der Kontrakt nahe dem Tagestief und warf die Möglichkeit auf, dass die Range FG einen Upthrust erfahren hat. Der Aufwärtsfortschritt verkürzte sich, gemessen an den Hochs der Linien D, F und H.
+- Das Dow-Chart liefert mehrere Upthrust-Beispiele. Das Thema wird im nächsten Kapitel behandelt.
+- Der Upthrust des Hochs vom Juni 2003 malte zusammen mit dem verkürzten Aufwärtsstoß im März ein viel größeres bärisches Bild als der gescheiterte Spring allein.
+- Der Move hat das Hoch vom Juni 2003 bei 98,39 kaum überschritten.
+- Silver Wheaton fiel in der Woche zum 11. März 2011 um 7,74 Punkte, die größte Abwärtswoche der Geschichte. Der Schluss am 8. April über diesem Hoch und die Umkehr bis zum 15. April zeigten den Upthrust. Am 11. April liegt der Schluss unter den Tiefs vom 8. und 7. April, die True Range ist der größte Down-Bar seit dem 10. November 2010, und die Abverkäufe am 11. und 12. April laufen auf hohem Volumen.
+- Bei U.S. Steel genügt am 18. Februar der Schluss unter den Tiefs der vier vorigen Sitzungen. Der Abverkauf am 22. Februar verdreifacht die Chancen, das Hoch dieses Tages bleibt viele Jahre unübertroffen, und der Short-Stop liegt unmittelbar über dem Hoch des Vortags. Gold von 1040 im März 2008 auf die Umkehr bei 1240 im Dezember 2009 war kein Upthrust des Hochs von 2008.
+- Acht potenzielle Upthrusts liegen im 60-Monats-Anstieg des Cash-S&P vom Tief im Oktober 2002. Fünf waren Outside-Abwärtsumkehren, die Nummern 1, 4 und 8 nicht. Der durchschnittliche Abverkauf der ersten sechs betrug 88 Punkte und dauerte außer bei Nummer 2 nie mehr als drei Tage. Die längerfristigen Folgen waren null.
+- Der siebte Upthrust im Juli 2007 brachte 155 Punkte Rückgang, massiven Verkauf und damals das höchste Volumen der Futures-Geschichte. Der vierwöchige Abverkauf nettot 192 Punkte. Der achte im Oktober überstieg das vorige Hoch nur um 21 Punkte, war am 11. Oktober eine Outside-Abwärtsumkehr und ein 24-Punkte-Upthrust des Hochs von 2000. Die Futures fielen danach 921 Punkte oder 58 Prozent bis März 2009.
+- Kupfer fiel nach dem Upthrust 2008 in sieben Monaten 66 Prozent und thrustete im Februar 2011 erneut. Baumwolle thrustete 1995 das Hoch von 1980 und stand 2011 auf dem Doppelten. Sojaöl thrustete 1974 und 1984 das Hoch von 1947. Der S&P kehrte bis auf 120 Punkte an das Hoch von 2007 zurück.
+- Auf dem Fünf-Minuten-Chart entstand um 13:55 das Hoch 1212,50 ohne Follow-through und ohne schweren Volumenstoß. Der Test um 14:40 auf niedrigem Volumen zeigt erschöpfte Nachfrage. Die Wahrscheinlichkeit war hoch, weil der frühere Bruchpunkt getestet wurde und das Volumen vorher nach einer Stop-Jagd aussah. Bei engeren Bars auf dem Retest ist der Short zu schließen, wenn der Bullentrend zu stark ist.
+- Bei Freeport enthielt die enge Stundenrange vom 25. April den größten Teil der nächsten fünf Sitzungen. Das leichte neue Hoch am 26. April kam bei engen Spannen und niedrigem Volumen, der Versuch am 28. April schloss auf dem Hoch und war bis Tagesende ausgelöscht. Die Stöße vom 29. April und 2. Mai sind sekundäre Tests, der 2. Mai ein gescheiterter Spring mit Aufwand ohne Ertrag. Am 3. Mai setzt das höhere Volumen der zweiten Stunde den Fall in Gang, das Tief liegt am 17. Mai bei 46,06.
 
 ## Unterschiedliche Quellenpositionen
 
+- Den Begriff Upthrust prägte Bob Evans; Wyckoff hat ihn nie benutzt, und Weis hält ihn dennoch für sehr hilfreich.
 
 ## Eigene Erkenntnisse
 

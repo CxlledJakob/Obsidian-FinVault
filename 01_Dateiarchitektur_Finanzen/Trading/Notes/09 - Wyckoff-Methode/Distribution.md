@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Distribution
@@ -193,6 +193,15 @@ aktualisiert: 2026-12-15
 - Ein Einstieg im Distributionsschema ist die Rally zurück zum Ice nach dem Bruch unter das Preisunterstützungsniveau einer Distributions-Trading-Range.
 - Hat der kanadische Dollar ein Top gebildet und läuft abwärts, verkauft der Composite Man an das Publikum, das glaubt, Schnäppchen zu kaufen, und diese Kampagne kann bis zum Kursziel 135 weiterlaufen.
 - Trading Ranges sind an Böden und Tops bedeutsam, weil dort das professionelle Interesse einsteigt.
+- Die 8.300 Aktien, die über 85 3/8 gehandelt wurden, gelten als Distribution, wenn die 6.300 Aktien zwischen 83 und 82 7/8 als kleine Akkumulation gelesen werden.
+- Das Pumpen nach dem Breakout entsteht aus schnellen Gewinnmitnahmen, aus Liquidation von Käufern der Eröffnung, die den früheren Verlust weitgehend ausgleichen, und aus neuen Shorts gegen das Eröffnungshoch.
+- 10.000 Aktien wurden bei 86 1/2 und darüber gehandelt, bevor die Korrektur einsetzte.
+- Der Tape-Reading-Chart ist besonders wertvoll, weil er die Menge der Aktie auf den einzelnen Niveaus zeigt.
+- Das Verkaufen zum Ask im Renko des Australischen Dollars, 1270 Kontrakte in 21 Minuten ohne weitere Gewinne, ist derselbe Grad von Distribution, den Wyckoff auf den Tape-Reading-Charts sah.
+- Darauf folgen 1979 Kontrakte in einem 22-Minuten-Kampf; nach dem fehlenden Demand des letzten Aufwärts-Bricks stehen die Verkäufer stärker.
+- Entsteht ein weiterer Abwärts-Brick, sprechen die Chancen stark für tiefere Preise, und ein Short ist gerechtfertigt; die Buy-Stops liegen knapp über dem Hoch des letzten Aufwärts-Bricks.
+- Die 36 Minuten der Fünfjahresnote ohne Erholung liest Weis als Versuch des Composite Operators, den Markt zu stützen, um weitere Shorts aufzubauen.
+- Beim S&P war nach 35k in 15 Minuten und 86k in 43 Minuten offensichtlich, dass die letzte Aufwärtswelle auf Angebot traf; 189k Kontrakte in 78 Minuten markierten den Beginn eines viel größeren Bruchs.
 
 ## Funktionsweise
 
@@ -264,9 +273,19 @@ aktualisiert: 2026-12-15
 - Die anfängliche Distribution im Ein-Punkt-Chart quer durch die Linie 25 impliziert einen möglichen Fall von zehn Punkten von 26 und wird durch sekundäre Distribution quer durch das spätere Marztop an der Linie 24 bestätigt.
 - Die Charts von Engelhard Minerals & Chemicals sind eine Fallstudie von Distribution und Rückgang: der Aufwärtstrend wurde zuerst um 57 Dollar angehalten und bei 62 Dollar nachdrücklich gestoppt, dort liegt die horizontale Widerstandslinie, und die Unterstützung wird bei 49 Dollar gezogen.
 - Bei AP Land 1999 bis 2000 waren alle neun Verkaufstests bestanden; das Ziel aus der vorigen Akkumulation wurde um die Hochs des Jahres 2000 erreicht, und zwischen 2,0 und 1,2 bildete sich über fast vier Quartale eine Krone mit absteigenden Preisspitzen.
+- Die Topformation im Baumwollchart von Januar bis April 2004 ist von gescheiterten Springs geprägt, die die wachsende Stärke der Verkäufer zeigen.
+- Am rechten Rand absorbierten die Verkäufer den gesamten Kauf, und die Preise liefen weiter nach unten.
+- Der Upthrust des Hochs vom Juni 2003 und das Shortening of the Upward Thrust im März malten über dem gescheiterten Spring das größere bärische Bild.
 
 ## Unterschiedliche Quellenpositionen
 
+- Wyckoff hat nach Weis nie eine solche Deutung von Akkumulation und Distribution entworfen.
+- Die Modelle wurden nach Wyckoffs Tod ergänzt.
+- Wenn Wyckoff diese Begriffe nannte, dann meist im Blick auf Point-and-Figure-Charts und nie mit festen Bestandteilen.
+- Distribution wird heute zusammen mit der Akkumulation als Verhalten gelehrt, das sich auf Balkencharts mit Volumen zeigt.
+- Weis hält die Modelle für ein Werk der früheren Mitarbeiter Wyckoffs, geschaffen, um dem Kurs mehr Bestimmtheit zu geben.
+- Weis sucht Trades auf den Charts, statt zu klären, ob Akkumulation oder Distribution vorliegt.
+- Zu starke Bindung an solche Verhaltensmuster führt nach Weis zu starrem Denken; die Muster werden zu Schablonen, in die die Preisbewegung gestopft wird.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Volumenspitze
@@ -85,6 +85,35 @@ aktualisiert: 2026-12-15
 - Bullenbewegungen enden mit relativ weiten Preisschwankungen, hohem Volumen und mehr oder weniger fieberhaftem Handel, auch wenn das Volumen am Ende geringer sein kann als in früheren Stadien des Bullenmarkts.
 - Bärenbewegungen enden dagegen in engen Preisbewegungen mit niedrigem Volumen und lustlosem Handel.
 - Eine Ausnahme vom Vorlauf des Volumens ist der große Blow-off-Climax, in dem Preis und Volumen gemeinsam enden.
+- Sehr schweres Volumen kann klimaktische oder stoppende Aktion sein. Sehr niedriges Volumen auf einer Bewegung ist oft Erschöpfung. Ein Volumenschub am Anfang ist oft der Antrieb des größeren Swings, danach schwindet das Volumen.
+- Ein Volumenschub auf einem neuen Hoch kann klimaktische Aktion, einen Buying Climax oder den Beginn eines steileren Anstiegs anzeigen. Der Unterschied liegt im Folgeverhalten und darin, ob ein Verkauf unter das Tief dieser Tage den Trend bedroht.
+- Schweres Abwärtsvolumen ohne Preisfortschritt zeigt Nachfrage, nicht automatisch Verteilung.
+- Das schwerste Stundenvolumen erscheint normalerweise in der ersten Stunde. Fällt das schwerste Stundenvolumen in eine spätere Periode, ist das eine Abweichung, die Weis mit einem Doppelpfeil markiert.
+- Eine weit gespannte Bar mit hohem Volumen stoppt eine zuvor volatilitätsarme Aufwärtsbewegung vorübergehend.
+- Steigt das Abwärtsvolumen auf den höchsten Stand seit dem letzten Hoch, liegt der Schluss verwundbar, und fehlt am nächsten Tag die Folge, liegt Bag-Holding vor.
+- Die schwersten Volumen einer engen Range auf den Abwärtstagen stützen die Lesart eines Upthrust.
+- Schweres Volumen zusammen mit weiter Spanne macht den Bruch eines früheren Tiefs nahezu sicher.
+- Auf der Reflexrally zum Test des Breakdowns fällt das Volumen scharf, während sich die Spanne verengt.
+- Am Buying Climax war das Volumen das schwerste in sechs Monaten und die Spanne die größte seit Dezember 2008; hohes Volumen an den nächsten zwei Tagen zeigte Angebot.
+- Das Verkaufscrescendo überschritt 45 Millionen Aktien und enthielt zugleich 1,2 Millionen Netto-Aufwärtsvolumen.
+- Am Tief des Währungsverlaufs musste das Volumen klimaktisch sein.
+- Eine sehr große Spanne mit schwerem Volumen kann Schwäche oder klimaktische Aktion sein; wenig Abwärtsfortsetzung danach stabilisiert die Aktie.
+- Eine große Spanne mit schwerem Netto-Abwärtsvolumen nahe dem Boden des Abwärtskanals wirkt klimaktisch.
+- Das größte Tick-Volumen des Tages, 546, auf dem Versuch, den Markt tiefer zu nehmen, bei Schluss in der Mitte, legte einen Spring nahe.
+- Der größte Aufwärtsumsatz des Charts, 1.700 Aktien auf einem Uptick, offenbart Nachfrage.
+- 4.500 Aktien auf dem Breakout und 5.200 Aktien auf dem senkrechten Lauf, davon 2.300 über 86, markieren die aktiven Zonen.
+- 4.400 Aktien für nur 3/8 Punkt und 10.000 Aktien bei 86 1/2 und darüber zeigen Verkauf am Hoch.
+- 8.300 Aktien über 85 3/8 stehen 6.300 Aktien am Tief gegenüber und trennen die schwere Hochzone von der kleinen Akkumulation.
+- Der größte Block des Tages, 33 Ticks, bringt nur 1/32 Gewinn; 60 Ticks auf der verkürzten letzten Aufwärtswelle sind der schwerste Wert des Tages.
+- 21 Ticks stoppen den Anstieg vorübergehend, und 290 Ticks auf dem Abverkauf zeigen, dass das Angebot die Nachfrage überwunden hat.
+- Auf dem gefilterten Chart werden die Hochvolumen-Zonen unmittelbar sichtbar.
+- 300 Tick-Volumen auf der Verkaufswelle bis 10105 sind auf dem 3/32-Wellenchart höchst ungewöhnlich und ein großes Herausströmen von Angebot.
+- In den letzten sieben Minuten vor 10:52 wurde der Abverkauf steiler und das Volumen stieg scharf.
+- Um 10:19 war das Volumen bereits schwerer als auf der vorherigen Verkaufswelle, noch ohne weiteren Abwärtsfortschritt.
+- 5400 Kontrakte sind das schwerste Aufwärtsvolumen des Euro in etwa vier Stunden, 4100 auf der ersten Abwärtswelle das größte Abwärtsvolumen bis dahin.
+- Beim Australischen Dollar beult das kumulierte Volumen in der neunten von neun 3-Minuten-Perioden der 27-Minuten-Abwärtswelle aus, und die letzte Periode der 6-Minuten-Aufwärtswelle zum Hoch springt.
+- Solche Volumenschübe sitzen oft an Hochs und Tiefs von Wellen.
+- Welle sechs der Bond-Sitzung vom 19. Juni trägt das schwerste Aufwärtsvolumen des Tages.
 
 ## Funktionsweise
 
@@ -118,6 +147,27 @@ aktualisiert: 2026-12-15
 - Wer die Volumentransaktionen aller Aktien einer Liste von 200 aus Zeitungen oder Daily Reports prüft, wird durch den Schub vom 7. Oktober auf Electric Power & Light aufmerksam, auch ohne für alle fortlaufende Vertikalcharts.
 - Am 29. August erreicht die Aktivität klimaktische Stärke auf dem neuen Hoch bei 421. In Periode 3 bleiben Volumen und Aktivität sehr hoch, während der ganze Anfangsgewinn verloren geht.
 - Im Juli 1933 erreichte der Tagesumsatz auf dem Anstieg und der anschließenden Distribution 6 bis 9 Millionen Aktien. Das August-Volumen am Top blieb dahinter zurück und zeigte die geschwächte Aufnahmefähigkeit; am 28. August waren es 2.120.000 nach 3.500.000 am Vortag.
+- Schweres Volumen unterstreicht den Upthrust und die Abwärtsumkehr auf 2a. Das große Volumen beim Fall unter die Unterstützung auf 3a zeigt, dass die Verkaufskraft die Kaufkraft überwunden hat.
+- Auf 8a erreicht der Verkauf einen Höhepunkt. Das Volumen des folgenden Aufwärtstags 8b ist das zweitschwerste aller Aufwärtstage. Auf 10a ist das Volumen das niedrigste eines Unterstützungsbruchs seit Beginn des Moves.
+- Bei U.S. Steel steigt das Volumen, als die Nachfrage über 22 das Angebot überwindet, und schrumpft auf dem Test. Das Abwärtsvolumen der zwei engen Tage nach dem 8. Dezember ist das schwerste seit dem Novembertief und zeigt Nachfrage, weil kein Abwärtsfortschritt entsteht.
+- Am S&P-Tag 35 zeigt erhöhtes Volumen zusammen mit der schwachen Preisaktion angetroffenes Angebot, als die Preise über das Hoch von Tag 32 rallyen und nahe dem Tief schließen.
+- Am 11. Dezember ist das Volumen das höchste seit April, am 12. Dezember noch höher, bei Overbought im Kanal. Die Long-Stops gehen auf 28,09, unter das Tief 28,11.
+- Tag 32 hat das größte Volumen im Zuckerchart und die drittgrößte Aufwärtsspanne, unterstrichen durch 179 Punkte in drei Tagen.
+- Tag 36 verbindet hohes Volumen mit weiter True Range und schwachem Schluss.
+- Das Abwärtsvolumen der zwei engen Tage nach dem 8. Dezember ist das schwerste seit dem Novembertief.
+- Im August 1982 begleitete den Dow-Spring das höchste Monatsvolumen in der Geschichte der Börse bis dahin. Das Tagesvolumen der NYSE erreichte in diesem Monat an fünf Tagen erstmals 100 Millionen Aktien.
+- Die Monatsspanne im August 1982 war die zweitgrößte aller früheren Aufwärtsmonate, nur der Januar 1976 war größer. Der Oktober 1982 hatte die größte Spanne aller früheren Auf- oder Abwärtsmonate.
+- Das NYSE-Monatsvolumen im März 1982 war ein historisches Hoch, der Verkaufsaufwand brachte aber nur einen kleinen Ertrag.
+- Bei EWJ schoss das Volumen am Oktobertief auf 48 Millionen Aktien, der Schluss lag trotzdem in der Mitte der Spanne und über dem Februartief.
+- Am 4. April waren Volumen und Preisspanne von QQQ Rekordstände. Die Größe des Abverkaufs kündigt größere Schwäche an.
+- Am 29. Januar sprang das Eurodollar-Volumen auf den höchsten Wert im Chart, bei engerer Tagesspanne, Schluss in der Mitte und geringem Abwärtsfortschritt.
+- Bei Deere zeigte schweres Volumen am 12. und 13. Mai Angebot. Am 29. Mai stieg das Volumen auf den höchsten Stand in elf Tagen, der Schluss lag nahe dem Tief.
+- Der Abverkauf vom S&P-Hoch im Juli 2007 zeigte das höchste Volumen in der Geschichte des Futures-Kontrakts und nettot über vier Wochen 192 Punkte. Das schwere Volumen von Silver Wheaton Anfang März 2011 gab eine ähnliche Warnung vor dem Upthrust, in kleinerem Ausmaß.
+- Die Hochvolumen-Abverkäufe von Silver Wheaton am 11. und 12. April beweisen die Verkäufer. Die True Range am 11. April ist der größte Down-Bar seit dem 10. November 2010.
+- Auf dem Kupfer-Abverkauf im August und September 2011 erschien Rekordverkauf, nachdem der Upthrust im Juli erneut getestet worden war.
+- Bei Freeport ist das schwerste Aufwärtsvolumen der Range das der ersten Stunde am 2. Mai, ein gescheiterter Spring und großer Aufwand ohne Ertrag. Am 3. Mai übersteigt das Volumen der zweiten Stunde das der ersten und setzt den Fall in Gang.
+- Ein Upthrust auf dem Fünf-Minuten-Chart kann ohne schweren Volumenstoß entstehen. Niedriges Volumen vor dem Hoch sah nach einer Stop-Jagd aus, niedriges Volumen auf dem Test um 14:40 sagt erschöpfte Nachfrage.
+- Bei U.S. Steel steht der Upthrust auch ohne scharf steigendes Volumen fest, sobald der Schluss unter den Tiefs der vier vorigen Sitzungen liegt.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -42,6 +42,10 @@ aktualisiert: 2026-12-17
 - Er benutzt Trailing-Stops oder technische Stops. Sobald sie getroffen werden, ist er aus der Position.
 - Tharp nennt Reversal-Stops, Trailing-Stops, technische Stops und Kursziele als Formen der Gewinnmitnahme und sagt, ein Großteil der Betonung gehöre auf Stops und Ausstiege.
 - Die verbreitete Verzerrung nimmt den sicheren kleinen Gewinn und gibt dem Verlust Raum, also das Gegenteil davon, Gewinne laufen zu lassen.
+- Wer short bleibt, während nach dem Rally über die beiden vorherigen Kaufwellenhochs eine Korrektur beginnt, entscheidet zwischen Gewinnmitnahme, teilweiser Gewinnmitnahme und dem Absenken der Stops.
+- Im Zweifel wird nicht ausgestiegen, sondern der Stop angepasst, um Risiko zu senken und den Komfort zu erhöhen.
+- Für das größere Potenzial wird knapp über dem 50-Prozent-Niveau geschützt, etwa 10118 aus 10200 bis 10105 oder präzise 10119 aus 10201 und 10105, ersatzweise über dem Regal 10116 bis 10115.
+- Bei der klimaktischen Euro-Abwärtswelle von 19 Pips in 4 Minuten zieht der Short die Buy-Stops auf wenige Ticks an den letzten Print heran und nimmt Gewinne mit.
 
 ## Funktionsweise
 
@@ -162,6 +166,22 @@ aktualisiert: 2026-12-17
 - Ein Channel-Breakout-Trailing-Stop steigt am Extremkurs der letzten X Tage aus. Long: Verkauf am Tief der letzten 20 Tage. Short: Ausstieg am Hoch der letzten 20 Tage. Mit der günstigen Bewegung wird diese Marke immer nachgezogen.
 - Ein langsamer gleitender Durchschnitt kann hinter dem Kurs herlaufen und als Stop dienen. Ein 200-Tage-Durchschnitt hätte 1995 bis 1997 im Aktienmarkt gehalten und signifikante Gewinne erlaubt. Einfache, exponentielle, verschobene und adaptive Durchschnitte kommen in Frage.
 - Nach einem 4-R-Gewinn kann der Volatilitäts-Trailing-Stop vom Dreifachen auf das 1,6-Fache der Average True Range verengt werden.
+- Wer seit Tag 12 long ist, zieht die Stops unter das Tief von Tag 18, wenn die engen Spannen an neuen Hochs einen Upthrust nahelegen.
+- Der Schutzstop eines Shorts unter Tag 18 liegt zuerst über dem Hoch von Tag 17 und wird dann auf das Hoch von Tag 19 gesenkt.
+- Beim aggressiven Nachkauf, sobald U.S. Steel über das Hoch des Vortags läuft, liegt der Stop unmittelbar unter dem Schluss des Vortags.
+- Ein Verkauf unter 28,11, das Tief der zwei Hochvolumentage vom 11. und 12. Dezember, könnte den Aufwärtstrend bedrohen. Die Long-Stops werden auf 28,09 angehoben.
+- Nach der starken Sitzung am 18. Dezember können die Stops auf wenige Cent unter 30,51 angehoben werden, das Tief der vorigen Sitzung.
+- Zeigen spätere Änderungen nur eine Korrektur, nimmt der Swing-Trader Gewinne mit, und der Positionstrader lässt die Stops bei 30,51.
+- Läuft die Aktie über das Hoch des Vortags, kauft ein aggressiver Trader nach und schützt unmittelbar unter dem Schluss des Vortags. Erfolg ist nicht garantiert.
+- Nach dem letzten Test von 82 7/8 und der Rally auf 83 1/4 senkte Wyckoff die Stops einer Short-Position auf 83 3/4 und legte denselben Preis als Buy-Stop für den Long; der Schutz-Verkaufsstop lag bei 82 5/8, einen Viertelpunkt unter dem Tagestief.
+- Ermüden Aufwärtsfortschritt und Aufwärtsvolumen, zieht der Tape Reader die Stops auf 83 3/8 hoch.
+- Zusätzliche Aktien konnten auf dem Uptick bei 84 3/8 gekauft und alle Stops auf 83 3/4 gezogen werden; Wyckoff selbst erwähnte das Aufstocken nicht.
+- Sobald der Anstieg beschleunigt, wird der Stop des ersten Kaufs auf 84 3/4 angehoben.
+- Wird die Long-Position bei klimaktischer Aktion nicht sofort geschlossen, liegen die Stops bei 85 5/8, knapp unter dem vorigen Hoch bei 85 3/4.
+- Verkürzt sich der Thrust und steigt das Volumen, werden Trades vom tieferen Einstieg geschlossen, sofern nicht eine größere, auf dem Chart unsichtbare Lage gehandelt wird.
+- Sind Point-and-Figure-Counts erfüllt, werden Schutzstops angepasst, Teilgewinne genommen oder die Wachsamkeit für Endaktion erhöht.
+- Nach der bullischen Verhaltensänderung liegen die Schutz-Verkaufsstops bei 11607.
+- Trifft die Aufwärtswelle auf Angebot, wird der Verkaufsstop der Long-Position auf 11628 nachgezogen oder der Trade sofort geschlossen.
 
 ## Risiken und Grenzen
 

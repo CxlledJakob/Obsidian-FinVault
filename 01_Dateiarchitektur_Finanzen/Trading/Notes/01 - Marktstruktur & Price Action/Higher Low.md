@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Higher Low
@@ -67,6 +67,12 @@ aktualisiert: 2026-12-15
 - Im Satz der neuen Reakkumulationstests sind höhere Tiefs ein eigener Test.
 - Die abgeschlossene Korrektur, ein weiterer Reakkumulationstest, zeigt sich zum Beispiel am halben Retracement oder am Erreichen der steigenden Unterstützungslinie.
 - Höhere Tiefs, die zugleich gegen tiefere Tiefs des Marktindex stehen, erfüllen zusätzlich den Test der günstigen relativen Stärke.
+- Steigende Unterstützungen sind ein Hinweis auf gelungene Absorption von Overhead-Verkauf.
+- Bei wiederholten Angriffen auf ein Hoch hält jeder Rücksetzer auf einem höheren Niveau, und die Rücksetzer nach jedem Thrust werden flacher; das ist der beste Hinweis, dass die Preise höher laufen.
+- In den letzten vier Tagen der 13-Tage-Absorption des New-York-Times-Durchschnitts lagen alle vier Schlüsse in einer Spanne von einem Punkt und jeweils zwischen Hoch und Mitte ihrer eigenen Spanne.
+- Seit dem Tief bei 10105 hielten alle Reaktionen auf sukzessiv höheren Niveaus, bis die erste Verkaufswelle ein tieferes Tief machte.
+- Nach diesem Tief hielten die ersten beiden Verkaufswellen bei 10108.
+- Welle fünf am 19. Juni macht kein neues Tief und ist die erste bullische Verhaltensänderung, nachdem Welle drei den Boden von Welle eins unterschritten hatte.
 
 ## Funktionsweise
 
@@ -107,6 +113,10 @@ aktualisiert: 2026-12-15
 - An Punkt 23 wurde ein Pullback auf ein höheres Tief ausgeführt.
 - Von Punkt 23 über 28 nach 31 entstand eine Serie höherer Tiefs, im Kontrast zu tieferen Tiefs des Gesamtmarktindex.
 - An den Punkten 28 und 31 lag die Unterstützung nahe dem halben Retracement der Bewegung von Punkt 20 nach Punkt 27.
+- Dieselben sechs Sitzungen von U.S. Steel hatten höhere Tiefs und höhere Schlüsse. Der steilere Kanal wird über die Tiefs vom 11. Dezember bei 28,11 und vom 17. Dezember gezogen.
+- Beide engen Tage nach dem 8. Dezember halten auf dem Hoch dieses Tages. Der NR7 am 24. Dezember hält auf dem Hoch vom 18. Dezember. Fünf Sitzungen nach dem 29. Dezember halten auf dem vorherigen Hoch.
+- Im Zucker liegen kleinere horizontale Linien über den Tiefs von Tag 3 und Tag 26. Unter Tag 3 entsteht auf dem kleinen Abverkauf ein Spring. Das Tief an Tag 30 hält auf der Parallele durch das Tief von Tag 8.
+- Im neuntägigen Abverkauf nach Tag 42 lag jedes Tief tiefer, und jeder Schluss lag unter dem Tief des Vortags.
 
 ## Unterschiedliche Quellenpositionen
 

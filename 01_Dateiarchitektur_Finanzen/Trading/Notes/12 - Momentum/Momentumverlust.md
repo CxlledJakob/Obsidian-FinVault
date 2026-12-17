@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Momentumverlust
@@ -71,6 +71,45 @@ aktualisiert: 2026-12-15
 - Die Erholung bis zum 2. März ist eine Teilerholung, auf der das Volumen abnimmt, und die Rally des Durchschnitts ist sehr schwach.
 - Sinkende Hochs seit 18 und das Ausbleiben einer guten Antwort auf einen neuen Anstieg des Durchschnitts zeigen, dass die Kraft der Nachfrage um die Rallyhochs nachlässt.
 - Die erste natürliche Neigung, den Anstieg vom 18. bis 23. März auf kleinem Volumen als Verlust des Schwungs und bärisch zu lesen, wird von der Kraft des Anstiegs widerlegt und ist neu zu prüfen.
+- Zusammenlaufende Linien in einem Aufwärtstrend zeigen oft, dass eine Rallye ermüdet oder Momentum verliert.
+- Fallen die Preise in zusammenlaufenden Linien, nähert sich der Rückgang gewöhnlich einem Tief.
+- Dieses zusammenlaufende Muster ist für Weis das einzige Chartmuster von Bedeutung, weil es am stärksten mit einer Endbewegung verbunden ist.
+- Nach dem Bruch der Demand Line begünstigen neue Hochs die Wiederaufnahme des Aufwärtstrends, und ein knapp scheiternder letzter Versuch, die Oberseite zu erreichen, markiert das Ende.
+- Aufwärtstrends enden nach Wyckoff, wenn die Verkaufswellen in Zeit und Strecke zunehmen oder die Kaufwellen sich verkürzen.
+- Eine enge Spanne auf dem Weg zu neuen Hochs führt oft zu Schwäche.
+- Wenig Aufwärtsfolge, enge Spanne und ein Schluss in der Mitte warnen, dass die Nachfrage verbraucht sein kann.
+- Sich verkürzende Stöße aufeinanderfolgender Aufwärtswellen, gemessen an immer näher beieinander liegenden Hochs, zeigen nachlassenden Aufwärtsfortschritt.
+- Fehlende Aufwärtsfolge nach einem klimaktischen Schub verschärft das bärische Bild. Eine einzelne Erholung mit Schluss nahe dem Hoch nimmt die Warnung nicht weg.
+- Wyckoff nannte die Folge immer kleinerer Fortschritte Shortening of the Thrust, auf Charts oft mit SOT abgekürzt. Dasselbe Verhalten tritt auf Abwärts- und Aufwärtsbewegungen auf und spiegelt Momentumverlust.
+- Die Kernidee von Springs, Upthrusts und Shortening of the Thrust ist das fehlende Follow-through.
+- Wird das Volumen an den Tiefpunkten schwer und der Abwärtsfortschritt kleiner, verdient der große Aufwand wenig Ertrag, weil Nachfrage entsteht. Nimmt das Volumen ab, während der Stoß kürzer wird, ermüden die Verkäufer.
+- Dieselben Beobachtungen gelten für einen Spring.
+- Drei aufeinanderfolgende Hochs mit sich verkürzendem Aufwärtsschub zeigen nachlassenden Aufwärtsdruck.
+- Ein sich verkürzender Abwärtsschub zum nächsten Tief zeigt, dass das Abwärtsmomentum ermüdet.
+- Verkürzt sich der Thrust an der Oberseite eines kleinen Aufwärtskanals, hat der Schub nachgelassen, auch wenn die Range danach noch über ein früheres Hoch hin und her arbeitet.
+- Ziehen auf dem Weg zum Hoch Volumen und Tagesspannen zusammen, ist die Nachfrage müde und die Aktie reif für eine Korrektur.
+- Ein Selling Climax am Ende des Rückgangs zeigt am Schluss eine Verkürzung des Thrust.
+- Eine sich verlängernde Spanne kann klimaktisch sein und den Verkaufsdruck zum Höhepunkt bringen.
+- Eine verengte Spanne an einem leichten neuen Hoch mit schwacher, folgenloser nächster Session warnt vor einem Upthrust.
+- Die Verkürzung des Thrust auf der letzten Aufwärtswelle bei zugleich schwerstem Volumen des Tages zeigt, dass der Kauf auf Angebot getroffen ist.
+- Die Kaufkraft ist müde, wenn der Anstieg nur 5 Minuten dauert gegen frühere Rallys von 28 und 14 Minuten, nur 3/32 auf ein tieferes Hoch bringt und das Volumen nachlässt.
+- Die Verkürzung des Aufwärtsschubs auf der Euro-Welle mit 5400 Volumen sagt, dass der Trend ermüdet.
+- Die Verkürzung des Abwärtsschubs nach dem Tief bei 10102 kann anzeigen, dass der Verkaufsdruck ermüdet; das Scheitern am Widerstand 10105 bis 10108 macht diese Verkürzung nur vorübergehend.
+- Abnehmende Zeit, Länge und Volumen der drei Aufwärtswellen des Australischen Dollars zeigen die schwächer werdende Verfassung und fordern Gewinnmitnahme auf Longs; Wyckoff würde dort Gewinne nehmen und sofort short gehen.
+- Nachlassendes Wellenvolumen der Euro-Abwärtswellen von 13, 19, 19 und 4 Pips in 10, 16, 4 und 2 Minuten macht die Wende vom Tief um 9:38 Uhr EDT offensichtlich.
+- Der Trend dreht nach oben, wenn die Verkaufswellen in Länge und in Volumen beziehungsweise Dauer nachlassen und die Kaufwellen zunehmen.
+- Beim Kupfer fällt das Volumen auf der Aufwärtswelle scharf, die in 25 Minuten noch 1,25 Cent gewinnt; das ist das erste Zeichen nachlassender Nachfrage.
+- Der flache Winkel der letzten Aufwärtswelle, nur 0,30 Cent in 45 Minuten, zeigt, wie schwer sich Kupfer auf dieser Rally tat.
+- Verkürzung des Schubs bei fallendem Volumen zeigt müde Nachfrage und Momentumverlust; bei schwerem Volumen zeigt dieselbe Verkürzung, dass der große Aufwand wenig Ertrag brachte.
+- Beim Gold schrumpft das Volumen auf der letzten Aufwärtswelle zum Hoch auf 2,0k, und die Verkürzung des Aufwärtsschubs kündigt die Abwärtswelle an.
+- Beim EURUSD schrumpft die Nachfrage auf 1300, während sich der Schub der letzten Aufwärtswelle verkürzt; die Botschaft ist Gewinnmitnahme.
+- Bei Newmont warnt der scharfe Volumeneinbruch auf dem dritten Impuls vor der Abwärtsbewegung.
+- Abnehmende Zeit, Länge und Volumen der drei Aufwärtswellen des Australischen Dollars, 12, 36 und 6 Minuten bei 10, 21 und 5 Pips, zeigen die schwächer werdende Verfassung.
+- Bei der Fünfjahresnote umfasste die erste Abwärtsbewegung acht Ticks in 33 Minuten, die zweite sechs Ticks in 18 Minuten und die dritte drei Ticks in 9 Minuten; Spannen und Zeit schrumpfen, die Leichtigkeit nach unten fehlt, und der Verkaufsdruck ist aufgezehrt.
+- Vom Tief rallyt der Kontrakt danach 12 Ticks in 33 Minuten.
+- Beim Silber beträgt die Aufwärtszeit an Punkt 5 nur vier Minuten, nachdem der Markt nach der Halteaktion an Punkt 4 nicht steigen konnte.
+- Auf dem 0,75-Punkt-Wellenchart zeigen die Verkürzung des Aufwärtsschubs und 59k auf der letzten Aufwärtswelle, dass die Kaufkraft auf größeres Angebot traf; der Preis übertraf das vorherige Hoch nur um einen halben Punkt.
+- Auf dem 5-Minuten-Chart stehen Upthrust und Schubverkürzung klar, und der Schluss des letzten Bars zum Hoch zeigt Verkauf; ein Volumenzuwachs, der die Verkäufer als führend ausweist, fehlt dort.
 
 ## Funktionsweise
 
@@ -95,6 +134,17 @@ aktualisiert: 2026-12-15
 - Strukturelle Schwäche zeigt nachlassendes Momentum. Die Chancen der Aufwärtsfortsetzung sinken, und die einer Umkehr steigen.
 - Je höher der Preis ohne Bestätigung durch Struktur und Volumen läuft, desto besser wird die Abwärtsgelegenheit.
 - An den Excess-Extremen ist das Momentum oft am höchsten, und gerade dort werden Momentum-Trader gefangen.
+- Nur geringer Fortschritt unter der zweiten Stauzone zeigt, dass das Abwärtsmomentum nachlässt.
+- Niedrigeres Volumen auf dem letzten Test des Tiefs legt nahe, dass der Verkaufsdruck ermüdet.
+- Verkürzung des Aufwärtsfortschritts und schwindendes Aufwärtsvolumen sagen, dass die Nachfrage ermüdet.
+- Verkürzt sich der Aufwärtsschub und steigt das Volumen, hat der Preis Verkauf angetroffen.
+- Nehmen in einem Anstieg Dauer, Länge und Volumen der Kaufwellen ab, ist eine Trendänderung möglich; das ist eine Leitlinie und keine eiserne Regel.
+- Dieselbe Warnung gilt, wenn Dauer, Größe und Volumen der Verkaufswellen zunehmen.
+- Aufwärtswellen können bei fallendem Volumen weiterlaufen, weil Verkauf fehlt, bis Angebot auftaucht.
+- Die zweite Kaufwelle mit etwa der Hälfte von Aufwand und Ertrag der ersten und nur 3/32 über deren Hoch zeigt nachlassende Kraft.
+- Eine dritte Kaufwelle von nur fünf Minuten, 3/32 Gewinn, tieferem Hoch und vermindertem Volumen zeigt müde Kaufkraft, gegen frühere Rallys von 28 und 14 Minuten.
+- Fällt das Aufwärtsvolumen auf den niedrigsten Stand seit Beginn des Markups, steht ein Abschwung bevor.
+- Schwächere Nachfrage auf den Upticks nach dem Hoch zeigt, dass der Abverkauf nicht beendet ist.
 
 ## Risiken und Grenzen
 
@@ -106,6 +156,26 @@ aktualisiert: 2026-12-15
 - Im Kaffee-Future war der neunte Balken das erste Schwächesignal. Die folgende Stauung mit engen Aufwärtskerzen und oberen Dochten bestätigte es, die Erholung lief auf fallendem Volumen.
 - Im GBP/USD fiel das Volumen im Abverkauf weg, und nach sieben Stunden war der Move am Boden.
 - Ein neunmonatiger Anstieg im AUD/USD verlor am Ende mit einer Selling Climax den Dampf.
+- Im steilen Abwärtskanal des Live Cattle bis April 2006 bleibt die Rallye Mitte März kraftlos.
+- Tag 14 im S&P warnte mit geringem Aufwärtsfortschritt, dass die Nachfrage ermüden könnte. Tag 17 zeigte wenig Aufwärtsfolge, eine enge Spanne und einen Schluss in der Mitte.
+- Der Dow-Anstieg über acht Sitzungen und 340 Punkte nach dem 13. Januar war mühsamer als der Dezemberanstieg. Nach dem Gewinn von 174 Punkten am 11. Februar stockte die Rally fünf Sitzungen. Am 19. Februar entstand nur ein bruchteiliges neues Hoch, und der Schluss lag nahe dem Tagestief.
+- Die Kaufanstrengung am 1. März wurde am nächsten Tag völlig gelöscht, mit Schluss nahe dem Tief des Vortags. Der Charakter des Aufwärtsmoves hatte sich zwischen dem 13. und 26. Januar geändert.
+- Am 28. Januar litt der Dow unter dem größten Intraday-Abverkauf seit April 2003.
+- Die Zuckerhochs liegen bei 20,29 an Tag 2, 21,14 an Tag 12, 23,05 an Tag 24 und 23,99 an Tag 32.
+- Tag 33 versuchte zu drehen, schloss aber nahe dem Hoch und nur geringfügig tiefer. Die fehlende Folge danach verschärft die Lage. Tag 35 in enger Spanne auf Tag 24 gab noch eine Chance, Tag 36 nahm sie.
+- Bei U.S. Steel ist der Verlust von 55 Cent der größte seit Beginn des Anstiegs und der erste Schluss unter einem Vortagestief. Der 30. Dezember ist die bärischste Änderung seit dem 21. November.
+- Bei Union Pacific lagen die Tiefs von Mai bis Februar 4,66, 3,97 und 1,56 Punkte auseinander, der letzte Rückgang verlor 81 Cent. Der März 2000 ist das Shortening of the Downward Thrust im gesamten Rückgang vom Mai-Tief 1999.
+- Auf dem Wochenchart von Schlumberger hatte der Abverkauf zum Tief im Dezember 1998 ein Shortening of the Downward Thrust.
+- Am 13. und 14. März zeigte Union Pacific keine Bereitschaft, zum Tief des Vortags zurückzukehren. Das kürzere Abwärtsmomentum in der Oversold-Lage im Abwärtskanal legte einen Spring nahe.
+- Die Preisschwünge von IBM vom Maihoch zogen sich stetig zusammen, die kleinste Bewegung lag auf dem Rückgang vom Hoch des 22. August. Wyckoff nannte diese Lage ein Springboard.
+- Am 17. November sagte die Verengung der Preisspanne, dass der Eurodollar-Spring Momentum verliert. Über dem Hoch vom 10. Januar verkürzte sich der Aufwärtsstoß, und die Preise drehten nach unten.
+- Die Verengung der Tagesspannen über 98,00 zeigt ermüdende Nachfrage. Nach den Hochvolumen-Rallys werden die Spannen enger, sobald das Aufwärtsmomentum nachlässt.
+- Das Austrocknen der Nachfrage an der Spitze im März 2004 wird bedrohlicher, weil der Move das Hoch vom Juni 2003 bei 98,39 kaum überschritten hat. Auf der Rally nach dem 2. April verengten sich die Tagesspannen, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
+- Das Shortening of the Upward Thrust im März malte zusammen mit dem Upthrust des Juni-2003-Hochs das größere bärische Bild.
+- Der Move hat das Hoch vom Juni 2003 bei 98,39 kaum überschritten.
+- Am Top-Tag, dem 24. März, lag der Schluss schwach, und zwei Tage später war ein großer Teil des Springs ausgelöscht.
+- Am 1. April fehlte das Follow-through-Kaufen, die Preise drehten und schlossen am Tief der drei vorigen Sitzungen.
+- Auf der Rally nach dem 2. April verengten sich die Tagesspannen, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
 
 ## Unterschiedliche Quellenpositionen
 

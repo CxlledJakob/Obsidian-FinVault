@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trendfortsetzung
@@ -101,6 +101,9 @@ aktualisiert: 2026-12-15
 - Das erste Seitwärtsmuster nach einem langen Anstieg wird leicht als Umkehr gelesen und stellt sich später als Fortsetzungsmuster heraus.
 - Was nach einem scharfen Rückgang wie eine bullische Umkehr in der Konsolidierung aussieht, kann eine Bärenmarktrally sein, nach der der Abwärtstrend klar weiterläuft.
 - Mehrere ruhige Preis- und Volumentage um 25 Dollar und der Rücklauf zum Ausbruch werden von einem Aufwärts-Gap unmittelbar nach Punkt 18 gefolgt. Der Kauf ist dann prompt und aggressiv auszuführen.
+- Trends brauchen Ausbrüche, um fortzubestehen, doch viele scheitern.
+- Erholt sich der Preis nach dem Bruch der Demand Line und läuft zu neuen Hochs, sprechen die Chancen für die Wiederaufnahme des Aufwärtstrends.
+- Im Abwärtstrend zeigen die wiederholt gezogenen Linien die stetige Folge tieferer Tiefs und tieferer Hochs.
 
 ## Funktionsweise
 
@@ -252,6 +255,9 @@ aktualisiert: 2026-12-15
 - Ein Bruch über 825,50 war der erste mögliche Long, um den Gold-Aufwärtstrend nach der Korrektur fortzusetzen; der Ausbruch am 26. Dezember bestätigte Welle 3, brach das Dreieck und schloss die Lücke vom 27. November.
 - Das GBP setzte nach dem vorzeitigen Decken des Shorts zu einem neuen Hoch fort, der Yen ebenfalls, statt das erwartete neue Tief zu machen.
 - Das S&P-Long-Setup stand an einem möglichen Welle-3-Tief, also an einer Stelle, an der die größere Bewegung weiterlaufen kann.
+- Am 10-Jahres-Note erholten sich die Preise nach dem leichten Bruch bei Punkt 3 schnell zu einem neuen Hoch.
+- Am CRB-Index zeigen die Linien nicht das Ende des Aufwärtstrends; nach dem Tief im Januar 2005 wurde er steiler und lief noch mehrere Jahre.
+- Im LVLT-Chart bis Dezember 2003 blieben die Käufer dominant, und der Anstieg mit Schlüssen nahe den Tageshochs setzte sich fort, nachdem am 24. Oktober und am 17. November kein Breakdown kam.
 
 ## Unterschiedliche Quellenpositionen
 

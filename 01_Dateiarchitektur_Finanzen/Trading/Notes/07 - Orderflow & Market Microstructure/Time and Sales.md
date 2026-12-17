@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Time and Sales
@@ -68,6 +68,16 @@ aktualisiert: 2026-12-15
 - Alle Transaktionen erscheinen zuerst auf dem Ticker-Tape und werden von den Zeitungen für die Morgen- und Abendausgaben tabelliert.
 - Das Tape konzentriert Nachrichten, Statistiken und alles, was andere als Grundlage ihrer Aktienmarktaktionen nehmen, zur gemeinsamen Wirkung ihres Kaufens und Verkaufens.
 - Kommende Ereignisse werfen auf dem Tape ihren Schatten voraus, weil große Interessen mit Käufen oder Verkäufen zeigen, dass sie Anstieg oder Fall vorwegnehmen.
+- Wyckoff nennt das Wissen um das Tape Reading die wertvollste Ausrüstung, die ein Wall-Street-Trader besitzen kann; begänne er neu, würde er sich zuerst darauf verlegen, den Aktienmarkt aus seiner eigenen Aktion zu beurteilen und vorherzusagen.
+- Tape Reading ist nach Wyckoff blitzschneller gesunder Menschenverstand: aus jedem folgenden Geschäft einen Schluss ziehen, die neue Lage sofort abwägen und mit Kühle und Präzision handeln.
+- Das Selbsttraining sollte ein intuitives Urteil hervorbringen, als Folge von 27 Stunden pro Woche am Ticker über viele Monate und Jahre.
+- Tape Reading lässt sich nicht auf einen festen Satz von Anweisungen reduzieren; die Grundschritte entsprechen dem Tanzen, das Gefühl für die Musik muss hinzukommen.
+- Ein Tape Reader weiß, dass die Preisbewegung in Wellen und nicht in gleichen Zeitabschnitten abläuft; Wyckoff stellte die Daten deshalb als Wave Chart und nicht als 5- oder 60-Minuten-Balkenchart dar.
+- Die Weis Wave ist aus Wyckoffs Tape-Reading-Chart hervorgegangen, dessen erste Skizze in Studies in Tape Reading stand und der im späteren Kurs vom Volume-Figure-Chart zum Tape-Reading-Chart umbenannt wurde.
+- Für den Gesamtmarkt plotte Wyckoff einen Intraday-Wave-Chart aus fünf führenden Aktien getrennter Gruppen und verglich Länge, Dauer, Volumen und Aktivität der Kauf- und Verkaufswellen.
+- Mit Aktienindex-Futures ist ein Wave Chart der Marktführer weniger zwingend; für einzelne Aktien oder Futures bleibt er nützlich. Wyckoff empfahl Wave Charts einzelner Aktien, ein veröffentlichtes Beispiel findet Weis nicht.
+- Die Auslegung ist vor allem einfache Logik aus Studium und Beobachtung und ergibt ein Gefühl dafür, was als Nächstes geschieht.
+- In den frühen Jahren der Wall Street lief die gesamte Intraday-Information über das Tickerband.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Composite Man
@@ -127,6 +127,16 @@ aktualisiert: 2026-12-15
 - Die Charts geben das Gefühl, wann der Composite Man kommt, um den Dollar zu kaufen oder zu verkaufen.
 - Seine Vorbereitung ähnelt den idealen Wyckoff-Schemata; wer weiß, dass die Charts dazu neigen, direkt mit diesen Idealen zu gehen, urteilt sicherer, was er vorbereitet und was logisch sein nächster Zug ist.
 - Hat der kanadische Dollar ein Top gebildet und läuft abwärts, ist zu erwarten, dass der Composite Man an das Publikum verkauft, das glaubt, Schnäppchen zu kaufen, und diese Kampagne kann bis zum Kursziel 135 weiterlaufen.
+- Composite Operator war Wyckoffs Gattungsbegriff für die Insider und Pools, die durch Akkumulation oder Distribution in Vorbereitung eines Kampagnentrades verdienten.
+- Bei Hecla hätte Wyckoff die achtmonatige Akkumulation diesem Operator zugeschrieben, einschließlich des Drucks unter die Range im April und des Deckels zwischen den Punkten 4 und 6, um die Linie zu vollenden.
+- Weis bezweifelt nicht, dass solche großen Kräfte wirken, aber ihre Aktivitäten sind nicht der Fokus seiner Aufmerksamkeit.
+- Wyckoff suchte zuerst die Aktien und Gruppen in der stärksten Lage relativ zum breiteren Markttrend und auf den Point-and-Figure-Charts die größte Vorbereitung.
+- Als er seine beste Arbeit machte, behielt er nur einen vertikalen Linienchart des Tagesdurchschnitts von 50 Aktien mit Volumen und die Figure-Charts von etwa 150 führenden Aktien.
+- Figure-Charts seien wertvoller als vertikale Balkencharts.
+- Composite Operator ist Wyckoffs Gattungsbegriff für Insider und Pools, die durch Akkumulation oder Distribution vor einem Kampagnentrade verdienen.
+- Bei Hecla hätte er die Akkumulation über acht Monate so erklärt, einschließlich des Drucks unter die Trading Range im April, um das Angebot zu prüfen, und des Deckels zwischen den Punkten 4 und 6.
+- An der Fünfjahresnote würde Wyckoff die 36 Minuten ohne Erholung so lesen, dass der Composite Operator den Markt stützt, um weitere Shorts aufzubauen.
+- Weis bezweifelt solche Kräfte nicht, richtet seine Aufmerksamkeit aber nicht auf ihre Aktivitäten.
 
 ## Funktionsweise
 

@@ -45,6 +45,9 @@ aktualisiert: 2026-12-17
 - Die Änderung der Marktgeschwindigkeit ist für die künftige Bewegung nicht so bedeutsam wie Beschleunigung oder Verlangsamung bei einem Auto, bleibt aber ein wichtiger Faktor. Der Autor hat nichts gesehen, das Beschleunigung oder Verlangsamung im Markt direkt betrachtet.
 - Der Beginn einer Beschleunigung kann ein Punkt mit geringem Risiko für einen sehr engen Stop sein. R ist dann klein, und ein hoher R-Multiple-Gewinn wird möglich. Das verlangt ausgiebige Tests.
 - Eine positive Geschwindigkeit oder ein Zeichen der Beschleunigung wird nicht als Einstiegssystem empfohlen. Gezeigt werden Beziehungen, aus denen sich Handelskonzepte ableiten lassen.
+- Absorptionsbereiche bilden sich oft dort, wo die Preise zuletzt nach oben beschleunigt haben oder das Volumen scharf gestiegen ist.
+- Die Korrektur vom Hoch testet die senkrechte Zone, in der die Preise zuvor nach oben beschleunigt sind.
+- Die Unterstützung dieser Korrektur kann entlang einer Linie und leicht über der früheren Widerstandslinie entstehen.
 
 ## Funktionsweise
 
@@ -71,6 +74,7 @@ aktualisiert: 2026-12-17
 - Im Mais 1995 bis 1996 fielen der 20-Tage- und der 40-Tage-Channel-Breakout auf den 6. März. Eine positive 20-Tage-Geschwindigkeit beginnt am 24. Februar, sieben Handelstage vor dem Breakout.
 - Die längerfristige Zehn-Tage-Beschleunigung wird positiv und nur für einen Tag kurz negativ. Auf der Zeitgrafik beginnt der Channel-Breakout am Tag 46. Geschwindigkeit und Beschleunigung setzen deutlich früher ein.
 - Unmittelbar vor dem Breakout gibt es einen Rückgang von Geschwindigkeit und Beschleunigung. Die Werte bleiben positiv, außer einem leichten Abtauchen der Zehn-Tage-Beschleunigung ins Negative. Die Verlangsamung hatte schon kurz vor dem Channel-Breakout begonnen.
+- Vom letzten Hoch der Baumwoll-Topformation beschleunigt der Abwärtstrend am 28. und 29. April.
 
 ## Unterschiedliche Quellenpositionen
 

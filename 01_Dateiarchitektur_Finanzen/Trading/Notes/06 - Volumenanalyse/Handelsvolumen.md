@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Handelsvolumen
@@ -348,6 +348,72 @@ aktualisiert: 2026-12-15
 - Das Sign of Strength Ende September und Anfang Oktober verband weite Preisspanne mit schwerem Volumen.
 - Der Selling Climax kurz nach Punkt 4 lief auf hohem Volumen, die sekundären Tests danach auf vermindertem Volumen und enger werdender Preisspanne.
 - Die Rally zur Erschöpfung zeigte abnehmendes Volumen und kürzere Aufwärtsstöße, der parabolische Spurt von 54 auf 58 Dollar gegenüber Punkt 6 vermindertes Volumen.
+- Alle Trades hinterlassen nach Elder unauslöschliche Spuren auf Preis- und Volumencharts.
+- Beim Übertragen des Tape Readings auf Balkencharts legt Wyckoff den Schwerpunkt auf die Preisspanne, die Lage des Schlusses und das Volumen.
+- Die wechselnden Höhen der Preisbalken zusammen mit steigenden oder fallenden Volumenbalken sind die Grundelemente von Weis’ Analyse.
+- Zu beobachten sind Tests von Hochvolumenbereichen oder vertikalen Bereichen, in denen der Preis nach oben oder unten beschleunigte.
+- Weis’ Anpassungen der ursprünglichen Tape-Reading-Werkzeuge sind auf die große Volatilität heutiger Aktien- und Futures-Märkte zugeschnitten und gelten für Intraday- und Tagesbewegung.
+- Ein allmählicher Anstieg bei gleichbleibendem Transaktionsvolumen zeigt nach Humphrey Neill bessere Kaufqualität als Stöße und weite Preisänderungen.
+- Allmähliche Anstiege ziehen Leerverkäufer an, die das langsame Tempo für schwache Nachfrage halten. Ihre Eindeckung liefert Stoff für weitere Kursgewinne.
+- Auf einer halblogarithmischen Skala werden die Balken bei fallenden Preisen größer. Die Kakaospannen von 1987 und 1996 waren deshalb nicht kleiner als die von 2000.
+- Volumen misst die Kraft und wird zusammen mit Preisspanne und Lage des Schlusses gelesen.
+- Steigende Preise bei fallendem Volumen können bedeuten, dass weniger Trader gegen einen starken Aufwärtstrend wetten. Fallende Preise bei schwindendem Volumen können bedeuten, dass die Käufer zurückweichen.
+- Sehr schweres Volumen auf Rally oder Abverkauf kann Klimax oder Stopping anzeigen. Sehr niedriges Volumen bedeutet oft Erschöpfung.
+- Viele Trends beginnen mit einem Volumenstoß als Prime Mover. Danach schwindet das Volumen oft.
+- Wyckoff: Der Markt gleicht einem langsam drehenden Rad, dessen weitere Drehung, Stillstand oder Umkehr von den Kräften an Nabe und Lauffläche abhängt und das nach dem Kontakt noch den Impuls der letzten dominierenden Kraft behält.
+- Die vier Richtungsformeln aus Preis und Volumen sind zu simpel und nur grobe Leitlinien.
+- Nicht alle Springs laufen auf hohem Volumen. Preise können auf neue Tiefs rutschen, ohne dass das Volumen scharf steigt, und dann nach oben drehen.
+- Geringes Volumen, das fehlenden Verkaufsdruck spiegelt, kann zur kleinen Penetration unter die Trading Range beitragen.
+- Liegt der erste Bruch auf hohem Volumen, besteht die Neigung zu einem sekundären Test. Springs nach einem Bruch auf niedrigem Volumen werden seltener getestet.
+- Wird das Volumen an den Tiefpunkten jedes Abwärtsmoves schwer und der Fortschritt kleiner, entsteht Nachfrage auf tieferen Niveaus. Nimmt das Volumen ab, während der Abwärtsstoß kürzer wird, ermüden die Verkäufer.
+- Hohes Volumen über den ganzen Aufwärtstrend spiegelt anhaltenden Verkauf, der absorbiert werden muss, bevor der Trend weiterläuft.
+- Wyckoffs Indikator der Marktaktivität maß, wie viele Zoll das Tickerband pro Stunde lief; heute wäre das unpraktisch, weil eine Stunde Band die Länge eines Footballfelds erreichen kann.
+- Wo keine Volumendaten vorliegen, dient eine große True Range als Stellvertreter des Volumens, weil sie oft mit schwerem Volumen zusammenfällt.
+- Forex-Trader haben kein tatsächliches Volumen, auf Intraday-Charts aber Tick Volume, das die Zahl der Geschäfte in der Zeitperiode zählt und nicht die Kontraktzahl je Geschäft.
+- Ein niedrigvolumiger Secondary Test nach dem Hoch zeigt nachlassendes Kaufinteresse; der Bruch unter das Tief dieses Tests zeigt, dass die Käufer ihre Gebote zurückgezogen haben.
+- Deutlich niedrigeres Volumen auf einer späteren Penetration als auf den früheren Penetrationen derselben Linie zeigt nachlassenden Verkaufsdruck.
+- Das Volumen am Buying Climax von Tag 47 war das schwerste in sechs Monaten.
+- Aus dem Point-and-Figure-Chart allein erkennt man Unterstützung, Widerstand, Trendlinien, Kanäle und Projektionen; das Volumen erzählt, was im Markt geschieht, und warnt am Wendepunkt.
+- Nach Neill zeigt die Aktion des Volumens Angebot und Nachfrage, und der Preis bezeichnet nur den Wert dieses Volumens.
+- Auf Wyckoffs Volume-Figure-Chart stehen statt der X und O die Hunderter von Aktien auf jeder 1/8-Punkt-Schwankung; Folgegeschäfte zum selben Preis werden im Volumen addiert.
+- Nullen zwischen den Preisen zeigen, wo keine Geschäfte stattfanden.
+- Schlusskurs und Eröffnung des nächsten Tages werden eingekreist.
+- Ist die Preisskala gleich der Mindestschwankung, besteht kein Unterschied zwischen Wave Chart und Volume-Figure-Chart.
+- Die einfachste Filterung vergrößert die Mindestwelle: eine 1/8-Skala mit 1/4-Welle filtert die 1/8-Reaktionen, entfernt Uptick und Downtick aus derselben Spalte und verkleinert den Chart.
+- In den 1990er Jahren fehlte bei Bond-Futures das Volumen je Geschäft; jeder Trade wurde als Schluss der Ein-Minuten-Periode genommen, begrenzt auf 400 Preisänderungen der Tagessession, und Folge-Schlüsse zum selben Preis wurden addiert.
+- Sind dreistellige Volumenzahlen im Gitter unpraktisch, wird das Volumen als Histogramm unter der Preisbewegung geplottet.
+- Das Publikum wird von Preisänderungen angezogen und analysiert das Volumen nicht.
+- Dasselbe Preis-Volumen-Verhalten von 1932 erscheint über achtzig Jahre später unverändert.
+- Tape Reading braucht Länge, Volumen und Dauer der Wellen; stehen die Wellen nicht mehr gleichabständig, zeigt der Abstand die Dauer, und die Breite der Volumensäule ist ebenfalls eine Funktion der Zeit.
+- 300 Volumen auf dem 3/32-Wellenchart der Bonds ist höchst ungewöhnlich und ein Hauptzeichen von Schwäche; eine Welle von 300 Ticks auf einem 8/32- oder 16/32-Chart stünde nicht heraus.
+- Bleiben am Pit-Schluss 50 Ticks in der Verkaufswelle auf 10104, werden sie bei einer Eröffnung bei 10104 oder tiefer diesem Volumen zugeschlagen; öffnet der Markt am 18. Juni bei 10107 oder höher, gehören die 50 Ticks zum neuen Aufwärtsvolumen.
+- Die 50 Ticks werden als durchgezogene schwarze Linie gezeichnet und das neue Aufwärtsvolumen rot darüber.
+- Wyckoffs Wellenchart der Marktführer endete stets mit dem Tagesschluss; Wellen respektieren Schlüsse nicht, und das Fortsetzen über den Tag zeigt ihre Kraft im kumulierten Volumen.
+- Ein 250-Tick-Bar kann bei volatilem Handel wenige Sekunden und sonst 20 Minuten oder länger dauern; zur gröberen Struktur dienen der 5000-Tick-Bar bei Währungen und der 9000-Tick-Bar beim S&P.
+- Abbildung 10.1 ist eine 3-Pip-Welle aus den Schlüssen von 250-Tick-Bars des Dezember-2012-Euro vom 18. September 2012 und enthält das Kontraktvolumen je Tick-Bar.
+- Die große Aufwärtswelle dieses Euro hat 5400 Volumen, das schwerste Aufwärtsvolumen in etwa vier Stunden.
+- Das Wellenvolumen der zwei großen Abwärtswellen von U.S. Steel im Oktober 2010 beträgt 56 und 64 Millionen Aktien; sieben höhere Schlüsse danach liefen auf 91 Millionen, dem schwersten Aufwärtsvolumen seit Anfang März, während das tatsächliche Volumen dieser Spanne nicht heraussticht.
+- Unter der einzelnen Tick-Bar steht die tatsächliche Zahl der Aktien oder Kontrakte; jede 3000-Tick-Bar hat dieselbe Zahl von Preisänderungen, aber die Dauer kann 4 oder 18 Minuten betragen.
+- Nach einer Wirtschaftszahl können drei 3000-Tick-Bars des S&P innerhalb von fünf Minuten entstehen, während ein solcher Bar sonst etwa fünf Minuten umfasst.
+- Wyckoff konnte keine Tick-Bar-Charts bauen und maß die Aktivität des Gesamtmarkts als die Strecke, die das Tickerband je Welle in Zoll zurücklegte.
+- Auf Forex-Charts wird Tick-Volumen genutzt; jeder 250-Tick-Bar hat damit 250 Ticks Gesamtvolumen, der Wellenchart dagegen eine kumulierte Summe.
+- S&P-Wellenvolumen werden in Tausend Kontrakten notiert.
+- Der minimale Tick in Kupfer ist 0,0005 und 12,50 Dollar wert; ein Cent von 4,38 auf 4,39 entspricht 250 Dollar.
+- Das Stopping-Volumen der Abwärtswelle auf 1339,75 im 100-Tick-Chart des Juni-2012-S&P zeigte, dass das Ende nahe war; das sehr hohe Volumen der Aufwärtswelle vom Tief eröffnete eine Rally auf 1356,75 in der nächsten Stunde.
+- Oft hat eine 10-Minuten-Welle mehr Volumen als die unmittelbar vorangehende 5-Minuten-Welle; bei Kupfer folgte auf 1,40 Cent mit gerundet 300 Kontrakten in 5 Minuten eine Welle von 0,60 Cent mit 200 Kontrakten in 10 Minuten.
+- Zeit kann das Volumen auf dem Point-and-Figure ersetzen; ein Indikator zeichnet die Dauer jeder Säule als Histogramm unter die Preisarbeit.
+- Zeit und Volumen jedes einzelnen X oder O lassen sich nur bestimmen, wenn der Chart von Hand geführt wird; Abbildung 9.3 gab nicht die Minuten je Plot.
+- Computergestützte Renko-Charts liefern Volumen und Dauer jedes Bricks, sodass das Wellenvolumen unter den Schwingungen stehen kann; sie kommen Wyckoffs Tape-Reading-Charts am nächsten, außer dass er die Zeit zwischen den Wellen nicht zeigte.
+- In der Literatur heißt es wiederholt, Renko sei vor etwa einem Jahrhundert in Japan erfunden, bestehe aus Bricks oder Renga, zeige Unterstützung und Widerstand sehr gut und behandle nur den Preis ohne Rücksicht auf Zeit und Volumen.
+- Die Brick-Zeit entsteht aus Brickgröße und Handelsgeschwindigkeit: schnelle Bewegung lässt Bricks nur Sekunden dauern, eine lange Zeit kann auftreten, während durch Unterstützung oder Widerstand absorbiert wird.
+- Endet der letzte Aufwärts-Brick eines 1-Dollar-Renko bei 10, braucht der nächste Aufwärts-Brick einen Handel bei 11 und ein Abwärts-Brick einen Fall auf 8; vorher kann der Preis 2,50 Dollar Spanne laufen, und der neue Brick kann 50 Minuten dauern.
+- Ein Daytrader in Forex oder Währungsfutures kann einen 5-Pip-Brick nutzen, ein Swingtrader einen 20-Pip-Brick; für Aktien über 20 Dollar je Aktie nutzt Weis gern 30-Cent-Bricks.
+- 4-Punkt-Bricks aus S&P-Fortsetzungsdaten filtern das Intraday-Rauschen und erleichtern Trades über 20 Punkte je Kontrakt; zwischen dem zweiten und dem letzten Brick der großen Aufwärtswelle wurden 28 Punkte erfasst.
+- Übernachtdaten machen die Minuten je Säule ungewöhnlich groß und überragen die Tagessitzung; Weis passt die Skala an und kappt damit die größeren Lesungen.
+- Im Brick steht oben das Volumen und unten die Zeit; Wellenvolumen und Dauer stehen an den Wendepunkten.
+- Der minimale Tick der Fünfjahresnote ist ein Viertel 32stel und 7,8125 Dollar wert; der Chart nutzt die Box 0,0078125 und das doppelte Reversal 0,015625, also 1:2, aus 3-Minuten-Schlüssen.
+- Die Fünfjahresnote ist wegen niedriger Margin und großem Volumen ein Fahrzeug für wenig kapitalisierte oder weniger erfahrene Trader; große Trader handeln Size, damit die kleineren Schwingungen sich lohnen.
+- Die erste große S&P-Aufwärtswelle auf 4-Punkt-Bricks umfasst den größten Teil von drei Sitzungen und 4,74 Millionen Kontrakte; ein Viertel dieses Volumens erschien im zweiten Brick und noch einmal im letzten.
 
 ## Funktionsweise
 
@@ -521,6 +587,14 @@ aktualisiert: 2026-12-15
 - Dieselbe starre Verdopplung würde zwischen O und P die anhaltende scharfe Volumenschrumpfung auf der Reaktion verwischen, also das Zeichen, dass wenig Material zum Verkauf steht.
 - Im Beispiel war das Volumen der zweistündigen Samstagssitzung fast so groß wie an den beiden vollen Vortagen; relativ hat das Volumen auf der Rally also zugenommen, und das ist bullisch.
 - Ein Aktivitätsindex von 1 oder 2 bedeutet Flaute, 3 bis 4 mäßig aktiven Handel, 6 bis 7 hohe Aktivität. In extrem aktiven Märkten, wenn das Band nachhängt, kann der Index auf 10 oder mehr steigen.
+- Um die Spitze eines Absorptionsbereichs steigt das Volumen.
+- Anhaltend schweres Volumen, das gegen ein Tief hämmert, kündigt gewöhnlich den Bruch an.
+- Eine weit gespannte Bar mit hohem Volumen stoppt eine zuvor volatilitätsarme Aufwärtsbewegung vorübergehend.
+- Die schwersten Volumen einer Range auf den Abwärtstagen geben der Upthrust-Lesart zusätzliches Gewicht.
+- Steigt das Abwärtsvolumen auf den höchsten Stand seit dem letzten Hoch und fehlt am nächsten Tag die Folge, liegt Bag-Holding vor.
+- Beim Test eines vorherigen Breakdowns fällt das Volumen scharf, während sich die Spanne verengt.
+- Ein Auftrieb nach einem schwachen Spring mit kleinem Volumen und engen Spannen zeigt keine starke Nachfrage.
+- Bleibt das Volumen über eine Absorptionsrange etwa gleich und sticht nur die Abwärtsumkehr als höchstes Abwärtsvolumen seit dem letzten Hoch heraus, ohne Folge am nächsten Tag, ist das Bag-Holding.
 
 ## Risiken und Grenzen
 
@@ -576,6 +650,26 @@ aktualisiert: 2026-12-15
 - Am 28. August werden am Top 2.120.000 Aktien umgesetzt gegen 3.500.000 am Vortag. Im Juli erreichte der Tagesumsatz auf Anstieg und Distribution 6 bis 9 Millionen.
 - Prudens Umfrage der frühen 1980er nutzte Preis und Volumen des Wyckoff Wave und das Wyckoff Optimism/Pessimism Barometer, einen On-Balance-Volume-artigen Indikator; die Daten kamen vom Wyckoff Stock Market Institute.
 - Bei 82 Wendepunkten mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
+- Das Wochenvolumen von Schlumberger zum 4. Dezember 1998 ist das größte im Chart und klimaktisch. Auf dem Wochenchart lag Anfang Dezember ein Selling Climax.
+- Das Silbervolumen im August 1977 war das niedrigste seit über einem Jahr und zeigte erschöpften Verkaufsdruck. Ungewöhnliches Volumen im November und Dezember 1976 markierte Tiefs, unter die der Preis erst viele Jahre später fiel.
+- Der QQQ brach am 15. März auf dem schwersten Abwärtsvolumen seiner Geschichte. Die Rally zum 24. März weitete das Volumen nicht aus, und der Folgetag zeigte enge Spanne, niedriges Volumen und schwachen Schluss.
+- Am 3. April setzten Tagesspanne und Volumen beim QQQ neue Rekorde.
+- Das Abwärtsvolumen am letzten Tag des Home-Depot-Apex war das größte seit dem Augusttief. Bei 35 signalisierte enormes Volumen klimaktische Aktion.
+- Beim S&P unterscheiden die Tagesvolumen kaum. Gelesen wird über Spanne und Schluss.
+- Auf 10a ist das Volumen das niedrigste eines Unterstützungsbruchs seit Beginn des Abwärtsmoves, niedriger als auf 3a und 8a.
+- 9a und 9b mit engen Spannen und niedrigem Volumen zeigen ermüdenden Verkauf, weil sie ein Hochvolumentief erneut testen. Dieselben Formen auf 3b und 4a mitten im Rückgang zeigen fehlende Nachfrage.
+- Das Volumen auf 8b ist das zweitschwerste aller Aufwärtstage und brach den Widerstand trotzdem nicht.
+- Bei U.S. Steel steigt das Volumen, als die Nachfrage über 22 das Angebot überwindet, und es schrumpft auf dem Test. Nach dem 8. Dezember ist das Abwärtsvolumen der zwei engen Tage das schwerste seit dem Novembertief und zeigt Nachfrage, weil kein Abwärtsfortschritt entsteht.
+- Am 11. Dezember erreicht U.S. Steel das höchste Volumen seit April, am 12. Dezember ein noch höheres. Das Abwärtsvolumen der zwei engen Tage nach dem 8. Dezember ist das schwerste seit dem Novembertief.
+- Der Feiertagshandel erklärt das niedrige Volumen am Tag nach dem 24. Dezember.
+- Tag 32 hat das größte Volumen im Zuckerchart. Tag 36 verbindet hohes Volumen mit weiter True Range und schwachem Schluss. Nach Tag 41 nehmen Spanne und Volumen ab, der Schluss liegt nur vier Ticks tiefer.
+- Außer Tag 26 hatten die drohenden Abwärtstage 2, 13, 17, 21, 24 und 26 schweres Volumen.
+- Im August 1982 begleitete den Dow-Spring das bis dahin höchste Monatsvolumen der Börse. Vor diesem Monat hatte das tägliche NYSE-Volumen nie 100 Millionen Aktien erreicht, in dem Monat geschah es an fünf Tagen.
+- Das monatliche NYSE-Volumen im März 1982 erreichte ein historisches Hoch, der große Verkaufsaufwand brachte aber nur einen kleinen Ertrag und verstärkte das bullische Bild.
+- Das niedrige Volumen des September-Springs bei Deere testete die senkrechte Hochvolumenzone vom 12. und 13. August und spiegelte fehlendes Angebot dort, wo die Nachfrage zuvor das Angebot überwunden hatte.
+- Winziges Volumen beim Bruch am 2. Januar sprach für ein Auswaschen schwacher Longs. Niedriges Volumen und enge Spanne am nächsten Tag unterstrichen das fehlende Angebot.
+- Am 29. Januar sprang das Eurodollar-Volumen auf den höchsten Stand im Chart, bei engerer Spanne, Schluss in der Mitte und geringem Abwärtsfortschritt.
+- Beim QQQ-Test am 26. Mai fiel das Volumen deutlich. Bei Caterpillar am 22. März sank es auf den niedrigsten Wert seit dem Bruch am 10. März. Am 15. März zeigte der Inside Day mit enger Spanne keinen aggressiven Verkauf.
 
 ## Unterschiedliche Quellenpositionen
 

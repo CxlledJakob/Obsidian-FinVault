@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Aufwand und Ergebnis
@@ -23,6 +23,8 @@ aktualisiert: 2026-12-15
 - Aufwand und Ergebnis gehören zusammen: volatiler oder weiter Preis braucht Aufwand, und Aufwand ist Volumen.
 - Aufwand ist das Volumen, Ergebnis ist die Preisspanne. Passen beide nicht zusammen, liegt eine Anomalie vor.
 - Im Equivolume-Chart ist die Höhe der Box die Preisspanne von Hoch bis Tief und die Breite das Volumen. Stimmen beide überein, sind Aufwand und Ergebnis im Einklang.
+- Im Aufwärtstrend umfasst die True Range die Distanz vom vorherigen Schluss bis zum Hoch des aktuellen Tages und schließt Gaps ein.
+- Im Abwärtstrend spannt die True Range vom Schluss des Vortags bis zum Tief der nächsten Bar.
 
 ## Kernaussagen
 
@@ -183,6 +185,48 @@ aktualisiert: 2026-12-15
 - Nach dem Selling Climax auf schwerem Volumen und weiter Preisspanne folgten erfolgreiche sekundäre Tests, auf denen Preisspanne und Volumen gemeinsam schrumpften.
 - Abnehmendes Volumen auf der Rally und sich verkürzende Aufwärtsstöße waren ausgedehnte Hinweise, um um 46 bis 48 Dollar auszusteigen.
 - Ein kleiner Netto-Preisanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen zeigte, dass die bullische Gefolgschaft erschöpft wurde.
+- Bei Schlumberger lagen die Schlüsse der Tage 3 bis 5 in einer Spanne von 44 Cent und zeigten wenig Ertrag trotz großen Verkaufsaufwands.
+- Die Rally an Tag 5 löschte den größten Teil der Verluste der vier Vortage, und der starke Volumenzuwachs zeigte Nachfrage. Danach verengten sich die Preise in der Spanne von Tag 5, das Volumen schwand, und die Schlüsse der Tage 5 bis 7 lagen in einer Spanne von 31 Cent.
+- Humphrey Neill: Ein allmählicherer Anstieg bei gleichbleibendem Transaktionsvolumen zeigt eine bessere Kaufqualität als Stöße und weite Preisänderungen.
+- Beim QQQ weitete sich das Volumen auf der Rally zum Hoch vom 24. März nicht aus. Dort lagen Overbought im Aufwärtskanal, ein Schluss in der Spannenmitte und ein verminderter Fortschritt über das Hoch vom 10. März zusammen.
+- Am 3. April setzten Tagesspanne und Volumen beim Fall durch die Eislinie neue Rekorde, und die Käufer trieben den Kurs noch am selben Tag über die Eislinie. Der Bruch von 32 Punkten vom Hoch des 24. März blieb eine offen bärische Verhaltensänderung.
+- Das Abwärtsvolumen am letzten Tag des Home-Depot-Apex war das größte seit dem Augusttief.
+- Die Kraft des Volumens wird dem Ertrag in Kursgewinn oder -verlust gegenübergestellt. Passen Aufwand und Ertrag nicht zusammen, wechselt die dominante Seite oder ein Trend steht bevor.
+- Die vier Standardformeln aus der Richtung von Preis und Volumen erfassen diese Nuance nicht.
+- Tagesspannen lassen sich wie Volumen lesen und sind ein Stellvertreter, wenn das tatsächliche Volumen Hoch und Tief kaum unterscheidet. Das True-Range-Histogramm im Dow-Beispiel steht auf der Einstellung eins, ohne Vergleich mit anderen Tagen.
+- Sehen die Tagesvolumen alle gleich aus, wird der Chart über die Größe der Spanne und die Lage des Schlusses gelesen.
+- Großer Verkaufsaufwand ohne Abwärtsfortschritt zeigt Nachfrage. Größtes Volumen auf einer weiten Aufwärtsspanne kann Klimax oder den Beginn eines steileren Anstiegs sein. Beides ist erst am Folgeverhalten zu trennen.
+- Eine einzelne enge, volumenarme Session widerlegt nicht das überwiegende bärische Verhalten, das ihr vorausging.
+- Eine große True Range fällt oft mit schwerem Volumen zusammen und kann als Volumenersatz dienen, besonders in Märkten oder Renditeindizes ohne Volumendaten.
+- Eine Spanne von 300 Pips oder mehr definiert Ease of Movement; von dreizehn solchen Tagen im Sterling/Yen schlossen nur drei höher, die Tage 7, 11 und 70.
+- Auf dem Rebound zum Test des Breakdowns blieben die Tagesspannen unter 250 Pips.
+- Die Gipfel und Täler der True Range decken sich mit dem Tick Volume.
+- Leichte Abwärtsbewegung bei schwerem Volumen ist Aufwand, der zum Angebot passt; an Tag 55 war damit die Richtung entschieden.
+- Die größte True Range einer Aufwärtsbar seit Beginn des Abverkaufs, hier Bar 22, ist eine Verhaltensänderung und eine Kaufgelegenheit mit geringem Risiko.
+- Preisbewegung entfaltet sich in Wellen und nicht in gleich langen Zeitbündeln; Volumen, das in gleiche Zeitstücke zerlegt wird, verdeckt die wahre Kraft von Kauf und Verkauf, die Botschaft des Volumens geht in der Zeit verloren.
+- Das Tick-Bar-Volumen wirkt wie eine gleichmäßige Linie; das kumulierte Wellenvolumen zeigt die Spitzen, und weder der Rücksetzer von 1100 Kontrakten noch der Abverkauf von 4100 Kontrakten fällt im Tick-Histogramm als schweres Volumen auf.
+- Trotz der größten Abwärtswelle seit 10105 und schweren Volumens fiel der Bond nur 3/32 unter dieses Tief.
+- Der Markt brauchte 32 Minuten für einen Anstieg von 4/32 auf demselben Volumen wie die letzte Verkaufswelle und erreichte das Hoch bei 10115 nicht.
+- Die vorletzte Euro-Abwärtswelle legte wie die vorige 19 Pips zurück, dauerte aber nur 4 Minuten statt 16; diese Geschwindigkeit ist klimaktische Aktion.
+- Die Abwärtswellen des Euro vom Hoch messen 13, 19, 19 und 4 Pips in 10, 16, 4 und 2 Minuten bei nachlassendem Wellenvolumen.
+- Das Volumeshistogramm ist kumuliert: die 27-Minuten-Abwärtswelle des Australischen Dollars besteht aus neun 3-Minuten-Perioden, das Volumen steigt gleichmäßig, bis es in der neunten Periode ausbeult.
+- Zeitbasiertes Volumen, besonders das tägliche Aktienvolumen, verfehlt oft die wahre Kraft von Kauf und Verkauf, weil die Lesungen einander gleichen; das Wellenvolumen ist klarer.
+- Bei U.S. Steel haben die zwei großen Abwärtswellen im Oktober 2010 je 56 und 64 Millionen Aktien; am Tag vor dem Ende der zweiten Welle stieg das tatsächliche Volumen auf 19 Millionen, die größte Lesung im Chart, während das tatsächliche Volumen der sieben höheren Tage unauffällig bleibt.
+- Bei Boeing signalisierte das tatsächliche Volumen das Angebot auf der ersten Abwärtswelle nicht; das kumulierte Wellenvolumen zeigte den größten Verkaufsdruck seit Mitte Dezember 2010.
+- Beim Gold erzeugen 4,1k auf dem Test kein neues Hoch, und 7,2k über 54 Minuten in flachem Winkel erzeugen keinen Aufwärtsfortschritt.
+- Im dritten 5-Minuten-Bar der Kupfer-Rally über das vorherige Hoch verdreifacht sich das Wellenvolumen, und die Preise schließen deutlich unter dem Hoch.
+- Schwere Wellenvolumen bei Verkürzung des Schubs heißen, der große Aufwand brachte wenig Ertrag; sehr niedriges oder sehr schweres Volumen macht die Botschaft der Verkürzung deutlicher.
+- Ein 3000-Tick-Bar des S&P umfasst unter normalen Bedingungen etwa fünf Minuten; nach einer Wirtschaftszahl können drei solche Bars innerhalb von fünf Minuten entstehen, und die Dauer kann 4 Minuten und danach 18 Minuten betragen.
+- Wyckoff maß die Aktivität des Gesamtmarkts gröber, indem er die vom Tickerband je Welle zurückgelegte Strecke in Zoll maß.
+- Zeit kann auf dem Point-and-Figure das Volumen ersetzen; die Dauer jeder Säule lässt sich als Histogramm unter die Preisarbeit zeichnen.
+- 1270 Kontrakte über 21 Minuten ohne weitere Gewinne im Australischen Dollar sind Aufwand gegen Ertrag; die Verkäufer überwanden die Käufer.
+- 59k Wellenvolumen, das schwerste bis dahin, heben den S&P nur einen halben Punkt über das vorherige Hoch.
+- Der oberste 0,75-Punkt-Brick brauchte 15 Minuten und 35k ohne weitere Gewinne; die nächsten zwei Bricks dauerten 43 Minuten bei 86k.
+- Auf dem 5-Minuten-Chart fehlt am Hoch der Volumenzuwachs, obwohl die Lage des Schlusses Verkauf anzeigt; die wahre Kraft des Kaufens geht in der Zeit verloren.
+- Ein besseres Bild auf dem 5-Minuten-Chart kommt vor, aber zu selten.
+- Ein einzelner 10-Cent-Brick von Union Pacific mit 128k übertraf das Volumen der ganzen 60-Cent-Aufwärtswelle mit 104k.
+- Die Fünfjahresnote verbrachte 36 Minuten in der Abwärtsbewegung nach dem Hoch bei wenig Boden und ohne Erholung.
+- Zwischen den Silbertiefs an den Punkten 3 und 7 entstanden 22 Wellen statt der entsprechenden 201 Ein-Minuten-Bars.
 
 ## Funktionsweise
 
@@ -241,6 +285,24 @@ aktualisiert: 2026-12-15
 - Wendepunkte entstehen dort, wo beträchtlicher Volumenaufwand vergleichsweise wenig Preisresultat erzeugt.
 - Ein kleiner Preisvorstoß auf relativ großem Volumen ist der Beleg, dass Smart Money gegen den Trend handelt und die weniger informierten Teilnehmer überwältigt.
 - Am Beginn von Markup oder Markdown bestätigt die Volumenausweitung die Preisbewegung; der Volumengipfel führt den Preisgipfel; am Ende divergiert das Volumen, wenn der Preis überkrönt oder unten ausrundet.
+- Zu beobachten ist die Leichtigkeit der Bewegung oder ihr Fehlen, also weite Preisbalken gegen enge Preisbalken.
+- Zu beobachten ist die Verkürzung des Aufwärts- oder Abwärtsschubs.
+- Die wechselnden Höhen der Preisbalken zusammen mit steigenden oder fallenden Volumenbalken sind die grundlegenden Elemente, aus denen Weis seine Marktanalyse baut.
+- Ein kleiner Bruch auf hohem Volumen vor einem Spring zeigt großen Aufwand und geringen Ertrag: jemand nimmt das gesamte Angebot, besonders wenn der Schluss deutlich vom Tief entfernt liegt. Ein schwacher Schluss lässt den Ausgang offen.
+- Eine Penetration der Unterstützung auf hohem Volumen mit nur geringem Abwärtsfortschritt ist geringer Ertrag für den Aufwand. Auf niedrigem Volumen mit geringem Fortschritt ist das Angebot erschöpft.
+- Wird das Volumen an den Tiefpunkten jedes Abwärtsmoves schwer und der Fortschritt kleiner, hat der große Aufwand wenig Ertrag gebracht, weil auf tieferen Niveaus Nachfrage entsteht.
+- Ein Ausbruch mit enger Spanne spricht nicht von aggressiver Nachfrage, die den Aufwärtstrend wieder aufnehmen kann.
+- Steigendes Volumen auf der Ausbruchsbar kann konstruktiv aussehen. Engere Spanne und Lage des Schlusses setzen das außer Kraft: großer Aufwand, kleiner Ertrag.
+- Ein Upthrust kann auch ohne scharf steigendes Volumen feststehen, wenn der Schluss unter den Tiefs der vorigen Sitzungen liegt.
+- Beurteilt werden der Aufwand, also das Volumen, der Ertrag dieses Aufwands und die Leichtigkeit der Bewegung.
+- Ein großer Aufwand ohne Ertrag, etwa ein Viertelpunkt auf 1.300 Aktien oder 4.400 Aktien für nur 3/8 Punkt, zeigt, dass der Preis auf die Gegenseite getroffen ist.
+- Verkürzt sich der Aufwärtsschub und steigt das Volumen, hat der Preis Verkauf angetroffen.
+- Frische Käufe, die das Hoch nur erneut testen und keinen Ertrag bringen, zeigen verbrauchte Nachfrage.
+- Eine Aufwärtswelle, die 4/32 überspannt und nur 1/32 über das vorige Hoch gewinnt, bei größerem Volumen als die früheren Rallys, ist kleiner Ertrag für großen Aufwand.
+- Großer Kaufaufwand, der nur 1/32 über das Eröffnungshoch netto bringt, zeigt, dass die Eröffnungsrally ihr Ende erreicht hat.
+- Großer Aufwand auf dem Test des Tagestiefs ohne Abwärtsfortsetzung zeigt nachlassenden Verkauf.
+- Die zweite Kaufwelle mit etwa 50 Prozent des Aufwands und des Ertrags der ersten, hier 14 Minuten und 8/32 auf 72 Volumen gegen 28 Minuten und 19/32 auf 159, warnt vor einer möglichen Trendänderung.
+- 31 Ticks in drei Minuten gegen 41 Ticks in den elf Minuten davor sind der schwerste Drei-Minuten-Block bis dahin und ziehen das Publikum über die Preisänderung an, nicht über die Volumenanalyse.
 
 ## Risiken und Grenzen
 
@@ -277,6 +339,28 @@ aktualisiert: 2026-12-15
 - Zieht sich die Aktivität auf der Erholung sofort zusammen, sind die Käufer voll beladen. Am 29. August war das zwischen 11 und 12 Uhr das zweite Mal und auf der letzten Rally das dritte Mal, dass in dieser Zone keine Nachfrage guter Qualität ankam.
 - Beträchtlicher Abwärts-Volumenaufwand im Juni und Juli führte nicht zu einem entsprechenden Maß an Abwärts-Preisschwäche; diese Divergenz warnte vor einer möglichen und wahrscheinlichen Umkehr nach oben, die im August und September 2006 im Wyckoff-Wave-Preisindex eintrat.
 - Die Rally vom Reaktionstief bei 71 zurück auf 76 hatte einen erheblich engeren Tagesspread und leichteres Volumen als der frühere Anstieg von 60 auf 78; die Kaufkraft war im heftigen Stoß zum vorläufigen Buying Climax verbraucht.
+- Auf 7a überwindet der Kauf einen großen Verkaufsaufwand, der Preis erholt sich, und der fehlende Ertrag für den Aufwand spricht für die Käufer.
+- Auf 10a ist seit Beginn des Abwärtsmoves das Volumen bei einem Durchstoß der Unterstützung am niedrigsten, verglichen mit 3a und 8a. Der Schluss nahe der Mitte und über dem Tief von 8a sagt, der Verkaufsdruck ist verbraucht.
+- Schweres Volumen auf 4b verstärkt die Key Reversal. Auf 5a, 5b und 6a zeigt das Volumen keine aggressive Nachfrage, während der Preis in einer kleinen Spanne pumpt.
+- Das große Volumen beim Fall unter die Unterstützung auf 3a zeigt, dass die Verkaufskraft die Kaufkraft überwunden hat. Auf 3b und 4a fehlt bei bescheidenem Volumen die Nachfrage.
+- Bei U.S. Steel weiten sich über dem Widerstand bei 22 die Spannen und das Volumen, als die Nachfrage das Angebot überwindet. Auf dem Rücksetzer verengen sich die Spannen und das Volumen schrumpft.
+- Die zwei engen Tage nach dem 8. Dezember haben das schwerste Abwärtsvolumen seit dem Novembertief und machen keinen Abwärtsfortschritt.
+- Am 11. und 12. Dezember steigt das Volumen auf den höchsten Stand seit April und darüber hinaus, bei einer Spanne von 1,97 Punkten am 11. Der Kurs steht zugleich overbought im Aufwärtskanal.
+- Tag 32 verbindet das größte Volumen mit der drittgrößten Aufwärtsspanne und mit 179 Punkten in drei Tagen.
+- Tag 36 verbindet weite True Range, hohes Volumen und schwachen Schluss. Nach Tag 41 verengen sich Spanne und Volumen, und der Kontrakt schließt nur vier Ticks tiefer.
+- Bei Caterpillar am 11. März 2004 ist die Tagesspanne halb so groß wie am Vortag, das Volumen etwa gleich, der Schluss verliert 0,18 Dollar: großer Aufwand, geringer Ertrag, Kauf auf tieferen Niveaus.
+- Am 10. März dagegen liegen Leichtigkeit der Abwärtsbewegung, ein schwacher Schluss und ein starker Volumenanstieg vor. Am Tagesende haben die Verkäufer die Kontrolle.
+- EWJ im Oktober: das Volumen stieg auf 48 Millionen Aktien, der Schluss lag trotzdem in der Mitte der Spanne und über dem Februartief.
+- Im März und April fiel EWJ auf neue Tiefs bei hohem Volumen, aber ohne Leichtigkeit der Abwärtsbewegung und mit geringem Ertrag für den Aufwand. Der Aprilschluss gab einen Hinweis, dass die Aktie steigen konnte.
+- Am 7. November brach der Eurodollar unter die Ranges AB und BC auf hohem Volumen. Lage des Schlusses und fehlender Ertrag für den Aufwand legten einen Spring nahe.
+- Am 29. Januar verengt sich die Spanne, der Schluss liegt mittig, das Volumen erreicht den höchsten Wert im Chart, und der Abwärtsfortschritt bleibt gering.
+- Am 2. Januar brach der Kontrakt mit Leichtigkeit, das winzige Volumen sprach aber für ein Auswaschen schwacher Longs und nicht dafür, dass Angebot die Nachfrage überwand.
+- Beim Spring am 16. März werden die Tagesspannen enger und das Volumen nimmt ab. Das zeigt fehlende Nachfrage.
+- Der Kakao-Bruch am 18. Mai von 2196 auf 2170 verlangte wenig Aufwand und zog keinen Zustrom neuen Verkaufs an.
+- Bei U.S. Steel weitet sich das Volumen am 18. Februar nicht scharf, der Schluss unter den Tiefs der vier vorigen Sitzungen genügt für den Upthrust. Der offene Abverkauf am 22. Februar verdreifacht die Chancen auf tiefere Preise.
+- Der Schluss von Silver Wheaton am 11. April liegt unter den Tiefs vom 8. und 7. April und löscht den Ausbruch. Die True Range ist der größte Down-Bar seit dem 10. November 2010. Die Abwärtswoche zum 11. März um 7,74 Punkte war die größte der Aktiengeschichte und sticht auf dem Tageschart nicht hervor.
+- Bei Freeport ist das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai großer Aufwand ohne Ertrag. Die Mühe, am 29. April höher zu laufen, zieht keinen Folgekauf an. Am 28. April schloss die Aktie auf dem höchsten Preis, bis Tagesende waren die Gewinne weggefegt.
+- Auf dem Retest der Unterstützung werden die Bars enger und zeigen, dass der Verkaufsdruck nicht an Fahrt gewinnt. Die letzte Down-Bar um 11:25 hält über dem Tief, zieht keinen schweren Verkauf an und schließt in der Mitte der Spanne.
 
 ## Unterschiedliche Quellenpositionen
 

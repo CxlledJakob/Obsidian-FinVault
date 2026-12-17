@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Rollenwechsel
@@ -43,6 +43,16 @@ aktualisiert: 2026-12-15
 - Nach dem Bruch der Unterstützung kehrt diese Linie die Rolle um und wirkt als Widerstand gegen den Versuch, wieder höher zu laufen.
 - Der Backup an den Rand des Creek nach dem Jump testet die frühere Widerstandskante; hält sie auf kleinerer Spanne und schrumpfendem Volumen, hat das Angebot die Kontrolle nicht zurückgewonnen.
 - Der Stop des Longs liegt dann knapp unter dieser Kante.
+- Eine Achsenlinie hat wiederholt beide Rollen getragen, Unterstützung und Widerstand, und die Preise können mehrere Wochen oder Monate um sie kreisen.
+- Die Linie allein zeigt weder Stärke noch Schwäche und gibt kein Kauf- oder Verkaufssignal.
+- Oft verläuft die letzte Rallye eines Tops oder der letzte Abschwung eines Bodens entlang dieser Linie.
+- Was die Linie bedeutsam macht, ist das Preis-Volumen-Verhalten um sie herum.
+- Weis nennt eine Linie, die von Unterstützung zu Widerstand oder umgekehrt wechselt, Achsenlinie. Die Preise kreisen um sie.
+- Edwards und Magee: Ein früheres Top wird, einmal überschritten, zur Bodenzone im späteren Abwärtstrend, und ein alter Boden wird, einmal durchstoßen, zum Top in der späteren Aufwärtsphase.
+- Im Abwärtstrend wirken frühere Unterstützungsniveaus oft als Widerstand.
+- Nach dem Fall von 102 lag vorübergehende Unterstützung bei 10105, die ersten Verkaufswellen hielten bei 10108, und 10105 bis 10108 wurde zum Overhead-Widerstand, den die Kaufwelle um 14:49 nicht brach.
+- Die seitliche Zone 10116 bis 10115 von 10:28 bis 10:44 kann auf der Korrekturrally als Widerstand wirken.
+- Um die Linie bei 101, an der der Markt am 18. Juni erste Unterstützung fand, kämpfen die Seiten am 19. Juni um die Vorherrschaft.
 
 ## Funktionsweise
 
@@ -75,6 +85,15 @@ aktualisiert: 2026-12-15
 - Bei Nokia wurde das Eis nach dem Bruch unter etwa 425 zum Widerstand, und die Rallyes stoppten am zweiten und dritten Last Point of Supply.
 - Nach dem Sprung über den großen Creek lag der Verkaufs-Stop knapp unter 100 bei einem Einstieg um 110 bis 115.
 - Bei 42 Dollar wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung, nachdem die Aktie 50 Prozent ihres Anstiegs vom Tief bei 34 Dollar auf 50 Dollar korrigiert hatte.
+- Die Linie A über dem Hoch Ende November 2005 war im Januar 2006 Unterstützung und im Februar 2006 zweimal Widerstand.
+- Linie B im S&P war in den gezeigten Monaten Widerstand und Unterstützung und das Sprungbrett für den Aufwärtsmove vom Dezembertief.
+- Unterstützungslinie D im Agnico-Eagle-Stundenchart wurde zur Achse, von der unterhalb die Preise die Erholung versuchten.
+- Im Kakao lieferte im 24-jährigen Abwärtstrend vom Hoch 1977 jedes frühere Unterstützungsniveau später Widerstand.
+- Die untere Begrenzung der Sojaöl-Range nach dem Junihoch näherte sich der früheren Widerstandslinie C. Linie B, über ein Hoch gezogen, stützte die späteren Korrekturen im März und Mai.
+- Nach dem Fall durch Linie G im Sojaöl ergab keine Rally von darunter einen anhaltenden Anstieg.
+- Bonds konsolidierten auf der Widerstandslinie über dem Hoch von 1986, nachdem der Ausverkauf 1987 auf den Hochs von 1982 und 1983 Unterstützung gefunden hatte.
+- Die frühere Unterstützungslinie über dem Tief von 4b dient auf 8b als Widerstand. Der Kurs klärt sie nicht, obwohl das Volumen das zweitschwerste aller Aufwärtstage ist.
+- Nachfrage, die auf dem Anstieg von Tag 7 im Kreuzungsbereich um 962 erschien, erscheint auf der Reaktion an Tag 27 wieder.
 
 ## Unterschiedliche Quellenpositionen
 

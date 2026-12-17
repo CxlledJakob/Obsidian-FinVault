@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trendrichtung
@@ -67,6 +67,11 @@ aktualisiert: 2026-12-15
 - Die Profis schwimmen mit der Tide und handeln die Linie des geringsten Widerstands, aufwärts wie abwärts.
 - Der Trend dreht nach unten, wenn die Kaufkraft erschöpft ist, der Vormarsch keine Gefolgschaft mehr anzieht und das Angebot die Nachfrage überwindet.
 - Das Wave-Chart zeigt die Wechsel von Stärke zu Schwäche und zurück. Die täglichen Eindrücke zeigen, wo die kleinen Wellen in die Wendepunkte der großen Bewegungen übergehen.
+- Der Trend ist die wichtigste Überlegung, ob ein Ausbruch über den Widerstand scheitert. Im Aufwärtstrend gehen vermeintliche Upthrusts selten auf. Im Abwärtstrend funktionieren Upthrusts über dem Hoch einer früheren Korrektur mit größerer Wahrscheinlichkeit.
+- Contrarian gegen einen etablierten Aufwärts- oder Abwärtstrend kann desaströs enden. Neue Hochs im Bullenmarkt zu kaufen funktioniert äußerst gut.
+- Beim Beurteilen von Upthrusts ist der Trend vorrangig. Wochen- und Monatscharts führen gewöhnlich zu größeren Abwärtstrends als Tagescharts, auf denen ein Upthrust am Rallyhoch oft nur eine Korrektur erzeugt.
+- Der zugrunde liegende Bullentrend kann zu stark sein, um aus einem falschen Upthrust einen größeren Abschwung werden zu lassen.
+- Golds Umkehr 2009 von 1240 war das Top einer Rally im Aufwärtstrend und kein Upthrust des Hochs von 2008 bei 1040.
 
 ## Funktionsweise
 

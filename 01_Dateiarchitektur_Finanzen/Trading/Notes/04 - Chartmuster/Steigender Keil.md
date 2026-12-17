@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Steigender Keil
@@ -19,9 +19,16 @@ aktualisiert: 2026-12-13
 ## Kurzdefinition
 
 - Ein bärischer Keil wird von zwei steigenden zusammenlaufenden Linien begrenzt, die sich erst ein Stück hinter dem Apex treffen.
+- Manche Techniker nennen die zusammenlaufenden Linien aus einer normalen Aufwärtstrendlinie und einer Reverse-Trendlinie einen steigenden Keil.
 
 ## Kernaussagen
 
+- Im Aufwärtstrend zeigen diese zusammenlaufenden Linien oft, dass die Rallye ermüdet oder Momentum verliert.
+- Weis misst Chartmustern keine Bedeutung bei, außer diesem zusammenlaufenden Muster, weil es am stärksten mit einer Endbewegung verbunden ist.
+- Die Reverse-Trendlinie darin wird gestrichelt gezeichnet, um sie von der normalen Trendlinie zu trennen.
+- Ein Move über oder unter eine Reverse-Trendlinie führt sehr oft zu einer Trendumkehr.
+- Trendlinie Y und Linie X' bilden im Sojaöl einen steigenden Keil. Weis sucht dabei keine geometrischen Muster. Die zusammenlaufenden Linien zeigen die Verkürzung des Aufwärtsstoßes.
+- Die Preise stoßen weiter durch die Supply-Linie von Kanal XX', ohne einen steileren Anstiegswinkel zu beginnen.
 
 ## Funktionsweise
 
@@ -43,6 +50,8 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Im unbenannten Chart bilden die Reverse-Trendlinie B und die normale Trendlinie B' das zusammenlaufende Keilmuster, während BB' selbst kein Reverse-Kanal ist.
+- Nach dem Verkauf vom letzten Hoch über dem Kanal fand der Markt Unterstützung um Linie Y, machte ein bruchteiliges neues Hoch über Widerstandslinie F und drehte nach unten. Dort laufen F, X' und Y zusammen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Lower Low
@@ -60,6 +60,11 @@ aktualisiert: 2026-12-15
 - Der Rückgang läuft von 293 bis auf wenige Punkte an das kritische Niveau 290 heran.
 - Der erste schlimme Bruch Anfang Oktober bringt den Durchschnitt auf 273, und die Formation der folgenden Erholung bleibt sehr kurz.
 - Die Panik kulminierte bei 165, zwei Punkte neben dem aus der 299er-Linie angezeigten Ziel 167.
+- Die 40-Minuten-Verkaufswelle ist seit dem Tief bei 10105 die erste mit einem tieferen Tief und verliert nur 5/32.
+- Nach der schwachen Rally auf 10114 macht der Markt ein weiteres tieferes Tief; es gibt keinen Grund anzunehmen, 10105 werde nicht getestet oder ausgespült.
+- Um 13:53 fällt der Markt auf ein neues Tief im Chart; beobachtet wird, wie viel zusätzlicher Verkauf noch kommt.
+- Trotz schwerem Volumen und der größten Abwärtswelle seit 10105 liegt dieses Tief nur 3/32 darunter.
+- Am 19. Juni unterschreitet Welle drei den Boden von Welle eins, Welle fünf macht dagegen kein neues Tief.
 
 ## Funktionsweise
 
@@ -88,6 +93,9 @@ aktualisiert: 2026-12-15
 - Der Abwärtstrend im Facebook-Chart war durch drei tiefere Tiefs definiert, markiert als 1, 3 und 5.
 - Drei 33er im Figure Chart sagen einen Dip zurück auf 30 voraus.
 - Die letzte Phase des Falls von D ist steil und schafft die Möglichkeit einer überverkauften Lage, wenn der Preis ein früheres Unterstützungsniveau trifft. Bei G wird die Position 3 zum Streichen vorbereitet, aber noch nicht gestrichen; das Volumen ist auf dem Fall eher scharf gestiegen.
+- Die Preisaktion im Baumwollchart dreht sich um tiefere Tiefs und tiefere Hochs an den Achsenlinien A und C.
+- Vom Hoch bei 71 Cent fiel der Kontrakt schnell auf 62,50 im November 2003.
+- Der Abverkauf am 29. April ist zu tief für einen Spring, und nach der Zone am rechten Rand, in der die Verkäufer den Kauf absorbierten, liefen die Preise weiter nach unten.
 
 ## Unterschiedliche Quellenpositionen
 

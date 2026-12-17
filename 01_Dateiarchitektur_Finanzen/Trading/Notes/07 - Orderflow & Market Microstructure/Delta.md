@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Delta
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-13
 
 - Delta Volume ist die Differenz zwischen den Kontrakten, die zum Ask gehandelt werden, und denen, die zum Bid gehandelt werden. Angezeigt wird die Nettodifferenz.
 - Market Delta, www.marketdelta.com, ist in Steenbargers Gebrauch das Volumen der ES-Futures, das zum Offer gehandelt wird, minus dem Volumen, das zum Bid gehandelt wird.
+- Weis' Tick-Differenz ist die Differenz zwischen Aufwärts- und Abwärtsvolumen je Zeitperiode, geplottet als Histogramm aus tatsächlichem Volumen und nicht aus Tick-Volumen.
 
 ## Kernaussagen
 
@@ -47,6 +48,11 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Größere Ausschläge wiegen schwerer als die kleinen Werte.
+- Das bisher größte Netto-Aufwärtsvolumen auf einer engen, volumenschwachen Bar deutet auf Short-Eindeckung und schwache Longs.
+- Ein Sprung im Netto-Abwärtsvolumen an den Tagen nach dem Hoch zeigt Angebot und verstärkt die schweren Gesamtvolumen.
+- Am Verkaufshöhepunkt mit über 45 Millionen Aktien kann ein Netto-Aufwärtsvolumen von 1,2 Millionen Aktien anzeigen, dass Short-Eindeckung und neuer Kauf die Long-Liquidation übertreffen.
+- Eine Spanne von 30 Pips, ein Netto-Abwärtsvolumen von minus 99 Ticks und ein Tick-Volumen von 441, alle zugleich neue Hochs, sind eine bärische Verhaltensänderung.
 
 ## Risiken und Grenzen
 

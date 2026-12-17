@@ -245,6 +245,9 @@ aktualisiert: 2026-12-17
 - Ein vollständiges System trennt den Worst-Case-Disaster-Stop, der das Kapital erhalten soll, vom Gewinnausstieg.
 - Der Stop ist nur der Preis, zu dem der Broker verkaufen soll. Er garantiert diesen Preis nicht.
 - Ein Trailing Stop ist ein Stop-Loss, der sich mit dem vorherrschenden Markttrend mitbewegt und typischerweise Gewinntrades beendet.
+- Trader legten Stops unter den Schluss des Vortags bei 10118, einen Pivot-Punkt mancher Systeme, als der Markt für die Sitzung ins Minus lief.
+- Der Fall um 4/32 in der Periode um 10:46 entstand durch Stop-Loss-Verkäufe, als der Bond-Kontrakt unter das Morgentief bei 10110 fiel.
+- Im Zweifel wird die Position nicht geschlossen; der Stop wird angepasst, um das Risiko zu senken und den Komfort zu erhöhen.
 
 ## Funktionsweise
 
@@ -308,6 +311,14 @@ aktualisiert: 2026-12-17
 - Nach dem Volatility-Breakout-Einstieg werden passende Stops, Ausstiege und die Positionsgröße benutzt, um den Trade zu steuern.
 - Gute Ausstiege bewahren das Kapital, wenn das Ordnungskonzept nicht arbeitet.
 - Das Dow-30-System beendet die Position mit einem Trailing Stop von dreifacher Volatilität, entweder als Stop oder als Gewinnmitnahme.
+- Scheitert der Bruch, liegt der Long-Stop unter dem Tief des Bruchs, am Gefahrenpunkt mit dem kleinsten Risiko.
+- Im Kakao lag der Schutz der Long-Position knapp unter dem unveränderten Niveau, nachdem die Eröffnung über dem Hoch des Vortags gegappt hatte.
+- Bei Caterpillar lag der Stop unter 36,26, bei Deere unter dem Tief vom 29. Mai, beim QQQ-Test unter dem Tief vom 26. Mai.
+- Der Eurodollar-Long nach dem Bruch vom 7. November wird unter dem unmittelbaren Tief geschützt. Der Short auf den möglichen Upthrust liegt mit dem Stop unmittelbar über dem 23. Januar.
+- Neue Longs in der Absorptionszone bekommen den Stop knapp unter 97,80. Wer short bleiben will, zieht wenigstens auf Break-even nach.
+- Die Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April wird über dem Hoch vom 31. März geschützt.
+- Der Stop der Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April liegt über dem Hoch vom 31. März.
+- Der Spring erlaubt den Einstieg am Gefahrenpunkt mit minimalem Risiko, weil der Ausgang schnell feststeht.
 
 ## Regeln und Kriterien
 
@@ -565,6 +576,11 @@ aktualisiert: 2026-12-17
 - Ken Roberts setzt den Stop an einen logischen Punkt im Chart, knapp jenseits von Punkt 3 der 1-2-3-Formation. Der Text hält einen Stop an einem statistischen Extrem für besser, etwa das Dreifache der Average True Range, die Average True Range plus drei Standardabweichungen der Average True Range, einen Dev-Stop oder eine geschätzte Maximum Adverse Excursion mit dem Stop knapp dahinter.
 - Kaufman steigt im Test am Schluss aus, wenn der Verlust einen vorgegebenen Prozentsatz überschreitet, ähnlich O’Neil, und wenn ein Umkehrsignal kommt, auch wenn der Trade Geld verliert.
 - Diskretionäre Stops nutzen viele der besten professionellen Trader. Für Amateure und Anfänger werden sie nicht empfohlen. Der psychologische Stop dagegen ist für die meisten Marktteilnehmer gut, außer man ist auf unbestimmte Zeit investiert und plant nie zu verkaufen.
+- Das Tief einer Key Reversal kann der Stop eines neuen Longs sein. Ein Schluss unter diesem Tief wäre sehr bärisch.
+- Wer long ist, zieht die schützenden Stops unter das Tief von Tag 18, sobald die engen Spannen einen möglichen Upthrust nahelegen.
+- Shorts auf einem Stop unter Tag 18 werden zuerst über dem Hoch von Tag 17 geschützt und danach auf das Hoch von Tag 19 nachgezogen.
+- Beim Test des Ausbruchs von U.S. Steel liegt der Stop knapp unter 20,95, dem Tief der Balken, an denen die Nachfrage das Angebot überwand.
+- Kauft ein aggressiver Trader nach, sobald die Aktie über das Hoch des Vortags läuft, liegt der Stop unmittelbar unter dem Schluss des Vortags. Erfolg ist nicht garantiert.
 
 ## Risiken und Grenzen
 

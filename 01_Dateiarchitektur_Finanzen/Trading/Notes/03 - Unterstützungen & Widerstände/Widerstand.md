@@ -23,6 +23,8 @@ aktualisiert: 2026-12-17
 - Eine Supply Line kennzeichnet den Abstiegswinkel eines Bären-Swings durch zwei aufeinanderfolgende Widerstandspunkte, die Hochs der Rallys.
 - Eine Overbought-Position-Line läuft parallel zur Support Line durch das erste Rallyhoch zwischen zwei aufeinanderfolgenden Unterstützungspunkten und markiert, wo die Aktie überkauft zu werden neigt.
 - Widerstand ist das Preisniveau, auf dem die Verkäufer wiederholt die Käufer überwältigen und die Preise nach unten drücken; das gilt auch in der seitlichen Preisaktion.
+- Die Supply Line ist die Abwärtstrendlinie über aufeinanderfolgende Hochs.
+- Berührungspunkte, an denen Rallyes an dieser Linie haltmachen, erhöhen ihre Gültigkeit, auch wenn zwischen den Hochs Monate liegen.
 
 ## Kernaussagen
 
@@ -240,6 +242,63 @@ aktualisiert: 2026-12-17
 - Die vorhergesagte tägliche Hoch-Tief-Spanne entspricht den Unterstützungs- und Widerstandslinien der klassischen Einmarkt-Analyse, gespeist aus der Mustererkennung des Netzes und der Intermarket-Analyse von 10 verwandten Märkten.
 - An einem erwarteten Aufwärtstag wird die Longposition intraday knapp unter dem vorhergesagten Hoch glattgestellt.
 - An einem erwarteten Abwärtstag wird eine Shortposition knapp unter dem vorhergesagten Hoch eröffnet und ein paar Ticks über dem vorhergesagten Tief geschlossen.
+- Das Zusammenspiel des Preises mit Trendlinien, Kanälen und Widerstandslinien hebt oft die Preis-Volumen-Geschichte hervor.
+- Nach dem Durchstoßen des Widerstands ist auf Follow-through oder auf sein Ausbleiben zu achten.
+- Wiederholtes Rahmen der Widerstandslinien zeigt, wie Trends aus einzelnen Ranges bestehen und die Wendepunkte aus der Preisbewegung hervortreten.
+- Die Grenzen werden wiederholt getestet oder durchstoßen, während Käufer und Verkäufer um die Vorherrschaft ringen.
+- Wird die Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Ein Chart ohne diese Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Eine Rallye über die Oberseite eines Aufwärtskanals ist oft eine bessere Overbought-Anzeige als die meisten mathematischen Werkzeuge.
+- Die obere Linie wird nicht so gelegt, dass sie fast die gesamte Preisarbeit durchschneidet.
+- Eine Achsenlinie kann wiederholt Widerstand sein, ohne selbst ein Verkaufssignal zu geben.
+- Ein Überschreiten der Reverse-Trendlinie über steigenden Hochs mahnt zur Trendumkehr, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Die Supply Line ist die Parallele zur Demand Line durch ein zwischenliegendes Hoch. Ein Anstieg darüber ohne Folge ist Overbought, zuverlässiger als mathematische Indikatoren, und der Schluss am Top-Tag zeigt Angebot.
+- Horizontale Linien über alten Hochs bleiben über Jahre die Bezugspunkte, an denen spätere Bewegungen halten, durchstoßen oder zurückkehren.
+- Auf dem Retest eines früheren Widerstands müssen die Käufer Liquidation, Gewinnmitnahmen und neues Short-Selling absorbieren. Gelingt das nicht und verengt sich die Spanne über den alten Hochs, wird der Ausbruch zum Upthrust.
+- Eine gebrochene Unterstützung wirkt als Widerstand für den Rücklauf.
+- Aufeinanderfolgende Hochs, über die horizontale Linien gelegt werden, zeigen die Verkürzung der Aufwärtsstöße und damit den Widerstand gegen weiteren Fortschritt.
+- Die obere Linie des Aufwärtskanals und die Reverse-Trendlinie durch zwei Hochs markieren den Punkt, an dem der Anstieg overbought ist oder das Hoch am genauesten getroffen wird.
+- Die erste Voraussetzung eines Upthrusts ist ein vorheriges Hoch, über das eine Widerstandslinie gezogen wird. Der Move darüber ist nur potenziell.
+- Wie man erkennt, ob der Ausbruch über den Widerstand scheitert, entscheidet vor allem der Trend. Im Aufwärtstrend gehen solche Upthrusts selten auf, im Abwärtstrend über dem Hoch einer früheren Korrektur gedeihen sie.
+- Hält der Markt nach mehreren drohenden Preisaktionen weiter am Widerstand und dreht nicht nach unten, ist Absorption zu prüfen.
+- Upthrusts und Springs entstehen um die Widerstands- und Unterstützungslinien, mit denen die Trading Ranges gefasst werden. Oft genügt ein einzelner Fünf-Minuten-Bar, der die Linie durchstößt und nach unten dreht.
+- An der rechten Seite eines Absorptionsbereichs drücken die Preise gegen die Widerstandslinie, ohne Boden preiszugeben, und dieses Pressen führt zum Breakout.
+- Die Angebotslinie eines normalen Aufwärtskanals kann zweimal als Widerstand dienen.
+- Die Schwünge einer Absorption können beide Seiten einer Widerstandslinie kreuzen, wenn die Range über ein früheres Hoch arbeitet.
+- Wiederholte Angriffe auf ein Hoch wirken wie ein Rammbock: wenig sofortige Fortsetzung, aber jeder Rücksetzer hält höher, während die Käufer das Overhead-Angebot durcharbeiten.
+- Die Unterstützung der folgenden Korrektur kann leicht über der früheren Widerstandslinie entstehen.
+- Die Widerstandslinie wird über das Hoch gezogen, gegen das die Preise in der Absorption drücken, bis sie darüber gappen.
+- Die Achsenlinie über dem Hoch von Tag 4 wird zum Widerstand, dessen Bruch die Longs fängt, die darüber gekauft haben.
+- Tests dieser Achsenlinie mit starken Eröffnungen und schwachen Schlüssen, besonders wenn die Rally an der Linie scheitert, sind schädlicher als frühere fehlgeschlagene Rallys.
+- Ein Point-and-Figure-Count kann vom Hoch an dieser Achsenlinie genommen werden.
+- Ein Spring, der an der Angebotslinie des Abwärtskanals scheitert, bestätigt diesen Widerstand.
+- Zwölf Tage lang versuchten die Käufer, durch das Overhead-Angebot zu absorbieren, ohne Erfolg.
+- Die Rally trifft Widerstand am Hoch der vorigen Aufwärtswelle.
+- Die Verkäufer heben ihre Angebote an, und ein Downtick mit dem meisten Verkauf seit kurz nach der Eröffnung warnt, dass die Aktie auf Angebot trifft.
+- Ein steiler Winkel, der die Preise über die Angebotslinie des Aufwärtskanals treibt, erzeugt eine überkaufte Lage.
+- Unterstützung bildet sich auf der früheren Widerstandszone zwischen 84 3/4 und 84 5/8.
+- Der erste Stoß über den nächsten Viertelpunkt wird gehemmt, weil Longs dort Gewinne mitnehmen.
+- Eine Häufung von Ein-Minuten-Schlüssen auf einem Preis, trotz des größten Volumenblocks, zeigt Mühe, aufwärts voranzukommen.
+- Fehlender Aufwärtsfortschritt bei großem Aufwand sagt, dass der Markt auf Angebot getroffen ist.
+- Nahe der Oberseite des Aufwärtskanals fehlt dieser Angebotsbeleg noch, auch wenn ein großer Teil der Point-and-Figure-Projektion bereits erfüllt ist.
+- Das 50-Prozent-Niveau des Falls von 10200 auf 10105 liegt bei etwa 10118; aus Hoch 10201 und Tief 10105 liegt es präzise bei 10119.
+- Das Regal zwischen 10116 und 10115 von 10:28 bis 10:44 kann die Korrekturrally aufhalten.
+- Die Kaufwelle von 10105 gewann 7/32 in 36 Minuten auf 71 Ticks, scheiterte an diesem Widerstand und am 50-Prozent-Retracement und erstarb bei 10115 auf vier Ticks in sechs Minuten.
+- 10105 bis 10108 ist Overhead-Widerstand, weil nach dem Fall von 102 dort vorübergehende Unterstützung lag und die ersten Verkaufswellen bei 10108 hielten; die Kaufwelle bis 14:49 brach ihn nicht.
+- Im Abwärtstrend wirken frühere Unterstützungsniveaus oft als Widerstand.
+- Im Juni-2011-S&P vom 6. Mai 2011 liegt eine Widerstandslinie bei 1349,50, die wenige Stunden später durchstoßen wird; das Aufwärtsvolumen erreicht den höchsten Stand aller vorherigen Aufwärtswellen.
+- Der nächsten Aufwärtswelle fehlt danach jede Leichtigkeit nach oben, und das Risiko zurück zum vorherigen Hoch beträgt nur 0,75 Punkte oder 37,50 Dollar je Kontrakt.
+- Bei Boeing stoppten zwei kleine Rallys an der Linie durch das Tief der ersten Abwärtswelle; die kurze Rally vom Kanaltief konnte nicht über das erste Tief nach dem Hoch steigen.
+- Gold verweigert auf dem Secondary Test trotz 4,1k Wellenvolumen ein neues Hoch und ist auf Angebot gestoßen.
+- Zwischen den Punkten 4 und 6 hielt der Composite Operator bei Hecla einen Deckel auf der Aktie, um die Linie zu vervollständigen.
+- Eine Rally über das Hoch einer Dreimonats-Trading-Range mit Umkehr nach unten macht diesen Widerstand zur übergeordneten Lage.
+- Trendlinien, Kanäle und Widerstandslinien werden von den genauen Hochs und Tiefs gezogen, wenn der Wellenchart über den Preisbars liegt.
+- Renko zeigt Unterstützung und Widerstand nach der wiederholten Literaturaussage äußerst gut.
+- An Punkt 3 versuchte der S&P auf 4-Punkt-Bricks, durch den Overhead-Widerstand zu absorbieren; ein Brick über der horizontalen Linie zeigte abgeschlossene Absorption und führende Käufer, danach rallyte der Index weitere 24 Punkte, bevor Angebot kam.
+- Während der nächste 1-Punkt-Brick zwischen 1190 und 1191 entsteht, kann der Preis zwischen 1191,75 und 1189,25 schwanken, bis 1192 oder 1189 gedruckt wird.
+- Silber testet an Punkt 2 das frühere Hoch ohne Follow-through; die leichte Abwärtsbewegung an Punkt 3 zeigt die stärkeren Verkäufer.
+- Nach einem gescheiterten Aufwärts-Brick des Australischen Dollars liegen die Buy-Stops knapp über dem Hoch dieses Bricks.
+- Die Abwärtsdrehung nach dem Upthrust des S&P dauerte 35 Minuten, die größte Abwärtszeit seit der Eröffnung der Tagessitzung.
 
 ## Funktionsweise
 
@@ -334,6 +393,8 @@ aktualisiert: 2026-12-17
 - Die Höhe staffelt sich mit einem, drei und sieben oder mehr Prozent des Marktwerts von klein über mittel bis groß genug, einen Haupttrend aufzuhalten. Die Dauer staffelt sich mit zwei Wochen, zwei Monaten und zwei Jahren. Sehr alte Decken werden schwächer.
 - Werden die überhängenden Angebote an der Barriere 16 aufgenommen und läuft das Markup, darf die Aktie nicht wieder zurückfallen.
 - Beginnt das Markup, muss der überhängende Widerstand bei 16 kraftvoll durchstoßen werden.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
+- Das gilt für Ranges jeder Größe und für jeden Zeitrahmen, nicht nur an Tops.
 
 ## Risiken und Grenzen
 
@@ -378,9 +439,40 @@ aktualisiert: 2026-12-17
 - Nach der kleinen Basis 2004 lief der Preis in den Widerstand um 110, darüber blieb schwebendes Angebot, und ein weiterer Creek-Arm lag knapp über 110.
 - Bei der San Francisco Company brach der Preis den Widerstand bei 31 Dollar auf dem Weg zu Punkt 22 auf weiter Bewegung und ausgedehntem Volumen und später die fallende Linie der Punkte 27 und 30.
 - Nach dem Bruch um 425 stoppten die Tests am zweiten und dritten Last Point of Supply.
+- Im LVLT-Chart liegt Widerstand über dem Hoch vom 25. September und später über dem Hoch vom 4. November, das die zwei Dezember-Rallyes blockte.
+- Die LVLT-Range umspannte etwa 20 Prozent des Oktober-Höchstpreises; kleine Ranges auf Stundencharts schwingen oft um weniger als 1 Prozent.
+- Am Bond-Chart widerstand die Linie A im Februar 2006 zweimal, nachdem sie Ende November 2005 über das Hoch gelegt worden war.
+- Die Supply Line im Live Cattle liegt über dem frühen Oktoberhoch bei 90 Cent.
+- Das Hoch am 27. Oktober im S&P über dem Reverse-Trendkanal führte zu einem Ausverkauf von 142 Punkten.
+- U.S. Steel stieg im Juni 2008 über die Reverse-Trendlinie, und der Aufwärtstrend endete.
+- Im Sojaöl liegt Linie B über dem Hoch vom 5. Februar, Linie C über dem Hoch vom 15. März, Linie E über dem Julihoch und Linie F nach dem Verkauf vom letzten Hoch über dem Kanal. Am Aprilhoch traf die Supply-Linie eines kleinen Kanals auf Linie C. Am letzten Hoch liefen F, X' und Y zusammen, und es entstand nur ein bruchteiliges neues Hoch über F.
+- Im Jahreschart liegen Linien über den Hochs von 1935, 1947 und 1956. Der Anstieg 1973 riss das Hoch von 1956 weg, teils durch Exportnachfrage, lief durch den Gipfel von 1947 und kehrte prompt in den Bereich von 1956 zurück. Von 1952 bis 1972 stabilisierte sich der Markt auf dem Hoch von 1935.
+- Die oberste Bondlinie über dem Hoch 1998, verursacht durch Long Term Capital Management, stoppte die Rally 2001. Drei obere Kanallinien am Top 2003 warnten vor grobem Overbought. Dasselbe Reverse-Trendlinienbündel berührte 147 im September 2011.
+- Der QQQ verengte am 10. März am Top des Aufwärtskanals die Tagesspanne und schloss nahe dem Tagestief. Zehn Tage konsolidierte er auf der Januar-Range, bevor er von diesem früheren Widerstand weiter nach oben abstieß.
+- Die Linie über dem Tief von 4b hält 8b auf, trotz des zweitschwersten Aufwärtsvolumens im Chart.
+- An Tag 31 verengt sich die S&P-Spanne am oberen Ende der Range. Tag 35 rallyt über das Hoch von Tag 32, gibt nach und schließt nahe dem Tief. Erhöhtes Volumen zeigt Angebot. Tag 36 scheitert ein weiterer Versuch, und der Schluss liegt näher am Tagestief. Die Chancen sprechen für einen weiteren Abschwung.
+- U.S. Steel überwindet den wichtigen Widerstand bei 22 Ende Oktober 2003 mit weiten Spannen und steigendem Volumen. Der Fortschritt verlangsamt sich über 24.
+- Die Zuckerlinien liegen bei 20,29, 21,14, 23,05 und 23,99. Die Reverse-Trendlinie über Tag 2 und Tag 21 trifft das Hoch am genauesten.
+- U.S. Steel steht am 11. Dezember overbought im Aufwärtskanal und erreicht am 29. Dezember mit 1,97 Punkten erneut die Obergrenze, danach fünf Sitzungen seitwärts auf dem vorherigen Hoch.
+- Bei Union Pacific diente jedes wichtige Unterstützungsniveau auf späteren Rallys als Widerstand.
+- IBM traf nach der Rally zur Abwärtstrendlinie nahe 85 auf Widerstand. Aufwärts-Spike und schwacher Schluss am 22. August kündigten den nächsten Abverkauf an. Danach fand der Kurs erneut Halt auf dem Hoch vom 11. August.
+- Der erste Hochpunkt der Eurodollar-Range BC endete leicht innerhalb der Tagesspanne des 3. Oktober, wo die Preise auf erhöhtem Volumen nach unten beschleunigten.
+- Die Range DE lag im Wesentlichen auf BC und größtenteils in der Spanne des Ausbruchs vom 11. und 12. Dezember. In drei Sitzungen hält der Markt eng an der Widerstandslinie, während die Käufer das überhängende Angebot absorbieren.
+- Am 10. Januar stoppt die Rally. Die Preise konsolidieren auf der Widerstandslinie A und stoßen dann zum Hoch des 23. Januar. Der verkürzte Stoß über dem Hoch vom 10. Januar ist ein möglicher Upthrust der Range AB.
+- Die Verengung der Tagesspannen über 98,00 zeigt ermüdende Nachfrage. Die Unterstützung G ist fast die Verlängerung der Widerstandslinie D.
+- Die flache Korrektur HJ testet die senkrechte Spanne des 11. Februar und ist Absorption um das Top von FG und auf AB.
+- Der Move hat das Hoch vom Juni 2003 bei 98,39 kaum überschritten. Das Austrocknen der Nachfrage an dieser Spitze ist dadurch bedrohlicher.
+- Die Erholung nach dem 29. April kann die Abwärtstrendlinie nicht durchstoßen.
+- Die Baumwoll-Springs vom 10. Februar und 9. März reichen bis zum Top der Range AB, der Spring vom 13. April nur noch bis zur unteren Linie.
+- Das Hoch vom Juni 2003 bei 98,39 wurde kaum überschritten und dann als Upthrust zurückgewiesen.
+- Um die Linie bei 1.500 wurden die S&P-Rallyversuche wiederholt geblockt, nachdem die Verkäufer die Kontrolle gewonnen hatten.
+- Bei Kupfer zeigte die Bündelung der Schlüsse zwischen Dezember 2010 und Februar 2011 auf Nettobasis, dass der Markt am Top des Aufwärtskanals nicht höher konnte.
+- Der September-2011-S&P bildete die Range um die Achse 1202,75 und machte um 13:55 ein Hoch bei 1212,50 ohne Follow-through. Der Upthrust testete den Punkt, an dem die Preise zuvor gebrochen waren.
+- Die Freeport-Range zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April hielt den größten Teil der nächsten fünf Sitzungen. Die Ausbruchsversuche am 26. und 28. April hielten nicht.
 
 ## Unterschiedliche Quellenpositionen
 
+- Wyckoff kannte die Bedeutung von Trendlinien, Kanälen und Unterstützungs- sowie Widerstandslinien; im modernen Kurs bekommen sie eine größere Behandlung.
 
 ## Eigene Erkenntnisse
 

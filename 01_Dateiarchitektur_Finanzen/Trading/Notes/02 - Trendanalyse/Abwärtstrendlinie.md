@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Abwärtstrendlinie
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Die Abwärtstrendlinie wird hier dynamisch aus den Pivot-Tiefs und Pivot-Hochs gebaut, während der Ausbruch aus der Stauzone läuft.
 - Eine Supply Line kennzeichnet den Abstiegswinkel eines Bären-Swings, indem sie durch zwei aufeinanderfolgende Widerstandspunkte, die Hochs der Rallys, gelegt wird.
 - Eine Oversold-Position-Line wird parallel zur Supply Line durch den ersten Unterstützungspunkt gezogen, der zwischen zwei aufeinanderfolgenden Rally-Hochs im Abwärtstrend liegt.
+- Im Abwärtstrend wird die Trendlinie über aufeinanderfolgende tiefere Hochs gelegt und heißt Supply Line.
 
 ## Kernaussagen
 
@@ -69,6 +70,16 @@ aktualisiert: 2026-12-15
 - Die Angebotslinie A-B des Abwärtstrends stoppt die Rally vom Tief zusätzlich zur Schwäche des Gesamtmarkts.
 - Bei Allied Chemical prägte eine Winkelbildung den Abstieg vom Märztop 1932 bei 87; ab Mitte Mai arbeitete sich der Kurs durch die obere Grenze dieser Liquidierungsformation und lief danach praktisch waagerecht in der Spanne 47 bis 55.
 - Bei American Telephone lag die maßgebliche Linie in der diagonalen Liquidierungsformation des Bärenmarkts. Frühere Formationen auf dem 3-Punkt-Chart brachen diese Schrittlänge nicht.
+- Trendlinien sind dynamische Unterstützung und dynamischer Widerstand, im Unterschied zu den statischen horizontalen Linien, die Trading Ranges rahmen.
+- Berührungspunkte, an denen Rallyes an der Trendlinie haltmachen, erhöhen die Gültigkeit der Linie.
+- Eine Linie über Hochs, etwa im Januar und im März, kann später, etwa im Juli und im September, Widerstand liefern.
+- Die Linie wird nicht durch die Preisbewegung hindurch zum zweiten Ankerpunkt gezogen.
+- Trendlinien werden vom letzten Tag im Chart aus rückwärts angelegt.
+- Supply Line und Demand Line werden zu Trendkanälen verbunden.
+- Der Durchstoß einer Trendlinie an sich garantiert wenig; was ihm vorausging und wie er geschah, sagt mehr.
+- Preisbewegung entwickelt sich weiter, und die Linien werden neu gezeichnet.
+- Ein Reverse-Abwärtskanal verbindet zwei Tiefs, und die Parallele wird an das dazwischenliegende Hoch gelegt.
+- Auf Stundencharts zeigen die Linien im Abwärtstrend die stetige Folge tieferer Tiefs und tieferer Hochs.
 
 ## Funktionsweise
 
@@ -105,6 +116,8 @@ aktualisiert: 2026-12-15
 - Der Rücklauf am nächsten Tag auf 11 1/2 führte zu dem Schluss, dass der Abwärtsschritt A-B gebrochen war.
 - Zwischen der Trendlinie F-H durch die Tiefs vom 6. und 20. August und der flachen Hochlinie 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel von F-H zu brechen.
 - Am 27. August bestätigte zunehmendes Volumen beim Beginn der Reaktion die bärische Überzeugung; an der Unterstützung um 12 und auf D-F gab es am 31. August und 1. September zwei Tage zögerndes Verharren.
+- Im steilen Abwärtskanal des Live-Cattle-Charts bis zum Tief im April 2006 liegen drei Ankerpunkte; die kraftlose Rallye Mitte März macht über der kleinen Supply Line Fortschritt nach oben, und im April fallen die Preise auf die Demand Line und drehen nach oben, die größte Rallye innerhalb der Abwärtsbewegung.
+- Der Schluss am 29. April lässt im Baumwollchart eine Erholung zu, der Rebound kann die Abwärtstrendlinie aber nicht durchstoßen, und weitere Schwäche folgt.
 
 ## Unterschiedliche Quellenpositionen
 

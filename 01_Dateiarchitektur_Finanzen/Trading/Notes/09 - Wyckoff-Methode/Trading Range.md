@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trading Range
@@ -128,6 +128,66 @@ aktualisiert: 2026-12-15
 - Creek- und Ice-Analogien machen im Seitwärtsmarkt einen großen Unterschied, weil sich mit ihnen die Geschichte leichter lesen lässt, die der Markt erzählt.
 - Zyklen zeigen, wo man in Trends und Trading Ranges steht und wie weit die Bewegungen reichen.
 - Konsolidierungen sind natürliche Teile der Märkte: wie ein General lässt der Markt die Truppe ruhen, wartet auf Nachschub und Reserven und festigt die Gewinne, bevor er wieder vorstößt.
+- Große Trades erscheinen häufiger an den Rändern von Trading Ranges, auch wenn sie sich an jedem Chartpunkt fangen lassen.
+- Trading Ranges haben keine festen Muster; die Preise können sich auf vielerlei Art winden, bevor die Range aufgelöst wird.
+- Gegenstand ist die Dynamik der Ranges, nicht eine geometrische Form.
+- Im Allgemeinen sind sie rechteckig, mit Pendeln zwischen oberer und unterer Grenze, oder sie rollen sich zu Apexen ein.
+- Über viele Monate oder Jahre weiten sie ihre Grenzen oft aus und enthalten zahlreiche kleinere Ranges.
+- Die Grenzen werden wiederholt getestet oder durchstoßen; das Follow-through oder sein Ausbleiben entscheidet.
+- Nach Breakouts oder Breakdowns testen die Preise diese Zonen oft erneut.
+- Es geht um Ranges jeder Größe, nicht nur um Tops oder Böden, und das Verhalten gilt in jedem Zeitrahmen.
+- Trends bestehen aus einzelnen Ranges; Springs, Upthrusts, Absorption und Tests von Breakouts oder Breakdowns treten als Handlungssignale hervor, sobald Unterstützung und Widerstand wiederholt gerahmt werden.
+- Trading Ranges sind horizontale Muster und lösen sich auf drei Arten: durch langes Seitwärts, das die hartnäckigsten Longs ermüdet, durch einen Apex, in dem die Amplitude bis zum Gleichgewicht schrumpft, oder durch einen falschen Breakout oder Breakdown.
+- Ranges innerhalb größerer Ranges sind nicht ungewöhnlich, besonders wenn sie mehrere Monate umspannen.
+- Wenige legen die Linien so, dass sie das Verhalten in der Range hervorheben, und noch weniger erkennen horizontale Linien, um die die Preise gekreist sind.
+- Die Platzierung bleibt frei und schöpferisch und wird nicht erzwungen.
+- Rückblickend von rechts nach links können zwei Linien die Fehlversuche besser zeigen als das Hoch-Tief, das in Echtzeit näher gelegen hätte.
+- Unterstützungs- und Widerstandslinien rahmen die Trading Ranges und machen die Ausbruchsversuche beider Seiten sichtbar. Die zahlreichen Fehlausbrüche sind Tests der gegnerischen Kraft und liefern viele Einstiege mit geringem Risiko.
+- Viele in den USA erzeugte Agrarrohstoffe folgten demselben Bogen: Boden Anfang der 1930er, Hoch Ende der 1940er, extreme Flaute bis Ende der 1960er, scharfer Anstieg Mitte der 1970er, danach eine extrem volatile Trading Range bis zum Boden 1999 bis 2002.
+- Nach einem scharfen Bruch kann der Markt in einer Trading Range ruhen, bevor das Gleichgewicht von Angebot und Nachfrage kippt.
+- Die Auflösung einer Trading Range wird durch mehr Preisgeschichte leichter.
+- Kleben die Preise am Tief der Range, folgen oft ein Washout oder ein scharfer Abwärtsmove.
+- Enge Spannen bestimmen in den Modellen von Akkumulation und Distribution den letzten Wendepunkt in der Range vor Markup oder Markdown.
+- Eine Häufung von Inside Days in der Spanne eines starken Tages legt die Beweislast auf die Gegenseite, wenn der Markt nicht nachgibt.
+- Ein Spring ist ein Washout einer Trading Range oder eines Unterstützungsniveaus, der nicht durchläuft. Die Dauer der Range muss kein vorgeschriebenes Maß erfüllen.
+- Viele Trades entstehen an den Rändern von Trading Ranges. Manche führen zu anhaltenden Moves, andere bleiben kurz.
+- Mehrjährige Trading Ranges enthalten oft zahlreiche Springs mit hochprofitablen Zwischenanstiegen, ohne je einen großen Ausbruch zu erzeugen.
+- Ein terminaler Shakeout am Ende einer langen Range, der sich über längere Zeit entwickelt, löst oft eine mehrjährige Trading Range und startet einen viel größeren Aufwärtstrend.
+- Springs in langfristigen, volatilen Trading Ranges wie Dow und Sojabohnen liefern oft große Kaufgelegenheiten.
+- Upthrusts und Springs entstehen um die Unterstützungs- und Widerstandslinien, mit denen Trading Ranges gefasst werden.
+- Hält der Markt nach mehreren drohenden Aktionen weiter am Widerstand und dreht nicht, ist Absorption zu prüfen.
+- Absorption tritt am häufigsten an der Spitze einer Trading Range auf und kann auch an ihrem Boden auftreten, wenn Verkäufer den Kauf überwinden.
+- Rahmt man die Trading Range mit Unterstützungs- und Widerstandslinien, treten die relativ engen Absorptionsbereiche innerhalb weniger Preisbars hervor.
+- Ein kleiner Handelsbereich am unteren Rand einer größeren Range besteht oft aus zahlreichen Spring-Versuchen.
+- Können die Preise sich nicht vom unteren Rand lösen, folgt nach dem Bruch der Unterstützung gewöhnlich ein scharfer Abverkauf.
+- Die Schwünge einer Absorption können relativ weit sein und beide Seiten einer Widerstandslinie kreuzen, wenn die Range über ein früheres Hoch hin und her arbeitet.
+- Sieben Tage Seitwärtsbewegung, die auf einem vorherigen Hoch halten, lassen Upthrust und Absorption nebeneinander offen.
+- Unterstützungs- und Widerstandslinien geben den Rahmen für den Kampf zwischen Käufern und Verkäufern.
+- Eine kleine Drei-Punkt-Range mit steigenden Unterstützungen weist auf eine bullische Auflösung.
+- Eine Morgen-Range kann durch einen Upthrust in der Periode unmittelbar vor der nächsten Marke aufgelöst werden.
+- Eine einzige horizontale Linie genügt, wenn sie durch eine Crisscross-Zone läuft: das Hoch wird an mehreren Tagen gekreuzt, und später bildet sich die Unterstützung entlang derselben Linie.
+- Beide Begrenzungslinien können in der senkrechten Preisspanne der Ausbruchsbar liegen, in die der Preis zurückkehrt.
+- Vier Sessions, die in der Spanne eines Tiefs bleiben, während die Aktivität nachlässt, zeigen eine Pause vor dem nächsten Outside Day.
+- Der Handel verengt sich in eine Viertelpunkt-Range; die erste seitliche Zone lag um 85, die zweite entlang und über 83 1/4.
+- Der Bruch unter das Tief der ersten Zone zur Eröffnung beschleunigt den Abwärtstrend, während der Bruch unter die zweite Zone zunächst nur geringen Fortschritt bringt.
+- Achtzehn folgende Preisänderungen in enger Range und die Weigerung, tiefer zu laufen, stellen die Aktie auf das Sprungbrett für die größere Aufwärtswelle.
+- Die Verengung der Schwünge in einen Keil oder Apex warnt, dass die Pattstellung bald aufgelöst wird.
+- Eine kleine Abwärtstrendlinie vom Hoch über den letzten Uptick erzeugt diesen Keil zusammen mit der Unterstützung.
+- Nach dem Breakout pumpt der Handel in einer flachen Zone aus Gewinnmitnahmen, Liquidation und neuen Shorts, ohne dass die Aktie viel Boden abgibt.
+- Auf die Kupfer-Rally von über 2,5 Cent in 35 Minuten ab 8:40 Uhr folgen sieben seitliche Wellen mit nachlassendem Volumen.
+- Hecla bewegte sich zehn Wochen seitlich in einer Spanne von 81 Cent auf dem Sprungbrett; die Wochenenge lag zwischen August und Januar 2012.
+- Das Pfund verengte sich von August 2012 bis September 2011, auf dem Monatschart reicht die Enge bis 2009.
+- Die großen Operatoren drückten Hecla im April unter die Trading Range, um das herauslockbare Angebot zu prüfen; bis zum 25. September 2012 zeigt der Chart den starken Abhub aus der Range.
+- Eine Rally über das Hoch einer Dreimonats-Trading-Range mit Umkehr nach unten macht den möglichen Upthrust zur übergeordneten Überlegung.
+- Nahezu flache Wellen wie bei Tennant während der Tage knapp über dem Tief sind Kompression.
+- Das Hoch von U.S. Steel am ersten Handelstag im Januar 2011 auf niedrigem Wellenvolumen war der Beginn einer Topformation über mehrere Monate vor einem großen Abverkauf.
+- Hecla hob stark aus der Trading Range ab; hält der nächste Rücksetzer über 4,45, können die größeren Counts später erfüllt werden.
+- Silber tritt nach Punkt 3 fünfzig Minuten auf der Stelle, bis an Punkt 4 wieder Kauf erscheint und die Preise 25 Minuten ohne 3-Cent-Reversal halten.
+- Zwischen den Tiefs an den Punkten 3 und 7 handelte Silber 3 Stunden und 21 Minuten in 22 Wellen, gegenüber 201 Ein-Minuten-Bars.
+- Bevor ein neuer 1-Dollar-Brick entsteht, kann der Preis in einer Spanne von 2,50 Dollar laufen; Renko filtert wie Point and Figure einen großen Teil des Rauschens der Balkencharts.
+- 4-Punkt-Bricks aus S&P-Fortsetzungsdaten filtern so viel Intraday-Rauschen, dass sich Trades über 20 Punkte je Kontrakt leichter halten lassen.
+- Eine Congestion-Linie auf einem senkrecht gezeichneten Renko dient wie die Zählung beim Point and Figure der Projektion der folgenden Bewegung.
+- Der Count der Fünfjahresnote läuft über 19 Boxen der Topformation und projiziert 11713,25.
 
 ## Funktionsweise
 
@@ -151,6 +211,7 @@ aktualisiert: 2026-12-15
 - Ein langfristiger Kauf in der Mitte der langfristigen Spanne ist schlecht gelegen. Besser liegt er nahe den langfristigen Tiefs mit starkem erkennbarem Excess als Anlehnung.
 - Gute Location aus Excess, Balance-Bereichen und Brackets wird vorab identifiziert, und die Orders werden vorher gelegt.
 - Hochs und Tiefs der Trading Range sind visuelle Referenzen, und ein Balkenchart ist der beste Weg, sie zu erkennen.
+- Weis sucht den Einstieg nahe den Rändern von Stauzonen, wo Bullen oder Bären so erschöpft sind, dass wenig Druck einen Trend umkehren kann.
 
 ## Regeln und Kriterien
 
@@ -191,6 +252,8 @@ aktualisiert: 2026-12-15
 - Eine langgezogene Trading Range heißt manchmal Dow Theory Line. Im Einklang damit geht man an den Wendepunkten sowohl long als auch short.
 - Als weniger wahrscheinliches drittes Szenario bei bestätigtem Bullenmarkt kann eine Seitwärts-Trading-Range an die Stelle der beiden bullischen Verläufe treten.
 - Ein Ausbruch aus einer Trading Range in beide Richtungen ist gültig, wenn schweres Volumen und ein weiter Preisspread ihn begleiten; die weitere Bewegung folgt dann wahrscheinlich der Ausbruchsrichtung, Markup oder Markdown ist bestätigt.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
+- Ein Chart ohne Linien gleicht einer Weltkarte ohne Grenzlinien.
 
 ## Risiken und Grenzen
 
@@ -223,6 +286,36 @@ aktualisiert: 2026-12-15
 - Ob die August-Spanne in neues Hochgebiet führt oder zur sekundären Distribution unter den Julitops wird, entscheidet das Verhalten von Volumen und Aktivität, nicht die seitliche Form allein.
 - Die seitliche Preisaktion von Punkt A nach Punkt F und darüber hinaus ist das zweite Wyckoff-Phänomen neben dem Paar aus Action und Test auf demselben Chart.
 - Von Dezember 2004 an erscheint ein Rhythmus von etwa 10 bis 13 Wochen von Tief zu Tief, mit Long- und Short-Gelegenheiten in diesen Schwingungen. Für diese kürzere Ebene braucht es Tagescharts. Die Übung selbst nutzt Wochencharts, die Prinzipien bleiben dieselben.
+- Im LVLT-Tageschart bis zum 26. Dezember 2003 liegt nach dem Hoch vom 25. September viel Seitwärtsbewegung; Weis legt den Widerstand über dieses Hoch und die Unterstützung an das erste Tief vom 2. Oktober.
+- Hoch und Tief vom 15. und 24. Oktober hätten ebenso getaugt, vielleicht besser, weil das Top am 15. Oktober lag; in Echtzeit hätte er die Range mit dem Oktober-Hoch-Tief rahmen können.
+- An zwei Punkten wollten die Verkäufer die Kontrolle übernehmen, und jedes Mal stoppten die Käufer den Rückgang, sodass die Käufer dominant blieben.
+- In der zweiten Dezemberhälfte heben sich die Unterstützungen, während die Käufer den Verkaufsdruck allmählich überwinden; ein Anstieg mit den meisten Schlüssen nahe den Tageshochs zeigt starke Hände und ist bullischer als weites Ausschlagen.
+- Die Linie über dem 25. September wurde am 14. Oktober beim höchsten Schluss durchstoßen, und am nächsten Tag lag der Preis wieder in der Range; der Aufwärtstrend vom Augusttief blieb bedroht, bis am 24. Oktober und am 17. November kein Breakdown kam.
+- Das Oktoberhoch spielte in dieser Range keine Rolle; Widerstand über dem Hoch vom 4. November blockte die zwei Dezember-Rallyes und markierte das Hoch einer Range, die am Tief vom 24. Oktober begann.
+- Die LVLT-Range umspannte etwa 20 Prozent des Oktober-Höchstpreises und gilt als mittlere Größe.
+- Auf Stundencharts schwingen viele kleine Ranges um weniger als 1 Prozent von Hoch zu Tief und dauern höchstens wenige Tage.
+- Im Agnico-Eagle-Stundenchart beherrscht die Range AA' den Chart und enthält die kleinere Range BC, die den Markt nicht stützt; die Rallye zurück in die große Range endet mit einem Aufwärts-Spike am 17. Januar 2012, dessen schwacher Schluss Verkauf zeigt.
+- Die Range oben im Live-Cattle-Chart besteht aus einem falschen Breakout über das Hoch und einem offenen Bruch durch den Boden.
+- Im Kakao 1977 entsprach die Jahresspanne dem Abstand von 1933 bis 1973, und der Preis lag beim 74-Fachen des Tiefs von 1933. Nur die halblogarithmische Skala zeigt die frühere Geschichte. Der Kanal über den Tiefs 1940 bis 1965 fasste fast die gesamte Preisarbeit. 1977 wurde er überschritten, im Folgejahr waren alle Gewinne von 1977 gelöscht.
+- Die Bonds bildeten einen dreijährigen Apex, der 1997 endete. Die oberste Linie über dem Hoch 1998, ausgelöst durch Long Term Capital Management, stoppte die Rally 2001. Neun Monate Pumpen von August 2002 bis April 2003 eröffneten eine fünfjährige Range.
+- Im Dezember 2008 liefen die Bonds auf 143 und handelten danach bis zum Ausbruch im September 2011 auf 147 in einer volatilen Spanne von 26 Punkten. Dieses Hoch berührte dieselben Reverse-Trendlinien wie das Top 2003.
+- Im QQQ war der fünfwöchige Kampf am Boden der Range die letzte Hoffnung der Käufer, bevor der Abwärtstrend ernsthaft begann.
+- Die enge Home-Depot-Spanne über 16 Tage lag dort, wo das Angebot zuletzt die Nachfrage überwunden hatte. Ob die Range weiter in den Apex läuft, ist nicht sicher. Der kleine Upthrust im bärischen Wochenkontext erhöht die Wahrscheinlichkeit des Breakdowns.
+- Nach dem Bruch von Tag 10 auf Tag 11, dem größten Zweitage-Rückgang in über drei Monaten, konsolidierte der S&P. An Tag 16 verschob sich das Gleichgewicht durch Leichtigkeit nach oben, Schluss am Hoch und den höchsten Preis im Chart. Tag 17 warnte mit enger Spanne. Tag 19 zeigte, dass der Ausbruch ein Upthrust war.
+- Die Tage 24 bis 26 hielten in der Spanne von Tag 23, der unter die untere Grenze geschlossen hatte. An Tag 27 entstand ein möglicher Spring der Range, die am Hoch von Tag 10 begann.
+- An Tag 31 verengte sich die Spanne am oberen Ende. Der feste Schluss ließ Absorption des überhängenden Angebots zu. Tag 32 ist ein mildes Außen-Abwärtsreversal. Tag 35 und Tag 36 scheiterten am Widerstand, und die Chancen sprachen für einen weiteren Abschwung bis zum Spring des Tiefs von Tag 27 am 5. August.
+- Der 3. und 4. März, ein 2Bar NR, markieren die tote Mitte der Dow-Range, von der aus der Markt rallyen muss, wenn die Bullen die Kontrolle zurückholen sollen.
+- Die QQQ-Range vom 10. bis 16. März umspannte 15,44 Punkte. Die spätere Range lag zwischen 78 und 94,25. Der QQQ-Spring lag in einer größeren Topformation, der Caterpillar-Spring in einer ungelösten Topformation.
+- Vor 1999 lagen alle Sojabohnen-Springs in der Grenze aus dem Tief von 1975 und dem Hoch von 1977. Der Dow hielt vom ersten Lauf auf 1000 im Jahr 1966 sechzehn Jahre in einer Range mit Springs, Upthrusts, terminalem Shakeout und Apex.
+- Union Pacific füllte nach dem März-Spring weitere fünf Monate zwischen 23 und 18,50, bevor der Trend nach oben drehte. Die Spanne April bis September 2000 war der sekundäre Test des größeren Springs. Im September 2000 war die Preisspanne die kleinste in fünf Jahren.
+- Die Eurodollar-Range DE entstand im Wesentlichen auf BC und größtenteils in der Spanne des Ausbruchs vom 11. und 12. Dezember und ist ein auseinandergezogener Test dieses Ausbruchs. Die Unterstützung G ist fast die Verlängerung der Widerstandslinie D.
+- Die flache Range HJ testet und hält in der senkrechten Spanne des 11. Februar und stellt Absorption um das Top von FG und auf AB dar. Vier IBM-Schlüsse vom 26. bis 29. August lagen in einer Spanne von 50 Cent.
+- Zwischen Januar und April 2004 bildete der Dezember-2004-Baumwollkontrakt eine Topformation.
+- Die Springs vom 10. Februar und 9. März werfen die Preise an das Top der Trading Range AB zurück. Der Spring vom 13. April testet nur deren untere Linie.
+- Tiefere Tiefs und Hochs drehen sich um die Achsenlinien A und C. Die Halteaktion am rechten Rand gehört zur Zone, in der die Verkäufer den Kauf absorbierten.
+- Am 5. August fällt der September-2011-S&P von einem Presession-Hoch. Das erste Tief bei 1202,75 dient später als Achsenlinie. Kurz vor 13:00 läuft der Markt auf 1210,25 und bildet eine Range auf beiden Seiten dieser Linie. Um 13:55 entsteht 1212,50 ohne Follow-through.
+- Bei Freeport bildete sich am 25. April eine Trading Range zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde. Diese enge Spanne enthielt den größten Teil der Preisaktion über die nächsten fünf Sitzungen.
+- Die Upthrusts im 60-Monats-Anstieg des S&P erzeugten entweder kurzlebige Rückgänge oder seitliche Bewegung.
 
 ## Unterschiedliche Quellenpositionen
 

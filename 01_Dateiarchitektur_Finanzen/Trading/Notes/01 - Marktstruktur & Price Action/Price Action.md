@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Price Action
@@ -91,6 +91,31 @@ aktualisiert: 2026-12-15
 - Läuft einer der fünf gegen die Welle, wird sein Preis von der vorherigen Welle in die neue Summe genommen, oder man wartet, bis er einen Preis in Richtung des vorherrschenden Trends setzt, und passt die Summe dann an.
 - Der Schluss, die Summe der letzten Preise auf der 15-Uhr-Linie, ist der Startpunkt des nächsten Tages. So entsteht eine fortlaufende Zickzacklinie von Sitzung zu Sitzung.
 - Auf der gedruckten Fassung bedeutet jede waagerechte Linie eine Bewegung von 5 Punkten in der Summe der fünf. Gezeichnet wird auf Papier mit zehn Kästchen je Zoll; gedruckt wird nur jede fünfte Linie.
+- Weis liest die Geschichte der Linien: das Preis-Volumen-Verhalten, gerahmt und verbunden durch Linien auf dem Chart.
+- Die Linien rücken die Preisbewegung in den Blick und führen zu dem Verhalten, das ein Handeln im Markt auslöst.
+- Das Buch soll zeigen, wie Balkencharts und Wave-Charts logisch zu lesen sind, um Trades zu finden, die bevorstehen.
+- Übung und Wiederholung sollen diese Lesart zur zweiten Natur machen und Wendepunkte verschiedenen Grades auffindbar machen.
+- Wyckoff war zuerst Tape Reader und übertrug das bei robusteren und volatileren Märkten auf Balkencharts, mit Schwerpunkt auf Preisspanne, Lage des Schlusses und Volumen.
+- Das Chartlesen ist nach Weis grau und verlangt einen offenen Blick statt eines fest vorgefassten Ideals.
+- Linien lassen das Preis-Volumen-Verhalten hervortreten. Sie zeigen den Winkel von Anstieg oder Rückgang, Overbought und Oversold im Trend, die Trading Ranges, das Aufwickeln zum Apex und die auf Korrekturen zu erwartende Unterstützung oder den Widerstand.
+- Dieselben Linien, die Balkenspanne und die Lage der Schlüsse werden auf Wochen-, Monats- und Jahrescharts wie auf Tagescharts gelesen. Der Unterschied ist die Zeit: Stunden- und Tagescharts lassen sich schneller lesen, die größten Erträge kommen aus langfristigen Gelegenheiten, von denen man auf den Tageschart geht.
+- Weis eröffnet selten einen Trade allein nach Trendlinien. Andere Faktoren kommen dazu. Wollte man nur nach einem technischen Phänomen handeln, wären die Linien ein ausgezeichneter Leitfaden.
+- Wo mehrere Linien zusammenlaufen, entsteht oft ein wichtiger Wendepunkt.
+- Gelesen werden Preisspanne, Lage des Schlusses und Volumen gemeinsam, Bar für Bar.
+- Ein Balkenchart wird fortlaufend gelesen, indem die unmittelbare Preisbewegung mit den jüngsten Balken verglichen und daraus abgeleitet wird, was in der nächsten Periode zu erwarten ist. Scharfe Lücken durch unerwartete Nachrichten bleiben möglich. Sie sind die Extreme der Wahrscheinlichkeitskurve.
+- Die Übung ohne Trendlinien, Kanäle, Unterstützung, Widerstand und Volumen ist abstrakt. Jeder Balken ist ein Tag, und die Preise liegen im Abwärtstrend. Gelesen werden Spanne und Lage des Schlusses. Die Zwei-Tage-Folgen sind keine Schablonen.
+- Im größeren Zusammenhang ändern einzelne Balken ihre Bedeutung. Enge Spannen sagen etwas über die Leichtigkeit der Bewegung, besonders zusammen mit der Lage des Schlusses, und sie bestimmen in den Modellen von Akkumulation und Distribution den letzten Wendepunkt in der Trading Range vor Markup oder Markdown.
+- Crabel versteht den Marktkontext als Trend, Price Action, Musterstudien und Unterstützung oder Widerstand. Der Trend ist primär und übersteuert alles andere. Wyckoff liest den Kampf ohne starre Regeln. Crabel sucht Daytrading-Regeln und erhöht oft die Unmittelbarkeit dieses Lesens.
+- Sehen die Volumenbalken gleich aus, tragen Spanne und Schluss die Lesart.
+- Ob ein potenzieller Upthrust entsteht, zeigt oft das Preis-Volumen-Verhalten der vorhergehenden und besonders der folgenden Bars, nicht allein der Anstieg über das Hoch.
+- Ein Upthrust kann auf mehrere Arten entstehen und später erneut getestet werden. Die erste Voraussetzung ist ein vorheriges Hoch, über das eine Widerstandslinie gezogen wird.
+- Die Outside-Abwärtsumkehr ist ein bärischer Verhaltenswechsel. Fünf der acht potenziellen S&P-Upthrusts waren solche Umkehren.
+- Auf Intraday-Charts besteht der Upthrust oft aus einem einzigen Fünf-Minuten-Bar, der die Widerstandslinie durchstößt und nach unten dreht.
+- Ein enger Ausbruch, ein Schluss unter den Tiefs der vorigen Sitzungen und ein großer Down-Bar erzählen die Geschichte auch dann, wenn das Volumen nicht scharf steigt.
+- Chartlesen ist eine Kunst und keine Wissenschaft aus schwarz-weißen Signalen.
+- Eine Outside-Upward-Reversal, die die Tiefs der beiden vorigen Bars penetriert und auf dem bisherigen Höchststand schließt, ist der Tag für den Long, mit Schutzstop unter ihrem Tief.
+- Schlechte Schlüsse bei niedrigem Volumen sind nicht ermutigend, doch das Ausbleiben der Abwärtsfortsetzung nach einem bedrohlichen Umkehrtag zeigt, dass die Verkäufer ihren Vorteil noch nicht genutzt haben.
+- Bedrohliche Preisbars, die keine größere Schwäche erzeugen, gehören zum Verhalten von Aufwärtstrends und sind allein noch keine Umkehr.
 
 ## Funktionsweise
 
@@ -102,6 +127,7 @@ aktualisiert: 2026-12-15
 
 ## Voraussetzungen
 
+- Das Ziel der Selbstausbildung in Studies in Tape Reading war ein intuitives Urteil aus 27 Stunden pro Woche am Ticker über viele Monate und Jahre.
 
 ## Anwendung im Trading
 
@@ -116,6 +142,32 @@ aktualisiert: 2026-12-15
 - Dieselbe Kerzenart bedeutet je nach Ort im breiteren Trend oder in der Konsolidierung etwas völlig anderes.
 - Volumen validiert den Preis. Zuerst wird die Kerze gelesen, dann sucht man an der Volumenbar Bestätigung oder Anomalie.
 - Mehrere gleiche Kerzen im selben Preisbereich steigern die bärische oder bullische Stimmung exponentiell, allein auf der Preisaktion.
+- Der Aufwand des Kaufs oder Verkaufs wird mit dem Ertrag verglichen, also das Volumen mit dem Fortschritt nach oben oder unten.
+- Zu beobachten sind Leichtigkeit der Bewegung oder ihr Fehlen, also weite gegen enge Preisbalken.
+- Zu deuten ist die Lage des Schlusses innerhalb der Spanne eines Preisbalkens.
+- Zu beobachten ist die Verkürzung des Aufwärts- oder Abwärtsschubs.
+- Nach dem Durchstoßen von Unterstützung oder Widerstand ist auf Follow-through oder sein Ausbleiben zu achten, einschließlich Springs und Upthrusts.
+- Zu beobachten sind Tests von Hochvolumenbereichen oder vertikalen Bereichen, in denen der Preis nach oben oder unten beschleunigte.
+- Das Zusammenspiel des Preises mit Trendlinien, Kanälen und Unterstützungs- oder Widerstandslinien hebt oft die Preis-Volumen-Geschichte hervor.
+- Leichtigkeit nach unten, ein sich verkürzender Stoß und zwei Schlüsse in der Spannenmitte zeigen Unwillen, tiefer zu laufen, und lassen einen Rallyversuch erwarten. Übersteigt die Rally das Hoch des zweiten Tages und dreht dann unter dessen Tief, ist weitere Schwäche zu erwarten.
+- Ein Schluss am Tief einer weiten Abwärtsspanne ist ein vollständiger Sieg der Verkäufer. Eine engere Folgespanne mit Schluss am Tief und unter dem Tief des Vortags lässt die Verkäufer in Kontrolle. Ein Schluss am Hoch derselben engen Spanne hätte die Bullen begünstigt. Wenig Abwärtsfolge und eine Rally über das Hoch des zweiten Tages machen größere Gewinne wahrscheinlich.
+- Handel ausschließlich unter dem Vortagestief, ohne Fähigkeit zu rallyen und mit Schluss am Tief, bleibt bärisch, auch ohne Leichtigkeit nach unten. Eine Umkehr über den Schluss des ersten Tages, besonders nach einem Fall unter das Tief des zweiten, wäre eine Wendung unbekannten Ausmaßes. Diese Folge ist bärischer als die beiden vorherigen.
+- Die klassische Key Reversal fällt unter das Vortagestief und schließt über dem Vortageshoch. Unter dem alten Tief fehlte weiteres Verkaufsinteresse, das Vakuum füllten die Käufer, viel davon möglicherweise Short-Eindeckung. Zumindest vorläufige Unterstützung ist gebildet, und Folge nach oben wird erwartet. Schluss unter dem Tief dieses Tages wäre sehr bärisch. Dieses Tief kann der Stop eines neuen Longs sein.
+- Eine Rally über das Vortageshoch, die nicht hält und etwa 99 Prozent der Gewinne bis zum Schluss auslöscht, bei nahezu gleichen Schlüssen beider Tage, ist keine starke Unterstützung, sondern vorläufige Unterstützung im Abwärtstrend.
+- Ein enger Balken, der sich kaum vom Schluss des Vortags löst, heißt bei Wyckoff Hinge. Er markiert den toten Punkt, zeigt nicht die Richtung und verlangt am nächsten Tag höchste Aufmerksamkeit, weil von ihm eine größere Schwingung ausgehen kann.
+- Die wahre Spanne umfasst die Lücke. Eine große Abwärtslücke mit enger tatsächlicher Spanne und Schluss nahe dem Tief unter dem Vortagestief löscht die Gewinne des Vortags. Wenig Bewegung nach der Lücke zeigt, dass die Käufer keinen Aufwärtsversuch machen und die Verkäufer nicht gewinnenmitnehmen. Weitere Schwäche ist zu erwarten.
+- Eine Aufwärtslücke, die die Schwäche des Vortags löscht und über dessen Hoch läuft, ist entschieden bullisch und in der Stärke neben der Key Reversal, abgesehen von der Lage des Schlusses. Ein Schluss am Tief der tatsächlichen Spanne ist gegenüber der wahren Spanne nicht schwach.
+- Zwei enge Spannen mit Schlüssen nahe den Tiefs, der zweite Tag durchweg unter dem Tief des ersten, sind ein stetig erodierender Markt ohne Leichtigkeit und ohne klimaktische Aktion. Weitere Schwäche ist zu erwarten.
+- Ein robuster Rallytag, dessen Schluss deutlich unter dem Hoch, unter dem Hoch des Vortags und nur einen Bruchteil höher liegt und die Mitte der Zwei-Tage-Spanne markiert, zeigt angetroffenes Angebot. Die Verkäufer scheinen noch zu kontrollieren. Je nach Eröffnung des Folgetags kann dieselbe Information bullisch oder bärisch werden. Das ist die mehrdeutigste der zehn Lagen.
+- Die Lesart der Bars stützt sich auf die Lage der Eröffnung zu Hoch, Tief und Schluss.
+- Fallen Eröffnung und Tiefs zusammen, während die Aktie kräftig steigt, und öffnet sie danach über dem Vortag, um nahe dem Tief zu schließen, ist das die erste bärische Verhaltensänderung.
+- Ein Outside Day, der über den Hochs der drei vorigen Tage öffnet, unter das Tief des Vortags bricht und tiefer schließt, sagt weitere Schwäche an.
+- Wiederholte tiefere Gaps, die nahe dem Tageshoch schließen, zeigen anhaltenden Auftrieb und starke Nachfrage.
+- Die erste Outside-Abwärtsumkehr öffnet höher, bricht das vorige Tief und schließt tiefer.
+- Starke Eröffnungen und schwache Schlüsse auf dem Test einer Achsenlinie zeigen, dass große Operatoren die Stärke zum Abladen nutzen.
+- Die Lage des Schlusses zeigt, ob auf der Stopp-Bar Kauf aufgetreten ist.
+- Drei Schlüsse auf demselben Preis unterstreichen den Auftrieb und die darunterliegende Nachfrage.
+- Manche Chartlagen sind noch nicht am Auflösungspunkt; aus Gewissheit lernt man nicht.
 
 ## Risiken und Grenzen
 
@@ -129,6 +181,15 @@ aktualisiert: 2026-12-15
 - Früher waren Gaps die Regel und oft gute Ausbruchssignale, besonders mit Volumen; heute sind sie selten und meist auf Aktien beschränkt, die zum elektronischen Handel aufschließen.
 - Beim IBM wirkte das Muster vom Tief am 22. Oktober korrektiv, weil die Abschnitte überlappten.
 - Im ES wurde der letzte 60-Minuten-Bar der Pit-Stunden am 27. November verwendet. Die Sitzung außerhalb der Pit-Stunden zählte nicht.
+- Am Aprilhoch im Sojaöl trafen die Supply-Linie eines kleinen Kanals und Widerstandslinie C zusammen. Am Maitief liefen Trendlinie T, Linie B und eine kleine Abwärtstrendlinie zusammen. Am letzten Hoch liefen Linie F, Supply-Linie X' und Unterstützungslinie Y zusammen.
+- Eine enge Spanne am Tief, während die Verkäufer scheinbar führen, ging der Umkehr an Punkt 2 voraus: Schluss über dem Hoch des Vortags.
+- Enge Spanne und schwacher Schluss am Junihoch zeigten eine ermüdete Rally. Drei enge Tage am oberen Ende der neuen Range gingen zwei beschleunigten Sitzungen voraus. Punkt 3 ist die Absorption in dieser engen Spanne vor dem Ausbruch.
+- An Punkt 4 zeigte der Schluss über dem Kanal Verkauf. An Punkt 5, dem Test der senkrechten Zone, zeigte der Schluss Kauf. An Punkt 8 zeigten das bruchteilige neue Hoch und der schwache Schluss erschöpfte Nachfrage.
+- Das Verhalten von Punkt 4 bis 8, mit Ausnahme von Punkt 5, macht eine Korrektur im Sojaöl wahrscheinlicher. Eine gestrichelte Reverse-Trendlinie über die Hochs von Punkt 4 und 6 hätte den fehlenden Fortschritt gezeigt.
+- Das Stallen von Home Depot dort, wo das Angebot zuletzt die Nachfrage überwunden hatte, wog schwerer als einzelne bullisch wirkende Windungen in der engen Spanne und hielt den Blick auf den Short.
+- Die Verkürzung des Abwärtsstoßes wird sichtbar, wenn der zurückgelegte Boden unter 1b, 4b, 8a und 10a verglichen wird. Schluss in der Mitte und über dem Schluss von 9b lässt weitere Gewinne erwarten. Eine Rally durch die Abwärtstrendlinie mit Schluss nahe dem Tagestief löst die Lage nicht. Wenig Abwärtsdruck stellt den Preis auf das Sprungbrett für eine größere Rally.
+- Nach dem temporären Tief von Silver Wheaton am 12. April schlug der Preis auf und ab und schloss wiederholt nahe dem unteren Ende der Bars.
+- Bei U.S. Steel hielten der feste Schluss und die Outside-Aufwärtsumkehr die bullische Geschichte offen, bis die Outside-Abwärtsumkehr am 18. Februar sie brach.
 
 ## Unterschiedliche Quellenpositionen
 

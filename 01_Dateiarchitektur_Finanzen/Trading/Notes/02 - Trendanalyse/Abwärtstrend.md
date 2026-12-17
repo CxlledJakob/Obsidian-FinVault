@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Abwärtstrend
@@ -175,6 +175,35 @@ aktualisiert: 2026-12-15
 - Auf dem Balkenchart mit komplexen Schwingungen definiert die Bewegung von C über F nach G den Abwärtstrend, und die Bewegung zwischen D und E ist ein kurzer Aufschwung innerhalb dieses größeren Abwärtstrends.
 - Die Supply Line, die definierende Linie, verbindet die fallenden Preisgipfel; die parallele Trendlinie markiert überverkaufte Zustände, und Throw-overs erscheinen auch bei der Verletzung des Abwärtstrends.
 - Ein einmal in Kraft befindlicher Trend bleibt in Kraft, bis definite Zeichen sein Ende zeigen; häufiger als die sofortige Umkehr entsteht an einem solchen Punkt zuerst eine seitliche Trading Range.
+- Aufwärtstrends enden nach Wyckoff, wenn die Verkaufswellen in Zeit und Strecke zunehmen oder die Kaufwellen sich verkürzen. Er meinte die Aufwärtsschwünge auf Intraday-Wellencharts. Sich weitende Spannen auf Abwärtagen lassen sich aus Sicht des Tape Readers ebenso lesen.
+- Kleben die Preise hartnäckig am Tief einer Trading Range, sprechen die Chancen mindestens für ein Washout und oft für einen scharfen Abwärtsmove.
+- Zwei enge Abwärtstage mit Schlüssen nahe den Tiefs und Handel durchweg unter dem Vortagestief zeichnen einen stetig erodierenden Markt, in dem die Käufer zurückweichen. Das Volumen ist dann wahrscheinlich niedrig bis mäßig, ohne klimaktisches Schlagen.
+- Die abstrakten Zwei-Tage-Folgen sind keine Schablonen für künftige Preisbewegung.
+- Eine offen bärische Verhaltensänderung aus weiter True Range, hohem Volumen und schwachem Schluss erhöht die Wahrscheinlichkeit eines viel größeren Abwärtsmoves.
+- Fehlt danach die Aufwärtsfolge und schließt der Markt unter dem Tief des Vortags, ist mit nahezu Sicherheit der Weg nach unten offen.
+- Scheitert ein potenzieller Spring in einem Abwärtstrend, gewinnen Short-Verkäufer nützliche Handelsinformation.
+- Abwärtstrends sind mit gescheiterten Springs übersät. Sie locken wiederholt in kurzlebige Aufwärtsumkehren und lassen sich, richtig gelesen, für Short-Positionen nutzen.
+- Ein Spring, bei dem die Aktie fast bis zum Hoch des Vortags gapt und das Volumen hochschießt, funktioniert in einem Abwärtstrend selten.
+- Ein Inside Day mit enger Spanne knapp unter dem Tief der Range lässt in einem Abwärtstrend kaum Zweifel am weiteren Fall.
+- Der gescheiterte Spring vom 31. März bis 1. April schuf das unmittelbare technische Setup für tiefere Preise. Das Shortening of the Upward Thrust im März und der Upthrust des Hochs vom Juni 2003 malten das größere bärische Bild, die offen bärischen Fundamentaldaten lieferten den Grund.
+- In einem Abwärtstrend haben Upthrusts über das Hoch einer vorherigen Korrektur eine größere Wahrscheinlichkeit und gedeihen dort. Vermeintliche Upthrusts in einem Aufwärtstrend gehen selten auf.
+- Contrarian gegen einen etablierten Trend, aufwärts oder abwärts, kann desaströse Folgen haben.
+- Upthrusts auf Wochen- und Monatscharts führen gewöhnlich zu größeren Abwärtstrends als solche auf Tagescharts. Auf Tagescharts erzeugen Upthrusts an Rallyhochs oft nur eine Korrektur.
+- Ein Upthrust bedeutet Endaktion, aber nicht zwingend terminale Aktion. Ein dauerhaftes Hoch ist damit nicht gesagt.
+- In einer Topformation können mehrere Upthrusts auftreten, bevor die Markdown-Phase beginnt.
+- Die Kaufwelle dauerte nur 5 Minuten gegen frühere Rallys von 28 und 14 Minuten, brachte 3/32 auf ein tieferes Hoch bei nachlassendem Volumen, und die Kaufkraft war müde; die folgende Verkaufswelle war in Dauer und Volumen größer als jede Abwärtswelle der Sitzung.
+- In der 15-Minuten-Kaufwelle von 10124 auf 10129 stiegen die Preise oder hielten das Hoch nur in drei Perioden; das ist schwache Nachfrage, und der Markt ist für einen größeren Abschwung verwundbar.
+- Ein Tape Reader ging am Downtick auf 10126 um 10:04 short und schützte über 10200; danach fiel der Markt durch 10124, wo zwei der letzten drei Verkaufswellen gehalten hatten.
+- Die Verkaufswelle endete bei 10105 mit 24/32 Spanne, Volumen 300 und 51 Minuten Dauer; 300 auf einem 3/32-Wellenchart ist ein großes Herausströmen von Angebot, dieselbe Tickzahl auf einem 8/32- oder 16/32-Chart stünde nicht heraus.
+- Die Kaufwelle nach 10105 gewann 7/32 in 36 Minuten auf 71 Ticks, holte 50 Prozent des Falls von 10200 auf 10105 nicht zurück und überschritt den Widerstand 10116 bis 10115 nicht.
+- Seit 10105 hielten alle Reaktionen auf höheren Niveaus, bis die erste Verkaufswelle ein tieferes Tief machte und 40 Minuten dauerte; ihre 5/32 Verlust haben keinen Zusammenhang mit den 24/32 der dominanten Welle von 10129 auf 10105 in 51 Minuten.
+- Diese kleinere Abwärtswelle zeigt, dass die Verkäufer nach der kraftlosen Rally von 10105 wieder die Oberhand gewinnen.
+- Nach der seitlichen Zone zwischen 10115 und 10116 wurde der Abwärtstrend steiler, das Volumen stieg, und die Preise fielen 10/32 auf 10105.
+- Im Abwärtstrend wirken frühere Unterstützungen oft als Widerstand; 10105 bis 10108 blieb Overhead-Widerstand, den die Kaufwelle um 14:49 nicht brach, sodass die Schubverkürzung zwischen 10105 und 10102 nur vorübergehend ist.
+- Wellen respektieren den Tagesschluss nicht; Wyckoffs Wellenchart der Marktführer endete mit dem Schluss, das Fortsetzen über den Tag zeigt ihre Kraft im kumulierten Volumen besser.
+- Der kurzfristige Trend dreht nach oben, wenn die Verkaufswellen in Länge und in Volumen beziehungsweise Dauer nachlassen und die Kaufwellen zunehmen.
+- Am 19. Juni 2001 umfasste Welle eins 13/32, Welle drei 8/32 und unterschritt den Boden von Welle eins, Welle fünf brachte nur 5/32 und kein neues Tief.
+- Liegt die durchschnittliche Tagesspanne der Bonds bei etwa 29/32, kann ein Daytrader nach einem Abverkauf dieser Größenordnung Gewinne mitnehmen, weil der Grad des Stopppunkts aus der kleinen Historie allein nicht feststeht.
 
 ## Funktionsweise
 
@@ -184,6 +213,9 @@ aktualisiert: 2026-12-15
 - Die dynamische Abwärtstrendlinie beginnt mit einem Pivot-Tief und danach einem Pivot-Hoch, nicht mit dem Warten auf drei fertige Swings.
 - Ein Bruch einer zweiten Stauzone nach unten ist die Trendumkehr, und eine bestehende Long-Position wird geschlossen.
 - In einem Bärenmarkt wird auf der Bärenseite gearbeitet, so die von Charles Dow gesetzte Regel am Beginn des Volume-at-Price-Kapitels.
+- Von Mai bis Februar lagen die aufeinanderfolgenden Tiefs von Union Pacific 4,66, 3,97 und 1,56 Punkte auseinander, der letzte Rückgang verlor nur 81 Cent. Wyckoff nannte das Shortening of the Thrust.
+- Der März 2000 ist dieses Shortening of the Downward Thrust im gesamten Rückgang vom Tief im Mai 1999.
+- Nimmt das Volumen ab, während der Abwärtsstoß kürzer wird, ermüden die Verkäufer.
 
 ## Voraussetzungen
 
@@ -348,6 +380,32 @@ aktualisiert: 2026-12-15
 - Nach dem Hoch der Welle C bei 1527,00 am 11. Dezember fiel der S&P unter das November-Tief.
 - Beim GBP wurde der halbe Short am kleineren Retracement geschlossen für den Fall, dass der Rückgang nur eine kleine Korrektur und nicht der Beginn eines Bärentrends war.
 - Beim Yen waren Momentum, Preis, Zeit und Muster für ein Korrekturhoch und einen anschließenden Rückgang auf ein neues Tief beisammen; der Markt machte dieses neue Tief nicht.
+- Für den Dow begann am 8. März 2004 ein Rückgang von 600 Punkten. Bis zum 5. März hatte der Dow Transportation den größten Abverkauf seit über einem Jahr, der Nasdaq Composite einen ähnlichen Bruch. Cash-S&P und Russell 2000 rallyten am 5. März auf ihre Jahreshöchststände, und ihre Upthrusts am 8. März verstärkten die bärische Botschaft.
+- Der Bruch vom Hoch von Tag 10 zum Tief von Tag 11 im S&P war der größte Zweitage-Rückgang in über drei Monaten.
+- Die Abwärtstage 2, 9 und 28 im Dow, mit weiten Spannen, standen als bärische Verhaltensänderungen. Am 28. Januar war es der größte Intraday-Abverkauf seit April 2003 und löschte alle Gewinne zwischen dem 21. und 26. Januar.
+- Tag 36 im Oktoberzucker 2012 ist diese bärische Änderung. Drei Sitzungen hält der Kontrakt noch über der Linie durch das Tief von Tag 26. An Tag 39 entsteht ein Außen-Abwärtsreversal, dessen Schluss die bärische Botschaft dieser Sitzung mildert. Tag 41 hat keine Aufwärtsfolge und schließt unter dem Vortagestief.
+- Vom Schluss von Tag 42 fiel der Oktoberzucker über die nächsten neun Sitzungen 183 Punkte. Jeder Tag hatte ein tieferes Hoch, ein tieferes Tief und einen tieferen Schluss, und jeder Schluss lag unter dem Tief des Vortags.
+- Bei U.S. Steel ist der 30. Dezember die bärischste Änderung seit dem 21. November: der größte Intraday-Bruch und der größte Verlust, und das an einem Inside Day. Ein Verkauf unter 28,11, das Tief der zwei Hochvolumentage, könnte den Aufwärtstrend bedrohen.
+- Der Schluss 55 Cent tiefer am Tag nach der Lücke vom 15. Dezember ist der größte Verlust, seit der Anstieg begann, und das erste Mal, dass die Aktie unter dem Tief eines Vortags schloss. Am 17. Dezember drehte sie über die Hochs der zwei Vortage.
+- Union Pacific blieb zehn Monate in einem klaren Abwärtskanal, fand wiederholt Unterstützung an der Demand-Linie, und jedes wichtige Stützniveau diente auf späteren Rallys als Widerstand.
+- Am 13. März fiel die Aktie auf 17,13, leicht unter die Demand-Linie des Abwärtskanals, und erzeugte damit eine leichte Oversold-Lage.
+- Der QQQ-Abverkauf am 4. April, 12,69 Punkte oder 82 Prozent der Spanne unter 101,00 und 14 Prozent unter dem Vortagsschluss, kündigt wesentlich größere Schwäche an, auch wenn der Schluss über dem Tief vom 16. März lag.
+- Die zähe Wende vom Tief 1982 zeigt die Fähigkeit des Aktienmarkts, einen Trend zu verlängern. Dieselbe Art Verhalten erschien 2011 bis 2012.
+- Bei Deere fehlten vor dem Liftoff klimaktisches Volumen, ein Shortening of the Thrust, eine Umkehraktion und eine Oversold-Lage in den Abwärtskanälen vom Hoch im Dezember 2002.
+- Am 2. April folgte ein spektakulärer Abverkauf auf einen bärischen Arbeitsmarktbericht. Weil die Preise vom Tief entfernt schlossen, wäre ein kurzer Rebound zu erwarten gewesen. Die Tagesspannen verengten sich auf der folgenden Rally, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
+- Der Baumwollmarkt verdoppelte sich zwischen Oktober 2001 und Oktober 2003. Der Dezember-2004-Kontrakt gipfelte bei 71 Cent, fiel schnell auf 62,50 im November 2003 und erholte sich auf 69,96 im Januar 2004.
+- Die Topformation von Januar bis April 2004 ist von gescheiterten Springs geprägt, die die wachsende Stärke der Verkäufer unterstrichen.
+- Vom letzten Hoch beschleunigt der Abwärtstrend am 28. und 29. April. Der Schluss am 29. April lässt eine Erholung zu, sie kann die Abwärtstrendlinie aber nicht durchstoßen, und weitere Schwäche folgt.
+- Der Abverkauf am 29. April ist zu tief, um als Spring zu gelten.
+- Auf dem Chart liegt eine Serie tieferer Tiefs und Hochs um die Achsenlinien A und C.
+- Vom Upthrust-Hoch im Oktober 2007 fielen die S&P-Futures 921 Punkte bis zum Tief im März 2009, ein Rückgang von 58 Prozent.
+- Der Kupfer-Upthrust 2008 über dem Hoch von 2006 sah nach dem Ende eines langfristigen Aufwärtstrends aus. Die Preise fielen in sieben Monaten um 66 Prozent.
+- In der Woche zum 11. März 2011 fiel Silver Wheaton 7,74 Punkte von Hoch zu Tief, die größte Abwärtswoche der Aktiengeschichte. Der Schluss am 8. April lag über diesem Hoch, am 15. April war die Aktie nach unten gedreht.
+- Die True Range von Silver Wheaton am 11. April ist der größte Down-Bar seit dem 10. November 2010. Der offene Abverkauf von U.S. Steel am 22. Februar verdreifacht die Chancen auf tiefere Preise, und das Hoch dieses Tages bleibt viele Jahre unübertroffen.
+- Der vierwöchige Abverkauf vom S&P-Hoch im Juli 2007 brachte 192 Punkte und damals das höchste Volumen in der Geschichte des Futures-Kontrakts.
+- Im 60-Monats-Anstieg des S&P vom Tief im Oktober 2002 erzeugten die Upthrusts nur kurzlebige Rückgänge oder Seitwärtsbewegung. Der durchschnittliche Abverkauf der ersten sechs betrug 88 Punkte, und außer der Korrektur vom Hoch der Nummer 2 dauerte keiner mehr als drei Tage. Die längerfristigen Folgen waren null.
+- Der siebte Upthrust im Juli 2007 löste 155 Punkte Rückgang und massiven Verkauf aus. Im Oktober machte der S&P ein letztes neues Hoch, nur 21 Punkte höher, zugleich ein 24-Punkte-Upthrust des Hochs von 2000, und dieser führte zum Rückgang bis 2009.
+- Zum Zeitpunkt des Schreibens war der Markt wieder bis auf 120 Punkte an das Hoch von 2007 heran. Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten des Gipfels von 1995.
 
 ## Unterschiedliche Quellenpositionen
 

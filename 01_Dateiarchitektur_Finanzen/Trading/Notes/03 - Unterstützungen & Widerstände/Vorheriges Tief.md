@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Vorheriges Tief
@@ -26,6 +26,9 @@ aktualisiert: 2026-12-13
 - Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus.
 - Die nächste Unterstützung im Kupferbeispiel lag bei D, weil dieses Niveau zwei frühere kleinere Tiefs enthält.
 - Unterstützung entsteht auf dem Weg nach unten und ist eine Konzentration von Nachfrage, die den Rückgang vorübergehend aufhält.
+- Eine leichte Penetration eines früheren Tiefs ohne starken Nachfrageschub, danach ein enger Anstieg bei kleinem Volumen und ein tieferes Gap am nächsten Open, rechtfertigt den Short.
+- Schweres Volumen und eine weite Spanne machen es nahezu sicher, dass ein früheres Tief durchschlagen wird.
+- Bleiben die folgenden Sitzungen in der Spanne dieser weiten Abwärtsbar, ohne weiteren Abwärtsfortschritt, ist der Bruch des früheren Tiefs noch nicht vollzogen.
 
 ## Funktionsweise
 
@@ -74,6 +77,7 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Silber Juli 2012 hielt über der Unterstützung am Tief vom März 2012; am 4. April schloss der Preis 2,22 Dollar tiefer bei passend gestiegenem Volumen, elf Sitzungen blieben in dieser Spanne, und der Bruch ab dem 23. April brachte in den nächsten Tagen 1,88 Dollar Abverkauf.
 
 ## Unterschiedliche Quellenpositionen
 

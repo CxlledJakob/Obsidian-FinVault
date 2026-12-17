@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Markup-Phase
@@ -83,6 +83,10 @@ aktualisiert: 2026-12-15
 - Im Markup nimmt er das darüber liegende Angebot auf, erzeugt mit schnellen Anstiegen über alle bisherigen Hochs Aufregung und zieht eine öffentliche Gefolgschaft an.
 - Entlang des Anstiegswegs bietet er mit Bedacht Unterstützung, um den Optimismus zu halten.
 - Ein Sign of Strength mit weiter Preisspanne und schwerem Volumen Ende September und Anfang Oktober bestätigte die Kaufaktion; auf dem Pullback-Test oder an jedem Tag danach war ein zweiter Kauf möglich.
+- Leichte Aufwärtsbewegung bei steigendem Volumen ist ein Sign of Strength und beginnt das Markup aus der Basis.
+- 4.500 Aktien auf dem Breakout bis 84 begleiten diesen Beginn; auf dem gefilterten Chart starten 5.800 Aktien auf dem Breakout bis 84 das Markup.
+- Fällt das Aufwärtsvolumen der nächsten Welle auf den niedrigsten Stand seit Beginn des Markups, hier 1.900 Aktien bis 85 3/4, warnt das vor einem bevorstehenden Abschwung.
+- Ein großer Kaufaufwand ohne Ertrag auf der folgenden Welle, hier 2.900 Aktien bis 85 5/8, zeigt ebenfalls, dass ein Abverkauf bevorsteht.
 
 ## Funktionsweise
 

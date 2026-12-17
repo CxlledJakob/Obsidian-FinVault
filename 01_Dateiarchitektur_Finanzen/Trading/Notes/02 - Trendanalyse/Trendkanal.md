@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trendkanal
@@ -44,6 +44,9 @@ aktualisiert: 2026-12-15
 - In einem steigenden Markt heißt die obere Linie Return-Linie.
 - Das Measuring Objective ist der maximale Abstand zwischen dem Preis und der Trendlinie.
 - Im Beispiel war der Bullenmarkt-Gipfel im März 2000 der richtige Punkt, um diesen Abstand zu messen; das eingezeichnete Ziel war falsch.
+- Ein steilerer Aufwärtskanal wird neu über zwei spätere Reaktionstiefs gelegt, wenn der Anstieg den älteren Kanal nach oben verlässt und overbought wird.
+- Die Reverse-Trendlinie durch zwei Hochs trifft das Hoch oft am genauesten. Parallelen durch zwischene oder spätere Tiefs bilden den Kanal und spätere Stützlinien.
+- Vor dem Lesen werden horizontale und diagonale Linien gezogen, die das Preisgeschehen rahmen.
 
 ## Funktionsweise
 
@@ -60,6 +63,18 @@ aktualisiert: 2026-12-15
 - Im Abwärtstrend verbindet die Supply Line die fallenden Gipfel, und die Parallele identifiziert die überverkauften Zustände.
 - Dieselbe Kanalmethode gilt für lange und für kurze Zeitrahmen; die aufwärts geneigte Zickzacklinie definiert den Bullenmarktkanal.
 - Throw-overs an der Overbought Line sind extreme, unwiderlegbar überkaufte Zustände aus übermütigem Kauf und führen zur Korrektur zurück auf die Unterstützung.
+- Im Aufwärtskanal liegt die Demand Line über den Tiefs und eine parallele Supply Line über einem dazwischenliegenden Hoch.
+- Der ideale Aufwärtskanal hat mehrere weitere Berührungspunkte und fasst den größten Teil der Preisarbeit in seinen Grenzen.
+- Eine Rallye über die Oberseite ist oft eine bessere Overbought-Anzeige als die meisten mathematischen Werkzeuge.
+- Die Linien werden frei und schöpferisch gelegt und nicht erzwungen.
+- Eine zweite Parallele verbreitert den Kanal und kann den ursprünglichen Winkel halten.
+- Reverse-Trendkanäle werden normalerweise gestrichelt gezeichnet.
+- Steile Aufwärtstrends brauchen eine Reverse-Trendlinie über steigende Hochs und eine Parallele über ein dazwischenliegendes Tief.
+- Ein Reverse-Abwärtskanal verbindet zwei Tiefs, und die Parallele sitzt am dazwischenliegenden Hoch.
+- Ein Move über oder unter eine Reverse-Trendlinie oder einen Reverse-Kanal führt sehr oft zur Trendumkehr, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Manche Preisverläufe sind zu steil für einen normalen oder einen verbreiterten Kanal.
+- Eine normale Aufwärtstrendlinie und eine Reverse-Trendlinie können zusammenlaufen.
+- Das Zeichnen normaler, reverser oder verbreiterter Kanäle verlangt Offenheit für andere Möglichkeiten.
 
 ## Voraussetzungen
 
@@ -73,6 +88,14 @@ aktualisiert: 2026-12-15
 - Steigt die Volatilität, weitet sich der Kanal. Ein Abstand von 8 bis 10 Prozent ist dann nicht ungewöhnlich.
 - Stoppt der Preis vor einer etablierten Oversold- oder Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf einen bevorstehenden Tempowechsel oder Trendwechsel.
 - Kauf oder Deckung liegen nahe der Support Line oder der Oversold-Linie, Verkauf oder Short nahe der Supply Line oder der Overbought-Linie.
+- Die Aufwärtstrendlinie läuft vom letzten Tief bei 83 3/8 zum jüngsten Tief bei 84, die Parallele über das zwischenliegende Hoch bei 84 3/4.
+- Ein steiler Anstiegswinkel, der die Preise über die Angebotslinie des Aufwärtskanals treibt, erzeugt eine überkaufte Lage.
+- Die Aktie kann den Kanal ignorieren und nach einem kleinen Abverkauf weitersteigen; bei 86 1/2 besteht die überkaufte Lage bereits.
+- Der Kanal wird verbreitert, indem eine Parallele über das Hoch bei 85 3/4 gezogen wird.
+- Der Rückgang stoppt an der Nachfragelinie des Aufwärtskanals, und die Unterstützung bildet sich auf der früheren Widerstandszone zwischen 84 3/4 und 84 5/8 sowie innerhalb des senkrechten Preisanstiegs.
+- Wyckoff nennt den Rückgang normal, weil er 50 Prozent oder mehr des Anstiegs von 82 7/8 nicht zurücknimmt; er kommt diesem Maß aber nahe.
+- Die Verengung in einen Keil aus Unterstützung und kleiner Abwärtstrendlinie warnt, dass die Pattstellung bald aufgelöst wird.
+- Nahe der Oberseite des Aufwärtskanals, der vom Tief der vorigen Korrektur gezogen ist, fehlt noch der Beleg, dass das Angebot die Nachfrage überwunden hat.
 
 ## Risiken und Grenzen
 
@@ -92,6 +115,19 @@ aktualisiert: 2026-12-15
 - Die Oversold-Linie K-M geht durch die erste Unterstützung zwischen den Rallyhochs J und L; Overbought-Beispiele sind B-D, F-H und O-R.
 - Auf dem 3-Punkt-Chart von American Tobacco B ist a-b die Overbought-Linie des Anstiegs A-B und m-n die Oversold-Linie des Rückgangs M-N.
 - Auf dem Balkenchart erscheinen überkaufte Zustände bei A und C, der Trend schwächt bei D, und der definitive Bruch des Aufwärtstrendkanals liegt im Rückgang nach E.
+- Im Live-Cattle-Chart liegt die Parallele über dem frühen Oktoberhoch bei 90 Cent, nicht über dem Hoch Ende September, das fast die gesamte Preisarbeit durchschnitten hätte; unter 90 Cent wurde der passende Abwärtskanal erkennbar.
+- Beim Dow hält eine zweite Parallele am Tief 2005 den Winkel, trifft das Hoch im Oktober 2007 aber nicht gut.
+- Am CRB stoppt die zweite Parallele vom Hoch bei Punkt 4 die nächsten zwei Aufwärtsbewegungen, ohne den Aufwärtstrend zu beenden; er wurde steiler und lief noch mehrere Jahre.
+- Im Zucker-Wochenchart von Mai 2005 bis Februar 2006 fasst erst eine zweite Parallele über Punkt 2 den größten Teil der Bewegung bis zum letzten Hoch, obwohl dieses Hoch vor den Punkten 3 und 5 lag; Weis nennt das nicht völlig regelgerecht, und es funktioniert.
+- Im Live-Cattle-Quartalschart laufen am Top der normale Kanal über den Tiefs 2002 bis 2009 mit Parallele am Hoch 2003 und die Reverse-Linie über den Hochs 1993 bis 2003 zusammen und unterstreichen die mögliche Extremlage.
+- U.S. Steel überstieg 2008 jeden normalen Aufwärtskanal.
+- Bei U.S. Steel liegt am 11. Dezember ein Overbought-Punkt im bestehenden Aufwärtskanal. Der steilere Kanal nutzt die Tiefs vom 11. Dezember bei 28,11 und vom 17. Dezember. Am 29. Dezember erreicht eine Spanne von 1,97 Punkten die Obergrenze.
+- Im Zucker läuft die Reverse-Trendlinie über die Hochs von Tag 2 und Tag 21. Die Parallele durch das Tief von Tag 8 trägt das Tief von Tag 30. Eine zweite Parallele kann durch das Tief von Tag 14 gelegt werden.
+- Im zehnmonatigen Rückgang von Union Pacific blieb der Preis in einem klar definierten Abwärtskanal, fand wiederholt Unterstützung an der Demand-Linie, und jedes wichtige Stützniveau diente auf späteren Rallys als Widerstand.
+- Am 13. März fiel die Aktie auf 17,13, leicht unter die Demand-Linie des Abwärtskanals, und erzeugte eine leichte Oversold-Lage.
+- Das Shortening of the Downward Thrust in dieser Oversold-Lage im Abwärtskanal legte nahe, dass ein Spring entstehen konnte.
+- Bei Deere lag vor dem Liftoff keine Oversold-Lage in den Abwärtskanälen vom Hoch im Dezember 2002.
+- IBM lief nach dem Schluss über dem Hoch vom 11. August zur Abwärtstrendlinie, bevor nahe 85 Widerstand kam.
 
 ## Unterschiedliche Quellenpositionen
 

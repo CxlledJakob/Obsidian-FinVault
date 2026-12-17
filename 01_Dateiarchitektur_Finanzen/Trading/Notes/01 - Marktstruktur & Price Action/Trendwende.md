@@ -356,6 +356,40 @@ aktualisiert: 2026-12-17
 - Ein solider Volatility Breakout nach unten in einem starken Aufwärtstrend ist ein gutes Zeichen, dass der Trend vorbei ist. Man soll mit der neuen Richtung gehen und zumindest nicht gegen einen starken Volatility Breakout handeln.
 - Eine schnelle Bewegung ändert die Richtung viel wahrscheinlicher erst nach einer Verlangsamung.
 - Eine prognostizierte Ober- oder Unterseite wird nicht gehandelt, bevor der Markt die Wendung bestätigt. Ein Volatility Breakout ist ein Beispiel für diese Bestätigung.
+- An den Rändern von Stauzonen sind Bullen oder Bären so erschöpft, dass wenig Druck einen Trend umkehren kann.
+- Wird ein Vormarsch von wachsendem Angebot absorbiert, geht dem eine Umkehr voraus.
+- Die Chartarbeit soll Wendepunkte verschiedenen Grades auffindbar machen.
+- An den kritischen Punkten jedes Swings würde nach Wyckoff das Gewicht einer Feder den unmittelbaren Trend bestimmen.
+- Wer diese Punkte erkennt, hat nach Wyckoff viel zu gewinnen und wenig zu verlieren.
+- Springs, Upthrusts, Absorption und Tests von Breakouts oder Breakdowns sind die Wendepunkte, die als Handlungssignale dienen.
+- Diese Wendepunkte treten hervor, wenn Unterstützung und Widerstand wiederholt gerahmt werden, denn Trends bestehen aus einzelnen Ranges.
+- Große Trades erscheinen häufiger an den Rändern von Trading Ranges.
+- Die Wendepunkte liegen in Ranges jeder Größe, nicht nur an Tops oder Böden, und auf Charts jedes Zeitrahmens.
+- Ein Move über oder unter eine Reverse-Trendlinie oder einen Reverse-Kanal führt sehr oft zu einer Trendumkehr, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Zusammenlaufende Linien sind für Weis das einzige bedeutende Chartmuster, weil es am stärksten mit einer Endbewegung verbunden ist.
+- Im Aufwärtstrend zeigen zusammenlaufende Linien oft eine ermüdende Rallye; im Fall nähern sich die Preise gewöhnlich einem Tief.
+- Nach dem Bruch der Demand Line markiert der knapp scheiternde letzte Versuch, die Kanaloberseite zu erreichen, das Ende; neue Hochs sprechen für die Fortsetzung.
+- Oft liegt die letzte Rallye einer Topformation oder der letzte Abschwung eines Bodens entlang einer Achsenlinie.
+- Eine große Zunahme der Aktien, die Reverse-Trendlinien erreichen oder überschreiten, zeigt einen Aufwärtsmarkt, der anfällig für einen Abschwung ist.
+- Eine der drei Auflösungen einer Trading Range ist der falsche Breakout oder Breakdown.
+- Läuft ein Markt über eine vorherige Widerstandslinie und setzt nicht nach, ist eine Abwärtsumkehr zu prüfen. Ein solcher gescheiterter Ausbruch heißt Upthrust.
+- Ein Upthrust ist Endaktion, aber nicht zwingend terminale Aktion und nicht zwingend ein dauerhaftes Hoch. Permanenz und Absolutheit meidet Weis als Wörter für Märkte.
+- Die kumulierte Aktion, nicht ein einzelner Bar, zeigt, ob der Upthrust sich entwickelt.
+- In der Topformation können mehrere Upthrusts dem Markdown vorausgehen. Dreht der Markt nach mehreren Drohungen nicht vom Widerstand weg, ist Absorption zu prüfen.
+- An Rekordhochs kann ein Upthrust auf dem Stundenchart einen Abwärtsmove erzeugen, der größer ist als die Jahresspanne, weil die Volatilität gewöhnlich größer wird als in vielen Monaten.
+- Die erste bärische Verhaltensänderung ist eine Eröffnung über dem Vortag mit Schluss nahe dem Tief.
+- Der Trend wechselt mit der ersten Outside-Abwärtsumkehr, die höher öffnet, das vorige Tief bricht und tiefer schließt.
+- Der Bruch unter das Tief des niedrigvolumigen Secondary Test zeigt, dass die Käufer ihre Gebote entfernt haben.
+- Steigende Unterstützungen in einer kleinen Range weisen auf die bullische Auflösung, die kommt, wenn der Preis über die Hochs der letzten fünf Tage steigt.
+- Die weiteste Aufwärts-True-Range seit dem letzten großen Aufwärtstager dreht den Abwärtstrend.
+- Eine Verhaltensänderung mit der größten True Range einer Aufwärtsbar seit Beginn des Abverkaufs ist eine Kaufgelegenheit mit geringem Risiko.
+- Eine bärische Verhaltensänderung liegt vor, wenn Spanne, Netto-Abwärtsvolumen und Gesamt-Tick-Volumen zugleich neue Hochs markieren und danach keine Rallyfähigkeit bleibt.
+- Der kurzfristige Trend dreht nach oben, wenn die Verkaufswellen in Länge und in Volumen beziehungsweise Dauer nachlassen und die Kaufwellen zunehmen.
+- Am 19. Juni ist Welle fünf die erste bullische Verhaltensänderung, Welle sechs die größte Aufwärtswelle mit dem schwersten Aufwärtsvolumen, Welle neun die kleinste Welle ohne Verkaufsdruck und das Sprungbrett, und der Markup beginnt in Welle zehn.
+- Die letzte kleine Abwärtswelle unter 101 ohne Verkauf und ohne Leichtigkeit der Abwärtsbewegung vollendet diese Aufwärtswende.
+- Ob der steile Bond-Abverkauf mit scharf steigendem Volumen der Beginn eines viel größeren Sturzes oder ein Stopppunkt unbekannten Grades ist, entscheidet nur die größere Preishistorie.
+- Die Euro-Wende vom Tief um 9:38 Uhr EDT folgt aus Abwärtswellen von 13, 19, 19 und 4 Pips bei nachlassendem Wellenvolumen; 22 Minuten nach dem letzten Tief stand der Kontrakt bei 1,3077.
+- Die Sitzung am 19. Juni begann mit einer Verkaufswelle auf einem Gap nach unten; Abbildung 9.12 zeigt 21 Wellen, und am 18. Juni eröffneten die Bonds höher und liefen den größten Teil der Sitzung tiefer.
 
 ## Funktionsweise
 
@@ -507,6 +541,14 @@ aktualisiert: 2026-12-17
 - Drei oder mehr Anzeigen derselben Gelegenheit warnen vor einem unmittelbar bevorstehenden Top. Drei oder mehr Gold- oder Silberanzeigen am selben Tag: technische Indikatoren auf Short-Signale prüfen.
 - Aktienkäufe von Insidern entstehen nach schweren Marktrückgängen, Verkäufe beschleunigen sich, wenn der Markt rallyt und überteuert wird. Aussagekräftig ist das nur, wenn mehr als drei Führungskräfte oder Großaktionäre innerhalb eines Monats kaufen oder verkaufen.
 - Eine Aktie steigt wahrscheinlich, wenn drei Insider in einem Monat kaufen, und fällt wahrscheinlich, wenn drei innerhalb eines Monats verkaufen. Kaufcluster haben einen besseren Vorhersagewert als Verkaufscluster, weil Insider aus vielen Gründen verkaufen, aber hauptsächlich aus einem Grund kaufen: sie erwarten, dass die Aktie steigt.
+- Belege der Trendwende sind geringer Fortschritt unter der zweiten Stauzone, niedrigeres Volumen auf dem letzten Test, stark gestiegenes Volumen auf dem Uptick, ein letzter Bruch ohne neuen Verkauf und eine mühelose Rally, die sagt, dass der Verkauf verbraucht ist.
+- Intraday-Charts eignen sich am besten für kurzfristige Trendwenden und sollen das genaueste Bild von Preis und Volumen liefern.
+- Wyckoff verglich Länge, Dauer, Volumen und Aktivität der Kauf- und Verkaufswellen, um den dominanten Trend und die frühen Hinweise einer Änderung zu finden.
+- Nehmen Dauer, Länge und Volumen der Kaufwellen ab, ist eine Trendänderung möglich; dasselbe gilt, wenn Dauer, Größe und Volumen der Verkaufswellen zunehmen. Das ist eine Leitlinie, keine eiserne Regel.
+- Aufwärtswellen können bei fallendem Volumen weiterkriechen, solange Verkauf fehlt, bis Angebot kommt.
+- Eine bärische Verhaltensänderung liegt vor, wenn Dauer und Volumen der Verkaufswelle größer sind als auf jeder Abwärtswelle, die in dieser Session begonnen hat.
+- Ein Upthrust mit schwacher Nachfrage am letzten Hoch, gefolgt vom hochvolumigen Bruch, auf dem das Angebot die Nachfrage überwindet, leitet den weiteren Abwärtstrend ein.
+- Wer diese Punkte erkennt, hat viel zu gewinnen und wenig zu verlieren.
 
 ## Risiken und Grenzen
 
@@ -579,6 +621,14 @@ aktualisiert: 2026-12-17
 - Am Punkt 3 können die Aufwärtsziele erschöpft sein, und das Volumen bestätigt das neue Hoch bei 35 Dollar nicht. Der Kurs fällt in die Range zurück, und um 32 Dollar wird ohne zweites Raten short gegangen, Stop bei 36 Dollar oder knapp über 35 Dollar.
 - Der Test der Zone um 20 Dollar mit relativ steigendem Volumen und Schluss am Hoch bei 22 Dollar zeigt den Selling Climax an. Die Gewinne werden nahe dem Schluss dieses Tages oder früh am Folgetag genommen.
 - Eine vermeintliche bullische Umkehr nach einem scharfen Rückgang erwies sich als Bärenmarktrally, sobald der Abwärtstrend klar wieder aufgenommen wurde.
+- Im Live-Cattle-Chart waren der falsche Breakout über das Hoch und der offene Bruch durch den Boden Hinweise, dass die Preise nach unten drehten.
+- Nachdem U.S. Steel im Juni 2008 über die Reverse-Trendlinie gestiegen war, endete der Aufwärtstrend, und die Preise brachen ein.
+- Im S&P lag das Hoch vom 27. Oktober über dem Reverse-Trendkanal und führte zu einem Ausverkauf von 142 Punkten; die Umkehr der Range AB kam nach dem Bruch der Reverse-Trendlinie im fallenden Keil, mit Overshoot am Tief vom 4. Oktober.
+- Der Aufwärts-Spike im Agnico-Eagle-Chart am 17. Januar 2012 beendete die Rallye; der schwache Schluss zeigte Verkauf.
+- Der S&P kehrte nach dem Rückgang von 921 Punkten oder 58 Prozent bis auf 120 Punkte an das Hoch von 2007 zurück. Kupfer fiel nach dem Upthrust 2008 in sieben Monaten 66 Prozent und lief im Februar 2011 wieder über das vorige Hoch.
+- Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten dieses Gipfels. Sojaöl thrustete das Hoch von 1947 in den Jahren 1974 und 1984, die Preise liefen 2008 und noch stärker 2011 und 2012 darüber hinaus.
+- Bei Silver Wheaton zeigte erst der Schluss der Woche zum 15. April den Upthrust an, nachdem der Schluss vom 8. April über dem Hoch vom 11. März gelegen hatte.
+- Die Outside-Abwärtsumkehr am 11. Oktober 2007 war zugleich ein 24-Punkte-Upthrust des Hochs von 2000 und leitete den Rückgang bis 2009 ein. Die früheren Upthrusts im Aufwärtstrend hatten längerfristig keine Umkehrbedeutung.
 
 ## Unterschiedliche Quellenpositionen
 

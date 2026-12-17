@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # False Breakdown
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-14
 - Ein False Breakdown ist ein initiative Abwärtsbruch unter ein bekanntes Tief oder aus der Balance, der kein neues Geschäft und keine sofortige Fortsetzung anzieht.
 - Ein False Breakdown ist der Versuch, unter das untere Extrem der Trading Range zu brechen, und die darauf folgende Ablehnung.
 - Ein Fehlausbruch nach unten taucht unter die Unterstützung und kehrt dann in die Unterstützungszone zurück. Die Bären haben ihre Chance verloren.
+- Einen Fehlausbruch, der nach unten zeigt, nennt Weis Spring.
 
 ## Kernaussagen
 
@@ -38,6 +39,16 @@ aktualisiert: 2026-12-14
 - Bei SLB brach der Kurs auf ein neues Tief, das MACD-Histogramm machte aber ein deutlich flacheres Tief. Die Signalbar schloss über dem Bruchniveau zurück und markierte die vorherigen Bars als falschen Abwärtsbruch. Gekauft wurde während dieser Bar, 2.000 Stück zu 60,80 Dollar, Stop 59,12 Dollar.
 - Bei ADSK gehörte ein falscher Abwärtsbruch, im Chart mit rotem Pfeil, und ein erfolgreicher Retest, mit grünem Pfeil, zu einem tieferen als durchschnittlichen Rücksetzer. Die Strategie hieß Rücksetzer zur Value Zone.
 - Das Wochen-Impulse-System darf bei diesem Kauf nicht rot sein, weil Rot den Kauf verbietet.
+- Spring und Upthrust sind ein Handlungssignal, das in allen Zeiträumen funktioniert.
+- Der Spring kann den Anstoß für einen kurzfristigen Pop geben, den Daytrader spielen können, oder der Auslöser für langfristige Kapitalgewinne sein.
+- Wird eine Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Springs gehören zu den Wendepunkten, die als Handlungssignale dienen.
+- Dieses Verhalten erscheint in Trading Ranges jeder Größe und auf allen Charts, nicht nur an Böden.
+- Trading Ranges lösen sich auf drei Arten, und eine davon ist der falsche Breakdown.
+- Die horizontalen Linien machen die falschen Bewegungen auf beiden Seiten einer Trading Range sichtbar.
+- Ein leichter Bruch unter eine Aufwärtstrendlinie mit schneller Erholung zu einem neuen Hoch zeigt das Risiko, allein auf den Durchstoß short zu gehen.
+- Der Bruch einer Trendlinie ist für sich keine große Sache. Entscheidend sind die Art des Bruchs und das Ausmaß der Folge. Fehlende Leichtigkeit nach unten zeigt, dass die Verkäufer die Oberhand nicht mehr haben.
+- Der Abwärtsbruch im Kakao von 1998 bis 2000 war ein terminaler Shake-out der größeren Trading Range vom Tief 1975.
 
 ## Funktionsweise
 
@@ -60,6 +71,12 @@ aktualisiert: 2026-12-14
 - Preise, die Unterstützung oder Widerstand kreuzen, ein oder zwei Tage jenseits der Linie bleiben und dann zurückkehren, markieren eine gescheiterte Bewegung. Danach tendiert der Preis in die Gegenrichtung.
 - Profis warten, bis der Abwärtsausbruch keine neuen Tiefs mehr macht, faden ihn und legen den Stop nahe dem letzten Extrem.
 - Falsche Ausbrüche haben tendenziell leichtes Volumen und oft Divergenzen zwischen Preis und Indikator.
+- Ein Washout unter eine klar definierte Unterstützung ohne Follow-through ist nur eine potenzielle Spring-Position und garantiert die Aufwärtsumkehr nicht. Preis-Volumen-Verhalten und der weitere Kontext bestimmen Wahrscheinlichkeit und Bedeutung.
+- Allein die Größe kann einen Spring ausschließen. Eine relativ kleine Penetration hat das richtige Aussehen, eine präzise Regel gibt es nicht.
+- Nicht jeder Breakdown wird in der Hoffnung auf eine Umkehr gekauft.
+- Ein kleiner Bruch auf hohem Volumen kann trotzdem einem Spring vorausgehen, wenn großer Aufwand wenig Ertrag bringt und der Schluss deutlich vom Tief entfernt liegt. Ein schwacher Schluss lässt den Ausgang offen.
+- Der sekundäre Test kann auf einem höheren Niveau halten, statt näher an das eigentliche Tief zurückzukehren.
+- Gescheiterte Springs in Abwärtstrends locken in kurzlebige Aufwärtsumkehren und dienen, richtig gelesen, dem Aufbau von Shorts. Die beschriebene Gap-Spring-Aktion funktioniert in einem Abwärtstrend selten.
 
 ## Risiken und Grenzen
 
@@ -70,9 +87,22 @@ aktualisiert: 2026-12-14
 - Eldorado Gold öffnete im Dezember 2013 scharf unter der Unterstützung, mit einer Lücke vom Schluss des Vortags, und von dort begann die Rallye. Ein Rücksetzer an die Unterstützung eine Woche später, wenn er kommt, ist ein Einstieg in den neuen Trend. Solche Rücksetzer gibt es nicht immer.
 - Bei EGO markierte ein falscher Abwärtsbruch am Vortag, dass die Aktie nicht fallen wollte und eine Rallye vorbereiten konnte. Gekauft wurde, als auf dem 25-Minuten-Chart der Durchschnitt nach oben drehte und das Impulse-System grün wurde.
 - KO: falscher Abwärtsbruch mit bullischer Divergenz. Tief C bei 36,89 Dollar unterschritt Tief A bei 37,10 Dollar um 21 Cent. Das Impulse-System wechselte von Rot auf Blau und erlaubte den Kauf.
+- Im LVLT-Chart führten die kleine Range im Juli und August 2003 und der Ausverkauf am 17. November nach einem falschen Breakdown zu einer bullischen Umkehr.
+- Am 24. Oktober und am 17. November weigerten sich die Preise im LVLT-Chart, nach unten zu brechen.
+- Am 10-Jahres-Note brachen die Preise bei Punkt 3 leicht unter die Aufwärtstrendlinie und erholten sich schnell zu einem neuen Hoch.
+- Im S&P folgte auf den Vorstoß zu neuen Tiefs eine Aufwärtsumkehr, nachdem die Reverse-Trendlinie im fallenden Keil gebrochen war; der Overshoot liegt am Tief vom 4. Oktober.
+- Bei Schlumberger trieb hoher Aufwand die Preise unter die Trading Range, die Folge blieb gering, und die Aktie sprang in die Range zurück. Der Verkauf der Woche zum 4. Dezember wurde auf dem Rebound gelöscht.
+- Bei Home Depot nutzten die Verkäufer weder den Bruch unter die Spanne an Tag 9 noch den Test an Tag 13, der am Tief schloss.
+- Im Kakao 2000 trat der Markt knapp unter dem Tief von 1992 und der langfristigen Aufwärtstrendlinie auf der Stelle, ohne Leichtigkeit nach unten. Im Folgejahr machte die Umkehr über das Hoch von 2000 den Trendwechsel offensichtlich.
+- Der QQQ-Abverkauf am 4. April betrug 12,69 Punkte oder 82 Prozent der Spanne vom 10. bis 16. März über 15,44 Punkte, dazu 14 Prozent unter dem Vortagsschluss und 12,5 Prozent unter dem Rangetief. Das schließt einen Spring trotz Schluss über dem Tief vom 16. März aus und ist ein Pyrrhussieg der Käufer.
+- Am 23. Mai verdampfte der Kauf, QQQ schloss unter der Trading Range nahe dem Tagestief. Am 24. Mai drehte die Aktie dennoch erneut nach oben und schloss stark über der unteren Grenze, bei hohem Volumen.
+- Kakao brach am 18. Mai unter 2196 auf 2170 und schloss wieder darüber, ohne scharfe Volumenausweitung und ohne Zustrom neuen Verkaufs. Am 2. Juli fiel der Kurs auf 2158, einen Punkt unter das vorige Tief, bei mäßigem Volumenanstieg.
+- Am 6. August 2003 schloss IBM nach dem Bruch unter die zweimonatige Range deutlich über dem Tagestief und auf der Höhe des Rangebodens, ohne Volumenanstieg. Der versuchte Bruch war ein Fehlschlag.
+- Am 2. Januar sprach das winzige Volumen beim leichten Bruch für ein Auswaschen schwacher Longs und nicht dafür, dass Angebot die Nachfrage überwand.
 
 ## Unterschiedliche Quellenpositionen
 
+- Die Bildworte Spring, Upthrust und Ice Line stammen von Bob Evans; Wyckoff hat sie nie benutzt, und Weis hält sie dennoch für sehr hilfreich.
 
 ## Eigene Erkenntnisse
 

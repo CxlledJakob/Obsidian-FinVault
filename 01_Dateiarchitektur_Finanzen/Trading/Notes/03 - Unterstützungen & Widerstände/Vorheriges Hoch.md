@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Vorheriges Hoch
@@ -26,6 +26,16 @@ aktualisiert: 2026-12-13
 - Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus.
 - Im Kupferbeispiel lag die nächste Unterstützung bei dem Niveau, an dem zwei frühere kleinere Tiefs zusammenfallen.
 - Fällt der Preis weiter, sucht er Unterstützung und nicht Widerstand; Unterstützung entsteht auf dem Weg nach unten, Widerstand auf dem Weg nach oben.
+- Die erste Voraussetzung eines Upthrusts ist ein vorheriges Hoch, über das eine Widerstandslinie gezogen wird. Ein Move über diese Linie ist ein potenzieller Upthrust.
+- Der Anstieg über das vorige Hoch muss nicht die entscheidende Preisaktion sein. Oft erzählen die Bars davor und besonders danach, ob der Upthrust sich entwickelt.
+- Im Abwärtstrend haben Upthrusts über das Hoch einer vorherigen Korrektur eine größere Wahrscheinlichkeit.
+- Ein neues Hoch um 10 bis 15 Prozent scheint eine vernünftige Obergrenze. Bei etwa 60 Dollar ist ein neues Hoch von 18 Cent selten ein Upthrust, eher ein sekundärer Test oder ein Doppeltop. Bei einer Aktie von 2 Dollar kann ein bruchteiliges neues Hoch genügen.
+- Livermore wird im laufenden Aufwärtstrend Käufer, sobald die Aktie nach einer normalen Reaktion ein neues Hoch macht. Das Publikum kauft neue Hochs bereitwillig.
+- Eine Trading Range gegen ein vorheriges Hoch, die dieses Hoch bis zum Breakout an der rechten Seite nicht überschreitet und steigende Unterstützungen zeigt, las Wyckoff als Absorption.
+- Im New-York-Times-Durchschnitt von 50 Aktien war das eine 13-Tage-Range gegen das Januarhoch 1931, mit zwei bedrohlichen Bars ohne Folgeverkauf und vier Schlüssen in einer Ein-Punkt-Spanne.
+- Arbeitet die Range hin und her über ein vorheriges Hoch, gilt das als Absorption, auch wenn die Schwünge beide Seiten der Widerstandslinie kreuzen.
+- Hält eine Seitwärtsphase von sieben Tagen auf dem vorherigen Hoch, bleibt die Lage zwischen Upthrust und Absorption offen; die schwersten Abwärtsvolumen und zwei ungenutzte Erholungen führten zu einem Abverkauf von 60 Punkten.
+- Wiederholte Angriffe auf ein Morgenhoch, deren Rücksetzer höher halten und flacher werden, zeigen, dass die Käufer das Angebot über diesem Hoch durcharbeiten.
 
 ## Funktionsweise
 
@@ -71,6 +81,13 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Silver Wheaton schloss am 8. April über dem Hoch der Woche zum 11. März und war bis zum 15. April nach unten gedreht.
+- Das Gap von U.S. Steel am 15. Februar überstieg das Hoch vom 3. Januar bei 61,18. Am 2. Februar durchstieß die Aktie dieses Januarhoch kaum und drehte nach unten.
+- Der S&P machte im Oktober 2007 ein neues Hoch nur 21 Punkte über dem vorigen und zugleich 24 Punkte über dem Hoch von 2000.
+- Gold von 1240 im Dezember 2009 war kein Upthrust des Hochs von 1040 im März 2008. Kupfer überstieg im Februar 2011 das vorige Hoch am Top des Aufwärtskanals.
+- Baumwolle thrustete 1995 das Hoch von 1980. Sojaöl thrustete 1974 und 1984 das Hoch von 1947.
+- Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 über der Range um die Achse 1202,75, und der Markt lief nicht nach.
+- An Rekordhochs wird die Volatilität gewöhnlich größer als in vielen Monaten, sodass ein Upthrust auf dem Stundenchart einen Abwärtsmove größer als die Spanne des vorigen Jahres erzeugen kann.
 
 ## Unterschiedliche Quellenpositionen
 

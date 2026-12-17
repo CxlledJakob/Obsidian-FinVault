@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Higher High
@@ -53,6 +53,11 @@ aktualisiert: 2026-12-15
 - Zusammen mit höheren Tiefs definieren sie die aufwärts gerichtete Linie des geringsten Widerstands.
 - Der neue Reakkumulationstest der höheren Hochs wird erfüllt, wenn der Preis ein höheres Hoch über den Widerstand der Seitwärtsphase setzt.
 - Die neun neuen Kauf-Tests für die Reakkumulation umfassen höhere Hochs neben höheren Tiefs, gebrochener Widerstandslinie, bullischer Aktivität, relativer Stärke, abgeschlossener Korrektur, Konsolidierungsmuster, Stepping-stone confirming count und einem Verhältnis von 3 zu 1.
+- Die Kaufwelle endete bei 10112 und übertraf das Hoch der vorherigen Kaufwelle bei 10111 nur gering.
+- Danach rallyte der Markt über das Hoch der beiden vorherigen Kaufwellen; damit ist eine Korrektur irgendeines Grades im Gang.
+- Um 11:39 überschritt der Markt das vorherige Hoch der Aufwärtswelle und lief anschließend in die kleine Stauzone zwischen 10115 und 10116.
+- Innerhalb der Rally von 10105 markierte die letzte Kaufwelle das erste Ausbleiben eines höheren Hochs.
+- Die Verkürzung des Aufwärtsschubs auf der Euro-Welle mit 5400 Volumen, dem schwersten Aufwärtsvolumen in etwa vier Stunden, sagt, dass der Trend ermüdet.
 
 ## Funktionsweise
 
@@ -93,6 +98,11 @@ aktualisiert: 2026-12-15
 - Bei C ist der Kurs vier Tage in Folge stetig bis 35 1/2 gestiegen. Die nächste Sitzung macht ein bruchteilig höheres Hoch von 35 5/8, reagiert dann, löscht den gesamten Gewinn des Vortags und schließt nahe dem Tief; daraus wird eine fällige Reaktion geschlossen.
 - Bei der San Francisco Company erschien eine Serie steigender Preisspitzen an den Punkten 12, 13, 15 und 17; an den Punkten 17 und 18 waren höhere Hochs und höhere Tiefs erreicht.
 - Der Widerstand bei 31 Dollar wurde auf dem Weg zu Punkt 22 auf weiter Aufwärtsbewegung und ausgedehntem Volumen überschritten und erfüllte damit den Reakkumulationstest des höheren Hochs.
+- U.S. Steel machte sechs Sitzungen in Folge höhere Hochs, höhere Tiefs und höhere Schlüsse. Am sechsten Tag, dem 1. Dezember, weitete sich die Spanne auf 1,64 Punkte.
+- Der letzte der fünf seitwärts laufenden Tage macht ein leichtes neues Hoch und hält die Gewinne nicht. Das ist ein möglicher Upthrust und zeigt nur eine Korrektur.
+- Im Zucker verkürzen sich die Stöße der aufeinanderfolgenden Aufwärtswellen. Die horizontalen Linien liegen über den Hochs von Tag 2 bei 20,29, Tag 12 bei 21,14, Tag 24 bei 23,05 und Tag 32 bei 23,99.
+- Die Reverse-Trendlinie über die Hochs von Tag 2 und Tag 21 trifft das Hoch am genauesten.
+- Im Abverkauf nach Tag 42 hatte jeder der neun Tage ein tieferes Hoch als der Vortag.
 
 ## Unterschiedliche Quellenpositionen
 

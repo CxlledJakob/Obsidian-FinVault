@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Kanalobergrenze
@@ -45,12 +45,23 @@ aktualisiert: 2026-12-15
 - Wechselnde Kauf- und Verkaufswellen können einen Kanal bilden, dessen obere und untere Grenzen durch eine Serie von Hochs und Tiefs innerhalb paralleler oder nahezu paralleler Linien erkennbar sind.
 - Stoppt die Preisbewegung vor einer etablierten Overbought-Linie oder zieht sie sich davon weg, deutet das häufig auf einen bevorstehenden Tempowechsel oder Trendwechsel; Ausmaß und Gültigkeit sind mit allen anderen technischen Faktoren zu beurteilen.
 - Nahe einer Supply Line oder einer Overbought-Position-Line ergeben sich häufig Gelegenheiten zu verkaufen oder short zu gehen.
+- Im normalen Aufwärtskanal wird die Demand Line durch zwei Tiefs gezogen und die parallele Supply Line durch ein zwischenliegendes Hoch. Ergäbe das tatsächliche Hoch eine bedeutungslose Linie, wird sie durch einen höheren Punkt gelegt.
+- Ein Anstieg über die Supply-Linie ohne Folge ist ein Overbought und zuverlässiger als das mathematischer Indikatoren. Die Lage des Schlusses am Top-Tag zeigt, ob Angebot getroffen wurde.
+- Ein Reverse-Trendkanal passt oft am besten auf Trends mit dem steilsten Anstiegs- oder Abstiegswinkel. Ein normaler Kanal von den Bond-Tiefs 1981 oder 1984 hätte die spätere Preisarbeit nie gefasst.
+- Das Erreichen der oberen Kanalgrenze bei weiter Spanne und anschwellendem Volumen ist ein Overbought-Punkt innerhalb des Aufwärtstrends. Es kann Klimax oder den Beginn eines steileren Anstiegs anzeigen.
+- Eine Reverse-Trendlinie durch zwei Hochs trifft das Hoch oft genauer als die normalen Kanallinien. Parallelen durch spätere Tiefs bilden den Reverse-Trendkanal.
 
 ## Funktionsweise
 
 - Die obere Kanallinie ist EMA plus Kanalkoeffizient mal EMA.
 - Über der oberen Kanallinie ist der Markt überbewertet. Die Linie zeigt, wo den Bullen die Kraft ausgeht.
 - An der oberen Linie stehen die Bären mit dem Rücken zur Wand und wehren die Bullen ab. Kanäle halten tendenziell, weil mit dem Rücken zur Wand härter gekämpft wird.
+- Im Aufwärtskanal wird die Demand Line über die Tiefs gelegt und die parallele Supply Line über ein dazwischenliegendes Hoch.
+- Der ideale Aufwärtskanal hat mehrere weitere Berührungspunkte und soll den größten Teil der Preisarbeit in seinen Grenzen fassen.
+- Eine Rallye über die Oberseite eines Aufwärtskanals ist oft eine bessere Overbought-Anzeige als die meisten mathematischen Werkzeuge.
+- Liefe die obere Linie durch fast die gesamte Preisarbeit, wird sie anders verankert; die Platzierung bleibt frei und wird nicht erzwungen.
+- Eine zweite Parallele verbreitert den Kanal.
+- Im Reverse-Aufwärtskanal liegt die Trendlinie über steigenden Hochs, und ein Move darüber markiert oft das Ende des Swings.
 
 ## Voraussetzungen
 
@@ -84,6 +95,17 @@ aktualisiert: 2026-12-15
 - Auf dem 3-Punkt-Figure-Chart von American Tobacco B ist a-b die Overbought-Linie des Anstiegs A-B.
 - Die Supply Line durch die Rallyhochs 35 5/8 (D) und 33 7/8 (K), gezogen als der Preis auf 30 1/8 nahe L reagiert hatte, half die ungefähren Grenzen späterer Rallys zu bestimmen, bis die Seitwärtsbewegung nach M einen Schrittwechsel anzeigte.
 - Die technische Rally nach dem Selling Climax wurde bei G gestoppt, als sie sich der Supply Line A-B-C näherte, innerhalb des Winkels der ersten Abwärtswelle.
+- Im Live-Cattle-Chart liegt die obere Linie über dem frühen Oktoberhoch bei 90 Cent, nicht über dem dazwischenliegenden Hoch Ende September.
+- Nach dem Tief im Januar 2005 lief der CRB entlang der Supply Line, und die zweite Parallele vom Hoch bei Punkt 4 stoppte die nächsten zwei Aufwärtsbewegungen.
+- Am Live Cattle im Quartalschart rallyte der Preis bis ganz an die Oberseite des normalen Kanals, wo die Linien zusammenlaufen und das Ausmaß der möglichen Extremlage unterstreichen.
+- Im Zucker-Wochenchart von Mai 2005 bis Februar 2006 hielt die erste Parallele über Punkt 4 nicht, weil die Preise darüber hinausschossen.
+- Auf dem Cattle-Chart markiert Punkt 1 den letzten Versuch, die Oberseite des Aufwärtskanals zu erreichen.
+- Der Winkel von Kanal TT' im Sojaöl ist nicht steil und fasst eine größere Rally nicht. Die Rally vom Julitief lief leicht über Kanal XX' und erzeugte Overbought.
+- Die Preise stoßen weiter durch die Supply-Linie von XX', ohne einen steileren Anstiegswinkel zu beginnen.
+- Die Bond-Rallys 1998 und 2003 durchstießen die obere Linie des Reverse-Trendkanals und waren vorübergehend overbought. Drei obere Kanallinien trafen am Top 2003 zusammen und warnten, dass der Markt grob überkauft war.
+- Das Hoch im September 2011 bei 147 berührte dieselben Reverse-Trendlinien wie das Bond-Top 2003. Nach dem Lauf auf 143 im Dezember 2008 handelten die Bonds bis zu diesem Ausbruch in einer volatilen Spanne von 26 Punkten.
+- Am 11. Dezember steht U.S. Steel overbought im Aufwärtskanal, bei 1,97 Punkten und dem höchsten Volumen seit April. Am 29. Dezember erreicht eine weitere Spanne von 1,97 Punkten die Obergrenze. Ein steilerer Kanal wird über die Tiefs vom 11. und 17. Dezember gelegt.
+- Im Zucker trifft die Reverse-Trendlinie über die Hochs von Tag 2 und Tag 21 das Hoch am genauesten. Die Parallele durch das Tief von Tag 8 trägt das Tief von Tag 30. Eine zweite Parallele kann durch das Tief von Tag 14 gelegt werden.
 
 ## Unterschiedliche Quellenpositionen
 

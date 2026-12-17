@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Up Volume
@@ -37,6 +37,17 @@ aktualisiert: 2026-12-13
 - Sortiert man nur die steigenden Tage nach dieser Marktstärke, setzen in manchen Märkten sehr starke Märkte die Stärke in der nahen Frist fort, während schwächer steigende eher drehen.
 - Dieselbe Trennung lässt sich auf die fallenden Tage anwenden, sehr schwach gegen weniger schwach; die Muster unterscheiden sich oft von denen der steigenden Tage.
 - Tage mit steigendem Volumen lassen sich mit 1 und Tage mit fallendem Volumen mit 0 codieren, um die Folgerendite danach zu trennen, ob der Anstieg oder der Rückgang auf steigendem oder fallendem Volumen lag.
+- Das bisher größte Netto-Aufwärtsvolumen auf einer engen Bar mit wenig Gesamtvolumen deutet auf Short-Eindeckung und schwache Longs, die weitere Höhen erwarten.
+- Ein höherer Schluss mit Schub im Netto-Aufwärtsvolumen auf dem Secondary Test legt weiteren Anstieg nahe, solange der nächste Tag folgt.
+- Am Verkaufscrescendo von über 45 Millionen Aktien zeigte ein Netto-Aufwärtsvolumen von 1,2 Millionen, dass Short-Eindeckung und neuer Kauf die Long-Liquidation übertrafen.
+- Ein Schluss über den jüngsten Hochs auf großem Netto-Aufwärtsvolumen, gefolgt von ebenso schwerem Aufwärtsvolumen am nächsten Tag, trägt die bullische Auflösung.
+- Sind die Netto-Aufwärtsvolumina der wenigen Aufwärtsbars im Abverkauf klein gegen die Netto-Abwärtsvolumina, bestätigt das die Schwäche des Kaufs.
+- Die größte True Range einer Aufwärtsbar seit Beginn des Rückgangs zeigt, dass Nachfrage aufgetreten ist.
+- Öffnet der Markt am 18. Juni bei 10107 oder höher, gehören die am Pit-Schluss verbliebenen 50 Ticks zum neuen Aufwärtsvolumen und werden rot über der schwarzen Linie dieser 50 Ticks gezeichnet.
+- Öffnet er bei 10104 oder tiefer, werden dieselben 50 Ticks dem Volumen der laufenden Verkaufswelle zugeschlagen.
+- Welle sechs am 19. Juni ist die größte Aufwärtswelle der Sitzung mit dem schwersten Aufwärtsvolumen und verstärkt die bullische Verhaltensänderung von Welle fünf.
+- 5400 Kontrakte sind das schwerste Aufwärtsvolumen des Euro in etwa vier Stunden; 1100 auf der folgenden Aufwärtswelle zeigen schwache Nachfrage.
+- Die drei Aufwärtswellen des Australischen Dollars ab 13:15 Uhr EST haben 1896, 2038 und 1305 Kontrakte.
 
 ## Funktionsweise
 

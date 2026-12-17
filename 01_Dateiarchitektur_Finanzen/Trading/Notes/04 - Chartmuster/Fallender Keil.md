@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Fallender Keil
@@ -22,6 +22,10 @@ aktualisiert: 2026-12-13
 
 ## Kernaussagen
 
+- Fallen die Preise in einem Muster zusammenlaufender Linien, nähert sich der Rückgang gewöhnlich einem Tief.
+- Weis misst Chartmustern keine Bedeutung bei, außer dem zusammenlaufenden Muster, weil es am stärksten mit einer Endbewegung verbunden ist.
+- Reverse-Trendlinien werden normalerweise gestrichelt gezeichnet, um sie von normalen Trendlinien zu trennen.
+- Ein Move über oder unter eine Reverse-Trendlinie führt sehr oft zu einer Trendumkehr.
 
 ## Funktionsweise
 
@@ -41,6 +45,9 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Die volatile Trading Range AB im S&P nach dem Tief im August 2011 löste sich durch einen Vorstoß auf neue Tiefs und eine Aufwärtsumkehr auf.
+- Diese Umkehr kam nach dem Bruch unter die Reverse-Trendlinie innerhalb des fallenden Keils.
+- Ein Kreis markiert den Overshoot am Tief vom 4. Oktober.
 
 ## Unterschiedliche Quellenpositionen
 

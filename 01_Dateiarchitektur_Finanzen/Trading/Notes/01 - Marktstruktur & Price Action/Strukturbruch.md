@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-17
 ---
 
 # Strukturbruch
@@ -21,6 +21,11 @@ aktualisiert: 2026-10-29
 
 ## Kernaussagen
 
+- Der Markt fiel durch die Unterstützung bei 10124, an der zwei der letzten drei Verkaufswellen gehalten hatten; um 10:15 erschien 10121 auf dem Tape.
+- Der Bruch unter das Morgentief bei 10110 löste Stop-Loss-Verkäufe aus und den Fall um 4/32 in dieser Periode.
+- Die erste Verkaufswelle mit tieferem Tief seit 10105 zeigt, dass die Verkäufer nach der kraftlosen Rally wieder die Oberhand haben.
+- Um 13:53 fällt der Markt auf ein neues Tief im Chart; beobachtet wird, wie viel zusätzlicher Verkauf noch kommt.
+- Scheitert die Kaufwelle am Widerstand 10105 bis 10108, ist die Verkürzung des Schubs zwischen 10105 und 10102 nur vorübergehend.
 
 ## Funktionsweise
 

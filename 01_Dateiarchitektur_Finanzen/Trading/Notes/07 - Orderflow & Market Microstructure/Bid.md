@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Bid
@@ -50,6 +50,8 @@ aktualisiert: 2026-12-14
 - Der Bid ist das, was ein Käufer für die Ware bietet; ein Verkäufer kann warten, bis die Preise steigen, oder das niedrigere Gebot annehmen.
 - Ein Trade entsteht auch, wenn ein eifriger Bär die Bedingungen des Käufers akzeptiert und etwas billiger verkauft.
 - Hält ein Verkäufer auf einen höheren Preis aus, kann ein anderer zu einem niedrigeren Preis dazwischentreten; die Unentschiedenen machen Verkäufer deshalb eher bereit, zum Bid zu handeln.
+- Die Verkäufer im Gipfelbereich des Australischen-Dollar-Renko verkauften nicht zum Bid, sondern zum Ask, an Käufer, die aufzahlten, um mehr Kontrakte zu besitzen.
+- Dieses Muster ist derselbe Grad von Distribution, den Wyckoff auf den Tape-Reading-Charts beobachtete.
 
 ## Funktionsweise
 

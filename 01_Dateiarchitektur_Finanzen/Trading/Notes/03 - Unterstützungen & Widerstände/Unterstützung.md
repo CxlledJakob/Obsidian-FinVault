@@ -259,6 +259,63 @@ aktualisiert: 2026-12-17
 - Die vorhergesagte tägliche Hoch-Tief-Spanne von VantagePoint entspricht den Unterstützungs- und Widerstandslinien der klassischen Einmarkt-Analyse. Sie beruht auf der Mustererkennung des neuronalen Netzes und der Intermarket-Analyse von 10 verwandten Märkten.
 - Das für morgen vorhergesagte Tief wirkt als Unterstützungsniveau. Ein Trailing Stop der Longposition kann ein paar Ticks darunter liegen.
 - Erwartet die Prognose einen Aufwärtstag, steigt der Daytrader long ein paar Ticks über dem vorhergesagten Tief ein.
+- Das Zusammenspiel des Preises mit Trendlinien, Kanälen und Unterstützungslinien hebt oft die Preis-Volumen-Geschichte hervor.
+- Nach dem Durchstoßen der Unterstützung ist auf Follow-through oder auf sein Ausbleiben zu achten.
+- Wiederholtes Rahmen der Unterstützungslinien zeigt, wie Trends aus einzelnen Ranges bestehen und die Wendepunkte aus der Preisbewegung hervortreten.
+- Die Grenzen werden wiederholt getestet oder durchstoßen, während Käufer und Verkäufer um die Vorherrschaft ringen.
+- Wird die Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Ein Chart ohne diese Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Die Demand Line ist die Aufwärtstrendlinie über steigenden Unterstützungen und markiert, wo der Kauf wiederholt auftaucht.
+- Sie wird normalerweise vom Tief eines Rückgangs gezogen und nicht durch die Preise hindurch zum zweiten Anker.
+- Wer die horizontalen Linien zeichnet, kann Schwünge um frühere Unterstützungen gipfeln oder böden sehen.
+- Eine Achsenlinie hat wiederholt gestützt, zeigt allein aber weder Stärke noch ein Kaufsignal.
+- Auf Stundencharts zeigen die Unterstützungslinien im Abwärtstrend die stetige Folge tieferer Tiefs und tieferer Hochs.
+- Die Demand Line eines normalen Aufwärtskanals verbindet zwei Tiefs. Die parallele Supply Line läuft durch ein zwischenliegendes Hoch und wird durch einen höheren Punkt gelegt, wenn das tatsächliche Hoch eine bedeutungslose Linie ergäbe.
+- Bei einer Konfluenz mehrerer Linien ist mit einem Wendepunkt zu rechnen.
+- Langfristige Unterstützungs- und Widerstandslinien können Jahre oder Jahrzehnte halten und gelten für den Aktieninvestor wie für den Positionshändler und den Commercial im Future.
+- Eine enge Spanne am Tieftag, während die Verkäufer scheinbar führen, kann der Umkehr vorausgehen.
+- Eine Key Reversal sagt, dass unter dem vorherigen Tief kein weiteres Verkaufsinteresse war. Zumindest vorläufige Unterstützung ist gebildet. Zwei nahezu gleiche Schlüsse nach einer nicht gehaltenen Rally sind dagegen normalerweise nur vorläufige Unterstützung im Abwärtstrend, keine starke Unterstützung.
+- Eine frühere Unterstützung wird nach dem Bruch zum Widerstand.
+- Frühere Kampfzonen können auf späteren Reaktionen wieder stützen.
+- Upthrusts und Springs entstehen um die Linien, mit denen Ranges durch Unterstützung und Widerstand gefasst werden.
+- Steigende Unterstützungen zeigen die gelungene Absorption von Overhead-Verkauf.
+- Die Unterstützung einer Korrektur kann in der Zone der vorherigen Beschleunigung entstehen und leicht über der früheren Widerstandslinie liegen.
+- Zwei bedrohliche Preisbars, die keinen Folgeverkauf auslösen, lassen die Unterstützung der Absorption intakt, bis die rechte Seite gegen den Widerstand drückt.
+- Gibt die Unterstützung nach wochenlangem Anschmiegen an das Tief nach, ist ein scharfer Abverkauf zu erwarten.
+- Die Unterstützung wird drei Tage nach der Widerstandslinie über dem Hoch gezogen, und der Rückgang dorthin testet den hochvolumigen Breakout.
+- In der senkrechten Ausbruchszone, in der die Nachfrage das Angebot überwunden hat, entsteht eine neue Unterstützung, deren Spring das bevorzugte Setup trägt.
+- Steigende Unterstützungen in einer Drei-Punkt-Range weisen auf eine bullische Auflösung.
+- Eine Crisscross-Linie, an der ein früheres Hoch wiederholt getestet wurde, wird später zur Unterstützung; ihre Penetration mit Aufwärtsumkehr bestätigt diese Linie.
+- Unterstützung an der Linie eines früheren Tiefs kann den Rückgang nur vorübergehend stoppen und trotzdem größere Schwäche ankündigen.
+- Der Schutzstop des getesteten Spring liegt knapp unter dem unterstützenden Niveau, im Beispiel knapp unter 6,75.
+- Ein kleiner Zwischenverkauf hielt deutlich über dem Oktobertief bei 4,97, nachdem die Rally 6,75 erreicht hatte.
+- Allein aus dem Point-and-Figure-Chart lassen sich Unterstützungs- und Widerstandsniveaus erkennen.
+- Zwei Tests einer Unterstützung bei leichtem Volumen zeigen schwindenden Verkaufsdruck; die Penetration verschiebt den Vorteil nur kurz zu den Verkäufern.
+- Eine kleine Unterstützung kann schnell nachgeben, wenn die Verkäufer Druck ausüben.
+- Der Rückgang stoppt an der Nachfragelinie des Aufwärtskanals.
+- Unterstützung bildet sich auf der früheren Widerstandszone und innerhalb des senkrechten Preisanstiegs.
+- Der Schutzstop liegt einen Viertelpunkt unter dem Tagestief.
+- An den Viertelpunkt-Schritten nehmen Longs typischerweise Gewinne mit und stoppen den Anstieg vorübergehend, bis diese Mitnahme absorbiert ist.
+- Der Tape-Reading-Chart zeigt die Menge der Aktie auf den einzelnen Niveaus und macht diese Unterstützungsbündel sichtbar.
+- Zwei der letzten drei Verkaufswellen hielten an der Unterstützung bei 10124, bevor der Markt sie durchbrach.
+- Der Markt hielt elf Minuten zwischen 10116 und 10115; ganze und halbe Zahlen sind bevorzugte Orderniveaus, und um 10116 nehmen Shorts Gewinne mit, während neue Longs kaufen.
+- Die Verkaufswelle testete 10108 erneut, wo sich Unterstützung bildet.
+- Nach dem Rückgang von 102 bildete 10105 vorübergehende Unterstützung, und die ersten Verkaufswellen danach hielten bei 10108.
+- Am 18. Juni fand der Markt erste Unterstützung an der Linie bei 101; am 19. Juni kämpfen die Seiten dort um die Vorherrschaft.
+- Die durchschnittliche Tagesspanne der Bonds liegt bei etwa 29/32.
+- Liegt der Wellenchart über den Preisbars, werden Trendlinien, Kanäle und Unterstützungs- und Widerstandslinien von den genauen Hochs und Tiefs gezogen; Linien funktionieren auch, wenn die Bars wie beim Australischen Dollar ausgeblendet sind.
+- Bei Boeing hielt die Linie durch das Tief der ersten Abwärtswelle nach dem Bruch zwei kleine Rallys auf, und im August fand die Aktie Unterstützung um 56.
+- Bei Tennant bildete sich im Dezember 2011 Unterstützung; die erste Rally zog nicht genug Nachfrage an, und der spätere Bruch der Linie hatte kein Abwärts-Follow-through, die Preise rallyten zügig.
+- CLF hielt am 13. Oktober 2011 um 11:00 Uhr das frühere Tief trotz 159k Volumen; das war ein kleines Doppeltief.
+- Das Stopping-Volumen der Abwärtswelle auf 1339,75 zeigte, dass das Ende des S&P-Abverkaufs nahe war.
+- Bei Hecla kann der Rutsch unter die Unterstützungslinie vor der Umkehr in der Woche zum 25. Mai als Spring gelesen werden.
+- In der Renko-Literatur heißt es, diese Charts zeigten Unterstützung und Widerstand äußerst gut.
+- Das frühe Morgentief der Fünfjahresnote bei 11715,5 wurde im Abverkauf zum endgültigen Tief durchstoßen.
+- An Punkt 4 hält Silber 25 Minuten ohne 3-Cent-Reversal; der Bruch unter dieses Tief löst einen Verkaufsschub in sehr wenig Zeit aus.
+- Bei TVIX hielten vom Vorbörsen-Tief an alle Tiefs auf einem höheren Niveau; an den Punkten 3 und 6 weigerte sich die Aktie trotz 200k in 20 Minuten und über 250k in 90 Minuten, tiefer zu laufen.
+- Sobald beim 4-Punkt-Renko ein Brick über der horizontalen Linie entstand, war die Absorption durch den Widerstand abgeschlossen und die Käufer hatten die Kontrolle.
+- Lange Brick-Zeiten können entstehen, während der Preis durch ein Unterstützungs- oder Widerstandsniveau absorbiert.
+- Union Pacific hielt nach dem S&P-Bruch unter 1455 noch 21 Minuten, bevor es folgte.
 
 ## Funktionsweise
 
@@ -280,6 +337,10 @@ aktualisiert: 2026-12-17
 - Die Demand Line oder Grundtrendlinie verbindet die aufsteigenden Tiefs, im Beispiel C und E, und ist eine Linie aufsteigender Unterstützungspunkte.
 - Die Korrektur nach einem Throw-over trägt den Preis zurück auf das Niveau, auf dem Käufer wieder Gebote für die zum Verkauf stehende Aktie abgeben.
 - Der Last Point of Support ist der letzte Unterstützungspunkt am Ende des Rücksetzers auf den Ausbruch.
+- Test und Retest klar definierter Unterstützung lassen die großen Operatoren messen, wie viel Nachfrage dort liegt. Ein gesteuerter Abverkauf unter diese Unterstützung ist der ultimative Test.
+- Bricht der Markt unter eine klar definierte Unterstützung und läuft nicht nach, entsteht eine potenzielle Spring-Position, keine Garantie.
+- Rückgänge unter Unterstützung werden oft durch Stop-Loss-Verkauf verstärkt, aus der Glattstellung von Longs und aus neuen Shorts auf Schwäche.
+- Der Bruch kippt die Waage zugunsten der Verkäufer. Nutzen sie den Vorteil nicht, ist der Long-Kauf mit Stop unter dem Tief des Bruchs der Einstieg am Gefahrenpunkt.
 
 ## Voraussetzungen
 
@@ -307,6 +368,7 @@ aktualisiert: 2026-12-17
 - Viele legen Stops in die Nähe jüngster Unterstützung oder jüngsten Widerstands. Das Problem ist, dass jeder weiß, wo diese Stops liegen. Märkte stürmen oft gegen den Trend, füllen alle Stop-Orders und kehren danach still in Trendrichtung zurück.
 - Unterstützungs- und Widerstandsstops werden typischerweise an die Extreme dieser Zonen gelegt. Wirken sie zu offensichtlich, kann eine Konstante addiert werden, also ein Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
 - Weil O’Neil beim Ausbruch aus der Basis einsteigt, soll man wahrscheinlich aussteigen, wenn der Kurs in die Basis zurückkehrt, oder zumindest wenn er auf den Boden der Basis läuft.
+- Fällt der Preis unter eine Unterstützungslinie, weichen viele Trader aus Angst vor größerer Schwäche zurück. Der Profi achtet auf Zögern oder geringes Follow-through und nutzt die Lage schnell.
 
 ## Regeln und Kriterien
 
@@ -355,6 +417,8 @@ aktualisiert: 2026-12-17
 - Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Ein Prozent der Marktwerte ist klein, drei Prozent mittel, sieben Prozent oder mehr können einen großen Trend aufhalten. Hohes Volumen stärkt das Niveau, und jeder Abprall macht es stärker. Sehr alte Niveaus werden schwächer.
 - In einer Trading Range zeigt die Unfähigkeit zu rallyen die Wahrscheinlichkeit eines kleinen Moves abwärts durch das vorherige Unterstützungsniveau; das ist ein Weg in Position 3.
 - Eine normale Reaktion vom Hochgebiet ist der halbe Weg zurück, hier etwa auf 32 bei einem Rückweg nach 30.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
+- Das gilt für Ranges jeder Größe und für jeden Zeitrahmen, nicht nur an Böden.
 
 ## Risiken und Grenzen
 
@@ -404,9 +468,40 @@ aktualisiert: 2026-12-17
 - Die ersten zwei Wochen wirken wie eine kleine Trading Range zwischen 30 und 34; 30 ist der untere Bezug der Halbweg-Rechnung.
 - Im Engelhard-Beispiel wird die horizontale Unterstützung bei 49 Dollar gezogen, nachdem der Anstieg bei 62 Dollar gestoppt wurde.
 - Im Merrill-Lynch-Chart liegt der Last Point of Support bei 72 Dollar, nach dem Ausbruch bei 77 Dollar.
+- Im LVLT-Chart bis zum 26. Dezember 2003 dient das Tief vom 2. Oktober als Unterstützung; an zwei Punkten stoppten die Käufer den Verkauf, und in der zweiten Dezemberhälfte hoben sich die Unterstützungen.
+- Am 10-Jahres-Note hielten die Tiefs vom 4. November und vom 5. Dezember drei weitere Korrekturen; bei Punkt 3 folgte auf den leichten Bruch die schnelle Erholung zu einem neuen Hoch.
+- Eine zweite Parallele, verankert am Dow-Tief 2005, hält den Anstiegswinkel, nachdem die Linie über den Tiefs 2003 und 2004 gebrochen wurde.
+- Im Agnico-Eagle-Stundenchart scheitert die kleinere Range BC als Stütze; Linie D wird zur Achse, und Linie E trägt den letzten Erholungsversuch.
+- Die Linie A über dem Hoch Ende November 2005 stützte die Bonds im Januar 2006.
+- Unterstützungslinie A im Sojaöl liegt über dem Tief vom 28. Januar. Linie B über dem Hoch vom 5. Februar stützte die Korrekturen im März und Mai. Am Maitief trafen Trendlinie T, Linie B und eine kleine Abwärtstrendlinie zusammen.
+- Linie G über das Tief zwischen den beiden letzten Hochs diente als kleine Eislinie und blieb über die nächsten Wochen wichtig. Punkt 5 testete die Zone des senkrechten Anstiegs, und der Schluss zeigte Kauf.
+- Bei den Bonds stützte die zweite Parallele über das Tief von 1990 die Jahre 1994 und den Januar 2000. Die untere Parallele hat seit der ersten Zeichnung nie mit dem Preis interagiert. Der Ausverkauf 1987 fand Unterstützung auf den Hochs von 1982 und 1983.
+- Silber fand im Juni 1977 Unterstützung. Das Augusttief wusch dieses Tief aus, der Monat schloss in der Mitte, und das Volumen war das niedrigste seit über einem Jahr.
+- Bei Schlumberger liegt der Schutz eines Longs unter dem Tief von Tag 4. Höhere Unterstützungen gehören mit dem Selling Climax und der Umkehr vom Dezembertief zur bullischen Geschichte.
+- Home Depot bildete im Mai 2000 Unterstützung auf der Widerstandslinie von April bis Juli 1999.
+- Der QQQ stabilisierte sich im April um die Linie über dem Januartief, nachdem in 16 Tagen 35 Prozent des Wertes verloren waren. Sechs Wochen lang scheiterte der Versuch, von dieser Linie nachhaltig zu rallyen. Fehlende Folge unter der Linie erzeugte eine große Umkehr.
+- Das Tief der Key Reversal ist der Stop eines neuen Longs.
+- Die Linie über dem Tief von 4b wirkt auf 8b als Widerstand und wird trotz zweitschwersten Aufwärtsvolumens nicht geklärt.
+- Das Tief von Tag 27 liegt um 962 zwischen dem Hoch von Tag 4 und dem Tief von Tag 7, wo zuvor Nachfrage erschienen war.
+- Bei U.S. Steel liegt der Stop unter 20,95, dem Tief der Balken, an denen die Nachfrage das Angebot überwand. Beide engen Tage nach dem 8. Dezember halten auf dem Hoch dieses Tages.
+- Der Unterstützungbruch auf 10a hat das niedrigste Volumen seit Beginn des Abwärtsmoves, verglichen mit 3a und 8a, und der Schluss liegt über dem Tief von 8a.
+- Beide engen Tage nach dem 8. Dezember halten auf dem Hoch dieses Tages. Der NR7 am 24. Dezember hält auf dem Hoch vom 18. Dezember. Fünf Sitzungen nach dem 29. Dezember halten auf dem vorherigen Hoch.
+- Ein Verkauf unter 28,11, das Tief vom 11. Dezember, bedroht den Aufwärtstrend. Nach dem 18. Dezember liegt der nachgezogene Stop wenige Cent unter 30,51.
+- Im Zucker hält das Tief von Tag 30 auf der Parallele durch das Tief von Tag 8. Drei Sitzungen halten über der Linie durch das Tief von Tag 26. An Tag 40 rutscht der Preis unter diese Linie und schließt nur 0,08 Punkte tiefer nahe dem Hoch.
+- Unter dem Tief von Tag 3 entsteht ein Spring.
+- Bei Union Pacific diente jedes wichtige Stützniveau auf späteren Rallys als Widerstand, und die Demand-Linie des Abwärtskanals wurde wiederholt angelaufen. Der März 2000 wusch das Tief vom August 1998 aus und schuf einen Spring größeren Grades.
+- IBM fand nach dem schwachen Schluss vom 22. August erneut Unterstützung auf dem Hoch vom 11. August. Zwischen dem 26. und 29. August lagen vier Schlüsse in einer Spanne von 50 Cent, die meisten nahe dem Tageshoch.
+- Das niedrige Volumen des September-Springs bei Deere testete die senkrechte Hochvolumenzone vom 12. und 13. August, wo die Nachfrage zuvor das Angebot überwunden hatte, und zeigte dort fehlendes Angebot.
+- Die Eurodollar-Korrektur vom Oktoberhoch testete die Zone des senkrechten Anstiegs Anfang September. Am 28. Januar hielt der Rückgang auf der Widerstandslinie D. Die Unterstützung G ist fast die Verlängerung dieser Linie.
+- Der Spring vom Tief des 13. April testet nur die untere Linie der Baumwoll-Trading-Range erneut.
+- Der Abverkauf am 29. April ist zu tief, um noch als Spring unter der Unterstützung zu gelten.
+- Das erste Verkaufstief des September-2011-S&P bei 1202,75 dient später als Achsenlinie. Die hohe Wahrscheinlichkeit des Upthrusts kam vom Test des Punkts, an dem die Preise zuvor gebrochen hatten.
+- Auf dem Retest der Unterstützung werden die Preisbars enger, der Verkaufsdruck sammelt keine Fahrt. Die letzte Down-Bar um 11:25 hält über dem Tief, ohne schweren Verkauf, und schließt in der Mitte. Die Shorts sind zu schließen.
+- Die Freeport-Range lag zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April. Am 2. Mai schloss die Aktie am Tief dieser Trading Range.
 
 ## Unterschiedliche Quellenpositionen
 
+- Wyckoff kannte die Bedeutung von Trendlinien, Kanälen und Unterstützungs- sowie Widerstandslinien; im modernen Kurs bekommen sie eine größere Behandlung.
 
 ## Eigene Erkenntnisse
 

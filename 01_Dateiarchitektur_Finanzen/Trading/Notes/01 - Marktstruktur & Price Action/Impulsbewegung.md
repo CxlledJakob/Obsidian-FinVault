@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Impulsbewegung
@@ -60,6 +60,16 @@ aktualisiert: 2026-12-13
 - Eine primäre Intermediate-Preisbewegung entwickelt sich in Richtung des Haupttrends.
 - Sie dauert tendenziell viel länger und hat ein größeres Ausmaß als eine sekundäre Korrektur.
 - Preisbewegungen in Trendrichtung enden seltener als Whipsaws als Contratrend-Bewegungen.
+- Die Verkürzung des Schubs ist der häufigste Trade-Setup auf Intraday-Charts und braucht mindestens drei Impulse, die nicht immer mit den Wellenlinien zusammenfallen.
+- Gemessen wird sie an den Hochs und Tiefs der Preisbars, nicht an den Wendepunkten der Wellen; das Wellenvolumen sagt die Stärke oder Schwäche von Nachfrage und Angebot.
+- Nach drei oder vier aufeinanderfolgenden Wellen wird im letzten Lauf wenig Fortschritt bei fallendem Volumen gesucht, müde Nachfrage oder Momentumverlust; schweres Volumen bei Verkürzung heißt, der große Aufwand brachte wenig Ertrag.
+- Die Three-Push-Methode bindet dasselbe Verhalten an Divergenzen eines Oszillators und erwähnt die Schubverkürzung nicht.
+- Halten die Verkürzungen bei mehr als vier aufeinanderfolgenden Wellen an, kann der Trend zu stark sein, um dagegen zu handeln.
+- Bei nur zwei Wellen mit kleinem Fortschritt in der zweiten kommt ein Spring oder Upthrust in Betracht; ideal ist niedriges Volumen, kleiner Fortschritt bei schwerem Volumen ist akzeptabel.
+- Diese Leitlinien sind keine ehernen Regeln, und der Zeitpunkt bleibt eine Kunst, kein automatisches System.
+- Im Markup können die Preise zehn oder mehr Tage ohne Korrektur auf Schlussbasis steigen; die Wellen wirken dann fast wie gleitende Durchschnitte.
+- U.S. Steel rallyte vom Tief des Abwärtspfeils 17 Tage, die eine Korrektur dauerte nur einen Tag und war eine Kaufgelegenheit für den Momentum-Trader.
+- Bei CLF folgte auf das kleine Doppeltief um 11:00 Uhr ein geordneter Drei-Wellen-Impuls; auf der dritten Welle lag das Volumen bei 41k und damit deutlich unter der vorigen Aufwärtswelle, im nächsten Impuls aus vier Hochs war das Aufwärtsvolumen der letzten Welle mit 36k das niedrigste seit dem Tief.
 
 ## Funktionsweise
 
@@ -76,6 +86,9 @@ aktualisiert: 2026-12-13
 - Wave-2 darf nicht über den Beginn von Wave-1 hinaus handeln.
 - Wave-3 darf im Preis nicht die kürzeste der Wellen 1, 3 und 5 sein.
 - Wave-4 darf keinen Tagesschluss in die Schlusskurs-Spanne von Wave-1 machen.
+- Erscheint die Schubverkürzung, wird das größere Bild geprüft, selten der Wochen- oder Monatschart, aber die Lage auf dem Tageschart.
+- Laufen die Preise über oder unter die Wendepunkte der vorherigen Wellen und brechen Trendlinien, bleibt ein Trade gegen den Trend hoch selektiv.
+- Die letzte Rally von CLF zerfiel in zwei Aufwärtswellen, die Preisbars zeigen drei; die Verkürzung wird immer von den Preisbars gemessen.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-17
 ---
 
 # Cumulative Volume Delta
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-01
 ## Kurzdefinition
 
 - Cumulative Volume Delta summiert das Delta, indem jeder weitere Balken zum vorherigen addiert wird, und zeigt die Summe als Folge von Balken.
+- Die kumulative Linie der Netto-Auf- und Abwärtsvolumina zeigt den Trend des Netto-Volumens und unterscheidet sich vom On-Balance-Volume, das auf Auf- oder Abwärtsschlüssen beruht.
 
 ## Kernaussagen
 
@@ -34,6 +35,13 @@ aktualisiert: 2026-11-01
 - Die Dringlichkeit großer gleichgerichteter Market Orders zeigt, dass die Information neu und nicht weit bekannt ist.
 - Für Aktien und Futures lässt sich aus jedem Tick, also Änderungen von Best Bid, Ask sowie Transaktionspreis und -größe, bestimmen, ob am Bid mit negativem oder am Ask mit positivem Orderflow gehandelt wurde.
 - Im Devisenmarkt melden die meisten Dealer keine Transaktionspreise; für diese Strategie kann auf Währungsfutures ausgewichen werden.
+- Weis plottet die Differenz zwischen Aufwärts- und Abwärtsvolumen je Zeitperiode als Histogramm und verwendet dafür tatsächliches Volumen, nicht Tick-Volumen.
+- Nicht alle Werte sind bedeutsam; größeres Gewicht liegt auf den größeren Ausschlägen.
+- Von Tag 1 bis Tag 47 dominierte der Netto-Kauf den Anstieg.
+- Ein großer Sprung im Netto-Abwärtsvolumen zeigt, dass die Aktie auf Angebot trifft, und verstärkt die bärische Botschaft der schweren Gesamtvolumen.
+- Ein höherer Schluss mit Schub im Netto-Aufwärtsvolumen legt weiteren Anstieg nahe; fehlt am nächsten Tag die Fortsetzung, gerät die Aktie in Gefahr.
+- Sind die Netto-Aufwärtsvolumina der wenigen Aufwärtsbars im Abverkauf klein gegen die Netto-Abwärtsvolumina, läuft die kumulative Netto-Volumenlinie im Gleichschritt mit dem Preis.
+- Im Abverkauf von Bar 1 bis Bar 22 gab es nur sieben Aufwärtsbars.
 
 ## Funktionsweise
 

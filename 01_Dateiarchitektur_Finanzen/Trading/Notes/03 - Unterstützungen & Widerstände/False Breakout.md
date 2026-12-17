@@ -21,6 +21,7 @@ aktualisiert: 2026-12-17
 - Ein False Breakout liegt vor, wenn der Markt über oder unter die Balance schaut und keine Fortsetzung zeigt.
 - Eine Bullenfalle, also ein False Breakout oder Breakout Failure, liegt vor, wenn kurz nach dem Ausbruchsdurchbruch die Preise das Ausbruchsniveau in der Gegenrichtung wieder durchstoßen.
 - Ein Failed-Test-Setup ist ein gescheiterter Test eines vorherigen Hochs oder Tiefs. Die Logik des Einstiegs nutzt Fehlausbrüche auf ein neues Hoch oder Tief, um den Trade aufzusetzen.
+- Fehlausbrüche nach unten nennt Weis Springs, Fehlausbrüche nach oben Upthrusts.
 
 ## Kernaussagen
 
@@ -83,6 +84,24 @@ aktualisiert: 2026-12-17
 - Für kurzfristigen oder Swing-Handel sind Failed-Test-Setups nach Tharp das passende Werkzeug. Wer das Prinzip kennt, den Test eines neuen Extrems mit anschließendem Zurückfallen, kann eigene verwandte Setups bauen.
 - Ein extremes Tick-Reading, die Differenz der NYSE-Aktien auf Uptick gegenüber denen auf Downtick, kann eine kurzfristige Wende ankündigen und ist dann ein Test-Setup. Gehandelt wird ein Umkehrsignal, nachdem dieses Extrem erreicht wurde.
 - Die Einstiegstechnik Turtle Soup beruht auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
+- Elder sieht in einer genauen Lektüre die große Bedeutung der Fehlausbrüche.
+- Wer sich auf Spring und Upthrust einstellt, erkennt ein Handlungssignal, das in allen Zeiträumen funktioniert.
+- Fehlausbrüche sind für Elder nach Weis’ Chartbeispielen eines seiner zentralen Handelsmuster geworden.
+- Wird eine Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Upthrusts gehören zu den Wendepunkten, die als Handlungssignale dienen.
+- Dieses Verhalten erscheint in Trading Ranges jeder Größe und auf allen Charts, nicht nur an Tops.
+- Trading Ranges lösen sich auf drei Arten, und eine davon ist der falsche Breakout.
+- Viele Ausbrüche scheitern, und der Durchstoß einer Trendlinie an sich garantiert wenig.
+- Die Linien machen die falschen Bewegungen auf beiden Seiten der Range sichtbar.
+- Ein Move über eine Reverse-Trendlinie oder einen Reverse-Kanal ist oft das Ende eines Swings und mahnt zur Trendumkehr.
+- Ein Anstieg über die Supply-Linie eines Kanals ohne Folge erzeugt ein Overbought, das zuverlässiger ist als das mathematischer Indikatoren. Die Lage des Schlusses am Top-Tag zeigt, ob Angebot getroffen wurde.
+- Preise können die Supply-Linie eines Kanals wiederholt durchstoßen, ohne einen steileren Anstiegswinkel zu beginnen.
+- Ein nur bruchteiliges neues Hoch mit schwachem Schluss zeigt erschöpfte Nachfrage.
+- Ein Upthrust ist der gescheiterte Ausbruch über eine vorherige Widerstandslinie ohne Follow-through, bei dem eine Abwärtsumkehr zu prüfen ist.
+- Der Anstieg über das vorige Hoch ist nur ein potenzieller Upthrust. Oft entscheiden die Bars davor und besonders danach.
+- Vermeintliche Upthrusts in einem Aufwärtstrend gehen selten auf. Im Abwärtstrend über dem Hoch einer früheren Korrektur ist die Trefferchance größer.
+- Es gibt keine präzise Größenmessung. Ein neues Hoch um 10 bis 15 Prozent scheint eine vernünftige Obergrenze für einen Upthrust.
+- Ein Upthrust ist Endaktion, nicht zwingend ein dauerhaftes oder terminales Hoch. Permanenz meidet Weis als Wort für Märkte.
 
 ## Funktionsweise
 
@@ -134,6 +153,9 @@ aktualisiert: 2026-12-17
 - Im Trade Apgar der Strategie „false breakout with a divergence“ erhält der False Breakout null Punkte, wenn keiner vorliegt, einen Punkt, wenn er schon geschehen ist, und zwei Punkte, wenn er kurz davor ist.
 - Das Long-Tradebill trägt als Strategieerinnerung ein Miniaturbild einer bullischen Divergenz mit False Breakout. Das Short-Apgar nutzt die Strategie „divergence with a false breakout“ und ist das Spiegelbild der Kaufversion.
 - Dieses Trade Apgar ist für genau dieses eine System gebaut. Jedes andere System braucht einen anderen Test.
+- Bei einer Aktie um 60 Dollar gilt ein neues Hoch von 18 Cent selten als Upthrust, eher als sekundärer Test oder Doppeltop. Ein bruchteiliges neues Hoch bei einer Aktie von 2 Dollar kann ein Upthrust sein.
+- Ein Ausbruch mit enger Spanne ist kein Beweis aggressiver Nachfrage und immer misstrauisch zu betrachten.
+- Sieht die Ausbruchsbar höheres Volumen, können engere Spanne und Schluss die bullische Lesart außer Kraft setzen. Sammelt der Verkauf auf dem Retest keine Kraft, ist die Short-Position zu schließen.
 
 ## Risiken und Grenzen
 
@@ -168,6 +190,18 @@ aktualisiert: 2026-12-17
 - Im Testmuster vom 8. Dezember hat der Markt einen Trendtag, Eröffnung an einem Extrem und Schluss am anderen. Am 9. Dezember eröffnet er weiter in diese Richtung und dreht dann über den tiefen Schluss des Vortags; das ist in diesem Fall das Einstiegssignal. Danach schließt der Markt höher und steigt noch mehrere Tage.
 - Schlüsse im oberen Teil der Tagesspanne haben eine Zuverlässigkeit von 70 bis 80 Prozent für eine weiter reichende Eröffnung in derselben Richtung am nächsten Tag. Die Wahrscheinlichkeit, auch in dieser Richtung zu schließen, ist deutlich niedriger. Nach einem Trendtag ist die Wahrscheinlichkeit einer Umkehr noch größer.
 - Abbildung 7-5 markiert auf demselben Chart wie das erfolgreiche 1-2-3-Muster drei weitere 1-2-3-Muster, die alle verloren hätten. Bei einem subjektiven Muster ist die Zahl der Fehltreffer leicht zu übersehen.
+- Im LVLT-Chart ist der 15. Oktober ein falscher Breakout: am 14. Oktober wurde die Linie über dem Hoch vom 25. September beim höchsten Schluss durchstoßen, am Folgetag drückten die Verkäufer die Preise zurück in die Range.
+- Weis stellt diesen falschen Breakout neben den Januar-Spike im Chart der März-2006-Bonds.
+- Im Live-Cattle-Chart war der falsche Breakout über das Hoch ein Hinweis, dass die Preise nach unten drehten.
+- Das Hoch am 27. Oktober im S&P lag über dem Reverse-Trendkanal und führte zu einem Ausverkauf von 142 Punkten.
+- Im Sojaöl schloss der Fehlausbruch über Linie C unter der Linie und nahe dem Tagestief. Über Linie F entstand später nur ein bruchteiliges neues Hoch, bevor der Markt nach unten drehte.
+- Beim Kakao fehlte nach dem Ausbruch 1997 die Folge. Der Anstieg bis 1998 war zu mühsam, obwohl sich die Preise fast verdoppelt hatten.
+- Beim Silber 1974 bis 1977 zog jeder Aufschwung aus der Range neue Spekulanten an, die der folgende Abschwung hinauswarf, weil niemand wusste, welcher Anstieg der echte war.
+- Der QQQ machte nach dem scharfen Hochvolumenbruch im Januar 2000 eine Serie neuer Hochs, verengte am 10. März am Kanaltop die Tagesspanne und schloss nahe dem Tagestief.
+- Gold, Gipfel im März 2008 bei 1040 und Abwärtsumkehr im Dezember 2009 von 1240, war kein Upthrust des Hochs von 2008, sondern das Top einer Rally im Aufwärtstrend.
+- Der Schluss von Silver Wheaton am 11. April unter den Tiefs vom 8. und 7. April löscht den Ausbruch völlig.
+- Auf dem Fünf-Minuten-Chart kann ein einzelner Bar die Widerstandslinie durchstoßen und nach unten drehen. Der zugrunde liegende Bullentrend war zu stark, es war ein falscher Upthrust, der bei vernünftigem Risiko trotzdem einen schnellen Gewinn erlaubte.
+- Acht potenzielle Upthrusts im 60-Monats-Anstieg des S&P brachten keine ernste Abwärtswende, bis der siebte und der achte 2007 den schweren Rückgang einleiteten. Der achte überstieg das vorige Hoch nur um 21 Punkte und das Hoch von 2000 um 24 Punkte.
 
 ## Unterschiedliche Quellenpositionen
 

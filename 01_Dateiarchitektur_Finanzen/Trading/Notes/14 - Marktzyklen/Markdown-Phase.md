@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Markdown-Phase
@@ -45,6 +45,10 @@ aktualisiert: 2026-12-15
 - Den Großteil seines Verkaufs erledigt er auf dem Weg nach unten während der Markdown-Phase. Die nun bullischen Nachzügler bemessen das vermeintliche Schnäppchen danach, wie viele Punkte die Aktie vom jüngsten Hoch gefallen ist.
 - In diesem Abschnitt sind die Oberflächennachrichten und der Klatsch so bullisch, dass das Bild aus der Sicht des Composite Man bärisch ist.
 - Die S-Kurve des Life Cycle legt sich unter Akkumulation, Markup und Distribution. Die Markdown-Seite gehört zum Bärenzyklus der Figur 9.4, in der Composite Man und Publikum einander gegenläufig handeln.
+- Fehlt die Aufwärtsfolge und schließt der Markt unter dem Tief des Vortags, nachdem eine weite, volumenstarke Abwärtssession die Verhaltensänderung gesetzt hat, soll das Markdown ernsthaft beginnen.
+- Eine folgende Verengung von Spanne und Volumen mit einem nur gering tieferen Schluss hebt dieses Übergewicht nicht auf.
+- In einer Topformation können mehrere Upthrusts auftreten, bevor das Markdown beginnt.
+- Upthrusts auf Wochen- und Monatscharts führen gewöhnlich zu größeren Abwärtstrends als solche auf Tagescharts. Auf Tagescharts erzeugen Upthrusts an den Hochs von Rallys oft nur eine Korrektur.
 
 ## Funktionsweise
 
@@ -61,6 +65,7 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Weis nennt die Bereitschaft, einen Short vom Tag 34 oder 41 durch diese eine enge Session zu halten und sich dem Unbekannten auszusetzen, Finding-out-Expense.
 
 ## Regeln und Kriterien
 
@@ -73,6 +78,11 @@ aktualisiert: 2026-12-15
 - Anaconda brach am 16. Juli aus der Spanne 14 1/4–15 1/8 bei steigendem Volumen, im Gleichklang mit der Liquidation des Gesamtmarkts, und der Druck hielt ohne Rallykraft bis zum 26. Juli an.
 - Am 26. Juli begleitete ungewöhnlich großes Volumen eine plötzliche, scharfe Beschleunigung des Abwärtslaufs auf 10 Dollar; der Sturz von 14 1/4 auf 10 machte die Aktie überverkauft, die Nachfrage überwindet das Angebot, und wenigstens eine technische Rally ist zu erwarten.
 - Ein dauerhafter Anstieg aus diesem Climax ist ohne erhebliche Vorbereitung nicht zu erwarten.
+- Tag 36 im Zucker ist die offen bärische Änderung. Tag 41 ist der Gnadenstoß: keine Aufwärtsfolge, Schluss unter dem Vortagestief. Danach verengen sich Spanne und Volumen, der Schluss liegt nur vier Ticks tiefer.
+- Vom Schluss von Tag 42 fiel der Oktoberzucker in neun Sitzungen 183 Punkte. Jeder Tag hatte ein tieferes Hoch, Tief und Schluss, und jeder Schluss lag unter dem Tief des Vortags.
+- Bei Freeport im April 2011 lag ein Zwischentop. Das Volumen der zweiten Stunde am 3. Mai setzte den Abwärtsmove in Gang. Das Tief lag am 17. Mai bei 46,06.
+- Vom Upthrust-Hoch im Oktober 2007 fielen die S&P-Futures 921 Punkte oder 58 Prozent bis zum Tief im März 2009.
+- Kupfer fiel nach dem Upthrust 2008 in sieben Monaten um 66 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

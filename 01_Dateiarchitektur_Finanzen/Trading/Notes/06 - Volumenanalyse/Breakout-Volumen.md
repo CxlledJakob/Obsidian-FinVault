@@ -110,6 +110,15 @@ aktualisiert: 2026-12-17
 - Am Beginn der Markup- oder Markdown-Phase bestätigt die Volumenausweitung die Preisbewegung.
 - Bei O’Neil soll das Ausbruchvolumen mindestens 50 Prozent über dem Tagesdurchschnitt der Aktie liegen.
 - Dieser starke Volumenanstieg ist der wichtigste Teil von O’Neils Einstieg, den die wenigsten befolgen. Die meisten suchen nur Muster wie Cup and Handle oder einen einfachen Ausbruch.
+- Ein Narrow-Range-Breakout spricht nicht von aggressiver Nachfrage, die einen Aufwärtstrend wieder aufnehmen kann, und ist immer misstrauisch zu betrachten.
+- Höheres Volumen auf der Ausbruchsbar bei engerer Spanne und ungünstigem Schluss ist großer Aufwand mit kleinem Ertrag und setzt die bullische Lesart außer Kraft.
+- Für den Upthrust kann der Schluss unter den Tiefs der vorigen Sitzungen genügen, auch wenn sich das Volumen nicht scharf ausweitet.
+- Niedriges Volumen vor dem Intraday-Upthrust kann eine Stop-Jagd statt aggressiven Kauf anzeigen. Auf dem sekundären Test sagt niedriges Volumen, dass die Nachfrage erschöpft ist.
+- Der beschleunigte Breakout, der das Setup einleitet, läuft mit hohem Volumen.
+- Liegt das Volumen der späteren Penetration der neuen Unterstützung deutlich unter den Volumen der früheren Penetrationen, lässt der Verkaufsdruck nach.
+- Im Louisiana-Pacific-Beispiel war das Volumen an Tag 45 viel niedriger als an den Penetrationen der Tage 24 und 39.
+- Schießt das Volumen an, während die Käufer nach dem Gap und zwei Inside Days anziehen, bestätigt das die Nachfrage; hier geschah das an Tag 53.
+- Ein großer Breakdown muss von schwerem Volumen begleitet sein, auch wenn das Volumen im Forex nur über die True Range erschlossen wird.
 
 ## Risiken und Grenzen
 
@@ -130,6 +139,11 @@ aktualisiert: 2026-12-17
 - Am 29. August läuft der Bruch auf 421 in klimaktische Aktivität. In Periode 3 sind Volumen und Aktivität noch sehr hoch, während die Führer den ganzen Gewinn der ersten Ausbeulung abgeben.
 - Am Top des August-Anstiegs ist das Tagesvolumen noch vergleichsweise hoch, aber deutlich unter den 6 bis 9 Millionen Aktien der Juli-Bewegung.
 - Am 28. August schrumpft das Volumen am Top auf 2.120.000 gegen 3.500.000 Aktien am Vortag, und in den Perioden 5 bis 9 nimmt die Aktivität auf den Aufwärtswellen nicht zu.
+- Die Hochvolumen-Abverkäufe von Silver Wheaton am 11. und 12. April beweisen die Verkäufer. Der Schluss am 11. April löscht den Ausbruch, weil er unter den Tiefs vom 8. und 7. April liegt.
+- Der Verkauf vom S&P-Julihoch 2007 war das höchste Volumen in der Geschichte des Futures-Kontrakts. Das schwere Volumen von Silver Wheaton Anfang März 2011 gab eine ähnliche Warnung vor dem Upthrust, in deutlich kleinerem Ausmaß.
+- Das schwerste Stundenvolumen erscheint normalerweise in der ersten Stunde. Späteres schwerstes Stundenvolumen markiert Weis mit einem Doppelpfeil.
+- Am 26. April warnen bei Freeport enge Stundenspannen und relativ niedriges Volumen am leichten neuen Hoch. Das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai ist ein gescheiterter Spring, großer Aufwand ohne Ertrag. Am 3. Mai übersteigt das Volumen der zweiten Stunde das der ersten und setzt den Abwärtsmove in Gang.
+- Auf dem Kupfer-Abverkauf von August bis September erschien Rekordverkauf.
 
 ## Unterschiedliche Quellenpositionen
 

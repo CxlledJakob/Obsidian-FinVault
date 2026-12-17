@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Doppeltop
@@ -44,6 +44,10 @@ aktualisiert: 2026-12-15
 
 ## Beispiele
 
+- Der 5-Pip-Renko des Dezember-2011-Australischen Dollars vom 9. Dezember zeigt ein Doppeltop über 50 Minuten.
+- Der Brick am zweiten Gipfel hatte 855 Kontrakte, das größte Volumen bis dahin, und dauerte nur 7 Minuten.
+- Auf dem nächsten Aufwärts-Brick steigt das Volumen auf 1270 Kontrakte über 21 Minuten, ohne weitere Gewinne.
+- Dreht der Preis im nächsten Brick nach unten, haben die Verkäufer die Versuche der Käufer überwunden; der folgende Abwärts-Brick handelt 1979 Kontrakte in 22 Minuten.
 
 ## Unterschiedliche Quellenpositionen
 

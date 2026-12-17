@@ -70,6 +70,16 @@ aktualisiert: 2026-12-17
 - Ein fallender ADX bedeutet nur, dass der Trend schwächer wird oder der Markt nicht mehr trendet.
 - Babcock reiht handelbare Märkte nach ihrer Trendigkeit. Das Maß ist die Profitabilität eines 28-Tage-Directional-Movement-Index. Der profitabelste Markt gilt als der trendigste.
 - Bewegt sich der Markt schnell, setzt er die schnelle Bewegung in derselben Richtung wahrscheinlicher fort, als die Richtung zu wechseln. Dafür muss er sich gewöhnlich zuerst verlangsamen.
+- Stärke zeigt sich an einer flachen Korrektur, die keinen billigeren Kauf auf Schwäche zulässt, an höheren Hochs, Tiefs und Schlüssen und an der Leichtigkeit nach oben auf dem Ausbruch.
+- Der Trend bleibt intakt, solange drohende Gegenbalken keine Folge in ihre Richtung erzeugen.
+- Die Verhaltensfolge begünstigt die Fortsetzung, ohne sie zu garantieren. Die große Mehrheit solcher Liftoffs liegt im Aufwärtstrend.
+- Die Aufwärtswelle von Kupfer über 2,65 Cent in 55 Minuten spricht von starker Nachfrage; danach dominieren die Verkäufer, und vom Hoch am 21. April fiel Kupfer in den nächsten neun Sitzungen 40 Cent.
+- Ist der Trendwechsel offensichtlich, kriecht Kupfer nur 0,30 Cent in 45 Minuten; der flache Winkel zeigt die Schwierigkeit der Rally.
+- Halten Schubverkürzungen über mehr als vier aufeinanderfolgende Wellen an, kann der Trend zu stark sein, um dagegen zu handeln.
+- Wer gegen den Trend handelt, während Preise über oder unter frühere Wellen-Wendepunkte laufen und Trendlinien brechen, bleibt hoch selektiv.
+- Sieben höhere Schlüsse von U.S. Steel auf 91 Millionen Aktien, dem schwersten Aufwärtsvolumen seit Anfang März, und die verminderten Abwärtswellen der Novemberkorrektur zeigen, dass die Kaufkraft das Angebot überwunden hat.
+- Im Markup kann ein Lauf zehn oder mehr Tage ohne Korrektur auf Schlussbasis dauern; U.S. Steel rallyte 17 Tage mit nur einer eintägigen Korrektur.
+- Die sehr hohe Aufwärtswelle vom Tief im 100-Tick-Chart des S&P eröffnete eine Rally von 1339,75 auf 1356,75 innerhalb der nächsten Stunde.
 
 ## Funktionsweise
 
@@ -110,6 +120,9 @@ aktualisiert: 2026-12-17
 - Drei ultrahohe Balken unter engen Kerzen am Ende der Duke-Bewegung zeigten Schwäche. Durchschnittliches Verkaufsvolumen sprach gegen einen großen Wendepunkt.
 - Im AUD/USD-Short bestätigte das niedrigere Hoch der zweiten Shooting Star die Schwäche.
 - Zwei weite Wochenkerzen des AUD/USD mit fast keinem Volumen waren das Erschöpfungssignal nach einem stetigen Anstieg.
+- Sechs Sitzungen höherer Hochs, Tiefs und Schlüsse und die Spanne von 1,64 Punkten auf dem Ausbruch über das Novemberhoch zeigen die Fortsetzung bei U.S. Steel. Der Anstieg gipfelte im März 2004 bei 40,15.
+- Der Point-and-Figure-Count über die Basis von November 2000 bis März 2003 projizierte einen maximalen Anstieg auf 43.
+- Im Zucker verlängerten die Tage 2, 13, 17, 21, 24 und 26 den Anstieg, weil die Abwärtsfolge fehlte. Die Verkürzung der Stöße bis 23,99 und das Klimaxvolumen an Tag 32 zeigten danach die Verwundbarkeit.
 
 ## Unterschiedliche Quellenpositionen
 

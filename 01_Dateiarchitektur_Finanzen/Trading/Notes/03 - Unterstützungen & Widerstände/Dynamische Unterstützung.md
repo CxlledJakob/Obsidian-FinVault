@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Dynamische Unterstützung
@@ -19,12 +19,19 @@ aktualisiert: 2026-12-13
 ## Kurzdefinition
 
 - Die Dynamic Price Strategy projiziert im Voraus sehr enge Kurszonen für Unterstützung, Widerstand und Trendumkehr, für jeden Markt und jeden Zeitrahmen.
+- Trendlinien sind dynamische Unterstützung und dynamischer Widerstand, im Unterschied zu den statischen horizontalen Linien, die Trading Ranges rahmen.
+- Die Demand Line im Aufwärtstrend markiert den Punkt, an dem der Kauf wiederholt auftaucht.
 
 ## Kernaussagen
 
 - Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützungsniveaus, wenn der Preis in ihre Nähe fällt.
 - Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
 - Nach einer Verletzung wird die Linie verlängert, um künftige Unterstützung oder künftigen Widerstand zu suchen; kehrt der Preis zu ihr zurück, wird aus früherer Unterstützung Widerstand und umgekehrt.
+- Eine Achsenlinie ist ein Niveau, das wiederholt als Unterstützung und als Widerstand gedient hat; sie allein zeigt weder Stärke noch Schwäche und ist kein Kauf- oder Verkaufssignal.
+- Oft liegen die letzte Rallye einer Topformation oder der letzte Abschwung eines Bodens entlang einer Achsenlinie.
+- Bedeutsam wird die Linie durch das Preis-Volumen-Verhalten um sie herum.
+- Wer die Linien zeichnet, kann erwarten, dass Schwünge um frühere Unterstützungs- oder Widerstandslinien gipfeln oder böden.
+- Im Reverse-Aufwärtskanal kann die untere Parallele später Unterstützung geben.
 
 ## Funktionsweise
 
@@ -55,6 +62,11 @@ aktualisiert: 2026-12-13
 - Im ES betrug der Anstieg 120,25 Punkte von 1406,75 auf 1527,00; diese Spanne wird mit den vier Schlüsselverhältnissen proportioniert und die Ergebnisse werden vom Hoch abgezogen.
 - Über etwa zwei Jahre Wochen-SPX lagen die vier primären Korrekturtiefs nicht exakt auf den Retracements, aber alle innerhalb weniger Punkte vom 50%- oder 61,8%-Retracement.
 - Die 100%-APPs der Korrekturen A–B und C–D, projiziert vom Pivot-Hoch E, bildeten eine enge Zone, in der das nächste kleine Korrekturtief des EUR/USD entstand, bevor ein neues Hoch folgte.
+- Am 10-Jahres-Note stützte die Demand Line drei weitere Korrekturen; bei Punkt 3 brachen die Preise leicht darunter und erholten sich schnell zu einem neuen Hoch.
+- Die Widerstandslinie A über dem Hoch Ende November 2005 lieferte im Januar 2006 am Bond-Chart Unterstützung.
+- Im Agnico-Eagle-Stundenchart dient die Unterstützungslinie D als Achse, von der aus die Preise mehrfach die Erholung versuchten; der letzte Versuch kam vom Anstieg ab der Unterstützungslinie E.
+- Im unbenannten Reverse-Kanal fand der Ausverkauf vom Hoch auf der Parallelen C' Unterstützung.
+- Im April 2006 fielen die Live-Cattle-Preise auf die Demand Line und drehten nach oben.
 
 ## Unterschiedliche Quellenpositionen
 

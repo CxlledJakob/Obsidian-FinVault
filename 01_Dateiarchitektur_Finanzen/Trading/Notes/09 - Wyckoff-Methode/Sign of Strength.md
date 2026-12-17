@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Sign of Strength
@@ -35,6 +35,12 @@ aktualisiert: 2026-12-15
 - Ein Sign of Strength erschien in der Woche Ende September und Anfang Oktober als weite Preisspanne mit schwerem Volumen und bestätigte die Kaufaktion, die ein Trader in der vorigen Action Sequence genommen hätte.
 - Der Markt hatte dabei alle auf dem Chart sichtbaren Widerstandspunkte überwunden und war in eine Markup-Phase eingetreten.
 - Auf dem Pullback-Test oder an jedem Tag danach konnte ein zweiter Kauf erfolgen.
+- Leichte Aufwärtsbewegung bei steigendem Volumen ist ein Sign of Strength und beginnt das Markup aus einer Basis.
+- Auf dem Breakout bis 84 werden 4.500 Aktien aufgenommen und liefern dieses Zeichen.
+- Der größte Aufwärtsumsatz des Charts, 1.700 Aktien auf einem Uptick, ist eine bullische Verhaltensänderung und offenbart Nachfrage.
+- Eine mühelose Rally vom Tief sagt, dass der Verkauf verbraucht ist.
+- Leichte Aufwärtsbewegung auf ein neues Hoch ohne Abwärtsfortsetzung ist das Signal, zu dem der Tape Reader kauft.
+- Aggressive Käufe auf den nächsten beiden Rallys, im gefilterten Chart 2.700 und 2.800 Aktien, sprechen dieselbe Stärke.
 
 ## Funktionsweise
 

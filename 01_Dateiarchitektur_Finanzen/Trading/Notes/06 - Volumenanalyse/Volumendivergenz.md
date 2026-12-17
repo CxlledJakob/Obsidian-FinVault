@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Volumendivergenz
@@ -98,6 +98,19 @@ aktualisiert: 2026-12-15
 - Abnehmendes Volumen auf der Rally zusammen mit sich verkürzenden Aufwärtsstößen war der ausgedehnte Hinweis, um um 46 bis 48 Dollar auszusteigen.
 - Ein kleiner Netto-Preisanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen an Punkt 3 zeigte, dass die bullische Gefolgschaft erschöpft wurde.
 - Der parabolische Anstieg von 54 auf 58 Dollar, Punkt 6, lief bei gegenüber Punkt 6 abnehmendem Volumen und deutet auf das Ausquetschen vorzeitiger Leerverkäufer, die um 55 Dollar gezögert haben können; der Markt ist damit klar überkauft.
+- Bei U.S. Steel stechen die Wellenvolumen von 56 und 64 Millionen und das Aufwärtsvolumen von 91 Millionen über sieben Tage heraus, während das tatsächliche Volumen derselben Spanne unauffällig bleibt und den Lesungen Anfang Oktober gleicht.
+- Bei Boeing zeigte das tatsächliche Volumen das Angebot auf der ersten Abwärtswelle nicht; das kumulierte Wellenvolumen zeigte den größten Verkaufsdruck seit Mitte Dezember 2010.
+- Das Tick-Bar-Volumen des Euro unterscheidet die Säulen kaum; das kumulierte Wellenvolumen zeigt den Rücksetzer von 1100 und den Abverkauf von 4100 Kontrakten.
+- Beim Gold verweigert der Markt trotz 4,1k auf dem Test ein neues Hoch, und 7,2k über 54 Minuten erzeugen keinen Aufwärtsfortschritt.
+- Beim Kupfer fällt das Volumen scharf, während die Aufwärtswelle noch 1,25 Cent in 25 Minuten gewinnt.
+- Schwere Wellenvolumen bei Verkürzung des Schubs heißen, der große Aufwand brachte wenig Ertrag; bei Newmont bleibt das Volumen im Markup groß, und die Verkürzung warnt, dass die Aktie auf Angebot trifft.
+- 1270 Kontrakte über 21 Minuten ohne weitere Gewinne im Australischen Dollar sind Aufwand gegen Ertrag; erst der folgende Abwärts-Brick mit 1979 Kontrakten zeigt, dass die Verkäufer geführt haben.
+- 59k, das schwerste Wellenvolumen bis dahin, heben den S&P nur einen halben Punkt über das vorherige Hoch, weil die Kaufkraft auf größeres Angebot trifft.
+- Der oberste Brick brauchte 15 Minuten und 35k ohne weitere Gewinne; die nächsten zwei Bricks dauerten 43 Minuten bei zusammen 86k.
+- Auf dem 5-Minuten-Chart fehlt am Hoch der Volumenzuwachs, obwohl der Schluss Verkauf anzeigt; die wahre Kraft des Kaufens geht in der Zeit verloren, und ein klareres 5-Minuten-Bild ist die Ausnahme.
+- Ein einzelner 10-Cent-Abwärts-Brick von Union Pacific mit 128k übertraf das Volumen der ganzen 60-Cent-Aufwärtswelle mit 104k.
+- 36 Minuten Abwärtszeit der Fünfjahresnote bei wenig Boden und ohne Erholung sind Aufwand ohne Aufwärtsergebnis.
+- Das Wellenvolumen der Abwärtsbewegung nach der großen S&P-Aufwärtswelle von 4,74 Millionen Kontrakten blieb unter dem Volumen eines einzelnen Bricks dieser Aufwärtswelle.
 
 ## Funktionsweise
 

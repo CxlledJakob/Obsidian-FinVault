@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Secondary Test
@@ -54,6 +54,25 @@ aktualisiert: 2026-12-15
 - Die Wochentiefs in dieser Gegend stiegen weiter, ein weiteres Zeichen, dass der Composite Man die Angebote aufnahm und dem Markt Unterstützung lieh.
 - Solche Unterstützung beruhigt das Publikum und bereitet die öffentliche Gefolgschaft auf dem vom Composite Man gelegten Weg vor.
 - Der zweite Kauf erfolgt irgendwo um 50 Dollar, der Stop knapp unter Punkt 4.
+- Bei Schlumberger war das niedrigere Volumen auf dem Rücksetzer zum Januartief ein Secondary Test des Tiefs.
+- Diesem Test gingen der Hochvolumensturz im Dezember, die Aufwärtsumkehr und die Rally an das obere Ende der Trading Range voraus. Der Verkauf der Woche zum 4. Dezember wurde auf dem Rebound gelöscht.
+- Enge Spannen und niedriges Volumen auf 9a und 9b legen einen sekundären Test des jüngsten Tiefs nahe und zeigen ermüdenden Verkaufsdruck. Dieselben Formen auf 3b und 4a, mitten im Rückgang, wären als fehlende Nachfrage bärisch zu lesen.
+- Weil die Schlüsse von 9a und 9b nahe ihren Tiefs bleiben, bleibt ein Washout des Hochvolumentiefs von 8a möglich.
+- Der sekundäre Test eines Springs bietet den Long-Einstieg, weil er höhere Unterstützung darstellt. Ideal verengen sich Tagesspanne und Volumen. Auf das Ideal verlässt sich niemand.
+- Liegt der erste Bruch auf hohem Volumen, besteht die Neigung zu einem sekundären Test. Nach einem Bruch auf niedrigem Volumen, wie den beiden im Kakao-Chart, wird seltener getestet.
+- Über Springs und sekundäre Tests bleibt viel Mehrdeutigkeit. Man kann die Lage Test des Springs oder Springboard nennen. Die Botschaft kommt aus Preisspanne, Schluss und Volumen, nicht aus dem Begriff.
+- Der Test kann auf einem höheren Niveau halten, statt näher an das eigentliche Tief zurückzukehren.
+- Nach dem Buying Climax folgt ein niedrigvolumiger Secondary Test; im U.S.-Steel-Beispiel lag er an Tag 53.
+- Ein höherer Schluss und ein Schub im Netto-Aufwärtsvolumen auf diesem Test legen weiteren Anstieg nahe.
+- Fehlt am nächsten Tag die Fortsetzung, gerät die Aktie in Gefahr, und der Bruch unter das Tief des Secondary Test zeigt, dass die Käufer ihre Gebote zurückgezogen haben.
+- Ist der Spring getestet, fehlt die Abwärtsfortsetzung nach einem schwachen Tag, und der Long mit Stop knapp unter dem entscheidenden Niveau ist gerechtfertigt.
+- Drei Sessions, die jeweils unter die Unterstützung laufen, das Spring-Tief testen und fest schließen, bestätigen den Test durch die Häufung der Schlüsse.
+- Auf dem Drei-Zweiunddreißigstel-Wave-Chart folgt auf den hochvolumigen Bruch bis 11621 mit 290 Ticks ein niedrigvolumiger Secondary Test auf zwei Aufwärtswellen bis 11628 mit den Volumen 48 und 7.
+- Niedrigeres Volumen auf dem letzten Test des Tiefs, 400 Aktien nach 700 auf dem vorigen Retest, zeigt nachlassenden Verkaufsdruck.
+- Der Retest mit 2.200 Aktien ist nur halb so groß wie der vorige Abverkauf mit 4.200 Aktien.
+- Von diesem niedrigvolumigen Test an überwältigt die Verkaufskraft den Kauf, und die Bonds laufen die Session über tiefer.
+- Bei Boeing folgt auf die erste Abwärtswelle, deren Wellenvolumen den größten Verkaufsdruck seit Mitte Dezember 2010 zeigte, ein Secondary Test des Hochs auf niedrigem Volumen.
+- Auf dem Secondary Test des Gold-Hochs steigt das Wellenvolumen auf 4,1k; trotz dieses großen Aufwands verweigert Gold ein neues Hoch, und der Markt ist auf Angebot gestoßen.
 
 ## Funktionsweise
 
@@ -92,6 +111,18 @@ aktualisiert: 2026-12-15
 - Am 7. und 8. Juni blieb das Volumen niedrig oder weitete sich nicht nennenswert aus, an den nächsten zwei Tagen gab es keinen weiteren Abwärtsfortschritt, und am 9. und 10. Juni zogen die Rallys von der höheren Unterstützung um 47 zunehmendes Volumen an.
 - Weil der Test des Selling Climax vom 8. Juni 2006 noch nicht abgeschlossen war, wurde für Preis und für Volumen nur eine bullische Note von plus 2 vergeben.
 - Punkt A, der Hochvolumen-Höhepunkt von 60 auf 76, war der vorläufige Buying Climax; Punkt C war der erfolgreiche Secondary Test, weil die Rally von 71 auf 76 im Tagesspread und im Volumen erheblich enger und leichter war als der Anstieg von 60 auf 78.
+- Der Spring vom Tag 27 wurde zwei Tage später mit vermindertem Volumen und einem Schluss deutlich über dem Tief getestet.
+- Bei Caterpillar ist der Inside Day mit enger Spanne am 15. März ein klassischer sekundärer Test. Ein aggressiver Trader konnte am nächsten Eröffnungstag long gehen, Stop unter 36,26.
+- Am 22. März fiel Caterpillar unter die Februar-Unterstützung und schloss darüber. Das Volumen sank auf den niedrigsten Wert seit dem Bruch am 10. März.
+- Der QQQ-Test am 26. Mai schloss in der Mitte der Spanne leicht über dem Vortag und mit deutlichem Volumenrückgang. Long zur nächsten Eröffnung, Schutz unter dem Tief vom 26. Mai. Danach stiegen QQQ um 22 Dollar und Caterpillar um 4 Dollar.
+- Bei IBM drehte sich die Halteaktion vom 11. bis 14. August um das Hoch vom 11. August, statt näher an das eigentliche Tief zurückzulaufen. Der Schluss über diesem kleinen Widerstand ließ den Preis zur Abwärtstrendlinie laufen, bevor nahe 85 Widerstand kam.
+- Der niedrigvolumige Pullback in die Mitte der senkrechten Liftoff-Spanne war der sekundäre Test bei Union Pacific, und auf ihm entstand ein kleiner Spring. Die Spanne April bis September 2000 war der Test des größeren Springs.
+- Beim Dow sah der Juni nach einem erfolgreichen sekundären Test des Märztief-Springs aus. Der Juli bereitete einen weiteren Test vor, im August fiel der Index auf ein leicht neues Tief.
+- Bei Deere blieb trotz gestiegenem Bruchvolumen vom 29. Mai ein sekundärer Test aus. Auf den Julispring folgten hohes Volumen am Aufwärtstag und der Test am nächsten Tag.
+- Ein sekundärer Test des Upthrusts um 14:40 auf niedrigem Volumen sagt, dass die Nachfrage erschöpft ist. Der Einstieg liegt an der Umkehr vom Hoch um 13:55 oder am Test bei 1205,75.
+- Die zwei Kaufstöße bei Freeport gelten zusammen als sekundäre Tests des Upthrusts vom 28. April. Am 29. April fehlt der Folgekauf, am 2. Mai liegt das schwerste Aufwärtsvolumen der Range, ein gescheiterter Spring.
+- Am 2. Februar und zwei Tage später testete U.S. Steel das Januarhoch mit kaum Penetration und drehte jeweils nach unten. Bei etwa 60 Dollar ist ein neues Hoch von 18 Cent eher dieser Test oder ein Doppeltop als ein Upthrust.
+- Der Kupfer-Upthrust wurde im Juli 2011 erneut getestet. Auf dem Abverkauf im August und September erschien Rekordverkauf.
 
 ## Unterschiedliche Quellenpositionen
 

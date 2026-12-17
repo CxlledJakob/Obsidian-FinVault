@@ -89,6 +89,11 @@ aktualisiert: 2026-12-17
 - Intermarket-Analyse kann bestehende Einmarkt-Ansätze ergänzen, ohne den Handelsstil zu ändern und ohne Einmarkt-Indikatoren aufzugeben, die einigermaßen funktionieren.
 - Einmarkt-Analyse gleicht einer zugehaltenen Hand vor einem Auge: das periphere Sehen ist scharf eingeschränkt. Intermarket-Analyse stellt dieses weitere Blickfeld wieder her.
 - Prognose ist nie zu 100 Prozent genau und wird es nie sein. Unter Unsicherheit ist sie für Entscheidungen trotzdem ein großer Schritt, weil sie einen vorausschauenden statt nur einen rückblickenden Standpunkt gibt.
+- Wyckoff führte einen Wellenchart der Marktführer aus deren Intraday-Schwingungen, ursprünglich genauer, später aus 1-Minuten- oder 5-Minuten-Schlüssen, und zeichnete ihn neben den Tape-Reading-Chart, damit die Wellen beider verglichen werden.
+- Der Wellenchart der S&P-Futures ist Weis Indikator für den Gesamtmarkt; manche Trader beobachten die Wellen im SPY als Hinweis auf die Marktrichtung.
+- Am 25. September 2012 mussten Hunderte Aktien auf Wellen- oder Renko-Charts dieselbe bärische Botschaft zeigen wie der S&P.
+- Der Abverkauf von Union Pacific zum Tief um 11:54 Uhr EDT begann etwa acht Minuten nach dem Fall des S&P unter 1455; UNP hielt weitere 21 Minuten, bevor es dem S&P folgte, und diese Verzögerung hätte dem UNP-Handel genutzt.
+- Das Volumen eines einzelnen 10-Cent-Abwärts-Bricks von UNP, 128k um 11:54 Uhr, übertraf die 60-Cent-Aufwärtswelle mit 104k; das Wellenvolumen des Rückgangs übertraf die beiden vorherigen Aufwärtswellen zusammen.
 
 ## Funktionsweise
 

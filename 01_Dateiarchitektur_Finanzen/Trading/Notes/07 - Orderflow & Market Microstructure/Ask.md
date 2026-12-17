@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Ask
@@ -64,6 +64,9 @@ aktualisiert: 2026-12-14
 - Der Ask ist das, was ein Verkäufer für seine Ware verlangt; Käufer wollen so wenig wie möglich zahlen und können warten, bis die Preise fallen, oder das Verlangte zahlen.
 - Ein Trade entsteht, wenn ein eifriger Bulle die Bedingungen des Verkäufers akzeptiert und aufzahlt.
 - Die Menge der noch unentschiedenen Trader setzt den Käufer unter Druck: denkt er zu lange, kann ein anderer ihm zuvorkommen, deshalb ist er eher bereit, den Ask zu akzeptieren.
+- Im Renko des Dezember-2011-Australischen Dollars verkauften die Verkäufer zum Ask und nicht zum Bid; sie verkauften an Käufer, die höher zahlten, um weitere Kontrakte zu besitzen.
+- Dieses Verkaufen zum Ask ist derselbe Grad von Distribution, den Wyckoff auf seinen Tape-Reading-Charts beobachtete.
+- Der Kaufaufwand von 1270 Kontrakten in 21 Minuten hob den Preis nicht; auf dem nächsten Abwärts-Brick wurden 1979 Kontrakte in einem 22-Minuten-Kampf gehandelt.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Dynamischer Widerstand
@@ -18,6 +18,8 @@ aktualisiert: 2026-12-14
 
 ## Kurzdefinition
 
+- Die Supply Line ist die Abwärtstrendlinie über den Hochs und liefert dynamischen Widerstand.
+- Berührungspunkte, an denen Rallyes an der Trendlinie haltmachen, erhöhen ihre Gültigkeit.
 
 ## Kernaussagen
 
@@ -41,6 +43,10 @@ aktualisiert: 2026-12-14
 - Die schnelle MA setzt die Grenze der Value Zone, die langsame EMA hilft, den Trend zu erkennen; die Parameter werden so gewählt, dass der langfristige Durchschnitt ungefähr doppelt so lang ist wie der kurzfristige EMA.
 - Beim Shorten lohnt es sich, eine Rally in die Value Zone zwischen den zwei EMAs abzuwarten, statt in den Preiseinbruch hinein short zu verkaufen.
 - Im Abwärtstrend bietet ein Rücklauf zur Value Zone eine Short-Gelegenheit.
+- Eine Rallye über die Oberseite eines Aufwärtskanals ist oft eine bessere Overbought-Anzeige als die meisten mathematischen Werkzeuge.
+- Die obere Linie darf nicht durch fast die gesamte Preisarbeit gelegt werden; die Platzierung bleibt frei und wird nicht erzwungen.
+- Eine Achsenlinie zeigt ein wiederholt angelaufenes Niveau und allein weder Stärke noch Schwäche und kein Handelssignal.
+- Ein Move über eine Reverse-Trendlinie, die über steigende Hochs gelegt ist, markiert oft das Ende des Swings.
 
 ## Funktionsweise
 
@@ -59,6 +65,12 @@ aktualisiert: 2026-12-14
 
 ## Beispiele
 
+- Im Live-Cattle-Chart liegt die Supply Line über dem frühen Oktoberhoch bei 90 Cent; über dem dazwischenliegenden Hoch Ende September hätte sie fast die gesamte Preisarbeit durchschnitten.
+- Am Bond-Chart widerstand die Linie A im Februar 2006 zweimal.
+- Im LVLT-Chart blockte der Widerstand über dem Hoch vom 4. November die zwei Rallyes im Dezember.
+- Nach dem Tief im Januar 2005 lief der CRB-Index entlang der Supply Line, und eine zweite Parallele vom Hoch bei Punkt 4 stoppte die nächsten zwei Aufwärtsbewegungen.
+- Das Hoch am 27. Oktober im S&P lag über dem Reverse-Trendkanal und führte zu einem Ausverkauf von 142 Punkten.
+- Nachdem U.S. Steel im Juni 2008 über die Reverse-Trendlinie gestiegen war, endete der Aufwärtstrend.
 
 ## Unterschiedliche Quellenpositionen
 

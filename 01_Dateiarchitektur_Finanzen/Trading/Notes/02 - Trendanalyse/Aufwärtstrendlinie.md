@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Aufwärtstrendlinie
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Die Aufwärtstrendlinie entsteht dynamisch aus aufeinanderfolgenden höheren Pivot-Hochs und höheren Pivot-Tiefs, während die Position aus dem Ausbruch gehalten wird.
 - Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings, indem sie durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen, gelegt wird.
 - Eine Overbought-Position-Line wird parallel zur Support Line durch den ersten Widerstandspunkt, das Rallyhoch, gezogen, der zwischen zwei aufeinanderfolgenden Unterstützungspunkten im Aufwärtstrend liegt.
+- Im Aufwärtstrend wird die Trendlinie über die steigenden Unterstützungen gelegt und heißt Demand Line, weil dort der Kauf wiederholt auftaucht.
 
 ## Kernaussagen
 
@@ -75,6 +76,15 @@ aktualisiert: 2026-12-15
 
 ## Regeln und Kriterien
 
+- Sie wird normalerweise vom Tiefpunkt eines Rückgangs gezogen und nicht durch die Preisbewegung hindurch zum zweiten Ankerpunkt.
+- Trendlinien werden vom letzten Tag im Chart aus rückwärts angelegt.
+- Passt das genaue Tief nicht zum Anstiegswinkel, wird der erste Anker später gesetzt; eine zu steile Linie, die durch die Preise läuft, wird verworfen.
+- Die Verbindung von erstem und zweitem Anker bleibt vorläufig, bis eine Rallye über das markierte Hoch einen Aufwärtstrend begründet.
+- Die Linie darf später neu gezeichnet werden.
+- Steile Aufwärtstrends, die in einen normalen Kanal nicht passen, bekommen eine gestrichelte Reverse-Trendlinie über steigende Hochs und eine Parallele über ein dazwischenliegendes Tief.
+- Eine normale Aufwärtstrendlinie und eine Reverse-Trendlinie können zusammenlaufen; im Aufwärtstrend zeigen solche Linien oft, dass die Rallye ermüdet oder Momentum verliert.
+- Ein Move über oder unter eine Reverse-Trendlinie markiert oft das Ende eines Swings.
+- Allein auf den Durchstoß einer Aufwärtstrendlinie short zu gehen ist riskant; das Verhalten vor dem Bruch und die Art des Bruchs erzählen die Geschichte.
 
 ## Risiken und Grenzen
 
@@ -92,6 +102,16 @@ aktualisiert: 2026-12-15
 - Der Bruch der vorläufigen Support Line H-J am 27. Juni bei K wurde verworfen: kein Follow-through abwärts, engere Bewegung, höhere Hochs und Tiefs, Volumen zu auf Rallys und ab auf Rückgängen; die Linie war nur ein vorübergehendes Aufwärtstempo, bis mehr schwimmendes Angebot aufgenommen war.
 - Auf dem 3-Punkt-Figure-Chart von American Tobacco B war A-B eine vorläufige Support Line; B-C kam später hinzu wegen des zunehmenden Schwungs der nächsten Bullenphase, und a-b ist die Overbought-Linie des Anstiegs A-B.
 - Bei Anaconda läuft die Support Line F-H durch die aufeinanderfolgenden Tiefs vom 6. und 20. August; zwischen F-H und der flachen Hochlinie bei 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel von F-H zu brechen.
+- Am 10-Jahres-Note sind die Tiefs vom 4. November und vom 5. Dezember die Anker; die Linie stützte drei weitere Korrekturen, bei Punkt 3 brachen die Preise leicht darunter und erholten sich schnell zu einem neuen Hoch.
+- Weil die Dezember-Berührungen auf der Linie halten, zeichnet Weis sie, auch wenn die Bestätigung erst käme, wenn die Rallye Ende Dezember das Novemberhoch übersteigt.
+- Nach dem Bruch am 25. Januar fiel der 10-Jahres-Note zwei Monate später unter 10524.
+- Im LVLT-Chart bis zum 1. Dezember 2005 liegt der erste Anker am Tief des vierten Tages und der zweite so, dass die Linie frei bleibt und bei Punkt 3 stützt.
+- Ein sofortiger Anstieg von LVLT über 58,95 nach dem 1. Dezember würde den gezeigten Winkel nicht mehr abbilden, und eine neue Linie vom ersten Punkt würde den Winkel ebenfalls nicht erfassen.
+- Beim Dow ab dem Tief im März 2003 durchstößt die Korrektur vom Hoch im März 2005 die Linie über den Tiefs von 2003 und 2004, und sechs Monate Seitwärts folgen.
+- Eine Neulinie über 2003 und das Tief im Oktober 2005 wäre zu flach; eine zweite Parallele, verankert am Tief 2005, hält den ursprünglichen Winkel, trifft das Hoch im Oktober 2007 aber nicht gut.
+- U.S. Steel gewann nach dem Ausbruch im April 2008 in zwei Monaten fast 70 Dollar je Aktie und überstieg jeden normalen Aufwärtskanal; nach der Rallye über die Reverse-Trendlinie im Juni 2008 endete der Aufwärtstrend, und die Preise brachen ein.
+- Der CRB-Anstieg vom Tief 2001 passt in den Kanal aus den Punkten 1, 2 und 3; nach dem Tief im Januar 2005 läuft er steiler entlang der Supply Line, eine zweite Parallele vom Hoch bei Punkt 4 stoppt die nächsten zwei Aufwärtsbewegungen, und der Trend endet daran nicht, sondern bleibt mehrere weitere Jahre steiler.
+- Steigt in einem Aufwärtstrend die Zahl der Aktien, die an einem Tag Reverse-Trendlinien erreichen oder überschreiten, ist der Markt anfällig für einen Abschwung.
 
 ## Unterschiedliche Quellenpositionen
 

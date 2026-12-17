@@ -55,6 +55,9 @@ aktualisiert: 2026-12-17
 - Ausstiegsstrategie 1 ist am Werk, wenn das Volumen extrem groß wird, während die Aktie die Preiszielzone erreicht. Hier ist das die Zone um 49 Dollar nach dem Lauf von 43 auf 49 Dollar.
 - Bärenmarktbewegungen sind oft klimaktisch, und der klimaktische Teil kann über das Ziel hinauslaufen. Wartet man das Ende dieses Teils ab, droht sofort danach ein Whipsaw in die Gegenrichtung. Dann werden die Gewinne sofort genommen.
 - Ein Selling Climax mit relativ steigendem Volumen, hier beim Test der Zone um 20 Dollar und Schluss am Hoch bei 22 Dollar, ist der Anlass, nahe dem Schluss desselben Tages oder früh am nächsten Tag Gewinne zu nehmen.
+- Wyckoff nannte den senkrechten Anstieg mit Panikkäufen und spekulativem Blow-off Hypodermics. Silber im Januar und Februar 1974 ist dieses Bild. Der Anstieg 1978 hatte dieses Feuerwerk nicht und erzeugte Zweifel statt Kaufdrang.
+- Tape Reader unterscheiden langsame Rallys von Blasen, in denen die Preise nach oben schweben. Der langsame Silberanstieg 1978 entspricht Wyckoffs allmählichem Härten des Preises und glich der Aktion auf Ein- oder Fünfminutencharts.
+- Ein bruchteiliges neues Hoch mit schwachem Schluss zeigt erschöpfte Nachfrage.
 
 ## Funktionsweise
 
@@ -108,6 +111,10 @@ aktualisiert: 2026-12-17
 - Bei der San Francisco Company reichten das relativ hohe Volumen um 49 Dollar und die einsetzende Schwäche und Divergenz des Marktindex, die Optionen zu schließen, obwohl Ziele von 51 bis 57 offen waren.
 - Der Händler rechnete mit einer weiteren Seitwärts- bis Abwärtskorrektur als Vorbereitung eines letzten Anstiegs und hielt das Risiko der letzten acht Punkte für nicht gerechtfertigt.
 - Der Buying Climax an Punkt 19 haltete den scharfen Anstieg von Punkt 18, weil genug Angebot auftrat.
+- Punkt 8 im Sojaöl und das Verhalten von Punkt 4 bis 8, mit Ausnahme von Punkt 5, zeigen einen ermüdenden Aufwärtstrend und machen eine Korrektur wahrscheinlicher.
+- Zwei Tage nach dem Fehlausbruch über Linie C zeigte die enge Spanne müde Nachfrage. Am Junihoch zeigten enge Spanne und schwacher Schluss eine ermüdete Rally.
+- Der QQQ verengte am 10. März am Kanaltop die Tagesspanne und schloss nahe dem Tief. Am 24. März kamen Overbought, Schluss in der Spannenmitte und verminderter Fortschritt zusammen. Der Folgetag hob die Preise nur mit enger Spanne, niedrigem Volumen und schwachem Schluss.
+- Der Kakaoanstieg bis 1998 blieb zu mühsam, obwohl sich die Preise fast verdoppelt hatten, und nach dem kleinen Ausbruch 1997 fehlte die Folge.
 
 ## Unterschiedliche Quellenpositionen
 

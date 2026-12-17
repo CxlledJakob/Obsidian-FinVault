@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trendlinienbruch
@@ -85,6 +85,14 @@ aktualisiert: 2026-12-15
 - Ein Trend bleibt in Kraft, bis definite Zeichen das Ende anzeigen; häufiger als die sofortige Umkehr folgt auf das Stoppen zuerst eine Trading Range.
 - Bei Micron wurde nach dem Bruch der Aufwärtstrendlinie ausgestiegen, weil der zweite Rallyversuch nach 18 Dollar nur leichtes Volumen und eine enge Preisspanne hatte.
 - Vor diesem Bruch hatte der Preis das Ziel von 28 bis 32 nicht erreicht und war bereits gestoppt und umgekehrt.
+- Der Durchstoß einer Trendlinie an sich garantiert wenig; was dem Bruch vorausging und wie er geschah, sagt mehr.
+- Preisbewegung entwickelt sich, und gebrochene Linien werden neu gezeichnet.
+- Allein auf den Durchstoß einer Aufwärtstrendlinie short zu gehen ist riskant.
+- Ein Move über oder unter eine Reverse-Trendlinie oder einen Reverse-Kanal führt sehr oft zur Trendumkehr, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Erholt sich der Preis nach dem Bruch der Demand Line zu neuen Hochs, sprechen die Chancen für die Fortsetzung des Aufwärtstrends; scheitert der letzte Versuch, die Oberseite zu erreichen, ist das das Ende.
+- Steigt die Zahl der Aktien, die an einem Tag Reverse-Trendlinien erreichen oder überschreiten, ist ein Aufwärtsmarkt anfällig für einen Abschwung.
+- Der Bruch einer Trendlinie ist für sich nicht von großer Bedeutung. Es zählt, wie sie gebrochen wird und wie viel Folge entsteht.
+- Fehlt nach dem Bruch die Leichtigkeit in Bruchrichtung, haben die Verkäufer oder Käufer die Oberhand nicht mehr.
 
 ## Funktionsweise
 
@@ -133,6 +141,16 @@ aktualisiert: 2026-12-15
 - Zwischen F-H und der flachen Hochlinie 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel von F-H zu brechen; zunehmendes Volumen am 27. August bestätigt die bärische Überzeugung.
 - An der Unterstützung um 12 kommt der Preis auf der Trend-Support-Line D-F durch die Tiefs vom 26. Juli und 6. August zur Ruhe, mit zwei Tagen Zögern am 31. August und 1. September.
 - Vom Hinge nach der volumenlosen Rally am 16. Januar wäre eine Reaktion zurück auf etwa 20 die normale Erwartung, gemessen am Anstieg von zwölf Punkten im November und Dezember. Der Schwung vom 18. bis 30. Januar bleibt dahinter zurück.
+- Am 10-Jahres-Note brachen die Preise bei Punkt 3 leicht unter die Linie und machten schnell ein neues Hoch; nach dem Bruch am 25. Januar fiel der Kontrakt zwei Monate später unter 10524.
+- U.S. Steel gewann nach April 2008 in zwei Monaten fast 70 Dollar je Aktie, überstieg jeden normalen Aufwärtskanal, und nach der Rallye über die Reverse-Trendlinie im Juni 2008 endete der Aufwärtstrend.
+- Im S&P kam die Aufwärtsumkehr nach dem Bruch unter die Reverse-Trendlinie im fallenden Keil, und das Hoch vom 27. Oktober über dem Reverse-Kanal führte zu einem Ausverkauf von 142 Punkten.
+- Die Korrektur vom Hoch im März 2005 durchstößt die Dow-Linie über den Tiefs von 2003 und 2004, und sechs Monate Seitwärts folgen.
+- Am CRB stoppt eine zweite Parallele die nächsten zwei Aufwärtsbewegungen, ohne dass der Aufwärtstrend endet; nach Januar 2005 wurde er steiler und lief noch mehrere Jahre.
+- Der senkrechte Anstieg des Live Cattle 2011 schob die Preise über die Reverse-Trendlinie über den Hochs von 1993 bis 2003; am oberen Ende des normalen Kanals unterstreicht die Linienhäufung das Ausmaß der möglichen Extremlage.
+- Im Kakao 2000 fehlte unter der langfristigen Aufwärtstrendlinie die Leichtigkeit nach unten. Die Umkehr über das Hoch von 2000 im Folgejahr machte den Trendwechsel offensichtlich.
+- Der Aufwärtskanal über den Kakaotiefs von 1940 bis 1965 fasste fast die gesamte Preisarbeit, bis die Preise ihn 1977 überschritten. Im Folgejahr waren die Gewinne von 1977 gelöscht.
+- Vom Aprilhoch im Sojaöl war der Abschwung zu steil für Kanäle. Gezeichnet wurde eine einfache Abwärtstrendlinie.
+- Der Hochvolumenbruch unter Unterstützungslinie G zeigte, dass die Verkaufskraft die Kaufkraft überwunden hatte.
 
 ## Unterschiedliche Quellenpositionen
 

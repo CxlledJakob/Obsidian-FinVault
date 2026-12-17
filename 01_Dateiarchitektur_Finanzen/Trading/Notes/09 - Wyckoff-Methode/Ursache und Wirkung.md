@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Ursache und Wirkung
@@ -150,6 +150,29 @@ aktualisiert: 2026-12-15
 - Ein zu kleiner Count der Seitwärtsphase bestätigt die ursprüngliche Ursache nicht.
 - Der Ausstieg kann an der maximalen Wirkung der bestätigenden Ursache genommen werden, auch wenn die Basis noch höhere Ziele offenlässt, die eine weitere Ursache in einer neuen Konsolidierung verlangen würden.
 - In Phase E der Distribution wird überwacht, wie das Instrument die aufgebaute Kraft der Distribution im Markdown abarbeitet.
+- Die Größe der Trading Range kann das Ausmaß des Aufwärtsmoves bestimmen, den ein Spring erzeugt. Vorbereitung ist der Umfang der Kongestion auf dem Point-and-Figure-Chart, aus dem Preisprojektionen entstehen.
+- Der mögliche Gewinn eines Springs ist eine Funktion des zugrunde liegenden Trends, der Volatilität und dieser Point-and-Figure-Vorbereitung.
+- Mehrjährige Ranges enthalten oft Springs, die nur Zwischenanstiege liefern und keinen großen Ausbruch. Ein terminaler Shakeout am Ende einer langen Range, der sich über längere Zeit entwickelt, löst dagegen oft die mehrjährige Spanne und startet einen viel größeren Aufwärtstrend.
+- Viele Springs erzeugen schnelle Trades für 1 bis 10 Tage, ohne größere Moves auszulösen.
+- Das Einrollen der Dow-Preise in einen Apex half, auf dem Spring vom August 1982 eine so kraftvolle Rally auszulösen.
+- Stauzonen auf Point-and-Figure-Charts bilden theoretisch die Menge an Ursache oder Vorbereitung ab, die für einen möglichen Move aufgebaut wurde.
+- Der Count multipliziert die Zahl der Kästchen entlang der Stauzone mit der Reversal-Einheit und setzt dieses Produkt auf den Preis der Zähllinie.
+- Die Counts sind Potenzial, rein mechanisch, und kein Trade darf allein ihretwegen eröffnet werden.
+- Ist die so gemessene Ursache erfüllt, werden Schutzstops angepasst, Teilgewinne genommen oder die Wachsamkeit für Endaktion erhöht.
+- Ein Count über sieben Plots entlang 85 5/8 zielte auf 84 3/4 und wurde leicht überschritten.
+- Neun Säulen über 4,25 bei Hecla projizieren 6,50, einen achtbaren Ertrag, der zur seitlich verbrachten Zeit nicht im Verhältnis steht.
+- Zehn Wochen in einer Spanne von 81 Cent stellen Hecla auf das Sprungbrett, das auf einen Katalysator wartet.
+- Die Enge des Pfunds auf dem Monatschart zurück bis 2009 ist die Vorbereitung des Anstiegs vom Tief 154,52 am 10. August.
+- Vom Hoch am 21. April fiel Kupfer nach der Wellenfolge in den nächsten neun Sitzungen 40 Cent.
+- Das Hoch von U.S. Steel auf fehlender Nachfrage am ersten Handelstag im Januar 2011 war der Beginn einer mehrmonatigen Topformation vor einem großen Abverkauf.
+- Weis zerlegt die Congestion in Phasen vom konservativsten Count bis zum Maximum; beim FXB reichen die Ziele von 161 bis 175, der Durchschnitt liegt bei 168,75.
+- 19 Boxen der Fünfjahresnote projizieren 11713,25; das konservative, vom Tageshoch gerechnete Ziel 11715,25 wurde erfüllt.
+- Die Congestion des Silbers entlang 34,51 wirkte als Ursache eines Rückgangs auf 33,85; erreicht wurden 33,92.
+- Neun Wellen mal 0,20, addiert zum Tief 39,80, ergeben das Renko-Ziel 41,60.
+- Der Count über 1455,25 projizierte 1436,50 und lag 1,5 Punkte über dem Schlusstief des S&P.
+- Die Congestion über 1218,75 projizierte 1223,75, einen Punkt unter dem Hoch.
+- 1270 Kontrakte in 21 Minuten ohne weitere Gewinne sind Aufwand gegen Ertrag; der Kaufaufwand nahm die Preise nicht höher.
+- Hält Hecla über 4,45, können die größeren Counts aus der längeren Vorbereitung später erfüllt werden, nachdem Count AB bei 6,94 um 20 Cent verfehlt wurde.
 
 ## Funktionsweise
 

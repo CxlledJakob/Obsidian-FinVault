@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Absorption
@@ -75,6 +75,60 @@ aktualisiert: 2026-12-15
 - Im August 1933 war die Kaufkraft des Publikums, also die Aufnahmefähigkeit des Marktes, deutlich geschwächt. Das Tagesvolumen am Top des August-Anstiegs war noch vergleichsweise hoch, aber erheblich geringer als der Umsatz von 6 bis 9 Millionen Aktien auf Anstieg und Distribution im Juli nach dem Einbruch vom 18. bis 21. Juli.
 - Die Bildunterschrift zur Unterstützungszone nennt die Fähigkeit, Angebote zu absorbieren, und die Entwicklung von Stärke. Die zur Verteilungszone nennt die Unfähigkeit, Angebot zu absorbieren, und die Entwicklung von Schwäche.
 - Am 3. und 4. September kommt auf den aufeinanderfolgenden Abwärtswellen kein Angebot heraus, die Aktivität bleibt sehr klein. Durch die kritischen Unterstützungen vom 28. und 29. August wird keine Liquidierung guter Qualität herausgeholt; die Titel sind knapp, und der September-Rücksetzer ist eine abgeschlossene technische Reaktion, die einen neuen Anstieg vorbereitet.
+- Das Kapitel über Absorption soll die Stärke des laufenden Trends einschätzen lehren.
+- Wird der Vormarsch von wachsendem Angebot absorbiert, geht dem eine Umkehr voraus.
+- Einen Trend, der sich unverändert voranbewegt, vergleicht Weis mit der griechischen Phalanx, die im Gleichschritt über die Ebene von Troja marschiert.
+- Preis- und Volumenmuster legen nach Elder die verborgenen Schwächen oder Stärken dieses Trends offen.
+- Absorption kann in einer engen Spanne unmittelbar vor dem Ausbruch liegen, wie an Punkt 3 im Sojaöl vor dem Bruch nach oben.
+- Beim Silber 1974 bis 1977 wurden die an jedem Widerstand angebotenen Mengen stetig absorbiert, während der Besitz von schwachen in starke Hände wanderte.
+- Im QQQ absorbierten die Verkäufer im fünfwöchigen Kampf am Boden der Trading Range das Kaufen aus Short-Liquidation um die Tiefs von April und Mai, aus Gewinnmitnahmen der Anfang September Etablierten und aus neuem Long-Bodenfischen. Danach endete der Topping-Prozess, und der Abwärtstrend begann ernsthaft.
+- Ein fester Schluss nach Verkaufsaufwand kann zeigen, dass die Käufer den überhängenden Verkauf zu absorbieren versuchen.
+- Auf dem Retest eines früheren Widerstands müssen die Käufer die Liquidation der Longs, die Gewinnmitnahmen aus tieferen Käufen und das neue Short-Selling am hohen Preis absorbieren. Diese Möglichkeit ist gegen einen Upthrust abzuwägen.
+- Wenn der Markt voller Verkauf ist, bleibt einsetzender Kauf oft unentdeckt.
+- Fehlender Ertrag für einen großen Verkaufsaufwand, bei dem der Preis sich erholt, legt nahe, dass die Käufer die Oberhand gewinnen.
+- Ein kleiner Bruch auf hohem Volumen vor einem Spring zeigt großen Aufwand und geringen Ertrag: jemand nimmt das Angebot auf, besonders wenn der Schluss deutlich über dem Tief liegt. Ein schwacher Schluss lässt den Ausgang offen.
+- Werden die Volumen an den Tiefpunkten jedes Abwärtsmoves schwer und der Abwärtsfortschritt kleiner, hat der große Aufwand wenig Ertrag gebracht, weil auf tieferen Niveaus Nachfrage entsteht.
+- Hohes Volumen über einen ganzen Aufwärtstrend zeigt anhaltenden Verkauf, der absorbiert werden muss, bevor der Trend weiterläuft. Das ist weniger bullisch als ein stetiger, mahlender Anstieg, in dem die Käufer die Kontrolle behalten.
+- Hält ein Markt weiter gegen ein Widerstandsniveau und dreht nach mehreren drohenden Preisaktionen nicht nach unten, ist Absorption in Betracht zu ziehen.
+- Professionelles Verkaufen an der Spitze kann unter dem Kauf des Publikums verdeckt sein. Das ist die bevorzugte Umgebung für den Profi, der aus der Long-Position herausarbeitet und Shorts aufbaut.
+- Absorption ist der Prozess, durch den Long-Liquidation, Gewinnmitnahmen und neues Short-Selling überwunden werden, und sie kann auf jedem Chart in jedem Timeframe erscheinen.
+- Als Korrektur gelesen sind Absorptionsbereiche gewöhnlich flach und bilden sich oft dort, wo die Preise zuletzt nach oben beschleunigt haben oder das Volumen scharf gestiegen ist.
+- Absorption tritt am häufigsten an der Spitze einer Trading Range auf und kann auch am Boden entstehen, wenn die Verkäufer den Kauf überwinden.
+- An den Tiefs stammt der zu absorbierende Kauf aus Short-Eindeckung, Short-Liquidation und Bottom-Picking neuer Longs.
+- Absorption muss keine Seitwärtsbewegung sein: die Preise können die Wall of Worry hinaufsteigen, Käufer aussperren, die auf eine Korrektur warten, und sich von Shorts nähren.
+- Dabei bleibt die Volatilität gewöhnlich niedrig, bis eine weit gespannte Bar mit hohem Volumen die Bewegung vorübergehend stoppt.
+- Die meisten Absorptionsbereiche dauern nur wenige Tage oder Wochen; auf Monatscharts kann Absorption deutlich länger anhalten.
+- Viele Wyckoff-Schüler finden Absorption am schwersten zu erkennen, weil sie einer Top- oder Bodenformation ähnelt.
+- Absorption liegt vor, wenn die Preise gegen die Widerstandslinie drücken, bis sie darüber gappen; im Louisiana-Pacific-Beispiel zwischen Tag 27 und 31, mit Gap an Tag 32, war der folgende Aufwärtsmove nur kurzlebig.
+- Hochvolumen und eine Outside-Range am nächsten Tag, hier Tag 33, warnen davor, dass die Aktion klimaktisch ist und aggressiver Verkauf die Preise zurück in die alte Zone bringt.
+- Versuchen die Käufer zwölf Tage lang, Overhead-Angebot zu absorbieren, und gelingt das nicht, folgt ein scharfer Abschwung.
+- Drei Schlüsse auf demselben Preis nach wiederholtem Unterschreiten der Unterstützung und Erholung zeigen Auftrieb und darunterliegende Nachfrage.
+- Gibt die Aktie angesichts von Gewinnmitnahmen, Liquidation der Eröffnungskäufer und neuen Shorts gegen das Eröffnungshoch kaum Boden ab, absorbieren die Käufer das Angebot um dieses Niveau.
+- Ist die Gewinnmitnahme an den Viertelpunkt-Schritten absorbiert, steigt der Preis mit nur einem Downtick weiter.
+- Ein großer Aufwand ohne Ertrag, hier ein Viertelpunkt-Rückgang auf 1.300 Aktien, und die folgende mühelose Rally zeigen, dass Kauf vorhanden ist.
+- Fehlende Abwärtsfortsetzung nach schwerem Volumen auf dem Rücklauf attestiert erneut Nachfrage.
+- Die Flachheit der Korrektur bezeugt, dass die Käufer das frische Angebot absorbiert haben.
+- Ein Zweikampf, in dem die Käufer den Verkauf zu absorbieren versuchen, endet mit einem letzten Kauf, bevor die Preise fallen.
+- Preise ziehen oft zurück, um frühere Hochvolumen-Zonen zu testen, in denen die Nachfrage das Angebot überwunden hat oder die Käufer Overhead-Angebot absorbiert haben.
+- Trotz der größten Abwärtswelle seit dem Fall auf 10105 und trotz schweren Volumens fielen die September-2001-Bonds am 14:04 nur 3/32 unter das Tief bei 10105.
+- Die Verkürzung dieses Abwärtsschubs kann anzeigen, dass der Verkaufsdruck ermüdet.
+- Auf der Verkaufswelle nach 10108, nach dem Tief bei 10105, erschien kein Angebot.
+- Die 12 Ticks der kurzen Verkaufswelle von 10115 auf 10112 zeigen fehlendes Angebot.
+- Die letzte kleine Abwärtswelle unter 101 am 19. Juni hatte keinerlei Verkauf und keine Leichtigkeit der Abwärtsbewegung und schloss die Aufwärtswende ab.
+- Beim Gold vom 25. September 2012 verweigert der Secondary Test des Hochs trotz 4,1k Wellenvolumen ein neues Hoch; der Markt ist auf Angebot gestoßen.
+- Die dritte Welle danach hat 7,2k Volumen, dauert 54 Minuten und steigt in einem sehr flachen Winkel: viel Zeit und Volumen ohne Aufwärtsfortschritt, die Verkörperung von Schwäche.
+- Bei Tennant kann die fünf Tage dauernde Abwärtswelle mit sehr schwerem Volumen und relativ flachem Fallwinkel heißen, dass Verkäufer sämtliche Käufe absorbieren; die bullische Lesart sagt, die Käufer nehmen stetig alle Angebote auf.
+- Diese nahezu flachen Wellen sind Kompression.
+- Kupfer kriecht nach der bärischen Verhaltensänderung in 45 Minuten nur 0,30 Cent höher, völliges Fehlen von Nachfrage; Wyckoff beschrieb das als Sprungbrett vor dem Markdown.
+- CLF hielt am 13. Oktober 2011 um 11:00 Uhr das frühere Tief trotz auf 159k gestiegenen Volumens.
+- Wellen-Setups zusammen mit Absorption, Springs, Upthrusts und Tests von Ausbrüchen und Brüchen funktionieren sehr gut.
+- Beim Silber halten die Käufer an Punkt 4 die Preise 25 Minuten ohne 3-Cent-Reversal fest; die bullische Lesart sagt, sie absorbieren den Verkauf, und der Preis müsste höher laufen.
+- Weil der Markt danach 17 Minuten zögert und zu Punkt 5 mit nur vier Minuten Aufwärtszeit driftet, ist er auf Angebot gestoßen.
+- Eine lange Brick-Zeit kann entstehen, während die Preise durch Unterstützung oder Widerstand absorbieren.
+- Beim 4-Punkt-Renko versucht der S&P an Punkt 3, durch den Overhead-Widerstand zu absorbieren; die nächste Abwärtswelle druckt nur einen Brick mit großem Volumen.
+- Sobald ein Brick über der horizontalen Linie entsteht, zeigt das hohe Volumen, dass die Absorption abgeschlossen ist und die Käufer führen; das war der Punkt, Longs neu aufzubauen, und der S&P rallyte weitere 24 Punkte, bevor Angebot kam.
+- Der oberste 0,75-Punkt-Brick brauchte 15 Minuten bei 35k Volumen ohne weitere Gewinne; die nächsten zwei Bricks dauerten 43 Minuten bei zusammen 86k, damit war das Angebot auf der letzten Aufwärtswelle offensichtlich.
+- Auf der letzten Aufwärtswelle des Wellencharts war das Volumen mit 59k das schwerste im Chart, und der Preis übertraf das vorherige Hoch nur um einen halben Punkt; die Kaufkraft traf auf eine größere Angebotskraft.
 
 ## Funktionsweise
 
@@ -89,6 +143,16 @@ aktualisiert: 2026-12-15
 
 ## Regeln und Kriterien
 
+- Hinweise auf gelungene Absorption von Overhead-Verkauf sind steigende Unterstützungen, Volumenanstieg um die Spitze des Absorptionsbereichs, fehlende Abwärtsfortsetzung nach einer bedrohlichen Bar und an der rechten Seite das Pressen gegen die Widerstandslinie, ohne Boden preiszugeben.
+- Die Absorptionsphase kann durch einen Spring aufgelöst werden; kleinere Upthrusts während der Absorption erzeugen keinen Breakdown.
+- Dass Verkäufer die Käufer überwinden, zeigt sich an der wiederholten Unfähigkeit der Preise, sich vom Gefahrenpunkt wegzuerholen; das Anschmiegen an das Tief führt gewöhnlich zum Breakdown.
+- Anhaltend schweres Volumen, das gegen ein Tief hämmert, sagt gewöhnlich, dass der Bruch bevorsteht.
+- Scheitert anhaltender Verkauf gegen ein Tief daran, weitere Schwäche zu erzeugen, nannte Wyckoff das Bag-Holding: die großen Operatoren fangen die Shorts.
+- Absorption durch Verkäufer ist schwerer zu lesen, weil manche Rallyversuche wie potenzielle Springs aussehen und dann scheitern oder nur kurz leben.
+- Scheitern Springs am unteren Rand einer größeren Range wiederholt, absorbieren die Verkäufer den Kauf und fangen Trader, die jeden Aufwärtsversuch automatisch kaufen.
+- Können die Preise sich nicht vom unteren Rand lösen und werden alle Abhebversuche blockiert, kann das mehrere Wochen dauern und ist intraday häufig; bricht die Unterstützung, ist ein scharfer Abverkauf zu erwarten, und spätere Rallys zum Test des Breakdowns bieten oft gute Short-Gelegenheiten.
+- Absorbieren die Käufer die Verkäufer, können Upthrusts auftreten, ohne eine Abwärtsbewegung zu erzeugen; absorbieren die Verkäufer die Käufer an einem Tief, materialisieren die Springs nicht.
+- Wiederholte Angriffe auf ein Hoch mit wenig sofortiger Fortsetzung, bei denen jeder Rücksetzer höher hält und die Rücksetzer flacher werden, sind der beste Hinweis, dass die Preise höher laufen.
 
 ## Risiken und Grenzen
 
@@ -100,9 +164,28 @@ aktualisiert: 2026-12-15
 - Im Wochenchart des AUD/USD absorbierten die Käufer das hohe Verkaufsvolumen der engen Kerze, und ein Hammer mit tiefem Docht bestätigte den Kauf.
 - Die späteren Absorptionszonen 28-29 und 29-31 bestätigen das ursprüngliche Ziel 56 im Wesentlichen, heben es aber nicht wesentlich an.
 - Am 7. Oktober kommen 22.000 Aktien bei nur kleiner Nettoveränderung, nachdem acht bis zehn Wochen außergewöhnlicher Flaute auf den Rücksetzer von 17 folgten.
+- Im hypothetischen Chart sagt der feste Schluss auf 6a, dass die Käufer den überhängenden Verkauf absorbieren wollen. Auf 7a wird der große Verkaufsaufwand vom Kauf überwunden.
+- Unter dem klimaktischen Volumen von 8a können Käufer begonnen haben. Die Nachfrage auf 8b reichte nicht, die frühere Unterstützung über dem Tief von 4b zu brechen.
+- Die vier Inside Days vom 12. bis 18. Februar legten die Beweislast auf die Bären: der Markt gab nicht nach, und die Käufer versuchten, das überhängende Angebot zu absorbieren.
+- Nach dem 8. Dezember ist bei U.S. Steel das Abwärtsvolumen zweier enger Tage, der zweite innerhalb des ersten, das schwerste aller Abwärtsbalken seit dem Novembertief. Der große Verkaufsaufwand macht keinen Abwärtsfortschritt und zeigt Nachfrage. Beide Tage halten auf dem Hoch vom 8. Dezember.
+- Nach dem 8. Dezember hält U.S. Steel zwei Tage eng, der zweite innerhalb des ersten, auf dem Hoch dieses Tages. Das Abwärtsvolumen ist das schwerste seit dem Novembertief, und der große Verkaufsaufwand macht keinen Abwärtsfortschritt. Das zeigt Nachfrage.
+- Bei Caterpillar am 11. März 2004 ist die Tagesspanne halb so groß wie am Vortag, das Volumen bleibt etwa gleich, und der Schluss verliert nur 0,18 Dollar. Hohes Volumen und geringer Abwärtsfortschritt zeigen Kauf auf tieferen Niveaus.
+- Am 29. Januar verengt sich die Eurodollar-Tagesspanne, der Schluss liegt in der Mitte, und das Volumen springt auf den höchsten Wert im Chart, während der Markt in die vorherige Absorptionszone zurückkehrt. Große Interessen kaufen gegen schweren Verkauf, der Abwärtsfortschritt bleibt gering.
+- In drei Sitzungen hält der Markt eng an der Widerstandslinie, während die Käufer das überhängende Angebot absorbieren. Die Schlüsse dieser Tage liegen gebündelt und deutlich über den jeweiligen Intraday-Tiefs und bieten dort einen Long-Einstieg.
+- Nach dem scharfen Anstieg am 5. Dezember absorbieren die Käufer das verbliebene Angebot in einer unruhigen Haltephase, bevor der Ausbruch am 11. Dezember kommt.
+- Die Trading Range HJ ist im Rückblick Absorption um das Top der Range FG und auf der Range AB.
+- Am 1. April hatten die Verkäufer den Kauf um das Tief vom 16. März absorbiert und die Oberhand gewonnen.
+- Bei Deere erhöhte das fehlende Abwärts-Follow-through am Tag nach dem 29. Mai die Wahrscheinlichkeit, dass um das Märzhoch Absorption stattfand.
+- Im EWJ-Monatschart wurde das im Juli angetroffene Angebot im August absorbiert, danach lief die Aktie bis Mai 2006 auf 15,55.
+- Die Halteaktion am rechten Rand des Baumwollcharts gehört zu einer Zone, in der die Verkäufer den gesamten Kauf absorbierten und die Preise weiter fielen.
+- Die Bündelung der Schlüsse bei Kupfer zwischen Dezember 2010 und Februar 2011 zeigte auf Nettobasis, dass der Markt nicht höher konnte.
+- Um die Linie bei 1.500 wurden die Rallyversuche des S&P wiederholt geblockt, nachdem die Verkäufer die Kontrolle hatten.
+- Die beiden Kaufstöße bei Freeport, darunter das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai als gescheiterter Spring, lassen sich zusammen als sekundäre Tests des Upthrusts vom 28. April lesen und sind großer Aufwand ohne Ertrag.
 
 ## Unterschiedliche Quellenpositionen
 
+- In Studies in Tape Reading nennt Wyckoff Absorption und Distribution eine der gegensätzlichen Kräfte, die ständig im Markt wirken; Weis findet keine ausführliche Beschreibung und hält das Ausbleiben der Reaktion auf bedrohliche Preisaktion an Hochs sowie gescheiterte Springs an Tiefs für die besten Anzeichen.
+- Wyckoff kannte steigende Unterstützungen, ausweitendes Volumen auf Aufwärtsschwüngen und das Anschmiegen an die Tiefs, wenn Verkäufer die Käufer absorbieren; die übrigen Hinweise in diesem Kapitel sind Weis' eigene Beobachtungen.
 
 ## Eigene Erkenntnisse
 

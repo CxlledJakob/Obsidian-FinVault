@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Tick Volume
@@ -45,6 +45,18 @@ aktualisiert: 2026-12-14
 - Manche Börsen melden kein Intraday-Volumen; Daytrader nutzen dann Tick Volume als Ersatz für das echte Volumen.
 - Die Zahl der Geschäfte ist eine andere, weniger objektive Volumenmessung, weil sie ein Geschäft über 100 Stück nicht von einem über 5000 Stück unterscheidet. Tick Volume zählt Preisänderungen, nicht diese Geschäftszahl und nicht die Stückzahl.
 - Im dezentralen Devisenmarkt ohne Volumenmeldung dient ersatzweise das Volumen der Währungs-Futures gegen den US-Dollar, gehandelt in Chicago und an den elektronischen Börsen, weil beide Märkte auf dieselben Kräfte reagieren.
+- Forex-Trader haben kein tatsächliches Volumen, auf Intraday-Charts aber Tick Volume.
+- Tick Volume misst die Zahl der Geschäfte in einer Zeitperiode und nicht die Kontraktzahl je Geschäft und spiegelt damit die Handelsaktivität.
+- Die Gipfel und Täler der True Range decken sich mit dem Tick Volume.
+- Weis plottet das Tick Volume als Linie über dem True-Range-Histogramm und darunter die Netto-Auf- und Abwärtsdifferenzen.
+- Für das Histogramm der Aktie verwendet er tatsächliches Volumen, nicht Tick Volume.
+- Spanne 30 Pips, Netto-Abwärtsvolumen minus 99 Ticks und Tick-Volumen 441 waren an Bar 2 zugleich neue Hochs; das größte Tick-Volumen des Tages lag an Bar 13 bei 546.
+- Der Drei-Tick-Wellenchart der September-2001-Bonds zählt das Wellenvolumen in Ticks; 300 Ticks auf der 3/32-Welle sind höchst ungewöhnlich und wären auf einer 8/32- oder 16/32-Welle unauffällig.
+- Für Intraday-Devisen bevorzugt Weis einen empfindlichen Tick-Bar, der nicht an eine feste Uhrzeit gebunden ist: ein 250-Tick-Bar kann wenige Sekunden oder 20 Minuten und mehr dauern.
+- Zur gröberen Preisstruktur sieht er auch den 5000-Tick-Bar bei Währungen und den 9000-Tick-Bar beim S&P.
+- Abbildung 10.1 konstruiert eine 3-Pip-Welle aus den Schlüssen von 250-Tick-Bars und trägt das gesamte Kontraktvolumen jedes Tick-Bars.
+- Das Tick-Bar-Volumen unterscheidet die Säulen kaum; das kumulierte Wellenvolumen zeigt den Rücksetzer von 1100 Kontrakten und den Abverkauf von 4100 Kontrakten.
+- Im programmierten Wellenchart spiegelt der Abstand zwischen den Wellen ihre Dauer, und die Breite der Volumenbalken ist eine Funktion der Zeit.
 
 ## Funktionsweise
 
@@ -52,6 +64,11 @@ aktualisiert: 2026-12-14
 - Während der Veröffentlichung und unmittelbar danach entsteht jeder dieser Balken in Sekunden.
 - Ein Chart, der zuvor eine Stunde zum Füllen gebraucht hat, ist dann innerhalb von Minuten ein volles Bild.
 - Diese Beschleunigung ist Aktivität und darf als repräsentativ für Volumen gelten.
+- In den 1990er Jahren war bei Bond-Futures kein Volumen je Geschäft verfügbar, und das verwendete Tick Volume ergab sehr kleine Zahlen.
+- Um jedem Trade ein Volumen zuzuweisen, gilt jedes Geschäft des Tages als Schluss am Ende der Ein-Minuten-Periode; das begrenzt die Tagessession auf 400 Preisänderungen und liefert zu jeder Preisänderung ein Volumen.
+- Folge-Minutenschlüsse zum selben Preis werden im Volumen addiert.
+- Ohne einen einzigen wiederholten Schluss wären 400 Datenpunkte in einer Session denkbar; statistisch möglich, kam das nicht vor.
+- Ein vollständiger 1/32-Chart vom 29. November 1993 hatte 258 von höchstens 400 Wellen; die Reversal von 3/32 reduzierte die Wellen auf 32.
 
 ## Voraussetzungen
 
@@ -72,6 +89,12 @@ aktualisiert: 2026-12-14
 - Volumen ist relativ, deshalb sind kleine Abweichungen zwischen den Feeds unerheblich, solange immer derselbe Feed verwendet wird.
 - Verglichen wird der eigene Volumenbalken nur mit früheren Balken desselben Feeds.
 - Für Tick-Daten im Spot-Forex genügt dieser Balkenvergleich, solange der Feed Aktivität anzeigt.
+- Ein scharfer Tick-Anstieg über vier Minuten, dessen Kaufaufwand nur 1/32 über das Eröffnungshoch netto bringt, zeigt, dass die Eröffnungsrally ihr Ende erreicht hat.
+- Sinkt das Volumen auf den nächsten Upticks auf 9 und 5, ist die Nachfrage schwächer und der Abverkauf nicht beendet.
+- Ein Volumenstoß von 21 Ticks stoppt den Anstieg vorübergehend.
+- Fünf Minuten und der größte Block des Tages, 33 Ticks, die nur 1/32 Gewinn bringen, zeigen Mühe, aufwärts voranzukommen.
+- 60 Ticks auf einer Welle, die nur 1/32 über das vorige Hoch gewinnt und schwerer ist als die früheren Rallys, zeigen Angebot; 60 Ticks waren zugleich der schwerste Wert des Tages auf der verkürzten letzten Aufwärtswelle.
+- Das Volumen am Downtick 11629 war das größte seit dem 28. November, und der Abverkauf von 11631 auf 11628 trug das größte Volumen seit dem Tief bei 11608.
 
 ## Risiken und Grenzen
 
