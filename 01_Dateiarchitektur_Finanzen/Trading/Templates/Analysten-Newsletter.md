@@ -9,14 +9,11 @@ veröffentlicht:
 quell_url:
 vorgänger:
 nachfolger:
+Newsletter Art: The LIT Sunday News / The LIT Newsletter
 ---
 
 # {{date}} – [Ausgabe]
 
-**Ausgabe:**
-
-- [ ] The LIT Sunday News
-- [ ] The LIT Newsletter
 
 ## Zusammenfassung
 
