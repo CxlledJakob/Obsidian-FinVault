@@ -105,5 +105,7 @@ aktualisiert: 2026-12-15
 - The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
 
 ## Verwandte Themen

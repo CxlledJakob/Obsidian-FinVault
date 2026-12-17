@@ -311,5 +311,6 @@ aktualisiert: 2026-12-13
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 229–248 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-013-p229-p248|S. 229–248]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 248–267 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-014-p248-p267|S. 248–267]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 286–305 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-016-p286-p305|S. 286–305]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

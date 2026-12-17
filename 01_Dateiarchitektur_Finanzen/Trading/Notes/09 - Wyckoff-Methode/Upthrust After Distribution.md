@@ -62,5 +62,6 @@ aktualisiert: 2026-12-15
 
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 153–172 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-009-p153-p172|S. 153–172]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
 
 ## Verwandte Themen

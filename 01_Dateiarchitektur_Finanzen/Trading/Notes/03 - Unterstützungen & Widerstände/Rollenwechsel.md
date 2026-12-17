@@ -98,5 +98,7 @@ aktualisiert: 2026-12-15
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 
 ## Verwandte Themen
