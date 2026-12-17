@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Bewertungsmultiple
@@ -331,6 +331,10 @@ aktualisiert: 2026-12-13
 - Die eingefleischte Neigung des Aktienmarkts zur Übertreibung erstreckt sich auf andere Faktoren als Gewinnänderungen. Überbetont werden Dividendenänderungen, Aktiensplits, Fusionen und Abspaltungen.
 - Es ist absurd, 20 Dollar auf den Kurs einer Aktie zu legen, nur weil die Bardividende von 5 auf 6 Dollar im Jahr steigt. Der Käufer zum höheren Kurs zahlt im Voraus alle zusätzlichen Dividenden, die er zum neuen Satz in den nächsten 20 Jahren erhält. Die erregten Reaktionen auf Stockdividenden sind noch unlogischer, denn sie sind im Kern nichts als Papier. Dasselbe gilt für Splits: sie schaffen mehr Stücke und geben dem Aktionär nichts, was er nicht schon hatte, außer dem kleinen Vorteil eines möglicherweise breiteren Marktes durch das niedrigere Kursniveau.
 - Die Wall Street begeistert sich leicht für Fusionen und ebenso überschwänglich für Abspaltungen, das genaue Gegenteil. Zwei und zwei ergeben am Aktienmarkt häufig fünf, und diese fünf werden später in drei und drei zerlegt.
+- Ein Kurs-Gewinn-Verhältnis von 15 bedeutet, dass es 15 Jahre dauert, die Anfangsinvestition zurückzugewinnen, sofern der Gewinn stabil bleibt.
+- Ein Kurs-Buchwert-Verhältnis von 3 bedeutet, dass Anleger 3 Dollar je Dollar Buchwert des Eigenkapitals der Aktionäre zahlen.
+- Das Kurs-Gewinn-Verhältnis, Aktienkurs geteilt durch den Gewinn je Aktie, hilft zu erkennen, ob eine Firma unter- oder überbewertet ist.
+- Das Kurs-Buchwert-Verhältnis, Aktienkurs geteilt durch den Buchwert je Aktie, zeigt den Preis, den Anleger je Dollar Buchwert zahlen.
 
 ## Funktionsweise
 

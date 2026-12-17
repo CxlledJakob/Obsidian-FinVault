@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Reakkumulation
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Reakkumulation liegt vor, wenn Gruppen unter der Deckung rotierender Angebote in anderen Gruppen, die noch reagieren dürfen, gestützt und wieder aufgenommen werden.
 - Position 2 entsteht in einer Ruhephase nach einem vorherigen Anstieg, wenn dort Anzeichen von Absorption, also Reakkumulation, in Vorbereitung eines weiteren Anstiegs vorliegen.
+- Setzt der Preis nach einer Pause den Anstieg fort, heißt diese Struktur Reakkumulationsphase.
 
 ## Kernaussagen
 
@@ -65,6 +66,7 @@ aktualisiert: 2026-12-15
 
 - Fünf Bedingungen können die Vorbereitung auf einen lohnenden weiteren Anstieg markieren: Rückgang vom Julihoch 17, enge Schwünge mit anhaltender Unterstützung am Boden einer sich verbreiternden Handelszone, sehr kleines Tagesvolumen, genug Zeit, um alle schwachen Longs zu ermüden, und hartnäckiges Halten der Linie 14 statt neuer Tiefs bei Korrekturen im Markt.
 - Die späteren Absorptionszonen 28-29 und 29-31 bestätigen das ursprüngliche Ziel der alten Zone, heben es aber nicht wesentlich an.
+- Beobachten die Händler, dass die Nachfrage weiter besteht und nicht weichen will, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
 
 ## Voraussetzungen
 

@@ -250,6 +250,13 @@ aktualisiert: 2026-12-17
 - Ordnungstheorien sprechen die psychologische Neigung an, recht haben und die Märkte kontrollieren zu wollen. Deshalb wollen die Leute Marktwendepunkte erwischen. Die Idee lässt sich gut an das Publikum verkaufen.
 - Experten solcher Theorien schienen Tharp mehr daran interessiert, ihre Theorien zu beweisen oder zu widerlegen, als daran, ob das Konzept handelbar ist.
 - Hat man genug magische Zahlen, lassen sich viele Projektionen im Nachhinein verifizieren und in die Zukunft verlängern. Einige gehen dann auf. Bei mindestens 33 Personen im Raum ist die Chance gut, dass zwei denselben Geburtstag haben. Das macht das gemeinsame Datum nicht zu einer magischen Zahl, auch wenn manche diesen Schluss ziehen.
+- Das Gehirn sieht manchmal, was es sehen will; mit Objektivität zeigt sich die Irrationalität von Ansätzen, die den Markt wie ein statisches Gebilde behandeln, das bestimmte Muster wie von Zauberhand immer wieder wiederholt.
+- Die meisten Menschen verlieren beim Handeln oder Investieren Geld, weil sie unbewiesene Methoden anwenden, die mehr an Subjektivität als an Logik und Begründung appellieren.
+- Der Bestätigungsfehler tritt auf, wenn es schwerfällt, Evidenz zu erwägen oder zu akzeptieren, dass man in seinen Ansätzen oder Entscheidungen unrecht hat.
+- Das führt dazu, andere Quellen nach Information zu suchen, die die eigene Begründung stützt.
+- Weil man den Fehler nicht zugeben will, sucht man selektiv Information, die zum eigenen Denken passt, und ignoriert alles, was den Überzeugungen widerspricht.
+- Das verstärkt die Meinung und erlaubt, weiter an der ursprünglichen Idee zu glauben.
+- Damit verwandt gibt Anchoring der zuerst erhaltenen Information größeres Gewicht als späterer Information, die der ersten widerspricht.
 
 ## Funktionsweise
 
@@ -347,6 +354,7 @@ aktualisiert: 2026-12-17
 - Ein Oppenheimer-Analyst schrieb 1997, Coca-Cola habe absolute Kontrolle über die Nahergebnisse; als das Wachstum nachließ, erwies sich das als Mythos, und die Kontrolle bestand im Buchen von Gewinnen aus Abfüllbeteiligungen in das operative Ergebnis.
 - Graham misstraute Führungskräften und besuchte das Management ungern; manche Führungskräfte lügen.
 - Ein demoralisierter Trader zahlt für ein backgetestetes, computergestütztes System, das für 3.000 Dollar als unfehlbar angeboten wird, und nach dessen Selbstzerstörung erneut für ein Handbuch, das Gewinnen über Mond, Sterne oder Uranus verspricht.
+- Glaubt man, eine Aktie werde steigen, sucht und akzeptiert man jede Information, die diese Annahme bestätigt, auch dann, wenn sie sachlich keine Grundlage hat.
 
 ## Unterschiedliche Quellenpositionen
 

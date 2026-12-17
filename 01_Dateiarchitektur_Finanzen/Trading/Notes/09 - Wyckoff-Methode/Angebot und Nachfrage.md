@@ -21,6 +21,7 @@ aktualisiert: 2026-12-17
 - Fundamentalanalyse im Futurehandel ist die Nutzung tatsächlicher und erwarteter Beziehungen von Angebot und Nachfrage, um Richtung und Ausmaß künftiger Preisänderungen vorherzusagen.
 - Weis nennt die Aufwärtstrendlinie über steigenden Unterstützungen Demand Line, weil sie den Punkt markiert, an dem der Kauf wiederholt auftaucht.
 - Die Abwärtstrendlinie über den Hochs nennt er Supply Line.
+- Die Wyckoff-Methode ist ein Ansatz der technischen Analyse für den Handel an den Finanzmärkten und beruht auf dem Studium der Beziehung zwischen den Kräften von Angebot und Nachfrage.
 
 ## Kernaussagen
 
@@ -424,6 +425,59 @@ aktualisiert: 2026-12-17
 - Die erste große Abwärtswelle aus dem S&P-Top zog 189k Kontrakte in 78 Minuten und markierte den Beginn eines viel größeren Bruchs.
 - Ein 10-Cent-Abwärts-Brick von Union Pacific mit 128k um 11:54 Uhr übertraf das Volumen der 60-Cent-Aufwärtswelle mit 104k; das Wellenvolumen des Rückgangs übertraf die beiden vorherigen Aufwärtswellen zusammen.
 - Auf dem handgezeichneten Ein-Punkt-Chart stiegen zwei Abwärts-Bricks auf 182k und 102k, zusammen 286k in 63 Minuten, und die Verkäufer gewannen die Oberhand; der Rücksetzer von 9k zeigte völliges Fehlen von Verkaufsdruck.
+- Preise entstehen durch das fortlaufende Zusammenspiel von Angebot und Nachfrage: Angebot sind die Verkaufswilligen, Nachfrage die Kaufwilligen.
+- Zu jedem Kauf muss es einen Verkaufswilligen geben; in allen Märkten und Transaktionen gibt es deshalb immer gleich viele Käufer und Verkäufer.
+- Jeder Käufer bietet eine bestimmte Menge zu einem bestimmten Preis, und jeder Verkäufer fordert eine bestimmte Menge zu einem bestimmten Preis; stimmen beide überein, wird die Transaktion ausgeführt.
+- Der Preis entsteht, wenn die Information gesammelt, verarbeitet und über Angebot und Nachfrage in Handeln umgesetzt wird.
+- Motive von Kauf und Verkauf können Geldbedarf, neue wichtige Information über das Asset oder die Anpassung der Marktexposition zur Steuerung des Portfoliorisikos sein.
+- Der Markt steigt nur, wenn die Käufer aggressiver sind als die Verkäufer, und fällt nur, wenn die Verkäufer entschlossener und antriebskräftiger handeln als die Käufer.
+- Das Gesetz von Angebot und Nachfrage besagt: Ein Preisanstieg senkt die Nachfrage und erhöht das Angebot, ein Preisrückgang senkt das Angebot und erhöht die Nachfrage.
+- Steigt der Preis, wollen immer weniger Käufer weiterkaufen und Verkäufer werden motivierter, weil beide den Preis als teuer sehen.
+- Fällt der Preis, sinkt das Interesse der Verkäufer und steigt das der Käufer, weil beide den Preis als billig sehen.
+- In allen Märkten und Transaktionen gibt es gleich viele Käufer und Verkäufer, weil zu jedem Kauf ein Verkaufswilliger nötig ist.
+- Jeder Käufer bietet eine Menge zu einem Preis, jeder Verkäufer fordert eine Menge zu einem Preis; bei Einigung kommt die Transaktion zustande.
+- Der Gleichgewichtspreis ist das Niveau, auf dem Käufer und Verkäufer verhandeln wollen, und der Price-Discovery-Prozess sucht ihn.
+- Fehlt an einem Niveau das Interesse, weil der Preis als teuer oder billig gilt, kehrt der Markt schnell in eine Zone zurück, in der weiter gehandelt werden soll.
+- An der Preisobergrenze endet das Kaufinteresse, und die Verkäufer nutzen den aus ihrer Sicht übertriebenen Anstieg als Verkaufschance.
+- Liegt der Preis nach den Bewertungen niedrig, kaufen die Teilnehmer und treiben ihn zu einem neuen höheren Gleichgewicht; gilt das Asset als teuer, verkaufen sie bis zu einem als fair geltenden Niveau.
+- Der Markt steigt nur bei aggressiveren Käufern und fällt nur, wenn die Verkäufer entschlossener handeln als die Käufer.
+- Der Preis entsteht, wenn Information über Motive wie Geldbedarf, neue Asset-Information oder die Steuerung der Portfolioexposure gesammelt, verarbeitet und über Angebot und Nachfrage umgesetzt wird.
+- Preisverschiebungen entstehen, wenn die Marktteilnehmer das Asset als teuer oder billig einstufen.
+- Finanzmärkte werden von der fortlaufenden Interaktion von Käufern und Verkäufern unter dem Gesetz von Angebot und Nachfrage getrieben.
+- Als hochstufig gelten Price Action, Price and Volume, also Volume Spread Analysis, die Wyckoff-Methode, Market/Volume Profile und Order Flow, weil sie Angebot und Nachfrage über Preis und/oder Volumen in möglichst reiner Form analysieren.
+- Die Wellenanalyse zeigt die relativen Veränderungen von Angebot und Nachfrage und hilft, die relative Stärke oder Schwäche von Käufern und Verkäufern im Verlauf der Preisbewegung zu beurteilen.
+- Seitwärtstrends oder Ranges sind Zonen, in denen die vorherige Bewegung gestoppt hat und ein relatives Gleichgewicht zwischen Angebot und Nachfrage besteht.
+- Im Aufwärtstrend sind die Käufer aggressiver als die Verkäufer, im Abwärtstrend die Verkäufer aggressiver als die Käufer, sodass dort nur tiefere Preise zu erwarten sind.
+- Der endgültige Ausbruch aus der Range und der Start des Trends können erst eintreten, wenn ein klares Ungleichgewicht zwischen Angebot und Nachfrage entstanden ist.
+- Dann muss der Markt unter der Kontrolle gut informierter Profis stehen, die geprüft haben, dass die Richtung der Weg des geringsten Widerstands ist.
+- Ist das Ungleichgewicht zwischen Angebot und Nachfrage erzeugt, muss der Markt unter der Kontrolle gut informierter Profis stehen.
+- Diese Profis müssen geprüft haben, dass die Richtung, in die sie den Preis bewegen, der Weg des geringsten Widerstands ist.
+- Haben sie akkumuliert, um die Preise höher zu schieben, prüfen sie zuerst, dass kein Verkauf diesen Anstieg stoppt; erst wenn der Weg frei ist, starten sie die Bewegung.
+- Haben sie distribuiert, um die Preise zu senken, müssen sie sicherstellen, dass die schwebende Nachfrage, also das Kaufinteresse, vergleichsweise niedrig ist.
+- Eine horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- In den Liquiditätszonen an Pivots ist ein Ungleichgewicht zwischen Angebot und Nachfrage zu erwarten, das eine Handelsgelegenheit bietet.
+- Der informierte Trader auf der richtigen Marktseite stellt dem uninformierten Trader Liquidität bereit, der die Zeichen nicht richtig erkannt oder falsch bewertet hat.
+- Große Trader müssen diese Zonen betreten, weil nur dort alle Orders liegen, die sie zum Aufbau ihrer Position brauchen.
+- Die VSA-Methodik ist darauf ausgelegt, Ungleichgewichte zwischen Angebot und Nachfrage auf jedem Asset und in jedem Zeitrahmen zu finden.
+- Eine Kerze stellt den Kampf zwischen Käufern und Verkäufern in einem Zeitraum dar. Das Ergebnis dieser Wechselwirkung von Angebot und Nachfrage übermittelt ein Signal, das hier isoliert gelesen wird.
+- Die Dominanz von Käufern oder Verkäufern wird über die Konvergenz oder die Divergenz von Preis und Volumen beurteilt.
+- Technische Ansätze, die Angebot und Nachfrage studieren, können in Echtzeit nicht anzeigen, was wirklich geschieht. Die Marktstimmung wird erst durch die Reaktion des Preises auf die Schlüsselaktion bestätigt.
+- Nach ihrer Bewertung des Preises warten die großen Händler auf überkaufte oder überverkaufte Lagen, die eine attraktive Gelegenheit öffnen, und erscheinen dann mit Überzeugung im Markt.
+- Das Gesetz von Angebot und Nachfrage ist der eigentliche Treiber des Marktes. Der Markt bewegt sich in einem Auktionsprozess, in dem Käufer und Verkäufer handeln.
+- Die Erklärung, der Preis bewege sich, weil es mehr Käufer als Verkäufer gebe oder umgekehrt, ist ein Fehler. Beide Seiten sind immer gleich zahlreich, weil ein Kauf einen verkaufsbereiten Kontrahenten braucht. Ohne diese Gegenpartei kommt keine Transaktion zustande.
+- Die Richtung entsteht daraus, dass eine Seite aggressiv und die andere passiv teilnimmt. Die drückende Seite muss mehr Überzeugung zeigen als die Gegenseite.
+- Fehlendes Interesse einer Seite kann die Gegenbewegung erleichtern. Zum Schieben des Preises bleibt die Aggressivität der anderen Seite nötig.
+- Fehlendes Angebot kann den Anstieg erleichtern. Ohne aggressive Käufer, die anstehende Orders in der Ask-Spalte aufnehmen, kann der Preis nicht höher laufen.
+- Auf diesen Grundsätzen sind Methoden, Werkzeuge und Software entstanden, die die Wechselwirkung von Käufern und Verkäufern analysieren sollen.
+- Die Wyckoff-Methode, von Richard Wyckoff um 1930 entwickelt, studiert die Beziehung von Angebot und Nachfrage. Gut informierte Händler hinterlassen beim Kaufen oder Verkaufen ihren Abdruck in Preis und Volumen.
+- Wyckoff urteilte als Broker aus den Handlungen des Marktes auf den künftigen Kurs, weil die Preisaktion Pläne und Absichten derer spiegelt, die den Markt beherrschen. Er sah wiederholt, wie große Händler die verfügbare Liquidität absorbierten, um die Kontrolle zu übernehmen.
+- Kontext und Märkte haben sich geändert. Die Grundsätze bleiben gültig, weil die fortlaufende Wechselwirkung der Teilnehmer die zugrunde liegende Logik ist.
+- Wyckoff baute auf der frühen Arbeit von Charles Dow auf. Die wichtigsten bleibenden Beiträge sind die drei Grundgesetze und die Prozesse von Akkumulation und Distribution.
+- Die Methode war einer der ersten technischen Ansätze und gilt als Ursprung der Volume Spread Analysis. Tom Williams studierte Wyckoff eingehend und übernahm Hauptideen für die VSA.
+- Der Hauptunterschied zur Preis- und Volumenanalyse ist die Zeitvariable in den Phasen der Strukturen. Sie gibt eine schärfere Kontextdefinition und eine Roadmap.
+- Die drei Grundgesetze bilden einen Rahmen aus realer Logik. Der Text nennt sie den Grundstein und die einzige Form, die logisch erklärt, was im Markt geschieht.
+- Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
+- Die Wyckoff-Methode beruht darauf, diese Intervention der Profis zu erkennen, um zu klären, wer den Markt kontrolliert, und mit ihnen zu handeln.
 
 ## Funktionsweise
 
@@ -449,6 +503,17 @@ aktualisiert: 2026-12-17
 - Geringes Volumen beim Unterschreiten der Unterstützung spiegelt fehlenden Verkaufsdruck und trägt zur kleinen Penetration bei.
 - Nimmt das Volumen ab, während der Abwärtsstoß kürzer wird, ermüden die Verkäufer. Eine Penetration auf niedrigem Volumen und mit geringem Abwärtsfortschritt sagt, dass das Angebot erschöpft ist.
 - Schwere Volumen an den Tiefpunkten bei schwindendem Abwärtsfortschritt heißen, dass auf tieferen Niveaus Nachfrage entsteht.
+- Damit eine Order ausgeführt wird, muss sie mit einer Order entgegengesetzter Absicht zusammentreffen: ein Verkauf, das Angebot, mit einem Kauf, der Nachfrage, und umgekehrt.
+- Der Markt bewegt sich durch diesen Austausch zwischen den Agenten, und praktisch alle späteren Handlungen der technischen Analyse beruhen auf diesem Prinzip.
+- Bauen gut informierte Händler eine Kaufposition auf, stellen die uninformierten Händler die Liquidität und sind die Gegenpartei für die Ein- und Ausstiegsorders.
+- Bei Aktien, Kontrakten oder Einheiten steht jedem Käufer ein Verkäufer gegenüber; diese andere Seite heißt Gegenpartei.
+- In der Range gilt der untere Bereich als billig und zieht Käufer an, der obere als teuer und führt zu Verkäufen; beides bewegt den Markt zwischen diesen Zonen auf und ab, solange keine neue Information die Bewertungen wesentlich ändert.
+- Haben die Profis verteilt, um die Preise zu senken, müssen sie sicherstellen, dass die schwebende Nachfrage, das Kaufinteresse, relativ gering ist.
+- Ist das Angebot überwältigend, liegt der Weg des geringsten Widerstands nach unten, und der Preis kann nur fallen.
+- Zu den theoretischen Prinzipien der Wyckoff-Methode gehört, wie der Preis sich bewegt.
+- Zu den theoretischen Prinzipien der Wyckoff-Methode gehören die drei Grundgesetze.
+- Zu den theoretischen Prinzipien der Wyckoff-Methode gehören die Prozesse der Akkumulation und der Distribution.
+- Eigene Handelselemente der Wyckoff-Methodik sind Ereignisse, Phasen und Strukturen.
 
 ## Voraussetzungen
 
@@ -461,6 +526,11 @@ aktualisiert: 2026-12-17
 - Am Ex-Dividende-Tag im Bärenmarkt kommen zusätzliche Angebote von Haltern, die nur die Dividende mitnehmen wollten. Die Aktie verliert dann oft mehrere Punkte über den Dividendenbetrag hinaus und fällt schneller als der durchschnittliche Trend.
 - Im Bullenmarkt wird die Dividende im Kurs häufig innerhalb eines oder zweier Tage nach dem Ex-Tag wieder hereingeholt. Auf die Dauer gehen diese Gewinne im durchschnittlichen Trend auf. Der Kauf nur der Dividende wegen bleibt ein Glücksspiel auf die fast sofortige Aufholung.
 - Ein Channel-Breakout lässt sich an ein Setup koppeln, das starke Fundamentaldaten verlangt, etwa einen hohen Gewinn je Aktie bei einer Aktie oder ein starkes Zeichen der Nachfrage bei dem betrachteten Rohstoff.
+- Die Wyckoff-Methode ermöglicht, die Beteiligung institutionellen Geldes zu erkennen.
+- Die Wyckoff-Methode ermöglicht, Marktkontext und Stimmung zu bestimmen.
+- Die Wyckoff-Methode ermöglicht, die Handelszonen mit hoher Wahrscheinlichkeit zu kennen.
+- Die Wyckoff-Methode ermöglicht, auf Grundlage eines festgelegten Fahrplans Szenarien vorzuschlagen.
+- Die Wyckoff-Methode ermöglicht, das Risiko zu steuern und passend zu handeln.
 
 ## Regeln und Kriterien
 
@@ -527,6 +597,7 @@ aktualisiert: 2026-12-17
 - Steigendes Volumen auf der Ausbruchsbar kann konstruktiv aussehen, doch engere Spanne und Lage des Schlusses setzen die bullische Lesart außer Kraft. Das höhere Volumen ist dann großer Aufwand mit kleinem Ertrag.
 - Das schwerste Stundenvolumen liegt normalerweise in der ersten Stunde. Am 3. Mai übersteigt bei Freeport das Volumen der zweiten Stunde das der ersten und setzt den Abwärtsmove in Gang.
 - Das schwerste Aufwärtsvolumen innerhalb der Freeport-Range in der ersten Stunde am 2. Mai ist ein gescheiterter Spring und großer Aufwand ohne Ertrag.
+- Wie beim Hausverkauf kommt kein Geschäft zustande, bis ein Käufer das angebotene Gut haben will.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -616,3 +687,7 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 514–533 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-028-p514-p533|S. 514–533]]
 
 ## Verwandte Themen
+
+- Wyckoff 2.0 ist die natürliche Weiterentwicklung der Wyckoff-Methode.
+- Wyckoff 2.0 verbindet die Logik der Wyckoff-Methode mit der Objektivität des Volume Profile.
+- David H. Weis legt 2013 mit Trades About to Happen eine moderne Anpassung der Wyckoff-Methode vor.

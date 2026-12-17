@@ -28,6 +28,7 @@ aktualisiert: 2026-12-17
 - Der schützende Stop sagt, wann ein Trade verlassen wird, um das Kapital zu schützen. Es ist der Punkt, an dem ausgestiegen wird, weil das Konzept nicht zu arbeiten scheint, und er ist ein Kernstück jedes Systems.
 - Ein Disaster-Stop ist ein Stop-Loss, der den Worst-Case-Verlust einer Position bestimmt.
 - Der Dev-Stop von Cynthia Kase ist ein Stop-Loss-Kriterium, das von der Standardabweichung der Preisbewegung abhängt.
+- Der Stop Loss dient dazu, einen Verlust zu akzeptieren und auszusteigen, wenn der Markt gegen die Position läuft.
 
 ## Kernaussagen
 
@@ -248,6 +249,31 @@ aktualisiert: 2026-12-17
 - Trader legten Stops unter den Schluss des Vortags bei 10118, einen Pivot-Punkt mancher Systeme, als der Markt für die Sitzung ins Minus lief.
 - Der Fall um 4/32 in der Periode um 10:46 entstand durch Stop-Loss-Verkäufe, als der Bond-Kontrakt unter das Morgentief bei 10110 fiel.
 - Im Zweifel wird die Position nicht geschlossen; der Stop wird angepasst, um das Risiko zu senken und den Komfort zu erhöhen.
+- Eine Art, die Position zu schützen, legt den Stop-Loss an das der Einstiegsorder entgegengesetzte Ende.
+- Steht wirklich der unmittelbare Start einer neuen Bewegung bevor, läuft der Preis schnell in Richtung der Position.
+- Alles andere ist ein Grund, die Position nicht offen zu halten, weil es ein Fehlsignal sein und zu größeren Verlusten führen kann.
+- Der frühe Einstieg am Bruch der letzten Unentschlossenheitskerze erlaubt einen sehr engen Stop-Loss und damit bessere Verhältnisse, ist aber riskant.
+- Der Markt kann die Einstiegsorder mit einem Docht ausführen und dann das Schutzniveau erreichen, und das wiederholt.
+- Warten auf die Absichtskerze gibt mehr Vertrauen, auch wenn der Stop-Loss weiter weg liegt und das Verhältnis schlechter wird.
+- Der Stop Loss ist das Grundwerkzeug des Kapitalschutzes; er schützt die Mittel und begrenzt die Verluste in Verlusttrades.
+- Wird zuerst die Positionsgröße festgelegt, liegt der Stop im Abstand, der zum vorher bestimmten Geldbetrag des Verlusts passt, und dieser Abstand variiert mit der Größe.
+- Wird zuerst das Stop-Niveau festgelegt, variiert die Positionsgröße mit dem Abstand: näher am Einstieg größer, weiter entfernt kleiner.
+- Der Abstand vom Einstieg zum Stop Loss ist das R, mit dem gezählt wird, wie oft dieser Abstand bis zum Take Profit passt.
+- Der Stop Loss ist die Rettungsleine und das Grundwerkzeug, um das Risikomanagement richtig umzusetzen.
+- Als Faustregel liegt er am entgegengesetzten Ende der Kerze oder des Kerzenmusters, das den Einstieg ausgelöst hat.
+- Diese Signale zeigen ein Ungleichgewicht auf kürzester Frist; beginnt die erhoffte Impulsbewegung nicht, bleibt man nicht im Markt, weil er noch nicht bereit ist, in diese Richtung zu laufen, und sich vielleicht erst anders bewegen muss.
+- Der Trailing Stop oder dynamische Stop verschiebt diesen Stop, während der Preis in die eigene Richtung läuft, um einen Teil der aufgelaufenen Gewinne zu schützen.
+- Breakeven legt denselben Stop auf das Einstiegsniveau, unter Einrechnung der Gebühren oft leicht darüber, bezeichnet als Breakeven +1.
+- Bei All-or-nothing läuft die volle Position, bis der festgelegte Stop-Loss oder der Take-Profit erreicht ist, und sie wird dazwischen nicht angefasst.
+- Wer ohne Stop-Loss averagt, bleibt in der Verlustposition gefangen und kauft aus Hoffnung auf Erholung nach.
+- Beim Pyramiding in der letzten Zone trifft der Stop nur den ersten Teil der Position, nicht die ganze.
+- Schwankt der Markt nach dem Einstieg ohne klare Richtung, kann die Risikoexposition reduziert werden, bevor der Stop-Loss alles schließt.
+- Ein schlechter Einstieg, der den Tradingplan verfehlt, wird sofort geschlossen; in der Position zu bleiben und auf eine günstige Bewegung zu hoffen, ist nicht sinnvoll.
+- Vor Wirtschaftsdaten, die die Position treffen können, ist besonders im Intraday der sofortige Ausstieg ratsamer, als die Volatilität auszusitzen.
+- Angst vor Geldverlust kann einen engen Stop-Loss veranlassen oder den Trade schließen, bevor er eine Chance hatte, sich zu entwickeln.
+- Hoffnung kann Trader veranlassen, den Stop-Loss weiter wegzuschieben, ihn zu streichen oder ohne ihn zu handeln, weil sie erwarten, der Markt drehe zu ihren Gunsten.
+- So gehen Handelskonten schnell bankrott.
+- Die Angst, einen Gewinn in einen Verlust umschlagen zu lassen, führt dazu, den Gewinn zu früh mitzunehmen und Geld auf dem Tisch zu lassen.
 
 ## Funktionsweise
 
@@ -268,6 +294,10 @@ aktualisiert: 2026-12-17
 - Er hält das Verlustlimit nur ein, wenn der Markt während der Position offen ist, etwa ohne Overnight-Positionen oder in Währungen und manchen Futures, die außer an Wochenenden und Feiertagen elektronisch offen sind.
 - Eine objektive Ausstiegsform zieht den Stop nach einer Momentum-Umkehr am One-Bar-High oder One-Bar-Low nach.
 - Das Impulse-System auf dem Wochenchart verbietet Käufe, solange es rot ist, und Shorts, solange es grün ist. Blau erlaubt beide Richtungen. Es sagt nicht, was zu tun ist, sondern was verboten ist.
+- Er ist die Gegenorder zur Eröffnung: bei einer Long-Position ein Verkauf, bei einer Short-Position ein Kauf.
+- Take Profit und Stop Loss sind dieselben Grundordertypen und heißen beim Schließen nur anders, um Gewinn und Verlust zu unterscheiden.
+- Ein Buy Stop, eine schwebende Order über dem aktuellen Preis, schließt eine Verkaufsposition als Stop Loss.
+- Ein Sell Stop, eine schwebende Order unter dem aktuellen Preis, schließt eine Kaufposition als Stop Loss.
 
 ## Voraussetzungen
 
@@ -581,6 +611,11 @@ aktualisiert: 2026-12-17
 - Shorts auf einem Stop unter Tag 18 werden zuerst über dem Hoch von Tag 17 geschützt und danach auf das Hoch von Tag 19 nachgezogen.
 - Beim Test des Ausbruchs von U.S. Steel liegt der Stop knapp unter 20,95, dem Tief der Balken, an denen die Nachfrage das Angebot überwand.
 - Kauft ein aggressiver Trader nach, sobald die Aktie über das Hoch des Vortags läuft, liegt der Stop unmittelbar unter dem Schluss des Vortags. Erfolg ist nicht garantiert.
+- Die Lage des Stop-Loss und des Take-Profit gehört zur Strategiedefinition.
+- Für jeden Trade muss genau feststehen, wo Einstieg, Stop-Loss und Take-Profit platziert werden.
+- Der Plan legt fest, ob ein Trailing Stop gesetzt wird, bis wohin und wie, und ob Breakeven gilt.
+- Der Plan legt fest, ob aktiv gemanagt wird und ob und wo Teilgewinne genommen werden.
+- Absolut alles davon muss im Plan stehen, kein Szenario bleibt ausgespart.
 
 ## Risiken und Grenzen
 
@@ -617,6 +652,8 @@ aktualisiert: 2026-12-17
 - Der Foolish Four hat keinen echten Schutzstop außer der Neubewertung am Jahrestag. Oft trägt ein oder zwei der vier Titel die Quartalsrendite, während einer deutlich gefallen ist. Ein Stop auf Basis der Maximum Adverse Excursion könnte das verbessern.
 - Enge Stops machen aus demselben Prozent-Risiko große Stückzahlen. Drei Prozent können eine oder 30 Einheiten sein.
 - Ein Kontrakt mit 500 Dollar Risiko ist weniger riskant als zwei Kontrakte mit je 250 Dollar. Für enge Stops empfiehlt Tharp deshalb das Prozent-Volatilitätsmodell.
+- Ein sehr enger Stop-Loss an der richtigen Stelle kann bessere Verhältnisse bieten, bleibt aber eine eher riskante Methode, weil die Marktumgebung volle Unsicherheit ist und der Auslöser annimmt, der Preis laufe in die erhoffte Richtung.
+- Der Markt kann die Einstiegsorder mit einem Docht ausführen und danach das Schutzniveau erreichen, und das immer wieder.
 
 ## Beispiele
 

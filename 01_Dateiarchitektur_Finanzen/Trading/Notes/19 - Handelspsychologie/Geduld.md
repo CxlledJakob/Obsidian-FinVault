@@ -253,6 +253,16 @@ aktualisiert: 2026-12-17
 - Je weniger Trades, vorausgesetzt man hat die Geduld dazu, desto weniger Transaktionskosten und desto leichter ein Gewinn.
 - Der Trendfolger muss bereit sein, in den langen nicht trendenden Phasen zu handeln, damit der große Trend nicht verpasst wird. Mehrfache Sägezähne verleiten dazu, die Strategie aufzugeben.
 - Mit dem fundamentalen Szenario ist Geduld nötig. Wochen oder Monate können vergehen, bis eine richtige Fundamentalprognose genutzt wird. Zu frühes Handeln kann sie in einen Verlusttrade drehen. Das Ziel ist nicht, als Erster die richtige Prognose zu haben.
+- Langfristiger Erfolg an den Märkten läuft über langsame und stetige Gewinne.
+- Man muss nicht jeden Tag handeln, um jeden Monat solide Renditen zu erzielen.
+- Gehandelt wird wie ein Scharfschütze: geduldig warten, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abdrücken.
+- Geduld ist ein gewohntes Element des Handels auf längeren Zeitrahmen, H4, täglich und wöchentlich, und zwingt, die Kerzen sich entwickeln zu lassen, bevor der Trade ausgeführt wird.
+- Nach einem verlorenen Trade nicht hinterherjagen; auf einen anderen warten.
+- Den Trade nicht vorwegnehmen; warten, bis das Signal voll entwickelt ist, bevor eingestiegen wird.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser.
+- Die Ausführung zweifelhafter Trades ist das Produkt der Ungeduld.
+- Geduldig zu sein ist schwerer, als es klingt; es verlangt, der natürlichen menschlichen Neigung zu widerstehen, häufiger zu handeln, und Geduld zahlt sich aus.
+- Wer nur wenig Zeit am Tagesende hat und längerfristig handelt, muss mehr an der Geduld arbeiten; langfristiges Trading braucht weniger Zeit, im Tausch gegen mehr Geduld.
 
 ## Funktionsweise
 
@@ -371,6 +381,9 @@ aktualisiert: 2026-12-17
 - Ist der Trend zweifelhaft, lautet der beste Rat, nichts zu tun, Tage oder Wochen lang. Das Ziel ist ein großer Gewinn am Jahresende nach Verlusten, Kommissionen und Kosten. Manche verpflichten sich nur wenige Male im Jahr und räumen gewöhnlich ab.
 - In einem Jahr mit wenig Zeit für den eigenen Handel gab es drei Engagements, keines mit Verlust. Der Gewinn war das Siebenfache des ursprünglich auf Margin eingesetzten Kapitals, und zusätzliche Margin war nicht nötig.
 - Nicht mit einem einzelnen Stück des Lehrgangs handeln, bevor er einmal ganz gelesen ist. Die Folge ist lesen, studieren, lernen, auf Papier üben, bis es sitzt, und erst dann in kleinen Posten beginnen. Vor dem ersten Papiergeschäft wird gründlich verstanden, und der Papierhandel läuft, bis das Urteil sicher ist, bevor ein Dollar gewagt wird.
+- Der Übergang zu echtem Geld soll nicht zu schnell gehen; das im Tradingplan festgelegte Risikomanagement wird nicht sofort vollständig angewendet.
+- Das Risiko wird in kleinen Schritten gesteigert, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
+- Für diesen Anpassungsprozess gibt es keine feste Dauer: bei manchen dauert er Wochen, bei anderen Monate oder Jahre, abhängig von der Stärke der Strategie, der Klarheit des Tradingplans, der verfügbaren Zeit sowie von Risikoaversion und Emotionskontrolle.
 
 ## Risiken und Grenzen
 

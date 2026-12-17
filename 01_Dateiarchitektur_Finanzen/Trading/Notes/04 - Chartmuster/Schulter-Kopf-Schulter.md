@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Schulter-Kopf-Schulter
@@ -68,6 +68,7 @@ aktualisiert: 2026-12-13
 - Je länger ein Muster zur Bildung braucht, desto größer ist der Kampf zwischen Käufern und Verkäufern und desto bedeutsamer das Ergebnis. Die Tiefe spiegelt die psychologische Schwankung.
 - Ein vollendetes Head-and-Shoulders-Top im NASDAQ/S&P-Verhältnis zusammen mit dem Bruch der starken Aufwärtstrendlinie ist das Signal, den NASDAQ zu shorten und den S&P zu kaufen.
 - Dieser Bruch zeigt, dass der S&P den NASDAQ nun übertrifft, und nicht, dass eine der beiden Komponenten den eigenen Trend umgekehrt hat.
+- Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
 
 ## Funktionsweise
 
@@ -81,6 +82,8 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Als technischer Filter dient das Kopf-Schulter-Muster dazu, eine mögliche laufende Distributionsstruktur zu finden.
+- Die gefundenen Titel werden einzeln mit Preis- und Volumenanalyse geprüft, um die Qualität des Signals zu kontrollieren.
 
 ## Regeln und Kriterien
 

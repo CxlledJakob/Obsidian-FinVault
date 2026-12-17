@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Sign of Weakness
@@ -52,6 +52,13 @@ aktualisiert: 2026-12-15
 - Das Verfehlen des oberen Widerstands ist die Warnung möglicher Schwäche, und der folgende Bruch der Unterstützung auf weiter Spanne und stark zunehmendem Volumen ist die Sign of Weakness.
 - Die Bedeutung des Bruchs wird durch die folgenden Tests bestätigt; scheiternde Rallyes und der Rollenwechsel der alten Unterstützung zum Widerstand verschärfen die Schwäche.
 - Zwei gescheiterte Versuche, wieder über die gebrochene Unterstützung zu kommen, münden in der Eis-Analogie in die Markdown-Phase.
+- In der Akkumulationsstruktur ist der Secondary Test als Sign of Weakness ein Test, der die Unterstützung vorübergehend bricht und in die Range zurückkehrt.
+- Dieser Test liegt am Tief, das der Selling Climax erzeugt hat, und gehört in Phase B, den Aufbau der Ursache.
+- Die minor Sign of Weakness ist ein vorübergehender Bruch des Unterstützungsniveaus mit Wiedereintritt in die Range.
+- Sie testet das von der Automatic Reaction erzeugte Tief und liegt in Phase B.
+- Im Buch wird sie mit einem Secondary Test als SOW-Ereignis im Akkumulationsprozess gleichgesetzt.
+- Die Major Sign of Weakness ist die bärische Bewegung, die nach dem Upthrust After Distribution beginnt, den Boden der Range erreicht und einen Change of Character erzeugt.
+- In Phase E erzeugt die Folge von Sign of Weakness und Last Point of Supply außerhalb der Range sinkende Hochs und Tiefs.
 
 ## Funktionsweise
 

@@ -226,6 +226,9 @@ aktualisiert: 2026-12-17
 - Im Lernmodus ändert das Netz seine innere Darstellung anhand der Trainingsmenge über Gewichtsänderungen. Im Recall-Modus verarbeitet es Eingaben der Testmenge und erzeugt mit der zuvor gelernten Darstellung die zugehörigen Ausgaben.
 - Die relative Leistung verschiedener trainierter Netze auf der Testmenge entscheidet, welches Netz in die endgültige Anwendung kommt.
 - Um Übertraining zu vermeiden, wird das Training in festgelegten Abständen angehalten und das Netz im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien bewertet. Danach läuft das Training von der Haltestelle weiter, bis die Testleistung sich zu verschlechtern beginnt. Alle Zwischenergebnisse, die die Fehlerkriterien erfüllt haben, werden weiter bewertet.
+- Die Validierung an Out-of-Sample-Daten prüft die Performance mit unverarbeiteten Daten.
+- Sie folgt auf den Test an historischen In-Sample-Daten und auf die Optimierung, die Parameter mit besserer und mit schlechterer Performance trennt.
+- Danach wird das endgültige Modell erstellt und zunächst im Demomodus, dann live eingesetzt.
 
 ## Voraussetzungen
 

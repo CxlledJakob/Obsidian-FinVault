@@ -188,6 +188,20 @@ aktualisiert: 2026-12-17
 - Mit dem Selbstbewusstsein entsteht auch die Angst aus Mangel. Am neutralen Ort fürchtet das Leben Verluste nicht.
 - Ed Seykota brauchte acht Wochen, um die Teilnehmer dazu zu bringen, die Verluste anzunehmen, die ein gutes System erzeugt.
 - Erfolgreiche konservative Anleger tun, wovor alle anderen Angst haben.
+- Die Angst vor Risiko kommt aus der Erziehung: von früh an wird programmiert, Risiko zu vermeiden, die Ausbildung pflanzt Angst ein und hält vom Erfolg ab.
+- Die Angst vor Risiko lähmt und führt zurück in eine Struktur, die als sicher empfunden wird.
+- Der Weg aus der Angst ist, die eigene Fähigkeit anzuerkennen, Hindernisse zu überwinden, indem das Selbstvertrauen gestärkt wird.
+- Angst kann einen Trader lähmen und erscheint als Angst vor Zurückweisung, vor Geldverlust, unrecht zu haben, vor Unwissenheit, eine Bewegung zu verpassen oder schon verdientes Geld zu verlieren.
+- Angst vor Geldverlust kann einen engen Stop veranlassen oder den Trade schließen, bevor er eine Chance hatte.
+- Angst, unrecht zu haben, kann dazu führen, den nächsten Trade nicht zu nehmen.
+- Angst, einen Gewinn in einen Verlust umschlagen zu lassen, lässt Geld auf dem Tisch, weil zu früh mitgenommen wird.
+- Wer Verluste nicht akzeptiert, nimmt den Markt als Bedrohung wahr; Bedrohung erzeugt Angst, und Angst verursacht Fehler.
+- In der richtigen Haltung wird keine Information als schmerzhaft oder bedrohlich wahrgenommen, und es lassen sich endlos viele Gelegenheiten erkennen.
+- Verursacht die Information Angst, ist zu fragen, ob sie wirklich bedrohlich ist oder ob ein schlechtes früheres Erlebnis das Gefühl erzeugt.
+- Verluste als Geschäftskosten zu akzeptieren mindert Angst, Zweifel und Stress.
+- Nur mit Geld zu handeln, dessen Verlust man sich leisten kann, ist der Weg zu einem ruhigen Geist ohne negative Emotionen.
+- Der erste Schritt ist, die Ängste wahrzunehmen; fürchtet man, das System versage, geht man aufs Demo zurück, und Angst darf die Entscheidungen nicht leiten.
+- Bei einer langfristig profitablen Methode sind gelegentliche Verluste Teil des Wegs zum Gesamtgewinn; man kann nicht gewinnen, wenn man nicht bereit ist zu verlieren.
 
 ## Funktionsweise
 

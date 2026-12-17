@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Inflation
@@ -20,6 +20,8 @@ aktualisiert: 2026-12-13
 
 - Inflation ist die allgemeine Änderung des Preisniveaus. Die meisten Volkswirtschaften haben Inflation und nicht Deflation. Inflation und Wachstum sind die zwei wichtigsten Faktoren einer Wirtschaft.
 - Die meisten Zentralbanken haben ein explizites Inflationsziel und nennen stabile Preise als primäres Ziel. Sie messen Inflation typischerweise am Verbraucherpreisindex, den Preisen eines repräsentativen Waren- und Dienstleistungskorbs nach dem Bureau of Labor Statistics.
+- Inflation ist ein allgemeiner Anstieg der Preise von Waren und Dienstleistungen und bleibt nicht auf einzelne Güter beschränkt.
+- Der Verbraucherpreisindex ist ein statistisches Maß der Preisänderungen eines Warenkorbs grundlegender Konsumgüter und Dienstleistungen in einem Zeitraum und bewertet diese Änderungen gegenüber den vorherigen Kosten in relativen Größen.
 
 ## Kernaussagen
 
@@ -222,6 +224,16 @@ aktualisiert: 2026-12-13
 - Rasche Anstiege der Rohstoffpreise sind technisch ebenfalls eine Ursache säkularer Bärenmärkte bei Aktien.
 - Ein Gipfel im langfristigen Momentum der Rohstoffpreise, das säkulare Trends abbildet, ist ein Zeichen, dass ein säkularer Aktien-Bullenmarkt beginnen kann, zusammen mit einem Shiller-KGV von 7 bis 8 und Dividendenrenditen von 6 bis 7 Prozent.
 - Ein Verhältnis wie Aluminium zu Banken zeigt, dass der Zyklus in ein inflationäres Stadium gewechselt ist. Spätzykliker dürfen dann gekauft werden, wenn ihre technische Verfassung solide ist. Im Allgemeinen bleibt man bei den Spätzyklern, weil die Wahrscheinlichkeiten für sie sprechen. Andere Gruppen können unter besonderen Umständen den Markt schlagen und bei solider Technik ebenfalls gekauft werden.
+- Inflation an sich ist nicht schädlich, solange die Löhne im selben Verhältnis steigen wie die Preise von Waren und Dienstleistungen; nur so bleibt die Kaufkraft stabil. Das ist nicht immer der Fall.
+- Zentralbanken versuchen stets, ein gewisses Maß an Inflation zu sichern, um den wirtschaftlichen Fortschritt anzutreiben und Deflation zu vermeiden.
+- Deflation ist ein Rückgang der Preise und kann Konsum sowie Wirtschaftswachstum verlangsamen.
+- Der Verbraucherpreisindex ist ein geschätztes Maß der Inflation, ein Warenkorb aller Güter und Dienstleistungen, die Familien verbrauchen: Güter des täglichen Bedarfs wie Lebensmittel, Zeitungen oder Benzin, langlebige Konsumgüter wie Kleidung, Computer oder Waschmaschinen und Dienstleistungen wie Friseur, Versicherung oder Immobilienmiete.
+- Die Geldpolitik der Zentralbanken erzeugt nach diesem Text Inflation bei traditionellen Währungen, weil unkontrolliertes Drucken neuen Geldes deren Wert fortlaufend mindert.
+- Bitcoin wurde als Weg vorgestellt, diese Inflation zu begrenzen, indem die Höchstzahl der Einheiten im Umlauf festliegt und aus bestehenden Einheiten keine neuen entstehen.
+- Der Devisenmarkt wird wesentlich von politischen und wirtschaftlichen Faktoren beeinflusst, darunter Inflation, Geldpolitik, Zinsen, Arbeitslosigkeit und Defizite.
+- Im Warenkorb liegen Basisprodukte, die der durchschnittliche Verbraucher regelmäßig kauft.
+- Wegen dieser Eigenschaften gilt der Index als Werkzeug, um die Inflation eines Landes zu messen.
+- Die Europäische Zentralbank hilft neben der Sicherheit des Systems, die Preisstabilität zu wahren und die Inflation unter Kontrolle zu halten.
 
 ## Funktionsweise
 
@@ -235,6 +247,7 @@ aktualisiert: 2026-12-13
 - Erwartete Inflation 2 Prozent in Dollar und 5 Prozent in Real lässt den Real abwerten. Vom Kurs 2,252 Real je Dollar im März 2009 lauten die erwarteten Kurse der fünf Folgejahre 2,32, 2,39, 2,46, 2,53 und 2,60.
 - Die Kapitalkosten in Real sind (1 plus Kapitalkosten in Dollar) mal (1,05 geteilt durch 1,02) minus 1. Aus 10,79 Prozent in Dollar werden 14,05 Prozent in Real.
 - Die stabile Wachstumsrate in Real ist (1 plus stabile Wachstumsrate in Dollar) mal (1,05 geteilt durch 1,02) minus 1. Aus 3 Prozent in Dollar werden 6,03 Prozent in Real. Die stabilen Kapitalkosten in Real betragen nach derselben Anpassung 11,89 Prozent.
+- Inflation spiegelt einen Kaufkraftverlust als Folge des fortlaufenden Druckens neuer Währung: Jedes neu gedruckte Geld entzieht dem bereits umlaufenden Geld Wert, sodass dasselbe Produkt mit der Zeit mehr kostet und mit demselben Betrag immer weniger gekauft werden kann.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-17
 ---
 
 # Fixed Range Volume Profile
@@ -26,6 +26,7 @@ aktualisiert: 2026-10-29
 
 ## Funktionsweise
 
+- Das Fixed-Range-Profil lässt sich manuell auf eine beliebige bestimmte Preisaktion legen.
 
 ## Voraussetzungen
 

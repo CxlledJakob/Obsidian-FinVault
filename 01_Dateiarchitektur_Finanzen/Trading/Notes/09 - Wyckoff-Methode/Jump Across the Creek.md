@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Jump Across the Creek
@@ -41,6 +41,9 @@ aktualisiert: 2026-12-15
 - Den Secondary Test nach dem Ausbruch nennt Canada das Backup to the Edge of the Creek nach dem Jump Across the Creek; den Ausbruch selbst kauft er ungern, weil bloßes Kaufen von Ausbrüchen gefährlich sein kann.
 - Wer den Ausbruch im Euro/Dollar verpasst, sucht im Australischen Dollar einen Jump Across the Creek und ein Backup to the Edge of the Creek; auch nachdem das andere Paar vorausgelaufen ist, bleibt eine Gelegenheit.
 - Im Akkumulationsschema folgen auf den Ausbruch nach oben am Ende der Trading Range als ideale Einstiege der Secondary Test, das Backup to the Edge of the Creek oder der LPS.
+- In der Akkumulationsgrundstruktur ist das Sign of Strength zugleich der Jump Across the Creek: die bullische Bewegung nach dem Test der Phase C, die die Oberseite der Range erreicht.
+- Das anschließende Back Up heißt auch Back Up to the Edge of the Creek und ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
+- Das zweite Change of Character läuft vom Tief der Phase C zum Hoch dieses Sign of Strength und wechselt von der Konsolidierung in den Aufwärtstrend.
 
 ## Funktionsweise
 

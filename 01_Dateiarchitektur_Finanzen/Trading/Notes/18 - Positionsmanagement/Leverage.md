@@ -23,6 +23,7 @@ aktualisiert: 2026-12-17
 - Leverage steigert die potenzielle Rendite und die Volatilität einer Anlage und wird oft durch Kreditaufnahme umgesetzt.
 - Der Gesamt-Hebel ist das Verhältnis der Portfoliogröße zum Eigenkapital des Kontos.
 - Der Hebel folgt aus dem Verhältnis zwischen dem Geldbetrag, den man aufbringen muss, um etwas zu besitzen, und dem zugrunde liegenden Wert. Hoher Hebel vergrößert die mögliche Höhe von Gewinnen und Verlusten.
+- Hebel- oder Margin-Handel gibt größere Marktexposition, indem nur ein Teil des gesamten Positionswerts gezahlt wird; der Broker leiht Kapital, damit die Positionsgröße steigen kann.
 
 ## Kernaussagen
 
@@ -401,6 +402,9 @@ aktualisiert: 2026-12-17
 - Viele Trader sind an einem soliden System gescheitert, weil sie auf die Verteilung der Trades nicht vorbereitet waren, überhebelt oder unterkapitalisiert waren, oder beides.
 - Positionsgrößenalgorithmus und Hebelniveau lassen sich besser festlegen, wenn man mindestens zehnmal so viele Trades auswertet wie die gezeigte Stichprobe von 60.
 - Ein Verlust von 1 Dollar je Aktie wird bei einem Kauf von 10.000 Aktien zu 10.000 Dollar. Das sind 1 Prozent von 1.000.000 Dollar Eigenkapital und 50 Prozent von 20.000 Dollar.
+- Das Werkzeug ist zweischneidig: es erlaubt einen größeren Anteil am Asset und damit viel höhere Gewinne, aber auch Verluste, als ein Kassageschäft oder ein Handel ohne Hebel.
+- Broker lassen den Hebel in der Regel selbst wählen. Verhältnisse liegen etwa bei 20 oder 30 zu 1 und reichen bis 300 oder mehr.
+- Ein Verhältnis von 30 zu 1 bedeutet, dass der Broker das 30-Fache des auf dem Konto verfügbaren Kapitals leiht.
 
 ## Funktionsweise
 
@@ -487,6 +491,7 @@ aktualisiert: 2026-12-17
 - Kaufman senkt das Risiko, indem er das Kapital erhöht, das für eine Einheit nötig ist. Er ist das Modell eine Einheit je soundsoviel Kapital gewohnt.
 - Das Worst-Case-Risiko wird über die Standardabweichung des Risikos auf dem gewählten Hebel geprüft. Bei 40 Prozent Rendite und 10 Prozent als einer Standardabweichung besteht in einem Jahr eine Chance von 16 Prozent auf 10 Prozent Drawdown, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent.
 - Wer 20 Prozent Verlust oder mehr nicht verkraftet, handelt nach Kaufman nur einen Teil der zugeteilten Mittel.
+- Die Empfehlung, besonders am Anfang, ist, keinen Hebel zu nutzen oder ihn so niedrig wie möglich zu halten, weil diese Art zu handeln ein höheres Risiko hat und fortgeschrittenes Wissen im Kapitalmanagement verlangt.
 
 ## Risiken und Grenzen
 
@@ -567,6 +572,9 @@ aktualisiert: 2026-12-17
 - Forex-Häuser bieten eine tödliche Shoulder von 100:1 und sogar 400:1.
 - Höheres Risiko senkt die Leistungsfähigkeit. Anfänger verdienen auf kleiner Größe, hebeln sie hoch und verlieren, weil sie steif und weniger beweglich werden.
 - Institutionelle Limits sind in Dollar hoch und in Prozent winzig, weil die Firmen von großen Kapitalbasen aus arbeiten. Ein Trader, der sein Risikolimit verletzt, wird entlassen.
+- Macht eine gehebelte Position Verlust, wird die Deckungs-Margin nach und nach verbraucht, also die Marktexposition auf Basis des Kontokapitals.
+- Fällt diese Margin unter das Minimum, das die Position verlangt, stellt der Broker einen Margin Call aus: die Exposition ist zu hoch und das Marktrisiko liegt über dem Erlaubten.
+- Wird die Exposition dann nicht durch Schließen einer Position gesenkt, schließt der Broker automatisch, als Risikokontrolle.
 
 ## Beispiele
 

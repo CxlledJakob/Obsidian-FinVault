@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Ungeduld
@@ -102,6 +102,17 @@ aktualisiert: 2026-12-15
 - Wer den Wechsel vom vorsichtigen Stalking zur Handlung nicht schafft, steigt entweder sofort ein und erhöht das Risiko oder sucht so lange den besten Preis, dass am Ende nichts zustande kommt.
 - Die junge Katze läuft dem Vogel sofort nach, warnt ihn damit und fängt ihn kaum. Die reife Katze wartet, bis der Fang fast sicher ist, und setzt vorher wenig Energie ein.
 - Manche geben große Gewinne ab, weil sie schon bei einem Dollar Gewinn aussteigen.
+- Ein häufiger Anfängerfehler ist, den Einstieg vorwegzunehmen: in der Handelszone wird auf den Trigger gewartet, etwa eine Kerze mit Absicht, und eingestiegen, bevor die Kerze gemäß ihrem Zeitrahmen endet und schließt.
+- Kurz vor dem Schluss kann ein kleines Ungleichgewicht in die Gegenrichtung genau das gegenteilige Sentiment anzeigen.
+- Der Schlusskurs einer Kerze gehört zu den wichtigsten Informationen, weil er Commitment und Qualität der Trader zeigt, die in diese Richtung eingestiegen sind.
+- Den Einstieg so vorwegzunehmen setzt unnötigem Risiko aus, und es geschieht häufig.
+- Oft wird eine aus der kurzfristigen Analyse stammende Position auf längere Zeitrahmen gezogen, in der Erwartung, sie werde zur großen langfristigen Bewegung; in 90 Prozent der Fälle geschieht das nicht.
+- Die Ausführung zweifelhafter Trades ist das Produkt der Ungeduld.
+- Geduldig zu sein ist schwerer, als es klingt, weil es verlangt, der natürlichen menschlichen Neigung zu widerstehen, häufiger zu handeln.
+- Man muss nicht jeden Tag handeln, um jeden Monat solide Renditen zu erzielen.
+- Nach einem verlorenen Trade wird nicht hinterhergejagt, und der Einstieg wird nicht vorweggenommen; gewartet wird, bis das Signal voll entwickelt ist.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser.
+- Geduld zahlt sich aus.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Implizite Volatilität
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Die implizite Varianz einer Option ist diejenige Varianz, bei der der aus dem Modell geschätzte Wert gleich dem Marktpreis ist.
+- Der VIX misst die implizite Volatilität des US-Aktienmarkts, abgeleitet aus den quotierten Preisen der S&P-500-Call- und Put-Optionen.
 
 ## Kernaussagen
 
@@ -229,6 +230,7 @@ aktualisiert: 2026-12-14
 - Bei einem Basis von 100 und niedriger impliziter Volatilität kann eine Short-Position durch Kauf eines 110-Call-Kalenders geschützt werden. Bei hoher impliziter Volatilität wird für ein positives Delta ein niedrigerer Strike gewählt, etwa der Verkauf des 90-Call-Kalenders.
 - Hielten Fondsmanager die Preise schützender Puts für aufgebläht, konnten sie die Puts per dynamischem Hedging zum geschätzten theoretischen Wert selbst erzeugen, statt sie zu kaufen.
 - Kennt der Hedger einen Kurs, ab dem sein Geschäft bedroht ist, kann der Kauf der schützenden Option zu diesem Ausübungspreis sinnvoll sein, auch wenn die implizite Volatilität die Option theoretisch teuer macht.
+- Mit diesem Index lassen sich Stimmung oder Erwartungen des Marktes analysieren, der Grad der kurzfristigen Unsicherheit messen, die Volatilität der Assetrenditen vorhersagen und Teilnehmern sowie Aufsehern Information geben.
 
 ## Regeln und Kriterien
 

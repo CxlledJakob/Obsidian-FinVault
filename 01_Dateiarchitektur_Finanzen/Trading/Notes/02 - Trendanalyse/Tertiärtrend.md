@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Tertiärtrend
@@ -45,6 +45,7 @@ aktualisiert: 2026-12-15
 - Granville setzte den Primärtrend zuerst, den Zwischentrend danach und den Tag-für-Tag-Trend zuletzt. Der Zwischentrend übertraf den Tagestrend an Bedeutung, der Primärtrend behielt die Oberhand über alles.
 - Das Tagesgefühl des Marktes bleibt wichtig, aber die Tagesaktion zu überbetonen und die Phasen zu vernachlässigen unterschätzt das große Bild.
 - Gegen den Primärtrend zu handeln verlangt neben sehr starken Intermediate-Anzeichen auch starke Minor-Cycle-Anzeichen, dass eine Korrektur unmittelbar bevorsteht.
+- Dow nennt drei Trendarten, primär, sekundär und minor; der Preis bewegt sich in Wellen verschiedener Größe, und kleinere Wellen sind Teil größerer.
 
 ## Funktionsweise
 

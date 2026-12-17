@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Rebalancing
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-14
 
 ## Kurzdefinition
 
+- Rebalancing versucht, das Portfolio auf seine ursprüngliche Asset-Allokation zurückzuführen.
 
 ## Kernaussagen
 
@@ -206,6 +207,13 @@ aktualisiert: 2026-12-14
 - Ohne Rebalancing spielten die relativen Anfangsanteile von Berkshire und BioTime in der kurzen Phase wenig Rolle, weil beide ähnlich stark stiegen; das Rebalancing der relativen Anteile und das Nachführen der Margin bei schnell steigenden Kursen waren dagegen wichtig.
 - Stetiges Rebalancing, um die maximale Margin zu halten, hat eine potenziell große Wirkung; sie wird im Anhang von Thorp und Kassouf 1967 als Avalanche Effect illustriert.
 - Im Crash kann vor dem Verkauf nicht stetig angepasst werden: ein Tagesminus von 23 Prozent hebt den Hebel von 2,0 auf 2,85, erst danach wird verkauft.
+- Mit der Zeit wachsen manche Anlagen stärker als andere, wodurch die Gewichte von den gesetzten Zielen abweichen; Rebalancing hält das Portfolio im anfangs festgelegten Risikoniveau.
+- Eine Möglichkeit ist, Assets mit zu hohem Gewicht zu verkaufen und das Geld für die mit geringerem Gewicht zu verwenden.
+- Eine andere ist, die Einzahlungen zu ändern und den Kauf der untergewichteten Assets zu bevorzugen.
+- Welche Methode passt, hängt davon ab, wie stark die Allokation abgewichen ist; hat ein Asset stark aufgewertet, kann die zweite Methode lange dauern, und ein Teilverkauf ist bequemer.
+- Der Teilverkauf verursacht Kosten, die vermieden werden, wenn die Einzahlungen geändert und ganz oder überwiegend in die untergewichteten Assets fließen.
+- Wann rebalanciert wird, liegt im Ermessen des Anlegers; am sinnvollsten ist es bei einem erheblichen Ungleichgewicht, das zu größeren Risiken führen könnte.
+- Geld aus einer gut laufenden Assetklasse abzuziehen zugunsten einer schlecht laufenden zwingt dazu, tief zu kaufen und hoch zu verkaufen, eine der zentralen Prämissen für Anleger.
 
 ## Funktionsweise
 

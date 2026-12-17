@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Signaldefinition
@@ -52,6 +52,13 @@ aktualisiert: 2026-12-14
 - Märkte ändern sich; man braucht verschiedene Werkzeuge für Bullenmärkte, Bärenmärkte und Übergangsphasen sowie eine Methode, diese Lagen zu unterscheiden.
 - Der ernsthafte technische Analyst sucht das Kräfteverhältnis von Bullen und Bären und setzt auf die stärkere Gruppe; sind beide etwa gleich stark, bleibt er draußen, bis einigermaßen klar ist, welche Seite gewinnt.
 - Jeder Preis ist ein momentaner Wertkonsens, und Preise sowie Volumen samt ihren Indikatoren spiegeln das Mengenverhalten.
+- Das System oder die Methodik des Tradingplans erzeugt die Kauf- und Verkaufssignale.
+- Die Regeln legen fest, was der Preis tun muss, um das endgültige Signal für den Markteinstieg zu geben, in welchem Bereich auf den Trigger gewartet wird und wie der Preis sich bewegen muss, bevor er die Zone erreicht.
+- Die Definition des Einstiegstriggers gehört mindestens in die Strategie, neben Kontextanalyse, Marktstruktur, Handelszonen, Szenarioprognose und Trade-Arten.
+- Auf H4, täglich und wöchentlich heißt Geduld, die Kerzen sich entwickeln zu lassen, bevor ausgeführt wird.
+- Der Einstieg wird nicht vorweggenommen; gewartet wird, bis das Signal voll entwickelt ist.
+- Wie ein Scharfschütze wird gewartet, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abgedrückt.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser; zweifelhafte Ausführungen sind das Produkt der Ungeduld.
 
 ## Funktionsweise
 

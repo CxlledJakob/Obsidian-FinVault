@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Kurs-Buchwert-Verhältnis
@@ -365,6 +365,7 @@ aktualisiert: 2026-12-13
 - Der Umlaufvermögenswert ist eher eine wichtige Zahl als der Buchwert, der die Anlagen einschließt. Er ist im Allgemeinen ein grober Index des Liquidationswerts.
 - Notiert der Stamm beharrlich unter dem Liquidationswert, ist entweder der Preis zu niedrig oder die Firma sollte liquidiert werden. Ein Preis darunter ist auf beiden Prämissen ungerechtfertigt.
 - Die erste Liquidationsregel: Verbindlichkeiten zum vollen Betrag abziehen, Aktiva je nach Art nur mit einem Anteil des Buchwerts ansetzen.
+- Das Verhältnis misst den Aktienkurs relativ zum Buchwert je Aktie und zeigt den Preis, den Anleger je Dollar Buchwert zahlen müssen.
 
 ## Funktionsweise
 
@@ -506,6 +507,7 @@ aktualisiert: 2026-12-13
 - 1932 und 1938 folgten unmittelbar aus der New-Era-Lehre, die alle Wertprüfungen auf die Gewinnrechnung verlagerte und die Bilanz ignorierte. Eine Firma ohne laufende Gewinne galt als nahezu wertlos und notierte zum bloßen Bruchteil der realisierbaren Mittel. Die meisten Verkäufer merkten nicht, dass sie weit unter dem Schrottwert verkauften.
 - Hupp verlor mehr als die Hälfte der Kasse und über 60 Prozent des Nettoumlaufvermögens. Manhattan Shirt verlor am Umlaufvermögenswert nur etwa 10 Prozent, von 17,50 auf 16 Dollar, und hob den Kassenwert je Aktie von null auf 7,50 Dollar. Anfang 1933 notierten beide unter dem Liquidationswert, gehören aber in verschiedene Kategorien.
 - Diese Käufe schneiden relativ am besten ab, wenn das Kursniveau weder extrem hoch noch extrem niedrig ist. 1929 und Anfang 1937 ging der Kauf billiger Aktien schlecht aus, weil der Rückgang sie fast ebenso hart traf wie die allgemeine Liste. 1932 sprach ebenso viel für unterbewertete führende Titel wie für noch niedrigere Nebenwerte.
+- Ein Kurs-Buchwert-Verhältnis von 3 bedeutet, dass Anleger 3 Dollar je Dollar Buchwert des Eigenkapitals der Aktionäre zahlen.
 
 ## Unterschiedliche Quellenpositionen
 

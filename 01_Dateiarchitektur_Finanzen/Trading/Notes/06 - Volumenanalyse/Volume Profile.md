@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Volume Profile
@@ -23,6 +23,7 @@ aktualisiert: 2026-10-30
 - Volume at Price ist das Volumenprofil während der Entstehung der Preisbar, also die Stelle, an der das Volumen in der Preisaktion konzentriert war.
 - Volume at Price, kurz VAP, ist eine jüngere Entwicklung der Volumenanalyse und führt die Volumen-Preis-Analyse auf die nächste Stufe, indem sie Volumen gegen einzelne Preise abbildet.
 - Volume at Price ist ein Volumenhistogramm je Preisniveau. Es zerlegt die einzelne Volumenspalte und zeigt, wo in der Spanne das Volumen lag.
+- Das Volume Profile steht rechts im Chart und zeigt das je Preisniveau gehandelte Volumen; die vertikale Achse ist der Preis, die horizontale das Volumen.
 
 ## Kernaussagen
 
@@ -57,6 +58,20 @@ aktualisiert: 2026-10-30
 - Volume at Price ergänzt die klassische Volume Price Analysis und ersetzt sie nicht. Es findet Preisstau sowie Unterstützungs- und Widerstandszonen, die danach mit Volume Price Analysis bestätigt werden.
 - Mehr Aufwärtskerzen färben den Schwerpunkt des Balkens blauer, mehr Abwärtskerzen röter, und zeigen so das Gleichgewicht in dieser Preisspanne.
 - Je länger der Markt in einer engen Spanne steht, desto höher die Konzentration. Eine kurze Zone kann trotzdem fast so viel Volumen sammeln wie eine viel längere.
+- Das Volume Profile wird nur Tradern mit fortgeschrittenem Wissen in Methoden empfohlen, die das Zusammenspiel von Angebot und Nachfrage analysieren.
+- Es holt die Daten des gehandelten Volumens und zeigt sie je Preisniveau; klassisches Volumen steht vertikal und hängt an der Zeit, das Volume Profile steht horizontal und hängt am Preis.
+- Die Form der Verteilung ändert sich mit der Zahl der an jedem Preisniveau getauschten Kontrakte: mehr Transaktionen verlängern die horizontale Linie, weniger Trades verkürzen sie.
+- Interesse an einer Chartzone wird an der dort erzeugten Aktivität gemessen, und diese Aktivität ist das gehandelte Volumen; so lassen sich Bereiche größten und geringsten Interesses finden und Akzeptanz oder Ablehnung an diesen Preisen prüfen.
+- Der größte Vorteil ist vollständig objektive Information, die in den Kontext der Wyckoff-Prinzipien passt.
+- Es hilft, Strukturen zu erkennen, wenn die Extreme der mit Wyckoff analysierten Strukturen nicht klar sind.
+- Es bestimmt den Market Bias über die Analyse von Handelszonen und Handelsniveaus.
+- Die Gesundheit des Trends wird an Lage und Form der Volume Profiles gelesen.
+- Es kalibriert das Positionsmanagement und verbessert Einstieg, Stop Loss und Take Profit.
+- Am nützlichsten ist es, die profitabelsten Handelsbereiche zu finden; nach Wyckoff werden diese hohen Handelsbereiche für Take-Profit-Positionen genutzt.
+- Zu den besten Strategien mit dem Volume Profile gehören Handelsprinzipien auf Basis der Value Areas.
+- Die Verbindung von Wyckoff-Strukturen mit der Objektivität des Volume Profile wird als umfassenderer Ansatz beschrieben und nur für die fortgeschrittensten Trader empfohlen.
+- Es ist ein notwendiges Werkzeug, um den Grad des Interesses an den einzelnen Niveaus und Zonen zu sehen.
+- Höheres Volumen erscheint als längerer horizontaler Balken und deutet auf größeres Interesse; niedrigeres Volumen erscheint als Tal und zeigt fehlendes Interesse der Akteure auf diesen Niveaus.
 
 ## Funktionsweise
 
@@ -70,6 +85,11 @@ aktualisiert: 2026-10-30
 - Die klassischen Volumensäulen liegen unten, das Histogramm senkrecht an der Preisachse.
 - Dichte, überdurchschnittliche oder extreme Balken markieren bedeutende Zonen. Unterdurchschnittliche Balken markieren schwache Zonen.
 - Der Vergleich der Zonen untereinander deckt die Anomalie auf.
+- Das Fixed-Range-Profil lässt sich manuell auf eine beliebige bestimmte Preisaktion legen.
+- Das Session-Profil ist das Profil des Tages und besonders nützlich für Daytrader.
+- Das Composite soll das Rauschen kurzer Zeitrahmen beseitigen und den längerfristigen Kontext besser zeigen.
+- Das feste Composite zeigt die Volumenverteilung über einen vorher bestimmten Zeitraum und ändert sich nicht, außer der gewählte Zeitraum läuft noch.
+- Das variable Composite zeigt das gehandelte Volumen aller Preisniveaus, die aktuell im Chart liegen; wird der Chart verschoben, ändert sich das Profil.
 
 ## Voraussetzungen
 
@@ -84,6 +104,11 @@ aktualisiert: 2026-10-30
 - Der Indikator ist auf den meisten guten Chartpaketen kostenlos. Die Beispiele in diesem Abschnitt stammen aus NinjaTrader.
 - Die Methode gilt auch außerhalb von Aktien.
 - Die CME bot früher Chart-EX für Futures an. Die Autorin hält es für eingestellt.
+- Volume Profile dient der Gewinnmitnahme, indem Zonen mit hohem Handelsvolumen identifiziert werden, im Wesentlichen alte Akkumulations- oder Distributionsstrukturen.
+- Der zweite Take Profit kann gesetzt werden, wenn der Preis die alte Hochvolumen-Handelszone der Distributionsstruktur erreicht, konkret am VPOC, dem Niveau mit dem höchsten Handelsvolumen des gesamten Profils.
+- Neben dem Volume Profile werden Gewinne mit Price Action an Liquiditätszonen, mit VSA an Klimax-Aktionen und mit Wyckoff an Phase A gesucht, die das Ende des vorherigen Trends anzeigt.
+- Der Ansatz des Autors verbindet Price Action, VSA, Wyckoff und Volume Profile und beschränkt sich auf die dafür nötigen Mindestwerkzeuge.
+- Die Mindestkonfiguration des Charts für die Analyse von Angebot und Nachfrage ist Preis und Volumen.
 
 ## Regeln und Kriterien
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Market Impact
@@ -167,6 +167,8 @@ aktualisiert: 2026-12-15
 - Bei diesem Druck kann er 10.000 Stück verkaufen und 20.000 kaufen und bleibt mit 10.000 Stück an den tieferen Preisen long. Der eigene Verkauf ist das Mittel, den Preis gegen die anderen und zugunsten der eigenen Linie zu bewegen.
 - 50.000 Stück wären für Interessen in einer wichtigen Aktie eine kleine Menge. In einem weniger wichtigen Papier hätte ein solches Volumen eine deutliche Wirkung. Die Mengen sind Illustration.
 - Verkaufsorders über eine große Zahl von Brokern erzeugen den Anschein schwerer Liquidation und lassen die Aktie sehr schwach aussehen, während er akkumuliert.
+- In einem Asset mit sehr geringem Volumen kann eine große Institution den Preis mit relativer Leichtigkeit bewegen; liquide Assets machen einen solchen Einzeleinfluss unwahrscheinlicher und dienen als Schutz vor Manipulation.
+- Große Market Orders bewegen den Preis durch mehrere Niveaus nach oben oder unten, wenn auf einem einzelnen Niveau nicht genug Volumen liegt, um die nötige Liquidität zu finden; das tritt vor allem in Phasen höherer Volatilität auf und erzeugt Slippage.
 
 ## Funktionsweise
 

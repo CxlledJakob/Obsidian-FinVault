@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Eine Change of Character ist die Verhaltensänderung, bei der Dauer, Volumen oder Fortschritt der nächsten Welle gegenüber den vorherigen Wellen derselben Sitzung kippt.
+- Change of Character zeigt das Umfeld an, in das sich der Preis als Nächstes bewegen wird.
 
 ## Kernaussagen
 
@@ -39,6 +40,9 @@ aktualisiert: 2026-12-17
 - Wyckoff verlangte in Studies in Tape Reading, der Tape Reader müsse sagen können: die Fakten sind diese, die sich ergebenden Anzeigen sind diese, also werde ich so und so handeln.
 - Weis nennt das den Moment des Erkennens, in dem spürbar wird, dass ein Move bevorsteht und das Erkennen in Handlung übergeht.
 - Geld wird im Tape Reading gemacht, indem man vorwegnimmt, was kommt, und nicht, indem man wartet, bis es geschieht, und mit der Menge geht.
+- Der erste Change of Character entsteht in Phase A, wenn der Preis aus einem Aufwärtstrendumfeld in ein Konsolidierungsumfeld wechselt.
+- Der zweite Change of Character verläuft vom Hoch der Phase C zum Tief des SOS und führt den Preis aus der Konsolidierung in ein Abwärtstrendumfeld.
+- Die Major Sign of Weakness ist die bärische Bewegung nach dem Upthrust After Distribution, die den Boden der Range erreicht und einen Change of Character erzeugt.
 
 ## Funktionsweise
 
@@ -52,6 +56,11 @@ aktualisiert: 2026-12-17
 ## Regeln und Kriterien
 
 - Zwei Grundforderungen der Wellen-Setups sind Geduld, bis sie erscheinen, und das Handeln ohne Bias: dem Markt wird nicht gesagt, was er tun wird.
+- Bei hochprioren Assets soll die Trigger-Kerze ein bestimmtes Niveau erreichen, bevor sie das endgültige Einstiegssignal gibt.
+- Gesucht wird Aggressivität, die groß genug ist, um verlässlich einen Change of Character zu bewirken.
+- Das heißt, die Dynamik der Gegenrichtung zu brechen, etwa eine Trendlinie oder einen vorherigen Pivotpunkt.
+- Die beste Absicherung liegt vor, wenn die Kerze über einem vorherigen Pivotpunkt schließt und zugleich die laufende Abwärtsdynamik bricht; dann können die Einstiegsorders gelegt werden.
+- Der Markt kann sich noch ändern; wer nicht den Schluss der Kerze abwartet, setzt sich den Problemen aus, die daraus folgen.
 
 ## Risiken und Grenzen
 
@@ -61,6 +70,9 @@ aktualisiert: 2026-12-17
 
 ## Unterschiedliche Quellenpositionen
 
+- Change of Character zeigt in der Akkumulationsgrundstruktur das Umfeld an, in das der Preis als Nächstes wechselt.
+- Das erste CHoCH wird in Phase A gesetzt, wenn der Preis von einem Abwärtstrendumfeld in ein Konsolidierungsumfeld wechselt.
+- Das zweite CHoCH verläuft vom Tief der Phase C zum Hoch des Sign of Strength. Der Preis wechselt von der Konsolidierung in ein Aufwärtstrendumfeld.
 
 ## Eigene Erkenntnisse
 

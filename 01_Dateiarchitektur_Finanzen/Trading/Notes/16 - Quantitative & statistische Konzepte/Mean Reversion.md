@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Mean Reversion
@@ -506,6 +506,15 @@ aktualisiert: 2026-12-14
 - Unter dem Produktionskosten-Boden hören genug Anbieter auf, das Angebot schrumpft, und die Preise müssen steigen, um neue Anbieter zu ziehen. Über der Substitutionsdecke wechseln industrielle Verbraucher die Ware.
 - Auf einem 20-Jahres-Chart der meisten Rohstoffe haben dieselben Preiszonen Jahr für Jahr als Boden gedient. Boden und Decke sind nicht in Stein gemeißelt und können kurz verletzt werden.
 - Spread-Handel ist sicherer als direktionaler Handel und hat niedrigere Margin-Anforderungen. Amateure verstehen Spreads wenig. Es gibt kein einziges Spread-Buch, das Elder empfehlen kann.
+- Solange das Gleichgewicht der Range hält, gelten die Extreme als unfair, und die gierigsten Teilnehmer kaufen an der Unterstützung und verkaufen am Widerstand, um die Rückkehr zum Mittel zu handeln.
+- Im Trend wird an einer Exzesszone, die Overbought oder Oversold nahelegt, auf den Klimax an der Kanallinie gewartet und Mean Reversion gesucht.
+- Dieser Einstieg liegt früher als die anderen Gegentrend-Einstiege und kann ein größeres Risiko tragen.
+- Die Preisdynamik ist dann noch nicht gebrochen und muss es nicht werden; die Fortsetzung des Trends ist am wahrscheinlichsten, deshalb wird keine große Bewegung erwartet.
+- Gewinne werden am besten am gegenüberliegenden Ende des Kanals mitgenommen.
+- Das Vertrauen ist größer, wenn der Klimax zugleich eine frühere Liquiditätszone erreicht.
+- Gelegentlich ist dieser Trade der Start einer vollen Umkehr, in den meisten Fällen aber nicht.
+- Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Chance-Risiko-Verhältnis.
+- Trendfolge-Strategien haben im Vergleich dazu tendenziell niedrigere Trefferquoten und ein höheres Verhältnis.
 
 ## Funktionsweise
 
@@ -623,6 +632,9 @@ aktualisiert: 2026-12-14
 - Für das Handelssystem zählen Anteil und erwarteter Betrag. Der erwartete Reversionsbetrag steuert den Gesamtgewinn, das Verhältnis von Gewinn- zu Verlustbewegungen einen Teil der Gewinnvolatilität. Stop-Loss und Einsatzgröße machen allgemeinere Absolutaussagen unklug.
 - Selbst wenn nur profitable Round-Trips gezählt werden, schwankt der Tagesgewinn typischerweise stark. Echte Daten mit einem Popcorn-Prozess zeigen einen Anteil der Gewinn-Tage bis hinunter auf 52 Prozent, bei 75 Prozent Gewinnwetten und einer Sharpe Ratio über 2.
 - Das Gewinn-Verlust-Verhältnis allein sagt nichts über die Stabilität außer sich selbst. Eine Strategie, die 80 Prozent der Zeit verliert, deren Einzelverluste nie über 0,1 Prozent liegen und deren Gewinne immer 1 Prozent betragen, ist stabil und profitabel. Stabilitätsurteile brauchen explizite Präferenzen, die oft unausgesprochen bleiben und sich leicht falsch mitteilen, weil sie von Person zu Person stark variieren.
+- Für einen Trade gegen den Trend ist der naheliegendste Filter ein Preis, der weit von einem gleitenden Durchschnitt entfernt ist.
+- Für eine mögliche überkaufte Lage und eine Verkaufsgelegenheit werden Titel gesucht, die 40 oder 50 Prozent über dem gleitenden Durchschnitt von 50 Perioden liegen.
+- Der Markt muss dann noch nicht zur Rückkehr zum Mittel bereit sein; wenn die Rückkehr eintritt, ist ein erheblicher Abstand zu einem solchen Durchschnitt aber eine notwendige Bedingung, und der Filter ist dafür eine gute Prämisse.
 
 ## Regeln und Kriterien
 

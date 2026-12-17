@@ -26,6 +26,7 @@ aktualisiert: 2026-12-17
 - Ein Specialist ist ein Market Maker mit ausschließlichem Recht, in einem bestimmten Kontrakt oder einer Kontraktgruppe den Markt zu stellen. Er darf für eigene Rechnung handeln oder als Broker für andere auftreten und muss einen fairen und geordneten Markt aufrechterhalten.
 - Ein Local ist ein unabhängiger Händler an einer Rohstoffbörse. Locals erfüllen Funktionen, die denen von Market Makern an Aktien- und Aktienoptionsbörsen ähnlich sind.
 - Ein Order Book Official ist ein Börsenbeamter, der Market- oder Limit-Orders für Publikumskunden ausführt.
+- Market Maker sind Finanzinstitute, die von den Aufsichtsbehörden des Marktes benannt werden, dem sie dienen.
 
 ## Kernaussagen
 
@@ -140,6 +141,12 @@ aktualisiert: 2026-12-17
 - Vor dem elektronischen Marktplatz erforderte der Handel in OTC-Papieren Anrufe bei verschiedenen Brokern, um die Bid/Offer-Spreads ihrer Market Maker zu prüfen.
 - Die besten OTC-Market-Maker verdienten an großen Lagerbeständen und konnten Bids und Offers so neigen, dass sie in bevorzugten Aktien größere Positionen und in ungeliebten Aktien kleinere oder Short-Positionen aufbauten.
 - Führende institutionelle Anleger handelten mit einem Spitzen-OTC-Market-Maker, um seine Einschätzung zu erfahren und in seinen großen, liquiden Beständen auszuführen.
+- Ihre Funktion ist, Liquidität bereitzustellen, indem sie fortlaufend Kauf- und Verkaufspreise quotieren, damit alle Teilnehmer eine Gegenpartei haben.
+- Sie bestehen für festverzinsliche Papiere, variable Einkommenstitel, Derivate und Devisen.
+- Sie verantworten einen erheblichen Teil der Liquidität und ermöglichen großen Händlern die Teilnahme, ohne dass deren Handeln den Preis wesentlich beeinflusst.
+- In extremer Volatilität, wenn typischerweise keine Gegenpartei im Markt ist, sollen sie die Preise stabilisieren.
+- Sie verdienen gewöhnlich am Spread, der Differenz zwischen Bid- und Ask-Preis.
+- Sie können als Hedger gelten, weil sie je nach Bedarf in den Markt gehen, um das Risiko aller Positionen zusammengenommen neutral zu halten.
 
 ## Voraussetzungen
 
@@ -177,6 +184,11 @@ aktualisiert: 2026-12-17
 - Drei Planungsfragen: Was tun, wenn der Markt gegen die Position läuft, was tun, wenn er für sie läuft, und was jetzt tun, damit ein späterer Gegenlauf weniger schadet.
 - Keine noch so genaue Analyse deckt jede Lage. Die implizite Volatilität kann sich anders ändern als erwartet, dann muss die Handlung unter den neuen Bedingungen Verlust begrenzen oder Gewinn sichern.
 - Monroe Trout brauchte sehr geringe Slippage, führte über viele Broker aus und ersetzte einen Broker, wenn die Slippage zu hoch wurde. Schließlich kaufte er eine eigene Brokerfirma, um die richtige Ausführung sicherzustellen.
+- Am Dealing Desk führen Market Maker die Verhandlungen selbst und sind die Gegenpartei der Kunden; die Kundenorders erreichen nicht den echten Markt.
+- Der Gewinn dieses Brokers hängt von der Performance des Traders ab: Gewinnt der Trader, verliert der Broker, und umgekehrt.
+- Das kann Interessenkonflikte erzeugen, weil der Broker bei drohenden großen Verlusten unethische Geschäfte an den Preisbewegungen ausführen könnte.
+- No-Dealing-Desk-Broker matchen die Kundenorders direkt am Markt als Intermediäre, und ihr Gewinn hängt nicht vom Handelsergebnis der Kunden ab.
+- ECN-Broker verbinden Trader mit allen Marktteilnehmern, STP-Broker verbinden sie direkt mit ihren Liquiditätsanbietern.
 
 ## Beispiele
 

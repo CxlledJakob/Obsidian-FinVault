@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Intraday-Zyklus
@@ -44,12 +44,21 @@ aktualisiert: 2026-11-05
 - Auch nach Bereinigung des Tagesmusters unterscheiden sich die Handelsdynamiken, gemessen an den Intraday-Transaktionsdauern, zwischen Phasen starken und schwachen Handels.
 - In den Zeitdauern zwischen Preisänderungen gibt es kein Tagesmuster.
 - Marktaktivitäten werden oft durch das Eintreffen von Nachrichten und anderer Information getrieben.
+- Der Devisenmarkt ist von Sonntag 22 Uhr bis Freitag 21 Uhr GMT handelbar, von der Eröffnung in Sydney bis zum Schluss in New York, dank der Globex-Session.
+- Drei Hauptsitzungen tragen den größten Teil des Volumens und hängen an Eröffnung und Schluss der großen Börsen: London für Europa, New York für Amerika und Tokio für Asien.
+- In der asiatischen Session, 23 Uhr bis 8 Uhr GMT, ist die Aktivität unbedeutend, das Volumen sehr niedrig, und die Bewegungen sind wenige und meist überlappend.
+- Mit der europäischen Session, 7 Uhr bis 16 Uhr GMT, steigt das Volumen mit der Zahl der Händler; die höchste Aktivitätskonzentration liegt in der amerikanischen Session, 12 Uhr bis 21 Uhr GMT.
+- Die Sitzungen haben ihr höchstes Volumen in den Stunden der Überlappung, weil dann die meisten Händler aktiv sind.
 
 ## Funktionsweise
 
 - Ein Tagesmuster der Handelsdauer lässt sich über einen lokalen Durchschnitt bereinigen: ein Handelstag wird in 39 Zehn-Minuten-Intervalle geteilt, di ist der Durchschnitt aller Log-Dauern des i-ten Intervalls über alle Handelstage, und die adjustierte Dauer ist tj/exp(di) für j in diesem Intervall.
 - Zur Bereinigung des Tagesmusters der Handelsdauer gibt es ausgefeiltere Verfahren; die einfache Anpassung verwendet nur diesen lokalen Durchschnitt.
 - Das Tagesmuster des Handels lässt sich an der Zahl der Geschäfte je Fünf-Minuten-Intervall und an der Stichproben-Autokorrelationsfunktion dieser Reihe prüfen.
+- Regular Trading Hours sind die regulären Sitzungszeiten eines Instruments an einer bestimmten Börse oder einem Marktzentrum und variieren nach Instrument, Börse und Wochentag.
+- Nach den regulären Stunden folgt gewöhnlich eine Pause von 30 bis 60 Minuten für Wartung und die Stapelverarbeitung der Tagesgeschäfte; danach läuft die elektronische Session über Nacht bis zum nächsten Morgen.
+- Die elektronische Session beginnt typischerweise gegen 17:30 Uhr und endet am folgenden Morgen um 8:30 Uhr Central Time USA.
+- Globex ist eine elektronische Handelsplattform der CME für Futures, Optionen und Rohstoffkontrakte über viele Assets, läuft 24 Stunden ohne geografische oder Zeitzonengrenze und verbindet die regulären mit den elektronischen Stunden.
 
 ## Voraussetzungen
 
@@ -59,6 +68,8 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- In etwa der ersten halben Stunde der amerikanischen Session ist der Markt schwer zu verfolgen: zur Eröffnung schlagen sich alle Geschäfte im Preis nieder, die nach dem Ende der vorigen Session bei geschlossenem Markt stattfanden, und das erzeugt hohe, meist zufällige Volatilität, die die Strategie verzerren kann.
+- Deshalb soll man einige Minuten warten, bis der Markt dieses Rauschen verdaut hat und die Mehrheit der Händler sich mit Absicht positioniert.
 
 ## Risiken und Grenzen
 

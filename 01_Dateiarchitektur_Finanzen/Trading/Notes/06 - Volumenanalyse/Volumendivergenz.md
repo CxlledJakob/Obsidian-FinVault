@@ -111,6 +111,15 @@ aktualisiert: 2026-12-17
 - Ein einzelner 10-Cent-Abwärts-Brick von Union Pacific mit 128k übertraf das Volumen der ganzen 60-Cent-Aufwärtswelle mit 104k.
 - 36 Minuten Abwärtszeit der Fünfjahresnote bei wenig Boden und ohne Erholung sind Aufwand ohne Aufwärtsergebnis.
 - Das Wellenvolumen der Abwärtsbewegung nach der großen S&P-Aufwärtswelle von 4,74 Millionen Kontrakten blieb unter dem Volumen eines einzelnen Bricks dieser Aufwärtswelle.
+- Das Gesetz von Aufwand gegen Ergebnis prüft Preisaktion und Volumen auf Harmonie oder Divergenz, um zu deuten, ob das Interesse an der Aktion echt oder falsch ist.
+- Divergenz ist ein Zeichen der Schwäche und spricht für eine Umkehr. Harmonie ist ein Zeichen der Stärke und spricht für Fortsetzung.
+- Bei Divergenz steht das Ergebnis in direktem Verhältnis zu ihr. Eine kleinere Divergenz erzeugt tendenziell ein kleineres Ergebnis, eine größere ein größeres.
+- Auf der einzelnen Kerze ist das Gegenteil von weiter Spanne bei hohem Volumen und enger Spanne bei niedrigem Volumen eine Divergenz.
+- In der folgenden Verschiebung liegt Divergenz vor, wenn der Preis nach dem Volumenzuwachs in die Gegenrichtung läuft und der Markt dreht.
+- Ein Impuls ohne großes Volumen an seinem Ursprung ist eine Divergenz, weil die institutionelle Beteiligung fehlt.
+- Divergenz einer kompletten Bewegung ist ein Impuls mit kleinerem Volumen als zuvor gesehen oder eine Korrektur mit relativ höherem Volumen. Bei der Korrektur ist zu prüfen, ob sie wirklich eine Korrektur ist.
+- In der Wellenanalyse liegt Divergenz vor, wenn der Preis steigt, die bullischen Wellen aber immer kleiner werden, oder wenn in diesem Anstieg die bärischen Wellen größere Stärke zeigen.
+- Die Dominanz von Käufern oder Verkäufern wird über Konvergenz oder Divergenz von Preis und Volumen beurteilt.
 
 ## Funktionsweise
 
@@ -146,6 +155,9 @@ aktualisiert: 2026-12-17
 - Niedriges oder fallendes Volumen auf dem Rücktest nach einem gültigen Bruch ist keine bärische Divergenz, sondern das erwartete Bild eines echten Trends.
 - Starkes und steigendes Volumen gehört auf den Bruch selbst. Sein Fehlen bei einem Schluss jenseits der Grenze ist die Anomalie.
 - Im Volume-at-Price-Bild fällt die Menge bei steigendem Preis in der Regel, aber nicht immer. Das ist ein Verhältnis von Volumen zu Preisniveau, nicht die Volumenbar über die Zeit.
+- Ein Fehlausbruch an einem mit Volumen angelaufenen Niveau ist Divergenz: das Volumen hat gegen die Ausbruchsrichtung teilgenommen. Ein echter Ausbruch desselben Anlaufs ist Harmonie.
+- Fehlt nach einem Klimax die Fortsetzung und kommt eine Umkehr, ist das eine klare Divergenz nach dem Gesetz von Aufwand gegen Ergebnis.
+- Ob ein Volumeneinsatz ein Buying Climax war, bestätigt erst die Preisreaktion. Bestätigt ist er, wenn der Markt aufhört zu steigen und nach unten dreht.
 
 ## Risiken und Grenzen
 

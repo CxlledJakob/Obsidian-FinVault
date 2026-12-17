@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Profit Factor
@@ -30,6 +30,7 @@ aktualisiert: 2026-11-05
 - Es gibt keine eindeutige Kombination von Profit Factor und Trefferquote, die zu einer erfolgreichen Strategie führt; der Handelsstil ist deshalb frei wählbar.
 - Trendhandel bedeutet, eine relativ niedrige Trefferquote für einen relativ hohen Profit Factor zu akzeptieren.
 - Der Profit Factor kurzfristiger Trades ist im Allgemeinen kleiner, weil die spektrale Dilatation die Schwankungen kurzfristiger Marktbewegungen begrenzt.
+- Der Profit Factor ist der Gewinn je Risikoeinheit, also wie viel Gewinn auf jeden verlorenen Euro entfällt.
 
 ## Funktionsweise
 
@@ -44,9 +45,15 @@ aktualisiert: 2026-11-05
 
 - Ein Profit Factor von 1 zeigt an, dass die Regel break-even ist.
 - Eine überlegene Berechnung, die dem Profit Factor einen natürlichen Nullpunkt gibt, nimmt den Logarithmus des Verhältnisses.
+- Ein Profit Factor über 1,5 gilt als sehr positiv, alles über 2 als außergewöhnlich.
+- Ein Profit Factor von 1,5 heißt, dass 1,50 Euro je verlorenem Euro verdient wurden.
+- Für ein profitables System muss das Verhältnis größer als 1 sein, gleichbedeutend damit, dass der Gesamtgewinn größer ist als der Gesamtverlust; alles darüber ist ein Bonus.
 
 ## Risiken und Grenzen
 
+- Der Profit Factor ist ein gutes Performancemaß, reicht aber nicht, um die Vorzüge des Systems zu beurteilen.
+- Er unterscheidet nicht zwischen den einzelnen Trade-Ergebnissen: ein einzelner Trade kann einen großen Gewinn und einen hohen Profit Factor erzeugen, während alle übrigen Trades verlieren, und der Faktor bleibt durch diese Verzerrung positiv.
+- Erwünscht ist, dass die Profitabilität nicht nur von wenigen Trades stammt, sondern dass alle Gewinntrades einen stabilen Gewinn erzeugen.
 
 ## Beispiele
 

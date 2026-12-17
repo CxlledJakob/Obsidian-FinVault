@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Akzeptanz
@@ -35,6 +35,7 @@ aktualisiert: 2026-10-30
 - Teilnehmer werden fortlaufend zu jüngeren Bereichen der Akzeptanz (Value) gezogen. Sind diese genommen, testet der Markt den nächsten Balance-Bereich.
 - Die Value Area des Vortags ist der verlässlichste jüngste Bereich, in dem der Preis über die Zeit akzeptiert wurde.
 - Wird eine Eröffnung innerhalb der Value so akzeptiert, ist der Markt in Balance, die Stimmung hat sich nicht deutlich geändert, und Chance wie Risiko sind relativ niedrig.
+- Das Volume Profile misst Interesse über das an einer Preiszone gehandelte Volumen und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses akzeptiert wird.
 
 ## Funktionsweise
 
@@ -105,6 +106,8 @@ aktualisiert: 2026-10-30
 - Eine Eröffnung unter einem Selling Spike ist für den Day-Timeframe extrem bärisch und zeigt, dass dieser Spike die Value anführt.
 - Ein weiterer Test in den Spike in einer späteren Zeitperiode erzeugt doppelte TPOs und etabliert dort Value. Damit entfällt die Verlässlichkeit des Spike-Extrems als Referenz.
 - Wird der Preis außerhalb der Balance-Area akzeptiert, werden die Trades in Richtung der neuen Aktivität gelegt.
+- Ob ein Ausbruch echt ist, entscheidet sich daran, ob der Preis auf der anderen Seite des Niveaus hält.
+- Solange der Preis das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn es dauern kann, bis ein neuer Impuls in Ausbruchsrichtung folgt.
 
 ## Risiken und Grenzen
 

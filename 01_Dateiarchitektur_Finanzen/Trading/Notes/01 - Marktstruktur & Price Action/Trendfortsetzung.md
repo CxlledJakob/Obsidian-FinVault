@@ -104,6 +104,26 @@ aktualisiert: 2026-12-17
 - Trends brauchen Ausbrüche, um fortzubestehen, doch viele scheitern.
 - Erholt sich der Preis nach dem Bruch der Demand Line und läuft zu neuen Hochs, sprechen die Chancen für die Wiederaufnahme des Aufwärtstrends.
 - Im Abwärtstrend zeigen die wiederholt gezogenen Linien die stetige Folge tieferer Tiefs und tieferer Hochs.
+- Nach den Grundsätzen der technischen Analyse ist es am wahrscheinlichsten, dass der Preis eine erkannte Dynamik künftig weiter befolgt, aber nicht mehr als das.
+- Solange der Preis innerhalb der gesetzten Niveaus bleibt, gilt die Bewegung als gesund, und Positionen in dieser Richtung werden gehalten oder aufgestockt.
+- In der Pause nach einem Widerstand kann die ursprüngliche Trendkraft erneuert oder sogar verstärkt werden, sodass der Trend mit größerem Momentum als zuvor weiterläuft.
+- Unter diesen Bedingungen werden die Trendlinien dem neu gesetzten Winkel angepasst neu gezeichnet.
+- Nur weil die Trendlinie gebrochen ist, ist keine Umkehr anzunehmen.
+- Die erste Möglichkeit nach dem Bruch des Referenz-Pivots ist eine Konsolidierung vor der Fortsetzung des aktuellen Trends.
+- Der Bruch kann neues Momentum in Richtung des vorherigen Trends erzeugen.
+- Zunächst wird die Fortsetzung angenommen und nicht die Umkehr, weil die technische Analyse davon ausgeht, dass der Markt am wahrscheinlichsten so weiterläuft wie bisher.
+- Eine Bewegung in Richtung des aktuellen Trends ist impulsiv und setzt den Trend fort; eine Bewegung dagegen ist die Korrektur.
+- Nach dem Bruch des Referenz-Pivots wird die Fortsetzung angenommen und nicht die Umkehr.
+- Der Bruch kann neues Momentum in Richtung des vorherigen Trends erzeugen und ist zunächst am ehesten eine Konsolidierung vor der Fortsetzung.
+- Die Hypothese der technischen Analyse ist, dass der Markt am wahrscheinlichsten so weiterläuft wie bisher.
+- Solange nach einem Klimax an der Kanallinie die Preisdynamik nicht gebrochen ist, bleibt die Fortsetzung am wahrscheinlichsten, auch wenn Overbought oder Oversold erreicht wurde.
+- Gebrochene kleinere Trendlinien ergeben seitliche Korrekturen und heben den Trend nicht auf, solange keine bedeutsame Linie bricht.
+- Korrekturen, selbst kleinere Trends, scheitern im Trendkontext wahrscheinlich.
+- Der Impuls wird hier als Zustand der Trendkontinuität gelesen, die Korrektur als Pause oder Konsolidierung. Der neue Impuls soll diesen Übergang erzeugen.
+- Stehen Aufwand und Ergebnis in Harmonie, ist das ein Zeichen der Stärke der Bewegung und spricht für ihre Fortsetzung.
+- Harmonie in der folgenden Verschiebung liegt vor, wenn Kerze und Volumen die Bewegung in derselben Richtung fortsetzen.
+- Hohes Volumen am Ursprung eines Impulses zeigt institutionelle Präsenz und eine höhere Wahrscheinlichkeit der Fortsetzung in dieser Richtung.
+- Bei Harmonie erzeugt ein großer Aufwand eine Bewegung von längerer Dauer und ein kleiner Aufwand eine von kürzerer Dauer.
 
 ## Funktionsweise
 
@@ -120,6 +140,10 @@ aktualisiert: 2026-12-17
 - Die Haltedauer einer Position wird an der längeren Zeitebene ausgerichtet, nicht an der einzelnen Signal-Kerze.
 - In der offenen Position wird die Volume-Price-Analyse laufend wiederholt. Sie gibt die Sicherheit, den Trend zu halten.
 - Einstieg, Führung und Ausstieg können allein darüber laufen.
+- Wird ein Aufwärtstrend erkannt, wird long gehandelt, und Short kommt erst in Betracht, wenn der Preis diese Aufwärtsdynamik bricht.
+- Wer die Grundstrategie Handel mit dem Trend verfolgt, sucht genau diese Fortsetzung und wartet im Bereich des Referenz-Pivots auf den Einstiegsauslöser.
+- Wer mit dem Trend handelt, sucht den Einstiegsauslöser im Bereich des Referenz-Pivots.
+- Selbst nach einem bedeutsamen Trendlinienbruch wird weiter mit dem Trend geschaut, weil der Markt nach dem ersten Gegenimpuls fast immer das letzte Hoch oder Tief testet.
 
 ## Regeln und Kriterien
 
@@ -213,6 +237,8 @@ aktualisiert: 2026-12-17
 - Ein Rückgang vertieft sich wahrscheinlich, wenn die A/D-Linie im Gleichschritt mit dem Dow auf ein neues Tief fällt.
 - Liegt der wöchentliche NH-NL über plus 2.500, bestätigt das den Bullenmarkt und ruft höhere Preise, auch wenn eine Korrektur sie unterbricht. Während Bärenmarkt-Rallys erreicht er dieses Niveau nie.
 - Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten weiter. Im breiten Abwärtstrend schrumpft er weiter.
+- Ein Trend gilt als bestehend, bis eindeutige Signale belegen, dass eine Umkehr stattgefunden hat.
+- Mit analytischen Werkzeugen ist zu beurteilen, ob der aktuelle Trend in derselben Richtung weiterläuft oder ob er dreht.
 
 ## Risiken und Grenzen
 

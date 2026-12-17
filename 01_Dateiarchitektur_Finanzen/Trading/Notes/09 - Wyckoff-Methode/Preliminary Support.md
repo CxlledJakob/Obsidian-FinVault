@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Preliminary Support
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Vorläufige Unterstützung ist der Hinweis, der entsteht, wenn ein steiler Rückgang ohne Korrekturrallys eine überverkaufte Lage erzeugt, die Preisbewegung sich abflacht und eine Rally einsetzt.
 - Preliminary Support ist Kauf-Test Nr. 3 und wird aus Vertikal- und Figure-Chart bestimmt.
 - Preliminary Support ist der Punkt, an dem nach einem langen Abwärtsmove beträchtliches Kaufen beginnt, ausgeprägte Unterstützung zu geben; Volumen und Spanne weiten sich und signalisieren, dass der Abwärtsmove seinem Ende zugehen kann.
+- Preliminary Support ist in der Akkumulationsgrundstruktur der erste Versuch, die Abwärtsbewegung zu stoppen.
 
 ## Kernaussagen
 
@@ -60,6 +61,10 @@ aktualisiert: 2026-12-15
 - Eine abnorme Volumenausweitung nach scharfer Verlängerung der Abwärtsbewegung zeigt den Höhepunkt der Bewegung und die Entstehung von Preliminary Support.
 - Werden die frühen Zeichen erkannt, darf um das Tief gekauft werden, im Beispiel um 19 mit Stop unter dem Gefahrenpunkt bei 16 5/8; die Aufwärtsposition ist dann nur vorläufig.
 - Wird die vorläufige Unterstützung auf dem 1-Punkt-Chart deutlicher und reagiert der Kurs auf sehr leichtem Volumen zurück, wird entweder nachgekauft oder der verpasste erste Kauf ausgeführt, mit demselben Stop, und die Aufwärtsposition wird endgültig.
+- Dieser erste Versuch scheitert immer.
+- Das allgemeine Preliminary Stop ist der erste Versuch, die laufende Trendbewegung zu stoppen. Es scheitert immer und ist eine frühe Warnung, dass der Trend enden kann.
+- An diesem Punkt ist ein deutlicher Anstieg des Volumens zu sehen.
+- Zusammen mit Klimax, Reaktion und Test bildet es Phase A, die den vorherigen Trend anhält und den Markt ins Gleichgewicht zurückbringt.
 
 ## Risiken und Grenzen
 

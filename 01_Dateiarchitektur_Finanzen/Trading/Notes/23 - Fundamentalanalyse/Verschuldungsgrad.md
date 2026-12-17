@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Verschuldungsgrad
@@ -401,6 +401,10 @@ aktualisiert: 2026-12-13
 - Beim Versorgervergleich schließen die Fixkosten die Vorzugsdividenden der Töchter ein. Fundierte Schuld und Tochtervorzüge werden der Bilanz entnommen. Die Posten zu den Nettoabzügen werden nicht gebraucht.
 - Im Industrievergleich stehen die Anleihen zum Nennwert in der Kapitalisierung, Vorzug und Stamm zum Markt. Die Quoten der drei Bestandteile an der gesamten Kapitalisierung sind auszuweisen.
 - Der Public Utility Holding Company Act von 1935 verlangt von vielen bestehenden Systemen, ihre Kapitalstrukturen letztlich zu vereinfachen und Töchter in nicht zusammenhängenden Gebieten abzustoßen. Neue Pyramiden werden wirksam blockiert, indem für alle Erwerbe und alle neuen Finanzierungen die Genehmigung der Kommission erforderlich ist. Ähnliche Schritte sind in Aussicht, um bestehende Bahn-Holdings zu regeln und neue zu verhindern.
+- Die Debt-to-Equity-Ratio misst die Schulden relativ zum Eigenkapital der Aktionäre und ist gesamte Verbindlichkeiten geteilt durch dieses Eigenkapital.
+- Sie zeigt, in welchem Grad die Geschäftstätigkeit mit Schulden finanziert ist und ob das Eigenkapital die gesamten Verbindlichkeiten decken kann.
+- Ein Verhältnis von 2 bedeutet doppelt so viel Schulden wie Eigenkapital der Aktionäre, sodass das Eigenkapital die Schulden nicht decken könnte.
+- Value Investing sucht Firmen mit niedrigem Schuldenstand.
 
 ## Funktionsweise
 

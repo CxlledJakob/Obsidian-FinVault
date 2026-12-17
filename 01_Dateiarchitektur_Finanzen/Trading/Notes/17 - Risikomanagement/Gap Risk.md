@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Gap Risk
@@ -47,6 +47,8 @@ aktualisiert: 2026-12-15
 - Wertpapierkurse können sich plötzlich und unstetig ändern; deshalb ist ein Hebel von 6,22 auf Berkshire in der realen Welt unratsam.
 - Im Crash vom Oktober 1987 fiel der S&P 500 an einem Tag um 23 Prozent. Bei einem Hebel von 2,0 springt der Hebel vor dem Verkauf auf 77/27 = 2,85.
 - Weil in der realen Welt nicht stetig angepasst werden kann, wachsen die Gefahren mit dem Hebel schnell; das gilt besonders für den steuerlich hochgerechneten Bruch.
+- Das Overnight-Risiko, die Position zu halten während der Markt geschlossen ist, ist zu berücksichtigen.
+- Eröffnung und Schluss der Märkte erzeugen viel Volatilität, die die Position verkleinern kann, und in diesem Zusammenhang gehört das Halten über die Schließung dazu.
 
 ## Funktionsweise
 

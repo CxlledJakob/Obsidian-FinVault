@@ -20,6 +20,8 @@ aktualisiert: 2026-12-17
 
 - Im frühen Abwärtstrend besteht hohes Vertrauen, dass der aktuelle Preis für den Käufer unfair ist.
 - In einem vollkommenen Abwärtstrend fällt jeder Rückgang auf ein tieferes Tief als der vorige, und jede Rallye endet tiefer als die vorige. Vollkommene Muster sind selten, und die Abweichungen erschweren die Arbeit.
+- Ein Abwärtstrend liegt vor, wenn die Gipfel und Täler immer tiefer liegen und eine Serie abnehmender Impulse und Korrekturen hinterlassen.
+- Ein Trend, und damit ein Abwärtstrend, entsteht aus zwei aufeinanderfolgenden Bewegungen in derselben Richtung.
 
 ## Kernaussagen
 
@@ -204,6 +206,24 @@ aktualisiert: 2026-12-17
 - Der kurzfristige Trend dreht nach oben, wenn die Verkaufswellen in Länge und in Volumen beziehungsweise Dauer nachlassen und die Kaufwellen zunehmen.
 - Am 19. Juni 2001 umfasste Welle eins 13/32, Welle drei 8/32 und unterschritt den Boden von Welle eins, Welle fünf brachte nur 5/32 und kein neues Tief.
 - Liegt die durchschnittliche Tagesspanne der Bonds bei etwa 29/32, kann ein Daytrader nach einem Abverkauf dieser Größenordnung Gewinne mitnehmen, weil der Grad des Stopppunkts aus der kleinen Historie allein nicht feststeht.
+- Nach der technischen Analyse entwickelt der Markt Abwärtstrends und bleibt in der Regel in dieser Richtung, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Die Trägheitsanalogie besagt, dass der Markt im aktuellen Zustand bleibt, solange keine äußere Kraft ihn ändert: Im Bärenmarkt ist ein weiterer Preisrückgang am wahrscheinlichsten.
+- Prognosen sollen von diesem Fortbestand ausgehen und nicht von einem Richtungswechsel.
+- Fällt der Preis, sinkt das Interesse der Verkäufer und steigt das der Käufer, weil beide den Preis als billig zu sehen beginnen.
+- Damit der Markt fällt, müssen die Verkäufer entschlossener und antriebskräftiger handeln als die Käufer.
+- Bewegungen in Richtung des aktuellen Trends sind impulsiv, Bewegungen dagegen sind korrektiv.
+- Normal heißt: die Korrekturen erzeugen einen neuen Pivot auf dem Niveau, auf dem der vorherige Impuls endete.
+- Schnell heißt: die Korrekturen erreichen das Niveau des vorherigen Impuls-Endes nicht, bevor sie drehen und eine neue Bewegung in Trendrichtung entwickeln.
+- Langsam heißt: die Korrekturen fallen unter das Niveau, auf dem der vorherige Impuls endete, und erzeugen so den neuen Impuls.
+- Diese drei Arten helfen, Stärke oder Schwäche zu beurteilen, um mit dem Trend oder gegen ihn zu handeln.
+- Geschwindigkeit ist der Winkel der Preisbewegung: schneller als in der Vergangenheit heißt der Trend ist stark, langsamer deutet auf Schwäche.
+- Wegen des fraktalen Verhaltens enden Trends in vielen Fällen auf eine der vier Arten Klimax, Doppeltop oder Doppelboden, Pullback und Bären- oder Bullenfalle.
+- Phase E der Distribution ist der bärische Trend außerhalb der Range: die Folge von Sign of Weakness und Last Point of Supply erzeugt sinkende Hochs und Tiefs.
+- Phase D ist der bärische Trend innerhalb der Range.
+- Die vereinfachte Strategie handelt Upthrusts im Abwärtstrend und mit einer Distribution darüber.
+- Springs werden im Abwärtstrend nicht gesucht.
+- Long-Trades zugunsten einer identifizierten Akkumulation enden, sobald ein Distributionsprozess dagegen oder ein bestätigter Abwärtstrend erscheint; dann werden Short-Trades gesucht.
+- Liegt der Preis schon in Phase E in der Trendbewegung, wird nur noch in dieser einen Richtung gehandelt.
 
 ## Funktionsweise
 
@@ -216,6 +236,10 @@ aktualisiert: 2026-12-17
 - Von Mai bis Februar lagen die aufeinanderfolgenden Tiefs von Union Pacific 4,66, 3,97 und 1,56 Punkte auseinander, der letzte Rückgang verlor nur 81 Cent. Wyckoff nannte das Shortening of the Thrust.
 - Der März 2000 ist dieses Shortening of the Downward Thrust im gesamten Rückgang vom Tief im Mai 1999.
 - Nimmt das Volumen ab, während der Abwärtsstoß kürzer wird, ermüden die Verkäufer.
+- Ist das Angebot überwältigend, liegt der Weg des geringsten Widerstands nach unten, und der Preis kann an diesem Punkt nur fallen.
+- Haben die informierten Händler geprüft, dass der Weg des geringsten Widerstands nun abwärts führt, starten sie die Abwärtsphase.
+- Im Abwärtstrend sind die Verkäufer aggressiver als die Käufer, sodass nur tiefere Preise zu erwarten sind.
+- Fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
 
 ## Voraussetzungen
 
@@ -319,6 +343,8 @@ aktualisiert: 2026-12-17
 - Am Ex-Dividende-Tag in einem Bärenmarkt fällt eine Aktie gewöhnlich schneller als der durchschnittliche Trend. Sie kann um den Dividendenbetrag nachgeben und mehrere Punkte mehr verlieren, weil Angebote von denen kommen, die sie nur bis zur Dividende gehalten haben.
 - Die Lage zum Aufstocken auf der Short-Seite ist schwerer Druck bei so leichter Unterstützung, dass positive Zeichen eines plötzlichen und drastischen Rückgangs vorliegen.
 - Ist man bärisch gewesen und die Bewegung ist entwischt, gilt: Je tiefer sie läuft, desto weniger will man sie leerverkaufen. Gesucht wird die nächste Gelegenheit, dem Lauf wird nicht nachgerannt.
+- In einer bärischen Phase nach der Distribution sollte man Longs meiden.
+- Distribution oder Abwärtstrend gelten als Verkaufsposition.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Recency Bias
@@ -135,6 +135,7 @@ aktualisiert: 2026-12-15
 - Während des Handelns entsteht eine Wahrnehmung, wie gut eine Aktie gehandelt wird, und diese Wahrnehmung kann falsch sein.
 - Ein einzelner jüngster Verlust kann dabei überbewertet werden; die Statistik kann zeigen, dass dieselbe Aktie außer diesem einen Tag gut gehandelt wurde.
 - Umgekehrt kann die Statistik zeigen, dass Aktien, die man zu dominieren glaubt, es nicht tun.
+- Der Text nennt dies Experience Bias: Die jüngsten Erfahrungen beeinflussen die künftigen Entscheidungen enorm.
 
 ## Funktionsweise
 

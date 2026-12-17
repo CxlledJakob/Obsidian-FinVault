@@ -29,6 +29,11 @@ aktualisiert: 2026-12-17
 - Eine leichte Penetration eines früheren Tiefs ohne starken Nachfrageschub, danach ein enger Anstieg bei kleinem Volumen und ein tieferes Gap am nächsten Open, rechtfertigt den Short.
 - Schweres Volumen und eine weite Spanne machen es nahezu sicher, dass ein früheres Tief durchschlagen wird.
 - Bleiben die folgenden Sitzungen in der Spanne dieser weiten Abwärtsbar, ohne weiteren Abwärtsfortschritt, ist der Bruch des früheren Tiefs noch nicht vollzogen.
+- Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf dem Niveau des vorherigen Tiefs und dreht dann.
+- Beim Pullback erreicht sie das vorherige Tief nicht und dreht vorher.
+- Bei der Falle überschreitet sie das vorherige Tief um bis zu 20 Prozent und dreht dann.
+- Ein früheres Tief wird als Stelle gelesen, an der der Preis schon einmal gedreht hat und künftig wieder drehen soll.
+- Die zweite Tiefenmessung vergleicht die Distanz vom vorherigen Tief zum neuen Tief.
 
 ## Funktionsweise
 
@@ -38,6 +43,8 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Ein Doppelboden-Filter zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage, einen Spring.
+- Die beste Absicherung des Einstiegssignals ist der Schluss der Trigger-Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik.
 
 ## Regeln und Kriterien
 
@@ -69,6 +76,12 @@ aktualisiert: 2026-12-17
 - Das Tief des Vortags und das Overnight-Tief ziehen oft überdurchschnittlichen Handel an.
 - Das linke Tal der Formation muss über dem vorherigen Tief, dem Prior Trough, liegen.
 - Zusammen mit der linken Schulter über dem vorherigen Hoch ist das die von Chang und Osler verlangte Bedingung, dass vor dem Schulter-Kopf-Schulter-Top ein Aufwärtstrend bestand.
+- Ist die Distanz zwischen den Tiefs 2 und 3 kleiner als zwischen den Tiefs 1 und 2, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 3 und 4 größer als zwischen den Tiefs 2 und 3, ist der Trend stark.
+- Das Ende der Bewegung an einem Tief steht erst fest, wenn ein vollständiger Pivot mit der gewählten Kerzenzahl links und rechts vorliegt.
+- Ein Shakeout oder Spring braucht den Bruch eines vorherigen Tiefs und eine passende Lage: im Abwärtstrend nach einem Selling Climax unter den letzten Kerzen, im Aufwärtstrend nahe der Kanallinie und überkauft, oder unten in der Range an einer Unterstützung.
+- Die kleineren Tiefs der Pivotpunkte sind die Liquiditätszonen, an denen auf diesen Fehlausbruch nach unten gewartet wird.
+- Beim Shakeout trifft der Preis ein neues Tief und schließt am oberen Ende der Kerze. Ob das über eine oder mehrere Kerzen geschieht, ändert die Schlussfolgerung der Ablehnung nicht.
 
 ## Risiken und Grenzen
 
@@ -78,6 +91,7 @@ aktualisiert: 2026-12-17
 ## Beispiele
 
 - Silber Juli 2012 hielt über der Unterstützung am Tief vom März 2012; am 4. April schloss der Preis 2,22 Dollar tiefer bei passend gestiegenem Volumen, elf Sitzungen blieben in dieser Spanne, und der Bruch ab dem 23. April brachte in den nächsten Tagen 1,88 Dollar Abverkauf.
+- Die erste Abwärtsbewegung endet nicht an der ersten Liquiditätszone, weil dort links keine zwei tieferen Kerzen liegen und kein neuer Pivot entstanden ist, sondern an der zweiten.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -47,6 +47,10 @@ aktualisiert: 2026-12-17
 - Im Algorithmus zur Ausfallwahrscheinlichkeit wird er als Mittel der historischen Ergebnisse kleiner oder gleich null geschätzt.
 - Wird diese Verlustauszahlung bei gleichem Gewinnziel und gleicher Wettfrequenz negativer, steigt die Trefferwahrscheinlichkeit, die für eine Ziel-Sharpe-Ratio nötig ist.
 - Wird die Wettfrequenz bei gleicher Verlustauszahlung kleiner, steigt ebenfalls die nötige Trefferwahrscheinlichkeit.
+- In der Formel der mathematischen Erwartung wird der durchschnittliche Verlust mit dem Prozentsatz der Verluste multipliziert und vom Produkt aus Gewinnprozentsatz und durchschnittlichem Gewinn abgezogen.
+- In den Rechenbeispielen zieht jeder Verlusttrade 1 ab, sowohl bei 80 Prozent Verlusten und einem Verhältnis über 4 als auch bei 70 Prozent Trefferquote und einem Verhältnis von 0,4.
+- Die Vergleichstabellen der Managementmethoden setzen voraus, dass jeder Verlust 1 abzieht und jeder Gewinn 1 addiert.
+- Die Formel für den Durchschnittsverlust ist die Summe der Verluste geteilt durch die Zahl der Verlusttrades.
 
 ## Voraussetzungen
 
@@ -58,6 +62,7 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Bei der Auswertung einzelner Trades gilt als Zeichen eines gesunden Systems, dass der größte Verlust kleiner ist als der kleinste Gewinn aus den Gewinntrades.
 
 ## Risiken und Grenzen
 

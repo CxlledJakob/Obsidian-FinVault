@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-17
 ---
 
 # Bruttoinlandsprodukt
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-11
 - Nominales BIP misst die gesamte Wirtschaftsaktivität zu laufenden Preisen und enthält die Inflation. Die meisten Zentralbanken zielen auf diese Größe, wenn sie Wachstum messen. Die Daten erscheinen je nach Land vierteljährlich und jährlich.
 - Reales BIP misst die gesamte Wirtschaftsaktivität zu konstanten Preisen und wird um die Inflation bereinigt. Über lange Zeiträume ist das reale Wachstum nützlicher als das nominale. Auch diese Reihe erscheint vierteljährlich und jährlich, mit länderspezifischer Frequenz.
 - BIP ist gleich Konsum plus Investition plus Staatsausgaben plus Nettoexporte, also Exporte minus Importe.
+- Das BIP misst den Geldwert aller Güter und Dienstleistungen, die ein Land oder eine geografische Region in einem Zeitraum produziert, und gilt damit als Indikator der Gesundheit dieser Wirtschaft.
 
 ## Kernaussagen
 
@@ -155,6 +156,9 @@ aktualisiert: 2026-12-11
 - Die langfristige Wertpapierrendite und die kurzfristigen Marktpreise hängen vom Niveau der Wirtschaftsaktivität ab. Deshalb bleibt dieses Niveau für Wertpapieranalysten und Portfoliomanager von dauerhaftem Interesse.
 - Vor den 1930er Jahren galten die Makromärkte als bloße Aggregation der Mikromärkte. Die Große Depression änderte das Denken. Mit Keynes’ General Theory of Employment, Interest, and Money von 1936 entstand die Makroökonomie. Sie behandelt Produktion und Einkommen, das aggregierte Preisniveau und die Arbeitslosigkeit. Mehr Volkseinkommen bedeutet typischerweise einen höheren Lebensstandard.
 - Halten Branchenumsatz und Marktanteil Schritt, sollte ein höheres Volkseinkommen in größeren Cashflows der Firma, sichereren Anleihen und höherem Dividendenpotenzial erscheinen. Der erste Effekt, vorbehaltlich späterer Einschränkung, ist Aufwärtsdruck auf Aktien- und Anleihekurse, besonders bei Firmen, die von der höheren Gesamtnachfrage am meisten profitieren.
+- Es umfasst nur Güter und Dienstleistungen, die innerhalb des Landes produziert werden, unabhängig von der Nationalität des Produzenten.
+- Die Entwicklung ist mit dem vorherigen Wert zu vergleichen, um zu beurteilen, ob das Land wirtschaftlich wächst.
+- Der US-NFP bildet rund 80 Prozent der Arbeitnehmer ab, die am US-BIP beteiligt sind, und gilt deshalb als wichtigste Nachricht zur Beschäftigungslage.
 
 ## Funktionsweise
 

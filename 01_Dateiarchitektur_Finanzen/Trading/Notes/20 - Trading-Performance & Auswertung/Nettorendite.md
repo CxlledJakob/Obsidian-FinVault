@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-17
 ---
 
 # Nettorendite
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-11
 ## Kurzdefinition
 
 - Wird die Verwaltungsgebühr nicht als externer Cashflow behandelt, ist die berechnete Rendite die Rendite nach Gebühren.
+- Der Nettogewinn ist das endgültige Ergebnis der Strategie nach Abzug aller Ausgaben und Gebühren.
 
 ## Kernaussagen
 
@@ -66,12 +67,14 @@ aktualisiert: 2026-12-11
 - Die genaueste Nettoreihe rechnet die Rendite direkt, ohne die Gebühr als externen Cashflow zu behandeln. Liegt nur die Bruttoreihe vor, ist die Schätzung r_n = (1+r_g) mal (1−f) minus 1, mit f als nominalem Gebührensatz der Periode.
 - Das Herunterrechnen der Bruttorendite wird normalerweise auf institutionelle Fonds angewandt. Die direkte Nettorechnung ist leichter und genauer.
 - Das Hochrechnen von Nettorenditen wird normalerweise auf Publikumsfonds angewandt. Deren Gesamtkosten heißen Total Expense Ratio oder TER. Hochgerechnet werden kann um Verwahrung und Verwaltung, um die Verwaltungsgebühr oder um beides, unter Beachtung der Pflicht, netto aller Kosten zu werben.
+- Die Formel für den Nettogewinn lautet Nettogewinne minus Nettoverluste.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Im Journal werden Bruttoergebnis, Gebühren und Nettoergebnis festgehalten; zu den Transaktionskosten gehören Gebühren, Spread und Swaps.
 
 ## Regeln und Kriterien
 
@@ -83,6 +86,8 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Der Nettogewinn ist wertvoll, reicht aber nicht allein; andere Kennzahlen sind daneben zu prüfen.
+- Ein Nettogewinn bei enormen Drawdowns und/oder einem niedrigen Recovery Factor zeigt eine sehr schlechte, wenn auch positive Performance.
 
 ## Beispiele
 

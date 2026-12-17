@@ -58,6 +58,9 @@ aktualisiert: 2026-12-17
 - Im Prozent-Risiko-Modell folgt die Stückzahl aus dem festen Risikobetrag geteilt durch den Stopabstand. Drei Prozent Risiko können je nach Stop eine oder 30 Einheiten sein.
 - Auf einer Million Dollar sind 1 Prozent 10.000 Dollar je Aktie. Ein Stop von 2 Punkten gibt in Tabelle 12-5 5.000 ATT-Aktien, ein Stop von 3 Punkten 3.300 Lucent-Aktien.
 - Ein Stop von 0,5 Punkten gibt 20.000 K-Mart-Aktien, ein Stop von 2,5 Punkten 4.000 Merck-Aktien und ein Stop von 3 Punkten 3.300 Dell-Aktien.
+- Wird zuerst das Stop-Loss-Niveau bestimmt, variiert die Positionsgröße: je näher am Einstieg, desto größer die Position, je weiter weg, desto kleiner.
+- Wird zuerst die Positionsgröße bestimmt, variiert der Stop-Abstand mit dem vorher festgelegten Verlust: je größer die Position, desto enger der Stop, je kleiner die Position, desto weiter.
+- In die Rechnung gehen der Wert der Schwankungseinheiten, der Abstand von Einstieg und Stop und der riskierte Kontoprozentsatz ein.
 
 ## Voraussetzungen
 
@@ -83,6 +86,7 @@ aktualisiert: 2026-12-17
 - Ist das Risiko zu groß für das Konto, wird keine Position eröffnet. Der Yen-Trader mit 3-Prozent-Grenze und 100.000 Dollar ließ den Trade aus.
 - Stops kleiner als die Tagesspanne verlangen etwa die halben Risiko-Prozentsätze oder weniger. Sehr enge Stops legen ein Volatilitätsmodell für die Größe nahe.
 - Fremdes Geld unter 1 Prozent je Position, eigenes Geld unter 3 Prozent. Über 3 Prozent ist das Risiko eines Gunslingers.
+- Empfohlen ist, den Stop zuerst über die Zonen der technischen Analyse zu legen und die Größe danach zu berechnen.
 
 ## Risiken und Grenzen
 

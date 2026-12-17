@@ -93,6 +93,19 @@ aktualisiert: 2026-12-17
 - Steigt die Zahl der Aktien, die an einem Tag Reverse-Trendlinien erreichen oder überschreiten, ist ein Aufwärtsmarkt anfällig für einen Abschwung.
 - Der Bruch einer Trendlinie ist für sich nicht von großer Bedeutung. Es zählt, wie sie gebrochen wird und wie viel Folge entsteht.
 - Fehlt nach dem Bruch die Leichtigkeit in Bruchrichtung, haben die Verkäufer oder Käufer die Oberhand nicht mehr.
+- Ein Trendlinienbruch für sich ist kein schlüssiges Symptom, weil er ein echter oder ein falscher Ausbruch sein kann.
+- Bedeutsam sind, wie die Linie gebrochen wird, unter welchen Bedingungen das geschieht und wie der Preis danach reagiert.
+- Nur weil die Trendlinie gebrochen ist, ist keine Trendumkehr anzunehmen.
+- Nach einer gewissen Distanz kann ein Widerstand das Tempo ändern und eine Seitwärtsphase erzeugen, in der die ursprüngliche Kraft erneuert oder verstärkt wird und der Trend mit größerem Momentum weiterläuft.
+- Die Trendlinien werden dann dem neuen Winkel angepasst neu gezeichnet.
+- Eine Linie mit zu starkem Gefälle wird zu früh gebrochen und war nicht korrekt gezeichnet.
+- Gegen den Trend wird nur gehandelt, wenn die aus den Trendlinien gelesene strukturelle Dynamik gebrochen ist; das zeigt einen Wechsel des Marktkontexts.
+- Das Einfachste ist, auf den Bruch der Trendlinie zu warten, der die Preisdynamik offenlegt.
+- Al Brooks: die wichtigste Faustregel ist, gegen den Trend nur nach einem bedeutsamen Bruch der Trendlinie zu erwägen.
+- Selbst dann wird weiter mit dem Trend geschaut, weil der Markt nach dem ersten Impuls gegen den Trend fast immer zurückkommt und das letzte Hoch oder Tief testet.
+- An diesem Punkt folgt eines der Endmuster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
+- Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt die Umkehr.
+- Beim Handel mit dem Trend ist keine bedeutsame Trendlinie gebrochen, und gebrochene kleinere führen zu seitlichen Korrekturen.
 
 ## Funktionsweise
 
@@ -105,6 +118,18 @@ aktualisiert: 2026-12-17
 - Der Ausstieg um 46 bis 48 Dollar kann durch den Bruch einer steilen Trendlinie ausgelöst werden, die entlang der Tiefs des Kanals liegt, der zwei Wochen vor Punkt 2 beginnt und scharf aufwärts bis Ende Dezember oder Anfang Januar läuft.
 - Die ausgedehnten Hinweise dafür waren abnehmendes Volumen auf der Rally und sich verkürzende Aufwärtsstöße.
 - Außer der Ausstiegsstrategie 2 gab es in diesem Fall kein anderes Wyckoff-Prinzip, auf das zu handeln war.
+- Durchstößt der Preis eine Linie, ist Handlungsbereitschaft nötig; das wahrscheinlichste Szenario hängt von der Lage des Bruchs und der Aktion ab und verlangt Price Action und Volumen.
+- Short kommt bei erkanntem Aufwärtstrend erst in Betracht, wenn der Preis die Aufwärtsdynamik bricht.
+- Ein weit verbreiteter Einstieg wartet auf den Bruch der Trendlinie der Korrektur.
+- Weitere Vertrauenszeichen neben dem Bruch und seiner Stärke sind Kerzen mit starker Absicht, eine lange Distanz, die Geburt nach einem gescheiterten Ausbruch der Kanallinie, der Bruch des Referenz-Pivots und ein momentumarmer Rücklauf mit vielen überlappenden Unentschlossenheitskerzen.
+- Ein Einstieg wartet auf den Bruch der Trendlinie der Korrektur, die zum Handelsniveau läuft. Die Dynamik wird identifiziert, die Trendlinie gezogen, und nach dem Bruch wird der Markt betreten.
+- Der Bruch sucht den Pivot, der die Umgebung von der Korrektur zum Impuls dreht und den Markt von Pause oder Konsolidierung in Trendkontinuität überführen soll.
+- Idealerweise erfolgt der Bruch mit Kerzen starker Absicht, als Beleg von Aggressivität und Ungleichgewicht zugunsten einer Seite.
+- Zusammen mit Klimax, Pullback, Doppeltop oder Doppelboden oder Bullen- oder Bärenfalle gibt der Trendlinienbruch einen späteren Einstieg mit stärkerer Bestätigung einer Umkehr der Bewegung.
+- Die konservativste Order ist der Einstieg mit Stop-Orders am Ausbruch der Kerze, die die Merkmale erfüllt und die Trendlinie bricht.
+- Der Einstieg über die Absichtskerze und der über den Trendlinienbruch können derselbe Einstieg sein. Der zusätzliche Filter ist, dass die Trendlinie oder das sich bildende Konsolidierungsmuster bricht.
+- Manchmal bricht die Absichtskerze die Trendlinie zugleich, manchmal nicht.
+- Dieselben Auslöser, darunter dieser Trendlinienbruch, gelten mit dem Trend, gegen den Trend, an den Extremen der Range und an Ausbrüchen, sofern Zone und Auslöser stimmen.
 
 ## Regeln und Kriterien
 
@@ -119,6 +144,9 @@ aktualisiert: 2026-12-17
 - Signale, die nicht durchhalten und bald durch eine Umkehr in der ursprünglichen Richtung aufgehoben werden, sind Whipsaws.
 - Die Bestätigung einer Trendverletzung liegt in der Ausweitung des relativen Volumens, weil Volumen mit dem Trend geht, besonders in Bullenmärkten.
 - Der gemeinsame Bruch durch Dow Industrials, Transports, Utilities, S&P und NASDAQ hat wesentlich mehr Gewicht als ein einzelner Index.
+- Ein Change of Character, der auf Aggressivität beruht, verlangt den Bruch der Dynamik in der Gegenrichtung, etwa einer Trendlinie oder eines vorherigen Pivotpunkts.
+- Die beste Absicherung ist der Schluss der Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik; erst dann werden die Einstiegsorders gelegt.
+- Der Alarm allein genügt nicht, weil der Markt die Bewegung bis zum Kerzenschluss noch ändern kann.
 
 ## Risiken und Grenzen
 
@@ -151,6 +179,7 @@ aktualisiert: 2026-12-17
 - Der Aufwärtskanal über den Kakaotiefs von 1940 bis 1965 fasste fast die gesamte Preisarbeit, bis die Preise ihn 1977 überschritten. Im Folgejahr waren die Gewinne von 1977 gelöscht.
 - Vom Aprilhoch im Sojaöl war der Abschwung zu steil für Kanäle. Gezeichnet wurde eine einfache Abwärtstrendlinie.
 - Der Hochvolumenbruch unter Unterstützungslinie G zeigte, dass die Verkaufskraft die Kaufkraft überwunden hatte.
+- Im Beispiel endet die Korrektur in der Handelszone am vorherigen Pivot mit einem Fallenmuster, und eine bullische Kerze bricht die Trendlinie dieser Korrektur.
 
 ## Unterschiedliche Quellenpositionen
 

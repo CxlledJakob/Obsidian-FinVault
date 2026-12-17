@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Entscheidungsjournal
@@ -88,6 +88,14 @@ aktualisiert: 2026-12-15
 - Wurden die Regeln befolgt, gibt es am Ende der Nachbesprechung Anerkennung. Wurden sie befolgt und dabei Geld verloren, gibt es sie doppelt: Der Verlust ist dieses Mal da, langfristig macht die Regelbefolgung Geld. Fehler erzeugen keine langfristig konsistenten Gewinne.
 - Nach der Analyse des Tages wird er schriftlich zusammengefasst. Fehler und die neuen Wahlmöglichkeiten für diese Lage werden aufgeschrieben und für die periodische Überprüfung gebraucht.
 - Die tägliche Nachbesprechung dauert nicht mehr als 5 oder 10 Minuten, wird jeden Tag gemacht und ist eine der wichtigsten der zehn Aufgaben. Danach wird der Handelstag zurückgelassen.
+- In der Vorbewertung werden die Gründe des Trades und die ursprüngliche Begründung der Prognose festgehalten, ohne den Einfluss des Rückblicks und ohne das Ergebnis des Trades.
+- Die Vorbewertung fasst die Elemente der Strategie im Tradingplan zusammen: Kontext, Struktur, Trading-Zone, Art des Trades, Trigger und Ort der Orders, jeweils wo und warum.
+- Sobald die Position offen ist, werden Änderungen möglichst in Echtzeit notiert: aktives Management, Stop-Loss, Breakeven und teilweise Gewinnmitnahme.
+- Die Nachbewertung verlierender Trades prüft, ob ein Fehler, eine nachlässige Ausführung des Systems oder eine falsche Risikoparametrierung vorlag, oder ob das Handeln korrekt war und der Verlust Zufall des Marktes war.
+- Bei Gewinntrades wird geprüft, ob der Plan strikt befolgt und gut ausgeführt wurde; ein positives Ergebnis allein heißt nicht, dass der Trade gut ausgeführt war.
+- War der Trade ein Gewinner, der Tradingplan aber nicht strikt befolgt, gilt er als schlechter Trade, weil der Markt eine schlechte Ausführung belohnt hat.
+- Ein Trade kann gut ausgeführt sein und trotzdem verlieren, wenn alles Nötige getan wurde und das Ergebnis dennoch negativ ist.
+- Eine eigene Spalte hält fest, was nach der Auswertung gelernt wurde, was hätte getan werden sollen und was künftig in einer ähnlichen Lage zu tun ist.
 
 ## Voraussetzungen
 
@@ -100,6 +108,7 @@ aktualisiert: 2026-12-15
 - Im Journal wird auf das Hoffnungsschema geachtet. Verlusttrades lösen dann automatische Hoffnung auf die Rückkehr zum Breakeven aus, Stop-Loss-Regeln werden verletzt, und danach folgen Bedauern und Selbstbeschuldigung.
 - Intuition hat im Trading einen Platz. Wishin dagegen ist gewöhnlich ein ausgezeichneter Punkt, glatt zu werden und die Perspektive zurückzugewinnen. Als eigener Beobachter können die negativen Gedanken selbst zu verlässlichen Trading-Indikatoren werden.
 - Die ausführlichen Einträge machen sichtbar, wie ein Selbstwertschema erst überkonfidente, dann frustrierte, dann niederlagehafte Gedanken auslöst und wie das Bedürfnis, sich vor dem Partner zu beweisen, die Handelsentscheidungen mitprägt.
+- Reicht die Kapazität, ist ein Abschnitt zum emotionalen Zustand vor, während und nach dem Trade nützlich; Gefühle, Intuitionen und Bauchgefühle können ein wiederkehrendes Muster zeigen.
 
 ## Regeln und Kriterien
 

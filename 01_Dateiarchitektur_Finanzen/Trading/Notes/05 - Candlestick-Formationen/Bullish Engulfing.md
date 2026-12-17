@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Bullish Engulfing
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Eine Engulfing-Kerze ist eine Kerze, deren Spanne die Spanne der vorherigen Kerze vollständig umschließt.
 
 ## Kernaussagen
 
@@ -26,6 +27,9 @@ aktualisiert: 2026-12-13
 - Bei einem Engulfing-Muster umschließt der zweite reale Körper den ersten vollständig.
 - Kerzencharts brauchen den Eröffnungskurs; ohne ihn lässt sich kein korrektes Kerzenchart zeichnen, und keines dieser Muster kann geplottet werden.
 - Kerzen lassen sich für jeden Zeitrahmen plotten, und die Kerzentechnik wird stärker, wenn sie mit westlichen Charttechniken kombiniert wird.
+- Engulfing und Hammer sind die zwei von Price-Action-Tradern am meisten genutzten Umkehrmuster.
+- Ein Engulfing-Muster ist nichts anderes als eine Hammer-Kerze in einem längeren Zeitrahmen; der einzige Unterschied ist der Zeitrahmen.
+- Der Docht, der dem Engulfing entspricht, zeigt den Kontrollwechsel und wie ein Abwärtstrend in einen Aufwärtstrend gedreht wurde, also bullisches Sentiment.
 
 ## Funktionsweise
 
@@ -46,6 +50,7 @@ aktualisiert: 2026-12-13
 
 - Duke Energy versuchte eine Rally mit einer Bullish-Engulfing-Kerze, das Volumen war aber erneut nur durchschnittlich.
 - Die spätere Bullish-Engulfing-Kerze wurde am Folgetag von einer Aufwärtslücke mit niedrigem Volumen begleitet, zurück auf dem früheren Preis und damit vor potenziellem Widerstand.
+- Das obere Bild zeigt ein bullisches Engulfing auf dem 4-Stunden-Chart an einer Support-Zone, das auf dem 8-Stunden-Chart wie ein Hammer mit bullischem Sentiment aussähe.
 
 ## Unterschiedliche Quellenpositionen
 

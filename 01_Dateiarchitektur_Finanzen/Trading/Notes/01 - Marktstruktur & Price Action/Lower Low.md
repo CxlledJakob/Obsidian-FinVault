@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Das isolierte Pivot-Tief ist die Drei-Kerzen-Umkehr, bei der die mittlere Kerze sowohl ein tieferes Tief als auch ein tieferes Hoch als die Nachbarn zeigt.
+- Im Abwärtstrend liegen die Täler immer tiefer, als Teil einer Serie abnehmender Impulse und Korrekturen.
 
 ## Kernaussagen
 

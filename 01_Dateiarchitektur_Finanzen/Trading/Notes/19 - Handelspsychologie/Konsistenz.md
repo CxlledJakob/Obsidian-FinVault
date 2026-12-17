@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Konsistenz
@@ -71,6 +71,17 @@ aktualisiert: 2026-12-15
 - Regeln zu befolgen macht langfristig Geld, auch wenn ein einzelner regelkonformer Trade verliert. Fehler erzeugen keine langfristig konsistenten Gewinne.
 - Die periodische Überprüfung ist ein wichtiger Teil des Haltens der Konsistenz. Dafür wird ein ganzer Tag genommen, und an diesem Tag ist man vom Markt weg, weil man sich und die Regeln im laufenden Markt nicht objektiv prüfen kann.
 - Märkte ändern sich und man selbst ändert sich. Die Regeln müssen danach noch zu beiden passen. Ein solider Geschäftsplan wird nicht aus dem Moment und nicht ohne gründliche Prüfung geändert. Der Tag der periodischen Überprüfung ist der Zeitpunkt für Regeländerungen.
+- Mark Douglas sagt in Trading in the Zone, Konsistenz entstehe dadurch, dass dieser Vorteil langfristig ausgenutzt wird.
+- In der Stufe bewusster Kompetenz ist noch keine Konsistenz erreicht; empfohlen wird, nur kleine Beträge zu riskieren, bis die Trades durchgehend profitabel werden.
+- In der Stufe unbewusster Kompetenz erzielt der Trader durchgehend profitable Ergebnisse.
+- Die Stufe bewusster Inkompetenz ist der Weg zu konsistentem Trading: häufige Fehler werden erkannt und nach und nach ein festes Fundament gelegt.
+- Erfolgreiche Trader bauen Vertrauen, indem sie Plan und Methode über lange Zeit immer wieder nutzen, auch in schwierigen Marktphasen.
+- Das heißt, bei der Methode zu bleiben, nicht übermäßig zu handeln und nicht zu viel zu riskieren, unabhängig von den Gefühlen nach einem Trade.
+- Die Methode wird immer wieder gehandelt, um ihren Edge auszunutzen; Wiederholung baut die Fähigkeiten auf.
+- Eine Serie von Gewinn- oder Verlusttrades darf nicht vom Plan abweichen lassen.
+- Erfolgreiche Trader folgen einer Methodik, die zu ihrer Persönlichkeit passt, und haben einen Stil entwickelt, der mit Persönlichkeit und Überzeugungen übereinstimmt.
+- Eine solide Methodik, die für einen sehr erfolgreich ist, kann für einen anderen schlecht passen und schlecht ausgehen.
+- Das Trading verbessert sich mit Zeit und Beharrlichkeit; mit Bildschirmstunden entwickeln sich Fähigkeiten, Wissen, Haltungen und Verhalten.
 
 ## Funktionsweise
 

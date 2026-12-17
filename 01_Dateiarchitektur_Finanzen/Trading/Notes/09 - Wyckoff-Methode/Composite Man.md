@@ -137,6 +137,13 @@ aktualisiert: 2026-12-17
 - Bei Hecla hätte er die Akkumulation über acht Monate so erklärt, einschließlich des Drucks unter die Trading Range im April, um das Angebot zu prüfen, und des Deckels zwischen den Punkten 4 und 6.
 - An der Fünfjahresnote würde Wyckoff die 36 Minuten ohne Erholung so lesen, dass der Composite Operator den Markt stützt, um weitere Shorts aufzubauen.
 - Weis bezweifelt solche Kräfte nicht, richtet seine Aufmerksamkeit aber nicht auf ihre Aktivitäten.
+- Die Methode sucht den Abdruck gut informierter Händler in Preis und Volumen, um zu klären, wer den Markt wahrscheinlich kontrolliert, und dann auf dieser Seite zu handeln.
+- Die Kontrolle wird übernommen, indem die verfügbare Liquidität absorbiert wird. Wyckoff konnte das als Broker wiederholt an den Manövern der großen Händler prüfen.
+- Ein großer Händler kauft die ganze Menge nicht auf einmal, weil die eigene Order durch Slippage einen schlechteren Preis brächte. Die Position entsteht Stück für Stück in einer Kampagne.
+- Starke Hände beginnen zu kaufen, wenn schwache oder uninformierte Händler einen Punkt extremer Angst erreicht haben und die Liquidität stellen, und wenn der Preis unterbewertet ist.
+- Danach schließen die informierten Händler erst zu deutlich höheren Preisen. Ein leichter Nachfrageanstieg löst eine scharfe Aufwärtsbewegung aus.
+- In der Distribution schließen sie die Käufe und starten eine Short-Kampagne. Sie halten eine große Short-Position, um sie tiefer zu schließen.
+- Die Abwärtsbewegung starten sie erst, nachdem Tests zeigen, dass der Weg des geringsten Widerstands dorthin führt. Das Interesse an den Aufwärtsbewegungen wird am dort gehandelten Volumen abgelesen. Fehlendes Volumen legt fehlendes Interesse an höheren Preisen nahe.
 
 ## Funktionsweise
 

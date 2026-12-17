@@ -38,6 +38,14 @@ aktualisiert: 2026-12-17
 - Eine Serie von Verlusttrades, Verlusttagen oder Verlustwochen lässt einen hohen Hebel gegen den Trader arbeiten, bis er sich aufbläst.
 - Das Gesetz der Durchschnitte holt Trader ein, die für die Erregung der großen Schwünge handeln statt für Gewinne.
 - Die Trade Distribution zeigt, wie Gewinn- und Verlusttrades über die Zeit zustande kommen, und damit die Gewinnserien und die Verlustserien.
+- Ebenso wie Verlustserien erscheinen Gewinnserien.
+- Nach jedem Gewinntrade wird das Risikoniveau zurückgesetzt und eine neue Serie beginnt.
+- In einer Gewinnserie nur 1 Prozent zu riskieren, obwohl 2 Prozent des Kontos tragbar wären, lässt einen beträchtlichen Gewinn aus.
+- Das Exponentialmodell berücksichtigt Gewinnserien und maximiert darin die Gewinne, während es Verluste in einer Verlustserie minimiert.
+- Bei relativ niedrigem Kapital ist die Wirkung der Serien auf die Ertragskurve geringer; mit wachsendem Kapital beeinflussen die Trades die Kurve stärker.
+- Das Martingale und seine weichere Variante konzentrieren sich mehr auf die Verlustserien als auf die Gewinnserien, und ein Gewinntrade der weicheren Variante kompensiert die vorherigen Verluste nicht.
+- Gewinn- und Verlustserien werden als die Zahl der Gewinn- beziehungsweise Verlusttrades in Folge ausgewertet.
+- Die größte Verlustserie steht immer noch bevor.
 
 ## Funktionsweise
 
@@ -49,12 +57,15 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Wichtig ist, wann eine Serie auftrat, um die Marktbedingungen zu prüfen, etwa das Volatilitätsniveau oder einen anderen Indikator der Marktstimmung; das gilt für Gewinn- und für Verlustserien.
 
 ## Regeln und Kriterien
 
 - Erwünscht ist eine niedrige Konzentration der Gewinne, also kein dicker rechter Rand.
 - Erwünscht ist eine niedrige Konzentration der Verluste, also kein dicker linker Rand.
 - Erwünscht ist eine niedrige zeitliche Konzentration der Wetten.
+- Kennt man die mögliche Zahl aufeinanderfolgender Verluste und liegt die laufende Serie in dieser Spanne, sinkt die Versuchung, die Strategie nach wenigen Verlusten aufzugeben.
+- In einer Gewinnserie ist bewusst zu bleiben, damit man nicht nachlässt und das richtige Risikomanagement weiter umsetzt.
 
 ## Risiken und Grenzen
 

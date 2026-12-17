@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Ablehnung
@@ -36,6 +36,11 @@ aktualisiert: 2026-12-14
 - Märkte suchen das Niveau mit dem höchsten Handelsvolumen. Zieht eine Rallye keine Orders an, dreht der Markt und sucht Orders tiefer. Trocknet das Volumen im Rückgang aus, sucht er Orders höher und rallyt wahrscheinlich.
 - Die Ablehnung führt gewöhnlich zu einem Swing in die Gegenrichtung. Sobald der Tail erkannt ist, wird gegen ihn gehandelt.
 - Im Zweifel, ob ein Tail vorliegt, ist anzunehmen, dass keiner vorliegt. Echte Tails sind unverkennbar.
+- Bei einem Fehlausbruch hat der Preis versucht, ein vorheriges Preisniveau zu brechen, und wurde abgelehnt. Es bestand kein Interesse, in dieser Richtung weiterzulaufen.
+- Beim Upthrust macht der Preis ein neues Hoch, wird abgelehnt und schließt am unteren Ende der Kerze. Beim Shakeout macht er ein neues Tief und schließt am oberen Ende.
+- Jede Marktaktion muss von der Preisaktion selbst bestätigt oder verworfen werden. Ansätze, die Angebot und Nachfrage studieren, können in Echtzeit nicht anzeigen, was wirklich geschieht.
+- Die Marktstimmung lässt sich nur daran bestätigen, wie der Markt auf die Schlüsselaktion reagiert.
+- Das Volume Profile misst das Interesse an einer Preiszone über die dort erzeugte Aktivität, also das gehandelte Volumen, und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses abgelehnt wird.
 
 ## Funktionsweise
 

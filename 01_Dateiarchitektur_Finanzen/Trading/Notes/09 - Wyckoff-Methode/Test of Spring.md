@@ -19,6 +19,8 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Der Test eines Spring ist der erfolgreiche Test nach der Aktion unter die Unterstützung der Trading Range, und er läuft auf kleinerer Preisspanne und niedrigerem Volumen.
+- Der Test nach einem Shakeout oder Spring ist die No-Supply-Kerze: eine bärische Kerze mit enger Spanne und niedrigerem Volumen als die zwei vorherigen Kerzen. Sie zeigt fehlende Beteiligung des Smart Money. Ohne diese Beteiligung kommt der Markt nicht weit.
+- Der Spring-Test der Akkumulationsgrundstruktur ist eine Abwärtsbewegung in Richtung der Tiefs der Range, die die Verpflichtung der Verkäufer prüft.
 
 ## Kernaussagen
 
@@ -27,21 +29,30 @@ aktualisiert: 2026-12-17
 - Der Test ist der Long-Einstieg, weil er höhere Unterstützung darstellt. Ideal verengen sich Tagesspanne und Volumen. Genaue Einhaltung des Ideals ist nicht verlangt.
 - Der Test kann höher halten, statt näher an das eigentliche Tief zurückzukehren.
 - Über Springs und ihre Tests bleibt viel Mehrdeutigkeit. Dieselbe Lage lässt sich Test des Springs oder Springboard nennen. Entscheidend sind Preisspanne, Schluss und Volumen, nicht der Begriff.
+- Phase C beginnt mit dem Fehlausbruch unter die Tiefs der Phasen A und B und endet mit dem Test dieses Fehlausbruchs.
+- In derselben Phase kann der Last Point of Support als bärischer Test erscheinen, der das Tief der Range nicht erreicht.
 
 ## Funktionsweise
 
 
 ## Voraussetzungen
 
+- No Supply wird gesucht, nachdem sich Smart Money zum Kaufen positioniert hat: im Abwärtstrend nur, wenn zuvor ein Selling Climax oder ein Shakeout oder beides zu sehen war; im Aufwärtstrend nach einem Shakeout, das ist der Kontext größter Stärke; in einer Range in der Unterstützungszone als Shakeout-Test.
 
 ## Anwendung im Trading
 
 
 ## Regeln und Kriterien
 
+- Niedriges Volumen auf dem No-Supply-Muster zeigt fehlendes Interesse der großen Händler, besonders nach einem vorherigen Zeichen von Stärke wie Selling Climax oder Shakeout.
+- Die Testkerze erscheint ideal in den nächsten 5 Kerzen nach dem Ereignis und gilt noch als verlässlich, wenn sie innerhalb der nächsten 10 Kerzen kommt.
+- Ein gültiger Test in einer Zone früheren hohen Volumens hat jetzt niedriges Volumen und bereitet die Bewegung zum Weg des geringsten Widerstands vor. Bleibt das Volumen relativ hoch, ist der Test gescheitert, und es wird gewartet oder auf wiederholte Tests geachtet.
+- Bestätigt wird die No Supply durch ein Signal bärischer Absicht, das unter ihrem Tief schließt, sodass der Weg des geringsten Widerstands in diese Richtung liegt und ein neuer Impuls wahrscheinlich unmittelbar startet.
+- Ist der Test gültig, kann in Richtung der Kraft gesetzt werden, die den meisten Druck ausübt.
 
 ## Risiken und Grenzen
 
+- Die Testkerze erscheint nicht immer. Bei echtem Momentum startet der Impuls ohne Test, und wer auf sie wartet, bleibt außen vor.
 
 ## Beispiele
 

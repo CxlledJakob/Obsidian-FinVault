@@ -227,6 +227,19 @@ aktualisiert: 2026-12-17
 - Ein einzelner 10-Cent-Brick von Union Pacific mit 128k übertraf das Volumen der ganzen 60-Cent-Aufwärtswelle mit 104k.
 - Die Fünfjahresnote verbrachte 36 Minuten in der Abwärtsbewegung nach dem Hoch bei wenig Boden und ohne Erholung.
 - Zwischen den Silbertiefs an den Punkten 3 und 7 entstanden 22 Wellen statt der entsprechenden 201 Ein-Minuten-Bars.
+- Nach Dow muss das Volumen den Trend bestätigen. Das Gesetz Aufwand gegen Ergebnis besagt, dass Trendbewegungen von Volumen begleitet werden und damit Interesse in diese Richtung anzeigen.
+- Korrektive Bewegungen werden von niedrigem Volumen begleitet und zeigen damit mangelnde Beteiligung an.
+- Beide Zeichen bestätigen die Gesundheit des Trends.
+- Die Analyse nach dem Gesetz von Aufwand gegen Ergebnis prüft Preisaktion und Volumen auf Harmonie oder Divergenz, um zu deuten, ob das Interesse an dieser Aktion echt oder falsch ist.
+- Aufwand ist das Volumen, Ergebnis ist der Preis. Ohne Aufwand gibt es kein Ergebnis, und die Preisaktion soll die Volumenaktion spiegeln.
+- Harmonie von Aufwand und Ergebnis ist ein Zeichen der Stärke der Bewegung und spricht für Fortsetzung. Divergenz ist ein Zeichen der Schwäche und spricht für eine Umkehr.
+- Ein deutlicher Volumenzuwachs zeigt professionelles Geld, das eine Bewegung erzeugen soll. Diese Bewegung kann Fortsetzung oder Umkehr sein.
+- Bei Harmonie steht die Preisbewegung in direktem Verhältnis zum Aufwand: großer Aufwand erzeugt eine längere Bewegung, kleiner Aufwand eine kürzere.
+- Bei Divergenz steht das Ergebnis in direktem Verhältnis zur Divergenz. Eine kleinere Divergenz erzeugt tendenziell ein kleineres Ergebnis, eine größere ein größeres.
+- Das Gesetz von Aufwand gegen Ergebnis liest Preis und Volumen vergleichend und schließt daraus, ob die Marktaktionen Harmonie oder Divergenz zeigen.
+- Eingeführt hat das Gesetz Richard Wyckoff. Tom Williams übernahm es als Grundlage der Volume Spread Analysis.
+- Weil es ein Grundstein der VSA ist, ist es der einzige Aspekt der Wyckoff-Methode, der dort bereits eingehend behandelt wurde. Der übrige Methodeninhalt wird auf das Buch La Metodología Wyckoff en Profundidad verwiesen.
+- Die drei Grundgesetze der Methode sind Angebot und Nachfrage, Ursache und Wirkung und Aufwand gegen Ergebnis.
 
 ## Funktionsweise
 
@@ -243,6 +256,18 @@ aktualisiert: 2026-12-17
 - Die Farbe der Box folgt dem Schluss. Liegt er über dem vorigen Schluss, ist die Box schwarz, liegt er darunter, ist sie rot.
 - Gemeint sind Hoch und Tief, nicht Eröffnung und Schluss.
 - Das Volumen wird normalisiert, indem das Periodenvolumen durch die Summe des auf dem Chart gezeigten Volumens geteilt wird.
+- Auf der einzelnen Kerze ist Harmonie eine weite Spanne bei hohem Volumen und eine enge Spanne bei niedrigem Volumen. Das Gegenteil ist Divergenz.
+- Die kerzenweise Prüfung ist das Minimum. Sie ist besonders nützlich, um den Einstiegsauslöser und isolierte Schlüsselaktionen wie Klimaxe zu erkennen.
+- In der folgenden Verschiebung liegt Harmonie vor, wenn Kerze und Volumen die Bewegung in derselben Richtung fortsetzen. Divergenz liegt vor, wenn der Markt danach dreht.
+- Am Anfang jedes Impulses steht gewöhnlich relativ hohes Volumen, das ihn stützt. Am Anfang einer Korrektur ist dieses Volumen nicht zu sehen.
+- Soll eine Bewegung als Impuls gelten, wird hohes Volumen an ihrem Ursprung erwartet. Es zeigt institutionelle Präsenz und eine höhere Wahrscheinlichkeit der Fortsetzung in dieser Richtung.
+- Entsteht eine Bewegung ohne großes Volumen am Ursprung, fehlt objektiv institutionelle Beteiligung. Das legt eine Korrektur nahe oder, bei einem Impuls, eine Divergenz.
+- Der Markt bewegt sich nur, wenn große Institutionen daran interessiert sind, ihn in diese Richtung zu schieben.
+- Impulse werden von steigendem Volumen begleitet, während der Preis in Richtung des geringsten Widerstands läuft. Korrekturen werden von geringerem Volumen begleitet.
+- Harmonie einer kompletten Bewegung heißt Impuls mit steigendem Volumen und Korrektur mit fallendem Volumen. Divergenz heißt Impuls mit kleinerem Volumen als zuvor oder Korrektur mit relativ höherem Volumen. Im zweiten Fall ist zu prüfen, ob es wirklich eine Korrektur ist.
+- Der Weis-Wave-Indikator summiert das während einer Preisbewegung gehandelte Volumen und stellt es als Welle dar; er misst das kumulierte Volumen je Welle.
+- Alle Wellen starten an einer Grundlinie bei 0, wie das normale vertikale Volumen; grüne Wellen sind Aufwärtsbewegungen, rote Wellen Abwärtsbewegungen.
+- An den Wellen lässt sich die Beteiligung je Bewegung lesen und prüfen, ob nach dem Gesetz von Aufwand gegen Ergebnis Harmonie oder Divergenz vorliegt.
 
 ## Voraussetzungen
 
@@ -303,6 +328,17 @@ aktualisiert: 2026-12-17
 - Großer Aufwand auf dem Test des Tagestiefs ohne Abwärtsfortsetzung zeigt nachlassenden Verkauf.
 - Die zweite Kaufwelle mit etwa 50 Prozent des Aufwands und des Ertrags der ersten, hier 14 Minuten und 8/32 auf 72 Volumen gegen 28 Minuten und 19/32 auf 159, warnt vor einer möglichen Trendänderung.
 - 31 Ticks in drei Minuten gegen 41 Ticks in den elf Minuten davor sind der schwerste Drei-Minuten-Block bis dahin und ziehen das Publikum über die Preisänderung an, nicht über die Volumenanalyse.
+- Das Wellenwerkzeug, ursprünglich von David Weis geschaffen, misst das in jeder Aufwärts- und Abwärtswelle gehandelte Volumen und vergleicht damit Kauf- und Verkaufsdruck zwischen den Bewegungen.
+- Nicht das gesamte Volumen einer Aufwärtswelle sind Käufe, und nicht das gesamte Volumen einer Abwärtswelle sind Verkäufe. Die Welle braucht dieselbe Analyse wie andere Faktoren.
+- Verglichen wird die aktuelle Volumenwelle mit früheren Wellen derselben Richtung und mit Wellen der Gegenrichtung.
+- Harmonie im Anstieg heißt, dass bullische Impulse von Aufwärtswellen mit größerem Volumen begleitet werden als die bärischen Korrekturen, und dass jeder bullische Impuls zu neuen Hochs mit steigendem Wellenvolumen läuft.
+- Divergenz im Anstieg heißt, dass der Preis steigt, die bullischen Wellen aber immer kleiner werden, oder dass die bärischen Wellen in diesem Anstieg größere Stärke zeigen.
+- Nähert sich der Preis einem Niveau mit Volumen und vollzieht einen echten Ausbruch, besteht Harmonie: das Volumen wollte ausweiten und hat die dort liegenden Orders absorbiert.
+- Nähert sich der Preis einem Niveau mit Volumen und vollzieht einen Fehlausbruch, besteht Divergenz: das Handelsvolumen hat in der dem Ausbruch entgegengesetzten Richtung teilgenommen.
+- Entscheidend ist, ob der Preis jenseits des Niveaus hält. Solange er das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn ein neuer Impuls in Ausbruchsrichtung Zeit braucht.
+- Die Prüfung gilt für jede Art von Niveau: horizontale Unterstützungen und Widerstände, geneigte Trendlinien, Kanallinien, invertierte, konvergierende oder divergierende Linien, dynamische Niveaus wie gleitende Durchschnitte, VWAP und Bänder sowie jedes andere methodenspezifische Niveau.
+- Fehlt nach einem Klimax die Fortsetzung und dreht der Markt, ist das eine klare Divergenz nach dem Gesetz von Aufwand gegen Ergebnis.
+- Ein potenzieller Buying Climax ist erst bestätigt, wenn der Markt aufhört zu steigen und nach unten dreht. Vorher ist in Echtzeit nicht sicher, dass es einer ist.
 
 ## Risiken und Grenzen
 

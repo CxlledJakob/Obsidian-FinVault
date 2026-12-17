@@ -49,6 +49,8 @@ aktualisiert: 2026-12-17
 - Eine folgende Verengung von Spanne und Volumen mit einem nur gering tieferen Schluss hebt dieses Übergewicht nicht auf.
 - In einer Topformation können mehrere Upthrusts auftreten, bevor das Markdown beginnt.
 - Upthrusts auf Wochen- und Monatscharts führen gewöhnlich zu größeren Abwärtstrends als solche auf Tagescharts. Auf Tagescharts erzeugen Upthrusts an den Hochs von Rallys oft nur eine Korrektur.
+- Ein vollständiger Zyklus folgt den Stufen Akkumulation, Aufwärtstrend, Distribution und Abwärtstrend; diese vollständigen Zyklen erscheinen in allen Zeitebenen.
+- Distribution oder Abwärtstrend gelten als Verkaufsposition.
 
 ## Funktionsweise
 
@@ -57,6 +59,10 @@ aktualisiert: 2026-12-17
 - Der 3-Punkt-Chart zeigt diesen Abgang als senkrechten Fall von 65 auf 40, während der 1-Punkt-Chart einen winkligen Rückgang mit kleinen Rastpausen zeigt, auf denen weiteres Material auf den Markt gelegt wird.
 - Bei U.S. Steel läuft der Kurs nach dem 5-Punkte-Lauf auf 150 fast ununterbrochen bis 110 und von 140 an wie eine Treppe; bis Juni 1931 sind es 63 Punkte abwärts auf 84.
 - Der gerade Rückfall von 84 auf 75 belegt die fortgesetzte Schwäche, und danach läuft sie weitere etwa zwölf Punkte bis auf 63 Anfang Oktober.
+- Ist nach der Distribution geprüft, dass der Weg des geringsten Widerstands abwärts führt, starten die informierten Händler die Abwärtsphase.
+- Im Abwärtstrend sind die Verkäufer aggressiver als die Käufer, sodass nur tiefere Preise zu erwarten sind.
+- Besteht die Nachfrage weiter und will nicht weichen, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
+- Pausiert der Preis in einem bärischen Trend, bevor der Rückgang weitergeht, heißt diese Seitwärtsbewegung Redistribution.
 
 ## Voraussetzungen
 

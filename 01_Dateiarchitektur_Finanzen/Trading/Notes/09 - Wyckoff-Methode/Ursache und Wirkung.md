@@ -173,6 +173,20 @@ aktualisiert: 2026-12-17
 - Die Congestion über 1218,75 projizierte 1223,75, einen Punkt unter dem Hoch.
 - 1270 Kontrakte in 21 Minuten ohne weitere Gewinne sind Aufwand gegen Ertrag; der Kaufaufwand nahm die Preise nicht höher.
 - Hält Hecla über 4,45, können die größeren Counts aus der längeren Vorbereitung später erfüllt werden, nachdem Count AB bei 6,94 um 20 Cent verfehlt wurde.
+- Im dritten Grundsatz der Dow-Theorie gehört die Phasenfolge zum Gesetz von Ursache und Wirkung: damit eine Wirkung, der Trend, entsteht, muss zuerst eine Ursache, die Range, vorgelegen haben.
+- Nach dem Gesetz von Ursache und Wirkung muss der Preis vor einer folgenden Bewegung einige Zeit in der Range zur Vorbereitung verbringen.
+- Diese Bewegung ist der in der Range verbrachten Zeit direkt proportional.
+- Ranges mit kurzer Dauer erzeugen kürzere Bewegungen, und Ranges, die länger dauern, erzeugen Bewegungen über einen längeren Zeitraum.
+- Die Kraft der Akkumulation oder Distribution ist der Katalysator dessen, was sich in der folgenden Bewegung entwickelt.
+- Damit der Preis eine Trendbewegung als Wirkung entwickeln kann, muss zuvor eine Ursache aufgebaut worden sein. Nichts entsteht aus dem Nichts.
+- Die Wirkung steht immer in direktem Verhältnis zur Ursache. Eine große Ursache erzeugt eine größere Wirkung, eine kleine eine geringere.
+- Je länger der Markt in einer Range eine Kampagne entwickelt, desto größer ist die Distanz, die der folgende Trend zurücklegt.
+- Ursachen können schnell entstehen, etwa durch die vier im Price-Action-Abschnitt beschriebenen Muster. In den meisten Fällen sind es langsamere Muster, die Prozesse von Akkumulation und Distribution.
+- In der Akkumulationsrange ist der Kauf des Assets die Ursache und der folgende Aufwärtstrend die Wirkung. Das Ausmaß steht in direktem Verhältnis zur Zeit, die der Preis mit dem Aufbau dieser Ursache verbracht hat.
+- Die Vorbereitung eines großen Moves braucht beträchtliche Zeit, weil eine gesamte Menge auf einmal durch den Slippage der eigenen Order schlechter ausgeführt würde.
+- Vor jeder Trendbewegung liegt eine seitliche Bewegung. Das ist in jedem Asset und jedem Zeitrahmen zu beobachten und wiederholt sich.
+- Ein Trend endet und eine Ursache beginnt. Eine Ursache endet und ein Trend beginnt. Die Methode kreist um die Deutung dieser Bedingungen.
+- In den seitlichen Bedingungen werden die Trends geboren. Deshalb wird dort der Beginn neuer Strukturen gesucht.
 
 ## Funktionsweise
 

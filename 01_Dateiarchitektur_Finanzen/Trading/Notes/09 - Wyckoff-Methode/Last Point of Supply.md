@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Last Point of Supply
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Der letzte Angebotstest nach der Akkumulation prüft, ob der Restverkauf in den Preisen unmittelbar vor dem Ausbruch absorbiert ist.
 - Der Last Point of Supply folgt dem Test der Unterstützung auf einer Sign of Weakness: ein schwacher Rallyversuch auf enger Spanne zeigt, wie schwer dem Markt ein weiterer Anstieg fällt.
+- Der Last Point of Supply ist das letzte Unterstützungsniveau der Nachfrage.
 
 ## Kernaussagen
 
@@ -39,6 +40,9 @@ aktualisiert: 2026-12-15
 - Noch besser ist die Rally, die Punkt 11 testet, weil verminderte Spanne und Volumen einen enger definierten Gefahrpunkt geben können.
 - In Phase D sind die Rallyes an den Punkten 13, 15 und 17 weitere Last Points of Supply vor dem Markdown und die besten Gelegenheiten für den ersten oder für zusätzliche Shorts.
 - Nach dem Bruch durch das Eis stoppt der Rallyversuch an der Eisoberfläche, die jetzt Widerstand ist, und trifft dort eine letzte Angebotswelle.
+- Es sind die sinkenden Hochs in der Abwärtsbewegung zum Unterstützungsniveau.
+- In Phase D liegen diese sinkenden Hochs auf dem Weg zum Support, nach der Major Sign of Weakness.
+- In Phase E erzeugt die Folge von Sign of Weakness und Last Point of Supply außerhalb der Range die Dynamik sinkender Hochs und Tiefs.
 
 ## Funktionsweise
 

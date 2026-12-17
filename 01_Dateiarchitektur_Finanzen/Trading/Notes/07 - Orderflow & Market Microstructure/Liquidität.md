@@ -284,6 +284,50 @@ aktualisiert: 2026-12-17
 - Bei der Marktauswahl ist Liquidität die Frage, wie aktiv der Markt oder das Papier ist: wie leicht man zum Bid oder zum Ask hineinkommt oder sogar innerhalb der Spanne zwischen Bid und Ask.
 - Ist der Markt ziemlich illiquide, kann diese Spanne riesig sein. Man zahlt dann über die Kommissionen hinaus einen hohen Preis, nur um hinein- und wieder hinauszukommen.
 - Liquidität ist ein Hauptfaktor des Einstiegs. Bei großer Positionsgröße kann der eigene Auftritt in einem illiquiden Markt den Preis schon deutlich verschieben.
+- Genug Liquidität, gehalten als Notgroschen, schützt vor unerwarteten Ereignissen und hilft, mäßig schwere Vorfälle wie Unfälle, Diebstahl oder den Verlust des Arbeitsplatzes zu überstehen.
+- Märkte stellen Liquidität bereit und senken dadurch die Intermediationskosten; das führt zu einer effizienteren Allokation der Ressourcen.
+- Der Devisenmarkt verzeichnet die meisten Transaktionen und ist damit der größte Finanzmarkt der Welt.
+- Neben der extremen Liquidität ist die Zugänglichkeit sein Hauptmerkmal: Er ist 24 Stunden geöffnet und nur am Wochenende geschlossen.
+- Cross- oder Minor-Paare aus Hauptwährungen ohne US-Dollar sind ebenfalls erheblich liquide.
+- Die Teilnahme der Spekulanten ist entscheidend, weil sie den größten Teil der Marktliquidität stellen und damit die Effizienz fördern.
+- Wegen der großen Volumina suchen diese Akteure Liquiditätszonen, in denen eine Gegenpartei ihre Orders aufnehmen kann.
+- Market Maker stellen Liquidität, indem sie fortlaufend Kauf- und Verkaufspreise quotieren, damit jeder Teilnehmer eine Gegenpartei hat.
+- Sie verantworten einen erheblichen Teil der bereitgestellten Liquidität und ermöglichen großen Händlern die Teilnahme, ohne dass deren Handeln den Preis wesentlich beeinflusst.
+- In Zeiten extremer Volatilität, wenn typischerweise keine Gegenpartei im Markt ist, sollen Market Maker die Preise stabilisieren.
+- Der Spread ist ein Liquiditätsindikator: je niedriger der Spread, desto liquider das Asset.
+- Kurz vor wichtigen Nachrichten kann die Liquidität sinken und der Spread deutlich steigen.
+- Hohes Volumen zeigt hohe Liquidität; niedriges Volumen belegt geringes Interesse der Agenten.
+- Je liquider das gehandelte Asset, desto unwahrscheinlicher kann ein einzelner großer Händler den Preis allein beeinflussen; das dient als Schutz vor Manipulation.
+- In einem Asset mit sehr geringem Volumen kann eine große Institution den Preis mit relativer Leichtigkeit bewegen; solche Umgebungen sollten gemieden werden.
+- Market Orders heißen Sweeps, weil sie bei der Ausführung die verfügbare Liquidität verbrauchen, nötigenfalls in Teilblöcken auf verschiedenen Preisniveaus, bis die Order voll ist.
+- Der Text unterscheidet starke oder gut informierte Hände und schwache oder uninformierte Hände.
+- Bauen die gut informierten Händler eine Kaufposition auf, stellen die uninformierten Händler die Liquidität und sind die Gegenpartei, die Ein- und Ausstiegsorders matcht.
+- An Pivotpunkten entstehen Liquiditätszonen, weil die dort wartenden Limit Orders als Liquidität gelten.
+- Je mehr Kerzen links und rechts den Pivot bilden, desto größer seine Stärke, weil mehr Liquidität am Punkt liegt.
+- Andere Autoren akzeptieren kleinere Pivots mit nur einer Kerze links und rechts statt zwei; keine Konfiguration ist objektiv besser.
+- Je länger der Zeitrahmen, in dem der Pivot entstand, desto stärker die Liquiditätszone.
+- Je weiter eine Liquiditätszone zeitlich zurückliegt, desto unwichtiger wird sie, weil weniger Trader dort Orders liegen haben.
+- Empfohlen wird, nur Liquiditätszonen des herrschenden Kontexts zu nehmen: im Aufwärtstrend nur Pivots aus diesem Aufwärtstrend.
+- Nach einem vollen Zyklus, wenn auf den Aufwärtstrend ein Abwärtstrend folgt, ist ein bullischer Pivot im Abwärtstrend weniger bedeutsam, besonders weit zurück.
+- Große Trader brauchen diese Zonen, weil nur dort alle Orders für den Positionsaufbau liegen; in einer Zone niedriger Liquidität erzeugen sie Slippage, die den Durchschnittspreis verschlechtert.
+- Der informierte Trader auf der richtigen Seite stellt dem uninformierten Trader die Liquidität bereit.
+- Je öfter die Zone besucht wird, desto mehr Liquidität ist verbraucht, desto schwächer die passive Seite und desto wahrscheinlicher ein echter Bruch mit Fortsetzung.
+- Das Ende einer Bewegung erzeugt immer eine Liquiditätszone, aber nicht jede Liquiditätszone erzeugt eine neue Bewegung.
+- Liquiditätszonen sind ein ausgezeichneter Ort, die Position zu führen und Gewinne zu erzielen.
+- Liegen mehrere Pivots beisammen, ist der zeitlich früheste der vorrangige, weil die Orders gewöhnlich dort liegen.
+- Das Vertrauen in den Klimax-Trade an der Kanallinie ist größer, wenn diese Exzesszone zugleich eine Zone früherer Liquidität erreicht.
+- Die große Mehrheit der Ausbrüche sind Manöver, mit denen große professionelle Trader Liquidität aufbauen, und sie scheitern.
+- Die Handelszone ist der weiter zurückliegende Pivot, wenn einer weiter zurückliegt als die übrigen, oder die frühere Imbalance-Zone, in der mehrere Schwankungspunkte zusammenlaufen.
+- An diesem Punkt ist die Preisdynamik noch nicht gebrochen, auch wenn die Liquiditätszone erreicht wurde, und die Fortsetzung des laufenden Trends bleibt am wahrscheinlichsten.
+- Märkte bewegen sich, indem sie Liquidität suchen. Ohne Gegenpartei für die Orders der großen Händler kann sich der Markt nicht verschieben.
+- Der Fehlausbruch nimmt die vielen anhängigen Orders in der Liquiditätszone auf, damit die großen Händler den gewünschten Trend starten können.
+- Das Gefühl eines echten Ausbruchs zieht weitere Trader an, löst automatische Momentum-Strategien aus und dient dazu, diese Orders zu absorbieren.
+- Pivotpunkte aus der Price Action sind die Liquiditätszonen, die kleineren Hochs und Tiefs, an denen auf Upthrust und Shakeout gewartet wird.
+- An Pivotpunkten wird Liquidität erwartet, und die übliche Platzierung des Trailing Stop auf der anderen Seite des letzten Pivots speist diese Liquidität.
+- Der Preis kann in diese Zone laufen, einen Fehlausbruch erzeugen und in der vorherigen Richtung weiterlaufen.
+- Fehlausbrüche funktionieren in Liquiditätszonen gut, weil dort viele Limit Orders auf Ausführung warten.
+- Als Abhilfe liegt der Trailing Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
+- Breakeven wird diskretionär gesetzt, wenn der Preis in eine Liquiditätszone läuft, deren Reaktion nicht erkennbar ist.
 
 ## Funktionsweise
 
@@ -317,6 +361,11 @@ aktualisiert: 2026-12-17
 - Die Ausführungsgeschwindigkeit des Brokers und sein Zugang zu Dark-Pool-Liquidität gehen in die Transaktionskosten ein. Die Kommission ist manchmal nur ein kleiner Teil.
 - Zugang zu einem tiefen Liquiditätspool ist eine geforderte Eigenschaft des Kontos, neben relativ niedrigen Kommissionen, einer breiten Produktpalette und einer API für Echtzeitdaten und Orders.
 - Tiefere Dark Pools und ein schnelles Ausführungssystem können den Kurs um mehr als ein paar Cent je Aktie verbessern und höhere Kommissionen ausgleichen.
+- Wer in Europa freie Nachmittage hat, findet die Märkte mit der meisten Liquidität im amerikanischen Markt.
+- Für Volumen-Trader mit freien Vormittagen ist der deutsche DAX eine der besten Optionen.
+- Ein Wyckoff-Trader sucht liquide Märkte, um mögliche Manipulationen zu vermeiden.
+- Gemieden werden illiquide Assets wie sehr kleine Small Caps oder bestimmte Kryptowährungen.
+- Der Forex-Markt wird für Wyckoff gemieden, weil er nicht zentralisiert ist und die Volumendaten nicht völlig verlässlich sind; gesucht werden Aktien oder Futures.
 
 ## Regeln und Kriterien
 

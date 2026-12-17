@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Routinen
@@ -86,6 +86,16 @@ aktualisiert: 2026-12-15
 - Nach der Tabelle kommen die offenen Trades mit Stops und Zielen, dann die kurze Kandidatenliste mit geplanten Einstiegen, Zielen und Stops. Die Routine gilt auch auf Reisen, wenn an dem Tag nicht gehandelt werden kann.
 - Die Tabelle stammt von einer Idee Max Larsens und steht bei Elder in Version 3.7 nach zwei großen und mehreren kleinen Überarbeitungen. Zeilen werden weiter ergänzt und gestrichen. Die aktuelle Fassung samt Selbsttest gibt es über info@elder.com. Wer sie nutzt, soll sie an die eigenen Vorlieben anpassen.
 - Unmittelbar nach den Hausaufgaben folgt ein Selbsttest von etwa 30 Sekunden mit fünf Fragen. Das Format sah Elder zuerst bei Bob Bleczinski. Erin Bruce zeigte 2011 einen Test mit anderen Fragen und demselben Format.
+- Vor der Arbeitssitzung liegen aktuelle Charts, identifizierte Niveaus und Zonen, mögliche Szenarien und Alarme bereit, Nachrichten und fundamentale Ereignisse sind geprüft, und Werkzeuge wie Positionsgrößenrechner liegen zur Hand.
+- Offene Trades werden geprüft, ihr Fortschritt wird analysiert, und nötiges Positionsmanagement wird erwogen.
+- Mehrere Assets werden nach Lage priorisiert, zuerst die, die das Einstiegssignal voraussichtlich früher geben; der Fokus liegt auf hoher Priorität, der Rest läuft über Alarme.
+- Das Trading-Journal ist Teil der Nachmarkt-Routine: aufzeichnen, später prüfen, analysieren, Schlüsse ziehen und wo möglich den Ansatz verbessern.
+- Die Strategiedefinition nennt auch den Zeitrahmen, den die Arbeitssitzung abdeckt.
+- Wer einen Teil des Tages berufstätig ist, wählt Märkte, die in der verfügbaren Zeit am aktivsten sind.
+- Volle Berufstätigkeit mit wenig Zeit am Tagesende kann längeres Trading bedeuten, das alle Märkte bei erhöhtem Zeitrahmen abdeckt, weniger Zeit kostet und mehr Geduld verlangt.
+- Das Trading Journal gehört zur Nachmarkt-Routine und dient später der Überprüfung, der Analyse, den Schlüssen und, wo möglich, der Verbesserung des Handelsansatzes.
+- Die periodische Auswertung prüft zuerst das Trading Journal und danach den Tradingplan, abseits der Bildschirme, mit klarem Kopf und nur auf eine umfassende objektive Prüfung gerichtet.
+- Aus Journal und Performance werden Stärken, Schwächen und gemeinsame Verhaltensmuster gezogen; nötige Änderungen werden anschließend im Tradingplan umgesetzt.
 
 ## Voraussetzungen
 
@@ -118,6 +128,8 @@ aktualisiert: 2026-12-15
 - Die wiederkehrende Probe ist die sichere Umgebung: den Chart Balken für Balken mit lauten Entscheidungen durchgehen, ohne Kapital simulieren, oder mit reduzierter Größe handeln. Das gehört in den Übungsablauf, nicht in einen einmaligen Versuch.
 - Eine Aufgabe der täglichen Durchsicht vergleicht die eigenen Trades mit den tatsächlichen Bewegungen des Markttags, damit man zugleich über sich und über die Muster lernt, die man handeln will.
 - Lernt man mit einem Handelspartner, werden die Vorstellungen der besten Setups für die gehandelten Märkte verglichen; die Märkte mit den Augen der anderen zu sehen bereichert die eigene Mustererkennung.
+- Das Medium ist nebensächlich, ob Heft, Texteditor, Excel oder speziellere Werkzeuge; entscheidend ist, alle Trades festzuhalten und Fotos dazuzulegen.
+- Häufig genutzte Online-Werkzeuge für Plan, Journal und Auswertung sind Chartlog, Edgewonk, TraderSync und Tradervue.
 
 ## Regeln und Kriterien
 
@@ -145,6 +157,10 @@ aktualisiert: 2026-12-15
 - Die periodische Überprüfung dauert einen ganzen Tag und findet weg vom Markt statt. Ihre Häufigkeit ist alle drei bis vier Wochen bei mehreren Trades am Tag, alle drei bis vier Monate bei drei oder vier Trades je Woche, halbjährlich bei mehreren Trades im Monat und jährlich bei weniger als einem Trade im Monat.
 - Der Ausstieg wird in der täglichen Nachbesprechung und in der täglichen mentalen Probe geprobt, damit der passende Zustand für die Gewinnmitnahme bereitsteht.
 - Aus dem Markt sein heißt aus dem Markt sein: Bewegung, Urlaub und auch eine Pause am Tag, ohne den Markt mitzunehmen.
+- Mathematiker raten davon ab, aus weniger als 30 Beispielen Schlüsse zu ziehen; der Autor hält 30 für eine statistisch zu kleine Darstellung, nimmt sie aber als Mindestzahl, und mehr Trades sind besser.
+- Auf dieser Mindestzahl wird die Wiederholung festgelegt, wöchentlich oder monatlich, oder jedes Mal nach 30, 40 oder 50 neuen Trades.
+- Die Profitabilitätskurve ist ein weiterer Hinweis, wann eine Neubewertung ansteht, neben einem festen Zeit- oder Trade-Abstand.
+- Ist die Zahl der Trades zu niedrig, lohnt die weitere Kennzahlenanalyse nicht, weil die Zuverlässigkeit voraussichtlich nicht statistisch signifikant ist; 50 oder weniger Trades können ein statistischer Zufall sein, und 30 Trades sind nicht dasselbe wie 300.
 
 ## Risiken und Grenzen
 

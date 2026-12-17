@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Marktstruktur ist die sichtbarste Information des Market Profile, die Glockenkurve aus TPOs und den Halbstundenauktionen.
 - Marktstruktur ist neben der Marktzeit eine der zwei Kategorien, um die Kontrolle des Other Timeframe zu beurteilen. Zu ihren Merkmalen gehören TPO-Count, Tails, Range Extension sowie Initiative und Responsive Activity.
 - Marktstruktur ist die ungleiche Verteilung von Zeit und Volumen auf die Preise im fortlaufenden Two-Way-Auction. Das Market Profile macht diese Struktur sichtbar.
+- Die grundlegende Marktstruktur erscheint nur in einer von zwei Formen: Trends, aufwärts oder abwärts, oder Ranges, Akkumulations-Ranges am Zyklusbeginn oder Distributions-Ranges im höheren Teil.
 
 ## Kernaussagen
 
@@ -62,6 +63,12 @@ aktualisiert: 2026-12-17
 - Diese Wendepunkte sind Springs, Upthrusts, Absorption und Tests von Breakouts oder Breakdowns, und sie dienen als Handlungssignale.
 - Ein Chart ohne Linien gleicht einer Weltkarte ohne Grenzlinien.
 - Das Verhalten gilt auf allen Charts, unabhängig von ihrem Zeitrahmen.
+- Die Preisbewegungen in diesen Phasen laufen in Wellen.
+- Ein Zyklus gilt als vollständig, wenn Akkumulation, Aufwärtstrend, Distribution und Abwärtstrend durchlaufen sind; diese vollständigen Zyklen erscheinen in allen Zeitebenen.
+- Die kleineren Chartstrukturen hängen immer von den größeren ab; alle Zeitebenen sind zu berücksichtigen, weil jede in einer anderen Stufe sein kann.
+- Zu wissen, wo der Markt im Preiszyklus steht, ist ein erheblicher Vorteil und hilft, nicht am falschen Ende einzusteigen.
+- In Akkumulation oder Aufwärtstrend gilt der Markt als Kaufposition, in Distribution oder Abwärtstrend als Verkaufsposition, und ohne Interesse und ohne Kampagne als neutrale Position.
+- Sind die vier Phasen der Price Action richtig erkannt und ist der Blick unparteiisch, unabhängig von Nachrichten, Gerüchten, Meinungen und eigenen Vorurteilen, ist man näher daran, das Handelssystem zu nutzen.
 
 ## Funktionsweise
 

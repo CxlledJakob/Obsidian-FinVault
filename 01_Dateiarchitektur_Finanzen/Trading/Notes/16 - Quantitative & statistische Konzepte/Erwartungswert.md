@@ -1022,6 +1022,12 @@ aktualisiert: 2026-12-17
 - Ein Einstieg hoher Wahrscheinlichkeit ohne Ausstiegsidee und ohne angemessene Positionsgröße führt gewöhnlich zu einem negativen Erwartungswert.
 - Mit verstandenem Ausstieg und verstandener Positionsgröße kann ein Einstieg mit nur 40 Prozent Gewinnern genügen.
 - Bei der Trendfolge kann die Zuverlässigkeit weit unter 50 Prozent liegen und der Erwartungswert trotzdem positiv sein, weil der durchschnittliche Gewinntrade viel größer ist als der durchschnittliche Verlusttrade.
+- Damit ein System nachhaltig Profitabilität erzeugt, muss der durchschnittliche Gewinn je Trade größer als null und die mathematische Erwartung damit positiv sein; der Wert muss positiv sein, und je höher er ist, desto besser.
+- Die mathematische Erwartung ist mit dem Chance-Risiko-Verhältnis und der Gewinnquote verknüpft.
+- Langfristig profitabel sind ein niedriges Verhältnis bei hoher Trefferquote und ein hohes Verhältnis bei niedriger Trefferquote.
+- Bei 80 Prozent Verlusten und einem Verhältnis über 4 ist die Erwartung positiv und liefert langfristige Gewinne: jeder Verlust zieht 1 ab, jeder Gewinn addiert 4.
+- Eine Strategie, die in 70 Prozent der Fälle gewinnt, aber jedes Mal sehr wenig, ist bei einem Verhältnis von 0,4 eine Verluststrategie: jeder Gewinn addiert 0,4, jeder Verlust zieht 1 ab.
+- Das Chance-Risiko-Verhältnis liefert die objektive Langfristperspektive, die als mathematische Erwartung bekannt ist.
 
 ## Funktionsweise
 

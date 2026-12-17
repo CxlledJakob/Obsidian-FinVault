@@ -48,12 +48,18 @@ aktualisiert: 2026-12-17
 - Nach einem erfolgreichen Test eines Ausbruchs oder Bruchs auf schwerem Volumen liegt der Stop unmittelbar unter oder über dem Pivot des Rücksetzers.
 - Die bullische Verhaltensänderung im EURUSD wird mit einem Sell-Stop unter dem Tief um 22:51 geschützt.
 - Bei Newmont werden die Longs vom Tief mit Stops unter dem Tief der dritten Welle geschützt.
+- Diese Signale identifizieren ein Ungleichgewicht auf kürzester Frist; ist die Analyse richtig, soll die Impulsbewegung beginnen.
+- Geschieht etwas anderes und wird dieses Ende erreicht, bleibt man nicht im Markt, weil der Markt noch nicht bereit ist, in die gesuchte Richtung zu laufen, und sich vielleicht erst anders bewegen muss.
+- Der Stop Loss ist die Rettungsleine und das Grundwerkzeug, um das Risikomanagement richtig umzusetzen.
 
 ## Funktionsweise
 
 - Bei einer Zeitfenster-Theorie wird ausgestiegen, wenn das Fenster verstreicht, ohne dass ein nennenswerter Gewinn entstanden ist.
 - Die Average True Range der letzten 10 Tage kann als Marktrauschen gelten. Ein Gegenlauf um diesen Betrag oder um ein Vielfaches davon ist ein Ausstiegsanlass.
 - Sobald die Art des Stops feststeht, werden Stop plus Slippage und Kommissionen in die Zuverlässigkeitsrechnung eingesetzt. Eine Einstiegszuverlässigkeit von 60 Prozent fällt dabei wahrscheinlich auf 50 bis 55 Prozent.
+- Je näher der Stop am Einstieg liegt, desto größer wird die Positionsgröße; je weiter er entfernt ist, desto kleiner wird sie.
+- Wird stattdessen zuerst die Positionsgröße festgelegt, liegt der Stop danach im Abstand, der zum vorher bestimmten Verlust passt: je größer die Position, desto enger der Stop, je kleiner die Position, desto weiter der Stop.
+- Der Abstand zwischen Einstieg und Stop Loss geht zusammen mit dem Wert der Schwankungseinheiten und dem riskierten Kontoprozentsatz in die Berechnung der Positionsgröße ein.
 
 ## Voraussetzungen
 
@@ -182,6 +188,10 @@ aktualisiert: 2026-12-17
 - Nach der Outside-Upward-Reversal, die die Tiefs der beiden vorigen Bars penetriert und auf dem bisherigen Höchststand schließt, wird long gegangen und der Schutzstop unter das Tief dieser Bar gelegt.
 - Ein potenzieller Spring nach Bag-Holding wird mit engem Stop unter dem Tief des Vortags gekauft.
 - Der Short ist gerechtfertigt, sobald die Preise am folgenden Open tiefer gappen, nachdem ein Spring ohne Nachfrageschub nur mit kleinem Volumen und engen Spannen nach oben getrieben ist.
+- Empfohlen wird, zuerst das Preisniveau des Stop Loss festzulegen und danach die Positionsgröße variieren zu lassen.
+- Aus Sicht der technischen Analyse ist das der empfohlene Weg, weil sie die Zonen liefert, in die die Orders gelegt werden.
+- Als Faustregel liegt der anfängliche Stop am entgegengesetzten Ende der Kerze oder des Kerzenmusters, das den Einstiegstrigger geliefert hat.
+- Der genaue Punkt hängt von der eingesetzten Strategie ab.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Low Volume Node
@@ -20,6 +20,7 @@ aktualisiert: 2026-10-30
 
 - Ein Low Volume Node zeigt die direktionale Überzeugung des anderen Timeframes und tritt eher in unbalancierten, trendenden Märkten auf. Er entsteht wie Excess und zeigt Gaps, einzelne TPO-Prints und Tails.
 - Ein dünner Volumenbereich im Volume at Price ist eine kleine Stauzone mit unterdurchschnittlichen Balken.
+- Niedrigeres Volumen erscheint im Volume Profile als Tal und zeigt fehlendes Interesse der Akteure auf diesen Niveaus.
 
 ## Kernaussagen
 
@@ -27,6 +28,8 @@ aktualisiert: 2026-10-30
 - Eine Zone mit nur wenigen, unterdurchschnittlichen Volumenbalken ist mit wenig Aufwand von oben oder von unten zu durchstoßen.
 - Relativ niedrigeres Volumen in einer späteren Stauzone bietet bei einem Rücklauf nicht denselben Halt wie eine Zone mit extremem Volumen.
 - Fehlt die Volumenkonzentration in einem Preisabschnitt, fehlt dort die Dichte, die später als Barriere wirkt.
+- Im horizontalen Histogramm des Volume Profile steht eine kurze Linie für weniger Trades an diesem Preisniveau.
+- Geringere Aktivität, also weniger gehandeltes Volumen, markiert den Bereich geringeren Interesses.
 
 ## Funktionsweise
 

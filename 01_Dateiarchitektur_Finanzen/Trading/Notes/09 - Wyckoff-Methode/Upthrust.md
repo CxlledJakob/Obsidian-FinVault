@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Ein Thrust ist die Umkehrung eines Shake-out.
 - Ein Upthrust ist das Gegenteil eines Spring: eine Preisbewegung über das Widerstandsniveau einer Trading Range, die schnell umkehrt und in die Range zurückläuft.
 - Ein Upthrust ist nach Weis ein Fehlausbruch, der nach oben zeigt.
+- Beim Upthrust macht der Preis ein neues Hoch, wird abgelehnt und schließt am unteren Ende der Kerze.
 
 ## Kernaussagen
 
@@ -96,6 +97,18 @@ aktualisiert: 2026-12-17
 - Darauf folgte kein Rücksetzer auf niedrigem Volumen; der Markt fiel drei Punkte auf 187k, bevor eine kleine Korrektur auf 1452,50 kam.
 - Der Abverkauf unter das vorherige Tief bei 1455 sagte, der Würfel sei gefallen und sofortiges Handeln geboten.
 - Auf dem 5-Minuten-Chart stehen Upthrust und Schubverkürzung klar, der Schluss des letzten Bars zum Hoch zeigt Verkauf, aber das Volumen steigt nicht.
+- Die traditionelle Form ist eine weite Kerze, die einen neuen Gipfel erzeugt, auf der Gegenseite schließt und hohes Volumen hat. Die Darstellung ist nachrangig gegenüber dieser Aktion.
+- Die Aktion kann eine einzelne Kerze, ein Kerzenmuster oder ein längerer Abschnitt sein. Manche lesen schon einen Hammer als Upthrust, wenn er nur die Hochs einiger vorheriger Kerzen bricht und keinen Pivot dieses Zeitrahmens.
+- Hohes Volumen heißt, große Händler sind erschienen, um die Bewegung zu stoppen und umzukehren. Niedriges Volumen heißt, sie hatten kein Interesse an einer Fortsetzung nach oben.
+- Sehr hohes Volumen zeigt viel Interesse in der Zone und macht eine spätere Rückkehr wahrscheinlich, die über Tests prüft, ob dort noch Präsenz ist.
+- Der Upthrust ist der Fehlausbruch einer Liquiditätszone mit vielen anhängigen Orders. Große Händler nutzen ihn, um sich auf der Gegenseite zu positionieren.
+- Die Upthrust Action in Phase B der Akkumulation ist ein vorübergehender Bruch des Widerstandsniveaus mit Rückkehr in die Range.
+- Sie ist ein Test an dem Hoch, das die Automatic Rally erzeugt hat.
+- In der Distributionsstruktur entspricht der Upthrust einem UA-Ereignis im Akkumulationsprozess.
+- Er testet in Phase B das vom Buying Climax erzeugte Hoch.
+- Die vereinfachte Strategie handelt Upthrusts im Abwärtstrend und mit einer Distribution darüber.
+- Upthrusts werden im Aufwärtstrend nicht gesucht.
+- Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, werden keine Upthrusts zugunsten einer Distribution mehr gesucht.
 
 ## Funktionsweise
 
@@ -103,10 +116,12 @@ aktualisiert: 2026-12-17
 
 ## Voraussetzungen
 
+- Vertrauen verlangt den Bruch eines vorherigen Hochs an passender Stelle: in einer Range im oberen Teil, in einer Widerstandszone; in einem Aufwärtstrend, sofern unter den letzten Kerzen bereits ein Buying Climax erschienen ist; in einem Abwärtstrend nahe der Kanallinie und in überkauftem Zustand.
 
 ## Anwendung im Trading
 
 - Shorts unter Tag 18, zunächst geschützt über dem Hoch von Tag 17, werden mit dem Stop auf das Hoch von Tag 19 nachgezogen. Longs ziehen die Stops unter das Tief von Tag 18.
+- Ein Doppeltop kann auf eine mögliche Upthrust-Lage hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
 
 ## Regeln und Kriterien
 

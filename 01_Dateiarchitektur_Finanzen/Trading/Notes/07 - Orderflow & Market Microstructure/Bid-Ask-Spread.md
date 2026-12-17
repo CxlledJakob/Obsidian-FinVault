@@ -188,6 +188,13 @@ aktualisiert: 2026-12-17
 - Ausführungskosten jenseits der Brokerkommission sind typischerweise die Differenz zwischen Bid und Ask, also der Vorteil des Market Makers, und die Kosten hoher Volatilität.
 - Ist der Market Maker nicht sicher, die Position mit Gewinn weiterzugeben, weil der Markt läuft, steigen die Ausführungskosten typischerweise, um sein Risiko zu decken.
 - Der Market Maker versucht, auf jedem Trade den Bid-Ask-Spread zu verdienen. Im Beispiel ist der Spread ein Gewinn von etwa 8 Cent, den er in etwa 90 Prozent der Fälle bekommt. Weitere 5 Prozent sind kleine Verluste von etwa 8 Cent. Die letzten 5 Prozent sind die großen Verluste von etwa 1 Dollar je Trade, wenn der Markt ihn mitreißt.
+- Market Maker verdienen gewöhnlich am Spread, der Differenz zwischen Bid- und Ask-Preis.
+- Der Spread ist die Differenz zwischen BID und ASK zu einem beliebigen Zeitpunkt und ein Indikator der Liquidität: je niedriger der Spread, desto liquider das Asset.
+- Den Spread unter Kontrolle zu halten ist entscheidend, weil er die Rendite stark beeinflussen kann.
+- Kurz vor wichtigen Nachrichten kann die Liquidität sinken und der Spread deutlich steigen, sodass der vor der Ausführung beobachtete Preis nicht dem tatsächlichen Handelspreis entspricht; dieser Faktor heißt Slippage.
+- Der Spread, die Differenz zwischen dem besten verfügbaren Kauf- und Verkaufspreis, ist einer der Vorteile, die der Broker als Gegenleistung für seine Dienste erhält.
+- Spreads können je nach Broker fest oder variabel sein: feste bleiben konstant, variable schwanken mit den Marktbedingungen.
+- Variable Spreads sind in Schlüsselphasen hoher Volatilität gefährlich, etwa vor und nach relevanten Nachrichten oder Wirtschaftsdaten; deshalb ist der Nachrichtenstand nötig, um nicht in diese Momente zu geraten.
 
 ## Funktionsweise
 
@@ -236,6 +243,7 @@ aktualisiert: 2026-12-17
 - Bei sehr kurzen Renditeintervallen kann diese Verzerrung dominieren und fälschlich den Eindruck erzeugen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
 - Ein vollständiger Strategietest muss neben Ausführungsgebühren und Preiseinfluss auch die Bid-Ask-Spreads berücksichtigen, bevor er urteilt.
 - Welche Transaktionskosten der Test ansetzen soll, ist unklar, weil Anleger unterschiedliche Kosten haben; wer sie weglässt, überlässt dem Einzelnen die Entscheidung, ob die Überschussrenditen seine Kosten tragen.
+- Manche Forex-Broker werben mit sehr niedrigen oder sogar null Spreads und verlangen dafür deutlich höhere Gebühren; andere werben mit null Gebühren und bieten extrem hohe Spreads.
 
 ## Beispiele
 
@@ -248,6 +256,8 @@ aktualisiert: 2026-12-17
 - Die stimmberechtigten Weetabix-Anteile wurden selten oder nie gehandelt. Die stimmrechtslosen Zertifikate liefen über OFEX, keine der Hauptbörsen, und wurden nur nach Vereinbarung gehandelt.
 - Auf die Erwartungswertformel angewandt ergeben diese Daten etwa 1,8 Cent je riskiertem Dollar, nach Transaktionskosten etwa 1,2 Cent.
 - Der Market Maker muss seinen Vorteil bekommen, der Broker seine Kosten. Der eigene Gewinn ist das, was danach übrig bleibt, wenn überhaupt etwas übrig bleibt.
+- Hat EUR/USD einen Kaufpreis von 1,3105 und einen Verkaufspreis von 1,3100, kostet der Markteintritt 5 Pips, die der Broker als Zahlung für die Vermittlung behält.
+- Beim Öffnen steht die Position deshalb schon im Verlust; der Preis muss sich um diese 5 Pips in die eigene Richtung bewegen, bis der Breakeven erreicht ist, also eine neutrale Position ohne Gewinn und ohne Verlust.
 
 ## Unterschiedliche Quellenpositionen
 

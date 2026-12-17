@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Support-Zone
@@ -65,6 +65,10 @@ aktualisiert: 2026-12-15
 - Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus; im Kupferbeispiel lag die nächste Unterstützung bei D, weil dort zwei frühere kleinere Tiefs liegen.
 - Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützung, wenn der Preis in ihre Nähe fällt.
 - Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird; ein bloßes Abprallen kehrt die Rolle nicht um.
+- Eine horizontale Linie durch mindestens zwei Preistiefs gilt als Unterstützung: eine Zone, in der Käufer früher die Verkäufer übertrafen und den Rückgang stoppten.
+- Käufer werden erwartet, wenn diese Zone künftig wieder besucht wird.
+- Dieselbe horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- Je öfter der Preis die Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
 
 ## Funktionsweise
 
@@ -84,6 +88,9 @@ aktualisiert: 2026-12-15
 
 - Sieht man beim Ausbruch ein starkes Fundament, kann die Position mit mehr Vertrauen gehalten werden.
 - Für Stops liefern diese Zonen die Lage, im Rahmen von Risiko- und Geldmanagement.
+- Ein Doppelboden-Filter identifiziert einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
+- Hohe Priorität haben Assets, die schon in der Trading-Zone oder auf dem Niveau sind und direkt auf den Einstiegstrigger warten; mittlere Priorität heißt, der Preis läuft auf die Zone zu; niedrige Priorität heißt, der Preis ist weit vom Interessengebiet entfernt und es fehlen noch zwei Bewegungen bis zum Trading-Niveau.
+- Bei mittlerer Priorität wird ein Alarm auf die Trading-Zone gelegt; erreicht der Preis sie, steigt der Titel auf hohe Priorität, und es wird nur noch auf den Einstiegstrigger gewartet.
 
 ## Regeln und Kriterien
 

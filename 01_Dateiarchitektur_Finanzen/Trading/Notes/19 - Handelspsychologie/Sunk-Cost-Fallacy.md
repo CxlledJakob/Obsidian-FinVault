@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Sunk-Cost-Fallacy
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Die Sunk-Cost-Fallacy sagt, dass man wahrscheinlich an einer Entscheidung festhält, in die schon viel Zeit, Aufwand und Geld investiert wurde.
 
 ## Kernaussagen
 
@@ -36,6 +37,9 @@ aktualisiert: 2026-12-13
 - Eine Gewinnposition über das Gewinnziel hinaus zu halten, um den Tag wieder hereinzuholen, folgt dem Gedanken, man könne sich keinen weiteren Verlusttag leisten und dieser Trade müsse einen auf den Tag glatt stellen.
 - Nachlegen bei Verlusttrades und das Halten über den Stop hinaus aus Hoffnung auf Breakeven sind das Coping, wenn Verlust mit Versagen gleichgesetzt wird.
 - Das Feilschen, die Disziplin nie wieder zu verletzen, wenn dieser eine Trade nur noch glatt herauskäme, bindet die Entscheidung an den schon laufenden Verlust.
+- In der Investmentwelt heißt das, an einer verlierenden Idee oder Position festzuhalten, nur mit einer minimalen Erwartung, sie werde sich künftig verbessern.
+- Sie geht Hand in Hand mit der Verlustaversion, eine schlechte Anlage zu halten, um einen Verlust nicht akzeptieren zu müssen.
+- Sie geht außerdem mit dem Status-Quo-Bias einher, bei dem jede Änderung gegenüber der Basislinie als Verlust wahrgenommen wird.
 
 ## Funktionsweise
 

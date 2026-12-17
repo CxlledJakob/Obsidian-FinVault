@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Last Point of Support
@@ -54,6 +54,9 @@ aktualisiert: 2026-12-15
 - Im Akkumulationsschema ist der LPS nach dem Ausbruch nach oben am Ende der Trading Range einer der idealen Einstiege, neben Secondary Test und Backup to the Edge of the Creek.
 - Man kann den Last Point of Support shorten und danach gegen die Rallys bis zur abwärts geneigten Widerstandslinie verkaufen.
 - Kauf und Verkauf sollen dabei in Linie mit dem Primärtrend des Marktes liegen.
+- In Phase C ist der Last Point of Support das letzte Unterstützungsniveau des Angebots, ein bärischer Test, der das Tief der Range nicht erreicht.
+- In Phase D sind die Last Points of Support die steigenden Tiefs auf dem Aufwärtsweg zum Widerstand.
+- Phase E ist eine Folge von Signs of Strength und Last Points of Support außerhalb der Range und erzeugt steigende Hochs und Tiefs.
 
 ## Funktionsweise
 

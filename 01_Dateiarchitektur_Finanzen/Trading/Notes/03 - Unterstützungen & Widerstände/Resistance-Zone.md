@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Resistance-Zone
@@ -61,6 +61,9 @@ aktualisiert: 2026-12-14
 - Die Bedeutung kommt aus der Aktivität an dem Punkt, aus der Menge des dort zuvor gewechselten Assets, aus Tempo und Ausmaß der vorangegangenen Bewegung und aus der seit dem letzten Kontakt verstrichenen Zeit.
 - Die Zahl der zuvor an dem Niveau ausgestoppten Teilnehmer begründet diese Bedeutung nicht.
 - Widerstand wird zur Unterstützung, wenn er nach oben durchstoßen wird; ein bloßes Weiterlaufen auf dem Weg nach oben genügt für den Rollenwechsel nicht.
+- Eine horizontale Linie durch mindestens zwei Hochs kennzeichnet eine Widerstandszone, in der der Verkauf den Kauf übertraf und den Preisanstieg anhielt.
+- Verkäufer werden erwartet, wenn dieses Niveau künftig wieder erreicht wird.
+- Je öfter der Preis eine Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
 
 ## Funktionsweise
 
@@ -97,6 +100,7 @@ aktualisiert: 2026-12-14
 - Zwei Wochen geben minimalen Widerstand, zwei Monate mittleren, zwei Jahre großen. Sehr alte Zonen werden schwächer, weil die emotional gebundenen Verlierer den Markt verlassen.
 - Jeder Treffer, nach dem der Preis abprallt, macht die Zone stärker. Hohes Volumen stärkt sie, niedriges Volumen schwächt sie.
 - Die Dollarstärke ist Tage in der Zone mal durchschnittliches Tagesvolumen mal Preis, nur vergleichbar innerhalb derselben Aktie.
+- Linien nicht wahllos über jede kleine Bewegung ziehen; richtiges Zeichnen braucht Urteil, sonst verwirrt es die Begründung.
 
 ## Risiken und Grenzen
 

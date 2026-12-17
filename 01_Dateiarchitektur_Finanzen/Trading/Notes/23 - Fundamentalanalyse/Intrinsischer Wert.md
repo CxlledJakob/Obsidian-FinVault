@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Intrinsischer Wert
@@ -64,6 +64,8 @@ aktualisiert: 2026-12-13
 - Eine Anlage verspricht Sicherheit des Kapitals und eine zufriedenstellende Rendite; Sicherheit muss auf Studium und Standards ruhen, insbesondere auf den veröffentlichten Abschlüssen.
 - Der innere Wert ist der Wert für einen Eigentümer auf Dauer auf Basis des langfristigen Cashflows, nicht des Wiederverkaufswerts.
 - Ertragskraft verbindet die tatsächlichen Gewinne über eine Reihe von Jahren mit der vernünftigen Erwartung, dass sie künftig ungefähr erreicht werden, sofern nicht außergewöhnliche Bedingungen eintreten. Der praktische Wert der Vergangenheitsstudie liegt allein in dem Hinweis, den sie auf die Zukunft geben kann; dieser Hinweis ist nie völlig verlässlich und oft wertlos, bleibt aber in genug Fällen der Hauptansatz für Bewertung und Auswahl.
+- Im Value Investing ist der innere Wert der Wert der Assets einer Firma und ihrer Fähigkeit, Cashflow zu erzeugen.
+- Dieser innere Wert ist der Wert der Firma im Liquidationsfall.
 
 ## Kernaussagen
 
@@ -892,6 +894,17 @@ aktualisiert: 2026-12-13
 - Buffett, in den 1950er Jahren Schüler von Graham und Dodd in Columbia, war Anfang der 1980er vom reinen Bilanzinvestor zu jemandem geworden, der außergewöhnliche Geschäftsfranchisen sucht, geführt von ehrlichen, fähigen und aktionärsfreundlichen Managern. Solche Firmen sind selten, deshalb ist die Suche nicht auf die USA zu beschränken.
 - Die Rentabilität von Brauereien hängt entscheidend an lokalen Vertriebsnetzen und am lokalen Marktanteil. Eine Tochter mit kleinem Anteil in einem fernen Markt stellt wahrscheinlich keinen bedeutenden Wert dar.
 - Weicht die implizite Rendite einer deutschen Brauerei von französischen, britischen und italienischen Brauern ab, besteht eine vernünftige Chance, dass die Nuancen der Abschlüsse missverstanden wurden. Die Abweichung kann auch vom lokalen Regulierungsumfeld oder von anderen Verbraucherpräferenzen kommen.
+- Solche Aktien gelten buchhalterisch als billig und werden in der Erwartung gekauft, dass der Markt den Wert schließlich erkennt und der Preis steigt.
+- Liegt der Marktpreis unter dem inneren Wert, gilt der Markt als unterbewertet und bietet eine Kaufgelegenheit; liegt er darüber, gilt er als überbewertet und ein Kursrückgang ist zu erwarten.
+- Growth Investing gewichtet das künftige Potenzial höher als den aktuellen Preis und den inneren Wert; nach Preis oder Wert überbewertete Firmen können Käufe sein, wenn das weitere Wachstum erheblich ist.
+- Fundamentalanalysen gelten langfristig, weil sich Firmenbewertungen nicht radikal von einem Tag auf den anderen ändern.
+- Die Wertschätzung verlangt, den Firmendaten eine den tatsächlichen Verhältnissen entsprechende Darstellung zu vertrauen; bei Betrug trifft das nicht zu.
+- Schwierigkeit und Intransparenz können die Bewertung unobjektiv machen, und Gewinnschätzungen können falsch sein.
+- Wie lange der Markt braucht, Wert und Preis anzugleichen, lässt sich nicht schätzen; es können Wochen, Monate oder Jahre vergehen.
+- Die Opportunitätskosten umfassen den ausbleibenden Ertrag, solange der Markt nicht übereinstimmt, und den entgangenen Ertrag einer anderen erkannten Chance, für die das gebundene Kapital fehlt.
+- Nach diesem Ansatz kommt die Preisrichtung aus der Gesundheit der Firma und ihrer Zukunftsprojektion, und diese Bewertung wird über die Abschlüsse bestimmt.
+- Mit ausreichendem Wissen und geeigneten Werkzeugen für eine gründliche objektive Analyse kennt der Analyst den realen Firmenwert und kann ausgezeichnete Anlagechancen erkennen.
+- Viele Anleger glauben irrtümlich, einige wichtige Kennzahlen und ein paar Vergleiche reichten für eine faire Bewertung; dafür sind hohe Fachkenntnisse über Abschlüsse und immaterielle Elemente nötig.
 
 ## Funktionsweise
 

@@ -21,6 +21,7 @@ aktualisiert: 2026-12-17
 - Der Trailing Stop soll den Markt die Position herausnehmen lassen, indem der Kurs gegen die Traderichtung läuft. An einem vorher festgelegten Kursziel wird nicht ausgestiegen.
 - Der Trailing Stop wird nach einem mathematischen Algorithmus periodisch angepasst.
 - Ein Trailing Stop ist ein Stop-Loss, der sich mit dem vorherrschenden Markttrend mitbewegt. Er dient typischerweise dazu, Gewinntrades zu beenden.
+- Der Trailing Stop oder dynamische Stop verschiebt den Stop Loss mit dem Preis in die eigene Richtung, um einen Teil der aufgelaufenen Gewinne eines Gewinntrades zu schützen.
 
 ## Kernaussagen
 
@@ -74,6 +75,13 @@ aktualisiert: 2026-12-17
 - Grundlage können Volatilität, ein gleitender Durchschnitt, ein Channel-Breakout, Preiskonsolidierungen und anderes sein, jeweils mit eigenen Parametern.
 - Der Algorithmus verschiebt den Ausstieg fortlaufend zugunsten der Position. Die Verschiebung muss noch nicht profitabel sein, sie verkleinert den möglichen Verlust.
 - Um Gewinne laufen zu lassen, muss man einen Teil zurückgeben. Der Trailing Stop kann große Gewinne ermöglichen und gibt immer einen Teil davon zurück.
+- Idealerweise läuft er automatisch, er lässt sich aber auch manuell umsetzen.
+- Ein einfaches manuelles Beispiel zieht den Stop an das Ende der letzten Kerze, die Absicht zugunsten der Richtung zeigt, und bewegt ihn nicht, solange keine neue Kerze mit Absicht entsteht, die den eigenen Merkmalen entspricht.
+- Eine verbreitete manuelle Variante wartet auf neue Pivotpunkte zugunsten der Bewegung und legt den Stop auf die andere Seite des letzten Pivotpunkts, genau wenn der Preis das gegenüberliegende Extrem erreicht.
+- Im bullischen Beispiel wird der Stop unter den letzten Pivotpunkt gelegt, sobald die laufende Bewegung das vorherige Hoch erreicht.
+- Am wirksamsten ist eine bedingte Order, die dem Preis progressiv folgt: der Anfangsabstand wird in Geldeinheiten oder als Prozentsatz festgelegt und hält ständig denselben Abstand zum aktuellen Preis.
+- Der Trailing Stop bewegt sich nur in die eigene Richtung; in einem Long kann er, einmal höher gelegt, nicht wieder sinken.
+- Es gibt zwei Arten: Aktivierung direkt beim Einstieg, und Aktivierung erst nach einem bestimmten Gewinnniveau; im zweiten Fall gibt es bis zu diesem Gewinn keinen Trailing Stop.
 
 ## Voraussetzungen
 
@@ -89,6 +97,10 @@ aktualisiert: 2026-12-17
 - Die meisten langfristigen Trendfolger nutzen ziemlich große Trailing Stops, ein Mehrfaches der durchschnittlichen Tagesspanne der Kurse.
 - Das Dow-30-System steigt auf dem Hoch der letzten 45 Tage ein und steigt mit einem Trailing Stop von dreifacher Volatilität aus, entweder als Stop oder als Gewinnmitnahme.
 - Ein parabolischer Indikator folgt der U-förmigen Funktion y gleich a mal x zum Quadrat plus b mal x plus c. Weil er steil ansteigt, dient er manchmal als Trailing Stop, der verhindern soll, dass Gewinne wieder abgegeben werden.
+- Statt den Anfangsstop bis zum Take Profit oder bis zum Stop stehen zu lassen, senkt das Nachziehen das ausgesetzte Risiko.
+- Gleitende Durchschnitte oder der ATR dienen dazu, den Abstand zu setzen; der ATR ist besonders nützlich, weil es keinen festen Idealabstand gibt.
+- Von seiner Natur her ist er besonders nützlich für Trendfolge-Trades oder für Trades, die einen langen Lauf suchen.
+- Er kann die Gewinne mitnehmen: statt einer klassischen Take-Profit-Order sorgt er dafür, dass der Preis so weit wie möglich läuft und ein zu frühes Take Profit die möglichen Gewinne nicht begrenzt.
 
 ## Regeln und Kriterien
 
@@ -191,6 +203,9 @@ aktualisiert: 2026-12-17
 - Konsolidierungs- und Chartmuster-Trailing-Stops machen aus jedem verlassenen Konsolidierungsmuster einen neuen Stop. Das ist ein diskretionärer Trailing Stop, der viel Gewinn zurückgibt, in Kombination mit anderen Ausstiegen aber Vorzüge haben kann.
 - Wer die Chance auf einen 20-R-Gewinn mit engem Anfangsstop maximieren will, muss Trailing Stops vermeiden oder sehr weit setzen. Rückgänge von 1.000 Dollar und mehr im offenen Gewinn sind dann zu ertragen.
 - Ken Roberts’ Gewinnmitnahme ist nach der Meinung des Autors ein Konsolidierungs-Trailing-Stop: den Stop unter oder über eine neue Konsolidierung ziehen, sobald sie entstanden ist. Das funktionierte in den 1970er Jahren außergewöhnlich gut, gibt aber viel Gewinn zurück und würde mit mehreren Ausstiegen wahrscheinlich besser arbeiten.
+- Die übliche Platzierung am nächsten Pivot speist die dort erwartete Liquidität; der Preis kann dorthin laufen, einen Fehlausbruch erzeugen und in der bisherigen Richtung weiterlaufen.
+- Als Abhilfe wird der Stop auf den zweitnächsten Pivot gelegt statt auf den nächsten, weil dieser nähere Preis mit hoher Chance erreicht wird.
+- Einen idealen Abstand automatisch festzulegen ist nicht leicht, weil Märkte und Kursbewegungen sich ständig ändern und es keinen idealen Abstand gibt.
 
 ## Beispiele
 

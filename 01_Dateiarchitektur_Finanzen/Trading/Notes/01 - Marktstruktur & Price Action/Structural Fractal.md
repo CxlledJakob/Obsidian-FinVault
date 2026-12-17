@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Structural Fractal
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Fraktale Skalierung nennt die Eigenschaft, dass Hochs und Tiefs auf zahlreichen Schwingungsskalen auftreten, von winzigen Wellen über Minuten bis zu sehr großen über Jahre oder Jahrzehnte.
+- Die Fraktalität des Marktes geht auf den Mathematiker Benoît Mandelbrot zurück: Ein geometrisches Objekt mit einfacher, fragmentierter oder scheinbar unregelmäßiger Struktur wiederholt sich auf verschiedenen Skalen.
 
 ## Kernaussagen
 
@@ -39,6 +40,12 @@ aktualisiert: 2026-11-29
 - Musterbildung ist eine grundlegende Eigenschaft komplexer Systeme, und Finanzmärkte gehören dazu.
 - Manche dieser Systeme durchlaufen punctuated growth: Wachstumsphasen wechseln mit Phasen ohne Wachstum oder mit Rückgang und bauen sich fraktal zu ähnlichen Mustern zunehmender Größe auf.
 - Genau diese Art von Muster hat R. N. Elliott vor etwa sechzig Jahren in den Marktbewegungen erkannt.
+- Fraktalität meint in der technischen Analyse, dass sich der Markt unabhängig vom Zeitrahmen gleich verhält.
+- Dieselben Werkzeuge und Prinzipien lassen sich deshalb auf kurzen, mittleren und langen Zeitrahmen anwenden, je nach Eigenschaften und Persönlichkeit des Traders.
+- Auf Finanzmärkte angewendet wiederholen sich die Preisbewegungen unabhängig vom beobachteten Zeitrahmen.
+- Die Analyse mehrerer Zeitrahmen beruht auf dieser Fraktalität.
+- Fraktalität geht mit den Tradertypen einher: kurzfristig Scalper und Daytrader, mittelfristig Swingtrader, langfristig Positionstrader oder Investor.
+- Die Hauptbewegung sucht der Positionstrader, das Fraktal unmittelbar darunter der Swingtrader, das nächste der Daytrader.
 
 ## Funktionsweise
 

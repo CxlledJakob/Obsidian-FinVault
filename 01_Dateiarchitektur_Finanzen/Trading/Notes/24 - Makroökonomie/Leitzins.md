@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Leitzins
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Ein Zinssatz ist der Preis des Geldes und bestimmt weitgehend, ob die wichtigsten Marktteilnehmer jetzt oder später konsumieren wollen.
 
 ## Kernaussagen
 
@@ -79,6 +80,9 @@ aktualisiert: 2026-12-13
 - Richtungswechsel des Diskontsatzes geben verlässliche Signale für Primärtrendwenden der kurzfristigen Zinsen, weil sie die Zentralbankpolitik spiegeln und die Zentralbank das Kurzfristzinsniveau im Wesentlichen kontrolliert.
 - Federal Funds, Dreimonats-Eurodollar und Dreimonats-T-Bills sind Geldmarktinstrumente. Die Federal Reserve beeinflusst sie stärker als die langfristigen Zinsen.
 - Für Wirtschaft und Aktienkurse ist die Änderungsrate der Kurzfristzinsen gewöhnlich wichtiger als das Niveau der Kurzfristzinsen, das Niveau der Langfristzinsen und die Änderungsrate der Langfristzinsen.
+- Die von den Zentralbanken gesetzten Zinssätze sind von entscheidender Bedeutung; am relevantesten sind die Sätze der Hauptwährungen, etwa US-Dollar und Euro.
+- Die Zentralbank der Vereinigten Staaten ist die Federal Reserve, eine öffentlich-private Institution, die für die Geldpolitik zuständig ist und die Banken des Landes beaufsichtigt, um finanzielle Stabilität, Wirtschaftswachstum und Vollbeschäftigung zu sichern.
+- Die Europäische Zentralbank ist die Bank der Länder der Europäischen Union, deren gemeinsame Währung der Euro ist, und hilft, die Preisstabilität zu wahren und die Inflation unter Kontrolle zu halten.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-17
 ---
 
 # Maximalverlust
@@ -62,6 +62,14 @@ aktualisiert: 2026-12-01
 - Handelt der Kontrakt bei einem Preis von 20 und hat einen Volatilitäts-Cap von 40, entsprechend einer Varianz von 1.600, können Gewinn des Käufers und Risiko des Verkäufers nie größer werden als 250 Dollar mal (1.600 minus 400) gleich 300.000 Dollar, ganz gleich wie hoch die Volatilität steigt. Jeder Varianzpunkt ist in diesem Beispiel 250 Dollar wert.
 - Caps sind am häufigsten bei Variance Swaps auf Einzelaktien, wo ein einmaliges Ereignis die Volatilität drastisch erhöhen kann. Bei Variance Swaps auf breite Indizes sind sie seltener, weil ein Ereignis in einer einzelnen Indexkomponente die Volatilität des gesamten Index kaum entsprechend stark trifft.
 - Ohne Cap bringt eine realisierte Volatilität von 50 dem Käufer in demselben Beispiel 250 Dollar mal (2.500 minus 400) gleich 525.000 Dollar Gewinn. Der Verkäufer hat einen gleich großen Verlust.
+- Verliert man 10 Prozent des Kontokapitals, braucht man 11,1 Prozent Rendite, um die Basis, den Breakeven des Kontos, wieder zu erreichen.
+- Je höher der Verlustprozentsatz, desto schwerer die Aufholung.
+- Ein Verlust von 50 Prozent verlangt, den Betrag auf dem Konto zu verdoppeln, also 100 Prozent des dann vorhandenen Kapitals.
+- Ein solcher Verlust von 50 Prozent gilt als nahezu sicher unmöglich aufholbar, weil er darauf hindeutet, dass die Strategie keinen Vorteil ausnutzt und langfristig verliert.
+- Ein potenziell aufholbarer Maximalverlust eines Systems wäre ein Drawdown von 20 oder bis zu 30 Prozent.
+- Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades möglich, bevor der Drawdown 20,6 Prozent erreicht; bei 2 Prozent sind es 12 Trades, bei 5 Prozent überschreiten schon 5 Verlusttrades das Limit.
+- Ein Limit, die Strategie zu stoppen und das ganze System neu zu bewerten, kann bei 30 Prozent Drawdown liegen; lässt sich kein Fehler beheben, wird die Strategie voraussichtlich verworfen.
+- Handelskosten und Gebühren verschlechtern die Aufholrechnung zusätzlich.
 
 ## Funktionsweise
 

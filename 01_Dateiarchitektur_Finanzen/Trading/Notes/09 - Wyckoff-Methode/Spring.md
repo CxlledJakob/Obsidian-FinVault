@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Ein Spring ist eine Preisbewegung unter das Unterstützungsniveau einer Trading Range, die schnell umkehrt und in die Range zurückläuft.
 - Ein Spring ist eine Aktion unter die Unterstützungsniveaus einer Trading Range und danach ein erfolgreicher Test auf kleinerer Preisspanne und niedrigerem Volumen.
 - Ein Spring ist nach Weis ein Fehlausbruch, der nach unten zeigt.
+- Gesucht werden Assets in einer möglichen Spring-Lage, also einem bärischen Fehlausbruch zu den Tiefs der Struktur.
 
 ## Kernaussagen
 
@@ -97,6 +98,15 @@ aktualisiert: 2026-12-17
 - Kleines Volumen und kleine Spanne der zweiten Abwärtswelle stellen Mai-Kupfer auf das Sprungbrett, einen idealen Ort für einen Long.
 - Völliges Fehlen von Nachfrage, 0,30 Cent in 45 Minuten, beschrieb Wyckoff als Sprungbrett vor dem Markdown.
 - Erscheint ein Spring, wird eine bullische Verhaltensänderung gesucht; lässt der Verkaufsdruck auf dem nächsten Rücksetzer nach, wird der Trade genommen und eng unter dem Extrem geschützt.
+- Die längerfristige Darstellung eines solchen Fehlausbruchs wird im Chart als Spring gezeigt. Die Aktion kann über eine Kerze, ein Muster oder einen längeren Abschnitt laufen.
+- Vertrauen verlangt den Bruch eines vorherigen Tiefs an passender Stelle: im Abwärtstrend, sofern unter den letzten Kerzen schon ein Selling Climax erschienen ist; im Aufwärtstrend nahe der Kanallinie und überkauft; in einer Range unten in der Unterstützungszone.
+- Hohes Volumen heißt, große Händler stoppen und kehren die Bewegung um. Niedriges Volumen heißt, sie hatten kein Interesse an einer Fortsetzung in dieser Richtung.
+- Sehr hohes Volumen macht eine spätere Rückkehr wahrscheinlich, um zu prüfen, ob in der Zone noch Präsenz ist.
+- In Phase C ist der Spring der bärische Fehlausbruch, ein Test als Bruch unter die Tiefs der Phasen A und B.
+- Es gibt drei verschiedene Arten von Springs.
+- Der Spring-Test ist die Abwärtsbewegung zu den Tiefs der Range, die danach die Verpflichtung der Verkäufer prüft.
+- Davon getrennt ist der Terminal Shakeout, auch Shakeout, der endgültige Fehlausbruch: eine abrupte Bewegung, die tief durch die Unterstützung bricht und sich schnell erholt.
+- Phase C beginnt mit diesem Fehlausbruch und endet mit seinem Test.
 
 ## Funktionsweise
 
@@ -114,6 +124,8 @@ aktualisiert: 2026-12-17
 - In Tagesaufwärtstrends liegen Springs manchmal rechts an Korrekturen und dienen zum Aufstocken oder zum Einstieg nach Trendbeginn. Kleine Einsätze auf solche Springs haben dort die bessere Chance. Ein Gap fast bis zum Vortageshoch bei hochschießendem Volumen verstärkt die bullische Geschichte und funktioniert im Abwärtstrend selten.
 - Eine Strategie kauft den Rücksetzer nach der Hochvolumen-Rally vom Tief, oft eine flache Korrektur in die Spanne dieses Tages. Weitere Einstiege liegen in Absorptionszonen und auf Tests von Ausbrüchen.
 - Gescheiterte Springs im Abwärtstrend sind kurzlebig, locken Bodensucher in die Aufwärtsumkehr und lassen sich für Shorts nutzen.
+- Eine einfache Suche ist ein technischer Filter auf das Muster Doppelboden: er zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
+- Nicht jeder Titel, der den Filter erfüllt, bietet eine Handelsgelegenheit; die Methode liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
 
 ## Regeln und Kriterien
 
@@ -128,6 +140,10 @@ aktualisiert: 2026-12-17
 - Einer der stärksten Springs ist ein Aufwärts-Gap nach einem zermürbenden Breakdown unter die Unterstützung.
 - Stockt der Spring und folgen zwei enge Spannen mit schlechten Schlüssen, ist das eine ideale Short-Gelegenheit.
 - Großer Aufwand nach unten bei einem Schluss in der Mitte der Bar legt einen Spring nahe; scheitert er an der Angebotslinie des Abwärtskanals, läuft der Markt weiter tiefer.
+- Die vereinfachte Wyckoff-Strategie handelt Springs im Aufwärtstrend und mit einer Akkumulation darunter.
+- Springs werden im Abwärtstrend nicht gesucht.
+- Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, werden Springs gesucht und keine Upthrusts zugunsten einer Distribution.
+- Die Strategie soll verhindern, auf der falschen Seite zu stehen: keine Springs im Abwärtstrend und keine Upthrusts im Aufwärtstrend.
 
 ## Risiken und Grenzen
 
@@ -167,6 +183,7 @@ aktualisiert: 2026-12-17
 ## Unterschiedliche Quellenpositionen
 
 - Den Begriff Spring prägte Bob Evans; Wyckoff hat ihn nie benutzt, und Weis hält ihn dennoch für sehr hilfreich.
+- Was zuvor Shakeout genannt wird, kann auch Spring heißen. Im Kern ist es dasselbe Verhalten, ein Bruch früherer Tiefs. Der Shakeout ist das heftigere Ereignis, mit schneller V-förmiger Umkehr und sehr hohem Volumen.
 
 ## Eigene Erkenntnisse
 

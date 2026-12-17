@@ -46,6 +46,10 @@ aktualisiert: 2026-12-17
 
 - Im Algorithmus zur Ausfallwahrscheinlichkeit wird er als Mittel der historischen Ergebnisse größer als null geschätzt.
 - Der Erwartungswert einer asymmetrischen Wette ist die Trefferwahrscheinlichkeit mal diesem Gewinn plus die Gegenwahrscheinlichkeit mal der Verlustauszahlung.
+- In der Formel der mathematischen Erwartung wird der durchschnittliche Gewinn mit dem Prozentsatz der Gewinne multipliziert; davon wird der durchschnittliche Verlust mal dem Prozentsatz der Verluste abgezogen.
+- In den Verhältnisbeispielen addiert ein Gewinntrade 4, wenn das Verhältnis über 4 liegt, und 0,4, wenn das Verhältnis 0,4 ist.
+- Die Formel für den Durchschnittsgewinn ist die Summe der Gewinne geteilt durch die Zahl der Gewinntrades.
+- Durchschnittsgewinn und Durchschnittsverlust geben einen Hinweis auf die Art der eigenen Trades.
 
 ## Voraussetzungen
 
@@ -58,6 +62,7 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Bei der Auswertung einzelner Trades gilt als Zeichen eines gesunden Systems, dass der größte Verlust kleiner ist als der kleinste Gewinn aus den Gewinntrades.
 
 ## Risiken und Grenzen
 

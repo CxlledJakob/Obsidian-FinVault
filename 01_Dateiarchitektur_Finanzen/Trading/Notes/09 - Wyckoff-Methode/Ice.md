@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Das Eis ist in Evans’ Analogie die Unterstützung einer Trading Range, gezeichnet als wellige gestrichelte Linie durch die Reaktionstiefs.
+- In der Distributions- oder Redistributionsstruktur ist das Ice das Unterstützungsniveau.
 
 ## Kernaussagen
 
@@ -29,6 +30,7 @@ aktualisiert: 2026-12-17
 - Im modernen Wyckoff-Kurs heißt die Unterstützungslinie über dem Boden einer Trading Range Ice Line, nach dem Eis eines zugefrorenen Teichs. Wyckoff selbst benutzte diesen Begriff nicht.
 - Unterstützungslinien am Boden jeder Trading Range, vom Jahreschart bis zum Stundenchart, lassen sich als Eislinie lesen.
 - Nach dem Bruch folgen Versuche, von unter der Eislinie wieder anzusteigen. Bleibt der Anstieg aus, bleibt die Linie der Bezug für die weitere Interaktion.
+- Es wird durch das Tief der Automatic Reaction und durch Tiefs festgelegt, die während Phase B entstehen können.
 
 ## Funktionsweise
 

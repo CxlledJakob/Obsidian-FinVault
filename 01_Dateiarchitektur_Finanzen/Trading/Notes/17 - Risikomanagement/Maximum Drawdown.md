@@ -32,6 +32,7 @@ aktualisiert: 2026-12-17
 - Ein Drawdown umfasst Verlusttrades und Buchverluste, die allein dadurch entstehen, dass offene Positionen an Wert verlieren.
 - Der Peak-to-Trough-Drawdown ist der maximale Drawdown vom höchsten Equity-Hoch zum tiefsten Equity-Tief, bevor ein neues Equity-Hoch erreicht wird.
 - Der größte erwartete Equity-Rückgang, LEED, ist der größte Equity-Rückgang, den man zu ertragen bereit ist.
+- Der Drawdown wird hier als der größte aufgelaufene Verlust bezeichnet.
 
 ## Kernaussagen
 
@@ -173,6 +174,13 @@ aktualisiert: 2026-12-17
 - Trader 3 hat nach dem Text weniger ausgedehnte Drawdown-Phasen als der Vergleich, während das Volumen des möglichen Tagesgewinns ähnlich wirkt.
 - Im Chance-Risiko-Verhältnis nach der Jahresmethode steht der maximale Peak-to-Trough-Drawdown im Nenner unter der durchschnittlichen Jahresrendite. Ein Verhältnis über drei ist ausgezeichnet.
 - Ein System mit großen Gewinnen und einem maximalen Drawdown von null existiert nicht.
+- Ein Drawdown ist der Peak-to-Trough-Rückgang der Kapitalkurve, wenn eine Verlustserie eintritt, und der größte Rückgang dieser Kurve ist der Maximum Drawdown.
+- Der Drawdown gilt als überwunden, wenn die Kurve das Hoch vor dem Rückgang wieder erreicht.
+- Nach einem Verlust von 10 Prozent reicht ein Gewinn von 10 Prozent nicht zur Rückkehr auf das vorherige Niveau; nötig sind 11,1 Prozent bis zum Breakeven.
+- Ein Drawdown von 20 oder bis zu 30 Prozent gilt als potenziell aufholbarer Maximalverlust eines Systems.
+- Ein Drawdown von 50 Prozent verlangt eine Verdopplung des Kontos und gilt als nahezu sicher unmöglich, weil er auf eine langfristig verlierende Strategie ohne Vorteil hindeutet.
+- Bei 1 Prozent Risiko je Trade führt eine Serie von 23 Verlusttrades zu einem Drawdown von 20,6 Prozent; bei 2 Prozent ist diese Prozentmarke nach 12 Trades erreicht, bei 5 Prozent überschreiten 5 Verlusttrades das Limit.
+- Bei ordentlichem Risikomanagement ist ein Drawdown von 30 Prozent groß genug, die Strategie zu stoppen und das gesamte System neu zu bewerten.
 
 ## Funktionsweise
 
@@ -199,6 +207,9 @@ aktualisiert: 2026-12-17
 - CTAs mit Trendfolge verdienen über die Zeit und sind großen Drawdowns ausgesetzt. Mögliche Drawdowns aus Vergangenheitsdaten zu projizieren ist sehr nützlich.
 - Für diskretionäre Trader kann ein festes Drawdown-Limit sinnvoll sein. Bei 5 Prozent schließen sie alle Positionen und nehmen als Teil des Prozesses eine Auszeit.
 - Sharpe Ratio und Drawdowns sind in diesem Kapitel die zwei wichtigsten Performancemaße eines Backtests. Die durchschnittliche annualisierte Rendite bleibt außen vor, weil ihr Nenner jeweils erklärt werden müsste.
+- Die Kenntnis dieses Drawdowns, zusammen mit der größten Zahl der Verlusttrades, der Verteilung der Trades und den aufeinanderfolgenden Verlustmonaten, stärkt das Vertrauen bei der Umsetzung und stützt die Risikosteuerung.
+- Viele potenziell gewinnende Systeme werden verworfen, weil der Anwender gerade eine einfache Drawdown-Phase durchläuft.
+- Beim Analysieren des Drawdowns in Backtests automatischer Strategien bestimmt der schlimmste Drawdown das Mindestkapital: das Dreifache dieses Werts plus die vom Broker verlangten Sicherheiten.
 
 ## Regeln und Kriterien
 
@@ -212,6 +223,7 @@ aktualisiert: 2026-12-17
 - Ist die Summe bei 6 Prozent, sind neue Trades bis zum Monatsende verboten, außer offene Trades laufen so günstig, dass die Stops angehoben und das offene Risiko gesenkt werden kann.
 - Ein bereits realisierter Verlust verbraucht einen Teil der 6 Prozent, auch wenn jeder einzelne offene Trade noch innerhalb der 2 Prozent liegt. Nach 2 Prozent realisiertem Verlust und 4 Prozent offenem Risiko ist ein weiterer Trade verboten.
 - Institutionelle Manager setzen je Trader einen maximal zulässigen monatlichen Drawdown. Wird er erreicht, ruht die Handelserlaubnis für den Rest des Monats.
+- Ein Beispiel für den vorher festgelegten endgültigen Stopp des Systems ist ein Drawdown von 30 Prozent.
 
 ## Risiken und Grenzen
 

@@ -80,6 +80,10 @@ aktualisiert: 2026-12-17
 - Preisbewegung entwickelt sich weiter, und die Linien werden neu gezeichnet.
 - Ein Reverse-Abwärtskanal verbindet zwei Tiefs, und die Parallele wird an das dazwischenliegende Hoch gelegt.
 - Auf Stundencharts zeigen die Linien im Abwärtstrend die stetige Folge tieferer Tiefs und tieferer Hochs.
+- Bei der Supply Line im Abwärtstrend wird angenommen, dass die Verkäufer wieder erscheinen, sobald der Preis dieses Niveau künftig erneut erreicht.
+- In schnellen Lagen, in denen ein klarer Trend noch fehlt, wird im Abwärtstrend zuerst die Demand Line gezeichnet und daraus die Supply Line erzeugt.
+- Diese umgekehrte Linienkonstruktion gilt nur für Trends, die gerade entstanden sind und deren Dynamik noch nicht definiert ist.
+- Damit wird hypothetisch geschätzt, wo der Preis reagieren könnte, falls das die strukturelle Dynamik des Marktes wird.
 
 ## Funktionsweise
 
@@ -94,12 +98,21 @@ aktualisiert: 2026-12-17
 
 - Trendlinien sind nützlich, wenn sie aus der laufenden Preisaktion entstehen und nicht erst, wenn die Insider schon aussteigen.
 - Fehlen die Pivots oder folgt das Volumen nur durchschnittlich oder schwächer, fehlt der Linie das Momentum, und der Markt kann in eine etwas tiefere Stauzone zurückfallen.
+- Solange der Preis innerhalb der gesetzten Niveaus bleibt, gilt die Bewegung als gesund, und Positionen in dieser Richtung werden gehalten oder aufgestockt.
 
 ## Regeln und Kriterien
 
 - Sobald der Abschwung von 41 (A) weit genug ist, um das nächste Hoch bei 35 (C) zu erkennen, wird die Supply Line A-C als Winkel der Abwärtsbeschleunigung gezogen; parallel dazu durch das Zwischentief bei 34 (B) die Linie B-D, die später anzeigt, wo folgende Abschwünge die Aktie überverkauft machen können.
 - Steht ein neuer Abstieg fast senkrecht, wie die Linie B-E bei American Tobacco B nach dem Verlassen von 62 1/2, fällt die Aktie in eine überverkaufte Lage.
 - Trendlinien werden zuerst auf den Vertikalcharts gelegt und danach auf den Figure Charts nachgezogen; widersprechen sie sich, gilt der Vertikalchart, weil Figure Charts den Zeitfaktor ungenauer erfassen.
+- Eine Linie mit zu starkem Gefälle wird zu früh gebrochen und ist damit nicht korrekt gezeichnet.
+- Trendlinien werden fortlaufend neu justiert, bis die Linie die Preisaktion am besten abbildet und am häufigsten berührt wurde.
+- Je öfter der Linie gefolgt wurde, desto stärker lässt sie sich deuten, wenn sie künftig erneut berührt wird.
+- Die Linie muss die Punkte nicht exakt verbinden; ein Anker einige Punkte höher oder tiefer ändert die Grundlesart der Dynamik nicht.
+- Linien nicht wahllos ziehen, besonders nicht über jede kleine Bewegung; ohne Urteil verwirrt das Zeichnen die Begründung.
+- Aggressivität, die einen Change of Character tragen soll, muss die Dynamik der Gegenrichtung brechen, etwa eine Trendlinie oder einen vorherigen Pivotpunkt.
+- Die beste Absicherung liegt vor, wenn die Trigger-Kerze über einem vorherigen Pivot schließt und zugleich die laufende Abwärtsdynamik bricht.
+- Vor dem Schluss der Kerze kann der Markt die Bewegung noch ändern; die Entscheidung soll nicht vor diesem Schluss fallen.
 
 ## Risiken und Grenzen
 
@@ -107,6 +120,9 @@ aktualisiert: 2026-12-17
 - Trendlinien nicht wahllos und nicht auf jede kleine Bewegung legen; auf kleinen Dips und Ausbuchtungen erzeugen sie Trugschlüsse.
 - Es ist schlechte Praxis, eine Aktie nur deshalb zu verkaufen, weil sie eine Unterstützungslinie oder den Boden einer Handelszone verletzt hat.
 - Eine schlecht gewählte, zu steile Trendlinie wird bald gebrochen und verliert ihre Wirkung als Definition des künftigen Preisverlaufs.
+- Jede Linienmethode informiert nur über die Dynamik, der der Preis gerade folgt, und darf den Handelsansatz nur beeinflussen, nie isoliert die Entscheidung tragen.
+- Dass der Preis subjektiven Linien folgt, macht nach den Grundsätzen der technischen Analyse eine Fortsetzung derselben Dynamik am wahrscheinlichsten, aber nicht mehr.
+- Die Linieninformation ist nur ein weiterer Input in der Handelscheckliste und für das Vorzeichnen von Szenarien.
 
 ## Beispiele
 

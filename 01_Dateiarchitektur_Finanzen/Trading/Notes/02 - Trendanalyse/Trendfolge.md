@@ -24,6 +24,7 @@ aktualisiert: 2026-12-17
 - Weil Futures auf den meisten Global-Macro-Märkten gehandelt werden, gilt der CTA als Global-Macro-Strategie.
 - Trendfolge wartet, bis der Trend zuerst dreht, und folgt ihm dann. Indikatoren sagen, wann die Richtung von aufwärts nach abwärts oder von abwärts nach aufwärts gewechselt hat.
 - Trendfolge ist der systematische Prozess, extreme Marktbewegungen einzufangen und so lange im Markt zu bleiben, wie die Bewegung anhält.
+- Handel mit dem Trend heißt, den Beginn des Trends zu erkennen und mit ihm zu handeln, unter der Prämisse, dass der Markt in diese Richtung weiterläuft, bis der Trend erschöpft ist.
 
 ## Kernaussagen
 
@@ -329,6 +330,19 @@ aktualisiert: 2026-12-17
 - Langfristige Trendfolger denken wenig über Handelskosten nach, weil die Kosten gegen den möglichen Gewinn unbedeutend sind.
 - Langfristige Trader sind gewöhnlich erfolgreich wegen weniger hoher R-Multiples im Jahr und können es sich nicht leisten, diese Trades zu verpassen. Fehlt der größte Trade des Jahres, ist das Jahr oft nicht profitabel.
 - Ein Trending Day läuft von der Eröffnung bis zum Schluss im Wesentlichen in eine Richtung, entweder aufwärts oder abwärts.
+- Ein Grundsatz der technischen Analyse, auf dem viele Strategien beruhen: Der Markt entwickelt Auf- und Abwärtstrends und bleibt in der Regel in dieser Richtung, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Das Prinzip entspricht der Trägheit: Wie ein Körper im bestehenden Zustand bleibt, solange keine äußere Kraft ihn ändert, bleibt der Markt am ehesten im aktuellen Zustand.
+- Im Bullenmarkt ist ein weiterer Anstieg am wahrscheinlichsten, im Bärenmarkt ein weiterer Rückgang.
+- Prognosen sollen vom Fortbestand des aktuellen Marktkontexts ausgehen.
+- Viele große Anleger kombinieren die Ansätze: Die Fundamentalanalyse bestimmt, was gekauft wird, die technische Analyse, wann.
+- Trading, eher der technischen Analyse zugeordnet, nutzt kürzere Horizonte von Minuten bis Tagen; Investieren, eher der Fundamentalanalyse zugeordnet, Horizonte von Wochen bis Jahren.
+- Das Wort einfach steht in Anführungszeichen, weil den Trend zu erkennen nicht immer leicht ist: es braucht objektive Regeln und die Entscheidung für den Zeitrahmen, Wochen-, Tages- oder Stundenchart.
+- Vielen gilt diese Strategie als die mit der größten Rendite und der größten Erfolgswahrscheinlichkeit; ohne statistische Studie, deren Durchführung geprüft werden kann, ist das sinnlos.
+- Die wahre Erfolgsquote bestimmen das Chance-Risiko-Verhältnis und der Anteil erfolgreicher Trades.
+- Korrekturen, selbst kleinere Trends, scheitern wahrscheinlich und bieten die Gelegenheiten, mit dem Trend zu handeln.
+- Al Brooks nennt als wichtigste Faustregel, gegen den Trend nur nach einem bedeutsamen Bruch der Trendlinie zu erwägen, und selbst dann weiter mit dem Trend zu schauen, weil der Markt nach dem ersten Gegenimpuls fast immer das letzte Hoch oder Tief testet.
+- Trendfolge-Strategien haben tendenziell niedrigere Trefferquoten und ein höheres Chance-Risiko-Verhältnis.
+- Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Verhältnis.
 
 ## Funktionsweise
 
@@ -358,6 +372,7 @@ aktualisiert: 2026-12-17
 
 ## Voraussetzungen
 
+- Bevor der Markt gescannt wird, muss festliegen, ob der Ansatz Range oder Trend ist und, bei Trends, ob mit oder gegen den Trend gehandelt wird.
 
 ## Anwendung im Trading
 
@@ -381,6 +396,17 @@ aktualisiert: 2026-12-17
 - Der Standard-Trendfolger nutzt einen adaptiven gleitenden Durchschnitt als Einstieg und einen Trailing Stop beim Dreifachen der Volatilität. Durchschnittlicher Verlust 0,5 R, durchschnittlicher Gewinn 2,4 R, etwa 44 Prozent Gewinntrades, Erwartungswert 77,6 Cent, nach Kosten 63 Cent. Die Überschrift nennt 40 Prozent und 2 zu 1.
 - Die meisten langfristigen Trendfolger nutzen Trailing Stops von mehreren durchschnittlichen Tagesspannen, verdienen in 40 bis 50 Prozent der Fälle und haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5.
 - Das 55-Tage-Breakout mit 21-Tage-Trailing-Stop erzeugt überdurchschnittliche Gewinne, wenn genug Geld da ist. Getestet 1981 bis 1991, zehn Rohstoffe, eine Million Dollar.
+- Das erste Beispiel liegt in der Zone des Pivots des vorherigen Hochs, einer Handelszone im Kontext eines normalen Trends.
+- Das zweite Beispiel liegt dort, wo die Umkehr an einem neu entstandenen Pivot entsteht, der den Pivot des vorherigen Impulses nicht erreicht hat, also ein Stück Stärke zeigt.
+- In diesen Zonen wird das Ende der Bewegung mit einem der vier Muster oder mit dem Einstiegsauslöser gesucht.
+- Ideal ist dieses Verhalten in Konfluenz mit der Trendlinie; je mehr solche Elemente zusammenlaufen, desto mehr Vertrauen.
+- Die Handelszonen liegen um frühere Pivotpunkte, Achsenlinien, oder um erzeugte Pivotpunkte.
+- Idealerweise wird eine Strategie beherrscht, bevor die andere hinzukommt.
+- Der Trailing Stop ist von seiner Natur her besonders nützlich für Trendfolge-Trades oder für Trades, die einen langen Lauf suchen.
+- Statt eines klassischen Take Profit kann er dafür sorgen, dass der Preis im Trend so weit wie möglich läuft und ein zu frühes Gewinnziel die möglichen Gewinne nicht begrenzt.
+- Läuft der Preis nach einem Zeichen zugrunde liegender Stärke schon mit dem Trend, werden zwei Bedingungen bestätigt: das Stärkezeichen und die Trendbewegung.
+- Eine Umsetzung ist der Filter Doppelboden zusammen mit einem Preis über einem gleitenden Durchschnitt von zum Beispiel 20 Perioden.
+- Reicht 20 nicht, wird auf 50 oder mehr Perioden erhöht; je mehr Perioden, desto weiter ist der Preis gelaufen, desto zuverlässiger das Signal und desto weniger Gewinn bleibt übrig.
 
 ## Regeln und Kriterien
 
@@ -483,6 +509,11 @@ aktualisiert: 2026-12-17
 - Am meisten gewinnt, wer relativ unabhängige Märkte wählt, weil dann eher mindestens ein Markt in einem echten Gewinntrend liegt, als wenn alle Märkte voneinander abhängen. Tom Basso wies darauf hin, dass unter extremen Bedingungen alle Märkte tendenziell korreliert werden; unabhängig ist deshalb das bessere Wort als unkorreliert.
 - Saisonale Muster handeln Landwirtschafts- oder Energieprodukte. Elliott-Wave handelt die Märkte, in denen Elliott Wave am besten zu funktionieren scheint.
 - Gegen einen starken Volatility Breakout soll man nicht positioniert sein. Ein solider Abwärts-Breakout in einem starken Aufwärtstrend zeigt an, dass der Trend vorbei ist und die neue Richtung zu handeln ist.
+- Zusätzliche Stärkezeichen: die meisten Impulskerzen zeigen Absicht und überlappen sehr wenig, die meisten Korrekturkerzen sind Unentschlossenheit, überlappen und zeigen mangelnde Teilnahme.
+- Gesehen werden normale und schnelle Trendtypen.
+- Keine bedeutsame Trendlinie ist gebrochen, und gebrochene kleinere führen zu seitlichen Korrekturen.
+- Keine Bewegung bricht die Kanallinie in eine Overbought- oder Oversold-Lage, die einen Trendklimax nahelegen könnte.
+- Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt eine Umkehr.
 
 ## Risiken und Grenzen
 

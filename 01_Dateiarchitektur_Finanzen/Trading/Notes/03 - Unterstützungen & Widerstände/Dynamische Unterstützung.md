@@ -44,6 +44,9 @@ aktualisiert: 2026-12-17
 - Liegen ein internes Retracement und ein APP nahe beieinander, entsteht eine relativ enge Zone, aus der eine korrektive Trendumkehr wahrscheinlich ist.
 - Externe Retracements werden nicht allein als Kursziel benutzt, sondern um ein APP und/oder ein internes Retracement zu bestätigen.
 - Korrekturen innerhalb eines Trends sind oft sehr ähnlich in der Preisspanne; die 100%-APPs früherer Korrekturen können eine enge Zone für das nächste Korrekturtief bilden.
+- In schnellen Lagen ohne klaren Trend wird die Demand Line aus einer zuerst gezeichneten Supply Line abgeleitet und so die Bewegung zumindest anfangs strukturiert.
+- Am Start eines bullischen Vorstoßes mit zwei großen Aufwärtsimpulsen ohne nennenswerte bärische Korrektur schätzt dieses Herunterziehen der Supply Line den Punkt der erwarteten Preiskorrektur.
+- Das gilt nur, solange der Trend gerade entstanden ist und seine Dynamik noch nicht feststeht.
 
 ## Voraussetzungen
 
@@ -53,6 +56,9 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Wirkt die aus der Trendlinie abgeleitete Oversold-Linie nicht, weil der Preis sie nie erreicht und einer anderen Dynamik folgt, wird sie unabhängig durch Verbinden zweier Tiefs gezeichnet.
+- Dabei muss auf beiden Seiten nicht derselbe Fortschrittswinkel gelten; gesucht wird die strukturelle Logik der Bewegungen.
+- Die Linie muss die Tiefs nicht exakt treffen; einige Punkte Unterschied ändern die Grundlesart nicht.
 
 ## Risiken und Grenzen
 

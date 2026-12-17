@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Pyramiding
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Pyramiding ist hier das Zukaufen zu einer Position, wenn frische Information die Idee bestätigt und der Trader weiß, dass er richtig liegt.
+- Im Gegensatz zum Averaging bedeutet Pyramiding, zunächst mit einem Teil der Position einzusteigen und später zu schlechteren Preisen nachzukaufen: beim Kauf zu höheren Preisen, wodurch der anfangs erzielte Durchschnittspreis verschlechtert wird.
 
 ## Kernaussagen
 
@@ -34,6 +35,8 @@ aktualisiert: 2026-12-15
 
 ## Funktionsweise
 
+- Fehlt in der letzten möglichen Handelszone das volle Vertrauen, wird bei erscheinendem Signal nur mit einem Teil der Gesamtposition eingestiegen und nicht erneut, solange der Preis nicht in die eigene Richtung läuft.
+- Der zweite Einstieg wartet, bis der Preis sich zugunsten einer neuen oder zuvor identifizierten Handelszone positioniert, und führt dort das Einstiegssignal erneut aus; erst dann ist die gesamte Position eingesetzt, und Zonen wie Szenarien sind vorher geplant.
 
 ## Voraussetzungen
 
@@ -80,12 +83,16 @@ aktualisiert: 2026-12-15
 
 ## Risiken und Grenzen
 
+- Der Hauptvorteil ist geringeres Risiko im Verlustfall: erreicht der Preis den Stop, trifft der Verlust nur den ersten Teil, nicht die ganze Position.
+- Der Hauptnachteil ist geringerer Gewinn, wenn der Trade am Ende gewinnt.
 
 ## Beispiele
 
 
 ## Unterschiedliche Quellenpositionen
 
+- Andere Quellen bezeichnen Pyramiding oft nur als Vergrößern der Position, während der Preis in die eigene Richtung läuft, etwa weiteres Kaufen nach einer bestimmten Punkt- oder Prozentzahl, und sonst nichts.
+- Blindes Kaufen allein deshalb, weil der Preis steigt, hält der Autor für wenig tragfähig; er erhöht die Position nur nach einer bestimmten Logik und nur solange der Markt weiter Gelegenheiten in der eigenen Richtung bietet.
 
 ## Eigene Erkenntnisse
 

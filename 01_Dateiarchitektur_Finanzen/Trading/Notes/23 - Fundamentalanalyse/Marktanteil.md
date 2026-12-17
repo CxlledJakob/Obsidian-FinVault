@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Marktanteil
@@ -73,6 +73,7 @@ aktualisiert: 2026-12-13
 - Senkt eine Firma die Preise, um Marktanteil und Umsatz zu gewinnen, und der Wettbewerb zieht nicht nach, kann das gelingen. Ziehen die Wettbewerber nach, bleiben niedrigere Margen bei unveränderter Turnover Ratio, und der Firmenwert sinkt. In wettbewerbsintensiven Branchen ist dieser zweite Fall zu unterstellen.
 - Der Zusammenhang zwischen höherem Marktanteil und Marktwert ist dünn und über Marge und Umsatzmultiple zu prüfen. Steigt die Marge, weil Skaleneffekte die Kosten senken oder Marktmacht Wettbewerber verdrängt, steigt der Wert. Kommt der Marktanteil mit niedrigeren Preisen und Margen, kann der Nettowert negativ sein.
 - Die Rentabilität von Brauereien hängt entscheidend an den lokalen Vertriebsnetzen und am lokalen Marktanteil. Eine Brauerei-Tochter mit kleinem Anteil in einem fernen Markt stellt wahrscheinlich keinen bedeutenden Wert dar.
+- Firmen im Growth Investing haben tendenziell eine dominante Position mit großem Marktanteil, einen guten Wettbewerbsvorteil bei Produkten oder Dienstleistungen und ein solides Geschäftsmodell mit globaler Expansion.
 
 ## Funktionsweise
 

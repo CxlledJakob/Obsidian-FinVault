@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Sekundärtrend
@@ -87,6 +87,12 @@ aktualisiert: 2026-12-15
 - Der typische subintermediäre Zyklus dauert 12 Wochen plus oder minus 3 Wochen. Derselbe Abschnitt sagt, der intermediäre Zyklus setze sich aus vier extrem volatilen Drei-Wochen-Zyklen zusammen.
 - Drei Aufwärtsbeine in ein Zeitfenster, in dem ein intermediäres Top erwartet wurde, bestätigen die ursprüngliche statische Prognose; die unterteilten Elliott-Wellen lokalisieren den Wendepunkt innerhalb dieses Fensters.
 - Ist der übergeordnete Trend aufwärts, kommen die Zyklusgipfel spät; ist er abwärts, kommen sie früh.
+- Nebentrends sind die kürzeren Zeitrahmen; die längeren Haupttrends haben auf sie den größeren Einfluss.
+- Die unmittelbar unter der Hauptbewegung liegende fraktale Progression ist die Zwischenprogression, die ein Swingtrader sucht.
+- Der Zwischenzeitrahmen dient den Entscheidungen: Einstiegsauslöser, Ausstieg und Führung der Position.
+- Auf diesem Zeitrahmen findet die gründlichste technische Analyse statt, weil er die Handelssignale liefert.
+- Der kurzfristige Zeitrahmen ist optional und verfeinert Ein- und Ausstieg, nachdem das Signal auf dem Zwischenchart erschienen ist.
+- Nach Dow gibt es drei Trendarten, primär, sekundär und minor, und der Preis bewegt sich in Wellen verschiedener Größe, wobei kleinere Wellen Teil größerer sind.
 
 ## Funktionsweise
 

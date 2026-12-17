@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Der Dividendensatz ist die jährliche Dividende je Aktie, in Dollar oder als Prozentsatz eines Nennwerts von 100 Dollar; liegt der Nennwert unter 100 Dollar, ist der Dividendensatz als Prozentsatz unratsam, weil das verwirrt.
 - Der Gewinnsatz ist der Jahresgewinn je Aktie, in Dollar oder als Prozentsatz eines Nennwerts von 100 Dollar.
+- Der Gewinn je Aktie ist der Nettogewinn geteilt durch die Zahl der Aktien und zeigt, wie viel vom Unternehmensgewinn auf jede Aktie entfällt.
 
 ## Kernaussagen
 
@@ -434,6 +435,7 @@ aktualisiert: 2026-12-17
 - Das Brutto des Pennsylvania-Railroad-Systems für die zwölf Monate bis Juni 1939: sechs Monate bis Juni 1939 berichtet 189.623.000 Dollar, sechs Monate bis Juni 1938 berichtet 167.524.000 Dollar, Differenz 22.099.000 Dollar, Kalenderjahr 1938: 360.384.000 Dollar, Summe 382.483.000 Dollar.
 - Union Pacific verdiente je Stammaktie 1922 12,76 Dollar, 1927 16,05 Dollar und 1933 7,88 Dollar. Rock Island verdiente 0,96 Dollar, 12,08 Dollar und 1933 einen Verlust von 20,40 Dollar. Der Gewinn der Stammaktie stieg von 1922 bis 1927 um 26 Prozent gegen 1.158 Prozent und fiel von 1927 bis 1933 um 51 Prozent gegen 269 Prozent.
 - Continental Steel verdiente je Stammaktie im Durchschnitt der fünf Jahre bis 30. Juni 1938 2,29 Dollar und im Jahr bis dahin 1,60 Dollar. Die Jahre bis 30. Juni: 1934 1,66, 1935 1,69, 1936 2,67, 1937 3,83, 1938 1,60 Dollar. Granite City Steel: Durchschnitt 1,20 Dollar, letztes Jahr ein Verlust von 0,89 Dollar, die Jahre 2,65, 1,45, 1,49, 1,31 und ein Verlust von 0,89 Dollar. Die Dividende betrug 1,00 Dollar gegen keine.
+- Ein Gewinn je Aktie von 0,05 bedeutet nach dem Text, dass Anleger 0,05 Dollar je Aktie erhalten würden, die sie besitzen.
 
 ## Unterschiedliche Quellenpositionen
 

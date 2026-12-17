@@ -108,6 +108,11 @@ aktualisiert: 2026-12-17
 - Wer Seitwärts als eigenen Zustand anerkennt, will ein System, das ihn in den etwa 70 Prozent der Zeit draußen hält, in denen wahrscheinlich kein Geld zu verdienen ist. Dafür braucht es ein Signal, das anzeigt, wann der Seitwärtszustand vorliegt.
 - Wer immer im Markt ist, verbringt viel Zeit in Seitwärtsmärkten. Das kann Verluste und hohe Kommissionen bedeuten. Seitwärtsmärkte zu meiden kann Teil der Methode sein.
 - Kaufmans adaptiver Ansatz soll den Einstieg beschleunigen, wenn der Markt läuft, und nichts tun, wenn er seitwärts läuft. Seine Efficiency Ratio ist das Mittel, den Seitwärtszustand zu erkennen.
+- Der Markt verbringt die meiste Zeit in einer Range, und diese Umgebung bietet die meisten Gelegenheiten, Trades auszuführen.
+- Der Markt ist nur in der Range oder im Trend; ohne den aktuellen Kontext lässt sich der passende Trade-Typ nicht wählen.
+- In der Range erzeugen ähnliche Bewertungen Effizienz oder Gleichgewicht, gezeigt durch fortlaufende Schwankungen, und die Extreme gelten als unfair.
+- Zwei Strategien gelten dort: Handel an den Extremen und Bruch mit anschließendem Retest.
+- Erscheint neue Information, ändern sich die Bewertungen, eine Seite hört auf zu handeln, weil sie Wert und Preis in dieser Zone zusammenlaufen sieht, und diese Ineffizienz zeigt sich als Ausbruch aus der Trading Range.
 
 ## Funktionsweise
 
@@ -135,6 +140,7 @@ aktualisiert: 2026-12-17
 - Wer auf den Ausbruch aus der Range wartet, wählt zwischen Kauf im Vorgriff, Kauf im Ausbruch und Kauf auf dem Rücksetzer nach einem gültigen Ausbruch. Bei Unsicherheit je ein Drittel.
 - Am Aktienmarkt ist das meist kein Problem, wenn long und short gehandelt wird. Es gibt Tausende Aktien, und es gibt immer gut trendende Märkte. Schwierig wird es, wenn sehr wenige Aktien aufwärts trenden und die besten Chancen nur auf der Shortseite liegen.
 - Der Trendfolge-Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne und kleine Verluste sind die Folge.
+- Idealerweise wird eine Strategie vollständig beherrscht, bevor die andere hinzukommt; mit Erfahrung lassen sich alle Strategietypen in jedem Marktumfeld nutzen.
 
 ## Regeln und Kriterien
 
@@ -193,6 +199,10 @@ aktualisiert: 2026-12-17
 - Ein Engpass-Setup verlangt einen Trend, zum Beispiel Preis über oder unter einem gleitenden Durchschnitt oder ein hohes ADX, und danach eine enge Spanne: die Spanne der letzten 5 Tage höchstens 60 Prozent der Spanne der letzten 50 Tage. Danach kommt ein Einstiegssignal.
 - Ein zweites Engpass-Setup ist ein Inside Day, dessen Preisspanne zwischen Hoch und Tief des Vortags liegt, und der zugleich die engste Spanne der vorangegangenen X Tage hat. Ein Ausbruch in beide Richtungen ist dann typischerweise ein gutes kurzfristiges Muster.
 - Steigt das Rauschen, ist ein langsamerer Trend nötig, damit man nicht im Seitwärtsmarkt hin- und hergeworfen wird. Eine verrauschte oder langsame Bewegung braucht einen längeren Zeitrahmen für den Einstieg.
+- Ein Zeichen der Range ist der Bruch des Referenz-Pivots des vorherigen Trends; ein anderes sind Schwankungen mit mehrdeutigen Hochs und Tiefs ohne nennenswerten Lauf aus der Range.
+- Mindestens zwei Rückprallpunkte von der Unterstützung werden abgewartet, bevor gehandelt wird.
+- Gehandelt werden Ranges mit genug Abstand zwischen den Extremen; enge Ranges aus überlappenden Kerzen und gestauten Bewegungen werden gemieden.
+- Die Handelszonen liegen an beiden Extremen, und der Einstieg wartet auf ein Umkehrmuster an einem erzeugten Pivot.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Authority Bias
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-14
 
 ## Kurzdefinition
 
+- Authority Bias heißt, das Prinzip der Unabhängigkeit nicht zu wahren und den Meinungen anderer größeres Gewicht zu geben, nur weil sie Meinungsführer zum Thema sind oder zu sein scheinen.
 
 ## Kernaussagen
 
@@ -85,6 +86,8 @@ aktualisiert: 2026-12-14
 - Auf lange Sicht macht einen kein Guru reich; man muss selbst daran arbeiten.
 - Wer einem Guru zahlt, erwartet mehr zurück, als er ausgibt; nur Unwissende oder Gierige beißen an, und manche suchen einen elternhaften allwissenden Versorger.
 - Ein Guru muss mehrere Jahre originelle Forschung liefern und dann Glück haben, wenn der Markt sich in seine Richtung dreht.
+- Authority Bias und Social Proof betreffen den Einfluss anderer Menschen auf die eigenen Entscheidungen.
+- Hand in Hand mit dem Authority Bias steht Social Proof: das Verhalten anderer nachahmen, die dasselbe tun, in dem Glauben, sie wüssten etwas, das man selbst nicht weiß; das ist klassisches Herdenverhalten.
 
 ## Funktionsweise
 

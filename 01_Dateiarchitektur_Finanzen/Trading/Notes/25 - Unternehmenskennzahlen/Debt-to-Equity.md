@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Debt-to-Equity
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Die Debt-to-Equity-Ratio ist Gesamtschulden geteilt durch Eigenkapital. Sie ist ein geläufiges Maß der finanziellen Hebelung und in der Kreditanalyse nützlich.
 - Debt to Equity ist die Gesamtschuld geteilt durch das Gesamteigenkapital. Debt to Total Assets ist kurzfristige plus langfristige Schuld geteilt durch Schulden plus Eigenkapital. Die Long-term Debt Ratio ist die langfristige Schuld geteilt durch langfristige Schuld plus Eigenkapital.
 - Debt to equity = gesamte Schulden / gesamtes Eigenkapital, mit Verweis auf Seite 686.
+- Die Debt-to-Equity-Ratio dieses Textes ist gesamte Verbindlichkeiten geteilt durch das Eigenkapital der Aktionäre.
 
 ## Kernaussagen
 
@@ -137,6 +138,9 @@ aktualisiert: 2026-12-13
 - Fällt bei einem Investment Trust der Marktwert der Aktiva unter 100 Prozent der fundierten Schuld, scheint ein Insolvenzzustand vorzuliegen. Ohne sofortige Abhilfe dürften die Aktionäre auf die Zukunft mit Kapital spekulieren, das vollständig den Anleihegläubigern gehört.
 - 1938 betrieben die Inhaber der Reynolds Investing Company 5s die Einsetzung eines Treuhänders wegen Insolvenz. Die Aktionäre hielten dagegen, der Marktpreis bestimmter großer Wertpapierbestände liege unter deren wirklichem Wert. Nach erheblicher Verzögerung wurden Treuhänder aufgrund einer Einigung eingesetzt.
 - Die Guardian Investors Corporation 5s, fällig 1948, notierten seit 1932 fast durchweg unter Wasser und fielen bis auf 24, ohne dass eine Abhilfe erfolgte.
+- Sie zeigt, in welchem Grad die Geschäftstätigkeit mit Schulden finanziert ist und ob das Eigenkapital der Aktionäre die gesamten Verbindlichkeiten decken kann.
+- Ein Verhältnis von 2 bedeutet doppelt so viel Schulden wie Eigenkapital der Aktionäre, sodass das Eigenkapital die Schulden nicht decken könnte.
+- Value Investing sucht Firmen mit niedrigem Schuldenstand, neben gutem Wettbewerbsvorteil, Eignung für Fusion oder Übernahme und niedrigen fundamentalen Kennzahlen.
 
 ## Funktionsweise
 

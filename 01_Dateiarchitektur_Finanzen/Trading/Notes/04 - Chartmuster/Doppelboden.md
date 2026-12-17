@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Doppelboden
@@ -18,9 +18,15 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf demselben Niveau wie das vorherige Tief und dreht dann.
 
 ## Kernaussagen
 
+- Doppelboden ist eine der vier Arten, auf die Bewegungen nach JH Grandgerard, dem Gründer der TendenciasFX-Akademie, allgemein enden; die anderen sind Klimax, Pullback und Bären- oder Bullenfalle.
+- Wegen des fraktalen Marktverhaltens ist diese Form in Bewegungen jedes Grads zu sehen, und Trends enden in vielen Fällen ebenfalls so.
+- Abzugrenzen ist der Pullback, bei dem die Bewegung das vorherige Tief nicht erreicht, und die Falle, bei der sie es um bis zu 20 Prozent überschreitet, bevor sie dreht.
+- Doppeltop oder Doppelboden ist eines der vier Endmuster einer Bewegung, neben Klimax, Pullback und Bullen- oder Bärenfalle.
+- Erscheint ein solches Endmuster zusammen mit dem Bruch der Trendlinie der Korrektur, ergibt das einen späteren Einstieg mit stärkerer Bestätigung einer Umkehr der Bewegung.
 
 ## Funktionsweise
 
@@ -30,6 +36,10 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Ein Filter auf den Doppelboden identifiziert einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage im Sinn eines Spring.
+- Zusammen mit einem Filter, der den Preis über einem gleitenden Durchschnitt von zum Beispiel 20 Perioden zeigt, bestätigt der Doppelboden ein Zeichen zugrunde liegender Stärke und dass der Markt schon mit dem Trend läuft.
+- Reicht ein Durchschnitt von 20 Perioden nicht, wird er auf 50 oder mehr Perioden erhöht; je mehr Perioden, desto weiter ist der Preis gelaufen, desto zuverlässiger das Signal und desto weniger Gewinn bleibt übrig.
+- Derselbe Filter kann eine mögliche Akkumulationsstruktur in einer möglichen Break-and-Retest-Lage, BUEC, zeigen.
 
 ## Regeln und Kriterien
 
@@ -37,6 +47,7 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Nicht jede Aktie, die den Filter erfüllt, bietet eine Handelsgelegenheit; die Suche liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # FOMO
@@ -58,6 +58,9 @@ aktualisiert: 2026-12-15
 - Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
 - Man muss nicht jede Bewegung mitnehmen. Es gibt immer eine weitere Gelegenheit.
 - Wer sich über verpasste Trades und tausend andere Möglichkeiten Sorgen macht, ist eine Marionette, und der Markt zieht die Fäden. Die Pause oder der Urlaub wird dann nicht wirklich genommen, und die Aufmerksamkeit leidet, wenn sie der Markt braucht.
+- Die Angst, eine Bewegung zu verpassen, kann einen Trader, der aus dem Markt draußen war, in einer sehr schlechten Position einsteigen lassen, gerade wenn der Markt kurz vor der Drehung steht.
+- Diese Angst steht neben der Angst vor Zurückweisung, vor Geldverlust, unrecht zu haben, vor Unwissenheit und davor, schon verdientes Geld zu verlieren.
+- Der erste Schritt ist, diese Angst wahrzunehmen und zu wissen, wann sie aufgetreten ist; danach wird der Tradingplan weiter ausgeführt.
 
 ## Funktionsweise
 

@@ -56,6 +56,9 @@ aktualisiert: 2026-12-17
 - Der Aufwärtsschritt gilt als gebrochen, wenn Unterstützungslinien verletzt werden; das ist ein Verkaufs-Test und wird am Vertikal- oder Figure-Chart gelesen.
 - Kommt der Kurs auf höherem Niveau zur Ruhe und schieben sich die Tiefs bei ziemlich gleichbleibendem Volumen nach oben, sieht das nach gutem Kaufen aus.
 - Runden die Böden der täglichen Bewegung nach oben, ist der Markt in diesem Titel ausverkauft.
+- In schnellen Lagen ohne klar etablierten Trend wird im Aufwärtstrend zuerst die Supply Line gezeichnet und daraus die Demand Line erzeugt.
+- Am Start eines bullischen Vorstoßes mit zwei größeren Aufwärtsimpulsen ohne nennenswerte bärische Korrektur wird der erwartete Korrekturpunkt geschätzt, indem zuerst die Supply Line gelegt und nach unten zur Aufwärtstrendlinie gezogen wird.
+- Diese umgekehrte Nutzung gilt nur für Trends, die gerade entstanden sind und deren Dynamik noch nicht definiert ist.
 
 ## Funktionsweise
 
@@ -73,6 +76,8 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Eine steile Aufwärtstrendlinie lässt sich entlang der Tiefs des Kanals ziehen, der zwei Wochen vor Punkt 2 beginnt und scharf aufwärts bis Ende Dezember oder Anfang Januar läuft.
+- Wird ein Aufwärtstrend erkannt, wird long gehandelt, und Short kommt erst in Betracht, wenn der Preis diese Aufwärtsdynamik bricht.
+- Solange der Preis in den gesetzten Niveaus bleibt, gilt die Bewegung als gesund, und Positionen in Trendrichtung werden gehalten oder aufgestockt.
 
 ## Regeln und Kriterien
 
@@ -85,6 +90,10 @@ aktualisiert: 2026-12-17
 - Eine normale Aufwärtstrendlinie und eine Reverse-Trendlinie können zusammenlaufen; im Aufwärtstrend zeigen solche Linien oft, dass die Rallye ermüdet oder Momentum verliert.
 - Ein Move über oder unter eine Reverse-Trendlinie markiert oft das Ende eines Swings.
 - Allein auf den Durchstoß einer Aufwärtstrendlinie short zu gehen ist riskant; das Verhalten vor dem Bruch und die Art des Bruchs erzählen die Geschichte.
+- Eine Linie mit zu starkem Gefälle wird zu früh gebrochen und ist damit nicht korrekt gezeichnet.
+- Trendlinien werden fortlaufend neu justiert auf die Linie, die die Preisaktion am besten trifft und am häufigsten berührt wurde.
+- Je öfter der Linie gefolgt wurde, desto stärker die Deutung bei der nächsten Berührung.
+- Die Verankerung muss nicht punktgenau sein; einige Punkte höher oder tiefer ändern die Grundlesart nicht.
 
 ## Risiken und Grenzen
 
@@ -92,6 +101,8 @@ aktualisiert: 2026-12-17
 - Folgen die Pivots keinem logischen Muster, ist der Markt potenziell schwach und kann in eine Stauzone auf etwas höherem Niveau zurückfallen.
 - Ab Z ist zu warten, bis die Aktie in der Spanne 46–51 neue entschiedene Anzeichen gibt, bevor Trendlinien wieder helfen; neue Linien brauchen eine weitere Serie mittlerer Bewegungen, und Linien auf kleinen Schwankungen führen zu täuschenden Schlüssen.
 - Werden die Punkte so gewählt, dass die Linie zu steil wird, bricht sie bald und taugt nicht mehr als Definition des künftigen Trends; C und E waren eine mit Urteil gewählte, brauchbare Auswahl.
+- Linien dürfen nie für sich allein die Kauf- oder Verkaufsentscheidung tragen; sie sind nur ein weiterer Checklistenpunkt und dienen den Szenarien.
+- Nach den Grundsätzen der technischen Analyse ist die Fortsetzung der erkannten Dynamik am wahrscheinlichsten, aber nicht mehr als das.
 
 ## Beispiele
 

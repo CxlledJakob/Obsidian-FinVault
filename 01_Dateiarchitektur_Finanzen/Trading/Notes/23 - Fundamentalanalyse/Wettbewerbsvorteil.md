@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Wettbewerbsvorteil
@@ -285,6 +285,10 @@ aktualisiert: 2026-12-13
 - Bei Brauereien tragen das lokale Vertriebsnetz und der lokale Marktanteil die Rentabilität. Ein kleiner Anteil in einem fernen Markt ist wahrscheinlich kein bedeutender Wert.
 - Solche Franchisen sind selten. Buffett war Anfang der 1980er vom reinen Bilanzinvestor zu Franchisen mit ehrlicher, fähiger und aktionärsfreundlicher Führung geworden, und die Suche ist deshalb nicht auf die USA zu beschränken.
 - Weil so viele Anleger die USA nach Schnäppchen absuchen, bleiben manche ausländischen Märkte weniger effizient. Das begünstigt den Value-Anleger, der dort Franchisen sucht.
+- Der Wettbewerbsvorteil gehört zu den immateriellen Elementen der Fundamentalanalyse, neben Marke, gesellschaftlicher Wirkung, Umgang mit Kunden und Mitarbeitern, der Managementhistorie und dem Geschäftsmodell.
+- Diese immateriellen Elemente sind in heutigen Märkten zunehmend relevant und können den Firmenwert in manchen Fällen erheblich heben oder senken.
+- Value Investing sucht Firmen mit gutem Wettbewerbsvorteil, niedrigem Schuldenstand, Eignung für Fusion oder Übernahme und niedrigen fundamentalen Kennzahlen.
+- Growth-Firmen haben tendenziell eine dominante Stellung, großen Marktanteil und einen guten Wettbewerbsvorteil bei Produkten oder Dienstleistungen sowie ein solides Geschäftsmodell mit globaler Expansion.
 
 ## Funktionsweise
 

@@ -22,6 +22,9 @@ aktualisiert: 2026-12-17
 - Im Aufwärtstrend teilt der Markt mit, dass die Preise zu niedrig und unfair für den Verkäufer sind.
 - Im frühen Aufwärtstrend besteht hohes Vertrauen, dass der aktuelle Preis für den Verkäufer unfair ist.
 - In einem vollkommenen Aufwärtstrend erreicht jede Rallye ein höheres Hoch als die vorige, und jeder Rückgang stoppt höher als der vorige. Vollkommene Muster sind an den Märkten nicht häufig.
+- Die objektivste Beschreibung eines Aufwärtstrends ist eine Serie wachsender Impulse und Korrekturen, deren Gipfel und Täler immer höher liegen.
+- Der Trend ist die Linie des geringsten Widerstands.
+- Ein Aufwärtstrend entsteht als Ergebnis zweier aufeinanderfolgender Bewegungen in derselben Richtung.
 
 ## Kernaussagen
 
@@ -221,6 +224,22 @@ aktualisiert: 2026-12-17
 - Eine weit gespannte Bar mit hohem Volumen stoppt diese levitierende Aufwärtsbewegung vorübergehend.
 - Die Angebotslinie eines normalen Aufwärtskanals kann zweimal als Widerstand dienen.
 - Drei aufeinanderfolgende Hochs mit sich verkürzendem Aufwärtsschub zeigen das Nachlassen des Schubs innerhalb des Anstiegs.
+- Nach der technischen Analyse entwickelt der Markt Aufwärtstrends und bleibt in der Regel darin, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Im Bullenmarkt ist nach der Trägheitsanalogie ein weiterer Preisanstieg am wahrscheinlichsten; Prognosen sollen von diesem Fortbestand ausgehen.
+- Steigt der Preis weiter, kaufen Teilnehmer mit Initiative und Aggressivität auch bei höherem Preis weiter, vor allem weil sie einen weiteren Anstieg erwarten.
+- Liegt der Preis nach den Bewertungen der Teilnehmer niedrig, kaufen sie den Abschlag und treiben den Preis bis zu einem neuen, höheren Gleichgewicht.
+- Wird ein Anstieg erwartet, wird das Asset gekauft und später zu einem höheren Preis verkauft; die Differenz ist der Gewinn.
+- Bewegungen in Trendrichtung sind impulsiv, Bewegungen gegen den Aufwärtstrend sind korrektiv.
+- Normal: die Korrekturen setzen einen neuen Pivot genau auf dem Ende des vorherigen Impulses.
+- Schnell: die Korrekturen erreichen das Ende des vorherigen Impulses nicht, drehen vorher und entwickeln eine neue Bewegung in Trendrichtung.
+- Langsam: die Korrekturen fallen unter das Ende des vorherigen Impulses und erzeugen von dort den neuen Impuls.
+- Die Einteilung dient dazu, Stärke oder Schwäche zu lesen und eine Strategie mit oder gegen den Trend zu wählen.
+- Läuft der Preis in einem steileren Winkel als zuvor, ist der Trend stark; läuft er flacher als zuvor, deutet das auf Schwäche.
+- Im Aufwärtstrend werden nur Pivots berücksichtigt, die während dieses Aufwärtstrends entstanden sind.
+- Springs werden im Aufwärtstrend und mit einer Akkumulation darunter gehandelt.
+- Upthrusts werden im Aufwärtstrend nicht gesucht.
+- Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, endet die Suche nach Upthrusts zugunsten einer Distribution, und es werden Springs gesucht.
+- In Phase A der Distribution stoppt der vorherige bullische Trend; der erste Change of Character führt den Preis aus dem Aufwärtstrendumfeld in ein Konsolidierungsumfeld.
 
 ## Funktionsweise
 
@@ -235,6 +254,11 @@ aktualisiert: 2026-12-17
 - Die Trendneigung größeren Grades beeinflusst, wie der Stochastic zykliert.
 - In einem viermonatigen starken Aufwärtstrend des S&P mit nur kleinen Korrekturen hing der Stochastic einen Großteil des Trends in der Overbought-Zone und fiel nur bei den größeren, mehrere Bars dauernden Korrekturen unter die Overbought-Linie.
 - In dieser Lage entstanden häufige Momentumoszillationen innerhalb der Overbought-Zone, ohne unter die Overbought-Linie zu fallen, und das Muster war wegen des stärkeren Aufwärtstrends ausgeprägter als in einer Phase mit größeren Korrekturen.
+- Die Profis starten die Aufwärtsbewegung erst, wenn wiederholte Testmanöver gezeigt haben, dass kein schwebendes Angebot mehr da ist und sie nicht zu viel Verkaufswiderstand antreffen, der höhere Kurse verhindert.
+- Im Aufwärtstrend sind die Käufer aggressiver als die Verkäufer; große, schlechter informierte Händler und das breite Publikum steigen ebenfalls ein, und unter ihrem Druck steigt der Preis.
+- Die Aufwärtsbewegung dauert, bis Käufer und Verkäufer den Preis als fairen Wert ansehen: die Käufer schließen ihre Kaufpositionen, die Verkäufer beginnen, Short-Positionen aufzubauen.
+- Trifft ein steigender Markt auf Widerstand in Form von Verkauf, überwindet er diesen Widerstand oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Steigt der Preis nach einer Pause weiter, heißt diese Struktur Reakkumulationsphase.
 
 ## Voraussetzungen
 
@@ -363,6 +387,10 @@ aktualisiert: 2026-12-17
 - Der Anstieg von 45 auf 80 lief grob in einem Winkel von mehr als 45 Grad; danach wurden weitere Punkte zum Kampf, weil das Angebot zunahm.
 - Steigt eine Aktie 10 Punkte, wäre eine normale Reaktion 5 Punkte; eine kleinere Reaktion als die Hälfte zeigt technische Stärke.
 - Eine starke technische Lage im kleineren Maßstab entsteht, wenn das Angebot an einem Zwischen- oder kleinen Abschwung erschöpft ist; dann erscheinen die überverkauften Lagen und Selling Climaxes.
+- In einer bullischen Phase nach der Akkumulation sollte man Shorts meiden.
+- Akkumulation oder Aufwärtstrend gelten als Kaufposition.
+- Hat der Preis einen vollen Zyklus abgeschlossen und folgt auf den Aufwärtstrend ein Abwärtstrend, ist jeder bullische Pivot im Abwärtstrend weniger bedeutsam, besonders wenn er weit zurückliegt.
+- Nach dem Bruch des Referenz-Pivots, der das letzte Hoch oder Tief erzeugt hat, wird zunächst die Fortsetzung des bisherigen Trends angenommen und nicht die Umkehr.
 
 ## Risiken und Grenzen
 

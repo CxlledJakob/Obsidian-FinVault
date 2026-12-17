@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Ein isoliertes Pivot-Tief verlangt eine Drei-Kerzen-Formation, deren mittlere Kerze ein tieferes Tief und ein tieferes Hoch hat als die Kerzen auf beiden Seiten.
+- Im Abwärtstrend liegen die Gipfel immer tiefer und lassen eine Serie abnehmender Impulse und Korrekturen zurück.
 
 ## Kernaussagen
 
@@ -77,6 +78,10 @@ aktualisiert: 2026-12-17
 - Innerhalb der Rally von 10105 war die letzte Kaufwelle das erste Ausbleiben eines höheren Hochs; danach verschwanden die Käufer bei 10115.
 - Die Kaufwelle nach dem Verkaufstief bei 10110 brauchte 32 Minuten für 4/32 auf demselben Volumen wie die letzte Verkaufswelle und erreichte das Hoch bei 10115 nicht.
 - Die dritte Aufwärtswelle des Australischen Dollars ab 13:15 Uhr EST misst 5 Pips in 6 Minuten gegen 21 Pips in 36 Minuten auf der Welle davor.
+- Schafft der Preis nach dem Bruch des Referenz-Pivots kein neues Hoch, zögert und setzt schließlich ein tieferes Hoch, ist das ein frühes Anzeichen, dass ein neuer Abwärtstrend beginnen könnte.
+- Objektiv gilt der Start eines neuen Trends erst, wenn der Preis nach dem Bruch des vorherigen Referenz-Pivots ein neues Hoch oder Tief in der neuen Richtung setzt; dann liegen zwei Bewegungen in derselben Richtung vor.
+- Fehlt dem Rücklauf zum Test des letzten Hochs das Momentum, belegt durch viele überlappende Unentschlossenheitskerzen, steigt das Vertrauen in die Umkehr.
+- Bei langsamen Trends fallen die Korrekturen unter die Hochs der vorherigen Impulse; das wird als Zeichen möglicher Erschöpfung gelesen.
 
 ## Funktionsweise
 

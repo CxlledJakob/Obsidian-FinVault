@@ -22,6 +22,8 @@ aktualisiert: 2026-12-17
 - Ein False Breakdown ist der Versuch, unter das untere Extrem der Trading Range zu brechen, und die darauf folgende Ablehnung.
 - Ein Fehlausbruch nach unten taucht unter die Unterstützung und kehrt dann in die Unterstützungszone zurück. Die Bären haben ihre Chance verloren.
 - Einen Fehlausbruch, der nach unten zeigt, nennt Weis Spring.
+- Der Shakeout ist ein Bruch früherer Tiefs. Shakeout und Spring sind im Kern dasselbe Verhalten. Der Shakeout ist das heftigere Ereignis: schnelle V-förmige Umkehr in der Preisaktion und sehr hohes Volumen.
+- Ein Spring ist in dieser Suche ein bärischer Fehlausbruch zu den Tiefs der Struktur.
 
 ## Kernaussagen
 
@@ -49,16 +51,25 @@ aktualisiert: 2026-12-17
 - Ein leichter Bruch unter eine Aufwärtstrendlinie mit schneller Erholung zu einem neuen Hoch zeigt das Risiko, allein auf den Durchstoß short zu gehen.
 - Der Bruch einer Trendlinie ist für sich keine große Sache. Entscheidend sind die Art des Bruchs und das Ausmaß der Folge. Fehlende Leichtigkeit nach unten zeigt, dass die Verkäufer die Oberhand nicht mehr haben.
 - Der Abwärtsbruch im Kakao von 1998 bis 2000 war ein terminaler Shake-out der größeren Trading Range vom Tief 1975.
+- Die traditionelle VSA zeichnet den Fehlausbruch nach unten als weite Kerze oder weiten Bar, der ein neues Tief erzeugt, auf der Gegenseite schließt und von hohem Volumen begleitet wird.
+- Beim Shakeout trifft der Preis ein neues Tief und schließt am oberen Ende der Kerze. Entscheidend ist diese Aktion, nicht die einzelne Kerzenform.
+- Hohes Volumen im Fehlausbruch heißt, dass große Händler erschienen sind, um die Bewegung zu stoppen und umzukehren. Niedriges Volumen heißt, dass diese großen Händler kein Interesse hatten, in dieser Richtung weiterzumachen.
+- Sehr hohes Volumen legt viel Interesse in der Zone nahe. Der Preis kehrt wahrscheinlich später dorthin zurück, um über Tests zu prüfen, ob dort noch Präsenz ist.
+- Ein Shakeout ist der Fehlausbruch einer Liquiditätszone mit vielen anhängigen Orders. Große Händler nehmen diese Orders auf, um den gewünschten Trend zu starten.
+- Märkte bewegen sich, indem sie Liquidität suchen. Ohne Gegenpartei können die großen Händler ihre Orders nicht matchen, und der Markt verschiebt sich nicht. Sie erzeugen deshalb das Gefühl eines echten Ausbruchs, ziehen weitere Trader an, lösen automatische Momentum-Strategien aus und absorbieren die Orders.
 
 ## Funktionsweise
 
 
 ## Voraussetzungen
 
+- Vertrauen in einen Shakeout verlangt den Bruch eines vorherigen Tiefs an passender Stelle: in einem Abwärtstrend, sofern unter den letzten Kerzen bereits ein Selling Climax erschienen ist; in einem Aufwärtstrend nahe der Kanallinie und in überkauftem Zustand; in einer Range im unteren Teil, in einer Unterstützungszone.
 
 ## Anwendung im Trading
 
 - Der Long-Einstieg liegt, wenn der Preis in die Region der Value Area des Vortags zurückkehrt, oder früher.
+- Ein einfacher technischer Filter auf das Muster Doppelboden zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
+- Nicht jeder Titel, der den Filter erfüllt, bietet eine Gelegenheit; die Methode liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
 
 ## Regeln und Kriterien
 

@@ -41,6 +41,8 @@ aktualisiert: 2026-12-17
 - Selbst am Crescendo des Verkaufs, hier über 45 Millionen Aktien an Tag 59, kann das Netto-Aufwärtsvolumen von 1,2 Millionen Aktien größer sein als die Long-Liquidation, weil Short-Eindeckung und neuer Kauf dazukommen.
 - Bleibt auf kleinen Abwärtsbars das Netto-Abwärtsvolumen schwer und fehlt die Fähigkeit zur Rally, bleibt der Verkaufsdruck im Markt.
 - Das schwerste Abwärtsvolumen seit dem Spring-Tief, hier 35 Ticks auf der nächsten Abwärtswelle, verstärkt die klimaktische Lesart am unteren Ende.
+- Nicht das gesamte in einer Abwärtswelle gehandelte Volumen sind Verkäufe. Die Welle braucht Analyse und Interpretation, wie jeder andere Faktor.
+- Das von David Weis geschaffene Wellenwerkzeug misst das Volumen jeder Abwärtswelle und jeder Aufwärtswelle, um den Druck zwischen den Bewegungen zu vergleichen.
 
 ## Funktionsweise
 

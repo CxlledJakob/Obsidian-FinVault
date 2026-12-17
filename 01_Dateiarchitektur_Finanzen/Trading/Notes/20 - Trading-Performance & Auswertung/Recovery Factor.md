@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/20 - Trading-Performance & Auswertung/20 - Trading-Performance & Auswertung|20 - Trading-Performance & Auswertung]]"
 weitere_hauptthemen: []
 unterthema: "Risikoadjustierte Kennzahlen"
@@ -10,22 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Recovery Factor
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Recovery Factor misst, wie schnell das System sich von einem Drawdown erholen kann.
 
 ## Kernaussagen
 
 
 ## Funktionsweise
 
+- Die Formel lautet Nettogewinn geteilt durch den maximalen Drawdown.
 
 ## Voraussetzungen
 
@@ -35,9 +35,11 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Ein gutes System hat einen Recovery Factor über 5 und erzeugt damit fünfmal mehr Nettogewinn als Drawdown.
 
 ## Risiken und Grenzen
 
+- Ein Nettogewinn bei niedrigem Recovery Factor, gegebenenfalls zusammen mit enormen Drawdowns, zeigt eine sehr schlechte, wenn auch positive Performance.
 
 ## Beispiele
 

@@ -24,6 +24,7 @@ aktualisiert: 2026-12-17
 - Die Noncash-Eigenkapitalrendite ist der Nettogewinn ohne Zinsertrag nach Steuern aus Kasse und Wertpapieren, geteilt durch den Buchwert des Eigenkapitals ohne Kasse und Wertpapiere.
 - Die Eigenkapitalrendite wird hier als Gewinn je Aktie des nächsten Jahres geteilt durch den Buchwert des Eigenkapitals heute definiert. Bei Vodafone ist sie der Jahresüberschuss 2010 geteilt durch den Buchwert des Eigenkapitals Ende 2009.
 - Die Eigenkapitalrendite ist bei Buffett im Wesentlichen das Verhältnis der operativen Gewinne zum Eigenkapital der Aktionäre. Operative Gewinne sind die Gewinne abzüglich ungewöhnlicher Posten wie Kapitalgewinne oder -verluste, und das Eigenkapital wird zu Anschaffungskosten bewertet, nicht zum Marktwert.
+- Die Eigenkapitalrendite misst die Fähigkeit einer Firma, Gewinne im Verhältnis zum Eigenkapital der Aktionäre zu erzeugen, also den Gewinn je Dollar dieses Eigenkapitals.
 
 ## Kernaussagen
 
@@ -202,6 +203,8 @@ aktualisiert: 2026-12-17
 - United States Steel verdiente auf das durchschnittliche Stammkapital 17,7 Prozent 1903 bis 1912, 18,3 Prozent 1913 bis 1922, 4,8 Prozent 1923 bis 1932 und 9,0 Prozent über dreißig Jahre. Gezahlt wurden 5,9, 5,7, 2,9 und 3,7 Prozent, die letzten beiden ohne Aktiendividende. Das durchschnittliche Stammkapital, Stammaktien plus Überschuss plus Rücklagen, betrug 237, 620, 1.389 und 816 Millionen Dollar.
 - Corn Products Refining verdiente auf das durchschnittliche Stammkapital 2,5 Prozent 1906 bis 1915, 16,4 Prozent 1916 bis 1925, 11,9 Prozent 1926 bis 1935 und 12,2 Prozent über 29 und fünf Sechstel Jahre. Gezahlt wurden null, 5,6, 10,2 und 7,8 Prozent. Das durchschnittliche Stammkapital betrug 16.922.000, 49.413.000, 82.704.000 und 50.213.000 Dollar.
 - Anpassungen von Stammkapital, Überschuss und Rücklagen sind bei Corn Products aus den Gewinnen ausgeschlossen. Sie betragen plus 1.282.000, plus 6.026.000 und minus 5.986.000 Dollar in den drei Perioden und betreffen vor allem Änderungen der sonstigen Rücklagen und die Schrumpfung marktgängiger Wertpapiere. Anlagekonto und Stammkapital sind um eine Abschreibung von 36.000.000 Dollar in den Jahren 1922 und 1923 berichtigt.
+- ROE ist der Jahresüberschuss geteilt durch das Eigenkapital der Aktionäre, multipliziert mit 100.
+- Ein ROE von 5 Prozent bedeutet nach dem Text, dass je Dollar Eigenkapital der Aktionäre 0,05 Cent Gewinn erzeugt werden können.
 
 ## Funktionsweise
 

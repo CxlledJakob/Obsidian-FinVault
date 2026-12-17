@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Bärenmarkt
@@ -196,6 +196,9 @@ aktualisiert: 2026-12-15
 - Den Großteil seines Verkaufs erledigt der Composite Man auf dem Weg nach unten, in der Markdown-Phase. Die nun bullischen Nachzügler bemessen Schnäppchen danach, wie viele Punkte der Kurs vom jüngsten Hoch gefallen ist.
 - In diesem Abschnitt sind Oberflächennachrichten und Klatsch so bullisch, dass das Bild, wie der Composite Man es sieht, bärisch ist. Davon darf man sich nicht ablenken lassen.
 - Ein abwärts bis seitwärts laufender Kurs von Dezember 2004 bis August 2005 war wahrscheinlich Akkumulation und nicht Distribution. Schweres Volumen Ende Juli und Anfang August 2005 zeigte bärischen Aufwand, der Rückgang setzte sich aber nicht fort.
+- Ein Bärenmarkt bleibt nach dem Trendprinzip in der Regel im Rückgang, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Nach der Trägheitsanalogie ist im Bärenmarkt ein weiterer Preisrückgang wahrscheinlicher als ein Richtungswechsel.
+- Prognosen sollen von diesem Fortbestand ausgehen.
 
 ## Funktionsweise
 

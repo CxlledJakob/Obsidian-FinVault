@@ -47,6 +47,9 @@ aktualisiert: 2026-12-17
 - Ein steilerer Aufwärtskanal wird neu über zwei spätere Reaktionstiefs gelegt, wenn der Anstieg den älteren Kanal nach oben verlässt und overbought wird.
 - Die Reverse-Trendlinie durch zwei Hochs trifft das Hoch oft am genauesten. Parallelen durch zwischene oder spätere Tiefs bilden den Kanal und spätere Stützlinien.
 - Vor dem Lesen werden horizontale und diagonale Linien gezogen, die das Preisgeschehen rahmen.
+- Der ideale Kanal hat mehrere Berührungspunkte und soll den Großteil des Preises innerhalb seiner Grenzen einfangen.
+- Die Overbought-Linie, parallel am Hoch zwischen den zwei Tiefs der Demand Line verankert, bildet mit der Demand Line einen aufsteigenden Kanal, der steigende Preise anzeigt.
+- Die Oversold-Linie, parallel am Tief zwischen den zwei Hochs der Supply Line verankert, bildet mit der Supply Line einen absteigenden Kanal, der einen fallenden Markt anzeigt.
 
 ## Funktionsweise
 
@@ -75,6 +78,8 @@ aktualisiert: 2026-12-17
 - Manche Preisverläufe sind zu steil für einen normalen oder einen verbreiterten Kanal.
 - Eine normale Aufwärtstrendlinie und eine Reverse-Trendlinie können zusammenlaufen.
 - Das Zeichnen normaler, reverser oder verbreiterter Kanäle verlangt Offenheit für andere Möglichkeiten.
+- Wirken die aus den Trendlinien abgeleiteten Overbought- und Oversold-Linien nicht, weil der Preis sie nie erreicht und vermutlich einer anderen Dynamik folgt, werden sie unabhängig gezeichnet: die Overbought-Linie durch zwei Hochs, die Oversold-Linie durch zwei Tiefs.
+- Gesucht wird die strukturelle Logik der Bewegungen, auch wenn auf beiden Seiten nicht derselbe Fortschrittswinkel gilt.
 
 ## Voraussetzungen
 
@@ -96,6 +101,8 @@ aktualisiert: 2026-12-17
 - Wyckoff nennt den Rückgang normal, weil er 50 Prozent oder mehr des Anstiegs von 82 7/8 nicht zurücknimmt; er kommt diesem Maß aber nahe.
 - Die Verengung in einen Keil aus Unterstützung und kleiner Abwärtstrendlinie warnt, dass die Pattstellung bald aufgelöst wird.
 - Nahe der Oberseite des Aufwärtskanals, der vom Tief der vorigen Korrektur gezogen ist, fehlt noch der Beleg, dass das Angebot die Nachfrage überwunden hat.
+- Überschreitet der Preis den oberen Teil des aufsteigenden Kanals, liegt Overbought vor; ist die Beschleunigung zu schnell, folgt allgemein eine abwärts gerichtete Korrektur.
+- Fällt der Preis unter den tiefsten Punkt des aufsteigenden Kanals, liegt nach diesem Abschnitt Oversold vor; ein zu schneller Abwärtstrend lenkt den Preis allgemein in eine aufwärts gerichtete Korrektur.
 
 ## Risiken und Grenzen
 

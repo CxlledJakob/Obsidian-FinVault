@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Break-even Stop
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-15
 
 ## Kurzdefinition
 
+- Breakeven bezeichnet das Verschieben des Stop Loss auf das Einstiegsniveau, sodass ein Erreichen dieses Niveaus ohne Verlust und ohne Gewinn aus dem Markt führt.
 
 ## Kernaussagen
 
@@ -28,6 +29,10 @@ aktualisiert: 2026-12-15
 - Manche versprechen, die Disziplin nie wieder zu verletzen, wenn sie bei diesem einen Trade nur noch glatt herauskämen. Dass die Hoffnung das kognitive Bild beherrscht, spricht für mehr als ein wenig Verzweiflung. Auf irgendeiner Ebene ist bewusst, dass die Position nicht gut ist.
 - Das Schema darunter sagt, Geld zu verlieren sei nicht in Ordnung und Verlust sei gleich Versagen. Das macht selbst normale Marktverluste übermäßig belastend und löst das Halten über den Stop hinaus aus Hoffnung und das Nachlegen bei Verlusten aus.
 - Das Auftreten der Hoffnung selbst kann der Punkt sein, an dem man innehält und die automatischen Gedanken und Handlungen unterbricht.
+- Beim aktiven Management wird zusammen mit der Teilgewinnmitnahme die Restposition auf Breakeven geschützt, sodass sie keinen Verlust mehr machen kann.
+- Was auch geschieht, schließt die Position dank der bereits gesicherten Gewinne im Plus; dieses Wissen ist psychologisch sehr beruhigend.
+- Ob der Breakeven einbezogen wird, ist nicht festgeschrieben, nichts ist in dieser Hinsicht in Stein gemeißelt.
+- Wer vor dem Bildschirm ist und aktiver managen kann, dem wird empfohlen, die Restposition auf Breakeven zu schützen.
 
 ## Funktionsweise
 
@@ -43,6 +48,9 @@ aktualisiert: 2026-12-15
 - Auf dem Long-Tradebill wird nach dem Einstieg das Preisniveau eingetragen, an dem der Stop auf Breakeven nachgezogen wird.
 - Der Anstieg auf 34 gibt die Gelegenheit, die Stops der 200 Aktien auf etwa 30 5/8 anzuheben und die Trades zum Einstand zu schützen; der Dip wird damit als Unterstützungspunkt gekennzeichnet.
 - Nach dem Zusatzkauf auf dem Dip nach 51 wird der Stop der neuen Tranche so angehoben, dass Einstand plus Kommissionen gedeckt sind.
+- Der Autor setzt Breakeven diskretionär, wenn der Preis in eine Liquiditätszone läuft, in der nicht erkennbar ist, wie er dort reagiert.
+- Die andere Situation ist ein Ungleichgewicht oder Ereignis, das eine Stimmungsänderung gegen die eigene Position nahelegt.
+- Ein unerwartetes Ereignis oder eine neue Information kann die Bewertungen der Akteure ändern und ein Ungleichgewicht gegen die Position erzeugen; dann ist schnelles Handeln nötig.
 
 ## Regeln und Kriterien
 
@@ -70,6 +78,10 @@ aktualisiert: 2026-12-15
 - Stop-Orders werden nie so geändert, dass das Risiko steigt. Jede Änderung dient dazu, das Risiko zu verringern, das Risiko zu beseitigen oder einen Teil des Papiergewinns festzumachen.
 - Läuft die Aktie in die gewünschte Richtung, wird der Stop so nachgezogen, dass das Risiko zuerst sinkt und dann verschwindet. Erst wenn ein Papiergewinn vorliegt und der Markt es erlaubt, wird er weitergezogen, damit ein Teil dieses Gewinns gesichert ist.
 - Das Beseitigen des Risikos ist der Schritt zwischen der bloßen Verkleinerung des Anfangsrisikos und dem Sichern eines bereits entstandenen Papiergewinns.
+- Für ein Nettoergebnis von null müssen alle zu zahlenden Gebühren eingerechnet werden; üblich ist deshalb, den Stop leicht jenseits des Einstiegs zu legen.
+- Viele Trader nennen das Breakeven +1: der Stop wird leicht in die eigene Richtung gelegt, um die negative Wirkung der Gebühren auszugleichen.
+- Der richtige Zeitpunkt hängt vom Trader und von der Strategie ab.
+- In einer automatischen Strategie kann der Stop auf Breakeven gehen, wenn der Preis ein Verhältnis von 1:1 erreicht, also dieselbe Distanz zugunsten wie zwischen Einstiegspreis und Stop-Lage.
 
 ## Risiken und Grenzen
 

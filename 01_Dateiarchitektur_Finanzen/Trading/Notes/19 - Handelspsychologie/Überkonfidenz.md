@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Überkonfidenz
@@ -23,6 +23,7 @@ aktualisiert: 2026-12-15
 - Der Overconfidence Bias ist die belegte Tendenz, dass Selbsteinschätzungen zur hohen Seite der Wahrheit abweichen: Menschen halten ihre Eigenschaften, ihre Fähigkeiten und auch Umfang und Genauigkeit ihres Wissens für besser, als die objektive Evidenz zeigt.
 - Der Optimism Bias ist Überkonfidenz, die sich zu einer allgemeinen und unberechtigten Zuversicht über die Zukunft ausweitet; die meisten Menschen erwarten für das eigene Leben mehr günstige und weniger ungünstige Ereignisse als für das Leben ihrer Peers.
 - Die Knowledge Illusion ist ein falsches Vertrauen in Umfang und Qualität des eigenen Wissens und beruht auf der Prämisse, mehr Information ergebe mehr Wissen.
+- Überkonfidenz ist das Gefühl der Unverwundbarkeit in einer Gewinnserie; Zuversicht in die Strategie und in die Fähigkeit, sie auszuführen, ist dagegen gut.
 
 ## Kernaussagen
 
@@ -399,6 +400,16 @@ aktualisiert: 2026-12-15
 - Trader mit viel Anfangserfolg verlieren leicht die Perspektive und glauben plötzlich, sie seien größer als die Märkte. Der Markt lehrt Demut, indem er das meiste oder das ganze Kapital auslöscht.
 - Viele machen irgendwann viel Geld und geben es zurück, weil sie den Gesamtzusammenhang aus dem Blick verlieren und den Markt benutzen, um sich etwas zu beweisen, das mit dem Handel nichts zu tun hat.
 - Sie steigern den Handel dramatisch oder versuchen, wenn sie groß genug sind, den Markt in die Ecke zu treiben, wie die Hunts bei Silber, scheitern, verlieren alles und werden aus dem Markt gedrängt.
+- Überkonfidenz kann dazu führen, dass Einschätzungen falsch ausfallen.
+- Überkonfidenz lässt einen fühlen, man könne nichts falsch machen.
+- Weil Trading ein Spiel von Chancen ist, erleben Trader Gewinnserien, aber diese Momente sind vorübergehend.
+- Eine positive Serie erhöht das Vertrauen, und fast unbemerkt wird man nachlässig, und die Risikowahrnehmung sinkt spürbar.
+- Ein überkonfidenter Trader handelt übermäßig oder nimmt zu viel Risiko pro Trade; die Ergebnisse sind desaströs.
+- Der vorab festgelegte Betrag, den man zu riskieren bereit ist, wird nicht willkürlich erhöht.
+- Viele erhöhen das Risiko pro Trade nach ein oder zwei Gewinntrades deutlich und sind emotional noch nicht bereit, dieses Risikoniveau zu tragen.
+- Gutes Vertrauen ruht auf einem System mit positivem, bewiesenem und langfristig profitablem Edge und wird durch wiederholte Nutzung auch in schwierigen Phasen gebaut, ohne übermäßig zu handeln oder zu viel zu riskieren.
+- Der Overconfidence Bias ist die Tendenz, das eigene Wissen zu überschätzen und eine falsche, irreführende Einschätzung der eigenen Fähigkeiten, des Intellekts oder Talents aufrechtzuerhalten; es ist der Glaube, besser zu sein, als man wirklich ist.
+- Deshalb kann der Bias dazu führen, größere Risiken einzugehen, weil die Entscheidungen nicht vorsichtig genug sind.
 
 ## Funktionsweise
 

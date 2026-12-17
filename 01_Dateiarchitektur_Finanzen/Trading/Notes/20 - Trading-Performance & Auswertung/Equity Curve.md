@@ -46,6 +46,14 @@ aktualisiert: 2026-12-17
 - Der Log-Wetter kann lange brauchen, bis er einem anderen Wetter voraus ist; der hohe Wachstumspfad ist zugleich der riskantere.
 - Nur eine steigende Equity-Kurve weist einen erfolgreichen Trader aus. Liegt sie im Abwärtstrend, kann das System schuld sein, das Risikomanagement oder die fehlende Disziplin; die Ursache muss gefunden und behoben werden.
 - Eine gemeinsame Equity-Kurve über alle Trades und Konten ist ein grobes Werkzeug. Das Trade Journal erlaubt getrennte Kurven für einzelne Märkte, Strategien und Ausstiegstaktiken, für Longs und Shorts und für die Quellen der Trade-Ideen.
+- Systeme mit Martingale zeigen gewöhnlich eine Kapitalkurve, deren wichtigstes Merkmal steile Täler und schnelle V-förmige Erholungen sind.
+- Nach diesen Schocks sieht die Kurve aus, als sei nichts geschehen; entfernt man die Täler, wäre der Verlauf praktisch linear, was sie zum Heiligen Gral des Tradings machen würde.
+- Ein Drawdown ist der Peak-to-Trough-Rückgang dieser Kapitalkurve in einer Verlustserie, und der größte Rückgang heißt Maximum Drawdown.
+- Der Drawdown gilt als überwunden, wenn die Kurve das Hoch vor dem Rückgang wieder erreicht.
+- Bei relativ niedrigem Kontokapital schlägt sich das proportionale Risikomanagement in einer geringeren Wirkung der Serien auf die Ertragskurve nieder.
+- Mit wachsendem Kapital gewinnen die Trades eine zunehmende Fähigkeit, die Equity Curve zu beeinflussen.
+- Das beste Performancemaß ist hier die Profitabilitätskurve selbst; sie zeigt das Eigenkapital des Kontos.
+- Die Kurve warnt vor einer deutlichen Verschlechterung der Strategieperformance und ist ein Hinweis, wann die Strategie neu zu bewerten ist.
 
 ## Funktionsweise
 
@@ -68,6 +76,8 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Ein plötzlicher Einbruch kann von geänderten Marktbedingungen oder von schlechter Umsetzung des Tradingplans kommen; ungewöhnliches Verhalten reicht, um anzuhalten und neu zu bewerten.
+- Eine selbst gesetzte Grenze ist zum Beispiel ein Fall der Kurve um einen erheblichen Prozentsatz wie 15 oder 20 Prozent.
 
 ## Risiken und Grenzen
 

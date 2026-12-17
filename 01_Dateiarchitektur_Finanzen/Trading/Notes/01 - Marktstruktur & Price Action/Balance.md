@@ -73,6 +73,12 @@ aktualisiert: 2026-12-17
 - Linien zeigen Preise, die sich zu einem Gleichgewichtspunkt aufwickeln, dem Apex.
 - Kakao trat im Jahr 2000 knapp unter dem Tief von 1992 und der langfristigen Aufwärtstrendlinie auf der Stelle und bildete die engste Jahresspanne seit 1971.
 - Neun Monate Pump-Aktion in den Bonds von August 2002 bis April 2003 markierten den Beginn einer fünfjährigen Trading Range.
+- Der Markt kann nur in einem von zwei Zuständen sein: in der Range, also im Gleichgewicht, oder im Trend.
+- In der Trading Range führen sehr ähnliche Bewertungen der meisten Teilnehmer zu Effizienz oder Gleichgewicht, sichtbar an den fortlaufenden Preisschwankungen.
+- Solange dieses Gleichgewicht hält, erreicht der Markt die Extreme der Range, und diese Niveaus gelten als unfair.
+- Die gierigsten Teilnehmer erscheinen dort, kaufen an der Unterstützung und verkaufen am Widerstand und suchen die Rückkehr zum Mittel.
+- Ein Zeichen, dass die Range erreicht ist, ist der Bruch des Referenz-Pivots im vorherigen Trend.
+- Ein anderes Zeichen sind Schwankungen, die mehrdeutige Hochs und Tiefs erzeugen, aber nicht nennenswert aus der Range laufen.
 
 ## Funktionsweise
 
@@ -197,6 +203,7 @@ aktualisiert: 2026-12-17
 - In der Balance ist die Chance deutlich höher, dass der Day-Timeframe den Handel dominiert.
 - Je näher die Eröffnung an der Mitte der Vortagesrange liegt, desto geringer ist der Anlass, früh zu handeln.
 - Je näher die Eröffnung an den Extremen des Vortags liegt, desto eher kann ein früher Einstieg nützen.
+- Bevor in diesem Gleichgewicht gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
 
 ## Risiken und Grenzen
 

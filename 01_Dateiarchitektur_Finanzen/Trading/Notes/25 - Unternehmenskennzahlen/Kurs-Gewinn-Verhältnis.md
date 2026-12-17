@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Kurs-Gewinn-Verhältnis
@@ -453,6 +453,11 @@ aktualisiert: 2026-12-13
 - Für erstklassige Anleihen fehlt ein dem Earnings-Ratio-Test der Stammaktien entsprechender Maßstab, wann Kurse billig oder teuer sind.
 - Standardwerte übertreiben am Markt regelmäßig die Gewinnschwankungen von Jahr zu Jahr. Es ist absurd, 20 Dollar auf den Kurs zu legen, nur weil die Dividende von 5 auf 6 Dollar steigt: der Käufer zahlt im Voraus alle zusätzlichen Dividenden der nächsten 20 Jahre.
 - Das Kurs-Gewinn-Verhältnis spiegelt das Sentiment, weil es zeigt, wie viel Anleger für eine Aktie zu zahlen bereit sind. Ein hohes KGV bedeutet Optimismus, ein niedriges das Gegenteil.
+- Value-Aktien können Wachstums- oder Ertragstitel sein.
+- Sie haben ein niedriges Kurs-Gewinn-Verhältnis und gelten deshalb als nach den Zahlen günstig.
+- Sie werden in der Hoffnung gekauft, dass der Markt ihren Wert schließlich erkennt und der Kurs wieder anzieht.
+- Ein Kurs-Gewinn-Verhältnis von 15 bedeutet, dass es 15 Jahre dauert, die Anfangsinvestition zurückzugewinnen, sofern der Gewinn stabil bleibt.
+- Das Verhältnis, Aktienkurs geteilt durch den Gewinn je Aktie, hilft zu erkennen, ob eine Firma unter- oder überbewertet ist.
 
 ## Funktionsweise
 

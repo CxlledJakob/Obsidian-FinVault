@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Rachetrading
@@ -53,6 +53,9 @@ aktualisiert: 2026-12-14
 - Diese Manöver helfen nicht mehr, als wenn ein Alkoholiker von Schnaps auf Wein umsteigt; aus Ärger zu handeln zerstört die Erfolgschance.
 - Der Markt bleibt unpersönlich und kennt einen nicht; ihn bestrafen zu wollen, wie Xerxes das Meer auspeitschen ließ, weil es seine Flotte versenkt hatte, ändert den Markt nicht.
 - Verlierer versuchen, sich aus dem Loch herauszuhandeln, statt aufzuhören, und machen dabei Impulstrades und Handelssaufgelage.
+- Rache am Markt nach einem Verlust führt dazu, aus Emotionen zu handeln und mehr Risiko zu nehmen als anfangs geplant, und führt gewöhnlich zu größeren Verlusten.
+- Jeder neue Trade ist unabhängig von den anderen zu behandeln.
+- Trading ist kein Ereignis, das einen Tag, eine Woche oder einen Monat dauert; wichtig ist, langfristige Schlüsse zu ziehen.
 
 ## Funktionsweise
 

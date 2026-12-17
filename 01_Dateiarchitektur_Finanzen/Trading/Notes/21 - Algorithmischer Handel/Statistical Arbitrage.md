@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Statistical Arbitrage
@@ -21,6 +21,8 @@ aktualisiert: 2026-12-13
 - Handel auf relative Preisbewegungen unvollkommener Substitute heißt gewöhnlich Risk Arbitrage, weil er die statistische Wahrscheinlichkeit und nicht die Sicherheit der Konvergenz der relativen Preise nutzt.
 - Statistical Arbitrage handelt die einfachsten Finanzinstrumente: Aktien, Futures und manchmal Währungen.
 - Das Buch handelt vor allem von Statistical Arbitrage, wie die Investmentbranche diese Art quantitativen Handels nennt.
+- Arbitrage nutzt Marktunvollkommenheiten, indem sie aus Preisunterschieden zwischen stark korrelierten Instrumenten Gewinn zieht.
+- Arbitrage versucht, Marktunstimmigkeiten auszunutzen, indem sie aus Preisdifferenzen zwischen stark korrelierten Instrumenten Gewinn zieht.
 
 ## Kernaussagen
 
@@ -154,6 +156,7 @@ aktualisiert: 2026-12-13
 - Treiber dieser möglichen Rückkehr sind steigende Zinsen, zunehmende unternehmerische Risikobereitschaft oder ein plötzliches rezessionsbedingtes Marktdurcheinander.
 - Der Cuscore zur Erkennung einer Trendänderung stammt aus der industriellen Prozesskontrolle und soll möglichst früh melden, dass ein Prozess Nachstellung braucht.
 - Bei Aktienkursen gibt es keinen Zielpreis, auf den ein kausaler Mechanismus gerichtet werden könnte; die Erkennung einer Trendänderung braucht deshalb eine Schätzung des Trends, von dem sich der Verlauf ändert.
+- Deshalb ist diese Strategie im Kern quantitativ, wird mit mathematischen und statistischen Modellen entwickelt und mit Hochfrequenzalgorithmen ausgeführt.
 
 ## Funktionsweise
 
@@ -179,6 +182,11 @@ aktualisiert: 2026-12-13
 - Future und Kasse gelten als einheitswurzelbehaftet, nach Anpassung um Zins und Dividendenrendite aber als kointegriert mit Vektor (1, −1). Die Renditen werden deshalb in Fehlerkorrekturform modelliert. Arbitragegeschäfte verändern die Marktdynamik, sodass das Renditemodell je nach An- oder Abwesenheit von Arbitrage wechselt.
 - Das multivariate Schwellenmodell hat drei Regime, Schwellenvariable zt−1 = 100 z∗t−1 und Schwellen γ1 < 0 < γ2. Arbitrage tritt nur in Regime 1 und 3 auf. Im mittleren Regime wirken normale Marktkräfte, die Logpreise verhalten sich ungefähr wie ein Random Walk, und der Fehlerkorrekturkoeffizient soll insignifikant sein. Das ist Schwellenkointegration nach Balke und Fomby (1997).
 - Der in diesem Kapitel behandelte Pairs-Handel ist die statistische Arbitrage, die Kointegration und Fehlerkorrektur nutzt: gekauft wird die relativ billige, verkauft die relativ teure Aktie, ohne dass der wahre Preis bekannt sein muss.
+- Sie lässt sich auf dasselbe Asset an verschiedenen Orten anwenden oder auf dasselbe Asset in verschiedenen Märkten, etwa Derivatemarkt und Kassamarkt.
+- Gekauft wird das niedriger bewertete Instrument und gleichzeitig das höher gehandelte verkauft, in der Hoffnung, dass sich die Märkte bald anpassen.
+- Die Geschäfte müssen gleichzeitig erfolgen, damit kein Risiko entsteht, dass sich ein Preis ändert, bevor beide Transaktionen abgeschlossen sind.
+- Die Strategie ist im Kern quantitativ, wird mit mathematischen und statistischen Modellen entwickelt und mit Hochfrequenzalgorithmen ausgeführt.
+- Weil die Märkte hoch korreliert sind, wird das günstigere gekauft und gleichzeitig das teurer gehandelte verkauft, in der Hoffnung, dass sich die Märkte bald anpassen und ein Gewinn entsteht.
 
 ## Voraussetzungen
 
@@ -295,6 +303,7 @@ aktualisiert: 2026-12-13
 - Der Popcorn-Prozess ist so lange etabliert und auf mehreren Frequenzen ausgebeutet, dass eine Begründung wenig Aufmerksamkeit erhalten hat; das ökonomische Scheitern des alten Musters verlangt keine Rationalisierung des neuen.
 - Das Katastrophenmodell ist eine plausible Darstellung des Bekannten, aber kein formales Vorhersagemodell; Arnold warnt vor einem scharfen Abfall der Ansprüche an Strenge und Neuheit in der Katastrophentheorie, und der Autor stuft das Verhaltensmodell als heuristisch ein.
 - Der Autor nennt das Versprechen des neuen Paradigmas sicher und sagt, es schreie noch nicht.
+- Direktionale Strategien setzen auf eine Preisrichtung, long bei erwartetem Anstieg und short bei erwartetem Fall; Arbitrage ist daneben die zweite der zwei wichtigsten Strategiekategorien großer Trader.
 
 ## Eigene Erkenntnisse
 

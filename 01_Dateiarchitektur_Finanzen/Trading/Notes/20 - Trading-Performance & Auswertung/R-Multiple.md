@@ -52,12 +52,17 @@ aktualisiert: 2026-12-17
 - Langfristige Trader sind gewöhnlich erfolgreich wegen weniger Trades mit hohem R-Multiple im Jahr. Diese Trades dürfen nicht verpasst werden. Fehlt der größte Trade des Jahres, ist das Jahr oft nicht profitabel.
 - Psychologische Fehler kommen auch daher, ein Spiel mit negativem Erwartungswert zu spielen, das meist gewinnt und gelegentlich gewaltige R-Multiples gegen einen hat.
 - Der Erwartungswert wird am besten als Betrag angegeben, den man je riskiertem Dollar verdient.
+- Bei einem Verhältnis größer als 4 addiert jeder Gewinntrade 4 und jeder Verlusttrade zieht 1 ab; bei 80 Prozent Verlusten bleibt die mathematische Erwartung damit positiv.
+- Bei einem Verhältnis von 0,4 addiert jeder Gewinn 0,4 und jeder Verlust zieht 1 ab; eine Trefferquote von 70 Prozent ist dann eine Verluststrategie.
+- Die Vergleichsbeispiele der Managementmethoden setzen ein Verhältnis von 1 voraus, sodass jeder Verlust 1 abzieht und jeder Gewinn 1 addiert.
 
 ## Funktionsweise
 
 - Unterschiedliche Trades haben unterschiedliche R. Riskiert man konstant einen Prozentsatz des Eigenkapitals, etwa 1 Prozent, wird jedes 1-R gleichgesetzt.
 - Bei 100.000 Dollar und 1 Prozent riskiert man je Position 1.000 Dollar. Ist 1 R ein Dollar, kauft man 1.000 Aktien; ist 1 R 10 Dollar, kauft man 100 Aktien. Das 1-R-Risiko bleibt in beiden Fällen 1 Prozent des Eigenkapitals.
 - Ein fortlaufender konstanter Prozentsatz des aktuellen Eigenkapitals macht 1 R unabhängig vom Zeitpunkt und vom Markt gleich, weil die Stückzahl immer so gewählt wird, dass sie diesem Prozentsatz entspricht, egal wie groß das anfängliche R ist.
+- R ist der Abstand zwischen Einstiegsniveau und Stop-Loss-Niveau; das Verhältnis zählt, wie oft dieser Abstand bis zum Take Profit passt.
+- Passt er zweimal hinein, ist das Verhältnis des Trades 2.
 
 ## Voraussetzungen
 

@@ -94,6 +94,29 @@ aktualisiert: 2026-12-17
 - Arbitrage ist der Reiniger von Ineffizienz. Man wird dafür bezahlt, Fehler zu korrigieren, ob die Leute das wollen oder nicht.
 - Tharp: Im Kern ist das meiste Trading und Investieren eine Form von Arbitrage, nämlich die Suche nach Ineffizienzen im Markt. Kellys Form ist die reinste Anwendung, fast eine Lizenz, Geld zu drucken, aber nur für eine begrenzte Zeit.
 - Die Arbitragegelegenheit zeigte einen Fehler in der Ökonomie der Unternehmensabsicht. Der Arbitrageur wird von diesem Fehler bezahlt. Was aus Unternehmenssicht effizient ist, kann Ineffizienzen lassen, die als Kosten des Geschäfts hingenommen werden, weil Sparten nicht in den Bereich einer anderen schauen.
+- Preise werden durch das fortlaufende Zusammenspiel von Angebot und Nachfrage gesetzt; Angebot sind die Verkaufswilligen, Nachfrage die Kaufwilligen.
+- Damit jemand kaufen kann, muss jemand bereit sein zu verkaufen; in allen Märkten und Transaktionen gibt es immer gleich viele Käufer und Verkäufer.
+- Jeder Käufer bietet eine Menge zu einem Preis, jeder Verkäufer fordert eine Menge zu einem Preis; bei Übereinstimmung wird die Transaktion ausgeführt.
+- Der Preis wird festgesetzt, wenn die Information gesammelt, verarbeitet und über Angebot und Nachfrage umgesetzt wird, unabhängig vom Motiv.
+- Solche Motive können Geldbedarf, neue wichtige Information über das Asset oder die Änderung der Marktexposition zur Steuerung des Portfoliorisikos sein.
+- Der Markt steigt nur, wenn die Käufer aggressiver sind als die Verkäufer, und fällt nur, wenn die Verkäufer mit größerer Entschlossenheit und mehr Antrieb handeln.
+- Der Price-Discovery-Prozess sucht den Marktgleichgewichtspreis, das Niveau, auf dem Käufer und Verkäufer verhandeln wollen; die Hauptfunktion des Marktes ist, diese Verhandlung zu erleichtern.
+- Das Gesetz von Angebot und Nachfrage bestimmt die Preisbildung: Ein Preisanstieg senkt die Nachfrage und erhöht das Angebot, ein Preisrückgang senkt das Angebot und erhöht die Nachfrage.
+- Steigt der Preis, wollen immer weniger Käufer weiterkaufen und Verkäufer werden motivierter, weil beide den Preis als teuer sehen.
+- Fällt der Preis, sinkt das Verkäuferinteresse und steigt das Käuferinteresse, weil beide den Preis als billig sehen.
+- Märkte laufen verschiedene Niveaus an, um Interesse oder Desinteresse zu prüfen; fehlt es, weil der Preis als teuer oder billig gilt, kehrt der Markt schnell in eine Zone zurück, in der weiter gehandelt werden soll.
+- Ein Anstieg kann aus einer Änderung der Wahrnehmung und der Bewertungen der Akteure entstehen, unabhängig vom Ursprung dieser Änderung.
+- Steigt der Preis weiter, besteht noch Interesse, insbesondere bei Käufern mit Initiative und Aggressivität, die auch teurer weiterkaufen, weil sie einen weiteren Anstieg erwarten.
+- An der Preisobergrenze endet die Preisfindung: Käufer kaufen nicht weiter, weil sie den Preis nicht mehr als billig sehen, und Verkäufer sehen den Anstieg als übertrieben und als Verkaufschance in Erwartung eines Falls.
+- Dieser Vorgang wiederholt sich fortlaufend in jeder einzelnen Preisbewegung und deckt das Interesse der Teilnehmer am jeweiligen Handelsniveau auf.
+- Es gibt immer gleich viele Käufer und Verkäufer; der Markt steigt nur, wenn die Käufer aggressiver sind, und fällt nur, wenn die Verkäufer entschlossener handeln.
+- Liegt der Preis nach den Bewertungen niedrig, kaufen die Teilnehmer den Abschlag bis zu einem neuen höheren Gleichgewicht; gilt das Asset als teuer, verkaufen sie bis zu einem als fair bewerteten Niveau.
+- Der Preis wird festgesetzt, wenn die Information, etwa Geldbedarf, neue Information oder die Steuerung der Portfolioexposure, gesammelt, verarbeitet und über Angebot und Nachfrage umgesetzt wird.
+- Preisverschiebungen entstehen, wenn die Agenten das Asset als teuer oder billig einstufen; jeder Teilnehmer stützt sich auf eine Vielzahl von Strategien und Begründungen.
+- Es ist unmöglich, genau zu wissen, warum ein Markt steigt oder fällt; analysierbar ist die Darstellung aller Interaktionen zwischen den Agenten, und die zeigt sich im Preis.
+- Unbekannt bleiben die Zahl der Teilnehmer, ihre Bewertungswerkzeuge, ihre spekulativen Strategien und ob institutionelle Optionshändler eingegriffen haben, um ihr Risiko zu mindern; all diese Interaktion steht letztlich im Preis-Chart.
+- Der Preis-Chart ist die Informationsquelle, auf der alle Ansätze der technischen Analyse beruhen.
+- Die Signale der Eingreifenden schlagen sich in Preis und Volumen nieder.
 
 ## Funktionsweise
 

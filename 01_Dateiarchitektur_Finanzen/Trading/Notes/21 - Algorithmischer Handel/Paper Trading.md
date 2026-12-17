@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Paper Trading
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Paper Trading ist die Lebenszyklus-Stufe, in der die Strategie auf einem Live-Feed in Echtzeit läuft.
 - Paper Trading heißt, Kauf- und Verkaufsentscheidungen aufzuzeichnen und wie echte Trades zu verfolgen, aber ohne riskiertes Geld.
+- Demo-Trading ist der Handel mit echten Marktdaten und mit fiktivem Geld.
 
 ## Kernaussagen
 
@@ -67,6 +68,8 @@ aktualisiert: 2026-12-15
 
 ## Funktionsweise
 
+- Das endgültige Modell wird zunächst im Demomodus und erst danach live eingesetzt.
+- Dieser Einsatz folgt auf die Arbeitshypothese, die vollständig objektive Kodierung, den In-Sample-Test, die Parameteroptimierung und die Out-of-Sample-Validierung.
 
 ## Voraussetzungen
 
@@ -79,6 +82,9 @@ aktualisiert: 2026-12-15
 - Ein Walk-Forward-Test kann in Form von Paper Trading durchgeführt werden.
 - Besser wird das Modell mit echtem Geld bei minimalem Hebel gehandelt, damit auch die Aspekte geprüft werden, die selbst dem Paper Trading entgehen.
 - Die meisten Trader wären zufrieden, wenn der Live-Handel eine Sharpe Ratio besser als die Hälfte des Backtest-Wertes erzeugt.
+- Fürchtet man, das System werde nicht funktionieren, geht man zurück aufs Demo und baut dort das Vertrauen auf, das nötig ist, um damit zu handeln.
+- Wer der eigenen Handelsmethode nicht vertraut, kehrt in die Simulationsstufe zurück und baut das Vertrauen dort auf.
+- Ein sicheres Zeichen mangelnden Vertrauens ist, den Rat anderer zu suchen; fehlt das Vertrauen in die Methode, ist die Simulation der Ort, es aufzubauen.
 
 ## Regeln und Kriterien
 
@@ -104,6 +110,12 @@ aktualisiert: 2026-12-15
 - Sind die Ergebnisse mit Geld schlechter als auf dem Papier, geht es zurück aufs Papier und später wieder zu Geld. Das Kapital soll aus Gewinnen aufgebaut werden.
 - Nichts und niemand darf zu überstürzten Verpflichtungen mit wirklichem Geld führen. Fehlt das Kapital, den Lehrgang durchzustehen, wird diese Lage hergestellt, bevor das erste Bargeschäft kommt.
 - Auf Papier wird so lange leerverkauft, bis das mit demselben Gleichmut geschieht wie der Long. Wer nur die Long-Seite kann, ist nur ein halber Händler.
+- Der Autor rät, nicht lange in der Demo zu bleiben und diese Phase so schnell wie möglich zu durchlaufen.
+- Die Demo dient dazu, die Plattform zu prüfen: ihre Bedienung, ihre Eigenschaften, die Chart-Werkzeuge, den Ort der Funktionen sowie die Ordertypen und ihre Funktion.
+- Sie dient der Eingewöhnung in die Arbeitsumgebung und ist der Zeitpunkt, zu merken, ob die Plattform den Erwartungen widerspricht, zu einfach oder zu komplex ist oder nicht gefällt.
+- Zusätzlich wird in dieser Stufe das Marktverhalten gesucht und erkannt, auf dem der Tradingplan beruht, durch stundenlanges Studium historischer Preise und dessen, was man zum Ein- oder Ausstieg getan hätte.
+- Dieses Studium historischer Chancen am angehaltenen Chart heißt Analyse im Hindsight und ist nach dem Autor kein Trading.
+- Ziel der Stufe ist ein tieferes Verständnis der Plattform und mehr Erfahrung mit der Methode.
 
 ## Risiken und Grenzen
 
@@ -115,6 +127,10 @@ aktualisiert: 2026-12-15
 - Zwischen echten und Paper-Trades zu springen ist Unsinn. Man tut das eine oder das andere.
 - Psychologie entscheidet stark über das Ergebnis, und dort versagt Paper Trading. Handeln ohne Risiko ist wie Segeln auf einem Teich und bereitet kaum auf stürmische See vor.
 - Es gibt keinen Ersatz für echtes Geld, weil schon kleine Beträge die Emotionen stärker anheizen. Aus kleinen echten Trades lernt man mehr als aus Monaten Paper Trading.
+- Der Handel mit echtem Geld hat mit dem Handel mit Spielgeld nichts zu tun.
+- Viele Trader wechseln erst nach einem bestimmten Demogewinn zu echtem Geld; wer danach glaubt, alles unter Kontrolle zu haben, kann mit echtem Geld jeden Fehler machen und das Konto verlieren.
+- Die Emotionen in der echten und in der simulierten Umgebung sind nicht vergleichbar; sobald echtes Geld riskiert wird, ändert sich die Lage deutlich.
+- Ein schwebender Demoverlust von 10.000 Euro ist nicht dasselbe wie ein realer Verlust von 2 Euro.
 
 ## Beispiele
 

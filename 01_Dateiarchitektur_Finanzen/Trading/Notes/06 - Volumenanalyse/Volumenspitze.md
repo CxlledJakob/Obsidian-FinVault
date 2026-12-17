@@ -114,6 +114,16 @@ aktualisiert: 2026-12-17
 - Beim Australischen Dollar beult das kumulierte Volumen in der neunten von neun 3-Minuten-Perioden der 27-Minuten-Abwärtswelle aus, und die letzte Periode der 6-Minuten-Aufwärtswelle zum Hoch springt.
 - Solche Volumenschübe sitzen oft an Hochs und Tiefs von Wellen.
 - Welle sechs der Bond-Sitzung vom 19. Juni trägt das schwerste Aufwärtsvolumen des Tages.
+- Ein deutlicher Anstieg des Volumens zeigt die Anwesenheit professionellen Geldes, das eine Bewegung erzeugen soll. Die Bewegung kann Fortsetzung oder Umkehr sein.
+- Hohe Volumen sind ein Hinweis, dass große Händler tätig werden. Danach ist zu fragen, was der Preis mit diesem Volumen tut.
+- Die kerzenweise Analyse ist besonders nützlich, um isolierte Schlüsselaktionen wie Klimaxe zu erkennen.
+- Am Anfang jedes Impulses steht gewöhnlich relativ hohes Volumen, das ihn stützt. Dieses Volumen fehlt am Anfang einer Korrektur.
+- Ein Klimax erscheint der Theorie nach mit hohem oder ultrahohem Volumen, auf einem weiten Bar oder einer weiten Kerze und mit einem Schluss an den Extremen.
+- Dieselbe extreme Aktivität kann auf einer Gruppe von Bars mit relativ enger Spanne und hohem, konstantem Volumen erscheinen, auf einer Engulfing mit hohem Volumen oder auf einer Pin Bar mit hohem Volumen und großem oberem Docht.
+- Wegen der Fraktalität ist der Unterschied dieser Darstellungen der Zeitrahmen. In allen sind die großen Händler extrem aktiv gewesen.
+- Der Klimax ist erst bestätigt, wenn nach dem Volumeneinsatz keine Fortsetzung kommt, sondern eine Umkehr.
+- Eine Volumenspitze kann einen Klimax nahelegen, dessen zugrunde liegende Stimmung der bisherigen Trendrichtung entgegensteht, auch wenn die Price Action noch einen frühen Trendabschnitt vermuten lässt. In derselben Richtung wird dann nicht einfach weitergehandelt.
+- Sehr hohes Volumen im Fehlausbruch zeigt viel Interesse in der Zone und macht eine spätere Rückkehr wahrscheinlich. Hohes Volumen heißt dort, dass große Händler stoppen und umkehren. Niedriges Volumen heißt, dass sie an einer Fortsetzung kein Interesse hatten.
 
 ## Funktionsweise
 
@@ -123,6 +133,7 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Ein Climax wird gesucht, wenn das Volumen um das X-fache gegenüber dem zuletzt gesehenen Volumen gestiegen ist; zusammen mit einem neuen Preistief ist das die Lage für einen möglichen Selling Climax.
 
 ## Regeln und Kriterien
 

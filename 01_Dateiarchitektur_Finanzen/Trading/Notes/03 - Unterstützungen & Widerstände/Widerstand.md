@@ -299,6 +299,21 @@ aktualisiert: 2026-12-17
 - Silber testet an Punkt 2 das frühere Hoch ohne Follow-through; die leichte Abwärtsbewegung an Punkt 3 zeigt die stärkeren Verkäufer.
 - Nach einem gescheiterten Aufwärts-Brick des Australischen Dollars liegen die Buy-Stops knapp über dem Hoch dieses Bricks.
 - Die Abwärtsdrehung nach dem Upthrust des S&P dauerte 35 Minuten, die größte Abwärtszeit seit der Eröffnung der Tagessitzung.
+- Eine horizontale Linie durch mindestens zwei Hochs kennzeichnet eine Zone, in der der Verkauf den Kauf übertraf und den Anstieg anhielt.
+- Verkäufer werden erwartet, sobald dieses Niveau künftig wieder erreicht wird.
+- Overbought, also Widerstand gegen weitere Höhen, entsteht, wenn der Preis den oberen Teil des aufsteigenden Kanals überschreitet.
+- Ist die Beschleunigung dann zu schnell, wird der Preis hoch empfindlich gegen Gewinnmitnahmen und den Rückzug erfahrenerer Käufer.
+- Dient dieselbe Linie auch als Unterstützung, heißt sie Achsenlinie.
+- Ein Pivot wird als Widerstand gelesen, weil der Preis dort früher gedreht hat und die Teilnehmer erwarten, dass er in derselben Zone wieder dreht.
+- Daraus liegen an den meisten solchen Punkten Limit Orders: vorwegnehmende, Momentum-Einstiege und Stop-Loss unter der Annahme, dass ein Überschreiten den Widerstand bricht und die Analyse widerlegt.
+- Je öfter der Widerstand besucht wird, desto weniger Liquidität bleibt und desto eher absorbiert eine aggressive Gegenseite die Orders und läuft weiter.
+- Bei mehreren benachbarten Widerstandspivots ist der zeitlich früheste vorrangig.
+- Je länger der Zeitrahmen, in dem dieser Pivot entstand, desto stärker der Widerstand als Liquiditätszone.
+- In der Range wird an den Widerstandsniveaus verkauft, um die Rückkehr zum Mittel zu handeln, solange das Gleichgewicht hält und die Extreme als unfair gelten.
+- Ausbrüche durch Widerstand, durch vorherige Hochs oder durch Trendlinien sind das Momentum-Trading, das hier nicht am Bruchpunkt gehandelt wird.
+- Ob der Bruch echt oder falsch ist, zeigt erst die Reaktion beim Test der Zone.
+- Die große Mehrheit solcher Ausbrüche scheitert, weil große Profis damit Liquidität aufbauen.
+- Die Handelszone ist der weiter zurückliegende Pivot oder die frühere Imbalance-Zone, in der mehrere Schwankungspunkte zusammenlaufen.
 
 ## Funktionsweise
 
@@ -319,6 +334,10 @@ aktualisiert: 2026-12-17
 - Die Overbought Line liegt parallel zur Demand Line und markiert die extrem überkauften Throw-overs aus übermütigem Kauf.
 - Eine durchstoßene Unterstützungslinie wird zur Widerstandslinie, an der versuchte Rallys nach unten gedreht werden.
 - Die Supply Line verbindet im Abwärtstrend die fallenden Gipfel und ist die definierende Widerstandslinie dieses Abstiegs.
+- Trifft ein steigender Markt auf Widerstand in Form von Verkauf, überwindet er diesen Widerstand oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Die Profis starten die Aufwärtsbewegung erst, wenn sie geprüft haben, dass sie nicht zu viel Widerstand, also Angebot, antreffen, der höhere Kurse verhindert; bis der Weg frei von Verkäufern ist, wiederholen sie Testmanöver.
+- In der Range gilt der obere Bereich als teuer und führt zu Verkäufen.
+- Linien helfen, die künftigen Widerstands- und Unterstützungsniveaus vorwegzunehmen, und dienen dazu, die Gesundheit der Bewegung, Preiserschöpfung und eine mögliche Umkehr zu beurteilen.
 
 ## Voraussetzungen
 
@@ -395,6 +414,14 @@ aktualisiert: 2026-12-17
 - Beginnt das Markup, muss der überhängende Widerstand bei 16 kraftvoll durchstoßen werden.
 - Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
 - Das gilt für Ranges jeder Größe und für jeden Zeitrahmen, nicht nur an Tops.
+- Nähert sich der Preis der Linie oder berührt er sie, soll man nach zusätzlichen Signalen für eine mögliche Umkehr suchen.
+- Je öfter der Preis eine Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
+- Wahlloses Ziehen von Linien über jede kleine Bewegung führt ohne gutes Urteil zu Verwirrung in der Begründung.
+- Horizontale Widerstände gehören zu den Niveaus, an denen Aufwand und Ergebnis von echtem Ausbruch und Fehlausbruch geprüft werden, neben Trendlinien, Kanallinien und dynamischen Niveaus wie VWAP, gleitenden Durchschnitten und Bändern.
+- Hält der Preis jenseits des Widerstands, ist der Bruch im Grundsatz echt, auch wenn der nächste Impuls auf sich warten lässt. Geht das Niveau verloren, gilt das nicht.
+- Ein Upthrust ist in einer Range im oberen Teil, in einer Widerstandszone, an passender Stelle, sofern er ein vorheriges Hoch bricht.
+- No Demand wird in einer Range als Test des Upthrust in der Widerstandszone gesucht.
+- Im Abwärtstrend steht ein vertrauenswürdiger Upthrust nahe der Kanallinie und in überkauftem Zustand.
 
 ## Risiken und Grenzen
 

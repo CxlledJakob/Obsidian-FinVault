@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Limit Order
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Eine Limit Order ist eine Order, die zu einem bestimmten Preis oder besser auszuführen ist.
 - Eine Stop-Limit-Order ist eine Kontingenzorder, die zu einer Limit Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
 - Limit bezeichnet außerdem die größte zulässige Preisbewegung eines börsengehandelten Kontrakts über einen Zeitraum. Ein Locked Market ist ein Börsenmarkt, in dem der Handel angehalten wurde, weil die Preise das von der Börse erlaubte Limit erreicht haben.
+- Eine Limit Order ist eine passive Order, die zu einem bestimmten Preis ausgeführt wird: Ein- oder Ausstieg zu diesem Preis ist garantiert, die Ausführung nicht.
 
 ## Kernaussagen
 
@@ -42,6 +43,16 @@ aktualisiert: 2026-12-15
 - Dave Mabe: Schon der Schritt, mit Limit Orders statt zum Markt zu handeln, kann die Performance über die Zeit spürbar verändern, weil Ein- und Ausstieg auf günstigen Niveaus erfolgen, statt den Markt zu jagen und zu den schlechtesten Zeitpunkten ein- und auszusteigen.
 - Eine Limit Order garantiert den Preis, aber nicht die Ausführung: sie wird zum genannten Preis oder besser gefüllt oder gar nicht.
 - Elder verwendet fast immer Limit Orders und greift auf Market Orders nur beim Setzen von Stops zurück.
+- Die vier Grundtypen Market, Limit, Stop und Stop-Limit dienen sowohl dem Einstieg als auch dem Ausstieg.
+- Pivots erzeugen Zonen, in denen Limit Orders auf Ausführung warten, und dienen deshalb der Positionsführung und dem Finden von Handelsgelegenheiten.
+- Limit Orders dienen dem Ein- und dem Ausstieg und unterscheiden sich nach der Lage: außerhalb des Marktes für den Einstieg long oder short, im Markt für den Ausstieg mit Gewinn oder Verlust.
+- An der großen Mehrheit der Pivots liegt eine große Zahl solcher Orders aus vier Interessen, je nach Bewertung der Akteure.
+- Manche wollen den Pivot vorwegnehmen, andere auf Momentum einsteigen, andere legen den Stop-Loss dorthin und nehmen an, dass ein Überschreiten der Zone Unterstützung oder Widerstand wirksam bricht und die eigene Analyse widerlegt.
+- Die Gründe sind vielfältig; objektiv entstehen dort Liquiditätszonen, weil Limit Orders als Liquidität gelten.
+- Je mehr Kerzen den Pivot bilden, desto mehr Liquidität, also desto mehr solcher Orders, liegt am Pivotpunkt.
+- Liegen mehrere Pivots beisammen, platzieren Trader ihre Orders gewöhnlich im zeitlich am weitesten zurückliegenden Pivot; der ist vorrangig für die Handelszone und die Positionsführung.
+- Fehlausbrüche funktionieren in Liquiditätszonen so gut, weil dort immer eine große Zahl von Limit Orders auf Ausführung wartet.
+- Die übliche Trailing-Stop-Platzierung am nächsten Pivot speist genau die Liquidität, die an diesen Pivotpunkten erwartet wird.
 
 ## Funktionsweise
 
@@ -49,6 +60,12 @@ aktualisiert: 2026-12-15
 - Beim Ticking liegt die Kauf-Limit-Order auf dem Best Bid plus einem Tick und die anschließende Verkaufsorder auf dem Best Ask minus einem Tick.
 - Beim Flipping, auf Märkten mit Zeitpriorität statt Pro-rata-Zuteilung, wird eine große Buy-Limit-Order auf den Best Bid und gleichzeitig eine kleine Sell-Limit-Order auf den Best Ask gelegt.
 - Sobald die kleine Verkaufsorder gefüllt ist, wird die große Kauforder sofort storniert.
+- Der Preis kann das gewünschte Niveau nie erreichen; dann wird die Order nicht oder nur teilweise ausgeführt.
+- Solange sie nicht ausgeführt ist, lässt sie sich jederzeit stornieren.
+- Eine Stop-Limit-Order verbindet Limit und Stop: wird ein bestimmtes Preisniveau erreicht, entsteht eine Order auf einem bestimmten Niveau, und operativ arbeitet sie wie eine Limit Order.
+- Ein Buy Limit ist eine schwebende Order unter dem aktuellen Preis, zum Kauf-Einstieg und zum Schließen einer Short-Position als Take Profit.
+- Ein Sell Limit ist eine schwebende Order über dem aktuellen Preis, zum Verkaufs-Einstieg und zum Schließen einer Long-Position als Take Profit.
+- Ein Buy Stop Limit ist eine schwebende Order unter dem Preis nach Erreichen eines bestimmten Limits, zum Kauf-Einstieg und zum Take-Profit-Schließen einer Short-Position.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Beschleunigte Trendlinie
@@ -36,6 +36,12 @@ aktualisiert: 2026-12-15
 - Ein schneller Anstieg kann von weiteren Gewinnen in langsameren Tempo gefolgt werden; die Trendlinien sind dann auf den neu etablierten Schritt zu verlegen.
 - Ein fast senkrechter neuer Abstieg bedeutet, dass die Aktie in eine überverkaufte Lage fällt.
 - Zunehmender Schwung einer späteren Phase verlangt eine neue Trendlinie; die erste Linie erfasst nur den anfänglichen Schwung.
+- Overbought-Bedingungen entstehen, wenn der Preis den oberen Teil des aufsteigenden Kanals überschreitet.
+- Ist die Beschleunigung zu schnell, wird der Preis hoch empfindlich gegen Long-Absicherung, also Gewinnmitnahme, und gegen den Rückzug erfahrenerer Käufer.
+- Das deutet auf eine Schwächung des Aufwärtstrends und lenkt den Preis allgemein in eine abwärts gerichtete Korrektur.
+- Oversold-Bedingungen entstehen, wenn der Preis unter den tiefsten Punkt des aufsteigenden Kanals fällt.
+- Bewegt sich der Abwärtstrend zu schnell, wird der Preis hoch empfindlich gegen Short-Deckung, also Gewinnmitnahme, und gegen den allgemeinen Rückzug erfahrener Verkäufer.
+- Das deutet auf einen schwächer werdenden Abwärtstrend und lenkt den Preis allgemein in eine aufwärts gerichtete Korrektur.
 
 ## Funktionsweise
 
@@ -48,6 +54,7 @@ aktualisiert: 2026-12-15
 
 ## Regeln und Kriterien
 
+- Eine Linie mit zu starkem Gefälle wird zu früh gebrochen; das heißt, sie ist nicht korrekt gezeichnet.
 
 ## Risiken und Grenzen
 

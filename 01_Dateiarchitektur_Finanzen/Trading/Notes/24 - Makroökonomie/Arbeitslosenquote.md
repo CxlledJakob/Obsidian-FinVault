@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Arbeitslosenquote
@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Die saisonbereinigte vierteljährliche zivile US-Arbeitslosenquote von 1948 bis 1993 bewegt sich gegenzyklisch zum US-Konjunkturzyklus, steigt schnell und fällt langsam; Letzteres spricht für eine nichtlineare Dynamik.
 - Die Arbeitslosenquote ist die Zahl der Arbeitslosen geteilt durch die Erwerbsbevölkerung. In den USA berechnet sie das Bureau of Labor Statistics. International wird die Erwerbsbevölkerung verschieden abgegrenzt. Manche Länder zählen die Gesamtbevölkerung statt nur der Personen im erwerbsfähigen Alter.
+- Beschäftigungsberichte veröffentlichen die Zahl der im Vormonat geschaffenen oder verlorenen Stellen sowie den Anteil der Menschen, die arbeitslos sind, aber aktiv Arbeit suchen.
 
 ## Kernaussagen
 
@@ -77,6 +78,9 @@ aktualisiert: 2026-11-29
 - Friktionelle Arbeitslosigkeit entsteht beim Wechsel innerhalb von Branchen. Wer eine Stelle verlässt und eine neue antritt, bleibt in der Arbeitslosenquote enthalten.
 - Saisonale Arbeitslosigkeit folgt der Jahreszeit. Der Handel stellt zu Weihnachten befristet ein und beendet das im Januar oder Februar. Tourismus, Bau und Landwirtschaft sind ebenfalls betroffen.
 - Weil der Konsum den Großteil der US-Wirtschaft ausmacht, kann hohe Arbeitslosigkeit den Konsum mit der Zeit senken und das BIP belasten. Ob Unternehmen einstellen, zeigt, wohin die Wirtschaft läuft.
+- Der wichtigste Bericht sind die US Non-Farm Payrolls. Diese Kennzahl misst die Rate der Stellenbildung in den USA ohne landwirtschaftliche Jobs und erscheint am ersten Freitag jedes Monats um 8:30 Uhr NYSE-Zeit.
+- Der NFP gilt als wichtigste Nachricht, weil er rund 80 Prozent der Arbeitnehmer abbildet, die am US-BIP beteiligt sind, und damit die Beschäftigungslage des Landes widerspiegelt.
+- Positive Berichte deuten darauf hin, dass Unternehmen wachsen und mehr einstellen, was die Wirtschaft positiv beeinflusst, weil mehr Menschen mehr Geld ausgeben können.
 
 ## Funktionsweise
 

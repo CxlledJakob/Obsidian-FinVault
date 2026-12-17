@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Hedging
@@ -31,6 +31,7 @@ aktualisiert: 2026-12-14
 - Commercials, auch Hedger genannt, sind Firmen oder Personen, die im normalen Geschäftsgang mit den tatsächlichen Rohstoffen zu tun haben. In der Theorie handeln sie Futures, um Geschäftsrisiken abzusichern.
 - Ein Beispiel: eine Bank handelt Zinsfutures, um ihr Kreditportfolio abzusichern, und ein Lebensmittelverarbeiter handelt Weizenfutures, um die Risiken des Getreidekaufs auszugleichen.
 - Hedging bedeutet, eine Futures-Position zu eröffnen, die der eigenen Position in der physischen Ware entgegengesetzt ist.
+- Hedging heißt, eine gleichwertige Position in der entgegengesetzten Richtung zu einer Position einzugehen, die man bereits im Kassamarkt hält.
 
 ## Kernaussagen
 
@@ -491,6 +492,14 @@ aktualisiert: 2026-12-14
 - Hedger hinterlegen kleinere Margins und sind von spekulativen Position Limits befreit.
 - Commercials shorten Futures oft, weil viele von ihnen die physischen Rohstoffe besitzen. Es genügt nicht zu wissen, ob eine Gruppe short oder long ist. Gültige Schlüsse verlangen den Vergleich der aktuellen Positionen mit ihren historischen Normen.
 - Es lohnt sich, mit den Gruppen zu handeln, die eine Erfolgsbilanz haben, und gegen die Gruppen mit anhaltendem Misserfolg.
+- Hedger führen Finanzgeschäfte aus, die Risiko aufheben oder verringern sollen.
+- Diese Geschäfte bestehen aus Kauf oder Verkauf von Derivaten wie Futures und Optionen, um das Risiko aus Preisschwankungen des Basiswerts zu steuern.
+- Das Hauptziel ist die Risikobegrenzung; Hedging kann außerdem einen latenten Gewinn sichern oder den Wert eines Anlagevermögens erhalten.
+- Hedgern ist die Preisrichtung gleichgültig, weil sie nicht zu ihrem Kerngeschäft gehört; sie handeln ohne direktionale Absicht und mit längerfristiger Sicht.
+- Die traditionellste Form des Hedgings konzentriert sich auf den Produzenten.
+- Market Maker zählen zu den Hedgern, weil sie je nach Bedarf in den Markt gehen, um das Risiko aller ihrer Positionen zusammengenommen neutral zu halten.
+- Spekulanten nehmen beim Öffnen der Position aktiv Risiko auf; ihr einziges Ziel ist der Gewinn aus der Preisbewegung.
+- Solche Absicherungen erleichtern Firmen die Steuerung des Preisrisikos und stabilisieren die Kosten, die an den Endkunden weitergegeben werden.
 
 ## Funktionsweise
 
@@ -594,6 +603,8 @@ aktualisiert: 2026-12-14
 - Hedger sind die eigentlichen Insider. Eine gute Hedging-Abteilung kauft nicht nur Preisversicherung, sie ist auch ein Profitcenter.
 - Hedger übertragen Preisrisiken auf Spekulanten. Ironischerweise sind die Hedger mit Insiderwissen über die Preise nicht voll zuversichtlich, während außenstehende Mengen auf Futures setzen.
 - CFDs wurden Anfang der 1990er Jahre von Brian Keelan und Jon Wood bei UBS Warburg in London erfunden. Institutionelle nutzten sie, um Aktienengagements zu hedgen und Steuern zu vermeiden.
+- Ein möglicher Verlust der Ausgangsposition im Kassamarkt lässt sich durch einen möglichen Gewinn der offenen Derivateposition ausgleichen.
+- Das ist möglich, weil die Preise von Kassa- und Derivatemärkten dank Arbitragemechanismen vollständig korreliert sind und sich im Gleichschritt bewegen.
 
 ## Voraussetzungen
 
@@ -641,6 +652,8 @@ aktualisiert: 2026-12-14
 - Hedger dominieren tendenziell die Short-Seite. Aktuelle Positionen werden mit historischen Normen verglichen. Liegt das smarte Geld überwältigend auf einer Seite und die kleinen Spekulanten auf der anderen, wird mit technischer Analyse nach Einstiegen auf der Seite der Hedger gesucht.
 - Covered Writer besitzen den Basiswert, etwa einen großen IBM-Bestand, und verkaufen Calls darauf. Verfällt der Call wertlos, wird die Prämie vereinnahmt und ein neuer Call geschrieben. Wird die Aktie abgerufen, liefern sie zum Strike und setzen das frei gewordene Kapital neu ein.
 - Covered Writing war in den frühen Jahren börsengehandelter Optionen sehr profitabel. Inzwischen ist das Feld sehr voll, und die Renditen sind dünner geworden. Es ist mathematisch anspruchsvoll und kapitalintensiv.
+- Derivate werden auch genutzt, um von gerichteten Kursbewegungen zu profitieren, hauptsächlich aber von großen Instituten, um das Risiko von Preisbewegungen in ihren Portfolios durch Hedging-Geschäfte zu senken.
+- Futures- und Optionsmärkte sind eher spekulativ und werden von großen Akteuren häufig als Instrumente zur Risikoabsicherung eingesetzt.
 
 ## Regeln und Kriterien
 
@@ -847,6 +860,9 @@ aktualisiert: 2026-12-14
 - Mehr als 126 Prozent des Liability-Hedge-Portfolios liegen in US-Anleihen; sie sind der wesentliche Teil des besten Hedges gegen Schwankungen der Löhne und Gehälter, bei einem unterstellten risikolosen Zins von 2 Prozent im Jahr.
 - Die Anleihemärkte der jeweiligen Währung dominieren die Währungs-Hedge-Portfolios.
 - Negative Währungs-Hedge-Portfolios erhöhen das Währungs-Exposure, statt es abzusichern.
+- Eine Fluggesellschaft kauft Öl-Futures, um ihre Treibstoffkosten auszugleichen.
+- Ein großes internationales Import- und Exportunternehmen kauft Devisen, um sich gegen mögliche Preisänderungen abzusichern.
+- Manche Optionshändler mit großer offener Optionsposition gehen sehr wahrscheinlich auch in den Futures-Markt, um die Position nötigenfalls zu verteidigen.
 
 ## Unterschiedliche Quellenpositionen
 

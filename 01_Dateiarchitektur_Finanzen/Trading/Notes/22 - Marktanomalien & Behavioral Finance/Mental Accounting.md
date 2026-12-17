@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Mental Accounting
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Mental Accounting ist die irrationale Neigung, über Geld so zu denken, als gehöre es in getrennte Konten, die unterschiedlich behandelt werden sollten.
+- Mental Accounting meint hier, dass jeder Akteur sein Kapital nach den eigenen Präferenzen dorthin legt, wo es ihm den größten Nutzen bietet.
 
 ## Kernaussagen
 
@@ -35,6 +36,7 @@ aktualisiert: 2026-12-14
 - Die Hochwassermarke der Buchgewinne wurde wie ein geschuldeter Ausstieg behandelt, und der Trader kürzte damit die ursprüngliche Idee.
 - Latané beschreibt Vermögende, die jedes Risiko als einmaliges Ereignis behandeln oder seine Wirkungen vollständig von anderen Risiken trennen, etwa wer jährlich einen kleinen Betrag für Rennwetten im Urlaub abstellt, den Gewinn verlebt und den Verlust als Erfahrung abschreibt.
 - Für diese Gruppe ist die Maximum-Chance-Analyse gegenstandslos; die Wahl zwischen Gewinn und Sicherheit bleibt subjektiver Nutzen.
+- Diese Präferenzen unterscheiden sich je nach einer Vielzahl von Faktoren.
 
 ## Funktionsweise
 

@@ -231,6 +231,24 @@ aktualisiert: 2026-12-17
 - Am 5. September 2012 lagen zwischen Hoch und Tief neun 1,25-Punkt-Wellen in einem dreistündigen S&P-Rückgang; Pfeile auf den 0,50-Punkt-Wellen markierten Angebot oder schwache Nachfrage.
 - Weis filtert so viele Daten wie möglich und spezialisiert sich für das Intraday-Geschäft oft auf eine Aktie oder einen Markt; die Feinstruktur zeigt ein 100-Tick-Bar.
 - Die Enge des Pfunds auf dem Tages-Fortsetzungs-Chart von August 2012 bis September 2011 reicht auf dem Monatschart bis 2009.
+- Dieselbe Anlage zeigt je nach Zeitrahmen anderes Verhalten; die Mehrzeitrahmenanalyse nutzt mehrere Zeitrahmen dieses Assets für eine vollständigere Analyse.
+- Längere Zeitrahmen, die Haupttrends, haben größeren Einfluss auf die kürzeren Zeitrahmen, die Nebentrends.
+- Der längste Zeitrahmen hat stets Vorrang vor dem kürzesten, weil der Kontext vorrangig ist.
+- Der langfristige Zeitrahmen analysiert den allgemeinen Kontext und liefert Bezugspunkte für Makro-Entscheidungszonen.
+- Der Zwischenzeitrahmen dient den Entscheidungen, also Einstiegsauslöser, Ausstieg und Positionsführung; dort läuft die gründlichste technische Analyse, und er liefert die Handelssignale.
+- Der kurzfristige Zeitrahmen ist optional und verfeinert Ein- und Ausstieg, sobald das Signal auf dem Zwischenchart steht.
+- Es gibt keinen idealen Zeitrahmen; der gewählte Tradertyp bestimmt die Zeitrahmen.
+- Kurzfristig handeln Scalper und Daytrader, mittelfristig Swingtrader, langfristig Positionstrader oder Investoren, und die Typen schließen sich nicht aus.
+- Die Hauptbewegung sucht der Positionstrader oder Investor, das unmittelbar darunterliegende Fraktal der Swingtrader, das nächste der Daytrader.
+- Erfahrene Trader können dieselbe Transaktion verschiedenen Handelsarten zuordnen und am selben Asset gleichzeitig gekaufte und verkaufte Positionen halten, je nach gesuchter Progression.
+- Das Konzept mehrerer Zeitrahmen beruht auf der Fraktalität des Marktes.
+- Nach Dow gibt es drei Arten von Markttrends, primär, sekundär und minor; der Preis bewegt sich in Wellen verschiedener Größe, und kleinere Wellen sind Teil größerer.
+- Die Wellen sind fraktal: kleinere Wellen sind Teil mittlerer Wellen, und diese sind Teil größerer; jede Auf- und Abwärtsbewegung besteht aus zahlreichen kleineren Wellen.
+- Vollständige Zyklen aus Akkumulation, Aufwärtstrend, Distribution und Abwärtstrend erscheinen in allen Zeitebenen, und diese können jeweils in verschiedenen Stufen stehen.
+- Kleinere Chartstrukturen hängen immer von den größeren ab; der Markt ist aus dieser Sicht zu lesen, um den Kontext zu verstehen und ihn genau zu analysieren.
+- Trends werden nach der Dauer in langfristig, mittelfristig und kurzfristig geteilt; es gibt keine festen Regeln für die Zuordnung zum Zeitrahmen, sie werden danach eingeordnet, wie sie in den nächsthöheren passen.
+- Ein kurzfristiger Trend liegt innerhalb eines mittelfristigen, und dieser innerhalb eines langfristigen.
+- Der Preis zeigt immer dieselbe Information, die objektiven Niveaus der ausgeführten Transaktionen; die Zeitachse stellt sie je nach Minuten, Stunden, Tagen, Wochen oder Monaten anders dar.
 
 ## Funktionsweise
 
@@ -427,6 +445,7 @@ aktualisiert: 2026-12-17
 - Die Perfection-Zeile des Trade Apgar gibt null Punkte, wenn keine Zeitebene perfekt aussieht, einen Punkt, wenn nur eine, und zwei Punkte, wenn beide perfekt aussehen.
 - Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts sind auf fünf bis sechs Monate Daten formatiert.
 - Weekly Impulse und Daily Impulse werden getrennt bewertet, jeder mit null für Rot, eins für Grün und zwei für Blau. Beim Long verbietet Rot den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren und eine gute Kaufzeit ist.
+- Für längere Zeitebenen, Wochen oder Monate, wird die logarithmische Skala empfohlen, für den kurzfristigen Handel inklusive Intraday jede der beiden Skalen, weil der Chart dann aus wenigen Kerzen besteht und der Unterschied gering ist.
 
 ## Risiken und Grenzen
 

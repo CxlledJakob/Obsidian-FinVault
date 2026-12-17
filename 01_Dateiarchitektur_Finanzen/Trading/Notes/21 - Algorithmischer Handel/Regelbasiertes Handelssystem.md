@@ -31,6 +31,7 @@ aktualisiert: 2026-12-17
 - Mechanische Trader nutzen streng definierte Systeme mit sehr wenig Raum für persönliches Urteil. Diskretionäre Trader nutzen Systeme mit viel Raum für persönliche Entscheidungen.
 - Ein System ist ein Satz Regeln für das Trading.
 - Ein vollständiges System hat typischerweise Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
+- Systematisches Trading, im Text auch algorithmisches Trading, ist Handel oder Investieren auf Basis wohldefinierter Regeln.
 
 ## Kernaussagen
 
@@ -354,6 +355,36 @@ aktualisiert: 2026-12-17
 - Je besser man das gehandelte Konzept versteht und wie es sich unter allen Arten von Marktbedingungen verhalten kann, desto weniger historische Tests sind nötig.
 - Jedes Konzept ist handelbar, solange der Erwartungswert positiv ist. Diese Annahme trägt das Denken über Systeme.
 - Fast alle später im Buch vorgestellten Systemmodelle funktionieren wegen der Trendfolge.
+- Es kann manuell oder automatisch ausgeführt werden; der Entscheidungsprozess ist vollständig vordefiniert.
+- Eine systematische Strategie ist nicht zwangsläufig quantitativ; quantitativ wird sie erst durch eine vorherige statistische Studie oder einen Backtest.
+- Der Backtest prüft mit historischen Daten sowie Optimierung und Validierung, ob das Modell langfristig profitabel ist und einen statistischen Vorteil hat.
+- Automatischer Handel kodiert objektive Regeln als Computerprogramm, Roboter oder Bot, das vollständig unabhängig läuft, sobald die Regeln erfüllt sind.
+- Ein solches System braucht menschliches Eingreifen höchstens bei der Ausführung der Einstiegsorders.
+- Die Entwicklung kodiert die Idee so, dass ihre Logik zu 100 Prozent objektiv ist, testet sie an In-Sample-Daten, optimiert die Parameter und validiert an Out-of-Sample-Daten.
+- Algorithmic Trading und High-Frequency Trading werden oft fälschlich als dasselbe verwendet.
+- HFT nutzt Algorithmen, die sich von denen unterscheiden, die Privattradern zugänglich sind.
+- Der zentrale Unterschied ist die Geschwindigkeit: HFT arbeitet in Mikrosekunden und schneller, Algorithmen von Privattradern gelten als nieder- oder mittelfrequent.
+- HFT-Algorithmen sind zudem komplexer, weil ihre Entwickler nahezu unbegrenztes Wissen, Mittel und Ressourcen haben.
+- Ein Niederfrequenzalgorithmus sucht andere Anomalien als HFT; gemeinsam ist nur die Steuerung durch Computercode.
+- Diskretionärer Handel stützt sich auf nicht quantitativ messbare Elemente: Intuition, Bauchgefühl, Erwartungen und andere subjektive Wahrnehmungen.
+- Die meisten Trader scheitern vor allem, weil sie mit einem schlechten System ohne Vorteil handeln oder nicht die Disziplin haben, die eigenen Regeln zu befolgen.
+- Automatisierte Strategien sind der beste Weg, die Märkte zu spielen, weil sie den menschlichen Faktor ausschalten, das schwächste Element eines Handelssystems.
+- Ein Edge ist nichts weiter als der Hinweis auf eine höhere Wahrscheinlichkeit, dass eines eher geschieht als ein anderes.
+- Für jeden Variablensatz, der einen Edge definiert, gibt es eine zufällige Verteilung zwischen Gewinnen und Verlusten.
+- Vertrauen ruht darauf, ein System mit positivem Edge zu haben, das bewiesen und langfristig profitabel ist.
+- Die Methode wird immer wieder gehandelt, um ihren Edge auszunutzen.
+- Eine Methodik muss zur Persönlichkeit passen; was für einen sehr erfolgreich ist, kann für einen anderen schlecht passen und schlecht ausgehen.
+- Der Abschnitt ist stark von Mark Douglas' Trading in the Zone geprägt; der Autor hält es für das einzige Buch, das nötig ist, um die Mentalität und Disziplin zu entwickeln, den Plan wirksam auszuführen, ohne sich selbst zu behindern.
+- Der Tradingplan legt zwei Grundaspekte fest: das System oder die Methodik, die Kauf- und Verkaufssignale erzeugt, und das Risikomanagement mit allen Regeln der Kapitalverwaltung.
+- Der Plan muss klar definiert sein, je mehr Detail desto besser, möglichst so, als führte ihn ein Roboter aus: keine Möglichkeit ununtersucht, kein Szenario unerklärt, und er sagt jederzeit, was zu tun ist und wie.
+- Er muss völlig objektiv sein, damit nicht gedacht und improvisiert wird, und so werden emotionale Entscheidungen vermieden.
+- Die Strategiedefinition enthält eine knappe Beschreibung, die Prinzipien, die Zeitrahmen, die Ziele und den Zeitrahmen der Arbeitssitzung.
+- Die Regeln beantworten, ob gekauft oder verkauft wird, in welchem Bereich auf den Trigger gewartet wird, wie der Preis sich vor der Zone bewegen muss und was er für das endgültige Einstiegssignal tun muss.
+- Mindestens aufgenommen werden Kontextanalyse, Marktstruktur, Handelszonen und Niveaus, Szenarioprognose, Trade-Arten, Einstiegstrigger sowie Lage von Stop-Loss und Take-Profit.
+- Entschieden wird, ob in der Range oder im Trend, mit oder gegen den Trend gehandelt wird und ob Volumenanalyse einbezogen wird.
+- Drei Methoden sind Price Action, Volume Spread Analysis und die Wyckoff-Methode; zuerst ein Plan und eine Strategie, später mehr als ein System.
+- Was in den Werkzeugkasten kommt und was verworfen wird, wird ohne Shortcut durch Analysieren und Ausprobieren jeder Option bestimmt, bis die passendste feststeht.
+- Der Plan ist lebend und wird mit Erfahrung und erlebten Situationen aktualisiert.
 
 ## Funktionsweise
 
@@ -433,6 +464,7 @@ aktualisiert: 2026-12-17
 - Wer das Modell zum nondiskretionären Ende schieben will, soll Kirkpatrick und Dahlquist, Kapitel 22, System Design and Testing, konsultieren.
 - Zur Bestandsaufnahme gehören Computerfertigkeit oder die Mittel, jemanden dafür zu holen, die Höhe des Kapitals und des Risikokapitals, die Toleranz für Verluste, die Mathematik und die Zeit.
 - Gehandelt wird mit eigenem oder mit fremdem Geld. Bei fremdem Geld kommt die Psychologie der Geldgeber zur eigenen hinzu.
+- Bei der Entwicklung automatischer Strategien zeigt der Drawdown im Backtest das nötige Mindestkapital: das Dreifache des schlimmsten Drawdowns zuzüglich der vom Broker verlangten Sicherheiten.
 
 ## Anwendung im Trading
 
@@ -504,6 +536,8 @@ aktualisiert: 2026-12-17
 - Das Klären der Ziele soll 20 bis 50 Prozent der Zeit beim Systementwurf einnehmen. Die meisten ignorieren diese Aufgabe oder geben ihr nur wenige Minuten. Wer die Fragen an Tom Basso nur in 15 bis 30 Minuten beantwortet, macht keine ausreichende Arbeit.
 - Computer Analysis of the Futures Market von Charles LeBeau und David Lucas gehört zu den besten Büchern über den systematischen Prozess, ein Handelssystem zu entwickeln.
 - Bei Vollzeitjob passt ein langfristiges System mit etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
+- Bei Verlusttrades ist zu prüfen, ob das System nachlässig ausgeführt oder die Risikoparametrierung falsch war, oder ob das Handeln korrekt war und der Verlust vom Zufall des Marktes kam.
+- Der endgültige Stopp des Systems wird vorher festgelegt und kann beispielsweise bei einem Drawdown von 30 Prozent liegen.
 
 ## Risiken und Grenzen
 

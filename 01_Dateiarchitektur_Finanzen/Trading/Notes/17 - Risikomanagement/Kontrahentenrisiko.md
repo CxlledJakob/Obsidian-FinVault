@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Kontrahentenrisiko
@@ -178,6 +178,12 @@ aktualisiert: 2026-12-14
 - Bei unbegrenztem Risiko gibt es, anders als bei Futures mit fester Margin je offener Position, kein einheitliches Verfahren für eine komplexe Optionsposition. Alle Verfahren sind risikobasiert und untersuchen das Risiko unter einer breiten Spanne von Marktbedingungen; die Margin folgt dem eingeschätzten Risiko.
 - In den USA hat die Options Clearing Corporation ein eigenes risikobasiertes Marginsystem für Aktien- und Indexoptionen. An Futures-Börsen ist SPAN, Standard Portfolio Analysis of Risk, entwickelt von der Chicago Mercantile Exchange, am weitesten verbreitet. Beide bilden ein Raster möglicher Ausgänge für den Basispreis und für die angenommene Geschwindigkeit der Preisänderung; daraus bestimmt das Clearinghouse die Margin.
 - Die meisten Börsen üben bei Verfall im Geld liegende Optionen automatisch aus, auch ohne Ausübungsanzeige, damit der innere Wert nicht verfällt. Das kam in der Frühzeit vor, wenn der Händler die Anzeige nicht kannte, die Börse nicht erreichen konnte oder die Clearing-Firma die Anzeige fehlerhaft verarbeitete. Liegt die Schwelle bei 0,05, übt die Börse erst ab 0,05 im Geld aus. Bei 0,03 kann der Händler noch ausüben, muss aber selbst anzeigen. Bei 0,06 verhindert nur eine Do-not-exercise-Anzeige die automatische Ausübung. Wegen unterschiedlicher Kosten kann die Schwelle für Privatkunden 0,05 und für professionelle Händler 0,02 betragen.
+- Eine Clearingstelle ist das Finanzinstitut, das sicherstellt, dass die Akteure ihre Verpflichtungen erfüllen.
+- Vorab sind Garantien zu stellen, um das Kontrahentenrisiko zu senken.
+- Die Garantien wirken als Hinterlegung und werden zurückerlangt, wenn die Position geschlossen wird.
+- Erfüllt eine der beiden Parteien ihre Pflicht nicht, trägt die Clearingstelle die Verluste dieser ausfallenden Partei.
+- Der Hauptnachteil von Clearingstellen ist, dass die geforderten Garantien gewöhnlich hoch sind.
+- Viele Akteure handeln deshalb auf nicht zentralisierten Märkten (OTC), die leichter zugänglich sind, weil sie geringere Garantien verlangen.
 
 ## Voraussetzungen
 
@@ -191,6 +197,10 @@ aktualisiert: 2026-12-14
 ## Regeln und Kriterien
 
 - Der Risikomanagement-Horizont wird im Beispiel nach üblicher Praxis im Kreditrisiko auf ein Jahr gesetzt.
+- Ein Broker ist nötig, um an den Finanzmärkten teilzunehmen, und er soll ausreichende Zusicherungen zu Qualität und Sicherheit bieten.
+- Die erste Grundregel ist, nur einen Broker zu nutzen, der von einer der großen Aufsichtsbehörden reguliert ist, etwa der FCA als britischer Regulierer, der CNMV als spanischer Regulierer oder der SEC als US-Regulierer.
+- Die zweite Regel ist, Vermittler mit Sitz in einem Steuerparadies um jeden Preis zu meiden, auch wenn die anfangs angebotenen Konditionen gut wirken.
+- Vor der Brokerwahl ist festzulegen, welche Instrumente gehandelt werden; manche großen Broker bieten viele verschiedene Assets, andere sind stärker auf bestimmte Produkte spezialisiert.
 
 ## Risiken und Grenzen
 

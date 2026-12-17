@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Bullenmarkt
@@ -193,6 +193,9 @@ aktualisiert: 2026-12-15
 - In langen Bullenmärkten halten die institutionellen Riesen der mittleren Mehrheit Portfolios aus einer Mischung früher billiger Käufe und später teurer Erwerbe.
 - In der letzten, spekulativen Stufe, wenn die Nachzügler eintreten, wechselt der Composite Man per Saldo vom Kaufen zum Verkaufen. Distributionelle Verkäufe legen sich über einzelne Titel und den Markt insgesamt, und der Markt dreht.
 - Am rechten Ende des Zyklus verkauft er an die spät kommende bullische Öffentlichkeit, die begierig von ihm kauft. Am Anfang kauft er tief von den Nachzüglern, die am Boden in Panik sind.
+- Ein Bullenmarkt bleibt nach dem Trendprinzip der technischen Analyse in der Regel im Anstieg, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Die Analogie zur physikalischen Trägheit besagt, dass der Zustand bleibt, solange keine äußere Kraft ihn ändert: Im Bullenmarkt ist ein weiterer Preisanstieg am wahrscheinlichsten.
+- Prognosen sollen von diesem Fortbestand des Bullenmarkts ausgehen.
 
 ## Funktionsweise
 

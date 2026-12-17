@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Distributionsstruktur"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Automatic Reaction
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Automatic Reaction ist die bärische Reaktion, die das Tief der Range festlegt.
 
 ## Kernaussagen
 
+- In der Basisstruktur der Distribution steht sie in Phase A, die den vorherigen bullischen Trend stoppt.
+- Das Ice, das Unterstützungsniveau von Distributions- oder Redistributionsstrukturen, wird durch das Tief der Automatic Reaction und durch Tiefs festgelegt, die in Phase B entstehen können.
+- Die minor Sign of Weakness testet das von der Automatic Reaction erzeugte Tief als vorübergehenden Bruch des Supports mit Wiedereintritt in die Range.
 
 ## Funktionsweise
 

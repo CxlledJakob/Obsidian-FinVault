@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Dow-Theorie
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Der Begriff Dow-Theorie steht zuerst 1903 in Sam Nelsons Buch The ABC of Stock Speculation, nach Charles Dows Tod 1902 aus seinen Texten im Wall Street Journal zusammengestellt.
 - Charles Dow hat die Trendanalyse auf den Grundsatz gestellt, dass der Trend eines Index aufschlussreicher ist als der Trend einer einzelnen Aktie.
+- Die Dow-Theorie gilt als Ursprung und Grundstein der technischen Analyse und wurde von Charles Dow vorgelegt, der zusammen mit Edward Jones den Dow Jones Industrial Average mitbegründete.
 
 ## Kernaussagen
 
@@ -93,6 +94,13 @@ aktualisiert: 2026-12-15
 - Scheitert ein Index daran, dem anderen beim Durchbruch eines wichtigen Hochs oder Tiefs zu folgen, ist das eine Nonconfirmation und ein frühes Warnsignal einer möglichen Trendumkehr.
 - Der gemeinsame Durchbruch durch Dow Industrials, Transports, Utilities, S&P und NASDAQ hat wesentlich mehr Gewicht als die Bewegung eines einzelnen Index.
 - Die Nichtbestätigung zwischen Industrials und Transports steht neben Trendlinienbruch, Kreuzung gleitender Durchschnitte und Ausbruch über zentralen Widerstand unter den Werkzeugen für Wendepunkte.
+- Erstes Prinzip: Der Markt diskontiert alles, der Preis spiegelt alles.
+- Zweites Prinzip: Es gibt drei Arten von Markttrends, primär, sekundär und minor; der Preis bewegt sich in Wellen verschiedener Größe, und kleinere Wellen sind Teil größerer.
+- Drittes Prinzip: Die Haupttrends haben drei Phasen, Akkumulation, Public Participation und Distribution, nach dem Marktzyklus und dem Gesetz von Ursache und Wirkung, wonach für eine Wirkung, den Trend, zuerst eine Ursache, die Range, vorliegen muss.
+- Viertes Prinzip: Die Märkte müssen einander bestätigen. Dow bezog sich auf zwei Indizes seiner Zeit und behauptete, kein Signal sei bedeutsam, sofern es nicht in beiden Märkten gleichzeitig auftrete.
+- Fünftes Prinzip: Das Volumen muss den Trend bestätigen. Nach Aufwand gegen Ergebnis begleitet Volumen die Trendbewegung und zeigt Interesse, während niedriges Volumen bei korrektiven Bewegungen mangelnde Beteiligung anzeigt; beides bestätigt die Gesundheit des Trends.
+- Sechstes Prinzip: Ein Trend gilt als bestehend, bis eindeutige Signale eine Umkehr belegen; mit analytischen Werkzeugen ist zu prüfen, ob der aktuelle Trend weiterläuft oder dreht.
+- Diese Prinzipien legten das Fundament für später entwickelte Methoden.
 
 ## Funktionsweise
 

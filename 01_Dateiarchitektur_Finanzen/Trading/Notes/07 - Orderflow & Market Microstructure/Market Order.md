@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Market Order
@@ -25,6 +25,7 @@ aktualisiert: 2026-12-15
 - Eine Market-if-Touched-Order ist eine Kontingenzorder, die zur Market Order wird, wenn der Kontrakt zu oder jenseits eines bestimmten Preises handelt.
 - Eine Stop-Order, auch Stop-Loss-Order, ist eine Kontingenzorder, die zur Market Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
 - Eine Immediate-or-Cancel-Order wird automatisch gestrichen, wenn sie nicht sofort ausgeführt werden kann, und muss nicht vollständig gefüllt werden. Eine Fill-or-Kill-Order wird gestrichen, wenn sie nicht sofort und vollständig ausgeführt werden kann. Eine All-or-None-Order muss ganz oder gar nicht gefüllt werden.
+- Eine Market Order ist eine aggressive, sofortige Order, die ausgeführt wird, sobald der beste Kauf- und Verkaufspreis verfügbar ist.
 
 ## Kernaussagen
 
@@ -54,6 +55,11 @@ aktualisiert: 2026-12-15
 - Ein neuer Short unter dem Markt wird nicht als Stop auf dem Parkett gelegt. Der Broker verkauft zum Markt leer, sobald das Tape den genannten Kurs berührt. So wird die Vorschrift der Stock Exchange erfüllt, die einen Floor-Stop zum Eröffnen eines Shorts unter dem Markt nicht zulässt.
 - Steht der Stop eines Long bei 58 und ist beim ersten Umsatz zu 58 das beste Gebot 57 3/4, muss das Round Lot zu 57 3/4 verkauft werden, wenn der Bieter nicht 57 7/8 zahlt.
 - Mit Eingang der Order haftet der Broker persönlich für die Ausführung. Führt er sie nicht aus, ersetzt er den dadurch entstandenen Verlust.
+- Sie garantiert die Ausführung, nicht den konkreten Preis, wegen der ständigen Preisänderung und des Spreads.
+- Einmal gesendet, lässt sie sich nicht mehr stornieren, weil sie automatisch ausgeführt wird.
+- Sie heißt Sweep, weil sie die verfügbare Liquidität verbraucht und nötigenfalls in Blöcken auf verschiedenen Preisniveaus gefüllt wird, bis sie vollständig ist; das kann höhere Transaktionskosten erzeugen.
+- Buy Market dient dem Einstieg zum Kauf und dem Schließen einer Verkaufsposition, mit Gewinn oder Verlust.
+- Sell Market dient dem Einstieg zum Verkauf und dem Schließen einer Kaufposition, mit Gewinn oder Verlust.
 
 ## Voraussetzungen
 
@@ -79,6 +85,7 @@ aktualisiert: 2026-12-15
 - Eine Market-on-Open- oder Market-on-Close-Order muss nicht zum historischen Eröffnungs- oder Schlusskurs der Datenreihe gefüllt worden sein.
 - Der historische Preis kann der Kurs der Primärbörse sein, zum Beispiel der New York Stock Exchange, oder ein Composite einschließlich aller Regionalbörsen. Je nach Routing weicht die Füllung von dem gezeigten Eröffnungs- oder Schlusskurs ab.
 - Diese Abweichungen bei Eröffnung und Schluss wirken gewöhnlich schwächer auf die Backtest-Performance als Fehler in Hoch und Tief, weil Letztere die Backtest-Renditen fast immer aufblähen.
+- Slippage entsteht vor allem bei großer Volatilität und bei großen Market Orders, wenn der Preis mehrere Niveaus durchlaufen muss, um Liquidität zu finden.
 
 ## Beispiele
 

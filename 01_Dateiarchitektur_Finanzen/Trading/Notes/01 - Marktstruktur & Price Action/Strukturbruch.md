@@ -26,6 +26,18 @@ aktualisiert: 2026-12-17
 - Die erste Verkaufswelle mit tieferem Tief seit 10105 zeigt, dass die Verkäufer nach der kraftlosen Rally wieder die Oberhand haben.
 - Um 13:53 fällt der Markt auf ein neues Tief im Chart; beobachtet wird, wie viel zusätzlicher Verkauf noch kommt.
 - Scheitert die Kaufwelle am Widerstand 10105 bis 10108, ist die Verkürzung des Schubs zwischen 10105 und 10102 nur vorübergehend.
+- Ein Wechsel in der Natur des Trends wird angenommen, wenn der Pivot gebrochen wird, der das letzte Hoch oder Tief erzeugt hat; das ist der Referenz-Pivot.
+- Dieser Wechsel informiert nur über die Marktdynamik und gibt einen Kontext.
+- Danach werden zwei Möglichkeiten beobachtet: Fortsetzung des Trends oder Übergang von der einen Trendrichtung in die entgegengesetzte.
+- Die erste Möglichkeit des Bruchs ist eine Konsolidierung vor der Fortsetzung des aktuellen Trends.
+- Der Bruch kann neues Momentum in Richtung des vorherigen Trends erzeugen, und zunächst wird die Fortsetzung angenommen, nicht die Umkehr, weil der Markt am wahrscheinlichsten so weiterläuft wie bisher.
+- Nach dem Bruch des Referenz-Pivots wird zunächst die Fortsetzung angenommen, nicht die Geburt eines neuen Trends in die Gegenrichtung.
+- Der Bruch ist für diesen Übergang essenziell, aber allein nicht genug; es braucht etwas anderes, das den Übergang in den Gegentrend bestätigt.
+- Schafft der Preis nach dem Bruch kein neues Hoch, zögert und setzt ein tieferes Hoch, ist das ein frühes Anzeichen für den Beginn eines neuen Abwärtstrends.
+- Objektiv beginnt ein neuer Trend erst, wenn der Preis nach dem Bruch des vorherigen Referenz-Pivots ein neues Hoch oder Tief in der neuen Richtung setzt; dann liegen zwei Bewegungen in derselben Richtung vor.
+- Das Ende eines Trends und die Geburt des nächsten laufen über schnelle Muster, dieselben vier Endformen der Bewegungen auf höherer Ebene, oder über langsame Muster.
+- Die langsamen Muster sind komplexere Akkumulations- und Distributionsprozesse mit mehr Vorbereitungszeit und fallen in die Wyckoff-Methode.
+- Dass die Bewegung den Referenz-Pivot des vorherigen Trends bricht, ist ein zusätzliches Vertrauenszeichen der Umkehr.
 
 ## Funktionsweise
 
@@ -35,6 +47,7 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Wer mit dem Trend handelt, sucht den Einstiegsauslöser im Bereich dieses Referenz-Pivots.
 
 ## Regeln und Kriterien
 

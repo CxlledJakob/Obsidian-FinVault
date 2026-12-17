@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Volatilitätsindex
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Der VIX misst die implizite Volatilität des US-Aktienmarkts aus den quotierten Preisen der S&P-500-Call- und Put-Optionen.
 
 ## Kernaussagen
 
@@ -97,6 +98,8 @@ aktualisiert: 2026-12-13
 - Steigen die Preise stetig, sinkt das Volatilitätsniveau im Allgemeinen, weil Selbstzufriedenheit einsetzt.
 - Fällt ein Markt, führt wachsende Angst zu einem sich ausweitenden Volatilitätstrend.
 - Als Kontra-Indikator gilt: je höher der VIX, desto bullischer der Markt, und je niedriger der VIX, desto bärischer der Markt.
+- Er dient der Analyse von Marktstimmung oder Erwartungen, misst die kurzfristige Unsicherheit, soll die Volatilität der Renditen von Finanzassets vorhersagen und gibt Teilnehmern und Aufsehern Information.
+- Der VIX heißt Fear Index, weil hohe Indexstände mit Marktextremen zusammenfallen.
 
 ## Funktionsweise
 
@@ -113,6 +116,8 @@ aktualisiert: 2026-12-13
 - Vom 29. Juli 2010 bis zum 7. Mai 2012, einem Zeitraum, der nicht für die Hedge Ratio verwendet wurde, beträgt die annualisierte Rendite 6,9 Prozent bei einer Sharpe Ratio von 1.
 - SPY korreliert mit dem VIX-Spot passend, gehandelt wird aber ES, weil Futures leichter zu handeln sind als ein ETF.
 - Das Kapitel zur Mean Reversion von Währungen und Futures gipfelt im VX-Future, der die Grundlage einiger recht lukrativer Strategien bilden kann.
+- Hohe VIX-Stände zeigen nach jüngeren Studien zum VIX und zum S&P 500 gewöhnlich einen überverkauften Markt an, fallen mit Markttiefs zusammen und bieten Gelegenheiten für Long-Positionen.
+- Niedrige Indexstände signalisieren einen überkauften Markt, fallen gewöhnlich mit einer Marktdecke zusammen und sind ein Zeitpunkt, Short-Positionen zu suchen.
 
 ## Regeln und Kriterien
 

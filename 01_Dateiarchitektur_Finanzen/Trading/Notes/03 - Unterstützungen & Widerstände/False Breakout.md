@@ -22,6 +22,8 @@ aktualisiert: 2026-12-17
 - Eine Bullenfalle, also ein False Breakout oder Breakout Failure, liegt vor, wenn kurz nach dem Ausbruchsdurchbruch die Preise das Ausbruchsniveau in der Gegenrichtung wieder durchstoßen.
 - Ein Failed-Test-Setup ist ein gescheiterter Test eines vorherigen Hochs oder Tiefs. Die Logik des Einstiegs nutzt Fehlausbrüche auf ein neues Hoch oder Tief, um den Trade aufzusetzen.
 - Fehlausbrüche nach unten nennt Weis Springs, Fehlausbrüche nach oben Upthrusts.
+- Die Bären- oder Bullenfalle ist eine der vier Endformen einer Bewegung: Die Bewegung, die ein neues Hoch oder Tief erreicht, überschreitet das vorherige Hoch oder Tief nur leicht, um bis zu 20 Prozent, und dreht dann.
+- Die traditionelle VSA definiert den Fehlausbruch allgemein als weite Kerze oder weiten Bar, der ein neues Extrem erzeugt, auf der Gegenseite schließt und von hohem Volumen begleitet wird. Das Extrem ist ein Gipfel beim Upthrust und ein Tief beim Shakeout.
 
 ## Kernaussagen
 
@@ -102,6 +104,43 @@ aktualisiert: 2026-12-17
 - Vermeintliche Upthrusts in einem Aufwärtstrend gehen selten auf. Im Abwärtstrend über dem Hoch einer früheren Korrektur ist die Trefferchance größer.
 - Es gibt keine präzise Größenmessung. Ein neues Hoch um 10 bis 15 Prozent scheint eine vernünftige Obergrenze für einen Upthrust.
 - Ein Upthrust ist Endaktion, nicht zwingend ein dauerhaftes oder terminales Hoch. Permanenz meidet Weis als Wort für Märkte.
+- Diese Form stammt von JH Grandgerard und ist neben Klimax, Doppeltop oder Doppelboden und Pullback eine allgemeine Art, wie Bewegungen enden.
+- Wegen der Fraktalität erscheint sie in allen Marktbewegungen unabhängig von Grad und Bedeutung, und Trends enden in vielen Fällen ebenfalls auf eine dieser vier Arten.
+- Die große Mehrheit der Ausbrüche sind Manöver großer professioneller Trader zum Aufbau von Liquidität und enden als gescheiterte Ausbrüche, die Gelegenheiten in die Gegenrichtung erzeugen.
+- Am Ausbruchspunkt ist nicht erkennbar, ob der Bruch echt oder falsch ist; das zeigt erst die Preisreaktion danach.
+- Statt am Bruch zu handeln, wird ein Test der Zone abgewartet, um mit größerer Sicherheit zu beurteilen, ob der Ausbruch falsch ist.
+- Ein Vertrauensteil für die Umkehr ist, dass die Gegenbewegung nach einem gescheiterten Ausbruch der Kanallinie entstanden ist.
+- Nach dem ersten Impuls gegen den Trend kommt der Markt fast immer zurück, um das letzte Hoch oder Tief zu testen, und folgt dort einem der Muster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
+- Interessant ist die Aktion, nicht die Kerze. Ob der Fehlausbruch über eine, zwei oder mehr Kerzen läuft, ob die Spanne weiter oder enger ist und ob das Volumen hoch oder niedrig ist, bleibt interpretierbar. Die Schlussfolgerung ist dieselbe.
+- Das relevante Ergebnis ist, dass der Preis versucht hat, ein vorheriges Preisniveau zu brechen, und abgelehnt wurde. Es gab kein Interesse an Fortsetzung, und sehr wahrscheinlich haben große Händler die Bewegung genutzt, um sich auf der Gegenseite zu positionieren.
+- Dargestellt werden kann die Aktion als einzelne Kerze, als Kerzenmuster oder als längerfristige Aktion, wie der im Chart gezeigte Spring.
+- Manche Trader behandeln einen Hammer als Upthrust, auch wenn er nur das Hoch einiger vorheriger Kerzen gebrochen hat und keinen Pivot dieses Zeitrahmens. In kleineren Zeitrahmen wäre das ein Pivot.
+- Die Garantie liegt nicht in der visuellen Kerze, sondern darin, ob vorherige Hochs nach der Logik der Liquiditätszonen gebrochen werden. Darunter liegt die Suche nach Liquidität und der starke Einstrom von Smart Money, der die Bewegung in sehr kurzer Zeit umkehrt.
+- Erscheinen Upthrust oder Shakeout mit hohem Volumen, haben große Händler die Bewegung gestoppt und umgekehrt. Mit niedrigem Volumen hatten sie kein Interesse, in dieser Richtung weiterzumachen. Die Volumenlesart verlangt Vorsicht, weil je nach Entwicklung viel Interpretation bleibt. Was sich ändert und zählt, ist das Ergebnis.
+- Sehr hohes Volumen im Fehlausbruch zeigt viel Interesse in der Zone. Der Preis kehrt wahrscheinlich später zurück, um über Tests zu prüfen, ob dort noch Präsenz ist.
+- Nähert sich der Preis einem Niveau mit Volumen und macht einen Fehlausbruch, besteht Divergenz zwischen Aufwand und Ergebnis. Das Volumen hat gegen die Ausbruchsrichtung teilgenommen.
+- Der Fehlausbruch ist das Schlüsselmoment der Strukturanalyse und die letzte liquiditätssuchende Aktion der großen Händler. Er dient einem dreifachen Zweck, bevor der Trend in Richtung des geringsten Widerstands beginnt.
+- Phase C beginnt mit dem Start dieses Fehlausbruchs und endet mit seinem Test. Die großen Händler prüfen darin das Interesse der anderen Teilnehmer auf bestimmten Preisniveaus.
+- In der Akkumulation ist der Spring der bärische Fehlausbruch unter die Tiefs der Phasen A und B. Es gibt drei verschiedene Arten von Springs.
+- Der Terminal Shakeout, auch Shakeout, ist der endgültige Fehlausbruch: eine abrupte Bewegung, die die Tiefs bricht, tief durch die Unterstützung dringt und sich schnell erholt.
+- Die Upthrust Action in Phase B ist ein vorübergehender Bruch des Widerstandsniveaus mit Wiedereintritt in die Range und testet das Hoch der Automatic Rally.
+- Der Fehlausbruch ist seiner Natur nach das Schlüsselereignis des Marktes und die bedeutendste Aktion bei der Analyse des Zusammenspiels von Angebot und Nachfrage.
+- Preis- und Volumenanalysten erwarten ihn in einer Liquiditätszone; die Voraussetzung des Verhaltens selbst ist im Wesentlichen, dass zuvor ein Klimax stattgefunden hat.
+- Wyckoff handelt nur jene Fehlausbrüche innerhalb der Range, die mit hoher Wahrscheinlichkeit den Markt aus dem Gleichgewicht bringen und die Trendbewegung auslösen.
+- Der Fehlausbruch in Phase C wirkt als Wendepunkt und zeigt damit die Richtung.
+- Phase B dauert im Allgemeinen länger als Phase A und Phase C, weil dort der größte Teil der Absorption stattfindet; trifft dieser Proportionalitätsfilter auf einen Fehlausbruch nicht zu, kann der VSA-Trader auf eine große Bewegung einsteigen, der Wyckoff-Trader nicht.
+- Der Upthrust After Distribution ist ein bullischer Fehlausbruch in Form eines Tests über die Hochs der Phasen A und B.
+- Die vereinfachte Strategie wartet, bis der Markt im Trend und in einem Akkumulations- oder Distributionsprozess ist, und handelt nur Fehlausbrüche in dieser Richtung.
+- Gehandelt werden Springs im Aufwärtstrend mit einer Akkumulation darunter und Upthrusts im Abwärtstrend mit einer Distribution darüber.
+- Die Strategie soll verhindern, auf der falschen Marktseite zu handeln: keine Springs im Abwärtstrend und keine Upthrusts im Aufwärtstrend.
+- Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, werden keine Upthrusts zugunsten einer Distribution gesucht, sondern Springs.
+- Gelingt Fehlausbruch plus Test, folgt in Phase D eine Absicht, die den Preis in die Gegenrichtung führt; in diesem Kontext wird in dieser Richtung gesucht.
+- VSA behält als vereinfachtes Wyckoff die wichtigsten Ereignisse bei: Klimax, Fehlausbruch und Test.
+- Die übliche Platzierung des Trailing Stop am nächsten Pivot speist die Liquidität, die an den Pivotpunkten erwartet wird; der Preis kann in diese Zone laufen, einen Fehlausbruch erzeugen und danach in der vorherigen Richtung weiterlaufen.
+- Fehlausbrüche funktionieren in Liquiditätszonen so gut, weil dort immer eine große Zahl von Limit Orders auf Ausführung wartet.
+- Als Abhilfe wird der Trailing Stop auf den zweitnächsten Pivotpunkt gelegt statt auf den nächsten, weil die Chance groß ist, dass dieser nähere Preis erreicht wird.
+- Kehrt der Preis in die Range zurück, weil in der zweiten Handelszone kein Einstiegstrigger erscheint, war die ganze Bewegung nur ein False Breakout.
+- Vorher muss die maximale Zone oder das Niveau feststehen, bis zu dem der Preis wieder eintreten darf; an diesem Punkt wird die Position ohne Zögern geschlossen.
 
 ## Funktionsweise
 
@@ -112,10 +151,15 @@ aktualisiert: 2026-12-17
 
 ## Voraussetzungen
 
+- Price Action und VSA sind untrennbar verbunden. Die als Liquiditätszonen gelesenen Pivotpunkte sind die kleineren Hochs und Tiefs, an denen auf diese Fehlausbrüche gewartet wird.
+- Upthrusts und Shakeouts sind Fehlausbrüche dieser Liquiditätszonen, in denen eine große Zahl anhängiger Orders liegt.
 
 ## Anwendung im Trading
 
 - Dieses Muster wird Turtle-Soup-Signal genannt, weil die Turtles auf Ausbrüche handeln und bei solchen Fehlausbrüchen in Schwierigkeiten geraten.
+- Ein Spring wird hier als bärischer Fehlausbruch zu den Tiefs der Struktur gesucht und über einen Doppelboden-Filter angenähert, weil der Preis dann mit einem relevanten vorherigen Tief in einer Support-Zone interagiert.
+- Ein Doppeltop kann auf einen Upthrust hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
+- Nicht jeder Filtertreffer ist eine Handelsgelegenheit; die Treffer werden mit Preis und Volumen weiter geprüft.
 
 ## Regeln und Kriterien
 

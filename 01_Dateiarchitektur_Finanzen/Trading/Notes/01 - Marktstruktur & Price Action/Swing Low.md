@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Swing Low
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Der grundlegendste Baustein der Price Action ist der Pivot, ein Wendepunkt aus mindestens zwei Kerzen links und rechts der Kerze, die den Punkt erreicht.
 
 ## Kernaussagen
 
@@ -50,6 +51,10 @@ aktualisiert: 2026-12-13
 - Zur Risikominimierung sollen die Täler der beiden Aktien zeitnah liegen und die Bewegungen zwischen den Ereignissen ähnlich groß sein. Solche Paare reagieren nach einer Marktstörung weniger wahrscheinlich divergent, außer vielleicht unmittelbar danach.
 - Im Popcorn-Prozess kann auf einen fernen Tiefpunkt ein weiterer ferner Tiefpunkt folgen, ohne dass dazwischen ein ferner Gipfel liegt. Zwei Täler sind durch einen Gipfel getrennt, aber dieser Gipfel muss nicht deutlich über dem Mittel liegen.
 - Das Umkehrsignal einer Serie fallender Tiefs liegt nicht schon an dem Punkt, an dem die Serie noch intakt ist; im Beispiel war sie bei D intakt, und das Signal lag bei E.
+- Kleinere Pivots mit nur einer Kerze je Seite werden von anderen Autoren akzeptiert; je mehr Kerzen den Pivot bilden, desto größer ist seine Stärke, und keine Konfiguration ist objektiv besser.
+- Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf dem Niveau des vorherigen Tiefs und dreht dann.
+- Beim Pullback erreicht sie das vorherige Tief nicht; bei der Falle überschreitet sie es um bis zu 20 Prozent und dreht dann.
+- Teilnehmer erwarten an einem früheren Tief-Pivot, dass der Preis dort wieder dreht, und legen deshalb unterschiedliche Limit Orders.
 
 ## Funktionsweise
 
@@ -103,6 +108,8 @@ aktualisiert: 2026-12-13
 - Der Go-short-Einstieg des Swing-Breakouts liegt einen Tick unter dem jüngsten Swing-Tief.
 - Der Trade in Abwärtsrichtung wird eingegangen, wenn der Markt ein Swing-Tief in der erwarteten Trendrichtung unterschreitet.
 - Der initiale Schutzstop der Momentum-Reversal-Strategie wird einen Tick unter dem Swing-Tief gelegt, das vor dem Einstieg entstanden ist.
+- Das Ende einer Bewegung verlangt einen vollständigen Pivot mit zwei Kerzen links und rechts oder mit der gewählten Konfiguration.
+- Bei mehreren beieinanderliegenden Pivots ist der zeitlich früheste vorrangig, weil die Orders gewöhnlich dort liegen.
 
 ## Risiken und Grenzen
 
@@ -135,6 +142,7 @@ aktualisiert: 2026-12-13
 - Die zweite ES-Einheit bekam den Stop bei 1356,25, ein Tick unter einem kleineren Swing-Tief.
 - Bei den Bohnen entstand am 8. Mai ein Swing-Tief bei 765; der Stop nach dem zweitägigen Abverkauf lag auf dem Tief vom 30. Mai bei 823 und nach dem Ausbruch auf dem Tief vom 29. Juni bei 875.
 - Der ES-Short wurde ausgelöst, als das Ein-Bar-Tief 1291,75 genommen wurde.
+- Die erste Abwärtsbewegung endet nicht an der ersten Liquiditätszone, weil dort links keine zwei tieferen Kerzen liegen und kein neuer Pivot entstanden ist, sondern an der zweiten.
 
 ## Unterschiedliche Quellenpositionen
 

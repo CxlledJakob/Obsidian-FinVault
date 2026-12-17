@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Panik
@@ -81,6 +81,10 @@ aktualisiert: 2026-12-15
 - Eine starke technische Lage herrscht gewöhnlich am Ende eines großen Rückgangs, einer Panik oder Depression, wie im Juni 1932; die Phase, in der schwache Bestände an starke Käufer gehen, braucht manchmal viele Monate.
 - Die Panik kulminierte mit dem New York Times Average von 50 Aktien bei 165, auf 2 Punkte an dem Ziel 167, das einem Rückgang von 132 Punkten ab 299 entsprach.
 - Der professionelle Drive auf 72 hätte einen allgemeinen Zusammenbruch einleiten können, induzierte aber nicht genug Liquidation; die Erholung von 273 auf 301 sollte die Shorts hereinerschrecken, bevor der wirkliche Rückgang kam.
+- In einem bullischen Markt übernimmt am anderen Extrem die Angst: Je tiefer der Preis fällt, desto ängstlicher werden die Trader.
+- Die Teilnehmer erreichen ein Angstniveau, das sie nicht mehr aushalten, und verkaufen ihre Positionen.
+- Dieses Panikverkaufen erzeugt die Oversold-Bedingung.
+- Phasen übermäßigen Kaufens oder Verkaufens, die die Preisbewegung anhalten, können in jedem Zeitrahmen auftreten.
 
 ## Funktionsweise
 

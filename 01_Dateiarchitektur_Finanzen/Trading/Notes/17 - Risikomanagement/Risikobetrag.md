@@ -47,6 +47,7 @@ aktualisiert: 2026-12-17
 - Das Basisrisiko im Beispiel ist 500 Dollar: Bei einem Verlust dieser Höhe wird sofort ausgestiegen, damit er nicht wächst.
 - Bei 1 Prozent von 100.000 Dollar ist der Risikobetrag je Position 1.000 Dollar, unabhängig davon, ob 1 R am Markt 1 Dollar oder 10 Dollar je Aktie beträgt.
 - Im Beispielsystem ist der kleinste typische Verlust etwa 500 Dollar, und dieser Betrag wird als Einheit der Payoff-Matrix verwendet. Scratch-Trades zählen nicht zu diesem Mindestrisiko.
+- Ein schwebender Demoverlust von 10.000 Euro ist nicht dasselbe wie ein realer Verlust von 2 Euro; die zwei Euro lösen zuvor unbekannte Emotionen aus.
 
 ## Funktionsweise
 
@@ -70,6 +71,9 @@ aktualisiert: 2026-12-17
 - Auf dem Tradebill wird gefragt, wie viele Dollar man auf diesen Trade zu riskieren bereit ist. Diese Zahl darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen, und Elder hält sie gewöhnlich deutlich darunter.
 - Die Größe in Aktien oder Futures-Kontrakten wird aus diesem Dollarbetrag und dem Abstand vom Einstieg zum Stop berechnet, dem Iron Triangle of risk control in Kapitel 50.
 - Nachdem die Stops etwas zu eng waren, verringerte ein leicht höherer Risikobetrag die Whipsaws deutlich und brachte unterm Strich mehr.
+- Am Anfang mit echtem Geld wird so klein gehandelt, dass ein Stop-Loss nur Cents oder höchstens wenige Euro oder Dollar verliert.
+- In den späteren Stufen liegt der Verlustbetrag bei mehreren Zehnern oder Hunderten Euro.
+- Manche fühlen sich bei einem Verlust von 40 oder 50 Euro je Trade wohl, andere schon bei 15 oder 20 Euro unwohl.
 
 ## Risiken und Grenzen
 

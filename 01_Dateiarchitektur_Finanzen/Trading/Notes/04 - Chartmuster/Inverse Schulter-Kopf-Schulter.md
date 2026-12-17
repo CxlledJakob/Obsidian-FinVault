@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Inverse Schulter-Kopf-Schulter
@@ -31,6 +31,7 @@ aktualisiert: 2026-12-15
 - Der Boden 2002 bis 2003 hatte 72 Spalten zu je 100 Punkten, zusammen 7.200 Punkte; addiert zum Tief des Kopfes von 7.200 ergibt das eine Aufwärtsprojektion von 14.400.
 - Diese inverse Schulter-Kopf-Schulter-Basis von 2002 bis 2003 definiert das Ausmaß des neuen Bullenmarkts, der von März bis Juni 2003 begann.
 - Zuerst wird die Mindestprojektion benutzt, um das Chance-Risiko zu schätzen; konservativ ist das Leitprinzip.
+- Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
 
 ## Funktionsweise
 
@@ -40,6 +41,7 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Die per Filter gefundenen Titel werden einzeln mit Preis- und Volumenanalyse auf die Qualität des Signals geprüft.
 
 ## Regeln und Kriterien
 

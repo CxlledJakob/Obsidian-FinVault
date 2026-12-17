@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trade Journal
@@ -123,6 +123,19 @@ aktualisiert: 2026-12-15
 - Die tägliche Nachbesprechung dauert nicht mehr als 5 oder 10 Minuten und wird jeden Tag gemacht.
 - Bei der periodischen Überprüfung werden zuerst die geschriebenen Nachbesprechungen durchgegangen und dann das Handelstagebuch auf Stärken und Schwächen.
 - Die Nachbesprechung nach dem Schließen ist ausführlicher als die täglichen Nachbesprechungen, die während der Überwachungsphase am Ende jedes Tages laufen. Zum Ausstieg um 49 Dollar gehört, die Trailing Stops zu streichen, den Trade nachzubereiten und ihn im Journal festzuhalten.
+- Man kann nicht verbessern, was man nicht messen kann; deshalb ist ein Trading-Journal wichtig.
+- Es ist Teil der Nachmarkt-Routine und dient als Aufzeichnung, die später geprüft und analysiert wird, um Schlüsse zu ziehen und wo möglich den Handelsansatz zu verbessern.
+- Wird nicht absolut alles aufgezeichnet, lässt sich nicht verbessern.
+- Das Gedächtnis ist nicht nur fehlerhaft, es ist absolut schlecht darin, bestimmte Dinge zu behalten; entweder wird alles aufgeschrieben, oder Schlüsselinformation geht verloren.
+- Durch die vollständige Aufzeichnung lassen sich gemeinsame Elemente von Verlust- und Gewinntrades erkennen, auch wenn man sich ihrer zuerst nicht bewusst ist.
+- Der einzige Weg, diese gemeinsamen Merkmale zu identifizieren, ist, absolut alle verfügbare Information über den Trade aufzuschreiben.
+- Kennt man all diese Faktoren, kann man sich darauf beschränken, nur die Trades mit der höchsten Erfolgswahrscheinlichkeit auszuführen.
+- Verbessern lässt sich nur, was sich messen lässt; das Trading Journal ist deshalb Teil der Nachmarkt-Routine und die Grundlage für spätere Prüfung, Analyse, Schlüsse und Verbesserungen.
+- Das Gedächtnis ist für bestimmte Dinge völlig unzuverlässig; wird nicht absolut alles aufgeschrieben, geht entscheidende Information verloren.
+- Werden alle Informationen zum Trade festgehalten, lassen sich gemeinsame Merkmale von Verlust- und Gewinntrades erkennen, auch wenn sie zuvor nicht bewusst waren, und die Ausführung lässt sich auf die Trades mit der höchsten Erfolgswahrscheinlichkeit begrenzen.
+- Die Analyse der Trades in Chartlog zeigt, was funktioniert und was nicht, und ermöglicht dadurch bessere Trades in der Zukunft.
+- Chartlog stellt die Werkzeuge bereit, um aus den eigenen Daten das Maximum herauszuholen.
+- Chartlog ist das leistungsstärkste und am einfachsten zu nutzende Trading Journal.
 
 ## Funktionsweise
 
@@ -155,6 +168,13 @@ aktualisiert: 2026-12-15
 - Abbildung 38.1 zeigt im Journal die drei Teile Setup, Risk und Parameters. Abbildung 55.2 zeigt die Strategibox.
 - 2012 bauten Kerry Lovvorn und Elder ein webbasiertes Trade Journal. Es ist für alle nutzbar und bis zu einer Grenze kostenlos, online, passwortgeschützt und privat. SpikeTrade-Mitglieder können die Journale ausgewählter Trades teilen. Vorher lag das Tagebuch auf Papier mit eingeklebten Charts, dann in Word und dann in Outlook.
 - Auf dem Tradebill wird nach dem Einstieg ein Tagebucheintrag abgehakt. Die Regel lautet, das Tagebuch mindestens einmal im Monat zu prüfen.
+- Die Vorbewertung notiert die Gründe des Trades und die ursprüngliche Prognosebegründung ohne Hindsight und ohne das Ergebnis.
+- Zur Strategiedefinition des Plans gehören Kontext, Struktur, Trading-Zone, Art des Trades, Trigger und der Ort der Orders, jeweils mit dem Wo und dem Warum.
+- In der offenen Position werden Änderungen möglichst in Echtzeit notiert: aktives Positionsmanagement, Stop-Loss, Breakeven und teilweise Gewinnmitnahme.
+- Zu den objektiven Daten gehören die Transaktionskosten, also Gebühren, Spread und Swaps; sie sind Teil der Geschäftsrechnung.
+- Mindestens festzuhalten sind Ordernummer, Datum und Uhrzeit, Asset, Richtung long oder short, Strategietyp oder Einstiegstyp, Einstiegs-Trigger, übernommenes Risiko in Prozent, Chance-Risiko-Verhältnis, Größe, das Ergebnis wie Stop-Loss, Take-Profit, TP1 plus Breakeven oder TP1 plus TP2, Bruttoergebnis, Gebühren und Nettoergebnis sowie der Kontostand nach dem Trade.
+- Das Journal aktuell zu halten ist nur der erste Schritt; nützlich wird es erst durch die anschließende Auswertung.
+- Eine Spalte hält fest, was gelernt wurde, was hätte getan werden sollen und was in einer ähnlichen künftigen Lage zu tun ist.
 
 ## Voraussetzungen
 
@@ -175,6 +195,10 @@ aktualisiert: 2026-12-15
 - Eine Übung prüft das Verhältnis von Problemeinträgen zu Lösungseinträgen. Ist es schief zugunsten der Probleme, wird das Schreiben gezwungen, zu beantworten, was konkret am besten läuft, wie alte Fehler beim guten Handel vermieden werden, und wie dabei wie der ideale Trader gehandelt wird.
 - Eine Übung prüft den emotionalen Ton der Journaleinträge. Klingen sie nach positivem Coaching oder nach Negativität, Frustration und Beschuldigung, und liegt das Gewicht gleichermaßen auf Fortschritt und Erreichtem oder nur auf dem, was nicht richtig war.
 - Absichtliches Coaching-Sprechen, das wiederholt formuliert und in den Pausen des Tages wieder angehört wird, wird mit der Zeit zum verinnerlichten Selbstgespräch. Nach langer Zeit, das Richtige zu sagen, beginnt man es zu fühlen und sich automatisch zu wiederholen.
+- Reicht die Kapazität, wird der emotionale Zustand vor, während und nach dem Trade notiert, samt Gefühlen, Intuitionen und Bauchgefühlen.
+- Ob Heft, Texteditor, Tabelle oder Spezialsoftware, ist nebensächlich; alle Trades werden festgehalten und mit Fotos ergänzt.
+- Häufig genutzt werden Chartlog, Edgewonk, TraderSync und Tradervue für Plan, Journal und die eingehende Datenprüfung.
+- Chartlog ist mit einer Vielzahl von Brokern integriert, sodass sich Trades manuell und automatisch importieren lassen.
 
 ## Regeln und Kriterien
 
@@ -217,6 +241,9 @@ aktualisiert: 2026-12-15
 - Signale, die am rechten Rand neblig wirkten, werden in der Mitte des Charts klar, und man sieht, was funktioniert hat und welche Fehler man gemacht hat.
 - Diese Nachfolge-Charts lehren, was zu wiederholen und was zu vermeiden ist. Die Charts geschlossener Trades zu aktualisieren macht einen zum eigenen Lehrer.
 - Für das Daytrading ist der Aktionsplan aufzuschreiben: was zum Ein- oder Ausstieg, zum Halten oder zum Abschneiden veranlasst.
+- Bei Verlusttrades wird geprüft, ob ein Fehler, nachlässige Systemausführung oder falsche Risikoparameter vorlagen oder ob das Handeln korrekt war und der Verlust Zufall war.
+- Ein Gewinner, der den Plan nicht strikt befolgt hat, ist ein schlechter Trade, weil der Markt eine schlechte Ausführung belohnt hat; ein gut ausgeführter Trade kann trotzdem verlieren.
+- Die periodische Prüfung nimmt zuerst das Journal und danach den Tradingplan; aus Performance, Stärken, Schwächen und gemeinsamen Mustern folgen nötige Planänderungen.
 
 ## Risiken und Grenzen
 

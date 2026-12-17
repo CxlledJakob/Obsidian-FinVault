@@ -21,6 +21,7 @@ aktualisiert: 2026-12-17
 - Die Trefferquote ist der Anteil der Wetten mit positivem PnL.
 - Die Trefferwahrscheinlichkeit p ist die Wahrscheinlichkeit, mit der die Gewinnauszahlung einer Wette eintritt.
 - Die Zuverlässigkeit ist der Anteil der Gewinner, beim Signaleinstieg der Prozentsatz der Fälle, in denen das Signal nach einem gewählten Zeitabstand profitabel ist.
+- Der Prozentsatz der Gewinne und Verluste misst das Verhältnis der Zahl der Gewinntrades beziehungsweise der Verlusttrades zur Gesamtzahl und ist ein Maß für die Zuverlässigkeit des Systems.
 
 ## Kernaussagen
 
@@ -184,6 +185,12 @@ aktualisiert: 2026-12-17
 - Die meisten Trendfolger verdienen in 40 bis 50 Prozent der Fälle Geld. Liegt die Zuverlässigkeit über 50 Prozent und das Verhältnis von Gewinn zu Risiko bei 3 oder besser, kann ein höherer Prozentsatz des Eigenkapitals ziemlich sicher riskiert werden.
 - Für den Rest des Kapitels wird angenommen, dass jeder Trade im Portfolio beim Einstieg dieselbe Erfolgschance hat. Lässt sich erkennen, dass manche wahrscheinlicher gelingen, bekommen diese mehr Einheiten.
 - Ist die Gewinnwahrscheinlichkeit unter 50 Prozent, können Verlustserien beim Martingale erheblich werden. Kasinos rechnen mit solchen Serien.
+- Langfristig profitabel sind ein niedriges Chance-Risiko-Verhältnis bei hoher Trefferquote und ein hohes Verhältnis bei niedriger Trefferquote.
+- Selbst bei einem hohen Verlustprozentsatz kann man profitabel bleiben: bei 80 Prozent Verlusten und einem Verhältnis über 4 ist die Erwartung positiv, weil jeder Gewinn 4 addiert und jeder Verlust 1 abzieht.
+- Eine hohe Trefferquote ist belanglos, solange das Verhältnis der Strategie unbekannt ist.
+- 70 Prozent Gewinne bei einem Verhältnis von 0,4 sind eine Verluststrategie, weil jeder Gewinn 0,4 addiert und jeder Verlust 1 abzieht.
+- Trendfolge hat tendenziell niedrigere Trefferquoten und ein höheres Verhältnis; Mean Reversion tendenziell eine höhere Trefferquote und ein niedrigeres Verhältnis.
+- Für das Limit, eine Strategie zu stoppen, werden die Gewinnprozentsätze zusammen mit dem herangezogen, was zur Aufholung eines Drawdowns nötig ist.
 
 ## Funktionsweise
 
@@ -191,9 +198,14 @@ aktualisiert: 2026-12-17
 - Stops senken die Zuverlässigkeit, weil ein Teil der profitablen Trades mit Verlust ausgestoppt wird. Transaktionskosten senken sie ebenfalls.
 - Eine Ausgangszuverlässigkeit von 60 Prozent fällt mit Stop und Transaktionskosten wahrscheinlich auf 50 bis 55 Prozent.
 - Die Falsch-positiv-Rate ist der Anteil der Fälle, in denen das Konzept vorliegt, ohne dass ein guter Move folgt.
+- Die im Text angegebene Formel für den Gewinnprozentsatz ist die Gesamtzahl der Trades geteilt durch die Zahl der Gewinntrades; die Formel für den Verlustprozentsatz ist die Gesamtzahl der Trades geteilt durch die Zahl der Verlusttrades.
+- Die Kennzahl zeigt, wie oft gewonnen und verloren wird, und die künftige Performance wird in diesen Spannen erwartet.
 
 ## Voraussetzungen
 
+- Ist die Zahl der Trades nicht hoch genug, lohnt die weitere Kennzahlenanalyse nicht, weil die Zuverlässigkeit voraussichtlich statistisch nicht signifikant ist.
+- 50 oder weniger Trades können ein statistischer Zufall sein; eine Bewertung auf 30 Trades ist nicht dasselbe wie eine auf 300, und je mehr Trades, desto belastbarer die Deutung.
+- Als Untergrenze für Schlüsse werden weniger als 30 Beispiele von Mathematikern nicht empfohlen; der Autor hält 30 für zu niedrig, nimmt sie aber als Minimum.
 
 ## Anwendung im Trading
 
@@ -213,6 +225,7 @@ aktualisiert: 2026-12-17
 - Wirkt ein Einstieg am Ende von 20 Tagen in 60 Prozent oder mehr der Fälle zuverlässig, sieht das vielversprechend aus. Ein Schutzstop senkt diese Zuverlässigkeit, weil ein Teil der Signale den Stop unterschreitet und danach wieder profitabel würde. Ein nachgezogener Stop senkt sie noch einmal.
 - Ein gutes Trendfolgesystem hat gewöhnlich eine Zuverlässigkeit unter 50 Prozent. Die meisten Trendfolgesysteme verdienen an wenigen guten Trades je Jahr, und die guten Systeme konzentrieren sich auf hohe R-Multiples.
 - Ein Schluss im oberen Teil der Tagesspanne hat eine Zuverlässigkeit von 70 bis 80 Prozent für eine weiter reichende Eröffnung in derselben Richtung am nächsten Tag; das Umgekehrte gilt ebenfalls. Die Wahrscheinlichkeit, in dieser Richtung auch zu schließen, ist viel niedriger. Nach einem Trendtag, Eröffnung an einem Extrem und Schluss am anderen, ist die Umkehrwahrscheinlichkeit noch größer.
+- Jede Abweichung von diesen Gewinn- und Verlustspannen kann ausreichen, das System neu zu bewerten.
 
 ## Risiken und Grenzen
 

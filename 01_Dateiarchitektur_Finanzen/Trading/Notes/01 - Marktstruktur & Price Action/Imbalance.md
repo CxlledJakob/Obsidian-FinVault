@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Imbalance
@@ -46,6 +46,23 @@ aktualisiert: 2026-12-15
 - Bullenmärkte und Bärenmärkte beginnen mit einem Ungleichgewicht zwischen den Aktien- und Cash-Positionen der Insider und der Institutionen.
 - Ein Ungleichgewicht der Kaufnachfrage über die Verkaufsaufträge wird ausgeglichen, indem der Preis auf ein Niveau steigt, das genug Verkäufer anzieht; ein Ungleichgewicht der Verkaufsaufträge, indem der Preis auf ein Niveau fällt, das genug Käufer anzieht.
 - Hat der Specialist ein negatives Inventar, also eine Netto-Short-Position, ist er auf einen Markdown vorbereitet.
+- Der endgültige Ausbruch aus der Range und der Trendstart können erst eintreten, wenn ein klares Ungleichgewicht zwischen Angebot und Nachfrage entstanden ist.
+- Dann steht der Markt unter der Kontrolle gut informierter Profis, die geprüft haben, dass ihre Richtung der Weg des geringsten Widerstands ist.
+- In der Range besteht ein relatives Gleichgewicht zwischen Angebot und Nachfrage.
+- Ohne professionelles Interesse werden Bewegungen in eine Richtung durch Gegenbewegungen neutralisiert, und der Preis schwankt, weil er im Gleichgewicht ist.
+- Ist das Angebot überwältigend, liegt der Weg des geringsten Widerstands nach unten, und der Preis kann an diesem Punkt nur fallen.
+- Eine horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- Ist dieses Ungleichgewicht erzeugt, muss der Markt in der Hand gut informierter Profis liegen, die den Weg des geringsten Widerstands geprüft haben.
+- Vor einem geplanten Anstieg prüfen sie, dass kein Verkauf den Weg sperrt; vor einem geplanten Rückgang muss die schwebende Nachfrage vergleichsweise niedrig sein.
+- Eine Kerze, die Absicht zeigt, deutet den bevorstehenden Beginn der Imbalance-Bewegung an.
+- Kerzen mit starker Absicht sind der Beleg für Aggressivität und ein Ungleichgewicht zugunsten einer Teilnehmerseite.
+- Die VSA-Methodik ist darauf ausgelegt, Ungleichgewichte zwischen Angebot und Nachfrage auf jedem Asset und in jedem Zeitrahmen zu finden.
+- Das Ziel des Einstiegs ist der genaue Moment, in dem ein Ungleichgewicht entstehen soll, das den Preis in Richtung der Position schiebt.
+- Der Einstiegstrigger identifiziert ein Ungleichgewicht auf kürzester Frist; ist die Analyse richtig, soll die erhoffte Impulsbewegung beginnen.
+- Geschieht etwas anderes, bleibt man nicht im Markt, weil die Botschaft lautet, dass der Markt noch nicht bereit ist, in diese Richtung zu laufen, und sich vielleicht erst anders bewegen muss.
+- Breakeven wird auch gesetzt, wenn ein Ungleichgewicht oder Ereignis eine Stimmungsänderung gegen die Position nahelegt.
+- Ein unerwartetes Ereignis oder eine neue Information kann die Bewertungen der Akteure ändern und ein Ungleichgewicht erzeugen, das nicht zugunsten der Position liegt.
+- Die Bedeutung der Positionsführung steigt, je kürzer der Zeitrahmen des Trades ist, und das Timing des Einstiegs wird bei kürzerfristigen Operationen kritisch.
 
 ## Funktionsweise
 

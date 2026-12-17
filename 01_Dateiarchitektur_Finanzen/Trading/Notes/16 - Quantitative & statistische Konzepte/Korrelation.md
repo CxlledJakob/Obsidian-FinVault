@@ -651,6 +651,12 @@ aktualisiert: 2026-12-17
 - Intermarket-Spreads werden gehandelt, weil die relative Bewegung der beiden Märkte wahrscheinlich die beste Handelsidee ist.
 - Eine alte Korrelation, die in mehr als 80 Prozent der Fälle stimmt, besagt: Gewinnt ein altes AFL-Team den Super Bowl, fällt der Markt; gewinnt ein altes NFL-Team, steigt der Markt. Denver zählt als altes AFL-Team.
 - Ein altes AFL-Team gewann den Super Bowl 1998, und der Markt war zum 1. Mai 1998 gestiegen.
+- Der Korrelationskoeffizient misst, wie sich eine Variable relativ zu einer anderen verhält, im Portfolio wie ein Markt sich relativ zu einem anderen bewegt, und reicht von +1 bis −1.
+- Eine positive Korrelation von +1 sagt, dass die Assets sich im Allgemeinen in dieselbe Richtung bewegen.
+- Eine negative Korrelation von −1 sagt, dass die Assets sich entgegengesetzt bewegen: fällt eines, steigt das andere.
+- Sind die Bewegungen eines Assets ohne Bezug zu denen des anderen, liegt die Korrelation bei 0, unkorrelierte Assets.
+- Die ideale Korrelation für ein diversifiziertes Portfolio ist null; je näher an 0, desto besser, weil das Portfolio sich unabhängig vom Marktgeschehen bewegt.
+- Historisch sind nicht alle Märkte gleichzeitig gestiegen oder gefallen; ein schlecht laufender Markt konnte neben einem unkorrelierten Markt stehen, der sich verbesserte.
 
 ## Funktionsweise
 
@@ -721,6 +727,10 @@ aktualisiert: 2026-12-17
 - Zusätzlich soll die Volatilität N der kombinierten Positionen gerechnet werden, damit das Portfolio passend dimensioniert ist.
 - Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher wird der Trade.
 - Zwischen der Bewegung des Aktienmarkts und Änderungen der impliziten Volatilität besteht eine inverse Korrelation, abgebildet für S&P 500 und VIX. Ein Portfoliomanager, der Aktien long ist, kann deshalb long VIX gehen, durch Kauf von VIX-Futures, Kauf von VIX-Calls oder Verkauf von VIX-Puts, damit ein Aktienrückgang wenigstens teilweise durch einen steigenden VIX ausgeglichen wird.
+- Arbitrage versucht, aus Preisunterschieden zwischen stark korrelierten Instrumenten zu profitieren und damit Marktunvollkommenheiten auszunutzen.
+- Bei hoher Korrelation wird das niedriger bewertete Instrument gekauft und gleichzeitig das teurer gehandelte verkauft, in der Hoffnung auf eine baldige Anpassung der Märkte.
+- Das gilt für dasselbe Asset an verschiedenen Orten oder in verschiedenen Märkten, etwa Derivatemarkt und Kassamarkt.
+- Die beiden Transaktionen müssen gleichzeitig erfolgen, damit kein Risiko bleibt, dass sich ein Preis ändert, bevor beide Geschäfte abgeschlossen sind.
 
 ## Regeln und Kriterien
 

@@ -108,6 +108,32 @@ aktualisiert: 2026-12-17
 - Der anfängliche Stop ist das Worst-Case-Risiko. Die meisten Verluste liegen wahrscheinlich bei etwa 0,5 R, weil der Ausstieg mit Markt und Zeit nachgezogen wird.
 - Kaufman beobachtet, dass die Größe der erratischen Gegenbewegung mal der Häufigkeit dieser Bewegung ungefähr konstant bleibt. Zwanzig Bewegungen von 5 Punkten, zehn von 10 Punkten und fünf von 20 Punkten summieren sich jeweils auf 100 Punkte Verlust plus Slippage und Transaktionskosten. Größere Stops sind deshalb allgemein besser, weil sie die Transaktionskosten minimieren.
 - Der Verlust wird nie größer als 1 R, außer der Markt läuft davon, was von Zeit zu Zeit ziemlich wahrscheinlich ist.
+- Capital Management betrifft das in einem bestimmten Trade zugelassene Risiko und damit den Geldbetrag, der riskiert werden soll.
+- Die drei Elemente sind der Wert der Schwankungseinheiten des Marktes, der Abstand von Einstieg und Stop Loss und der Prozentsatz des Kontos.
+- Das Risiko als Prozentsatz des Kontokapitals zu bestimmen ist die einfachste und empfohlene Form.
+- Der riskierte Betrag darf nicht vom Ergebnis des vorigen Trades abhängen, weil jeder Trade unabhängig ist; es zählt nur das aktuelle Kapital.
+- Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades in Folge möglich, bis der Drawdown 20,6 Prozent erreicht.
+- Bei 2 Prozent ist diese Marke nach 12 Trades erreicht; bei 5 Prozent überschreiten schon 5 Verlusttrades das gesetzte Limit.
+- Fünf Verlusttrades in Folge sind hochwahrscheinlich; darin liegt die Bedeutung eines niedrigen Risikos je Trade.
+- Handelskosten und Gebühren verschlechtern diese Zahlen zusätzlich.
+- Beim Martingale steigt das Risiko nach Verlusten: von 0,2 Prozent Start führt eine Serie von 7 Verlusten zu mindestens 25,6 Prozent des gesamten Kapitals im nächsten Trade, und nach 10 Verlusten ist das Konto draußen.
+- Wird das nächste Risiko relativ zur Equity verdoppelt, ist das schon die im Beispiel gezeigte Variante; absolut auf den verlorenen Betrag gerechnet, ohne das verfügbare Kapital, beschleunigt es die Verluste weiter.
+- Im Exponentialmodell bleibt der riskierte Betrag proportional zur Equity: er steigt mit Gewinnen und sinkt mit Verlusten, und nach jedem Verlust wird er im einzelnen Trade neu angepasst.
+- Im linearen Modell wird immer derselbe Geldbetrag riskiert; der Prozentsatz je Trade steigt in der Verlustserie, weil das Konto sinkt, und fällt in der Gewinnserie.
+- Dieser Betrag wird nur einmal im ersten Trade anhand des Kapitals festgelegt und danach konstant gehalten.
+- Weniger extreme Martingale-Varianten erhöhen das Risiko nicht durch Verdopplung, sondern progressiv mit einem festen Satz.
+- Dieselbe Variante mit einem Start von 1 Prozent behält den Fokus auf den Verlusttrades.
+- Nach einem Gewinntrade wird das Risikoniveau zurückgesetzt; in einer Gewinnserie nur 1 Prozent zu riskieren, obwohl 2 Prozent tragbar wären, lässt einen beträchtlichen Gewinn aus.
+- Ob das Risiko dabei richtig optimiert wird, bleibt fraglich: Money Management soll das Risiko optimieren, und ein sehr kleiner Anfangsbetrag kann die Profitabilität mindern, wenn Gewinne erscheinen.
+- Ein Gewinntrade der weicheren Variante kompensiert die vorherigen Verluste nicht.
+- Gehandelt wird nur mit Geld, dessen Verlust man sich leisten kann, damit ein Verlust keine wirtschaftliche Katastrophe ist; nur so bleibt der Geist ruhig und frei von negativen Emotionen.
+- Man muss stets voll bereit sein, das riskierte Geld zu verlieren, und handelt nur, wenn man völlig sicher ist, irgendeinen Edge zu haben.
+- Ein überkonfidenter Trader handelt übermäßig oder nimmt zu viel Risiko pro Trade; die Ergebnisse sind desaströs.
+- Eine positive Serie erhöht das Vertrauen, und fast unbemerkt wird man nachlässig, und die Risikowahrnehmung sinkt spürbar.
+- Viele erhöhen das Risiko pro Trade nach ein oder zwei Gewinntrades deutlich und sind emotional nicht bereit, dieses Niveau zu tragen.
+- Dem vorab festgelegten Betrag, den man zu riskieren bereit ist, wird gefolgt, und er wird nicht willkürlich erhöht.
+- Rache nach einem Verlust führt dazu, mehr Risiko zu nehmen als anfangs geplant, und führt gewöhnlich zu größeren Verlusten.
+- Angst vor Geldverlust kann einen engen Stop-Loss veranlassen oder den Trade schließen, bevor er eine Chance hatte.
 
 ## Funktionsweise
 
@@ -211,6 +237,17 @@ aktualisiert: 2026-12-17
 - Roberts nimmt kein Risiko über 1.000 Dollar und meidet deshalb S&P, D-Mark, Yen und vielleicht Kaffee, wo das Risiko typischerweise darüber liegt.
 - Die Regel, nur einen Kontrakt zu handeln, gilt bei Roberts für Konten von 1.000 bis 10.000 Dollar.
 - Trades, die für das Prozent-Risiko-Modell zu riskant sind, werden abgelehnt.
+- Festgelegt wird, welcher Prozentsatz pro Trade riskiert wird: 1 Prozent, 2 Prozent oder 3 Prozent, und ob ein Handelslimit gesetzt wird.
+- Für jeden Trade steht genau fest, wo Einstieg, Stop-Loss und Take-Profit liegen.
+- Nach einer Verlustserie wird das Risiko nicht erhöht, weil nichts garantiert, dass der nächste Trade ein Gewinner ist.
+- Martingale-artige Methoden beruhen auf dem Glauben, das Ergebnis eines Trades beeinflusse das des nächsten, etwa dass nach zwei oder drei Verlusten der nächste höchstwahrscheinlich gewinnt; jeder Trade ist unabhängig.
+- Ob gemittelt oder pyramidenartig aufgestockt wird oder keines von beiden, gehört in die Risikoparameter des Plans.
+- Die Wahl der Märkte hängt auch von den Mitteln ab, die man dem Trading widmen kann.
+- Der Start mit echtem Geld bedeutet nicht, sofort das im Tradingplan festgelegte Risikomanagement anzuwenden.
+- Die erste Stufe begrenzt sich auf Erfahrung mit der Strategie bei so niedriger Risikoexposition wie möglich, sogar unter 1 oder 2 Prozent des Kontos je Position.
+- Der Stop-Loss soll in dieser Stufe nur Cents oder höchstens wenige Euro oder Dollar kosten.
+- Danach steigt das Risiko auf mehrere Zehner oder Hunderte Euro, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
+- Manchen Tradern sind 40 oder 50 Euro Verlust je Trade erträglich, risikoscheueren schon 15 oder 20 Euro nicht.
 
 ## Risiken und Grenzen
 

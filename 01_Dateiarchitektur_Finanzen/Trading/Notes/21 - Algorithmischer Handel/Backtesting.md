@@ -567,6 +567,8 @@ aktualisiert: 2026-12-17
 - Je besser man die wirkliche Natur des Konzepts versteht, desto weniger historische Tests sind nötig.
 - Daten bilden den Markt nur ab, sie sind nicht der Markt. Bis sie den durchschnittlichen Nutzer erreichen, gibt es gewöhnlich mehrere Fehlerquellen.
 - Dieselbe Strategie, dieselben Märkte und dieselben Jahre können bei zwei Datenanbietern verschiedene Ergebnisse liefern. Das trifft historische Tests und den laufenden Handel.
+- Ein systematisches Modell gilt als quantitativ, wenn es zuvor einer statistischen Untersuchung oder einem Backtest unterzogen wurde.
+- Der Backtest prüft mit historischen Daten sowie einem Optimierungs- und Validierungsprozess, ob das Modell langfristig profitabel ist und damit einen statistischen Vorteil hat.
 
 ## Funktionsweise
 
@@ -639,6 +641,9 @@ aktualisiert: 2026-12-17
 - Getestet wird, um zu verstehen, was funktioniert und was nicht. Die Aussagen sind selbst zu beweisen. Wirkt etwas hinreichend wahr, entsteht das Vertrauen, ohne das man im Markt verloren ist.
 - Robustheit, das Wissen was man will, und Statistik liegen außerhalb dieses Buches und werden im Newsletter behandelt.
 - Athena wurde angestoßen, weil keine andere Software die Positionsgröße setzen und die Ergebnisse verschiedener Positionsalgorithmen ausreichend testen konnte. Sie arbeitet mit den Signalen von TradeStation und enthält einige eingebaute Systeme.
+- Die kodierte Idee wird an historischen In-Sample-Daten auf die vergangene Performance getestet.
+- Die Optimierung identifiziert die Parameter, die die Performance verbessern, und jene, die sie verschlechtern.
+- Die Validierung prüft die Performance an unverarbeiteten Out-of-Sample-Daten.
 
 ## Voraussetzungen
 
@@ -674,6 +679,7 @@ aktualisiert: 2026-12-17
 - Grauer und Hakansson rechnen den Leverage-Fall mit vierteljährlicher Portfoliorevision und einem Schätzfenster von 32 Quartalen über 1934 bis 1983, jeweils mit und ohne Small Stocks.
 - Werden die Portfolios nur einmal jährlich statt vierteljährlich revidiert, mit Schätzperioden von 8 und 10 Jahren, bleiben die Unterschiede in Renditen und Portfoliozusammensetzungen gering.
 - Schätzfenster von 24 und von 40 Quartalen führen ebenfalls nur zu geringen Unterschieden gegenüber dem 32-Quartals-Fenster.
+- Bei der Entwicklung automatischer Strategien zeigt die Drawdown-Analyse im Backtest das Mindestkapital für den Handel mit dieser Strategie: es muss das Dreifache des schlimmsten Drawdowns zuzüglich der vom Broker verlangten Sicherheiten decken.
 
 ## Regeln und Kriterien
 
@@ -962,6 +968,7 @@ aktualisiert: 2026-12-17
 - Exakt ist auch die Physik nicht, weil schon das Messen die Beobachtung verändert.
 - Die meiste Software optimiert Ergebnisse so, dass ein großartiges System erscheint, obwohl vielleicht nicht einmal ein profitables vorliegt. Sie testet typischerweise einen Markt über viele Jahre, und so handeln Profis nicht.
 - Diese Ein-Markt-Tests erzeugen sehr optimistische Ergebnisse, weil die Ergebnisse an den Markt kurvenangepasst sind.
+- Vergangene Ergebnisse garantieren keine künftigen; der Einstieg mit einer Strategie, die eine gute Rendite nachgewiesen hat, ist dennoch der bessere Weg.
 
 ## Beispiele
 

@@ -18,6 +18,7 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Im Aufwärtstrend liegen die Täler der Korrekturen immer höher, als Teil einer Serie wachsender Impulse und Korrekturen.
 
 ## Kernaussagen
 

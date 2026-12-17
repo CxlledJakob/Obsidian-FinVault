@@ -476,6 +476,63 @@ aktualisiert: 2026-12-17
 - Es besteht eine starke psychologische Neigung, bei Anlagen recht zu haben. Bei den meisten Menschen überwiegt sie den Wunsch nach einem Gesamtgewinn oder hindert sie, das eigentliche Gewinnpotenzial zu erreichen.
 - Die meisten Menschen haben ein überwältigendes Bedürfnis, den Markt zu kontrollieren, und enden damit, dass der Markt sie kontrolliert.
 - Menschen wollen bei jedem Trade recht haben und gravitieren deshalb zu Einstiegen mit hoher Wahrscheinlichkeit. Solche Systeme gehen oft mit großen Verlusten und einem negativen Erwartungswert einher. Das Risiko ist in Richtung des Erwartungswerts des Systems zu nehmen.
+- Die Emotionalität aus der Analyse zu entfernen kann enorm kompliziert sein: Emotionen lassen Dinge sehen, die es nicht gibt und die nur der Betrachter sieht, meist im Einklang damit, was er von dem Asset will.
+- Subjektivität kann bei großer Markterfahrung positiv sein, weil das Know-how Details unbewusst aufnehmen lässt.
+- Der diskretionäre Anteil schadet den Interessen des Traders höchstwahrscheinlich, deshalb sollen Analysen so objektiv wie möglich sein.
+- Zwei Trader mit denselben Werkzeugen können zu zwei völlig entgegengesetzten Szenarien kommen, obwohl sie theoretisch dasselbe sehen müssten.
+- Kenntnis von Drawdown, größter Zahl der Verlusttrades, Wahrscheinlichkeitsverteilung der Trades und Zahl aufeinanderfolgender Verlustmonate gibt mehr Vertrauen und hilft, die Risikosteuerung festzulegen.
+- Dieses quantifizierte Wissen macht den täglichen Handel stressärmer, und der Reiz, mit der Analyse recht zu haben, verschwindet.
+- Ohne diese Zahlen kann eine unbedeutende Serie von fünf oder sechs Verlusttrades psychologisch zusammenbrechen lassen, weil unklar ist, ob die Zahl signifikant ist.
+- Der menschliche Faktor ist das schwächste Glied eines Handelssystems: Sobald der Trader alle Entscheidungen trifft, kommen Intuition und Bauchgefühl ins Spiel.
+- Objektive Schlüsse aus solchen subjektiven Faktoren zu ziehen ist unlogisch; den menschlichen Faktor zu verringern oder zu beseitigen gilt deshalb als positiv.
+- Diskretionärer Handel beruht auf nicht quantitativ messbaren Elementen, nämlich Intuition, Bauchgefühl, Erwartungen und anderen subjektiven Wahrnehmungen.
+- Vollständig definierte Regeln erlauben, die Strategie zu automatisieren und mehr freie Zeit zu gewinnen; manche Trader führen die Signale lieber von Hand aus.
+- In der ersten Stufe nach Maslow, der unbewussten Inkompetenz, ist das Verhalten der höchste Ausdruck der Massenpsychologie aus den Investmentbüchern; Risikomanagement fehlt, und übermäßiger Hebel, Martingale und Averaging Down erzeugen eine brutale Risikoexposition.
+- In der dritten Stufe, der bewussten Kompetenz, wird man beim Öffnen noch nervös, ärgert sich über einen Stop Loss und ist euphorisch beim Erreichen der Ziele; man bleibt emotional vom Ergebnis abhängig und hat noch keine Konsistenz.
+- Das Ziel dieser Stufe ist, sich an diese Emotionen zu gewöhnen, sie zu erkennen und zu versuchen, sie zu steuern.
+- In der vierten Stufe, der unbewussten Kompetenz, liegt der Fokus auf der Handlung ohne Denken an das Ergebnis; ein hohes Maß an emotionaler Kontrolle akzeptiert das Ergebnis ohne Reaktion.
+- Manche sagen, Trading werde in dieser Stufe langweilig, weil immer wieder dasselbe fast ohne Nachdenken wiederholt wird.
+- Für manche ist dies das wichtigste Stück: eine große Handels- oder Investmentmethode sei nutzlos, wenn man die eigenen Emotionen nicht meistert und die Marktpsychologie nicht lernt.
+- Wer nicht versteht, wie die eigene Haltung die Entscheidungen beeinflusst, sei nie in der Lage, den Markt zu schlagen.
+- Der Autor war zurückhaltend, dem psychologischen Aspekt so viel Gewicht zu geben, weil er einen eher rationalen und objektiven Verstand hat.
+- In Wahrscheinlichkeiten zu denken heißt, das Risiko und das unsichere Ergebnis jedes einzelnen Trades zu akzeptieren; nur so lässt sich Angst beseitigen.
+- Kein System garantiert, dass jeder Trade gewinnt; einige Trades sind Verlierer, das ist unvermeidlich, und deshalb ist Risikomanagement entscheidend.
+- Das unsichere Ergebnis des einzelnen Trades ist vom sicheren, langfristig vorhersagbaren Ergebnis einer Serie zu trennen, auf die ein Edge angewendet wird.
+- Das Gesetz der großen Zahlen sagt, dass bei wiederholtem Zufallsexperiment die relative Häufigkeit jedes Elementarereignisses sich einer festen Zahl nähert, der Wahrscheinlichkeit des Ereignisses.
+- Die erste der fünf fundamentalen Wahrheiten von Mark Douglas lautet, dass im Markt jederzeit alles geschehen kann.
+- Die zweite lautet, dass man nicht wissen muss, was als Nächstes geschieht, um Geld zu verdienen.
+- Die dritte lautet, dass Gewinne und Verluste für jeden Variablensatz, der einen Edge definiert, zufällig verteilt sind.
+- Die vierte lautet, dass ein Edge nur der Hinweis auf eine höhere Wahrscheinlichkeit ist, dass eines eher geschieht als ein anderes.
+- Die fünfte lautet, dass jeder Moment im Markt einzigartig ist.
+- Wer in Wahrscheinlichkeiten denkt, akzeptiert, das Nächste nicht zu wissen, bleibt frei von Emotion und sucht den Edge, der die Chancen auf die eigene Seite legt.
+- Risiko zu akzeptieren heißt, das unsichere Ergebnis jedes Trades und die möglichen Folgen ohne emotionalen Distress zu tragen.
+- Wer zuerst Sicherheit sucht, erreicht keinen großen Erfolg.
+- Verluste sind als Geschäftskosten zu akzeptieren; ein Verlust macht niemanden zum Verlierer.
+- Wer Verluste nicht akzeptiert, nimmt den Markt als Bedrohung wahr, und diese Angst verursacht Fehler.
+- Der Markt liefert neutrale Information; die eigene mentale Struktur bestimmt, wie sie wahrgenommen wird.
+- Volle Verantwortung für die Ergebnisse ist eine der wichtigsten Voraussetzungen: sie entstehen daraus, wie man den Markt handelt.
+- Angst ist die Emotion, die den Trader am stärksten beeinflusst; sie kommt aus der frühen Erziehung zur Risikovermeidung und kann einen Trader lähmen.
+- Unabhängig von Zielen und Motivation scheitert, wer die Welt des Tradings und Investierens nicht liebt.
+- Leidenschaft ist ein grundlegender Faktor und mit ein Grund, warum bestimmte Trader erfolgreich werden.
+- Erfolg verlangt einen strukturierten Lebensstil und viele Opfer; wer Trading nicht zur obersten Priorität machen will, sollte das so früh wie möglich zugeben, um finanziellen und psychologischen Schaden zu vermeiden.
+- Die meisten, die vom Trading angezogen werden, glauben, es sei ein leichter Weg, viel Geld zu machen; die erfolgreichsten Trader sind dagegen äußerst arbeitsam.
+- Für erfolgreiche Trader ist Trading weder Arbeit noch Reichwerden, sondern etwas, das sie lieben; sie handeln nicht, um ein anderes Ziel zu erreichen, und die Anstrengung gilt dem Reiz der Herausforderung.
+- Liebe zum Trading garantiert keinen Erfolg, aber ihr Fehlen führt höchstwahrscheinlich zum Scheitern.
+- Man muss flexibel sein und die Meinung zu einem Trade ändern, wenn es nötig ist.
+- Loyalität zu einer Meinung oder Position kann desaströse Ergebnisse haben.
+- Bewegt sich der Markt gegen die Erwartungen, muss bewusst sein, dass ein Fehler gemacht wurde, und der einzige Instinkt ist, die Position zu verlassen.
+- Gute Trader schließen Positionen, wenn sie glauben, unrecht zu haben; große Trader drehen sie um, wenn sie glauben, unrecht zu haben.
+- Szenario-Prognosen öffentlich zu machen kann positive Effekte haben, aber auch an die Prognose binden; widerspricht der Markt, ist man weniger bereit, die Sicht zu ändern.
+- Vorsicht ist geboten mit dem, was in sozialen Netzwerken geteilt wird.
+- Kognitive Verzerrungen sind Effekte, die die Wirklichkeit verzerren, eine unlogische Interpretation realer Information.
+- Behavioral Finance untersucht menschliches Verhalten mit Psychologie, Neurologie oder Neurophysiologie und schließt, dass Menschen nicht immer rational handeln, verfügbare Information nicht immer richtig analysieren und sich ihrer eigenen Präferenzen manchmal nicht bewusst sind.
+- Diese Verzerrungen sind zu berücksichtigen, um Analysen zu objektivieren und bessere Entscheidungen zu treffen.
+- Die Verzerrungen in Schach zu halten und sich auf eine statistische Denkweise zu stützen stellt sicher, dass man vom korrekten Anwenden des Plans nicht abweicht.
+- Nur der eigene Tradingplan dient als Leitfaden, und die volle Verantwortung für die Trades wird übernommen; nur so entsteht das Vertrauen, um im eigenen Fortschritt weiterzukommen.
+- Der Handel mit echtem Geld hat mit dem Handel mit Spielgeld nichts gemein, weil die Emotionen in der echten und in der simulierten Umgebung nicht vergleichbar sind.
+- Wer lange in der Demo bleibt und sich alles unter Kontrolle glaubt, kann mit echtem Geld jeden Fehler machen und das Konto verlieren.
+- Ein schwebender Demoverlust von 10.000 Euro ist nicht dasselbe wie ein realer Verlust von 2 Euro; diese zwei Euro lösen Emotionen aus, die zuvor nicht bekannt waren.
+- Der beste Lernweg ist der Handel in echten Lagen und die Beobachtung der eigenen Emotionen und ihrer Wirkung auf Entscheidungen.
 
 ## Funktionsweise
 
@@ -662,6 +719,11 @@ aktualisiert: 2026-12-17
 - Die Maxime, mit dem großen Trend zu gehen, und die Maxime, gegen die Mehrheitsstimmung zu denken, widersprechen sich wörtlich. Der Ausweg ist, der vorherrschenden Stimmung in der Mitte des Trends zu folgen und an extremen Tops und Böden dagegen zu gehen. Das verlangt zu wissen, was ein Top und was ein Boden ist.
 - Hoffnung als Feind bekämpft man durch den überlegten Gebrauch von Stop-Loss-Orders, weil sie sonst an einer kranken Position festhalten lässt.
 - Hedgefonds-Profis, die überleben, hören dem emotionsgeladenen Gerede zu und widerstehen ihm; um zu bestehen, müssen sie begabte Contrarians werden.
+- Die emotionale Grundlage entsteht im echten Handel; ist die Plattform unter Kontrolle, nützt die Demo dafür nichts mehr.
+- Die erste Stufe mit echtem Geld hält das Risiko so klein wie möglich und wendet das Risikomanagement des Plans noch nicht sofort in voller Höhe an.
+- Das Risiko wird danach schrittweise erhöht, bis das im Tradingplan festgelegte Anfangsrisiko erreicht ist.
+- Manche Trader ertragen in den späteren Stufen einen Verlust von 40 oder 50 Euro je Trade, andere, risikoscheuere, fühlen sich schon bei 15 oder 20 Euro unwohl.
+- Für die Dauer gibt es keine feste Zeit: bei manchen Wochen, bei anderen Monate oder Jahre, abhängig von der Stärke der Strategie, der Klarheit des Tradingplans, der verfügbaren Zeit sowie von Risikoaversion und Emotionskontrolle.
 
 ## Risiken und Grenzen
 

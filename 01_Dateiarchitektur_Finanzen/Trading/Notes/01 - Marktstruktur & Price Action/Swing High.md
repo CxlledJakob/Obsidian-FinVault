@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Swing High
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Ein Pivot ist eine Preisformation, die einen Wendepunkt im Markt erzeugt, gebildet mit mindestens zwei Kerzen links und rechts der Kerze, die den Pivotpunkt erreicht.
 
 ## Kernaussagen
 
@@ -54,6 +55,13 @@ aktualisiert: 2026-12-13
 - Im Popcorn-Prozess ist ein Gipfel nur dann von Handelsinteresse, wenn er weit genug vom Mittel entfernt ist, dass die Rückkehr zum Mittel ökonomisch lohnt. Ein Gipfel, der zwei Täler trennt, kann nahe am Mittel liegen.
 - Ein legitimes Hoch in der Peak-and-Trough-Analyse verlangt, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
 - Das Beispiel mit vorangehendem Hoch 6, Tief 4 und Schluss 4,25 bei A war kein legitimes Hoch, weil dieses Retracement fehlte.
+- Andere Autoren akzeptieren kleinere Pivots mit nur einer Kerze links und rechts; keine Konfiguration ist besser, der Trader wählt sie, und objektiv gilt: je mehr Kerzen den Pivot bilden, desto größer seine Stärke.
+- Pivots dienen der Trendanalyse, dem Finden von Handelsgelegenheiten und der Positionsführung, weil dort Limit Orders liegen.
+- Teilnehmer sehen den Pivot als Unterstützung oder Widerstand, an dem der Preis früher gedreht hat, und erwarten, dass er in derselben Zone wieder dreht.
+- Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf dem Niveau des vorherigen Hochs und dreht dann.
+- Beim Pullback erreicht die Bewegung das vorherige Hoch nicht und dreht vorher.
+- Bei der Bären- oder Bullenfalle überschreitet sie das vorherige Hoch um bis zu 20 Prozent und dreht dann.
+- Der Klimax kehrt den vorherigen Impuls nach dem letzten Impuls vollständig und kraftvoll um.
 
 ## Funktionsweise
 
@@ -118,6 +126,10 @@ aktualisiert: 2026-12-13
 - Der Go-long-Einstieg des Swing-Breakouts liegt einen Tick über dem jüngsten Swing-Hoch.
 - Der Trade in Aufwärtsrichtung wird eingegangen, wenn der Markt ein Swing-Hoch in der erwarteten Trendrichtung überschreitet.
 - Der initiale Schutzstop der Momentum-Reversal-Strategie wird einen Tick über dem Swing-Hoch gelegt, das vor dem Einstieg entstanden ist.
+- Liegen mehrere Pivotpunkte beisammen, werden vorrangig die Orders im zeitlich am weitesten zurückliegenden Pivot berücksichtigt.
+- Im Aufwärtstrend werden nur Pivots berücksichtigt, die während dieses Aufwärtstrends entstanden sind; nach einem vollen Zyklus ist ein bullischer Pivot im folgenden Abwärtstrend weniger bedeutsam, besonders weit zurück.
+- Je länger der Zeitrahmen der Entstehung, desto stärker der Pivot; je weiter er zeitlich zurückliegt, desto unwichtiger wird er.
+- Das Ende einer Bewegung ist erst erkannt, wenn ein vollständiger Pivot in der gewählten Konfiguration vorliegt.
 
 ## Risiken und Grenzen
 

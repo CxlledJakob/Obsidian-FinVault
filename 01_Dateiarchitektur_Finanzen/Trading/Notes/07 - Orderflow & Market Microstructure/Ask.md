@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Das Ask, im Text auch Offer, ist ein Quote, zu dem ein Wertpapier auf einem Preisniveau zum Verkauf gestellt wird.
+- Die ASK-Spalte des Orderbuchs ist der Ort, an dem Verkäufer ihre schwebenden Verkaufsorders, die Offers, platzieren und an dem Käufer die Gegenpartei für ihre Käufe finden.
 
 ## Kernaussagen
 
@@ -67,6 +68,10 @@ aktualisiert: 2026-12-17
 - Im Renko des Dezember-2011-Australischen Dollars verkauften die Verkäufer zum Ask und nicht zum Bid; sie verkauften an Käufer, die höher zahlten, um weitere Kontrakte zu besitzen.
 - Dieses Verkaufen zum Ask ist derselbe Grad von Distribution, den Wyckoff auf seinen Tape-Reading-Charts beobachtete.
 - Der Kaufaufwand von 1270 Kontrakten in 21 Minuten hob den Preis nicht; auf dem nächsten Abwärts-Brick wurden 1979 Kontrakte in einem 22-Minuten-Kampf gehandelt.
+- Das Ask ist die Forderung des Verkäufers: Er bietet eine bestimmte Menge zu einem bestimmten Preis an.
+- Market Maker quotieren fortlaufend Verkaufspreise neben den Kaufpreisen und verdienen gewöhnlich an der Differenz zwischen Bid und Ask.
+- Der niedrigste Preis in der ASK-Spalte heißt Best ASK und ist der beste Preis, zu dem das Asset gekauft werden kann.
+- Am Markt werden zwei Preise gezeigt, Kaufpreis und Verkaufspreis, nicht ein einzelner Preis.
 
 ## Funktionsweise
 

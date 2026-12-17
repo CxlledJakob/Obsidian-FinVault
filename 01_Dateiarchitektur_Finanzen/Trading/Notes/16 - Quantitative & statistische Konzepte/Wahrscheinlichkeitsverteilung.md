@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Wahrscheinlichkeitsverteilung
@@ -825,6 +825,12 @@ aktualisiert: 2026-12-14
 - Voller Kelly auf den Zweierpotenzen des Vermögens ist ein Random Walk mit Aufwärtswahrscheinlichkeit 2/3 und Abwärtswahrscheinlichkeit 1/3.
 - Die Preise folgen einem nichtstationären Prozess, in dem Mittel und Varianz über die Zeit etwas unvorhersagbar schwanken.
 - Unter der Normalnäherung entsprechen eine und zwei Standardabweichungen Wahrscheinlichkeiten von etwa 84 und 98 Prozent.
+- Trading ist ein Spiel von Wahrscheinlichkeiten; das Risiko und das unsichere Ergebnis jedes Trades müssen akzeptiert werden, sonst lässt sich die Angst nicht beseitigen.
+- Das Gesetz der großen Zahlen sagt, dass bei wiederholtem Zufallsexperiment die relative Häufigkeit jedes Elementarereignisses sich einer festen Zahl nähert, der Wahrscheinlichkeit des Ereignisses.
+- Das unsichere Ergebnis jedes einzelnen Trades ist vom sicheren und vorhersagbaren Ergebnis einer langfristigen Serie mit Edge zu trennen.
+- Für jeden Variablensatz, der einen Edge definiert, gibt es eine zufällige Verteilung zwischen Gewinnen und Verlusten.
+- Ein Edge ist nichts weiter als der Hinweis auf eine höhere Wahrscheinlichkeit, dass eines eher geschieht als ein anderes.
+- Im Markt kann jederzeit alles geschehen, man muss nicht wissen, was als Nächstes geschieht, um Geld zu verdienen, und jeder Moment im Markt ist einzigartig.
 
 ## Funktionsweise
 

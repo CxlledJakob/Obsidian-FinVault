@@ -124,6 +124,20 @@ aktualisiert: 2026-12-17
 - Sind alle neun Wyckoff-Kauf-Tests bestanden, ist der Trader verpflichtet zu handeln und zu kaufen.
 - Nach 50 Interviews hatten 50 Trader 50 Methoden. Die Methode war nicht entscheidend. Low-Risk-Ideen als hohe positive Erwartung, viel Gelegenheit und Positionsgröße zu realisieren verlangt viel Disziplin.
 - Schwache Überzeugungen über die eigene Fähigkeit, die Wichtigkeit von Trading oder Erfolg und die eigene Würdigkeit können den Handel mit einem großen System untergraben.
+- Fehlende Disziplin, die eigenen Regeln zu befolgen, ist neben einem schlechten System ohne Vorteil einer der zwei Hauptgründe, warum die meisten Trader scheitern.
+- Ist die Strategie gut, soll sie nur noch ausgeführt werden, weil der Plan alle möglichen Situationen bereits berücksichtigt.
+- Dem Plan wird gefolgt und nie davon abgewichen; Angst darf die Entscheidungen nicht leiten.
+- Eine Gewinn- oder Verlustserie darf nicht vom Plan abweichen lassen.
+- Der vorab festgelegte Betrag, den man zu riskieren bereit ist, wird nicht willkürlich erhöht.
+- Viele machen den Fehler, das Risiko pro Trade nach ein oder zwei Gewinntrades deutlich zu erhöhen, und sind emotional noch nicht bereit, dieses Risikoniveau zu tragen.
+- Die Strategie wird buchstabengetreu befolgt; gehandelt wird nach dem, was man sieht, nicht nach dem, was man hofft.
+- Nur der eigene Tradingplan dient als Leitfaden.
+- Die Risikoregeln müssen solche sein, mit denen man sich wohlfühlt und die man konsistent immer wieder ohne Zögern ausführt.
+- Die Verzerrungen in Schach zu halten und sich auf eine statistische Denkweise zu stützen stellt sicher, dass man vom korrekten Anwenden des Plans nicht abweicht.
+- Nach einer Verlustserie wird das Risiko nicht erhöht, weil nichts garantiert, dass der nächste Trade gewinnt.
+- Jeder Trade ist unabhängig, und das Ergebnis des letzten hat keinerlei Bedeutung für den nächsten.
+- Ein Martingale-Ansatz wird nicht angewendet.
+- Absolut alles muss im Plan stehen; er sagt jederzeit, was zu tun ist und wie, möglichst so, als führte ihn ein Roboter aus, ohne Improvisation.
 
 ## Funktionsweise
 
@@ -178,6 +192,12 @@ aktualisiert: 2026-12-17
 - Die tägliche Nachbesprechung fragt nur, ob man seine Regeln befolgt hat. Bei Ja gibt es Lob. Wer die Regeln befolgte und Geld verlor, lobt sich doppelt.
 - Bei Nein wird geklärt, warum, wie dieselbe Lage wieder entsteht, und die passende Reaktion mental so lange geprobt, bis sie sitzt.
 - Man muss das eigene System in- und auswendig kennen und das Konzept verstehen, bevor man dem Pit-Broker sagt, was man tut und was man von ihm erwartet.
+- Bei Gewinntrades ist zu prüfen, ob der Plan strikt befolgt und gut ausgeführt wurde; ein positives Ergebnis bedeutet nicht, dass der Trade gut ausgeführt war.
+- War der Trade ein Gewinner, ohne dass der Tradingplan strikt befolgt wurde, ist es ein schlechter Trade, weil der Markt eine schlechte Ausführung belohnt hat.
+- Ein negativer Trade kann trotzdem gut ausgeführt sein, wenn alles Nötige getan wurde und der Trade dennoch verliert.
+- Bei Verlusttrades wird getrennt, ob ein Fehler, eine nachlässige Systemausführung oder eine falsche Risikoparametrierung vorlag oder ob das Handeln korrekt war und der Verlust Zufall war.
+- In einer Gewinnserie ist bewusst zu bleiben, damit man nicht nachlässt und das richtige Risikomanagement weiter umsetzt.
+- Weil Märkte sich ständig ändern, ist periodisch zu prüfen, ob die Regeln des Tradingplans noch angemessen sind.
 
 ## Risiken und Grenzen
 

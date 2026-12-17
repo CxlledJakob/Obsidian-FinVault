@@ -146,6 +146,22 @@ aktualisiert: 2026-12-17
 - Spekulative Anleger, die scharfe Bewegungen suchen, wollen niedrig kapitalisierte Aktien unter 25 Millionen Dollar. Die Forschung hat gezeigt, dass Low-Cap-Aktien die Mehrheit der Titel stellen, die um das Zehnfache oder mehr steigen.
 - Steigt die Nachfrage und ist das Angebot klein, weil nur wenige Millionen Aktien ausstehen, steigt der Preis stark.
 - Konservative Anleger wollen keine starken Schwankungen, etwa einen Punkt Aufschlag auf eine Order von 1.000 Aktien und einen Punkt Abschlag auf die nächste. Langsame, glatte Preisänderungen sind viel eher bei hoch kapitalisierten Aktien mit mehreren hundert Millionen oder mehr ausstehenden Aktien zu sehen.
+- Aktien mit großer Kapitalisierung sind die größten und stabilsten Unternehmen und haben eine Kapitalisierung von mehr als 10 Milliarden US-Dollar.
+- Sie werden tendenziell in den großen Aktienindizes gehandelt.
+- Aktien mit mittlerer Kapitalisierung haben gewöhnlich eine Kapitalisierung zwischen 2 und 10 Milliarden US-Dollar.
+- Gegenüber den großen Titeln bieten sie besseres Wachstumspotenzial, dafür aber auch größeres Risiko, weil sie noch weniger Stabilität haben.
+- Aktien mit kleiner Kapitalisierung haben einen Marktwert etwa zwischen 300 Millionen und 2 Milliarden US-Dollar.
+- Sie haben kennzeichnend hohes Wachstumspotenzial sowie hohes Risiko und hohe Volatilität.
+- Blue Chips sind bekannte Unternehmen mit großer Kapitalisierung und einer starken Wachstumsgeschichte.
+- Sie bieten dem Anleger Vertrauen und Stabilität und schütten in der Regel Dividenden aus.
+- Die gebräuchlichste Indexkonstruktion gewichtet nach dem Wert: Die Kapitalisierung jedes Titels bestimmt, wie stark er die Preisentwicklung des Index beeinflusst.
+- Die preisabhängige Konstruktion nimmt das arithmetische Mittel, also die Summe der Kurse geteilt durch die Zahl der Titel.
+- Der S&P 500 besteht aus den 500 Firmen mit dem größten Marktwert, die am US-Aktienmarkt notiert sind.
+- Die Entwicklung dieses Index gilt als bester Indikator der US-Aktien und als einer der verlässlichsten Indikatoren für die Gesundheit der Wirtschaft.
+- Ein Index bündelt notierte Assets mit bestimmten Eigenschaften und dient dazu, das allgemeine Verhalten der Gruppe sowie vergleichende Stärken und Schwächen zu lesen.
+- Weil Indizes als Benchmark dienen, wird die eigene Rendite daran gemessen: 8 Prozent können schwach sein, wenn der Vergleichsindex 30 Prozent zeigt.
+- Für die große Mehrheit der Anleger ist ein Benchmark-Index als Anlage nutzbar, weil er alle enthaltenen Titel umfasst und die Einzeltitelauswahl entfällt.
+- In solche Produkte lässt sich über Kassahandel, Investmentfonds, ETFs oder Derivate investieren.
 
 ## Funktionsweise
 

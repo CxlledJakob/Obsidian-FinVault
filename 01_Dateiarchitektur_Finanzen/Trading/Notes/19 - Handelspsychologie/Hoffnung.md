@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Hoffnung
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Das Hoffnungsschema heißt, Verlusttrades lösen automatische Gedanken der Hoffnung auf eine Rückkehr zum Breakeven aus.
+- Hoffnung ist ein gewöhnlich unrealistisches Gefühl der Erwartung und des Wunsches, dass etwas Bestimmtes geschieht.
 
 ## Kernaussagen
 
@@ -88,6 +89,17 @@ aktualisiert: 2026-12-15
 - Hoffnung hat zwei Gehilfinnen, Rationalisierung und Verleugnung.
 - Wyckoff: Solange man nicht ohne Hoffnung und ohne Furcht handeln und investieren lernt, erreicht man nicht den Erfolg, den man sollte.
 - Wer einen sich verschlechternden Trade weiter als guten Trade rahmt, hofft, schiebt auf, gibt ihm eine weitere Chance und zieht womöglich den Stop.
+- Wer ohne Stop-Loss in einer Position gefangen ist, lässt sich von der Hoffnung leiten, der Markt werde sich früher oder später erholen, und steigt erneut ein, um den Durchschnittspreis zu verbessern.
+- Diese Hoffnung begründet den Nachkauf nicht: unklar bleibt, warum der Markt sich erholen sollte, was geschieht, wenn er weiter gegen die Position läuft, und an welchem Punkt das Averaging endet.
+- Averaging ergibt wenig Sinn, solange die Arbeitshypothese, die Investmentidee, nicht bestehen bleibt.
+- Nach einem Einstieg, der den Tradingplan verfehlt, gibt es keinen Grund, in der Position zu bleiben und zu hoffen, der Markt laufe in die eigene Richtung.
+- Gehandelt wird auf Basis des Marktes, nicht auf Basis der eigenen Meinungen darüber.
+- Hoffnung ist ein Zeichen, dass eine schlechte Position nicht akzeptiert wurde, oder dass eine unrealistische Erwartung besteht, etwas werde geschehen, oder ein starkes Verlangen danach.
+- Hoffnung kann Trader veranlassen, den Stop-Loss weiter wegzuschieben, ihn zu streichen oder ganz ohne ihn zu handeln, weil sie erwarten, der Markt drehe zu ihren Gunsten und sie erleiden keinen Verlusttrade.
+- So gehen Handelskonten schnell bankrott.
+- Die Hoffnung, ein Trade werde ein Gewinner, kann sehr schädlich sein; tritt das nicht ein, kann der negative emotionale Schlag zu allerlei Fehlern führen.
+- Im Markt ist Hoffnung etwas für die Verzweifelten; niemanden kümmert, was die eigenen Erwartungen sind.
+- Gehandelt wird nach dem, was man sieht, nicht nach dem, was man hofft: eine Strategie entwickeln und sie buchstabengetreu befolgen.
 
 ## Funktionsweise
 

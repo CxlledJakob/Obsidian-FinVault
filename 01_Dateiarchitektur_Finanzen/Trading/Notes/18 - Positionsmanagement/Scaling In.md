@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Scaling In
@@ -23,6 +23,7 @@ aktualisiert: 2026-12-15
 - Genau das tut die lineare Mean-Reversion-Strategie.
 - Average-down heißt, mehr von einem Wertpapier unter den früheren Kaufpreisen zu kaufen, sodass die durchschnittlichen Kosten sinken.
 - Scaling-in ist hier, mit relativ kleiner Anfangsgröße einzusteigen und zuzukaufen, sobald frische Information die Trade-Idee bestätigt.
+- Averaging heißt, zu verschiedenen Preisen einzusteigen, jeder besser als der vorige: beim Kauf jedes Mal tiefer, wodurch ein besserer Durchschnittspreis entsteht, und beim Aufbau einer Short-Position jedes Mal höher zu verkaufen.
 
 ## Kernaussagen
 
@@ -68,6 +69,10 @@ aktualisiert: 2026-12-15
 - Der Operator sammelt zuerst, was er im Markt bekommen kann, indem er Kauforders auf einer Skala legt, im Beispiel von 33 hinunter auf 30.
 - Danach drückt er den Preis durch große Angebote auf etwa 30. Dabei kann er 10.000 Stück verkaufen und 20.000 kaufen und ist am unteren Ende der Akkumulationsspanne mit 10.000 Stück long.
 - Die Aktie niedrig und gedrückt zu halten entmutigt andere Käufer, lockt mehr Leerverkauf und kann durch bärische Berichte verstärkt werden. All das hilft ihm, auf der Skala weiter zu kaufen, bis die Linie vollständig ist.
+- Wirksamer als ein Nachkauf ohne Methode ist, die Gesamtposition in Pakete zu teilen und über verschiedene Einstiege zu vervollständigen, immer abhängig von Kontext und Strategie des Trades.
+- Ist das Asset noch nicht am optimalen Punkt, aber schon in einer Handelszone, und ein weiterer Rückgang möglich, zugleich aber die Angst da, der Markt lasse einen zurück, wird am ersten Niveau mit Einstiegstrigger ein Teil eingesetzt und ein anderer Teil für die tiefere Zone zurückgehalten.
+- Im Beispiel nach einer Akkumulationsstruktur sind die erste Zone ein Pivot und die zweite die Creek-Zone, und jeder werden 50 Prozent zugewiesen.
+- Erscheint in der zweiten Zone kein Trigger und kehrt der Preis in die Range zurück, war es ein False Breakout; die maximale Wiedereintrittszone muss vorher feststehen, und dort wird ohne Zögern geschlossen.
 
 ## Voraussetzungen
 
@@ -108,6 +113,9 @@ aktualisiert: 2026-12-15
 - Der Vorteil des schrittweisen Ausstiegs bleibt auch, wenn die Reihe nicht wirklich stationär ist und nie zum Mittel zurückkehrt, weil kleine Gewinne fortlaufend realisiert werden.
 - Scaling-in ist im Backtest oft nicht optimal, im Live-Handel aber häufig nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
 - Wird der Kursrückgang nach dem Einstieg wegrationalisiert, kann der Fehler verstärkt werden, indem beim weiteren Fallen zusätzliche Stücke gekauft werden, um den Mut der Überzeugung zu zeigen.
+- Das Modell wird oft ohne Methode genutzt: ohne Stop-Loss in der Position gefangen, aus Hoffnung auf Erholung erneut einsteigen, um den Durchschnitt zu verbessern.
+- Unklar bleibt, warum der Markt sich erholen sollte, was bei weiterem Gegenlauf geschieht und wann das Averaging endet; es ergibt wenig Sinn, solange die Arbeitshypothese nicht bestehen bleibt.
+- Averaging um des Averaging willen ist wenig sinnvoll; folgt es einer Methode und ist es Teil des Tradingplans, ist es etwas anderes.
 
 ## Beispiele
 

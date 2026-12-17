@@ -129,6 +129,15 @@ aktualisiert: 2026-12-17
 - Sobald ein Brick über der horizontalen Linie entsteht, zeigt das hohe Volumen, dass die Absorption abgeschlossen ist und die Käufer führen; das war der Punkt, Longs neu aufzubauen, und der S&P rallyte weitere 24 Punkte, bevor Angebot kam.
 - Der oberste 0,75-Punkt-Brick brauchte 15 Minuten bei 35k Volumen ohne weitere Gewinne; die nächsten zwei Bricks dauerten 43 Minuten bei zusammen 86k, damit war das Angebot auf der letzten Aufwärtswelle offensichtlich.
 - Auf der letzten Aufwärtswelle des Wellencharts war das Volumen mit 59k das schwerste im Chart, und der Preis übertraf das vorherige Hoch nur um einen halben Punkt; die Kaufkraft traf auf eine größere Angebotskraft.
+- Erreicht der Preis eine Liquiditätszone, gibt es nur zwei Ausgänge: Die Orders werden absorbiert und der Preis läuft in derselben Richtung weiter, oder es kommt zu einer Umkehr.
+- Der kritische Punkt ist die unmittelbare Reaktion des Marktes nach dieser Berührung; aus Aktion und Reaktion werden die Schlüsse gezogen.
+- Je öfter die Zone besucht wird, desto mehr Liquidität ist verbraucht und desto schwächer wird die passive Position der Trader.
+- Schließlich kann eine aggressive Aktion der Gegenseite die dort liegenden Orders endgültig absorbieren und die Bewegung in dieser Richtung fortsetzen.
+- Nähert sich der Preis einem Niveau mit Volumen und vollzieht einen echten Ausbruch, hat dieses Volumen die dort liegenden Orders absorbiert. Aufwand und Ergebnis sind dann in Harmonie.
+- Große Händler müssen das Gefühl eines echten Ausbruchs erzeugen, weitere Trader anziehen, automatische Momentum-Strategien auslösen und die anhängigen Orders absorbieren. Ohne Gegenpartei für ihre Orders kann sich der Markt nicht verschieben.
+- In der Akkumulationsrange führen große Händler ein Absorptionsmanöver aus, um Bestand anzusammeln, den sie später zu höheren Preisen mit Gewinn auf der Differenz verkaufen.
+- In Phase B, während der Markt im Gleichgewicht ist, absorbieren die großen Händler den größten Teil des Bestands, den sie vor dem Ende der Kampagne brauchen. Diese Phase ist im Allgemeinen die längste.
+- Ist die Absorption zuvor gelungen, bricht der Preis die Struktur beim Ausbruch verhältnismäßig leicht und läuft über sie hinaus.
 
 ## Funktionsweise
 

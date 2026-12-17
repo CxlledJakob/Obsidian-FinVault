@@ -213,6 +213,22 @@ aktualisiert: 2026-12-17
 - Was wie eine Tatsache aussieht, ist immer noch relativ und hängt von der Semantik, von Annahmen und von der Perspektive ab. Tatsachen als nützliche, gemachte Überzeugungen zu behandeln, macht weniger starr.
 - Man handelt nicht die Märkte, sondern die eigenen Überzeugungen über die Märkte. Eine Illusion zu handeln ist besonders gefährlich, wenn man es nicht weiß.
 - Wer nicht offen ist, erlebt seine Überzeugungen nicht als Überzeugungen, sondern als das, was einfach ist.
+- In der Stufe bewusster Kompetenz sollen die eigenen Emotionen identifiziert und gesteuert werden, und die Strategie soll statistisch gemessen werden.
+- Der Autor fordert einen kritischen Geist: nichts von dem glauben, was er sagt, sondern die Ansätze studieren und eigene Schlüsse ziehen.
+- Das Gehirn sieht manchmal, was es sehen will.
+- Verantwortung zu übernehmen erlaubt, das eigene Handeln zu reflektieren und zu sehen, was man nächstes Mal anders tun könnte; ohne sie sind Entwicklung und Lernen behindert.
+- Jeder Fehler spiegelt etwas, das falsch gemacht wurde; findet man heraus was, lässt sich die Handelsweise verbessern.
+- Die meisten Lernformen kommen daraus, Fehler zu machen, sie objektiv zu analysieren, den Fehler zu identifizieren und ihn künftig zu verhindern.
+- Fehler sind gut, wenn man daraus lernt; inakzeptabel ist, sie nicht zu identifizieren, zu analysieren und daraus zu lernen.
+- Man wird Fehler und Schwächen haben; wichtig ist der Umgang damit als Lerngelegenheiten, die die Leistung schnell verbessern können, wenn man sie gut handhabt.
+- Wer Fehler nicht scheut, um die Dinge richtig zu machen, lernt viel; aus Fehlern zu lernen setzt voraus, zuerst die Verantwortung zu akzeptieren.
+- Der erste Schritt gegen die Ängste ist, sie wahrzunehmen und zu wissen, wann sie aufgetreten sind.
+- Verursacht Marktinformation Angst, ist zu fragen, ob sie wirklich bedrohlich ist oder ob ein schlechtes früheres Erlebnis das Gefühl erzeugt.
+- Innere Kommunikation prüft die Wörter im Kopf und streicht Formulierungen, die nicht positiv beitragen, etwa vielleicht, ich versuche es und ich kann nicht.
+- Positive Bekräftigungen wie ich bin erfolgreich und ich bin meiner selbst sicher verbessern die Selbstwahrnehmung, je öfter sie genutzt werden.
+- Mangelnder Glaube an sich selbst zeigt geringes Selbstvertrauen und geringes Selbstwertgefühl; eine zuversichtliche Haltung führt zu einer positiven Interpretation der Wirklichkeit.
+- Der beste Lernweg ist der Handel in echten Situationen und die Beobachtung der eigenen Emotionen und ihrer Wirkung auf die Entscheidungen.
+- Ein schwebender Demoverlust von 10.000 Euro ist nicht dasselbe wie ein realer Verlust von 2 Euro; diese zwei Euro lösen Emotionen aus, die zuvor nicht bekannt waren.
 
 ## Funktionsweise
 
@@ -298,6 +314,8 @@ aktualisiert: 2026-12-17
 - David Adlers Lektion in Kapitel 9: die durchschnittliche Hitze auf Gewinntrades misst die Ausführungsfähigkeit, die durchschnittliche Bewegung zugunsten nach dem Ausstieg misst den Wert der Ausstiegskriterien.
 - Wichtiges steht oft nicht in der Gewinn- und Verlustübersicht, etwa das Geld, das liegen bleibt, weil nicht geduldig auf einen guten Einstiegspreis gewartet oder eine Bewegung überstürzt verlassen wurde.
 - Equity-Kurve, Zahl der Gewinn- versus Verlusttrades, durchschnittliche Größe der Gewinner und Verlierer, durchschnittlicher Gewinn oder Verlust je Trade und die Variabilität der Tagesrenditen gehören nach Steenbargers Einschätzung in die Journale jedes ernsthaften Traders.
+- Reicht die Kapazität, hält ein eigener Abschnitt den emotionalen Zustand vor, während und nach dem Trade fest, einschließlich Gefühlen, Intuitionen und Bauchgefühlen, um darin ein wiederkehrendes Muster zu suchen.
+- Die periodische Auswertung prüft neben der Trade-Performance die eigenen Stärken und Schwächen, um objektive Schlüsse und gemeinsame Verhaltensmuster zwischen den Trades zu ziehen.
 
 ## Regeln und Kriterien
 
@@ -328,6 +346,8 @@ aktualisiert: 2026-12-17
 - Die Fragen zur Selbstinventur in Kapitel 3 brauchen viel Zeit. Zu prüfen ist, ob die Antwort schnell oder eine genaue Einschätzung war und ob jede Antwort durchdacht wurde, bevor sie aufgeschrieben wurde. Der Vergleich geht mit den Antworten von Tom Basso, einem Spitzenverwalter.
 - Nach der Lektüre werden die eigenen Überzeugungen über den Markt aufgeschrieben. Jeder Satz des Buches ist eine oder mehrere Überzeugungen des Autors. Die Sätze, denen man zum Markt zustimmt, sind ein Startpunkt.
 - Tom Bassos Übung ist, sich vorzustellen, die andere Seite jedes Trades einzunehmen: gekauft statt verkauft oder verkauft statt gekauft, und dann Gefühl und Denken zu prüfen. Tharp hält das für eine der wichtigsten Übungen.
+- Ist die Plattform unter Kontrolle, baut weiteres Demo-Trading die emotionale Grundlage nicht auf; die entsteht im Handel mit echtem Geld.
+- Wie lange die schrittweise Risikoanpassung dauert, hängt unter anderem vom Grad der Risikoaversion und der Emotionskontrolle ab, außerdem von der Stärke der Strategie, der Klarheit des Plans und der verfügbaren Zeit.
 
 ## Risiken und Grenzen
 

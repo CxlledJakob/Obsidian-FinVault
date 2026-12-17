@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Aggressive Sellers
@@ -33,6 +33,12 @@ aktualisiert: 2026-12-13
 - IBS_{i−v} = −1 markiert eine Transaktion unterhalb des Mittels aus Ask und Bid, also die verkäuferinitiierte Seite der geltenden Quote.
 - Im Zerlegungsmodell ist D_i = −1 die Richtung eines Preisrückgangs, sofern A_i = 1 eine Preisänderung anzeigt.
 - Die Wahrscheinlichkeit eines Preisanstiegs bei eingetretener Änderung fällt auf 0,085, wenn die vorherige Änderung ebenfalls ein Anstieg war, und steigt auf 0,904, wenn die vorherige Änderung ein Rückgang war.
+- Damit der Markt fällt, müssen die Verkäufer mit größerer Entschlossenheit und mehr Antrieb handeln als die Käufer.
+- An der Preisobergrenze halten die Verkäufer den Anstieg für übertrieben und sehen eine Verkaufsgelegenheit in der Erwartung, dass der Preis zu fallen beginnt.
+- Steigt der Preis, werden Verkäufer motivierter zu verkaufen, weil sie den Preis als teuer sehen; fällt er, sinkt ihr Interesse, weil sie ihn als billig sehen.
+- Halten die Teilnehmer ein Asset für teuer, verkaufen sie es, und der Preis fällt, bis er Niveaus erreicht, die sie nach ihren Bewertungen für fair halten.
+- Eine Sell-Market-Order ist eine aggressive Order zum aktuellen Preis und dient dem Einstieg zum Verkauf sowie dem Schließen einer Kaufposition, mit Gewinn oder mit Verlust.
+- Sie wird ausgeführt, sobald der beste Kauf- und Verkaufspreis, Best BID/ASK, verfügbar ist.
 
 ## Funktionsweise
 

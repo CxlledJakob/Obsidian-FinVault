@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Hindsight Bias
@@ -91,6 +91,7 @@ aktualisiert: 2026-12-14
 - Die Prognose, der Markt steige vom aktuellen Niveau 20 Prozent, bevor er 20 Prozent fällt, ist falsch, sobald der Markt zuerst 20 Prozent fällt.
 - Eine falsifizierbare Form lautet, der Markt stehe in sechs Monaten höher und falle innerhalb dieser Frist nicht mehr als 20 Prozent unter das aktuelle Niveau.
 - Ein Kaufsignal, das bis zum Verkaufssignal gehalten wird, hat als Bewertung den Gewinn oder Verlust vom Datum des Kaufs bis zum Datum des Verkaufssignals.
+- Die Vorbewertung im Trading Journal hält die Gründe des Trades und die ursprüngliche Prognosebegründung fest, ausdrücklich ohne den Einfluss des Hindsight und ohne das Ergebnis des Trades.
 
 ## Risiken und Grenzen
 

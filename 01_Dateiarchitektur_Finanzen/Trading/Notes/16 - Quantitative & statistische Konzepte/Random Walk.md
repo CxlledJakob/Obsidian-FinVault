@@ -308,6 +308,20 @@ aktualisiert: 2026-12-17
 - Ohne Trends wäre eine ziemlich zufällige Verteilung der Preisänderungen zu erwarten. Die Verteilung der Preisänderungen über die Zeit zeigt in fast jedem Markt einen sehr langen Schwanz in Richtung der großen Preisänderungen.
 - Diese abnormal großen Preisänderungen über kurze Zeit würde man durch Zufall in einem gegebenen Zeitraum nie erwarten. Sie machen die Trendfolge funktionsfähig, und man sieht sie ständig.
 - Gäbe es keine Trends, bräuchte es keine organisierten Märkte. Produzenten könnten ohne Hedge verkaufen, Endabnehmer wüssten, dass sie die Ware zu einem vernünftigen Preis bekommen, und Aktien würden nur wegen der Dividende gekauft. Blieben Trends längere Zeit aus, würden diese Märkte wahrscheinlich aufhören zu existieren.
+- Der Effizienzbegriff der Effizienzmarkthypothese stützt sich auf die Random-Walk-Theorie von Burton G. Malkiel in „A Random Walk Down Wall Street“.
+- Das Modell zeigt, dass sich der Preis in zufälligen und unvorhersagbaren Bewegungen entwickelt, sodass sich nach dieser Hypothese keine Verhaltensmuster finden lassen, die wiederkehrend Renditechancen erzeugen.
+- Der zufällige Marktansatz besagt, dass der aktuelle Preis bereits die gesamte Information über vergangene Ereignisse und über künftig erwartete Ereignisse enthält.
+- Damit ist die Information über das Asset vollständig eingepreist, und die künftige Preisaktion ist nicht prognostizierbar.
+- Zufälligkeit meint, dass hinter der Marktbewegung keine logische Absicht steht, sondern eine Preisschwankung.
+- Sie entsteht aus den unzähligen Variablen des Marktes; niemand kann wissen, wie die übrigen Teilnehmer handeln werden.
+- Wüsste es jemand, würde er ein deterministisches System einsetzen, das jedes Mal das richtige Ergebnis vorhersagt.
+- Zufälligkeit stützt sich auf Markteffizienz, Determinismus auf Ineffizienz.
+- Wären Effizienzmarkthypothese und Zufälligkeit gültig, wären wiederkehrende Gewinne unmöglich; große Akteure haben mit technischer, fundamentaler und quantitativer Analyse dennoch gewonnen.
+- Ein vollständig deterministisches Modell ohne Zufall ergäbe Strategien mit 100 Prozent Erfolgswahrscheinlichkeit, was nach dem Text nicht vorliegt.
+- Finanzmärkte bestehen deshalb aus einem Anteil Zufall und einem Anteil Determinismus, ohne zuschreibbare Proportion.
+- Andrew Lo schloss 1988 in „Stock Market Prices Do Not Follow Random Walks: Evidence from a Simple Specification Test“ mit einem einfachen mathematischen Modell, dass die Aktienmarktrenditen von September 1962 bis Dezember 1985 nicht zufällig waren.
+- Tests gegen die Zufälligkeit zeigen zeitweise deterministisches Verhalten mit gewisser Vorhersagekraft und damit eine Anomalie; der Trader soll diesen Vorteil identifizieren und ausnutzen.
+- Der deterministische Ansatz führt Preisbewegungen auf externe Faktoren zurück: Kennt man sie, lässt sich die künftige Preisaktion prognostizieren und durch richtige Interpretation Gewinn erzielen.
 
 ## Funktionsweise
 
@@ -407,6 +421,7 @@ aktualisiert: 2026-12-17
 - Gesetzliche Vorgaben zwingen offene Investmentfonds zu überdiversifizierten Portfolios.
 - Viele Akademiker halten den Markt weiter für zufällig. Tharp verweist auf Burton G. Malkiel, A Random Walk Down Wall Street, Norton 1996, und hält die Annahme für falsch, weil die Verteilungen long tails und über die Zeit unendliche Varianz zeigen.
 - Larry Williams, The Definitive Guide to Futures Trading, Vol. II, Windsor Books 1989, S. 202: Nach drei oder vier Verlusttrades sei die Wahrscheinlichkeit, dass der nächste Trade ein erheblicher Gewinner ist, stark zu den eigenen Gunsten. Tharp hält das für den Gambler's Fallacy.
+- Behavioral Finance setzt dagegen, die Preisbildung der Assets sei nicht zufällig, sondern unvorhersagbar, weil auch die Reaktion der Akteure auf neu entstehende Information unvorhersagbar ist.
 
 ## Eigene Erkenntnisse
 

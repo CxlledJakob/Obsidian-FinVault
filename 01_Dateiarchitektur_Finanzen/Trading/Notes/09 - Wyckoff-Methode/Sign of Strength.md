@@ -41,6 +41,9 @@ aktualisiert: 2026-12-17
 - Eine mühelose Rally vom Tief sagt, dass der Verkauf verbraucht ist.
 - Leichte Aufwärtsbewegung auf ein neues Hoch ohne Abwärtsfortsetzung ist das Signal, zu dem der Tape Reader kauft.
 - Aggressive Käufe auf den nächsten beiden Rallys, im gefilterten Chart 2.700 und 2.800 Aktien, sprechen dieselbe Stärke.
+- In Phase D ist das Sign of Strength die bullische Bewegung nach dem Test der Phase C, die die Oberseite der Range erreicht. Es heißt auch Jump Across the Creek.
+- Das zweite Change of Character läuft vom Tief der Phase C zum Hoch dieses Sign of Strength und wechselt von der Konsolidierung in den Aufwärtstrend.
+- Phase E setzt Signs of Strength und Last Points of Support außerhalb der Range fort und erzeugt steigende Hochs und Tiefs.
 
 ## Funktionsweise
 
@@ -50,6 +53,10 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Für eine Strategie, in der der Preis nach einem Zeichen zugrunde liegender Stärke schon in einem Aufwärtstrend läuft, werden zwei Filter gebraucht: zuerst das Zeichen der Stärke und danach, dass der Markt schon mit dem Trend läuft.
+- Eine Bestätigung beider Bedingungen ist der technische Filter Doppelboden zusammen mit einem Preis über einem gleitenden Durchschnitt von zum Beispiel 20 Perioden.
+- Reicht 20 nicht, wird der Durchschnitt auf 50 oder mehr Perioden erhöht; je mehr Perioden, desto weiter ist der Preis gelaufen, desto zuverlässiger das Signal und desto weniger Gewinn bleibt übrig.
+- Der gezeigte Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Lage, BUEC, identifizieren.
 
 ## Regeln und Kriterien
 

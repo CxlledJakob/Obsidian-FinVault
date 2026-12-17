@@ -87,6 +87,7 @@ aktualisiert: 2026-12-17
 - 4.500 Aktien auf dem Breakout bis 84 begleiten diesen Beginn; auf dem gefilterten Chart starten 5.800 Aktien auf dem Breakout bis 84 das Markup.
 - Fällt das Aufwärtsvolumen der nächsten Welle auf den niedrigsten Stand seit Beginn des Markups, hier 1.900 Aktien bis 85 3/4, warnt das vor einem bevorstehenden Abschwung.
 - Ein großer Kaufaufwand ohne Ertrag auf der folgenden Welle, hier 2.900 Aktien bis 85 5/8, zeigt ebenfalls, dass ein Abverkauf bevorsteht.
+- Nach dem dritten Grundsatz der Dow-Theorie ist die Public-Participation-Phase die mittlere der drei Phasen eines Haupttrends, zwischen Akkumulation und Distribution.
 
 ## Funktionsweise
 
@@ -114,6 +115,11 @@ aktualisiert: 2026-12-17
 - Der letzte Abschnitt von 60 auf 70 sieht auf dem 3-Punkt-Chart wie Hypodermics aus: der Bulge auf 70 hält nicht, weil reichlich Angebot am früheren Hoch liegt und die Upthrusts sich verkürzen.
 - Im Adoptions- und Diffusionsmodell für den Aktienmarkt folgt die Markup-Phase auf die Akkumulation und geht Distribution und Markdown voraus; die Kurve verbindet den Anteil der Adopter mit Preis und Dauer der Bewegung.
 - Tabell: Hatte der Pool vor 1929 alles akkumuliert, was er akkumulieren konnte, kam die Phase Markup, die zum Breakout führte, bevor der Pool mit enormem Gewinn liquidierte.
+- Nach der Akkumulation starten die Profis die Aufwärtsbewegung erst, wenn wiederholte Testmanöver gezeigt haben, dass kein schwebendes Angebot mehr vorhanden ist und der Weg des geringsten Widerstands nach oben frei von Verkäufern ist.
+- Ist das Angebot überwältigend, liegt der Weg des geringsten Widerstands nach unten, und der Preis kann nur fallen.
+- Im Aufwärtstrend sind die Käufer aggressiver als die Verkäufer; große, schlechter informierte Händler und das Publikum steigen ein, und unter ihrem Druck steigt der Preis.
+- Die Aufwärtsbewegung dauert, bis Käufer und Verkäufer den Preis als fairen Wert ansehen.
+- Steigt der Preis nach einer Pause weiter, heißt diese Struktur Reakkumulation.
 
 ## Voraussetzungen
 
@@ -128,6 +134,7 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Akkumulation oder Aufwärtstrend gelten als Kaufposition; in der bullischen Phase nach der Akkumulation sollte man Shorts meiden.
 
 ## Risiken und Grenzen
 

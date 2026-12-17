@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Primärtrend
@@ -108,6 +108,13 @@ aktualisiert: 2026-12-15
 - Kauf und Verkauf sollen in Linie mit dem Primärtrend des Marktes liegen.
 - Point-and-Figure-Chart und das Gesetz von Ursache und Wirkung helfen, synchron mit dem Primärtrend zu handeln.
 - Hat der kanadische Dollar ein Top gebildet und läuft abwärts, wird mit diesem Abwärtstrend verkauft; der Composite Man verkauft dann an das Publikum, das Schnäppchen zu kaufen glaubt, gegebenenfalls bis zum Kursziel 135.
+- Längere Zeitrahmen, die Haupttrends, beeinflussen die übrigen Zeitrahmen, die Nebentrends, stärker.
+- Die Hauptbewegung ist die Hauptprogression, die ein Positionstrader oder Investor sucht.
+- Der langfristige Zeitrahmen dient der Analyse des allgemeinen Kontexts und liefert Bezugspunkte für Makro-Entscheidungszonen.
+- Der längste Zeitrahmen hat stets Vorrang vor dem kürzesten.
+- Die Haupttrends haben drei Phasen: Akkumulation, Public Participation und Distribution.
+- Das folgt dem Gesetz von Ursache und Wirkung: für eine Wirkung, den Trend, muss zuerst eine Ursache, die Range, vorgelegen haben.
+- Neben dem primären Trend nennt Dow den sekundären und den minor Trend; kleinere Wellen sind Teil größerer.
 
 ## Funktionsweise
 

@@ -38,6 +38,16 @@ aktualisiert: 2026-12-17
 - Nahe einer Support Line oder einer Oversold-Position-Line ergeben sich häufig Gelegenheiten zu kaufen oder zu decken.
 - Stoppt der Preis vor einer etablierten Oversold-Linie oder zieht er sich davon weg, deutet das häufig auf einen bevorstehenden Tempowechsel oder Trendwechsel.
 - Die obere und die untere Grenze eines solchen Kanals liegen in parallelen oder nahezu parallelen Linien, erkannt an einer Serie von Hochs und Tiefs.
+- Oversold-Bedingungen entstehen, wenn der Preis unter den tiefsten Punkt des aufsteigenden Kanals fällt.
+- Bewegt sich der Abwärtstrend zu schnell, wird der Preis hoch empfindlich gegen Short-Deckung und gegen den Rückzug erfahrener Verkäufer, der Abwärtstrend schwächt sich, und der Preis wird allgemein nach oben korrigiert.
+- Fällt der Preis im Abwärtstrend nicht mehr bis zur ursprünglichen Oversold-Linie, ist das ein Zeichen unterliegender Stärke und warnt vor einer möglichen Aufwärtswende.
+- Panikverkauf erzeugt diese Oversold-Bedingung.
+- Erreicht der Preis eine Exzesszone, die Oversold nahelegt, wird auf den Klimax an der Kanallinie gewartet und eine Rückkehr zum Mittel gesucht.
+- Dieser Einstieg liegt früher als die zuvor betrachteten Gegentrend-Einstiege und kann ein größeres Risiko bedeuten.
+- Keine Bewegung, die die Kanallinie in eine Oversold-Lage bricht und einen Trendklimax nahelegt, gehört zu den Zeichen, mit dem Trend zu bleiben.
+- In den meisten Fällen wird der frühe Klimax-Trade nicht der Start einer vollen Umkehr; Gewinne werden am gegenüberliegenden Ende des Kanals mitgenommen.
+- Ist die Dynamik noch nicht gebrochen, bleibt trotz der Oversold-Bedingung die Fortsetzung des laufenden Trends am wahrscheinlichsten.
+- Ein gescheiterter Ausbruch der Kanallinie, nach dem die Bewegung startet, erhöht das Vertrauen in die Umkehr.
 
 ## Funktionsweise
 
@@ -70,6 +80,8 @@ aktualisiert: 2026-12-17
 - Kaufsignal: Preise an der unteren Linie und eine bullische Divergenz.
 - Fällt der Kanal, werden Shorts an der unteren Kanallinie gedeckt.
 - Fallen die Preise nahe an die untere Linie und werden alle bärisch, ist es Zeit, über Käufe nachzudenken.
+- Wirkt die aus der Supply Line abgeleitete Oversold-Linie nicht, weil der Preis einer anderen Dynamik folgt und sie nie erreicht, wird sie unabhängig durch Verbinden zweier Tiefs gezeichnet.
+- Der ideale Kanal hat mehrere Berührungspunkte und soll den Großteil des Preises in seinen Grenzen fassen.
 
 ## Risiken und Grenzen
 

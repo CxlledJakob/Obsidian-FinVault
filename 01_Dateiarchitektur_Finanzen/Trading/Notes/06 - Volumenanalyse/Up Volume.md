@@ -48,6 +48,9 @@ aktualisiert: 2026-12-17
 - Welle sechs am 19. Juni ist die größte Aufwärtswelle der Sitzung mit dem schwersten Aufwärtsvolumen und verstärkt die bullische Verhaltensänderung von Welle fünf.
 - 5400 Kontrakte sind das schwerste Aufwärtsvolumen des Euro in etwa vier Stunden; 1100 auf der folgenden Aufwärtswelle zeigen schwache Nachfrage.
 - Die drei Aufwärtswellen des Australischen Dollars ab 13:15 Uhr EST haben 1896, 2038 und 1305 Kontrakte.
+- Nicht das gesamte in einer Aufwärtswelle gehandelte Volumen sind Käufe. Die Welle braucht Analyse und Interpretation, wie jeder andere Faktor.
+- Das von David Weis geschaffene Wellenwerkzeug misst das Volumen jeder Aufwärtswelle und jeder Abwärtswelle, um bullischen und bärischen Druck zwischen den Bewegungen zu vergleichen.
+- Harmonie im Anstieg verlangt Aufwärtswellen mit größerem Volumen als die bärischen Korrekturen und steigendes Wellenvolumen, wenn der Preis neue Hochs macht.
 
 ## Funktionsweise
 

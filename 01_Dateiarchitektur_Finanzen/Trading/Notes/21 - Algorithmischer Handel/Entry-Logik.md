@@ -415,6 +415,15 @@ aktualisiert: 2026-12-17
 - Der beste Einstieg ist wahrscheinlich einer, den man selbst entwirft, indem man das zugrunde liegende Konzept gründlich durchdenkt. Die vorgeschlagenen Ideen sind nicht getestet.
 - Eine prognostizierte Ober- oder Unterseite wird nicht gehandelt, bevor der Markt eine Bestätigung der Wendung zeigt. Ein Volatility Breakout ist ein Beispiel für eine solche Bestätigung.
 - Bei klarem Preistrend liegt die Chance einer Fortsetzung für einige Zeit wohl bei bis zu 60 Prozent. Die meisten Leute fahren besser damit, in Richtung eines großen Trends einzusteigen, als ein bestimmtes Muster im Trend zu suchen.
+- Die Strategie beantwortet, ob gekauft oder verkauft wird, in welchem Bereich auf den Einstiegstrigger gewartet wird, wie der Preis sich bewegen muss, bevor er die Handelszone erreicht, und was er tun muss, um das endgültige Einstiegssignal zu geben.
+- Mindestens enthalten sind Kontextanalyse der Richtung, Definition der Marktstruktur, Identifikation der Handelszonen und Niveaus, Szenarioprognose anhand der aktuellen Preislage, die gesuchten Trade-Arten und die Definition des Einstiegstriggers.
+- Entschieden wird, ob im Kontext der Range oder des Trends gehandelt wird, mit oder gegen den Trend, ob Volumenanalyse einbezogen wird und welche besonderen Aktien im Chart gesucht werden.
+- Die Strategie soll das meiste Vertrauen geben und wird anhand der eigenen Persönlichkeit definiert.
+- Drei vorgestellte Methoden auf technischer Analyse sind Price Action, Volume Spread Analysis und die Wyckoff-Methode; man kann sich auf eine oder auf alle spezialisieren.
+- Zuerst wird ein einziger Plan mit einer einzigen Strategie entwickelt; mit der Zeit und mit Erfahrung lässt sich mit mehr als einem System handeln.
+- Gehandelt wird wie ein Scharfschütze: geduldig warten, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abdrücken.
+- Den Einstieg nicht vorwegnehmen; gewartet wird, bis das Signal voll entwickelt ist, bevor eingestiegen wird.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser.
 
 ## Risiken und Grenzen
 

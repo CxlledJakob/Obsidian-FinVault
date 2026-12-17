@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-17
 ---
 
 # Bid-Ask-Imbalance
@@ -39,6 +39,13 @@ aktualisiert: 2026-11-01
 - Weil solche Strategien große Bids oder Asks frontrunnen, quoten viele traditionelle Market Maker keine großen Größen mehr, und die NBBO-Größen sind in vielen Märkten gesunken.
 - Bei AAPL betragen die NBBO-Größen oft nur wenige hundert Aktien, bei SPY an ARCA oft weniger als 10.000 Stück; nach Füllung dieser kleinen Orders wird zu denselben Preisen neu quotiert, auch damit keine großen Inventare entstehen.
 - Große institutionelle Orders, die früher als Blocktrades liefen, werden in winzige Child Orders zerlegt, über verschiedene Handelsplätze gestreut und über den Tag ausgeführt.
+- Im Order Flow wird ein Ungleichgewicht als hohes Volumen getauschter Kontrakte in einer Spalte bei zugleich niedrigem Volumen in der Gegenspalte gelesen.
+- Das legt nahe, dass eine Marktseite stärker beabsichtigt, den Preis zu schieben, und kann den Einstieg stützen.
+- Aus solchen Ungleichgewichten und ihrem Ort lassen sich Absorption und Initiative sowie Umkehr- und Fortsetzungsmuster erkennen.
+- Die meisten Schlüsselaktionen, die über Order Flow gesucht werden, betreffen Ungleichgewichte zwischen Angebot und Nachfrage.
+- Order Flow wird nur empfohlen, wenn der Preis die Handelszonen erreicht, in denen diese Ungleichgewichte den Einstieg auslösen sollen.
+- Nach gründlichem Studium des Order Matching bleibt die Auswertung stark subjektiv.
+- Order Flow ist eines der fortgeschrittensten Analysewerkzeuge, die dem breiten Publikum zugänglich sind, und liest wie eine Lupe, wie die Orders innerhalb der Kerze gegeneinander ausgeführt werden; die Zahlen sind die je Preisniveau getauschten Kontrakte.
 
 ## Funktionsweise
 

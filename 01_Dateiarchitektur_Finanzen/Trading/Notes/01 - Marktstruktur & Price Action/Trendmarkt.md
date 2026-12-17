@@ -63,6 +63,15 @@ aktualisiert: 2026-12-17
 - Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Die übrige Zeit verbringen die meisten Märkte in nicht trendenden Zuständen.
 - Die Verteilung der Preisänderungen hat einen sehr langen Schwanz abnormal großer Bewegungen. Diese kurzen, unerwartet großen Änderungen machen Trendfolge funktionsfähig und sind ständig zu sehen.
 - Wird die Wirtschaftswelt instabiler, entstehen ständig mehr neue Trends.
+- Märkte sind nur in einem von zwei Zuständen, Range oder Trend; ohne diesen Kontext lässt sich der passende Trade nicht wählen.
+- Im Trendkontext wird mit dem Trend gehandelt, also Trendfolge, oder gegen den Trend, also eine Umkehrstrategie.
+- Die Prämisse des Handels mit dem Trend ist, dass der Markt in der erkannten Richtung weiterläuft, bis der Trend erschöpft ist.
+- Den Trend zu erkennen verlangt objektive Regeln und die Wahl des Zeitrahmens, Wochen-, Tages- oder Stundenchart.
+- Gegen den Trend ist riskanter, weil die Fortsetzung wahrscheinlicher ist als die Umkehr.
+- Hat der Trend erst kürzlich begonnen, sind Gegentrades nicht das Vernünftigste; Erfolg ist möglich, langfristig aber nicht die Norm.
+- Korrekturen scheitern in diesem Kontext wahrscheinlich und sind Gelegenheiten mit dem Trend.
+- Die Handelszonen liegen um frühere Pivotpunkte, Achsenlinien, oder um neu erzeugte Pivotpunkte.
+- Ideal ist die Konfluenz mit der Trendlinie, die die Dynamik des Marktes zeigt; je mehr Elemente zusammenlaufen, desto mehr Vertrauen.
 
 ## Funktionsweise
 

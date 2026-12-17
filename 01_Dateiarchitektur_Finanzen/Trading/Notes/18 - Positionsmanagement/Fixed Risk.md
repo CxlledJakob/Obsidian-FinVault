@@ -18,6 +18,7 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Das lineare Modell berücksichtigt das Geld auf dem Konto nicht und riskiert immer denselben Geldbetrag.
 
 ## Kernaussagen
 
@@ -28,24 +29,31 @@ aktualisiert: 2026-12-17
 
 ## Funktionsweise
 
+- Es wird kein Prozentsatz des Vorhandenen riskiert, sondern ein fester Betrag, sodass der Prozentsatz je Trade sich verändert.
+- Das Risiko wird nur einmal im ersten Trade in Abhängigkeit vom Kapital bestimmt; der danach festgelegte Betrag je Trade bleibt künftig konstant.
+- In einer Verlustserie stellt dieser konstante Betrag jedes Mal einen höheren Risikoprozentsatz dar, weil der Kontostand sinkt.
+- In einer Gewinnserie sinkt der Prozentsatz, den jeder Trade am Kontokapital ausmacht, weil der Betrag konstant bleibt.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Das Modell wird vor allem für Entnahmekonten genutzt, bei denen Gewinne regelmäßig abgezogen werden und das Konto in jeder Periode auf das Anfangskapital zurückgesetzt wird, damit nicht viel Geld beim Broker liegt.
 
 ## Regeln und Kriterien
 
 
 ## Risiken und Grenzen
 
+- Der große Nachteil gegenüber dem Exponentialmodell ist, dass der Zinseszinseffekt nicht genutzt werden kann.
 
 ## Beispiele
 
 
 ## Unterschiedliche Quellenpositionen
 
+- In diesem Abschnitt ist das feste Risiko ein konstanter Geldbetrag, dessen Prozentsatz am Konto sich mit dem Kontostand ändert, und nicht ein fester Prozentsatz des Eigenkapitals.
 
 ## Eigene Erkenntnisse
 

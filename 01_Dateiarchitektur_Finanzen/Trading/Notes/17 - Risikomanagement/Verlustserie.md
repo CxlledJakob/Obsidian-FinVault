@@ -72,6 +72,34 @@ aktualisiert: 2026-12-17
 - Anti-Martingale erhöht das Risiko in Grenzen während einer Gewinnserie und funktioniert im Glücksspiel wie im Investment.
 - Drei Verluste in Folge sind im Vince-Spiel eine deutliche Möglichkeit. Vier in Folge haben die Chance 0,0256 und kommen in 100 Versuchen nahezu sicher mindestens einmal vor. Danach können 150 oder 300 Prozent nur für den Ausgleich nötig sein.
 - Drawdowns über 50 Prozent brauchen unwahrscheinliche Gewinne für die Rückkehr zum Ausgang. 40 Prozent brauchen 66,7 Prozent Gewinn, 50 Prozent brauchen 100 Prozent.
+- Verlustserien beim Handel sind unvermeidlich; die Umgebungen zu messen, in denen die Strategie laufen kann, ist ein Vorteil.
+- Ohne quantifizierte Daten kann nach einer unbedeutenden Serie von fünf oder sechs Verlusttrades ein psychologischer Zusammenbruch eintreten.
+- Das ergibt nach dem Text nur Sinn, wenn die Statistik diese Zahl als signifikant ausweist; gewöhnlich fehlt genau dieses Wissen.
+- Zu den historischen Negativzahlen gehören die größte Zahl der Verlusttrades, die Wahrscheinlichkeitsverteilung der Trades und die Zahl aufeinanderfolgender Verlustmonate.
+- Viele potenziell gewinnende Systeme werden verworfen, nur weil gerade eine einfache Drawdown-Phase läuft.
+- Ein Drawdown ist der Peak-to-Trough-Rückgang der Kapitalkurve, wenn eine Verlustserie eintritt.
+- Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades in Folge möglich, und der Drawdown erreicht dann 20,6 Prozent.
+- Bei 2 Prozent ist diese Prozentmarke nach 12 Trades erreicht; bei 5 Prozent Risiko überschreiten 5 Verlusttrades das Limit.
+- Fünf Verlusttrades in Folge sind hochwahrscheinlich; ohne richtiges Risikomanagement wird die Erholung sehr schwer.
+- Wer langfristig im Markt bleiben will, muss auf eine Serie von Verlusttrades vorbereitet sein.
+- Befürworter des Martingale argumentieren, unendlich viele Verlusttrades seien unmöglich; statistisch mag das stimmen, aber bis ein Gewinntrade erscheint, kann das Kapital für die nötige Positionsgröße fehlen.
+- Ohne wirklich unendliches Kapital ist eine Verlustserie von 10 Trades und mehr sehr möglich.
+- Bei 0,2 Prozent Startrisiko zwingt eine Serie von 7 Verlusten zu mindestens 25,6 Prozent des gesamten Kapitals im nächsten Trade; nach 10 Verlusten ist man draußen.
+- Weniger extreme Martingale-Varianten verdoppeln das Risiko nicht, sondern erhöhen es progressiv mit einem festen Satz; ein Beispiel startet bei 0,2 Prozent.
+- Das Martingale konzentriert sich mehr auf die Verlusttrades als auf die Gewinntrades.
+- Ein Handelslimit von drei Verlusten in Folge würde im Kurzfristhandel den Handel für diesen Tag beenden.
+- Im Exponentialmodell werden die Verluste während einer Verlustserie minimiert und die Gewinne in einer Gewinnserie maximiert, weil die Größe proportional zur Equity bleibt.
+- Beim linearen Modell stellt ein konstanter Betrag in einer Verlustserie jedes Mal einen höheren Prozentsatz dar, weil das Konto sinkt.
+- Ebenso wie Verlustserien erscheinen Gewinnserien; nach jedem Gewinntrade wird das Risiko zurückgesetzt und eine neue Serie beginnt.
+- Bei der weicheren Variante, die das Risiko mit festem Satz steigert statt zu verdoppeln, kompensiert ein Gewinntrade die vorherigen Verluste nicht.
+- Ein Start bei 1 Prozent statt bei einem sehr kleinen Satz ändert die Lage nicht: der Fokus bleibt auf den Verlusttrades.
+- Bei relativ niedrigem Kapital wirken die Serien schwächer auf die Ertragskurve; mit wachsendem Kapital beeinflussen die Trades die Kurve stärker.
+- Die Gambler's Fallacy führt zu dem Glauben, vergangene Ereignisse beeinflussten künftige: was lange nicht eingetreten ist, werde immer wahrscheinlicher, und was gerade geschehen ist, werde weniger wahrscheinlich wieder geschehen.
+- Auf das Investment angewendet ist es der Glaube, das Ergebnis eines Trades beeinflusse das des nächsten, sodass nach zwei oder drei Verlusttrades der nächste höchstwahrscheinlich ein Gewinner sei.
+- Martingale-artige Managementmethoden beruhen auf dieser Idee.
+- In Wahrheit ist jeder Trade unabhängig, und das Ergebnis des letzten hat keinerlei Bedeutung.
+- Nach einer Verlustserie wird das Risiko nicht erhöht, weil nichts garantiert, dass der nächste Trade ein Gewinner ist.
+- Die Verzerrungen in Schach zu halten und eine statistische Denkweise sichern, dass man vom korrekten Anwenden des Plans nicht abweicht.
 
 ## Funktionsweise
 

@@ -316,6 +316,20 @@ aktualisiert: 2026-12-17
 - Sobald beim 4-Punkt-Renko ein Brick über der horizontalen Linie entstand, war die Absorption durch den Widerstand abgeschlossen und die Käufer hatten die Kontrolle.
 - Lange Brick-Zeiten können entstehen, während der Preis durch ein Unterstützungs- oder Widerstandsniveau absorbiert.
 - Union Pacific hielt nach dem S&P-Bruch unter 1455 noch 21 Minuten, bevor es folgte.
+- Eine horizontale Linie durch mindestens zwei Preistiefs kann als Unterstützung gelten, weil Käufer dort früher die Verkäufer übertrafen und den Rückgang stoppten.
+- Dieselben Käufer werden erwartet, wenn dieses Niveau künftig wieder besucht wird.
+- Die horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- Je öfter der Preis die Linie berührt, desto bedeutsamer wird das Niveau.
+- Dient die Linie zugleich als Widerstand, heißt sie Achsenlinie, und die Preise kreisen tendenziell um sie.
+- Teilnehmer sehen einen Pivot als Unterstützungsniveau, an dem der Preis früher gedreht hat, und erwarten, dass er in derselben Zone wieder dreht.
+- Diese Erwartung erzeugt dort Limit Orders unterschiedlicher Art, unter anderem Stop-Loss unter der Annahme, dass ein Bruch die Unterstützung wirksam aufhebt und die eigene Analyse widerlegt.
+- Je öfter die Zone besucht wird, desto mehr Liquidität ist verbraucht und desto wahrscheinlicher wird ein echter Bruch, nach dem der Preis in derselben Richtung weiterläuft.
+- Nach der Berührung läuft der Preis weiter, wenn die Orders absorbiert werden; sonst kommt die Umkehr.
+- Im herrschenden Aufwärtstrend zählen nur die Unterstützungs-Pivots, die in diesem Aufwärtstrend entstanden sind.
+- In der Range kaufen die Teilnehmer an den Unterstützungsniveaus und suchen die Rückkehr zum Mittel, solange die Extreme als unfair gelten.
+- Bevor diese Range gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
+- Viele steigen beim Bruch der Unterstützung auf Momentum ein; dieser Text behandelt den Bruchpunkt nicht als Gelegenheit und wartet den Test der Zone ab.
+- Die Handelszonen bleiben die früheren Pivotpunkte, vorzugsweise der weiter zurückliegende, oder die frühere Imbalance-Zone.
 
 ## Funktionsweise
 
@@ -341,6 +355,11 @@ aktualisiert: 2026-12-17
 - Bricht der Markt unter eine klar definierte Unterstützung und läuft nicht nach, entsteht eine potenzielle Spring-Position, keine Garantie.
 - Rückgänge unter Unterstützung werden oft durch Stop-Loss-Verkauf verstärkt, aus der Glattstellung von Longs und aus neuen Shorts auf Schwäche.
 - Der Bruch kippt die Waage zugunsten der Verkäufer. Nutzen sie den Vorteil nicht, ist der Long-Kauf mit Stop unter dem Tief des Bruchs der Einstieg am Gefahrenpunkt.
+- Linien begrenzen die Ranges und definieren den Winkel, in dem sich der Trend bewegt; sie helfen, die Gesundheit der Bewegung zu beurteilen, Preiserschöpfung zu erkennen und eine mögliche Umkehr einzuschätzen.
+- Sie helfen im Allgemeinen, die künftigen Unterstützungs- und Widerstandsniveaus des Preises vorwegzunehmen.
+- Fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Besteht Nachfrage, die nicht weichen will, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
+- In der Range gilt der untere Bereich als billig, sodass dort Käufer erscheinen.
 
 ## Voraussetzungen
 
@@ -419,9 +438,20 @@ aktualisiert: 2026-12-17
 - Eine normale Reaktion vom Hochgebiet ist der halbe Weg zurück, hier etwa auf 32 bei einem Rückweg nach 30.
 - Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
 - Das gilt für Ranges jeder Größe und für jeden Zeitrahmen, nicht nur an Böden.
+- Nähert sich der Preis diesen Linien oder berührt er sie, soll man nach zusätzlichen Signalen suchen, die eine Umkehr anzeigen können und mehrere Handelsgelegenheiten öffnen.
+- Je öfter der Preis eine Linie berührt, desto bedeutsamer wird das Niveau.
+- Linien dürfen nicht wahllos über jede kleine Bewegung gezogen werden; ohne gutes Urteil führt das zu Verwirrung in der Begründung.
+- Enge Ranges aus überlappenden Kerzen werden gemieden; der Abstand zwischen den Extremen soll groß genug sein.
+- Der Stop-Loss eines Einstiegs an der Absichtskerze kann an das der Einstiegsorder entgegengesetzte Ende gelegt werden.
+- Die Aufwand-Ergebnis-Prüfung am Niveau gilt für horizontale Unterstützungen ebenso wie für geneigte und dynamische Niveaus.
+- Ein mit Volumen angelaufenes Niveau, das echt bricht, ist Harmonie: die dortigen Orders wurden absorbiert. Ein Fehlausbruch desselben Anlaufs ist Divergenz.
+- Solange der Preis die Unterstützung nicht zurückverliert, ist der Bruch im Grundsatz als echt zu behandeln, auch wenn der nächste Impuls Zeit braucht.
+- Ein Shakeout ist in einer Range im unteren Teil, in einer Unterstützungszone, an passender Stelle, sofern er ein vorheriges Tief bricht.
+- No Supply wird in einer Range in der Unterstützungszone als Test des Shakeout gesucht.
 
 ## Risiken und Grenzen
 
+- Nähert sich der Preis der Linie oder berührt er sie, werden zusätzliche Umkehrsignale gesucht; die Linie allein trägt die Entscheidung nicht.
 
 ## Beispiele
 

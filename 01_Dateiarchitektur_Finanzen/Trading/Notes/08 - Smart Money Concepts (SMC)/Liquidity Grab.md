@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/08 - Smart Money Concepts (SMC)/08 - Smart Money Concepts (SMC)|08 - Smart Money Concepts (SMC)]]"
 weitere_hauptthemen: []
 unterthema: "Liquidität"
@@ -10,19 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Liquidity Grab
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Finanzmärkte bewegen sich, indem sie Liquidität suchen. Upthrust und Shakeout sind Fehlausbrüche von Liquiditätszonen, in denen viele anhängige Orders liegen. Große Händler nehmen diese Orders auf, um den gewünschten Trend zu starten.
 
 ## Kernaussagen
 
+- Finden die großen Händler keine Gegenpartei, die ihre Orders matcht, kann sich der Markt nicht verschieben.
+- Sie erzeugen deshalb das Gefühl eines echten Ausbruchs, ziehen weitere Trader an, lösen automatische Momentum-Strategien aus und absorbieren die Orders.
+- Was diesen Aktionen Halt gibt, ist nicht die visuelle Kerze, sondern die Suche nach Liquidität. Der starke Einstrom von Smart Money kehrt die Bewegung in sehr kurzer Zeit um.
+- Die in der Price Action als Grenzen gesetzten Pivotpunkte sind Liquiditätszonen. Diese kleineren Hochs und Tiefs sind die Stellen, an denen auf die Fehlausbrüche gewartet wird.
+- Manche behandeln einen Hammer als Upthrust, auch wenn er nur das Hoch einiger vorheriger Kerzen gebrochen hat. Entscheidender ist, ob vorherige Hochs nach der Logik der Liquiditätszonen gebrochen werden.
+- Ein Fehlausbruch mit sehr hohem Volumen zeigt viel Interesse in der Zone. Der Preis kehrt wahrscheinlich später zurück, um zu prüfen, ob dort noch Präsenz ist.
 
 ## Funktionsweise
 

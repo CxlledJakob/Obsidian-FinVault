@@ -51,6 +51,16 @@ aktualisiert: 2026-12-17
 - Bei mittelfristigen Swing-Shorts nimmt der Autor Teilgewinne eher gegen Ende eines schwachen Markttages mit als gegen Ende eines Aufwärtstages.
 - Das stützt sich darauf, dass auf schwache Tage im S&P 500 positivere Folgerenditen folgen als auf starke Tage, ein Short nach einem schwachen Tag also eher gegen eine Erholung läuft.
 - Dieselbe Logik macht es wahrscheinlicher, eine Long-Position nach einem Tagesrückgang aufzustocken als nach einem starken Tagesanstieg.
+- Aktives Management hängt vor allem damit zusammen, wie Gewinne mitgenommen werden.
+- Teilgewinn heißt, einen Teil der Position zu schließen und die latenten Gewinne zu sichern, sobald der Markt in die eigene Richtung gelaufen ist und gewisse Buchgewinne entstanden sind.
+- Zusammen mit dem Teilgewinn wird die Restposition auf Breakeven geschützt, sodass sie keinen Verlust mehr machen kann und der Trade dank der schon gesicherten Gewinne insgesamt im Plus schließt.
+- Ob Breakeven einbezogen wird, ist nicht festgeschrieben; wer vor dem Bildschirm aktiv managen kann, dem wird es empfohlen.
+- Der Autor schließt bei TP1 gewöhnlich 50 Prozent, wenn eine Liquiditätszone erreicht wird, und lässt 50 Prozent bis zum nächsten Gewinnpunkt oder zum Stop laufen.
+- Zuerst wird die Zahl der Take Profits festgelegt, dann der Prozentsatz je Ziel.
+- Bei einem erhofften langen Trendfolge-Lauf können TP1 und TP2 gesetzt und 5 oder 10 Prozent weiterlaufen gelassen werden, falls der Markt unerwartete Niveaus erreicht.
+- Ein letzter marginaler Rest kann bis zu einer Klimax-Aktion oder bis Phase A der Wyckoff-Methode gehalten werden.
+- Der Hauptvorteil ist, dass eine Gewinnposition nicht zur Verlustposition wird, und er gibt Ruhe.
+- Der Nachteil ist weniger Gewinn, wenn das Endziel erreicht wird, verglichen mit demselben Ende auf der vollen Position.
 
 ## Funktionsweise
 

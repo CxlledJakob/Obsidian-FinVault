@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Automatic Rally
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Die Automatic Rally folgt dem Selling Climax, wenn der Verkaufsdruck weitgehend erschöpft ist; eine Kaufwelle kann die Preise dann leicht heben und wird zusätzlich durch Short-Deckung angeheizt.
+- In der Akkumulationsgrundstruktur ist die Automatic Rally die bullische Reaktion, eine Aufwärtsbewegung, die das Hoch der Range festlegt.
 
 ## Kernaussagen
 
@@ -43,6 +44,10 @@ aktualisiert: 2026-12-15
 - Das Hoch der Automatic Rally hilft, die Obergrenze der Trading Range zu definieren.
 - Die Tiefs von Selling Climax und Secondary Test zusammen mit dem Hoch der Automatic Rally setzen die Grenzen der Akkumulations-Range.
 - In der Distribution ist die Automatic Reaction die Umkehrung: ist das Kaufen weitgehend erschöpft und hält schweres Angebot an, folgt sie auf den Buying Climax, und ihr Tief hilft, den Boden der Trading Range zu definieren.
+- Als Ereignis Reaction ist sie das erste große Signal eines Stimmungswechsels. Der Markt geht von der Kontrolle einer der beiden Kräfte in ein Gleichgewicht über.
+- Der Creek wird durch das Hoch dieser Rally und durch Hochs gesetzt, die sich in Phase B entwickeln können.
+- Die Upthrust Action in Phase B testet das von der Automatic Rally erzeugte Hoch, als vorübergehender Bruch des Widerstands mit Rückkehr in die Range.
+- Phase A besteht aus Preliminary Stop, Klimax, dieser Reaktion und dem Test.
 
 ## Funktionsweise
 

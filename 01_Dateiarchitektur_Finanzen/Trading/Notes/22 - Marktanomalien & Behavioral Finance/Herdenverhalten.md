@@ -545,6 +545,10 @@ aktualisiert: 2026-12-17
 - Die meisten erfolgreichen konservativen Anleger sind Contrarians: sie tun, wovor alle anderen Angst haben, und warten geduldig auf die richtige Gelegenheit.
 - Menschen strömen zu dem, was nicht funktioniert. Vorträge über Einstiegssignale mit hoher Wahrscheinlichkeit füllen den Saal, und weniger als 1 Prozent lernen dort etwas Wesentliches. Vorträge über die wichtigsten Schlüssel bleiben fast leer.
 - Tharp kennt kaum jemanden, der dauerhaft Geld verdient, indem er Brokern oder Anlageberatern folgt. Die große Ausnahme sind Käufer guter Aktien auf Rat seit 1982, die sie gehalten haben. Auch das könne sich schnell und stark ändern. Andere Ausnahmen sind sehr selten.
+- Die Nachahmung der Mehrheit kann so weit gehen, dass die eigenen unabhängigen Bewertungen außer Acht gelassen werden.
+- Das verursacht große Anstiege und Abstiege am Markt, etwa Blasen.
+- Social Proof bedeutet, das Verhalten anderer nachzuahmen, die dasselbe tun, in dem Glauben, sie täten es so, weil sie etwas wissen, das man selbst nicht weiß.
+- Das ist klassisches Herdenverhalten und geht Hand in Hand mit dem Authority Bias, dem Einfluss anderer auf die eigenen Entscheidungen.
 
 ## Funktionsweise
 

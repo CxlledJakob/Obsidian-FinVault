@@ -20,6 +20,9 @@ aktualisiert: 2026-12-17
 
 - In Elliott-Wellen-Begriffen heißt ein Trend Impulswelle.
 - Verwendet wird der Ausdruck Trend, weil es nur um die zwei Marktbedingungen Trend und Korrektur geht.
+- Der Preis eines Wertpapiers läuft in einer Serie von Wellen in Richtung des Trends, den Impulsen, die durch Wellen in die Gegenrichtung, die Korrekturen, getrennt sind.
+- Der Trend ist die Linie des geringsten Widerstands; die Aufgabe ist, ihn zu erkennen und seine Entwicklung zu analysieren, um die Strategie zu wählen.
+- Die Verschiebungen zwischen Pivotpunkten heißen Bewegungen; läuft die Bewegung in Richtung des aktuellen Trends, ist sie impulsiv, läuft sie dagegen, ist sie korrektiv.
 
 ## Kernaussagen
 
@@ -70,9 +73,35 @@ aktualisiert: 2026-12-17
 - Im Markup können die Preise zehn oder mehr Tage ohne Korrektur auf Schlussbasis steigen; die Wellen wirken dann fast wie gleitende Durchschnitte.
 - U.S. Steel rallyte vom Tief des Abwärtspfeils 17 Tage, die eine Korrektur dauerte nur einen Tag und war eine Kaufgelegenheit für den Momentum-Trader.
 - Bei CLF folgte auf das kleine Doppeltief um 11:00 Uhr ein geordneter Drei-Wellen-Impuls; auf der dritten Welle lag das Volumen bei 41k und damit deutlich unter der vorigen Aufwärtswelle, im nächsten Impuls aus vier Hochs war das Aufwärtsvolumen der letzten Welle mit 36k das niedrigste seit dem Tief.
+- Das Ende einer Bewegung erzeugt immer eine Liquiditätszone, aber nicht jede Liquiditätszone erzeugt eine neue Bewegung.
+- Damit das Ende einer Bewegung feststeht, braucht es einen vollständigen Pivot mit zwei Kerzen links und rechts oder mit der selbst gewählten Konfiguration.
+- Ein Trend entsteht aus zwei aufeinanderfolgenden Bewegungen in derselben Richtung.
+- Damit ein Trend am Leben bleibt, muss jeder Impuls den vorherigen übertreffen; schafft ein Impuls keinen weiteren Fortschritt in Trendrichtung, kann die Bewegung ihrem Ende nahe sein.
+- Bewegungen enden allgemein auf eine von vier Arten: Klimax, Doppeltop oder Doppelboden, Pullback, Bären- oder Bullenfalle.
+- Der Klimax ist die Bewegung nach dem letzten Impuls, die den vorherigen Impuls vollständig und kraftvoll umkehrt.
+- Die meisten Kerzen in Trendrichtung, also der Impuls, zeigen Absicht, die Interesse anzeigt, und überlappen sich sehr wenig; das ist ein Stärkezeichen neben Geschwindigkeit, Tiefe und Projektion.
+- Der Bruch des Referenz-Pivots kann neues Momentum in Richtung des vorherigen Trends erzeugen.
+- Für das Vertrauen in eine Umkehr besteht die Bewegung aus Kerzen mit starker Absicht und legt eine lange Distanz zurück.
+- Eine Stop-Order am Ausbruchsende der Absichtskerze verlangt, dass die Teilnehmer weiter aggressiv in Impulsrichtung drücken; fehlt diese Kontinuität, ist die neue Bewegung noch nicht im Gang.
+- Der Bruch der Trendlinie der Korrektur sucht den Pivot, der die Umgebung von der Korrektur zum Impuls dreht. Der neue Impuls soll den Markt von Pause oder Konsolidierung in Trendkontinuität überführen.
+- Am Anfang jedes Impulses steht gewöhnlich relativ hohes Volumen, das ihn stützt. Am Anfang einer Korrektur fehlt dieses Volumen.
+- Soll eine Bewegung als Impuls behandelt werden, wird hohes Volumen an ihrem Ursprung erwartet. Es zeigt institutionelle Präsenz und eine höhere Wahrscheinlichkeit der Fortsetzung in dieser Richtung.
+- Ein Impuls ohne großes Volumen am Ursprung ist objektiv ohne institutionelle Beteiligung und bezeichnet eine Divergenz.
+- Impulse werden als Regel von steigendem Volumen begleitet, während der Preis in Richtung des geringsten Widerstands läuft. Ein Impuls mit kleinerem Volumen als zuvor gesehen ist eine Divergenz.
+- Harmonie im Anstieg heißt, dass die bullischen Impulse von Aufwärtswellen mit größerem Volumen begleitet werden als die bärischen Korrekturen und dass jeder Impuls zu neuen Hochs das Wellenvolumen steigert.
+- Ist die Analyse des kurzfristigen Ungleichgewichts am Einstiegstrigger richtig, soll die erhoffte Impulsbewegung beginnen.
+- Tritt sie nicht ein, ist der Markt noch nicht bereit, in die gesuchte Richtung zu laufen, und man bleibt nicht in der Position.
+- Der Stop liegt dafür als Faustregel am entgegengesetzten Ende der Kerze oder des Kerzenmusters, das den Einstieg ausgelöst hat.
 
 ## Funktionsweise
 
+- Preisänderungen erzeugen Wellen, und diese Wellen erzeugen Trends.
+- Ein Aufwärtstrend ist eine Serie wachsender Impulse und Korrekturen mit immer höheren Gipfeln und Tälern; ein Abwärtstrend eine Serie abnehmender Impulse und Korrekturen mit immer tieferen Gipfeln und Tälern.
+- Die Wellen sind fraktal: kleinere Wellen sind Teil mittlerer Wellen, und diese sind Teil größerer Wellen.
+- Jede Auf- und Abwärtsbewegung besteht aus zahlreichen kleineren Auf- und Abwärtswellen; endet eine Welle, beginnt eine andere in der Gegenrichtung.
+- Aus Dauer, Geschwindigkeit und Reichweite der Wellen im Vergleich lässt sich die Natur des Trends bestimmen.
+- Sorgfältige Wellenanalyse entwickelt die Fähigkeit, das Ende einer Welle in einer Richtung und den Beginn einer anderen in der Gegenrichtung zu bestimmen.
+- Die Wellenanalyse zeigt die relativen Veränderungen von Angebot und Nachfrage und hilft, die relative Stärke oder Schwäche von Käufern und Verkäufern zu beurteilen.
 
 ## Voraussetzungen
 
@@ -89,6 +118,9 @@ aktualisiert: 2026-12-17
 - Erscheint die Schubverkürzung, wird das größere Bild geprüft, selten der Wochen- oder Monatschart, aber die Lage auf dem Tageschart.
 - Laufen die Preise über oder unter die Wendepunkte der vorherigen Wellen und brechen Trendlinien, bleibt ein Trade gegen den Trend hoch selektiv.
 - Die letzte Rally von CLF zerfiel in zwei Aufwärtswellen, die Preisbars zeigen drei; die Verkürzung wird immer von den Preisbars gemessen.
+- Schnell heißt, die Korrektur erreicht das Ende des vorherigen Impulses nicht, bevor eine neue Bewegung in Trendrichtung entsteht.
+- Normal heißt, die Korrektur setzt den neuen Pivot auf dem Ende des vorherigen Impulses.
+- Langsam heißt, die Korrektur fällt unter das Ende des vorherigen Impulses und erzeugt von dort den neuen Impuls.
 
 ## Risiken und Grenzen
 
@@ -96,9 +128,15 @@ aktualisiert: 2026-12-17
 ## Beispiele
 
 - Im EUR/GBP war der Fünf-Wellen-Rückgang der Trendabschnitt. Der folgende Anstieg mit überlappenden Abschnitten wurde als komplexe Korrektur gelesen, nicht als neuer Aufwärtstrend.
+- Im gezeigten Chart endet die erste Abwärtsbewegung links an der zweiten Liquiditätszone und nicht an der ersten, weil links nicht zwei tiefere Kerzen liegen und dort kein neuer Pivot entstanden ist.
 
 ## Unterschiedliche Quellenpositionen
 
+- Der Text stuft Elliot's theory als niedrigstufig ein, zusammen mit traditionellem Chartismus, Fibonacci-Levels, Wolfe Waves und Gann Fans, weil solche Ansätze den Markt wie ein statisches Gebilde behandeln und nicht die Interaktion von Käufern und Verkäufern analysieren.
+- Diese älteren Ansätze hätten ihre erfolgreiche Zeit gehabt, behandelten den Markt aber noch wie vor 80 Jahren, obwohl technologischer Wandel und zufließendes Kapital das Verhalten der Agenten völlig verändert hätten.
+- Irgendwo verdiene vielleicht jemand mit einfachen gleitenden Durchschnitten oder einem anderen niedrigstufigen Werkzeug Geld; das sei die Ausnahme und nicht die Regel.
+- Der Autor will einen kritischen Geist: nichts glauben, was er sagt, die Ansätze studieren und eigene Schlüsse ziehen.
+- Der Autor zählt Gann Fans zu den Methoden, über die man anderer Meinung sein kann, und fordert, ihm nicht zu glauben, sondern die Ansätze zu studieren und eigene Schlüsse zu ziehen.
 
 ## Eigene Erkenntnisse
 

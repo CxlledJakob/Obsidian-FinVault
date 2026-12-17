@@ -23,6 +23,7 @@ aktualisiert: 2026-12-17
 - Ein diversifiziertes Portfolio berücksichtigt die Korrelationen zwischen den Anlagen, statt alles in die Titel mit den höchsten erwarteten Renditen zu legen.
 - Diversifikation ist der Besitz vieler statt weniger Wertpapiere; ihr Ziel ist, das Risiko unternehmensspezifischer Ereignisse für das Portfolio insgesamt zu begrenzen.
 - Diversifikation ist das Investieren in unabhängige Märkte, um das Gesamtrisiko zu senken.
+- Diversifikation heißt, ein Portfolio anzulegen und Investitionen auf verschiedene Märkte zu verteilen, um das Risiko zu senken; das Sprichwort lautet, nicht alle Eier in einen Korb zu legen.
 
 ## Kernaussagen
 
@@ -631,6 +632,18 @@ aktualisiert: 2026-12-17
 - Mehrere Systeme liefern denselben Vorteil, besonders wenn sie unkorreliert sind. Es laufen immer einige Gewinner, und die Drawdowns werden kleiner oder bleiben aus.
 - Bei unkorrelierten Systemen steht eine größere Kapitalbasis für die Positionsgröße bereit, wenn ein großer Gewinner kommt.
 - Wer diese Prinzipien versteht, kann nach Tharp leicht 50 Prozent im Jahr machen. Ein Schlüssel dafür ist ausreichendes Kapital.
+- Wie bei mehr als einer Einkommensquelle soll das Vermögen über verschiedene Anlagekanäle gestreut werden, damit die finanzielle Gesundheit nicht ausschließlich von einem einzigen Anlagemodell abhängt.
+- Ein diversifiziertes Portfolio besteht im Idealfall aus Anlagen aller Art, darunter Finanzinstrumente, Immobilien und Unternehmen.
+- Das Ziel ist, den Anleger zu schützen, indem Kapital über Assets verteilt wird, in der Hoffnung, dass andere Anlagen die Verluste einer Anlage ausgleichen oder sie wenigstens nicht verstärken.
+- Die Begründung liegt in der Korrelation zwischen den Assets, gemessen am Korrelationskoeffizienten von +1 bis −1: +1 bewegt sich gleichgerichtet, −1 entgegengesetzt, 0 ist unkorreliert.
+- Die ideale Korrelation ist null; je näher an 0, desto besser, weil das Portfolio sich unabhängig davon bewegt, was im Markt geschieht.
+- Historisch sind nicht alle Märkte gleichzeitig gestiegen oder gefallen; ein Markt konnte schlecht laufen, während ein unkorrelierter anderer sich verbesserte.
+- Diversifikation garantiert in keinem Fall, Verluste zu vermeiden, kann sie auf Portfolioebene aber erheblich reduzieren.
+- Neben der Streuung zwischen Märkten wie Festverzinslichen, variablem Einkommen und Rohstoffen lässt sich innerhalb eines Marktes streuen, an der Börse etwa über verschiedene Sektoren, damit ein negativer Zyklus in einem durch einen anderen ausgeglichen wird.
+- Diversifikation kann tiefer gehen, indem je nach Timing verschiedene Strategien und Trade-Arten umgesetzt werden.
+- Auch die Aufteilung des gesamten Kapitals auf verschiedene Tätigkeiten ist Diversifikation, also Finanzanlagen, Immobilien und andere Geschäfte.
+- Die Aufteilung eines Portfolios ist persönlich und hängt vom Profil des Anlegers, seiner Risikotoleranz und dem Zeithorizont ab.
+- Das Alter gehört zu den einflussreichsten Faktoren der Allokation: ein längerer Zeithorizont bevorzugt meist einen Großteil in riskanteren Aktien mit höherer potenzieller Rendite, ältere Anleger gewichten weniger volatile Assets wie Festverzinsliche stärker.
 
 ## Funktionsweise
 

@@ -390,6 +390,27 @@ aktualisiert: 2026-12-17
 - Ob der steile Bond-Abverkauf mit scharf steigendem Volumen der Beginn eines viel größeren Sturzes oder ein Stopppunkt unbekannten Grades ist, entscheidet nur die größere Preishistorie.
 - Die Euro-Wende vom Tief um 9:38 Uhr EDT folgt aus Abwärtswellen von 13, 19, 19 und 4 Pips bei nachlassendem Wellenvolumen; 22 Minuten nach dem letzten Tief stand der Kontrakt bei 1,3077.
 - Die Sitzung am 19. Juni begann mit einer Verkaufswelle auf einem Gap nach unten; Abbildung 9.12 zeigt 21 Wellen, und am 18. Juni eröffneten die Bonds höher und liefen den größten Teil der Sitzung tiefer.
+- Die Annäherung an eine Trendlinie kann einen Tempowechsel oder eine endgültige Trendwende nahelegen; der Bruch allein beweist die Umkehr nicht.
+- Erreicht der Preis die ursprüngliche Overbought-Linie nicht mehr, warnt das vor einer möglichen Abwärtswende.
+- Erreicht der Preis die ursprüngliche Oversold-Linie nicht mehr, warnt das vor einer möglichen Aufwärtswende.
+- Eine große bullische Kerze nach einem schon lange laufenden Aufwärtstrend kann ein Klimax sein, dem eine Umkehr folgt.
+- Eine Absichtskerze bestätigt den Kontrollwechsel nur auf sehr kurze Sicht.
+- Im Kern suchen die Kerzenmuster einen Wechsel der Marktkontrolle, also einen Sentimentwechsel zugunsten der Käufer oder der Verkäufer.
+- Nur weil der Referenz-Pivot gebrochen ist, ist nicht die Geburt eines neuen Trends in die Gegenrichtung anzunehmen.
+- Der Bruch ist für diesen Übergang essenziell, aber allein nicht genug; es braucht eine weitere Bestätigung.
+- Objektiv beginnt der neue Trend erst, wenn der Preis nach diesem Bruch ein neues Hoch oder Tief in der neuen Richtung setzt; dann hat er zwei Bewegungen in derselben Richtung gezeigt.
+- Schafft der Preis dieses neue Hoch nicht, zögert und setzt ein tieferes Hoch, ist das ein frühes Anzeichen für den Start eines neuen Abwärtstrends.
+- Das Ende des einen Trends und die Geburt des nächsten laufen über schnelle Muster, dieselben vier Endformen auf höherer Ebene, oder über langsame Muster.
+- Die langsamen Muster sind komplexere Akkumulations- und Distributionsprozesse mit mehr Vorbereitungszeit und fallen in die Wyckoff-Methode.
+- Hat der Trend gerade erst begonnen, ist der Gegentrade nicht die Norm, auch wenn er gelingen kann.
+- Al Brooks: gegen den Trend erst nach einem bedeutsamen Trendlinienbruch erwägen, und selbst dann mit dem Trend schauen, weil fast immer ein Test des letzten Hochs oder Tiefs folgt und dort Klimax, Doppeltop oder Doppelboden, Pullback oder eine Falle erscheint.
+- Je stärker der Bruch der Trendlinie, desto wahrscheinlicher gelingt die Umkehr.
+- Der frühe Einstieg auf den Klimax an der Kanallinie ist in den meisten Fällen keine volle Umkehr.
+- Divergenz zwischen Aufwand und Ergebnis ist ein Zeichen der Schwäche der Bewegung und spricht für eine Umkehr.
+- In der folgenden Verschiebung liegt Divergenz vor, wenn der Markt nach dem Volumenzuwachs dreht, statt in Richtung der ursprünglichen Kerze weiterzulaufen.
+- Ein deutlicher Volumenzuwachs zeigt professionelles Geld, das eine Bewegung erzeugen soll. Diese kann Fortsetzung oder Umkehr sein.
+- Bei einer Divergenz steht das Ergebnis in direktem Verhältnis zu ihr: kleinere Divergenz, kleineres Ergebnis, größere Divergenz, größeres Ergebnis.
+- Die vier Endmuster Klimax, Pullback, Doppeltop oder Doppelboden und Bullen- oder Bärenfalle bestätigen zusammen mit dem Bruch der Korrektur-Trendlinie eine Umkehr der Bewegung stärker, auch wenn der Einstieg später kommt.
 
 ## Funktionsweise
 
@@ -549,6 +570,11 @@ aktualisiert: 2026-12-17
 - Eine bärische Verhaltensänderung liegt vor, wenn Dauer und Volumen der Verkaufswelle größer sind als auf jeder Abwärtswelle, die in dieser Session begonnen hat.
 - Ein Upthrust mit schwacher Nachfrage am letzten Hoch, gefolgt vom hochvolumigen Bruch, auf dem das Angebot die Nachfrage überwindet, leitet den weiteren Abwärtstrend ein.
 - Wer diese Punkte erkennt, hat viel zu gewinnen und wenig zu verlieren.
+- Eine Umkehr gilt erst als eingetreten, wenn eindeutige Signale sie belegen; bis dahin wird angenommen, dass der Trend besteht.
+- Mit analytischen Werkzeugen ist zu prüfen, ob der aktuelle Trend weiterläuft oder dreht.
+- Mehr Vertrauen in die Umkehr, wenn die Bewegung aus Kerzen mit starker Absicht besteht und eine lange Distanz zurücklegt.
+- Mehr Vertrauen, wenn sie nach einem gescheiterten Ausbruch der Kanallinie entstanden ist und den Referenz-Pivot des vorherigen Trends bricht.
+- Mehr Vertrauen, wenn der Rücklauf zum letzten Hoch oder Tief kein Momentum hat, belegt durch viele überlappende Unentschlossenheitskerzen.
 
 ## Risiken und Grenzen
 

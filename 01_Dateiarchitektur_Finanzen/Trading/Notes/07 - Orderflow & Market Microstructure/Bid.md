@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Das Bid ist ein Quote, zu dem ein Wertpapier auf einem Preisniveau zum Kauf gestellt wird.
+- Die BID-Spalte des Orderbuchs ist der Ort, an dem Käufer ihre Orders, Buy-Limit-Orders, platzieren und an dem Verkäufer ihre Verkaufsorders matchen.
 
 ## Kernaussagen
 
@@ -52,6 +53,8 @@ aktualisiert: 2026-12-17
 - Hält ein Verkäufer auf einen höheren Preis aus, kann ein anderer zu einem niedrigeren Preis dazwischentreten; die Unentschiedenen machen Verkäufer deshalb eher bereit, zum Bid zu handeln.
 - Die Verkäufer im Gipfelbereich des Australischen-Dollar-Renko verkauften nicht zum Bid, sondern zum Ask, an Käufer, die aufzahlten, um mehr Kontrakte zu besitzen.
 - Dieses Muster ist derselbe Grad von Distribution, den Wyckoff auf den Tape-Reading-Charts beobachtete.
+- Das Bid ist das Gebot des Käufers: Die Nachfrage bietet eine bestimmte Menge zu einem bestimmten Preis.
+- Der höchste Preis in der BID-Spalte heißt Best BID und ist der beste Preis, zu dem das Wertpapier verkauft werden kann.
 
 ## Funktionsweise
 

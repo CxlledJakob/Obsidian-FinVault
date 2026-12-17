@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Distribution ist das Gegenstück zur Akkumulation: die Insider verkaufen ein volles Lager zu den höchsten Preisen.
 - In der Distribution kauft das Publikum, und die Insider verkaufen.
+- Eine Distributionsrange ist eine seitliche Preisbewegung, in der informierte Händler ihre Kaufpositionen schließen und eine Kampagne starten, um short zu gehen.
 
 ## Kernaussagen
 
@@ -202,6 +203,32 @@ aktualisiert: 2026-12-17
 - Entsteht ein weiterer Abwärts-Brick, sprechen die Chancen stark für tiefere Preise, und ein Short ist gerechtfertigt; die Buy-Stops liegen knapp über dem Hoch des letzten Aufwärts-Bricks.
 - Die 36 Minuten der Fünfjahresnote ohne Erholung liest Weis als Versuch des Composite Operators, den Markt zu stützen, um weitere Shorts aufzubauen.
 - Beim S&P war nach 35k in 15 Minuten und 86k in 43 Minuten offensichtlich, dass die letzte Aufwärtswelle auf Angebot traf; 189k Kontrakte in 78 Minuten markierten den Beginn eines viel größeren Bruchs.
+- Der Markt hat dann sehr wahrscheinlich eine überkaufte Lage erreicht. Uninformierte Händler haben die Preise aus extremer Begeisterung nach oben geschoben. Das schafft Gelegenheiten für informierte Händler mit niedrigerer Bewertung des Preises.
+- Diese Händler versuchen, eine große Short-Position zu halten und sie zu einem tieferen Preis zu schließen.
+- Die Profis starten die Abwärtsbewegung erst, wenn Tests zeigen, dass der Weg des geringsten Widerstands dorthin führt. Sie prüfen das Käuferinteresse in den Aufwärtsbewegungen am dort gehandelten Volumen.
+- Fehlendes Volumen an diesem Punkt legt fehlendes Interesse an höheren Preisen nahe. Sind keine Käufer mehr bereit weiterzukaufen, liegt der Wendepunkt.
+- Die Kontrolle haben dann die informierten Händler, die erst zu tieferen Preisen schließen. Ein leichter Anstieg des Angebots löst eine scharfe Abwärtsbewegung aus und startet den Abwärtstrend.
+- Die Ereignisse von Akkumulation und Distribution sind dieselben. In manchen Fällen ändert sich nur die Bezeichnung, die zugrunde liegende Logik bleibt.
+- Die Basisstruktur der Distribution gliedert sich in Phase A als Stopp des vorherigen bullischen Trends, Phase B als Aufbau der Ursache, Phase C als Test, Phase D als bärischen Trend innerhalb der Range und Phase E als bärischen Trend außerhalb der Range.
+- Phase E entsteht als Folge von Sign of Weakness und Last Point of Supply und erzeugt sinkende Hochs und Tiefs.
+- Phase B dauert im Allgemeinen länger als Phase A und Phase C, weil dort der größte Teil der Absorption stattfindet.
+- Je weiter die Struktur entwickelt ist, desto größer das Vertrauen in den Trade und desto geringer der mögliche Gewinn.
+- Je früher die Signale kommen, desto größer das Potenzial einer längeren Bewegung und desto geringer ihre Verlässlichkeit.
+- Der Einstieg in Phase C bietet das beste Chance-Risiko-Verhältnis, weil man an einem Extrem der Struktur steht und die mögliche Bewegung relativ breit ist.
+- Dieser Einstieg ist weniger präzise, weil die Range weniger Zeit zur Entwicklung hatte als bei den anderen beiden Handelspositionen.
+- Gelingt der Fehlausbruch samt Test, wird in Phase D in der Gegenrichtung gesucht, sobald eine Absicht den Preis dorthin führt.
+- Trades in Phase E sind die sichersten, weil sie in Linie mit der vorangegangenen Akkumulation oder Distribution stehen.
+- Die mögliche Dauer in Phase E ist kürzer und hängt vom Volumen der Ursache ab, die während der Struktur aufgebaut wurde.
+- Vor dem Einstieg in Phase E muss ein echter Ausbruch und der unmittelbar bevorstehende Start der Trendbewegung außerhalb der Range bestätigt sein.
+- Die vereinfachte Strategie handelt Upthrusts nur im Abwärtstrend mit einer Distribution darüber und sucht im Abwärtstrend keine Springs.
+- Long-Trades zugunsten einer identifizierten Akkumulation enden, sobald ein Distributionsprozess dagegen oder ein bestätigter Abwärtstrend erscheint; dann werden Short-Trades gesucht.
+- Viele Trader warten, bis die Range voll entwickelt ist, und nehmen eine kürzere, dafür verlässlichere Bewegung, statt sich so früh wie möglich für die maximale Distanz zu positionieren.
+- Wyckoff ist umfassender als VSA, weil die Zeit als zusätzliche Variable Kontext und eine Roadmap liefert, und ist zugleich komplexer.
+- In Phase E konvergieren Wyckoff und VSA, weil der zugrunde liegende Kontext bekannt ist und nur in einer Richtung gehandelt wird.
+- Die Methode nennt die Handelszonen primäre Positionen und fasst die Aktionen zusammen, die als Einstiegstrigger dienen können.
+- Das Ice ist das Unterstützungsniveau von Distributions- oder Redistributionsstrukturen.
+- Alte Distributionsstrukturen entsprechen im Volume Profile Zonen mit hohem Handelsvolumen und dienen als Gewinnzonen.
+- Der zweite Take Profit kann gesetzt werden, wenn der Preis die alte Hochvolumen-Handelszone der Distributionsstruktur erreicht, konkret am VPOC, dem Niveau mit dem höchsten Handelsvolumen des gesamten Profils.
 
 ## Funktionsweise
 
@@ -242,6 +269,11 @@ aktualisiert: 2026-12-17
 - Reift der Anstieg, dreht der Composite Operator um und schließt die Kampagne, indem er sein Lager an ein gieriges und uninformiertes Publikum verkauft, das aufgeregt und hoffnungsvoll auf weitere Kurssteigerungen geworden ist.
 - An Punkt 3 kann er Longs abgeben, weil der kleine Nettoanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen die Erschöpfung der bullischen Gefolgschaft anzeigt; von Punkt 3 zurück zum vorigen Hoch um 48 Dollar bildet sich eine Ursache für den Rückgang.
 - Sobald die Aktie bei noch vergleichsweise hohem Volumen auf etwa 48 Dollar zurückfiel, ließ sich die Leerverkaufsposition einnehmen, mit dem Stop knapp über 50 Dollar.
+- Distributions-Ranges liegen im höheren Teil des Zyklus.
+- Die Distribution beginnt, wenn Käufer und Verkäufer den Preis als fairen Wert ansehen; es bildet sich eine Marktdecke, und die großen Händler haben den zuvor gekauften Bestand verkauft.
+- In dieser Phase kommen die letzten gierigen Käufer sowie informierte Händler, die zum Verkauf eingestiegen sind.
+- Haben sie geprüft, dass der Weg des geringsten Widerstands nun abwärts führt, starten sie die Abwärtsphase.
+- Besteht die Nachfrage weiter und will nicht weichen, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
 
 ## Voraussetzungen
 
@@ -250,6 +282,9 @@ aktualisiert: 2026-12-17
 
 - Wird auf der Aufwärtswelle vom 9. Januar nicht verkauft, dem Upthrust auf ein bruchteiliges neues Hoch mit sofortiger Umkehr und Schluss nahe dem Tief, muss bei der nächsten Gelegenheit verkauft werden. Zwei Reaktionstage auf vergleichsweise großem Volumen und ein weiterer schneller Upthrust auf 26 5/8 am 14. Januar lassen den Ausstieg zu.
 - Die Utility-Gruppe ist, seit sie im Januar auf schwerem Volumen getoppt hat, deutlich bärisch.
+- Um eine mögliche laufende Distributionsstruktur zu finden, dient das Chartmuster Kopf-Schulter als technischer Filter.
+- Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
+- Die gefundenen Titel werden einzeln mit Preis- und Volumenanalyse auf die Qualität des Signals geprüft.
 
 ## Regeln und Kriterien
 
@@ -257,6 +292,9 @@ aktualisiert: 2026-12-17
 - Die Angebotslinie auf dem 3-Punkt-Chart verbreitert sich auf sechs 60er und zeigt einen möglichen Rückgang von 18 Punkten; die Stützung bei 58 schwindet, und die Rally von 56 auf 58 bleibt unter der Hälfte des Wegs von 61 nach 56 bei wenig eindrucksvollem Volumen.
 - Verkaufs-Test Nr. 1: das Ziel auf der Oberseite ist erreicht, abgelesen am Figure-Chart.
 - Verkaufs-Test Nr. 8: eine Krone bildet sich, also eine seitliche Bewegung, abgelesen am Figure-Chart.
+- Distribution oder Abwärtstrend gelten als Verkaufsposition.
+- In einer bärischen Phase nach der Distribution sollte man Longs meiden.
+- Hinter einem seitwärtigen Trend kann Distribution in Vorbereitung einer Abwärtsbewegung stehen.
 
 ## Risiken und Grenzen
 
@@ -276,6 +314,7 @@ aktualisiert: 2026-12-17
 - Die Topformation im Baumwollchart von Januar bis April 2004 ist von gescheiterten Springs geprägt, die die wachsende Stärke der Verkäufer zeigen.
 - Am rechten Rand absorbierten die Verkäufer den gesamten Kauf, und die Preise liefen weiter nach unten.
 - Der Upthrust des Hochs vom Juni 2003 und das Shortening of the Upward Thrust im März malten über dem gescheiterten Spring das größere bärische Bild.
+- Ein Doppeltop kann auf eine mögliche Upthrust-Lage hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
 
 ## Unterschiedliche Quellenpositionen
 

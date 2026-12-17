@@ -363,6 +363,37 @@ aktualisiert: 2026-12-17
 - Ein vollständiges System enthält einen Worst-Case-Disaster-Stop, der das Kapital erhalten soll.
 - Neben diesem Stop hat ein vollständiges System Setup, Einstiegssignal, Gewinnausstieg und Positionsgrößenalgorithmus.
 - Trading heißt, long oder short zu eröffnen und entweder mit erheblichem Gewinn zu schließen oder die Verluste kurz abzuschneiden, wenn der Trade nicht aufgeht.
+- Geld nicht zu verlieren ist genauso wichtig, wie Geld zu verdienen.
+- Realistische, eher niedrige Erwartungen sind der einzige Weg, eine nennenswerte Zeit am Markt zu überleben.
+- Profitabel in absoluten Zahlen heißt, kein Geld zu verlieren, und das liegt weit entfernt davon, vom Trading zu leben.
+- Profitabel zu sein heißt nicht, reich zu werden. Hohe Renditen setzen zuerst viel Kapital voraus, einige Hunderttausend Euro, sofern das Risiko richtig gesteuert wird.
+- Statistisch gesehen stehen die Chancen dafür, Geld zu verlieren. Das muss nicht so kommen.
+- Zeit, Geld und Aufwand, bis sich die ersten Ergebnisse zeigen, sind abschreckend, auch wenn man auf dem richtigen Weg ist.
+- Kapitalerhalt ist die Grundregel und das erste Ziel, um das sich das gesamte Risikomanagement dreht; jede folgende Entscheidung soll auf dieses Ziel ausgerichtet sein.
+- Gelingt der Kapitalerhalt, ist das zweite Ziel, das Konto bei kontrolliertem Risiko wachsen zu lassen.
+- Das Ziel ist, nach einem schlechten Trade, einem schlechten Tag oder einer Verlustserie weiter handeln zu können.
+- Kapitalerhalt steht über dem Geldverdienen, und Verluste sind wichtiger als Gewinne.
+- Verluste zu begrenzen ist der Schlüssel zum Erfolg; wichtiger als der Gewinn der Gewinntrades ist, wie wenig auf den Verlusttrades verloren wird.
+- Verlusttrades gehören wegen des Zufallselements und des unsicheren Marktumfelds zum Geschäft und lassen sich nicht vermeiden, auch wenn eine Anomalie erkannt und Werkzeuge zu ihrer Nutzung vorhanden sind; die Strategie ist nicht narrensicher.
+- Money Management allein erzeugt kein Gewinnsystem. Möglich ist das, ideal ist es nicht.
+- Gesucht wird eine Strategie mit einem Vorteil, nicht eine zufällige Strategie, die erst durch Money Management zu einer Gewinnstrategie wird.
+- Diese Praktiken sollen verhindern, dass das Konto langfristig bankrottgeht.
+- Das Grundwerkzeug des Kapitalschutzes ist der Stop Loss; er schützt die Mittel und begrenzt die Verluste in Verlusttrades.
+- Aus institutioneller Sicht verlangt Money Management mathematische Formeln und statistische Maße; für Retail-Trader genügt hier eine grundlegende Darstellung.
+- Capital Management ist eine der Grundsäulen der Finanzanlage und betrifft die Menge: das Risiko, das in einem bestimmten Trade zugelassen wird, und damit den Geldbetrag, der riskiert werden soll.
+- Zuerst braucht es genug Kapital, ein Konto mit ausreichenden Mitteln für solides Money Management; die zugeteilten Mittel hängen vom Markt, den Kosten seiner Punkte und den verlangten Margins ab.
+- Selbst mit einer guten Strategie kann das Konto bankrottgehen, wenn das Risiko nicht richtig kontrolliert wird.
+- Das Ziel ist, langfristig im Markt zu bleiben, und dafür muss man auf eine Serie von Verlusttrades vorbereitet sein.
+- Die Konzepte werden mit statistischer Denkweise aus den Zahlen gelesen, weil das der beste Weg zu objektiven Schlüssen über die Kapitalsteuerung ist.
+- Weil das Ergebnis des nächsten Trades unbekannt ist, wird die optimale Positionsgröße so gewählt, dass genau der richtige Betrag riskiert wird, der mögliche Gewinn maximiert und das Risiko kontrolliert bleibt.
+- Der riskierte Betrag darf nicht davon abhängen, ob der vorige Trade gewonnen oder verloren hat; jeder Trade ist unabhängig, und es zählt nur das Kapital, das in diesem Moment vorhanden ist.
+- Verliert man 10 Prozent des Kontokapitals, reicht ein anschließender Gewinn von 10 Prozent nicht, um das Niveau vor dem Rückgang zu erreichen; nötig sind 11,1 Prozent bis zum Breakeven des Kontos.
+- Ein Verlust von 50 Prozent verlangt, den dann auf dem Konto liegenden Betrag zu verdoppeln, also 100 Prozent dieses Kapitals, und gilt als nahezu sicher unmöglich, weil er auf eine Strategie ohne Vorteil hindeutet.
+- Beim Exponentialmodell ist ein vollständiger Bankrott mathematisch unmöglich, weil die Positionsgröße proportional zur Equity bleibt; das Konto soll trotzdem aktiv geführt und geschlossen werden, bevor diese Lage erreicht wird.
+- Studien zur Machbarkeit des Martingale über eine ausreichende Zahl von Trades enden damit, dass das Konto immer in den roten Zahlen landet.
+- Diese Strategie ist weit entfernt von dem, was professionelle Manager tun; Trading soll so professionell wie möglich angegangen werden.
+- Viele der besten Strategien auf Plattformen, über die man in andere Trader investieren kann, nutzen diese Art Management; sie zu erkennen hilft, ein unannehmbares Risiko wie das des Martingale zu vermeiden.
+- Beim linearen Modell für Entnahmekonten werden Gewinne regelmäßig abgezogen und das Konto je Periode auf das Anfangskapital zurückgesetzt, damit nicht viel Geld beim Broker liegt.
 
 ## Funktionsweise
 
@@ -501,6 +532,13 @@ aktualisiert: 2026-12-17
 - Wer fremdes Geld verwaltet, muss Drawdowns stärker begrenzen als große Renditen erzeugen. Offene Gewinne gelten dem Kunden als sein Geld. Ein Ausstieg soll den größten Teil dieses Gewinns sichern, sobald ein bestimmtes Ziel erreicht ist oder nach einer Berichtsperiode.
 - Psychologische Stops gehören zu den wichtigsten. Zeiten, die fast sicher Unglück vorhersagen, sind Scheidung oder Trennung, Tod oder Krankenhaus eines wichtigen Menschen, Geburt eines Kindes, Umzug von Wohnung oder Büro, psychische Erschöpfung oder Burn-out, und so starke Marktbegeisterung, dass man die Position über Nacht verdoppelt sieht, obwohl sie sich nicht bewegt hat. Dann sind alle aktiven Positionen zu schließen.
 - Auch im Urlaub und auf einer Geschäftsreise, auf der der Markt nicht normal verfolgt werden kann, sollen alle Positionen geschlossen werden.
+- Wer erwartet, an der Börse reich zu werden, sollte besser nicht erst anfangen, weil die Enttäuschung groß wird.
+- Gehandelt wird sinnvoll erst bei finanzieller Stabilität, einer wichtigen Einkommensquelle und gewissen Ersparnissen, und nur mit dem Ziel, diese Ersparnisse profitabel zu machen.
+- Vor dem Investieren sind drei Schritte vorgesehen: das Einkommen steigern und die Ausgaben senken, schlechte Schulden beseitigen und einen Notgroschen ansparen.
+- Eine Formel, die Erfolg, Schnelligkeit und Leichtigkeit zugleich verspricht, ist zu meiden. Meisterschaft verlangt viele Stunden Studium und Erfahrung, also das Gegenteil dieses Versprechens.
+- Wäre der Weg so leicht, würde ihn jeder gehen und viel Geld verdienen; das ist nicht der Fall.
+- Wer verspricht, man könne von den Anlagen leben, ist daran zu prüfen, ob er selbst von seinen Anlagen lebt.
+- Beim Eröffnen eines Brokerkontos, beim Abschluss eines Bankprodukts und bei Finanzberatung sind Interessenkonflikte zu erkennen.
 
 ## Risiken und Grenzen
 
@@ -565,6 +603,12 @@ aktualisiert: 2026-12-17
 - Langfristige Trendfolger können mit psychologischen Stops ein Problem haben, weil ein guter Trade ein ganzes Jahr machen kann. Wer nicht psychisch gut ausbalanciert ist, nimmt den Urlaub oder den psychologischen Stop oft genau dann, wenn der große Trade kommt.
 - Die Börse fördert Margin Calls schon bei 50 Prozent und die Lehre, man könne alles verlieren. Das ist deshalb gerechtfertigt, weil die meisten Leute keinen Handelsplan haben und psychisch darauf verdrahtet sind, Geld zu verlieren.
 - Der Foolish-Four-Ansatz hat keinen echten Schutzstop außer der jährlichen Prüfung am Jahrestag. In einem großen Bärenmarkt könnte man damit in kurzer Zeit leicht 30 Prozent oder mehr verlieren, auch wenn man nicht alles verliert. Hochrenditeansätze arbeiten meist nur auf sehr großen, hoch geachteten Titeln wie den Dow 30.
+- Zu Beginn schützt man die persönlichen Finanzen am besten, indem man Schulden beseitigt und genug Liquidität in einem Notgroschen gegen unerwartete Ereignisse hält.
+- Diese erste Schutzebene hilft, mäßig schwere Vorfälle zu überstehen: Unfälle, Diebstahl und den Verlust des Arbeitsplatzes.
+- Mitzudenken ist eine extrem schwere Lage, die zum völligen finanziellen Zusammenbruch führen kann: Invalidität oder Tod, Verlust der Wohnung und Vermögensverlust durch einen Haftungsanspruch.
+- Dafür ist eine zweite Schutzschicht aus persönlichen Versicherungen nötig, zugeschnitten auf Alter, Familienstand, unterhaltsberechtigte Angehörige, Einkommen, Vermögen und Gesundheit.
+- Die Lebensversicherung bietet Schutz bei Tod und Invalidität, die Angehörigen sind begünstigt, und sie soll ausstehende Kredite wie eine Hypothek einschließen.
+- Eine Haftpflichtversicherung schützt das persönliche Vermögen vor Ansprüchen wegen wirtschaftlicher, sachlicher oder persönlicher Schäden, die einem Kunden durch Fehler oder Fahrlässigkeit in der beruflichen Tätigkeit entstehen.
 
 ## Beispiele
 

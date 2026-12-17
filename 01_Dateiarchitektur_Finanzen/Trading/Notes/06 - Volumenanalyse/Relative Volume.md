@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Relative Volume
@@ -63,6 +63,7 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Ein Climax lässt sich filtern, indem das Volumen um das X-fache gegenüber dem zuletzt gesehenen Volumen gestiegen ist; zusammen mit einem neuen Preistief ist das die Lage für einen möglichen Selling Climax.
 
 ## Regeln und Kriterien
 
@@ -76,6 +77,10 @@ aktualisiert: 2026-12-15
 - In der natürlichen Distributionsphase liegt das Volumen deutlich über dem Durchschnitt, aber nicht exzessiv. Im Climax wird es hoch oder ultra-hoch.
 - Die Bedeutung eines Shooting Stars hängt vom Volumen ab, nicht von der Kerzenform allein.
 - Leichtes Volumen auf dem Rückgang von den 16-17-Ausbeulungen wird nicht bullisch gelesen, wenn diese Ausbeulungen am 15. April, 27. Mai, 9. Juni und 9. Juli jeweils auf abnormalen Volumenschüben gegipfelt haben.
+- Die Wellenanalyse vergleicht das Volumen der aktuellen Welle mit früheren Wellen derselben Richtung und mit Wellen der Gegenrichtung.
+- Am Anfang eines Impulses steht gewöhnlich ein relativ hohes Volumen. Am Anfang einer Korrektur ist dieses Volumen nicht zu sehen.
+- Eine Divergenz im Vergleich liegt vor, wenn ein Impuls von kleinerem Volumen begleitet wird als zuvor gesehen, oder wenn eine Korrektur relativ höheres Volumen zeigt.
+- Harmonie im Vergleich heißt, dass die bullischen Impulse von Aufwärtswellen mit größerem Volumen begleitet werden als die bärischen Korrekturen und dass neue Hochs mit steigendem Wellenvolumen entstehen.
 
 ## Risiken und Grenzen
 

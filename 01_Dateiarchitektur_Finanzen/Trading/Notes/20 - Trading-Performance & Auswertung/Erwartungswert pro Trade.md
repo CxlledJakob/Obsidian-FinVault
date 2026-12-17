@@ -28,6 +28,7 @@ aktualisiert: 2026-12-17
 - Ein System mit negativer Erwartung verdient langfristig nie Geld. Alle Kasinospiele sind so gebaut.
 - Zur negativen Erwartung gehören auch manche sehr zuverlässigen Systeme mit hoher Trefferquote, die gelegentlich große Verluste haben.
 - Eine Low-Risk-Idee hat eine positive Erwartung und wird auf einem Risikoniveau gehandelt, das die schlimmste kurzfristige Lage aushält, damit die langfristige Erwartung realisiert werden kann.
+- Die mathematische Erwartung ist der durchschnittliche Gewinn je Trade.
 
 ## Kernaussagen
 
@@ -124,6 +125,12 @@ aktualisiert: 2026-12-17
 - Erfolgreiches Trading heißt nicht, recht zu haben oder den Markt zu kontrollieren.
 - Hohe positive Erwartung, viel Gelegenheit und das Umsetzen über die Positionsgröße verlangen viel Disziplin.
 - Die Trefferquote, auch Hit Rate oder Zuverlässigkeit des Systems, ist der Anteil der Gewinner. Eine Zuverlässigkeit von 60 Prozent heißt, dass in 60 Prozent der Fälle gewonnen wird.
+- Quantitatives Trading zielt auf Systeme mit positiver mathematischer Erwartung, im Text auch Vorteil genannt.
+- Gemeint sind zu 100 Prozent objektive Strategien, deren Anwendung die Chancen ausnahmslos zugunsten des Anwenders legt und langfristige Marktprofitabilität erlaubt.
+- Backtest, Optimierung und Validierung an historischen Daten sollen sicherstellen, dass das Modell einen statistischen Vorteil hat.
+- Für nachhaltige Profitabilität muss dieser durchschnittliche Gewinn je Trade größer als null sein; der Wert muss positiv sein, und je höher er ist, desto besser.
+- Bei 80 Prozent Verlusten und einem Verhältnis über 4 bleibt der Wert positiv, weil jeder Verlust 1 abzieht und jeder Gewinn 4 addiert.
+- Bei einer Trefferquote von 70 Prozent und einem Verhältnis von 0,4 ist der Wert negativ, weil jeder Gewinn 0,4 addiert und jeder Verlust 1 abzieht.
 
 ## Funktionsweise
 
@@ -133,6 +140,7 @@ aktualisiert: 2026-12-17
 - Ist die Verlustauszahlung das Negative der Gewinnauszahlung, fällt die Formel der Sharpe Ratio auf den symmetrischen Fall zurück.
 - Im symmetrischen Fall kürzt sich die Auszahlungshöhe aus der Sharpe Ratio heraus.
 - Bei n unabhängigen Wetten pro Jahr geht der Erwartungswert mit dem Faktor n und die Streuung mit der Wurzel aus n in die annualisierte Sharpe Ratio ein.
+- Die Formel lautet: Prozentsatz der Gewinne mal durchschnittlicher Gewinn, minus Prozentsatz der Verluste mal durchschnittlicher Verlust.
 
 ## Voraussetzungen
 

@@ -80,6 +80,8 @@ aktualisiert: 2026-12-17
 - Beim Dow-30-Portfolio bestimmt die Average True Range der letzten 10 Tage die Aktienvolatilität. Bei 0,5 Prozent Volatilität auf eine Million Dollar bleibt die Exposure auf die laufende Marktvolatilität je Position bei 5.000 Dollar.
 - Betrug die Average True Range 5 Dollar, also 500 Dollar je 100 Aktien, dürfen bei diesem 0,5-Prozent-Limit anfangs 1.000 Aktien gekauft werden.
 - Ein Volatility Breakout von 1,5 ATR steigt ein, wenn der Markt vom heutigen Eröffnungskurs um mehr als das 1,5-Fache der Average True Range der letzten X Tage nach oben oder unten läuft.
+- Manche Trader setzen den Trailing Stop mit gleitenden Durchschnitten oder mit fortgeschritteneren Volatilitätswerkzeugen wie dem ATR.
+- Den idealen Abstand eines Trailing Stop automatisch festzulegen ist nicht leicht, weil es wegen der ständig wechselnden Märkte und Kursbewegungen keinen idealen Abstand gibt; der ATR ist in dieser Anwendung besonders nützlich.
 
 ## Regeln und Kriterien
 

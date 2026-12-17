@@ -24,6 +24,8 @@ aktualisiert: 2026-12-17
 - Diese eine Musterleitlinie ist sehr zuverlässig als Warnung, dass der Markt wahrscheinlich eine Korrektur macht.
 - Ein Gegentrend ist eine Korrektur gegen den Haupttrend.
 - Eine komplexe Korrektur ist jede Korrektur mit mehr als drei Abschnitten, also Wellen.
+- Korrekturen sind die Wellen gegen die Trendrichtung, die die Impulse trennen.
+- Eine Bewegung gegen den aktuellen Trend ist korrektiv; eine Bewegung in Trendrichtung ist impulsiv.
 
 ## Kernaussagen
 
@@ -268,6 +270,30 @@ aktualisiert: 2026-12-17
 - Hält Hecla den nächsten Rücksetzer über 4,45, können die größeren Counts später erfüllt werden.
 - Bei TVIX stellte der Rücksetzer auf niedrigem Volumen an Punkt 7 die Aktie auf das Sprungbrett.
 - Das Wellenvolumen der Abwärtsbewegung nach der klimaktischen S&P-Aufwärtswelle war kleiner als das Volumen im zweiten Brick dieser Aufwärtswelle.
+- Korrektive Bewegungen werden nach Dow von niedrigem Volumen begleitet, was mangelnde Beteiligung anzeigt, und bestätigen zusammen mit dem Volumen der Trendbewegung die Gesundheit des Trends.
+- Ein Trend gilt als bestehend, bis eindeutige Signale belegen, dass eine Umkehr stattgefunden hat.
+- Zu schnelle Beschleunigung, bei der der Preis den oberen Teil des aufsteigenden Kanals überschreitet, lenkt den Preis allgemein in eine abwärts gerichtete Korrektur.
+- Ein zu schneller Abwärtstrend lenkt den Preis allgemein in eine aufwärts gerichtete Korrektur.
+- Nach einer Bewegung über eine gewisse Distanz kann der Preis einen Widerstand erreichen, das Tempo ändern und in eine Pause aus Seitwärtsbewegung oder Range übergehen.
+- In dieser Pause kann die Kraft, die den Trend ursprünglich getrieben hat, erneuert oder sogar verstärkt werden.
+- Normal: die Korrektur erzeugt einen neuen Pivot auf dem Niveau, auf dem der vorherige Impuls endete.
+- Schnell: die Korrektur erreicht das Ende des vorherigen Impulses nicht, dreht und entwickelt eine neue Bewegung in Trendrichtung.
+- Langsam: die Korrektur fällt unter das Ende des vorherigen Impulses und erzeugt den neuen Impuls.
+- Beim Pullback erreicht die Bewegung, die ein neues Hoch oder Tief setzen soll, das vorherige Hoch oder Tief nicht und dreht vorher.
+- Die Tiefe beurteilt die Distanz der Trendkorrekturen, um zu sehen, ob die Schwäche zu- oder abgenommen hat.
+- Im Trendkontext wird angenommen, dass Korrekturen, die selbst kleinere Trends sind, wahrscheinlich scheitern und damit Gelegenheiten für den Handel mit dem Trend bieten.
+- Ein Stärkezeichen ist die Umkehr an einem neu entstandenen Pivot, der den Pivot des vorherigen Impulses nicht erreicht hat.
+- Die meisten Kerzen gegen den Trend sind Unentschlossenheitskerzen, überlappen sich und deuten auf mangelnde Teilnahme.
+- Gebrochene kleinere Trendlinien führen zu seitlichen Korrekturen, solange keine bedeutsame Trendlinie bricht.
+- Erschöpfung zeigt sich unter anderem an immer größeren Korrekturen und an langsamen Trends, in denen die Korrekturen unter die Hochs der vorherigen Impulse fallen.
+- Ein Einstieg wartet auf den Bruch der Trendlinie der Korrektur, nachdem die Dynamik der Bewegung zum Handelsniveau identifiziert und ihre Trendlinie gezogen wurde.
+- Dieser Bruch sucht den Pivot, der die Umgebung von der Korrektur wieder zum Impuls dreht.
+- Die Korrektur ist hier der Zustand der Pause oder Konsolidierung, der Impuls der Zustand der Trendkontinuität.
+- Am Anfang einer Korrektur ist das relativ hohe Volumen, das einen Impuls stützt, nicht zu sehen.
+- Eine Bewegung ohne großes Volumen am Ursprung erscheint objektiv ohne institutionelle Beteiligung und legt eine Korrektur nahe.
+- Bewegungen korrektiver Natur werden von geringerem Volumen begleitet. Harmonie liegt vor, wenn die Korrektur von fallendem Volumen begleitet wird.
+- Relativ höheres Volumen bei einer vermeintlichen Korrektur ist eine Divergenz. Dann ist zu prüfen, ob es wirklich eine Korrektur ist.
+- Harmonie im Anstieg verlangt, dass die bärischen Korrekturen von Wellen mit geringerem Volumen begleitet werden als die bullischen Impulse.
 
 ## Funktionsweise
 
@@ -276,6 +302,10 @@ aktualisiert: 2026-12-17
 - Ein Retracement-Setup hat drei Teile: den längerfristigen Trend finden, einen Rücksetzer aus diesem Trend abwarten und dann in Trendrichtung einsteigen, ausgelöst durch ein drittes Signal, etwa die Wiederaufnahme mit einem neuen Hoch.
 - Wyckoff sagte, man solle nicht auf Ausbrüchen kaufen, sondern den Rücksetzer-Test abwarten. Nach einem ausgelösten Trendfolgesignal folgt gewöhnlich ein Rücksetzer, mindestens innerhalb des Tages, und dieser Intraday-Rücksetzer kann ein Einstieg mit niedrigem Risiko sein.
 - Bei etwa 3 Punkten durchschnittlicher Tagesvolatilität kann eine Bewegung von 4 Punkten leicht in das Rauschen zurücklaufen.
+- Endet eine Welle, beginnt eine andere in der Gegenrichtung.
+- Trifft ein steigender Markt auf Verkaufswiderstand, überwindet er ihn oder der Preis dreht; fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder dreht.
+- Diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Aus Dauer, Geschwindigkeit und Reichweite der Wellen lässt sich die Natur des Trends bestimmen, einschließlich des Endes einer Welle und des Beginns der Gegenwelle.
 
 ## Voraussetzungen
 
@@ -299,6 +329,9 @@ aktualisiert: 2026-12-17
 - Der Channel-Breakout kann das Setup sein: nach dem Ausbruch auf einem Retracement einsteigen und danach einen weiteren Ausbruch auf einem kürzeren Zeitrahmen handeln.
 - Für ein Retracement-Setup mit Beschleunigung wird direkt nach dem Channel-Breakout eine Verlangsamung gesucht. Sobald sie in Beschleunigung umschlägt, liegt ein Signal mit engem Stop und potenziell sehr hohem R-Multiple.
 - Der Swing-Trader nimmt auf diese Korrekturhinweise Gewinne mit. Der Positionstrader lässt die Stops bei 30,51.
+- Im Aufwärtstrend wird in den Handelsniveaus auf Klimax, Pullback, Doppelboden oder Bärenfalle als Ende der Korrektur gewartet und danach auf die Absichtskerze oder das Umkehrmuster als endgültiges Einstiegssignal.
+- Ein weit verbreiteter Einstieg wartet auf den Bruch der Trendlinie der Korrektur; dazu wird die Dynamik der Bewegung bestimmt, die in diese Richtung läuft.
+- In den Zonen des vorherigen Hoch-Pivots und des neuen, kürzeren Pivots wird das Ende der Bewegung mit einem der vier Muster oder mit dem Einstiegsauslöser gesucht.
 
 ## Regeln und Kriterien
 
@@ -374,6 +407,11 @@ aktualisiert: 2026-12-17
 - Gegen den Primärtrend zu handeln ist nur zulässig, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen zeigen, dass eine Gegentrendkorrektur unmittelbar bevorsteht.
 - Diese oft schnellen Abwärts- oder Aufwärtsstöße können ein Drittel bis zwei Drittel einer vorangegangenen unkorrigierten Primärbewegung zurückholen.
 - Bei bestätigtem Bullenmarkt ist das wahrscheinlichste Szenario ein Aufwärtstrend mit flachen Korrekturen; ein gemächlicherer Verlauf zeigt einen bescheideneren Anstiegswinkel mit häufigeren und vielleicht relativ tieferen Korrekturen.
+- Die Tiefe hat zwei Maße: die Gesamtdistanz der Korrektur vom Ursprung bis zum Ende und die Distanz, die der Preis vom vorherigen Tief zum neuen Tief zurücklegt.
+- Ist die Korrekturdistanz zwischen 3 und 4 kleiner als zwischen 1 und 2, ist der Trend stark.
+- Ist die Korrekturdistanz zwischen 5 und 6 größer als zwischen 3 und 4, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 2 und 3 kleiner als zwischen den Tiefs 1 und 2, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 3 und 4 größer als zwischen den Tiefs 2 und 3, ist der Trend stark.
 
 ## Risiken und Grenzen
 
@@ -437,6 +475,7 @@ aktualisiert: 2026-12-17
 - Weil der Eurodollar am 2. April vom Tief entfernt schloss, wäre ein kurzer Rebound zu erwarten gewesen. Die Tagesspannen verengten sich auf der folgenden Rally, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
 - Der Schluss am 29. April lässt im Baumwollchart eine Erholung zu, sie kann die Abwärtstrendlinie aber nicht durchstoßen.
 - Die Springs vom 10. Februar und 9. März werfen die Preise zurück an das Top der Trading Range AB. Der Spring vom Tief des 13. April testet nur die untere Linie der Range.
+- Im Chartbeispiel entwickelt sich in der Handelszone am vorherigen Pivot eine Korrektur, die mit einem Fallenmuster endet, bevor eine bullische Kerze die Trendlinie dieser Korrektur bricht.
 
 ## Unterschiedliche Quellenpositionen
 

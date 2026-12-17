@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Es gibt keine konservativen oder aggressiven Trader, sondern nur Trader, die einem Tradingplan folgen oder nicht.
 - Ein Tradingplan legt fest, wie das Trading-Geschäft geführt wird, einschließlich der Einstiegsbedingungen, der Strategien vom Einstieg bis zum Ausstieg, der maximalen Kapitalbindung und des Trade-Managements.
 - Ein System ist ein Satz Regeln, um Trades zu finden, einzusteigen und auszusteigen. Jeder ernsthafte Trader hat eines oder mehrere.
+- Der Tradingplan ist ein Dokument mit zwei Grundaspekten: dem System oder der Methodik, die Kauf- und Verkaufssignale erzeugt, und dem Risikomanagement, das alle Regeln der Kapitalverwaltung festlegt.
 
 ## Kernaussagen
 
@@ -240,6 +241,35 @@ aktualisiert: 2026-12-17
 - Die Fragen beantworten, das Buch gründlich lesen und die Fragen erneut beantworten. Dann ist klar, was für ein passendes System zu tun ist.
 - Ein Sinn der Fragen ist, den wichtigsten Teil des Tradings zu erkennen: sich selbst.
 - Wer die Antworten aufschiebt oder bei Fragen wütend oder verstört wird, hat psychologische Themen und soll trotzdem bis zu tragbaren Antworten durcharbeiten.
+- Die Vorbereitung dient einem soliden Tradingplan, der alle möglichen Situationen berücksichtigt, sodass nur noch das Geplante ausgeführt wird.
+- Mark Douglas' Trading in the Zone ist nach dem Autor das einzige Buch, das man studieren muss, um den Plan wirksam auszuführen, ohne sich selbst zu behindern.
+- Werden die Ängste erkannt, wird mit aller Anstrengung weiter der Plan ausgeführt; dem Plan wird gefolgt und nie davon abgewichen.
+- Der Plan soll genau sagen, wo bei jedem Trade die Gewinne mitgenommen werden.
+- Eine Strategie wird entwickelt und buchstabengetreu befolgt; gehandelt wird nach dem, was man sieht, nicht nach dem, was man hofft.
+- Vertrauen wird gebaut, indem Plan und Methode über lange Zeit immer wieder genutzt werden, auch in schwierigen Marktphasen.
+- Nur der eigene Tradingplan dient als Leitfaden, und die volle Verantwortung für die Trades wird übernommen; nur so entsteht das Vertrauen für den weiteren Fortschritt.
+- Eine Serie von Gewinn- oder Verlusttrades darf nicht vom Plan abweichen lassen.
+- Fürchtet man, das System werde nicht funktionieren, oder vertraut man der Methode nicht, geht man aufs Demo oder in die Simulation zurück, statt vom Plan abzuweichen.
+- Er muss klar definiert sein, je detaillierter desto besser, möglichst so, als führte ihn ein Roboter aus: keine Möglichkeit bleibt ununtersucht, kein Szenario unerklärt, und er sagt jederzeit, was zu tun ist und wie.
+- Er muss völlig objektiv sein, sodass nicht gedacht und improvisiert werden muss, und vermeidet so Entscheidungen aus Emotionen.
+- Er soll mindestens Notfallmanagement, Strategiedefinition, Marktwahl, Risikoparameter und Planungsroutine ausarbeiten.
+- Trading ist wie jedes andere Geschäft und verlangt Ressourcen, Planung und Überprüfung; die Stützelemente liefern das Feedback, um die Ergebnisse zu verbessern.
+- Das Notfallmanagement enthält alle Anweisungen für den Notfall; viele Trader lassen es aus, und wenn eine Notlösung gebraucht wird, kann es buchstäblich vor dem Bankrott retten.
+- Zuerst steht die Telefonnummer des zugewiesenen Verkäufers im Plan; ist keiner zugewiesen, wird beim Broker einer zugewiesen, und bei Problemen im echten Handel, etwa einer nicht ausgeführten Order, ist er die Rettungsleine.
+- Für praktisch jedes Werkzeug, Hardware oder Software, braucht es einen Plan B: Stromausfall mit Generator, Laptop und geladenem Akku, defekte Peripherie mit Ersatzteilen und einem zweiten vorbereiteten Computer, eine zweite unabhängige Internetverbindung und ein Backup, wenn die Plattform nicht lädt.
+- Welche Notfallfragen nötig sind, hängt von den Umständen ab; jede wird sorgfältig durchdacht, damit eine geplante Lösung das Risiko mindert.
+- Die Strategiedefinition legt die Handelsphilosophie fest: knappe Beschreibung, Prinzipien, Zeitrahmen, Ziele und der Zeitrahmen der Arbeitssitzung.
+- Die Regeln beantworten, ob gekauft oder verkauft wird, in welchem Bereich auf den Einstiegstrigger gewartet wird, wie der Preis sich vor der Zone bewegen muss und was er für das endgültige Signal tun muss.
+- Die Strategie soll das meiste Vertrauen geben und wird anhand der eigenen Persönlichkeit definiert; vorgestellt werden Price Action, Volume Spread Analysis und die Wyckoff-Methode, und man kann sich auf eine oder auf alle spezialisieren.
+- Wer eine dieser drei nutzt, nimmt mindestens auf: Kontextanalyse der Richtung, Marktstruktur, Handelszonen und Niveaus, Szenarioprognose nach der Preislage, gesuchte Trade-Arten, Einstiegstrigger sowie Lage von Stop-Loss und Take-Profit.
+- Dazu wird entschieden, ob in der Range oder im Trend, mit oder gegen den Trend gehandelt wird, ob Volumenanalyse einbezogen wird und welche besonderen Aktien gesucht werden.
+- Zuerst entsteht ein einziger Plan mit einer einzigen Strategie; mit Erfahrung lässt sich mit mehr als einem System handeln, und was in den Werkzeugkasten kommt, wird ohne Shortcut durch Analysieren und Ausprobieren bestimmt.
+- Die Risikoparameter legen den Prozentsatz je Trade fest, 1, 2 oder 3 Prozent, ob ein Handelslimit gilt, und schließen einen Martingale-Ansatz aus.
+- Für jeden Trade stehen Einstieg, Stop-Loss und Take-Profit genau fest, ebenso aktives Management, Teilgewinne, Trailing Stop, Breakeven und ob gemittelt oder pyramidenartig aufgestockt wird; absolut alles muss im Plan stehen.
+- Der Plan ist ein lebendes Dokument und wird mit Erfahrung aktualisiert; unvollständige erste Entwürfe sind völlig normal.
+- Die Marktwahl, von Aktien über Futures, Optionen, CFDs und Kryptowährungen bis zu Rohstoffen und Währungen, hängt zuerst von den verfügbaren Stunden und den Mitteln ab.
+- Die Strategie muss sich auf den gewählten Markt richtig anwenden lassen: für Wyckoff wird der nicht zentralisierte Forex-Markt gemieden, weil die Volumendaten nicht völlig verlässlich sind, und es werden liquide Aktien- oder Futures-Märkte gesucht.
+- Der Ansatz des Autors beruht auf Price Action, VSA, Wyckoff und Volume Profile und nutzt nur die Mindestzahl an Werkzeugen, die die Analyse mit möglichst hoher Sicherheit tragen.
 
 ## Funktionsweise
 
@@ -265,6 +295,15 @@ aktualisiert: 2026-12-17
 - Setup, Timing, Schutzstops und Gewinnausstiege ergeben zusammen ein System mit hoher Erwartung.
 - Die Gelegenheit hängt mit den Handelskosten zusammen, die Eigenkapitalgröße mit den antimartingalen Positionsalgorithmen.
 - Die sechs Schlüsselelemente sind Systemzuverlässigkeit, Chance-Risiko-Verhältnis, Handelskosten, Gelegenheitsniveau, Eigenkapitalgröße und der Positionsgrößenalgorithmus.
+- In der Stufe bewusster Inkompetenz entstehen frühe Versionen des Tradingplans, zusammen mit dem Wissen über Teilnehmer, Ordertypen und Ordnungspaare, Broker, Plattform, Gebühren und fundamentale Ereignisse.
+- In der Stufe bewusster Kompetenz ist das System nahezu vollständig definiert, es liegen mehrere weitere Versionen des Tradingplans vor, und die ersten Backtests sind gelaufen.
+- Erst nach guten Ergebnissen auf dem Demokonto wird mit echtem Geld gehandelt, und bis die Trades durchgehend profitabel sind, werden nur kleine Beträge riskiert.
+- Das Ziel der unbewussten Kompetenz ist, das im Tradingplan erlaubte maximale Risiko zu erreichen und das Kontoguthaben zu erhöhen.
+- Die Elemente in der Definition der Planstrategie sind Kontext, Struktur, Trading-Zone, Art des Trades, Trigger und der Ort der Orders, jeweils wo und warum.
+- Märkte ändern sich fortlaufend; deshalb wird periodisch geprüft, ob die Regeln des Tradingplans noch angemessen sind.
+- Geprüft wird abseits der Bildschirme und mit klarem Kopf; die Unterlagen sind zuerst das Trading Journal und danach der Tradingplan.
+- Nach der Prüfung von Performance, Stärken, Schwächen und gemeinsamen Mustern werden nötige Änderungen im Tradingplan umgesetzt.
+- Der Tradingplan wird im Lauf der Laufbahn mehrfach geändert, wenn Wissen dazukommt und der Ansatz verfeinert wird.
 
 ## Voraussetzungen
 
@@ -280,6 +319,8 @@ aktualisiert: 2026-12-17
 - Kann das Kapital für einen Lebensunterhalt aus realistisch guten Renditen nicht aufgebracht werden, gehört zum Plan, für Handelsfirmen attraktiv zu werden, die Kapital vorstrecken.
 - Der Startplan wird für den Fall gestresst, dass die Renditen in den ersten paar Jahren bescheiden sind, und erfahrenen Tradern vorgelegt, die vom Markt leben.
 - Wer Trading lernt, ist mit Schlusskurs-Charts viel besser bedient. Daytrading erst erkunden, wenn man ein durchgehend profitabler Swingtrader ist. Ein Neuling, der ins Daytrading stolpert, ist ein Geschenk an die Profis.
+- Vor dem Scan brauchen Strategie und Tradingplan eine grundsätzliche Festlegung, einschließlich Range oder Trend und, bei Trends, mit oder gegen den Trend; ohne diese Festlegung ist unklar, wonach gesucht wird.
+- Scanner und Watchlist sind auf mittel- und langfristigen Handel ausgerichtet; wer intraday handelt, hat das Asset oder die Assets vorher festgelegt, scannt den Markt dafür nicht und sortiert sie nicht nach Einstiegspriorität, weil er sie in den Stunden vor dem Schirm aktiv beobachtet.
 
 ## Anwendung im Trading
 
@@ -314,6 +355,15 @@ aktualisiert: 2026-12-17
 - Bei knappem Zeitbudget besteht der Plan aus einem langfristigen System, etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
 - Ein guter Plan arbeitet in vielen Märkten. Verbesserung kommt durch zusätzliche unabhängige Märkte und durch unkorrelierte Systeme mit jeweils eigenem Positionsgrößen-Modell.
 - Marktforschung bleibt eine laufende Aufgabe, weil sich die Teilnehmer und damit der Charakter der Märkte ändern.
+- In der Demo-Stufe wird das Marktverhalten gesucht und erkannt, auf dem der Tradingplan beruht, durch das Studium historischer Preise am angehaltenen Chart und dessen, was man zum Ein- oder Ausstieg getan hätte; der Autor nennt das Analyse im Hindsight und kein Trading.
+- Der Start mit echtem Geld bedeutet nicht, sofort das im Tradingplan festgelegte Risikomanagement anzuwenden; das Risiko bleibt zuerst so niedrig wie möglich und steigt schrittweise bis zum dort festgelegten Anfangsrisiko.
+- Wie lange diese Anpassung dauert, hängt davon ab, wie klar der Tradingplan ist, wie stark die Strategie ist, wie viel Zeit der Trader hat und wie hoch Risikoaversion und Emotionskontrolle sind.
+- Ein großer Insiderkauf zusammen mit einer möglichen Akkumulationsstruktur ist die praktische Kopplung von Meldeliste und Chart.
+- Aktiv verwaltete Fonds, besonders mit Value-Ansatz, werden über Morningstar oder YahooFinance gesucht, mit aktivem Stil und gegebenenfalls Small und Mid Cap; eine große Position ist Anlass, die Lage technisch zu prüfen und eine Trading-Zone für den Anschluss zu suchen.
+- Ungewöhnliche Optionsaktivität ist ein Ungleichgewicht zwischen Open Interest und einer neuen Order; viele offene CALLs über dem aktuellen Preis verstärken eine Akkumulation oder ein Stärkezeichen, wenn sie als Käufe aus dem Geld gelesen werden, während große Titel mit hohem Open Interest auf beiden Seiten, wie Apple, ignoriert werden und eher Mid und Low Caps lesbar sind.
+- Open Interest allein zeigt nicht, ob die offenen Kontrakte Käufe oder Verkäufe sind; eine viel größere Order als das bestehende Open Interest ist am ehesten eine Eröffnung, eine ähnliche Order am selben Preis am ehesten eine Schließung, und dieselbe Menge mit späterer Fälligkeit am ehesten ein Roll, bei dem die Stimmung bleibt und der Zeithorizont sich verlängert.
+- Community-Quellen, Foren, Twitter, YouTube und Telegram sparen Suchzeit, bleiben aber der eigenen Analyse untergeordnet; Unabhängigkeit geht vor, weil die meisten dieser Quellen schwach oder irreführend sind und ihre Bewertung nicht zum eigenen Plan passen muss.
+- Listen nach Asset-Typ sind optional; der Autor führt fünf Listen, darunter Aktien, Kryptowährungen, Dividendenaktien, Futures und Aktien vom Optionsradar, und färbt niedrige Priorität rot, mittlere orange und hohe Priorität sowie offene Positionen grün.
 
 ## Regeln und Kriterien
 
@@ -448,6 +498,28 @@ aktualisiert: 2026-12-17
 - Am Tagesbeginn wird festgelegt, was im Trading schiefgehen kann und wie man reagiert. Jede Option wird mental geprobt, bis sie sitzt.
 - Für das Spiel mit positiver Erwartung soll ein Plan entstehen, in die Top 10 zu kommen, ohne viel Risiko zu nehmen. Ein Beispiel steht in den Briefings.
 - Wer diesen Plan im Spiel nicht umsetzt, hat nach Tharp im Markt keine Chance.
+- Averaging ist nur sinnvoll, wenn es einer Methode folgt und Teil des Tradingplans ist; Averaging um seiner selbst willen ist wenig sinnvoll.
+- Mindestparameter müssen in allen Trades erfüllt sein, bevor der Handelsansatz, der Tradingplan, bewertet wird; zusätzliche Signale ändern danach die Größe.
+- Ein Einstieg, der den Tradingplan nicht befolgt, bietet keine Garantien und kein Vertrauen; die Position wird sofort verlassen.
+- Dabei werden Gefühle beiseitegelegt und so kühl wie möglich gehandelt, und in dieser Lage gibt es keine Ausreden.
+- Der Trade wird immer gemäß seinem Handelszeitrahmen geführt.
+- Von Trades, die aus einer kurzfristigen Analyse stammen, ist kein großer langfristiger Trend zu erwarten; in 90 Prozent der Fälle wird aus ihnen keiner, auch wenn es gelegentlich geschieht.
+- Das Schlimmste daran ist, einen guten Trade, der für diesen Zweck nicht gut genug ist, schlechter zu führen und dadurch weniger Gewinn zu erzielen, weil der Zeitrahmen nicht richtig gemanagt wird.
+- Ein Gewinner, der den Tradingplan nicht strikt befolgt hat, ist ein schlechter Trade; der Markt hat dann eine schlechte Ausführung belohnt.
+- Ein plötzlicher Einbruch der Profitabilitätskurve kann von einer schlechten Umsetzung des Tradingplans kommen und ist Grund zur Neubewertung.
+- Mathematiker raten von Schlüssen aus weniger als 30 Beispielen ab; 30 ist hier das Minimum, obwohl es dem Autor für eine signifikante Darstellung zu niedrig erscheint, und die weitere Prüfung erfolgt wöchentlich, monatlich oder nach jeweils 30, 40 oder 50 neuen Trades.
+- Finviz erlaubt fundamentale und technische Filter und ihre Kombination; die Filter werden auf das gesetzt, was gehandelt werden soll.
+- Je genauer die gesuchte Lage im Filter abgebildet wird, desto näher liegt man an den besten Titeln; nicht jeder Treffer ist eine Gelegenheit.
+- Für einen Wyckoff-Spring, den bärischen Fehlausbruch zu den Tiefs, dient ein Doppelboden-Filter, weil der Preis dann mit einem relevanten vorherigen Tief in einer Support-Zone interagiert.
+- Ein Doppeltop kann einen Upthrust anzeigen, den bullischen Fehlausbruch, und einen möglichen Verkauf.
+- Ein Kopf-Schulter-Filter sucht eine mögliche laufende Distribution; das Muster ist je nach normaler oder inverser Form eine Akkumulations- oder Distributionsstruktur, und die Treffer werden einzeln mit Preis und Volumen geprüft.
+- Stärke plus laufender Trend wird mit Doppelboden und einem Preis über einem gleitenden Durchschnitt von 20 Perioden gesucht, ersatzweise 50 oder mehr; mehr Perioden heißt weiter gelaufen, zuverlässiger, aber weniger verbleibender Gewinn.
+- Gegen den Trend werden für eine überkaufte Verkaufslage Titel gesucht, die 40 oder 50 Prozent über dem 50-Perioden-Durchschnitt liegen; der Markt muss noch nicht zum Mittel zurückkehren, aber ein großer Abstand ist dann eine notwendige Bedingung.
+- Ein Selling Climax wird gesucht, wenn das Volumen um das X-fache gegenüber dem zuletzt Gesehenen gestiegen ist und der Preis ein neues Tief markiert.
+- Muster werden auf dem Tageschart gesucht und der Einstiegstrigger danach auf einem kürzeren Zeitrahmen.
+- Insider-Meldungen sind nur ein weiteres Zeichen von Stärke oder Schwäche und bestätigen oder verwerfen die eigene Hypothese; ausschließlich danach wird nicht gehandelt, und der Chart aus Preis und Volumen entscheidet.
+- Die Watchlist bekommt drei Prioritäten: hoch, wenn der Titel in der Trading-Zone auf den Trigger wartet; mittel, wenn der Preis auf die Zone zuläuft; niedrig, wenn er weit weg ist und noch zwei Bewegungen bis zum Niveau fehlen.
+- Alarme liegen bei mittlerer Priorität auf der Zone, auf die der Trend zuläuft, und bei hoher Priorität auf dem Niveau, das die Trigger-Kerze erreichen soll; entschieden wird erst nach dem Schluss, und die beste Absicherung ist Schluss über dem vorherigen Pivot plus Bruch der laufenden Abwärtsdynamik.
 
 ## Risiken und Grenzen
 

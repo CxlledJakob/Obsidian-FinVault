@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Seitwärtstrend
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Ein Seitwärtstrend, auch horizontaler Trend, ist neben Aufwärts- und Abwärtstrend eine der drei Richtungen, in die sich ein Asset bewegt.
+- Ein Seitwärtstrend liegt vor, wenn Hochs und Tiefs innerhalb einer Preisspanne schwanken.
 
 ## Kernaussagen
 
@@ -30,6 +31,10 @@ aktualisiert: 2026-12-15
 - Preise laufen in Trends aufwärts, abwärts oder seitwärts; die Arbeitshypothese ist, dass sie fortsetzen, was sie getan haben.
 - Im Gleichgewicht von Angebot und Nachfrage entsteht ein seitliches Zickzack oder eine horizontale Trading Range.
 - Kurze Gleichgewichtsphasen zwischen Angebot und Nachfrage markieren häufig den Wendepunkt zwischen Bullen- und Bärenwellen oder zwischen Bären- und Bullenwellen.
+- Seitwärtstrends sind Zonen, in denen die vorherige Bewegung gestoppt hat und ein relatives Gleichgewicht zwischen Angebot und Nachfrage besteht.
+- In ihnen finden Akkumulations- oder Distributionskampagnen als Vorbereitung des folgenden Auf- oder Abwärtstrends statt; diese Kraft ist der Katalysator der folgenden Bewegung.
+- Ist kein klar definierter Trend zu sehen, liegt der Preis höchstwahrscheinlich in einer Range-Phase.
+- Hinter einem neutralen oder seitwärtigen Trend stehen drei Interessen: Akkumulation vor einem Anstieg, Distribution vor einem Fall, oder Schwankung ohne definitives Interesse.
 
 ## Funktionsweise
 
@@ -39,9 +44,15 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Der Handel in der Range bietet optimale Gelegenheiten mit sehr hohem Chance-Risiko-Verhältnis; die besten Trades sind jene, die sich in der Range für den folgenden Trend positionieren.
+- Solange keine neue Information die Bewertungen wesentlich ändert, gilt der untere Bereich als billig und zieht Käufer an, der obere als teuer und führt zu Verkäufen.
+- Im Trendhandel ist ein Teil des Verlaufs schon verloren, weil der Preis sich bereits bewegt; Gelegenheiten in der Range können eine größere Bewegung einfangen.
 
 ## Regeln und Kriterien
 
+- Zufällige Schwankungen sind zu ignorieren, weil wahrscheinlich kein professionelles Interesse vorliegt; nicht hinter jeder Range steht professionelles Interesse.
+- Bei geringem Interesse schwankt der Preis, weil er im Gleichgewicht ist, Bewegungen in eine Richtung werden durch Gegenbewegungen neutralisiert, und kein großer Händler positioniert sich für einen folgenden Trend.
+- Nach dem Gesetz von Ursache und Wirkung muss der Preis einige Zeit in der Range verbringen; die folgende Bewegung ist der dort verbrachten Zeit direkt proportional. Kurze Ranges erzeugen kürzere Bewegungen, länger dauernde Ranges Bewegungen über einen längeren Zeitraum.
 
 ## Risiken und Grenzen
 

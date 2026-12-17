@@ -101,6 +101,12 @@ aktualisiert: 2026-12-17
 - Nach dieser klimaktischen Aktion hätten Gewinne genommen werden sollen, sobald ein Abwärts-Brick entstand; zwischen diesen beiden Bricks wurden 28 Punkte erfasst.
 - Das Wellenvolumen der folgenden Abwärtsbewegung war kleiner als das Volumen allein im zweiten Brick der Aufwärtswelle.
 - Auf dem handgezeichneten Ein-Punkt-Chart stieg das Brick-Volumen am Tageshoch auf 79k, die größte Lesung im Chart.
+- Ein Klimax ist ein kräftiges Signal absichtlicher Positionierung. Nach einer Trendbewegung treibt die Irrationalität der uninformierten Teilnehmer den Preis parabolisch in extreme Lagen.
+- Die Theorie lässt den Klimax mit hohem oder ultrahohem Volumen erscheinen, auf einem weiten Bar oder einer weiten Kerze und mit Schluss an den Extremen. Diese Definition kann stimmen, ist aber nicht vollständig.
+- Dieselbe Aktion kann auf einer Gruppe von Bars mit relativ enger Spanne und hohem, konstantem Volumen erscheinen, auf einem Zwei-Kerzen-Muster mit hohem Volumen, einer Engulfing, oder auf einer einzelnen Kerze mit hohem Volumen und großem oberem Docht, einer Pin Bar.
+- Wegen der Fraktalität bezeichnen diese Darstellungen dasselbe, nämlich extrem aktive große Händler. Der Unterschied ist der verwendete Zeitrahmen.
+- Bestätigt ist ein Buying Climax erst, wenn der Markt aufhört zu steigen und nach unten dreht. Im Moment des möglichen Klimax ist das in Echtzeit nicht sicher. Erst die Reaktion des Preises auf das Volumen macht die Lesart möglich.
+- Der Schlüssel der Lesart ist, dass der Preis nach dem Ereignis keine Fortsetzung hat und stattdessen eine Umkehr auslöst. Das ist eine klare Divergenz nach Aufwand gegen Ergebnis.
 
 ## Funktionsweise
 
@@ -122,6 +128,12 @@ aktualisiert: 2026-12-17
 
 - Nach einem schnellen Fall ist eine sofortige Umkehr unwahrscheinlich. Wahrscheinlicher sind Pause, kurzer Anstieg und erneuter Abverkauf, deshalb wird beim ersten Hammer nicht eingestiegen.
 - Droht ein Verkauf unter das Tief der zwei Klimax-Tage, werden die Long-Stops auf 28,09 angehoben.
+- Zwei Folgerungen aus einem erkannten Klimax: nicht mehr mit dem vorherigen Trend handeln, wenigstens bis die neue Struktur als Fortsetzung oder Richtungswechsel bestätigt ist, und offene Positionen als Gewinnmitnahme prüfen.
+- Klimaxe sind keine Orte, an denen Positionen eröffnet werden sollten. Das Risiko ist zu hoch, weil in Echtzeit auf einen Richtungswechsel gesetzt würde, der nicht sicher ist.
+- Mindestens ist auf eine Testkerze zu warten, No Demand oder No Supply, die fehlendes Interesse an der Fortsetzung andeutet. Dann liegen zwei Signale für die zugrunde liegende Stärke oder Schwäche vor.
+- Als Ausstieg ist der Klimax nützlich. Er zeigt institutionelle Beteiligung, große Händler schließen möglicherweise, und der Markt steht auf einem Preis, der ihre Bewertung geändert hat.
+- Ein Upthrust im Aufwärtstrend ist vertrauenswürdiger, wenn unter den letzten Kerzen bereits ein Buying Climax erschienen ist.
+- Liegt ein potenzieller Buying Climax vor, der Schwäche und eine Verkaufslage nahelegt, können Zweifel an einem folgenden Shakeout bleiben. Sinnvoller ist dann, neue Schwächezeichen wie einen Upthrust zu suchen.
 
 ## Regeln und Kriterien
 
@@ -133,6 +145,7 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Ohne die Volumenlesart kann dieselbe Stelle als einfache Trendkorrektur erscheinen, die neues Momentum entwickeln werde, weil der Kontext bullisch wirke. Eine Kaufposition an dieser Stelle endet dann sehr wahrscheinlich im Verlust.
 
 ## Beispiele
 
@@ -186,6 +199,11 @@ aktualisiert: 2026-12-17
 - Wyckoff notierte, dass 10.000 Aktien bei 86 1/2 und darüber gehandelt wurden, bevor die Korrektur auf 86 1/8 lief.
 - Ein letzter Kauf von 300 Aktien am Hoch, bevor die Preise 1 1/8 Punkte fallen, beendet den Versuch der Käufer, den Verkauf zu absorbieren.
 - Gewinne der zweiten Kaufstaffel werden nach dieser letzten Rally genommen, wenn Stopp-Aktion und überkaufte Lage im Aufwärtskanal zusammenkommen.
+- In dieser Darstellung ist der Buying Climax das erwartete Ereignis einer bullischen Trendbewegung. Der Markt gerät dabei in einen überkauften Zustand.
+- Informierte Händler geben am Klimax die während des Trends gehaltenen Positionen auf und beginnen, sich auf der Gegenseite zu positionieren, weil sie eine Preisumkehr erwarten.
+- In der Basisstruktur der Distribution ist der Buying Climax die Klimaxaktion, die die Aufwärtsbewegung stoppt.
+- Er liegt in Phase A, die den vorherigen bullischen Trend anhält.
+- Der Upthrust in Phase B testet das vom Buying Climax erzeugte Hoch.
 
 ## Eigene Erkenntnisse
 

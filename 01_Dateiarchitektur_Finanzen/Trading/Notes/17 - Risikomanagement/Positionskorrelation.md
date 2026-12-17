@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Positionskorrelation
@@ -81,6 +81,11 @@ aktualisiert: 2026-12-14
 - Korrelation oder Kovarianz reichen für das exakte simultane Optimum nicht; gebraucht wird die gemeinsame Verteilung.
 - Bei Korrelation −1 wird so viel wie möglich gesetzt, weil die Kombination risikolos ist.
 - Zwei Titel mit fest gekoppeltem Preis, BRKA und BRKB im Verhältnis 30, hätten identische Kovarianzen zu allen übrigen Titeln und machten die Kovarianzmatrix singulär.
+- Die Streuung eines Portfolios prüft über den Korrelationskoeffizienten, wie ein Markt sich relativ zu einem anderen bewegt.
+- Bei +1 bewegen sich die Assets im Allgemeinen gleichgerichtet, bei −1 entgegengesetzt, bei 0 sind sie unkorreliert und ihre Bewegungen haben nichts miteinander zu tun.
+- Die ideale Korrelation der Anlagen ist null; je näher an 0, desto unabhängiger bewegt sich das Portfolio vom Marktgeschehen.
+- Historisch steigen und fallen die Märkte nicht alle gleichzeitig, sodass ein schlecht laufender Markt neben einem unkorrelierten stehen kann, der sich verbessert.
+- Diese Streuung garantiert keine Verlustvermeidung, kann die Verluste auf Portfolioebene aber erheblich senken.
 
 ## Funktionsweise
 

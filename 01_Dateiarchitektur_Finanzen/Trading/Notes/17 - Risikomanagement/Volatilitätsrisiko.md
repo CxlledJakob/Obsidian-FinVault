@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Volatilitätsrisiko
@@ -291,6 +291,9 @@ aktualisiert: 2026-12-14
 - In der Wachstumsgleichung wird die halbe Varianz abgezogen. Höhere Volatilität senkt den optimalen Einsatz über die Varianz im Nenner und senkt die optimale Wachstumsrate.
 - Anteiliges Kelly tauscht Wachstum gegen Sicherheit. Praktiker, die Kapital schützen wollen, senken das Risiko scharf, wenn der Drawdown zunimmt.
 - Über das volle Kelly hinaus steigt das Risiko, und das langfristige Wachstum kann negativ werden.
+- Volatilität ist mit Risiko verknüpft, weil volatile Assets wegen der Unsicherheit aus ihren schwankenden Bewegungen als riskanter gelten.
+- Hohe Volatilität legt nahe, dass eine deutliche Wertänderung in kurzer Zeit möglich ist.
+- Niedrige Volatilität wird mit geringerem Risiko verbunden, weil geringe Schwankungen Stabilität geben.
 
 ## Funktionsweise
 
@@ -324,6 +327,10 @@ aktualisiert: 2026-12-14
 - Die Variabilität wird gekürzt, wenn man die Märkte schlecht sieht und gute Ideen knapp sind.
 - Ausreißer gegenüber der eigenen historischen Norm warnen vor emotionalen Schwankungen.
 - Die Volatilität der eigenen Renditen soll in Grenzen bleiben; umsichtiges Sizing hält sie stabil, auch wenn die Märkte dicke Ränder haben.
+- Steht ein fundamentales Ereignis mit Wirtschaftsdaten bevor, das die Position treffen kann, wird die Position gegen die mögliche Volatilität geschützt.
+- In diesem Szenario ist am ratsamsten, den Markt sofort zu verlassen, besonders im Intraday-Handel.
+- Handel zur Eröffnung und zum Schluss der Märkte sollte gemieden werden, weil diese Phasen viel Volatilität erzeugen, die die Position verkleinern kann.
+- Das Overnight-Risiko, die Position zu halten während der Markt geschlossen ist, ist einzurechnen.
 
 ## Risiken und Grenzen
 

@@ -21,6 +21,7 @@ aktualisiert: 2026-12-17
 - Das Gewinnziel ist die obere horizontale Barriere der Gewinnmitnahme in der Triple-Barrier-Methode.
 - Das Gewinnziel ist die positive Schwelle, bei deren Erreichen die offene Gelegenheit geschlossen wird.
 - Das Gewinnziel ist die positive Auszahlung einer Wette, die mit der Trefferwahrscheinlichkeit eintritt.
+- Take Profit und Stop Loss sind dieselben zuvor beschriebenen Ordertypen und erhalten beim Schließen nur einen anderen Namen, um Gewinn und Verlust zu unterscheiden.
 
 ## Kernaussagen
 
@@ -155,6 +156,26 @@ aktualisiert: 2026-12-17
 - Tritt der Worst Case nicht ein, soll das System so viel Gewinn wie möglich entstehen lassen und so wenig wie möglich davon zurückgeben. Das leisten nur die Ausstiege.
 - Manche Systeme, zum Beispiel Elliott Wave, prognostizieren Gewinnziele. Ein zweiter Weg setzt das Ziel aus historischen Tests als bestimmtes Vielfaches des Anfangsrisikos, im Beispiel 4 R. Wird es erreicht, wird der Gewinn genommen oder ein viel engerer Stop gesetzt. Alle danach genannten Methoden lassen sich ab dem Ziel verengen.
 - Ein Gewinn-Retracement-Ausstieg gibt nur einen festgelegten Prozentsatz des Gewinns zurück und verengt diesen Prozentsatz nach einem Meilenstein, etwa einem Kundenbericht oder einem Gewinnziel.
+- Beim Schließen einer offenen Position gibt es grundsätzlich zwei Ergebnisse, Gewinn oder Verlust.
+- Teilgewinnmitnahme heißt TP1, Take Profit 1; für die Verteilung von TP1 und TP2 gibt es keine absolute Wahrheit, und der Autor setzt TP1 gewöhnlich auf die Hälfte der Position.
+- 50 Prozent der Positionsgröße werden geschlossen, wenn der Markt eine Liquiditätszone erreicht; die restlichen 50 Prozent laufen bis zu einem weiteren Gewinnmitnahmepunkt oder bis zum Stop-Loss.
+- Gewinnzonen sind mit Price Action die Liquiditätszonen, mit VSA die Klimax-Aktionen, mit Wyckoff die Phase A als Ende des vorherigen Trends und mit Volume Profile die Zonen hohen Handelsvolumens, im Wesentlichen alte Akkumulations- oder Distributionsstrukturen.
+- Im Beispiel liegt der erste Take Profit in der unmittelbarsten Liquiditätszone, die mit dem oberen Teil der Akkumulationsstruktur zusammenfällt.
+- Der zweite Take Profit liegt dort, wo der Preis die alte Hochvolumen-Zone der Distributionsstruktur erreicht, konkret am VPOC, dem Niveau mit dem höchsten Handelsvolumen des gesamten Profils.
+- Ein letzter marginaler Rest kann gehalten werden, bis eine Klimax-Aktion oder Phase A der Wyckoff-Methode zeigt, dass die Bewegung gestoppt hat.
+- Zuerst wird entschieden, ob zwei oder mehr Take Profits gesetzt werden, danach welcher Prozentsatz jedem zugeordnet wird.
+- Bei einem Trendfolge-Trade, von dem ein langer Lauf erhofft wird, können TP1 und TP2 gesetzt und ein letzter Teil von 5 oder 10 Prozent weiterlaufen gelassen werden, falls der Markt unerwartete Niveaus erreicht.
+- Der Hauptvorteil der Teilmitnahme ist, dass eine Gewinnposition nicht zur Verlustposition wird, und sie gibt Ruhe.
+- Der Nachteil ist weniger Gewinn, wenn der Trade das Endziel erreicht, weil dasselbe Ende mit kleinerer Restmenge nach vorherigem Teilschluss nicht dasselbe ist wie mit der vollen Position.
+- Bei All-or-nothing werden Einstieg, Stop-Loss und Take-Profit festgelegt, es wird mit der vollen Position eingestiegen, und sie läuft, bis Stop oder Take Profit erreicht ist.
+- All-or-nothing wird allgemein für roboterausgeführte automatische Strategien genutzt und wenn der Trader nicht vor dem Bildschirm sein kann.
+- Gier zeigt sich darin, das Take-Profit-Niveau weiter wegzuschieben, wenn der Trade sich ihm nähert, weil man glaubt, der Preis laufe weiter.
+- Dieselbe Gier hält Positionen zu lange oder setzt unrealistische Ziele, und all das führt langfristig zu weniger Geld.
+- Buchgewinne offener Positionen sind nicht garantiert, bis sie geschlossen sind.
+- Ein Trade ist nur ein Gewinner, wenn die Position geschlossen und der Gewinn festgeschrieben ist.
+- Der Tradingplan soll genau sagen, wo bei jedem Trade die Gewinne mitgenommen werden.
+- Die Angst, einen Gewinn in einen Verlust umschlagen zu lassen, lässt Geld auf dem Tisch, weil der Gewinn zu früh mitgenommen wird.
+- Es kann schwer sein, aus einer gut aussehenden Position auszusteigen, die in die eigene Richtung läuft; meist ist genau dann der Ausstieg richtig.
 
 ## Funktionsweise
 
@@ -163,6 +184,12 @@ aktualisiert: 2026-12-17
 - Beim Meta-Labeling ist die Seite bekannt, deshalb darf die obere Barriere eine andere Breite haben als die untere.
 - Verkaufen ist schwerer als der Kauf von Schnäppchen, weil die Papiere näher an der vollen Bewertung liegen und deshalb eine eigene Disziplin brauchen.
 - Ob man voll investiert ist, beeinflusst die Dringlichkeit, bei Annäherung an die volle Bewertung Cash zu heben; bessere Schnäppchen machen einen eifrigeren Verkäufer, und Privatanleger müssen die Steuerfolgen bedenken.
+- Der Take Profit schließt die Position mit Gewinn und ist stets die Gegenorder zur Eröffnung: nach einem Kauf eine Verkaufsorder, nach einem Leerverkauf eine Kauforder.
+- Zum Ausstieg braucht es eine Gegenpartei, deren Order das Gegenteil der eigenen Order ist.
+- Ein Buy Limit ist eine schwebende Order unter dem aktuellen Preis und dient dem Kauf-Einstieg sowie dem Schließen einer Short-Position als Take Profit.
+- Ein Sell Limit ist eine schwebende Order über dem aktuellen Preis und dient dem Verkaufs-Einstieg sowie dem Schließen einer Long-Position als Take Profit.
+- Für das Chance-Risiko-Verhältnis wird der Abstand zwischen Einstieg und Take Profit gemessen und geprüft, wie oft das R, der Abstand vom Einstieg zum Stop Loss, darin enthalten ist.
+- Ist der Gewinnabstand doppelt so groß wie der Stop-Abstand, ist das Verhältnis des Trades 2.
 
 ## Voraussetzungen
 
@@ -175,6 +202,8 @@ aktualisiert: 2026-12-17
 - Das nahe bei null liegende Ergebnis symmetrischer Schwellen bei Prognose null soll bei der Beschriftung von Beobachtungen mit der Triple-Barrier-Methode beachtet werden.
 - Ein positives langfristiges Gleichgewicht entspricht dem Geschäft eines Positionshalters wie eines Hedgefonds oder eines Asset Managers.
 - Auch wenn ein Großteil der Position vor dem geplanten Ziel herausgenommen wird, kann ein kleines Reststück stehen bleiben, das entweder das Ziel erreicht oder auf null ausgeht. Mit der Zeit kann dieses Stück größer werden.
+- Statt einer klassischen Take-Profit-Order kann ein Trailing Stop die Gewinne mitnehmen, damit der Preis so weit wie möglich in die eigene Richtung läuft und ein zu frühes Take Profit die möglichen Gewinne nicht begrenzt.
+- Der Trailing Stop ist dafür besonders nützlich bei Trendfolge-Trades oder bei Trades, die einen langen Lauf suchen.
 
 ## Regeln und Kriterien
 

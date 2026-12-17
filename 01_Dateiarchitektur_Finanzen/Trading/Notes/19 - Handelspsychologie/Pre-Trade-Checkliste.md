@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Pre-Trade-Checkliste
@@ -88,6 +88,13 @@ aktualisiert: 2026-12-15
 - Erst die gesamte Datenerhebung abschließen, also Hoch, Tief, Eröffnung, Schluss, Volumen, Advance-Decline-Verhältnis, Sentiment und die Übertragung in Charts, Rechner oder Tabellen. Danach brainstormen und erst dann das Risiko jeder Idee bestimmen. Vor dem Ende dieser Folge kein Schluss.
 - Während der Analyse objektiv und leidenschaftslos bleiben. Die Order vorher aufschreiben, sie dem Broker mit klarer, fester Stimme vorlesen und sie danach und bei der Bestätigung zurücklesen lassen.
 - Die tägliche mentale Probe plant die Aufgaben so vor, dass die Ausführung automatisch wird, nimmt Probleme vorweg und hilft, Fehler zu vermeiden. Geprobt wird das Einhalten der Regeln unter den erwarteten Herausforderungen, nicht ein Tag der Hölle.
+- Vor Beginn der Arbeitssitzung liegt der Plan bereit: aktuelle Charts, identifizierte Handelsniveaus und -zonen, mögliche Szenarien und gesetzte Alarme.
+- Nachrichten und fundamentale Ereignisse, die einen treffen könnten, sind geprüft.
+- Alle Werkzeuge zur Ausführung, etwa Positionsgrößenrechner, liegen bereit.
+- Offene Trades werden geprüft: der Fortschritt wird analysiert und nötiges Positionsmanagement erwogen.
+- Werden mehrere Assets zugleich gehandelt, werden sie nach Lage priorisiert; am wichtigsten sind die, die das Einstiegssignal voraussichtlich früher geben.
+- Ist das unter Kontrolle, werden die Charts geöffnet; der Fokus liegt auf Trades in den Assets hoher Priorität, der Rest wird über Alarme weiter beobachtet.
+- Im letzten Teil des Buches wird das über eine Watchlist weiterentwickelt, die Assets nach Listen und Tags überwacht und klassifiziert.
 
 ## Risiken und Grenzen
 

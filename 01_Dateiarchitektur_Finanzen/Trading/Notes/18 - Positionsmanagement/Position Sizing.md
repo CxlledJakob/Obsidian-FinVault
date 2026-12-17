@@ -400,6 +400,40 @@ aktualisiert: 2026-12-17
 - Positionsgröße ist nach Tharp das wichtigste der sechs Schlüsselelemente und erklärt den größten Teil der Leistungsunterschiede zwischen Money-Managern.
 - Sie ist die vierte Dimension neben Zuverlässigkeit, Chance-Risiko-Verhältnis und Gelegenheit. Erwartungswert und Gelegenheit bestimmen das Gewinnvolumen, die Positionsgröße bestimmt, wie viele solcher Einheiten gleichzeitig beitragen.
 - Antimartingale-Systeme, die den Einsatz mit steigendem Eigenkapital erhöhen, sind die Modelle, die primär funktionieren. Jede eigenkapitalbasierte Positionsgröße ist antimartingal. Die klassische Martingale verdoppelt den Einsatz nach jedem Verlust.
+- Weil das Ergebnis des nächsten Trades unbekannt ist, wird die optimale Positionsgröße so berechnet, dass genau der richtige Betrag riskiert wird, der mögliche Gewinn maximiert und das Risiko kontrolliert bleibt.
+- Der riskierte Betrag hängt nicht davon ab, ob der vorige Trade gewonnen oder verloren hat; jeder Trade ist unabhängig, und es zählt nur das in diesem Moment vorhandene Kapital.
+- Ein Weg legt zuerst die Größe in Aktien, Kontrakten oder Einheiten fest; der Stop liegt dann im Abstand, der zum vorher bestimmten Verlust passt, und dieser Abstand variiert mit dem Geldbetrag.
+- Je größer dabei die Position, desto enger der Stop am Einstieg; je kleiner die Position, desto weiter der Stop.
+- Der andere Weg legt zuerst das Preisniveau des Stop Loss fest; dann variiert die Positionsgröße, näher am Einstieg größer und weiter entfernt kleiner.
+- Aus Sicht der technischen Analyse ist der zweite Weg empfohlen, weil die Analyse die Zonen liefert, in die die Orders gelegt werden.
+- Die Grundelemente sind der Wert der Schwankungseinheiten des Marktes, der Abstand von Einstieg und Stop Loss und der riskierte Prozentsatz des Kontos.
+- Das Risiko als Prozentsatz des Kontokapitals zu definieren ist die einfachste und empfohlene Variante.
+- Online-Rechner erleichtern die Rechnung für Forex, Futures und Aktien, darunter der Positionsrechner von dailyforex, evilspeculator.com/futuresRcalc und chartyourtrade.com/position-size-calculator.
+- Beim Martingale wird die Positionsgröße nach jedem Verlusttrade verdoppelt, um die Verluste möglichst schnell zurückzuholen.
+- Selbst bei einem Startrisiko von 0,2 Prozent des Kontokapitals zwingt eine Verlustserie von 7 Trades dazu, im nächsten Trade mindestens 25,6 Prozent des gesamten Kapitals zu riskieren, und nach 10 Verlusten ist man draußen.
+- In diesem Beispiel verdoppelt sich das Risiko relativ zur Equity, also zum verfügbaren Kapital; eine aggressivere Variante rechnet absolut auf den verlorenen Betrag, ohne das verfügbare Kapital, und beschleunigt die Verluste weiter.
+- Weniger extreme Varianten verdoppeln das Risiko nicht, sondern erhöhen es progressiv mit einem festen Satz; ein Beispiel startet ebenfalls bei 0,2 Prozent.
+- Das Martingale konzentriert sich mehr auf Verlusttrades als auf Gewinntrades und kann eine Strategie ohne Vorteil und ohne Logik künstlich gut aussehen lassen.
+- Im Exponentialmodell sinkt die Positionsgröße nach jedem Verlust, weil das Risiko je Trade an die geringere Equity angepasst wird; es ist ein Anti-Martingale und maximiert Gewinne in einer Gewinnserie, während es Verluste in einer Verlustserie minimiert.
+- Im linearen Modell bleibt der riskierte Geldbetrag und damit die Positionsgröße konstant, und der Prozentsatz am Konto verändert sich.
+- Startet man die weichere Martingale-Variante mit 1 Prozent statt mit einem sehr kleinen Satz, bleibt der Fokus auf den Verlusttrades statt auf den Gewinntrades.
+- Nach jedem Gewinntrade wird das Risikoniveau zurückgesetzt und eine neue Serie beginnt.
+- In einer Gewinnserie nur 1 Prozent zu riskieren, obwohl vielleicht 2 Prozent des Kontos tragbar wären, lässt einen beträchtlichen Gewinn aus.
+- Ein Gewinntrade dieser weicheren Variante kompensiert die vorherigen Verluste nicht.
+- Die Aufgabe des Money Management ist die Optimierung des Risikos; ein anfangs sehr kleiner Betrag kann die Profitabilität senken, wenn danach Gewinntrades erscheinen.
+- Die Bedeutung der Positionsführung steigt, je kürzer der Zeitrahmen des Trades ist.
+- Es gibt nicht eine einzige Methode der Positionsführung und keine, die grundsätzlich besser ist als eine andere.
+- Nachdem Positionsgröße und Managementart festliegen, ist als weiterer Faktor zu klären, wie der dieser Position zugeteilte Betrag verteilt wird.
+- Die Führung der offenen Position wirkt indirekt auf das Endergebnis, auch wenn sie nicht selbst das Risikomanagement ist.
+- Bei All-or-nothing werden Einstieg, Stop-Loss und Take-Profit festgelegt, es wird mit der vollen Positionsgröße eingestiegen, und die Position läuft, bis Stop oder Take Profit erreicht ist.
+- Der Vorteil ist, dass die Position in keinem Fall angefasst werden muss und schlechte, von Angst oder Gier geleitete Entscheidungen vermieden werden.
+- Der Nachteil ist, dass fehlende Wahrnehmung des Marktgeschehens indirekt größeres Risiko bedeuten kann, weil auch dann nicht gehandelt wird, wenn die Analyse eine mögliche Änderung der Marktstimmung nahelegt.
+- All-or-nothing wird allgemein für roboterausgeführte automatische Strategien genutzt und wenn der Trader nicht vor dem Bildschirm sein kann.
+- Beim Averaging wird die Gesamtposition in Pakete geteilt und über verschiedene Einstiege vervollständigt, immer abhängig von Kontext und Strategie des Trades.
+- Liegen zwei Handelszonen vor, kann jeder 50 Prozent der Positionsgröße zugewiesen werden: ein Teil am ersten Niveau mit Einstiegstrigger, der Rest für die tiefere Zone bei einem neuen Signal.
+- Beim Pyramiding trifft ein Stop in der letzten Zone nur den zuerst eingesetzten Teil, nicht die ganze Position.
+- Läuft der Markt nach dem Einstieg ohne klare Richtung auf und ab, kann die Risikoexposition reduziert werden, bevor der Stop-Loss alles schließt; ein Prozentsatz kann geschlossen werden, und später kann bei weiteren Signalen wieder eingestiegen werden.
+- Bei einem Trendfolge-Trade, von dem ein langer Lauf erhofft wird, können 5 oder 10 Prozent als letzter Rest weiterlaufen, falls der Markt unerwartete Niveaus erreicht.
 
 ## Funktionsweise
 
@@ -527,6 +561,8 @@ aktualisiert: 2026-12-17
 - Sobald Ziele und ein System mit hohem Erwartungswert stehen, werden die Positionsgrößen-Modelle aus Kapitel 12 angewendet und getestet, bis eines genau passt.
 - Unkorrelierte Systeme verbessern die Leistung gewöhnlich, wenn jedes sein eigenes Positionsgrößen-Modell hat.
 - Ein Teil von Ray Kellys Erfolg lag daran, zu wissen, wann er wirklich aufs Gas treten musste, neben besonderen Arbitragesituationen.
+- CFDs erlauben sehr kleine Positionen; manche Broker lassen Mikro-Lots mit Positionsgrößen aus sehr wenigen Einheiten zu.
+- CFDs haben bei manchen einen sehr schlechten Ruf; bei einem guten Broker sind sie für diese Lernumgebung eine sehr interessante Möglichkeit.
 
 ## Regeln und Kriterien
 
@@ -753,6 +789,10 @@ aktualisiert: 2026-12-17
 - Die Foolish-Four-Technik hat in dieser Darstellung kein Stop-Loss-Verfahren. Sie hat ein Gewinnmitnahmeverfahren und das genannte Aufteilungsverfahren. Der Einstieg ist der erste Handelstag im Januar oder der Tag, an dem man die Methode umsetzt; O’Higgins erwägt auch den Kauf am 1. November und den Verkauf am 1. Mai.
 - Die Basiszahl vor dem Prozent ist entscheidend. Fünf Prozent Risiko auf den Stop am 21-Tage-Extrem entsprechen etwa 1 Prozent Eigenkapital auf der 20-Tage-Average-True-Range.
 - Im 55/21-System über zehn Rohstoffe und elf Jahre liegt die Volatilitätsallokation je nach Ziel zwischen 0,5 und 1,0 Prozent je Position. Zwei Prozent bringen 67 bis 86 Prozent Gewinn und 69 bis 86 Prozent Drawdown je Jahr. Das beste Chance-Risiko-Verhältnis liegt bei 2,5 Prozent, bei 86 Prozent Drawdown.
+- In der ersten Stufe mit echtem Geld liegt das Risiko je Position sogar unter 1 oder 2 Prozent des Kontos.
+- Begonnen wird mit Positionen, bei denen ein Stop-Loss nur Cents oder höchstens wenige Euro oder Dollar verlieren würde.
+- In den folgenden Stufen wird mit mehreren Zehnern oder Hunderten Euro gehandelt, bis das im Tradingplan festgelegte Anfangsrisiko erreicht ist.
+- Manche ertragen 40 oder 50 Euro Verlust je Trade, andere fühlen sich schon bei 15 oder 20 Euro unwohl; die Stufe ist persönlich und hängt stark vom Trader ab.
 
 ## Risiken und Grenzen
 

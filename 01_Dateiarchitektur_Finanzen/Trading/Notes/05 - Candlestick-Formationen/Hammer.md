@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Hammer
@@ -20,6 +20,7 @@ aktualisiert: 2026-10-30
 
 - Der Hammer ist die zweite der drei führenden Kerzen und die klassische Kerze der Stärke, entweder vorübergehend oder als Signal einer längerfristigen Umkehr.
 - Ein Hammer mit hohem Volumen signalisiert Kauf und mögliches Stopping-Volumen. Die Kerze allein ist noch kein Einstieg.
+- Ein Hammer zeigt die Stärke der einen oder der anderen Seite durch einen sehr langen Docht an einem seiner Enden.
 
 ## Kernaussagen
 
@@ -30,6 +31,9 @@ aktualisiert: 2026-10-30
 - Ein Hammer stoppt den Markt nicht sofort. Wie ein Öltanker braucht der Markt Zeit zum Anhalten, deshalb ist Geduld die zentrale Lehre.
 - Ob genug Stopping-Volumen da ist, entscheidet die Folgekerze.
 - Zwei kleine Hämmer auf niedrigem Volumen können die letzte Phase sein, in der Verkaufsdruck aufgesaugt wird. Die Antwort gibt ein anschließender Test auf niedrigem Volumen.
+- Hammer und Engulfing gehören zu den zwei von Price-Action-Tradern am meisten genutzten Umkehrmustern.
+- Sie sind dieselbe Aktion; der einzige Unterschied ist der Zeitrahmen. Ein Hammer erschiene in einem kürzeren Zeitrahmen als Engulfing, und ein Engulfing ist ein Hammer in einem längeren Zeitrahmen.
+- Der lange untere Docht ist das, was kürzere Zeitrahmen innen in der Kerze erzeugen, und zeigt den Kontrollwechsel von einem Abwärtstrend zu einem Aufwärtstrend, also bullisches Sentiment.
 
 ## Funktionsweise
 
@@ -67,6 +71,7 @@ aktualisiert: 2026-10-30
 - SLV bildete einen Hammer auf hohem Volumen. Die folgende Aufwärtskerze auf niedrigem Volumen war gedämpft, erst die übernächste weite Kerze mit steigendem Volumen war ermutigend.
 - Im AUD/USD-Wochenchart bestätigte ein Hammer mit tiefem Docht die vorherige Kerze als Kauf. Ein kleinerer Hammer diente danach als Test auf niedrigem Volumen.
 - GLD öffnete nach der Abwärtslücke mit einem kleinen Hammer auf ultrahohem Volumen. Die nächste Kerze mit oberem Docht und hohem Volumen war keine positive Antwort.
+- Ein bullisches Engulfing auf dem 4-Stunden-Chart an einer Support-Zone sähe auf dem 8-Stunden-Chart wie ein Hammer mit bullischem Sentiment aus.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -80,9 +80,28 @@ aktualisiert: 2026-12-17
 - Sieben höhere Schlüsse von U.S. Steel auf 91 Millionen Aktien, dem schwersten Aufwärtsvolumen seit Anfang März, und die verminderten Abwärtswellen der Novemberkorrektur zeigen, dass die Kaufkraft das Angebot überwunden hat.
 - Im Markup kann ein Lauf zehn oder mehr Tage ohne Korrektur auf Schlussbasis dauern; U.S. Steel rallyte 17 Tage mit nur einer eintägigen Korrektur.
 - Die sehr hohe Aufwärtswelle vom Tief im 100-Tick-Chart des S&P eröffnete eine Rally von 1339,75 auf 1356,75 innerhalb der nächsten Stunde.
+- Mit Geschwindigkeit, Tiefe und Projektion wird die Stärke oder Schwäche des aktuellen Trends beurteilt, um zu schätzen, wann er wahrscheinlich endet.
+- Stärkezeichen sind der Anlass, einen Einstieg mit dem Trend zu suchen; Schwächezeichen sind der Anlass, draußen zu bleiben oder einen Trade gegen den Trend zu erwägen.
+- Damit der Trend am Leben bleibt, muss jeder Impuls den vorherigen übertreffen; bleibt weiterer Fortschritt in Trendrichtung aus, kann die Bewegung ihrem Ende nahe sein.
+- Geschwindigkeit ist der Winkel der Preisbewegung: schneller als in der Vergangenheit heißt Stärke, langsamer heißt Schwäche.
+- Die Kategorien normal, schnell und langsam dienen dazu, Stärke oder Schwäche einzuschätzen und mit oder gegen den Trend zu handeln.
+- Neben Geschwindigkeit, Tiefe und Projektion zeigen weitere Signale die Stärke: die meisten Impulskerzen haben Absicht und überlappen sehr wenig, die meisten Korrekturkerzen sind Unentschlossenheit, überlappen und zeigen mangelnde Teilnahme.
+- Normale und schnelle Trendtypen gehören zu diesen Stärkezeichen.
+- Keine bedeutsame Trendlinie ist gebrochen, und gebrochene kleinere ergeben seitliche Korrekturen.
+- Keine Bewegung bricht die Kanallinie in Overbought oder Oversold, was einen Trendklimax nahelegen könnte.
+- Stärke zeigt auch eine Umkehr an einem neuen Pivot, der den Pivot des vorherigen Impulses nicht erreicht.
+- Erschöpfung, also nachlassende Stärke, wird gelesen als Verlangsamung, immer größere Korrekturen und immer kleinere Impulse.
+- Langsame Trends, deren Korrekturen unter die Hochs der vorherigen Impulse fallen, gehören zu dieser Schwäche.
+- Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt die Umkehr.
+- Je mehr Elemente mit der Trendlinie zusammenlaufen, desto größer das Vertrauen in die gelesene Stärke.
 
 ## Funktionsweise
 
+- Normal: Korrekturen erzeugen einen neuen Pivot auf dem Niveau, auf dem der vorherige Impuls endete.
+- Schnell: Korrekturen erreichen das Ende des vorherigen Impulses nicht, bevor sie drehen und eine neue Bewegung in Trendrichtung entwickeln.
+- Langsam: Korrekturen fallen unter das Ende des vorherigen Impulses und erzeugen den neuen Impuls.
+- Die Tiefe misst, wie weit die Korrekturen laufen, mit zwei Maßen: die Gesamtdistanz vom Ursprung bis zum Ende und die Distanz vom vorherigen Tief zum neuen Tief.
+- Die Projektion vergleicht die von einer Impulswelle zurückgelegte Distanz mit den vorherigen, um zu sehen, ob die Stärke zu- oder abgenommen hat.
 
 ## Voraussetzungen
 
@@ -108,6 +127,14 @@ aktualisiert: 2026-12-17
 - Ein Bruch durch eine alte Zone, an der der Markt früher gescheitert ist, hat mehr Gewicht. Ein erneutes Scheitern dort spricht für einen extrem schwachen Markt.
 - Ein ADX-Gipfel von einem Stand über 40 zeigt, dass die direktionale Bewegung gegipfelt hat. Wie bedeutsam das ist, bleibt ohne die bisherige Historie offen, weil die Volatilität von Titel zu Titel verschieden ist.
 - Eine steigende Wahrscheinlichkeit direktionaler Bewegung legt allein nicht fest, ob gekauft oder verkauft wird. Die Richtung zeigen andere Indikatoren, darunter +DI und −DI.
+- Ist die Korrekturdistanz zwischen 3 und 4 kleiner als zwischen 1 und 2, ist der Trend stark.
+- Ist die Korrekturdistanz zwischen 5 und 6 größer als zwischen 3 und 4, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 2 und 3 kleiner als zwischen den Tiefs 1 und 2, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 3 und 4 größer als zwischen den Tiefs 2 und 3, ist der Trend stark.
+- Ist die Impulsdistanz zwischen 3 und 4 größer als zwischen 1 und 2, ist der Trend stark.
+- Ist die Impulsdistanz zwischen 5 und 6 größer als zwischen 3 und 4, setzt der Text das mit einem schwachen Trend gleich.
+- Ist die Distanz zwischen den Hochs 2 und 3 größer als zwischen den Hochs 1 und 2, ist der Trend stark.
+- Ist die Distanz zwischen den Hochs 3 und 4 kleiner als zwischen Hoch 2 und 3, ist der Trend schwach.
 
 ## Risiken und Grenzen
 

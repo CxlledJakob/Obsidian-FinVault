@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Eine sekundäre Reaktion ist abgeschlossen, wenn der Markt nach dem Rebound an den Stützpunkten oder über dem vorigen Tief hält. Das bestätigt die vorige Tiefaktion als Shake-out.
+- In der Akkumulationsgrundstruktur prüft der Secondary Test das Angebotsniveau im Verhältnis zur Klimaxaktion. Er beendet Phase A und beginnt Phase B.
 
 ## Kernaussagen
 
@@ -73,6 +74,11 @@ aktualisiert: 2026-12-17
 - Von diesem niedrigvolumigen Test an überwältigt die Verkaufskraft den Kauf, und die Bonds laufen die Session über tiefer.
 - Bei Boeing folgt auf die erste Abwärtswelle, deren Wellenvolumen den größten Verkaufsdruck seit Mitte Dezember 2010 zeigte, ein Secondary Test des Hochs auf niedrigem Volumen.
 - Auf dem Secondary Test des Gold-Hochs steigt das Wellenvolumen auf 4,1k; trotz dieses großen Aufwands verweigert Gold ein neues Hoch, und der Markt ist auf Angebot gestoßen.
+- Der Secondary Test als Sign of Weakness ist ein Schwächezeichen in Form eines Tests. Er bricht die Unterstützung vorübergehend, kehrt in die Range zurück und testet das Tief des Selling Climax.
+- Das Ereignis Test allgemein wird je nach Ort verschieden gelesen. Es prüft die Verpflichtung der Händler oder deren Fehlen zu einem bestimmten Moment und in einer bestimmten Richtung.
+- Nach dem Secondary Test beginnt Phase B, die die Ursache der folgenden Wirkung aufbaut. In ihr können mehrere Tests an den Extremen der Struktur stattfinden.
+- In der Distributionsstruktur testet der Secondary Test das Nachfrageniveau im Verhältnis zur Klimaxaktion.
+- Er legt das Ende von Phase A und den Beginn von Phase B fest.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Stop Order
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Eine Stop-Order, auch Stop-Loss-Order, ist eine Kontingenzorder, die zu einer Market Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
 - Eine Stop-Limit-Order ist eine Kontingenzorder, die zu einer Limit Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
 - Eine Kontingenzorder wird erst wirksam, wenn eine vorher bestimmte Bedingung im Markt erfüllt ist. Bei einer One-Cancels-the-Other-Order werden zwei Orders gleichzeitig eingegeben, und die Ausführung der einen streicht die andere automatisch.
+- Eine Stop Order ist eine passive Order zu einem bestimmten Preis; wird dieser Preis erreicht, wird sie zur Market Order und zum besten verfügbaren Preis, Best BID/ASK, ausgeführt.
 
 ## Kernaussagen
 
@@ -34,6 +35,13 @@ aktualisiert: 2026-12-15
 - High-Frequency-Händler legen nahe der Unterstützung große Verkaufsorders, um den nächsten Tick zu drücken, die Stops auszulösen und die Shorts danach zu decken.
 - Eine Stop Order setzt einen Preis über oder unter dem aktuellen Kurs. Erreicht der Markt diesen Preis, soll eine Kauf-Market-Order beziehungsweise eine Verkaufs-Market-Order ausgelöst werden.
 - Eine Stop-Loss-Order kann wenige Punkte unter dem aktuellen Markt liegen, um das Abwärtsrisiko zu begrenzen. Ist der Preis erreicht, wird die Order in die Reihe zur Ausführung gestellt.
+- Nichts an Einstiegsauslösern liegt fest; es gibt keine universelle Regel, und niemand kann sagen, ein Weg sei besser als ein anderer.
+- Viele warten auf eine Absichtskerze, die vom Autor bevorzugte Option; andere warten auf den Bruch einer kleinen Trendlinie oder steigen mit Limit Orders in der Hoffnung auf die künftige Umkehr.
+- Die persönliche Präferenz nach dem Auslöser ist eine Stop-Order am Ausbruchsende der Kerze.
+- Damit wird neben dem Absichtssignal oder dem Umkehrmuster verlangt, dass die Teilnehmer den Markt weiter in diese Richtung drücken und aggressiv bleiben.
+- Der Preis kann den Auslöser erzeugen und das Orderniveau dennoch verfehlen, dann drehen und zeigen, dass er für eine neue Bewegung noch nicht bereit ist.
+- Diese Stop-Order stellt sicher, dass nur bei einer gewissen Kontinuität der Bewegung eingestiegen wird.
+- Ein Einstieg per Market Order oder Limit Order brächte Verluste, wenn der Preis ein Fehlsignal gibt und dreht.
 
 ## Funktionsweise
 
@@ -60,12 +68,20 @@ aktualisiert: 2026-12-15
 - Rat, der etwas taugen soll, liefert die richtigen Stop-Kurse mit, und der Markt wird fortlaufend beobachtet, damit diese Stops nach Anweisung wandern. Ein bloßes Kaufen Sie diese Aktie ist ein unvollständiges Stück und schlimmer als nutzlos.
 - Ein heute bullisches Zeichen kann morgen falsch sein, und die technische Lage einer Aktie kann sich in jedem Moment ändern. Der Stop ist deshalb Teil einer fortlaufenden Reihe von Anweisungen zu demselben Trade.
 - In fast allen Fällen gehen die gewöhnlichen Orders zum Markt. Die Ausnahme von dieser Regel sind die Stop-Orders.
+- Ein Buy Stop ist eine schwebende Order über dem aktuellen Preis und dient dem Kauf-Einstieg sowie dem Schließen einer Short-Position als Stop Loss.
+- Ein Sell Stop ist eine schwebende Order unter dem aktuellen Preis und dient dem Verkaufs-Einstieg sowie dem Schließen einer Long-Position als Stop Loss.
+- Eine Stop-Limit-Order erzeugt nach Erreichen eines Stop-Niveaus eine Order auf einem bestimmten Limit-Niveau und arbeitet operativ wie eine Limit Order.
+- Ein Buy Stop Limit ist eine schwebende Order unter dem Preis nach Erreichen eines bestimmten Limits und dient dem Kauf-Einstieg sowie dem Take-Profit-Schließen einer Short-Position.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Ein früher Einstieg legt die Order an den Bruch der letzten Unentschlossenheitskerze, unter der Annahme, die Unentschlossenheit komme aus mangelndem Interesse, in diese Richtung zu gehen.
+- Der Markt kann diese Order mit einem Docht ausführen und danach das Schutzniveau erreichen, und das immer wieder.
+- Im Aufwärtstrend wird nach Klimax, Pullback, Doppelboden oder Bärenfalle in der Handelszone auf die Absichtskerze gewartet und dann die Stop-Order an ihr Ausbruchsende gelegt.
+- Die konservativste Option nach dem Bruch der Korrektur-Trendlinie ist der Einstieg mit Stop-Orders am Ausbruch der Kerze, die die gesuchten Merkmale erfüllt und die Trendlinie bricht.
 
 ## Regeln und Kriterien
 
@@ -81,6 +97,7 @@ aktualisiert: 2026-12-15
 ## Risiken und Grenzen
 
 - Märkte können über Buy-Stops und unter Sell-Stops gapen, die Ausführung liegt dann nicht am Orderpreis. In volumenstarken, aktiven Märkten geschieht das nicht oft, und Kontrolle darüber gibt es nicht.
+- Der Auslöser ist relativ wichtig; ebenso wichtig oder wichtiger ist eine klar bestimmte Zone, in der auf ihn gewartet wird, weil dieselben Aktionen je nach Ort widersprüchliche Information geben.
 
 ## Beispiele
 

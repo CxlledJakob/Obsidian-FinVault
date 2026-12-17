@@ -84,6 +84,9 @@ aktualisiert: 2026-12-17
 - Ein sehr kurzfristiges System, das Konsolidierungsmärkte ausnutzt, soll neben einem großen Trendfolgesystem Geld verdienen, wenn keine Trends laufen, und die Drawdowns des Trendsystems in diesen Phasen mildern.
 - Märkte trendeten etwa 15 Prozent der Zeit und verbringen etwa 85 Prozent der Zeit in der Konsolidierung. In diesen Phasen wird ein System aus zwei gleitenden Durchschnitten fortlaufend sägezahnartig ausgestoppt.
 - R. C. Allen machte Anfang der 1970er Jahre ein System aus dem 4-, 9- und 18-Tage-Durchschnitt populär. Es erzeugt eine neutrale Zone: Ausgestiegen wird, wenn der 4-Tage-Durchschnitt zurück über den 9-Tage-Durchschnitt kreuzt, ein neuer Einstieg kommt erst, wenn 4- und 9-Tage-Durchschnitt auf derselben Seite des 18-Tage-Durchschnitts liegen.
+- Die Korrekturbewegung wird hier als Zustand der Pause oder Konsolidierung gelesen, der Impuls als Zustand der Trendkontinuität.
+- Der Einstieg kann den zusätzlichen Filter haben, dass die sich bildende Trendlinie oder das Konsolidierungsmuster bricht.
+- Der neue Impuls nach diesem Bruch soll den Übergang von der Pause oder Konsolidierung in die Trendkontinuität erzeugen.
 
 ## Funktionsweise
 

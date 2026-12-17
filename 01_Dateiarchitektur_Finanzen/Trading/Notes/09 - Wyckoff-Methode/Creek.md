@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Creek
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Der Creek ist in der Analogie von Robert G. Evans die gewundene Widerstandslinie, die durch die Rally-Hochs innerhalb der Trading Range definiert wird.
+- In der Akkumulationsgrundstruktur ist der Creek das Widerstandsniveau von Akkumulations- und Reakkumulationsstrukturen.
 
 ## Kernaussagen
 
@@ -32,6 +33,12 @@ aktualisiert: 2026-12-15
 - Das Backup to the Edge of the Creek nach dem Jump Across the Creek ist für Canada der Secondary Test nach dem Ausbruch und der Einstieg, den er dem Kauf des Ausbruchs vorzieht.
 - Im Akkumulationsschema gehört dieses Backup zu den idealen Einstiegen, neben dem Secondary Test und dem LPS nach dem Ausbruch nach oben am Ende der Trading Range.
 - Wer den Ausbruch im Euro/Dollar verpasst, sucht im Australischen Dollar einen Jump Across the Creek und ein Backup to the Edge of the Creek; die Gelegenheit bleibt, auch wenn das andere Paar schon vorausgelaufen ist.
+- Gesetzt wird er durch das Hoch der Automatic Rally und durch Hochs, die sich in Phase B entwickeln können.
+- Das Sign of Strength nach dem Test der Phase C, auch Jump Across the Creek genannt, erreicht die Oberseite der Range und damit die andere Seite dieses Widerstands.
+- Das Back Up to the Edge of the Creek ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
+- Die Creek-Zone ist die Widerstandszone der Struktur, die nun zur Unterstützung wird, und kann die zweite Handelszone sein.
+- Liegen zwei mögliche Handelszonen vor, ein Pivot nach der Akkumulationsstruktur und die Creek-Zone, kann jeder Zone 50 Prozent der Positionsgröße zugewiesen werden.
+- Erscheint in der Creek-Zone kein Einstiegstrigger und kehrt der Preis in die Range zurück, war die Bewegung ein False Breakout.
 
 ## Funktionsweise
 

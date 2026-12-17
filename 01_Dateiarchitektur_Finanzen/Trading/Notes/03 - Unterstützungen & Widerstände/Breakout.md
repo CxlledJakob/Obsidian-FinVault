@@ -187,6 +187,28 @@ aktualisiert: 2026-12-17
 - Bei einem Ausbruch auf schwerem Volumen zeigt niedriges Volumen im Rücksetzer einen erfolgreichen Test, und der Trend sollte fortsetzen; der Stop liegt unmittelbar unter oder über dem Pivot des Rücksetzers.
 - Bei Newmont schleudert ein Kaufschub die Aktie über das Frühhoch; die erste Abwärtswelle von diesem Hoch ist die größte seit dem Bruch über das Morgenhoch und hat das größte Abwärtsvolumen seit dem Tief um 11:00 Uhr, zusammen das Ende der Tagesrally.
 - Hecla hob stark aus der Trading Range ab und gipfelte auf der letzten gezeigten Aufwärtsbewegung bei 6,94, nur 20 Cent unter dem Ziel des Counts AB.
+- Solange der Preis in der Range bleibt, gibt es keine größere Bewegung; der Schlüssel liegt an den Rändern, und deren Bruch kann ausgezeichnete Handelsgelegenheiten öffnen.
+- Durchbricht der Preis eine Linie, sind Wachsamkeit und Handlungsbereitschaft nötig.
+- Je nach Lage des Bruchs und der Aktion selbst sind verschiedene Szenarien möglich.
+- Das wahrscheinlichste Szenario verlangt ein tiefes Verständnis von Price Action und Volumen.
+- Nähert sich der Preis einer Trendlinie, droht ein Bruch, der Erschöpfung, einen Tempowechsel oder eine endgültige Trendwende bedeuten kann.
+- Ein Bruch der Trendlinie für sich ist kein schlüssiges Symptom, weil er ein echter oder ein falscher Ausbruch sein kann.
+- Je öfter eine Liquiditätszone besucht wird, desto wahrscheinlicher wird ein echter Ausbruch aus ihr, also eine Fortsetzung in derselben Richtung.
+- Der Grund ist, dass jeder Besuch Liquidität verbraucht, die passive Seite schwächer wird und eine aggressive Gegenseite die Orders schließlich absorbieren und weiterlaufen kann.
+- Diese Empfehlung wird als sehr nützlich für den Handel in Ranges bezeichnet.
+- Der Bruch des Referenz-Pivots, der das letzte Hoch oder Tief erzeugt hat, kann neues Momentum in Richtung des vorherigen Trends erzeugen.
+- Zunächst ist dieser Bruch am ehesten eine Konsolidierung vor der Fortsetzung und nicht die Umkehr, weil der Markt am wahrscheinlichsten so weiterläuft wie bisher.
+- Viele Trader steigen, wenn Unterstützung, Widerstand, vorherige Hochs oder Tiefs oder Trendlinien gebrochen werden, und nutzen das Momentum; das heißt auch Momentum-Trading.
+- Der Autor hält diese Ausbruchssituationen nicht für Handelsgelegenheiten, weil am Bruch nicht erkennbar ist, ob er echt oder falsch ist.
+- Die einzige Art, das Wahrscheinlichere zu erahnen, ist zu sehen, wie der Preis nach dem Ereignis reagiert.
+- Die große Mehrheit der Ausbrüche sind Manöver großer professioneller Trader, um Liquidität aufzubauen; sie werden zu gescheiterten Ausbrüchen und erzeugen Gelegenheiten in die Gegenrichtung.
+- Bei jedem Ausbruchszeichen einzusteigen ist nicht klug; nicht am Ausbruchspunkt handeln, sondern einen Test der Zone abwarten.
+- Der Bruch des Referenz-Pivots kann neues Momentum in Richtung des vorherigen Trends erzeugen und ist zunächst am ehesten eine Konsolidierung vor der Fortsetzung, nicht die Umkehr.
+- Der Ausbruch ist in der Ereignisfolge der größte Test, ob der professionelle Händler verpflichtet ist. Nach guter vorheriger Absorption bricht der Preis die Struktur verhältnismäßig leicht und läuft über sie hinaus.
+- Die Bestätigung ist der anschließende Bruchtest. Stimmt die Analyse, zeigt er, dass die Profis in dieser Richtung positioniert bleiben und die Bewegung weiter stützen.
+- Phase D beginnt nach dem Ende des Ausbruchstests und läuft, bis die Bestätigung voll entwickelt ist. Ohne sichtbaren Widerstand ist der Weg des geringsten Widerstands klar, der Markt ist im Ungleichgewicht, und das zeigt sich am Ausbruch.
+- Phase E beginnt nach der Bestätigung. Ein erfolgreicher Bruchtest, bei dem keine Händler in der Gegenrichtung erscheinen, bestätigt endgültig, dass eine Seite die absolute Kontrolle hat. Gehandelt wird nur in dieser Richtung.
+- Phase E besteht aus einer Folge von Impulsbewegungen und Reaktionen außerhalb der Range.
 
 ## Funktionsweise
 
@@ -224,6 +246,10 @@ aktualisiert: 2026-12-17
 
 - Ein Ausbruch aus der Akkumulation wird erst dann als tragfähig gelesen, wenn ein erfolgreicher Test auf niedrigem Volumen gezeigt hat, dass der Verkauf absorbiert ist.
 - Ein neuer Trend, der gerade so begonnen hat, wird kaum sofort wieder umgekehrt, besonders wenn diesem Test ein erfolgreicher Check gefolgt ist.
+- Der endgültige Ausbruch aus der Range und der Start des Trends können erst eintreten, wenn ein klares Ungleichgewicht zwischen Angebot und Nachfrage entstanden ist.
+- Dann muss der Markt unter der Kontrolle gut informierter Profis stehen, die geprüft haben, dass die Richtung der Weg des geringsten Widerstands ist.
+- Haben die Profis akkumuliert, um die Preise höher zu schieben, prüfen sie zuerst, dass kein Verkauf den Anstieg stoppt, und starten die Bewegung erst, wenn der Weg frei ist.
+- Haben sie verteilt, um die Preise zu senken, müssen sie sicherstellen, dass die schwebende Nachfrage relativ gering ist.
 
 ## Anwendung im Trading
 
@@ -265,6 +291,16 @@ aktualisiert: 2026-12-17
 - Das System für alle Positionsgrößenvergleiche dieses Kapitels ist ein 55-Tage-Channel-Breakout. Eingestiegen wird per Stop, wenn der Markt ein neues 55-Tage-Hoch macht, long, oder ein neues 55-Tage-Tief, short.
 - Stop für Anfangsrisiko und Gewinnmitnahme ist ein 21-Tage-Trailing-Stop auf der anderen Seite. Long aussteigen, wenn ein 21-Tage-Tief getroffen wird, short aussteigen, wenn ein neues 21-Tage-Hoch entsteht. Der Stop wird täglich neu gerechnet und immer nur zugunsten der Position verschoben, um Risiko zu senken oder Gewinn zu erhöhen.
 - Solche Breakout-Systeme erzeugen überdurchschnittliche Gewinne, wenn sie mit genug Geld gehandelt werden.
+- Wer mit dem Trend handelt, wartet im Bereich dieses Referenz-Pivots auf den Einstiegsauslöser.
+- Ein verbreiteter Einstieg wartet auf den Bruch der Trendlinie der Korrektur, die zum Handelsniveau läuft. Die Dynamik dieser Bewegung wird identifiziert, ihre Trendlinie gezogen, und nach dem Bruch wird eingestiegen.
+- Der Bruch sucht den Pivot, der die Umgebung von der Korrektur zum Impuls dreht, in der Hoffnung, dass der neue Impuls den Markt von Pause oder Konsolidierung in Trendkontinuität überführt.
+- Idealerweise bricht die Trendlinie mit Kerzen, die starke Absicht zeigen. Das ist der Beleg für Aggressivität und ein Ungleichgewicht zugunsten einer Seite.
+- An diesem Punkt sind oft schon einige der vier Endmuster sichtbar: Klimax, Pullback, Doppeltop oder Doppelboden, Bullenfalle oder Bärenfalle. Zusammen mit dem Trendlinienbruch geben sie einen späteren Einstieg mit stärkerer Bestätigung einer Umkehr der Bewegung.
+- Die konservativste Order ist der Einstieg mit Stop-Orders am Ausbruch der Kerze, die die gesuchten Merkmale erfüllt und die Trendlinie bricht.
+- Der Einstieg über die Kerze mit Absicht oder Umkehrmuster und der Einstieg über den Trendlinienbruch können derselbe Einstieg sein. Der zusätzliche Filter ist, dass die Trendlinie oder das entstehende Konsolidierungsmuster bricht.
+- Manchmal bricht die Absichtskerze die Trendlinie zugleich, manchmal nicht. Für den Handelsansatz kann das ein nützlicher Faktor sein.
+- Ein Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Position, BUEC, identifizieren.
+- Steht die Trigger-Kerze bei einem hochprioren Asset endlich über einem vorherigen Pivot und hat sie die laufende Abwärtsdynamik gebrochen, können die Einstiegsorders in den Markt gelegt werden.
 
 ## Regeln und Kriterien
 
@@ -409,6 +445,16 @@ aktualisiert: 2026-12-17
 - Der Rückgang vom Hoch des Breakouts zum neu entstandenen Tief ist ein Test des hochvolumigen Ausbruchs.
 - Hochvolumen und eine Outside-Range kurz nach dem Gap über den Widerstand warnen vor klimaktischer Aktion, und der Aufwärtsmove kann nur kurz leben.
 - Ein Schluss über den Hochs der letzten fünf Tage auf großem Netto-Aufwärtsvolumen löst die Seitwärtsphase bullisch auf.
+- Bedeutsam sind, wie die Linie gebrochen wird, unter welchen Bedingungen das geschieht und wie der Preis danach reagiert.
+- Der Bruch des Referenz-Pivots ist für einen Übergang in den Gegentrend nötig, aber allein nicht hinreichend.
+- Die Handelszone nach dem Bruch ist der weiter zurückliegende Pivot, falls einer weiter zurückliegt, oder die frühere Imbalance-Zone, in der mehrere Schwankungspunkte zusammenlaufen.
+- Die gezeigten Auslöser stehen im Beispiel im Handel mit dem Trend, weil dieser Fall leichter zu fassen ist. Dieselben Auslöser gelten mit dem Trend, gegen den Trend, an den Extremen der Range und an Ausbrüchen.
+- Entscheidend ist, das Handelsniveau oder die Zone richtig identifiziert zu haben und dort auf den Einstiegsauslöser zu warten.
+- Läuft der Preis ein Niveau mit Volumen an und bricht echt darüber, sind Aufwand und Ergebnis in Harmonie. Das Volumen hat die dort liegenden Orders absorbiert.
+- Ein Fehlausbruch an demselben mit Volumen angelaufenen Niveau ist Divergenz. Das Volumen hat gegen die Ausbruchsrichtung teilgenommen.
+- Solange der Preis das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn die Fortsetzung mit einem neuen Impuls Zeit braucht.
+- Die Regel gilt für horizontale, geneigte und dynamische Niveaus, darunter Trendlinien, Kanallinien, invertierte, konvergierende oder divergierende Linien, gleitende Durchschnitte, VWAP und Bänder.
+- Der Alarm auf das Niveau der Trigger-Kerze ersetzt nicht den Schluss: der Markt kann die Bewegung noch ändern, und die Entscheidung vor dem Kerzenschluss birgt dieses Problem.
 
 ## Risiken und Grenzen
 
@@ -515,10 +561,12 @@ aktualisiert: 2026-12-17
 - Acht potenzielle Upthrusts liegen auf dem monatlichen Cash-S&P. Fünf davon waren Outside-Abwärtsumkehren. Die Nummern 1, 4 und 8 waren die Ausnahmen. Beim achten verengte sich die Spanne, und der Schluss lag weit unter dem Hoch.
 - Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 ohne Follow-through und ohne schweren Volumenstoß. Zuerst kam nur eine kleine Reaktion.
 - Bei Freeport warnt am 26. April ein leicht neues Hoch bei engen Stundenspannen und relativ niedrigem Volumen. Am 28. April schloss die Aktie auf dem höchsten Preis, die Gewinne waren bis Tagesende weggefegt.
+- Im Beispiel entwickelt sich in der Handelszone am vorherigen Pivot eine Korrektur, die mit einem Fallenmuster endet. Eine bullische Kerze zeigt danach Stärke und bricht die Trendlinie dieser Korrektur.
 
 ## Unterschiedliche Quellenpositionen
 
 - Gallacher illustriert mit einem 10-Tage-Channel-Breakout-Umkehrsystem die Schwäche der technischen Analyse und hält 10-Tage-Breakouts in der vom Fundamentalen vorgegebenen Richtung für eine sehr solide Strategie. Der Text erwartet davon viele Fehlsignale und hält einen Channel-Breakout von 50 Tagen oder mehr, kombiniert mit fundamentaler Unterstützung, für einen ausgezeichneten Einstieg.
+- Viele behandeln den Ausbruch aus Unterstützung, Widerstand oder einer Trendlinie als Einstieg mit dem Momentum; dieser Text verwirft den Einstieg am Ausbruchspunkt und verlangt den anschließenden Test.
 
 ## Eigene Erkenntnisse
 

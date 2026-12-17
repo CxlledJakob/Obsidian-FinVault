@@ -108,6 +108,16 @@ aktualisiert: 2026-12-17
 - Wer dort short ist, nimmt Gewinne mit oder zieht die Buy-Stops auf wenige Ticks an den letzten Print; Kaufkandidaten erwarten eine Short-Eindeckungsrally.
 - 22 Minuten nach dem letzten Tief handelte der Dezember-2012-Euro bei 1,3077.
 - Volumensprünge in der letzten Periode einer Welle zeigen die Schübe, die oft an Hochs und Tiefs von Wellen auftreten.
+- Ein Klimax ist ein kräftiges Signal absichtlicher Positionierung nach einer Trendbewegung. Die Irrationalität der uninformierten Teilnehmer treibt den Preis parabolisch in eine extreme Lage.
+- An diesem Punkt ist das Niveau nicht mehr von Interesse. Informierte Händler geben die im Trend gehaltenen Positionen auf und beginnen, sich auf der Gegenseite zu positionieren.
+- Die Theorie zeigt den Klimax mit hohem oder ultrahohem Volumen, auf weitem Bar oder weiter Kerze und mit Schluss an den Extremen. Dieselbe Aktion kann auch als Gruppe enger Bars mit hohem konstantem Volumen, als Engulfing mit hohem Volumen oder als Pin Bar erscheinen.
+- Gelesen ist der Klimax richtig, wenn der Preis danach keine Fortsetzung hat und stattdessen eine Umkehr auslöst. Das ist die Divergenz nach Aufwand gegen Ergebnis.
+- Ein Shakeout im Abwärtstrend ist vertrauenswürdiger, wenn unter den letzten Kerzen bereits ein Selling Climax erschienen ist.
+- Eine No-Supply-Kerze im Abwärtstrend wird nur gesucht, wenn zuvor ein Selling Climax oder ein Shakeout oder beides zu sehen war.
+- Als Ereignis Klimax ist er der Höhepunkt des vorangehenden Trends. Nach einem weiten Weg trifft der Preis ein Extrem, an dem große Händler erscheinen.
+- Begleitet wird dieser Höhepunkt gewöhnlich von großem Volumen. Das ist nicht immer der Fall. Manchmal endet der Trend in einer Aktion mit wenig Volumen, die die Erschöpfung der Bewegung anzeigt.
+- Der Secondary Test als Sign of Weakness testet das Tief, das dieser Selling Climax erzeugt hat, mit vorübergehendem Bruch der Unterstützung und Rückkehr in die Range.
+- Phase A, die den vorherigen Abwärtstrend anhält, enthält diesen Klimax zusammen mit Preliminary Support, Automatic Rally und Secondary Test.
 
 ## Funktionsweise
 
@@ -126,6 +136,9 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Klimaxe sind keine Einstiegsorte. Das Risiko ist zu hoch, weil der Richtungswechsel in Echtzeit nicht sicher ist. Mindestens ist eine Testkerze abzuwarten, die fehlendes Interesse an der Fortsetzung zeigt.
+- Als Signal, eine bereits länger gehaltene Position zu verlassen, ist der Klimax nützlich, weil große Händler ihre Positionen schließen können und der Preis ihre Bewertung geändert hat.
+- Ein möglicher Selling Climax lässt sich filtern, wenn das Volumen um das X-fache gegenüber dem zuletzt gesehenen Volumen gestiegen ist und der Preis zugleich ein neues Tief erreicht.
 
 ## Regeln und Kriterien
 
@@ -201,6 +214,8 @@ aktualisiert: 2026-12-17
 - Kaufpunkte waren dieser Selling Climax und der Pullback an den beiden folgenden Tagen.
 - Die weiteste Aufwärts-True-Range seit dem letzten klimaktischen Aufwärtstager dreht den Trend.
 - Eine große Spanne mit schwerem Netto-Abwärtsvolumen nahe dem Boden des Abwärtskanals wirkt klimaktisch.
+- In dieser Darstellung erreicht der Markt in einem Abwärtstrend infolge eines Selling Climax einen überverkauften Zustand.
+- In der Akkumulationsgrundstruktur ist der Selling Climax die Klimaxaktion, die die Abwärtsbewegung stoppt.
 
 ## Eigene Erkenntnisse
 

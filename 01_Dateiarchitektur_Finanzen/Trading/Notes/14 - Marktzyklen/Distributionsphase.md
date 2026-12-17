@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Distributionsphase
@@ -43,6 +43,8 @@ aktualisiert: 2026-12-15
 - Die Distributionsphase ist die letzte der drei Dow-Stufen, nach Akkumulation und technischer Trendfolge.
 - In der klassischen Zeichnung mit drei fertigen Stufen ist man beim Einstieg bereits am Anfang dieser Phase.
 - Sie entsteht dort, wo auch Akkumulation, Selling Climax und Buying Climax entstehen: in Unterstützung und Widerstand.
+- Nach dem dritten Grundsatz der Dow-Theorie ist die Distributionsphase die dritte Phase der Haupttrends, nach Akkumulation und Public Participation.
+- Die Phasenfolge folgt dem Gesetz von Ursache und Wirkung: die Range ist die Ursache, der Trend die Wirkung.
 
 ## Funktionsweise
 

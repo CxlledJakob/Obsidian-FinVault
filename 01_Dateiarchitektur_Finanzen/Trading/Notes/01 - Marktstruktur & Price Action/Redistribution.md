@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Redistribution
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Position 4 entsteht in einer Ruhephase nach einem vorherigen Rückgang, wenn die Aktie dort Anzeichen neuen Angebots, also Redistribution, in Vorbereitung eines weiteren Rückgangs zeigt.
 - Eine Erholung zurück unter frühere Tops kann eine Kampagne sekundärer Distribution sein, die eine primäre Distribution abschließt.
+- Befindet sich der Preis in einem bärischen Trend und pausiert, bevor der Rückgang weitergeht, heißt diese Seitwärtsbewegung Redistributionsphase.
 
 ## Kernaussagen
 

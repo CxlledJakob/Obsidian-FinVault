@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-17
 ---
 
 # Geldmengenwachstum
@@ -52,6 +52,9 @@ aktualisiert: 2026-12-11
 - Änderungen der Wachstumsrate der Geldmenge beeinflussen den Konjunkturzyklus und damit Kurse und Renditen der Wertpapiere.
 - Friedman und Schwartz (1963) belegten Geldpolitik und den Zusammenhang von Geld und Produktion in den USA über mehr als ein Jahrhundert. Friedman führt die meisten Konjunkturschwankungen seit der industriellen Revolution auf die Geldmenge zurück.
 - Die Große Depression war nach Friedman nicht Folge des Börsenkrachs oder fallender Nachfrage. Das seien Symptome. Ursache sei ein geldpolitischer Fehler: die Geldmenge sank infolge von Bankenzusammenbrüchen. Die Fed hätte die Geldbasis erhöhen müssen und tat es nicht. Die Fed kann mindestens so sehr destabilisieren wie stabilisieren.
+- Bitcoin wurde als Alternative zum Geldsystem vorgestellt, um der Inflation zu begegnen, die die Geldpolitik der Zentralbanken bei traditionellen Währungen erzeugt.
+- Diese monetäre Expansion beruht auf dem unkontrollierten Drucken neuen Geldes und führt zu einem fortlaufenden Wertverlust dieser Währungen.
+- Bitcoin begrenzt die maximale Zahl der in Umlauf gebrachten Einheiten: Aus bestehenden Bitcoins lassen sich keine neuen erzeugen, es gibt nur das, was im Umlauf ist.
 
 ## Funktionsweise
 

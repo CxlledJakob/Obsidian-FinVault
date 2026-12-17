@@ -58,6 +58,18 @@ aktualisiert: 2026-12-17
 - Wyckoff nannte den senkrechten Anstieg mit Panikkäufen und spekulativem Blow-off Hypodermics. Silber im Januar und Februar 1974 ist dieses Bild. Der Anstieg 1978 hatte dieses Feuerwerk nicht und erzeugte Zweifel statt Kaufdrang.
 - Tape Reader unterscheiden langsame Rallys von Blasen, in denen die Preise nach oben schweben. Der langsame Silberanstieg 1978 entspricht Wyckoffs allmählichem Härten des Preises und glich der Aktion auf Ein- oder Fünfminutencharts.
 - Ein bruchteiliges neues Hoch mit schwachem Schluss zeigt erschöpfte Nachfrage.
+- Linien helfen, die Gesundheit der Bewegung zu beurteilen, Preiserschöpfung zu erkennen und eine mögliche Umkehr einzuschätzen.
+- Nähert sich der Preis einer Trendlinie, droht ein Bruch; das kann bedeuten, dass der Trend die Erschöpfung erreicht, und deutet auf einen Tempowechsel oder eine endgültige Trendwende.
+- Erreicht der Preis im Aufwärtstrend die ursprüngliche Overbought-Linie nicht mehr, ist das ein Erschöpfungsmuster, ein Schwächesymptom und eine Warnung vor einer möglichen Abwärtswende.
+- Fällt der Preis im Abwärtstrend nicht mehr bis zur ursprünglichen Oversold-Linie, ist das ein Zeichen unterliegender Stärke und warnt vor einer möglichen Aufwärtswende.
+- Dieselbe bullische Kerze mit großem Körper und weiter Spanne, die am Beginn eines Aufwärtstrends bullische Absicht zeigt, kann nach einem schon länger laufenden Aufwärtstrend ein Klimax sein, der Erschöpfung und eine folgende Umkehr nahelegt.
+- Gegen den Trend zu handeln setzt darauf, frühe Zeichen möglicher Erschöpfung zu erkennen, bevor ein Einstieg in die Gegenrichtung geprüft wird.
+- Ein Weg ist die Gesundheitsanalyse: Verlangsamung, immer größere Korrekturen und immer kleinere Impulse.
+- Dazu passen langsame Trends, in denen die Korrekturen unter die Hochs der vorherigen Impulse fallen.
+- Ein weiterer Ort ist die Exzesszone, die Overbought oder Oversold nahelegt; gewartet wird auf den Klimax an der Kanallinie.
+- Fehlt ein Bruch der Kanallinie in eine solche Lage, liegt kein Hinweis auf einen Trendklimax vor, und der Handel mit dem Trend bleibt angezeigt.
+- Das Trendende und der Beginn des nächsten laufen über schnelle Muster, die vier Endformen auf höherer Ebene, oder über langsame Akkumulation und Distribution mit mehr Zeit.
+- Der frühe Klimax-Einstieg ist gelegentlich der Start einer vollen Umkehr, in den meisten Fällen aber nicht, solange die Dynamik nicht gebrochen ist.
 
 ## Funktionsweise
 
@@ -101,6 +113,7 @@ aktualisiert: 2026-12-17
 - Viele Climax-Bewegungen sind Chartmuster, die sich objektiv schwer so beschreiben lassen, dass man sie programmieren kann. Tharp meidet Chartmuster, weil es starke Belege gibt, dass viele keine realen Muster sind, die man objektiv handeln kann. Die Darstellung beschränkt sich deshalb auf den Gap-Climax.
 - Diese Muster sind gefährlich: Man versucht, einen sehr schnellen Trend anzuhalten, in der Hoffnung auf einen kurzen Gegenlauf, wohl wissend, dass er danach genauso schnell weiterlaufen kann.
 - Climax-Setups sind vor allem etwas für mutige Kurzfristhändler. Langfristhändler sollen sie gut genug kennen, um in ihrer Nähe nicht einzusteigen, weil die Wahrscheinlichkeit einer kurzfristigen Umkehr hoch ist.
+- Der Bruch der Trendlinie allein ist kein schlüssiger Beleg der Erschöpfung, weil er echt oder falsch sein kann; es zählen die Art des Bruchs, die Bedingungen und die folgende Preisreaktion.
 
 ## Beispiele
 

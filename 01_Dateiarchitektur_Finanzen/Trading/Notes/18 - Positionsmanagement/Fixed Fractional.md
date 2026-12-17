@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Proportionales oder Fixed-Fraction-Setzen heißt, je Versuch den festen Bruchteil f des aktuellen Kapitals zu setzen, mit f zwischen 0 und 1.
 - Eine Constant-Proportions-Strategie ist ein Vektor λ mit strikt positiven Komponenten, die sich zu eins summieren. In jeder Periode wird der konstante Anteil λk des aktuellen Vermögens in das k-te Asset investiert.
 - Fixed Fraction heißt, in jedem Versuch den festen Bruch f des dann aktuellen Kapitals zu setzen: B_i = f X_{i−1} mit 0 ≤ f ≤ 1.
+- Im Exponentialmodell bleibt der riskierte Betrag proportional zur Equity, im Anstieg wie im Fall.
 
 ## Kernaussagen
 
@@ -158,6 +159,15 @@ aktualisiert: 2026-12-17
 - Das Prozent-Risiko-Modell gibt allen Trades dasselbe Risiko und erlaubt ein stetiges Portfoliowachstum. Tharp empfiehlt es als bestes Modell für langfristige Trendfolger.
 - Es gibt ein Mindestmaß an Risiko je Trade. Manche Trades werden abgelehnt, weil sie zu riskant sind. Das kann ein Nachteil sein.
 - Jede Positionsgröße, die auf dem eigenen Eigenkapital beruht, ist eine Antimartingale-Strategie. Die Größe steigt nach Gewinnen.
+- Das Risiko als Prozentsatz des Kapitals auf dem Konto zu bestimmen ist die einfachste und empfohlene Form.
+- In die Positionsgröße gehen der Wert der Schwankungseinheiten dieses Marktes, der Abstand von Einstieg und Stop Loss und der riskierte Prozentsatz des Kontos ein.
+- Die Mittel, die man dem Konto zuteilt, hängen vom gehandelten Markt, den Kosten seiner Punkte und den verlangten Margins ab.
+- Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades in Folge möglich, bis der Drawdown 20,6 Prozent erreicht.
+- Bei 2 Prozent ist diese Marke nach 12 Trades erreicht, bei 5 Prozent überschreiten schon 5 Verlusttrades das gesetzte Limit.
+- Weil die Tradegröße proportional zur Equity bleibt, ist es mathematisch unmöglich, das Konto vollständig bankrottgehen zu lassen.
+- Das Konto soll trotzdem aktiv geführt und geschlossen werden, bevor diese Lage eintritt.
+- Das Exponentialmodell gehört zu den am weitesten verbreiteten, wegen seiner Einfachheit und weil es das Risiko relativ optimal zuteilt.
+- Bei niedrigem Kapital ist die Wirkung der Serien auf die Ertragskurve geringer; mit wachsendem Kapital beeinflussen die Trades die Equity Curve stärker.
 
 ## Funktionsweise
 
@@ -177,6 +187,10 @@ aktualisiert: 2026-12-17
 - Das Prozent-Risiko-Modell steuert die Größe als Funktion des Worst-Case-Verlusts der Position. Gold bei 380 Dollar, Ausstieg bei 370, Risiko 1.000 Dollar je Kontrakt. Bei 50.000 Dollar Konto und 2,5 Prozent, also 1.250 Dollar zulässigem Risiko, ergeben 1.000 Dollar je Kontrakt 1,25 Kontrakte, gekauft wird einer.
 - Dieselbe Rechnung für Short-Mais bei 4,03 Dollar mit Stop bei 4,08 Dollar: 5 Cent mal 5.000 Bushel sind 250 Dollar je Kontrakt. 1.250 geteilt durch 250 ergibt 5 Kontrakte.
 - Das Modell ist das erste, das ein 1-R-Risiko für jedes gehandelte Instrument gleich bedeuten lässt.
+- Das Risiko steigt, wenn Gewinne das Kapital erhöhen, und sinkt, wenn Verluste das Kapital verringern.
+- Nach jedem Verlust wird die Positionsgröße kleiner, weil das Risiko in jedem einzelnen Trade neu an die Equity angepasst wird.
+- Anders als beim Martingale, das das Risiko mit den Verlusttrades erhöht, gilt dieses Modell deshalb als Anti-Martingale.
+- Es berücksichtigt Gewinnserien: Verluste in einer Verlustserie werden minimiert, Gewinne in einer Gewinnserie maximiert.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Upthrust After Distribution
@@ -33,6 +33,11 @@ aktualisiert: 2026-12-15
 - Er führt gewöhnlich dazu, dass schwache Short-Halter ihre Positionen an dominantere Interessen abgeben, und zu weiterer Distribution an neue, schlechter informierte Käufer, bevor ein bedeutender Rückgang folgt.
 - Er erzeugt einen falschen Eindruck von der Marktrichtung und erlaubt weitere Distribution zu hohen Preisen.
 - Geht die Bewegung in neues Hochgebiet auf steigendem Volumen und relativ enger werdender Spanne und kehrt der Preis zum durchschnittlichen Schlussniveau der Range zurück, fehlt solide Nachfrage, und der Ausbruch nach oben war Distribution.
+- Der Upthrust After Distribution ist ein bullischer Fehlausbruch.
+- Er testet in Form eines Ausbruchs über die Hochs der Phasen A und B.
+- Er liegt in Phase C, dem Test.
+- Danach prüft der UTAD-Test mit einer Aufwärtsbewegung das Engagement der Käufer.
+- Die Major Sign of Weakness beginnt nach dem Upthrust After Distribution, erreicht den Boden der Range und erzeugt einen Change of Character.
 
 ## Funktionsweise
 

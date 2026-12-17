@@ -24,6 +24,7 @@ aktualisiert: 2026-12-17
 - Volumen spiegelt die Aktivität von Tradern und Anlegern. Jede Volumeneinheit ist das Handeln zweier Personen: eine verkauft ein Stück oder einen Kontrakt, eine andere kauft es.
 - Das Tagesvolumen ist die Zahl der an einem Tag gehandelten Aktien oder Kontrakte.
 - Joseph Granville sagte, Volumen sei der Dampf, der die Lokomotive antreibt.
+- Volumen ist die Zahl der Aktien, Kontrakte oder Einheiten, die zu einem gegebenen Zeitpunkt gehandelt worden sind.
 
 ## Kernaussagen
 
@@ -414,6 +415,43 @@ aktualisiert: 2026-12-17
 - Der minimale Tick der Fünfjahresnote ist ein Viertel 32stel und 7,8125 Dollar wert; der Chart nutzt die Box 0,0078125 und das doppelte Reversal 0,015625, also 1:2, aus 3-Minuten-Schlüssen.
 - Die Fünfjahresnote ist wegen niedriger Margin und großem Volumen ein Fahrzeug für wenig kapitalisierte oder weniger erfahrene Trader; große Trader handeln Size, damit die kleineren Schwingungen sich lohnen.
 - Die erste große S&P-Aufwärtswelle auf 4-Punkt-Bricks umfasst den größten Teil von drei Sitzungen und 4,74 Millionen Kontrakte; ein Viertel dieses Volumens erschien im zweiten Brick und noch einmal im letzten.
+- Preis und Volumen sind die zwei Hauptinformationsquellen der technischen Analyse; die übrigen Analysewerkzeuge werden von ihnen bestimmt.
+- Der technische Analyst bewertet Preisbewegungen und Handelsvolumen, um den Marktzustand zu verstehen und die wahrscheinlichste künftige Preisrichtung zu prognostizieren.
+- Die technische Analyse untersucht die Marktaktion, also die Interaktion von Käufern und Verkäufern, die sich in Preis und Volumen niederschlägt.
+- Hohes Volumen zeigt hohe Liquidität an; je mehr in einem Markt gehandelt wird, desto leichter lassen sich Assets kaufen und verkaufen.
+- Niedrige Liquidität deutet auf geringes Interesse der Agenten hin und zeigt sich an einem niedrigen Handelsvolumen.
+- Assets mit sehr geringem Volumen sollte man meiden, weil eine große Institution den Preis dort mit relativer Leichtigkeit bewegen kann.
+- Je liquider das gehandelte Asset, desto unwahrscheinlicher kann ein einzelner großer Händler den Preis beeinflussen; das dient als Schutz vor Manipulation.
+- Reicht das Volumen auf einem einzelnen Preisniveau nicht, läuft der Preis bei großen Market Orders durch mehrere Niveaus, um die nötige Liquidität zu finden.
+- Die Signale der Marktteilnehmer schlagen sich in Preis und Volumen nieder.
+- Volume Spread Analysis, in der englischsprachigen Gemeinschaft VSA genannt, ist die Analyse von Preis und Volumen. Als Vater dieses Ansatzes gilt Tom Williams.
+- Tom Williams war Syndicate-Trader, spezialisiert auf die Lehren Richard Wyckoffs, und entwickelte eine eigene Marktlesart anhand der Aktionen der großen Spieler, die er Smart Money nannte.
+- Um objektiv zu lesen, was geschieht, und die wahre Marktstimmung wahrzunehmen, müssen alle Preisdaten, besonders die Spanne der Kerze und der Schlusskurs, zusammen mit dem Volumen verstanden werden.
+- Diese Lesart zeigt, ob die großen Händler beteiligt oder abwesend sind, wann sie den Markt betreten oder verlassen und welchen Grad an Interesse und Teilnahme sie in den Bewegungen zeigen.
+- Volumen ist die Zahl der Transaktionen zu einem gegebenen Zeitpunkt, also die Zahl der Aktien, Kontrakte oder Einheiten, die zwischen den Marktteilnehmern gehandelt wurden. Es informiert über die Aktivität in einem bestimmten Zeitrahmen.
+- Allgemein anerkannt ist, dass hohes Volumen hohe Beteiligung und viel Interesse am Handel nahelegt und niedriges Volumen geringe Beteiligung und wenig Interesse.
+- Hohe Volumen können nur von den großen Händlern stammen, dem Smart Money, von dem Tom Williams sprach. Hohe Volumen sind damit ein Hinweis, dass große Händler tätig werden.
+- Zu klären ist dann, warum diese Händler in der Zone teilnehmen, welche Absicht sie haben und was sie vom Preis erwarten. Die Antwort liegt darin, was der Preis mit diesem Volumen tut.
+- Die Volume Spread Analysis sucht dazu die allgemeine Marktstimmung am Ort solcher Aktionen und bestimmte Verhaltensweisen, die Zeichen von Stärke und Schwäche.
+- VSA ist komplexer als ein rein auf Price Action gestützter Ansatz, weil das Volumen hinzukommt. Komplexer bedeutet nicht bessere Ergebnisse, weil manchmal der einfachste Ansatz besser ist.
+- Die Volumendaten liefern dennoch objektiv sehr wertvolle Information für die Analyse.
+- Jede Deutung erfolgt vergleichend, im Verhältnis zu dem, was zuvor im Chart zu sehen war. Das gilt für die VSA ebenso wie für die Price-Action-Analyse.
+- Beim echten Ausbruch hatte das Volumen die Absicht, auszuweiten, und hat die am Niveau liegenden Orders absorbiert. Beim Fehlausbruch hat das Handelsvolumen in der Gegenrichtung teilgenommen.
+- Die Theorie lässt einen Klimax mit hohem oder ultrahohem Volumen erscheinen, auf weitem Bar oder weiter Kerze und mit Schluss an den Extremen. Dieselbe Beteiligung kann auch bei relativ enger Spanne mit hohem, konstantem Volumen über mehrere Bars auftreten.
+- Zeichen von Stärke und Schwäche sind Aktionen großer Händler. Sie informieren über deren Interesse und Positionierung, können die Marktstimmung einordnen und sollen so schnell wie möglich erkannt werden.
+- Die großen Akteure warten nach ihrer Preisbewertung auf überkaufte oder überverkaufte Lagen und erscheinen dann mit Überzeugung. Weil sie den Markt beeinflussen können, sucht der Retail-Trader dieselbe Richtung, um neben ihnen eine Rendite zu erzielen.
+- Die VSA benennt mehrere Aktionen verschieden, auch wenn das Verhalten ähnlich ist, je nachdem, ob die Positionierung des Smart Money bullisch oder bärisch ist. Betrachtet werden hier nur die Hauptsignale.
+- Wer nach den Prinzipien der Wyckoff-Methode handelt, sollte den Devisenmarkt meiden, weil er nicht zentralisiert ist und die Volumendaten deshalb nicht völlig verlässlich sind.
+- Standardmäßig werden dafür der Aktien- oder der Futures-Markt gesucht.
+- Für Volumen-Trader in Europa, deren freie Zeit am Vormittag liegt, ist der deutsche DAX eine der besten Optionen.
+- Ob Volumenanalyse einbezogen wird, gehört zur Definition der Strategie.
+- Die Volumenspalte hat keine Auf- oder Abwärtsrichtung; sie zeigt nur die Zahl der Trades.
+- Rote und grüne Volumenbalken nach der Kerzenfarbe, grün bei einer bullischen und rot bei einer bärischen Kerze, können in die Irre führen; eine neutrale Farbe erlaubt eine objektivere Lesart.
+- Für die Analyse von Angebot und Nachfrage ist die Mindestkonfiguration des Charts Preis und Volumen.
+- Die Volume Spread Analysis ist eine von drei Methoden der technischen Analyse auf hohem Niveau, neben Price Action und der Wyckoff-Methode.
+- Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
+- Wyckoff 2.0 führt zwei der stärksten Konzepte der technischen Analyse zusammen: die beste Preisanalyse und die beste Volumenanalyse.
+- Wyckoff 2.0 verbindet die Logik der Wyckoff-Methode mit der Objektivität des Volume Profile.
 
 ## Funktionsweise
 
@@ -461,6 +499,13 @@ aktualisiert: 2026-12-17
 - Der Aktivitätsindex misst das Tempo des Orderflusses. Er hat keine Beziehung zur Preisbewegung der Tabelle und nur eine indirekte zu Zeit und Volumen.
 - Die Qualität wird nebenbei, nicht rechnerisch, aus Aktivität, Volumen und Dauer gelesen. Zwei Wellen von je 10 Minuten und 100.000 Aktien, Index 5 gegen Index 3, bedeuten auf der aktiveren Welle kleinere Lose und damit schlechtere Qualität.
 - Lose von 100 Aktien sind Kleintrader und schlechte Qualität, Lose von 1.000 bis 2.000 oder 5.000 Aktien sind wichtige Quellen und gute Qualität. Verglichen wird nur, wenn die Aktion kritisch wird.
+- Der Weis Wave summiert das während einer Preisbewegung gehandelte Volumen und zeichnet es als Welle; alle Wellen starten bei 0, grüne Wellen sind Aufwärtsbewegungen und rote Abwärtsbewegungen.
+- An der Wellenhöhe lässt sich die Beteiligung je Bewegung lesen und Harmonie oder Divergenz nach Aufwand gegen Ergebnis prüfen.
+- Das Volume Profile zeigt das je Preisniveau gehandelte Volumen: die vertikale Achse ist der Preis, die horizontale das Volumen; ein längerer Balken ist höheres Volumen und größeres Interesse, ein Tal ist niedrigeres Volumen und fehlendes Interesse.
+- Der VWAP ist der Durchschnittspreis aller in einem bestimmten Zeitraum gehandelten Kontrakte und wird wie ein gleitender Durchschnitt gezeichnet, dessen Lage sich mit den Ausführungen verschiebt.
+- Der Session-VWAP wird von Intraday-Tradern genutzt, der Wochen- und der Monats-VWAP von mittel- und langfristigen Tradern; VWAPs gelten als sehr wichtige institutionelle Niveaus.
+- Wyckoff 2.0 behandelt die Grundlagen und die objektive Analyse des Order Flow.
+- Order-Flow-Muster lassen sich im Intraday-Handel umsetzen.
 
 ## Voraussetzungen
 
@@ -479,6 +524,11 @@ aktualisiert: 2026-12-17
 - Als Stimmungsindikator dient der trendbereinigte Umsatz der NYSE, gemeldetes Volumen geteilt durch die durchschnittliche Zahl gelisteter Aktien. Darüber wurde zuvor im Global Strategy Weekly vom 29. November 2001 geschrieben.
 - Selbst ohne fortlaufende Vertikalcharts für alle Titel einer Liste von 200 Aktien setzt der Volumenschub vom 7. Oktober, gelesen aus Zeitungen oder den Daily Reports, auf die Prüfung von Electric Power & Light an; das ist die Anzeige der anfänglichen Aktivität.
 - Auf den Volumenschub vom 7. Oktober wird nicht sofort gehandelt, weil die Bandaktivität wahrscheinlich Börsensaal-Trader angezogen hat und ein sofortiger Kauf das Risiko trägt, Tage oder Wochen festzuhängen und in einen Shake-out zu geraten.
+- Ein Volumenfilter sucht Titel, deren Volumen um das X-fache gegenüber dem zuletzt gesehenen Volumen gestiegen ist; zusammen mit einem neuen Preistief ist das die Lage für einen möglichen Selling Climax.
+- Nach einem Kopf-Schulter-Filter werden die Titel einzeln mit Preis- und Volumenanalyse auf die Qualität des Signals geprüft.
+- Ob Insider-Meldung, Fondsposition oder eine andere Ideequelle: entschieden wird immer am Chart aus Price Action und Volumen, und dieser Chart bestätigt oder verwirft die Handelsidee.
+- Wyckoff 2.0 richtet sich an erfahrene und anspruchsvolle Trader, die mit fortgeschrittenen Volumenwerkzeugen wie Volume Profile und Order Flow einen Qualitätssprung im Handel suchen.
+- Die Universalität von Wyckoff 2.0 erlaubt die Umsetzung für kurz-, mittel- und langfristige Trader, wobei Daytrader einen größeren Nutzen ziehen können.
 
 ## Regeln und Kriterien
 
@@ -595,6 +645,7 @@ aktualisiert: 2026-12-17
 - Beim Test eines vorherigen Breakdowns fällt das Volumen scharf, während sich die Spanne verengt.
 - Ein Auftrieb nach einem schwachen Spring mit kleinem Volumen und engen Spannen zeigt keine starke Nachfrage.
 - Bleibt das Volumen über eine Absorptionsrange etwa gleich und sticht nur die Abwärtsumkehr als höchstes Abwärtsvolumen seit dem letzten Hoch heraus, ohne Folge am nächsten Tag, ist das Bag-Holding.
+- Nach Dow muss das Volumen den Trend bestätigen: Trendbewegungen werden von Volumen begleitet und zeigen Interesse in diese Richtung, korrektive Bewegungen von niedrigem Volumen und zeigen mangelnde Beteiligung; beides bestätigt die Gesundheit des Trends.
 
 ## Risiken und Grenzen
 
@@ -609,6 +660,7 @@ aktualisiert: 2026-12-17
 - Indikatoren und käufliche Systeme können die Preis-Volumen-Beziehung nach Coulling nicht richtig lesen, weil die Auswertung subjektiv ist und Trading eine Kunst und keine Wissenschaft ist.
 - Die Methode eignet sich nicht für Automatisierung.
 - Dark Pools schränken die Sichtbarkeit ein, weil große Transaktionen erst nach dem Abschluss öffentlich werden.
+- Die Analyse der Orderzusammenführung wirft Probleme auf.
 
 ## Beispiele
 
@@ -786,3 +838,7 @@ aktualisiert: 2026-12-17
 - Die aktiv gesponserten üben erheblichen Einfluss auf den Gesamtmarkt aus, weil Trader ihr Verhalten als Hinweis auf den Trend der ganzen Liste beobachten; passive haben diese Führungsqualität nicht.
 - Gelegentlich werden passiv gesponserte Aktien nach oben gewirbelt, damit die Sponsoren einen schnellen Umsatz machen, der die Kosten eines zufriedenstellenden Marktes zwischen den Moves deckt; die Ziele solcher Kampagnen bleiben meist begrenzt.
 - Ein Wechsel der Führungsart kann einen Wechsel der Anlage- oder Spekulationsqualität anzeigen, und das Publikum braucht gewöhnlich lange, um den Wechsel zu bemerken.
+- Wyckoff 2.0 ist die natürliche Weiterentwicklung der Wyckoff-Methode.
+- Zur B-Seite des Finanzmarkts gehören die unterschiedlichen Teilnehmer und ihre Interessen.
+- Zur B-Seite des Finanzmarkts gehört die Natur dezentraler Märkte (OTC).
+- Zur B-Seite des Finanzmarkts gehört, was Dark Pools sind und wie sie den Markt beeinflussen.

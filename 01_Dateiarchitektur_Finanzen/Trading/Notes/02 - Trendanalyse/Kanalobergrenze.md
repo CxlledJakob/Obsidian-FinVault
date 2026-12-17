@@ -50,6 +50,15 @@ aktualisiert: 2026-12-17
 - Ein Reverse-Trendkanal passt oft am besten auf Trends mit dem steilsten Anstiegs- oder Abstiegswinkel. Ein normaler Kanal von den Bond-Tiefs 1981 oder 1984 hätte die spätere Preisarbeit nie gefasst.
 - Das Erreichen der oberen Kanalgrenze bei weiter Spanne und anschwellendem Volumen ist ein Overbought-Punkt innerhalb des Aufwärtstrends. Es kann Klimax oder den Beginn eines steileren Anstiegs anzeigen.
 - Eine Reverse-Trendlinie durch zwei Hochs trifft das Hoch oft genauer als die normalen Kanallinien. Parallelen durch spätere Tiefs bilden den Reverse-Trendkanal.
+- Overbought-Bedingungen entstehen, wenn der Preis den oberen Teil des aufsteigenden Kanals überschreitet.
+- Ist die Beschleunigung zu schnell, wird der Preis hoch empfindlich gegen Long-Absicherung und gegen den Rückzug erfahrenerer Käufer, der Aufwärtstrend schwächt sich, und der Preis wird allgemein nach unten korrigiert.
+- Erreicht der Preis im Aufwärtstrend die ursprüngliche Overbought-Linie nicht mehr, ist das visuell ein Erschöpfungsmuster, ein Schwächesymptom und eine Warnung vor einer möglichen Abwärtswende.
+- Ein Gegentrend-Ort ist die Exzesszone an der Kanallinie, die Overbought nahelegt: gewartet wird auf den Klimax und auf die Rückkehr zum Mittel.
+- Fehlt eine Bewegung, die die Kanallinie in eine Overbought-Lage bricht und damit einen Trendklimax nahelegen könnte, bleibt der Handel mit dem Trend angezeigt.
+- Gewinne dieses frühen Klimax-Trades werden am besten am gegenüberliegenden Ende des Kanals mitgenommen, weil in den meisten Fällen keine volle Umkehr folgt.
+- Mehr Vertrauen besteht, wenn der Klimax zugleich eine frühere Liquiditätszone erreicht.
+- Die Preisdynamik ist an diesem Punkt noch nicht gebrochen und muss es auch nach der Overbought-Bedingung nicht sein; die Fortsetzung des bisherigen Trends bleibt dann am wahrscheinlichsten.
+- Entsteht die Gegenbewegung nach einem gescheiterten Ausbruch der Kanallinie, steigt das Vertrauen in die Umkehr.
 
 ## Funktionsweise
 
@@ -82,6 +91,8 @@ aktualisiert: 2026-12-17
 - Durchstößt der Preis in einem scharf steigenden Kanal die obere Linie, ist das sehr starkes bullisches Momentum, und es gibt wahrscheinlich noch eine Chance, im Bereich der entstehenden Hochs zu verkaufen. Die Long-Position wird verkauft, wenn der Markt nach der Rückkehr zum Durchschnitt wieder oben ankommt.
 - Verkaufssignal: Preise an der oberen Linie und eine bärische Divergenz eines Indikators wie des MACD-Histogramms.
 - Bei steigendem Kanal werden Gewinne an der oberen Kanallinie genommen. Dort ist die Massen-Bullishness übertrieben, und es ist Zeit, über Verkäufe nachzudenken.
+- Der ideale Kanal hat mehrere Berührungspunkte und soll den Großteil des Preises innerhalb seiner Grenzen einfangen.
+- Wirkt die aus der Trendlinie abgeleitete Overbought-Linie nicht, weil der Preis sie nie erreicht und vermutlich einer anderen Dynamik folgt, wird sie unabhängig durch Verbinden zweier Hochs gezeichnet.
 
 ## Risiken und Grenzen
 

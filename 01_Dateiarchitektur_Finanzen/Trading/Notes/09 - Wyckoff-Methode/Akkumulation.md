@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Akkumulation ist das Kaufen der Insider, mit dem sie das Lager füllen, bevor eine Verkaufskampagne beginnt.
+- Eine Akkumulationsrange ist eine seitliche Preisbewegung, in der große Händler Bestand absorbieren, um ihn später zu höheren Preisen mit Gewinn auf der Differenz zu verkaufen.
 
 ## Kernaussagen
 
@@ -201,6 +202,21 @@ aktualisiert: 2026-12-17
 - Der Rücksetzer auf niedrigem Volumen an Punkt 7 stellte TVIX auf das Sprungbrett.
 - Dieselbe Botschaft haben die 15- und 18-Minuten-Rücksetzer der Fünfjahresnote, die nur dem minimalen Zwei-Tick-Reversal entsprechen: jemand kaufte.
 - Hält Hecla auf dem nächsten Rücksetzer über 4,45, können die größeren Counts aus der achtmonatigen Vorbereitung später erfüllt werden.
+- Der Kauf in der Akkumulationsrange ist die Ursache, der folgende Aufwärtstrend die Wirkung. Das Ausmaß der Bewegung steht in direktem Verhältnis zur Zeit, die der Preis mit dem Aufbau dieser Ursache verbracht hat.
+- Ein großer Händler kann die ganze Menge nicht auf einmal kaufen. Die eigene Order würde durch Slippage einen schlechteren Preis erzeugen. Die Kampagne baut die Position Stück für Stück auf und hinterlässt die Akkumulationsstruktur im Chart.
+- Damit starke oder informierte Händler zu kaufen beginnen, muss bei schwachen oder uninformierten Händlern ein Punkt extremer Angst erreicht sein, der die Liquidität stellt, und der Preis unterbewertet sein.
+- Wenn kein Interesse mehr besteht weiterzuverkaufen, liegt ein Wendepunkt. Die Kontrolle haben die informierten Händler, die erst zu deutlich höheren Preisen schließen. Ein leichter Nachfrageanstieg löst dann eine scharfe Aufwärtsbewegung aus.
+- In Phase E, im Aufwärtstrend und mit einer Akkumulation zugunsten, ist der Kontext Stärke, und es ist nur an Käufe zu denken.
+- Der Creek ist das Widerstandsniveau der Akkumulations- oder Reakkumulationsstruktur. Er wird durch das Hoch der Automatic Rally und durch Hochs gesetzt, die in Phase B entstehen können.
+- Die vereinfachte Strategie handelt Springs im Aufwärtstrend und mit einer Akkumulation darunter.
+- Die Suche nach Long-Trades zugunsten einer identifizierten Akkumulation endet, sobald ein Distributionsprozess dagegen oder ein bestätigter Abwärtstrend erscheint.
+- Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, werden keine Upthrusts zugunsten einer Distribution mehr gesucht, sondern Springs.
+- In Phase B findet der größte Teil der Absorption statt, als Akkumulation oder als Distribution, und diese Phase dauert im Allgemeinen länger als Phase A und Phase C.
+- Trades in Phase E stehen in Linie mit der vorangegangenen Akkumulation oder Distribution und gelten deshalb als die sichersten; ihre mögliche Dauer hängt vom Volumen der in der Struktur aufgebauten Ursache ab.
+- Mit Wyckoff wird zur Gewinnmitnahme auf Phase A gewartet, die das Ende des vorherigen Trends anzeigt.
+- Zonen hohen Handelsvolumens im Volume Profile sind im Wesentlichen alte Akkumulations- oder Distributionsstrukturen und dienen als Gewinnzonen.
+- Der erste Take Profit kann in der unmittelbarsten Liquiditätszone liegen, die mit dem oberen Teil der Akkumulationsstruktur zusammenfällt.
+- Ein Pivot nach einer Akkumulationsstruktur kann den Einstieg in eine Long-Position bieten und den Aufwärtstrend fortsetzen; derselbe Preis kann aber auch noch die zweite Handelszone besuchen.
 
 ## Funktionsweise
 
@@ -251,6 +267,17 @@ aktualisiert: 2026-12-17
 - Ein Selling Climax stärkt den Fall für Akkumulation, bestätigt sie aber nicht; die Range kann Akkumulation, Redistribution oder nichts sein.
 - Der Composite Operator bereitet eine Aktie auf den Anstieg vor, indem er zuerst die schwachen Halter durch einen geförderten panischen Abverkauf herausdrängt, die Kurse danach niedrig hält und seine Linie, sein Lager, vom müden und ängstlichen Publikum kauft.
 - Danach führt er den Angriff, der den Ausbruch nach oben bei gutem Volumen erzeugt, und beginnt die Markup-Phase.
+- In der Akkumulationsphase kaufen professionelle Händler alle Aktien, die am Markt zum Verkauf stehen.
+- Haben sie durch verschiedene Manöver sichergestellt, dass kein schwebendes Angebot mehr übrig ist, starten sie eine Aufwärtsbewegung; diese Phase des Trends ist der Weg des geringsten Widerstands.
+- Sie starten die Aufwärtsbewegung erst, wenn sie geprüft haben, dass der Weg frei von Verkäufern ist, und wiederholen dazu Testmanöver.
+- Ist das Angebot überwältigend, liegt der Weg des geringsten Widerstands nach unten, und der Preis kann nur fallen.
+- Akkumulations-Ranges liegen am Beginn des Zyklus.
+- Phase A stoppt den vorherigen bärischen Trend und besteht aus Preliminary Support, Selling Climax, Automatic Rally und Secondary Test. Der Secondary Test beendet Phase A und beginnt Phase B.
+- Phase B baut die Ursache. Darin kann eine Upthrust Action das Hoch der Automatic Rally testen, als vorübergehender Bruch des Widerstands mit Rückkehr in die Range. Ein Secondary Test als Sign of Weakness testet das Tief des Selling Climax, bricht die Unterstützung vorübergehend und kehrt in die Range zurück.
+- Phase C ist der Test. Der Spring ist der bärische Fehlausbruch unter die Tiefs der Phasen A und B. Es gibt drei verschiedene Arten von Springs. Der Spring-Test läuft zu den Tiefs der Range, um die Verpflichtung der Verkäufer zu prüfen. Der Last Point of Support in dieser Phase ist ein bärischer Test, der das Tief der Range nicht erreicht. Der Terminal Shakeout ist der endgültige Fehlausbruch, abrupt, tief durch die Unterstützung, mit schneller Erholung.
+- Phase D ist der bullische Trend innerhalb der Range. Das Sign of Strength, auch Jump Across the Creek, erreicht nach dem Test der Phase C die Oberseite der Range. Die Last Points of Support sind die steigenden Tiefs auf dem Weg zum Widerstand. Das Back Up, auch Back Up to the Edge of the Creek, ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
+- Phase E ist der bullische Trend außerhalb der Range, eine Folge von Signs of Strength und Last Points of Support mit steigenden Hochs und Tiefs.
+- Das erste Change of Character in Phase A wechselt vom Abwärtstrendumfeld in die Konsolidierung. Das zweite läuft vom Tief der Phase C zum Hoch des Sign of Strength und wechselt in das Aufwärtstrendumfeld.
 
 ## Voraussetzungen
 
@@ -261,6 +288,11 @@ aktualisiert: 2026-12-17
 - Fast jeden Tag stehen einige Aktien auf dem Sprungbrett, bereit für einen scharfen Anstieg, der ein wichtiger Anstieg werden kann, oder für einen Sturz, der ein Rückgang von 10, 25 oder 50 Punkten einleiten kann.
 - Bloßes Kaufen von Ausbrüchen kann gefährlich sein; Canada steigt ein, wenn der Trend in Gang kommt, und kauft den Secondary Test nach dem Ausbruch, also das Backup to the Edge of the Creek nach dem Jump Across the Creek.
 - Die Vorbereitung des Composite Man auf seine Kampagne ähnelt den idealen Beispielen der Wyckoff-Schemata, die Canada für Akkumulation und Distribution griffbereit hält.
+- Für Assets in einer möglichen Spring-Lage, also einem bärischen Fehlausbruch zu den Tiefs der Struktur, kann ein technischer Filter auf das Muster Doppelboden gesetzt werden.
+- Der Doppelboden zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
+- Derselbe Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Lage, BUEC, anzeigen.
+- Ein großer Kauf eines wichtigen Firmeninsiders zusammen mit einem Preis, der eine mögliche Akkumulationsstruktur ausbildet, ist eine praktische Anwendung der Insider-Meldungen.
+- Liegt eine mögliche Akkumulation oder ein Zeichen zugrunde liegender Stärke vor und stehen in der Optionskette viele offene CALL-Kontrakte über dem aktuellen Preis, verstärkt das das Szenario; diese CALLs werden dann als Käufe gelesen, der Strike ist aus dem Geld, und die Erwartung ist bullisch, besonders wenn der Chart dieselbe Idee stützt.
 
 ## Regeln und Kriterien
 
@@ -271,10 +303,15 @@ aktualisiert: 2026-12-17
 - Dieser Aufbau, während der Markt sich nach unten abmüht, führt zu Umkehrungen oder zumindest bedeutsamen Korrekturen.
 - Ein Test auf hohem Volumen bedeutet, dass die alte Verkaufswelle nicht absorbiert wurde und die Aufnahme neu beginnen muss.
 - Tests dieser Art erscheinen, sobald eine Akkumulation oder eine Distribution vorausgegangen ist, und sie kommen in allen Zeitebenen und Märkten vor.
+- In Akkumulation oder Aufwärtstrend gilt der Markt als Kaufposition.
+- Ein vollständiger Zyklus durchläuft Akkumulation, Aufwärtstrend, Distribution und Abwärtstrend, und diese vollständigen Zyklen erscheinen in allen Zeitebenen.
+- Nicht hinter jeder Range steht professionelles Interesse; bei geringem Interesse schwankt der Preis im Gleichgewicht, Bewegungen in eine Richtung werden durch Gegenbewegungen neutralisiert, und kein großer Händler positioniert sich für einen folgenden Trend.
 
 ## Risiken und Grenzen
 
 - Market Maker haben Tricks, große Blockaufträge zu verbergen. Der größte Teil des Tagesvolumens bleibt trotzdem sichtbar, und Volumen lässt sich nicht verstecken.
+- Nicht jeder Titel, der den Filter erfüllt, bietet eine Handelsgelegenheit; die Methode liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
+- Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
 
 ## Beispiele
 

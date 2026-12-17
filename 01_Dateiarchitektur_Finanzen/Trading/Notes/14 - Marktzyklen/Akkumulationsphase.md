@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Akkumulationsphase
@@ -44,6 +44,8 @@ aktualisiert: 2026-12-15
 - Solange die Phase nicht abgeschlossen ist, wird kein Move gemacht.
 - Danach kletterte der Index stetig auf durchschnittlichem Volumen, ohne Extreme in die eine oder andere Richtung.
 - Für eine große Umkehr auf der Wochenzeitebene fehlt bis zum Erscheinen einer Selling Climax das Signal.
+- Nach dem dritten Grundsatz der Dow-Theorie haben die Haupttrends drei Phasen: Akkumulation, Public Participation und Distribution.
+- Diese Phasenfolge gehört zum Marktzyklus und zum Gesetz von Ursache und Wirkung: damit eine Wirkung, der Trend, entsteht, muss zuerst eine Ursache, die Range, vorgelegen haben.
 
 ## Funktionsweise
 

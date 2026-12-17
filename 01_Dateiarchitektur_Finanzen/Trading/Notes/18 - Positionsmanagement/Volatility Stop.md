@@ -42,6 +42,9 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Das Dow-30-System beendet die Position mit einem Trailing Stop von dreifacher Volatilität, entweder als Stop oder als Gewinnmitnahme.
+- Manche Trader setzen den Trailing Stop mit fortgeschritteneren Volatilitätswerkzeugen wie dem ATR oder mit gleitenden Durchschnitten.
+- Einen idealen Abstand automatisch festzulegen ist nicht leicht, weil Märkte und Aktienbewegungen sich ständig ändern und es keinen idealen Abstand gibt; der ATR ist in dieser Anwendung besonders nützlich.
+- Der automatische Trailing Stop hält einen anfangs festgelegten Abstand in Geldeinheiten oder als Prozentsatz zum aktuellen Preis und bewegt sich nur in die eigene Richtung.
 
 ## Regeln und Kriterien
 

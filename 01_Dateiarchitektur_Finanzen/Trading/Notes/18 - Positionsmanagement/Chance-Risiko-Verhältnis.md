@@ -25,6 +25,7 @@ aktualisiert: 2026-12-17
 - Eine Low-Risk-Idee ist eine Methode mit langfristig positivem Erwartungswert und einem Verhältnis von Belohnung, der Gesamtrendite, zu Risiko, dem maximalen Peak-to-Trough-Drawdown, mit dem man leben kann. Gehandelt wird sie auf einem Risikoniveau, gewöhnlich ein Prozentsatz des Eigenkapitals, das vor den schlimmsten kurzfristigen Bedingungen schützt und den langfristigen Erwartungswert trotzdem erlaubt.
 - Das Chance-Risiko-Verhältnis ist die durchschnittliche Kontorendite auf Jahresbasis geteilt durch den maximalen Peak-to-Trough-Drawdown. Jedes so bestimmte Verhältnis über drei ist ausgezeichnet.
 - Es kann auch die Größe des durchschnittlichen Gewinntrades geteilt durch die Größe des durchschnittlichen Verlusttrades meinen.
+- Das Chance-Risiko-Verhältnis ist das Verhältnis des geschätzten Gewinns zum möglichen Verlust.
 
 ## Kernaussagen
 
@@ -361,6 +362,35 @@ aktualisiert: 2026-12-17
 - Asset Allocation ist nach Kaufman das Verteilen von Anlagegeldern auf einen oder mehrere Märkte oder Vehikel, um das Profil mit dem wünschenswertesten Rendite-Risiko-Verhältnis zu erzeugen.
 - Das Chance-Risiko-Verhältnis ist eines von sechs Schlüsselelementen, neben Systemzuverlässigkeit, Handelskosten, Gelegenheitsniveau, Eigenkapitalgröße und Positionsgrößenalgorithmus.
 - Die Positionsgröße ist eine vierte Dimension neben Zuverlässigkeit, Chance-Risiko-Verhältnis und Gelegenheit.
+- Die Behauptung, Handel mit dem Trend biete die größte Rendite und die größte Erfolgswahrscheinlichkeit, ist ohne statistische Studie sinnlos, und selbst mit Studie müsste deren Durchführung geprüft werden.
+- Die wahre Erfolgsquote bestimmen das Chance-Risiko-Verhältnis und der Anteil erfolgreicher Trades.
+- Was zunächst von der Wahrnehmung geprägt scheint, muss nicht zutreffen; Behauptungen brauchen umfassendes Wissen.
+- Der Einstieg am Bruch der letzten Unentschlossenheitskerze kann ein besseres Verhältnis bieten, weil der Stop-Loss sehr eng liegen kann.
+- Dieser frühe Auslöser ist riskant, weil das Umfeld völlige Unsicherheit ist und ohne Garantie angenommen wird, der Preis laufe in die erhoffte Richtung.
+- Auf die Absichtskerze zu warten gibt mehr Vertrauen, auch wenn die Orders weiter entfernt liegen und das Chance-Risiko-Verhältnis schlechter wird.
+- Der frühe Gegentrend-Einstieg auf den Klimax an der Kanallinie liegt zeitlich vor den anderen Einstiegen und kann ein größeres Risiko bedeuten.
+- Bei diesem frühen Einstieg ist keine große Bewegung zu erwarten; Gewinne werden am besten am gegenüberliegenden Ende des Kanals mitgenommen.
+- Ein sehr enger Stop-Loss an der richtigen Stelle kann ein besseres Chance-Risiko-Verhältnis bieten. Die Methode bleibt eher riskant, weil die Marktumgebung volle Unsicherheit ist und der Auslöser annimmt, der Preis laufe in die erhoffte Richtung. Eine Garantie gibt es nicht.
+- Warten auf die Kerze, die Absicht zeigt und den bevorstehenden Beginn der Imbalance-Bewegung andeutet, gibt mehr Vertrauen. Die Orders liegen dann weiter weg, und das Chance-Risiko-Verhältnis wird schlechter.
+- Der Einstieg in Phase C bietet das beste Chance-Risiko-Verhältnis, weil man an einem Extrem der Struktur steht und die mögliche Bewegung relativ breit ist.
+- Je weiter die Struktur entwickelt ist, desto größer das Vertrauen in den Trade und desto geringer der mögliche Gewinn.
+- Je früher die Signale kommen, desto größer das Potenzial einer längeren Bewegung und desto geringer ihre Verlässlichkeit.
+- Der Nachteil des Einstiegs in Phase C ist geringere Präzision, weil die Range im Vergleich zu den anderen beiden Handelspositionen weniger Zeit zur Entwicklung hatte.
+- Trades in Phase E sind die sichersten, weil sie in Linie mit der letzten Akkumulation oder Distribution stehen; die mögliche Dauer der Bewegung ist geringer und hängt vom Volumen der aufgebauten Ursache ab.
+- Das Verhältnis zeigt, welchen Prozentsatz der Trades man verlieren kann und dennoch liquide bleibt, und liefert die objektive Langfristperspektive, die mathematische Erwartung.
+- Das gilt auch dann, wenn sich im diskretionären Handel kaum Statistiken als Grundlage der Trades gewinnen lassen.
+- Langfristig profitabel sind verschiedene Konfigurationen: ein niedriges Verhältnis bei hoher Trefferquote und ein hohes Verhältnis bei niedriger Trefferquote.
+- Bei 80 Prozent Verlusten und einem Verhältnis über 4 bleibt die Erwartung positiv, weil jeder Verlust 1 abzieht und jeder Gewinn 4 addiert, und das liefert langfristige Gewinne.
+- Eine Trefferquote von 70 Prozent bei einem Verhältnis von 0,4 ist eine Verluststrategie, weil jeder Gewinn 0,4 addiert und jeder Verlust 1 abzieht; eine hohe Trefferquote ist ohne das verwendete Verhältnis belanglos.
+- Trader verwerfen Trades mit einem Verhältnis unter 1 in dem Glauben, das führe langfristig zum Ruin; die Kombinationen zeigen, dass das nicht zwingend ist.
+- Für diskretionären Handel gibt es keine generell bessere Konfiguration; sie hängt vom Profil des Traders und von der Strategie ab.
+- Trendfolge-Strategien haben tendenziell niedrigere Trefferquoten und ein höheres Verhältnis; Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Verhältnis.
+- Der Autor verwirft als technischer Analyst Trades nicht allein wegen dieses Verhältnisses, weil der Markt sich nicht immer gleich bewegt, die Bedingungen wechseln und die Handelszonen der Entscheidung variieren können.
+- Bietet der Markt eine Gelegenheit, wird sie genommen, mal mit hohem und mal mit niedrigem Verhältnis; der Markt soll nicht in ein festes Schema gepresst werden.
+- Die Vergleichsbeispiele der Money-Management-Methoden setzen ein Chance-Risiko-Verhältnis von 1 voraus: jeder Verlust zieht 1 ab und jeder Gewinn addiert 1.
+- Eine Möglichkeit, das Chance-Risiko-Verhältnis zu verbessern, ist, je nach Vertrauen in den einzelnen Trade eine größere oder kleinere Positionsgröße zuzuweisen.
+- Ein Signal unterliegender Stärke, das nicht substantiell genug ist oder substantieller sein könnte, ist ein Grund, die Positionsgröße zu reduzieren.
+- Eine Stärkeanzeige in der passenden Handelszone, im richtigen Kontext und im Einklang mit dem langfristigen Richtungsbias erlaubt, das Risiko nur für diesen Trade zu erhöhen.
 
 ## Funktionsweise
 
@@ -383,6 +413,8 @@ aktualisiert: 2026-12-17
 - Ein Long-Christmas-Tree, eine Option gekauft und zwei verkauft, wirkt wie ein Short-Strangle mit begrenztem Risiko in einer Richtung. Ein Short-Christmas-Tree, eine verkauft und zwei gekauft, wirkt wie ein Long-Strangle mit begrenztem Gewinn in einer Richtung.
 - Der Wandlungspreis ist der Kurs der Stammaktie, der einem Kurs von 100 für die Wandelanleihe entspricht. Ist eine Vorzugsaktie in 1 2/3 so viele Stammaktien wandelbar, beträgt der Wandlungspreis der Stammaktie 60.
 - Die Wandlungsparität ist der Aktienkurs, der einer gegebenen Notierung des Wandelpapiers entspricht, oder umgekehrt. Sie ergibt sich aus dem Kurs des Wandelpapiers mal dem Wandlungspreis der Stammaktie. Notiert die genannte Vorzugsaktie bei 90, ist die Parität der Stammaktie 54. Ein Anstieg über 54 schafft für den Käufer zu 90 einen realisierbaren Gewinn. Notiert die Stammaktie bei 66, ist die Parität der Vorzugsaktie 110. Die Nähe ist das Verhältnis von Marktpreis zu Wandlungsparität: bei 54 gegen 66 beträgt der Index 0,82.
+- Zur Berechnung wird der Abstand vom Einstieg zum Stop Loss als R gemessen und geprüft, wie oft dieses R zwischen Einstieg und Take Profit hineinpasst.
+- Wird dieser Abstand zweimal durchlaufen, der Gewinnabstand also doppelt so groß wie der Stop-Abstand, ist das Verhältnis des Trades 2.
 
 ## Voraussetzungen
 
@@ -395,6 +427,8 @@ aktualisiert: 2026-12-17
 - Ein verpasstes Extrem wird nicht nachgejagt, weil das die Trade Location verschlechtert. Im großen Sample kommt der Test im Mittel drei- bis fünfmal wieder.
 - Für einen langfristigen Kauf liegt die bessere Location nahe den langfristigen Tiefs mit starkem Excess zum Anlehnen, nicht in der Mitte der langfristigen Spanne.
 - Regionen guter Location aus Excess, Balance-Bereichen und Brackets werden in der Vorbereitung bestimmt, und die Orders werden vorab gelegt.
+- Je mehr Elemente zusammenlaufen, etwa das Verhalten zusammen mit der Trendlinie der Marktdynamik, desto größer das Vertrauen in den Trade.
+- In einer automatischen Strategie wird der Stop Loss auf Breakeven gelegt, wenn der Preis ein Verhältnis von 1:1 erreicht, dieselbe Distanz zugunsten wie der Abstand zwischen Einstiegspreis und Stop.
 
 ## Regeln und Kriterien
 
@@ -637,6 +671,7 @@ aktualisiert: 2026-12-17
 - Fehlgeschlagene Tests können Trades mit großem Gewinn aufsetzen, sind aber nicht zuverlässig.
 - Climax-Setups versuchen, einen sehr schnellen Trend für einen kurzen Gegenlauf zu nutzen, wohl wissend, dass er mit derselben Geschwindigkeit weiterlaufen kann. Sie sind gefährlich und vor allem etwas für mutige Kurzfristhändler. Langfristhändler lernen sie, um in der Nähe solcher Bewegungen nicht einzusteigen, weil die Wahrscheinlichkeit einer kurzfristigen Umkehr hoch ist.
 - Der zweite Weg, Einstiege zu suchen, zielt auf Signale mit hohem R-Multiple und nicht auf die Trefferquote. Dieser Weg kann die Vorstellung davon ändern, was für große Gewinne wichtig ist; beide Wege sind gültig.
+- Bei der weicheren Martingale-Variante kompensiert das Erscheinen eines Gewinntrades die vorherigen Verluste nicht.
 
 ## Beispiele
 

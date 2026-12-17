@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Ein isoliertes Pivot-Hoch ist eine Drei-Kerzen-Umkehr, bei der die mittlere Kerze ein höheres Hoch und ein höheres Tief hat als die Kerzen daneben.
+- Im Aufwärtstrend folgt der Preis einer Serie wachsender Impulse und Korrekturen, und die Gipfel liegen immer höher.
 
 ## Kernaussagen
 

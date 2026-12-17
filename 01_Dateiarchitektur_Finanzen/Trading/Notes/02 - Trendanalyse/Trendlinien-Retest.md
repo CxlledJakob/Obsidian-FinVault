@@ -28,6 +28,10 @@ aktualisiert: 2026-12-17
 - Nach dem Bruch unter die Demand Line entscheidet der Charakter der folgenden Rallye: neue Hochs begünstigen die Fortsetzung, ein knapp scheiternder letzter Versuch das Ende.
 - Eine Achsenlinie wird oft über mehrere Wochen oder Monate immer wieder angelaufen; die letzte Rallye eines Tops oder der letzte Abschwung eines Bodens liegt häufig daran.
 - Die Achsenlinie allein ist kein Kauf- oder Verkaufssignal; das Preis-Volumen-Verhalten um sie herum macht sie bedeutsam.
+- Je öfter einer Linie gefolgt wurde, desto stärker lässt sie sich deuten, wenn sie künftig erneut berührt wird.
+- Nähert sich der Preis einer Linie oder berührt er sie, sollen zusätzliche Signale gesucht werden, die eine Umkehr anzeigen können und mehrere Handelsgelegenheiten öffnen.
+- Trendlinien werden fortlaufend neu justiert, bis die am häufigsten berührte Linie die Preisaktion am besten abbildet.
+- Die Annäherung an eine Trendlinie ist die Drohung eines Bruchs und kann Erschöpfung, einen Tempowechsel oder eine endgültige Trendwende bedeuten.
 
 ## Funktionsweise
 

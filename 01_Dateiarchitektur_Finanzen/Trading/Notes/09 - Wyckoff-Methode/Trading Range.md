@@ -26,6 +26,7 @@ aktualisiert: 2026-12-17
 - Eine mehrtägige Trading Range ist dasselbe wie eine Balance Area oder ein Trading Bracket.
 - Eine neutrale Position entsteht, wenn keine definite Anzeige für einen Move in eine Richtung vorliegt oder Zweifel besteht, ob die Aktie entschieden in eine Richtung laufen kann.
 - Als dritter Primärtrend neben Bullenmarkt und Bärenmarkt wird ein Trading-Range-Markt angenommen.
+- Eine Range wird durch zwei Punkte definiert, die ein Channel verbindet.
 
 ## Kernaussagen
 
@@ -188,6 +189,16 @@ aktualisiert: 2026-12-17
 - 4-Punkt-Bricks aus S&P-Fortsetzungsdaten filtern so viel Intraday-Rauschen, dass sich Trades über 20 Punkte je Kontrakt leichter halten lassen.
 - Eine Congestion-Linie auf einem senkrecht gezeichneten Renko dient wie die Zählung beim Point and Figure der Projektion der folgenden Bewegung.
 - Der Count der Fünfjahresnote läuft über 19 Boxen der Topformation und projiziert 11713,25.
+- Akkumulation und Distribution erscheinen im Chart als Ranges oder Seitwärtstrends. Darin bereiten die großen Händler ihre Kampagne vor, positionieren sich auf der richtigen Seite und erzeugen die Ursache der folgenden Bewegung.
+- Diese Ranges sind in jedem Asset und jedem Zeitrahmen zu sehen. Vor einer Trendbewegung liegt eine seitliche. Das wiederholt sich, und der Fokus liegt auf diesem objektiven Verhalten.
+- In den seitlichen Bedingungen werden Trends geboren. Wyckoff-Händler suchen den Beginn neuer Strukturen, um Preis und Volumen zu lesen und sich möglichst früh mit dem Trend zu positionieren.
+- Ein Trend endet, und eine Ursache beginnt. Eine Ursache endet, und ein Trend beginnt. Die Methode kreist um die Deutung dieser Bedingungen.
+- Obwohl Ursachen schnell entstehen können, etwa über die vier im Price-Action-Abschnitt beschriebenen Muster, erscheinen sie meist als langsamere Muster, nämlich Akkumulation und Distribution.
+- Aus dem Kontext folgt, welche Seite die Kontrolle hat, wo der Weg des geringsten Widerstands liegt und wohin der Preis wahrscheinlich läuft. Gelesen wird der Kontext je nach Lage des Preises verschieden.
+- Kleinere Strukturen innerhalb größerer sind eine Nutzung dieses Kontexts. Fortgeschrittene Wyckoff-Händler führen das mit mehreren Zeitrahmen aus.
+- Phase A wechselt vom Trendkontext in den Range-Kontext und stellt das Gleichgewicht von Angebot und Nachfrage wieder her. Sie ist ein Ort, um bei offener Position Gewinne mitzunehmen.
+- Phase B hält den Markt im Gleichgewicht und ist im Allgemeinen die längste Phase. Tests an den Extremen der Struktur sind darin möglich.
+- Die beschriebenen Grundstrukturen sind ideale Beispiele. Der Markt zeigt sie nicht immer gleich, und diese Flexibilität ist zuzulassen. Fest bleiben die Ereignisse und Phasen.
 
 ## Funktionsweise
 
@@ -200,6 +211,10 @@ aktualisiert: 2026-12-17
 - In der Trading Range bedeutet die eigene Aktion einen kleinen Move aufwärts durch die früheren Hochs als Position 1 oder, bei Unfähigkeit zu rallyen, einen kleinen Move abwärts durch die vorherige Unterstützung als Position 3.
 - Entgegen der gewöhnlichen Meinung ist die neutrale Position wichtig, weil das Meiden von Aktien und das Draußenbleiben ebenso entscheidend sind wie Kauf, Verkauf und Einstieg.
 - Trading-Range-Kanäle entlang von Tops und Böden gehören zu den fünf Prinzipien, die das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hervorhob und die Techniker oft übersehen oder unterschätzen.
+- Solange der Preis in der Range bleibt, gibt es keine größere Bewegung; der Schlüssel liegt an den Rändern, und deren Bruch kann ausgezeichnete Handelsgelegenheiten öffnen.
+- In der Range finden Akkumulation oder Distribution als Vorbereitung des folgenden Trends statt; diese Kraft ist der Katalysator.
+- Der endgültige Ausbruch kann erst bei einem klaren Ungleichgewicht von Angebot und Nachfrage starten, wenn gut informierte Profis geprüft haben, dass die Richtung der Weg des geringsten Widerstands ist.
+- Nach Ursache und Wirkung ist die folgende Bewegung der in der Range verbrachten Zeit direkt proportional: kurze Ranges erzeugen kürzere Bewegungen, lange Ranges Bewegungen über einen längeren Zeitraum.
 
 ## Voraussetzungen
 
@@ -212,6 +227,11 @@ aktualisiert: 2026-12-17
 - Gute Location aus Excess, Balance-Bereichen und Brackets wird vorab identifiziert, und die Orders werden vorher gelegt.
 - Hochs und Tiefs der Trading Range sind visuelle Referenzen, und ein Balkenchart ist der beste Weg, sie zu erkennen.
 - Weis sucht den Einstieg nahe den Rändern von Stauzonen, wo Bullen oder Bären so erschöpft sind, dass wenig Druck einen Trend umkehren kann.
+- Der Handel in der Range bietet sehr hohes Chance-Risiko-Potenzial; die besten Trades positionieren sich in der Range, um den folgenden Trend mitzunehmen.
+- Solange keine neue Information die Bewertungen der Agenten wesentlich ändert, ist der untere Bereich billig und zieht Käufer an, der obere teuer und führt zu Verkäufen.
+- Im Trendhandel ist ein Teil des Verlaufs schon verloren; die Range kann eine größere Bewegung einfangen.
+- Um am Trendstart richtig zu stehen, sind Price Action und Volumen zu analysieren, während sich die Range entwickelt.
+- Die Wyckoff-Methode bietet einen eigenen Satz von Leitlinien; das Erkennen der Ereignisse und die Analyse der Phasen sind wesentliche Werkzeuge für das richtige Lesen der Range.
 
 ## Regeln und Kriterien
 
@@ -257,6 +277,8 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Nicht hinter jeder Range steht professionelles Interesse. Bei geringem Interesse schwankt der Preis im Gleichgewicht, Gegenbewegungen neutralisieren sich, und kein großer Händler positioniert sich für einen folgenden Trend. Zufällige Schwankungen sind zu ignorieren.
+- Hinter dem seitwärtigen Verlauf stehen drei Möglichkeiten: Akkumulation vor einem Anstieg, Distribution vor einem Fall, oder kein definitives Interesse.
 
 ## Beispiele
 

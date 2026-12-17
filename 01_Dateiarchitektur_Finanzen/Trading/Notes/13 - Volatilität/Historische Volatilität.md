@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Historische Volatilität
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-14
 
 - Chang und Osler definieren die Volatilität V eines Marktes als die Standardabweichung der täglichen prozentualen Preisänderungen über die jüngsten 100 Handelstage.
 - Volatilität ist mathematisch eine Standardabweichung, in Prozent, über ein Jahr.
+- Volatilität ist ein statistisches Maß der Streuung der Renditen eines Assets und wird aus der Standardabweichung oder der Varianz dieser Renditen gewonnen.
 
 ## Kernaussagen
 
@@ -132,6 +133,9 @@ aktualisiert: 2026-12-14
 - Eine gängige Annahme setzt den künftigen Aktienpreis lognormal um den heutigen Preis, mit Trend und Varianz proportional zur Zeit. Plausible Schätzungen dieser Parameter sind leicht zu beschaffen, und die Hedgesrendite ist vergleichsweise unempfindlich gegen Änderungen dieser Schätzungen.
 - Für Kaufman and Broad ist eine Varianzrate von 0,45 plausibel, also a gleich der Wurzel aus 0,20, und damit m ungefähr 0, wenn 10 Prozent mittlerer Jahresanstieg angesetzt werden. Die Standardabweichung des Aktienpreises nach einem Jahr ist dann das 0,52-Fache des Erwartungswerts, und die des Warrants 0,921.
 - Dass das Lognormalmodell für Aktienpreisreihen das passende ist, ist nicht gesichert. Die Ergebnisse des Beispiels bleiben im Wesentlichen dieselben, wenn stattdessen irgendeine Verteilung gewählt wird, die die Beobachtung ungefähr trifft.
+- Sie bezieht sich auf einen bestimmten Zeitraum, in der Regel täglich, wöchentlich, monatlich oder jährlich.
+- Sie wird gewöhnlich mit großen Marktschwankungen verbunden und ist deshalb ein Schlüsselfaktor im Optionsmarkt.
+- Hohe Volatilität legt nahe, dass eine deutliche Wertänderung in kurzer Zeit möglich ist; niedrige Volatilität wird mit geringerem Risiko verbunden, weil die Bewegungen wenig schwanken.
 
 ## Funktionsweise
 

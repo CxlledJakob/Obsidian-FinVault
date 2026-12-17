@@ -127,6 +127,14 @@ aktualisiert: 2026-12-17
 - Im Herbst 2008 wurde der Drawdown sehr groß, und der Risikoschutz war zu diesem Zeitpunkt wichtig.
 - Ein Profi mit einem mechanischen System kennt den Unterschied zwischen einem normalen Drawdown und einer Phase, in der das System aus dem Tritt gerät und aufs Regal muss.
 - Kein Marktsignal arbeitet in 100 Prozent der Fälle. Risikomanagement ist deshalb für Überleben und Erfolg wesentlich. Das Spike-Signal versagte im Oktober und November 2008.
+- Ein Drawdown gilt als überwunden, wenn die Kapitalkurve das Hoch vor dem Rückgang wieder erreicht.
+- Neben der prozentualen Tiefe ist die Dauer ein wichtiger Faktor bei der Analyse des Drawdowns.
+- Ein potenziell aufholbarer Maximalverlust eines Systems wäre ein Drawdown von 20 oder bis zu 30 Prozent.
+- Ein Verlust von 50 Prozent des Kapitals verlangt eine Verdopplung des Kontos und gilt als nahezu sicher unmöglich, weil ein solcher Verlust darauf hindeutet, dass die Strategie keinen Vorteil ausnutzt und langfristig verliert.
+- Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades in Folge möglich, bis der Drawdown 20,6 Prozent erreicht; bei 2 Prozent ist diese Marke nach 12 Trades erreicht, bei 5 Prozent überschreiten schon 5 Verlusttrades das gesetzte Limit.
+- Fünf Verlusttrades in Folge sind hochwahrscheinlich; ohne richtiges Risikomanagement wird die Lage sehr schwer aufholbar.
+- Handelskosten und Gebühren verschlechtern diese Zahlen zusätzlich.
+- Optimales Risikomanagement verlangt eine statistische Denkweise und objektive Daten, an denen diese Zusammenhänge geprüft werden.
 
 ## Funktionsweise
 
@@ -199,6 +207,18 @@ aktualisiert: 2026-12-17
 - Wer bei einem Verlust von 20 Prozent oder mehr in ernste Schwierigkeiten gerät, soll nach Kaufman nur einen Teil der zugeteilten Mittel handeln.
 - Gallacher legt den größten erwarteten Equity-Rückgang fest, den man erträgt, vielleicht 25 oder 50 Prozent, und verlangt, diesen LEED als morgen eintretend anzunehmen.
 - Aus Systemerwartung und Verteilung der Tagesranges leitet Gallacher Mindesthandelsbeträge je Rohstoff ab, damit kein Drawdown von 50 Prozent eintritt.
+- Viele Trader begrenzen die Zahl offener Trades innerhalb eines Tages, einer Woche oder eines Monats, andere zugleich das übernommene Risiko; der Anlass ist meist emotional, nach einem schlechten Tag Schaden am Konto zu vermeiden und für diesen Zeitraum eine Pause einzulegen.
+- Der Autor setzt solche Handelslimits nicht, weil jeder Trade vom vorigen unabhängig ist und ein Gewinntrade jederzeit erscheinen kann.
+- Ein Limit von drei Verlusten in Folge im Kurzfristhandel würde den nächsten Trade auslassen, obwohl der Plan danach eine Gelegenheit zeigen kann, die den Tag ins Positive dreht; derselbe Trade kann auch erneut verlieren.
+- Bei einer diskretionären Lesart aus Preis, VSA und Wyckoff können nach zwei Verlusten aus einer Fehllesung Ungleichgewichte in beide Richtungen eine klarere Gelegenheit erzeugen, die ein erreichtes Tageslimit ausschließen würde.
+- Handelslimits sind sinnvoll, wenn eine quantitativ geprüfte Strategie zeigt, dass das Limit die langfristige Systemleistung gegenüber dem Handel ohne dieses Limit verbessert, und in der Frühphase, wenn emotionale Kontrolle noch fehlt.
+- Ein unter jeder Bedingung nützliches Limit ist der Punkt, an dem die Strategie gestoppt wird, weil der gesuchte Vorteil, falls es ihn gab, woandershin gewandert oder verschwunden ist.
+- Ein passendes Limit, die Strategie zu stoppen und das ganze System neu zu bewerten, kann 30 Prozent Drawdown sein: bei ordentlichem Risikomanagement ist das groß genug, um Außergewöhnliches anzuzeigen.
+- An diesem Punkt wird ein Fehler im System gesucht; lässt er sich nicht beheben, ist es voraussichtlich besser, die Strategie ganz zu verwerfen.
+- Ein plötzlicher Einbruch der Profitabilitätskurve kann von geänderten Marktbedingungen oder von schlechter Umsetzung des Tradingplans kommen; ungewöhnliches Verhalten ist Grund, anzuhalten und die Lage neu zu bewerten.
+- Eigene Grenzen lassen sich setzen, etwa wenn die Kurve um einen erheblichen Prozentsatz wie 15 oder 20 Prozent fällt.
+- Vorher ist der Punkt festzulegen, an dem das System endgültig gestoppt wird, zum Beispiel bei einem Drawdown von 30 Prozent.
+- Ein Nettogewinn bei enormen Drawdowns und/oder niedrigem Recovery Factor zeigt eine sehr schlechte, wenn auch positive Performance.
 
 ## Risiken und Grenzen
 

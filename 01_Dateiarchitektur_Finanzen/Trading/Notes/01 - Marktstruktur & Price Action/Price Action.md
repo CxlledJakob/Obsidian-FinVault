@@ -20,6 +20,8 @@ aktualisiert: 2026-12-17
 
 - Price Action Trading liest den Markt aus dem Preis, mit keinen oder sehr wenigen Indikatoren, und wird hier erst durch Volumen gültig.
 - Die Methode beurteilt den Aktienmarkt nach seiner eigenen Aktion und ist für Investoren ebenso gedacht wie für Trader.
+- Charts sind das grundlegende Werkzeug der technischen Analyse und stellen vor allem Preisdaten dar: die Zeit liegt auf der waagerechten Achse, der Preis auf der senkrechten.
+- Price Action ist die reine Analyse der Information aus Preisdaten auf Balken- oder Kerzencharts, verwendet keine Indikatoren, und ihre Prinzipien gelten für jedes Asset und jeden Zeitrahmen.
 
 ## Kernaussagen
 
@@ -116,6 +118,44 @@ aktualisiert: 2026-12-17
 - Eine Outside-Upward-Reversal, die die Tiefs der beiden vorigen Bars penetriert und auf dem bisherigen Höchststand schließt, ist der Tag für den Long, mit Schutzstop unter ihrem Tief.
 - Schlechte Schlüsse bei niedrigem Volumen sind nicht ermutigend, doch das Ausbleiben der Abwärtsfortsetzung nach einem bedrohlichen Umkehrtag zeigt, dass die Verkäufer ihren Vorteil noch nicht genutzt haben.
 - Bedrohliche Preisbars, die keine größere Schwäche erzeugen, gehören zum Verhalten von Aufwärtstrends und sind allein noch keine Umkehr.
+- Der Preis zeigt immer dieselbe Information, die objektiven Niveaus, auf denen Transaktionen ausgeführt wurden; die Zeitvariable stellt sie je nach Minuten, Stunden, Tagen, Wochen oder Monaten anders dar.
+- Ein Balkenchart, auch OHLC, zeigt Eröffnung, Hoch, Tief und Schluss und damit die gesamte Price Action des gewählten Zeitrahmens.
+- Der Vergleich des aktuellen Balkens mit früheren Balken sagt viel darüber, was als Nächstes wahrscheinlich geschieht.
+- Kerzencharts japanischen Ursprungs enthalten dieselbe Preisinformation wie Balkencharts und setzen zusätzlich ein Rechteck, den Real Body, zwischen Eröffnung und Schluss, sodass die Art der Kerze auf einen Blick lesbar ist.
+- Ursprünglich war eine bullische Kerze eine weiße Box und eine bärische eine schwarze; heute ist Grün für bullisch und Rot für bärisch die häufigste Einstellung und macht die Analyse noch visueller.
+- Viele Händler bevorzugen Balkencharts, weil sie die Bewegungen nicht farbig zeigen und damit eine unabhängigere Haltung lassen; die Information beider Charts ist dieselbe.
+- Ein Linienchart verbindet Datenpunkte mit einer durchgezogenen Linie, und jeder Punkt ist nur der Schlusskurs des Zeitrahmens; für eine umfassende Preisanalyse wird er wenig genutzt.
+- Er eignet sich für einen schnellen Vergleich von Stärke und Schwäche zwischen Assets und für langfristige Anleger, die nur die Entwicklung des Schlusses sehen und Eröffnung, Hoch und Tief als Rauschen weglassen wollen.
+- Alle relevanten Überlegungen, Erwartungen und Entscheidungen der Handelnden gelten als bereits im Preis enthalten.
+- Es gibt zwei Ebenen: allgemein die Anatomie der aktuellen Bewegung gegenüber der vorherigen durch Gruppieren von Kerzen, und spezifisch den Vergleich der aktuellen Kerzenform mit früheren Kerzen für die kurze Frist.
+- Das Ziel ist zu beurteilen, wie der Preis allgemein und im Einzelnen gelaufen ist, das Sentiment zu bestimmen und wohin er wahrscheinlich geht.
+- Dieselbe Kerzenart wird je nach Ort völlig anders gelesen: eine bullische Kerze mit großem Körper und weiter Spanne am Beginn eines Aufwärtstrends zeigt bullische Absicht und wird wahrscheinlich von höheren Preisen gefolgt; dieselbe Kerze nach einem schon länger laufenden Aufwärtstrend kann ein Klimax sein, der Erschöpfung und eine mögliche Umkehr anzeigt.
+- Doji, Pinbar, Engulfing, Piercing und Dark Cloud dienen in Price-Action-Handbüchern vor allem als Einstiegsauslöser; die große Mehrheit der wichtigsten Muster umfasst nur eine, zwei oder drei Kerzen und endet mit einer Absichtskerze.
+- Das Erscheinen einer Absichtskerze bestätigt einen Kontrollwechsel unter den Teilnehmern auf sehr kurze Sicht.
+- Wegen der Fraktalität verhält sich der Markt in jedem Zeitrahmen gleich, und eine Kerze, die klar Absicht zeigt, kann je nach dargestelltem Zeitrahmen unterschiedlich repräsentiert sein.
+- Pivots, Bewegungen und Trends sind die grundlegenden Werkzeuge der Analyse der Marktaktion und werden objektiv definiert, damit dieselben Aktionen immer gleich bewertet werden.
+- Feste Regeln helfen, weil der Verstand oft Dinge sehen lässt, die nicht geschehen sind, und die technische Analyse subjektiv ist.
+- Fraktalität heißt, dass der Markt sich unabhängig vom Zeitrahmen gleich verhält, und das Erscheinen der Muster ist besonders daran geknüpft.
+- Engulfing und Hammer sind dieselbe Aktion; ein Engulfing ist ein Hammer in einem längeren Zeitrahmen, und ein Hammer erschiene kürzer als Engulfing.
+- Die vier Endformen Klimax, Doppeltop oder Doppelboden, Pullback und Falle sind in allen Bewegungen unabhängig vom Grad zu sehen, und Trends enden in vielen Fällen ebenso.
+- Ein Wechsel in der Natur des Trends wird angenommen, wenn der Referenz-Pivot gebrochen wird, der das letzte Hoch oder Tief erzeugt hat; das informiert über die Dynamik und liefert den Kontext.
+- Danach gibt es zwei Möglichkeiten, Fortsetzung oder Übergang in den Gegentrend, und zunächst ist die Fortsetzung wahrscheinlicher, weil der Markt am ehesten so weiterläuft wie bisher.
+- Jede Price-Action-Untersuchung muss vergleichend erfolgen, im Verhältnis zu dem zuvor im Chart gesehenen Verhalten. Eine Markthandlung ist nur im Vergleich zum vorherigen Preisverhalten richtig zu deuten.
+- Die Kerze ist die endgültige Darstellung des Kampfes zwischen Käufern und Verkäufern in einem Zeitraum. Das Ergebnis übermittelt ein Signal, das isoliert zu lesen ist.
+- Wer Preisaktion und Volumen analysiert, hat die Aufgabe, dieses Signal richtig zu deuten. Gesucht wird die Ausrichtung von gehandelter Preisspanne und Volumen.
+- Harmonie auf der Kerze sind weite Spannen bei hohem Volumen und enge Spannen bei niedrigem Volumen. Das Gegenteil ist Divergenz.
+- Die kerzenweise Analyse ist das Minimum und besonders nützlich für den Einstiegsauslöser und für isolierte Schlüsselaktionen wie Klimaxe.
+- VSA ist komplexer als reine Price Action, weil das Volumen hinzukommt. Mehr Komplexität bedeutet nicht bessere Ergebnisse.
+- Jede Marktaktion muss von der Preisaktion selbst bestätigt oder verworfen werden. Angebots- und nachfragebasierte Ansätze können in Echtzeit nicht sagen, was wirklich geschieht. Die Stimmung bestätigt sich nur an der Reaktion auf die Schlüsselaktion.
+- Price Action und VSA sind untrennbar verbunden. Price Action setzt die Grenzen als Pivotpunkte, und diese Pivotpunkte sind die Liquiditätszonen.
+- Die Handelsmethode ist praktisch dieselbe wie bei der Price Action. VSA liest zusätzlich das Volumen und bietet eine objektivere Deutung dessen, was im Markt geschehen kann.
+- Price Action betrachtet die Natur der Bewegungen, um zu beurteilen, wann der laufende Trend wahrscheinlich endet. VSA betrachtet das Volumen an den Extremen und gibt eine objektivere Sicht, wann das am wahrscheinlichsten geschieht.
+- Kein Ansatz ist dem anderen vorgezogen. Es hängt vom Trader ab. Price Action ist einfacher, VSA komplexer, weil die Volumenvariable hinzukommt. Die Volumenanalyse kann die Lage objektiver lesen lassen.
+- Die Testkerzen No Demand und No Supply sind dieselben Unentschlossenheitskerzen der Price Action. Zusätzlich wird das Volumen gelesen, um das Zeichen zu bestätigen. Als Auslöser bietet das mehr Bestätigung als Price Action allein.
+- Alles bleibt dem Chart unterworfen, der Price Action und dem Volumen; der Chart bestätigt oder verwirft am Ende die Handelsidee.
+- Price Action ist eine von drei Methoden der technischen Analyse auf hohem Niveau, neben der Volume Spread Analysis und der Wyckoff-Methode.
+- Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
+- Wyckoff 2.0 führt zwei der stärksten Konzepte der technischen Analyse zusammen: die beste Preisanalyse und die beste Volumenanalyse.
 
 ## Funktionsweise
 
@@ -124,6 +164,13 @@ aktualisiert: 2026-12-17
 - Die begriffliche Schicht kam langsam und zum Teil aus Market-Profile-Information: Trend Day, Bracketing-Märkte, Auktionsdynamik, Teilnahme der Zeitrahmen.
 - Weitere Begriffe stammen von den frühen Begründern der technischen Analyse: Momentum, Preisspanne aus Ausweitung und Kontraktion, breitere Trendstruktur, Dynamik des Preisverhaltens und Preismuster mit ihren Gründen, Akkumulation oder Distribution, Umkehr oder Fortsetzung.
 - Zur weiteren Konzeptualisierung forschte er zur Intermarket-Analyse, dem Vergleich der Märkte miteinander, und zur Sektorrotation, der Performance der Aktiensektoren und den Erwartungen dazu.
+- Groß, klein, weit und eng werden immer relativ zu früher erschienenen Kerzen gelesen.
+- Schluss über dem Open ist eine bullische Kerze, die Käufer sind dominant; Schluss unter dem Open ist eine bärische Kerze, die Verkäufer haben die Kontrolle.
+- Liegt der Schluss über dem Hoch der vorherigen Kerze, ist das Sentiment bullisch; liegt er innerhalb ihrer Spanne, ist es neutral und deutet in der Regel auf Pause, Konsolidierung oder mangelndes Interesse, außer ein riesiger Docht an einem Ende legt ein radikal anderes Sentiment nahe; liegt er unter ihrem Tief, ist das Sentiment bärisch.
+- Die Spanne wird in drei gleiche Teile geteilt: Schluss im oberen Drittel ist sehr bullisches Sentiment mit hoher Überzeugung der Käufer, Schluss im mittleren Drittel ist neutral und keine Seite hat die andere wirksam kontrolliert, Schluss im unteren Drittel ist bärisch und die Verkäufer waren aggressiver.
+- Der Körper, die Differenz von Open und Close, zeigt das Ausmaß der Dominanz: mindestens zwei Drittel der Gesamtspanne bedeuten Absicht und Aggressivität und werden oft hochwertige Käufer oder Verkäufer genannt; ein Drittel der Spanne bedeutet mangelndes Interesse und Überzeugung und wird minderwertige Käufer oder Verkäufer genannt.
+- Der Spread ist die Distanz von Hoch zu Tief und steht für Volatilität oder Teilnahme: weit bedeutet unter normalen Bedingungen Interesse in diese Richtung, sofern der Körper groß ist; eine weite Spanne zur Zeit bedeutender Nachrichten gilt gewöhnlich als Rauschen, und hinter der Bewegung soll keine Absicht angenommen werden.
+- Ein enger Spread unter normalen Bedingungen, in regulären Stunden, wenn alle Trader anwesend sind, wird als niedrige Teilnahme aus mangelndem Interesse gelesen.
 
 ## Voraussetzungen
 
@@ -136,6 +183,9 @@ aktualisiert: 2026-12-17
 - Open und Close einzelner Aktien bleiben bedeutsam, der Open des Index ist aber weniger relevant, weil die Overnight-Futures die Stimmung schon vorher zeigen.
 - Der Open einer Bar liegt im durchgehenden Handel meist genau auf dem Close der vorherigen, bis zum Wochenende, und liefert kaum noch ein Stimmungssignal.
 - Dieselbe Dochtaktion wirkt auf Tages- oder Wochenchart deutlich stärker als auf einem 1- oder 5-Minuten-Chart, wenn das Volumenprofil passt.
+- Mehr Vertrauen gibt das Warten auf die Kerze, die Absicht zeigt und den bevorstehenden Beginn der Imbalance-Bewegung andeutet, auch wenn die Orders weiter entfernt liegen als bei einem sehr engen Stop.
+- Der Einstieg über diese Absichtskerze oder ein Umkehrmuster kann denselben Trade meinen wie der Bruch der Trendlinie. Der zusätzliche Filter ist, dass die Trendlinie oder das entstehende Konsolidierungsmuster bricht.
+- Die gezeigten Auslöser gelten mit dem Trend, gegen den Trend, an den Extremen der Range und an Ausbrüchen. Entscheidend sind die richtig identifizierte Zone und das Warten auf den Auslöser dort.
 
 ## Regeln und Kriterien
 
@@ -168,6 +218,22 @@ aktualisiert: 2026-12-17
 - Die Lage des Schlusses zeigt, ob auf der Stopp-Bar Kauf aufgetreten ist.
 - Drei Schlüsse auf demselben Preis unterstreichen den Auftrieb und die darunterliegende Nachfrage.
 - Manche Chartlagen sind noch nicht am Auflösungspunkt; aus Gewissheit lernt man nicht.
+- Nach einem Grundsatz der technischen Analyse, ceteris paribus, wird ein Asset, das sich innerhalb eines Sektors besser als die übrigen entwickelt hat, sich wahrscheinlich auch künftig besser verhalten.
+- Die lineare oder arithmetische Skala zeigt alle Veränderungen gleich, in absoluten Einheiten gleicher Größe; die logarithmische Skala zeigt sie relativ, in Prozent.
+- Linear sieht der Anstieg von 5 auf 10 Dollar genauso aus wie der von 10 auf 15 Dollar, weil der Markt jeweils 5 Einheiten gelaufen ist; logarithmisch ist der erste Anstieg 100 Prozent und der zweite 50 Prozent, und 100 Prozent wären von 10 auf 20 Dollar.
+- Die logarithmische Skala wird allgemein der linearen vorgezogen, weil Marktteilnehmer Renditen in Prozent und nicht in Einheiten messen; mit steigendem Preis nimmt der Abstand ab, der Chart passt sich der Bewegung an.
+- Für Wochen oder Monate wird die logarithmische Skala empfohlen, für den kurzfristigen Handel inklusive Intraday jede der beiden, weil dann wenige Kerzen den Chart bilden.
+- Um am Start des Trends richtig zu stehen, sind Price Action und Volumen zu analysieren, während sich die Range entwickelt; die Wyckoff-Methode gibt dafür Leitlinien, und das Erkennen der Ereignisse sowie die Phasenanalyse sind wesentlich für das Lesen der Range.
+- Sind die vier Phasen der Price Action erkannt und ist der Blick unabhängig von Nachrichten, Gerüchten, Meinungen und eigenen Vorurteilen, ist man näher daran, das Handelssystem zu nutzen.
+- Dochte zeigen Dominanz in kürzeren Zeitrahmen: ein langer Docht deutet auf eine Absichtsaktion in einem niedrigeren Zeitrahmen und kann eine frühe Warnung für den Beginn einer größeren Bewegung sein; ein minimaler oder fehlender Docht zeigt totale Kontrolle.
+- Liegt das Tief am Open und das Hoch am Close, haben die Käufer die totale Kontrolle; liegt das Hoch am Open und das Tief am Close, haben die Verkäufer die totale Kontrolle.
+- Eine Absichtskerze hat einen großen Körper, eine weite Spanne und den Schluss im letzten Drittel; ein Docht kann fehlen, und wenn er da ist, liegt er auf der der Richtung entgegengesetzten Seite.
+- Bullische Absicht ist in der Regel die bullische Kerze mit weitem Körper, weiter Spanne und Schluss im oberen Drittel und kann auch durch einen langen Docht unten angezeigt werden; bärische Absicht ist die bärische Kerze mit weitem Körper, weiter Spanne und Schluss im unteren Drittel, und ein Docht liegt dann oben.
+- Eine Unentschlossenheitskerze zeigt mangelndes Interesse oder Balance: gewöhnlich enger Körper, enge Spanne und Schluss im mittleren Drittel, sie kann aber auch mit weiter Spanne und kleinem Körper erscheinen, also mit sehr langen Dochten an beiden Enden.
+- Nach einer Insider-Meldung wird der Chart geprüft und nach einem Preissignal gesucht, das zur Insider-Aktion passt.
+- Fremde Bewertungen oder Methoden können etwas anderes von einem Titel verlangen, als der eigene Plan vor dem Trade sucht; die eigene Analyse bleibt entscheidend.
+- Muster und Filter werden auf Tagescharts gesucht, der Einstiegstrigger danach auf einem kürzeren Zeitrahmen.
+- Die beste Absicherung eines hochprioren Triggers ist der Schluss der Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik; erst dann werden die Einstiegsorders gelegt, nicht vor dem Kerzenschluss.
 
 ## Risiken und Grenzen
 
@@ -175,6 +241,8 @@ aktualisiert: 2026-12-17
 - Mit dem Rückblick sind Hochs und Tiefs leicht zu sehen. Große Wendepunkte in Echtzeit zu bestimmen ist wesentlich schwerer.
 - Klassisches Charting lädt zu Wunschdenken ein. Trader sehen bullische oder bärische Muster je nach eigener Kauf- oder Verkaufslaune.
 - Seit Edwards und Magee hat sich der Markt geändert. In den 1940er-Jahren lag das Tagesvolumen einer aktiven NYSE-Aktie bei einigen hundert Stücken, heute bei Millionen. Die Machtbalance hat sich zugunsten der Bullen verschoben.
+- Ohne Volumenanalyse kann eine Lage als einfache Trendkorrektur erscheinen, die neues Momentum entwickle, weil der Kontext bullisch wirke. Das führt zu einer Kaufposition und sehr wahrscheinlich zu einem Verlust, wenn ein Buying Climax Schwäche anzeigt.
+- Ein potenzieller Buying Climax, der Schwäche und Verkauf nahelegt, kann Zweifel an einem folgenden Shakeout wecken. Sinnvoller ist dann, neue Schwächezeichen wie einen Upthrust zu suchen.
 
 ## Beispiele
 
@@ -190,6 +258,8 @@ aktualisiert: 2026-12-17
 - Die Verkürzung des Abwärtsstoßes wird sichtbar, wenn der zurückgelegte Boden unter 1b, 4b, 8a und 10a verglichen wird. Schluss in der Mitte und über dem Schluss von 9b lässt weitere Gewinne erwarten. Eine Rally durch die Abwärtstrendlinie mit Schluss nahe dem Tagestief löst die Lage nicht. Wenig Abwärtsdruck stellt den Preis auf das Sprungbrett für eine größere Rally.
 - Nach dem temporären Tief von Silver Wheaton am 12. April schlug der Preis auf und ab und schloss wiederholt nahe dem unteren Ende der Bars.
 - Bei U.S. Steel hielten der feste Schluss und die Outside-Aufwärtsumkehr die bullische Geschichte offen, bis die Outside-Abwärtsumkehr am 18. Februar sie brach.
+- Ein bullisches Engulfing auf dem 4-Stunden-Chart an einer Support-Zone sähe auf dem 8-Stunden-Chart wie ein Hammer mit bullischem Sentiment aus.
+- Der untere Docht, gleich dem Engulfing, zeigt im Beispiel, wie ein Abwärtstrend in einen Aufwärtstrend gedreht wurde.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -225,3 +295,5 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 514–533 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-028-p514-p533|S. 514–533]]
 
 ## Verwandte Themen
+
+- Al Brooks behandelt 2012 in Trading Price Action Reversals Umkehrungen als technische Analyse von Preis-Charts Bar für Bar für den ernsthaften Trader.

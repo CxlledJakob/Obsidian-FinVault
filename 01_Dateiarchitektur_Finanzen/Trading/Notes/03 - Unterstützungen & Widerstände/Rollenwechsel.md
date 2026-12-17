@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Der Rollenwechsel ist der Wechsel einer Preiszone von der Decke zum Boden oder vom Boden zur Decke, sobald der Markt sie nachhaltig durchhandelt.
 - Rollenwechsel heißt, dass der Boden einer Stauzone nach dem Bruch zur Decke wird und die Decke nach dem Bruch zum Boden.
+- Dient eine Linie zugleich als Unterstützung und als Widerstand, heißt sie Achsenlinie.
 
 ## Kernaussagen
 
@@ -53,6 +54,7 @@ aktualisiert: 2026-12-17
 - Nach dem Fall von 102 lag vorübergehende Unterstützung bei 10105, die ersten Verkaufswellen hielten bei 10108, und 10105 bis 10108 wurde zum Overhead-Widerstand, den die Kaufwelle um 14:49 nicht brach.
 - Die seitliche Zone 10116 bis 10115 von 10:28 bis 10:44 kann auf der Korrekturrally als Widerstand wirken.
 - Um die Linie bei 101, an der der Markt am 18. Juni erste Unterstützung fand, kämpfen die Seiten am 19. Juni um die Vorherrschaft.
+- Die Preise kreisen tendenziell um diese Achsenlinien.
 
 ## Funktionsweise
 

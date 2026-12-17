@@ -47,9 +47,14 @@ aktualisiert: 2026-12-17
 - Die obere Linie darf nicht durch fast die gesamte Preisarbeit gelegt werden; die Platzierung bleibt frei und wird nicht erzwungen.
 - Eine Achsenlinie zeigt ein wiederholt angelaufenes Niveau und allein weder Stärke noch Schwäche und kein Handelssignal.
 - Ein Move über eine Reverse-Trendlinie, die über steigende Hochs gelegt ist, markiert oft das Ende des Swings.
+- Overbought entsteht, wenn der Preis den oberen Teil des aufsteigenden Kanals überschreitet.
+- Zu schnelle Beschleunigung macht diesen Preis hoch empfindlich gegen Gewinnmitnahmen und den Rückzug erfahrenerer Käufer und schwächt damit den Aufwärtstrend.
 
 ## Funktionsweise
 
+- Im noch nicht definierten Aufwärtstrend wird die Supply Line zuerst gelegt und dient dazu, die Demand Line zu erzeugen.
+- Wirkt die parallel aus der Trendlinie gezogene Overbought-Linie nicht, weil der Preis sie nie erreicht, wird sie unabhängig durch Verbinden zweier Hochs gezeichnet.
+- Ziel ist die strukturelle Logik hinter den Bewegungen, auch wenn der Winkel auf beiden Seiten nicht derselbe ist.
 
 ## Voraussetzungen
 

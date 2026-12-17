@@ -198,6 +198,10 @@ aktualisiert: 2026-12-17
 - Etwa 80 Prozent nehmen einen sicheren Gewinn von 9.000 Dollar statt eines Spiels mit erwarteten 9.500 Dollar, nämlich 95 Prozent mal 10.000 Dollar.
 - Das gibt die Illusion, recht zu haben, und ist in Wahrheit Gewinne kurz schneiden und Verluste laufen zu lassen.
 - Verlierer werden gepflegt und wachsen. Gewinne werden vorzeitig gesichert. Viele kleine Anleger gehen pleite, weil sie Verluste nicht nehmen können.
+- Verlustaversion kann dazu führen, eine Anlage zu verwerfen, deren Risiko rational noch akzeptabel wäre.
+- Verlustaversion heißt hier, eine schlechte Anlage zu halten, um einen Verlust nicht akzeptieren zu müssen.
+- Sie geht Hand in Hand mit der Sunk-Cost-Fallacy, an einer verlierenden Idee oder Position festzuhalten, nur mit minimaler Erwartung künftiger Verbesserung.
+- Sie geht mit dem Status-Quo-Bias einher, bei dem jede Änderung gegenüber der Basislinie als Verlust wahrgenommen wird.
 
 ## Funktionsweise
 

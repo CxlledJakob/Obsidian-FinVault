@@ -320,6 +320,35 @@ aktualisiert: 2026-12-17
 - Man kann nicht die Märkte handeln, nur die eigenen Überzeugungen über den Markt. Überzeugungen über die eigene Fähigkeit, darüber ob Erfolg wichtig ist, und über die eigene Würdigkeit entscheiden mit.
 - Schwache Selbstüberzeugungen untergraben den Handel mit einem großen System.
 - Spiele spiegeln Verhalten. Wer das Spiel mit positiver Erwartung nicht schafft, hat im Markt keine Chance, und dieselben psychologischen Themen treten dort auf.
+- Der menschliche Faktor ist das schwächste Glied und der Hauptgrund, warum das System nicht immer unter denselben Bedingungen funktioniert.
+- Liegen alle Entscheidungen beim Trader, kommen Intuition und Bauchgefühl ins Spiel, und objektive Schlüsse aus subjektiven Faktoren sind unlogisch.
+- Ein quantitatives System aus einem vollständig objektiven Regelsatz braucht den Menschen höchstens beim Ausführen der Einstiegsorders.
+- Gut definierte Regeln erlauben die vollständige Automatisierung und damit mehr freie Zeit; manche Trader führen die Signale von Hand aus.
+- Systematischer Handel beruht auf vordefinierten Regeln und kann manuell oder automatisch erfolgen; der Entscheidungsprozess ist vollständig vorgegeben.
+- Diskretionärer Handel stützt sich auf nicht quantitativ messbare Elemente.
+- Kenntnis der negativen historischen Zahlen, darunter Drawdown, größte Zahl der Verlusttrades, ihre Verteilung und aufeinanderfolgende Verlustmonate, gibt Vertrauen und macht den Handel stressärmer.
+- Vergangene Ergebnisse garantieren keine künftigen; eine Strategie mit nachgewiesener guter Rendite ist dennoch der bessere Einstieg.
+- Richtig entwickelt hat die quantitative Analyse nach dem Text keine Nachteile; die Schwierigkeit liegt in der optimalen Entwicklung, bei der der kleinste Fehler die ganze Arbeit verderben kann.
+- Ist eine gute Strategie entwickelt, soll sie nur ausgeführt werden; die Vorbereitung dient einem Plan, der alle möglichen Situationen berücksichtigt.
+- Automatisierte Strategien schalten den menschlichen Faktor aus, das schwächste Element eines Handelssystems.
+- Disziplin bestimmt das Engagement, die Handelsregeln zu befolgen, Emotionen zu managen und die Regeln des Geldmanagements einzuhalten; der Markt zahlt Disziplin gut.
+- Nicht von der Methodik abweichen und die Methode immer wieder handeln, um den Edge auszunutzen.
+- Eine Serie von Gewinn- oder Verlusttrades darf nicht vom Plan abweichen lassen.
+- In dem Moment, in dem die Disziplin verloren geht, hört man auf, Trader zu sein, und wird zum Spieler; wer sein Geld verspielt, hält sich auf den Finanzmärkten nicht lange.
+- Angst darf die Entscheidungen nicht leiten; dem Plan wird gefolgt und nie davon abgewichen.
+- Eine Möglichkeit, sich emotional nicht in einen Trade zu verstricken, ist, die Orders zu platzieren und dann vom Computer wegzubleiben.
+- Nur der eigene Tradingplan dient als Leitfaden, und die volle Verantwortung für die Trades wird übernommen.
+- Gute Trader schließen Positionen, wenn sie glauben, unrecht zu haben; große Trader drehen ihre Positionen um, wenn sie glauben, unrecht zu haben.
+- Trading ist wie jedes andere Geschäft und verlangt Ressourcen, Planung und Überprüfung.
+- Der Tradingplan muss völlig objektiv sein, sodass nicht gedacht und improvisiert werden muss; das vermeidet Entscheidungen aus Emotionen.
+- Die Risikoregeln müssen solche sein, mit denen man sich wohlfühlt und die man immer wieder ohne Zögern ausführt.
+- Absolut alles muss im Plan stehen, und alle möglichen Szenarien werden erwogen.
+- Der Plan ist ein lebendes Dokument und wird mit Erfahrung und erlebten Situationen aktualisiert; unvollständige erste Entwürfe sind völlig normal.
+- Zuerst wird ein einziger Plan mit einer einzigen Strategie entwickelt; mit der Zeit lässt sich mit mehr als einem System handeln.
+- Die Verzerrungen in Schach zu halten und eine statistische Denkweise sichern, dass man vom korrekten Anwenden des Plans nicht abweicht.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser; zweifelhafte Trades sind das Produkt der Ungeduld.
+- Loyalität zu einer Meinung oder Position kann desaströs sein; gute Trader schließen, wenn sie unrecht haben, große drehen um.
+- Öffentliche Szenario-Prognosen können an die Vorhersage binden; widerspricht der Markt, ändert man die Sicht weniger gern, und Vorsicht gilt für soziale Netzwerke.
 
 ## Funktionsweise
 
@@ -342,6 +371,15 @@ aktualisiert: 2026-12-17
 - Eine wissenschaftliche Begründung des Trades gibt mehr Vertrauen beim Einstieg, beim Ausstieg und beim Folgen des Trends.
 - Behavioral Finance ist der feste Grund, auf dem das Verständnis der Trader-Psychologie und der Kontrolle des mentalen Zustands aufgebaut wird.
 - Der Vorsprung gegenüber ungeleiteter Zahlenschinderei ist high concept und high touch: mit dem ganzen Geist handeln, Muster und Gelegenheiten erkennen, eine Erzählung bauen, scheinbar unverbundene Ideen verbinden und ein Gefühl für den Markt bekommen.
+- Abraham Maslow beschreibt vier Lernstufen, von der völligen Unkenntnis eines Begriffs bis zur meisterhaften Anwendung: unbewusste Inkompetenz, bewusste Inkompetenz, bewusste Kompetenz und unbewusste Kompetenz.
+- In der unbewussten Inkompetenz verstehen die meisten nicht, worauf sie sich einlassen, haben irrige Erwartungen und einen völlig falschen Ansatz, lernen autodidaktisch aus Büchern und freiem Internetmaterial und prüfen die Qualität von Kursen oft nicht.
+- In dieser Stufe fehlt das Risikomanagement: übermäßiger Hebel, Martingale und Averaging Down. Das beste Ergebnis ist, zu erkennen, dass der Ansatz falsch ist und viel härter gearbeitet werden muss.
+- In der bewussten Inkompetenz ist das Defizit bekannt, und Zeit, Geld und Aufwand gehen in das Lernen; häufige Fehler werden erkannt, Risikomanagement und Psychologie werden wichtig, und frühe Versionen des Tradingplans entstehen.
+- Auch dann bleiben Erwartungen oft irrig, und manches Konto geht bankrott, weil sofort real gehandelt wird, ohne die Möglichkeiten des gelernten Systems zu erkennen. Das Ziel ist ein informiertes Verständnis dessen, was Trading und Investieren bedeuten.
+- In der bewussten Kompetenz wird die Fertigkeit nur mit voller Konzentration ausgeführt, noch nicht unbewusst; das System ist nahezu definiert, weitere Planversionen und die ersten Backtests liegen vor, und nach guten Demo-Ergebnissen wird mit kleinem Einsatz real gehandelt, bis die Trades durchgehend profitabel sind.
+- Das Ziel dieser Stufe ist, die Strategie statistisch zu messen und die Emotionen zu erkennen und zu steuern.
+- In der unbewussten Kompetenz sind die Handlungen verinnerlicht und laufen ab, ohne dass man sich ihrer dabei notwendig bewusst ist; der Fokus liegt auf der Handlung, nicht auf dem Ergebnis, und die Ergebnisse sind durchgehend profitabel.
+- Das Ziel dieser Stufe ist, das im Tradingplan erlaubte maximale Risiko zu erreichen und das Geld auf dem Konto zu erhöhen.
 
 ## Voraussetzungen
 
@@ -689,6 +727,14 @@ aktualisiert: 2026-12-17
 - Schritt 7 ist die tägliche Nachbesprechung mit der Frage, ob man seine Regeln befolgt hat. Bei Ja gibt es Lob. Wer die Regeln befolgte und Geld verlor, lobt sich doppelt.
 - Ist die Antwort auf die Regelprüfung Nein, wird geklärt, warum, wie dieselbe Lage wieder entsteht, und die passende Reaktion erneut geprobt.
 - Die wichtigste Verbesserung ist, die volle Verantwortung für alles zu übernehmen, was im Markt und im Leben geschieht. Die aufmerksamsten Trader korrigieren Fehler an sich selbst.
+- Der Grundprozess quantitativer Strategien ist: Arbeitshypothese, Kodierung zu 100 Prozent objektiver Logik, Test an historischen In-Sample-Daten, Optimierung der Parameter, Validierung an Out-of-Sample-Daten, dann das endgültige Modell zuerst im Demomodus und danach live.
+- Nötig sind gute Daten, eine Hypothese mit echter zugrunde liegender Logik, Wissen zur Optimierung und Validierung, Kapital- und Risikosteuerung sowie ein Fundament in Statistik und Mathematik.
+- Was zunächst wie eine Gewinnstrategie aussieht, kann nach Berücksichtigung der Gebühren zu einer Verluststrategie werden; Gebühren gehören zu den zerstörerischsten Elementen, vor allem wenn ihre Bedeutung nicht beziffert wurde.
+- Empfohlen wird, längere Zeitrahmen zu handeln, weil der negative Effekt der Gebühren sinkt, je größer der Zeitrahmen wird.
+- Eine Transaktionsgebühr ist ein fester Betrag oder ein Prozentsatz bei jedem Ein- oder Ausstieg; eine Verwahrungsgebühr kostet das Liegen der Aktien beim Broker, und für den Empfang der Dividende, wenn die Gesellschaft den Gewinn an die Aktionäre ausschüttet, fällt ebenfalls eine Gebühr an.
+- Finanzierungskosten entstehen, wenn Trades über die Abrechnung hinaus über Nacht offen bleiben; sie hängen vom Wert der Position ab, werden täglich berechnet und unterscheiden sich je nach Markt.
+- Ein Swap ist eine Zinsbelastung im Devisenmarkt, die am Ende jeder Session gezahlt oder gutgeschrieben wird, wenn eine Position länger als einen Tag offen bleibt; an manchen Tagen, gewöhnlich mittwochs, wird sie verdreifacht, um das Wochenende auszugleichen.
+- Swaps hängen von der Richtung des Trades ab, deshalb ist das Swap-Volumen des Währungspaars zu prüfen; Strategien, die von dieser Zinsbelastung profitieren wollen, heißen Carry Trades.
 
 ## Risiken und Grenzen
 

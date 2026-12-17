@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Preliminary Supply
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Preliminary Supply ist einer der Verkaufstests und wird aus Vertikal- und Figure-Chart bestimmt.
 - Preliminary Supply ist der Punkt, an dem nach einem Anstieg beträchtliches Verkaufen beginnt, ausgeprägten Widerstand zu liefern; Volumen und Spanne weiten sich und signalisieren, dass der Anstieg seinem Ende zugehen kann.
+- Preliminary Supply ist in der Distributionsstruktur der vorläufige Widerstand.
 
 ## Kernaussagen
 
@@ -29,6 +30,7 @@ aktualisiert: 2026-12-15
 - Im Distributionsschema liegt Preliminary Supply an Punkt 1 in Phase A, vor dem Buying Climax an Punkt 2.
 - Verkaufstest 3 umfasst Preliminary Supply und Buying Climax und wird aus Vertikal- und Figure-Chart bestimmt, angewandt auf einen Durchschnitt oder eine Aktie nach einem Anstieg.
 - Bei AP Land waren hochvolumige Stopps des Aufwärtstrends 1999 dieser Test, und der Buying Climax am Preishoch ist besonders ausgeprägt.
+- Es liegt in Phase A, die den vorherigen bullischen Trend stoppt.
 
 ## Funktionsweise
 
@@ -44,6 +46,7 @@ aktualisiert: 2026-12-15
 - Die Verkaufstests werden gewöhnlich auf einen Durchschnitt oder einen Titel nach einem Anstieg angewandt, die Kauf-Tests nach einem Rückgang.
 - Die Verkaufstests dieser Liste sind: Ziel auf der Oberseite erreicht; bärische Aktivität, Volumen auf Reaktionen zunehmend und auf Rallys abnehmend; Preliminary Supply; schwächer als der Markt, auf Reaktionen ansprechend und auf Rallys träge; gebrochener Aufwärtsschritt, also verletzte Unterstützungslinien; tiefere Tops; tiefere Unterstützungen; sich bildende Krone als seitliche Bewegung; geschätzter wahrscheinlicher Gewinn größer als das angezeigte Risiko.
 - Vor dem Verkauf muss der aus dem Figure-Chart-Ziel geschätzte Gewinn mindestens das Dreifache des Risikos eines richtig platzierten Stops betragen; den Stop setzt der Vertikalchart.
+- Es ist der erste Versuch, den Anstieg zu stoppen, und dieser Versuch scheitert immer.
 
 ## Risiken und Grenzen
 

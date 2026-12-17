@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Gier ist die Neigung, bei steigenden Kursen übermäßig enthusiastisch zu werden.
 - Gier ist in diesem Zusammenhang ein übermäßiges Verlangen zu bekommen oder zu haben. Haas und Jackson fassen sie sarkastisch als Lust, die andere Leute besitzen, die ein gesundes Verlangen nach Geld nicht steuern können.
+- Gier ist das übermäßige Verlangen, so viel Geld wie möglich in möglichst kurzer Zeit zu verdienen.
 
 ## Kernaussagen
 
@@ -180,6 +181,19 @@ aktualisiert: 2026-12-17
 - Der typische Weg beginnt mit der Vorstellung, viel Geld zu machen. Ein Radiospot in North Carolina versprach, mit 5.000 Dollar viel Getreide zu kontrollieren und bei einer Bewegung von wenigen Cent ein kleines Vermögen zu machen, bei bestehendem Verlustrisiko.
 - Ist das erste Kapital eingesetzt, bleibt der Glaube an großes Geld an den Märkten auch dann, wenn es in den meisten Fällen verloren geht. Als Beleg diente die Behauptung, Hillary Clinton habe 1.000 Dollar in 100.000 Dollar verwandelt.
 - Die Suche nach dem Heiligen Gral ist hier die Suche nach der magischen Methode, die unermesslichen Reichtum verspricht, weil sie die Geheimnisse des Universums aufschließe.
+- Menschen zieht es zu Extremen, und an den Finanzmärkten zeigt sich das als Gier.
+- Die Preise werden immer höher getrieben, bis das Publikum sich mit Aktien vollmacht, die allgemein überbewertet sind.
+- Tritt das ein, liegt eine Overbought-Bedingung vor.
+- Phasen übermäßigen Kaufens oder Verkaufens, die die Preisbewegung stoppen, können in jedem Zeitrahmen auftreten.
+- Die gierigsten Trader handeln zu viel oder bleiben zu lange im Trade; beides mit negativen Ergebnissen.
+- Gier ist unnötig, weil sich immer eine weitere Gelegenheit ergibt; nicht jeder Trade muss der große sein, der reich macht.
+- Gierige Trader sind sich ihrer Gier manchmal nicht einmal bewusst.
+- Sie zeigt sich, wenn man den Gewinn einer offenen Position ansieht und darüber nachdenkt, wie viel schon gemacht ist und wie viel mehr es würde, wenn sie offen bleibt.
+- Die Gewinne offener Positionen sind nicht garantiert, bis sie geschlossen sind; Trader verwechseln sie mit Geld auf der Bank.
+- Deshalb schieben sie das Take Profit weiter weg, halten zu lange oder setzen unrealistische Ziele, und all das führt langfristig zu weniger Geld.
+- Es kann schwer sein auszusteigen, wenn die Position gut aussieht und in die eigene Richtung läuft; meist ist genau dann der Ausstieg richtig.
+- Nicht realisierte Gewinne sind nur potenzielle Gewinne auf dem Papier; ein Trade ist nur ein Gewinner, wenn die Position geschlossen und der Gewinn festgeschrieben ist.
+- Der Tradingplan soll genau sagen, wo die Gewinne jedes Trades mitgenommen werden.
 
 ## Funktionsweise
 

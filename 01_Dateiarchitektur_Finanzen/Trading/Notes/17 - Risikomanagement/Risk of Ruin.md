@@ -208,6 +208,20 @@ aktualisiert: 2026-12-17
 - N Positionen über ein Jahr entsprechen einer Position über N Jahre beim möglichen Equity-Drawdown.
 - Die Prozentsätze, bei denen das System zusammenbricht, unterscheiden sich stark zwischen dem Risiko auf dem 21-Tage-Extrem und der 20-Tage-Average-True-Range, weil die Basiszahl vor der Prozentrechnung verschieden groß ist.
 - Ein System, das immer recht hat, große Gewinne macht und nie einen Drawdown erleidet, existiert nicht.
+- Selbst mit einer guten Handelsstrategie kann das Konto bankrottgehen, wenn das Risiko nicht richtig kontrolliert wird.
+- Trader verwerfen Verhältnisse unter 1 in dem Glauben, das könne langfristig zum Ruin führen; niedrige Verhältnisse bleiben bei hoher Trefferquote langfristig profitabel möglich.
+- Ein Drawdown von 50 Prozent ist nahezu sicher nicht aufholbar und deutet auf eine Strategie ohne Vorteil.
+- Beim Martingale kann bis zum Erscheinen eines Gewinntrades nicht mehr genug Kapital für eine ausreichend große Position vorhanden sein, und das Konto geht bankrott.
+- Ohne wirklich unendliches Kapital ist eine Verlustserie von 10 Trades und mehr sehr möglich; das Konto kann dann so geschmälert sein, dass kein weiterer Trade versucht werden kann.
+- Startet man mit 0,2 Prozent, zwingt eine Serie von 7 Verlusten zu mindestens 25,6 Prozent des gesamten Kapitals im nächsten Trade, und nach 10 Verlusten ist man draußen.
+- Befürworter argumentieren, unendlich viele Verlusttrades seien unmöglich; statistisch mag das stimmen, aber das behebt nicht das Kapitalproblem vor dem nächsten Gewinntrade.
+- Diese Art Management kann eine verlierende Strategie ohne Vorteil und ohne Logik künstlich in eine Gewinnstrategie verwandeln.
+- Studien zur Machbarkeit des Martingale und seiner Langfristergebnisse über eine ausreichende Zahl von Trades enden damit, dass das Konto immer in den roten Zahlen landet.
+- Beim Exponentialmodell ist ein vollständiger Bankrott mathematisch unmöglich, weil die Größe proportional zur Equity bleibt; das Konto soll dennoch aktiv geführt und vor dieser Lage geschlossen werden.
+- Viele der besten auf solchen Plattformen sichtbaren Strategien, in die man wie bei professionellen Managern investieren kann, nutzen diese Art Management; sie zu erkennen vermeidet ein unannehmbares Risiko.
+- Diese Strategie ist weit entfernt von dem, was professionelle Manager tun.
+- Bei der weicheren Variante kompensiert ein Gewinntrade die vorherigen Verluste nicht.
+- Im linearen Modell steigt in einer Verlustserie der Risikoprozentsatz, obwohl der Geldbetrag konstant bleibt, weil das Konto sinkt.
 
 ## Funktionsweise
 

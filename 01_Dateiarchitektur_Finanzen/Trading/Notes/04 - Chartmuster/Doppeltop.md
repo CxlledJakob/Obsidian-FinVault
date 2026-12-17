@@ -18,6 +18,7 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf demselben Niveau wie das vorherige Hoch und dreht dann.
 
 ## Kernaussagen
 
@@ -25,6 +26,11 @@ aktualisiert: 2026-12-17
 - In Daten, die von einem rein zufälligen Prozess erzeugt wurden, erscheinen Formationen, die wie ein Doppeltop aussehen.
 - Das Auftreten von Doppeltops passt nicht zur intuitiven Vorstellung, Daten eines Zufallsprozesses seien völlig wahllos und formlos, und daraus wird zu Unrecht geschlossen, solche Formen stammten aus einem nichtzufälligen, für Prognosen nützlichen Prozess.
 - Roberts zeigte, dass Random Walks die Muster, an denen subjektive Techniker hängen, leicht nachzeichnen.
+- Das Doppeltop ist eine der vier Endformen von Bewegungen, die JH Grandgerard eingeführt hat, neben Klimax, Pullback und Bären- oder Bullenfalle.
+- Dieselbe Form kann wegen der Fraktalität einzelne Bewegungen und in vielen Fällen auch Trends beenden, unabhängig von Grad und Bedeutung.
+- Der Pullback erreicht das vorherige Hoch nicht; die Falle überschreitet es nur leicht, um bis zu 20 Prozent, und dreht dann.
+- Doppeltop oder Doppelboden gehört zu den vier Endmustern einer Bewegung, neben Klimax, Pullback und Bullen- oder Bärenfalle.
+- Zusammen mit dem Bruch der Korrektur-Trendlinie liefert dieses Endmuster einen späteren Einstieg und eine stärkere Bestätigung, dass die Bewegung umkehrt.
 
 ## Funktionsweise
 
@@ -34,6 +40,7 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Ein Doppeltop kann auf eine mögliche Upthrust-Lage hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
 
 ## Regeln und Kriterien
 

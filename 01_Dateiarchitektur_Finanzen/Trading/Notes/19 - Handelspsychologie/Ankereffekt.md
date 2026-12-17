@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Ankereffekt
@@ -101,6 +101,7 @@ aktualisiert: 2026-12-15
 - In der zweiten Hälfte der 1980er verließen sich Anleger auf Private-Market-Values, die nicht mehr die Preise kluger und vorsichtiger Geschäftsleute waren, sondern die Preise, die ein junkbondfinanzierter Käufer zahlen mochte.
 - Im San-Francisco-Beispiel ist die obere Zielzone um 49 Dollar der Ankerpunkt, der Maßstab und der Referenzpunkt des Traders. Die Visualisierung dieses Ziels, erleichtert durch die markierten Ziele auf dem Point-and-Figure-Chart, macht das Niveau zu einer zwingenden Zukunft und stützt das Sitzenbleiben.
 - Die im Chart aufgezeichnete Preishistorie kann zu einem lähmenden Ballast werden, der schwer zu überwinden ist.
+- Anchoring hängt mit dem Bestätigungsfehler zusammen und gibt der zuerst erhaltenen Information größeres Gewicht als späterer Information, die der ersten widerspricht.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Aggressive Buyers
@@ -33,6 +33,18 @@ aktualisiert: 2026-12-13
 - Der Indikator IBS_{i−v} ist 1, wenn der Transaktionspreis über dem Mittel aus Ask und Bid liegt, 0, wenn er genau auf diesem Mittel liegt, und −1, wenn er darunter liegt.
 - Ein Preis über (P^a + P^b)/2 wird damit als käuferinitiierte Seite der Quote klassifiziert und geht mit drei Lags in den bedingten Mittelwert des Ordered-Probit-Modells ein.
 - Im Zerlegungsmodell ist D_i = 1 die Richtung eines Preisanstiegs, gegeben dass überhaupt eine Preisänderung eintritt.
+- Damit der Markt steigt, müssen die Käufer aggressiver sein als die Verkäufer.
+- Steigt der Preis weiter, besteht noch Handelsinteresse in dieser Zone, insbesondere bei Käufern mit Initiative und Aggressivität, die auch bei steigendem Preis weiterkaufen, weil sie einen weiteren Anstieg erwarten.
+- An der Preisobergrenze endet die Preisfindung: Die Käufer wollen nicht weiterkaufen, möglicherweise weil sie den Preis nicht mehr als billig sehen.
+- Steigt der Preis, wollen immer weniger Käufer weiterkaufen, weil sie ihn zusammen mit den Verkäufern als teuer zu sehen beginnen.
+- Eine Buy-Market-Order ist eine aggressive Order zum aktuellen Preis und dient dem Einstieg zum Kauf sowie dem Schließen einer Verkaufsposition, mit Gewinn oder mit Verlust.
+- Aggressive Market Orders heißen Sweeps, weil sie die verfügbare Liquidität verbrauchen, auch wenn die Order in Blöcken auf verschiedenen Preisniveaus stückweise gefüllt wird, bis sie vollständig ausgeführt ist; das kann höhere Transaktionskosten erzeugen.
+- Eine Market Order garantiert die Ausführung, nicht den konkreten Preis, wegen der ständigen Preisänderung und des Spreads.
+- Einmal gesendet, lässt sich eine Market Order nicht mehr stornieren, weil sie automatisch ausgeführt wird.
+- Ob der Preis steigt oder fällt, entscheidet die aggressive oder passive Haltung der Teilnehmer. Die Seite, die mit mehr Überzeugung Druck ausübt, bewegt den Markt.
+- Fehlendes Interesse einer Seite kann die Bewegung in die Gegenrichtung erleichtern. Zum Schieben des Preises bleibt die Aggressivität der anderen Seite nötig.
+- Fehlendes Angebot kann einen Anstieg erleichtern. Ohne aggressive Käufer, die die zur Ausführung anstehenden Orders in der Ask-Spalte aufnehmen, kann der Preis nicht höher laufen.
+- Die bloße Zahl der Käufer gegen die Zahl der Verkäufer erklärt die Bewegung nicht. Beide Seiten sind immer gleich zahlreich, weil jeder Kauf einen verkaufsbereiten Kontrahenten braucht.
 
 ## Funktionsweise
 

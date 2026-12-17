@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Drawdown-Duration
@@ -33,6 +33,7 @@ aktualisiert: 2026-12-13
 - Das Talvolumen der Lake Ratio entspricht dem Pain Index. Die Peak Ratio ist die Inverse der Lake Ratio und liegt näher an den üblichen Rendite-Risiko-Ratios.
 - Maximum Drawdown und Maximum-Drawdown-Duration fallen typischerweise nicht auf denselben Zeitraum.
 - In Abbildung 2.1 läuft der längste Drawdown von etwa Februar 2001 bis etwa Oktober 2002, die Maximum-Drawdown-Duration beträgt also etwa 20 Monate.
+- Neben der prozentualen Fallstrecke ist die Dauer ein wichtiger Faktor bei der Analyse des Drawdowns.
 
 ## Funktionsweise
 

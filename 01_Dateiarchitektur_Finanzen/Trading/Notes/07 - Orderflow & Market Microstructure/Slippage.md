@@ -99,9 +99,15 @@ aktualisiert: 2026-12-17
 - Wer 5.000 Dollar je Trade im Blick hat, beachtet 100 Dollar Handelskosten kaum. Wer kurzfristig handelt und im Schnitt 50 Dollar je Trade verdient, muss 100 Dollar Kosten sehr ernst nehmen.
 - Ausführungskosten sind die Kosten des Ein- und Ausstiegs jenseits der Brokerkommission, typischerweise die Bid-Ask-Differenz und die Kosten hoher Volatilität. Läuft der Markt und ist der Market Maker unsicher, die Position mit Gewinn zu legen, steigt die Ausführungskosten, um sein Risiko zu decken.
 - Das Worst-Case-Risiko einer Position gilt außer Slippage und einem davonlaufenden Markt. Im Millionenportfolio kommen zu 50.000 Dollar Positionsrisiko Slippage und Kosten hinzu, und fünf Aktien können das Margin-Limit von 2 Millionen Dollar mit Transaktionskosten überschreiten.
+- Slippage wird gewöhnlich als negatives Ereignis aus der Dynamik des Orderflusses gesehen, kann aber auch zu den eigenen Gunsten eintreten und indirekt nützen.
+- Steigen große Trader in einer Zone niedriger Liquidität ein, verursachen sie Slippage, die den erzielten Durchschnittspreis negativ beeinflusst.
+- Deshalb brauchen sie Liquiditätszonen an den Pivots, weil nur dort alle Orders liegen, die sie zum Aufbau der Position brauchen.
 
 ## Funktionsweise
 
+- Sie entsteht vor allem in Phasen höherer Volatilität und bei großen Market Orders: der Preis läuft durch mehrere Niveaus nach oben oder unten, um die Liquidität zu finden, wenn auf einem einzelnen Niveau nicht genug Volumen liegt.
+- Kurz vor wichtigen Nachrichten kann sinkende Liquidität den Spread deutlich weiten, sodass der vor der Ausführung gesehene Preis nicht dem tatsächlichen Handelspreis entspricht.
+- Beim Absenden von der Plattform kann die Order nicht zu dem Preis ausgeführt werden, der im Moment des Klicks auf dem Bildschirm stand.
 
 ## Voraussetzungen
 

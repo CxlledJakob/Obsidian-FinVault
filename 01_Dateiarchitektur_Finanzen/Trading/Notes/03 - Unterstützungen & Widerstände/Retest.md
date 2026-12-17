@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Ein Test läuft über einen bekannten Referenzpunkt hinaus, etwa das Hoch oder Tief des Vortags oder die Bracket-Grenze, und prüft, ob dort neues Geschäft entsteht.
 - Der Test ist eines der zentralen Werkzeuge der Insider in allen Märkten und allen Zeitebenen.
+- Der Test prüft die Absicht der großen Händler, in dieser Richtung weiterzumachen. Er gilt als erfolgreich, wenn eine Kerze fehlende Beteiligung des Smart Money zeigt. Ohne diese Beteiligung kommt der Markt nicht weit.
 
 ## Kernaussagen
 
@@ -94,6 +95,11 @@ aktualisiert: 2026-12-17
 - Bei TVIX setzte der Rücksetzer auf niedrigem Volumen an Punkt 7 die Aktie auf das Sprungbrett.
 - Hält Hecla den nächsten Rücksetzer über 4,45, bleiben die größeren Counts möglich.
 - Nach der 35-Minuten-Abwärtsdrehung des S&P dauerte die nächste Aufwärtsbewegung nur vier Minuten.
+- Nicht am Ausbruch handeln, sondern einen Test der Zone abwarten, um mit größerer Sicherheit zu beurteilen, ob der Ausbruch falsch ist.
+- Al Brooks: nach dem ersten Impuls gegen den Trend kommt der Markt fast immer zurück, um das letzte Hoch oder Tief zu testen, und selbst nach einem bedeutsamen Trendlinienbruch wird weiter mit dem Trend geschaut.
+- An diesem Test folgt der Markt einem der Endmuster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
+- Fehlt dem Rücklauf zum letzten Hoch oder Tief das Momentum, sichtbar an vielen überlappenden Unentschlossenheitskerzen, ist das Vertrauen in die Umkehr größer.
+- In der Range werden die Handelszonen an beiden Extremen gesucht, und es wird gewartet, bis der Preis an einem erzeugten Pivot steht und ein Umkehrmuster den Auslöser in die Gegenrichtung gibt.
 
 ## Funktionsweise
 
@@ -135,9 +141,17 @@ aktualisiert: 2026-12-17
 - Testet der Preis an mehreren Tagen das Spring-Tief, schließt jedes Mal fest und häufen sich die Schlüsse auf demselben Preis, ist das der Platz für den Long.
 - Ein Test des Breakdown-Punkts, der keine Bereitschaft zum weiteren Anstieg zeigt, während die Spannen unter 250 Pips bleiben, bereitet die nächste leichte Abwärtsbewegung vor.
 - Kaufpunkte nach dem Tief waren der Selling Climax und der Pullback der beiden folgenden Tage.
+- Eine No-Demand-Kerze ist eine bullische Kerze mit enger Spanne und niedrigerem Volumen als die zwei vorherigen Kerzen. Eine No-Supply-Kerze ist eine bärische Kerze mit enger Spanne und niedrigerem Volumen als die zwei vorherigen Kerzen.
+- Idealerweise erscheint die Testkerze unter den Kerzen unmittelbar nach dem Ereignis großer Stärke oder Schwäche. Erscheint sie statt in den nächsten 5 erst innerhalb der nächsten 10 Kerzen, gilt der Test noch als verlässlich.
+- In einer Zone früheren hohen Volumens ist der Test gültig, wenn das Volumen jetzt niedrig ist. Das zeigt fehlendes Interesse, und der Markt ist bereit für die Verschiebung zum Weg des geringsten Widerstands.
+- Der Test ist gescheitert, wenn das Volumen noch relativ hoch ist. Dann sind weiter Händler bereit, den Preis zu schieben. Zu tun ist warten, auf wiederholte Tests achten, die bestätigen, dass kein Bestand mehr verfügbar ist, oder darauf, dass der Markt in Richtung seiner letzten Bewegung weiterläuft.
+- Ist der Test gültig, kann in Richtung der Kraft gesetzt werden, die den meisten Druck ausübt und theoretisch mehr Kontrolle über den Markt hat.
+- Nach einer No Demand bestätigt ein Signal bullischer Absicht, das über dem Hoch der No Demand schließt. Nach einer No Supply bestätigt ein Signal bärischer Absicht, das unter dem Tief der No Supply schließt.
+- Nach einem Klimax ist mindestens auf eine solche Testkerze zu warten, bevor in Richtung der vermuteten Wende eröffnet wird. Der Klimax selbst ist kein Ort für eine Eröffnung, weil das Risiko zu hoch ist.
 
 ## Risiken und Grenzen
 
+- Wer auf die Testkerze wartet, bleibt manchmal außen vor, weil sie nicht immer erscheint. Ist der Markt durch Momentum wirklich bereit, startet er den Impuls ohne Test. In den zuvor gezeigten echten Charts ist eine Kerze mit diesen Merkmalen schwer zu finden.
 
 ## Beispiele
 

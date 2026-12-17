@@ -294,6 +294,12 @@ aktualisiert: 2026-12-17
 - Ein Ausstieg, der mit mehreren Kontrakten einstiegt und dann portionsweise aussteigt, erzeugt große Verluste und kleine Gewinne und widerspricht der goldenen Regel.
 - Kaufman nimmt Gewinn mit, wenn die Effizienz ein vorgegebenes Niveau überschreitet, zum Beispiel 0,8, weil ein hohes Effizienzverhältnis sich nicht halten lässt und gewöhnlich schnell fällt. Sein zweites Basissignal ist der Richtungswechsel des adaptiven Durchschnitts über eine Schwelle in die Gegenrichtung.
 - Gallachers System ist ein Umkehrsystem und damit immer im Markt, nimmt aber nur Positionen in Richtung der Fundamentaldaten. Solange sich die Fundamentaldaten nicht stark ändern, wird ein Long nur auf einem 10-Tage-Tief geschlossen und nicht umgekehrt, ein Short nur auf einem 10-Tage-Hoch.
+- Zur Strategiedefinition gehört die Lage von Stop-Loss und Take-Profit.
+- Für jeden Trade muss genau feststehen, wo Einstieg, Stop-Loss und Take-Profit liegen.
+- Der Plan beantwortet, ob aktiv gemanagt wird, ob und wo Teilgewinne genommen werden, ob und wie weit ein Trailing Stop läuft und ob Breakeven gilt.
+- Bewegt sich der Markt gegen die Erwartungen, ist der einzige Instinkt, die Position zu verlassen.
+- Gute Trader schließen die Position, wenn sie glauben, unrecht zu haben; große Trader drehen sie um.
+- Nach einem verlorenen Trade wird nicht hinterhergejagt, und ein Trade wird nicht vorweggenommen.
 
 ## Risiken und Grenzen
 

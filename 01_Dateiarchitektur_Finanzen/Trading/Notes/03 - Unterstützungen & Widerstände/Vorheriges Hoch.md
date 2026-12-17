@@ -36,6 +36,11 @@ aktualisiert: 2026-12-17
 - Arbeitet die Range hin und her über ein vorheriges Hoch, gilt das als Absorption, auch wenn die Schwünge beide Seiten der Widerstandslinie kreuzen.
 - Hält eine Seitwärtsphase von sieben Tagen auf dem vorherigen Hoch, bleibt die Lage zwischen Upthrust und Absorption offen; die schwersten Abwärtsvolumen und zwei ungenutzte Erholungen führten zu einem Abverkauf von 60 Punkten.
 - Wiederholte Angriffe auf ein Morgenhoch, deren Rücksetzer höher halten und flacher werden, zeigen, dass die Käufer das Angebot über diesem Hoch durcharbeiten.
+- Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf dem Niveau des vorherigen Hochs und dreht dann.
+- Beim Pullback erreicht die Bewegung das vorherige Hoch nicht und dreht vorher.
+- Bei der Bären- oder Bullenfalle überschreitet die Bewegung das vorherige Hoch nur leicht, um bis zu 20 Prozent, und dreht dann.
+- Der Klimax kehrt den vorherigen Impuls vollständig und kraftvoll um.
+- Der Referenz-Pivot ist der Pivot, der das letzte Hoch erzeugt hat; sein Bruch ändert die gelesene Natur des Trends.
 
 ## Funktionsweise
 
@@ -45,6 +50,9 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Im bullischen Beispiel wird der Trailing Stop unter den letzten Pivotpunkt gelegt, sobald die laufende Bewegung das vorherige Hoch erreicht.
+- Diese Platzierung speist die am Pivot erwartete Liquidität; der Preis kann dorthin laufen, einen Fehlausbruch erzeugen und in der alten Richtung weiterlaufen.
+- Als Abhilfe liegt der Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
 
 ## Regeln und Kriterien
 
@@ -73,6 +81,12 @@ aktualisiert: 2026-12-17
 - Das Hoch des Vortags und das Overnight-Hoch ziehen oft überdurchschnittlichen Handel an.
 - In der Aufwärtstrend-Bedingung von Chang und Osler muss die linke Schulter des Schulter-Kopf-Schulter-Tops über dem vorherigen Hoch, dem Prior Peak, liegen.
 - Liegt die linke Schulter nicht über diesem vorherigen Hoch, erfüllt der Kandidat die Grundregeln nicht.
+- Liegen mehrere Hoch-Pivots beisammen, liegen die Orders gewöhnlich im zeitlich am weitesten zurückliegenden, und der wird vorrangig genommen.
+- Ein bullischer Pivot, der nach dem Abschluss eines vollen Zyklus im folgenden Abwärtstrend liegt, ist weniger bedeutsam, besonders wenn er weit zurückliegt.
+- Ein Upthrust braucht den Bruch eines vorherigen Hochs und eine passende Lage: oben in der Range an einer Widerstandszone, im Aufwärtstrend nach einem Buying Climax unter den letzten Kerzen, oder im Abwärtstrend nahe der Kanallinie und überkauft.
+- Die Pivotpunkte der Price Action sind die kleineren Hochs, an denen als Liquiditätszonen auf den Fehlausbruch gewartet wird.
+- Manche lesen einen Hammer als Upthrust, auch wenn er nur die Hochs einiger vorheriger Kerzen bricht und keinen Pivot dieses Zeitrahmens. Die Garantie liegt darin, ob vorherige Hochs nach der Logik der Liquiditätszonen gebrochen werden.
+- Die beste Short-Stelle mit No Demand liegt in einem Abwärtstrend nach einem Upthrust, der irgendein vorheriges Hoch gebrochen hat.
 
 ## Risiken und Grenzen
 
