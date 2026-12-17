@@ -50,5 +50,8 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 
 ## Verwandte Themen

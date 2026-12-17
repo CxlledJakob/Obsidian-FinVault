@@ -51,6 +51,7 @@ aktualisiert: 2026-10-29
 ## Quellen und Fundstellen
 
 - Markets in Profile_ Profiting from the Auction Process.pdf, S. 139–158 → [[Trading/Pilot/blocks/markets-in-profile/markets-in-profile-block-011-p139-p158|S. 139–158]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 
 ## Verwandte Themen
 

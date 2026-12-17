@@ -58,5 +58,6 @@ aktualisiert: 2026-12-15
 ## Quellen und Fundstellen
 
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 172–191 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-010-p172-p191|S. 172–191]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
 
 ## Verwandte Themen

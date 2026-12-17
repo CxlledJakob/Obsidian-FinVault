@@ -528,6 +528,8 @@ aktualisiert: 2026-12-15
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
 
 ## Verwandte Themen
 

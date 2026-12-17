@@ -92,5 +92,8 @@ aktualisiert: 2026-12-15
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-013-p229-p248|S. 229–248]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
 
 ## Verwandte Themen

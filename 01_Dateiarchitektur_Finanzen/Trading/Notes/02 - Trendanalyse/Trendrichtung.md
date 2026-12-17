@@ -120,5 +120,6 @@ aktualisiert: 2026-12-15
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-017-p305-p324|S. 305–324]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
 
 ## Verwandte Themen

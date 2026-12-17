@@ -100,5 +100,6 @@ aktualisiert: 2026-12-13
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 77–96 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-005-p077-p096|S. 77–96]]
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
 
 ## Verwandte Themen

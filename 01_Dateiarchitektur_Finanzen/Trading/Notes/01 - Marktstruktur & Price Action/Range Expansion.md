@@ -106,5 +106,7 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 231–250 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-015-p231-p250|S. 231–250]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 250–269 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-016-p250-p269|S. 250–269]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
 
 ## Verwandte Themen

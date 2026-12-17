@@ -110,5 +110,9 @@ aktualisiert: 2026-12-15
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 39–58 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-003-p039-p058|S. 39–58]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 115–134 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-007-p115-p134|S. 115–134]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 19–33 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-003-p019-p033|S. 19–33]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
 
 ## Verwandte Themen
