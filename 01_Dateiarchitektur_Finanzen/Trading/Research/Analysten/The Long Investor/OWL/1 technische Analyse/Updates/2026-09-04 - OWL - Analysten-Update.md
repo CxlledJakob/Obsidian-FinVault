@@ -88,4 +88,4 @@ Noch nicht automatisch bewertet. Dies erfolgt in einem spaeteren Status-Workflow
 - Importart: Gmail-Automation
 
 ## Verknuepfungen
-- [[Trading/Research/Analysten/The Long Investor/OWL/1 technische Analyse/Aktueller Stand/OWL - Aktueller Analystenstand|Aktueller Analystenstand]]
+- [[Trading/Research/Analysten/The Long Investor/OWL/1 technische Analyse/Aktueller Stand/OWL - Aktueller Stand|Aktueller Stand]]

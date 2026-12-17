@@ -86,4 +86,4 @@ Noch nicht automatisch bewertet. Dies erfolgt in einem spaeteren Status-Workflow
 - Importart: Gmail-Automation
 
 ## Verknuepfungen
-- [[Trading/Research/Analysten/The Long Investor/MRAM/1 technische Analyse/Aktueller Stand/MRAM - Aktueller Analystenstand|Aktueller Analystenstand]]
+- [[Trading/Research/Analysten/The Long Investor/MRAM/1 technische Analyse/Aktueller Stand/MRAM - Aktueller Stand|Aktueller Stand]]

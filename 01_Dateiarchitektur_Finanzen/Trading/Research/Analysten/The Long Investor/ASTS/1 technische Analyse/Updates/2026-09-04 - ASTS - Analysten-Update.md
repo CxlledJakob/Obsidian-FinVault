@@ -90,4 +90,4 @@ Noch nicht automatisch bewertet. Dies erfolgt in einem spaeteren Status-Workflow
 - Importart: Gmail-Automation
 
 ## Verknuepfungen
-- [[Trading/Research/Analysten/The Long Investor/ASTS/1 technische Analyse/Aktueller Stand/ASTS - Aktueller Analystenstand|Aktueller Analystenstand]]
+- [[Trading/Research/Analysten/The Long Investor/ASTS/1 technische Analyse/Aktueller Stand/ASTS - Aktueller Stand|Aktueller Stand]]
