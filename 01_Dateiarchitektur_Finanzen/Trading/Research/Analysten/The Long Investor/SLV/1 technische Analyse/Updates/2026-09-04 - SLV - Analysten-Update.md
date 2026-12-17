@@ -91,4 +91,4 @@ Noch nicht automatisch bewertet. Dies erfolgt in einem spaeteren Status-Workflow
 - Importart: Gmail-Automation
 
 ## Verknuepfungen
-- [[Trading/Research/Analysten/The Long Investor/SLV/1 technische Analyse/Aktueller Stand/SLV - Aktueller Analystenstand|Aktueller Analystenstand]]
+- [[Trading/Research/Analysten/The Long Investor/SLV/1 technische Analyse/Aktueller Stand/SLV - Aktueller Stand|Aktueller Stand]]
