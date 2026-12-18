@@ -98,6 +98,12 @@ aktualisiert: 2026-12-18
 - An einem Trendtag steigt man früh in Trendrichtung ein und reitet die Bewegung. An einem Range-Tag fadet man Stärke und Schwäche.
 - Ein solider Trend bewegt die große Mehrheit der Sektoren.
 - Die Steigung des kumulativen TICK, also Abflachen oder Versteilen, zeigt Verschiebungen im Sentiment der institutionellen Teilnehmer.
+- Derman (1999) fand an S&P-500-Optionen, dass der Markt die Sticky-Delta-Regel verwendete, wenn der Markt trendete, und Sticky Strike, wenn der Basiswert in einer Handelsspanne lag.
+- Sticky Delta heißt, das Smile wandert mit dem Basiswert, sodass Optionen mit einem gegebenen Delta dieselbe Volatilität behalten. Der Strike eines 10-Delta-Calls ändert sich, die Volatilität des 10-Delta-Calls bleibt konstant. Die Regel heißt auch Floating Skew oder Swimming Skew.
+- Jede der beiden Heuristiken funktioniert nur manchmal. Sie sind die zu einem Zeitpunkt zusammengefasste Meinung des Optionsmarkts. Händler sollen mit beiden Lagen umgehen können und die Folgen ihrer Wahl verstehen.
+- Zwei Pfade mit identischer Jahresvolatilität von 23,44 Prozent, einer mit Drift und einer ohne, erzeugen sehr verschiedene Gewinne. Auf dem driftenden Pfad bringt der Hedge zur impliziten Volatilität 9.821 Dollar und der zur realisierten 10.516 Dollar.
+- Wie der Gewinn ankommt, hängt vom Driftterm μ ab, Gleichung 7.14.
+- Aktienhändler handeln die Drift und sind zugleich Volatilitätsrisiko und Pfadabhängigkeit ausgesetzt. Ein glatter Anstieg von 100 auf 110 in Ein-Dollar-Schritten ist etwas anderes als ein Anstieg von 100 auf 110, der zwischendurch auf 50 fällt. Der Schlusskurs erzählt das Risiko nicht vollständig.
 
 ## Funktionsweise
 
@@ -191,6 +197,9 @@ aktualisiert: 2026-12-18
 - Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der betrachtete Tag ein Trendtag sei; daraus folgte ein wahrscheinlicher Handel in einer Range um einen zentralen Durchschnittspreis.
 - Lief eine Auf- oder Abwärtsbewegung des Dollars über die meisten oder alle Crosses, trendete der Dollar, und die Chancen der Fortsetzung stiegen; lag sie vor allem in einem oder zwei hoch gewichteten Crosses, war das Verhalten idiosynkratisch und der weitere Pfad gemischter.
 - Die jüngsten Marktreaktionen auf Datenveröffentlichungen sind danach zu trennen, wann sie zu Trendbewegungen führten und wann sie am Ende zurückgenommen wurden.
+- Im Trend wird die Hedge-Volatilität bei Short Gamma nach unten und bei Long Gamma nach oben verzerrt, Tabelle 7.3.
+- Driftet der Basiswert und ist die Position long Gamma, verlieren die Hedges, weil in einen steigenden Markt verkauft wird. Deshalb wird seltener gehedgt. Eine höhere Volatilität senkt das Gamma und führt zu selteneren Hedges. Bei Short-Optionen gilt das Umgekehrte.
+- Das laufende Delta im Trend heißt bei Händlern Deltas laufen lassen, wenn sie long sind, und defensives Hedgen, wenn sie short Gamma sind.
 
 ## Risiken und Grenzen
 

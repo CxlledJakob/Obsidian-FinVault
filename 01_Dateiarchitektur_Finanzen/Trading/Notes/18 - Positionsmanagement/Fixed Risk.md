@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Fixed Risk
@@ -26,6 +26,10 @@ aktualisiert: 2026-12-17
 - Das laufende Risiko bleibt ein fester Prozentsatz des Eigenkapitals, zusammen mit der laufenden Volatilität.
 - Dadurch weiß er, wie stark das Portfolio über Nacht schwanken kann, und das liegt innerhalb der Grenzen, bei denen er schlafen kann.
 - Der Stop hängt nur indirekt am Risiko, außer das Risiko ist zu groß, um überhaupt eine Position einzugehen. Das Risiko steuert er im Money Management.
+- Feste Handelsgröße heißt, jedes Mal dieselbe Menge zu handeln, zum Beispiel stets 100 Optionen oder 1.000 Vega.
+- Jedes System, das Wert findet, ist mit einer festen Handelsgröße auf lange Sicht profitabel. In Backtests wird diese Größe oft benutzt, weil sie die Profitabilität der zugrunde liegenden Methode am klarsten zeigt.
+- Im Münzbeispiel endet der feste Satz von 5 Dollar je Wette bei 620 Dollar und schwankt deutlich weniger als der proportionale Satz von 5 Prozent, der bei 5.207 Dollar endet.
+- Die Größe nach Gefühl anzupassen ist eine schlechte Idee. Solche Entscheidungen können die Trade-Auswahl dominieren.
 
 ## Funktionsweise
 

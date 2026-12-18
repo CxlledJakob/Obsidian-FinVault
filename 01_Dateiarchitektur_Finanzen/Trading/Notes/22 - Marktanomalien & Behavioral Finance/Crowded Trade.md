@@ -122,6 +122,7 @@ aktualisiert: 2026-12-18
 - Innerhalb von Handelsfirmen und zwischen ihnen sind die Korrelationen nach Steenbargers Erfahrung erschreckend hoch.
 - Bei Groupthink bringen Händler ihren Firmen keine eigenen Ideen und Trades, und Handelsfirmen bringen den Anlegern keine eigenen Renditen.
 - Das frische Verständnis der Gewinn-und-Verlust-Dynamik zum Jahresende lieferte einen eigenen Einblick in situative Preistreiber mehrerer Märkte.
+- Der Akt des Handelns lässt den Vorteil am Ende verschwinden. Das geschieht nicht nur beim einzelnen Trader. Sobald Trades als profitabel erkannt werden, steigen mehr Trader ein und die Gewinne sinken. Alle Geheimhaltung der Welt hält das nicht auf.
 
 ## Funktionsweise
 
@@ -194,6 +195,7 @@ aktualisiert: 2026-12-18
 - Diese Manager können es sich in den letzten Handelswochen nicht leisten, ihr Jahr zu verlieren, und sind deshalb risikosensitiver als sonst.
 - Bleibt nach einer Datenveröffentlichung die Bewegung aus, die den überfüllten Positionen nützt, kann die Enttäuschung leicht in einen Lauf zu den Ausgängen umschlagen.
 - Der qualitative Händler verkaufte die Konsenstrades und profitierte davon, dass große Manager ausstiegen, als die Abwärts-Stops getroffen wurden.
+- Ein erfolgreicher Baseball-Wetter, mit dem der Autor befreundet ist, hatte 2003 eine Rendite von mehr als 400 Prozent bei einer Sharpe Ratio von 4. Die Wetten beruhten auf ausführlicher sabermetrischer Analyse und Computersimulationen. Bis 2007 war die Rendite auf null geschrumpft. Er hatte mehr über Baseball gelernt, der Markt aber schneller. Er handelt inzwischen Aktienoptionen.
 
 ## Unterschiedliche Quellenpositionen
 

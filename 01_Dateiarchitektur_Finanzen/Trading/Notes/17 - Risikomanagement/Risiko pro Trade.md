@@ -142,6 +142,14 @@ aktualisiert: 2026-12-18
 - Keine Trade-Idee ist so gut, dass sie die Zukunft zu verspielen wert ist.
 - Verliert man auf der ersten von drei guten Ideen viel, handelt man die nächsten zwei wahrscheinlich kleiner und nervöser.
 - Der Einstieg in längerfristige Trades mit einem Bruchteil der maximalen Größe hält das anfängliche Risiko bescheiden, weil ein Irrtum gewöhnlich früh im Trade sichtbar wird.
+- Jede Wette setzt den Bruch f des dann aktuellen Kapitals. Nach einem Gewinn multipliziert sich das Kapital mit (1 plus f mal w), nach einem Verlust mit (1 minus f mal l).
+- Das optimale f ist (p mal w minus q mal l) durch (w mal l). Im Münzbeispiel mit 55 Prozent Trefferquote und gleichem Gewinn- und Verlustfaktor sind das 0,1, also 10 Prozent des Kapitals je Wette.
+- Bei kleiner Edge ist der je Trade gesetzte Bruch die Überschussrendite über den risikofreien Satz, geteilt durch die Varianz des Ergebnisses. Dafür genügen diese beiden Größen, auch wenn der Trade kompliziert ist.
+- Bei großer Edge, hoher Gewinnwahrscheinlichkeit oder sehr kleinem Risiko wird der Kelly-Einsatz extrem groß.
+- Die feste Handelsgröße riskiert nicht einen festen Kapitalbruch, sondern eine feste Stückzahl, im Beispiel stets 100 Optionen oder 1.000 Vega, oder im Münzspiel stets 5 Dollar.
+- Oscar lässt nach Verlusten den Stückeinsatz gleich und damit den Prozentsatz der Bankroll steigen, mehr Risiko als Kelly, und deckelt jede Wette so, dass das Ziel von einer Einheit nicht überschritten wird.
+- Jeder Trade wird nach seiner projizierten Rendite und seinem Risiko bewertet, im Gesamtzusammenhang der eigenen Ziele.
+- Dieselbe Transaktion wird unterschiedlich groß gesetzt, je nachdem ob das Ziel Gewinnmaximierung, ein bestimmtes Gewinnziel in einer gegebenen Frist oder die Absicherung eines anderen Portfolioteils ist.
 
 ## Funktionsweise
 

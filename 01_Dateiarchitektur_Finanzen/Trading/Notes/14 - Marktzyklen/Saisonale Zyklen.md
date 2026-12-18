@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Saisonale Zyklen
@@ -138,6 +138,12 @@ aktualisiert: 2026-12-17
 - Die Saisonanalyse beruht auf den fundamentalen Eigenschaften bestimmter Produkte, zu manchen Zeiten im Jahr höher und zu anderen Zeiten niedriger bepreist zu sein.
 - Das Ergebnis verbindet die Angebots-Nachfrage-Analyse der Fundamentalanalyse mit dem Timingwert der Trendfolge.
 - Gefundene saisonale Tendenzen brauchen einen gültigen Grund, bevor sie gespielt werden.
+- Bei Tagesrenditen gibt es Hinweise, dass Aktienvolatilitäten freitags niedriger und montags höher sind. Die Unterschiede sind sehr klein.
+- In Hochfrequenzdaten gibt es zwei wichtige saisonale Effekte, die Overnight-Rendite und das Muster innerhalb des Handelstags.
+- Die Intraday-Volatilität gipfelt zur Eröffnung, ebbt ab und lebt zum Schluss leicht auf. Das ist die mittlere Parkinson-Volatilität der 30-Minuten-Renditen von Microsoft, Citigroup und Genentech vom 23. April 2007 bis 4. Juni 2007 und ist ebenso für Währungen, Anleihen und Aktienindizes dokumentiert (Lequex 1999).
+- Über mehr als ein paar Tage mittelt sich diese schnelle Intraday-Saisonalität heraus. Auf kürzeren Fristen überwiegt die Pfadabhängigkeit die Fehler der Volatilitätsprognose. Für den Optionshandel zählt die über einen langen Zeitraum gemittelte, integrierte Volatilität.
+- Schnelle Intraday-Saisonalität mittelt sich heraus.
+- Für kürzere Zeiträume überwältigen Pfadabhängigkeitseffekte Ungenauigkeiten der Volatilitätsprognose massiv.
 
 ## Funktionsweise
 

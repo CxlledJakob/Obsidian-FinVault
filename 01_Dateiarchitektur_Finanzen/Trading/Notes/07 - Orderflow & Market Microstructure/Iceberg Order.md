@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/07 - Orderflow & Market Microstructure/07 - Orderflow & Market Microstructure|07 - Orderflow & Market Microstructure]]"
 weitere_hauptthemen: []
 unterthema: "Mikrostruktur"
@@ -10,19 +10,19 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-18
 ---
 
 # Iceberg Order
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Eine Iceberg-Order zeigt dem Markt nicht das gesamte Geschäft auf einmal. Zu jedem Zeitpunkt ist nur die Spitze sichtbar, der größere Teil bleibt verborgen. Daher der Name.
 
 ## Kernaussagen
 
+- Solche Algorithmen, die das ganze Geschäft nicht auf einmal zeigen, waren früher eher ausgefeilten algorithmischen Hedgefonds vorbehalten und stehen jetzt den meisten institutionellen Händlern zur Verfügung.
 
 ## Funktionsweise
 
@@ -41,6 +41,8 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Wer 1.000 Merrill Lynch kaufen will, kann mit einer Iceberg-Order die 700 angebotenen Stücke bis 75,44 kaufen und danach 100 Stück zu 75,44 bieten. Wird dieses Gebot ausgeführt, bietet das System automatisch wieder 100 Stück zu 75,44, bis die gesamte Order gefüllt ist.
+- Im sichtbaren Buch von Merrill Lynch, MER, um 9:13 CST am 24. August 2007 würde ein Kauf von 1.000 Stück zu einem Schnitt von 75,475 gefüllt: 200 zu 75,44, 500 zu 75,45 und 300 zu 75,54. In der Wirklichkeit ist die Ausführung oft besser, unter anderem weil Iceberg-Orders und andere nicht vollständig gezeigte Orders Größe verbergen.
 
 ## Unterschiedliche Quellenpositionen
 

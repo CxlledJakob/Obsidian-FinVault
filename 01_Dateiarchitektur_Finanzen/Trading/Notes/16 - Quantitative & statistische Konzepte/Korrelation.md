@@ -687,6 +687,21 @@ aktualisiert: 2026-12-18
 - Die Zerlegung eigener Gewinner und Verlierer deckt manchmal Korrelationen von Märkten und Trades auf, die man nicht erwartet hatte.
 - Korrelationsbrüche können einen Wechsel des Marktregimes signalisieren.
 - 2000 führte die relative Schwäche der Technologieaktien und 2007 die der Finanzaktien den späteren breiten Marktrückgang an.
+- Die Korrelation zwischen den Volatilitätsschätzern ist an echten Marktdaten deutlich höher als an simulierten Daten (Brandt und Kinlay, 2005).
+- Simuliert im Fünf-Minuten-Takt über 25 Tage, bei stochastischer Volatilität mit Mittel 14 Prozent und Drift 8 Prozent, korreliert Schluss-zu-Schluss mit Parkinson zu 0,7, mit Garman-Klass zu 0,689, mit Rogers-Satchell zu 0,394 und mit Yang-Zhang zu 0,693. Parkinson korreliert mit Garman-Klass zu 0,768, mit Rogers-Satchell zu 0,745 und mit Yang-Zhang zu 0,777. Garman-Klass korreliert mit Rogers-Satchell zu 0,804 und mit Yang-Zhang zu 0,995. Rogers-Satchell korreliert mit Yang-Zhang zu 0,813.
+- Am S&P 500 im Fünf-Minuten-Takt vom 4. Januar 1988 bis 31. Dezember 2003 korreliert Schluss-zu-Schluss mit Parkinson zu 0,975, mit Garman-Klass zu 0,944, mit Rogers-Satchell zu 0,911 und mit Yang-Zhang zu 0,942. Parkinson korreliert mit Garman-Klass zu 0,991, mit Rogers-Satchell zu 0,976 und mit Yang-Zhang zu 0,99. Garman-Klass korreliert mit Rogers-Satchell zu 0,994 und mit Yang-Zhang zu 0,999. Rogers-Satchell korreliert mit Yang-Zhang zu 0,996.
+- Beta zu prognostizieren ist schwieriger als Volatilität zu prognostizieren, weil effektiv zwei Volatilitäten und eine Korrelation zu schätzen sind.
+- Die Ersatzannahme für das Volatilitäts-Beta setzt voraus, dass Änderungen der impliziten und der realisierten Volatilität perfekt korreliert sind. Unter dieser Annahme ist das Volatilitäts-Beta gleich dem Beta.
+- Durch den Verkauf von Indexvolatilität und den Kauf von Komponentenvolatilität lässt sich effektiv eine Short-Korrelationsposition aufbauen; diese Strategie heißt Dispersion Trading.
+- Viele Studien zeigen, dass diese Short-Korrelationsstrategie profitabel ist, mit Sharpe Ratios vergleichbar denen, die hier für den Verkauf von Strangles ausgewiesen werden (Driessen, Maenhout und Vilkov 2009).
+- Dispersion Trading leidet in Marktturbulenzen, wenn die Korrelationen steigen, also in denselben Perioden, in denen der Verkauf von Indexvarianz leidet.
+- Indizes haben typischerweise einen deutlich steileren impliziten Volatilitätsskew als Einzelaktien, teilweise ebenfalls infolge eines Korrelationseffekts.
+- Bei S&P-500-Optionen von 1996 bis 2009 geht etwa die Hälfte der Überschussrendite aus dem Verkauf aus dem Geld liegender Puts auf die Korrelation zwischen Renditen und Volatilität zurück, also auf die realisierte Schiefe.
+- Die Varianzprämie breiter Indizes beruht wahrscheinlich auf einer Kombination aus Schiefe- und Korrelationsprämien.
+- Die Korrelation von VXX zum VIX ist im Allgemeinen größer als 90 Prozent, die Volatilität des VIX aber 1,5- bis 2-mal so groß wie die von VXX.
+- VXZ ist stärker gedämpft: die Volatilität des VIX ist drei- bis viermal so groß wie die von VXZ.
+- Das Beta von VXZ auf die Renditen von VXX liegt um 0,45, das ist das Verhältnis von VXX zu VXZ im neutralen Ausblick bei einem IVTS zwischen 0,91 und 0,97, und es hängt zusätzlich vom Niveau des VIX ab.
+- Die Hedge-Ratio gegen den S&P 500 schätzen Simon und Campasano (2012) durch eine Regression der VIX-Renditen auf die Indexrenditen und auf die mit der Restlaufzeit skalierten Indexrenditen.
 
 ## Funktionsweise
 
@@ -745,6 +760,12 @@ aktualisiert: 2026-12-18
 - Zwischen den riskanten Assets gilt σ_ij gleich σ_i mal σ_j mal ρ_ij.
 - Das Hedge-Portfolio der Zustandsvariable maximiert die Korrelation zwischen Asset-Portfolio und Zustandsvariable.
 - Das Hedge-Portfolio gegen die Zustandsvariable liefert die maximale Korrelation mit dieser Variable und damit den bestmöglichen Hedge gegen ihre Varianz.
+- Die Varianz eines Index hängt mit den Varianzen der Bestandteile zusammen über σ² = Summe w_i² σ_i² plus 2 mal die Doppelsumme w_i w_j ρ_ij σ_i σ_j. w_i sind die Gewichte, ρ_ij die Korrelationen der Bestandteile. Gleichung 5.9.
+- Die Indexvolatilität kann auf zwei Wegen steigen: Die Volatilitäten der Bestandteile steigen, oder die Korrelationen steigen.
+- Gleichung 5.9 gilt gleichermaßen für realisierte Volatilität und Korrelation und für implizite Volatilität und Korrelation. Die implizite Volatilität eines Index enthält damit auch einen impliziten Korrelationseffekt.
+- Selbst wenn alle Bestandteile eine flache implizite Volatilitätsfläche haben, kann der Index ein Smile zeigen, wenn erwartet wird, dass die Korrelation steigt, während sich der Basiswert bewegt.
+- Es ist eine verbreitete Überzeugung, dass die Korrelation zwischen Aktien in Crashes oder scharfen Abwärtsbewegungen steigt.
+- Beim Long-Straddle vor Gewinnmeldungen ist jeder Zusammenhang des Ergebnisses mit KGV, Marktkapitalisierung, Dividendenrendite, Analystenzahl und Analystendispersion nichtlinear und wird von der Korrelation nicht erfasst.
 
 ## Voraussetzungen
 

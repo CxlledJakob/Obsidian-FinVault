@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Kelly-Kriterium
@@ -469,6 +469,24 @@ aktualisiert: 2026-12-14
 - Mit steigender Zahl der Wetten tendiert das Vermögen des Kelly-Spielers dazu, viel größer zu sein als bei wesentlich anderen Strategien.
 - Die meiste Zeit hat der Kelly-Spieler deutlich mehr Vermögen als diese anderen Spieler.
 - Das Kelly-Kriterium erreicht die maximale langfristige Rendite aus einer günstigen Spekulation.
+- Im allgemeinen Fall wächst der Einsatz bei Gewinn um den Faktor w und schrumpft bei Verlust um den Faktor l, jeweils bezogen auf den gesetzten Bruch f des Kapitals. Das optimale f ist (p mal w minus q mal l) durch (w mal l), Gleichung 8.5. Im Münzbeispiel mit 55 Prozent Trefferquote und gleichem Gewinn- und Verlustfaktor ist die Kelly-Fraktion 0,1.
+- f so zu wählen, dass der Gewinnfaktor maximal wird, ist ein Fehler. Auf endlicher Stichprobe maximiert der Einsatz des ganzen Kapitals die erwartete Rendite und führt mit Sicherheit in den Bankrott. Die Log-Nutzenfunktion schlägt langfristig jede andere, maximiert typisches statt erwartetes Vermögen und schließt den Bankrott aus.
+- Gleichung 8.12 gilt für alle Verteilungen: das optimale f setzt den Erwartungswert von g(x) durch (1 plus f mal g(x)) auf null. Die Behauptung, Kelly gelte nur für binäre Ausgänge, ist falsch. Die binären Vereinfachungen haben begrenzte Reichweite, und 8.12 ist im Allgemeinen zu unhandlich. Bei kleiner Edge bleibt f gleich Überschussrendite durch Varianz, und es genügen erwartete Rendite und Varianz, auch bei kompliziertem Trade. Die Rendite ist die über den risikofreien Satz, was viele Herleitungen auslassen.
+- Bei der vollen Kelly-Quote ist die maximale Wachstumsrate r quadrat durch 2 σ quadrat, Gleichung 8.16. Sie ist null, wenn nicht gehandelt wird und wenn doppelt Kelly gesetzt wird. Mehr als das Doppelte dreht das Wachstum ins Negative. In Abbildung 8.4, Gewinne doppelt so groß wie Verluste und Trefferquote 45 Prozent, liegt das Maximum bei 0,175.
+- Die Kelly-Fraktion endet im Allgemeinen mit mehr Vermögen als jedes andere proportionale Schema. Die Schwankungen werden unangenehm groß. Mehr als Kelly zu setzen ist schlechter als weniger.
+- Die Wahrscheinlichkeit, das B-fache zu erreichen bevor das A-fache unterschritten wird, ist (1 minus A hoch (1 minus 2 durch f)) geteilt durch (B hoch (1 minus 2 durch f) minus A hoch (1 minus 2 durch f)), Gleichung 8.17. Edge und Varianz fehlen darin. Bei A gleich 0,5 und B gleich 2 ist sie bei vollem Kelly 2/3, die Chance des vorherigen Halbierens also ein Drittel.
+- Das Kelly-Schema wird alle anderen schließlich überwältigen.
+- Proebstings Paradox ist das kontraintuitive Ergebnis, dass die Anwendung des Kelly-Kriteriums scheinbar in den Bankrott führen kann. Todd Proebsting wies darauf in einer E-Mail an Edward Thorp hin; Thorp schrieb darüber im Wilmott Magazine (Thorp 2008).
+- Das Paradox ist wichtig, weil sich die Preise im Handel ständig ändern und der Vorteil, die Quoten, entsprechend schwankt.
+- Für einen auf Mittel null und Standardabweichung eins normierten Ornstein-Uhlenbeck-Prozess ist die Allokation, die den Erwartungswert des Logarithmus des Vermögens maximiert, minus W mal σ durch 2. Das zeigen Boguslavsky und Boguslavskaya 2004 sowie Liu und Longstaff 2004.
+- Ändert man das Kelly-Kriterium so, dass eine Prospect-Funktion statt einer logarithmischen Nutzenfunktion maximiert wird, müssen Verluste schwerer gewichtet werden, weil sie größer erscheinen als bei voller Rationalität. Das entspricht dem Vergrößern der Verluste um einen Faktor und ergibt dasselbe Ergebnis wie ein Fractional-Kelly-Kriterium.
+- Gehebelte ETFs lassen sich ergänzend als Frage der Einsatzgröße verstehen: die Fonds-Emittenten gehen eine gehebelte Wette auf den Basiswert ein.
+- Diese Wetten können zu groß sein, gehebelt bis zu dem Punkt, an dem das Wachstum negativ wird; das wurde in Kapitel 8 gezeigt.
+- The Mathematics of Money Management: Risk Analysis Techniques for Traders von Ralph Vince (John Wiley & Sons, 1992) führt in die Ideen und Rechnungen ein, die zur Anwendung des Kelly-Kriteriums nötig sind.
+- Vince ereifert sich in dem Angriff auf die Auffassung, das Kelly-Kriterium gelte nur für Trades mit binären Ausgängen.
+- Ein Teil der Notation in The Mathematics of Money Management von Ralph Vince ist eigenwillig.
+- Die meisten Händler würden erheblich davon profitieren, The Mathematics of Money Management von Ralph Vince zu lesen und einige Beispiele durchzurechnen.
+- Das Kelly-Paradigma hat durchaus Probleme, das ist aber kein Grund, es nicht vollständig zu verstehen.
 
 ## Funktionsweise
 
@@ -530,6 +548,15 @@ aktualisiert: 2026-12-14
 - Für b > 0 und a < 0 geht F(T) gegen 1, wenn T gegen unendlich geht.
 - Für b > 0 und a < 0 geht F(T) gegen 0, wenn T gegen 0 geht.
 - Für b > 0 und a > 0 geht F(T) gegen e^{−2ab}, und dieser Grenzwert ist kleiner als 1.
+- Eine Wette hat 50 Prozent Gewinnchance, ein Gewinn zahlt 2 Dollar und ein Verlust verliert 1 Dollar. Gleichung 8.5 ergibt den Kelly-Anteil 0,25.
+- Vor der Ausspielung wird eine zweite Wette auf dasselbe Ereignis angeboten, die bei Gewinn 5 Dollar zahlt und 1 Dollar verlieren kann. Sinclair maximiert 0,5 ln(1,5 W0 plus 5 f W0) plus 0,5 ln(0,75 W0 plus f W0) und erhält f gleich 0,225. Im Satz davor beschreibt er den Verlustfall als 0,75 W0 minus f W0.
+- Der Gesamtanteil aus der ersten 2-zu-1-Wette und der folgenden 5-zu-1-Wette ist 0,425. Wäre nur die 5-zu-1-Wette angeboten worden, wäre der Kelly-Anteil 0,4. Kelly führt also dazu, mehr zu setzen, wenn ein Teil der Wette zu schlechteren Quoten liegt.
+- Werden immer bessere Quoten angeboten, setzt der Spieler im Grenzfall sein gesamtes Geld und hat damit eine Bankrottwahrscheinlichkeit von 100 Prozent, genau die Lage, die das Kelly-Kriterium vermeiden sollte.
+- Aaron Brown löst das Paradox über Mark-to-Market, ebenfalls in einer E-Mail an Thorp. Die angebotene 5-zu-1-Wette macht die noch nicht abgerechnete 2-zu-1-Wette zum Verlierer, weil dieselbe Auszahlung jetzt günstiger zu haben ist. Es zählt der tägliche Gewinn und Verlust, nicht das Ergebnis bis zum Verfall.
+- Der Quotenwechsel von 2 zu 1 auf 5 zu 1 erfüllt (2 minus γ) gleich 5 mal (1 plus γ), also γ gleich minus 0,5. Eine 2-zu-1-Wette über 0,25 des Kapitals und der anschließende Quotenwechsel entsprechen einem Kapitalrückgang von minus 0,125 W und danach einer Wette zu 5 zu 1.
+- Wird der Anteil f_x auf eine Auszahlung von X zu 1 gesetzt und danach Y zu 1 angeboten, mit Y größer als B laut Text, ist das Mark-to-Market-Vermögen W gleich (1 plus x) geteilt durch (1 plus Y) mal W0. x ist der gewichtete Quotendurchschnitt x gleich f_x mal X plus (1 minus f_x) mal Y, Gleichungen 8.41 und 8.42.
+- Der Prozess lautet dS gleich minus μ mal S dt plus Wurzel aus 2μ mal dZ und wird allein von der Rückkehrgeschwindigkeit μ gesteuert. Das Ergebnis minus W mal σ durch 2 hängt nicht von dieser Geschwindigkeit ab. Hohe Rückkehrraten nützen nur, weil in derselben Zeit mehr Trades möglich sind.
+- Vermögen und Attraktivität des Trades sind gleich wichtig, σ und W sind im Ergebnis austauschbar. Die maximale Position liegt bei σ gleich der Wurzel aus 2. Darunter wird zugekauft, wenn der Trade gegen einen läuft, weil der zusätzliche Vorteil den Buchverlust überwiegt. Darüber dominiert der Vermögensverlust, obwohl die Trades besser werden.
 
 ## Voraussetzungen
 
@@ -575,6 +602,14 @@ aktualisiert: 2026-12-14
 - Für jedes nicht randomisierte Portfolio b und jedes c > 0 gilt P(b′X ≥ c b*′X) ≤ 1/c. Das ist das Beste, was ohne Zufallsmischung erreichbar ist, und es gilt auch, wenn der Erwartungswert von b′X den von b*′X übersteigt. Die Mischung mit U auf [0, 2] verbessert diese Wahrscheinlichkeit höchstens um den Faktor 2.
 - Notwendig und hinreichend für ein log-optimales b ist die Kuhn-Tucker-Bedingung: E[X_i/(b′X)] = 1 für jede Komponente b_i > 0 und höchstens 1 für b_i = 0. Die Menge der log-optimalen Portfolios ist nie leer und ein Polyeder; bei vollem Träger von X im R^m ist b* eindeutig, die Rendite aber in jedem Fall eindeutig bestimmt.
 - Im St.-Petersburg-Paradox mit P(X = 2^i) = 2^{−i} und unendlichem Erwartungswert ist b* = 1 für Einsatzgebühren 0 ≤ c ≤ 3, weil die Ableitung von E ln S nach b an der Stelle b = 1 gleich 1 − c/3 ist. Für c > 3 fällt b* monoton gegen 0, bleibt mit dem maximalen E ln S aber strikt positiv und hängt nicht vom Anfangskapital ab. Für 0 ≤ c ≤ 3 gilt (1/n) log_2 S_n → 2 − log_2 c.
+- Günstiges binäres Spiel mit Gewinnwahrscheinlichkeit p über 0,5: die Kelly-Quote ist 2p minus 1, Gleichung 8.20. Aus w Gewinnen in N Versuchen und uniformem Prior wird f gleich (2w minus N) durch (N plus 2), Gleichung 8.29. Die naive Schätzung p gleich w durch N liegt immer zu hoch, um den Faktor N durch (N plus 2). Nach 100 Versuchen sind es noch 2 Prozent.
+- Bei unsicherer Gewinnwahrscheinlichkeit wird der Log-Zuwachs mit dem Mittelwert maximiert, f gleich 2 mal diesem Mittel minus 1. Mit uniformem Prior ist das Mittel (w plus 1) durch (N plus 2), nicht w durch N.
+- Bankroll ist nicht der Haircut. Der Haircut ist die beim Clearinghaus zu hinterlegende Summe, nicht der verlierbare Betrag. Besser ist die Bankroll der Betrag, der verloren gehen darf, bevor die Strategie aufgegeben wird. Manchmal ist auch das unklar, Leib (1995).
+- Zwei Lesarten: maximales erwartetes Wachstum der Bankroll, oder maximaler logarithmischer Nutzen. Beide passen nicht dazu, dass die Bankroll aufgefüllt werden kann. Unter beiden ist der Totalverlust unendlich schlecht und ein Zurück ausgeschlossen. Das trifft selten das wirkliche Leben und beschreibt eher jemanden, der das Leben selbst riskiert.
+- Angleichung über das Gesamtvermögen: Handelskonto 1 Million Dollar und Nettovermögen 5 Millionen ergeben eine Bankroll von 5 Millionen und einen Kelly-Multiplikator von 0,1 statt einer Bankroll von 1 Million und eines Multiplikators von 0,5. Bei kleiner Edge ist der Unterschied gering, bei großer sichtbar.
+- Privatkonto ohne fremden Drawdown-Stopp: Kelly, und die Volatilität über einen Bruchteil justieren. Sehr viele Trades in kurzer Zeit: Kelly eher vertretbar, weil der lange Lauf eher eintrifft. Institutionell oder mit fremdem Geld ist Kelly vermutlich nicht interessengleich. Dort wird langfristiges Optimum gegen sichereren kurzfristigen Gewinn getauscht. Theoretisch gibt es unter Kelly und jedem proportionalen Schema keinen Bankrott, praktisch kostet ein Drawdown von 90 Prozent die Stelle so schnell wie einer von 100 Prozent.
+- Für den Zeitraum 2008 aus Tabelle 13.1, in dem FXI eine Rendite von 9 Prozent und eine realisierte annualisierte Volatilität von 146 Prozent hatte, ergibt Gleichung 8.14 bei einem angenommenen Zinssatz von 0 Prozent einen kritischen Hebel nach dem Kelly-Kriterium von 0,04.
+- Ein Hebel von 2 lag über diesem kritischen Kelly-Hebel von 0,04 und war eindeutig ein Problem.
 
 ## Risiken und Grenzen
 
@@ -637,6 +672,14 @@ aktualisiert: 2026-12-14
 - Die Kelly-Strategie kann in einem kleinen Prozentsatz der Zeit zu erheblichen Verlusten führen.
 - Fractional-Kelly-Strategien mischen den vorgeschlagenen Kelly-Einsatz mit Kasse.
 - Diese Mischung senkt das Risiko erheblicher Verluste auf Kosten eines geringeren erwarteten Endvermögens.
+- Gute Eigenschaften: asymptotisch maximale Wachstumsrate, sodass Kelly schließlich alle anderen schlägt; Ruinrisiko null; im Mittel stets vor jeder anderen Strategie; Kurzsichtigkeit, es zählen nur die aktuellen Gelegenheiten und das aktuelle Kapital. Progressionsverfahren, deren Einsatz von früheren Einsätzen abhängt, sind nicht kurzsichtig. Kurzsichtigkeit entscheidet mit über die praktische Brauchbarkeit. Ein Bruchteil justiert das Risiko auf Kosten niedrigerer erwarteter Rendite.
+- Schlechte Eigenschaften: Verlust und folgender Gewinn lassen bei einem Vermögensbruch zurück. Bei großer Edge, hoher Gewinnwahrscheinlichkeit oder sehr kleinem Risiko wird der Einsatz extrem groß. Die Wahrscheinlichkeitsschätzung ist entscheidend, zu viel Einsatz aus überschätztem Erfolg führt ins Verderben. Der eingesetzte Geldbetrag ist weit größer als die Gewinne. Schlechte Phasen sind möglich, obwohl die langfristige Erwartung hoch ist. Die Zeit bis zur Dominanz des langen Laufs kann sehr lang sein. Manchmal ist unklar, was die Bankroll ist.
+- Die Kontroverse hängt an der Nutzenfunktion. Dagegen: Samuelson (1979), Brown (2002) und der Sportwetter Miller. Dafür: Ed Thorp (1984, 1997), Claude Shannon, David Shaw und William Miller, dessen Legg Mason Value Trust als einziger von der SEC regulierter Fonds den S&P 500 zehn Jahre in Folge schlug. Darstellung bei Poundstone (2005).
+- Kelly ist eine positive Progression: die Einsätze steigen nach Gewinnen und werden aus früheren Gewinnen finanziert. Eine negative Progression erhöht nach Verlusten und kann eine Verlustserie schnell auslöschen. Sie verführt, weil eine Sitzung gewonnen werden kann, in der mehr Wetten verloren als gewonnen wurden. Keine Progression macht aus einer negativen Edge eine positive.
+- Leib (1995): Amateur-Blackjackspieler sollen aggressiver setzen als Profis, weil sie die Bankroll aus anderem Einkommen auffüllen können. Dasselbe gilt für Händler, die den Beruf wechseln können.
+- Wie jede Maximierung des erwarteten Logarithmus ist das Schema aggressiv. Die Wahl von W0, also Teil-Kelly statt vollem Kelly, mildert es teilweise.
+- Die Herleitung setzt einen Ornstein-Uhlenbeck-Prozess mit normalen Innovationen voraus. Reale Finanzprozesse haben dickere Ränder. Bei logistischer Verteilung mit einer Exzess-Kurtosis von 9 fallen die Ergebnisse deutlich schlechter aus.
+- Für diese fat-tailed Prozesse gibt es nach Sinclair keine veröffentlichte optimale Positionsregel. Dicke Ränder haben dünne Mitten, also auch mehr kleine Bewegungen. Numerische Versuche stützen, beim Einstieg aggressiver auf kleine Bewegungen zu handeln und bei Gegenlauf schneller auszusteigen.
 
 ## Beispiele
 
@@ -679,6 +722,9 @@ aktualisiert: 2026-12-14
 - S&P 500, grob m = 0,11, s = 0,15, r = 0,06: f* = 2,22, Wachstum 0,115, Standardabweichung des Wachstums 0,33. Steigt der Kreditsatz auf r + 2 Prozentpunkte = 0,08, fällt f* auf 1,33 und das Wachstum auf 0,100.
 - Berkshire mit m = 0,20, s = 0,15, r = 0,06: f* = 6,22, Wachstum 0,495, Standardabweichung 0,93. Der konservative Bruch 2,0, die regulatorische Kundenobergrenze, hat Wachstum 0,295.
 - Am 3. November 1969 stellte ein privater institutioneller Investor, tatsächlich Thorps Partnership für Convertible Hedging, auf Kelly um. Nach 20 Monaten +39,9 Prozent gegen +4,2 Prozent des Dow. Bis Mai 1998 etwa 20 Prozent jährlich, Standardabweichung etwa 6 Prozent, näherungsweise marktneutral, bei etwa 80 Milliarden Dollar Umsatz, ungefähr 1,25 Millionen Einzelwetten von im Mittel etwa 65.000 Dollar und jederzeit Hunderten von Positionen.
+- Drift 22 Prozent, annualisierte Volatilität 45 Prozent und risikofreier Satz 8 Prozent ergeben die Kelly-Ratio 0,6914. Die Browne-Strategie startet mit Hebel 1,8, dem Dreifachen des Kelly-Hebels, und senkt das Risiko, je näher das Ziel rückt.
+- Damit Kelly die Aktie um 10 Prozent auf dem Konfidenzniveau von 95 Prozent schlägt, brauchte es 10.286 Jahre. Kelly lässt keine Bankrottchance. Nach der erwarteten Zeit bis zur Dominanz ist Browne weit besser als Kelly und zugleich riskanter; die Verbesserung der erwarteten Zeit kann das kleine Risiko lohnen.
+- Bei einem Risiko von 100 Dollar und einem Preis von 1,8 Standardabweichungen vom Mittel ist die Short-Position 100 mal 1,8 durch 2 gleich 90. Praktisch soll die Position so groß sein, dass die Rückkehr des Spreads zum Mittel 90 Dollar Gewinn bringt.
 
 ## Unterschiedliche Quellenpositionen
 

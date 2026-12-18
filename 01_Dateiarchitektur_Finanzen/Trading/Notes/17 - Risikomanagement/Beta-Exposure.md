@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Beta-Exposure
@@ -281,6 +281,18 @@ aktualisiert: 2026-12-14
 - Im reinen Asset-Fall misst θ die Sensitivität gegenüber dem Gesamtrisiko, im Benchmark-Fall die Sensitivität gegenüber dem aktiven Risiko. Das Benchmarkrisiko gilt als gegeben; θ quantifiziert das zusätzliche Risiko, das der Investor tragen will, um den Benchmark zu schlagen.
 - Ist der Benchmark selbst ein Portfolio gehandelter Assets, verschwindet der Schätzer u und wird durch die tatsächliche Allokation v ersetzt, weil das Benchmarkrisiko durch eine direkte Anlage repliziert wird und keine Schätzung braucht.
 - Beim Alpha-Omega-Benchmark tritt zusätzlich ũ gleich (ΣΣ') hoch minus 1 mal Σw auf, ein unverzerrter Schätzer der linearen Beziehung zwischen den Assetrisiken und dem Alpharisiko w. Hohes θ bildet damit auch das durch w vorgegebene aktive Risiko nach.
+- Im Beispiel kostet Aktie A 100 und der Index 1.000, das Beta von A zum Index ist 1,5: steigt der Index um 1 Prozent, bewegt sich A um 1,5 Prozent.
+- Long 1.000 Deltas in A und ein Indexanstieg um 1 Prozent ergeben einen Gewinn von 0,01 mal Beta mal 100 mal 1.000, also 1.500 Dollar. Je leerverkaufter Einheit des Index-ETF beträgt der Verlust 10 Dollar, der Hedge ist deshalb short 150 ETFs.
+- Das Delta in ETF-Einheiten ist Beta mal Aktienkurs durch Indexkurs mal das Aktiendelta, Gleichung 6.23.
+- Das in ETF-Einheiten normierte Gamma ist Beta quadrat mal Aktienkurs quadrat durch Indexkurs quadrat, mal das Aktiengamma, Gleichung 6.26.
+- Aus der Varianzdefinition folgt, dass die Aktienvarianz ungefähr Beta quadrat mal der Indexvarianz ist, Gleichung 6.27. Ist Beta die Steigung der Regression logarithmischer Aktienrenditen auf logarithmische Indexrenditen, gilt das exakt.
+- Vega lässt sich wie das Delta auf den Index normieren, dafür wird das Volatilitäts-Beta gebraucht.
+- Beta zu schätzen und zu prognostizieren ist schwieriger als die Volatilitätsprognose, weil zwei Volatilitäten und eine Korrelation zu schätzen sind. Die Betafaktoren sind allgemein instabil.
+- Umgangssprachlich in der Trading-Community ist Alpha die Rendite aus aktivem Handel oder aktivem Management, das Ergebnis von Tätigkeit. Alpha liegt nicht fertig im Markt, es entsteht durch die Interaktion mit dem Markt. Beta ist die Rendite daraus, ein Risiko einzugehen, die steigende Flut, die alle Boote hebt.
+- Formal ist Alpha die anormale Rendite eines Wertpapiers über das hinaus, was das Capital Asset Pricing Model vorhersagt. Beta misst die Sensitivität der Wertpapierrenditen gegenüber den Marktrenditen.
+- Die Anlage in Stammaktien liefert eine Rendite aus Beta, weil die Kurse beständig gestiegen sind (Dimson et al. 2002). Bestimmte Aktien anderen vorzuziehen oder die Einstiege zu timen kann eine mögliche Quelle von Alpha sein.
+- Wer Trader finanziert, muss den Unterschied verstehen. Beta ist weniger wertvoll als Alpha. Niemand sollte Alpha-Preise für Beta zahlen, und alle Trader werden behaupten, Alpha zu erzeugen.
+- Die größte Quelle von Beta im Volatilitätshandel ist die Varianzprämie.
 
 ## Funktionsweise
 
@@ -335,6 +347,11 @@ aktualisiert: 2026-12-14
 
 - Zeitvariable Korrelationen lassen sich verwenden, um das zeitvariable Beta des Marktmodells für eine Renditereihe zu schätzen.
 - Für gute langfristige Performance wird geraten, niedrig-Beta-Aktien zu kaufen. Die Schildkröte schlägt den Hasen am Ende; verwiesen wird auf Clarke, de Silva und Thorley 2006.
+- Viele Einzeldeltas lassen sich bündeln, Markt- und gegebenenfalls Sektorrisiken werden dann in Indexprodukten gehedgt, wenn statt der Einzelhedges Korrelationsrisiko akzeptiert wird.
+- Ein Index-Hedge ist gegen Einzelaktienoptionen schlechter als der Hedge in den Aktien selbst, spart aber Transaktionskosten, weil nur das Restrisiko gehedgt wird.
+- Die Griechen von Bills, Notes und Bonds zu aggregieren ist wahrscheinlich angebracht. Die Risiken von Microsoft und Google in ein Nasdaq-Buch zu legen ist fraglicher. Wer den Weg ernsthaft geht, kann Faktormodelle wie BARRA oder APT nutzen.
+- Die konservativere Methode setzt Hedging-Bänder je Basiswert und verfolgt zusätzlich das Risiko der Gesamtposition in einem oder mehreren Indizes. Das schützt, wenn der ganze Markt gegen die Position läuft, ohne dass ein einzelner Basiswert seinen Hedgepunkt erreicht.
+- Beim spekulativen Optionshandel liegt der Vorteil in der Volatilitätsprognose. Diese Wette mit der schwierigeren Betaprognose zu vermengen, nur um Hedgekosten zu sparen, ist wahrscheinlich unklug; die Abwägung hängt vom konkreten Fall ab.
 
 ## Regeln und Kriterien
 

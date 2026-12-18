@@ -49,6 +49,9 @@ aktualisiert: 2026-12-18
 - Jedes Geschäft hat zwei Seiten. Es hilft, den Gedankengang der Person auf der Gegenseite zu verstehen. Warren Buffett schrieb: Wer seit 30 Minuten am Pokertisch sitzt und nicht weiß, wer der Patsy ist, ist selbst der Patsy.
 - Wer die Mathematik der Instrumente nicht versteht und nicht sieht, wie das Geschäft für die Gegenseite aussieht, kann selbst die uninformierte Seite sein. Abrams hielt es für wahrscheinlich, dass die Gegenseite klüger war als er.
 - Nur weil ein Vermögenswert über- oder unterbewertet ist, ist es nicht notwendig klug, die Fehlbewertung auszunutzen. Versteht der Derivatemarkt die Fehlbewertung des Basiswerts vollständig, hat das Derivat keinen besonderen Vorteil.
+- Die Hodges-Neuberger-Regel, das Delta nur bis an den Rand des Bands zurückzuführen, gilt nur unter der Annahme, dass die Gegenpartei eines Optionsgeschäfts die Richtung des Basiswerts nicht vorhersagen kann.
+- Es gibt Hinweise, dass Optionskunden teilweise informiert sind. Dann wird das Delta jedes neuen Optionsgeschäfts sofort auf das BSM-Delta gehedgt. Spätere Nachhedges folgen dem Hodges-Neuberger-Schema und erfolgen nur, wenn das Delta das Band verlässt.
+- Das Eröffnungsgeschäft nicht so überhedgen, dass dasselbe Richtungsrisiko entsteht wie bei der Gegenpartei, außer Größe und Dauer der direktionalen Handelsfähigkeit des Kunden sind klar. Das verlangt eine umfangreiche Analyse.
 
 ## Funktionsweise
 

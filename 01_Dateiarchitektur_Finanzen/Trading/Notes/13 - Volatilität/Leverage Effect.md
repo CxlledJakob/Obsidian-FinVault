@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Leverage Effect
@@ -85,6 +85,18 @@ aktualisiert: 2026-12-11
 - Dieselbe Gleichung ist ein Threshold-GARCH mit Schwelle null: σ²t = α0 + α̃1 X²t−1 + δ̃ mal dem Indikator von Xt−1 < 0 mal X²t−1 + β σ²t−1, wobei α̃1 = α1(1 + δ)² und δ̃ = −4 δ α1.
 - Threshold-GARCH kann auch Schwellen ungleich null setzen und ist damit allgemeiner als GARCH mit Hebelterm. Eine seltenere Variante lässt den Koeffizienten der vergangenen bedingten Varianz vom Vorzeichen abhängen, zusätzlich δ mal dem Indikator von Xt−1 < 0 mal σ²t−1.
 - Asymmetrie lässt sich auch über eine asymmetrische, auf Mittel null und Varianz eins normierte Innovationenverteilung einführen, etwa aus der verallgemeinerten hyperbolischen Familie.
+- Der Leverage-Effekt ist die anhaltende Tendenz, dass die Volatilität steigt, wenn der Basispreis fällt.
+- Der Name stammt aus einer Aktien-Erklärung: Fällt der Kurs und wird keine neue Schuld begeben, steigt der finanzielle Hebel der Firma, damit ihr Risiko und in der Folge die Volatilität.
+- Diese Hebel-Erklärung klingt plausibel, erklärt den Effekt in der Praxis aber offenbar nicht, so Figlewski und Wang (2000).
+- Der Effekt ist bei Aktienindizes besonders ausgeprägt und gilt auch für Einzelaktien, Anleihen und viele Rohstoffe.
+- Er scheint ein Merkmal jedes Assets zu sein, in das Menschen investieren und das deshalb eine positive erwartete Rendite hat; für Währungen gilt er im Allgemeinen nicht.
+- In den meisten Märkten sind Volatilität und Renditen negativ korreliert, und der Effekt ist asymmetrisch: negative Renditen lassen die Volatilität scharf steigen, positive Renditen führen zu einem kleineren Volatilitätsrückgang; am ausgeprägtesten ist das in Aktienmärkten.
+- Die Asymmetrie ist robust gegenüber der genauen Messmethode; die meisten Studien betrachten die Korrelation zwischen Renditen und Varianzen oder Volatilitäten.
+- Die realisierte Volatilität steigt typischerweise, wenn der Basiswert fällt, und das führt zu einem entsprechenden Anstieg der am Geld liegenden impliziten Volatilität.
+- Sticky Delta erzeugt diesen Effekt nicht. Es hält die implizite Volatilität des sich verschiebenden am Geld liegenden Strikes konstant.
+- Ein Versuch, das zu beheben, lässt die Volatilitätskurve auf einem Backbone oder Pfad schwimmen, der eine fallende Funktion des Strikes ist. Abbildung 5.12.
+- Die Steigung dieses Pfads lässt sich schätzen, indem historische Änderungen der impliziten Volatilität auf historische Renditen des Basiswerts regressiert werden. Das dürfte ziemlich ergebnislos bleiben. In der Praxis wählt der Händler die Steigung so, dass sie zum aktuellen Marktverhalten passt.
+- Bei S&P-500-Optionen von 1996 bis 2009 geht etwa die Hälfte der Überschussrendite aus dem Verkauf aus dem Geld liegender Puts auf die Korrelation zwischen Renditen und Volatilität zurück, also auf die realisierte Schiefe.
 
 ## Funktionsweise
 
@@ -98,6 +110,8 @@ aktualisiert: 2026-12-11
 - Die Quadrattransformation yt = ln[(rt − x′t β)² / σ²0] behält eine vorhandene Korrelation zwischen ηt und εt nicht, sodass das angenäherte Zustandsraummodell den Leverage-Effekt nicht schätzen kann.
 - Artigas und Tsay (2004) setzen ηt = ρ ση εt + η*t mit η*t unabhängig von εt und Var(η*t) = σ²η(1 − ρ²) und erhalten die nichtlineare Übergangsgleichung zt+1 = G(zt) + η*t.
 - G(zt) = α zt + ρ ση (rt − x′t β) exp(−zt/2) / σ0; angenähert wird mit einem zeitvariablen linearen Kalman-Filter, zt+1|t = G(zt|t) und Σt+1|t = g(zt|t)² Σt|t + σ²η(1 − ρ²).
+- Jensen, Johansen und Simonsen (2003) vergleichen, im Geist der First-Exit-Time-Volatilität aus Kapitel 2, die ersten Austrittszeiten aus einem Korridor nach oben und nach unten; die erste Austrittszeit ist bei Abwärtsbewegungen kleiner als bei Aufwärtsbewegungen.
+- Gallant, Rossi und Tauchen (1993) finden, dass die Aufnahme von verzögertem Volumen die asymmetrische Reaktion der Volatilität auf das Renditevorzeichen deutlich verkleinert.
 
 ## Voraussetzungen
 
@@ -123,6 +137,9 @@ aktualisiert: 2026-12-11
 - Der Text hebt ρ̂ = −0,39 hervor und nennt diesen Wert nahe an dem in der Literatur üblichen; die posterioren Mittel der geschätzten Volatilität mit und ohne Leverage-Effekt liegen sehr nah beieinander.
 - Gegenüber der kürzeren Reihe in Beispiel 12.3 haben die geschätzten Volatilitäten ähnliche Muster und dieselbe Größenordnung.
 - Bei den Microsoft-Tageslogrenditen 1997 bis 2000 verbessert ein Hebelterm das GARCH(1, 1). Die Maximum-Likelihood-Schätzung unter t-Innovationen ist δ = −0,178 bei Standardfehler 0,123, Verhältnis −1,45; zugleich α1 = 0,108 (Standardfehler 0,0369) und β = 0,778 (0,0673). Die Freiheitsgrade sind 6,30 bei Standardfehler 1,07.
+- Von 2000 bis 2011 betrug die durchschnittliche positive Tagesrendite von SPY 0,008891 und die durchschnittliche negative Rendite 0,01007; die negativen Renditen waren damit etwas über 13 Prozent größer.
+- Bei QQQ lagen die Durchschnitte bei 0,013418 für positive und 0,01504 für negative Tagesrenditen, ein Unterschied von über 12 Prozent.
+- Von den 24 Jahren dieser Stichprobe galt das Muster in allen Jahren außer drei: SPY im Jahr 2000 sowie QQQ in den Jahren 2003 und 2004.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -153,3 +170,6 @@ aktualisiert: 2026-12-11
 - Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
 
 ## Verwandte Themen
+
+- Die Beobachtung ist alt: Black (1976) und Christie (1982); spätere Arbeiten sind unter anderem Edderington und Guan (2010) sowie Abura und Wagner (2010).
+- Fette Ränder und die Asymmetrie spiegeln sich in der impliziten Volatilitätsfläche, behandelt in Kapitel 5.

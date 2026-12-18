@@ -91,6 +91,8 @@ aktualisiert: 2026-12-18
 - Verluste sind im probabilistischen Spiel unvermeidlich und nicht notwendig ein Zeichen des Scheiterns.
 - Ein Verlust kann rein zufällig entstehen, etwa wenn eine Nachricht kurz nach dem Einstieg trifft und man auf dem resultierenden Rauschen ausgestoppt wird.
 - Das Gedächtnis kann täuschen, weil wenige herausragende Fälle die Erinnerung verzerren. Metriken geben eine objektive Sicht darauf, wo die eigenen stärksten Zonen liegen.
+- Ein guter Trade ist einer, der aus einem guten Grund gemacht wurde, gleich welches Ergebnis er hat. Selbst ein verlierender Short-Volatilitäts-Trade bleibt ein guter Trade, wenn er auf einem vernünftigen Gedankengang beruht.
+- Gewinnende Trades hängen typischerweise von vielen Faktoren ab, und Glück ist die größte Komponente jedes einzelnen Trades. Selbst nach Abzug des Glücks bleiben viele Faktoren, die in der Analyse vor dem Trade nie bedacht wurden.
 
 ## Funktionsweise
 

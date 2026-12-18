@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Mean-Reversion-System
@@ -147,6 +147,10 @@ aktualisiert: 2026-12-14
 - Qbtrue ist von t gleich 1 bis t gleich 20 identisch null, wechselt bei t gleich 21 von β gleich 0,5 auf β gleich 1,5 und wächst danach linear, weil die Abweichungen zur neuen Basis konstant sind, während der Standard-Cuscore schneller als linear wächst.
 - Die lokale Steigung aus dem EWMA ist β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4).
 - Das lineare Wachstumsmodell in Pole, West und Harrison 1994 parametrisiert lokales Mittel und Trend, aktualisiert Schätzungen und Prognosen dynamisch und diagnostiziert eine Änderung der Steigung formal.
+- Der Mean-Reversion-Simulator handelt einen mean-revertierenden Prozess nach den Regeln aus Kapitel 6.
+- Der Tab „Normal Noise simple“ verwendet eine abgeänderte Einstiegsregel für einen Basiswert, der einem Ornstein-Uhlenbeck-Prozess mit normalverteilten Innovationen der Standardabweichung eins folgt.
+- Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
+- Die Fat-tailed-Tabs simulieren denselben Trade mit t-verteiltem Rauschen und führen damit Exzess-Kurtosis ein.
 
 ## Voraussetzungen
 
@@ -290,6 +294,17 @@ aktualisiert: 2026-12-14
 - Zu den Detektorfragen gehören die Verteilung der Differenzen zwischen zugrunde liegendem Trend und Vorläufertrend, die Verteilung der Größe katastrophischer Reversionen, deren Beziehung zu Aufbau-Dauer und Trenddifferenz, die Menge ökonomisch wünschenswerter Katastrophen und die Kosten einer Falschidentifikation.
 - Je länger die Dauer vor der Steigungsänderung, desto größer ist der Anfangsvorteil des Cuscore mit den bekannten Steigungen vor und nach der Änderung gegenüber dem Standard-Cuscore und desto früher die wahrscheinliche Identifikation.
 - Ob der Cuscore mit lokalem Mittel oder der mit lokal geschätzter Steigung in der Praxis dominiert, hängt von der Dynamik der Katastrophen und der Vorperioden ab.
+- Nach der Händlerdefinition ist eine Reihe mean-reverting, wenn sie sich profitabel handeln lässt unter der Annahme, dass Bewegungen sich umkehren statt fortsetzen. Das lässt viele Prozesse zu und ist weiter als negative Autokorrelation. Klassische technische Indikatoren können die Grundlage eines solchen Systems sein. Über die allgemeine Wirksamkeit der technischen Analyse wird dabei nichts behauptet.
+- Das System auf dem VIX: zwei Standardabweichungen über einem EWMA verkaufen oder zwei Standardabweichungen darunter kaufen und am Schluss des nächsten Tages aussteigen.
+- Seit Januar 1990: 62,2 Prozent Gewinntrades, durchschnittlicher Gewinner 1,05 Punkte, durchschnittlicher Verlierer 0,93 Punkte. Kauf- und Verkaufsniveau ließen sich getrennt setzen, um die Asymmetrie zu berücksichtigen. Ziel ist kein handelbares System, sondern der Nachweis, dass der VIX tut, was ein Händler von einer mean-reverting Reihe erwartet.
+- In der Praxis ist das System unbrauchbar, weil der Kassa-VIX nicht gehandelt wird. Was sich leicht bepreisen lässt, ist gewöhnlich schwer zu handeln.
+- Der zentrale Gedanke des sehr einfachen Systems ist wichtig: Große Bewegungen der impliziten Volatilität kehren sich oft um und sind beim Eingehen von Optionspositionen zu beachten.
+- Das Einstiegsniveau steht in Zelle J3.
+- Der Wert 2 bedeutet den Einstieg bei einer Abweichung von zwei Standardabweichungen vom fairen Wert.
+- Beim Einstieg wird die Hälfte des verfügbaren Vermögens eingesetzt.
+- Die Position bleibt bestehen, bis der Basiswert zum fairen Wert zurückkehrt.
+- Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass das Skalierungsgesetz aus Gleichung 6.28 für diese Situation zu aggressiv ist.
+- Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
 
 ## Risiken und Grenzen
 

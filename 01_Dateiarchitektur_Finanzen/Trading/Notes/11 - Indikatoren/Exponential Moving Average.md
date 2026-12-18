@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Exponential Moving Average
@@ -126,6 +126,10 @@ aktualisiert: 2026-12-17
 - Der exponentielle gleitende Durchschnitt gewichtet die jüngsten Daten am stärksten und lässt nichts herausfallen.
 - Ein exponentieller gleitender Durchschnitt von 0,1, etwa einem 20-Tage-Durchschnitt entsprechend, multipliziert den Kurs des aktuellen Tages mit 0,1 und addiert ihn zum Durchschnitt von gestern. Abgezogen wird nichts.
 - Das Verfahren ist für die Rechnung praktisch und gibt den jüngsten Daten mehr Gewicht.
+- Das EWMA für die Varianz lautet σ²_t = λ σ²_{t−1} + (1 − λ) r², Gleichung 4.1, mit λ zwischen null und eins.
+- Ein niedrigeres λ legt weniger Gewicht auf die fernere Vergangenheit und mehr Gewicht auf die jüngste Beobachtung; üblich sind Werte zwischen 0,9 und 0,99.
+- Die Prognosevarianz von morgen ist im EWMA dieselbe wie die für übermorgen und für alle späteren Tage.
+- GARCH enthält das EWMA als Spezialfall: bei γ = 0, α = 1 − λ und β = λ ergibt sich das EWMA aus dem GARCH(1,1).
 
 ## Voraussetzungen
 
@@ -151,6 +155,10 @@ aktualisiert: 2026-12-17
 - Bei Wochenabwärtstrend und Rally des Tagesoszillators liegt die Short-Order über dem schnellen EMA des Tagescharts auf dem Niveau einer durchschnittlichen Aufwärtsdurchdringung.
 - Der 30-Minuten-Chart von AMZN in Abbildung 39.4 nutzt einen 13-Bar-EMA zusammen mit dem MACD-Histogramm 12-26-9; der 5-Minuten-Chart nutzt einen 13-Bar-EMA, einen Kanal von 0,6 Prozent und einen 2-Bar-Force-Index.
 - Abbildung 40.2 zeigt SSYS im Wochenchart mit 13- und 26-Wochen-EMAs, MACD-Histogramm 12-26-9 und dem Impulse-System.
+- Eine Verbesserung verkauft Optionen nur, wenn der VIX unter seinem gleitenden Durchschnitt liegt, hier ein exponentiell gewichtetes Moving-Average-Modell mit Decay-Faktor 0,95.
+- Mit diesem Filter fällt das Ergebnis deutlich besser aus; die Resultate zeigt Abbildung 11.7.
+- Der Moving-Average-Filter übertrifft den Filter über das VIX-Niveau vor allem wegen der Ergebnisse vor 2004.
+- Nach 2004 verdoppeln beide Strategien, der Moving-Average-Filter und der Niveaufilter, ihr Equity-Niveau.
 
 ## Regeln und Kriterien
 
@@ -168,6 +176,8 @@ aktualisiert: 2026-12-17
 - Der 2-Tage-EMA des Force Index gibt Kaufsignale, wenn er unter seine Nulllinie fällt, solange er nicht auf ein neues Mehrwochentief fällt, und nur bei aufwärts gerichtetem Wochentrend.
 - Bei abwärts gerichtetem Wochentrend gibt er Short-Signale, wenn er über seine Mittellinie rallyt, solange er nicht auf ein neues Mehrwochenhoch steigt.
 - Die Durchdringungsregeln gelten für Käufe im Aufwärtstrend. Für Shorts im Abwärtstrend sind sie umzukehren. Abwärtstrends bewegen sich tendenziell doppelt so schnell wie Aufwärtstrends.
+- Händler und Risikomanager wählen den Glättungsparameter λ beim EWMA gewöhnlich willkürlich.
+- Diese willkürliche Wahl entspricht der willkürlichen Fensterlänge bei der Schluss-zu-Schluss-Volatilität und ist der übliche Umgang, wenn zu wenig Daten für eine Schätzung vorliegen.
 
 ## Risiken und Grenzen
 
@@ -184,6 +194,13 @@ aktualisiert: 2026-12-17
 - Das Produkt der zwei trägen Schätzer, Q̂b, kommt bei rauschfreien Daten den theoretischen Benchmarks nahe, weil größere Abweichungen vom nachhängenden EWMA mit einer nach der Änderung größeren geschätzten Steigung multipliziert werden.
 - Mechanische Filter, etwa zwei Schlüsse jenseits des Durchschnitts oder ein Mindestdurchstoß, senken Verluste und Gewinne zugleich und nehmen dem Durchschnitt die frühe Ankopplung an den Trend.
 - Der EMA hilft, Trends zu erkennen und zu folgen, führt in Trading Ranges aber zu Whipsaws.
+- Das EWMA glättet einen einmaligen Sprung nur, damit die Prognose stetig aussieht; war das Ereignis ein Ausreißer, ist es besser, ihn aus der Prognose auszuschließen oder seinen Beitrag bewusst zu gewichten.
+- Ein Gewinnsprung ist ein einzelnes abnormales Ereignis; es folgt am nächsten Tag keine kleinere Gewinnmeldung und am Tag danach eine noch kleinere, deshalb ist ein exponentieller Abklang dafür keine sachliche Abbildung.
+- Das EWMA ignoriert, dass Volatilität mean-reverting ist, und berücksichtigt den Kontext der jüngsten Messung nicht.
+- Das Ergebnis des VIX-Filters mit gleitendem Durchschnitt ist erheblich weniger robust als der bloße Filter über das Niveau des VIX.
+- Die Turbulenz von 2008 lässt sich mit fast jeder Wahl des gleitenden Durchschnitts vergleichsweise einfach vermeiden.
+- Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind mit diesem Durchschnitt nicht einfach zu handhaben.
+- Das Potenzial für Curve Fitting bei diesem Moving-Average-Filter ist erheblich.
 
 ## Beispiele
 
@@ -198,6 +215,8 @@ aktualisiert: 2026-12-17
 - Diese Rechnung kann täglich wiederholt werden, bis sich die Gelegenheit ergibt, tief zu kaufen. Das ist ein ruhigerer Weg, als davonlaufenden Preisen hinterherzujagen.
 - Autoenvelope zeichnet für jedes Vehikel und jede Zeitebene automatisch passende Kanäle und liegt auf den elder-disks. Abbildung 41.1 zeigt Euro-Futures mit 26- und 13-Tage-EMAs, Impulse-System und Autoenvelope.
 - Die Bollinger-Schritte in diesem Text beginnen mit einem 21-Tage-EMA. Abbildung 41.2 nutzt für RSOL einen 21-Tage-EMA, Abbildung 41.3 für SIX einen 6-Prozent-Kanal um 26- und 13-Tage-EMAs.
+- Die einfachste Prognose, das Moving Window, setzt die nächsten N Tage gleich den letzten N; eine über 30 Tage mit 20 Prozent gemessene Volatilität wird damit zur Prognose für die nächsten 30 Tage.
+- Ein großer Kurssprung bleibt N Tage in dieser Schätzung und fällt dann abrupt heraus; Abbildung 4.1 zeigt das 30-Tage-Fenster der Schluss-zu-Schluss-Volatilität von True Religion Apparel (TRLG) vom 20. Juni 2006 bis zum 7. Mai 2007.
 
 ## Unterschiedliche Quellenpositionen
 

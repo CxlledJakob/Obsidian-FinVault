@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bullenmarkt
@@ -196,6 +196,10 @@ aktualisiert: 2026-12-17
 - Ein Bullenmarkt bleibt nach dem Trendprinzip der technischen Analyse in der Regel im Anstieg, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
 - Die Analogie zur physikalischen Trägheit besagt, dass der Zustand bleibt, solange keine äußere Kraft ihn ändert: Im Bullenmarkt ist ein weiterer Preisanstieg am wahrscheinlichsten.
 - Prognosen sollen von diesem Fortbestand des Bullenmarkts ausgehen.
+- Von 1990 bis 2011 lag der Median der 30-Tage-Volatilität des S&P 500 bei 12,1 Prozent, wenn der Index über seinem 200-Tage-Durchschnitt lag, und bei 21,6 Prozent, wenn er darunter lag.
+- Die Volatilitätsverteilung unterscheidet sich signifikant zwischen Bullen- und Bärenmarkt; die Verteilungen stehen in den Abbildungen 3.11 und 3.12.
+- Der Befund ist robust gegenüber der Art, wie die Volatilität gemessen wird, und gegenüber der Länge des gleitenden Durchschnitts, mit dem die Bullen- oder Bärenphase definiert wird.
+- Volatility Clustering ist in Rallyes weniger ausgeprägt als in Bärenmärkten, und der Abfall der Autokorrelationen ist in Rallyes langsamer.
 
 ## Funktionsweise
 

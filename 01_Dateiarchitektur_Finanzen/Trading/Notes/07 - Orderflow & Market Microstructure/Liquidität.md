@@ -334,6 +334,12 @@ aktualisiert: 2026-12-18
 - Slippage und ein großer Spread sind zwei stille Killer für Kurzfristtrader.
 - Steve Ryans Scan verlangt deshalb Liquidität über ein durchschnittliches gehandeltes Tagesvolumen von 1 Million oder mehr.
 - Der Scan stellt Volatilität, Liquidität und Trend zugleich auf seine Seite, damit Größe und Richtung der Tagesbewegungen wahrscheinlicher erfasst werden.
+- Bei vielen optionierbaren Basiswerten ist Liquidität ein Problem, sodass handelbar nicht immer klar definiert ist. Lässt sich der Basiswert nicht in der benötigten Größe handeln, gerät die Position in Schwierigkeiten.
+- Der Verlust an Edge durch kumuliertes Delta-Hedging kann beträchtlich sein, besonders bei Aktien mit niedriger Volatilität und geringer Liquidität. Bei 10 Prozent fairer Volatilität und 1 Prozent Geld-Brief-Spanne muss eine täglich gehedgte Option zu mehr als 15,9 Prozent implizit verkauft werden.
+- Ist die Größe klein genug, entsprechen die proportionalen Kosten der halben quotierten Geld-Brief-Spanne. Das gilt voraussichtlich für einzelne Händler in Zinsprodukten oder Indizes. Es gibt immer eine Größe, ab der der Market Impact den erzielten Preis deutlich vom anfangs gesehenen Quote entfernt.
+- Je mehr Aktivität in einer Aktie, desto kleiner der eigene Market Impact. Der Impact-Parameter ist die Volatilität geteilt durch die Wurzel aus den je Zeiteinheit gehandelten Aktien.
+- Das sichtbare Buch untertreibt die handelbare Größe. Ruhende Limits sind nicht die ganze Liquidität. Geteilte Orders können neue Gegenseite anziehen, und Dark Liquidity sowie Iceberg-Orders verbergen Größe. Merrill Lynch, 1.000 Stück, erschien im Buch zu 75,475 und wurde oft besser gefüllt.
+- Was als Mikrostruktur und damit als Liquiditätskosten gilt, hängt vom Händler ab. Fidelity sieht Transaktionskosten anders als ein Market Maker in der Rohöl-Pit der NYMEX.
 
 ## Funktionsweise
 

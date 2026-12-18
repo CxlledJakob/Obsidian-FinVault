@@ -109,6 +109,13 @@ aktualisiert: 2026-12-18
 - Verliert man auf der ersten von drei guten Ideen viel Geld, stehen die Chancen gut, die nächsten zwei kleiner und nervöser zu handeln.
 - Zwei oder mehr Methoden mit positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die Verlustserie einer Methode durch die Renditen der anderen.
 - Verluste, die das Portfolio zurückwerfen, werfen auch den Trader zurück und beeinträchtigen tendenziell den folgenden Handel.
+- Wer den Einsatz nach jedem Verlust verdoppelt, bis ein Gewinn kommt, beendet viele Läufe mit einer Einheit Gewinn und verliert in einer genug langen Verlustserie die ganze Bankroll.
+- Eine negative Progression erhöht nach Verlusten, um schneller zurückzukommen. Eine schlechte Serie kann schnell auslöschen. Sie kann trotzdem eine Sitzung gewinnen, in der mehr Wetten verloren als gewonnen wurden.
+- Oscar lässt die nächste Wette nach einem Verlust gleich groß. Der Prozentsatz der Bankroll steigt damit in der Verlustserie und ist riskanter als Kelly. Nach einem Gewinn ist die nächste Wette eine Einheit höher. Angehalten wird bei plus einer Einheit, und keine Wette darf dieses Ziel überschreiten.
+- Bei einem festen Bruch des Vermögens lässt ein Verlust, auf den ein Gewinn folgt, das Kapital hinter dem Stand vor den beiden Trades zurück.
+- Bei vollem Kelly ist die Chance ein Drittel, dass eine Verlustphase das Kapital halbiert, bevor es sich verdoppelt.
+- Schlechte Serien sind möglich, obwohl die langfristige Erwartung hoch ist. Die Zeit, bis der lange Lauf dominiert, kann sehr lang sein.
+- In Brauns 280.000 Versuchen sind die 66 Katastrophen die Läufe, die das Hauslimit von 500 Einheiten erreichen, bei einem mittleren Verlust von 13.000 Einheiten.
 
 ## Funktionsweise
 

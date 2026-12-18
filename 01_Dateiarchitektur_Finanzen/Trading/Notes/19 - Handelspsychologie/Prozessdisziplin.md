@@ -503,6 +503,53 @@ aktualisiert: 2026-12-18
 - Yvan Byeajee hält fest, dass ohne die nötige Arbeitsethik selbst das robusteste System zum Scheitern verurteilt ist.
 - Eine als Routine gesetzte Aufgabe soll im gesetzten Zeitrahmen erledigt werden. Der Fokus liegt auf dem Prozess, und die Ergebnisse kümmern sich um sich selbst.
 - Konsistenz der Tätigkeiten macht aus einer lohnenden Praxis ein bedeutsames Ritual. Jede Teilnahme an einem Ritual drückt Überzeugungen aus, verbal oder implizit.
+- Yogi Berra wird zitiert: in der Theorie gibt es keinen Unterschied zwischen Theorie und Praxis, in der Praxis schon. Die praktischen Schwierigkeiten werden erst sichtbar und damit lösbar, wenn genaue Aufzeichnungen geführt werden.
+- Sinclair sieht eine hohe Korrelation zwischen der Profitabilität eines Traders und der Zeit für Planung, Erklärung und Berichterstattung der Trades. Diese Leute passen sich neuen Umständen besser an als weniger detailorientierte.
+- Ergebnisse zu verfolgen ist weniger angenehm, als neue Trades zu finden, und genauso wesentlich. Dass die Gewinnquelle wegen vieler Wechselwirkungen schwer zu kennen sei, ist keine Entschuldigung, es nicht zu versuchen.
+- Ergebnisse sind alles, was zählt, verbessern lassen sie sich nur über den Prozess. Ein Leichtathletiktrainer sagt seinen Leuten nicht bloß, sie sollten schneller laufen; sie müssen wissen, wie. Der Gesamtgewinn sagt das Wie nicht.
+- Das Falsche ist, an dem zu arbeiten, was schwach war. Trading ist kein Sport. Im Golf lohnt das Üben der schwachen Teile, im Handel nicht: erlaubt ist, nur die Trade-Arten zu machen, die für einen selbst funktionieren.
+- Trader, die eine oder zwei Sachen gut können, fürchten, diese hörten auf zu funktionieren, und wollen diversifizieren, oder sie glauben, Erfolg in einer Sache bedeute Erfolg in fünf. Neue Dinge zu versuchen bleibt wichtig, weil eine endliche Lebensdauer des Trades einen wahren Kern hat. Wichtiger ist, das zu verstärken, was funktioniert.
+- Eine große Gefahr ist, aus einer laufenden Strategie nicht das meiste Geld zu holen. Die Angst, der Trade könne verfallen, führt genau dazu.
+- Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
+- Große psychologische Kontrolle ist völlig irrelevant, solange kein Edge vorhanden ist und kein Money-Management-System, das diesen Edge einfängt. Viel mehr Trader haben keinen Edge oder keine vernünftige Idee, ihn zu nutzen, als dass psychologische Probleme sie wirklich begrenzen.
+- Psychologische Biases sind wahrscheinlich die Treiber hinter den meisten Edge-Quellen eines Volatilitätstraders. Außer bei klaren Arbitragegeschäften und sehr hoch korrelierten Spreads trägt wohl jede Handelsgelegenheit ein Element Behavioral Finance.
+- Einen Trade meiden, dessen Ursache der Fehlbewertung man nicht wenigstens zum Teil versteht, ob Arbitrage oder Psychologie, weil sonst unbekannt bleibt, wann er aufhört zu funktionieren. Nötig ist zu wissen, wie es in der Theorie funktioniert, nicht nur wie es sich in der Praxis zeigt.
+- Vor einem Experiment oder Backtest die Bewertungskriterien festlegen und danach aktiv nach falsifizierender Evidenz suchen. Bei der Suche nach Ideen und Strategien flexibel sein, beim Testen starr dogmatisch.
+- Mehr als 50 Verhaltensbiases sind identifiziert, ohne allgemein anerkannte Klassifikation und mit erheblicher Überlappung. Kognitive Biases entstehen aus fehlerhaftem Schlussfolgern und lassen sich oft durch Bildung und bessere Information mildern. Emotionale Biases entstehen durch Intuition, sind schwerer zu beseitigen und lassen sich nutzen, wenn man ihre Wirkung bei anderen erkennt.
+- Sinclair empfiehlt dringend, mit einem Partner zu handeln. Der Partner muss selbst kompetent handeln können, konstruktiv kritisch sein, vertrauenswürdig und relativ emotional stabil sein und mit Toleranz und gegenseitigem Respekt erträglich sein. Zwei Köpfe sind nicht immer besser als einer.
+- Behavioral Finance hilft, Gelegenheiten zu finden, für einen Effekt gibt es aber oft konkurrierende Erklärungen. Skeptiker wenden ein, in der experimentellen Psychologie lasse sich fast jede Hypothese stützen, die Biases widersprächen sich oft, und offen sei, ob sie systematische Preiseffekte haben.
+- Bevor ein schlecht verstandenes Marktphänomen der Psychologie zugeschrieben wird, muss das genaue psychologische Phänomen benannt sein. Eine prüfbare Zuschreibung unterscheidet sich von der Formel, alles sei Fear and Greed.
+- Jeden Trade strikt nach den eigenen Meriten bewerten. Das darf nicht begründen, Geschichte und Statistik von Handelsideen nie zu studieren: Situationen gleichen nie genau einem anderen Ereignis und sind nie völlig neu.
+- Alle Menschen haben diese Biases. Der Bias Blind Spot besagt, dass kognitive Fehler bei anderen sichtbar sind und im eigenen Denken nicht. West, Meserve und Stanovich (2012) fanden bei Fragen zu sieben kognitiven Biases, dass alle Teilnehmer signifikante blinde Flecken zeigten, dass diese Werte positiv mit Intelligenzmaßen korrelierten und dass Bewusstsein des blinden Flecks das Überwinden nicht wahrscheinlicher machte.
+- Wissen über die Biases hilft, die systematischen Fehler anderer als Gelegenheiten zu erkennen. Dass dieses Wissen das eigene Verhalten ändert, ist durch Evidenz nicht eindeutig gestützt und wahrscheinlich nicht einmal wahr.
+- Oechlesser, Roider und Schmitz (2008) zeigen, dass höhere Werte im Cognitive Reflection Test von Frederick (2005) mit seltenerem Konservatismus und seltenerer Überkonfidenz einhergehen. Auch bei höherer kognitiver Fähigkeit bleiben die Biases erheblich. Manche Menschen machen weit weniger dieser Fehler und lassen sich relativ leicht von den Anfälligeren trennen.
+- Die Abhilfe gegen Verlustaversion ist Kurzsichtigkeit im Risikomanagement: zählen soll, ob man die Position jetzt und zu den aktuellen Niveaus eingehen würde, nicht wie viel sie bisher gewonnen oder verloren hat.
+- Eine alte Handelsweisheit lautet: den Trade planen und dann den Plan handeln.
+- Ob noch Edge übrig ist, wird fortlaufend für alle Trades neu bewertet, anhand der neuen Prognosevolatilität, der neuen impliziten Volatilität und des noch verbleibenden Vegas.
+- Gefällt der Trade nach der Neubewertung von Prognosevolatilität, impliziter Volatilität und verbleibendem Vega noch, wird er behalten, und es kann sogar aufgestockt werden.
+- Ausgestiegen wird, wenn der Trade nicht mehr gefällt.
+- Geldverlust allein ist nie das einzige Ausstiegskriterium.
+- Das Risiko wird fortlaufend im Kontext des Gesamtportfolios bewertet.
+- Erfolgreiches Trading besteht darin, einen beständigen Prozess zu entwickeln.
+- Nötig sind ein Ziel, Trades mit Edge, das Einfangen dieses Edges und eine Trade-Größe, die zum Ziel passt.
+- Wissen ist eine Quelle von Edge; bei sonst gleichen Bedingungen ist der kenntnisreichere Händler erfolgreicher.
+- Das Ziel muss klar definiert, leicht ausdrückbar und genau eine Sache sein.
+- „Möglichst viel Geld bei minimalem Risiko und stetigem Einkommen“ ist kein Ziel, sondern drei Ziele.
+- Zunächst ist auf eine Sache zu fokussieren; neue Ziele kommen erst hinzu, wenn diese Sache klar erreicht ist.
+- Wer das Ziel nicht klar ausspricht, erreicht nichts.
+- Wer das Ziel nicht in einem Satz erklären kann, ist darüber wahrscheinlich nicht völlig im Klaren.
+- Beständig profitabel Optionen oder etwas anderes zu handeln ist nur möglich, wenn es als ernstes Geschäft behandelt wird.
+- Es gibt keine unteren Ligen zum Lernen; gelernt wird, während man in der obersten Liga spielt.
+- Weil vieles im Trading nie kontrollierbar ist, ist das Kontrollierbare so sorgfältig wie möglich zu steuern.
+- Ist nicht genau bekannt, worin der eigene Edge besteht, sollte nicht gehandelt werden.
+- Dieser Prozess ist notwendig, aber nicht hinreichend.
+- Weitere essenzielle Faktoren lassen sich nicht quantifizieren und können sogar wichtiger sein als Wissen.
+- In vielen Handelssituationen ist die Ausführungsfähigkeit die wichtigste einzelne Fertigkeit.
+- Viele Händler haben dieselbe grobe Wertvorstellung; Geld machen diejenigen, die die Trades am besten bekommen.
+- Der Execution-Edge kommt aus der Geschwindigkeit der Technik, dem Platz in der Pit, guten Brokerbeziehungen oder der deutlich weniger verlässlichen Methode, den Orderflow zu lesen.
+- Konzentration allein macht aus einem unfleißigen Händler keinen Gewinner.
+- Die Produktwahl ist wahrscheinlich der größte Einzelfaktor für den Erfolg einer einzelnen Person.
+- Der beste Händler hat es schwer mit einem Produkt mit wenig Endnutzerinteresse, während viele mittelmäßige Händler mit rege gehandelten Produkten Geld verdient haben.
 
 ## Funktionsweise
 
@@ -586,6 +633,14 @@ aktualisiert: 2026-12-18
 - Sie durften Positionen nur auf Rücksetzern aufstocken. Ersteinstiege mussten eine Schwellengröße haben. Jeder Trade hatte ein konkretes Ziel, einen Stop und eine Größe, änderbar nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
 - Abende, an denen er sich nicht leer fühlte, gingen meist mit einem kurzen Power-Nap von etwa 20 Minuten nach der Arbeit einher. Darauf folgte eine kurze, kräftige Übung mit Selbsthypnose, in der jede Wiederholung Energie und Willenskraft laden sollte. Seine Ergänzung: Je energetisierter er sich fühlte, desto schneller und anstrengender die Wiederholungen, um die Energie weiter zu bauen. Die Einheiten blieben relativ kurz, aber anstrengend, und die Anstrengung stieg über jede Einheit.
 - Danach fühlte sich der frühe Abend an wie sonst der frühe Morgen. Diese zweite Morgenzeit nutzte er für die drängendsten Pflichten, darunter sich den Optionshandel beizubringen.
+- Nach einem Quartal wird geprüft, ob sich materiell etwas geändert hat, das den Trade beeinträchtigen kann, zum Beispiel die Einführung von Penny-Quotierung bei Optionen. Solche Strukturänderungen lassen sich nicht ignorieren.
+- Gewinne über 400.000 Dollar sprechen dafür, dass der Trader so gut ist wie erwartet, und mehr Kapital für diesen Trade kommt in Frage. Zwischen 0 und 200.000 Dollar bleibt die Zuteilung auf dem Anfangsniveau, bei vorsichtigem Optimismus. Verluste über 250.000 Dollar stoppen den Handel und lösen eine Neubewertung aus.
+- Auch bei erwarteter Rendite von 100 Prozent auf den Haircut und einer Sharpe Ratio von 4 kann ein Vierteljahr 2.500.000 Dollar Gewinn auf 1.000.000 Dollar Haircut oder einen Verlust von 100.000 Dollar zeigen. Manager verlieren die Geduld und fragen, was schiefläuft oder ob es nicht mehr funktioniert. Märkte ändern sich, und ohne Verbesserungsstreben verfällt die Leistung; ebenso kann es Varianz und eine kleine Stichprobe sein.
+- Ein Scalper von Commodity-Future-Spreads mit 80 Prozent Gewinntagen und sehr kurzem Gamma soll nach zwei Verlusttagen nicht willkürlich 50 Prozent kleiner handeln. Bei 20 Prozent Verlusttagen ist diese Serie nicht ungewöhnlich, und das wäre keine Kelly-Anpassung an das kleinere Konto.
+- Weiter geht es, wenn die Prämisse weiter gefällt, die Ergebnisse zur Vergangenheit passen, der Markt nicht offensichtlich und dramatisch anders ist und das Gesamtportfolio des Kapitalgebers sich nicht dramatisch geändert hat. Sonst dominiert die Übersteuerung der Größe die Profitabilität.
+- Für jede Handelsidee wird eine Ergebnisliste geführt, auch für eine kleine Anpassung wie einen Hedge, der wegen einer Übernahmeangst zur Long-Seite verschoben wird.
+- Nach jedem Verfallszyklus werden die Trades in Long-Volatilität und Short-Volatilität und nach Sektor zerlegt. Manche Menschen brauchen die regelmäßigen Gewinne der Short-Volatilität, andere die langen Verlustphasen und großen Gewinne der Long-Volatilität.
+- Gleich gut von der Long- und der Short-Seite zu handeln gilt als Ideal und trifft kaum auf einen Trader zu. Gute Longs und gute Shorts verlangen verschiedene Denkprozesse. Über eine konkrete Zeit ist der Markt zu einer Richtung freundlicher, analog zu Phasen, in denen Value Growth schlägt. Der heißen Strategie wird nicht hinterhergelaufen; manchmal bleibt man beim Ansatz und wartet. Solange sich Wert finden lässt, kann beides funktionieren, für dieselbe Person aber kaum gleich gut.
 
 ## Regeln und Kriterien
 
@@ -950,6 +1005,24 @@ aktualisiert: 2026-12-18
 - Er erwartete von sich jede Woche frische Ideen.
 - Michalko nennt Edisons Quoten, eine kleine Erfindung alle 10 Tage und eine große alle 6 Monate; tägliche Produktivitätsquoten machen Kreativität zur Gewohnheit.
 - Eine eigene Quote verlangte jeden Tag genau eine gute Handelsidee aus den an dem Tag auf Abnormal Returns behandelten Artikeln.
+- Die Methode dieses Kapitels beruht darauf, den Handelsprozess systematisch anzugehen. Die Größe nach Gefühl zu setzen, läuft dem zuwider und lässt Stimmungen und psychologische Verzerrungen hinein, genau das, was vermieden werden soll.
+- Die Größe nach Gefühl unterscheidet sich kaum davon, die Trades selbst nach Gefühl zu wählen, und kann die Trade-Auswahl dominieren.
+- Das Kapitel beginnt mit dem Satz von Mike Tyson, jeder habe einen Plan, bis er getroffen werde. Die Einsatzregel muss vor dem Treffer feststehen.
+- Für Aktienoptionen ist der Montag nach dem Verfall ein guter fester Termin, alle Aspekte des Betriebs durchzugehen. Einmal im Monat wird jeder Teil aufgeschrieben und geprüft, ob er sich verbessern lässt. Im Allgemeinen kommt nichts heraus, die Welt ändert sich aber schnell.
+- Verbesserungen geschehen am Rand: Clearing-Arrangements, Courtagesätze, Software, Hardware, Datenfeeds. Im letzten Jahr wurden Ausführungssoftware, Datenfeeds und Hedging-Strategie geändert. Einzeln ist keine Änderung aufregend, der Prozess ist nötig, um wettbewerbsfähig zu bleiben.
+- Drei Stufen werden festgelegt. Erfolg ist die Rendite, die die Periode zum uneingeschränkten Erfolg macht. Respektabilität ist angemessen, aber unauffällig; der Betrieb wird nicht grundsätzlich bezweifelt, schrittweise Verbesserung und anhaltende Sorgfalt sind nötig. Scheitern ist das Niveau, auf dem der Betrieb gestoppt wird.
+- Beispiel im ersten Jahr: 1 Million Dollar Gewinn auf einem durchschnittlichen Haircut von 1 Million Dollar. Zwischen 400.000 und 1 Million Dollar wird weitergemacht. Zwischen einem Verlust von 200.000 und einem Gewinn von 400.000 Dollar wird die Größe zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Ziele werden erst nach realistischer Einschätzung der eigenen Fähigkeit und der verfügbaren Gelegenheiten gesetzt. Für einen Long-only-Händler einer Aktie mit typischer Drift von 10 Prozent im Jahr und annualisierter Volatilität von 30 Prozent ist eine Rendite von 100 Prozent wild unrealistisch.
+- Benchmarks stehen fest, bevor der Handel beginnt. Das erschwert die Übersteuerung durch einen selbst oder die Kapitalgeber. Kontogröße und Sizing-Schema werden gewählt und gehalten.
+- Drei Möglichkeiten werden geprüft, wenn die Leistung nachlässt. Die Vorteilquelle ist verschwunden. Die Fähigkeit, den Trade auszuführen, hat nachgelassen. Die Gegenparteien haben sich geändert.
+- Sichtbar verschwindet der Vorteil, wenn die Tick-Größe in QQQQ-Optionen von einem Nickel auf einen Penny sinkt. Market-Maker müssen sich anpassen. Manchmal ist die Ursache subtiler.
+- Nachlassende Ausführung kann an geänderter Technologie liegen, die in die erste Kategorie gehört, wenn die technische Ausführung die ursprüngliche Vorteilquelle war, oder an steigendem Alter oder fehlendem Wunsch.
+- Die Gegenseite von Retail-Flow zu nehmen und mit anderen Profis zu handeln ist ein großer Unterschied.
+- Nach einer erkannten Leistungsänderung wird die aktuelle Methode mit dem Verhalten in der Gewinnphase verglichen. Abkürzungen aus Langeweile oder Übervertrautheit kommen vor. Findet sich kein Unterschied, holt man eine zweite Meinung ein.
+- Änderungen an einem selbst oder an den Märkten können so langsam kommen, dass sie unbemerkt bleiben. Die Frage lautet, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum. Flexibilität bei der Produktwahl ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt; die hypothetische Frage hilft trotzdem.
+- Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues.
+- Alle Trades haben vorher festgelegte Ziele, sodass Erfolg und Scheitern im Voraus definiert sind. Jede Übersteuerung eines Signals, durch Trader oder Manager, wird festgehalten, damit der Erfolg solcher Eingriffe bekannt ist.
+- Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie durchzusehen. Das allein zu tun garantiert die Verbesserung fast, weil es zwingt, Erfolge und Misserfolge als die eigenen anzunehmen. Bill Parcells sagte, man sei, was die eigene Bilanz sagt.
 
 ## Risiken und Grenzen
 
@@ -991,6 +1064,9 @@ aktualisiert: 2026-12-18
 - Negatives Selbstvorwerfen und Sorge zehren Energie und damit Willenskraft auf; wer sich elend macht, sucht leichter Trost in sofortiger Belohnung.
 - In der kurzfristigen Marktaktion gefangen gehen Trader Positionen ein, die sie bei achtsamer Planung nie erwogen hätten, weil die schnelle Belohnung den soliden Geschäftsplan vorübergehend überwältigt.
 - Ein solches Programm vollständig und ständig umzusetzen wäre anspruchsvoll. Wohlbefinden allein genügt nicht: In einer regelbasierten Aufgabe entschieden Menschen in fröhlicher Stimmung schlechter, weil sie sich von jüngsten Ergebnissen statt von den Regeln leiten ließen (DeVries und Kollegen, 2012).
+- Die härteste Lage ist ein langfristig gewinnender Trade, dessen Leistung nachlässt. Ob das Glück ist, wird mit derselben Sorgfalt von Zufall und Signal getrennt wie bei der Bewertung erfolgreicher Trades. Es ändern sich nicht nur die Trades. Der Akt des Handelns lässt den Vorteil am Ende verschwinden.
+- Sobald Trades als profitabel erkannt werden, steigen mehr Trader ein und die Gewinne sinken. Alle Geheimhaltung hält das nicht auf.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
 
 ## Beispiele
 
@@ -1029,6 +1105,7 @@ aktualisiert: 2026-12-18
 - Aufschieben war am wahrscheinlichsten spät am Tag und am unwahrscheinlichsten am frühen Morgen, wenn es weniger Ablenkung gab und er ausgeruht war. Nach einem aktiven Handelstag fühlte er sich abends leer, und neue Anstrengung war das Letzte, was er wollte.
 - Die Kombination aus Langeweile, choppyem Markt, gehetzter Vorbereitung und dem Gedanken, Geld machen zu müssen, wurde als Versuch benannt, zu hart zu erzwingen, dass etwas geschieht, in einem Markt ohne viel Richtungsbewegung und ohne gute Vorbereitung.
 - Die Kombination aus Zuversicht, einem großen Breakout zu den eigenen Gunsten, fehlenden Gesprächen und dem Verriegeln auf den einen Trade wurde als Spielen mit Hausgeld benannt, weil im Gewinn die Wachsamkeit nachlässt; eine prozessbasierte Scorecard soll die breite Sicht auch dann sichern.
+- Ein Baseball-Wetter, mit dem der Autor befreundet ist, hatte 2003 mehr als 400 Prozent Rendite bei einer Sharpe Ratio von 4, auf Basis von Sabermetrik und Simulationen. Bis 2007 war die Rendite auf null geschrumpft. Er hatte mehr über Baseball gelernt, der Markt schneller. Er handelt inzwischen Aktienoptionen.
 
 ## Unterschiedliche Quellenpositionen
 

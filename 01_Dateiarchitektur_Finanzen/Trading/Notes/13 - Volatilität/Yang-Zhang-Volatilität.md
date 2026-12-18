@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Yang-Zhang-Volatilität
@@ -22,6 +22,12 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- In manchen Simulationen ist Yang-Zhang bis zu 14-mal so effizient wie Schluss-zu-Schluss. Das hängt stark davon ab, welcher Anteil der Volatilität von Eröffnungssprüngen stammt. Dominieren diese Sprünge, ist der Schätzer nicht besser als Schluss-zu-Schluss.
+- Er verarbeitet Drift und Sprünge und nutzt die verfügbaren Daten am effizientesten.
+- Brandt und Kinlay (2005) zeigen Yang-Zhang und Rogers-Satchell nach unten verzerrt, weil beide von Extrempreisen abhängen und weiter Stetigkeit annehmen.
+- Auf realistischeren simulierten Daten, diskret abgetastet und mit Drift und Sprüngen, sind Yang-Zhang und Garman-Klass leicht nach oben verzerrt. Die nichtklassischen Schätzer haben dann ähnliche Effizienzen, und die Unterschiede werden undeutlicher.
+- Simuliert im Fünf-Minuten-Takt über 25 Tage, stochastische Volatilität mit Mittel 14 Prozent und Drift 8 Prozent, korreliert Yang-Zhang mit Schluss-zu-Schluss zu 0,693, mit Parkinson zu 0,777, mit Garman-Klass zu 0,995 und mit Rogers-Satchell zu 0,813.
+- Am S&P 500 im Fünf-Minuten-Takt vom 4. Januar 1988 bis 31. Dezember 2003 korreliert Yang-Zhang mit Schluss-zu-Schluss zu 0,942, mit Parkinson zu 0,99, mit Garman-Klass zu 0,999 und mit Rogers-Satchell zu 0,996. An Marktdaten liegen die Korrelationen der Schätzer deutlich höher als in der Simulation.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Hidden Liquidity
@@ -25,6 +25,10 @@ aktualisiert: 2026-12-13
 - Große Institute verbergen große Transaktionen in Dark Pools. Die Einzelheiten werden erst veröffentlicht, wenn der Handel abgeschlossen ist.
 - Eine Blockorder am Stück würde den Preis zu weit bewegen. Sie wird deshalb gestückelt oder im Dark Pool vollständig versteckt.
 - Für den Beobachter gibt es dabei keine Transparenz.
+- Was zu einem Zeitpunkt im Orderbuch sichtbar ist, ist unwahrscheinlich die gesamte Stückzahl, die sich handeln ließe. Zu sehen sind nur ruhende Limitorders.
+- Dark Liquidity meinte ursprünglich das interne Kreuzen großer Institute und umfasst inzwischen jeden Handel, der nicht direkt sichtbar ist. Algorithmen, die das ganze Geschäft nicht auf einmal zeigen, sind nicht mehr auf ausgefeilte algorithmische Hedgefonds beschränkt.
+- Eine Iceberg-Order zeigt immer nur die Spitze. Der größere Teil bleibt verborgen. Deshalb ist die Ausführung oft besser als das sichtbare Buch, etwa beim Kauf von 1.000 Merrill-Lynch-Aktien, der im Buch einen Schnitt von 75,475 Dollar ergäbe.
+- Ähnlich der Heisenbergschen Unschärfe verändert die eigene Interaktion den Markt. Der Blick auf den aktuellen Markt genügt nicht, um den Market Impact zu schätzen.
 
 ## Funktionsweise
 

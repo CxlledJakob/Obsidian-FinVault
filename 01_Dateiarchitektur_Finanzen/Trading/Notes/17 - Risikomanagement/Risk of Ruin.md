@@ -240,6 +240,16 @@ aktualisiert: 2026-12-18
 - Drei Monate am unteren Verlustlimit von 10 Prozent würden über 40 Prozent auf dem verbleibenden Kapital zum Breakeven verlangen.
 - Man kann das Spiel nicht gewinnen, wenn man nicht im Spiel bleibt.
 - Zwei oder mehr Methoden mit positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die Verlustserie einer einzelnen Methode.
+- Die Kelly-Strategie hat ein Ruinrisiko von null.
+- Mehr als das Doppelte der Kelly-Quote macht die Wachstumsrate negativ, und das Kapital schmilzt mit größerem Einsatz weiter.
+- Den Einsatz nach jedem Verlust zu verdoppeln, bis ein Gewinn kommt, beendet viele Läufe mit einer Einheit Gewinn und verliert irgendwann die ganze Bankroll. Die Erwartung der Verteilung bleibt unverändert.
+- Proportionales Setzen erreicht bei unendlich teilbarer Währung nie die Null.
+- Theoretisch gibt es unter Kelly und jedem proportionalen Schema keinen Bankrott. Praktisch kostet ein Drawdown von 90 Prozent die Stelle so schnell wie einer von 100 Prozent.
+- Eine negative Progression, die nach Verlusten erhöht, kann durch eine schlechte Verlustserie schnell auslöschen.
+- Julian Braun simulierte Oscars System mit Hauslimit 500 Einheiten und Trefferwahrscheinlichkeit 244/495. In 280.000 Versuchen gab es 66 Katastrophen am Limit, mit einem mittleren Verlust von 13.000 Einheiten.
+- Unter beiden Lesarten von Kelly, Wachstum und logarithmischer Nutzen, ist der Totalverlust unendlich schlecht, ein Zurück gibt es nicht. Auffüllbares Kapital aus anderem Einkommen oder von einem Geldgeber passt nicht in diese Lesart. Leib (1995) rät Amateuren deshalb zu aggressiverem Einsatz als Profis.
+- Die Mathematik lässt sich nicht betrügen. Katastrophen lassen sich in die Zukunft schieben, statt sie fortlaufend zu erleben, und bis zu einem Grad lässt sich wählen, wann die unvermeidlichen Verluste anfallen. Eine Progression macht aus einer negativen Edge keine positive.
+- Zu viel Einsatz aus einer überschätzten Erfolgswahrscheinlichkeit führt ins Verderben.
 
 ## Funktionsweise
 

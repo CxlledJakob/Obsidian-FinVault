@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Calmar Ratio
@@ -24,6 +24,9 @@ aktualisiert: 2026-12-11
 
 - Im Hedgefonds-Kontext kann der größtmögliche Verlust vom Hoch zum Tief das passendere Risikomaß sein als die Standardabweichung.
 - Die Sterling-Calmar-Ratio setzt im Nenner den durchschnittlichen jährlichen Maximum Drawdown über drei Jahre ein: (rp minus rF) geteilt durch den mittleren Dmax. Bacon schlägt diese Standarddefinition vor, um Sterling- und Calmar-Idee gemeinsam und einheitlich zu nutzen.
+- Die Calmar Ratio ist die Überschussrendite geteilt durch den Maximum Drawdown, (μ minus r) geteilt durch den Drawdown, Gleichung 9.4.
+- Eine Calmar Ratio von eins gilt als gut.
+- Die Faustregel lautet: wer x Prozent Rendite sucht, muss auf einen Drawdown von x Prozent vorbereitet sein.
 
 ## Funktionsweise
 
@@ -39,6 +42,8 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Calmar und die verwandten Alternativen sind noch anfälliger für Fehler kleiner Stichproben und das Peso-Problem als die Sharpe Ratio, weil sie weniger Daten nutzen.
+- Es gibt keine magische Kennzahl, die die Qualität der Leistung vollständig erfasst. Wie bei mehreren Volatilitätsschätzern werden mehrere Performancemaße gebraucht.
 
 ## Beispiele
 

@@ -498,6 +498,43 @@ aktualisiert: 2026-12-18
 - Verpasste Entries direkt zur Eröffnung können die Risikobereitschaft für den Rest des Tages beeinträchtigen.
 - Skripte helfen, Setups in beschäftigten Eröffnungen nicht zu verpassen, auch wenn andere Pflichten vom Desk wegziehen.
 - Im Erfolg staffeln Trader Gewinne in immer größere Trades und sind finanziell unvorbereitet, wenn der Edge erodiert.
+- Einzelpositionen auf einen kleinen Anteil des Gesamtportfolios zu begrenzen hilft, Tail Risk zu begrenzen.
+- Beliebig kleine Größen sind praktisch nicht handelbar. Bruchteilaktien sind unmöglich, und Mindestgebühren können Blöcke unter 100 Aktien unwirtschaftlich machen. Größer zu handeln, als der Markt aufnimmt, bringt die Absicherung in Schwierigkeiten.
+- Ein gutes Money Management macht aus einer beliebigen Methode keinen Gewinnbringer. Schlechtes Money Management kann die besten Trades ruinieren.
+- Edge zu schätzen und zu vereinnahmen ist schwierig und subjektiv. Money Management und die Größe der Trades sind für den Erfolg genauso wesentlich.
+- Dieselben Trades, 550 Treffer von 1.000 Münzwürfen: 5 Prozent der Bankroll je Wette enden bei 5.207 Dollar, feste 5 Dollar bei 620 Dollar. Der Unterschied ist nur die Einsatzregel.
+- Dieselbe mathematische Edge von 55 Prozent auf eine ausgeglichene Wette, drei weitere Versuche in Abbildung 8.3: die Endvermögen streuen wild. Die Einsatzwahl macht einen großen Unterschied.
+- Die Größe nach Gefühl ist eine schlechte Idee und unterscheidet sich kaum davon, Trades nach Gefühl zu wählen. Die Sizing-Entscheidungen können die Trade-Auswahl dominieren und lassen Stimmungen und psychologische Verzerrungen hinein.
+- Neben fester Stückzahl und festem Kapitalbruch lassen sich Einsätze so wählen, dass jeder Gewinn derselbe Betrag ist, oder sie lassen sich nach einem Gewinn oder nach einem Verlust absolut oder relativ erhöhen. Stets sind Parameter zu wählen, etwa der Startprozentsatz. Solche Systeme lassen sich mathematisch ungeschulten Spielern leicht schmackhaft machen.
+- Kelly (1956) ist eine Antwort auf die Wahl zwischen diesen Plänen.
+- Oscars Progression zielt auf einen kleinen sicheren Sitzungsgewinn. Browns dynamische Strategie maximiert die Wahrscheinlichkeit, ein Vermögensziel in einer gesetzten Zeit zu erreichen. Beides ist ein anderes Ziel als maximales langfristiges Wachstum.
+- Auf dem Privatkonto, das niemand wegen eines Drawdowns schließt, passt eine andere Größe als institutionell oder mit fremdem Geld, wo die bessere Chance auf einen Gewinn vor dem langfristigen Optimum geht.
+- Die Positionsgröße kann aus einem Verlusttrade keinen Gewinntrade machen. Die Wahl wirkt aber erheblich auf Profitabilität, Varianz und Drawdowns.
+- Schema und Parameter der Größe stehen fest, bevor der Handel beginnt, und werden nur nach sehr sorgfältiger Prüfung geändert. Auf untypisch gute oder schlechte Serien überzureagieren ist leicht.
+- Bei mehr Vorteil wird größer gehandelt. Bei mehr Varianz oder Unsicherheit wird kleiner gehandelt.
+- Ein Trade soll groß genug sein, dass die Gewinne etwas bedeuten, und nicht so groß, dass die Verluste katastrophal sind. Lässt sich diese Größe nicht finden, hat der Trade wahrscheinlich von Anfang an zu wenig Vorteil.
+- Die Größe nach jüngsten Ergebnissen stark anzupassen ist suboptimal. Eine Kontogröße und ein Sizing-Schema werden gewählt und gehalten.
+- Bloß kleiner zu handeln ist fast nie eine gute Idee. Fehlt das Vertrauen in die Grundidee, wird der Trade gar nicht gemacht.
+- Kleiner zu handeln senkt das Handelsergebnis und erhöht anteilig die Last vieler fixer Kosten. Das kann Erfolg unmöglich machen.
+- Die diskretionäre Übersteuerung der Handelsgröße wird sonst, und zwar mit Abstand, der größte einzelne Bestimmungsfaktor der Profitabilität einer Strategie.
+- Glückliche Ausgänge dem eigenen Können zuzuschreiben führt zu anschließender Überkonfidenz, zu Overtrading und zu aggressivem Position Sizing.
+- Nach Erfolgsphasen ist zu prüfen, dass nicht mehr Risiko genommen wird, als die Kontogröße rechtfertigt.
+- Private Information zu übergewichten und öffentliche zu untergewichten wird in Kapitel 8 als Begründung für das Fractional-Kelly-Sizing genannt.
+- Einen Trade erst in kleiner Größe aufzusetzen, um zu sehen, ob er funktioniert, bevor mehr Kapital kommt, ist gefährlich, wenn die erwartete Verteilung von Gewinn- und Verlusttagen nicht vollständig verstanden ist.
+- Bei einem Trade mit 55 Prozent Gewinntagen, Erfolgswahrscheinlichkeit p gleich 0,55 und Lauflänge j gleich 8, ist über N gleich 100 Handelstage die Wahrscheinlichkeit, keinen solchen Lauf zu sehen, näherungsweise q(n) gleich 0,6936, bei x etwa 1,003896. In etwa 31 Prozent der Fälle ist also eine Serie von acht Gewinnen zu erwarten, und das rechtfertigt nicht, größer zu handeln.
+- Überkonfidenz führt zu Overtrading. Hat man einen Edge und kann lange genug spielen, macht das Gesetz der großen Zahlen auf Dauer reich. Nichts darf den künftigen Handel gefährden.
+- Eine ergänzende Sicht auf gehebelte ETFs ist die Einsatzgröße: die Fonds-Emittenten gehen eine gehebelte Wette auf den Basiswert ein.
+- Diese Wetten können zu groß sein, gehebelt bis zu dem Punkt, an dem das Wachstum negativ wird; das wurde in Kapitel 8 gezeigt.
+- Für den Zeitraum 2008 aus Tabelle 13.1, mit einer FXI-Rendite von 9 Prozent und einer realisierten annualisierten Volatilität von 146 Prozent, beträgt der kritische Hebel nach dem Kelly-Kriterium bei einem Zinssatz von 0 Prozent laut Gleichung 8.14 gleich 0,04.
+- Ein Hebel von 2 war gegenüber diesem kritischen Wert eindeutig ein Problem.
+- Der Trade wird in passender Größe ausgeführt.
+- Schlecht laufende Trades sollten nicht zu schmerzhaft sein, wenn sie klein genug gehalten werden.
+- Die anfängliche Trade-Größe gehört neben der Edge-Bewertung zu dem Plan, der an die Stelle eines rein auf Gewinn und Verlust gestützten Stops tritt.
+- Jeder Trade ist so zu bemessen, dass die Größe zum eigenen Ziel passt.
+- Korrektes Bemessen heißt, jeden Trade nach projizierter Rendite und Risiko im Gesamtzusammenhang der Ziele zu bewerten.
+- Derselbe Trade wird von verschiedenen Händlern unterschiedlich groß gesetzt, je nachdem ob sie Gewinne maximieren, ein bestimmtes Gewinnziel in einer gegebenen Frist erreichen oder einen anderen Portfolioteil absichern wollen.
+- Wie jeder einzelne Trade ausgeht, ist unbekannt; mit Erfahrung wächst die Sicherheit über die statistische Wahrscheinlichkeit, dass er gewinnt.
+- Ein durchdachtes Größenschema kann eine Folge hoch unsicherer Ereignisse, etwa einzelner Optionstrades, in ein beständig profitables Geschäft verwandeln.
 
 ## Funktionsweise
 
@@ -602,12 +639,17 @@ aktualisiert: 2026-12-18
 - Das Testsystem aller Tabellen ist der 55-Tage-Channel-Breakout mit 21-Tage-Trailing-Stop, eine Million Dollar, zehn Rohstoffe, 1981 bis 1991. Nur das Positionsmodell wechselt.
 - Vier Modelle stehen nebeneinander. Einheiten je festem Geldbetrag erlauben immer eine Position je soundsoviel Geld und behandeln alle Anlagen gleich. Equal Units gewichtet nach dem Basiswert und ist bei Investoren und Aktientradern üblich. Das Prozent-Risiko-Modell ist für langfristige Trendfolger empfohlen und gibt jedem Trade dasselbe Risiko. Das Prozent-Volatilitätsmodell ist bei engen Stops am besten.
 - Die meisten Nachteile hat das Einheitenmodell, das die meisten nutzen. Auf 30.000 Dollar können etwa drei Maiskontrakte, ein S&P und ein Bond im Modell bleiben, während Prozent-Risiko und Prozent-Volatilität S&P und Bond als zu riskant ablehnen können. Eine Einheit von jedem lässt die Aufmerksamkeit am S&P hängen. Fehlt bei einer Einheit je 30.000 Dollar ein Dollar, ist keine Position mehr möglich, und für die nächste Einheit muss sich das Konto fast verdoppeln.
+- Für den normierten Ornstein-Uhlenbeck-Prozess ist die Log-Vermögens-Position minus W mal σ durch 2. Bei 100 Dollar Risiko und 1,8 Standardabweichungen Abweichung beträgt die Short-Position 90, sodass die Rückkehr zum Mittel 90 Dollar bringen soll.
+- Vermögen und Attraktivität des Trades wiegen gleich. Die maximale Position liegt bei einer Abweichung gleich der Wurzel aus 2.
+- Im Spielzeugmodell mit unabhängigen normalen Abweichungen liegt der eine Einstiegspunkt, der den Gesamtgewinn 2 T S mal (1 minus N(S)) maximiert, bei 0,75 Standardabweichungen. Weitere Einstiegsregeln für Mean Reversion stehen bei Vidyamurthy (2004).
 
 ## Voraussetzungen
 
 - Das Beispiel, vor dem Stop aus Angst auszusteigen, setzt eine verantwortungsvoll bemessene Position und ein vernünftiges Stop-Loss-Niveau voraus. Fehlt beides, lösen schlechtes Trading und nicht Probleme aus der Vergangenheit die Angst und den Ausstiegswunsch vernünftigerweise aus.
 - Um Unterdeckung in einzelnen Perioden zu vermeiden, wird ein Steady State unterstellt, in dem der Dollarwert neu eintretender Arbeitnehmer oder Policen dem der ausscheidenden entspricht.
 - HARA umfasst den negativen Exponentialnutzen, wenn α gegen minus unendlich geht, η gleich 1 und p gleich 0 ist, den isoelastischen Power-Nutzen S hoch α durch α bei η gleich 0 und p gleich 0, und den Logarithmus als Grenzfall α gegen 0, weil (S hoch α minus 1) durch α nach der Regel von l'Hôpital gegen ln S geht.
+- Vor der Wahl des Schemas müssen monetäre Ziele, Zeitvorgaben und der maximal tragbare Drawdown vollständig festliegen.
+- Illiquidität, Transaktionskosten, nicht kontinuierlicher Handel, Positionslimits und Beschränkungen bei der Orderaufgabe machen die exakte Position aus Gleichung 8.44 in der Praxis schwer oder unmöglich. Die Gleichung dient dann als Leitfaden. Eine diskrete Regel hilft beim ersten Teil der Position.
 
 ## Anwendung im Trading
 
@@ -639,6 +681,17 @@ aktualisiert: 2026-12-18
 - Die Positionsgröße lässt sich im Verlauf der Trades flexibler führen.
 - Ein Stück der Position kann dabei immer zu einem möglichen, relativ fernen Ziel laufen, damit die Idee eine Chance behält, zu gewinnen.
 - Die Positionsgröße wird im Positions- und Risikomanagement geführt, zusammen mit Stops, Gewinnzielen und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
+- Weil gehebelte ETFs als eigene Produkte existieren, lässt sich mit einer Position im Referenzfonds eine dauerhafte Position bilden, die nur von der realisierten Volatilität abhängt.
+- Man kauft einen Dollar von L und verkauft λ Dollar von S leer; ist λ kleiner als 0, bedeutet das, dass man L kauft.
+- Das Kontokapital ist zu jedem Zeitpunkt E = L/L_0 − λ S/S_0 − (1 − λ); der letzte Term ist die Bargutschrift oder Barbelastung für das Eingehen der Position (Gleichung 13.7).
+- Aus Gleichung 13.6 folgt E = (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) − λ S/S_0 − (1 − λ) (Gleichung 13.8).
+- Zur Konkretheit und Einfachheit wird λ gleich 2 gesetzt.
+- Für λ = 2 gilt E = (S/S_0)^2 exp(−σ² t) − 2 S/S_0 + 1 (Gleichung 13.9).
+- Gleichung 13.9 ist eine parabolische Funktion des skalierten Werts des Referenzfonds.
+- Das Portfolio verhält sich wie ein Long-Straddle: große Bewegungen bringen Geld, zugleich entsteht Zeitverfall.
+- Das Portfolio ist zusätzlich short realisierte Varianz.
+- Um Geld zu verdienen, braucht man stetige, anhaltende Bewegungen.
+- Die Breakeven-Niveaus sind S/S_0 = exp(σ² t) (1 ± √(1 − exp(−σ² t))) (Gleichung 13.10).
 
 ## Regeln und Kriterien
 
@@ -871,6 +924,17 @@ aktualisiert: 2026-12-18
 - Manche ertragen 40 oder 50 Euro Verlust je Trade, andere fühlen sich schon bei 15 oder 20 Euro unwohl; die Stufe ist persönlich und hängt stark vom Trader ab.
 - Calvin und sein Assistent durften Positionen nur auf Rücksetzern aufstocken, und die Ersteinstiege mussten eine Schwellengröße haben, damit Gewinner sich wirklich wie Gewinner anfühlten.
 - Jeder Trade hatte eine konkrete Größe. Ziel, Stop und Größe durften nur geändert werden, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Weitergelaufen wird, wenn die Grundidee weiter gefällt, die Ergebnisse zur Vergangenheit passen, der Markt nicht offensichtlich und dramatisch anders ist und das Gesamtportfolio des Kapitalgebers sich nicht dramatisch geändert hat.
+- Eine geprüfte Methode, die Hunderte oder Tausende Trades im Jahr erzeugen kann, mit drei oder vier von außen kommenden Übersteuerungen zu mischen, stellt Sinclair als die eigentliche Frage.
+- Menschen dürfen ihre Meinung ändern, und sie nicht zu ändern, wenn neue Evidenz zwingend ist, ist sehr beunruhigend. Jedes Handelsergebnis lässt sich irgendeiner Erzählung zuschreiben. Tests und frühere Handelsergebnisse sind weit stärkere Evidenz als die unmittelbare Vergangenheit.
+- Die Frage an eine ähnliche Verlustserie lautet, wie oft es das früher gab und ob sie im Backtest erschien. Solange nicht offensichtlich ist, dass sich materiell etwas geändert hat, ist Spekulation darüber sehr gefährlich.
+- Trades mit niedrigem Risiko lassen sich immer stärker hebeln, um die Rendite zu erhöhen. Der verlangte Haircut ist dabei kein Risikomaß, sondern eine Finanzierungsanforderung.
+- Im Tab „Normal Noise simple“ wird beim Einstieg die Hälfte des verfügbaren Vermögens eingesetzt.
+- Dieser Einstieg liegt vor, wenn die Abweichung vom fairen Wert das in Zelle J3 gesetzte Niveau erreicht.
+- Der Wert 2 bedeutet zwei Standardabweichungen Abstand vom fairen Wert.
+- Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
+- Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass dieses Skalierungsgesetz bei t-verteiltem Rauschen, das Exzess-Kurtosis einführt, zu aggressiv ist.
+- Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
 
 ## Risiken und Grenzen
 
@@ -1050,6 +1114,10 @@ aktualisiert: 2026-12-18
 - Steady Eddy ändert die Einsatzgröße kaum. Er sucht weder große Gewinne noch große Verluste, sondern moderate Einsätze mit möglichst viel Beständigkeit und eine positiv geneigte Gewinn-Verlust-Kurve. Das geht mit einer hohen Sharpe Ratio einher.
 - Emotional Edgar fadet die Herde mit großer Größe, wenn directionale Spekulanten offside sind. Er kann jederzeit einen guten Betrag verdienen und verlieren und erzielt überlegene absolute Renditen, während Eddy überlegene risikobereinigte Renditen erzielt.
 - Ein Trader schnitt deutlich schlechter ab, solange mehrere Trades gleichzeitig offen waren, als wenn er einen Trade fokussierte. Mehrere Positionen teilten die Aufmerksamkeit und nahmen ihn aus dem Flow.
+- Ein Scalper von Commodity-Future-Spreads mit sehr kurzem Gamma-Profil hatte 80 Prozent Gewinntage. Nach zwei Verlusttagen in Folge fragte das Management, ob er kleiner handeln solle. Bei 20 Prozent Verlusttagen sind zwei Verlusttage hintereinander nicht ungewöhnlich.
+- Der Manager schlug nicht eine Kelly-Kürzung vor, weil das Konto durch die Verluste kleiner geworden war, sondern eine willkürliche Kürzung der Größe um 50 Prozent. Kleiner zu handeln zeigte nur, dass er mit dem Trade nicht wirklich einverstanden war.
+- Zwischen einem Verlust von 200.000 Dollar und einem Gewinn von 400.000 Dollar wird die Größe eines neuen Betriebs zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Nach einem Quartal können Gewinne über 400.000 Dollar mehr Kapital für diesen Trade rechtfertigen. Gewinne zwischen 0 und 200.000 Dollar lassen die Zuteilung auf dem Anfangsniveau. Verluste über 250.000 Dollar sind Anlass, den Handel zu stoppen.
 
 ## Unterschiedliche Quellenpositionen
 

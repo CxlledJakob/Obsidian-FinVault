@@ -123,6 +123,10 @@ aktualisiert: 2026-12-18
 - In Phasen hoher Marktvolatilität stiegen die Korrelationen zwischen den Positionen eines Managers deutlich, und das diversifiziert aussehende Portfolio verhielt sich nicht mehr als eines.
 - Wegen dieser Korrelationen nahm er in Phasen steigender Volatilität viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
 - Die Zyklen nach der Rückkehr an die Märkte hingen stärker mit den strukturellen Faktoren Volatilität, Korrelation und Sentiment zusammen als mit festen Zeitdauern und waren aperiodisch.
+- Wer Korrelationsrisiko anstelle der Einzelhedges akzeptiert, kann Deltas bündeln und Markt- sowie gegebenenfalls Sektorrisiken in Indexprodukten hedgen.
+- Die Indexposition hedgt Einzelaktienoptionen schlechter als ein Hedge in den Aktien selbst.
+- Der Preis der Bündelung sind Fehler aus Fehleinschätzung und die allgemein instabile Natur der Betafaktoren.
+- Durch den Verkauf von Indexvolatilität und den Kauf von Komponentenvolatilität lässt sich effektiv eine Short-Korrelationsposition aufbauen; diese Strategie heißt Dispersion Trading.
 
 ## Funktionsweise
 
@@ -147,6 +151,7 @@ aktualisiert: 2026-12-18
 - Die Aufwärts-Halbekorrelation ist eine Näherung für das Klima gemeinsam steigender Märkte. Für die Abwicklung des Reflation-Trades ist die Abwärtsumgebung der passendere Maßstab, und dort sind die Korrelationen höher.
 - Der Diversifikationswert von Hedgefonds hat abgenommen.
 - Selbst eine breite eigene Streuung nähert die Risikoteilung einer Versicherungsgesellschaft praktisch nicht an. Wichtiger noch ist, dass viele riskante Papiere gerade in der Depression gemeinsam ausfallen.
+- Dispersion Trading leidet in Marktturbulenzen, wenn die Korrelationen steigen, also in denselben Perioden, in denen der Verkauf von Indexvarianz leidet.
 
 ## Beispiele
 

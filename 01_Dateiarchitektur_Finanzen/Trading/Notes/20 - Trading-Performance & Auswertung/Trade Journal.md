@@ -167,6 +167,21 @@ aktualisiert: 2026-12-18
 - Vor den Aufzeichnungen fürchtete er Verlust-Reviews, und Bias kam in die Erinnerung. Mit der Aufnahme bleibt die Verantwortung für Fehler unausweichlich.
 - Playback in ruhigen Zeiten oder am Wochenende hält den Kopf scharf. Der innere Dialog wird zum Instruktor, der die Aktion Zug um Zug erklärt.
 - Elite-Leistung umfasst Übung und Vorbereitung, Echtzeit-Leistung und Reviews, die die künftige Übung leiten. Wer danach die Muster fokussiert reviewed, hat mehr Lernexposition je Zeit.
+- Die praktischen Schwierigkeiten der Umsetzung werden erst sichtbar und damit lösbar, wenn genaue Aufzeichnungen geführt werden. Besonders gilt das, wenn mit Optionen Volatilität gehandelt wird, weil die richtig prognostizierte realisierte Volatilität wegen der Pfadabhängigkeit trotzdem verlieren kann.
+- Bei Aktien oder Futures bringt die richtige Richtung fast sicher Gewinn. Ohne sorgfältige Aufzeichnungen lässt sich Glück nicht von einer gefundenen Vorteilquelle trennen. Man muss genau wissen, wie gut man war, um es besser zu machen.
+- Ohne genaue und umfassende Aufzeichnungen bleiben die wenigen großen Gewinne und Verluste hängen. Der Handel besteht großteils aus soliden, unspektakulären Trades, gerade denen, die vergessen werden. Für jede Idee oder Strategie wird eine Ergebnisliste geführt, auch für eine kleine Hedge-Anpassung wegen einer Übernahmeangst.
+- Sinclair sieht eine hohe Korrelation zwischen der Profitabilität eines Traders und der Zeit für Planung, Erklärung und Berichterstattung. Ergebnisse zu verfolgen ist weniger glamourös als neue Trades zu finden und genauso wesentlich.
+- Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie dann durchzusehen. Das ist nicht nur nötig, um sich zu verbessern; es allein zu tun garantiert die Verbesserung fast.
+- Die Aufzeichnungen zwingen dazu, Erfolge und Misserfolge als die eigenen anzunehmen, und helfen zu sehen, was man genau kann und was nicht. Bill Parcells sagte, man sei, was die eigene Bilanz sagt.
+- Die täglichen Ergebnisse aller Trades werden festgehalten.
+- Jede Übersteuerung eines Handelssignals, durch einen Trader oder einen Manager, wird notiert, damit sich zeigt, wie erfolgreich solche Eingriffe sind.
+- Gute Aufzeichnungen helfen gegen den Hindsight Bias, weil sich dann nüchtern feststellen lässt, was in jedem Zeitraum bekannt war.
+- Möglichst objektiv zu bleiben und so viel Analyse nach dem Trade wie möglich zu betreiben, ist zusammen mit solider statistischer Analyse die beste Verteidigung gegen den Self-Attribution Bias.
+- Ein Trading-Journal, dem alle Lippenbekenntnisse zollen und das wenige Menschen wirklich führen, hilft gegen den Hindsight Bias. Zusammen mit guten Aufzeichnungen lässt sich nüchtern sagen, was in jedem Zeitraum bekannt war.
+- Damit ein durchdachtes Sizing aus hoch unsicheren Einzeltrades ein beständig profitables Geschäft machen kann, sind umfassende und genaue Aufzeichnungen nötig.
+- Das Gewinn-und-Verlust-Profil aller Trades muss unbedingt bekannt sein.
+- Ohne das Gewinn-und-Verlust-Profil aller Trades gibt es keinen Weg, sich zu verbessern, weil nicht bekannt ist, wie gut man handelt.
+- Aufzeichnungen zu führen macht wenig Spaß, Geld zu haben macht Spaß, und Aufzeichnungen sind unerlässlich, um es zu bekommen.
 
 ## Funktionsweise
 
@@ -286,6 +301,12 @@ aktualisiert: 2026-12-18
 - Emmons’ erste Übung ist ein Dankbarkeitstagebuch: täglich die Positiva benennen und sich ihnen mit Wertschätzung verbinden. Das fördert Glück und Zufriedenheit.
 - Im Peak-Performance-Programm bewertet man regelmäßig die positive Performance ebenso wie die Fehler, baut auf das, was man gut macht, und korrigiert die Fehler.
 - Dankbarkeit lässt sich auch in negativen Ereignissen finden, etwa in dem, was man aus schlechten Trades lernt.
+- Je Underlying werden mindestens festgehalten: durchschnittlicher Tagesgewinn oder -verlust, brutto und netto nach Gebühren, Kommissionen und Courtage; genutzter Haircut; Anteil der Gewinn- und der Verlusttage; Größe der durchschnittlichen Gewinntage; Größe der durchschnittlichen Verlusttage; größter Gewinn und größter Verlust; kumulierter Gewinn und Verlust bis heute; maximaler Drawdown nach Betrag und Dauer.
+- Der größte Teil des Nutzens kommt aus Tageskennzahlen. Transaktionsdaten sind oft mehr Mühe als sie wert sind, weil die meisten Tagestrades Delta-Hedges sind und zum Gesamttrade gehören.
+- Für die Kundendarstellung eines Fonds gehen alle Kosten ein. Für die Frage, ob eine neue Idee verfolgt wird, werden Bürokosten weggelassen und zuerst die treibende Strategie gemessen. Ein Nachrichtenfeed gehört hinein, wenn die Strategie ohne ihn nicht liefe.
+- Nach jedem Verfallszyklus wird jeder Trade als ein abgeschlossenes Ereignis gesehen und in Long-Volatilität, Short-Volatilität und Sektoren zerlegt.
+- Urteilssprüche und abgelehnte Trades werden vollständig erfasst, nicht nur die ausgeführten. Ob Verkauf der Offerte und Kauf des Bids hilft oder in die Jagd auf tiefere Bids umschlägt, wird gezählt.
+- Für Aktienoptionen ist der Montag nach dem Verfall ein guter Prüftermin. Einmal im Monat wird jeder Teil des Betriebs aufgeschrieben und auf Verbesserung geprüft: Clearing, Courtage, Software, Hardware, Datenfeeds.
 
 ## Risiken und Grenzen
 
@@ -294,6 +315,8 @@ aktualisiert: 2026-12-18
 - Bei geleckter Energie fehlt die Durchführung von Journalen und Plänen. Sich gewissenhafter machen zu wollen, indem man mehr Journale ausfüllt und mehr Trades analysiert, zehrt die Energie weiter auf.
 - Calvins Wendung begann nicht damit, an Journalen und am Trading zu arbeiten, sondern mit einer Pause von den Märkten. Erst das größere Wohlbefinden speiste die größere Disziplin.
 - Das liegen gelassene Journal gehörte zu dem Muster, die Schritte zu meiden, die nötig waren, als korreliertere Märkte eine Änderung des Tradings verlangten. Abends, besonders nach einem aktiven Tag, fehlte ihm die Energie für neue Anstrengung.
+- Der größte bisher gesehene Verlust ist nicht notwendig das Schlimmste. Ein Drawdown von etwa 10 Prozent wirft Vermarktungsfragen auf, einer von etwa 30 Prozent die Überlebensfrage; die Faustregel hängt von vielen Variablen ab.
+- Wie viele Verlusttage in Folge typisch sind, muss in den Aufzeichnungen nachschlagbar sein. In einem Drawdown wird man nicht bezahlt; nur die zusätzliche Leistung über die Erholung hinaus zählt.
 
 ## Beispiele
 
@@ -318,6 +341,10 @@ aktualisiert: 2026-12-18
 - Nolan wusste, dass er sein Trading prüfen und nachverfolgen sollte, aber andere Prioritäten kamen dazwischen. Er begann mehrere Male ein Journal und ließ es nach wenigen Tagen wieder liegen.
 - Emmons ließ eine Gruppe zehn Wochen lang tägliche Lasten aufschreiben und eine andere tägliche Segnungen. Die Gruppe der Segnungen hob ihr Glück um 25 Prozent über die Gruppe der Lasten, bewegte sich mehr und berichtete bessere Gesundheit. Glück und Zufriedenheit waren signifikant höher, die negative Emotion unterschied sich nicht signifikant.
 - Ein Trader schrieb routinemäßig alles auf, was nicht perfekt gelaufen war, und bestand darauf, Zufriedenheit mache ihn faul. Er fühlte nie Dankbarkeit und nie Erfolg. Der Fokus ließ nach, Trades wurden verpasst, die Selbstkritik stieg, und das Wohlbefinden sank weiter.
+- Tabelle 9.1, IBM: gesamter Gewinn 7.852 Dollar, durchschnittlicher Tageswert 356,90 Dollar, größter Tagesgewinn 1.063 Dollar, größter Tagesverlust 896 Dollar, 16 Gewinntage, 6 Verlusttage, durchschnittlicher Gewinn 620 Dollar, durchschnittlicher Verlust 344 Dollar, verfügbarer Haircut 80.000 Dollar, durchschnittlicher Haircut 51.747 Dollar, durchschnittliche Rendite auf den Haircut 0,007, Sharpe Ratio auf genutztes Kapital 9,45 und auf erlaubtes Kapital 10,13.
+- Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben. Diese Zahl hilft auch, sich nicht aus verlierenden Long-Volatilitäts-Positionen zu stoppen; gefragt wird, wie lange die prognostizierte Explosion gewöhnlich braucht.
+- Sinclair hatte mit Einzelhandelsaktien nie viel Erfolg; die Ergebnisse weichen signifikant von anderen Sektoren ab und Zufall ist unwahrscheinlich. Bei kleinen Biotechnologiewerten hängt die Vergangenheit nur am Rande mit der Zukunft zusammen. Ohne Sektoraufteilung bliebe das unsichtbar.
+- Die Freude am Verfallshandel kann einen Vorteil vortäuschen. Die Zahlen können zeigen, dass es besser ist, die Frontmonatsposition vor dem Verfall aggressiv flachzustellen und länger laufende Trades neu aufzusetzen.
 
 ## Unterschiedliche Quellenpositionen
 

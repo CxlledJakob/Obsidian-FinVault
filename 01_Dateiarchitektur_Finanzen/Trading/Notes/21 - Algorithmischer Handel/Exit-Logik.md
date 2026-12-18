@@ -174,6 +174,9 @@ aktualisiert: 2026-12-18
 - Richtig gedeutete technische Indikatoren geben Richtung und Timing. LeBeau hat nach 30 Jahren Handel noch keine technische Methode gefunden, die Kursziele gültig vorhersagt. Gute Fundamentalanalyse kann ungefähre Gewinnziele bestimmen. Selbst eine grobe Idee der Größenordnung ist ein großer Vorteil, auch wenn die Treffgenauigkeit begrenzt bleibt.
 - Der saisonale Ansatz steigt aus, wenn die wiederkehrenden Trends realisiert sind. Verkaufsdruck am First Notice Day kann Gewinnmitnahme und danach einen neuen oder erneuten Einstieg bieten.
 - Gewinne zu früh in Panik mitzunehmen, kann einen Erwartungswert von 15 Cent je riskiertem Dollar oder weniger erzeugen, wenn man die echten Handelsergebnisse ansieht.
+- Am Morgen des 3. Juli 2007 beschlossen sie, die Position wenn irgend möglich zu liquidieren.
+- Die implizite Volatilität hatte nachgegeben, und ein guter Teil des Erwarteten war bereits realisiert.
+- Am 2. Juli 2007 gab die Volatilität deutlich auf 34 nach; der Versuch, auf der Geldseite zurückzukaufen, blieb ohne Ausführung.
 
 ## Regeln und Kriterien
 
@@ -304,6 +307,7 @@ aktualisiert: 2026-12-18
 - Bewegt sich der Markt gegen die Erwartungen, ist der einzige Instinkt, die Position zu verlassen.
 - Gute Trader schließen die Position, wenn sie glauben, unrecht zu haben; große Trader drehen sie um.
 - Nach einem verlorenen Trade wird nicht hinterhergejagt, und ein Trade wird nicht vorweggenommen.
+- Im Tab „Normal Noise simple“ wird die Position gehalten, bis der Basiswert zum fairen Wert zurückkehrt.
 
 ## Risiken und Grenzen
 

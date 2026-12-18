@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-18
 ---
 
 # Event-Driven-System
@@ -34,6 +34,14 @@ aktualisiert: 2026-11-01
 - Clare und Courtenay berichten, dass britische Makrodaten und Zinsankündigungen der Bank of England bis mindestens zehn Minuten nach der Ankündigung Momentum in GBPUSD erzeugten; die Daten reichen bis 1999, und die Dauer dürfte inzwischen kürzer sein, falls das Momentum noch besteht.
 - Ein großer Mittelzufluss in gehebelte Long-ETFs erzeugt positives Momentum der zugrunde liegenden Aktien, ein großer Zufluss in inverse ETFs negatives Momentum.
 - Verkaufen viele Anleger am Tag eines starken Indexanstiegs die gehebelten Long-ETFs, etwa als Mean Reversion, könnte das das Rebalancing-Momentum neutralisieren; die Backtests zeigen, dass das nicht oft geschah.
+- Die Frontmonatsvolatilität steigt in den Wochen vor einer Gewinnveröffentlichung fast immer deutlich und fällt, sobald die Nachricht draußen ist. Das Muster ist allgegenwärtig. Abbildung 5.8 zeigt Apple vor der Veröffentlichung des zweiten Quartals 2007 nach Handelsschluss am 25. April 2007.
+- Es gibt zwei Geschäfte. Das erste kauft die implizite Volatilität einige Wochen vor den Zahlen in Erwartung des Anstiegs. Die Optionspreise selbst steigen dabei wahrscheinlich nicht: Vega-Gewinne und Gewinne aus dem Scalpen des langen Gammas müssen den Zeitwertverfall ausgleichen. Transaktionskosten beschränken die Idee auf aktivere Aktien.
+- Kaufregel: einen Frontmonats-Straddle 10 Tage vor der Gewinnmeldung kaufen, oder so nah wie möglich daran, und am Schluss des Tages vor der Meldung verkaufen. Die Ergebnisse werden durch den Kurs des Basiswerts geteilt, damit sie nicht vom Aktienkurs abhängen.
+- Getestet an 73 großkapitalisierten Aktien mit durchgehenden Kurs- und Optionsdaten vom ersten Quartal 2005 bis zum dritten Quartal 2010. Angenommen wurde eine Geld-Brief-Spanne von zwei Cent. Das sind heutige Kosten, nicht zwingend die historischen, die Ergebnisse beschreiben also das heute und künftig Mögliche und nicht die historische Realisierung.
+- Beim Kauf vor den Zahlen waren 43 Prozent der Geschäfte profitabel, das Verhältnis von Gewinngröße zu Verlustgröße betrug 1,70, die Schiefe 5,4 und die Exzess-Kurtosis 76,6.
+- Jeder Trade bekam 10.000 Dollar Nominal. Bei einer Aktie zu 100 Dollar wird ein Straddle gekauft, weil jede Option auf 100 Aktien lautet. Abbildung 5.9 zeigt die Gewinne auf Basis des Gewinnzyklus. Die tägliche Schwankung wäre höher.
+- Verkaufsregel: einen Frontmonats-Straddle am Tag vor der Meldung verkaufen, oder so nah wie möglich daran, und am Schluss des Tages nach der Meldung zurückkaufen. Dieselbe Normalisierung durch den Aktienkurs.
+- Auf derselben Stichprobe waren beim Verkauf 64 Prozent der Geschäfte profitabel, das Verhältnis von Gewinngröße zu Verlustgröße betrug 0,69, die Schiefe −2,1 und die Exzess-Kurtosis 12,2.
 
 ## Funktionsweise
 
@@ -67,6 +75,11 @@ aktualisiert: 2026-11-01
 
 ## Regeln und Kriterien
 
+- Die Dispersion der Analystenschätzungen ist (höchste Schätzung minus niedrigste Schätzung) geteilt durch die durchschnittliche Schätzung. Jeder Zusammenhang mit dem Gewinn ist nichtlinear und wird von der Korrelation nicht erfasst. Die Stichprobe wird je Faktor in Quartile geteilt.
+- Beim Long-Straddle zeigen Quartile von KGV, Marktkapitalisierung, Dividendenrendite und Analystenzahl kein klares Muster. Hohe Dispersion ist profitabler: Die Quartilsgewinne betragen 3, 10, 14 und 48 Dollar vom niedrigsten zum höchsten Quartil.
+- Hohe Dispersion heißt, dass die Analysten über die noch nicht veröffentlichten Zahlen uneins sind. Die implizite Volatilität steigt wegen dieser Unsicherheit, und die lange Volatilität verdient. Das geschieht nicht sofort, weil die Analysten ihre Schätzungen erst abgeben müssen und der Markt die Uneinigkeit erst erkennen muss.
+- Beim Short-Straddle führt hohe Dispersion ebenfalls zu höheren Gewinnen, Quartile 11, 14, 24 und 25 Dollar. Zwei Gründe: Die hohe implizite Volatilität lässt den Straddle teuer verkaufen, und ohne gemeinsame Erwartung gibt es keine Überraschung, weil Nachricht das ist, was noch nicht im Kurs steckt und den Erwartungen widerspricht.
+- Beim Short-Straddle gibt es eine leichte Tendenz, mit Aktien hohen KGVs schlecht abzuschneiden. Die Quartilsgewinne nach KGV betragen 29, 24, 23 und −2 Dollar. Wachstumsaktien reagieren anders auf Gewinne als Substanzwerte (He, Lee und Wei 2010). Der Effekt ist schwach, falls er überhaupt real ist.
 
 ## Risiken und Grenzen
 
@@ -81,6 +94,8 @@ aktualisiert: 2026-11-01
 - Ein rein technisches Modell wie das der Gewinnmeldungen zieht bei Fusionen und Übernahmen noch etwa 3 Prozent APR.
 - Eigene Tests der Zinsentscheide des Federal Open Market Committee und der Veröffentlichung des Verbraucherpreisindex fanden auf EURUSD kein signifikantes Momentum.
 - Clare und Courtenay berichten, dass britische Makrodaten und Zinsankündigungen der Bank of England in GBPUSD bis mindestens zehn Minuten nach der Ankündigung Momentum erzeugten; die Daten reichen bis 1999.
+- Dieselbe Reaktion der impliziten Volatilität auf bevorstehende Nachrichten gilt für andere Produkte. Zinsprodukte zeigen ein ähnliches Muster vor großen Konjunkturveröffentlichungen, und die impliziten Volatilitäten von Rohstoffen steigen allgemein vor Lager- oder Ernteberichten.
+- Carr Futures, Panos (1997): Von Januar 1994 bis Dezember 1996 hätte der Kauf delta-neutraler Straddles am Montagsschluss der Woche eines Arbeitsmarktberichts, der freitags vor Börsenöffnung erscheint, und der Verkauf am Donnerstagsschluss einen Gewinn von etwa neun Optionsticks gebracht, eine Rendite von 6,53 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

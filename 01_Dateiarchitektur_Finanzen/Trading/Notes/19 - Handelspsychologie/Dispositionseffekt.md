@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Dispositionseffekt
@@ -120,6 +120,13 @@ aktualisiert: 2026-12-17
 - Verlierer werden gepflegt, bis sie größer werden. Gewinne werden vorzeitig mitgenommen, damit sie Gewinne bleiben.
 - Der Spruch, Chancen zu ergreifen und im Unglück standzuhalten, beschreibt die Verzerrung. Der gute Trader soll Gewinnchancen sorgfältig beobachten und beim ersten Anzeichen von Unglück wie ein Hirsch fliehen.
 - Die Verzerrung schafft die Illusion, recht zu haben, und schneidet in Wahrheit die Gewinne kurz und lässt die Verluste laufen.
+- Im Experiment von Kahneman und Tversky (1979) haben die Personen 1.000 Dollar und wählen zwischen A, 50 Prozent Chance auf 1.000 Dollar Gewinn und 50 Prozent auf null, und B, sichere 500 Dollar. In der zweiten Frage haben sie 2.000 Dollar und wählen zwischen A, 50 Prozent Chance, 1.000 Dollar zu verlieren, und 50 Prozent, null zu verlieren, und B, sichere 500 Dollar Verlust. Rationale Personen würden in beiden Fällen gleich antworten, die risikoaverseren mit B. 84 Prozent wählten bei der ersten Frage B und 69 Prozent bei der zweiten Frage A.
+- Die Mehrheit nimmt kleine Gewinne gern an und akzeptiert große Verluste. Dieses Verhalten ist das Gegenteil der Handelsregel, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Natürlich kommt das gegenteilige Verhalten.
+- Statt einer strikt konvexen Nutzenfunktion haben Menschen eine Wertfunktion, die für Gewinne konvex und für Verluste konkav ist. Die genaue Kurve unterscheidet sich je Person, die allgemeine Form ist universell. Das Glück aus einem Gewinn bestimmter Größe ist kleiner als die Trauer über einen gleich großen Verlust.
+- Jede Proposition wird einzeln bewertet und dann zu einer Gesamtbewertung verbunden. 1.000 Dollar zu finden und sie danach zu verlieren erzeugt netto Unglück, zum Beispiel 100 Nutzenpunkte Gewinn und danach 150 Punkte Verlust. Die klassische Nutzentheorie unterscheidet das nicht davon, das Geld nie gefunden zu haben.
+- Die Prospect Theory erklärt, warum manche weniger investieren, wenn die Kapitalertragsteuer steigt, obwohl sie die Anlage für den besten Ort des Kapitals halten, und warum manche Überstunden ablehnen, um nicht mehr Steuern zu zahlen. Der Schmerz der Besteuerung wiegt schwerer als der Gesamtgewinn.
+- Die Prospect Theory beschreibt Verhalten und liefert keine optimalen Lösungen. Gute Trader haben die Versuchung, Verluste zu reiten, in der Regel überwunden; Gewinne laufen zu lassen scheint das schwerere Ziel. Die asymmetrische Bewertung von Gewinnen und Verlusten kann trotzdem zu suboptimalen Entscheidungen im Money Management führen.
+- Verluste schwerer zu gewichten, weil sie größer erscheinen als bei voller Rationalität, entspricht dem Vergrößern der Verluste um einen Faktor und ergibt dasselbe Ergebnis wie ein Fractional-Kelly-Kriterium.
 
 ## Funktionsweise
 

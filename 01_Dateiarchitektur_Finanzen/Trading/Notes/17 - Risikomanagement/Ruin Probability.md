@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Ruin Probability
@@ -133,11 +133,21 @@ aktualisiert: 2026-12-14
 - Ein einzelner verheerender Verlust kann einen Trader aus dem Spiel nehmen. Eine Serie kleinerer Verluste kann das Konto ebenso abtragen. Die 2-Prozent-Regel soll den ersten Fall begrenzen, die 6-Prozent-Regel den zweiten.
 - Bei Gold-Futures kann ein Rücksetzer von 50 Dollar das kleine Konto über den Margin Call sprengen, noch bevor die erwartete Bewegung von 75 Dollar kommt.
 - Bei Forex-Hebeln von 100:1 oder 400:1 löscht schon die kleinste Gegenbewegung das Eigenkapital. Leichte Margins ziehen Teilnehmer an, die schnell ausbrennen.
+- Die Kelly-Strategie hat die Wahrscheinlichkeit null, auf null zu fallen. Die Wahrscheinlichkeit, das Kapital zu verdoppeln bevor es sich halbiert, ist bei vollem Kelly nur 2/3, die des vorherigen Halbierens also 1/3. Edge und Varianz stehen in dieser Wahrscheinlichkeit nicht.
+- Die Formel ist (1 minus A hoch (1 minus 2 durch f)) geteilt durch (B hoch (1 minus 2 durch f) minus A hoch (1 minus 2 durch f)), mit A gleich 0,5 und B gleich 2 für Halbieren und Verdoppeln, Gleichung 8.17.
+- Tabelle 8.1 senkt die Wahrscheinlichkeit, zuerst zu halbieren, mit dem Kelly-Bruch: bei vollem Kelly 1 minus 0,667, bei Bruch 0,8 ist die Verdopplungswahrscheinlichkeit 0,739, bei 0,6 ist sie 0,834, bei 0,4 ist sie 0,941, bei 0,2 ist sie 0,998.
+- Bei unendlich teilbarer Währung ist die Wahrscheinlichkeit, unter proportionalem Setzen exakt null zu erreichen, null.
+- Bei sechs beobachteten Gewinnen aus zehn liegt etwa 27 Prozent der Posterior-Masse der wahren Gewinnwahrscheinlichkeit unter 0,5. Mit dieser Wahrscheinlichkeit ist das Spiel ein Verlustspiel.
+- In Brauns Simulation von Oscars System treffen 66 von 280.000 Versuchen das Hauslimit von 500 Einheiten. Das sind die Katastrophenläufe bei einer Trefferwahrscheinlichkeit von 244/495.
+- Handel mit dem Doppelten der Kelly-Quote zieht die Dichte des Kapitals mit der Zeit gegen null, Abbildung 8.8.
+- Unter der Browne-Strategie wird das Ziel mit Wahrscheinlichkeit V erreicht und der Bankrott tritt mit Wahrscheinlichkeit 1 minus V ein. V ist N von N hoch minus 1 von (W exp(rT) geteilt durch B) plus (μ minus r) geteilt durch σ mal Wurzel T. μ ist die erwartete Drift des Assets, Gleichung 8.39.
+- Kelly lässt keine Bankrottchance. Damit Kelly die Aktie um 10 Prozent auf dem Konfidenzniveau von 95 Prozent schlägt, brauchte es 10.286 Jahre. Brownes erwartete Zeit bis zur Dominanz ist weit kürzer und das Schema ist riskanter; die Verbesserung kann das kleine Risiko lohnen.
 
 ## Funktionsweise
 
 - Nahe c/r geht die Überlebensanlage gegen null und schaltet Drift und Varianz der Vermögensdiffusion ab. Zum Überqueren der Schranke aus der Gefahrenzone in die sichere Region wäre positive Varianz nötig; diese Politik liefert sie nicht.
 - Eine mutigere Strategie maximiert die Überlebenswahrscheinlichkeit. Eine zaghaftere Strategie maximiert bei suboptimalen Spielen die erwartete Spieldauer.
+- Die erwartete Zeit, in der Brownes Strategie jede andere um den gesetzten Abstand schlägt, ist T gleich dem Quadrat von [N hoch minus 1 von (1 minus α) minus N hoch minus 1 von (1 geteilt durch (1 minus ε))] geteilt durch [σ mal (f minus f’)], Gleichung 8.38.
 
 ## Voraussetzungen
 
@@ -153,6 +163,7 @@ aktualisiert: 2026-12-14
 
 ## Risiken und Grenzen
 
+- Im Proebsting-Paradox setzt der Spieler bei immer besseren Quoten im Grenzfall sein gesamtes Geld und hat eine Bankrottwahrscheinlichkeit von 100 Prozent, genau das, was das Kelly-Kriterium vermeiden sollte.
 
 ## Beispiele
 
@@ -170,6 +181,8 @@ aktualisiert: 2026-12-14
 - Für Blackjack mit 2 Prozent Vorteil gibt die Abbildung die Wahrscheinlichkeit an, das Vermögen zu verdoppeln oder zu vervierfachen, bevor es halbiert wird, als Funktion des gesetzten Anteils.
 - Im Wurzel-Beispiel geht die zusammengesetzte Wachstumsrate gegen etwa minus 0,75 Prozent, während der Erwartungsnutzen wächst.
 - Bei Lotto kann es sehr lange dauern, bis mit hoher Wahrscheinlichkeit erhebliche Gewinne erreicht werden, selbst wenn die Quoten günstig geworden sind. Oft rechtfertigt erst ein siebenstelliges Vermögen ein einzelnes 1-Dollar-Ticket.
+- Tabelle 8.3 gibt die Zeit, bis Brownes Strategie konkurrierende Strategien um 10 Prozent schlägt. Bei Bankrottwahrscheinlichkeit 0,05 sind es 1,3 Jahre gegen Cash und 85 Jahre gegen die Aktie. Bei 0,01 sind es 14 und 900 Jahre, bei 0,001 sind es 43 und 2.780 Jahre, bei 0,0001 sind es 73 und 4.774 Jahre.
+- Diese Zeiten sind weit besser als die des Kelly-Schemas.
 
 ## Unterschiedliche Quellenpositionen
 

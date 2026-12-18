@@ -100,6 +100,49 @@ aktualisiert: 2026-12-18
 - Als Kontra-Indikator gilt: je höher der VIX, desto bullischer der Markt, und je niedriger der VIX, desto bärischer der Markt.
 - Er dient der Analyse von Marktstimmung oder Erwartungen, misst die kurzfristige Unsicherheit, soll die Volatilität der Renditen von Finanzassets vorhersagen und gibt Teilnehmern und Aufsehern Information.
 - Der VIX heißt Fear Index, weil hohe Indexstände mit Marktextremen zusammenfallen.
+- Börsen listen zunehmend volatilitätsabhängige Produkte, Futures, ETFs und ETNs. Das schafft neue Volatilitätstrades und Relative-Value-Wetten. Behandelt werden VIX-Futures, ETNs und gehebelte ETFs.
+- VIX-Futures sind ein klarer, einfacher Weg, auf implizite Volatilität zu wetten, und stellen eigene Probleme. Dazu wird eine Basishandelsstrategie betrachtet, die diese Futures nutzt.
+- Ein gleichartiger Trade lässt sich mit VXX und VXZ umsetzen, den iPath-ETNs auf die kurzfristige und die mittelfristige implizite Volatilität des S&P 500.
+- UVXY ist der von ProShares ausgegebene doppelt gehebelte VIX-ETN. Optionen darauf können von mehr Volatilitätsarten abhängen als jedes andere Produkt: der impliziten Volatilität von UVXY, der realisierten Volatilität von VXX, der Termstruktur der VIX-Futures, der realisierten Volatilität des VIX sowie der impliziten und der realisierten Volatilität des S&P 500.
+- Der VIX hat von 1990 bis 2011 eine annualisierte Tagesvolatilität von 0,96, eine annualisierte Wochenvolatilität von 0,84 und eine annualisierte Monatsvolatilität von 0,59.
+- Dass die kurzfristig gemessene Volatilität über der längerfristig gemessenen liegt, ist hier das Zeichen für Mean Reversion im Variance-Ratio-Test von Campbell, Lo und MacKinlay (1997).
+- Der Mittelwert, zu dem der VIX zurückkehrt, ist oft nicht offensichtlich und ändert sich langsam.
+- Von Januar 1990 bis Mai 2012 fällt die durchschnittliche prozentuale Volatilitätsspanne mit dem VIX: 27,75 Prozent bei VIX unter 20 an 3.102 Tagen, 19,78 Prozent bei 20 < VIX < 30 an 1.925 Tagen, 13,73 Prozent bei 30 < VIX < 40 an 407 Tagen, 9,26 Prozent bei 40 < VIX < 50 an 111 Tagen und minus 11,52 Prozent bei VIX über 50 an 56 Tagen.
+- Hohe VIX-Stände wirken intuitiv wie Risikoaversion, entsprechen aber nicht der Risikoaversion, die das Modell von Bakshi und Madan abbildet.
+- Bei hoher Volatilität können die Händler erwarten, dass Mean Reversion dominiert und die Spannen senkt; dieser Effekt fehlt in dem Modell.
+- Die realisierte-zu-implizite Spanne des S&P 500 lässt sich lose als Abstand zwischen der rollierenden 30-Tage-Schluss-zu-Schluss-Volatilität und dem VIX approximieren.
+- Der VIX liegt fast immer über dieser 30-Tage-Volatilität; der Durchschnitt der Prämie in Abbildung 4.5 beträgt 3,09.
+- Im April 2007 wurde die Spanne negativ, zusammen mit einem Spike der 30-Tage-Schluss-zu-Schluss-Volatilität, weil die historische Volatilität rückwärts blickt.
+- Der VIX der CBOE beruht auf dem S&P 500. Indizes nach ähnlichen Verfahren gibt es von kommerziellen Anbietern wie ivolatility.com. Früher wurde er aus gemittelten impliziten Optionsvolatilitäten gebaut, jetzt beruht er auf modellfreier Volatilität. Abbildung 5.5 zeigt ihn vom Beginn 1990 bis Ende Juli 2007.
+- Der VIX hat zwei Regime: ein hohes, volatiles zwischen 20 und 40 und ein ruhigeres zwischen 10 und 20. Die Volatilität des Index hängt positiv mit seinem Niveau zusammen. Große Bewegungen nach oben sind häufiger als nach unten. Zumindest lokal scheint er mean-reverting.
+- Nach der Definition über negative Autokorrelation der Renditen ist der VIX mean-reverting: täglich −0,04, wöchentlich −0,21, monatlich −0,12.
+- Das zugehörige Modell ist R_t = ρ (R_{t−1} − µ) + µ + σ Z_t, mit Z aus der Standardnormalverteilung. Eine Realisation mit µ = 0, ρ = −0,2 und σ = 2,8 zeigt Abbildung 5.6.
+- Eine Bollinger-Strategie, Verkauf zwei Standardabweichungen über einem EWMA oder Kauf zwei darunter, Ausstieg am nächsten Tagesschluss, erzeugte seit Januar 1990 62,2 Prozent Gewinntrades, durchschnittliche Gewinner 1,05 Punkte, durchschnittliche Verlierer 0,93 Punkte.
+- Das System ist in der Praxis unbrauchbar, weil der Kassa-VIX nicht gehandelt wird. Die grobe Analyse läuft über den Index, gehandelt wird das Niveau der am Geld liegenden Option.
+- Große Bewegungen der impliziten Volatilität kehren sich oft um. Formalere Prognosemodelle der impliziten Volatilität bleiben als Handelswerkzeug begrenzt, auch wo Erfolg beansprucht wird (Ahoniemi 2006; Brooks und Oozeer 2002).
+- Der VIX ist mean-reverting, neigt aber zu größeren Bewegungen nach oben als nach unten.
+- Die simulierte Abweichung des VIX vom einfachen gleitenden Durchschnitt sieht annähernd normal aus, ist aber deutlich fat-tailed und schief.
+- Der Gipfel der Gewinn- und Verlustfunktion dieses VIX-Trades liegt nahe 0,75 Standardabweichungen, dem theoretischen Punkt von Gleichung 8.46.
+- Abbildung 11.1 zeigt den VIX und die 30-Tage-realisierte Volatilität des S&P 500, um zu betonen, dass die implizite Volatilität im Allgemeinen höher ist als die realisierte.
+- Die Volatilitätsprämie ist proportional größer, wenn die implizite Volatilität niedrig ist.
+- Der Verkauf von Optionen läuft in stabilen oder fallenden VIX-Umgebungen besser.
+- Der Verkauf des 20-Delta-Strangle im zweiten Verfall der QQQ-Optionen, wenn der VIX unter seinem gleitenden Durchschnitt liegt, erbrachte eine annualisierte durchschnittliche Wochenrendite von 21,8 Prozent, eine annualisierte Gesamtrendite von 69,8 Prozent, eine Sharpe Ratio von 1,68 und einen größten prozentualen Drawdown von 10,3 Prozent.
+- Der VIX wurde 1993 von der CBOE als Benchmark der Aktienmarktvolatilität eingeführt; 2003 wurde er auf einen modellunabhängigen, vorausschauenden Index umgestellt, den vom S&P-500-Optionsmarkt über die nächsten 30 Tage erwarteten Volatilitätswert, eine diskrete Fassung von Gleichung 12.2.
+- Die Indexstände wurden bis zum 2. Januar 1990 zurückgerechnet; die Herleitung des Fair Value ist bei der CBOE verfügbar.
+- Soweit der Autor weiß, stammt die erste Untersuchung der diskreten Fassung von Demeterfi et al. (1999), die den Effekt einer endlichen Strike-Zahl prüfen; Carr und Wu (2006) vergleichen die beiden Methoden.
+- Nach Gleichung 12.3 ist σ²_VIX gleich (2/T) mal der Summe (ΔX_i durch X_i²) mal exp(rT) mal V(X_i), minus (1/T) mal (F durch X_0 minus 1) zum Quadrat, mit F gleich X_0 plus exp(rT) mal (C_0 minus P_0) und ΔX_i gleich (X_{i+1} plus X_{i−1}) durch 2; T rechnet die CBOE minutengenau.
+- Gleichung 12.6 interpoliert die ersten beiden Verfälle auf 30 Tage: VIX gleich 100 mal der Wurzel aus { [T1 σ²_VIX1 mal (NT2 minus N30) durch (NT2 minus NT1) plus T2 σ²_VIX2 mal (N30 minus NT1) durch (NT2 minus NT1)] mal N365 durch N30 }.
+- Der Cash-VIX ist kein handelbares Asset; er lässt sich augenblicklich replizieren, braucht dafür aber fortlaufendes Rebalancing, um bei 30 Tagen zu bleiben und wegen der Konkavität der Quadratwurzel.
+- VIX-Futures werden seit März 2004 gehandelt, VIX-Optionen seit 2006, und die Futures werden auf den Cash-Wert des VIX abgerechnet.
+- Weil der VIX nicht statisch replizierbar ist, gilt Cash-and-Carry nicht; der Fair Value der Futures ist modellabhängig, ein Konsensmodell fehlt, und die Marktpreise schwingen nicht erkennbar um die Modellwerte.
+- Nach Simon und Campasano (2012) prognostiziert die Basis die Futures: über dem Cash-VIX tendieren sie zu fallen, darunter zu steigen, entgegen rationalen Erwartungen, nach denen die Futures unverzerrte Prognosen des künftigen Cash-VIX wären.
+- Von 2006 bis 2011 mittelte der VIX 23,7, die ersten beiden Futures 23,8 und 24,4, das Hoch war 81,1 und das Tief 9,9; der Frontmonat lief nur von 10,3 bis 69,0, die Front-Basis mittelte 0,66 bei Dezilen von −1,40 und 2,01.
+- VXX besteht seit Januar 2009 und rollt täglich ein Dreißigstel vom Front-Future in den zweiten; VXZ besteht seit Februar 2009 und nutzt den vierten und den siebten Future.
+- Der VXV ist der sonst wie der VIX berechnete Drei-Monats-Index; IVTS ist VIX geteilt durch VXV.
+- Die implizite Volatilität der VIX-Optionen liegt tendenziell über der anschließenden realisierten Volatilität; Barnea und Hogan (2012) messen von Oktober 2006 bis November 2010 im Mittel 3,26 Prozent.
+- Zum Vergleich mit dem Gesamtmarkt notierte der VIX bei 16,5.
+- Gegenüber der eigenen Volatilitätsprognose von 12,6 Prozent ergab das einen Edge von 31 Prozent.
+- Dieser Spread lag etwas höher als üblich, aber nicht dramatisch.
 
 ## Funktionsweise
 
@@ -121,12 +164,23 @@ aktualisiert: 2026-12-18
 - Ein Trader nutzte den VIX als Maß: Fiel er unter ein bestimmtes Niveau, zog er den Aktienindexhandel zurück und suchte Setups in Einzelaktien, die überdurchschnittliches Volumen handelten.
 - Diese Regel antwortete auf das Zerdrücken der Volatilität über die Assets im Gefolge aktivistischer Zentralbankpolitik, bei dem die Momentum-Fortsetzung über Jahre fehlte.
 - In ruhigen Märkten mit niedrigem VIX wird ein Momentum-Trader, der Ausbrüche in Richtung von Volumen und Volatilität reitet, häufig hin- und hergeworfen und aus Trades genommen.
+- Sinclair kauft oder verkauft den VIX, nachdem er um einen bestimmten Betrag von seinem gleitenden Durchschnitt abgewichen ist. Das ist keine realistische Handelsidee, sondern ein Test, ob Gleichung 8.46 noch etwas trägt, wenn die vereinfachenden Annahmen fehlen.
+- Aggressives Scalping kann mehr Gewinn erzeugen. Weil das linke Ende der Kurve viel schneller abfällt, ist es wahrscheinlich sicherer, etwas seltener als optimal zu handeln.
+- Abbildung 11.6 zeigt die Gewinne aus dem Verkauf des 20-Delta-Strangle in den QQQ-Optionen der zweiten Fälligkeit nur dann, wenn der VIX unter 35 liegt.
+- Dieser Verkauf bei einem VIX unter 35 erzielte eine annualisierte durchschnittliche Wochenrendite von 17,8 Prozent.
+- Dieser Verkauf bei einem VIX unter 35 erzielte eine annualisierte Gesamtrendite von 41,7 Prozent.
+- Die Sharpe Ratio dieses Verkaufs bei einem VIX unter 35 betrug 1,30.
+- Das Ergebnis ist gegenüber dem konkret gewählten VIX-Niveau und gegenüber dem Instrument, das die implizite Volatilität misst, ziemlich robust.
+- Eine weitere Variante verkauft Optionen nur, wenn der VIX unter einem exponentiell gewichteten gleitenden Durchschnitt mit Decay-Faktor 0,95 liegt.
+- Diese Variante schneidet deutlich besser ab; die Ergebnisse zeigt Abbildung 11.7.
 
 ## Regeln und Kriterien
 
 - Liegt der VX-Frontkontrakt um 0,1 Punkte mal der Zahl der Handelstage bis zum Settlement über dem VIX, werden 0,3906 Frontkontrakte VX und ein Frontkontrakt ES geshortet und einen Tag gehalten.
 - Liegt der VX-Frontkontrakt um dieselbe Schwelle unter dem VIX, werden 0,3906 Frontkontrakte VX und ein Frontkontrakt ES gekauft und einen Tag gehalten.
 - Die Hedge Ratio folgt der Preisregression in Gleichung 5.11 und nicht der Renditeregression von Simon und Campasano 2012, das Settlement ist der Tag nach dem Kontraktverfall.
+- Der Basis-Trade wird nur eröffnet, wenn die erwartete tägliche Konvergenz größer als 0,1 VIX-Punkte ist, und er wird fünf Tage gehalten: über dem Cash wird der Front-Future verkauft, darunter gekauft.
+- Ungehedgt war der mittlere Gewinn der Shorts 656 Dollar bei 53 Gewinnern und 29 Verlierern, der der Longs 1040 Dollar bei 22 Gewinnern und 20 Verlierern.
 
 ## Risiken und Grenzen
 
@@ -136,6 +190,16 @@ aktualisiert: 2026-12-18
 - Von August 2008 bis 2012 ist die Volatilität bei gegebenem Indexstand niedriger als von 2004 bis Mai 2008, die Spannweite der Volatilitäten aber größer.
 - Backtests solcher Indikatoren sind wegen seltener Paniken anfällig für Data-Snooping.
 - Kein Finanzindikator sagt natürliche oder andere nichtfinanzielle Katastrophen voraus.
+- Die rohen Kennzahlen des Filters, der nur bei einem VIX unter 35 verkauft, wirken nicht stark verbessert.
+- Der Gewinn-Verlust-Verlauf dieses Filters ist deutlich glatter.
+- Dieser Filter vermeidet die furchtbare Volatilität von 2008.
+- Der größte prozentuale Drawdown des Verkaufs des 20-Delta-Strangle nur bei einem VIX unter 35 betrug 31,4 Prozent.
+- Das Ergebnis des Filters, der nur bei einem VIX unter seinem gleitenden Durchschnitt verkauft, ist erheblich weniger robust als der Filter über das VIX-Niveau.
+- Die Turbulenz von 2008 lässt sich mit fast jeder Wahl des gleitenden Durchschnitts vergleichsweise einfach vermeiden.
+- Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind nicht einfach zu handhaben.
+- Der Moving-Average-Filter übertrifft den Niveaufilter vor allem wegen der Ergebnisse vor 2004.
+- Nach 2004 verdoppeln beide Strategien ihr Equity-Niveau.
+- Diese besondere Wahl des gleitenden Durchschnitts funktionierte gut im oszillierenden VIX-Regime; es ist nicht sicher, ob das allgemein gilt.
 
 ## Beispiele
 
@@ -147,6 +211,7 @@ aktualisiert: 2026-12-18
 - Das Rechenbeispiel setzt einen Indexpreis von 863,40 voraus, eingeklammert von den Ausübungspreisen 860 und 870. Der nächste Kontrakt, Monat 1, hat noch 14 Tage bis zum Verfall, der zweite Kontrakt hat noch 42 Tage.
 - Zwischen Januar und Mai 2008 war die Gesamtmarktvolatilität, gemessen am VIX, deutlich gesunken. Die Frage war, ob diese Volatilität von Tag zu Tag sich auch in niedrigere Volatilität für sehr kurze Zeitebenen übersetzt.
 - Im S&P-E-Mini betrug die mediane Hoch-Tief-Spanne der Halbstundenperioden im Januar bei hohem VIX 0,60 Prozent und im Mai bei niedrigerem VIX 0,28 Prozent. Für den aktiven Daytrader liefen die Märkte im Mai nur halb so weit.
+- Abbildung 3.5 zeigt den VIX und sein Mittel von 2000 bis 2003, Abbildung 3.6 von 2004 bis 2006; beide Fenster sind mean-reverting, aber zu einem sehr verschiedenen Mittel.
 
 ## Unterschiedliche Quellenpositionen
 

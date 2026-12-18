@@ -354,6 +354,9 @@ aktualisiert: 2026-12-18
 - Dasselbe Setup kann sehr verschiedene Ausgänge haben, je nachdem ob die Marktgezeiten mit einem laufen, gegen einen laufen oder gar nicht laufen.
 - Ein Ausbruch der Zahl neuer Hochs oder Tiefs nach einer Konsolidierung kann den Übergang vom Range- in den Trendmodus anzeigen.
 - Divergenzen der Breite bereiten eine Umkehr des Trends vor, führen aber nicht notwendig sofort dazu.
+- Trendiert ein Assetpreis oder führt der Trader eine Strategie aus dem Glauben an Trends aus, sind Verluste zu schneiden, weil das dazu passt, falsch zu liegen. In einem Trendumfeld wachsen diese Verluste.
+- Unterreaktion führt zu Trends, Überreaktion führt zu Umkehrungen.
+- Preisblasen sind durch stark trendende Preise und steigende Volatilität gekennzeichnet. Zu ihrer Bildung tragen wahrscheinlich bei, dass Gewinne die Konfidenz steigern und danach aggressiver gehandelt wird, und dass der übermäßige Handel Überkonfidenter die Volatilität erhöht.
 
 ## Funktionsweise
 

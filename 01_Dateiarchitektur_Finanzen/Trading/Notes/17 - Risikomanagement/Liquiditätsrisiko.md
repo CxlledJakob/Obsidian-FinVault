@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Liquiditätsrisiko
@@ -269,6 +269,9 @@ aktualisiert: 2026-12-15
 - Long-Term Capital Management liquidierte im August 1998 berichteterweise ein großes Pair-Trading-Portfolio.
 - Dezimalisierung und Wettbewerb sind für den einzelnen Trade im Mittel in Slippage-Rechnungen nicht sichtbar; konservativ gibt es eine Wirkung, deren Größe aber nicht ausreicht, eine Rendite von null zu verursachen.
 - Die verbreiteten Hypothesen, die Performance sei durch Änderungen am Punkt der Orderaufgabe verdrängt worden, erklären das beobachtete Muster von Handel und identifizierter Gelegenheitsmenge nicht verlässlich.
+- Die Herleitung verlangt, dass der Basiswert in jeder Größe handelbar ist, einschließlich Bruchteilen von Aktien. Das ist unmöglich. Mindestgebühren können Orders unter Blöcken von 100 Aktien unwirtschaftlich machen.
+- Übersteigt die benötigte Größe, was der Markt aufnehmen kann, scheitert die Annahme eines handelbaren Basiswerts.
+- Eine Aktie zu leerverkaufen ist oft schwieriger als einen Future. Der Leerverkäufer erhält selten den vollen Erlös zur Wiederanlage, weil der Broker für das Leihen bezahlt werden muss.
 
 ## Funktionsweise
 

@@ -415,6 +415,15 @@ aktualisiert: 2026-12-18
 - Es ist notwendig, aber allein nicht hinreichend.
 - Steve Spencer verlangt, dass jede Handelsidee Entry, Stop, Ziel und Risikobetrag enthält.
 - Pier Luigi Pellegrino bestimmt in der Kapitalallokation die dem Trade zugeteilte Stückzahl und das Stop-Niveau und handelt nur die besten Setups mit der größten Gelegenheit.
+- Auf jeder endlichen Zahl von Wetten maximiert der Einsatz des ganzen Kapitals die erwartete Rendite und führt mit Sicherheit in den Bankrott. Diese Wahl berücksichtigt kein Risiko. Gesucht ist die risikobereinigte Rendite über eine Nutzenfunktion.
+- Die Log-Nutzenfunktion maximiert typisches Vermögen, nicht das erwartete Vermögen. Der Durchschnitt wird vom unwahrscheinlichen Fall verzerrt, in dem jeder Trade gewonnen wird. Die Maximierung des Logarithmus schließt den Bankrott aus.
+- Wer mit dem Bruch f der Kelly-Quote handelt, hat die Wachstumsrate (f minus f quadrat durch 2) mal r quadrat durch σ quadrat, Gleichung 8.15. Sie ist maximal bei vollem Kelly und null bei f gleich 0 und f gleich 2. Wegen der Symmetrie um 1 ist das Wachstum bei 1 minus x und bei 1 plus x gleich, Unterschätzen der Edge ist deshalb besser als Überschätzen.
+- Die Wahrscheinlichkeit, das B-fache des Kapitals zu erreichen, bevor es auf das A-fache fällt, ist (1 minus A hoch (1 minus 2 durch f)) geteilt durch (B hoch (1 minus 2 durch f) minus A hoch (1 minus 2 durch f)), Gleichung 8.17. Edge und Varianz kommen darin nicht vor. Ein besserer Trade beschleunigt nur den Vorgang.
+- Bei A gleich 0,5, B gleich 2 und vollem Kelly ist diese Wahrscheinlichkeit 2/3. Mit Chance ein Drittel halbiert sich das Kapital, bevor es sich verdoppelt.
+- Tabelle 8.1, Wahrscheinlichkeit des Verdoppelns vor dem Halbieren: volle Kelly-Quote 0,667, Bruch 0,8 ergibt 0,739, Bruch 0,6 ergibt 0,834, Bruch 0,4 ergibt 0,941, Bruch 0,2 ergibt 0,998.
+- Die erwartete Zeit bis zum Ziel B mal Startkapital oder bis zum Stopp bei A mal Startkapital ist 1 durch die Wachstumsrate mal dem Logarithmus von B hoch P(A,B) durch A hoch (P(A,B) minus 1), Gleichung 8.18. Kleinere Einsätze verlängern die Zeit bis zum Oberziel stark.
+- Institutionell oder mit fremdem Geld wird das maximale langfristige Wachstum gegen eine bessere Chance auf kurzfristigen Gewinn getauscht. Theoretisch ist ein Totalverlust unter proportionalen Schemata unmöglich, praktisch kostet ein Drawdown von 90 Prozent die Stelle so schnell wie einer von 100 Prozent.
+- Oscars System tauscht eine hohe Chance auf eine kleine Zieleinheit gegen seltene sehr große Verluste. In Brauns Simulation, Hauslimit 500 Einheiten, Trefferwahrscheinlichkeit 244/495, 280.000 Versuche, gab es 66 Katastrophen mit einem mittleren Verlust von 13.000 Einheiten.
 
 ## Funktionsweise
 

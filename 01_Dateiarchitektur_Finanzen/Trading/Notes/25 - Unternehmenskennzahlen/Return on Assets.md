@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Return on Assets
@@ -68,6 +68,10 @@ aktualisiert: 2026-12-11
 - Ein Anstieg der Rendite auf die Gesamtinvestition von 20 auf 21 Prozent belegt keine Verbesserung, solange Gewinne und Gesamtinvestition über die Zeit und zwischen Firmen nicht streng vergleichbar sind.
 - Eine Firma mit nur vernachlässigbarer Rendite auf die Investition in ihre Assets ist nicht in der Lage, Dividenden zu zahlen.
 - Finanzunternehmen mit schlechter Gewinnbilanz wegen hoher Bestände an Kasse und marktfähigen Wertpapieren können die Rendite auf die Investition steigern, indem sie Liquidität abbauen und in Hypotheken oder Konsumentenkredite wechseln.
+- Sridharan (2012) zeigt, dass der Markt die Volatilität von Firmen mit hohem Return on Assets überschätzt.
+- Derselbe Befund listet eine Überschätzung auch bei großer Firma und hohem Leverage und eine Unterschätzung bei hohen Forschungs- und Entwicklungskosten, hoher Cashflow-Volatilität und Earnings Management.
+- Bilanzgrößen, die auf größere künftige Unsicherheit deuten, sollen deshalb auch die künftige realisierte Volatilität vorhersagen helfen.
+- Fundamentale Volatilitätsprognosen sind isoliert nicht notwendig besser als Zeitreihenprognosen, nutzen aber andere Information als der Markt typischerweise, eignen sich besser für lange Horizonte und für relative statt absolute Aktienvolatilität und können lange schwache Phasen durchlaufen.
 
 ## Funktionsweise
 

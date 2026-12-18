@@ -179,6 +179,9 @@ aktualisiert: 2026-12-18
 - Pier Luigi Pellegrino nutzt als Ordermanagement eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
 - Steve Spencer verlangt in jeder Handelsidee neben Entry, Stop und Risikobetrag ein Ziel, bevor die Idee ins Journal kommt.
 - Dieselben Auswahlkriterien auf alle Trades anzuwenden erlaubt, Gewinner und Verlierer am Tagesende objektiv zu bewerten.
+- Browne (1999, 2000) sucht die dynamische Strategie, die die Wahrscheinlichkeit maximiert, ein vorgegebenes Vermögensniveau in einer festgelegten Zeit zu erreichen.
+- Die Browne-Strategie ist nützlich, um konkrete Ziele zu treffen.
+- Vor der Wahl eines Money-Management-Schemas müssen die monetären Ziele, die Zeitvorgaben und der maximal tragbare Drawdown im Voraus vollständig festgelegt sein.
 
 ## Funktionsweise
 
@@ -193,6 +196,12 @@ aktualisiert: 2026-12-18
 - Ein Sell Limit ist eine schwebende Order über dem aktuellen Preis und dient dem Verkaufs-Einstieg sowie dem Schließen einer Long-Position als Take Profit.
 - Für das Chance-Risiko-Verhältnis wird der Abstand zwischen Einstieg und Take Profit gemessen und geprüft, wie oft das R, der Abstand vom Einstieg zum Stop Loss, darin enthalten ist.
 - Ist der Gewinnabstand doppelt so groß wie der Stop-Abstand, ist das Verhältnis des Trades 2.
+- Browne (1999, 2000) sucht die dynamische Strategie, die die Wahrscheinlichkeit maximiert, ein gegebenes Vermögensziel in einer vorgegebenen Zeit zu erreichen.
+- Mit Restzeit T, Ziel B und aktuellem Vermögen W ist der optimale Bruch 1 durch σ durch die Wurzel aus T, mal B mal exp(minus r T) durch W, mal der Standardnormaldichte an der Stelle der inversen Verteilungsfunktion von W mal exp(r T) durch B, Gleichung 8.33. r ist der Zinssatz.
+- Diese Einsatzregel entspricht der Hedge-Strategie eines binären Calls. Dessen Wert unter geometrischer Brownscher Bewegung, Auszahlung B wenn der Kurs bei T über dem Strike K liegt, steht in Gleichung 8.35 nach Haug (2007b). Das Delta steht in Gleichung 8.36.
+- Dieselbe Überlegung lässt sich auf einen Stopp der Bankroll zusätzlich zum Oberziel erweitern.
+- Die Restzeit bis zum Ziel ist T, das Zielvermögen B, das aktuelle Vermögen W und der Zinssatz r. Der optimale investierte Anteil ist f* gleich 1 geteilt durch σ mal Wurzel T, mal B mal exp von minus rT, geteilt durch W, mal n von N hoch minus 1 von (W mal exp(rT) geteilt durch B). n ist die Dichte der Standardnormalverteilung und N die im Kapitel dazu gesetzte Integralfunktion, Gleichungen 8.33, 8.34a und 8.34b.
+- Das Ziel wird mit Wahrscheinlichkeit V erreicht, der Bankrott mit Wahrscheinlichkeit 1 minus V. V ist N von dem Ausdruck N hoch minus 1 von (W exp(rT) geteilt durch B) plus (μ minus r) geteilt durch σ mal Wurzel T. μ ist die erwartete Drift des Assets, Gleichung 8.39.
 
 ## Voraussetzungen
 
@@ -346,6 +355,7 @@ aktualisiert: 2026-12-18
 - Trader 1 hat ein anfängliches Gewinnziel von mindestens 10 R. Entweder wird er mit Verlust ausgestoppt oder er erreicht 10 R. Danach gilt ein Retracement-Stop von 30 Prozent: 30 Prozent des Gewinns werden zurückgegeben, bevor ausgestiegen wird. Die Gewinne sind gewöhnlich 20 R oder größer.
 - Trader 3 ist mit dem 0,6-Fachen der Average True Range der letzten 5 Tage als Gewinnziel zufrieden, weil dieses Ziel in mindestens 60 Prozent der Fälle erreicht wird. Entweder greift der Stop mit Verlust oder das Gewinnziel wird genommen.
 - Calvin und sein Assistent legten fest, dass jeder Trade ein konkretes Ziel, einen Stop und eine Größe hat. Geändert werden durfte das nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Oscar wollte je Wochenende in Las Vegas genau eine Einheit gewinnen. Jede Sitzung beginnt mit einer Einheit. Bei Gewinn wird aufgehört. Bei Verlust bleibt die nächste Wette gleich groß. Nach einem Gewinn ist die nächste Wette eine Einheit höher als die letzte. Keine Wette ist so groß, dass sie das Ziel überschreitet. Beschrieben bei Wilson (1965), ausführlicher untersucht von Ethier (1996).
 
 ## Risiken und Grenzen
 
@@ -417,6 +427,9 @@ aktualisiert: 2026-12-18
 - Ein Stop von nur 1 Dollar auf einer teuren Aktie verliert auf 100 Aktien 100 Dollar. Fünf solche Verluste kosten 500 Dollar. Eine Bewegung von 20 Dollar im Basiswert bringt 2.000 Dollar, netto 1.500 Dollar. Richtig ist man einmal von sechs Mal. Dafür dürfen nur der anfängliche 1-R-Stop und das Gewinnziel gelten.
 - Goldkauf bei 400 Dollar, Stop bei 390, Anfangsrisiko 10 Punkte oder 1.000 Dollar. Bei 420 Dollar, 2 R, wird nur noch ein Retracement von 30 Prozent des Gewinns erlaubt, 600 Dollar, Ausstieg bei 414. Bei 440 Dollar, 4 R und 4.000 Dollar Gewinn, wird nur noch 10 Prozent riskiert, der Stop geht auf 436 und erlaubt einen Rückgang von etwas über 400 Dollar. Die Prozentsätze sind eine Methode, keine Vorgabe.
 - Kaufman nimmt Gewinn mit, sobald die Effizienz ein vorgegebenes hohes Niveau erreicht, zum Beispiel 0,8.
+- Tabelle 8.2, Wahrscheinlichkeit, das Ziel von einer Einheit zu erreichen, bevor das Hauslimit zum Abbruch zwingt. Für die Limits 50, 100, 150, 200, 250, 300 und 350: bei p gleich 9/19 die Werte 0,99078112, 0,99464246, 0,99587158, 0,99646866, 0,99681764, 0,99704404 und 0,99720107; bei p gleich 244/495 die Werte 0,99620367, 0,99841219, 0,99902785, 0,99930553, 0,99946077, 0,99955895 und 0,99962624; bei p gleich 1/2 die Werte 0,99734697, 0,99904342, 0,99947577, 0,99965833, 0,99975501, 0,99981337 und 0,99985174.
+- Im Zahlenbeispiel ist das Ziel, in einer Sitzung von 100 Handelstagen 50 Prozent zu verdienen. Sinclair nennt das nicht völlig unvernünftig, angesichts von Drift und Volatilität des Underlyings aber sehr optimistisch.
+- Die Browne-Strategie ist anfangs viel aggressiver und drosselt das Risiko deutlich, je näher das Ziel rückt. In der Praxis würden die Ziele laufend überwacht und angepasst; das behandelt Kapitel 9.
 
 ## Unterschiedliche Quellenpositionen
 

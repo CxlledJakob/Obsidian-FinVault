@@ -142,6 +142,15 @@ aktualisiert: 2026-12-18
 - Mauboussin schreibt in The Success Equation (2012), dass eine Überbetonung der jüngsten Performance Trader dazu bringt, jüngsten Gewinn- und Verlustläufen zu viel Bedeutung zu geben und die Rolle des Glücks in diesen Läufen nicht zu erkennen.
 - Antworten darauf, wie sich die Märkte entwickeln und wo die größten künftigen Chancen liegen, sind bei vielen Tradern allgemein und extrapolieren die klarsten, jüngsten Trends in die Zukunft.
 - Diese Trends können weiter gelten und sind trotzdem keine neue Information; die Erfolgsgeschichten von heute erkannten die Entwicklungen vor einem Jahrzehnt oder früher, als sie Zugkraft gewannen, und nicht erst, als sie fest etabliert waren.
+- Ohne genaue und umfassende Aufzeichnungen fällt man leicht selektiven Erinnerungsverzerrungen zum Opfer. Hängen bleiben die wenigen großen Gewinne und großen Verluste, und die sind unwahrscheinlich typisch für den Handel.
+- Entscheidungen nur danach zu treffen, wie diese einzelnen Trades ausgingen, wäre unklug. Der Handel besteht großteils aus soliden, unspektakulären Trades, gerade denen, die vergessen werden.
+- Die unmittelbare Vergangenheit ist schwächere Evidenz als Tests und frühere Handelsergebnisse. Jedem Ergebnis lässt sich eine Erzählung anheften. Die Frage lautet, wie oft ähnliche Ergebnisse früher vorkamen und ob sie im Backtest erschienen.
+- Die Availability-Heuristik ist ein kognitiver Mangel: Entscheidungen stützen sich auf das erste Beweisstück, das in den Sinn kommt, und das ist unweigerlich ein dramatisches, untypisches Ereignis. Die Häufigkeit eines Ereignistyps wird nach der Leichtigkeit beurteilt, mit der sich Beispiele erinnern lassen.
+- Erinnert werden Ereignisse, die jüngst und dramatisch sind, auch wenn sie weit vom Typischen entfernt sind. Was ein Ereignis mental verfügbar macht, ist für seine künftige Eintrittswahrscheinlichkeit oft irrelevant.
+- Beim Entscheiden, ob ein Straddle über eine Gewinnmeldung oder eine große Wirtschaftsveröffentlichung verkauft wird, erinnert der Geist die große Bewegung auf Kosten der repräsentativeren Bewegungen.
+- Vor der ersten Gewinnmeldung 2007 implizierten die Februar- und März-Straddles von Google einen Sprung von etwa 16 Prozent. Die neun vorangegangenen Bewegungen vom Schluss vor der Meldung bis zum Schluss danach waren 15,40 Prozent am 21.10.2004, 7,40 am 1.2.2005, 5,70 am 21.4.2005, minus 3,70 am 21.7.2005, 12,10 am 20.10.2005, minus 7,10 am 31.1.2006, 6,50 am 20.4.2006, minus 2,20 am 20.7.2006 und 9,60 am 19.10.2006. Die durchschnittliche Größe betrug 7,7 Prozent, das Maximum 15,4 Prozent. Der Straddle-Preis war stark von der jüngsten Bewegung von 9,6 Prozent verzerrt, der drittgrößten, und diese wurde zur größten Bewegung überhaupt hochgerechnet. Die tatsächliche Bewegung war 1,4 Prozent.
+- Erfolgreiche Trader sind meist von anderen erfolgreichen Tradern umgeben und überschätzen dadurch massiv, wie leicht Erfolg ist. Die große Mehrheit, die das Kapital verliert oder sich durchschlägt, bis sie aufhört, bleibt unsichtbar. Daraus kann Frustration über den eigenen vermeintlichen Mangel an Erfolg entstehen.
+- Ohne gültige Daumenregeln und historische Trends schätzen Trader die Wahrscheinlichkeit von Ereignissen wie Übernahme oder Insolvenz danach, wie leicht sich diese Ereignisse vorstellen lassen.
 
 ## Funktionsweise
 
@@ -183,6 +192,7 @@ aktualisiert: 2026-12-18
 - Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
 - Ohne echtes Eintauchen in Preis- und Volumendaten und ohne Inkubation der Beobachtungen kann das Gefühl, ein Chartmuster habe eine sichere Richtung, kaum mehr sein als ein Recency Bias, der die künftige Preisaktion aus der letzten Marktbewegung fortschreibt.
 - Der Verifikationsprozess soll sicherstellen, dass die neue Idee wirklich tragfähig ist und nicht nur die jüngste Bewegung extrapoliert.
+- Die Größe nach den jüngsten Ergebnissen stark zu ändern ist suboptimal, solange nicht offensichtlich ist, dass sich materiell etwas geändert hat.
 
 ## Beispiele
 
@@ -206,6 +216,9 @@ aktualisiert: 2026-12-18
 - Das mag schließlich eintreten, und das Operieren aus diesem Rahmen blendete Anleger über viele Jahre gegen bedeutsame Renditen in Segmenten der Aktien- und Anleihenmärkte.
 - Oskar ließ eine wiederkehrende Aktienidee aus, weil sie früher im Jahr Verluste gebracht hatte. Wäre er eingestiegen, wären die jüngsten Gewinne größer gewesen. Ihm missfiel, gute Ideen nur deshalb zu meiden, weil sie zuvor nicht aufgegangen waren.
 - Junge Trader nach einer schwierigen Phase wollten auf der emotionalen Ebene als Letztes ihre Schwierigkeiten wieder aufsuchen. Indem sie weiterzogen, verstärkten sie einen verletzlichen Status quo und vermieden systematisches Lernen aus den Drawdowns.
+- Wer den Verfallshandel liebt, kann daraus glauben, in dieser Phase einen bedeutenden Vorteil zu haben. Die Zahlen entscheiden, die Freude am geschäftigen Handel färbt das Urteil. Besser kann es sein, die Frontmonatsposition vor dem Verfall aggressiv flachzustellen und neue länger laufende Trades aufzusetzen.
+- Urteilssprüche, etwa Volatilität eines Hypothekenfinanzierers nicht zu verkaufen, werden nicht über die vage Erinnerung an die großen Gewinner und Verlierer bewertet, sondern über die vollständigen Ergebnisse aller gemachten und aller abgelehnten Trades.
+- Auch eine erwartete Rendite von 100 Prozent auf den Haircut und eine Sharpe Ratio von 4 können über ein Quartal Geld verlieren. Manager fragen dann, was schiefläuft oder ob es nicht mehr funktioniert. Möglich ist, dass der Trader nur Pech hat und Varianz plus kleine Stichprobe sichtbar werden.
 
 ## Unterschiedliche Quellenpositionen
 

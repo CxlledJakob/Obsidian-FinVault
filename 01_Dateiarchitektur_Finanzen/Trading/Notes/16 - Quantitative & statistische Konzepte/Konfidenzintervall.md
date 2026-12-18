@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Konfidenzintervall
@@ -114,6 +114,13 @@ aktualisiert: 2026-12-11
 - Für q = 1 ist das Likelihood-Ratio-Konfidenzintervall die Menge aller θ1,0 mit ln L(θ1,0, θ̂2,0; x) ≥ ln L(θ̂1, θ̂2; x) − 0,5 c_{1, 1−α}.
 - Ein Likelihood-Ratio-Intervall liegt im Allgemeinen asymmetrisch um den Maximum-Likelihood-Schätzer θ̂1: der Abstand vom Schätzer zur oberen Grenze und der Abstand zur unteren Grenze sind verschieden.
 - Das Wald-Intervall liegt starr symmetrisch um θ̂j.
+- Die Näherung, dass die Varianz der geschätzten Volatilität etwa σ² durch 2N beträgt, liefert die Höhe des Konfidenzintervalls und ist im Allgemeinen eine sehr gute Näherung an das exakte Ergebnis mit der Gammafunktion.
+- Bei wahrer Volatilität 0,3 betragen die Standardabweichung der Schätzung und die Näherung: bei N gleich 5 die Werte 0,091557 und 0,094868, bei 10 die Werte 0,066096 und 0,067082, bei 20 die Werte 0,047113 und 0,047434, bei 30 die Werte 0,03856 und 0,038730, bei 50 die Werte 0,029923 und 0,030000, bei 100 die Werte 0,021186 und 0,021213.
+- Die Messung aus den letzten 30 Schlusskursen hat einen unannehmbar großen Stichprobenfehler. Das 95-Prozent-Konfidenzintervall von zwei Standardabweichungen kann um bis zu 25 Prozent des wahren Werts danebenliegen.
+- Mehr Daten bringen das Intervall näher an das wahre Ergebnis, wenn der Prozess unverändert ist. In Finanzmärkten sind zu viele Daten nicht mehr relevant und zu wenige verrauscht.
+- Stichprobenfehler ist von Messfehler zu trennen. Ohne Bid-Ask-Spread ist der Kurs exakt. Unsicher ist, ob die gemessene historische Volatilität die unbeobachtbare wahre Volatilität vertritt.
+- Prediction-Overconfidence heißt, dem Ausgang eines Ereignisses eine viel zu enge Spanne möglicher Werte zu geben.
+- Russo und Shoemaker (1992) stellten professionellen Finanzanalysten und Geldmanagern zehn Fragen, deren wahre Antwort die Teilnehmer wahrscheinlich nicht kannten, etwa die Gesamtfläche des Lake Michigan in Quadratmeilen. Verlangt waren eine beste Schätzung und eine Ober- und Untergrenze, innerhalb derer sie zu 90 Prozent sicher waren. Die Intervalle der Analysten enthielten die richtige Antwort im Schnitt nur in 64 Prozent der Fälle, die der Geldmanager nur in 50 Prozent.
 
 ## Funktionsweise
 

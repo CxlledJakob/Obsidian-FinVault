@@ -488,6 +488,28 @@ aktualisiert: 2026-12-18
 - Gehandeltes Volumen ist ein Ereignis, das die x-Achse verankern kann, sobald die Zeit in Ereignissen und nicht nach der Uhr definiert wird.
 - Misst man die Zeit über das gehandelte Volumen oder die Preisbewegung, beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
 - In derselben Messung erscheinen Zyklen mit größerer Regelmäßigkeit.
+- Ein erheblicher Teil der Volatilität wird vom Handelsvolumen getrieben, und praktisch das gesamte Volumen fällt in die öffentlichen Handelszeiten.
+- Das Handelsvolumen ist mit allen Volatilitätsmaßen stark korreliert; der Zusammenhang gilt über alle Zeitskalen, wenn das Wachstum des Gesamtmarktvolumens kontrolliert wird.
+- Die Kausalrichtung ist schwer zu bestimmen: Volumen kann den Basispreis bewegen und Volatilität erzeugen, und Volatilität kann Anleger zum Handel bewegen und so das Volumen erhöhen.
+- Für SPY im Jahr 2011 beträgt die Korrelation zwischen täglicher Range und Tagesvolumen 0,85, Abbildung 3.8, und die Korrelation zwischen täglicher absoluter Rendite und Tagesvolumen 0,68, Abbildung 3.9.
+- Gallant, Rossi und Tauchen (1993) finden, dass verzögertes Volumen die asymmetrische Reaktion der Volatilität auf das Vorzeichen der Rendite deutlich abschwächt.
+- Andersen (1996) schlägt vor, die Dynamik von Renditen und Volumen gemeinsam zu schätzen; diese Forschungslinie ist nicht breit entwickelt worden.
+- Trades finden nicht in konstanten Abständen statt. Zur Vereinfachung wird die Zeitskala so gewechselt, dass sie in gleichen Abständen liegen. Diese Transformation ist in der Wirklichkeit nie erkennbar, konzeptionell aber möglich. Die neue Zeit heißt Handelszeit.
+- In der Handelszeit ist die Zahl der Trades in einem Intervall, N_Δt, Poisson-verteilt mit konstantem Parameter λ. Die erwartete Zahl der Trades je Einheit Handelszeit ist konstant. Ist die Aktie belebt, fließt die Handelszeit schnell, ist sie ruhig, langsam. Die Poisson-Verteilung ist nur für ganzzahlige k definiert. Abbildung 6.10 zeigt λ = 5 und λ = 10.
+- Für diese Poisson-Verteilung gilt E[N_Δt] = Var[N_Δt] = λ Δt.
+- Mehrere Forscher schließen, dass der Market Impact mit der Wurzel der Trade-Größe skaliert (Hasbrouck 1991; Madhavan und Smidt 1991; BARRA 1997): F(n) = α mal Wurzel aus n. α ist der Market-Impact-Parameter.
+- Daraus folgt Var[Δ ln S] = α² µ Δt. µ ist die Zahl der je Einheit Handelszeit gehandelten Aktien. Der Zeitwechsel wurde so gebaut, dass µ konstant ist. Damit ist auch die Varianz der Renditen je Einheit Handelszeit konstant.
+- Macht man den Zeitwechsel rückgängig, sind sowohl die Volatilität σ_t als auch µ_t, die je Einheit tatsächlicher Zeit gehandelten Aktien, Zufallsvariablen. Nach Kürzen von Δt gilt σ²_t = α² µ_t. Gleichung 6.21.
+- Das ist ein direkter Zusammenhang von Volumen und Volatilität. Er ist in vielen Studien bestätigt (Clark 1973; Tauchen und Pitts 1983; Karpoff 1987). Wenige Händler bestreiten ihn, sie streiten aber, ob Volumen die Volatilität verursacht oder umgekehrt.
+- Offen bleibt, ob Handelszeit in der Zahl der Trades oder im Aktienvolumen gemessen wird. In diesem Modell sind die beiden Wahlen äquivalent.
+- Der Market-Impact-Parameter ist α = σ_t / Wurzel aus µ_t. Gleichung 6.22. Die Volatilität wird wie üblich geschätzt, zu messen bleibt das je Zeiteinheit gehandelte Aktienvolumen.
+- Je mehr Aktivität in einer Aktie, desto kleiner der eigene Market Impact. Das entspricht der Intuition des Modells.
+- Gleichung 6.21 verknüpft Renditevarianz und Volumen: die Varianz zum Zeitpunkt t ist Alpha quadrat mal μt, wobei μt die Zahl der je Einheit tatsächlicher Zeit gehandelten Aktien ist.
+- Die Beziehung von Volumen und Volatilität ist in vielen Studien bestätigt, darunter Clark 1973, Tauchen und Pitts 1983 und Karpoff 1987. Wenige Händler bestreiten sie. Offen bleibt, ob Volumen die Volatilität verursacht oder umgekehrt.
+- Gleichung 6.20 setzt die Varianz der Änderung von ln S gleich Alpha quadrat mal μ mal Δt. μ ist die Zahl der Aktien je Einheit Handelszeit. Der Wechsel auf Handelszeit ist so gebaut, dass diese Größe konstant ist, also ist auch die Renditevarianz je Einheit Handelszeit konstant.
+- Wird die Zeittransformation rückgängig gemacht, sind sowohl die Volatilität als auch die je tatsächlicher Zeit gehandelte Aktienzahl Zufallsvariablen.
+- Das Modell lässt offen, ob die Handelszeit in der Zahl der Geschäfte oder im Aktienvolumen gemessen wird. In diesem Modell sind beide Wahlen gleichwertig.
+- Für die Schätzung des Market Impact genügt das je Zeiteinheit gehandelte Volumen. Daten einzelner Transaktionen sind nicht nötig.
 
 ## Funktionsweise
 
@@ -578,6 +600,7 @@ aktualisiert: 2026-12-18
 - Momo-Aktien sind die, die mit hohem Volumen und Momentum laufen, und die, die ihre Stärke verlieren; sie zogen viele Erwähnungen in den sozialen Medien.
 - Muster im Volumen gaben brauchbare Hinweise auf zu- und abnehmendes Interesse an Aktien und halfen, die Wahrscheinlichkeit einzuschätzen, dass Bewegungen sich ausdehnen oder umkehren.
 - Am dritten Prall von einem dreimal getesteten Abwärtsniveau ließ das Volumen nach, und der Anteil der Käufer, gemessen am Verhältnis von Upticks zu Downticks, war recht bescheiden; die tiefen Preise zogen längere Zeitebenen nicht an.
+- Händler sollen das Volumen bei der Volatilitätsprojektion berücksichtigen, und sei es nur als letzter Filter gegen Fehlsignale.
 
 ## Regeln und Kriterien
 
@@ -908,3 +931,4 @@ aktualisiert: 2026-12-18
 - Zur B-Seite des Finanzmarkts gehören die unterschiedlichen Teilnehmer und ihre Interessen.
 - Zur B-Seite des Finanzmarkts gehört die Natur dezentraler Märkte (OTC).
 - Zur B-Seite des Finanzmarkts gehört, was Dark Pools sind und wie sie den Markt beeinflussen.
+- Als Belege für den Volumen-Volatilitäts-Zusammenhang nennt der Text Tauchen und Pitts (1983) sowie Lee und Rui (2002).

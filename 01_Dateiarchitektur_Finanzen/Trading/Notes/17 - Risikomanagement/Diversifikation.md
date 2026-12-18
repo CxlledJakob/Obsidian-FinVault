@@ -668,6 +668,14 @@ aktualisiert: 2026-12-18
 - Verlustvermeidung wird stark durch Diversifikation gestützt: zwei oder mehr Systeme oder Methoden mit jeweils positivem Erwartungswert und relativ unkorrelierten Renditeströmen puffern die erwartbare Verlustserie einer Methode durch die Renditen der anderen.
 - Diversifikation kann auch im größeren Geldmanagement liegen. Das Handelskapital ist nur ein Bruchteil des gesamten Anlagekapitals der Familie, und festverzinsliche sowie andere ertragsbringende Anlagen werfen jährlich eine vernünftige Rendite ab, sodass ein verlustreiches Handelsjahr weiter Einkommen aus dem größeren Portfolio erntet.
 - Ist ein einzelnes Muster beherrscht, lässt sich zu weiteren übergehen und so eine diversifizierte Menge von Gelegenheiten aufbauen.
+- Merton (1976) argumentierte, extreme Sprünge ließen sich wegdiversifizieren. Händler können nur hoffen, dass das zutrifft.
+- Einzelpositionen auf einen kleinen Anteil des Gesamtportfolios zu begrenzen hilft gegen dieses Sprungrisiko. Weit aus dem Geld liegende Optionen können das Tail Risk oft zusätzlich deckeln.
+- Trader, die eine oder zwei Arten von Trades gut können, bekommen Angst, diese hörten auf zu funktionieren, und beschließen zu diversifizieren. Oder sie sind zu selbstsicher und meinen, wer in einer Sache Erfolg hat, habe ihn auch in fünf.
+- Neue Dinge zu versuchen bleibt wichtig, weil die Sorge um eine endliche Lebensdauer eines Trades einen wahren Kern hat. Wichtiger ist, das zu verstärken, was funktioniert.
+- Eine große Gefahr ist, aus einer Strategie nicht das meiste Geld zu holen, solange sie funktioniert. Ausgerechnet die Angst, der Trade könne verfallen, führt dazu.
+- Trading ist kein Sport. Im Golf lohnt es, die schwachen Teile zu üben. Im Handel muss man nicht jede Art von Trade machen. Erlaubt ist, nur die Arten zu machen, die für einen selbst funktionieren.
+- Überkonfidenz führt direkt zu schlecht diversifizierten Portfolios, sowohl bei den Ideen als auch bei den Positionen.
+- Beim Erforschen der Fundamentaldaten eines Unternehmens wird man leicht immer sicherer, mit der eigenen Position recht zu haben. Das kann ein klumpiges, undiversifiziertes Portfolio erzeugen.
 
 ## Funktionsweise
 
@@ -775,6 +783,10 @@ aktualisiert: 2026-12-18
 - Streuung kann so ins Extrem gehen wie Konzentration. Zu viele offene Positionen verziehen das Urteil durch Sorge oder durch fehlende Zeit, sie sorgfältig zu beobachten.
 - Nicht alle Positionen müssen am selben Tag eröffnet werden. Der Tag des ersten Geschäfts ist nicht unbedingt der richtige für die übrigen. Ist das Limit fünf und sind ein oder zwei eröffnet, wird der Rest des Kapitals nicht in diese ersten Werte gesteckt, sondern zurückgehalten, bis der richtige Zeitpunkt für die anderen da ist.
 - Nach dem vierten Engagement kann der fünfte Kandidat missfallen. Dann wird er ausgelassen, und dieser Teil des Betriebskapitals bleibt liegen, bis ein Wert sich so verhält, dass Leerverkauf oder Kauf gerechtfertigt ist.
+- Sprungrisiko ist über Produkte zu streuen. Das ist eine der grundlegenden Arten, mit den Risiken umzugehen, die dynamisches Hedging einer Volatilitätsposition lässt.
+- Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
+- Flexibilität bei der Wahl der Produkte ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt. Selbst als hypothetische Frage, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum, deckt sie Änderungen auf, an die anzupassen ist.
+- Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues. Einen Schlagdurchschnitt von 0,400 in den Minor Leagues zu treffen ist nicht dasselbe wie in den Major Leagues; im Handel sind alle Profis.
 
 ## Risiken und Grenzen
 
@@ -854,6 +866,8 @@ aktualisiert: 2026-12-18
 - Ein Trader schnitt deutlich schlechter ab, wenn mehrere Trades gleichzeitig liefen, als wenn er sich auf einen Trade konzentrierte. Mehrere Positionen teilten seine Aufmerksamkeit und nahmen ihn aus jedem möglichen Flow-Zustand.
 - Steigende Korrelationen in Risk-off-Phasen können den Diversifikationsgrad im Buch stark senken; Allen und Misha prüfen die Korrelationen deshalb jede Woche.
 - Versteckte Faktorwette: Die Midcap-Longs wogen einmal schwerer als die Shorts, das Team war implizit long Midcaps und short Large Caps, und das war keine gewünschte Wette.
+- Wenige andere Positionen im Buch erzeugten ein Problem mangelnder Diversifikation.
+- Wegen dieser mangelnden Diversifikation mussten sie risikoaverser sein, besonders mit Blick auf den bevorstehenden Feiertag am 4. Juli.
 
 ## Beispiele
 

@@ -52,6 +52,11 @@ aktualisiert: 2026-12-18
 - Der Vergleich des Orderflows erfolgreicher und gescheiterter Ausbrüche trainiert das Lesen der Markttiefe.
 - Die Bibliothek hält Best Setups und vermeidbare Fallen fest.
 - Das fertige Video ist 10 bis 30 Minuten lang, je nach Zahl der Trades, und enthält Notizen zu Hinweisen, die er erkannt oder verpasst hat.
+- Die Markttiefe sieht allgemein etwa V-förmig aus. Die kumulierte Größe der Bids und der Offers steigt mit dem Abstand vom aktuellen Preis. Tabelle 6.2 und Abbildung 6.9.
+- Tabelle 6.2, Merrill Lynch, MER, 9:13 CST am 24. August 2007, Bid-Größe, Bid, Offer, Offer-Größe: 200 zu 75,42 gegen 200 zu 75,44; 3.000 zu 75,40 gegen 500 zu 75,45; 200 zu 75,38 gegen 500 zu 75,54; 900 zu 75,31 gegen 10.000 zu 75,81; 100 zu 75,27 gegen 900 zu 75,82; 500 zu 75,12 gegen 1.300 zu 75,99; 100 zu 75,00 gegen 1.000 zu 76,10; 1.100 zu 74,50 gegen 900 zu 76,42; 100 zu 73,66 gegen 100 zu 77,47.
+- Ein Kauf von 1.000 Merrill-Lynch-Aktien würde im sichtbaren Buch zu einem Schnitt von 75,475 gefüllt: 200 zu 75,44, 500 zu 75,45 und 300 zu 75,54. In der Wirklichkeit wird oft besser gefüllt.
+- Zwei Gründe: Sichtbar sind nur ruhende Limitorders. Kleinere Blöcke können neue Verkaufsorders anziehen, theoretisch die Aufgabe eines Specialists. Zunehmend wichtig ist Dark Liquidity, einschließlich Iceberg-Orders, die nur die Spitze zeigen.
+- Das gerade sichtbare Buch ist deshalb unwahrscheinlich die gesamte Stückzahl, die sich handeln ließe. Für den Market Impact genügt der Blick auf die aktuelle Tiefe nicht, weil die eigene Order den Markt verändert.
 
 ## Funktionsweise
 

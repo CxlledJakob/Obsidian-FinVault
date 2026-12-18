@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Hurst-Exponent
@@ -40,6 +40,10 @@ aktualisiert: 2026-12-11
 - Ein Hurst-Index zwischen 0 und 0,5 spricht dafür, dass die Renditereihe eines Portfolio-Managers mean-reverting, also antipersistent, ist. Der Wert 0,5 spricht für eine völlig zufällige Reihe. Ein Wert zwischen 0,5 und 1 spricht für Persistenz, also Gedächtnis in der Renditereihe.
 - Persistente positive Renditen oder Überschussrenditen wären für einen Asset Manager eine wünschenswerte Eigenschaft.
 - H. E. Hurst entwickelte den Hurst-Index ursprünglich, um die optimale Wasserspeicherung am Nil zu bestimmen. Nilfluten sind extrem persistent mit einem Hurst-Index von 0,9. Aktienmärkte haben einen Hurst-Index von etwa 0,7, nach Clarkson (2001).
+- Reine Persistenz in den Renditen eines Traders lässt sich mit dem Hurst-Exponenten messen. Ein Exponent größer als ein halb zeigt Persistenz, einer kleiner als ein halb Antipersistenz oder Mean Reversion.
+- Der Hurst-Exponent gilt für statistisch selbstähnliche Datenmengen, deren statistische Eigenschaften konstant sind. Er hängt eng mit der fraktalen Dimension einer Datenmenge und der Chaostheorie zusammen; Sinclair verweist auf Peters (1996) und liegt damit außerhalb des Buchs.
+- Die einfache Näherung h gleich ln(R/S) geteilt durch ln(N/2) unterschätzt h, wenn h unter 0,4 liegt. Für kurze Datenreihen, bei denen die Regression unzuverlässig wird, gibt sie trotzdem eine brauchbare Schätzung.
+- Wird die Rescaled-Range-Analyse auf Handelsergebnisse angewendet, ist die betrachtete Zeitreihe die Reihe der logarithmischen Renditen.
 
 ## Funktionsweise
 
@@ -51,6 +55,13 @@ aktualisiert: 2026-12-11
 - Wer langfristiges Trendverhalten ohne festes Zeitfenster prüfen will, berechnet den Hurst-Exponenten zusammen mit dem Variance-Ratio-Test, um die Null eines Random Walk auszuschließen.
 - Dieselben Tests, in Kapitel 2 für Mean Reversion beschrieben, dienen hier als Momentum-Tests.
 - Im Ehlers-Code ist die Datenlänge die einzige Eingabe (Vorgabe 30, gerade Zahl); die fraktale Dimension wird in den Hurst-Koeffizienten H = 2 − D umgerechnet und anschließend mit einem 20-Bar-SuperSmoother geglättet.
+- Die Rescaled-Range-Analyse, oft R/S-Analyse, startet beim fairen Münzwurf: die erwartete Differenz zwischen der Zahl der Köpfe und der Zahl der Zahlen in N Versuchen wächst wie N hoch 1/2. Das ist ein Kennzeichen der Brownschen Bewegung. Allgemein gilt R ungefähr c mal N hoch h, und im Münzwurf ist h gleich 0,5, Gleichung 9.9.
+- Hurst (1951) verallgemeinerte den Sonderfall h gleich 0,5.
+- Aus der Reihe x tief t wird die kumulierte Abweichung D tief t,N als Summe von k gleich 1 bis t von (x tief k minus M tief N) gebildet. M tief N ist der Mittelwert von x tief t über N Perioden, Gleichung 9.10. Die Spannweite R ist das Maximum von D tief t,N minus das Minimum von D tief t,N, Gleichung 9.11.
+- Die reskalierte Spannweite R/S ist diese Spannweite geteilt durch die Standardabweichung der ursprünglichen Beobachtungen. Definiert ist h durch R/S gleich (a mal N) hoch h, Gleichung 9.12.
+- Logarithmiert wird ln(R/S) gleich h mal ln(N) plus ln(a), Gleichung 9.13, und das lässt sich durch lineare Regression schätzen. Dafür braucht es ziemlich viele Daten.
+- Hurst gab eine einfache Näherung aus einem einzigen Wert, h gleich ln(R/S) geteilt durch ln(N/2), Gleichung 9.14. Sie nimmt an, dass die Konstante a in Gleichung 9.14 gleich ein halb ist.
+- Diese Näherung neigt dazu, h zu überschätzen, wenn h über 0,7 liegt.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bollinger Bands
@@ -87,6 +87,15 @@ aktualisiert: 2026-12-14
 - Enge Bollinger-Bänder helfen, Optionen zu kaufen, wenn die Volatilität niedrig und die Optionen relativ billig sind. Weite Bänder helfen, Optionen zu schreiben, wenn die Volatilität hoch und die Optionen teuer sind.
 - Der Kauf von Optionen ist ein Verliererspiel, Profis schreiben Optionen. Weite Bollinger-Bänder können anzeigen, wann das Schreiben aktiver sein soll.
 - Wer Aktien oder Futures statt Optionen handelt, nimmt besser gewöhnliche Kanäle als Gewinnziele, weil ein Bollinger-Band ein bewegliches Ziel ist.
+- Eine einfache Bollinger-Band-Strategie auf dem VIX verkauft zwei Standardabweichungen über einem EWMA und kauft zwei Standardabweichungen unter einem EWMA und steigt am Schluss des nächsten Tages aus.
+- Seit Januar 1990 waren 62,2 Prozent der Geschäfte Gewinntrades. Der durchschnittliche Gewinner betrug 1,05 Punkte, der durchschnittliche Verlierer 0,93 Punkte.
+- Die Strategie ließe sich verbessern, indem die Parameter angepasst und Kauf- und Verkaufsniveau getrennt gesetzt werden, um die Asymmetrie der Bewegungen zu berücksichtigen.
+- In der Praxis ist das System unbrauchbar, weil der Kassa-VIX nicht gehandelt wird. Was sich leicht bepreisen lässt, ist gewöhnlich schwer zu handeln.
+- Der wesentliche Gedanke bleibt: Große Bewegungen der impliziten Volatilität kehren sich oft um. Das ist beim Eingehen von Optionspositionen zu beachten.
+- Sinclair kauft oder verkauft den VIX nach einer einfachen Bollinger-Band-Regel, sobald der VIX um einen bestimmten Betrag von seinem gleitenden Durchschnitt abgewichen ist.
+- Die Abweichung des VIX vom einfachen gleitenden Durchschnitt sieht annähernd normal aus, ist aber deutlich fat-tailed und schief.
+- Die Schiefe ließe sich durch getrennte Bänder für Kauf und Verkauf ansprechen; das Beispiel tut das nicht.
+- Das VIX-Bollinger-Beispiel ist keine realistische Handelsidee. Es soll zeigen, dass Gleichung 8.46 auch dann etwas trägt, wenn die vereinfachenden Annahmen nicht gelten.
 
 ## Regeln und Kriterien
 
@@ -96,6 +105,8 @@ aktualisiert: 2026-12-14
 - Zu jedem Zeitpunkt ist entweder null oder eine Einheit long oder short investiert, deshalb sind Kapitalzuteilung und Risikosteuerung einfach.
 - Ein kurzer Lookback und kleine Beträge von entryZscore und exitZscore geben eine kürzere Haltedauer, mehr Round-Trips und in der Regel höhere Gewinne.
 - Scaling-in mit mehreren Bändern benutzt entryZscore gleich 1, 2, 3 bis N und exitZscore gleich 0, 1, 2 bis N minus 1; N wird auf Trainingsdaten optimiert.
+- Der Gipfel der Gewinn- und Verlustfunktion des VIX-Trades liegt nahe dem theoretischen Punkt von 0,75 Standardabweichungen.
+- Aggressives Scalping kann mehr Gewinn erzeugen. Das linke Ende der Kurve fällt viel schneller ab, deshalb ist es wahrscheinlich sicherer, etwas seltener als optimal zu handeln.
 
 ## Risiken und Grenzen
 

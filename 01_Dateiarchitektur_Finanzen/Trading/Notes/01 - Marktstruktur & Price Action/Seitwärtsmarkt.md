@@ -128,6 +128,9 @@ aktualisiert: 2026-12-18
 - Erkennt man einen Range-Tag, will man Stärke und Schwäche faden und keiner Seite hinterherjagen.
 - Umkehren vom Trend- in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft angeführt von ungewöhnlich schwachen oder starken Sektoren.
 - Dasselbe Setup kann je nach Tagesstruktur sehr verschiedene Ausgänge haben.
+- Derman (1999) prüfte Sticky Strike und Sticky Delta an S&P-500-Optionen. Der Markt verwendete Sticky Strike, wenn der Basiswert in einer Handelsspanne lag, und Sticky Delta, wenn der Markt trendete. Jede Faustregel funktioniert manchmal.
+- Sticky Strike heißt, die Volatilität eines gegebenen Strikes bleibt unverändert, wenn der Basiswert sich bewegt. Die Regel heißt auch Fixed Skew. Mathematisch ist die partielle Ableitung von σ(X) nach S gleich null. Gleichung 5.5.
+- Keine der beiden Regeln beschreibt die wirkliche Marktdynamik besonders gut. Sie fassen nur die Meinung des Optionsmarkts zu einem gegebenen Zeitpunkt zusammen.
 
 ## Funktionsweise
 
@@ -223,6 +226,8 @@ aktualisiert: 2026-12-18
 - Gehandelt werden Ranges mit genug Abstand zwischen den Extremen; enge Ranges aus überlappenden Kerzen und gestauten Bewegungen werden gemieden.
 - Die Handelszonen liegen an beiden Extremen, und der Einstieg wartet auf ein Umkehrmuster an einem erzeugten Pivot.
 - Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays, sobald sie stockten, sehr gut.
+- In einem seitwärts laufenden, range-gebundenen Markt wird die Hedge-Volatilität bei Short Gamma nach oben und bei Long Gamma nach unten verzerrt, Tabelle 7.3.
+- In einem choppigen Markt ohne Trend gewinnen die Hedges einer Long-Gamma-Position tendenziell. Deshalb wird öfter gehedgt. Eine niedrigere Hedge-Volatilität liefert mehr Gamma.
 
 ## Risiken und Grenzen
 
@@ -257,6 +262,7 @@ aktualisiert: 2026-12-18
 - Der Bullenmarkt lief weiter, der VIX fiel stetig, und die durchschnittlichen Tagesspannen schrumpften. Maxwell fand dadurch weniger Gelegenheiten.
 - Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der Tag ein Trendtag sei; damit war wahrscheinlich, in einer Range zu handeln, oszillierend um einen zentralen Durchschnittspreis.
 - Der Long im S&P-E-Mini wurde gesetzt, als die Preisaktion unter diesen Kandidatenpreis lief, in einer Weise, die zu einem Range-Trade passte, und sparte mehrere Punkte.
+- Der Pfad ohne Drift in Tabelle 7.2 hat dieselbe Jahresvolatilität von 23,44 Prozent wie der driftende Pfad. Hedge zur impliziten Volatilität: 6.765 Dollar. Hedge zur realisierten Volatilität: 3.078 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

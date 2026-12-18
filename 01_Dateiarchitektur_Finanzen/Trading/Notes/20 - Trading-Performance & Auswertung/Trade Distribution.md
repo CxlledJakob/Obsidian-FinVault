@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trade Distribution
@@ -27,6 +27,11 @@ aktualisiert: 2026-12-17
 - Die maximale Zahl aufeinanderfolgender Verluste über 1.000 Versuche lässt sich aus der Gewinnquote schätzen, der wahre Wert bleibt unbekannt. Auch eine faire Münze kann lange Serien gleicher Ausgänge liefern.
 - Viele Trader scheitern an einem soliden System, weil sie auf die Verteilung nicht vorbereitet waren, überhebelt oder unterkapitalisiert waren. Für eine bessere Entscheidung über Positionsgröße und Hebel wertet man mindestens zehnmal so viele Trades aus wie eine Stichprobe von 60.
 - Beim Gruppieren werden die Trades in Gewinn- und Verlustspannen gelegt, hier 500 Dollar, weil das den Mindestverlust am besten beschrieb. Die Matrix zeigt, welche Auszahlungen den Erwartungswert tragen.
+- Zehn tägliche Hedge-Pfade derselben Option, Vega 1.000 Dollar, implizit gleich realisiert 30 Prozent, liefern die Gewinne minus 516, 154, minus 108, minus 537, 331, minus 1.741, minus 230, 138, 423 und 1.984 Dollar. Der Mittelwert ist minus 10,2 Dollar bei großer Spannweite.
+- Die Verteilung sieht grob normal aus. Bei täglichem Hedge sind Kurtosis 4,05 und Schiefe 0,25, bei wöchentlichem Hedge Kurtosis 3,66 und Schiefe 0,16, Tabelle 7.1 und Abbildungen 7.4 und 7.5.
+- Die Streuung hängt vom Schlusskurs ab und ist am größten, wenn nahe am Strike verfallen wird. Dieselbe realisierte Volatilität auf zwei Pfaden kann zwei verschiedene Gewinne erzeugen.
+- Häufigeres Hedgen verengt die Verteilung ungefähr mit der Wurzel der Hedgezahl. Der Hedge zur realisierten Volatilität macht das Endergebnis sicherer und den Pfad verrauscht, der Hedge zur impliziten Volatilität glättet den Pfad und streut das Endergebnis stärker.
+- Aus dem Geld liegende Positionen haben weit mehr Varianz als am Geld liegende.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Market Impact
@@ -169,6 +169,20 @@ aktualisiert: 2026-12-17
 - Verkaufsorders über eine große Zahl von Brokern erzeugen den Anschein schwerer Liquidation und lassen die Aktie sehr schwach aussehen, während er akkumuliert.
 - In einem Asset mit sehr geringem Volumen kann eine große Institution den Preis mit relativer Leichtigkeit bewegen; liquide Assets machen einen solchen Einzeleinfluss unwahrscheinlicher und dienen als Schutz vor Manipulation.
 - Große Market Orders bewegen den Preis durch mehrere Niveaus nach oben oder unten, wenn auf einem einzelnen Niveau nicht genug Volumen liegt, um die nötige Liquidität zu finden; das tritt vor allem in Phasen höherer Volatilität auf und erzeugt Slippage.
+- Ab einer bestimmten Größe verändert der Market Impact den Preis deutlich gegenüber dem Quote, der beim Beginn des Hedges sichtbar war. Der Blick auf den aktuellen Markt genügt nicht. Ähnlich der Heisenbergschen Unschärfe verändert die eigene Order den Markt.
+- Die Tiefe sieht meist etwa V-förmig aus: die kumulierte Größe von Bids und Offers gegen den Abstand vom aktuellen Preis, Tabelle 6.2 und Abbildung 6.9. Merrill Lynch am 24. August 2007, 9:13 CST: 1.000 Stück kaufen erschiene zu einem Schnitt von 75,475, 200 zu 75,44, 500 zu 75,45 und 300 zu 75,54. Oft wird besser gefüllt, weil nur ruhende Limits sichtbar sind, weil kleinere Blöcke neue Verkaufsorders anziehen und weil Dark Liquidity und Icebergs Größe verbergen.
+- Diese Form der Impact-Analyse wurde zuerst bei Merrill Lynch vorgeschlagen (Gatheral 2001).
+- Der Market Impact F(n) ist die Änderung des logarithmischen Mid-Preises durch einen Trade von n Aktien. Δ ln S ist die Summe von Vorzeichen von n_i mal F vom Betrag von n_i. Gleichung 6.16.
+- Trades liegen nicht in festen Abständen. In einer konzeptionellen Handelszeit, die in der Wirklichkeit nie bekannt ist, ist die Zahl der Trades je Intervall Poisson-verteilt mit konstantem λ. Belebte Aktien haben schnelle Handelszeit, ruhige langsame. E[N_Δt] = Var[N_Δt] = λ Δt.
+- Mehrere Forscher finden, dass der Impact mit der Wurzel der Trade-Größe skaliert (Hasbrouck 1991; Madhavan und Smidt 1991; BARRA 1997): F(n) = α mal Wurzel aus n.
+- Damit ist Var[Δ ln S] = α² µ Δt, µ die je Einheit Handelszeit gehandelten Aktien. Hebt man den Zeitwechsel auf, gilt σ²_t = α² µ_t. Der Impact-Parameter ist α = σ_t / Wurzel aus µ_t. Zu schätzen bleibt das Volumen je Zeiteinheit, die Volatilität ist bekannt.
+- Der Zusammenhang von Volumen und Volatilität ist vielfach bestätigt (Clark 1973; Tauchen und Pitts 1983; Karpoff 1987). Offen ist, ob Volumen die Volatilität verursacht oder umgekehrt, und ob Handelszeit in Trade-Zahl oder in Stückvolumen gemessen wird. Hier sind diese Wahlen äquivalent.
+- Stärken: einfach zu verstehen und zu schätzen, mehr Aktivität heißt weniger Impact, keine Daten auf Einzelticket-Ebene nötig. Wie BSM lässt sich das Modell je Markt mit einem Vorfaktor tunen. DAX-Aktien können glatter sein als FTSE-Aktien. Merrill Lynch hatte solche Vorfaktoren, geschätzt durch Befragung der eigenen Händler. Sie werden nicht angegeben, weil sie vermutlich veraltet sind. Der Autor meint, kann aber nicht beweisen, dass sie eher die Haltung einzelner Händler spiegeln als eine fundamentale Eigenschaft des jeweiligen Markts.
+- Short-Gamma-Hedger, die am neuen Hoch den Offer zahlen, schieben das Hoch durch ihren eigenen Impact weiter nach oben. Verkäufer treffen den Bid, etwas tiefer. Der kumulierte Impact des Kreuzens der Spanne gibt langen und kurzen Positionen verschiedene Volatilitäten.
+- Gleichung 6.22 schätzt den Market Impact als Alpha gleich Volatilität geteilt durch die Wurzel aus der je Zeiteinheit gehandelten Aktienzahl. Gebraucht werden eine Volatilitätsschätzung und dieses Volumen.
+- Gleichung 6.21 schreibt die Renditevarianz als Alpha quadrat mal die Aktienzahl je Einheit tatsächlicher Zeit.
+- Das Modell ist einfach zu verstehen und zu schätzen. Es passt zur Intuition, dass mehr Aktivität in einer Aktie den eigenen Impact senkt. Einzeltransaktionen werden nicht gebraucht.
+- Es dient als Rahmen wie Black-Scholes-Merton und die Hedging-Modelle aus Kapitel 1 und wird je Markt mit einem Vorfaktor skaliert. DAX-Aktien können glatter sein als FTSE-Aktien.
 
 ## Funktionsweise
 
@@ -217,6 +231,9 @@ aktualisiert: 2026-12-17
 - Wird eine einzigartige, hochprofitable Strategie über ein Proprietary-Konto gehandelt, kann die Firma sie erkennen und mit viel eigenem Kapital nachhandeln. Die Strategie erleidet dann mit der Zeit höhere Market-Impact-Kosten.
 - Im Retail-Konto ist das Risiko, dass die Strategie bekannt wird, klein oder null, besonders wenn der Broker keine eigene Proprietary-Einheit hat. Bei der Proprietary-Firma können Manager profitable Strategien leicht nachhandeln.
 - Wer eine solche Strategie gefunden hat, bevorzugt deshalb oft ein Retail-Konto.
+- Merrill Lynch hatte eine Liste solcher Vorfaktoren. Sie wird nicht angegeben, weil sie wahrscheinlich veraltet ist und durch Befragen von Händlern geschätzt wurde. Sie spiegelt vermutlich die Haltung einzelner Händler ebenso wie eine fundamentale Markteigenschaft. An dieser Stelle kann ein aufmerksamer Händler die Gesamtperformance spürbar ändern.
+- Das Modell lässt nicht zu, dass Verkäufe einen anderen Market Impact haben als Käufe.
+- Das Modell berücksichtigt das Inventar des Market Makers nicht. In der Praxis hat dieses Inventar einen großen Einfluss auf den Impact einer bestimmten Order.
 
 ## Beispiele
 

@@ -443,6 +443,12 @@ aktualisiert: 2026-12-18
 - Gehandelt wird wie ein Scharfschütze: geduldig warten, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abdrücken.
 - Den Einstieg nicht vorwegnehmen; gewartet wird, bis das Signal voll entwickelt ist, bevor eingestiegen wird.
 - Stimmen die Bedingungen nicht, ist Nichtstun besser.
+- Der Tab „Normal Noise simple“ nutzt eine abgeänderte Regel, um einen Trade zu eröffnen, dessen Basiswert einem Ornstein-Uhlenbeck-Prozess mit normalverteilten Innovationen der Standardabweichung eins folgt.
+- Das Einstiegsniveau wird durch Ändern der Zelle J3 gesetzt.
+- Der Wert 2 bedeutet, dass der Trade eröffnet wird, sobald die Abweichung vom fairen Wert zwei Standardabweichungen beträgt.
+- Zu diesem Zeitpunkt wird die Hälfte des verfügbaren Vermögens eingesetzt.
+- Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
+- Für t-verteiltes Rauschen lassen sich im Tab „fat-tailed noise simple“ durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Dark Pool
@@ -30,6 +30,9 @@ aktualisiert: 2026-12-13
 - Der Aufstieg von Dark Pools und Hochfrequenzhandel macht den Handel mancher Mean-Reversion-Strategien in den letzten Jahren recht herausfordernd, darunter Interday- und Intraday-Aktienmodelle, ETF-Paare und -Triplets, ETFs gegen ihre Komponentenaktien, Währungspaare sowie Futures-Kalender- und Intermarket-Spreads.
 - Die NBBO-Größen von Aktien und ETFs sind sehr klein geworden, unter anderem weil institutionelle Händler Dark Pools oder nicht angezeigte Iceberg-Orders nutzen.
 - Weitere Ursachen sind die Zerlegung großer Orders in sehr kleine Child-Orders durch Ausführungsalgorithmen, häufig ersetzte Kleinorders von Hochfrequenzhändlern und die Zurückhaltung der Market Maker, große Größen zu zeigen.
+- Dark Liquidity bezeichnete ursprünglich das interne Kreuzen von Geschäften durch große Finanzinstitute. Die Bedeutung wurde seitdem auf jeden Handel ausgedehnt, der nicht direkt sichtbar ist.
+- Algorithmen, die das gesamte Geschäft nicht auf einmal dem Markt zeigen, waren früher eher ausgefeilten algorithmischen Hedgefonds vorbehalten und stehen jetzt den meisten institutionellen Händlern zur Verfügung.
+- Was zu einem Zeitpunkt im Orderbuch steht, ist unwahrscheinlich die gesamte handelbare Stückzahl. Zu sehen sind nur ruhende Limitorders. Dark Liquidity ist ein zunehmender Grund, warum die Ausführung oft besser ist als das sichtbare Buch.
 
 ## Funktionsweise
 

@@ -246,6 +246,13 @@ aktualisiert: 2026-12-18
 - Der Fixed-Mix schichtet aus der Aktie um, wenn sie gut läuft, und in die Aktie, wenn sie schlecht läuft; dadurch liegt die Wachstumsrate über der jeder Einzelanlage.
 - Bei gleichem Wachstum von Aktie und risikofreiem Titel ist die Fixed-Mix-Wachstumsrate r plus (η minus η²) mal σ²/2 und damit für η zwischen 0 und 1 größer als r; der Überschuss wächst mit der Varianz.
 - Gleichgewichtung ist die optimale Lösung eines dynamischen Portfoliomodells, wenn die Renditen der Komponenten gleich und unabhängig sind.
+- Der Cash-VIX lässt sich augenblicklich replizieren, müsste aber fortlaufend rebalanciert werden, sowohl um die Laufzeit bei 30 Tagen zu halten als auch wegen der Konkavität durch die Quadratwurzel.
+- VXX bildet einen rollierenden 30-Tage-VIX-Future ab: jeden Tag wird ein Dreißigstel des Front-Futures gerollt und der zweite Future gekauft.
+- Ist der zweite Future teurer als der erste, verliert VXX am Rollen; Contango lässt VXX deshalb verfallen.
+- Gleichung 13.1, dL = L λ dS/S, gilt streng für eine stetig rebalancierte Strategie und ist eine brauchbare Näherung für tägliches Rebalancing.
+- Die grobe Idee der Rebalancing-Strategie ist ein Payoff der Form (S/S_0)^λ.
+- Itôs Lemma auf den Ansatz L = L_0 (S/S_0)^λ ergibt dL = L [λ dS/S + 1/2 λ(λ−1) σ² dt] und damit nicht die gewünschte Lösung.
+- Die um den Varianzterm ergänzte Entwicklung L = L_0 (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) bildet die von Gleichung 13.1 verlangte Handelsstrategie nach.
 
 ## Voraussetzungen
 
@@ -318,6 +325,8 @@ aktualisiert: 2026-12-18
 - In 0,62 Jahren stieg Berkshire um 60,4 Prozent und BioTime um 62,9 Prozent.
 - Der erwartete Medianunterschied zwischen 50 Prozent Margin und keinem Kredit beträgt 1.080.736 Dollar mal [exp(0,62 × 0,62) − exp(0,36 × 0,62)] = 236.316 Dollar oder 21,9 Prozent.
 - Die unerwünschte implizite Wette, long Midcaps und short Large Caps, wurde schnell rebalanciert.
+- Am 1. Juni 2011 handelte der Front-Future bei 17,9 und der zweite bei 19,5, der tägliche Rollverlust war (1/30) mal (19,5 minus 17,9) gleich 0,05.
+- Die VXX-VXZ-Strategie wird jeden Tag zum Schluss angepasst; ab 100 Dollar und mit voller Wiederanlage von Mitte August 2010 bis Mitte August 2012 betrug die annualisierte Rendite 99 Prozent, der maximale Drawdown 12 Prozent und die Sharpe Ratio 2,62.
 
 ## Unterschiedliche Quellenpositionen
 

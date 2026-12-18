@@ -380,6 +380,8 @@ aktualisiert: 2026-12-18
 - Jeder Markt lässt sich als Summe einer Trendkomponente und einer oder mehrerer zyklischer Komponenten modellieren.
 - Eine stabile, stationäre Periode ist eine, die konsistentes Verhalten zeigt.
 - Nach dem Entfernen des Trends einer Marktzeitreihe lassen sich dominante Zyklen in jeder stabilen Rückblickperiode identifizieren.
+- Ist der Volatilitätsprozess unverändert, bringen mehr Daten die Schätzung näher an den wahren Wert. In Finanzmärkten sind zu viele Daten nicht mehr der aktuelle Marktzustand. Zu wenige Daten sind wegen des Stichprobenfehlers verrauscht.
+- 250 Halbstundenperioden umfassen 20 Handelstage. Die Stationarität der Volatilität über diesen kurzen Zeitraum anzunehmen ist weit weniger optimistisch, als die aktuelle Volatilität aus den letzten 250 Handelstagen zu schätzen.
 
 ## Funktionsweise
 

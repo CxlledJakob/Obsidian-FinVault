@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Heteroskedastizität
@@ -156,6 +156,11 @@ aktualisiert: 2026-12-13
 - Die Eigenschaften der realisierten Varianzfolge bestimmen, was sich über die Preisreihe sagen lässt.
 - Bei bekannter, aber von Tag zu Tag verschiedener Varianz ließe sich eine normierte Reihe bilden, auf die die Resultate des identisch verteilten Falls direkt zutreffen. Rückblickend ist der Vergleich möglich. Vorausschauend ist unklar, ob sich eine Handelsregel bauen lässt.
 - Varianzcluster kennzeichnen Finanzreihen häufig. Ist die Varianz von morgen sehr gut prognostizierbar und kehren dieselben Verhältnisse oft genug wieder, sind eine angepasste 75-Prozent-Regel und die Rechnung von reiner und offenbarter Reversion möglich.
+- Die GARCH-Familie, Generalized Auto-Regressive Conditional Heteroskedasticity, modelliert die bedingte Varianz so, dass sie kurzfristig wie ein EWMA hoch bleiben und langfristig zu einer Durchschnittsvarianz zurückkehren kann.
+- Im GARCH(1,1) gilt σ²_t = γ V + α r²_{t−1} + β σ²_{t−1} mit γ + α + β = 1, und die Prognose ist E[σ²_{t+τ}] = V + (α + β)^τ (σ²_t − V).
+- Fette Ränder der Renditeverteilung müssen nicht aus dieser bedingten Heteroskedastizität stammen; eine Normalverteilung im GARCH-Modell behebt das Problem dann nicht vollständig.
+- Intraday-Daten tragen persistente Saisonalität in der Volatilität; die natürliche Zeitskala für die Modellierung der bedingten Heteroskedastizität sind Tagesdaten.
+- IGARCH verschärft die Parameterbeschränkung so, dass α und β sich zu eins summieren.
 
 ## Funktionsweise
 
@@ -187,6 +192,8 @@ aktualisiert: 2026-12-13
 ## Risiken und Grenzen
 
 - Den Freitagshandel aufzugeben ist unnötig, wenn sich mit etwas Arbeit eine allgemeinere Lösung für die wechselnde Varianz ableiten lässt.
+- Die Log-Likelihood ist sehr flach, und bei späterer Neuschätzung per Maximum Likelihood sind die Parameter wenig persistent.
+- Im Allgemeinen sind mindestens 1.000 Beobachtungen nötig; darunter werden die Parameter oft nur so gesetzt, dass sie plausibel aussehen.
 
 ## Beispiele
 

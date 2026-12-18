@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Standardabweichung
@@ -433,6 +433,38 @@ aktualisiert: 2026-12-17
 - Thorps Partnership hatte über 28,5 Jahre eine Standardabweichung von etwa 6 Prozent bei etwa 20 Prozent Jahresrendite.
 - Bei normalverteilten Kursen erfasst eine Standardabweichung der Kursänderung in jede Richtung etwa 67 Prozent der Kurse, zwei Standardabweichungen etwa 97 Prozent.
 - Weil Marktkurse nach rechts schief sind, wird die erste Standardabweichung um etwa 10 Prozent und die zweite um etwa 20 Prozent korrigiert.
+- Der faire Optionspreis hängt von der Standardabweichung der Renditen des Basiswerts ab. Aus ihrer Schätzung über die Laufzeit folgt ein theoretischer Preis, aus dem quotierten Optionspreis die implizite Standardabweichung.
+- Im Mittel ist das Quadrat der kleinen Preisänderung ungefähr σ² S². σ ist diese Standardabweichung der Renditen.
+- Die Frage, was bei einer Bewegung von fünf Standardabweichungen geschieht, ist nur nützlich, solange Bewegungen gut durch die Gauß-Verteilung beschrieben werden.
+- Die Wurzel eines unverzerrten Varianzschätzers ist wegen der Jensen-Ungleichung nach unten verzerrt. Der Erwartungswert der Wurzel liegt unter der Wurzel des Erwartungswerts.
+- Bei normalverteilten Renditen ist die Stichproben-Standardabweichung s gleich b(N) mal der Populations-Standardabweichung. b(N) ist die Wurzel aus 2 durch N, mal Gamma von N durch 2, geteilt durch Gamma von (N minus 1) durch 2. s durch b ist unverzerrt. b(N) beträgt 0,840749 bei N gleich 5, 0,922746 bei 10, 0,961945 bei 20, 0,984912 bei 50, 0,992478 bei 100 und 0,996245 bei 200. Größeres N verschiebt den Gipfel der Verteilung von s nach rechts, zur Populationsgröße, der Schätzer bleibt aber langsam und ineffizient.
+- In führender Ordnung ist b(N) zum Quadrat ungefähr 1 minus 3 durch 2N, und die Varianz von s ungefähr σ² durch 2N.
+- Bei wahrer Volatilität 0,3 ist die Standardabweichung der Schätzung bei 30 Schlusskursen etwa 0,03856, die Näherung 0,038730. Zwei Standardabweichungen, das 95-Prozent-Intervall, können dann um bis zu 25 Prozent des wahren Werts danebenliegen. Diese übliche Fensterlänge hat einen unannehmbar großen Stichprobenfehler.
+- Die mittlere absolute Rendite ist die Wurzel aus 2 durch π mal σ. Die typische Kursbewegung ist etwa 0,04986 σ S, ungefähr σ S durch 20. Das Mittel der absoluten Renditen mal 19,896 schätzt die annualisierte Volatilität. Die Tagesrendite mal 20 ist die grobe Jahresvolatilität. 16 Prozent Jahresvolatilität sind nicht eine Tagesrendite von 1 Prozent. Diese Gleichsetzung verwechselt die Wurzel der mittleren quadrierten Renditen mit der Tagesrendite. Übersetzt wird, indem die Volatilität durch 20 geteilt wird.
+- Tabelle 7.1: die Standardabweichung des Gewinns ist bei täglichem Hedge 2.615,2 und bei wöchentlichem Hedge 5.714,6, jeweils auf 1.000 Dollar Vega.
+- Die Streuung fällt ungefähr mit N hoch minus ein halb, N die Zahl der Hedges, Abbildung 7.6.
+- Die nicht korrekte Näherung ist Vega mal σ durch die Wurzel aus 2N, Gleichung 7.6. Die Beziehung von Kamal und Derman lautet Wurzel aus π durch 4, mal Vega mal σ, geteilt durch die Wurzel aus N, Gleichung 7.7.
+- Der Stichprobenfehler der gemessenen Volatilität ist σ durch die Wurzel aus 2N, Gleichung 7.5.
+- Für einen einmal gehedgten Straddle ist die Standardabweichung des Gewinns ungefähr S mal der Wurzel aus T mal σ, geteilt durch die Wurzel aus 2, Gleichung 7.10.
+- Ahmad und Wilmott (2005) geben die Standardabweichung einer zur impliziten Volatilität gehedgten Option als Doppelintegral.
+- Positionen aus dem Geld haben eine weit größere Streuung als am Geld liegende. Eine zu hoch gewählte Hedge-Volatilität erzeugt weniger Streuung als eine zu niedrig gewählte. Abbildungen 7.10 und 7.11 zeigen das für einen kurzen ATM-Call und einen kurzen 20-Delta-Call.
+- Die Ziehungen ε in der geometrischen Brownschen Bewegung haben Mittel null und Standardabweichung eins.
+- Im Beispiel von Browne beträgt die Volatilität der Aktie 30 Prozent und die Überschussrendite 8 Prozentpunkte, 15 minus 7. Der Kelly-Anteil ist 89 Prozent des Vermögens.
+- Die Wachstumsrate ist proportional zu r quadrat durch σ quadrat. Die erwartete Zeit, bis Kelly eine andere Einsatzquote um ε Prozent schlägt, ist proportional zu 1 durch σ quadrat durch (f minus f′) quadrat.
+- Brownes optimaler Bruch für ein Vermögensziel in Restzeit T ist proportional zu 1 durch σ durch die Wurzel aus T, Gleichung 8.33.
+- Bei sechs Gewinnen aus zehn ist die Standardabweichung der Posterior von p gleich 0,137, Gleichung 8.25. Die Standardabweichung der Kelly-Quote f ist dort etwa 0,274. Bei 60 Gewinnen aus 100 ist sie nur 0,097.
+- Nach der Delta-Methode ist die Varianz von f das Vierfache der Varianz von p, weil f gleich 2p minus 1, Gleichungen 8.31 und 8.32.
+- Abbildung 8.10 zeigt, wie die Standardabweichung von f mit der Stichprobengröße fällt, bei einer theoretischen Gewinnwahrscheinlichkeit von 0,6.
+- Der Händler mit 5 Prozent der Bankroll je Wette zeigt mehr Varianz und verdient in derselben Serie mehr, 5.207 gegen 620 Dollar beim festen Einsatz. Proportionales Setzen ist deutlich volatiler als der feste Einsatz. Abbildung 8.5 zeigt die relative Volatilität von halbem, vollem und doppeltem Kelly.
+- Im Spielzeugmodell mit unabhängigen normalen Abweichungen wird der Gesamtgewinn 2 T S mal (1 minus N(S)) bei Smax gleich 0,75 σ maximal.
+- Beim simulierten VIX-Handel liegt der Gipfel der Gewinn- und Verlustfunktion nahe 0,75 Standardabweichungen.
+- Die maximale Position der Regel, die den Erwartungswert des Logarithmus des Vermögens maximiert, liegt bei einer Abweichung von der Wurzel aus 2.
+- Der Underlying des Modellprozesses ist so normiert, dass die Standardabweichung eins ist. Bei einem realen Prozess ist die Standardabweichung nicht konstant.
+- Nach Lo (2002) ist die Varianz der gemessenen Sharpe Ratio asymptotisch 1 durch Wurzel T mal (1 plus ein halb SR zum Quadrat). Die Standardabweichung der Sharpe Ratio hat dieselbe Größenordnung wie das Messergebnis, Gleichung 9.2.
+- Im GBM-Versuch mit annualisierter Volatilität 0,3 und Drift 0,2, 10.000 Wiederholungen und einem Fenster von 100 Tagen, betrug die Standardabweichung der gemessenen Sharpe Ratio 1,61.
+- Die Downside-Abweichung in der Sortino Ratio ist die Standardabweichung aller Verluste.
+- Abbildung 9.5 zeigt zwei Dichten mit identischem Mittel und identischer Standardabweichung, deren Chance-Risiko-Profil Anleger nicht gleich bewerten würden.
+- Zwei Gewinnströme können dieselbe Menge von Tagesrenditen und damit dieselbe annualisierte Volatilität von 11,93 Prozent haben und sich trotzdem in der Reihenfolge stark unterscheiden.
 
 ## Funktionsweise
 
@@ -556,6 +588,8 @@ aktualisiert: 2026-12-17
 - Für Ken Roberts’ 1-2-3-Methode nennt der Text als statistische Extreme unter anderem das Dreifache der Average True Range und die Average True Range plus das Dreifache der Standardabweichung der Average True Range, außerdem einen Dev-Stop.
 - Kaufman meint mit Risiko die annualisierte Standardabweichung der Equity-Änderungen und mit Belohnung die annualisierte zusammengesetzte Rendite. Bei gleichen Renditen wählt der rationale Investor das niedrigere Risiko.
 - Das Worst-Case-Risiko wird über die Standardabweichung des Risikos auf dem gewählten Hebel kontrolliert. Bei 40 Prozent Rendite und 10 Prozent als einer Standardabweichung der Drawdowns besteht in einem Jahr eine Chance von 16 Prozent auf einen Drawdown von 10 Prozent, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent.
+- Im Tab „Normal Noise simple“ haben die normalverteilten Innovationen des Ornstein-Uhlenbeck-Prozesses die Standardabweichung eins.
+- Der Einstiegswert 2 in Zelle J3 bedeutet eine Abweichung vom fairen Wert um zwei Standardabweichungen.
 
 ## Regeln und Kriterien
 

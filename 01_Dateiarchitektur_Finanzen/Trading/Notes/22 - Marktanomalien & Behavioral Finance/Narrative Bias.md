@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Narrative Bias
@@ -157,6 +157,12 @@ aktualisiert: 2026-12-13
 - Mehrere bullische Titelseiten nach einem über zwei Jahre deutlichen Preisanstieg sind kein sicheres Kaufsignal. Die Menge kann das Extrem weit über jede Erwartung treiben. Ein technisches Signal soll bestätigen.
 - Titelseiten, Bestseller, die Reaktion von Politikern, Extreme von Sentimentindikatoren und grobe Über- oder Unterbewertung sind Zeichen, dass die Menge ein Extrem erreicht hat.
 - Ist eine Aktie scharf gestiegen, sind bullische Nachrichten verbreitet und haben die Medien sich in sie verliebt, gilt die Aktie als overowned.
+- Die Narrative Fallacy ist die Abneigung, ein Ergebnis Zufall, Glück oder Zufälligkeit zuzuschreiben, sobald eine plausible Geschichte über etwas anderes vorstellbar ist.
+- Käufer weit aus dem Geld liegender Optionen verlieren im Allgemeinen Geld (Bakshi und Kapadia 2003; Coval und Shumway 2001; Bondarenko 2003; Hodges, Tompkins und Ziemba 2003). Im Einzelfall finden sie eine zwingende Geschichte, den Börsenkrach von 1987, eine Theorie finanzieller Black Swans oder den Hindenburg Omen, und diese Geschichte übertrumpft jede statistische Analyse.
+- Der Hindenburg Omen ist eine stark überangepasste Kombination technischer Indikatoren zur Vorhersage von Marktcrashs, 1995 entwickelt und im August 2010 kurz ein Internet-Meme.
+- Falsche Erklärungsgeschichten bleiben, weil sie interessant, verständlich und lebendig sind und die Ereignisse personalisieren. Die Wahrheit ist im Vergleich oft fad. Margaret Thatcher sagte, es sei natürlich dieselbe alte Geschichte, die Wahrheit sei gewöhnlich dieselbe alte Geschichte.
+- Der Wunsch, dass Wissen in Form einer interessanten Geschichte ankommt, ist stärker als der Wunsch nach Wissen.
+- Nachrichtenquellen darauf prüfen, ob sie wirklich helfen oder nur dazu bringen, wie alle anderen im Markt zu denken.
 
 ## Funktionsweise
 

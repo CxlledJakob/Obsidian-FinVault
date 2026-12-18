@@ -586,6 +586,8 @@ aktualisiert: 2026-12-18
 - Gleichungen mit weniger, aber starken Prädiktoren waren fast immer die robustesten und lieferten eher Vorhersagewert nach vorn. Sie waren einfach in ihrer Raffinesse.
 - Charles Kirk nennt zusätzliches Backtesting neben mehr Indikatoren, mehr Bildschirmen und mehr Beobachtern als etwas, das eine Zeit lang hinzugefügt wird und dessen Komplexität selbst zur großen Ablenkung wird.
 - Sobald eine Strategie funktioniert, wird als Regel nichts hinzugefügt, ohne zugleich etwas wegzunehmen.
+- Backtests weisen zeitweise persistente Markteffekte als profitabel aus. Ohne wenigstens teilweises Verständnis der Fehlbewertungsquelle, sei es Arbitrage oder ein psychologischer Grund, soll der Trade gemieden werden, weil sonst unbekannt bleibt, wann er aufhört zu funktionieren.
+- Vor einem Experiment oder einem Backtest einer Handelsidee müssen die Kriterien feststehen, nach denen die Ergebnisse bewertet werden. Danach ist aktiv nach falsifizierender Evidenz zu suchen.
 
 ## Funktionsweise
 

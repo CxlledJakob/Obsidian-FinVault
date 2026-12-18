@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-18
 ---
 
 # Momentum-Anomalie
@@ -178,6 +178,11 @@ aktualisiert: 2026-11-29
 - Der Momentum-Effekt ist an den europäischen Märkten ebenso stark und an den Emerging Markets schwächer.
 - Eine mögliche Ursache ist, dass Publikumsfonds eher vergangene Gewinner kaufen und vergangene Verlierer abstoßen und so Preiskontinuität erzeugen.
 - Über sehr kurze Fristen, Minuten oder Stunden, ist Preisabhängigkeit eher Marktstruktur als Ineffizienz, und Chartisten, die diese kurzen Bewegungen verfolgen, werden selten zu beständigen Gewinnern.
+- Konservatismus, das zu langsame Aktualisieren von Überzeugungen auf neue Information, führt zu einer Unterreaktion der Wertpapierpreise, weil die Information nur langsam eingepreist wird. Dieses langsame Aktualisieren erzeugt Momentum in den Renditen.
+- Derselbe Effekt steht wahrscheinlich hinter der Renditepersistenz in Branchensektoren (Chan, Jegadeesh und Lakonishok 1996).
+- Überreaktion führt zu Umkehrungen und Unterreaktion zu Trends. Menschen können beide Biases zeigen (Poteshman 2001).
+- Wu und Massey (2004) deuten Unter- und Überreaktion als Extremfälle eines einzigen Fehlers, der Fehlreaktion. Passt neue Information zu einem zugrunde liegenden Modell, wird sie übergewichtet und es kommt zur Überreaktion. Bestätigt sie kein zuvor gehaltenes Modell, wird sie untergewichtet und es kommt zur Unterreaktion.
+- Menschen haben keinen systematischen Hang entweder zur Unterreaktion oder zur Überreaktion.
 
 ## Funktionsweise
 

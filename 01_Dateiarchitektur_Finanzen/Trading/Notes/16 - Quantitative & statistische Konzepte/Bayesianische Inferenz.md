@@ -118,6 +118,16 @@ aktualisiert: 2026-12-18
 - In diesem Fall hat das Kriterium keinen justierbaren Parameter und macht die schärfsten überhaupt möglichen Prognosen.
 - Die Likelihoods müssen berechnet werden, bevor die Entscheidung beobachtet wird: Parameter nachträglich so zu setzen, dass sie die Beobachtung exakt erklären, und die Likelihood dann auf 1 zu setzen, macht eine hinreichend flexible Hypothese nach Popper (1977) unwiderlegbar und damit unwissenschaftlich.
 - Der Schlüssel des volatilitätsbasierten Ansatzes ist eine Art bayesianisches Schließen, das die Schätzungen von Volumen und Volatilität mit jedem frischen Satz von Marktbeobachtungen aktualisiert.
+- Half-Kelly entspricht dem Mittel aus der eigenen Edge-Schätzung und der Alternative mit Edge null, dass der Markt künftige Werte perfekt vorhersagt. Das ist ein behelfsmäßiger Bayes-Schritt angesichts der Schwierigkeit, Märkte zu schlagen.
+- Nach w Gewinnen in N Versuchen ist die Posterior-Dichte der wahren Gewinnwahrscheinlichkeit proportional zum Prior mal der binomialen Likelihood, Gleichung 8.21. Die Likelihood hat Mittel p mal N, Gleichung 8.22.
+- Maximale Unwissenheit setzt den Prior gleich der Gleichverteilung von 0 bis 1. Ein Prior nur bis 0,75 kann die Schätzung vorsichtig nach unten ziehen.
+- Mit der Gleichverteilung ist die Posterior gleich (N plus 1) Fakultät durch w Fakultät durch (N minus w) Fakultät, mal p hoch w mal (1 minus p) hoch (N minus w), Gleichung 8.23.
+- Der Posterior-Mittelwert ist (w plus 1) durch (N plus 2), Gleichung 8.24. Sechs Gewinne aus zehn legen naiv 0,6 nahe und überschätzen immer. Der Prior nimmt den Beobachtungen Gewicht.
+- Bei sechs Gewinnen aus zehn liegen etwa 27 Prozent der Posterior-Masse unter 0,5, der Trade kann eine negative Erwartung haben, Abbildung 8.9. Die Varianz von p steht in Gleichung 8.25, die Standardabweichung in diesem Beispiel ist 0,137.
+- Kann die Gewinnwahrscheinlichkeit nur zwei Werte annehmen, ist die Kelly-Quote 2 mal die mittlere Gewinnwahrscheinlichkeit minus 1, Gleichungen 8.27 und 8.28. Zusammen mit dem Posterior-Mittel wird f gleich (2w minus N) durch (N plus 2), Gleichung 8.29.
+- Gegenüber der naiven Quote mit p gleich w durch N ist dieses f immer um den Faktor N durch (N plus 2) kleiner, Gleichung 8.30. Die naive Schätzung setzt zu hoch. Nach 100 Versuchen beträgt der Abstand nur noch 2 Prozent und verschwindet für großes N.
+- Die Delta-Methode setzt die Varianz von f gleich dem Quadrat der Ableitung von f nach p mal der Varianz von p, Gleichung 8.31. Daraus ist die Varianz von f das Vierfache der Varianz von p, Gleichung 8.32. Bei sechs aus zehn ist die Standardabweichung von f etwa 0,274, bei 60 aus 100 nur 0,097.
+- Für eine theoretische Gewinnwahrscheinlichkeit von 0,6 fällt die Standardabweichung der Kelly-Quote mit der Stichprobengröße, Abbildung 8.10.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-18
 ---
 
 # Forward Volatility
@@ -28,6 +28,11 @@ aktualisiert: 2026-12-01
 - Gehandelte Kontrakte auf den VIX verfallen typischerweise 30 Tage vor dem Verfall der Optionen, aus denen die VIX-Werte gerechnet werden, gewöhnlich am dritten Mittwoch des Vormonats. Der Januar-VIX verfällt 30 Tage vor den Februar-SPX-Optionen, der Februar-VIX 30 Tage vor den März-SPX-Optionen, und so weiter.
 - Liegen genau 30 Tage bis zum Verfall der SPX-Optionen, bestimmt allein der Verfallsmonat dieser SPX-Optionen den Wert des VIX am Verfall.
 - Im ursprünglichen VIX wurden die zwei nahen Verfälle nach ihrer Nähe zu 30 Tagen gewichtet. Bei Restlaufzeiten von 14 und 42 Tagen ist das Gewicht (30 minus 14) durch 28 für den ferneren und (42 minus 30) durch 28 für den näheren Monat.
+- Der VIX nach der Umstellung von 2003 ist eine diskrete Fassung von Gleichung 12.2: der vom S&P-500-Optionsmarkt erwartete Volatilitätswert über die nächsten 30 Tage.
+- Die Formeln 12.3 bis 12.5 werden auf die ersten beiden Verfälle T1 und T2 angewandt und danach auf eine konstante 30-Tage-Volatilität interpoliert.
+- Die Interpolation nach Gleichung 12.6 lautet VIX = 100 mal der Wurzel aus { [T1 σ²_VIX1 mal (NT2 minus N30) durch (NT2 minus NT1) plus T2 σ²_VIX2 mal (N30 minus NT1) durch (NT2 minus NT1)] mal N365 durch N30 }; NT ist die Zahl der restlichen Minuten des jeweiligen Kontrakts.
+- Die CBOE rechnet die Verfallszeit T minutengenau.
+- Der Cash-VIX lässt sich augenblicklich replizieren, müsste aber fortlaufend rebalanciert werden, um bei 30 Tagen Restlaufzeit zu bleiben und wegen der Konkavität durch die Quadratwurzel.
 
 ## Funktionsweise
 
@@ -36,6 +41,16 @@ aktualisiert: 2026-12-01
 - Die Rechnung folgt daraus, dass die Varianz direkt proportional zur Zeit ist: die Forward-Varianz mal (t2 minus t1) ist gleich der langen Varianz mal t2 abzüglich der kurzen Varianz mal t1.
 - Die Beziehung lässt sich auf beliebig viele aufeinanderfolgende Zeitstücke erweitern. Die Volatilität von t0 bis tn setzt sich aus den zeitgewichteten Forward-Varianzen zusammen.
 - Der Graph der Forward-Volatilitäten hat dieselbe Grundform wie der Graph der Kalenderspread-Impliziten. Beide heben die Fehlbepreisung einzelner Verfallmonate hervor.
+- Den vom Optionspreis implizierten Sprung erhält man aus dem Vergleich der am Geld liegenden impliziten Volatilitäten von Frontmonat und zweitem Monat. Kurz vor dem Ereignis soll der größte Teil der Differenz aus der Unsicherheit der Ankündigung stammen. Andere Gründe sind möglich, das Ereignis soll aber dominieren.
+- Liegt die implizite Volatilität des Frontmonats unter der des zweiten Monats, wird dem Ereignis keine Bewegung zugerechnet.
+- Liegt der Frontmonat darüber, wird zuerst die Forward-Volatilität σ_12 berechnet, die vom ersten Verfall T_1 bis zum zweiten Verfall T_2 impliziert wird: σ_12 = Wurzel aus (σ_2² T_2 − σ_1² T_1) geteilt durch (T_2 − T_1). σ_1 ist die implizite Volatilität des Frontmonats, σ_2 die des zweiten Monats. Gleichung 5.2.
+- Die dem Ereignis zugerechnete Volatilität σ_E ist die Differenz aus Frontmonatsvolatilität und Forward-Volatilität: σ_E = Wurzel aus T_1 mal (σ_1² − σ_12²), gleich der Wurzel aus (σ_1² − σ_2²) mal T_1 mal T_2 geteilt durch (T_2 − T_1). Gleichung 5.3.
+- Mit Gleichung 2.12 ist die erwartete absolute Rendite, der Sprung, E(|R|) = Wurzel aus (2/π) mal σ_E. Gleichung 5.4. Aus den beiden vorderen impliziten Volatilitäten folgt so der erwartete Sprung, der mit der eigenen Schätzung der tatsächlichen Bewegung verglichen wird.
+- Im risikoneutralen Maß ist die Varianz der Rendite zwischen den Zeitpunkten T1 und T2 modellfrei durch Gleichung 12.1 gegeben: (2/T) mal dem Integral von 0 bis unendlich von [C(T2, X exp(r T2)) minus C(T1, X exp(r T1))] geteilt durch X² dX.
+- Carr und Madan (1998) bauen aus dem gesamten Strike-Querschnitt einer Fälligkeit, nicht nur aus den am Geld liegenden Optionen, ein Portfolio, dessen Exposure zur Varianz vom Preis des Underlyings unabhängig ist.
+- Britten-Jones und Neuberger (2000) formalisieren diese Idee; Jiang und Tian (2005) erweitern sie auf den Fall mit Dividenden und einem risikofreien Zins ungleich null.
+- Gleichung 12.2 schreibt dieselbe Varianz ab der Gegenwart, im Einklang mit der diskreten Form, in der exp(rT) den Optionspreis multipliziert: (2/T) mal exp(rT) mal dem Integral der Puts von 0 bis zum Forward plus dem Integral der Calls vom Forward bis unendlich, jeweils durch X² geteilt.
+- Gleichungen 12.1 und 12.2 liefern eine modellfreie implizite Varianz; die Quadratwurzel zur Volatilität erzeugt nach der Jensenschen Ungleichung einen Aufwärts-Bias.
 
 ## Voraussetzungen
 

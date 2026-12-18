@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Random Walk
@@ -322,6 +322,9 @@ aktualisiert: 2026-12-17
 - Andrew Lo schloss 1988 in „Stock Market Prices Do Not Follow Random Walks: Evidence from a Simple Specification Test“ mit einem einfachen mathematischen Modell, dass die Aktienmarktrenditen von September 1962 bis Dezember 1985 nicht zufällig waren.
 - Tests gegen die Zufälligkeit zeigen zeitweise deterministisches Verhalten mit gewisser Vorhersagekraft und damit eine Anomalie; der Trader soll diesen Vorteil identifizieren und ausnutzen.
 - Der deterministische Ansatz führt Preisbewegungen auf externe Faktoren zurück: Kennt man sie, lässt sich die künftige Preisaktion prognostizieren und durch richtige Interpretation Gewinn erzielen.
+- Beim Wurf einer fairen Münze wächst die erwartete Differenz zwischen der Zahl der Köpfe und der Zahl der Zahlen in N Versuchen wie N hoch 1/2. Das ist ein Kennzeichen der Brownschen Bewegung.
+- Allgemein gilt für die Spannweite R ungefähr c mal N hoch h. Im Münzwurf ist der Skalenexponent h gleich 0,5, Gleichung 9.9.
+- Hurst (1951) verallgemeinerte diesen Sonderfall h gleich 0,5. Die reskalierte Spannweite erfüllt R/S gleich (a mal N) hoch h.
 
 ## Funktionsweise
 

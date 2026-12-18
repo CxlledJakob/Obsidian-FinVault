@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Historische Volatilität
@@ -136,6 +136,37 @@ aktualisiert: 2026-12-17
 - Sie bezieht sich auf einen bestimmten Zeitraum, in der Regel täglich, wöchentlich, monatlich oder jährlich.
 - Sie wird gewöhnlich mit großen Marktschwankungen verbunden und ist deshalb ein Schlüsselfaktor im Optionsmarkt.
 - Hohe Volatilität legt nahe, dass eine deutliche Wertänderung in kurzer Zeit möglich ist; niedrige Volatilität wird mit geringerem Risiko verbunden, weil die Bewegungen wenig schwanken.
+- Für den Handel genügt keine Punktschätzung der künftigen Volatilität. Gebraucht wird eine Schätzung der möglichen Spannweite. Messung und eine Prognose der Verteilung sind für den erfolgreichen Optionshandel notwendig, aber nicht hinreichend.
+- Volatilität zu kaufen, weil sie billig ist, oder zu verkaufen, weil sie teuer ist, ist selten eine gute Idee. Billig ist oft aus einem Grund billig. Jede Prognose muss durch Fundamentalanalyse ergänzt werden, etwa welcher Katalysator die Volatilität steigen lässt oder was bei einer Short-Position nicht eintreten soll. Messung und Prognose gehören in das aktuelle Handelsumfeld.
+- Volatilität zu messen ist nicht wie das Messen eines Preises. Die momentane Volatilität ist unbeobachtbar und braucht Zeit, sich zu zeigen. Poon (2005) listet mehr als 100 Arbeiten zur Volatilitätsprognose. Es wird kein endgültiger Schätzer gesucht, sondern die Stärken, Schwächen und der passende Einsatz jedes Verfahrens.
+- Die Standarddefinition ist die Quadratwurzel der Varianz. Die Varianz ist s² gleich 1 durch N mal der Summe von (xi minus x) zum Quadrat, mit logarithmischen Renditen xi, mittlerer Stichprobenrendite x und Stichprobengröße N.
+- Annualisiert wird die rohe Varianz mit der Zahl der Handelsperioden im Jahr multipliziert, bei Tagesdaten in den USA mit 252.
+- Enthält die Reihe eine Dividende oder einen Split, muss sie bereinigt werden. Ein Ex-Dividende-Rückgang sieht nach Volatilität aus, obwohl keine vorlag. Ohne Bereinigung kann die Schätzung um mehrere Prozentpunkte falsch sein. Ein Kursrückgang von 3 Prozent wirkt annualisiert wie eine Bewegung von 48 Prozent, nämlich 0,03 mal der Wurzel aus 252.
+- Die Kurse vor dem Ex-Tag mit 1 minus Dividende durch Preis zu multiplizieren lässt die prozentualen Änderungen unverändert. Das ist die Rückwärtsanpassung. Eine Vorwärtsanpassung führt dazu, dass der aktuelle Kurs nicht der bereinigte Kurs ist. Die Dividende nur abzuziehen lässt die absoluten Tagesänderungen vor dem Ex-Tag unverändert, kann bei vielen Dividenden aber negative Kurse erzeugen.
+- Gleichung 2.1 setzt außer der Konvergenz der Summe keine Verteilung voraus. Jede endliche Stichprobe hat eine Varianz. Zur Optionsbepreisung unterstellte BSM normalverteilte Renditen, dann beschreibt die Varianz die Form vollständig. Das trifft nicht zu, die Varianz bleibt aber der dominante Parameter für die Breite der Renditeverteilung.
+- Mittelwert und Varianz sind in der Finanzwelt schwer zu trennen, und Mittelwertschätzungen sind besonders in kleinen Stichproben stark verrauscht. Deshalb wird der Mittelwert in der Regel auf null gesetzt, s² gleich 1 durch N mal der Summe der quadrierten Renditen. Das entfernt eine Rauschquelle und erhöht die Messgenauigkeit.
+- Die Populationsvarianz aus dieser Stichprobenvarianz ist σ² gleich N durch (N minus 1) mal s² (Kenney und Keeping 1951). Manche definieren die Stichprobenvarianz direkt mit Nenner N minus 1, dann ist sie bereits unverzerrt. Die Excel-Funktion, die der Text VaR nennt, nutzt diese zweite Konvention. Der Nenner N minus 1 ist eine wiederkehrende Fehlerquelle.
+- Unverzerrte Varianzschätzer liefern nach der Wurzel eine nach unten verzerrte Volatilität, wegen der Jensen-Ungleichung. Der Mittelwert einer Wurzel liegt stets unter der Wurzel des Mittelwerts, also E(s) kleiner als σ. Das muss korrigiert werden.
+- Bei normalverteilten Renditen gilt s gleich b(N) mal σ, mit b(N) gleich der Wurzel aus 2 durch N, mal Gamma von N durch 2, geteilt durch Gamma von (N minus 1) durch 2. s geteilt durch b ist ein unverzerrter Schätzer der Populations-Standardabweichung. b(N) beträgt 0,840749 bei N gleich 5, 0,922746 bei 10, 0,961945 bei 20, 0,984912 bei 50, 0,992478 bei 100 und 0,996245 bei 200. Der Schätzer konvergiert langsam und ist ineffizient.
+- In führender Ordnung ist b(N) zum Quadrat ungefähr 1 minus 3 durch 2N, und die Varianz des Schätzers ungefähr σ² durch 2N. Mehr Daten nähern das wahre Ergebnis, wenn der Prozess unverändert ist. In Finanzmärkten sind zu wenige Daten verrauscht und können die wahre Volatilität verfehlen, zu viele Daten sind für den aktuellen Markt nicht mehr relevant. Der Kompromiss hängt von den Marktbedingungen ab.
+- Die übliche Messung aus den letzten 30 Schlusskursen hat einen unannehmbar großen Stichprobenfehler. Das 95-Prozent-Intervall von zwei Standardabweichungen kann um bis zu 25 Prozent des wahren Werts danebenliegen.
+- Stichprobenfehler ist kein Messfehler. Sieht man vom Bid-Ask-Spread ab, ist der Kurs exakt und die historische Volatilität eine exakte Zahl. Unsicher ist, ob sie die unbeobachtbare wahre Volatilität abbildet. Die Messungen sind verzerrte Spiegel dieser wahren Größe.
+- Die mittlere absolute Rendite ist die Wurzel aus 2 durch π, mal σ. Die typische Bewegung beträgt etwa 0,04986 σ S, ungefähr σ S durch 20. Der Schätzer aus dieser typischen Bewegung multipliziert das Mittel der absoluten Renditen mit 19,896. Die Tagesrendite mit 20 zu multiplizieren ist eine grobe annualisierte Volatilität. Die Gleichsetzung von 16 Prozent Jahresvolatilität mit 1 Prozent Tagesrendite verwechselt die Wurzel der mittleren Quadrate mit der Tagesrendite. Zur Übersetzung wird die Volatilität durch 20 geteilt.
+- Kein Schätzer ist für sich der beste. Alle Maße enthalten Information. Liegt die Parkinson-Volatilität bei 40 Prozent und die Schluss-zu-Schluss-Volatilität bei 20 Prozent, treiben große Intraday-Spannen einen großen Teil der wahren Volatilität, und die Schlüsse bilden sie zu niedrig ab. Das hilft bei der Entscheidung, wie gehedgt wird. ADRs können einigermaßen vorhersagbare Verhältnisse von Parkinson zu Schluss haben, weil viel neue Information anfällt, während die Aktie nicht handelt.
+- Rogers, Satchell und Yoon lockern die Annahme einer driftlosen geometrischen Brownschen Bewegung. Ihr Schätzer ist die Wurzel aus dem Mittel von ln(hi/ci) mal ln(hi/oi) plus ln(li/ci) mal ln(li/oi) und übertrifft die anderen, sobald ein Drift vorliegt. Sprünge kann er nicht verarbeiten. Brandt und Kinlay (2005) finden ihn nach unten verzerrt, weil er von Extrempreisen abhängt und Stetigkeit weiter unterstellt wurde.
+- Cho und Frees (1988) fragen, wie schnell der Preis läuft, nicht wie weit. Eine logarithmische Doppelbarriere um den Anfangskurs wird beim Treffen um den neuen Kurs neu gesetzt. Aus den Austrittszeiten folgt unter Brownscher Bewegung des Logpreises und für typische Zeiten vernachlässigbarer Drift E[τ] gleich Δ² durch σ², also σ gleich Δ geteilt durch die Wurzel aus dem mittleren τ (Borodin und Salminen 2002). Die Wahl von Δ entspricht der Wahl des festen Zeitintervalls beim Schluss-zu-Schluss-Schätzer.
+- Der Barriereschätzer ist stark verzerrt, solange die Zahl der Beobachtungen n nicht sehr groß ist. Der naive Wert liegt wegen der Jensen-Ungleichung über dem wahren σ. Die Entwicklung zweiter Ordnung ergibt den Erwartungswert der Stichprobenvolatilität gleich σ mal (1 plus 1 durch 4n). Eine einzelne Beobachtung wird mit 4/5 multipliziert. Die Korrekturfaktoren betragen 0,800 bei n gleich 1, 0,952 bei 5, 0,976 bei 10 und 0,995 bei 50. Die Varianz von τ ist zwei Drittel des Quadrats von E[τ]. Merrill (2011) simulierte 100.000 Pfade von 20 Tagen bei Volatilität 0,30 und Barrieren von 0,01. Die Standardabweichung der Barriereschätzungen war 0,028, die der Schluss-zu-Schluss-Schätzung bei gleichem Datenumfang, Abtastung alle 0,28 Tage, 0,048. Die Barriere erschien etwa 1,7-mal effizienter. Sie passt zur laufenden Schätzung, verträgt Bid-Ask und diskreten Handel, ist gegen verrauschte Daten und Sprünge unempfindlich, konvergiert schneller als Schluss-zu-Schluss und braucht Hochfrequenzdaten.
+- Anders als der Preis lässt sich Volatilität nicht augenblicklich messen; sie ist ein Durchschnitt und muss über die Zeit geschätzt werden.
+- Niederfrequente Volatilität ist nach Corsi (2009) sowie Lynch und Zumbach (2003) ein besserer Prädiktor hochfrequenter Volatilität als umgekehrt, sodass hochfrequente Daten als langfristiges Prognosewerkzeug möglicherweise der falsche Ansatz sind.
+- Hochfrequente Daten sollen mehr Beobachtungen aus einem jüngeren Zeitraum liefern, zur wahren unbeobachtbaren Volatilität konvergieren und inzwischen irrelevante Vergangenheitsperioden vermeiden.
+- In realen Märkten führt die Definition der Volatilität nicht notwendig zur besten Schätzmethode; nach der Wahl des statistischen Schätzers bleiben weitere Parameter, und die Messung ist am Ende eine Kunst.
+- Die Moving-Window-Prognose setzt die nächsten N Tage gleich den letzten N; 20 Prozent über die letzten 30 Tage werden zur Prognose für die nächsten 30 Tage.
+- Ein großer Kurssprung, etwa durch gute Gewinne, bleibt N Tage in der Schätzung und fällt dann abrupt heraus.
+- Der Sprung verzerrt die Prognose; die Schätzung der aktuellen Volatilität bleibt richtig, denn über die vorangegangenen 30 Tage betrug die Volatilität tatsächlich 100 Prozent, und nach dem Sprung soll die Prognose nicht 100 Prozent lauten.
+- Für Aktien und viele Futures ist die Wirkung von Nachrichten weit wichtiger als jeder andere Faktor bei der Projektion der realisierten Volatilität.
+- Selbst die anspruchsvolleren Zeitreihenmodelle sind mit dem einfachen Schluss-zu-Schluss-Modell hoch korreliert.
+- Fundamentale Information trifft viel seltener ein als Preise, eignet sich besser für länger datierte Prognosen und besser für die relative als für die absolute Volatilität von Aktien.
+- Auf dem Reiter Historical Returns ist Zelle O4 eine abgeleitete Größe und Zelle O3 auf null gesetzt; das entspricht den Grundannahmen zur Messung der Volatilität aus historischen Zeitreihen.
 
 ## Funktionsweise
 
@@ -171,6 +202,9 @@ aktualisiert: 2026-12-17
 - Eine Preisspanne von n Standardabweichungen reicht von F mal e hoch (−nσ√t) bis F mal e hoch (nσ√t). F ist ein Forwardpreis nach der Zeit t, t die Zeit bis zum Verfall in Jahren und σ die jährliche Volatilität oder Standardabweichung.
 - Die Zahl der Standardabweichungen bis zum Ausübungspreis X ist ln(X/F) geteilt durch σ√t.
 - Die Spread-Betrachtung verallgemeinert sich vom Paar auf allgemeinere Statistical Arbitrages, einschließlich Aktienkörben.
+- Sridharan (2012) zeigt, dass der Markt die künftige Volatilität bei hohen Forschungs- und Entwicklungskosten, hoher Cashflow-Volatilität und Earnings Management unterschätzt und bei großer Firma, hohem Return on Assets und hohem Leverage überschätzt.
+- Isoliert sind Fundamentalprognosen nicht notwendig besser als Zeitreihenprognosen; sie nutzen andere Information, können aber lange schwache Phasen durchlaufen, ähnlich wie Value-Investoren bei Aktien.
+- Eine vergleichbare Fundamentalanalyse lässt sich auf Rohstoffe anwenden, die wahrscheinlich am stärksten von Fundamentaldaten getriebene Assetklasse, sobald passende unabhängige Variablen gewählt sind.
 
 ## Regeln und Kriterien
 
@@ -185,6 +219,12 @@ aktualisiert: 2026-12-17
 - Für die meisten Händler ändert die Methodenwahl wenig, weil die Ergebnisse sich kaum unterscheiden. Die Interpretation zählt mehr als die genaue Rechenart.
 - Ist der Basiswert eine Aktie, sollen die Renditen x_i theoretisch den Forwardpreis von p_{n−1} über die jeweilige Periode abbilden. Außer bei sehr hohen Zinsen oder einer Dividende ändert der tatsächliche Preis statt des Forwardpreises das Ergebnis kaum.
 - Ausreißer-Abgewichtung und Glättung sind typische Verfahren, um unrealistische Sprünge in indirekt gemessenen Größen wie der Volatilität zu dämpfen.
+- Die Abtastfrequenz soll davon abhängen, warum die Volatilität geschätzt wird; hochfrequente Renditen können sinnvoll sein, wenn der Marktimpact geschätzt wird, siehe das Modell von Gatheral in Kapitel 6.
+- Die Stichprobenlänge soll Daten aus inzwischen irrelevanten Perioden gegen zu wenig Daten abwägen, bei denen der Stichprobenfehler dominiert.
+- Volatilität soll mit mehreren Methoden geschätzt werden, jeweils mit Blick auf Stärken und Schwächen.
+- Ein Gewinnsprung ist ein abnormales Einzelereignis und soll aus künftigen Prognosen herausgenommen werden, sofern die Prognose nicht ausdrücklich künftige Gewinntermine enthält.
+- Die implizite Volatilität mit der historischen Verteilung aus dem Volatility Cone zu vergleichen dient meist besser als eine GARCH-Punktprognose: 35 Prozent Einmonats-Implizite im 90. Perzentil der Einmonatsvolatilität der letzten zwei Jahre kann ein vernünftiger Plan sein, der Verkauf, weil GARCH 20 Prozent prognostiziert, weniger.
+- Für die historischen Renditen ist ein Fenster von einem Jahr vor dem Enddatum vorgesehen, das 250 Handelstage liefern soll; weicht die Zahl ab, ist nachzujustieren, und die Tabelle lässt sich für jede Länge historischer Daten anpassen.
 
 ## Risiken und Grenzen
 
@@ -198,6 +238,12 @@ aktualisiert: 2026-12-17
 - Mit den Archetypen lässt sich die Größe reversionärer Bewegungen zeit-frequenz-analytisch quantifizieren. Reale Spread-Reihen sind weniger gefügig, belastet mit Nichtstationarität und verunreinigendem Rauschen.
 - Die Kennzahlen beschreiben, wie sich Variation und der mögliche Gewinn einfacher Reversionsspiele schätzen lassen. Die tatsächliche Strategie muss direkt analysiert werden, an rauschfreien Sinusreihen wie an echten Spread-Historien.
 - Kapitel 9 nimmt die Interstock-Volatilität im Zusammenhang mit dem Renditerückgang der Statistical Arbitrage seit 2002 wieder auf.
+- Sehr hohe Abtastfrequenzen zwingen dazu, Mikrostruktur ernsthaft zu behandeln; der Bid-Ask-Bounce beeinflusst die Preise, soll aber nicht zur langfristigen Volatilität beitragen.
+- Schnelle Intraday-Saisonalität mittelt sich heraus, und für kürzere Zeiträume überwältigen Pfadabhängigkeitseffekte Ungenauigkeiten der Volatilitätsprognose massiv.
+- Volatilitätsmessungen sind anfällig für Stichprobenfehler, und der Fehler trifft kürzere Messperioden dramatischer, siehe Tabelle 2.3 zur Abhängigkeit von der Stichprobengröße.
+- Überlappende Fenster ziehen mehr Information aus einer Preisreihe, erzeugen aber einen künstlichen Korrelationsgrad der Volatilitätsschätzungen und verzerren die Ergebnisse.
+- Hodges und Tompkins (2002) multiplizieren die aus überlappenden Renditereihen gemessene Varianz mit m = 1 / (1 − h/n + (h² − 1)/(3n²)); h ist die Länge der Teilreihe und n = T − h + 1 die Zahl der verschiedenen Teilreihen bei T Beobachtungen.
+- Für 60-Tage-Teilperioden aus 1.006 Datenpunkten beträgt dieser Faktor 1,06 auf die Varianz und etwa 1,03 auf die Volatilität; mit dem Faktor werden rollierende Fenster brauchbar.
 
 ## Beispiele
 
@@ -231,6 +277,9 @@ aktualisiert: 2026-12-17
 - Im gleichgewichteten 20-Punkte-Fenster ist das durchschnittliche Volatilitätsniveau zweier archetypischer Spreads ähnlich. Im 60-Punkte-Fenster zeigt der Spread mit größerer Amplitude die höhere Volatilität, weil das Fenster fast einen vollen Zyklus erfasst. Bei genau einem vollen Zyklus wäre die geschätzte Volatilität konstant.
 - Eine dritte Archetypreihe mit der Amplitude der hochamplitudigen und der Frequenz der hochfrequenten Reihe hat häufigere und werthaltigere Reversionsgelegenheiten. Ihre durchschnittliche Volatilität im kurzen Fenster ist doppelt so hoch wie die der beiden ursprünglichen Reihen.
 - Die in der Fortsetzung gezeigte Spread-Rendite von General Motors gegen Ford ist die Rendite von General Motors minus die Rendite von Ford.
+- Abbildung 4.1 zeigt die 30-Tage-Moving-Window-Schluss-zu-Schluss-Volatilität von True Religion Apparel (TRLG) vom 20. Juni 2006 bis zum 7. Mai 2007.
+- Der MSFT-Cone aus den vier Jahren bis zum 30. April 2007 nutzt den Schluss-zu-Schluss-Schätzer über nicht überlappende Fenster von 20, 40, 60, 120 und 240 Handelstagen, nahe an einem, zwei, drei und sechs Monaten sowie einem Jahr.
+- Tabelle 4.1 für MSFT: 20 Tage Maximum 0,465, 75 Prozent 0,213, Median 0,159, 25 Prozent 0,123, Minimum 0,062; 40 Tage 0,352, 0,213, 0,172, 0,149 und 0,096; 60 Tage 0,287, 0,225, 0,169, 0,147 und 0,091; 120 Tage 0,258, 0,200, 0,181, 0,161 und 0,136.
 
 ## Unterschiedliche Quellenpositionen
 

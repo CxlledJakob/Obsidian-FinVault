@@ -290,6 +290,18 @@ aktualisiert: 2026-12-18
 - Pier Luigi Pellegrino legt bei der Kapitalallokation Stückzahl und Stop-Niveau fest.
 - Beim Ordermanagement nutzt er eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
 - Fehlt die Planung alternativer Szenarien, werden Pläne im Stress eher verletzt, weil Überraschung durch vorhersehbare Möglichkeiten Frustration und emotionale Störung erzeugt.
+- Um auf lange Sicht beständig zu gewinnen, müssen Verluste akzeptiert werden, bis hin dazu, sie nur als Kosten des Geschäfts zu sehen.
+- Getevenitis heißt, verlierende Positionen zu lange zu halten in der Hoffnung, sie erholten sich bis zu einem Ausstieg ohne Gewinn und Verlust.
+- Gilt der ursprüngliche Grund für einen Trade nicht mehr, gibt es keinen Grund, in der Position zu bleiben. Trotzdem wird irrational erwartet, die Position laufe gegen die Wahrscheinlichkeit gerade lange genug in die eigene Richtung, um auf einem besseren Niveau auszusteigen.
+- Ace Greenberg, früherer Chairman von Bear Stearns, definiert einen guten Trader als jemanden, der Verluste nimmt.
+- Trendiert der Preis oder beruht die Strategie auf dem Glauben an Trends, sind Verluste zu schneiden, weil das dazu passt, falsch zu liegen, und diese Verluste wachsen. In einem mean-revertierenden Umfeld wird die Begründung stärker, wenn kleine Beträge verloren werden. In beiden Fällen zählt, ob der Trade zum aktuellen Niveau wünschenswert ist, nicht der bisher realisierte Gewinn oder Verlust.
+- Aus einem Trade wird nie nur deshalb ausgestoppt, weil Geld verloren wurde.
+- Ausgestiegen wird, wenn der Trade nicht mehr gefällt.
+- Ein Verlust darf, so unangenehm er ist, nie das einzige Ausstiegskriterium sein.
+- Die einfache Händlerweisheit, immer einen Stop zu haben, ist zu simpel, weil sie die Dynamik des Trades nicht berücksichtigt.
+- Weil hohe Volatilität als vorübergehend erwartet wird, ist es keine gute Idee, sich nach jedem Schub hoher Volatilität herausstoppen zu lassen.
+- An die Stelle eines rein auf den Gewinn und Verlust gestützten Stops tritt ein Plan aus der Edge-Bewertung und der anfänglichen Trade-Größe.
+- Schlecht laufende Trades sollten nicht zu schmerzhaft sein, wenn sie klein genug gehalten werden.
 
 ## Funktionsweise
 
@@ -316,6 +328,7 @@ aktualisiert: 2026-12-18
 - Ein Sell Stop, eine schwebende Order unter dem aktuellen Preis, schließt eine Kaufposition als Stop Loss.
 - Ein Abwärtsbruch einer Unterstützung, die dreimal gehalten hat, beschleunigt das Verkaufen der überhebelten Händler, die aus Longs per Stop aussteigen müssen.
 - Derselbe Bruch zieht zusätzlich das frische Verkaufen derer an, die den Breakout-Trade spielen.
+- Die Browne-Überlegung lässt sich auf realistischere Fälle verallgemeinern, etwa einen Stop auf das Spielkapital zusammen mit einem Ziel auf der Oberseite.
 
 ## Voraussetzungen
 
@@ -644,6 +657,8 @@ aktualisiert: 2026-12-18
 - Ein Stop-Loss-Niveau soll abbilden, wann die Trade-Idee falsch ist, und nicht bloß eine Schmerzschwelle.
 - Aus einem Trade ausgestoppt zu werden ist ein Erfolg des Money Managements.
 - Aus einer Verlustlage auszusteigen ist der erste Schritt dahin, eine Gewinnlage zu finden.
+- Willkürliche, preisbasierte Stops zu einem Handelssystem hinzuzufügen ist eine schlechte Idee. Ausgestiegen wird, wenn man falsch liegt.
+- Dass die Volatilität gegen die Position läuft, zeigt nicht an, dass man falsch liegt.
 
 ## Risiken und Grenzen
 
@@ -758,6 +773,9 @@ aktualisiert: 2026-12-18
 - In der Frustration stoppte Calvin Positionen auf bloßes Rauschen aus.
 - Der Assistent berichtete, Calvin nahm die geplanten Trades am nächsten Tag ab, sobald sie 25 Basispunkte tiefer standen.
 - Zum Jahresende profitierte der Verkauf der Konsenstrades davon, dass große Manager ausstiegen, als die Abwärts-Stops getroffen wurden, nachdem eine Datenveröffentlichung die erhoffte Bewegung nicht gebracht hatte.
+- Wäre der Trade am 3. Juli nicht geschlossen worden, hätte der 5. Juli einen empfindlichen Verlust gebracht.
+- Nach dem Verlust, der am 5. Juli ohne Ausstieg am 3. Juli entstanden wäre, wäre zu prüfen gewesen, ob bei der neuen Prognosevolatilität, der neuen impliziten Volatilität und dem noch verbleibenden Vega noch Edge besteht.
+- Der Verlust kam nicht von einer falschen Volatilitätsprognose: sie war fast genau richtig, aber eine große Bewegung führte vom Short-Strike weg, dort wo die Position short Gamma war, und danach war es ruhig, als kaum noch Volatilitätsexposure bestand.
 
 ## Unterschiedliche Quellenpositionen
 

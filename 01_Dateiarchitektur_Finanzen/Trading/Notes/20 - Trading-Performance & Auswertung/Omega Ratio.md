@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Omega Ratio
@@ -22,6 +22,9 @@ aktualisiert: 2026-12-11
 
 ## Kernaussagen
 
+- Das Omega-Risikomaß von Keating und Shadwick 2002 nutzt die gesamte Renditeverteilung, weil die ersten zwei Momente das interessierende Verhalten nicht erfassen.
+- Omega von r ist das Integral von r bis b von (1 minus F(x)) dx, geteilt durch das Integral von a bis r von F(x) dx. (a, b) ist das Intervall der Renditen, F die Verteilungsfunktion und r die Schwellenrendite, Gleichung 9.5.
+- Das ist der durchschnittliche Wert der Renditen über der Schwelle im Vergleich zum durchschnittlichen Wert der Renditen unter der Schwelle. Je höher Omega, desto wünschenswerter die Strategie.
 
 ## Funktionsweise
 
@@ -29,6 +32,8 @@ aktualisiert: 2026-12-11
 - Sie dient als Rangstatistik; höher ist besser. Sie ist gleich 1, wenn die Zielrendite rT die mittlere Rendite ist.
 - Die Omega Ratio passt implizit sowohl an die Schiefe als auch an die Kurtosis der Renditeverteilung an.
 - Die Omega-Sharpe-Ratio ist (rP minus rT) geteilt durch das Downside Potential und gleich Omega minus 1. Sie ordnet Portfolios in derselben Reihenfolge wie die Omega Ratio.
+- Kazemi, Schneeweis und Gupta (2003) schreiben Omega von r als C(r) geteilt durch P(r), Gleichung 9.6. C ist ein Call auf die Strategie und P ein Put auf die Strategie, beide mit Strike an der Schwelle und über eine Periode.
+- Das ist der Wert des Calls unter der wahren Renditeverteilung, nicht unter der risikoneutralen und nicht unter der Lognormalverteilung. Die Form ist eher begrifflich als rechnerisch nützlich und kann Optionshändlern die Intuition erleichtern.
 
 ## Voraussetzungen
 
@@ -41,6 +46,8 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Extreme Ereignisse in die Zukunft fortzuschreiben ist, wie Optionshändler wissen, nicht besonders klug. Das Vorhandensein oder Fehlen einzelner Extreme kann Omega deutlich verändern.
+- Dass Omega die gesamte Verteilung nutzt, macht die Messung nicht robust. Das gilt für alle besprochenen Risikomaße und ist hier besonders zu betonen.
 
 ## Beispiele
 

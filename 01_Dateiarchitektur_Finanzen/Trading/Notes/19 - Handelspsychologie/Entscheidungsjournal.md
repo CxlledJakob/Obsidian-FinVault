@@ -80,6 +80,8 @@ aktualisiert: 2026-12-18
 - Die Kombination aus körperlicher Selbstkontrolle und kognitivem Journal kann während des Handels emotionale Meisterschaft stützen.
 - Brainwriting schreibt nach Review, Gesprächen und Lektüre die Gedanken stromartig nieder, damit implizites Wissen explizit wird.
 - Braintalking spricht dieselben Ideen stromartig in ein Aufnahmegerät. Nach einer Pause hört oder liest man das Verarbeitete oft mit anderem Blick.
+- Jede Stelle, an der ein Handelssignal von einem Trader oder einem Manager übersteuert wird, wird festgehalten, damit sich zeigt, wie erfolgreich solche Eingriffe sind.
+- Ist eine Änderung der Leistung erkannt, wird die aktuelle Methode mit dem Verhalten in der Zeit verglichen, in der gewonnen wurde. Was hat sich geändert? Manchmal sind es Abkürzungen aus Langeweile oder Übervertrautheit. Findet sich kein Unterschied, holt man eine zweite Meinung ein.
 
 ## Funktionsweise
 
@@ -155,6 +157,8 @@ aktualisiert: 2026-12-18
 - Bei offener Position darf dieser Plan nicht geändert werden.
 - Die meisten Journaleinträge von Händlern kreisen um Fehler und schlechte Praxis und fragen, was heute falsch gelaufen sei; das bleibt unproduktiv, wenn keine konkreten Lösungsanstrengungen folgen.
 - Ergiebiger ist die Frage, welche drei Regeln heute gelten sollen, damit die Fehler von gestern nicht wiederkehren; wie bei den Toyota-Mitarbeitern kommen die Ideen, weil die neue Frage das Wissen über gute Handelspraxis aufruft.
+- Änderungen an einem selbst oder an den Märkten können so langsam eintreten, dass sie unbemerkt bleiben. Die Prüffrage lautet, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum.
+- Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie dann durchzusehen. Das zu tun erzwingt, Erfolge und Misserfolge als die eigenen anzunehmen, und zeigt, was man kann und was nicht.
 
 ## Risiken und Grenzen
 

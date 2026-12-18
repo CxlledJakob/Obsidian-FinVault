@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Performance Attribution
@@ -173,6 +173,10 @@ aktualisiert: 2026-12-11
 - Die Beispielbenchmark ist 5 Prozent EUR Cash Index Z, 60 Prozent EUR Stock Index X und 35 Prozent World Stock Index Y, monatlich rebalanciert, ohne Änderung seit Auflage. Der Portfoliowert beträgt 227.447.728, bei 99 Titeln gegen 576 und zwei Währungen gegen zwei. Die Attribution ist Teil des periodischen Kundenreportings an die Gesellschaft XYZ.
 - Nutzer der Attribution sind nach der EIPC selbst dafür verantwortlich, die Konzepte zu verstehen und bei vorgelegten Ergebnissen Annahmen und Methoden zu hinterfragen. Sonst drohen Fehldeutung und eine Fehleinschätzung der Managerqualität.
 - Wird die Risikoattribution zusammen mit der Renditeattribution gezeigt, ist dieselbe Benchmark zu verwenden und der Ex-post-Zeitraum soll derselbe sein. Anzugeben sind der Berichtsstichtag und, bei rückwärtsgerichteten Maßen, Zeitraum und Grund der Wahl. Die Risikoanalyse soll nach Möglichkeit ex post und ex ante umfassen und beides abstimmen.
+- Zu sagen, es sei zu schwer zu wissen, woher die Gewinne kommen, weil so vieles zusammenwirkt, ist keine Entschuldigung, die Zerlegung nicht zu versuchen.
+- Wer nicht weiß, woher das Geld kommt, kann die Ergebnisse nicht verbessern. Besonders misstrauisch ist Sinclair gegenüber Tradern, die nicht sagen können, wie ihre Gewinne tatsächlich entstehen.
+- Der Gesamtgewinn oder -verlust sagt nicht, wie man es besser macht. Ergebnisse sind alles, was zählt, verbessern lassen sie sich nur, indem der Prozess im Blick bleibt.
+- Über eine kurze Frist ist die Profitabilität eine grobe Beurteilung der eigenen Güte und kaum ein guter Prädiktor der künftigen Leistung. Ziele und Verbesserungspläne brauchen unterscheidendere Information.
 
 ## Funktionsweise
 
@@ -200,6 +204,11 @@ aktualisiert: 2026-12-11
 - Physische und fiktive Benchmark-Terminkontrakte gehen in die Rendite ein: Portfoliorendite gleich Summe der Gewichte mal Basisrendite plus Summe der Termingewichte mal Terminrendite, analog die Benchmark. Das Benchmark-Termingewicht ist das gehegte Benchmark-Gewicht. Spotkurse gelten für die Aktienmarkt-Exposures. Terminkurse nur, wenn die Benchmark einen Hedge enthält. Das weicht von Karnosky und Singer ab, die jede Auslandsanlage in die Basiswährung zurückhedgen; die meisten Strategien messen nur die Abweichung von der Benchmark. Ohne Hedge in der Benchmark unterliegt ihr Währungsexposure keinem Zinsdifferenzial.
 - Ein zusätzliches Verhältnis aus reiner Portfolio-Währungsrendite und semi-notionaler Währungsrendite verhindert Residuen. Zusammen mit den Hedge-Kosten liegt es normalerweise nahe null, weil die im Currency Overlay enthaltenen Hedge-Kosten auf einen etwas anderen Nenner treffen als beim Länderallokator.
 - Timing in Devisenterminen sind echte Entscheidungen des Overlay-Managers. Werden Lokalrenditen im System aus der Basisrendite abgeleitet und nicht getrennt gerechnet, sieht man Timing typischerweise nur in den Terminen und ordnet es dem Overlay-Manager zu.
+- Je Underlying werden mindestens festgehalten: der durchschnittliche tägliche Gewinn oder Verlust, brutto und netto nach Gebühren, Kommissionen und Courtage; der genutzte Haircut; der Anteil der Gewinn- und Verlusttage; die Größe der durchschnittlichen Gewinn- und Verlusttage; der größte Gewinn und der größte Verlust; der kumulierte Gewinn und Verlust bis heute; Betrag und Dauer des maximalen Drawdowns.
+- Der größte Teil des Nutzens kommt aus Kennzahlen auf Tagesebene. Daten auf Transaktionsebene sind oft mehr Mühe als sie wert sind, weil die meisten Tagestrades Delta-Hedges sind und als Teil des Gesamttrades gelten, nicht als eigene Transaktionen.
+- Nach jedem Verfallszyklus wird jeder Trade als ein abgeschlossenes Ereignis betrachtet, nicht in seinem zeitlichen Verlauf. Die Trades werden in Long-Volatilität und Short-Volatilität geteilt, und jeder Sektor wird einzeln ausgewiesen.
+- Sollen die Zahlen den Kunden die Fondsentwicklung zeigen, gehen alle Kosten und Aufwendungen ein. Soll entschieden werden, ob eine neue Idee verfolgt wird, ergeben Bürokosten wenig Sinn; zuerst wird die treibende Strategie gemessen, und erst wenn sie auf dieser Ebene besteht, wird geprüft, ob sie in den Geschäftsplan passt.
+- Liegt die Strategie ohne den Nachrichtenfeed lahm, gehört dieser Kostenpunkt hinein. Dazwischen liegen viele Aufwendungen, bei denen der gesunde Menschenverstand und das Gesamtziel entscheiden.
 
 ## Voraussetzungen
 
@@ -209,6 +218,11 @@ aktualisiert: 2026-12-11
 
 - Wirksame Attribution setzt voraus, dass der Analyst den Anlageprozess versteht. Er quantifiziert die Entscheidungen des Managers; Faktoren außerhalb des Entscheidungsprozesses haben wenig Wert.
 - Nicht gehaltene Indextitel sind oft große Wetten und können die relative Performance deutlich positiv oder negativ beeinflussen. Manager überschätzen leicht den Einfluss gut laufender Titel und unterschätzen Fehlschläge.
+- Ein Ansatz, der historische Daten nutzt, um künftige Trades zu bewerten, kann zu manchen Sektoren besser passen als zu anderen. Bei kleinen Biotechnologieunternehmen hängt die Vergangenheit nur am Rande mit der Zukunft zusammen.
+- Sinclair hatte nie viel Erfolg mit Einzelhandelsaktien. Er weiß nicht, was ihm fehlt, die Ergebnisse weichen aber signifikant von anderen Sektoren ab, und Zufall ist unwahrscheinlich. Ohne die Aufteilung nach Sektoren wäre das unsichtbar geblieben.
+- Eine fundamentale Sicht als letzte Prüfung vor dem Trade, etwa Volatilität eines Hypothekenfinanzierers im aktuellen Umfeld nicht zu verkaufen, wird ausgewertet, indem alle ausgeführten und alle abgelehnten Trades vollständig erfasst werden, nicht nur die großen Gewinner und Verlierer in der Erinnerung.
+- Ob das Hineinarbeiten über Verkauf der Offerte und Kauf des Bids ein Vorteil oder eine teure Illusion ist, lässt sich zählen: wie oft es gelingt und wie oft die Offerte nicht verkauft wird und immer tiefere Bids hinterhergejagt werden.
+- Viele Kennzahlen hängen zusammen und zeigen die Erosion einer Strategie schneller als der rohe Gewinn und Verlust. Sie geben auch frühe Zeichen, dass der Stil abdriftet. Je feiner die Zerlegung, desto besser.
 
 ## Regeln und Kriterien
 
@@ -251,6 +265,8 @@ aktualisiert: 2026-12-11
 - Die aus (Rendite minus risikolosem Satz) geteilt durch modifizierte Duration rückgerechneten Yield-Änderungen sind im Portfolio 0,59 Prozent für UK, 0,40 Prozent für Japan, 0,75 Prozent für die USA und 0,62 Prozent gesamt, in der Benchmark 0,50, 0,20, 0,93 und 0,62 Prozent. Die Gesamtduration trägt plus 0,87 Prozent bei, weil das Portfolio deutlich länger ist und die Märkte steigen. Die Marktallokation ist minus 0,17 Prozent: UK-Übergewicht minus 0,06 Prozent, Japan-Untergewicht plus 0,03 Prozent, US-Untergewicht minus 0,14 Prozent. Die Emissionsauswahl ist plus 0,17 Prozent, davon UK plus 0,35 Prozent und Japan plus 0,04 Prozent, weil die Yields stärker fallen als in der Benchmark, und USA minus 0,22 Prozent.
 - Die Währungsrenditen im Rentenbeispiel sind null, die Währungsallokation misst daher die Allokation der lokalen Zinssätze. Übergewicht in den niedrig verzinsten japanischen Sätzen kostet 0,05 Prozent und wird durch das Untergewicht der niedrigen US-Sätze von plus 0,04 Prozent fast ausgeglichen, zusammen minus 0,01 Prozent.
 - Geometrisch laufen vier Schritte: Benchmark 3,00 Prozent, Duration 3,87 Prozent, Allokation 3,69 Prozent, Selektion 3,86 Prozent. Der geometrische Durationseffekt ist 0,84 Prozent, (1,0387 geteilt durch 1,03) minus 1. Die geometrische Marktallokation ist minus 0,17 Prozent.
+- Market-Maker bestehen manchmal darauf, alle Positionen verdienten Geld, oder, etwas selbstkritischer, sie seien ein Scratch. Viele Anfänger wollen lieber recht haben als profitabel. Den Bid-Ask-Spread zu vereinnahmen oder für Orderflow bezahlt zu werden genügt manchen nicht; diese Haltung behindert.
+- Am Jahresende bestimmt der gesamte Nettogewinn, wie viel bezahlt wird. Es zählt, was verdient wird, und nicht, was früher geschah, was geschehen sollte, was ein Analyst sagt, was in den Wirtschaftsseiten steht oder was im Fernsehen gesagt wird.
 
 ## Unterschiedliche Quellenpositionen
 

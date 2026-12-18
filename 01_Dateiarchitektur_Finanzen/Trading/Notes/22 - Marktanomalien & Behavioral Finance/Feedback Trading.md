@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Feedback Trading
@@ -134,6 +134,8 @@ aktualisiert: 2026-12-15
 - Der Bandwagon hängt nach Ridley mit der Heterogenität der Trader zusammen: Menschen schlussfolgern verschieden über dieselbe Information, haben verschiedene Zeithorizonte und verschiedene Einstellungen zum Risiko.
 - Das kumulative Herdenverhalten zeigt sich in der S-Kurve des Lebenszyklus, als Bandwagon von Käufern einer gewünschten Aktie, und ist auch in kürzeren und kleineren Marktzyklen beobachtbar.
 - Im Pruden-Modell stehen Momentum und Feedback neben den monetären Bedingungen im Hintergrund der vier Phasen.
+- Ein Verfall nahe am Strike verstärkt die Rückkopplung aus dem dynamischen Hedging der Market Maker. Sind sie long Gamma, kaufen sie den Basiswert unter dem Strike und verkaufen ihn darüber und drücken so die realisierte Volatilität.
+- Schlecht für die Inhaber der Optionen ist diese niedrige Volatilität, nicht das Liegen am Strike selbst. Das Liegen am Strike kann die Ursache der niedrigen Volatilität sein.
 
 ## Voraussetzungen
 

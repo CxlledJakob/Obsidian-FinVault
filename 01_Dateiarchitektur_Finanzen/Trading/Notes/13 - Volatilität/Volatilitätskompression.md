@@ -45,6 +45,8 @@ aktualisiert: 2026-12-18
 
 ## Funktionsweise
 
+- Liegen Market Maker long Gamma und der Kurs nahe am Strike, kaufen sie den Basiswert unter dem Strike und verkaufen ihn darüber. Das komprimiert die realisierte Volatilität.
+- Für die Optionsinhaber ist die niedrige Volatilität das Problem, nicht das Liegen am Strike als solches. Das Liegen am Strike kann die niedrige Volatilität verursachen.
 
 ## Voraussetzungen
 

@@ -176,6 +176,12 @@ aktualisiert: 2026-12-18
 - Setzt man 50 Trades im Jahr, trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
 - Erlaubt man sich, je Trade 10 Prozent des Anfangskapitals zu verlieren, kommt man wahrscheinlich an den Punkt, das verbleibende Geld verdoppeln zu müssen, nur um breakeven zu sein.
 - Erlaubt man sich, je Trade nicht mehr als 1 Prozent des Kapitals zu verlieren, beeinträchtigt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich nicht.
+- Im Münzbeispiel mit 550 Treffern von 1.000 endet der feste Bruch von 5 Prozent der Bankroll je Wette bei 5.207 Dollar, der feste Satz von 5 Dollar bei 620 Dollar.
+- Proportionales Setzen kann ein weit größeres Endvermögen erzeugen. Bei unendlich teilbarer Währung fällt das Vermögen nie auf null. Die Ergebnisse sind deutlich volatiler als beim festen Einsatz.
+- Nach einem Gewinn ist das Kapital das Startkapital mal (1 plus f mal w), nach einem Verlust mal (1 minus f mal l), Gleichungen 8.1 und 8.2. Über n Gewinne und m Verluste ist der Gewinnfaktor (1 plus f w) hoch n mal (1 minus f l) hoch m.
+- Im stetigen Fall wird je Periode der Bruch f des dann aktuellen Vermögens gesetzt: das neue Kapital ist das alte plus f mal altes Kapital mal dem Erlös g(x), Gleichung 8.7. Nach n Trades ist es das Startkapital mal dem Produkt von (1 plus f mal g), Gleichung 8.8. Die Trades werden dabei als unabhängig und identisch verteilt vorausgesetzt.
+- Bei einem festen Vermögensbruch lässt ein Verlust, auf den ein Gewinn folgt, das Kapital hinter dem Ausgang zurück.
+- Abbildung 8.3: dieselbe Edge von 55 Prozent, drei weitere Versuche, die Endvermögen streuen wild, und die Wahl des Bruchs macht einen großen Unterschied.
 
 ## Funktionsweise
 
@@ -254,6 +260,7 @@ aktualisiert: 2026-12-18
 - Auf einem Konto von 30.000 Dollar, das vielleicht drei Maiskontrakte, einen S&P und einen Bond handeln könnte, können das Prozent-Risiko-Modell und das Prozent-Volatilitätsmodell S&P und Bond ablehnen.
 - Das Modell eine Einheit je festem Geldbetrag lehnt S&P und Bond auf diesem Konto nicht ab.
 - Das am Stop riskierte Geld ist nicht das tatsächliche Risiko. Gallacher hält die Exposure für ungleich: 3 Prozent Risiko können je nach Lage des Stops eine oder 30 Einheiten sein.
+- Den Einsatz nach jedem Verlust zu verdoppeln, bis ein Gewinn kommt, beendet viele Läufe mit einer Einheit Gewinn und verliert irgendwann die ganze Bankroll. Die Erwartung bleibt, es entsteht eine große Schiefe: Häufigkeit der Gewinne gegen Größe der Verluste. Der Einsatz in Prozent der Bankroll wächst im Verlust und ist damit riskanter als Kelly.
 
 ## Beispiele
 

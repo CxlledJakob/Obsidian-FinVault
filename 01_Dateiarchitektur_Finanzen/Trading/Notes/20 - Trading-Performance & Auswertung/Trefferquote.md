@@ -200,6 +200,17 @@ aktualisiert: 2026-12-18
 - Daneben stehen Average Win versus Loss, der prozentuale Equity-Einsatz und der prozentuale Gewinn oder Verlust je Trade.
 - Er fragt, welche Merkmale die Gewinner und welche die Verlierer hatten und ob ein Muster erkennbar ist, und zeichnet das auf.
 - Nur die Aufschlüsselung jedes Trades am Monatsende zeigt, ob gerade Breakouts, Mean Reversion oder Pullback-Trades belohnt werden.
+- Im Münzspiel ist die Trefferquote 55 Prozent auf eine ausgeglichene Wette, 550 Gewinne von 1.000. Die Kelly-Fraktion ist dann 0,1.
+- In Abbildung 8.4 wird in 45 Prozent der Fälle gewonnen, und Gewinne zahlen doppelt so viel wie Verluste. Die Kelly-Quote ist 0,175.
+- Für ein binäres günstiges Spiel mit Trefferquote p über 0,5 ist die Kelly-Quote 2p minus 1, Gleichung 8.20.
+- Sechs Gewinne aus zehn legen naiv die Quote 0,6 nahe. Der Posterior-Mittelwert ist (6 plus 1) durch (10 plus 2), also 7/12. Die naive Quote überschätzt immer. Etwa 27 Prozent der Posterior liegen unter 0,5.
+- Gegen die naive Kelly-Quote ist die posterior-korrigierte Quote um den Faktor N durch (N plus 2) kleiner.
+- Auch bei 55 Prozent Trefferquote verliert das Verdoppeln nach Verlusten irgendwann die Bankroll. Getauscht wird die Häufigkeit der Gewinne gegen die Größe der Verluste.
+- Eine negative Progression kann eine Sitzung gewinnen, in der mehr Wetten verloren als gewonnen wurden, weil die Einsätze nach Verlusten größer sind.
+- Für Oscars System im Craps ist die Trefferquote je Wette 244/495. Tabelle 8.2 rechnet außerdem mit 9/19 und mit 1/2.
+- Je Underlying wird der Anteil der Tage festgehalten, die Gewinner oder Verlierer sind.
+- Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben.
+- Ein Short-Straddle gewinnt an mehr Tagen, als er verliert, seine Verluste sind aber tendenziell größer als seine Gewinne.
 
 ## Funktionsweise
 
@@ -246,6 +257,8 @@ aktualisiert: 2026-12-18
 - Erreichten seine Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen. Bei hohem Volumen und hoher Liquidität im Buch waren auch größere Trades eher profitabel.
 - Bei einer rein diskretionären Strategie lässt sich über eine begrenzte Zahl von Trades nicht wirklich wissen, ob die Performance auf Glück oder Können beruht.
 - Maxwell verdiente im Scalp-Modus überraschend konsistent und verdiente nicht mehr, wenn er Positionen über Stunden oder Tage auf vorhergesagten Niveaus hielt.
+- Sind 55 Prozent der Tage Gewinner, wird es nicht einfach dadurch besser, dass man diese Quote auf 65 Prozent hebt. Viele der Kennzahlen hängen zusammen.
+- Manche Trader brauchen die regelmäßigen Gewinne der Short-Volatilität, andere kommen mit langen Verlustphasen und großen Gewinnen der Long-Volatilität zurecht. Beides gleich gut zu können ist unwahrscheinlich.
 
 ## Beispiele
 
@@ -301,6 +314,8 @@ aktualisiert: 2026-12-18
 - Im Vince-Spiel bleibt die Gewinnchance nach drei Verlusten 60 Prozent. Zu glauben, ein Gewinn sei jetzt fällig, ist die Spielerfehlannahme. Die Chance von vier Verlusten in Folge ist 0,0256.
 - Bei 50 Prozent Gewinnquote liegt kein Edge vor, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist, ein negativer Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt, und ein positiver Edge, wenn er 110 Prozent beträgt.
 - Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar, besonders außerhalb von Strategien mit hoher Trefferquote und hohem Blowup wie dem nackten Optionsverkauf. Über etwa 10 oder 20 Trades können zufällige Serien das Bild beherrschen.
+- Im IBM-Beispiel der Tabelle 9.1 stehen 16 Gewinntagen 6 Verlusttage gegenüber.
+- Ein Scalper von Commodity-Future-Spreads hatte 80 Prozent Gewinntage, also 20 Prozent Verlusttage. Zwei Verlusttage in Folge waren deshalb nicht ungewöhnlich.
 
 ## Unterschiedliche Quellenpositionen
 

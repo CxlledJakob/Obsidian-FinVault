@@ -58,6 +58,13 @@ aktualisiert: 2026-12-18
 - In einem Positionstrade will er nie so groß sein, dass er die normale und erwartbare Hitze gegen die Position nicht aushält.
 - Gus Joury startet mit ein bis zwei Kontrakten und erhöht die Größe erst im folgenden Trade, nachdem ein Gewinntrade gezeigt hat, dass er im Einklang mit dem Markt ist.
 - Läuft der Markt in seine Richtung, kauft oder verkauft er mit Buy- oder Sell-Stops zur Position nach.
+- Je größer die Abweichung vom fairen Wert, desto mehr wird von dem Trade getan. Die Faustregel lautet: in der Klemme verdoppeln. Das gilt nur bis zu einem Punkt.
+- Im stetigen Handel verliert man auf der schon aufgebauten Position Geld, während die Preise besser werden. Irgendwann hat dieser Verlust das Kapital so weit verringert, dass eine kleinere Position gewollt ist.
+- Für den Log-Vermögens-Fall eines Ornstein-Uhlenbeck-Prozesses wird unterhalb der Wurzel aus 2 zugekauft, wenn der Trade gegen einen läuft. Die maximale Position liegt bei dieser Abweichung. Darüber dominiert der Vermögensverlust.
+- Die Theorie zeigt, dass die optimale Handelsregel hier lautet, zu Verlierern zuzukaufen. Die Gefahr liegt nicht in dem Satz, nur Verlierer kauften zu Verlierern zu, sondern darin, dass sich das Mittel fundamental verschiebt.
+- Ist etwas fehlbewertet, kann es noch stärker fehlbewertet werden, und man will mehr tun, wenn der Trade Geld verliert.
+- In einem mean-revertierenden Umfeld wird die Begründung für den Trade stärker, wenn kleine Beträge verloren werden. In einem Trendumfeld wachsen die Verluste, und Verluste zu schneiden passt dazu, falsch zu liegen.
+- Einen Trade erst klein aufzusetzen, um zu sehen, ob er funktioniert, bevor mehr Kapital eingesetzt wird, ist gefährlich ohne vollständiges Verständnis der erwarteten Verteilung von Gewinn- und Verlusttagen.
 
 ## Funktionsweise
 
@@ -114,6 +121,9 @@ aktualisiert: 2026-12-18
 - In einer langfristig bullischen Kampagne ist ein nach unten zeigender Kangaroo Tail eine Stelle, an der Longs aufgestockt werden. Ein nach oben zeigender Tail legt eher Gewinnmitnahme nahe als einen Nachkauf.
 - Calvin und sein Assistent durften Positionen nur auf Rücksetzern aufstocken. Die Ersteinstiege mussten eine Schwellengröße haben, damit Gewinner sich wirklich wie Gewinner anfühlten.
 - Im Paarhandel stockte der Händler Positionen oft auf, die gegen ihn liefen, weil sie besseren Wert boten.
+- Die alte Market-Maker-Leiter verkauft 100 auf der ersten Stufe, dann 200 und dann 300. Wird der Markt noch weiter vom fairen Wert weggedrückt, kauft er die Short-Position von 600 zurück, weil sie im Verhältnis zur neuen Kontogröße zu groß ist, nicht notwendig weil sich die Fair-Value-Schätzung geändert hat.
+- Einen steigenden Markt zu verkaufen und einen fallenden zu kaufen repliziert eine Short-Option. In jeden mean-reverting Wert hineinzuskalieren verkauft dieselbe Versicherung gegen noch nie eingetretene Ereignisse. Das Aufstocken muss gestoppt werden können, auch wenn es besser aussieht als je zuvor.
+- Illiquidität, Transaktionskosten, nicht kontinuierlicher Handel, Positionslimits und Orderbeschränkungen verhindern die exakte Position. Gleichung 8.44 ist ein Leitfaden.
 
 ## Risiken und Grenzen
 
@@ -131,6 +141,7 @@ aktualisiert: 2026-12-18
 - Gerade wenn sie Gewinntrades aufstockten, drehten die Märkte und machten die Gewinn- und Verlustrechnung negativ.
 - Über mehrere Jahre fehlte dabei die Fortsetzung, auf die sich Momentum- und Preisausweitungs-Trader verließen.
 - Im direktionalen Handel desselben Händlers führte ein Lauf gegen die Position nicht zum Aufstocken, sondern zum hastigen Ausstieg.
+- Noch nie gesehene große Abweichungen sind kein Beleg, dass dies der beste Trade ist. Die alte Erfahrung kann irrelevant sein. Defensiv genutzt sucht Erfahrung nach dem, was nicht zum früheren Bild passt, und wird dann vorsichtiger.
 
 ## Beispiele
 
@@ -140,6 +151,8 @@ aktualisiert: 2026-12-18
 - Joes Hochskalieren der Positionen trug einen großen Teil seiner Verluste; Scalps in moderater Größe waren viel wahrscheinlicher profitabel.
 - Kevin stockte in der Euphorie auf übergroße Größe auf und hielt dann weit über die gewöhnlichen Stop-Niveaus hinaus.
 - Die Gespräche zum Emerging-Market-Thema zeigten, wann diese Märkte mehr Beachtung fanden, und erlaubten, auf guten Niveaus zu den Positionen zuzukaufen.
+- Steigt die implizite Volatilität von 20 auf 22 Prozent, weil an einem ruhigen Tag wenige große Orders kommen, und liegt der faire Wert bei 13 Prozent, ist weiteres Verkaufen nach Sinclair wahrscheinlich gerechtfertigt.
+- Bei InterOil am 26. Juni 2007, Sturz von 40,2 auf 26,5 Dollar ohne Nachrichten und Sprung der Juli-Implizitvolatilität von etwa 94 auf 120 Prozent bei 6 Millionen Aktien in einer Stunde gegen 600.000 im Tagesdurchschnitt, wäre weiteres Verkaufen von Volatilität leichtsinnig. Jeder Fall ist im Kontext zu prüfen.
 
 ## Unterschiedliche Quellenpositionen
 

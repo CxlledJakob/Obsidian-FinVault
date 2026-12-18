@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Dispersion
@@ -47,6 +47,10 @@ aktualisiert: 2026-12-13
 - Fehlende Energie im Signal übersetzt sich in eine kleinere Amplitude, die Spanne von Gipfel zu Tal.
 - Die Bewegungen sind in der Größe gedämpft, weil die Aufregung durch die vorherrschende Vorsicht und teils durch Lethargie gebremst ist.
 - Außerordentlich niedrige Volatilität zusammen mit hohen Korrelationen ist eine große Schranke dafür, was sich aus Reversionsspielen machen lässt.
+- Durch den Verkauf von Indexvolatilität und den Kauf von Komponentenvolatilität lässt sich effektiv eine Short-Korrelationsposition aufbauen; diese Strategie heißt Dispersion Trading.
+- Viele Studien zeigen, dass Dispersion Trading profitabel ist, mit Sharpe Ratios vergleichbar denen, die hier für den Verkauf von Strangles ausgewiesen werden (Driessen, Maenhout und Vilkov 2009).
+- Die Varianzprämie breiter Indizes ist bei Einzelaktien nicht vorhanden.
+- Diese Prämie beruht wahrscheinlich auf einer Kombination aus Schiefe- und Korrelationsprämien.
 
 ## Funktionsweise
 
@@ -62,6 +66,7 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Dispersion Trading leidet in Marktturbulenzen, wenn die Korrelationen steigen, also in denselben Perioden, in denen der Verkauf von Indexvarianz leidet.
 
 ## Beispiele
 

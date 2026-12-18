@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Mean Reversion der Volatilität
@@ -79,11 +79,53 @@ aktualisiert: 2026-12-11
 - Im kovarianzstationären GARCH(1,1) konvergiert die Prognose der quadrierten Volatilität für wachsenden Horizont fast sicher gegen die unbedingte Varianz α0 / (1 − α1 − β).
 - Die Analogie der EWMA-Prognose zu einem IGARCH mit α0 = 0 trägt diese Rückkehr zur unbedingten Varianz nicht: solche Modelle sind nicht wohldefiniert, und IGARCH ist nicht kovarianzstationär.
 - Abbildung 4.12 zeigt für die Microsoft-Renditen neben der geschätzten Volatilität der letzten Tage des Jahres 2000 und der GARCH(1,1)-Prognose der ersten zehn Tage 2001 auch die geschätzte unbedingte Volatilität; das Modell ist ohne Leverage-Term.
+- Volatilität ist ein mean-reverting Prozess. Die Methode der Positionsgröße muss das einbeziehen. Simulationen führen dann zu einfachen Skalierungsregeln, die Market Makern vertraut sind.
+- Volatilität ist nicht konstant: sie kehrt zum Mittel zurück, bildet Cluster und besitzt langes Gedächtnis; der Befund ist unter anderem bei Akgiray (1989) und Turner und Weigel (1992) dokumentiert und robust gegenüber der genauen Schätzmethode.
+- Weil die positiven Autokorrelationen schließlich abklingen, kehrt die kurzfristige Volatilität zum langfristigen Mittel zurück.
+- Mean Reversion liegt im Variance-Ratio-Test vor, wenn die aus Tagesrenditen gemessene Volatilität größer ist als die aus längeren Renditen gemessene, weil der Markt schwankt, über die längere Frist aber nicht vorankommt.
+- Der VIX hat von 1990 bis 2011 eine annualisierte Tagesvolatilität von 0,96, eine annualisierte Wochenvolatilität von 0,84 und eine annualisierte Monatsvolatilität von 0,59; die realisierte Volatilität verhält sich ähnlich.
+- Obwohl Volatilität mean-reverting ist, ist der aktuelle Wert des Mittels oft nicht offensichtlich; kurzfristige Schwankungen oszillieren um ein sich langsam änderndes Mittel.
+- Das Zusammenspiel von Clustering, also positiver Autokorrelation, und Mean Reversion dominiert die Dynamik der Volatilität.
+- Volatilität scheint zumindest lokal mean-reverting zu sein und wird zu ihrem langfristigen Mittel gezogen.
+- Volatilität hat mehr große Bewegungen nach oben als nach unten.
+- Das GARCH(1,1) lässt hohe Varianz kurzfristig hoch bleiben und führt sie mit E[σ²_{t+τ}] = V + (α + β)^τ (σ²_t − V) exponentiell zur langfristigen Varianz V zurück.
+- GARCH-Termstrukturen können nur exponentiell zum langfristigen Mittel laufen und keine gehöckerten Strukturen erzeugen, in denen etwa die Zweimonatsvolatilität über Einmonats- und Dreimonatsvolatilität liegt.
+- Bei hohem VIX werden die prozentualen Volatilitätsspannen enger, möglicherweise weil die Händler dann erwarten, dass Mean Reversion dominiert; von Januar 1990 bis Mai 2012 liegt die durchschnittliche Spanne bei VIX über 50 bei minus 11,52 Prozent und bei VIX unter 20 bei 27,75 Prozent.
+- Dieser Mean-Reversion-Druck auf die Spanne fehlt im Modell von Bakshi und Madan (2006).
+- Händler und Analysten sagen oft, Volatilität sei mean-reverting, unter anderem deshalb wurde GARCH dem exponentiell gewichteten gleitenden Durchschnitt bei der Prognose der realisierten Volatilität vorgezogen. Was damit gemeint ist, bleibt oft ungenau. Dieselbe Unschärfe gibt es bei Trends: Im Rückblick scheint ein Trend offensichtlich, im Voraus ist er schwer zu definieren.
+- Die informelle Definition lautet: Eine Zeitreihe ist mean-reverting, wenn sie nach einem Maximum fällt und nach einem Minimum steigt. Sie ist selbsterfüllend. Dass eine Reihe nach ihrem Maximum niedriger liegt, gilt für jede Reihe und ist nicht falsifizierbar. Nach dieser Lesart war der Aktienmarkt Anfang der 1980er-Jahre klar unterbewertet und Mitte 1987 drastisch überbewertet.
+- Die formale Definition lautet: Eine Zeitreihe ist mean-reverting, wenn ihre Renditen negative Autokorrelation haben. Eine unterdurchschnittliche Rendite wird später durch eine überdurchschnittliche ausgeglichen. Der VIX erfüllt das. Autokorrelation täglich −0,04, wöchentlich −0,21, monatlich −0,12. Das Modell ist R_t = ρ (R_{t−1} − µ) + µ + σ Z_t.
+- Die Händlerdefinition lautet: Eine Zeitreihe ist mean-reverting, wenn sie sich profitabel mit Methoden handeln lässt, die davon ausgehen, dass Bewegungen sich umkehren statt fortsetzen. Das ist viel weiter als negative Autokorrelation. Der VIX besteht auch diesen Test.
+- Eine Bollinger-Strategie, die zwei Standardabweichungen über einem EWMA verkauft oder zwei darunter kauft und am nächsten Tagesschluss aussteigt, war seit Januar 1990 ein solider Gewinner: 62,2 Prozent Gewinntrades, durchschnittlicher Gewinner 1,05 Punkte, durchschnittlicher Verlierer 0,93 Punkte. Das System ist in der Praxis unbrauchbar, weil der Kassa-VIX nicht handelt.
+- Große Bewegungen der impliziten Volatilität kehren sich oft um. Das ist zu beachten, wenn Optionspositionen eingegangen werden.
+- Am VIX von Anfang 1990 bis Ende Juli 2007 sind sofort grobe Züge sichtbar. Zwei Regime, eines hoch und volatil zwischen 20 und 40, eines ruhiger zwischen 10 und 20. Die Volatilität des Index hängt positiv mit dem Niveau zusammen. Große Bewegungen nach oben sind häufiger als nach unten. Zumindest lokal scheint er mean-reverting.
+- Die Wochenrenditen des VIX 1990 sind kein Beweis, legen aber nahe, dass diese Form der Mean Reversion zumindest über kurze Zeiträume gilt. Formalere Zeitreihenmodelle bleiben als Handelswerkzeug von begrenztem Nutzen, auch wo Prognoseerfolg beansprucht wird (Ahoniemi 2006; Brooks und Oozeer 2002).
+- Weil Volatilität mean-reverting ist, sollte eine Änderung um einen Volatilitätspunkt in den Frontmonatsoptionen von einer etwas kleineren Änderung in den hinteren Monaten begleitet sein. In der Praxis bewegen sich die hinteren impliziten Volatilitäten viel stärker, als ein Modell rationaler Erwartungen vorhersagt. Sie überreagieren.
+- Stein (1989) dokumentierte das zuerst. Der Effekt besteht mehr als 20 Jahre später noch.
+- Seine Hypothese: Die langfristige implizite Volatilität ist der Durchschnitt aus der kurzfristigen impliziten Volatilität und dem erwarteten künftigen Wert der kurzfristigen impliziten Volatilität. Gleichung 5.22: σ_l minus dem langfristigen Mittel ist ein halb mal (kurzfristige Abweichung plus erwartete künftige kurzfristige Abweichung).
+- Nach Erwartungswert und Umstellen soll (künftige kurzfristige Volatilität minus heutige kurzfristige) minus 2 mal (langfristige minus kurzfristige) gleich null sein. Gleichung 5.23. Unter rationalen Erwartungen ist der Prognosefehler nur Rauschen. Stein zeigte, dass das nicht stimmt.
+- Unter der Annahme, die instantane Volatilität folge einem AR(1), ist die Proportionalitätskonstante zwischen vorderem und hinterem Niveau zu hoch. Theoretisch etwa 0,85, tatsächlich etwa 0,95. Die hinteren Volatilitäten überreagieren deutlich auf Bewegungen der kürzeren Optionen.
+- Beispiel von Stein: langfristiges Mittel 0,15, Frontmonat 0,25. Bei 0,85 sollte die längere Option bei 0,15 + 0,85 mal (0,25 − 0,15) = 0,235 liegen. Bei 0,95 liegt sie bei 0,245. 1989 war das wirtschaftlich unbedeutend, 2012 ist es bedeutsam. Stein spielte die praktische Folge herunter.
+- In Kapitel 5 ist die implizite Volatilität ein mean-reverting Prozess.
+- Der VIX ist mean-reverting, neigt aber zu größeren Bewegungen nach oben als nach unten.
+- Beim Handel von Volatilität muss man bereit sein, anfangs mehr zu tun, wenn ein Trade gegen einen läuft. Dass die Volatilität gegen die Position läuft, zeigt nicht notwendig, dass man falsch liegt.
+- Liegen die VIX-Futures über dem Cash-VIX, tendieren sie zu fallen, liegen sie darunter, zu steigen; das widerspricht der Hypothese rationaler Erwartungen, nach der die Futures unverzerrte Prognosen des künftigen Cash-VIX wären und die Basis dann keine Prognosekraft hätte.
+- Simon und Campasano (2012) untersuchen den VIX von 2006 bis 2011.
+- Weil die Volatilität mean-reverted, war die Spanne der Futures kleiner als die des VIX: der Frontmonat lief von 10,3 bis 69,0, der VIX von einem Tief bei 9,9 bis zu einem Hoch bei 81,1.
+- In dieser Stichprobe mittelte der VIX 23,7, der erste Future 23,8 und der zweite 24,4.
+- Die Frontmonats-Basis mittelte 0,66, der Future lag also im Mittel um diesen Betrag über dem Cash; das untere Dezil war −1,40 und das obere 2,01.
+- Ist der VIX hoch, fällt die Futures-Kurve in der Regel, ist er niedrig, steigt sie; unter 20 war sie dennoch in 22 Prozent der Zeit fallend, zwischen 40 und 50 in 46 Prozent der Zeit steigend.
+- Der größte Teil des Gewinns im Basishandel kommt aus dem erwarteten Roll: die Futures laufen in dem erwarteten Tempo auf den Cash-Index zu.
+- Hohe Volatilität wird als vorübergehend erwartet.
+- Weil hohe Volatilität als vorübergehend erwartet wird, ist es keine gute Idee, sich nach jedem Schub hoher Volatilität herausstoppen zu lassen.
+- Um Volatilität handeln zu können, muss besonders das Zusammenspiel von Clustering und Mean Reversion verstanden werden.
+- Der größte Teil der Vorhersagbarkeit der Volatilität geht auf Clustering oder Mean Reversion zurück.
 
 ## Funktionsweise
 
 - Für ein GARCH(1,1) mit φ = α1 plus β1 < 1 und ohne MA-Teil ist die Varianzprognose der k-Perioden-Rendite [α0 / (1 minus φ)] mal [k minus (1 minus φ hoch k) / (1 minus φ)] plus [(1 minus φ hoch k) / (1 minus φ)] mal der Ein-Schritt-Varianz.
 - Die mehrstufige Prognose folgt der Rekursion, dass jede weitere Varianzprognose α0 plus (α1 plus β1) mal der vorherigen Varianzprognose ist.
+- Ein robuster Test auf Mean Reversion ist der Variance-Ratio-Test von Campbell, Lo und MacKinlay (1997).
 
 ## Voraussetzungen
 
@@ -95,6 +137,8 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Liegt der Front-Future über dem Cash und ist die erwartete tägliche Konvergenz größer als 0,1 VIX-Punkte, wird der Future verkauft.
+- Der Trade wird fünf Tage gehalten.
 
 ## Risiken und Grenzen
 
@@ -102,6 +146,9 @@ aktualisiert: 2026-12-11
 - Vorgeschlagene alternative Formeln für VX, darunter Dupoyet, Daigler und Chen 2011, erklären nach dem Befund des Autors die mean-reverting Eigenschaft der VX-Kalender-Spreads nicht.
 - Langfristige Optionen haben größeres Vega als kurzfristige. Je nach Restlaufzeit kann ein Fehler von zwei oder drei Volatilitätspunkten bei einer langen Option mehr wirken als ein Fehler von fünf oder sechs Punkten bei einer kurzen.
 - Bei einem Mittel von 25 Prozent können zu einem März von 30 Prozent ein Juni von 28 und ein September von 26 Prozent gehören. Fällt der März auf 20, können Juni 22 und September 24 Prozent stehen.
+- Das EWMA ignoriert die Mean Reversion: die Prognosevarianz für morgen ist dieselbe wie für alle späteren Tage.
+- Ein realer Prozess weicht vom idealen Normalmodell in drei Punkten ab: dicke Ränder, unterschiedliches Verhalten von Anstiegen und Rückgängen, und eine Standardabweichung, die nicht konstant ist. Der VIX ist das Beispiel für größere Bewegungen nach oben als nach unten.
+- In einen mean-reverting Volatilitätstrade hineinzuskalieren verkauft, wie der Verkauf impliziter Volatilität, eine Versicherung gegen Ereignisse, die noch nie eingetreten sind. Man muss bereit sein, das Skalieren zu stoppen, auch wenn der Trade besser aussieht als je zuvor.
 
 ## Beispiele
 
@@ -114,6 +161,9 @@ aktualisiert: 2026-12-11
 - Gold-Futures und Bund-Futures zeigen über Fenster von 2 bis 300 Wochen dasselbe Zusammenlaufen. Gold- und Bund-Volatilität in den Abbildungen wurden aus den Settlementkursen des Frontmonats gerechnet.
 - Im Aktienbeispiel ist die mittlere Volatilität, zu der die implizite zurückkehrt, 30 Prozent. April ist der Primärmonat.
 - Juni ändert sich mit 75 Prozent der April-Änderung, August mit 50 Prozent. April 34,27 liegt 4,27 über dem Mittel, Juni 33,20 liegt 3,20 darüber, August 32,14 liegt 2,14 darüber.
+- Abbildung 3.1 zeigt die 30-Tage-Schluss-zu-Schluss-Volatilität von SPY von 2000 bis 2011.
+- Die Abbildungen 3.5 und 3.6 zeigen den VIX und sein Mittel von 2000 bis 2003 und von 2004 bis 2006; beide Abschnitte sind mean-reverting, aber zu einem sehr verschiedenen Mittel.
+- Ungehedgt war der mittlere Gewinn der Shorts 656 Dollar bei 53 Gewinnern und 29 Verlierern, der der Longs 1040 Dollar bei 22 Gewinnern und 20 Verlierern.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -153,3 +203,5 @@ aktualisiert: 2026-12-11
 - Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
 
 ## Verwandte Themen
+
+- CGARCH zerlegt die Varianz in eine kurzfristige und eine langfristige Schockreaktion und kann damit langes Gedächtnis abbilden (Engle und Lee 1999; Ding und Granger 1996).

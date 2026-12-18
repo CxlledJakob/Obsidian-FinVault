@@ -43,6 +43,8 @@ aktualisiert: 2026-12-18
 - Der typische kleinste Verlust, nicht die Scratch-Trades, ist das, was man als Mindestrisiko eines Trades sucht. Scratch-Trades sind schnelle Ausstiege oder Ausstiege, nachdem der Stop auf Breakeven gezogen wurde.
 - Ryan Worch stellt in der monatlichen Post-Analyse Average Win versus Loss neben den Prozentsatz Gewinner gegen Verlierer.
 - Er fragt, welche Merkmale die Verlierer hatten und ob ein Muster erkennbar ist, und zeichnet das für spätere Märkte und Trades auf.
+- Je Underlying wird die Größe der durchschnittlichen Verlusttage festgehalten.
+- Die typische Wartezeit bis zur prognostizierten Bewegung hilft, sich nicht aus verlierenden Long-Volatilitäts-Positionen herauszustoppen. Die Frage lautet, wie lange man gewöhnlich auf die prognostizierte Explosion warten muss.
 
 ## Funktionsweise
 
@@ -68,6 +70,8 @@ aktualisiert: 2026-12-18
 
 ## Risiken und Grenzen
 
+- Der größte bisher gesehene Verlust ist nicht notwendig so schlimm, wie es werden kann. Die Frage ist, ob man das aushält.
+- Ein Short-Straddle gewinnt an mehr Tagen, als er verliert; die Verluste sind tendenziell größer als die Gewinne.
 
 ## Beispiele
 
@@ -79,6 +83,7 @@ aktualisiert: 2026-12-18
 - Im Beispielsystem wurden Gewinne und Verluste in Spannen von 500 Dollar gruppiert, weil 500 Dollar den Mindestverlust am besten beschrieb. Ein einzelner Verlust von 3.221 Dollar fällt in die Gruppe um 3.000 Dollar.
 - Bei 50 Prozent Gewinnquote ist der Edge negativ, wenn die durchschnittliche Gewinngröße 90 Prozent der durchschnittlichen Verlustgröße beträgt, und positiv, wenn sie 110 Prozent beträgt. Sind beide Größen gleich, liegt kein Edge vor.
 - Über 100 Trades spielt sich dieser Edge aus. Auf dem Weg bleiben zufällige Schwankungen, auch wenn der Endpunkt bei konstantem Edge relativ konstant ist.
+- Im IBM-Beispiel der Tabelle 9.1 ist der größte Tagesverlust 896 Dollar und der durchschnittliche Verlust 344 Dollar, bei 6 Verlusttagen.
 
 ## Unterschiedliche Quellenpositionen
 

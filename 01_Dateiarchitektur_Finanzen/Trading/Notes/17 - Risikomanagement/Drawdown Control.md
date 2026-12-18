@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Drawdown Control
@@ -135,6 +135,17 @@ aktualisiert: 2026-12-17
 - Fünf Verlusttrades in Folge sind hochwahrscheinlich; ohne richtiges Risikomanagement wird die Lage sehr schwer aufholbar.
 - Handelskosten und Gebühren verschlechtern diese Zahlen zusätzlich.
 - Optimales Risikomanagement verlangt eine statistische Denkweise und objektive Daten, an denen diese Zusammenhänge geprüft werden.
+- Beim vollen Kelly-Einsatz werden die Schwankungen der Equity unangenehm groß. Die Chance, dass sich das Kapital halbiert, bevor es sich verdoppelt, ist ein Drittel.
+- Gegen extreme Drawdowns handeln Anhänger von Kelly häufig mit einem Bruch der Kelly-Quote. Das ist kein kostenloser Schutz: die kleinere Größe verlängert die Zeit bis zum Oberziel stark.
+- Tabelle 8.1: beim Bruch 0,2 ist die Wahrscheinlichkeit, zu verdoppeln bevor halbiert wird, 0,998, bei vollem Kelly 0,667.
+- Mehr als das Doppelte der Kelly-Quote dreht die Wachstumsrate ins Negative, und das Kapital schmilzt, je größer gesetzt wird. In Abbildung 8.4, Gewinne doppelt so groß wie Verluste und Trefferquote 45 Prozent, liegt der Gipfel bei der Kelly-Quote 0,175.
+- Ein Drawdown von 90 Prozent kostet einen Händler die Stelle so schnell wie ein Drawdown von 100 Prozent. Das theoretische Nie-pleite unter proportionalen Schemata deckt das nicht.
+- Auf einem Privatkonto, das niemand wegen eines Drawdowns schließt, kann Kelly genutzt und die Volatilität über einen Bruchteil justiert werden. Institutionell bindet die Drawdown-Vorgabe stärker.
+- Brownes dynamische Strategie lässt sich auf einen Stopp der Bankroll zusätzlich zu einem Oberziel hin denken.
+- Abbildung 8.8: Handel mit dem Doppelten der Kelly-Quote zieht die Wahrscheinlichkeitsdichte des Kapitals mit der Zeit gegen null.
+- Trader und Kapitalgeber sollten Drawdowns mehr beachten als jedes andere Performancemaß. In der Erholung von einem Drawdown wird man nicht bezahlt; es zählt nur die zusätzliche Leistung.
+- Man ist selten am Hoch der Equity-Kurve. Wann immer man im Drawdown ist, wird man nicht bezahlt.
+- Drawdowns sind eine Tatsache des Geschäfts und ein Grund, Money-Management-Verfahren und Parameter festzulegen, bevor der Handel beginnt. Im Loch zu sitzen ist immer schlecht; ein vorher beschlossener Plan für den Ausweg hilft.
 
 ## Funktionsweise
 
@@ -165,6 +176,7 @@ aktualisiert: 2026-12-17
 - Ein Umgang mit diesem Drawdown ist, die fundamentale Idee technisch umzusetzen: beim Kauf auf ein relatives Schnäppchen achten, in überbewerteten Zonen Gewinne mitnehmen und in den unvermeidlichen Rücksetzern zurückkaufen.
 - Dieser Plan verlangt hohe Aufmerksamkeit, Fokus und Ausdauer, und in einem großen Aufwärtstrend ist mehr als einmal zu kaufen und zu verkaufen.
 - Swing-Trades erzeugen keine zermürbenden Drawdowns von Positionstrades.
+- Je Underlying werden Betrag und Dauer des maximalen Drawdowns festgehalten. Das erfasst eine Pfadabhängigkeit des Ergebnisses, die im Histogramm der Tagesrenditen nicht sichtbar ist.
 
 ## Regeln und Kriterien
 
@@ -219,6 +231,8 @@ aktualisiert: 2026-12-17
 - Eigene Grenzen lassen sich setzen, etwa wenn die Kurve um einen erheblichen Prozentsatz wie 15 oder 20 Prozent fällt.
 - Vorher ist der Punkt festzulegen, an dem das System endgültig gestoppt wird, zum Beispiel bei einem Drawdown von 30 Prozent.
 - Ein Nettogewinn bei enormen Drawdowns und/oder niedrigem Recovery Factor zeigt eine sehr schlechte, wenn auch positive Performance.
+- Als grobe Faustregel, abhängig von vielen Variablen, wirft ein Drawdown von 10 Prozent Vermarktungsprobleme und unangenehme Fragen auf, und ein Drawdown von 30 Prozent stellt die Frage des Überlebens.
+- Es muss bekannt sein, wie viele Verlusttage in Folge typisch sind, weil das die schwersten Arbeitsphasen sind. Ähnliche frühere Perioden anzusehen hilft zu sehen, dass das aktuelle Elend nicht das Ende bedeuten muss.
 
 ## Risiken und Grenzen
 

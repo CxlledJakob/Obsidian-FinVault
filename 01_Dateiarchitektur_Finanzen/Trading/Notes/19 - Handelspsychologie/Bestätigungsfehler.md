@@ -270,6 +270,19 @@ aktualisiert: 2026-12-18
 - Ein Verstoß gegen den Tradingplan geht oft auf fehlende Planung zurück, die Überraschung, Frustration und emotionale Störung erzeugt.
 - Handlungen, die im Rückblick unfassbar wirken, entstehen oft daraus, so auf die kurzfristige Aktion und ein einziges Marktszenario verriegelt zu sein, dass die Gesamtlage und mehrere Möglichkeiten nicht geplant werden.
 - Szenarioplanung am Vorabend, unabhängig von der Wahrscheinlichkeit, hält die Offenheit für mehrere Möglichkeiten und wirkt dem Verriegeln auf einen Basisfall entgegen.
+- Ist neue Evidenz vage oder unschlüssig, wird sie als Stützung der schon gefassten Meinung gelesen. Zeigt gemischte Evidenz in verschiedene Richtungen, etwa Gewinn je Aktie, Umsatz und geplante Investitionen in einer Gewinnmeldung, findet sich das Stück, das die vorherige Sicht bestätigt.
+- Widersprechende Evidenz wird nicht nur übergangen, sondern an einen höheren Beweisstandard gehalten. Stützende Evidenz braucht nur Plausibilität, widersprechende muss völlig überzeugend sein.
+- Die intensive Suche nach Fehlern in widersprechender Evidenz kann die ursprüngliche Überzeugung festigen: widerlegende Evidenz stärkt den vorherigen Glauben.
+- Evidenz schwerer zu gewichten, die eine zuvor gehaltene Sicht stützt, ist oft rational, sonst wären Überzeugungen instabil. Das setzt voraus, dass die aktuelle Überzeugung rational entstanden ist. Skepsis gegen widerlegende Evidenz ist in der Wissenschaft normal und wird zum Problem, wenn die ursprüngliche Überzeugung nicht auf solider Evidenz beruht und man schlecht weiß, für welche Überzeugungen das gilt.
+- Intelligente Menschen sind möglicherweise anfälliger für den Bestätigungsfehler, weil sie erwarten, recht zu haben und Bestätigung zu sehen. Ab einem bestimmten Punkt bringt neue Evidenz nichts mehr.
+- Bei Siegen und Verlusten gelten verschiedene Beweisstandards: Siege werden dem Können zugeschrieben, Verluste dem Pech.
+- Westen et al. (2006) ließen 30 Männer, je zur Hälfte Republikaner und Demokraten, im MRT widersprüchliche Aussagen von George W. Bush und John Kerry bewerten. Der mit Schlussfolgern verbundene dorsolaterale präfrontale Kortex war nicht beteiligt; am aktivsten waren Regionen für Emotionen, Konfliktlösung und Urteile über moralische Verantwortlichkeit. Dieselbe Information führte so zu entgegengesetzten Schlüssen.
+- Vor einem Experiment oder Backtest die Bewertungskriterien festlegen und danach aktiv nach falsifizierender Evidenz suchen. Übersteht eine Idee den Versuch, sie zu diskreditieren, ist das Vertrauen größer als nach einer Suche nur nach Bestätigung.
+- Camerer und Loewenstein (2003) berichten, dass eine Investmentbank Trader periodisch zwang, die Positionen untereinander zu tauschen, um die Bindung an das eigene Buch zu mildern.
+- Manche vorhersagbaren Muster in der Volatilität haben möglicherweise fortbestanden, weil Daten zur impliziten Volatilität bis vor Kurzem nicht weit genug verfügbar waren, um verbreitete, aber falsche Händlerweisheiten zu widerlegen.
+- Der Bestätigungsfehler tritt oft dort auf, wo die Evidenz echt gemischt ist und die richtige Antwort nicht völlig offensichtlich ist.
+- Bei der Suche nach Ideen und Strategien flexibel sein, beim Testen starr dogmatisch. Übersteht eine Idee den aktiven Versuch, sie zu diskreditieren, ist das Vertrauen in ihre Gültigkeit größer als nach einer Suche nur nach bestätigender Evidenz.
+- Aggressiv nach Evidenz suchen, die der eigenen Sicht oder Position widerspricht.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verschuldungsgrad
@@ -405,6 +405,10 @@ aktualisiert: 2026-12-17
 - Sie zeigt, in welchem Grad die Geschäftstätigkeit mit Schulden finanziert ist und ob das Eigenkapital die gesamten Verbindlichkeiten decken kann.
 - Ein Verhältnis von 2 bedeutet doppelt so viel Schulden wie Eigenkapital der Aktionäre, sodass das Eigenkapital die Schulden nicht decken könnte.
 - Value Investing sucht Firmen mit niedrigem Schuldenstand.
+- Sridharan (2012) zeigt, dass der Markt die Volatilität von Firmen mit hohem Leverage überschätzt.
+- Naiv läge bei hohem Leverage eine Long-Volatilitäts-Position nahe, weil Leverage und Ausfall zusammenhängen; eine hoch gehebelte Firma braucht aber guten Zugang zum Schuldenmarkt, und der Anleihemarkt versteht dieses Risiko besser als der Volatilitätsmarkt.
+- Dieselbe Untersuchung findet eine Überschätzung auch bei großer Firma und hohem Return on Assets und eine Unterschätzung bei hohen Forschungs- und Entwicklungskosten, hoher Cashflow-Volatilität und Earnings Management.
+- Bilanzgrößen, die größere künftige Unsicherheit anzeigen, sollen die Prognose der künftigen realisierten Volatilität stützen; der Befund zum Leverage ist dabei der überraschende Fall.
 
 ## Funktionsweise
 

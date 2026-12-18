@@ -38,6 +38,12 @@ aktualisiert: 2026-12-18
 - Große institutionelle Orders werden in winzige Child Orders zerlegt, über verschiedene Plätze gestreut und über den Tag ausgeführt.
 - Viele Stop-Orders liegen auf oder nahe Unterstützung und Widerstand, auch auf runden Zahlen nahe dem aktuellen Preis, und ihr Auslösen treibt den Preis weiter in Bruchrichtung.
 - High-Frequency-Händler können nahe der Unterstützung große Verkaufsorders ins Buch legen, um den nächsten Tick zu drücken und diese Sell-Stops auszulösen.
+- Was zu einem Zeitpunkt im Orderbuch steht, ist unwahrscheinlich die gesamte handelbare Stückzahl. Sichtbar sind nur ruhende Limitorders.
+- Merrill Lynch, 9:13 CST am 24. August 2007: 1.000 Stück kaufen erschiene als Schnitt 75,475 aus 200 zu 75,44, 500 zu 75,45 und 300 zu 75,54. Oft ist die Ausführung besser.
+- Wird die Order in kleinere Blöcke geteilt und getrennt ausgeführt, kann das eigene Kaufen neue Verkaufsorders in den Markt ziehen. Theoretisch soll ein Specialist das tun.
+- Iceberg-Orders und andere Algorithmen zeigen nicht die ganze Größe. Eine Iceberg-Order auf 1.000 Merrill Lynch kann die 700 bis 75,44 nehmen und danach wiederholt 100 zu 75,44 bieten. Zu jedem Zeitpunkt ist nur die Spitze im Buch.
+- Dark Liquidity, ursprünglich das interne Kreuzen großer Institute und inzwischen jeder nicht direkt sichtbare Handel, fehlt im Buch ebenfalls. Die eigene Interaktion verändert das Buch, analog zur Heisenbergschen Unschärfe.
+- Die kumulierte Größe im Buch gegen den Abstand vom Preis ist etwa V-förmig, Abbildung 6.9 zur Tiefe von Merrill Lynch.
 
 ## Funktionsweise
 

@@ -116,6 +116,39 @@ aktualisiert: 2026-12-18
 - Eine große ruhende Order von vielen hundert ES-Kontrakten oder mehr ist für solche Market Maker eine leichte Beute.
 - Floor-Trader gerieten in Schwierigkeiten, als ein wachsender Teil des Market Making elektronisch wurde. Anblicke und Geräusche der Pits gaben Hinweise auf Volumen und Kauf- und Verkaufsinteresse. Vor dem Bildschirm ohne diese Hinweise verloren sie ihr Gefühl für die Märkte.
 - In Steenbargers Bild einer Ausbildung, die durch viele Märkte und Stile rotiert, tendieren Trader mit gut entwickelten intuitiven Fähigkeiten zum Market Making und zum kurzfristigen Handel.
+- Market Maker verdienen den Großteil ihres Geldes, indem sie den Bid-Ask-Spread in den Optionen einsammeln.
+- Sie setzen ihre Quotierungen bereitwillig etwas zu hoch, um das Geschäft zu schützen, und kaufen damit Versicherung in Form eines leichten Long-Volatilitäts-Exposures besonders auf der Unterseite.
+- Diese Quotierungspraxis drängt die implizite Volatilität nach oben.
+- Varianzswaps werden nur bilateral im OTC-Markt gehandelt; die Märkte sind tendenziell weiter als Börsenmärkte, und die Zahl der Gegenparteien ist begrenzt.
+- Dynamisches Hedgen, das zum Handel von Volatilität über Optionen nötig ist, verursacht Transaktionskosten und erheblichen Overhead bei der Überwachung des Risikos.
+- Smile-Geschäfte sind vor allem für Market Maker relevant, die mehrbeinige Positionen eingehen können, ohne die gesamte Geld-Brief-Spanne im Optionsmarkt zu kreuzen.
+- Sind die Kunden lang Puts und kurz Calls, sind die Market Maker kurz Puts und lang Calls. Die Kunden hedgen typischerweise nicht, weil die Optionen ihr Hedge sind, die Market Maker hedgen. Zumindest ein Teil dieses Hedgings ist dynamisch.
+- Fällt der Markt auf die Shorts der Market Maker zu, erhöht der Market Impact ihres Hedgings die Volatilität. Läuft der Markt auf ihre Longs zu, geschieht das Gegenteil. Das Smile ist in diesem Sinn eine sich selbst erfüllende Vorhersage der Abhängigkeit der Volatilität vom Niveau des Basiswerts.
+- Parametrisiert man das Smile über das Delta und teilt alle Volatilitäten eines Monats durch die am Geld liegende Volatilität desselben Monats, entsteht eine über die Zeit bemerkenswert konstante Kurve. Der Autor kennt keinen Grund, warum das so sein muss. Es kann ein Artefakt davon sein, wie Market Maker ihre Volatilitäts-Smiles immer durch die Zeit fortgeschrieben haben.
+- Market Maker konzentrieren sich typischerweise auf Orderflow und Risiken in den kürzeren Laufzeiten. Das ist ein sinnvoller Einsatz ihrer Mittel. Dort liegt das meiste Volumen, und dort können Trades das Gesamtrisiko am schnellsten verändern.
+- Genau diese Aufmerksamkeit auf die Frontmonate, neben anderem, schafft für andere eine Handelsgelegenheit. Die impliziten Volatilitäten der hinteren Monate bewegen sich in der Praxis viel stärker, als ein Modell rationaler Erwartungen aus der Mean Reversion vorhersagen würde. Sie überreagieren.
+- Der Effekt wurde zuerst von Stein (1989) dokumentiert und besteht mehr als 20 Jahre später noch. Das legt eine psychologische Komponente im Verhalten der Market Maker nahe, weil sich Ausführung, Anpassung der Volatilitätsfläche und Risikomanagement in dieser Zeit dramatisch geändert haben.
+- Stein spielte die praktische Folge herunter. Bei einem langfristigen Mittel von 0,15 und einem Frontmonat von 0,25 wäre die längere Option bei der theoretischen Proportionalität 0,85 bei 0,235 und bei der beobachteten 0,95 bei 0,245. 1989 war die Differenz wirtschaftlich unbedeutend, 2012 ist sie es.
+- Das Hedgen auf ein Delta-Band wird häufig von Market Makern oder von Händlern weniger Produkte benutzt. Ein festes toleriertes Delta wird gewählt, und gehedgt wird, sobald das Delta dieses Delta überschreitet.
+- Macht man in Optionen den Markt, kommt der Edge aus der vereinnahmten Geld-Brief-Spanne. Um möglichst viel davon zu behalten, ist so viel Volatilitätsexposure wie möglich über andere Optionen zu hedgen, vorzugsweise indem auch dort die Spanne vereinnahmt wird. Praktisch bei Baird (1992) und Taleb (1997), formaler bei Carr, Ellis und Gupta (1998) sowie Hua und Wilmott (1999).
+- Wer dagegen bewusst die Spanne zwischen realisierter und impliziter Volatilität handeln will, kann das Volatilitätsexposure in der Regel nicht auf diese Weise weghedgen.
+- Die Sicht auf Transaktionskosten ist eine Mikrostrukturfrage und fällt je Teilnehmer anders aus. Fidelity sieht sie anders als ein Market Maker, der in der Rohöl-Pit der NYMEX steht.
+- Teilt man eine Kauforder in kleinere Blöcke, können neue Verkaufsorders in den Markt kommen. Theoretisch soll ein Specialist genau das tun.
+- Es gibt Hinweise, dass Optionskunden teilweise informiert sind. Dann wird ein neues Optionsgeschäft sofort auf das BSM-Delta gehedgt. Das spätere Nachhedgen folgt dem Band. Die Eröffnung nicht auf das Richtungsrisiko des Kunden überhedgen, außer Größe und Dauer dieser Fähigkeit sind bekannt.
+- Wird man als Market Maker auf dem Bid getroffen, werden die Preise nach mehreren Kriterien nach unten angepasst: nach der Größe des Trades und ihrer Wirkung auf das Inventar, danach, wie der Trade andere bestehende Risiken ausgleicht, und danach, ob die Gegenseite nützliche Information hergibt.
+- Die Preisanpassung wird von Inventar und Information getrieben. Das Inventar ist relativ eindeutig, den Informationsgehalt eines Trades zu deuten ist schwer.
+- Gute Market Maker lesen den Informationsgehalt besser als der Zufall. Die Fähigkeit ist wahrscheinlich nicht extrem, aber ein kleiner Edge kann große Gewinne bringen, wenn er oft genug wiederholt wird.
+- In einer Glückssträhne schreiben Market Maker die Gewinne leicht der Fähigkeit zu, den Informationsgehalt von Trades zu lesen, obwohl Glück wahrscheinlicher ist. Das führt zu zu aggressivem Handel und zu Quotes, die stärker auf vermeintliche Information reagieren und die Wirkung auf das Inventar vernachlässigen.
+- Dagegen hilft zu prüfen, dass nach Erfolgsphasen nicht mehr Risiko genommen wird, als die Kontogröße rechtfertigt.
+- Viele Market Maker verkauften Puts mit 20 bis 30 Delta und hedgeten das Gesamtexposure durch Kauf von at-the-money- oder Upside-Optionen.
+- Option Market Making von Allen Jay Baird (John Wiley & Sons, 1992) handelt davon, wie man Parketthändler wird, und behandelt Ausführung und Risikomanagement.
+- Option Market Making von Allen Jay Baird ist überhaupt nicht quantitativ.
+- Mit der abnehmenden Bedeutung des Parketthandels wird die Anwendbarkeit von Option Market Making von Allen Jay Baird begrenzter.
+- Trotzdem sollten alle Optionshändler Option Market Making von Allen Jay Baird lesen.
+- Option Market Making von Allen Jay Baird wäre das beste Buch über Options-Market-Making, selbst wenn es nicht das einzige wäre.
+- Die angesprochene Leserschaft, kleine Options-Market-Maker, musste sehr robuste, modellfreie Techniken des Risikomanagements lernen.
+- Baird stellt diese robusten, modellfreien Risikomanagement-Techniken so dar, dass sie für jeden in der Finanzwelt zugänglich sind.
+- Der Autor fände es schwer, Personen als Optionshändler ernst zu nehmen, die Option Market Making von Allen Jay Baird nicht gelesen haben.
 
 ## Funktionsweise
 
@@ -152,12 +185,14 @@ aktualisiert: 2026-12-18
 - In extremer Volatilität, wenn typischerweise keine Gegenpartei im Markt ist, sollen sie die Preise stabilisieren.
 - Sie verdienen gewöhnlich am Spread, der Differenz zwischen Bid- und Ask-Preis.
 - Sie können als Hedger gelten, weil sie je nach Bedarf in den Markt gehen, um das Risiko aller Positionen zusammengenommen neutral zu halten.
+- Verfall nahe am Strike verstärkt die Rückkopplung aus dem dynamischen Hedging der Market Maker. Sind sie long Gamma, kaufen sie unter dem Strike und verkaufen darüber und komprimieren so die realisierte Volatilität. Diese niedrige Volatilität schadet den Optionsinhabern. Das Liegen am Strike kann ihre Ursache sein.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- An den Hochs der Impliziten wollen Market Maker ihre Positionen gewöhnlich erleichtern; ein Positionstrader kann genau dort selektiv einsteigen.
 
 ## Regeln und Kriterien
 
@@ -194,6 +229,8 @@ aktualisiert: 2026-12-18
 - Das kann Interessenkonflikte erzeugen, weil der Broker bei drohenden großen Verlusten unethische Geschäfte an den Preisbewegungen ausführen könnte.
 - No-Dealing-Desk-Broker matchen die Kundenorders direkt am Markt als Intermediäre, und ihr Gewinn hängt nicht vom Handelsergebnis der Kunden ab.
 - ECN-Broker verbinden Trader mit allen Marktteilnehmern, STP-Broker verbinden sie direkt mit ihren Liquiditätsanbietern.
+- Volatility Cones sind für Market Maker oft ärgerlich: meldet der Cone eine historisch hohe Implizite, sind sie sie gewöhnlich schon short, weil sie sie auf dem gesamten Anstieg verkauft haben und nun auf einer Verlustposition sitzen.
+- Ein solches Allzeithoch ist dann kein guter Zeitpunkt, die Short-Position einzudecken; Market Maker verlieren in diesen Lagen ohnehin, und Unwissenheit ändert das nicht.
 
 ## Beispiele
 

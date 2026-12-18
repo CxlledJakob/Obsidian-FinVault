@@ -73,6 +73,17 @@ aktualisiert: 2026-12-18
 - Ohne genaue Erinnerung lässt sich das Trading nicht wirksam reviewen, besonders wenn an einem aktiven Tag Faktoren und die konkrete Begründung fehlen.
 - Vor den Aufzeichnungen fürchtete Chris Britton die Review von Verlusttrades und den Versuch, sich zu erinnern, was falsch lief. Das öffnete dem Bias die Tür und erschwerte das Lernen aus Fehlern.
 - Die Aufnahme macht die eigene Verantwortung für Fehler unausweichlich, weil Kontext der Preisaktion, Orderflow und Ausstiegsgrund sichtbar bleiben.
+- Der Hindsight Bias heißt auch I-knew-it-all-along-Effekt. Der eine realisierte Ausgang ist viel leichter zu fassen als die Vielzahl möglicher Ausgänge, die nicht eingetreten sind, und die eigenen Prognosen werden nachträglich an die Daten angepasst, wodurch ihre Genauigkeit überschätzt wird.
+- Der Effekt ist in der Politik (Blank, Fischer und Erdfelder 2003), in der Medizin (Arkes 1981), in Strafprozessen (Bryant und Brockway 1997) und in Wettbewerben (Louie, Curren und Harich 2000) beobachtet worden.
+- Diskretionärer Handel ist besonders anfällig, weil oft klare Regeln für die Trade-Auswahl oder die Haltedauer fehlen und viele mehrdeutige Informationen zu verarbeiten sind. Ein einzelnes Preischart zeigt eine Vielzahl von Mustern, die sich auf viele Arten deuten lassen. Im Nachhinein wirkt der Verlauf offensichtlich, in Echtzeit ist er das nicht.
+- Der Bias trifft auch professionelle Historiker. Er ist selbst dann schwer zu vermeiden, wenn man ausdrücklich vor ihm gewarnt wird, weil die Neigung tief sitzt.
+- Wissen wird gespeichert, indem es mit ähnlichen Ereignissen verknüpft wird, etwa Gewinnmeldungs-Trades miteinander, und nicht als Abfolge, etwa die Trades vom 23. November. Ist das Ergebnis bekannt, wird der Trade bei ähnlichen Trades abgelegt, und was zu welchem Zeitpunkt bekannt war, lässt sich schwerer erinnern.
+- Gute Aufzeichnungen mildern den Effekt, weil sich dann nüchtern feststellen lässt, was in jedem Zeitraum bekannt war.
+- Ein Trading-Journal, dem alle Lippenbekenntnisse zollen, das aber wenige wirklich führen, hilft gegen den Hindsight Bias, zusammen mit guten Aufzeichnungen, die nüchtern zeigen, was in jedem Zeitraum bekannt war.
+- Prognosen so formulieren, dass ein Fehlschlag klar definiert ist, macht sie falsifizierbar. Wenn der Volatilitätsspread innerhalb des nächsten Monats nicht zum Mittel zurückkehrt, aus dem Trade auszusteigen, ist eine klar definierte, falsifizierbare Prognose. Die Aussage, die Volatilität werde zurückkehren, ist keine.
+- Das gilt auf jeder Ebene einer Handelsoperation. Bei einem neuen Trade oder einem neuen Trader braucht es klar definierte Zeitpläne und Ziele.
+- Die größte Gefahr des Hindsight im Handel ist, zu groß zu handeln. Es ist leicht, das Ergebnis anzusehen, zu denken, man habe gewusst, dass es so kommt, und beim nächsten Mal viel größer zu handeln.
+- Der Bias führt dazu, Menschen nach dem Ereignis ungebührlich zu tadeln, weil im Rückblick jede Marktentwicklung offensichtlich wirkt. Wer andere Trader führt, muss das besonders beachten, sonst wirkt er nur als jemand, der am Montagmorgen das Offensichtliche erklärt.
 
 ## Funktionsweise
 

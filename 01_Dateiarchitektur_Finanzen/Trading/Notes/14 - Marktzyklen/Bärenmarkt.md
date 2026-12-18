@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bärenmarkt
@@ -199,6 +199,10 @@ aktualisiert: 2026-12-17
 - Ein Bärenmarkt bleibt nach dem Trendprinzip in der Regel im Rückgang, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
 - Nach der Trägheitsanalogie ist im Bärenmarkt ein weiterer Preisrückgang wahrscheinlicher als ein Richtungswechsel.
 - Prognosen sollen von diesem Fortbestand ausgehen.
+- Von 1990 bis 2011 lag der Median der 30-Tage-Volatilität des S&P 500 bei 21,6 Prozent, wenn der Index unter seinem 200-Tage-Durchschnitt lag, und bei 12,1 Prozent, wenn er darüber lag.
+- Die Verteilungen der Volatilität in Bären- und Bullenmärkten zeigen die Abbildungen 3.11 und 3.12; der Unterschied ist robust gegenüber Volatilitätsmaß und Länge des gleitenden Durchschnitts, der die Phase definiert.
+- Clustering ist in Bärenmärkten ausgeprägter als in Rallyes, der Abfall der Autokorrelationen ist in Bärenmärkten aber schneller.
+- Während Crashs oder anderer großer Paniken fällt die Autokorrelation am schnellsten ab.
 
 ## Funktionsweise
 

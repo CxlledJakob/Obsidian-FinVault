@@ -223,6 +223,8 @@ aktualisiert: 2026-12-18
 - Als Regel wird einer funktionierenden Strategie nichts hinzugefügt, ohne zugleich etwas wegzunehmen.
 - Mut gehört dazu, das Nicht-Wesentliche zu streichen. Wer Krücken hinzufügt, dem fehlt oft das Vertrauen in die wenigen wesentlichen Bestandteile.
 - Vieles ist interessant, aber nicht hilfreich und nicht handlungsleitend, und wird ein weiteres Hindernis.
+- Erfahrung schlecht zu nutzen heißt, an vergangene Daten überanzupassen. Noch nie gesehene große Abweichungen bedeuten nicht den besten Trade; die bisherige Erfahrung kann irrelevant geworden sein.
+- Erfahrung gut zu nutzen heißt, das Wissen defensiv einzusetzen: aktiv nach Dingen suchen, die nicht zu dem passen, was man früher gesehen hat, und dann besonders vorsichtig zu sein.
 
 ## Funktionsweise
 
@@ -324,6 +326,12 @@ aktualisiert: 2026-12-18
 - Enthält der untersuchte Zeitraum wild verschiedene Marktbedingungen, zum Beispiel 2008 und 2014 bei Aktien, werden Äpfel mit Birnen verglichen.
 - Bevor sich Muster oder Regeln identifizieren lassen, braucht es eine stabile Analyseperiode.
 - Innerhalb eines stationären Regimes lässt sich trennen, wie viel der Preisaktion einem Trend, wie viel zyklischem Verhalten und wie viel unerklärtem Rauschen zuzuschreiben ist.
+- Der Filter, der Optionen nur bei einem VIX unter seinem gleitenden Durchschnitt verkauft, ist erheblich weniger robust als der Filter über das Niveau des VIX.
+- Das Potenzial für Curve Fitting bei diesem Moving-Average-Filter ist erheblich.
+- Der Moving-Average-Filter übertrifft den Niveaufilter vor allem wegen der Ergebnisse vor 2004.
+- Nach 2004 verdoppeln beide Strategien ihr Equity-Niveau.
+- Die Turbulenz von 2008 lässt sich mit fast jeder Wahl des gleitenden Durchschnitts vergleichsweise einfach vermeiden.
+- Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind damit nicht einfach zu handhaben.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Leverage
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-17
 - Der Gesamt-Hebel ist das Verhältnis der Portfoliogröße zum Eigenkapital des Kontos.
 - Der Hebel folgt aus dem Verhältnis zwischen dem Geldbetrag, den man aufbringen muss, um etwas zu besitzen, und dem zugrunde liegenden Wert. Hoher Hebel vergrößert die mögliche Höhe von Gewinnen und Verlusten.
 - Hebel- oder Margin-Handel gibt größere Marktexposition, indem nur ein Teil des gesamten Positionswerts gezahlt wird; der Broker leiht Kapital, damit die Positionsgröße steigen kann.
+- Gehebelte ETFs sollen die Tagesrendite eines Referenzprodukts vervielfachen; SSO liefert zum Beispiel das Doppelte der Tagesrendite des S&P 500.
 
 ## Kernaussagen
 
@@ -405,6 +406,40 @@ aktualisiert: 2026-12-17
 - Das Werkzeug ist zweischneidig: es erlaubt einen größeren Anteil am Asset und damit viel höhere Gewinne, aber auch Verluste, als ein Kassageschäft oder ein Handel ohne Hebel.
 - Broker lassen den Hebel in der Regel selbst wählen. Verhältnisse liegen etwa bei 20 oder 30 zu 1 und reichen bis 300 oder mehr.
 - Ein Verhältnis von 30 zu 1 bedeutet, dass der Broker das 30-Fache des auf dem Konto verfügbaren Kapitals leiht.
+- Im Beispiel mit Drift 22 Prozent, annualisierter Volatilität 45 Prozent und risikofreiem Satz 8 Prozent ist die Kelly-Ratio 0,6914. Die Browne-Strategie handelt anfangs mit Hebel 1,8, dem Dreifachen des Kelly-Hebels, und senkt das Risiko, je näher das Ziel von 50 Prozent in 100 Handelstagen rückt.
+- Bei mehr Vorteil wird größer gehandelt. Bei mehr Varianz oder Unsicherheit wird kleiner gehandelt.
+- Die Wirksamkeit eines Trades lässt sich nicht allein an der Rendite beurteilen. Risiko zählt mit. Trades mit niedrigem Risiko lassen sich immer stärker hebeln, um die Rendite zu erhöhen.
+- Der verlangte Haircut ist kein Risikomaß. Er ist am besten als reine Finanzierungsanforderung zu lesen.
+- Die Sharpe Ratio ist hebelunabhängig, deshalb lassen sich Strategien und Trader in verschiedenen Feldern vergleichen.
+- Skalierbarkeit ist wahrscheinlich wichtiger als die Sharpe Ratio. Eine Sharpe Ratio von 3 ist sehr gut, aber eine Kapazität von nur einer Million Dollar kann nicht die Basis eines tragfähigen Geschäfts sein.
+- Das Hebelverhältnis steht fest im Prospekt; verfügbar sind die Verhältnisse 3, 2, −1, −2 und −3.
+- Bei den meisten dieser Produkte sind die maßgeblichen Renditen Tagesrenditen; eine kleinere Zahl von ETFs hebelt Monatsrenditen.
+- Diese Instrumente sind fortwährende Produkte auf realisierte Volatilität, und ihr Verständnis führt zu mehreren volatilitätsabhängigen Trades.
+- Volatility Drag bezeichnet den Effekt (1 plus x) mal (1 minus x) gleich 1 minus x², und dieser Wert ist kleiner als 1; x ist die Tagesrendite, und der Drag tritt bei allen Instrumenten auf.
+- Mit Hebel sind die Renditen größer.
+- Über die gesamte Periode betrug die Gesamtrendite von FXI 9,0 Prozent und die Rendite von FXP −49,2 Prozent.
+- Der Unterschied zwischen der Periodenrendite von FXI und der von FXP entsteht durch Volatilitätsdrag.
+- FXP liefert das negative Zweifache der jeweiligen Tagesrendite an jedem Tag einigermaßen.
+- Bei gehebelten ETFs gibt es ein Referenzprodukt zum Vergleich der Ergebnisse, und der Effekt ist offensichtlicher.
+- Die Dynamik des gehebelten ETF ist dL = L λ dS/S (Gleichung 13.1), mit Leverage-Verhältnis λ und Referenzpreis S.
+- Gleichung 13.1 gilt streng für eine stetig rebalancierte Strategie und ist eine brauchbare Näherung für tägliches Rebalancing.
+- Die grobe Idee der Strategie ist ein Payoff der Form (S/S_0)^λ.
+- Itôs Lemma auf den Ansatz L = L_0 (S/S_0)^λ ergibt dL = L [λ dS/S + 1/2 λ(λ−1) σ² dt] und damit nicht die gewünschte Lösung.
+- Die um einen Varianzterm ergänzte Wertentwicklung ist L = L_0 (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) (Gleichung 13.6).
+- Direktes Anwenden von Itôs Lemma zeigt, dass Gleichung 13.6 die von Gleichung 13.1 verlangte Handelsstrategie nachbildet.
+- Diese Fondsentwicklung hat zwei getrennte Teile: die naive gehebelte Rendite und den Drag durch die realisierte Varianz.
+- Der Mythos ist eine Übervereinfachung, weil die naive gehebelte Rendite den Drag der realisierten Varianz dominieren und eine Überperformance des gehebelten ETF bewirken kann.
+- Für den Zeitraum 2008 aus Tabelle 13.1, in dem FXI eine Rendite von 9 Prozent und eine realisierte annualisierte Volatilität von 146 Prozent hatte, gibt Gleichung 8.14 bei einem Zinssatz von 0 Prozent den kritischen Hebel nach dem Kelly-Kriterium mit 0,04 an.
+- Ein Hebel von 2 war damit eindeutig ein Problem.
+- Die Fonds-Emittenten gehen eine gehebelte Wette auf den Basiswert ein.
+- Diese gehebelten Wetten können so groß sein, dass das Wachstum negativ wird.
+- Weil Gleichung 13.6 L als Funktion von S beschreibt, lassen sich Optionen auf L als Compound Option auf S bepreisen.
+- Um L mit Optionen auf S zu replizieren, braucht man einen Korb gleich gewichteter Calls.
+- L ist eine Power-Option auf S mit dem Decay-Faktor exp(−σ²t).
+- Leveraged ETFs wirken anfangs einfach und uninteressant, sind aber tatsächlich ziemlich komplex.
+- Leveraged ETFs verhalten sich wie unbefristete Power-Optionen.
+- Leverage verschärft den Volatility Drag, den Compounding für alle Instrumente erzeugt.
+- Leveraged ETFs sind Produkte, die nicht verfallen.
 
 ## Funktionsweise
 
@@ -431,6 +466,19 @@ aktualisiert: 2026-12-17
 - Das erweiterte Wachstumsmodell lässt eine Kreditvariable Xb mit Obergrenze Ub zu; die Kreditkosten Tb,s sind unsicher, weil sich die Zinsen in der Planperiode ändern können und weil der Hebel der Strategien innerhalb der Periode schwanken kann.
 - Overlays brauchen keine implizite Kreditaufnahme und kein eigenes Kapital; die Kernanlagen stellen die Margin.
 - 130/20 ist mit 110 Prozent leicht gehebelt und zahlt Kreditkosten auf die zusätzlichen 10 Prozent.
+- Die Log-Vermögens-Allokation im normierten Ornstein-Uhlenbeck-Prozess ist minus W mal σ durch 2. Bei 100 Dollar Risiko und 1,8 Standardabweichungen Abweichung ist die Short-Position 90.
+- Die maximale Position liegt bei einer Abweichung von der Wurzel aus 2. Darüber wird die Position kleiner, weil der Verlust an Vermögen die bessere Abweichung überwiegt.
+- Die alte Market-Maker-Regel lautet, 100 auf der ersten Stufe zu verkaufen, dann 200 und dann 300. Wird der Kurs noch weiter vom fairen Wert weggedrückt, kauft er die Position zurück. Der Short von 600 Kontrakten ist dann zu groß im Verhältnis zur neuen Kontogröße, auch wenn sich die Fair-Value-Schätzung nicht geändert haben muss.
+- Für einen eigenständigen Fonds ist die Kontogröße das verwaltete Vermögen. Die meisten Optionshändler arbeiten nicht so. Vertretbar sind die Rendite auf den genutzten Haircut, also auf das gebundene Kapital, und die Rendite auf den maximal erlaubten Haircut, also auf das vom Management zugeteilte Kapital.
+- Ist das zugeteilte Geld nicht voll gebunden, zeigt das fehlende Gelegenheit und eine Begrenzung der Breite der Strategie. Die Rendite auf gebundenes Kapital hilft wenig, wenn sich nur ein oder zwei Trades im Jahr finden.
+- Manche Banktrader haben keinen Zugriff auf Haircut-Beträge. Sie können absolute Dollarrenditen statt prozentualer oder logarithmischer Renditen nutzen, nötig wenn Trades nur über Kreditlinien und nicht über Cash oder Gleichwertiges gedeckt sind.
+- Unter Vernachlässigung von Finanzierungs- und Transaktionskosten ist die Rendite des gehebelten ETF L gleich λ mal der Rendite des Referenzinstruments S; λ ist das Leverage-Verhältnis.
+- Die Analyse der Aufzinsungsmathematik stützt sich weitgehend auf Zhang (2010).
+- Carr und Madan (1998) zeigten, dass sich jede Payoff-Funktion g(S) replizieren lässt als g(S) = g(c) + g′(c)(S − c) + Integral von −∞ bis c von g′′(X)(X − S)+ dX + Integral von c bis ∞ von g′′(X)(S − X)+ dX (Gleichung 13.11).
+- Der Optionswert ist O(g) = g(c) + g′(c)(C − P) + Integral von 0 bis c von g′′(X)P(X) dX + Integral von c bis ∞ von g′′(X)C(X) dX, und das gilt für jeden Skalar c (Gleichung 13.12).
+- Setzt man g(S) = L und wählt c = 0, so gilt O(g) = 2 (L0/S0) exp(−σ²t) mal dem Integral von c bis ∞ von C(X) dX (Gleichung 13.13).
+- Für λ > 0 und einen Strike k, gemessen in Einheiten von L, ist die Payoff-Funktion g(S) = [L0 (S/S0)^λ exp((λ − λ²/2) σ²t) − k]+ (Gleichung 13.14).
+- Für λ > 0 ergibt Ableiten und Einsetzen in Gleichung 13.11 den Call auf L in Calls auf S: CL = (L0/S0) λ exp((λ − λ²/2) σ²t) mal [k*^(λ−1) CS(S0 k*, t) + (λ − 1) mal dem Integral von k* bis ∞ von X^(λ−2) CS(S0 X, t) dX] (Gleichung 13.15).
 
 ## Voraussetzungen
 
@@ -441,6 +489,7 @@ aktualisiert: 2026-12-17
 - Mitglied einer Proprietary-Firma, genannt werden Bright Trading, ECHOtrade und Genesis Securities, wird, wer die NASD-Series-7-Prüfung besteht und als registrierter Vertreter einer Brokerage gilt, eigenes Kapital einzahlt und die weiteren NASD-Auflagen erfüllt.
 - Die Wahl zwischen Retail und Proprietary hängt vom Kapitalbedarf, vom Stil der Strategie und vom Können ab.
 - Im üblichen Fall liegt der Kreditzins r tief B über dem Anlagezins r tief L. Das Vorzeichen der Ableitung des optimalen Mix nach dem Zins ist dann nicht ohne Weiteres bestimmbar. Bei drei getrennten No-easy-money-Bedingungen für Long, Short und gemischte Finanzierung reduziert sich die Lage auf die eine Gleichgewichtsforderung, sobald beide Zinsen gleich sind.
+- Für die Herleitung wird angenommen, dass das Referenz-ETF einer geometrischen Brownschen Bewegung dS = µ S dt + σ S dz folgt, mit Drift µ, Volatilität σ und Brownscher Bewegung z (Gleichung 13.2).
 
 ## Anwendung im Trading
 
@@ -462,6 +511,15 @@ aktualisiert: 2026-12-17
 - Das Equal-Leverage-Modell, üblich bei Aktientradern, legt einen festen Anteil des Eigenkapitals in jede Position. Im Beispiel sind das 3 Prozent, willkürlich gewählt.
 - Bei einer Million Dollar wird im 3-Prozent-Equal-Leverage-Beispiel keine Position größer als 30.000 Dollar: 1.000 Aktien einer 30-Dollar-Aktie, aber nur 300 Aktien einer 100-Dollar-Aktie.
 - Dieses Equal-Leverage-Beispiel auf den Dow-30-Werten von Januar 1992 bis Juni 1997 brachte über 5,5 Jahre 231.121 Dollar, eine jährliche Rendite von 3,86 Prozent und einen maximalen Drawdown von 3,72 Prozent.
+- Für die gezeigten Verkäufe von Straddles und Strangles auf QQQ wurde strategy-based Margining angenommen, das konservativer ist als das Portfolio-Margining, das die meisten Profis erhalten könnten.
+- Das angenommene Anfangskapital für diese Beispiele betrug 100.000 Dollar.
+- Als eigene Produkte lassen sich gehebelte ETFs mit einer Position im Referenzfonds zu einer dauerhaften Position verbinden, die nur von der realisierten Volatilität abhängt.
+- Man kauft einen Dollar von L und verkauft λ Dollar von S leer; ist λ kleiner als 0, bedeutet das, dass man L kauft.
+- Das Kontokapital lautet E = L/L_0 − λ S/S_0 − (1 − λ); der letzte Term ist die Bargutschrift oder Barbelastung für das Eingehen der Position (Gleichung 13.7).
+- Aus Gleichung 13.6 folgt E = (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) − λ S/S_0 − (1 − λ) (Gleichung 13.8).
+- Zur Konkretheit und Einfachheit wird λ gleich 2 gewählt.
+- Für λ = 2 gilt E = (S/S_0)^2 exp(−σ² t) − 2 S/S_0 + 1 (Gleichung 13.9).
+- Das Verständnis, dass Leveraged ETFs komplex sind, Exposure gegenüber realisierter Volatilität haben und nicht verfallen, erlaubt, sie erfolgreicher zu handeln und verschiedene volatilitätsabhängige Spreads zu konstruieren.
 
 ## Regeln und Kriterien
 
@@ -492,6 +550,15 @@ aktualisiert: 2026-12-17
 - Das Worst-Case-Risiko wird über die Standardabweichung des Risikos auf dem gewählten Hebel geprüft. Bei 40 Prozent Rendite und 10 Prozent als einer Standardabweichung besteht in einem Jahr eine Chance von 16 Prozent auf 10 Prozent Drawdown, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent.
 - Wer 20 Prozent Verlust oder mehr nicht verkraftet, handelt nach Kaufman nur einen Teil der zugeteilten Mittel.
 - Die Empfehlung, besonders am Anfang, ist, keinen Hebel zu nutzen oder ihn so niedrig wie möglich zu halten, weil diese Art zu handeln ein höheres Risiko hat und fortgeschrittenes Wissen im Kapitalmanagement verlangt.
+- Ein Trade soll groß genug sein, dass die Gewinne etwas bedeuten, und nicht so groß, dass die Verluste katastrophal sind. Lässt sich diese Größe nicht finden, hat der Trade wahrscheinlich von Anfang an zu wenig Vorteil.
+- Die Positionsgröße kann aus einem Verlusttrade keinen Gewinntrade machen. Die Wahl wirkt aber erheblich auf Profitabilität, Varianz und Drawdowns.
+- Teil-Kelly über die Wahl von W0 mildert das aggressive Schema, das den Erwartungswert des Logarithmus maximiert.
+- Nur wer wenige Produkte handelt oder Produkte mit sehr ähnlichen Preis- und Volatilitätsmerkmalen, kann Haircut und Risiko eng zusammenbringen. Im Allgemeinen gilt das nicht.
+- Im Aktienbereich wird der Haircut einer Short-Option oft auf eine Bewegung des Underlyings von 15 Prozent gerechnet. Das überschätzt das Risiko einer Short-Volatilität in IBM, die mit einer impliziten Volatilität im Zehnerbereich handelt, dramatisch und unterschätzt das Risiko einer Short-Volatilität in einem Biotechnologieunternehmen mit einer impliziten Volatilität von mehr als 100 dramatisch.
+- Für eine Clearingfirma kann der Haircut ein gültiger Weg sein, ihr Geschäft zu steuern. Für einen Optionshändler, der sein eigenes Risiko steuert, ist er ein schlechter Weg.
+- Eine Strategie mit 6 Prozent Rendite kann tragfähig sein, wenn zu 5 Prozent geliehen wird und der Hebel den Vorteil bringt, und sie ist nutzlos, wenn der Leihsatz 6 Prozent beträgt.
+- Die Größe nach jüngsten Ergebnissen stark zu ändern ist suboptimal. Kontogröße und Sizing-Schema werden gewählt und gehalten.
+- Um Optionen auf Leveraged ETFs mit denen auf das Referenzprodukt zu vergleichen, muss man den wahrscheinlichsten Endpreis des ETF berechnen.
 
 ## Risiken und Grenzen
 
@@ -575,6 +642,10 @@ aktualisiert: 2026-12-17
 - Macht eine gehebelte Position Verlust, wird die Deckungs-Margin nach und nach verbraucht, also die Marktexposition auf Basis des Kontokapitals.
 - Fällt diese Margin unter das Minimum, das die Position verlangt, stellt der Broker einen Margin Call aus: die Exposition ist zu hoch und das Marktrisiko liegt über dem Erlaubten.
 - Wird die Exposition dann nicht durch Schließen einer Position gesenkt, schließt der Broker automatisch, als Risikokontrolle.
+- Trading-Firmen setzen typischerweise große Hebel ein; eine reine Varianz-Verkaufsstrategie wäre wegen ihrer Drawdowns für sie wahrscheinlich kein gutes Handelsverfahren.
+- Der Mythos, gehebelte ETFs gingen gegen null, entsteht aus einem Missverständnis der Folgen des Volatilitätsdrag.
+- Die Vorstellung hinter diesem Mythos ist, dass der Hebel des Volatilitätsdrag den ETF gegen null zieht.
+- Zu klären ist, warum ein Hebel von eins kein Problem ist und welcher kritische Hebel gilt, falls es einen gibt.
 
 ## Beispiele
 
@@ -658,6 +729,15 @@ aktualisiert: 2026-12-17
 - Ein S&P-Kontrakt kontrolliert 225.000 Dollar Aktien auf einem Konto von 15.000 Dollar.
 - 312 IBM-Aktien zu 141 Dollar kosten 43.992 Dollar, über 80 Prozent eines Kontos von 50.000 Dollar. 1.250 Aktien bei einem Stop von nur 1 Dollar würden 176.250 Dollar kosten und gehen selbst bei voller Margin nicht, obwohl das Verlustrisiko weiter 2,5 Prozent ist.
 - Ein Aktienportfolio von einer Million Dollar, das volle Margin nutzen will und je Position 1 Prozent riskiert, kann nur etwa fünf Aktien kaufen, weil der Kurswert nahe an das Margin-Limit von 2 Millionen Dollar kommt.
+- Tabelle 9.1 zu IBM: verfügbarer Haircut 80.000 Dollar, durchschnittlicher Haircut 51.747 Dollar, durchschnittliche Rendite auf den Haircut 0,007, Sharpe Ratio auf das genutzte Kapital 9,45 und auf das erlaubte Kapital 10,13.
+- Ein neuer Betrieb soll im ersten Jahr 1 Million Dollar auf einem durchschnittlichen Haircut von 1 Million Dollar verdienen. Zwischen 400.000 und 1 Million Dollar wird weitergemacht. Zwischen einem Verlust von 200.000 und einem Gewinn von 400.000 Dollar wird die Größe zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert.
+- In der Vierteljahressimulation bei erwarteter Rendite von 100 Prozent auf den Haircut und Sharpe Ratio 4 verdient ein Pfad 2.500.000 Dollar auf einem Haircut von 1.000.000 Dollar, ein anderer verliert 100.000 Dollar.
+- Steigt ein Instrument am ersten Tag um 5 Prozent und fällt am zweiten um 5 Prozent, läuft der Preis von 100 Dollar über 105 Dollar auf 99,75 Dollar; die Long-Position verliert trotz zweier betragsgleicher Gegenbewegungen.
+- FXI ist ein iShares-ETF und soll den FTSE/Xinhua China 25 Index abbilden.
+- FXP ist ein iShares-ETF und soll das −2-Fache der Tagesrenditen dieses Index liefern.
+- Tabelle 13.1 zeigt die Renditen von FXI und FXP vom 27. Oktober 2008 bis zum 20. November 2008.
+- TLT soll die Tagesrendite und UBT das Zweifache der Tagesrendite des Barclays Capital U.S. 20+ Year Treasury Index liefern.
+- Vom 1. Juni 2011 bis zum 1. Juni 2012 gewann TLT 37,9 Prozent und UBT 82,1 Prozent, eine Überperformance von 6,3 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -665,6 +745,7 @@ aktualisiert: 2026-12-17
 - Die Mathematik weist die Allokation über alle Strategien als optimal aus, solange erwartete Renditen und Volatilitäten unverändert bleiben.
 - Kurzfristig kann Überinvestition, also ein Hebel über dem Log-Optimum, eine höhere Gewinnwahrscheinlichkeit haben als die Log-Maximierung, bei niedrigerem Nutzen.
 - Ein Rückgang der Volatilität erhöht den Kelly-Hebel. Short-Volatilität kann diesen Rückgang verstärken, bis Hebelreibung den Prozess umkehrt und der Hebel mit steigender Volatilität fällt.
+- Der verbreitete Mythos, gehebelte ETFs seien mathematisch darauf angelegt, auf null zu fallen, ist nach dem Text falsch.
 
 ## Eigene Erkenntnisse
 

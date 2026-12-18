@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Principal Component Analysis
@@ -79,6 +79,11 @@ aktualisiert: 2026-12-13
 - Die Faktorenanalyse ist modellbasiert und schätzt Gewichte von Linearkombinationen so, dass die Abweichung zwischen Beobachtungen und angepassten Werten minimal wird; die Unterscheidung zur PCA bleibt bewusst unscharf.
 - Die Wahl der Faktorzahl m ist hoch subjektiv und ähnelt der Wahl der Komponentenzahl; die PCA liefert oft die erste Schätzung von m, die danach durch Likelihood-Ratio-Tests und Residuenanalyse des m-Faktor-Modells verfeinert wird.
 - Varimax-Rotation und Principal Factors, verwandt mit der Hauptkomponentenanalyse, wählen aus den unendlich vielen äquivalenten Faktormengen ein eindeutiges Mitglied.
+- Eine Parallelverschiebung des impliziten Volatilitäts-Smiles erklärt zwischen 65 und 80 Prozent der gesamten Variation der Volatilität. Eine Kippung der Kurve erklärt weitere 5 bis 15 Prozent, die Krümmungskomponente etwa weitere 5 Prozent. Am wichtigsten ist daher die Dynamik des Gesamtniveaus, danach die Steigung der Kurve. Das Niveau ist vielfach veränderlicher und wirtschaftlich bedeutsamer. Die Dynamik des Smiles kann verführen.
+- Die Hauptkomponentenanalyse ist hier das Werkzeug, um die relative Bedeutung verschiedener Bewegungsarten der Volatilitätsfläche zu bestimmen. Sie reduziert die Dimension von Datensätzen. Eine Einführung gibt Alexander (2001a).
+- Derman und Kamal (1997) wandten die Hauptkomponentenanalyse auf S&P-500- und Nikkei-Optionen an. Sie untersuchten die tägliche Änderung der Volatilitätsfläche, parametrisiert durch Delta und Restlaufzeit.
+- Skiadopoulos, Hodges und Clelow (2000) wandten sie auf Änderungen der impliziten Volatilitäten des S&P 500 in gegebenen Laufzeitgruppen an, mit Strike und mit Moneyness.
+- Alexander (2001b) wandte sie auf die täglichen Änderungen der Abweichungen der Strike-Volatilitäten von den am Geld liegenden Volatilitäten an. Ihre Arbeit ist hier am direktesten nützlich. Von ihr stammen die Anteile 65 bis 80 Prozent, 5 bis 15 Prozent und etwa 5 Prozent.
 
 ## Funktionsweise
 

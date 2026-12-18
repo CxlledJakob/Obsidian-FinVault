@@ -165,6 +165,8 @@ aktualisiert: 2026-12-18
 - Wer so auf die kurzfristige Aktion und ein einziges Szenario verriegelt ist, handelt am Tag oft so, dass es im Rückblick unfassbar wirkt.
 - Die Planung nimmt dem Markt einen großen Teil der Fähigkeit, mit Schock zu erfüllen, und erlaubt entschlossenes Handeln bei mehreren möglichen Ausgängen.
 - Die Überraschung versetzt in Stress, beeinträchtigt die Wahrnehmung und senkt die Fähigkeit, ruhig nach dem vorherigen Plan zu handeln.
+- Neben der Frage, was bei fünf Standardabweichungen geschieht, die nur hilft, wo die Gauß-Verteilung die Bewegungen gut beschreibt, muss das Szenario bekannt sein, dass der Basiswert um 50 Prozent fällt, auch wenn das nie eingetreten ist.
+- Extremrisiko wird nicht aus den Momenten der Gauß-Verteilung und nicht aus demselben Modell abgelesen, mit dem die Position bepreist wurde.
 
 ## Funktionsweise
 

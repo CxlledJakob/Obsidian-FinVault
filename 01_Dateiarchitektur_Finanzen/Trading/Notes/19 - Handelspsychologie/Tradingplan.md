@@ -298,6 +298,24 @@ aktualisiert: 2026-12-18
 - Der am meisten vernachlässigte Entwicklungsbereich unter Tradern ist die Kreativität. Der Schwerpunkt liegt auf dem Ausführen der Trades und dem Steuern des Risikos, selten auf der Erweiterung der kreativen Fähigkeit, Ideen zu erzeugen.
 - Im Trading-Geschäft wird an der Erzeugung von Ideen gearbeitet, an der Führung der Trades und an der eigenen Person und der eigenen Leistung.
 - Die vier Best Processes sind die Anpassung an sich ständig ändernde Märkte, der Aufbau sozialer, emotionaler, kognitiver und persönlicher Stärken, die Pflege der Kreativität und die Entwicklung von Best Practices in jedem Teil des Tradings.
+- Bevor ein Money-Management-Schema gewählt wird, müssen monetäre Ziele, Zeitvorgaben und der maximal tragbare Drawdown festliegen. Die Benchmarks stehen, bevor der Handel beginnt, damit die Übersteuerung durch einen selbst oder die Kapitalgeber schwerer fällt.
+- Drei Stufen werden im Voraus definiert. Erfolg ist die Rendite für einen uneingeschränkten Erfolg der Periode. Respektabilität ist angemessen, aber unauffällig. Scheitern ist das Niveau, auf dem der Betrieb gestoppt wird.
+- Ziele setzen erst nach realistischer Einschätzung der eigenen Fähigkeit und der Gelegenheiten. Eine Rendite von 100 Prozent ist für einen Long-only-Händler bei 10 Prozent typischer Drift und 30 Prozent annualisierter Volatilität wild unrealistisch.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
+- Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
+- Die Planung und Analyse vor dem Trade ist gewöhnlich der wichtigste Teil jedes Geschäfts.
+- Das gilt besonders für den Volatilitätshandel, weil der Vorteil nur langsam und verrauscht angesammelt wird.
+- Ohne einen guten Plan ist es sehr leicht, sich während des Trades selbst infrage zu stellen.
+- Eine alte Handelsweisheit lautet: den Trade planen und dann den Plan handeln.
+- Das Ziel muss klar definiert, leicht ausdrückbar und genau eine Sache sein.
+- „Möglichst viel Geld bei minimalem Risiko und stetigem Einkommen“ ist kein Ziel, sondern drei Ziele.
+- Wer das Ziel nicht klar ausspricht, erreicht nichts.
+- Die übrigen Teile der Handelsstrategie werden nach dem Ziel entwickelt und immer danach beurteilt, wie sie in den vom Ziel gesetzten Rahmen passen.
+- Ein Modell ist keine Strategie, und eine Strategie ist kein Geschäft.
+- Technisches Wissen über Preismodell, Volatilität, Hedging, Positionsgröße und einfache Psychologie muss gelernt werden, weil es lernbar ist.
+- Technisches Wissen über Preismodell, Volatilität, Hedging, Positionsgröße und einfache Psychologie garantiert keinen Erfolg, weil weitere Aspekte ebenfalls vorhanden sein müssen.
+- Ein großer Teil des Erfolgs liegt in der Wahl guter Produkte.
+- Das Ziel ist, Geld zu verdienen, nicht zu zeigen, welch großer Händler man ist.
 
 ## Funktionsweise
 
@@ -346,6 +364,7 @@ aktualisiert: 2026-12-18
 - Portfolio- und Risikomanagement kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
 - Selbstmanagement hält den mentalen, emotionalen und körperlichen Zustand auf dem Höchstniveau für optimale Entscheidungen.
 - Performance-Management prüft die Leistung in jedem dieser Bereiche, lernt aus guter und aus schlechter Leistung, setzt Ziele für die künftige Leistung und folgt Plänen, um diese Ziele zu erreichen.
+- Der Trade läuft von der Suche nach einem aussichtsreichen Geschäft und von Messung und Prognose der Volatilität über Ausführung und Hedging der Optionen und das Nachhedgen nach dem vorher festgelegten Plan bei fortlaufender Neubewertung bis zum Ausstieg und zur Nachhandelsanalyse.
 
 ## Voraussetzungen
 
@@ -585,6 +604,21 @@ aktualisiert: 2026-12-18
 - Best Practices der Ideenerzeugung, der Übersetzung in Trades und der Ausführung und Führung müssen zu konkreten, wiederholbaren Prozessen verflochten werden.
 - Vor einer Datenveröffentlichung werden Szenarien geprobt, zur Schlagzeile und zu den für die Fed relevanten Komponenten, die jüngsten Reaktionen werden in Trendbewegungen und später zurückgenommene Bewegungen getrennt, und der Spielplan wird aufgeschrieben, besprochen und in den Minuten davor laut durchgegangen.
 - Die Mindmap einer Trade-Idee, etwa eines erwarteten Anstiegs der US-Zinsen, macht die Annahmen sichtbar und warnt vor Evidenz, die sie stützt oder untergräbt.
+- Beispiel im ersten Jahr auf einem durchschnittlichen Haircut von 1 Million Dollar: 1 Million Dollar Gewinn ist das Ziel. Zwischen 400.000 und 1 Million Dollar wird weitergemacht. Zwischen einem Verlust von 200.000 und einem Gewinn von 400.000 Dollar wird die Größe zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Nach einem Quartal wird geprüft, ob sich materiell etwas geändert hat, etwa Penny-Quotierung bei Optionen. Gewinne über 400.000 Dollar können mehr Kapital für diesen Trade rechtfertigen. Zwischen 0 und 200.000 Dollar bleibt die Zuteilung, bei vorsichtigem Optimismus. Verluste über 250.000 Dollar stoppen den Handel und lösen die Neubewertung aus.
+- Kontogröße und Sizing-Schema werden gewählt und gehalten. Die Größe nach jüngsten Ergebnissen stark zu ändern ist suboptimal. Ein vorher beschlossener Plan für den Weg aus einem Drawdown-Loch ist Teil der Vorbereitung, weil Drawdowns eine Tatsache sind.
+- Weiter gehandelt wird, wenn die Grundidee weiter gefällt, die Ergebnisse zur Vergangenheit und zum Backtest passen, der Markt nicht offensichtlich und dramatisch anders ist und das Gesamtportfolio des Kapitalgebers sich nicht dramatisch geändert hat. Fehlt das Vertrauen, wird der Trade gar nicht gemacht.
+- Die Frage, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum, deckt schleichende Änderungen an einem selbst oder am Markt auf. Flexibilität bei der Produktwahl ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt; als hypothetische Übung hilft die Frage trotzdem.
+- Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues.
+- Jede Übersteuerung eines Signals, durch Trader oder Manager, wird festgehalten, damit der Erfolg solcher Eingriffe bekannt ist.
+- Alle Trades haben vorher festgelegte Ziele, sodass Erfolg und Scheitern im Voraus definiert sind.
+- Gesucht werden Lagen, in denen die implizite Volatilität deutlich von den eigenen Prognosen abweicht, für die einzelne Aktie und im Marktkontext.
+- Die fundamentale Ursache der Abweichung zwischen impliziter Volatilität und der eigenen Prognose ist zu bewerten.
+- Der Trade wird in passender Größe ausgeführt und innerhalb vorab festgelegter Hedging-Bänder abgesichert.
+- Gehalten wird, bis der Edge realisiert ist, die Volatilitätsprognose sich deutlich ändert oder die Position verfällt.
+- Das Risiko wird fortlaufend im Kontext des Gesamtportfolios bewertet.
+- Statt eines rein auf Gewinn und Verlust gestützten Stops gilt ein Plan aus der Edge-Bewertung und der anfänglichen Trade-Größe.
+- Gefällt der Trade nach der fortlaufenden Neubewertung von Prognosevolatilität, impliziter Volatilität und verbleibendem Vega noch, wird er behalten oder aufgestockt.
 
 ## Risiken und Grenzen
 
@@ -629,6 +663,7 @@ aktualisiert: 2026-12-18
 - Billy verarbeitet neue Entwicklungen, bewertet ihre Relevanz und passt den Tag über seine Tradingpläne und Positionen an, um schnelle Entwicklungen zu erfassen. Der Stil funktioniert über verschiedene Marktzyklen und erzeugt zugleich niedrige Herzratenvariabilität.
 - Die Frage nach dem Ausführungsort der E-Mini-Order blieb ohne Lösung; die Frage, ob es ein Trendtag sei, verneinte die Checkliste einhellig, und der Long unter dem zentralen Durchschnittspreis, passend zum Range-Trade, sparte mehrere Punkte.
 - Die Eintrittsregel des fluenten Händlers verlangte eine fundamentale Geschichte und günstige Preisaktion; die Ideen sollten fundamentale Entwicklungen weltweit und Preistrends in den Märkten nutzen, die Größe war moderat, Stops und Kursziele waren leidlich weit, und er blieb länger bei den Ideen als der durchschnittliche Geldmanager.
+- Auch erwartete 100 Prozent Rendite auf den Haircut und eine Sharpe Ratio von 4 können über ein Vierteljahr einen Gewinn von 2.500.000 Dollar auf 1.000.000 Dollar Haircut oder einen Verlust von 100.000 Dollar erzeugen. Realistische Ziele am Start ersparen den Ärger, eine kurze schlechte Stichprobe mit dem Ende der Strategie zu verwechseln.
 
 ## Unterschiedliche Quellenpositionen
 

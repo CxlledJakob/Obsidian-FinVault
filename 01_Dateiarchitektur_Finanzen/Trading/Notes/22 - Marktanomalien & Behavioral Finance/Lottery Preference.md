@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Lottery Preference
@@ -43,6 +43,10 @@ aktualisiert: 2026-12-14
 - Eine zweite Erklärung lautet, dass Spieler Kombinationen aus niedriger Wahrscheinlichkeit und hohem Preis den Kombinationen aus hoher Wahrscheinlichkeit und niedrigem Preis vorziehen; Glück und Unterhaltung fehlen beim Setzen auf Favoriten weitgehend.
 - Rosett baut über Parlays und andere Kombinationen Wetten mit niedriger Wahrscheinlichkeit und hohem Preis, um die Longshot-Schwanzverzerrung zu umgehen und die Favoritenverzerrung zu nutzen; Daily Double, Exacta und Quinella liefern danach dennoch keine positiven Nettorenditen.
 - Das Publikum nutzt Daily Double, Quinella und Exacta, um Einsätze mit niedriger Wahrscheinlichkeit und hoher Auszahlung zu konstruieren.
+- Anleger, die lotterieartige Renditen suchen, kaufen Calls.
+- Ni (2009) sowie Hodges, Tompkins und Ziemba (2003) zeigen, dass die Renditen long Calls umso schlechter werden, je weiter aus dem Geld der Strike liegt.
+- Entgegen Talebs Argumenten scheinen die Käufer dieser Optionen Schiefe zu suchen.
+- Diese Nachfrage hebt die Preise der Calls.
 
 ## Funktionsweise
 

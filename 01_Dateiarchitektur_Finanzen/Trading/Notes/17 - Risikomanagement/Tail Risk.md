@@ -352,6 +352,38 @@ aktualisiert: 2026-12-18
 - Worst-Case-Overnight-Bewegungen im aktuellen Volatilitätsregime können für S&P-Futures eine adverse Excursion von 1 Prozent sein.
 - Ein Ereignis, das man sich als eines von zwanzig vorstellt, ist bei Dutzenden Trades im Monat oder Quartal garantiert. Die Größe muss das Überleben in diesem Worst Case sichern.
 - Ein überlegener Edge kann durch einen einzigen katastrophalen Verlust vollständig zunichtegemacht werden.
+- Extremrisiko darf nie in den Momenten der Gauß-Verteilung gedacht werden. Fünf Standardabweichungen helfen nur in Lagen, in denen Bewegungen gut gaußsch beschrieben sind.
+- Bekannt sein muss auch, was ein Rückgang des Basiswerts um 50 Prozent bedeutet, selbst wenn er nie eingetreten ist.
+- Merton (1976) meinte, extreme Sprünge ließen sich wegdiversifizieren. Händler müssen hoffen, dass er recht hatte.
+- Tail Risk lässt sich oft durch den Handel weit aus dem Geld liegender Optionen deckeln. Einzelpositionen klein zum Gesamtportfolio zu halten hilft ebenfalls.
+- Im Allgemeinen wird man dafür bezahlt, Risiken zu tragen. Zu trennen ist, in welchen Risiken eine Edge steckt und in welchen nicht. Die Größe von Risiken darf nie aus demselben Modell geschätzt werden, mit dem sie bepreist wurden.
+- Sprünge von 70 bis 80 Prozent an einem Tag, bei Biotech-Aktien nicht selten, lassen sich nicht hedgen. Die Replikation scheitert vollständig.
+- Den schlimmsten Fall nicht nach dem schlimmsten bisherigen Ereignis beurteilen. Wer Volatilität verkauft, erhält einen Teil der Prämie als Versicherungsprämie für Ereignisse, die noch nie eingetreten sind.
+- Ist man kurz am Geld liegende Optionen, wird das Volatilitätsgeschäft gegen Sprünge geimpft, indem Optionen in den Flügeln gekauft werden. Ist man lang Optionen, ist das Exposure in Sprüngen erwünscht.
+- Sprungrisiko ist über Produkte zu streuen, und jede Position ist so zu bemessen, dass die Gesamtverluste begrenzt sind.
+- Replikationsrisiken aus unvollkommenem Hedging können die erwarteten Gewinne aus der vermeintlichen Fehlbepreisung der impliziten Volatilität leicht übersteigen.
+- Die Breite eines Delta-Bands richtet sich gewöhnlich nach dem Dollar-Risiko einer nicht hedgebaren Lücke wie eines Eröffnungssprungs und kann vom Vorzeichen des Gammas abhängen. Langes Gamma darf lockerer laufen, weil das Gamma eine ungünstige Bewegung teilweise versichert.
+- Ein langer Butterfly, lang der 90-Prozent-Call, kurz zwei 100-Prozent-Calls, lang der 110-Prozent-Call, kann bei Nullkosten nur verdienen, wenn er nicht stetig gehedgt wird. Schwankt der Basiswert zwischen 90 und 110 Prozent, ist die Position kurz Gamma, und das Hedgen der angesammelten Deltas kauft hoch und verkauft tief und kann Geld verlieren.
+- Bei vollem Kelly ist die Verteilung der Ergebnisse stark schief, und der Gipfel der Dichte liegt unter dem Startkapital. Der häufigste Bereich liegt damit unter dem Start, während der Mittelwert von den großen Gewinnen getragen wird, Abbildung 8.6.
+- Trotz Ruinwahrscheinlichkeit null bleibt bei vollem Kelly die Chance ein Drittel, das Kapital zu halbieren, bevor es sich verdoppelt.
+- Doppeltes Kelly zieht die Wahrscheinlichkeitsmasse mit der Zeit gegen null, Abbildung 8.8.
+- Oscars System schiebt die Verluste in einen seltenen Schwanz. In 280.000 Versuchen gab es 66 Katastrophen, mittlerer Verlust 13.000 Einheiten, bei einem Ziel von einer Einheit und einem Hauslimit von 500.
+- Verdoppeln nach jedem Verlust erzeugt viele kleine Gewinne und irgendwann den Verlust der ganzen Bankroll.
+- Bei sechs Gewinnen aus zehn liegen etwa 27 Prozent der Posterior unter einer Gewinnwahrscheinlichkeit von 0,5. Zu viel Einsatz auf diese überschätzte Quote führt ins Verderben.
+- Institutionell wird ein Drawdown von 90 Prozent wie der Ruin behandelt: die Stelle ist so schnell verloren wie bei 100 Prozent.
+- Das Peso-Problem: keine Verluste in der Vergangenheit bedeuten nicht, dass kein Risiko vorhanden ist. Viele oberflächlich verlockende Optionsstrategien haben diese Form.
+- Weit aus dem Geld liegende Optionen zu verkaufen erzeugt leicht eine zweistellige Sharpe Ratio. An den meisten Tagen wird wenig verdient, irgendwann kommt ein großer Verlust. Die Strategie kann trotzdem profitabel bleiben.
+- Jedes historische Risikomaß zeigt nur, was geschehen ist, nicht was geschehen könnte. Dass etwas Schreckliches noch nicht geschehen ist, garantiert nicht, dass es nicht geschieht.
+- Der größte bisher gesehene Verlust ist nicht notwendig so schlimm, wie es werden kann.
+- Der vorsichtige Verkauf aus dem Geld liegender Index-Puts ist ein Spiel mit positivem Erwartungswert und extremem Abwärtsrisiko.
+- Überkonfidenz führt dazu, die Risiken extremer Bewegungen unzureichend zu bedenken.
+- Wegen der pathologisch hässlichen Verteilungen im Optionshandel kann die Stichprobengröße, die für vernünftige Schlüsse nötig ist, sehr groß sein, möglicherweise sogar unendlich. Kahneman und Tversky (1971) nannten den Schluss von einer kleinen Stichprobe auf die Grundgesamtheit das Gesetz der kleinen Zahlen.
+- Short-Volatilität führt zu Verlusten zur selben Zeit, in der die Aktienmärkte verlieren, und das verlangt eine Entschädigung für die Short-Volatilität-Händler.
+- Das Peso-Problem ist die Idee, dass die Renditen künftig schlecht ausfallen, weil seltene, schlimme Ereignisse in der Stichprobe nicht vorkamen.
+- Die für den Abwärtsschutz verlangte Versicherungsprämie begünstigt die Volatilitätsverkäufer.
+- Spekulanten überschätzen möglicherweise das Auftreten von Crashs.
+- Der Text ordnet diese Überschätzung erneut als Peso-Problem ein.
+- Für die zu hohe implizite Volatilität breiter Indizes gibt es mehrere behaviorale Erklärungen; sie könnte auch ein Peso-Problem sein.
 
 ## Funktionsweise
 
@@ -370,6 +402,7 @@ aktualisiert: 2026-12-18
 - Ausreißer der eigenen Gewinn- und Verlustschwankungen gegenüber der historischen Norm warnen, dass das Risiko große emotionale Schwankungen erzeugen kann.
 - Mit umsichtiger Positionsgröße können die eigenen Renditen stabil bleiben, auch wenn die Märkte dicke Ränder haben.
 - Nach übergroßen Gewinnen wird das Ereignis ebenso ausdrücklich verarbeitet wie nach übergroßen Verlusten, weil beide konditionieren, wenn sie die bewusste Verarbeitung umgehen.
+- Große Risikoaversion heißt, wenig Risiko zu akzeptieren, enge Hedge-Bänder und häufiges Hedgen. Kleine Risikoaversion akzeptiert Risiko, um Hedge-Kosten zu senken. Keine der beiden Wahlen ist an sich richtiger.
 
 ## Risiken und Grenzen
 
@@ -386,6 +419,9 @@ aktualisiert: 2026-12-18
 - Ein Gold-Rücksetzer von 50 Dollar je Unze kann ein Konto mit vielen Futures auslöschen, obwohl die Prognose von 1.500 auf 1.575 Dollar danach eintritt.
 - Ein sehr billiger, weit aus dem Geld liegender Put verfällt wahrscheinlich wertlos, trägt keinen Stop, und die ganze Prämie kann verpuffen. Der Einsatz rechnet mit einem zehnfachen Gewinn oder besser, damit eine große Umkehr eine Serie von Verlusten ausgleicht und profitabel zurücklässt.
 - ASIC hält den CFD-Handel für riskanter als Wetten auf Pferde oder in Kasinos.
+- Ein Short-Straddle gewinnt an mehr Tagen, als er verliert, die Verluste sind aber tendenziell größer als die Gewinne.
+- Das Vorhandensein oder Fehlen einzelner Extreme kann Omega deutlich ändern. Extreme in die Zukunft fortzuschreiben ist nicht besonders klug, auch wenn das Maß die gesamte Verteilung nutzt.
+- Ein Haircut auf Basis einer 15-Prozent-Bewegung des Underlyings unterschätzt das Risiko einer Short-Volatilität in einem Biotechnologiewert mit impliziter Volatilität über 100 dramatisch und überschätzt das Risiko bei IBM mit impliziter Volatilität im Zehnerbereich.
 
 ## Beispiele
 
@@ -431,6 +467,7 @@ aktualisiert: 2026-12-18
 
 ## Unterschiedliche Quellenpositionen
 
+- Der Text nennt die untersuchte Stichprobe unrepräsentativ und die Ergebnisse bloßes Glück und wertet diese Lesart nicht als echte Erklärung, sondern nur als Rechtfertigung der Options-Käufer für ihre Strategie.
 
 ## Eigene Erkenntnisse
 

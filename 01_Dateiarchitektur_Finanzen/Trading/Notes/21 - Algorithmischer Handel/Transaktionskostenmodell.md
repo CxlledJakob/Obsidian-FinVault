@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Transaktionskostenmodell
@@ -110,6 +110,23 @@ aktualisiert: 2026-12-17
 - Je weniger Trades, desto weniger wiegt der Kostensatz je Trade. Bei einem Ziel von 5.000 Dollar je Trade fallen 100 Dollar Kosten kaum auf. Bei 50 Dollar Durchschnittsgewinn wiegen 100 Dollar Kosten schwer.
 - Der Market Maker muss seinen Vorteil bekommen, der Broker seine Kosten. Der Gewinn ist der Rest.
 - Psychologische Kosten können der bedeutendste Faktor überhaupt sein. Je mehr gehandelt wird, desto stärker wirken sie.
+- Stetige Replikation nach BSM erzeugt nach Beweisen über die geometrische Brownsche Bewegung über jeden Zeitraum unendliche Transaktionskosten. Praktisch kommen diskrete Stückelung, Kommissionen und die Geld-Brief-Spanne hinzu. Den Bid-Ask-Bounce zu hedgen, kostet und nimmt kein Risiko weg.
+- Die festen Kosten eines Basisgeschäfts sind Courtage, Börsen- und Clearinggebühren und leicht zu bestimmen. Schwerer sind die proportionalen Kosten, dominiert von der Geld-Brief-Spanne. Bei kleiner Größe sind sie die halbe quotierte Spanne, typisch für einzelne Händler in Zinsen oder Indizes. Darüber verändert Market Impact den Preis.
+- Leland (1985) nimmt Kosten über eine geänderte Volatilität in den Preis, verlangt aber weiter stetiges Hedgen und sagt nicht, wann zu hedgen ist. Lange Position: σ mal Wurzel aus 1 minus (λ/σ) mal Wurzel aus 8/(π Δt). Kurze Position: Plus statt Minus. Bei 10 Prozent fair und 1 Prozent Spanne muss täglich gehedgt zu mehr als 15,9 Prozent verkauft werden.
+- Hodges und Neuberger (1989) machen den Händler indifferent zwischen Restrisiko und Hedge-Kosten. Die exponentielle Nutzenfunktion wird maximiert, das Ergebnis hängt im Wesentlichen nicht von der genauen Nutzenform ab. Es gibt keine analytische Lösung, die Rechnung ist für Echtzeit zu langsam.
+- Whalley und Wilmott (1993, 1994) sind der Fall kleiner Kosten. Die handelsfreie Zone liegt bei der partiellen V nach S plus oder minus der dritten Wurzel von [(3/2) mal exp(−r(T−t)) mal λ mal S mal Gamma² / γ]. Kostenform tc = λ mal Betrag von N mal S. Kosten gegen null stellt das BSM-Delta wieder her. Die Asymmetrie von Long- und Short-Gamma geht verloren, das Band sitzt auf dem BSM-Delta.
+- Zakamouline, unabhängig Risher (2004), behält die wichtigen Züge von Hodges und Neuberger. Das Band liegt um das BSM-Delta bei der geänderten Volatilität σ_m, plus oder minus (H_1 + H_0), mit σ_m² = σ² (1 − K). H_0 = λ / (γ S σ² T). H_1 = 1,12 mal λ hoch 0,31 mal T hoch 0,05 mal (exp(−rT)/σ) hoch 0,25 mal der Wurzel aus (Betrag von Gamma geteilt durch γ). K = −4,76 mal λ hoch 0,78 durch T hoch 0,02 mal (exp(−rT)/σ) hoch 0,25 durch (γ S² mal Betrag von Gamma) hoch 0,15. H_0 hält das Band auch weit aus dem Geld offen.
+- Leland ist der risikoneutrale Spezialfall von Hodges und Neuberger, Whalley und Wilmott der Fall kleiner Kosten mit Risikoaversion. Simulationen zeigen, dass die Näherungen die volle Strategie deutlich untertreffen können: Bei gegebenen Kosten hat ein mit Whalley-Wilmott gehedgtes Portfolio mehr Varianz als eines nach Hodges und Neuberger.
+- Verglichen wird auf einer Effizienzgrenze. Ertrag ist der Replikationsfehler, die gesamte Wirkung aller Transaktionskosten. Risiko ist die Varianz dieses Fehlers, also Mean-Variance. Andere Risikomaße sind zulässig. Zeithedges von 1,25 Handelstagen bis 50 Tage, kurzer einjähriger Call. Zakamouline kostet bei gegebenem Risiko am wenigsten, dominiert aber nicht auf jedem Risikoniveau.
+- Gatheral (2001), Merrill Lynch: F(n) = α mal Wurzel aus n, bestätigt von Hasbrouck (1991), Madhavan und Smidt (1991) und BARRA (1997). Daraus α = σ_t / Wurzel aus µ_t. Mehr Aktivität, kleinerer Impact. Je Markt mit einem Vorfaktor tunbar. Die Merrill-Vorfaktoren, durch Befragung der Händler geschätzt, werden als vermutlich veraltet weggelassen.
+- Wird der Markt unruhig, ist höhere Volatilität nicht dasselbe wie eine weitere Spanne. Höhere Volatilität verengt bei am Geld das Hedge-Band, eine weitere proportionale Spanne verbreitert es. Kosten schätzt man als Abstand des Ausführungskurses zum vorigen Trade, Volatilität über viele Trades relevanter Größe.
+- Ein zu Nullkosten eingekaufter langer Butterfly zwischen 90, 100 und 110 Prozent kann nur verdienen, wenn er nicht stetig gehedgt wird. Dynamisches Hedgen der angesammelten Deltas kauft hoch und verkauft tief. Der Hedge muss das globale Gammaprofil berücksichtigen. Ein billiger statischer Hedge in anderen Optionen ist dem dynamischen Hedge im Basiswert weit vorzuziehen.
+- Im Zahlenbeispiel frisst die Spanne von 0,1 Dollar im Basiswert den erwarteten Gewinn von 10.000 Dollar je nach Frequenz auf 9.791, 9.220, 8.830 oder 7.952 Dollar ab, Monte Carlo mit 10.000 Pfaden, short 1.000 Vega, 40 gegen 50 Prozent Volatilität, ein Jahr, Aktie 100 Dollar.
+- Der wirksamste Weg, die Hedgekosten zu senken, ist seltener zu hedgen.
+- Die Bündelung der Deltas in Indexprodukte spart Transaktionskosten, weil nur das Restrisiko gehedgt wird. Der Index hedgt die Einzelaktienoptionen schlechter als die Aktien selbst.
+- Erfolgreiches Hedging entfernt das meiste Risiko zu den geringsten Kosten.
+- Die einfache Kostenschätzung des Impacts ist Alpha gleich Volatilität geteilt durch die Wurzel des Volumens je Zeiteinheit. Sie kommt ohne Einzeltransaktionen aus und wird mit einem marktspezifischen Vorfaktor skaliert.
+- Den eingesparten Hedgekosten stehen die Fehler aus falsch geschätzten und instabilen Betas gegenüber.
 
 ## Funktionsweise
 

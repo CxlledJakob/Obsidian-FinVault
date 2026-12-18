@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-18
 ---
 
 # Volatility-of-Volatility
@@ -32,6 +32,10 @@ aktualisiert: 2026-11-29
 - Genauer sind sie eine stärkere Sicht auf Kurtosis und Skew und können in beide Richtungen sehr aggressiv laufen, Abbildung 8.5.
 - Sie sind sehr liquide geworden und dienen als Sicht oder als Hedge. Wer sie nutzt, braucht einen Optionshintergrund, weil ohne Produktkenntnis große Verluste drohen.
 - Die Änderungsrate der impliziten Drei-Monats-Volatilität von AUD/USD springt in Stress plötzlich und aggressiv und ist hoch mit dem VIX korreliert, Abbildung 8.18.
+- Die implizite Volatilität des VIX liegt durchgehend über der später realisierten Volatilität.
+- Barnea und Hogan (2012) finden mit synthetischen Varianzswaps von Oktober 2006 bis November 2010 eine mittlere Prämie von 3,26 Prozent.
+- Short-Straddles oder Short-Strangles auf den VIX haben ein ähnliches Chance-Risiko-Profil wie der Short der Aktienindex-Varianz.
+- One-by-Two-Put-Spreads sind short Vega und damit short Varianz sowie direktional short, außer bei einem Abwärts-Spike des VIX-Niveaus, der besonders unwahrscheinlich ist, wenn die Futures niedrig und in Contango sind.
 
 ## Funktionsweise
 

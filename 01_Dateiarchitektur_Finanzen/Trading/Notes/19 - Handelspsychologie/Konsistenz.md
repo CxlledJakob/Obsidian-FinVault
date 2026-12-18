@@ -128,6 +128,12 @@ aktualisiert: 2026-12-18
 - Gescheiterte Einstellungen wurden nicht systematisch nachbereitet, deshalb entstand über die Zeit kein Lernen, und die Einstellungsroutinen blieben statisch und fehlerhaft.
 - Voll die Hälfte der Neueinstellungen hielt nicht über die ersten zwei Jahre hinaus.
 - Ein kleiner Teil der Neueinstellungen verlief so schlecht, dass es vor dem Ende des Zweijahresvertrags Disziplinarmaßnahmen und Entlassung gab.
+- Im Trading ist Konsistenz weit besser als die Rendite. Ein konsistentes Ergebnis lässt sich sicherer hebeln. Sind die kumulierten Gewinne glatt genug, lässt sich mit Hebel jede gewünschte Rendite erreichen.
+- Können heißt hier wiederholbares und aktives Management. Golf ist eine Fertigkeit, aber ein Fairway auf 100 Drives ist kein gutes Beispiel für Können. Eine gewisse Konsistenz der Ergebnisse ist verlangt.
+- Die Leistungsmessung über eine gegebene Periode ist eine statische Sicht. Aufschlussreicher ist ihre Persistenz. Gesucht wird anhaltend gute Leistung.
+- Einen einfachen Weg zur Konsistenz außer dem Bemühen, bei jedem Trade das Beste zu tun, gibt es nicht. Messen lässt sich die Konsistenz immerhin, für den eigenen Fortschritt oder für die Entscheidung, sich mit anderen Tradern oder einem aktiv verwalteten Konto einzulassen.
+- Die Konsistenz der Leistung ist wichtiger als das tatsächliche Leistungsniveau.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
 
 ## Funktionsweise
 
@@ -136,6 +142,13 @@ aktualisiert: 2026-12-18
 - Jede Gewohnheit hat einen Auslöser und eine Auszahlung. Verknüpft eine frische Routine Auslöser und Auszahlung, kann ein neues Muster entstehen. Das Kaugummi, das der Raucher an die Stelle der Zigarette setzt, kann mit Wiederholung die Rauchgewohnheit ersetzen und danach einem nikotinfreien Kaugummi und einem Gemüseessen weichen.
 - Viel mehr des Lebens wird von Gewohnheit bestimmt, als man merkt. Das ist evolutionär sinnvoll, weil automatisiertes Verhalten knappe Mittel für die anstehenden Herausforderungen freihält.
 - Der übliche Versuch, Verhalten zu motivieren, ruft das exekutive Gehirn auf, das Gewohnheitsgehirn zu ändern. Aussichtsreicher ist, Gewohnheiten zu ändern, indem man neue schafft. Eine Aufschiebegewohnheit weicht der Vernunft nicht, wird aber von einem neuen Muster überwunden, das die tiefsten Verpflichtungen anzapft.
+- Es gibt relative Persistenz, das Fortbestehen einer Rangfolge zwischen Gewinnern und Verlierern, und absolute Persistenz eines Traders oder einer Strategie ohne Blick auf andere. Das eine folgt aus dem anderen nicht zwingend.
+- Der bloße Vergleich der Leistung in aufeinanderfolgenden Perioden liefert kaum statistisch signifikante Ergebnisse.
+- Relative Persistenz ist am leichtesten zu quantifizieren. Dem einzelnen Trader nützt sie praktisch nichts; einem Manager, der Kapital und Risiko auf mehrere Trader verteilt, kann sie nützen. Geschätzt wird sie mit dem Cross-Product-Ratio-Test.
+- Die Zeit wird in zwei Teile geteilt. Wer über dem Median liegt, ist gut, G, wer darunter liegt, schlecht, B. Wer in der ersten Teilperiode gut und in der zweiten schlecht ist, heißt GB. Die Cross Product Ratio ist CPR gleich (GG mal BB) geteilt durch (GB mal BG), Gleichung 9.7.
+- Ohne Persistenz enthält jede Bezeichnung 25 Prozent der Trader und die Ratio ist eins. Ein Wert über eins zeigt Persistenz.
+- Die Signifikanz prüft z gleich ln(CPR) geteilt durch die Wurzel aus (1/GG plus 1/BB plus 1/GB plus 1/BG), Gleichung 9.8.
+- Absolute Persistenz der Renditen eines Traders misst der Hurst-Exponent.
 
 ## Voraussetzungen
 
@@ -179,6 +192,8 @@ aktualisiert: 2026-12-18
 - Steady Eddy ändert die Positionsgröße kaum, setzt moderat und mit möglichst viel Beständigkeit und zielt auf eine positiv geneigte Gewinn-Verlust-Kurve. Er weicht wenig von wenigen Mustern ab und handelt nicht, wenn sie fehlen. Damit hält er das emotionale Gleichgewicht und erreicht eine hohe Sharpe Ratio.
 - Calvin wurde gewissenhafter, nachdem er glücklicher wurde, nicht umgekehrt. Kein Aufwand, die Disziplin direkt anzustoßen, hätte dieses Wohlbefinden und diese Energie erzeugt.
 - Die hyperaktiven Daytrader trainierten sich so, dass Erregbarkeit und Ablenkbarkeit verstärkt wurden. Sie bauten erhebliche Stärken im Lesen von Marktmustern auf sehr kurzen Zeitebenen, aber nicht die Stärken fokussierter Ruhe und Gewissenhaftigkeit.
+- Bei 40 Gelegenheiten, Tradern, Strategien oder Fonds, stehen in Tabelle 9.2 die Zellen GG 12, GB 8, BG 11 und BB 9. CPR ist (12 mal 9) geteilt durch (11 mal 8) gleich 1,23. Der z-Wert ist 0,32. Der Text verweist auf Gleichung 7.8; die angegebene Formel ist 9.8. Für Signifikanz auf dem 5-Prozent-Niveau braucht es über 1,96. Das Ergebnis ist nicht annähernd signifikant.
+- Weitere Tests relativer Persistenz sind Chi-Quadrat, Spearman-Korrelation und Kolmogorov-Smirnov. Für die meisten Trader ist das nicht die dominante Frage; sie wollen absolute Persistenz sehen.
 
 ## Unterschiedliche Quellenpositionen
 

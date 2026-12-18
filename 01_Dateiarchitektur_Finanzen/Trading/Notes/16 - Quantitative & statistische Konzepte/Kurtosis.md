@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Kurtosis
@@ -173,6 +173,45 @@ aktualisiert: 2026-12-14
 - Bei normalverteilten Logrenditen sind alle Kumulanten ab der dritten Ordnung null, sodass Kurtosis die Decay Rate dann nicht beeinflusst.
 - Das Kriterium ist gegen sämtliche Momente gerader Ordnung eingestellt und bevorzugt sämtliche Momente ungerader Ordnung.
 - Die Annahmen des Satzes von Gartner-Ellis schließen stabile Lévy-Prozesse mit charakteristischem Exponenten kleiner als 2 und unendlicher Varianz aus.
+- Höhere Momente werden in der Herleitung ignoriert. Das entspricht normalen Renditen. Die implizite Kurtosis zu quantifizieren ist ein Weg, die daraus falsche Bepreisung zu korrigieren.
+- Die täglichen logarithmischen Renditen des S&P 500 von 1950 bis 2011 haben eine Exzess-Kurtosis von 21,3.
+- In dieser Stichprobe gab es 24 Tage mit Renditen unter minus 5 Prozent und 17 Tage mit Renditen über 5 Prozent.
+- Der schlechteste Tag, der 19. Oktober 1987, hatte eine Rendite von minus 20,47 Prozent; bei Normalverteilung mit 20 Prozent Volatilität liegt die Wahrscheinlichkeit eines solchen Rückgangs bei etwa 10 hoch minus 88.
+- Fette Ränder sind kein neuer Befund; Mills stellte sie mindestens schon 1927 fest, und die relative Häufigkeit großer Bewegungen ist ein allgemeines Merkmal der Märkte in allen Perioden.
+- Der größte Teil der Kurtosis von Aktien steckt in den Overnight-Renditen.
+- Viele der preiswirksamsten Ereignisse werden bei geschlossenem Markt veröffentlicht, vor allem Gewinnmeldungen nach dem Schluss oder vor der Eröffnung; wird der Handel ausgesetzt, öffnet die Aktie oft erst am nächsten Tag wieder.
+- Fette Ränder und Asymmetrie spiegeln sich in der Struktur der impliziten Volatilitätsfläche; das wird in Kapitel 5 behandelt.
+- In der Näherung von Bakshi und Madan (2006) geht die Exzess-Kurtosis als (Kurtosis − 3) in die prozentuale Varianzspanne ein: (σ²_rn − σ²) / σ² ≈ −γ σ × Schiefe + (γ² / 2) σ² × (Kurtosis − 3).
+- Positive Volatilitätsspannen werden erwartet, wenn die Händler risikoavers sind und die physische Verteilung negativ schief und fettsschwänzig ist.
+- Am 3. August 2012 betrug die geschätzte Kurtosis von SPY 3,6 und die von EEM 3,5.
+- Schätzungen der Kurtosis sind vernünftig verrauscht und reichen zusammen mit der Schiefe nicht für subtile Entscheidungen, welcher Index reicher ist.
+- Die fetten Ränder der Renditen müssen nicht von GARCH-Effekten stammen; normale Innovationen im GARCH-Modell beheben das Problem dann nicht vollständig.
+- Das Volatilitätsniveau kann mit den höheren Momenten der Verteilung korreliert sein und im Spread-Modell die Risikoaversion überwiegen.
+- Verteilungen mit Kurtosis über 3 heißen leptokurtisch. Dazu gehören praktisch alle Verteilungen, die in der Finanzwelt vorkommen. Verteilungen mit Kurtosis unter 3 heißen platykurtisch.
+- Manche Autoren definieren Kurtosis bereits als die Exzess-Kurtosis, also Kurtosis minus 3. Die Excel-Funktion KURT berechnet tatsächlich die Exzess-Kurtosis.
+- Die Varianz der aus einer Stichprobe der Größe N geschätzten Kurtosis ist ungefähr 24/N. Gleichung 5.13.
+- Jarrow und Rudd (1982) stören die logarithmische Normalverteilung der Preise und entwickeln die neue Preisverteilung in Lognormalverteilungen. Die höheren Momente der Preisverteilung sind über die Laufzeiten nicht konstant, selbst wenn sich die wahre Verteilung gar nicht ändert. Das ist ein mathematisches Artefakt.
+- Corrado und Su (1996) entwickeln die Renditeverteilung, technisch eine Gram-Charlier-Entwicklung. Die Parameter sind zeitlich invariant, außer die Verteilung ändert ihre Form wirklich. Der europäische Call ist C = C_BSM + µ_3 Q_3 + (µ_4 − 3) Q_4. Gleichung 5.14. µ_4 ist die Kurtosis, C_BSM der gewöhnliche BSM-Callwert.
+- d_1 = [ln(S/X) + (r + σ²/2) T] / (σ mal Wurzel aus T), d_2 = d_1 − σ mal Wurzel aus T. N ist die Verteilungsfunktion und n die Dichte der Standardnormalverteilung. Der Put folgt aus der Put-Call-Parität P = C − S + X exp(−r T).
+- Die Parameter werden zunächst als rein implizit behandelt. Sie haben nur im Optionsmarkt Bedeutung und keinen direkten Bezug zur Renditeverteilung des Basiswerts. Aus allen Optionen eines Verfalls folgen eine implizite Volatilität, eine implizite Schiefe und eine implizite Kurtosis, statt einer impliziten Volatilität je Strike nur noch drei Parameter.
+- Beim Test des langen Straddles vor Gewinnmeldungen, 73 Aktien, erstes Quartal 2005 bis drittes Quartal 2010, hat die Ergebnisverteilung eine Exzess-Kurtosis von 76,6. Beim kurzen Straddle über die Meldung beträgt die Exzess-Kurtosis 12,2.
+- Im europäischen Call von Corrado und Su steht die Kurtosis als (µ_4 − 3) Q_4 neben dem BSM-Wert und dem Schiefeterm µ_3 Q_3. Aus allen Optionen eines Verfalls folgt eine gemeinsame implizite Kurtosis.
+- Für GameStop, Oktober 2007, am 5. September 2007, am Geld 49,67, minimiert die quadrierte Preisdifferenz bei σ = 0,508, µ_3 = −0,701 und µ_4 = 4,42.
+- Implizite Kurtosis lässt sich analog zur impliziten Volatilität führen: normale Spannen, Termstruktur der Kurtosis, Vergleich mit dem realisierten vierten Moment und ein Kurtosis-Kegel.
+- Händler denken Kurtosis als Ursache der Konvexität der impliziten Kurve. Hält man die Volatilität fest und setzt die Schiefe auf null, mit σ = 0,50 und µ_4 = 10, ist die Kurve der äquivalenten BSM-Impliziten nicht symmetrisch um die am Geld liegende Volatilität, und das Minimum liegt unter dem am Geld liegenden Strike. Abbildung 5.15.
+- Schiefe und Kurtosis sind in ihren Wirkungen verflochten. Eine Formänderung der Kurve lässt sich nicht direkt nur einem der beiden Momente zuschreiben. Abbildung 5.16 zeigt den Bereich, in dem die Gram-Charlier-Entwicklung eine Dichte ist.
+- Bei Kurtosis 0, Schiefe −0,7, Basis 50, 50 Tagen, Zins 5 Prozent und Volatilität 50 Prozent wird der Preis des 65-Calls −0,21. Negative Preise entstehen also auch außerhalb offensichtlich unplausibler Lagen. Nur relativ milde Abweichungen von der Normalverteilung sind in der Gram-Charlier-Entwicklung zulässig.
+- Die Volatilität in der Corrado-Su-Formel ist nicht die am Geld liegende implizite Volatilität.
+- Das Modell stellt die implizite Kurtosis auf denselben Fuß wie die implizite Volatilität. Es gilt direkt nur für europäische Optionen.
+- Im Handelsbeispiel mit logistischer statt normaler Verteilung beträgt die Exzess-Kurtosis 9. Gegenüber dem normalen Ornstein-Uhlenbeck-Fall fallen die Ergebnisse deutlich schlechter aus.
+- Fat-tailed Verteilungen haben dünne Mitten. Neben dem größeren Anteil großer Bewegungen sind also auch mehr kleine Bewegungen zu erwarten.
+- Das legt nahe, beim Einstieg aggressiver auf kleine Bewegungen zu handeln und schneller auszusteigen, wenn der Trade gegen einen läuft. Numerische Versuche stützen das.
+- Für die optimale Positionierung bei diesen fat-tailed mean-reverting Prozessen gibt es nach Sinclair keine veröffentlichten Arbeiten; Intuition kommt aus Simulationen.
+- Der Optionsverkauf erzeugt Renditen mit deutlich negativer Schiefe und Exzess-Kurtosis.
+- Das Blatt Corrado-Su Skew Curve extrahiert mit kleinsten Quadraten und Solver aus den quotierten Call-Preisen die Kurtosis, die zusammen mit der impliziten Volatilität und der Schiefe zum Corrado-Su-Modell passt.
+- In den Fat-tailed-Tabs ist das Rauschen t-verteilt, und das führt Exzess-Kurtosis ein.
+- Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass das Skalierungsgesetz aus Gleichung 6.28 für diese Situation zu aggressiv ist.
+- Durch Anpassen der Zelle Z3 im Tab „fat-tailed noise simple“ lassen sich einfache Regeln finden, die profitabel sind.
 
 ## Funktionsweise
 
@@ -185,6 +224,7 @@ aktualisiert: 2026-12-14
 - Die Formel ist K gleich (1 geteilt durch n) mal der Summe von ((ri minus r quer) geteilt durch σ) hoch 4.
 - Die Stichproben-Kurtosis multipliziert die mittlere vierte Potenz der standardisierten Abweichungen mit n mal (n plus 1) geteilt durch ((n minus 1) mal (n minus 2) mal (n minus 3)).
 - Die Excel-Funktion mit der Bezeichnung Kurtosis ist tatsächlich die Stichproben-Exzess-Kurtosis.
+- Die Anpassung verändert die Zellen C5 bis C7 so, dass die Summe der Quadrate der Differenzen zwischen den Marktpreisen der Calls und den Corrado-Su-Preisen in Zelle J2 minimal wird.
 
 ## Voraussetzungen
 
@@ -231,6 +271,11 @@ aktualisiert: 2026-12-14
 - Mardias k10 beträgt 242,45 täglich, 177,04 wöchentlich, 142,65 monatlich und 120,83 vierteljährlich, mit p-Werten 0, 0, 0 und 0,44. Der multivariate Kurtosistest verwirft die Normalität der Quartalsrenditen nicht.
 - Gegenüber der multivariaten Normalen steigen die Konturen gleicher Dichte einer multivariaten t im Zentrum schneller an und fallen an den unteren Hängen langsamer ab. Die Ränder der Randverteilungen sind schwerer.
 - Abbildung 7.5 stellt die Normalverteilung und die Student-t mit 5 Freiheitsgraden einmal bei Einheitsvarianz und einmal bei Einheitsskala der t gegenüber.
+- Tabelle 3.1, Exzess-Kurtosis: Gold 2005–2011 gleich 5,1; WTI-Öl 2006–2011 gleich 2,1; Nasdaq 1971–2011 gleich 9,9; DAX 30 2000–2011 gleich 4,5; FTSE 100 1984–2011 gleich 7,9; Silber 2006–2011 gleich 5,1; Hang Seng 1986–2011 gleich 32,7; IBM 1962–2011 gleich 9,9; MSFT 1994–2011 gleich 6,4; GOOG 2005–2011 gleich 8,8.
+- Tabelle 3.2 beginnt im Januar 2002, damit die Dow-Werte die ganze Periode in Penny-Schritten gehandelt wurden; der Dow Jones 30 hat eine Overnight-Exzess-Kurtosis von 17,3 und eine Intraday-Exzess-Kurtosis von 9,9.
+- Die höchsten Overnight-Exzess-Kurtosiswerte der Tabelle 3.2 sind Travelers 609,0 gegen Intraday 10,8, Merck 132,0 gegen 6,8 und Johnson & Johnson 119,4 gegen 7,1.
+- Am wenigsten betroffen sind Exxon Mobil mit Overnight 11,1 gegen Intraday 10,2 und Chevron mit Overnight 9,5 gegen Intraday 12,7; beide sind Ölgesellschaften und bewegen sich oft, wenn die Ölbestandszahlen während der Handelszeit erscheinen.
+- Weitere Overnight- gegen Intraday-Exzess-Kurtosis 2002–2011: Alcoa 16,3 gegen 5,6; American Express 13,0 gegen 7,4; Boeing 13,6 gegen 2,4; Bank of America 34,7 gegen 16,4; Caterpillar 15,6 gegen 2,9; Cisco 27,1 gegen 3,3; Du Pont 7,0 gegen 5,1; Disney 27,0 gegen 4,7; General Electric 24,5 gegen 9,4; Home Depot 13,7 gegen 5,4; Hewlett-Packard 31,4 gegen 3,4; IBM 25,7 gegen 3,5; Intel 29,8 gegen 2,9; JPMorgan Chase 16,4 gegen 12,6; Kraft Foods 49,0 gegen 4,1; Coca-Cola 13,5 gegen 7,5; McDonald’s 13,7 gegen 4,7; 3M 15,2 gegen 4,4; Microsoft 26,0 gegen 5,2; Pfizer 48,6 gegen 3,0; Procter & Gamble 13,6 gegen 6,2; AT&T 10,5 gegen 6,0; United Technologies 9,1 gegen 5,3; Verizon 9,6 gegen 6,1; Wal-Mart 12,4 gegen 4,9.
 
 ## Unterschiedliche Quellenpositionen
 

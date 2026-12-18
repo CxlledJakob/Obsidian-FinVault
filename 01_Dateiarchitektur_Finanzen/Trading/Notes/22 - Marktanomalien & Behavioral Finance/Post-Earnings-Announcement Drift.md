@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Post-Earnings-Announcement Drift
@@ -69,6 +69,8 @@ aktualisiert: 2026-12-13
 - Allgemeiner können viele Nachrichten die erwarteten künftigen Gewinne ändern und eine Trendphase auslösen. Welche Nachricht das tut und wie lange der Trend anhält, ist im Einzelfall zu klären.
 - Wettbewerb verkürzt den Horizont, über den der Trend nach der Nachricht weiterläuft. Je schneller die Verbreitung und je früher andere Händler einsteigen, desto früher ist der Gleichgewichtspreis erreicht. Ein Trade danach ist unprofitabel.
 - Die schrittweise Ausführung großer Orders aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich mehr kurzfristiges Momentum als andere Ursachen und ist von der gewinngetriebenen Drift zu unterscheiden. Ausführungsalgorithmen verschleiern, ob eine solche Order dahintersteht.
+- Das klassische Finanzbeispiel für Konservatismus ist der Post-Earnings-Announcement Drift (Bernard 1993): Analysten aktualisieren ihre Meinung zu einer Aktie zu langsam, nachdem neue Fundamentalinformation veröffentlicht wurde (Amir und Ganzach 1998; Helbok und Walker 2004).
+- Dieselbe langsame Aktualisierung steht wahrscheinlich auch hinter der Renditepersistenz in Branchensektoren (Chan, Jegadeesh und Lakonishok 1996).
 
 ## Funktionsweise
 

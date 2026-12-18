@@ -34,6 +34,11 @@ aktualisiert: 2026-12-18
 
 ## Regeln und Kriterien
 
+- Im Beispiel eines neuen Betriebs wird die Größe zurückgenommen, wenn das Ergebnis zwischen einem Verlust von 200.000 Dollar und einem Gewinn von 400.000 Dollar liegt. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Die Größe nach jüngsten Ergebnissen stark zu ändern ist suboptimal. Kontogröße und Sizing-Schema werden gewählt und gehalten.
+- Nach zwei Verlusttagen die Größe willkürlich um 50 Prozent zu kürzen, bei einem Scalper mit 80 Prozent Gewinntagen, ist keine Anpassung nach Kelly, weil das Konto kleiner geworden wäre. Bei 20 Prozent Verlusttagen ist eine solche Serie nicht ungewöhnlich.
+- Bloß kleiner zu handeln ist fast nie eine gute Idee. Es senkt das Handelsergebnis und erhöht anteilig die Last fixer Kosten, sodass Erfolg unmöglich werden kann. Fehlt das Vertrauen, wird der Trade gar nicht gemacht.
+- Skalierbarkeit ist wahrscheinlich wichtiger als die Sharpe Ratio. Eine Sharpe Ratio von 3 ist sehr gut, eine Strategie mit einer Kapazität von nur einer Million Dollar kann aber nicht die Basis eines tragfähigen Geschäfts sein.
 
 ## Risiken und Grenzen
 

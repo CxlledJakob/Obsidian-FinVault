@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatility Sizing
@@ -84,6 +84,10 @@ aktualisiert: 2026-12-17
 - Silber und Weizen können technisch gleich aussehen und beide 2:1 bieten. Silber setzt 4.075 Dollar je Kontrakt aufs Spiel, Weizen 500 Dollar. Die Dollarvolatilität, nicht das Chartbild, entscheidet über die Zulässigkeit.
 - Passt der große Kontrakt nicht, kann ein Mini die Dollarschwankung senken. Der Silber-Mini über 1.000 Unzen riskiert 815 Dollar statt 4.075 Dollar. Gold-Minis decken 20 Unzen statt 100.
 - Für Anfänger ohne besonderen Markt eignen sich Mais, Zucker und in einem ruhigen Jahr Kupfer, weil sie liquide, volatil und nicht zu teuer sind. Wer die Fundamentaldaten kennt, startet in dem zugehörigen Markt, etwa Vieh, Holz oder Zinsen.
+- Bei mehr Varianz oder Unsicherheit wird kleiner gehandelt. Bei mehr Vorteil wird größer gehandelt.
+- Beim Volatilitätshandel muss man bereit sein, anfangs mehr zu tun, wenn der Trade gegen einen läuft. Läuft die Volatilität gegen die Position, ist das allein noch kein Zeichen, dass man falsch liegt.
+- Dicke Ränder legen nahe, beim Einstieg aggressiver auf die vielen kleinen Bewegungen zu gehen und bei Gegenlauf schneller auszusteigen. Numerische Versuche stützen das.
+- Die Größe, bei der die Gewinne etwas bedeuten und die Verluste nicht katastrophal sind, muss sich finden lassen. Sonst hat der Trade wahrscheinlich zu wenig Vorteil.
 
 ## Risiken und Grenzen
 

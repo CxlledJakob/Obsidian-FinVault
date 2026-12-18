@@ -277,6 +277,8 @@ aktualisiert: 2026-12-18
 - Meditation macht die nötigen Wartezeiten erträglich, in denen nichts zu tun ist außer zu warten.
 - In längerfristigen Trades steigt der Autor mit einem Bruchteil der maximalen Positionsgröße ein, weil er bei einem Fehler meist früh falsch liegt und weniger verliert, wenn er schnell ausgestoppt wird.
 - Die kleinere Anfangsgröße erlaubt zuzukaufen, wenn das Szenario wie geplant läuft, und normale, erwartbare Gegenbewegung auszuhalten.
+- Geduld wird oft als Tugend behauptet, weil sie nötig ist. Wie lange auf den Vorteil von Kelly zu warten ist, kann lästiger sein als erwartet.
+- Die Zeit, bis der lange Lauf die Volatilität dominiert, kann sehr lang sein. Eine einzelne Serie kann schlecht ausfallen, obwohl die langfristige Erwartung hoch ist, weil die Wachstumsrate die Schwankungen noch nicht überwogen hat.
 
 ## Funktionsweise
 
@@ -433,6 +435,9 @@ aktualisiert: 2026-12-18
 - Henry Carstens schreibt die Sensibilität für Muster und ihre Nuancen den Schachlektionen bei Großmeister Nigel Davies zu: die Macht der Nuance, kaskadierende Einsichten aus Erfahrung und dem ununterbrochenen Verfolgen eines einzigen Ziels.
 - Er sucht fortlaufend die nächste Einsicht, die noch eine Weile ein kleines Stück Kante bedeutet.
 - Chris Czirnich: das Unterbewusstsein so zu lehren, dass es seine Arbeit tut, braucht viel Bildschirmzeit und die Exposition gegenüber möglichst vielen Situationen, bis das Vertrauen da ist, für sich das Richtige zu tun.
+- Browne (2000): eine Aktie mit 15 Prozent Jahresrendite und 30 Prozent Volatilität gegen ein Konto mit 7 Prozent. Kelly legt 89 Prozent des Vermögens in die Aktie, den Rest aufs Konto, (0,15 minus 0,07) durch 0,3 quadrat.
+- Bis zu einer Wahrscheinlichkeit von 95 Prozent, das reine Geldkonto um 10 Prozent zu schlagen, vergehen 157 Jahre. Bis zu 95 Prozent Wahrscheinlichkeit, das reine Aktienportfolio um 10 Prozent zu schlagen, vergehen 10.286 Jahre. Die erwarteten Zeiten sind 2,8 Jahre und 184 Jahre.
+- Die erwartete Zeit, bis Kelly eine andere Strategie mit Einsatzbruch f′ um ε Prozent schlägt, ist 2 durch σ quadrat durch (f minus f′) quadrat, mal ln von (1 plus ε).
 
 ## Unterschiedliche Quellenpositionen
 

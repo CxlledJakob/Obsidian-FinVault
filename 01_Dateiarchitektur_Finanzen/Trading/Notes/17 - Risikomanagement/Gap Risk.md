@@ -53,6 +53,16 @@ aktualisiert: 2026-12-18
 - Für eine über Nacht gehaltene S&P-Futures-Position sind Worst-Case-Szenarien von Overnight-Bewegungen im aktuellen Volatilitätsregime zu prüfen.
 - Diese Szenarien können eine adverse Excursion von 1 Prozent sein. Hoch gehebelt kann das lähmend sein.
 - Die Größe muss das Überleben in einem solchen Worst Case sichern und nicht nur den augenblicklichen Gewinnwunsch erfüllen.
+- Die Herleitung setzt stetige und glatte Änderungen des Basiswerts voraus, damit der Hedge fortlaufend angepasst werden kann. Das gilt nicht. Große Sprünge kommen vor. Aktien eines Biotech-Unternehmens springen nicht selten an einem Tag um 70 bis 80 Prozent.
+- Solche Sprünge lassen sich nicht hedgen, und die Replikationsstrategie scheitert vollständig. Das Risiko wird mit anderen Optionen gehedgt. Das ist das semi-statische Hedging, das in der Praxis nötig ist. Anpassungen des BSM-Formalismus für diese Lagen (Merton 1976) ändern daran nichts.
+- Wo die Stetigkeitsannahme in der realen Welt scheitert, kehrt die Richtungsabhängigkeit zurück, die sich unter den Idealannahmen weghedgen ließ.
+- Die Breite eines Delta-Bands wird gewöhnlich nach dem Dollar-Risiko einer nicht hedgebaren Lücke im Basiswert gewählt, etwa eines Eröffnungssprungs. Das kann vom Vorzeichen des Gammas abhängen. Bei langem Gamma darf lockerer gehedgt werden, weil eine ungünstige Bewegung teilweise vom Gamma versichert ist.
+- Das Problem dieser Ad-hoc-Wahl ist, dass die Bandbreite von der Optionsposition abhängen sollte und nicht fest sein darf. Die Methode erreicht das nur über nachträgliche Anpassungen.
+- Ein Volatilitätsgeschäft wird gegen Sprünge geimpft, indem Flügeloptionen gekauft werden, wenn man kurz am Geld liegende Optionen ist. Ist man lang Optionen, will man das Exposure in Sprüngen.
+- Den schlimmsten Fall nicht nach dem schlimmsten bisherigen Ereignis beurteilen. Wer Volatilität verkauft, erhält einen Teil der Prämie als Versicherungsprämie für Ereignisse, die noch nie eingetreten sind.
+- Kommt die ganze Bewegung in einem Sprung, hängt der Gewinn davon ab, wann er fällt. Beim am Geld liegenden Call ist das Delta größer als 0,5, wenn der Sprung am ersten Tag kommt, und gleich 0,5, wenn er unmittelbar vor dem Verfall kommt. Die Gewinndifferenz ist die Deltadifferenz mal S(T) minus S(0), Gleichungen 7.2 und 7.3.
+- Der Short-Call schneidet beim Sprung am ersten Tag besser ab, weil der Hedge dann mehr Aktien long ist.
+- Die Senkung der Gewinnstreuung durch häufigeres Hedgen gilt, wenn der Basiswert einem Diffusionsprozess folgt. Bei Sprüngen lässt sich das Problem durch häufigeres Hedgen nicht mildern. Manche Risiken lassen sich nicht weghedgen.
 
 ## Funktionsweise
 
@@ -96,6 +106,7 @@ aktualisiert: 2026-12-18
 - Man ist dort den Sponsoren und dem Specialist weitgehend ausgeliefert. Der Specialist steht für den Broker im Crowd, weil der Broker nicht an einem Posten nur auf den Stop achten kann.
 - Führende Aktien überspringen viel seltener große Bruchteile oder Punkte. Dort liegt die Ausführung am Stop-Preis oder sehr nahe daran, und Ein- und Ausstieg liegen nahe am letzten Umsatz.
 - Aktien mit sehr dünnem Markt werden nicht leerverkauft. Sie können an einem Morgen mehrere Punkte über dem Schluss des Vorabends eröffnen, und die Stop-Orders werden dann zu viel höheren Kursen ausgeführt als vorgesehen.
+- Dynamisches Hedging ist nicht verlässlich. Es muss mit statischem Hedging durch andere Optionen verbunden werden. Nur diese Verbindung gleicht die Risiken aus Sprüngen aus.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätsrisiko
@@ -294,6 +294,42 @@ aktualisiert: 2026-12-17
 - Volatilität ist mit Risiko verknüpft, weil volatile Assets wegen der Unsicherheit aus ihren schwankenden Bewegungen als riskanter gelten.
 - Hohe Volatilität legt nahe, dass eine deutliche Wertänderung in kurzer Zeit möglich ist.
 - Niedrige Volatilität wird mit geringerem Risiko verbunden, weil geringe Schwankungen Stabilität geben.
+- Um das Volatilitätsexposure zu isolieren, muss das Exposure in der Rendite des Basiswerts weggehedgt werden. Hedging mildert Risiko, damit die Volatilitätsprognose verdienen kann. Es ist nicht der Punkt des Hedgings, direktional zu handeln.
+- Im Durchschnitt verdient das Geschäft nur, wenn implizite Volatilität über der realisierten verkauft oder darunter gekauft wird. Wegen der Streuung gewinnen genug falsche Prognosen, um diesen Satz verdecken zu können.
+- Replikationsrisiko aus unvollkommenem Hedging kann den erwarteten Gewinn aus einer vermeintlichen Fehlbepreisung der impliziten Volatilität leicht übersteigen. Die Kosten sammeln sich über die Laufzeit und werden leicht übersehen.
+- Volatilität ist eine gehandelte Größe und enthält Risiko und Ertrag. Ist sie hoch, sagen Hodges-Neuberger und Whalley-Wilmott, oft zu hedgen. Bei einer am Geld liegenden Option senkt höhere Volatilität das Gamma und verengt das Band. Eine weitere Geld-Brief-Spanne ist reine Kosten und verbreitert das Band.
+- Long- und Short-Hedger sehen verschiedene Volatilitäten, weil Short-Gamma am neuen Hoch den Offer zahlt und das Hoch weiter schiebt, während Verkäufer den Bid treffen.
+- Ein Market Maker, dessen Edge die Spanne ist, sollte so viel Volatilitätsexposure wie möglich in anderen Optionen hedgen. Wer die Spanne zwischen realisierter und impliziter Volatilität bewusst halten will, kann das in der Regel nicht. Dynamisches Hedging lässt Risiken, die manchmal gewollt sind und nur zum Teil zu mildern sind.
+- Kurze am Geld liegende Optionen werden gegen Sprünge geimpft, indem Flügel gekauft werden. Lange Optionen wollen das Sprungexposure. Sprungrisiko wird über Produkte gestreut, die Größe je Position begrenzt die Gesamtverluste. Der schlimmste Fall ist nicht der schlimmste historische, weil ein Teil der Prämie beim Verkauf von Volatilität Versicherung für noch nie eingetretene Ereignisse ist.
+- Das Delta-Band darf bei langem Gamma lockerer sein, weil das Gamma eine Lücke teilweise versichert, und muss bei kurzem Gamma enger sein. Shorts werden defensiver gehedgt, Longs lassen die Deltas laufen.
+- Volatilitätshandel verlangt, die Basisposition fortlaufend zu überwachen und periodisch anzupassen. Die Art dieser Anpassung hat großen Einfluss auf die Profitabilität.
+- Der spekulative Vorteil liegt in der Volatilitätsprognose. Ihn mit der schwierigeren Wette auf Beta zu vermengen, nur um Hedgekosten zu sparen, ist wahrscheinlich unklug.
+- Vega lässt sich wie Delta auf einen Index normieren, dafür ist ein Volatilitäts-Beta nötig. Die empirische Regression der impliziten Volatilitäten ist voraussichtlich verrauscht und unsinnig.
+- Dynamisches Hedging allein deckt die Risiken aus Sprüngen nicht. Zusätzlich braucht es statische Hedges mit anderen Optionen.
+- Wer Volatilität handeln will, trägt zusätzlich das Stichprobenrisiko der Volatilität, eng verwandt mit der Volatilität der Volatilität, und Pfadabhängigkeit.
+- Eine richtige Prognose der realisierten Volatilität garantiert keinen Gewinn, weil nicht unendlich oft gehedgt wird.
+- Bezahlt wird die Volatilitätswette nur, wenn Volatilitätsrisiko getragen wird. Weit genug vom Geld hat die Option kein Volatilitätsexposure mehr, Gleichung 7.16.
+- Vega mal die Differenz von impliziter und realisierter Volatilität ist nur der mittlere Gewinn. Die einzelnen Ergebnisse schwanken breit, Gleichung 7.1.
+- Sprünge lassen sich durch häufigeres Hedgen nicht beseitigen. Manche Risiken bleiben.
+- Auch wer die Drift einer Aktie handelt, ist Volatilitätsrisiko und Pfadabhängigkeit ausgesetzt. Der Schlusskurs, etwa von 100 auf 110, sagt nicht, ob der Weg glatt oder über einen Einbruch auf 50 lief.
+- Eine Long-Position lässt sich auf sehr kurzen Restlaufzeiten praktisch kaum noch hedgen. Leicht geht das nur, wenn die realisierte Volatilität niedrig ist, die Volatilitätsprognose also falsch war.
+- Die realisierte Volatilität kann richtig prognostiziert sein und die gehedgte Optionsposition wegen der Pfadabhängigkeit trotzdem verlieren. Gehandelt wird der Parameter Volatilität mit dem Instrument Option.
+- Der Haircut ist eine Finanzierungsanforderung und kein Risikomaß für den Optionshändler. Ein Haircut auf eine Bewegung des Underlyings von 15 Prozent überschätzt das Short-Volatilitätsrisiko von IBM bei impliziter Volatilität im Zehnerbereich dramatisch und unterschätzt das eines Biotechnologiewerts mit impliziter Volatilität über 100 dramatisch.
+- Die Volatilität des Kontos aus großen Gewinnen ist gut. Schlecht sind die Verluste. Die Sharpe Ratio behandelt beide gleich.
+- Short-Volatilität führt zu Verlusten zur selben Zeit, in der die Aktienmärkte verlieren, und das verlangt eine Entschädigung für die Short-Volatilität-Händler.
+- Die gezeigte Evidenz spricht dafür, dass Verkäufer von Indexoptionen im Vorteil sind.
+- Die Varianzprämie am Geld ist eine Entschädigung für systematisches Risiko.
+- Carr und Wu (2009) zeigten, dass Aktien mit höheren Varianz-Betas höhere Varianzprämien hatten.
+- Der Effekt ließ sich nicht über das Beta zur Bewegung des Basiswerts erklären, Varianz scheint daher ein eigener Risikofaktor zu sein, wobei es sich tatsächlich um eine Korrelationsprämie handeln kann.
+- Die für den Abwärtsschutz verlangte Versicherungsprämie begünstigt die Volatilitätsverkäufer.
+- Aktionäre verkaufen Calls, um Ertrag zu erzeugen, und sind dabei preisunempfindlich; das drückt den Preis dieser Optionen.
+- Das Peso-Problem ist die Idee, dass die Renditen künftig schlecht ausfallen, weil seltene, schlimme Ereignisse in der Stichprobe nicht vorkamen.
+- Volatility Drag ist der Verlust aus zwei betragsgleichen prozentualen Gegenbewegungen, (1 plus x) mal (1 minus x) gleich 1 minus x² kleiner als 1, und er betrifft alle Instrumente.
+- Mit Hebel sind die Tagesrenditen größer, und der Drag wirkt auf diese größeren Renditen.
+- Viele missverstehen, wie sich Renditen zusammensetzen, und schließen daraus, gehebelte ETFs fielen mathematisch auf null; der Text weist diesen Mythos zurück.
+- Gehebelte ETFs sind fortwährende Produkte auf realisierte Volatilität.
+- Eine Position bis zum Verfall zu halten setzt einem größeren Risiko aus.
+- Einige schlechte Tage sind verkraftbar, weil über die Laufzeit der Option die durchschnittliche Volatilität zählt.
 
 ## Funktionsweise
 
@@ -360,6 +396,15 @@ aktualisiert: 2026-12-17
 - Zu den Detektorüberlegungen gehören die Kosten einer falschen Identifikation einer Katastrophe.
 - Was einen Volatilitätsspike auslöst, liegt hier weitgehend in der Spekulation; Algorithmen sind Werkzeuge, und am Ende treiben Menschen den Prozess.
 - Im robusten dynamischen linearen Modell dienen Standardabweichungen als Maß der Unsicherheit, ohne auf die Normalität der Preis- und Renditeverteilungen zu zählen.
+- Weit aus dem Geld liegende Optionen zu verkaufen kann eine zweistellige Sharpe Ratio zeigen und an den meisten Tagen wenig verdienen, bis ein großer Verlust kommt. Keine vergangenen Verluste bedeuten nicht, dass kein Risiko da ist.
+- Ein Short-Straddle gewinnt an mehr Tagen, seine Verluste sind tendenziell größer. Long- und Short-Volatilität verlangen verschiedene Denkweisen, und über Zeiträume ist der Markt zu einer Seite freundlicher.
+- Bei Long-Volatilität hilft die Kenntnis, wie lange die prognostizierte Explosion gewöhnlich braucht, damit verlierende Positionen nicht zu früh gestoppt werden. Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall etwa 75 Prozent Gewinntage haben.
+- Der Ausstieg war zeitlich genau getroffen: um 9:00 Uhr EST begann eine starke Rally, die Aktie schloss bei 127, und das Weiterhalten wäre ungünstig ausgegangen.
+- Beim Hedgen des Short Gamma wäre Geld verloren gegangen, als die implizite Volatilität auf 43 stieg; das wäre bei jeder Hedging-Politik eingetreten, weil die Tagesspanne eine Volatilität von etwa 110 Prozent impliziert.
+- Eine Short-Position ab einem Volatilitätsniveau von 30 wäre ein Verlierer gewesen.
+- Im Papiertrade verlor der 5. Juli 21.766 Dollar und zog den Gesamt-P/L auf −7.795 Dollar; am 20. Juli lag der Gesamt-P/L bei 6.718 Dollar, und der Trade blieb ein Gewinner.
+- Die Vorabanalyse hatte genug Fehlerspielraum gelassen, dass die große Bewegung am 5. Juli den bis zum Verfall gehaltenen Trade im Ergebnis profitabel ließ.
+- Für eine feinere Aufschlüsselung dieses einzelnen Trades reichen die Datenpunkte nicht.
 
 ## Beispiele
 
@@ -394,11 +439,26 @@ aktualisiert: 2026-12-17
 - Im Aktienbuch hilft fast jeder Rückgang der Impliziten. Ein Fall gegen 62 bei steigender Impliziter ist ein Risiko, weil das Vega dort zunehmend negativ wird.
 - Bei Kauf von 10.000 Dollar Vega zum Preis 20, Abrechnung einmal in Varianzpunkten zu 250 Dollar und einmal in Volatilitätspunkten zu 10.000 Dollar, ist das Ergebnis bei Varianz 250 und Volatilität 15,81 gleich minus 37.500 gegen minus 41.900 Dollar, bei 550 und 23,45 gleich plus 37.500 gegen plus 34.500 Dollar, und nur bei 400 und 20 gleich null auf beiden Seiten.
 - Short Varianz bei 20, nachgebaut long bei 19, ergibt bei Abrechnung in Varianzpunkten einen sicheren Gewinn von 39 mal 250 Dollar gleich 9.750 Dollar. Bei realisierter Varianz 400 stimmen Varianz- und Volatilitätsergebnis überein. Bei Varianz 250 und Volatilität 15,81 liegen sie bei minus 37.500 gegen minus 41.900 Dollar, bei Varianz 550 und Volatilität 23,45 bei plus 37.500 gegen plus 34.500 Dollar.
+- Ein Anstieg um 5 Prozent und ein folgender Rückgang um 5 Prozent führen von 100 Dollar über 105 Dollar auf 99,75 Dollar.
+- Am Ende des 25. Juni 2007 waren sie 1.450 Dollar short Vega; daraus ergab sich ein erwarteter Gewinn von rund 16.000 Dollar.
+- Am 26. Juni 2007 lag der erwartete Gesamt-P/L bei 20.000 Dollar.
+- Die Position war short Gamma und long Theta: Gamma −346, −470 und −519 sowie Theta 1.135, 1.666 und 1.716 am 25., 26. und 27. Juni 2007.
+- Der Tages-P/L betrug −121 Dollar am 25. Juni, −4.832 Dollar am 26. Juni und 5.338 Dollar am 27. Juni 2007.
+- Der Gesamt-P/L betrug −121 Dollar am 25. Juni, −4.953 Dollar am 26. Juni und 385 Dollar am 27. Juni 2007.
+- Der Haircut betrug 51.015 Dollar am 25. Juni, 68.893 Dollar am 26. Juni und 89.645 Dollar am 27. Juni 2007.
+- Das Underlying der Tagesposition lag bei 122,34 am 25. Juni, bei 119,65 am 26. Juni und bei 121,99 am 27. Juni 2007.
+- Die Tagesposition schreibt Vega am 25. Juni als −1.451, am 26. Juni als −1.191 und am 27. Juni als −1,995; der Text nennt für das Tagesende des 25. Juni ein Short-Vega von 1.450 Dollar.
+- Beim Rückkauf der Shorts betrug der Tages-P/L 11.783,75 Dollar und der Gesamt-P/L 18.389,75 Dollar.
+- In sieben Tagen entstanden 18.390 Dollar Gewinn auf einem durchschnittlichen Haircut von 76.805 Dollar, eine Rendite auf den Haircut von 23,9 Prozent; Zinsen von nur etwa 100 Dollar bleiben unberücksichtigt.
+- An drei Tagen wurde Geld verloren; am ersten entstanden Kosten, weil die Geld-Brief-Spanne der Optionen aktiv gekreuzt wurde, am zweiten verkauften sie gern mehr auf der Briefseite, als die implizite Volatilität etwas stärker geboten wurde.
+- Der frühe Ausstieg ergab den perfekten Trade; der Papiertrade bis zum Verfall ist ein solider Gewinner.
 
 ## Unterschiedliche Quellenpositionen
 
 - Beta als Maß der vergangenen Kursvolatilität gilt vielen Akademikern und Profis als Risiko: die historisch volatilere Aktie sei die riskantere.
 - Value-Investoren setzen Risiko mit der Wahrscheinlichkeit und dem Betrag des möglichen Verlusts an und halten diese Volatilitätsdefinition für absurd.
+- Keines der Argumente für Kauf oder Verkauf ist an sich abwegig.
+- Der Text nennt die untersuchte Stichprobe unrepräsentativ und die Ergebnisse bloßes Glück und wertet diese Lesart nicht als echte Erklärung, sondern nur als Rechtfertigung der Options-Käufer für ihre Strategie.
 
 ## Eigene Erkenntnisse
 

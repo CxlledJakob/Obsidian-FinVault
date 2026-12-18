@@ -44,6 +44,8 @@ aktualisiert: 2026-12-18
 - Ryan Worch erhebt am Monatsende in der Post-Analyse aller Trades unter anderem Average Win versus Loss.
 - Daneben stehen der Prozentsatz der Gewinner gegen die Verlierer, der prozentuale Equity-Einsatz, der prozentuale Equity-Gewinn oder -Verlust und der prozentuale Gewinn oder Verlust je Trade.
 - Er fragt, welche Merkmale die Gewinner hatten, zeichnet das auf und leitet daraus ab, was in der jeweiligen Umgebung belohnt wird, etwa Breakouts, Mean Reversion oder Pullback-Trades.
+- Je Underlying wird die Größe der durchschnittlichen Gewinntage festgehalten, zusammen mit dem durchschnittlichen täglichen Gewinn und Verlust, brutto und netto nach Gebühren, Kommissionen und Courtage.
+- Erfolgreiche Trades ähneln einander. Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben.
 
 ## Funktionsweise
 
@@ -70,6 +72,8 @@ aktualisiert: 2026-12-18
 ## Risiken und Grenzen
 
 - Ein niedriger Erwartungswert von 15 Cent je riskiertem Dollar oder weniger, gemessen an echten Handelsergebnissen, kann daher kommen, dass Gewinne in Panik zu früh mitgenommen werden.
+- Ein Short-Straddle gewinnt an mehr Tagen, als er verliert, seine Verluste sind aber tendenziell größer als seine Gewinne. Viele dieser Kennzahlen hängen zusammen.
+- Zu wissen, dass 55 Prozent der Tage Gewinner sind, macht die Verbesserung nicht so einfach, wie diese Quote auf 65 Prozent zu heben.
 
 ## Beispiele
 
@@ -83,6 +87,7 @@ aktualisiert: 2026-12-18
 - Am P/L Forecaster von Henry Carstens auf Vertical Solutions verglich Steenbarger drei Kurven über 100 Trades, alle mit 50 Prozent Gewinnquote: ohne Edge, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist; mit negativem Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt; mit positivem Edge, wenn der durchschnittliche Gewinn 110 Prozent des durchschnittlichen Verlusts beträgt.
 - Über die 100 Trades wurde der Edge oder sein Fehlen sichtbar. Unterwegs lagen überraschend Auf- und Abwärtsläufe, die rein zufällig waren.
 - Viele Läufe des Forecasters zeigen, wie viele Wege bei konstantem Edge zu einem relativ konstanten Endpunkt führen und dabei äußerst verschiedene Pfade haben.
+- Im IBM-Beispiel der Tabelle 9.1 beträgt der gesamte Gewinn 7.852 Dollar, der durchschnittliche Tagesgewinn oder -verlust 356,90 Dollar, der größte Tagesgewinn 1.063 Dollar und der durchschnittliche Gewinn 620 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -193,6 +193,10 @@ aktualisiert: 2026-12-18
 - Drei Monate bei einem Monatsverlust von 10 Prozent würden verlangen, auf dem verbleibenden Kapital über 40 Prozent zu machen, nur um breakeven zu sein.
 - Erlaubt man 10 Prozent Verlust des Anfangskapitals je Trade, muss man das verbleibende Geld wahrscheinlich verdoppeln, nur um breakeven zu sein.
 - Verliert man auf der ersten von drei guten Ideen viel Geld, werden die nächsten beiden wahrscheinlich kleiner und nervöser gehandelt, und der Drawdown verlängert sich über den ersten Verlust hinaus.
+- Je Underlying werden Betrag und Dauer des maximalen Drawdowns festgehalten. Das erfasst eine Pfadabhängigkeit des Ergebnisses, die im Histogramm der Tagesrenditen nicht sichtbar ist.
+- Als grobe Faustregel, abhängig von vielen Variablen, wirft ein Drawdown von 10 Prozent Vermarktungsprobleme und unangenehme Fragen auf, und ein Drawdown von 30 Prozent stellt die Frage des Überlebens.
+- Trader und Kapitalgeber sollten Drawdowns mehr beachten als jedes andere Performancemaß. Für die Erholung von Drawdowns wird man nicht bezahlt; es zählt nur die zusätzliche Leistung.
+- Der größte bisher gesehene Verlust ist nicht notwendig so schlimm, wie es werden kann.
 
 ## Funktionsweise
 
@@ -209,6 +213,8 @@ aktualisiert: 2026-12-18
 - Der Drawdown zum Tagesende ist (1 + High-Watermark) / (1 + aufgezinste kumulierte Rendite) − 1. Der Maximum Drawdown ist das Maximum dieser Reihe.
 - Die aufgezinste kumulierte Rendite bis zum Tag ist (1 + kumulierte Rendite des Vortags) mal (1 + Tagesrendite) − 1.
 - Dieselbe Rechnung über die Equity-Kurve ist gleichwertig, weil das Eigenkapital das Anfangskapital mal eins plus die kumulierte Rendite ist.
+- Die Calmar Ratio teilt die Überschussrendite durch den Maximum Drawdown. Eine Calmar Ratio von eins gilt als gut, und wer x Prozent Rendite sucht, muss nach dieser Faustregel auf einen Drawdown von x Prozent vorbereitet sein.
+- Es muss bekannt sein, wie viele Verlusttage in Folge typisch sind. Ähnliche frühere Drawdown-Phasen anzusehen zeigt, dass das aktuelle Elend nicht das Ende bedeuten muss.
 
 ## Voraussetzungen
 
@@ -257,6 +263,8 @@ aktualisiert: 2026-12-18
 - Channel-Breakout-Systeme erzeugen tendenziell große Drawdowns. Das ist eine Funktion der verwendeten Stopgröße.
 - Dient ein weiterer Channel-Breakout, auch ein kleinerer, als Ausstieg, kann trotzdem viel Gewinn zurückgegeben werden. Das ist eher ein Problem des Ausstiegs als des Einstiegs.
 - Die meisten Drawdown-Probleme und der große Kapitalbedarf von Breakout-Systemen lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
+- Die Drawdowns einer reinen Varianz-Verkaufsstrategie wären so groß, dass die Strategie für eine Trading-Firma wegen der dort üblichen hohen Hebel wahrscheinlich kein gutes Verfahren wäre.
+- Für einen Hedgefonds wäre dieselbe reine Varianz-Verkaufsstrategie wahrscheinlich ungeeignet, weil große Drawdowns zu Anteilrückgaben und Rechtsstreitigkeiten führen.
 
 ## Beispiele
 

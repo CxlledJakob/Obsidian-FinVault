@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Lineare Regression
@@ -263,6 +263,8 @@ aktualisiert: 2026-12-14
 - Bei 8 bis 15 Pferden ist sie 0,0665 plus 3,44 q minus 3,47 q zum Quadrat minus 0,0049 n, R² gleich 0,993.
 - Bei 16 oder mehr Pferden ist sie 0,0371 plus 4,47 q minus 6,29 q zum Quadrat minus 0,00164 n, R² gleich 0,998.
 - Die drei Gleichungen wurden an den Aqueduct-Daten 1981/82 geschätzt und gelten für q bis 0,6, bis 0,45 beziehungsweise bis 0,3.
+- Eine Regression der Änderungen der impliziten Aktienvolatilität auf die Änderungen der Indexvolatilität, gedacht als Schätzung des Volatilitäts-Betas, liefert voraussichtlich ein sehr verrauschtes und wahrscheinlich unsinniges Ergebnis.
+- Ist Beta die Steigung der Regression logarithmischer Aktienrenditen auf logarithmische Indexrenditen, gilt Gleichung 6.27 exakt: die Aktienvarianz ist Beta quadrat mal der Indexvarianz, nicht nur in sehr guter Näherung.
 
 ## Funktionsweise
 

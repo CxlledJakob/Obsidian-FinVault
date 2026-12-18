@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Modellrisiko
@@ -529,6 +529,43 @@ aktualisiert: 2026-12-14
 - Selbst im Blackjack, wo die Wahrscheinlichkeiten im Prinzip beliebig genau berechnet oder simuliert werden können, liegt der wahre Vorteil eher etwas unter dem geschätzten: Ermüdung, Rechen- und Anwendungsfehler, fester Mischpunkt, nichtzufälliges oder bevorzugendes Mischen, Betrug.
 - Das einfache CAPM würde nur Marktportfolio und Kredit brauchen; S&P 500 als Marktersatz hat die bekannten Vorbehalte, und Berkshire wurde als überlegene Alternative behandelt.
 - In einer früheren Fassung des Kapitels war der Exponent der Ruin-Formeln um den Faktor 2 zu klein.
+- Ein gutes Modell ist eines, dessen Schwächen bekannt sind und durch das Scheitern anderer entdeckt wurden, nicht eines, dessen Schwächen noch unentdeckt sind.
+- Komplexere Modelle sind nicht schon deshalb besser. Das BSM-Rahmenwerk lässt sich so abwandeln, dass es die Realität besser trifft und einfach und intuitiv bleibt.
+- Die Werkzeuge müssen nützlich sein. Sie müssen nicht konsistent, beweisbar, tief oder wahr sein. Was sich nicht messen lässt, lässt sich nicht managen. Rendite und Risiko zu schätzen ist eine mathematische Aufgabe.
+- Erfolgreiches Trading entscheidet unter Unsicherheit und unvollständiger Information. Manches wird für wahr gehalten und lässt sich nicht beweisen. Auf den Beweis zu warten kann heißen, dass die Methode dann nicht mehr nützlich ist.
+- Die Herleitung hebt die Näherungen und Annahmen hervor, die zur BSM-Gleichung führen. Mit diesen Unzulänglichkeiten wird gehandelt, und aus ihnen wird Gewinn gezogen.
+- Optionen lassen sich ohne Bewertungsmodell handeln, etwa einen Call kaufen, weil der Basiswert weiter über den Strike läuft als der gezahlte Preis, oder einen Straddle verkaufen, weil der Basiswert näher am Strike verfällt als der Straddle wert ist. Für eine Meinung über das Verhalten vor dem Verfall braucht es ein Modell.
+- Ein Modell vergleicht Optionen verschiedener Laufzeiten, Basiswerte und Strikes. Es muss nicht wahr oder besonders wirklichkeitsgetreu sein. Sein Hauptziel ist, schnell wechselnde Preise in ein langsamer bewegtes System zu übersetzen.
+- Ein Modell, das einen Finanzmarkt vollständig erfasst, ist wahrscheinlich unerreichbar und sonst zu komplex zum Kalibrieren und Nutzen. Modelliert wird eine vereinfachte Welt. Die vereinfachenden Annahmen und ihr Geltungsbereich müssen bewusst bleiben.
+- BSM ist nicht gut, weil es die Realität abbildet. Die meisten Annahmen sind grobe Vereinfachungen. Es ist gut, weil die Schwächen verstanden sind, die Ergebnisse intuitiv sinnvoll sind und das Modell seinem Zweck dient. Es richtig oder falsch zu nennen ist so sinnvoll, wie Deutsch falsch und Französisch richtig zu nennen. Physikmodelle zielen auf Aussagen, die in einem Sinn wahr sind. Handelsmodelle tun das nicht.
+- Vereinfachende Annahmen sind erlaubt. Annahmen, die so grob falsch sind, dass das Modell selbst als grober Leitfaden nutzlos ist, sind nicht erlaubt.
+- Die meisten Annahmen der Herleitung lassen sich lockern, ohne den Nutzen des Modells zu zerstören. BSM wird nur als Preismethode verwendet, nicht zur Risikokontrolle.
+- Extremrisiko darf nie in den Momenten der Gauß-Verteilung gedacht werden. Die Frage, was geschieht, wenn IBM fünf Standardabweichungen läuft, hilft nur dort, wo Bewegungen gut durch die Gauß-Verteilung beschrieben werden. Zusätzlich muss bekannt sein, was ein Fall von IBM um 50 Prozent bedeutet, auch wenn das nie eingetreten ist.
+- Die Größe von Risiken darf nie aus demselben Modell geschätzt werden, mit dem sie bepreist wurden.
+- Selbst wenn die meisten Annahmen falsch sind, treffen sie einen 50-Delta-Call und einen 40-Delta-Call auf ähnliche Weise. Die Schätzung des Spreads ist deshalb robuster als die Schätzung der einzelnen Optionen. Mit weniger Vertrauen lässt sich das auf Optionen verschiedener Basiswerte ausdehnen.
+- Volatilität wird als konstant angenommen, weder Funktion der Zeit noch des Basispreises. Es gibt Modelle, die Volatilitätsänderungen ausdrücklich enthalten. Die Beschränkung wird anerkannt, und BSM wird trotzdem als Rahmen zum Ordnen der Gedanken genutzt, nicht als Abbild der Realität.
+- Dass die Volatilität der einzige Parameter der Renditeverteilung sei, ignoriert höhere Momente und entspricht normalen Renditen oder lognormalen Preisen. Das ist in realen Märkten falsch und führt zum Volatility Smile. Implizite Volatilität ist dann die falsche Zahl in der falschen Formel für den richtigen Optionspreis.
+- Mit genug Ad-hoc-Änderungen kann BSM die meisten börsengehandelten Optionen bepreisen. Empfohlen wird es wegen Robustheit, Einfachheit und weil es fast die universelle Sprache der Optionsmärkte ist. Zwingend ist diese Wahl nicht.
+- Wo die Annahmen über stetige Änderungen scheitern, lassen sich Sprünge nicht hedgen und die Replikation scheitert. Merton (1976) argumentierte, extreme Sprünge ließen sich wegdiversifizieren. Händler müssen hoffen, dass das stimmt.
+- Die GARCH-Parameter aus der Maximum Likelihood bleiben bei späterer Neuschätzung wenig persistent; das spricht dagegen, dass das Modell die Wirklichkeit besonders gut beschreibt.
+- Das Modell soll prognostizieren und nicht nur beschreiben; anders als Black-Scholes-Merton, das ein konzeptioneller Rahmen ist, muss die Volatilitätsprognose zur Zukunft passen.
+- GARCH erzeugt nur exponentiell zum Mittel laufende Termstrukturen und nicht die am Markt oft gehöckerten Strukturen; der Optionsmarkt glaubt insofern nicht an GARCH.
+- Eine Punktprognose genügt nicht: 15 Prozent Einmonats-Implizite bei einer Prognose von 12 Prozent wirkt weniger attraktiv, wenn die realisierte Einmonatsvolatilität historisch von 11 bis 35 Prozent reichte.
+- Hansen und Lunde (2005) vergleichen 330 Modelle der Familie, und keines ist eindeutig überlegen.
+- Neuronale Netze, genetische Algorithmen und ARMA-Modelle haben nach Sinclair keinen schlüssigen Beleg geliefert, dass sie gut prognostizieren; genetische Algorithmen und neuronale Netze sind leicht falsch anzuwenden, und eine Punktprognose sehr weit zu verfeinern lohnt den Aufwand zweifelhaft.
+- Ein Kontrakt, der sich ähnlich wie Variance Swaps aus einem Portfolio von Vanilla-Optionen replizieren lässt, ermöglicht es, die in der impliziten Schiefe enthaltene Risikoprämie zu untersuchen, ohne die Fehlspezifikation eines bestimmten Optionspreismodells berücksichtigen zu müssen.
+- Weil sich der VIX nicht statisch replizieren lässt, gilt die Cash-and-Carry-Beziehung für VIX-Futures nicht; ihr Fair Value setzt ein Modell für den künftigen Verlauf der impliziten Volatilität voraus und ist modellabhängig.
+- Viele solche Modelle wurden vorgeschlagen, ein Konsens zeichnet sich nicht ab.
+- Selbst ein gutes Modell wäre für die meisten Händler womöglich wenig nützlich, weil die Marktpreise der Futures nicht um die Modellprognosen zu schwingen scheinen und der Trade bis zum Verfall gehalten werden müsste.
+- Manche Hedgefonds mögen so handeln, Optionsfirmen eher nicht; Handelsfirmen und die meisten Optionshändler misstrauen modellgetriebenen Trades.
+- Es gibt dennoch Handelsgelegenheiten im VIX, die nicht vom Modell abhängen.
+- Soweit der Autor weiß, untersuchten zuerst Demeterfi et al. (1999), wie eine endliche Zahl von Strikes die diskrete Varianzformel beeinflusst.
+- Händler müssen keine stochastische Analysis beherrschen.
+- Händler müssen kein Preismodell streng herleiten können.
+- Entscheidend ist, alle Annahmen hinter dem Modell zu verstehen und zu wissen, wie gut sie auf reale Märkte zutreffen.
+- Ein Modell ist keine Strategie.
+- Eine Strategie ist kein Geschäft.
+- Märkte ändern sich ständig, deshalb ist ständig zu lernen.
 
 ## Funktionsweise
 
@@ -722,6 +759,37 @@ aktualisiert: 2026-12-14
 - Die überlegenen Eigenschaften des Kelly-Kriteriums sind asymptotisch. Wer nicht genug Wetten machen kann, erreicht diesen langen Lauf nicht. Die Korrelationen in einem Szenariomodell ändern sich zudem von normalen Lagen über volatile bis zum Crash.
 - Banz (1981) und Reinganum (1981) berichten für Small Stocks über lange Zeiträume überschüssige risikoadjustierte Renditen, sodass die empirische Verteilung sie durchgängig attraktiv finden sollte; selbst die risikotoleranteren Strategien ignorieren sie aber Mitte und Ende der 1950er Jahre und in Intervallen Mitte der 1970er völlig.
 - Der Wechsel von vierteljährlicher auf jährliche Revision und von 32 auf 24 oder 40 Quartale Schätzfenster ändert Renditen und Zusammensetzungen nur gering, die Ergebnisse hängen also an dieser Spezifikation nur schwach.
+- Die Log-Likelihood eines GARCH(1,1) ist sehr flach, schlechte Startwerte und persistente Saisonalität verschlechtern die Passung, und fette Ränder müssen nicht aus GARCH-Effekten kommen.
+- Die retrospektive Anpassung der GARCH-Parameter ist ein Problem der üblichen Implementierung, nicht notwendig des Modells.
+- Das Modell von Bakshi und Madan (2006) enthält nicht, dass die prozentualen Volatilitätsspannen mit steigendem VIX enger werden und über 50 negativ sind; Sinclair hält es für interessant und wahrscheinlich unvollständig.
+- Die falsche Folgerung aus der Volatilitätsprämie wäre, implizite Volatilität immer zu verkaufen.
+- Famas drei hinreichende Bedingungen für Effizienz sind an den Optionsmärkten nicht erfüllt; das allein beweist keine Ineffizienz, wer aber versteht, wie Märkte effizient werden, sieht besser, wie sie ineffizient werden.
+- Weil sich die Märkte ständig ändern, lässt sich die eigene Prognosefähigkeit immer nur an der vergangenen Leistung ablesen.
+- Die Volatilität in der Corrado-Su-Formel ist nicht die am Geld liegende implizite Volatilität. Das kann anfangs verwirren.
+- Die höheren impliziten Momente wirken nicht so auf das Smile, wie Händler es wollen. Schiefe wird als lineare Steigung gedacht, Kurtosis als Konvexität. Bei festgehaltener Volatilität und Kurtosis null, σ = 0,50 und µ_3 = −0,70, entspricht die Kurve dieser Intuition nicht, Abbildung 5.14. Bei Schiefe null, σ = 0,50 und µ_4 = 10, ist die Kurve nicht symmetrisch um am Geld, und das Minimum liegt unter dem am Geld liegenden Strike, Abbildung 5.15.
+- Die höheren Momente sind in ihren Wirkungen verflochten. Eine Verschiebung der Kurvenform lässt sich nicht direkt entweder der Schiefe oder der Kurtosis zuschreiben.
+- Negative Optionspreise sind möglich, nicht nur in unplausiblen Fällen. Basis 50, 50 Tage Restlaufzeit, Zins 5 Prozent, Volatilität 50 Prozent, Schiefe −0,7, Kurtosis 0: der 65-Call kostet −0,21.
+- Rubinstein (1998) gibt ungefähre Schiefe-Kurtosis-Kombinationen an, bei denen das nicht geschieht. Jondeau und Rockinger (1999, 2001) leiten mit den Methoden von Barton und Dennis (1952) die Grenze ab, innerhalb derer die Gram-Charlier-Entwicklung positiv ist, Abbildung 5.16. Nur relativ milde Abweichungen von der Normalverteilung sind zulässig.
+- Corrado und Su gilt direkt nur für europäische Optionen. Die Idee lässt sich in einem Baum mit amerikanischen Randbedingungen umsetzen. Rubinstein (1998) tat das zuerst mit der Edgeworth-Entwicklung. Haug (2007b) liefert Code für beide Bäume.
+- Steins Test rationaler Erwartungen an der Volatilitätstermstruktur scheitert. Der Prognosefehler ist nicht bloß Rauschen, sondern systematisch verzerrt. Die Proportionalität zwischen vorderer und hinterer Volatilität liegt theoretisch bei etwa 0,85 und beobachtet bei etwa 0,95.
+- Dieselben Modelle sind nur ein Rahmen, analog zu der Feststellung, dass Hedging-Schemata nicht als wahre Modelle der Wirklichkeit zu nehmen sind. Die praktische Bedeutung der Überreaktion, 1989 von Stein heruntergespielt, ist 2012 wirtschaftlich: Aus Mittel 0,15 und Front 0,25 werden 0,235 gegen 0,245.
+- Das Impact-Modell aus Volumen und Volatilität lässt keinen unterschiedlichen Impact von Käufen und Verkäufen zu.
+- Es lässt das Inventar des Market Makers aus, das in der Praxis den Impact einer Order stark beeinflusst.
+- Vorfaktoren aus Händlerbefragungen können deren Haltung ebenso abbilden wie eine fundamentale Markteigenschaft. Die Liste von Merrill Lynch gilt als wahrscheinlich veraltet.
+- Die Regression der impliziten Aktienvolatilität auf die Indexvolatilität für das Volatilitäts-Beta ist voraussichtlich verrauscht und unsinnig. Die Ersatzannahme perfekt korrelierter Änderungen von impliziter und realisierter Volatilität ist nicht stark.
+- Aggregierte Index-Hedges importieren Schätzfehler und instabile Betas. Beta zu prognostizieren ist schwieriger als Volatilität, weil zwei Volatilitäten und eine Korrelation eingehen.
+- Die Näherung, die Standardabweichung des Hedge-Gewinns sei Vega mal σ durch die Wurzel aus 2N, ist nicht rigoros und sachlich falsch. Maßgeblich ist Gleichung 7.7 von Kamal und Derman (1999): Wurzel aus π/4 mal Vega mal σ durch die Wurzel aus N.
+- Black-Scholes-Merton macht den Optionswert unabhängig von der Rendite des Basiswerts. In realen Märkten hängt die Volatilitätsposition vom Pfad und von der gewählten Hedge-Volatilität ab.
+- Die zum Hedgen gewählte Volatilität ist fast sicher nicht die realisierte. Die Folgen dieser Wahl sind stark pfadabhängig.
+- Auch wenn der preiserzeugende Prozess 30 Prozent Volatilität hat, erzeugt die Beobachtung nur zu diskreten Zeitpunkten einen Stichprobenfehler. Die gemessene Volatilität ist σ plus oder minus σ durch die Wurzel aus 2N, Gleichung 7.5.
+- Die Replikation durch diskretes Hedgen ist unvollkommen. In hundert Simulationen streut das Hedgeportfolio deutlich um den kurzen Call mit Strike 100, am stärksten bei Verfall nahe am Strike.
+- In praktischen Finanzanwendungen ist die Verteilung der Handelsergebnisse nie wirklich bekannt. Ob Schätzfehler zählen, untersuchen Medo, Pis'mak und Zhang (2008).
+- Die naive Trefferquote w durch N überschätzt und setzt die Kelly-Quote zu hoch, um den Faktor N durch (N plus 2).
+- Bei sechs Gewinnen aus zehn ist die Standardabweichung der Kelly-Quote etwa 0,274, und rund 27 Prozent der Posterior-Masse liegen unter einer Gewinnwahrscheinlichkeit von 0,5. Das Spiel kann ein Verlustspiel sein.
+- Zu viel Einsatz aus einer überschätzten Erfolgswahrscheinlichkeit führt ins Verderben. Die Wahrscheinlichkeitsschätzung ist entscheidend.
+- Edge zu schätzen und zu vereinnahmen ist schwierig und beides enthält subjektives Urteil.
+- Der Prior kann die Schätzung bewusst nach unten ziehen, etwa eine Verteilung nur von 0 bis 0,75.
+- Half-Kelly mittelt die eigene Edge-Schätzung mit der Hypothese, die Edge sei null und der Markt sage künftige Werte perfekt vorher.
 
 ## Beispiele
 
@@ -873,3 +941,5 @@ aktualisiert: 2026-12-14
 - Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
 
 ## Verwandte Themen
+
+- Die Pressemitteilung zum Wirtschafts-Nobelpreis 2003 nennt das GARCH-Rahmenwerk ein unverzichtbares Werkzeug der Risikobewertung im Finanzsektor; den Durchbruch, den ein Optionshändler braucht, liefert es damit nicht.

@@ -120,6 +120,14 @@ aktualisiert: 2026-12-18
 - Volatilität ist oft ein wichtiger Vermittler der Performance. Manche Trader handeln in volatileren Umgebungen besser als in weniger volatilen.
 - Der typische Zyklus startet an einem Preistief nach einer Phase hohen Volumens, hoher Volatilität und hoher Korrelation. In der nächsten Phase bleiben Volatilität und Korrelation hoch.
 - Wenige hohe oder niedrige TICK-Werte machen einen volatilitätsarmen, range-gebundenen Markt wahrscheinlicher.
+- Das Niveau des VIX von Anfang 1990 bis Ende Juli 2007 hat zwei Regime: ein hohes und volatiles, in dem er zwischen 20 und 40 schwankt, und ein ruhigeres, in dem er zwischen 10 und 20 bleibt. Abbildung 5.5.
+- Die Volatilität des VIX hängt positiv mit seinem Niveau zusammen. Im hohen Regime ist der Index also zugleich volatiler.
+- Es gibt mehr große Bewegungen nach oben als nach unten.
+- Der Verkauf von Optionen läuft in stabilen oder fallenden VIX-Umgebungen besser.
+- Die Volatilitätsprämie ist proportional größer, wenn die implizite Volatilität niedrig ist.
+- Die besondere Wahl des gleitenden Durchschnitts des VIX funktionierte gut im oszillierenden VIX-Regime, und zwar beim Verkauf des 20-Delta-Strangle im zweiten Verfall der QQQ-Optionen, solange der VIX unter diesem Durchschnitt lag; ob das allgemein gilt, ist nicht sicher.
+- Bei hohem VIX fällt die Futures-Kurve meist und bei niedrigem steigt sie, aber mit großen Ausnahmen: unter 20 war die Kurve in 22 Prozent der Zeit fallend, zwischen 40 und 50 in 46 Prozent der Zeit steigend.
+- Donninger trennt die Ausblicke nach dem IVTS: über 0,97 wird ein steigender VIX erwartet, zwischen 0,91 und 0,97 ist der Ausblick neutral, und bis 0,91 sind die Gewichte von VXX und VXZ −0,60 und 0,40.
 
 ## Funktionsweise
 
@@ -137,6 +145,10 @@ aktualisiert: 2026-12-18
 - Manche gingen zu volatileren Assets, in denen Momentum-Muster wahrscheinlich ausspielten.
 - Fiel der VIX unter ein bestimmtes Niveau, wurde der Aktienindexhandel zurückgenommen und nach Setups in Einzelaktien mit überdurchschnittlichem Volumen gesucht.
 - Steenbarger aktualisiert jeden Tag Tabellen, die Volatilität zusammen mit Korrelation und Breite über mehrere Indizes und Aktienmarktsektoren verfolgen.
+- Der Verkauf des 20-Delta-Strangle nur bei einem VIX unter 35 vermeidet die furchtbare Volatilität von 2008.
+- Derselbe Filter bei einem VIX unter 35 macht den Gewinn-Verlust-Verlauf deutlich glatter.
+- Die Turbulenz von 2008 lässt sich mit fast jeder Wahl eines gleitenden Durchschnitts vergleichsweise einfach vermeiden.
+- Die Index-Varianzprämie lässt sich durch den Verkauf von Straddles oder Strangles vereinnahmen, und diese Strategie funktioniert am besten, wenn die Gesamtvolatilität niedrig ist.
 
 ## Regeln und Kriterien
 
@@ -152,6 +164,7 @@ aktualisiert: 2026-12-18
 - Dann werden extreme historische Tage herangezogen, etwa der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA, weil diese Verluste im gewöhnlichen VaR und im Stresstest der ruhigen Phase fehlen können.
 - Die Ideen waren ultra-populär, die Volumen weiteten sich deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität; das schiere Volumen und die Volatilität arbeiteten gegen sie, sie fadeten eine steigende Rakete.
 - Weil sie Trends von Volumen oder Volatilität nicht ansahen und nur auf hohe Niveaus screenten, erkannten sie nicht, dass sie ungewöhnlich kräftige Trends bekämpften.
+- Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind nicht einfach zu handhaben.
 
 ## Beispiele
 

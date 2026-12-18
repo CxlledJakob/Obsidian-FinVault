@@ -155,6 +155,8 @@ aktualisiert: 2026-12-18
 - Entsteht der Verlust trotz gebacktesteter Regeln, lautet die erste Hypothese, dass etwas Wichtiges und Eigenartiges im Markt übersehen wurde.
 - Ohne die nötige Arbeitsethik ist selbst das robusteste System zum Scheitern verurteilt.
 - Eine als Routine gesetzte Aufgabe soll im gesetzten Zeitrahmen erledigt und daran festgehalten werden.
+- Jede Stelle, an der ein Handelssignal übersteuert wird, sei es von einem Trader oder von einem Manager, wird festgehalten, damit bekannt ist, wie erfolgreich solche Eingriffe sind.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
 
 ## Funktionsweise
 
@@ -241,6 +243,8 @@ aktualisiert: 2026-12-18
 - Brainstorming wirkt am besten, wenn Problem oder Thema konkret formuliert ist.
 - Ein Zahlziel für die Ideen, etwa 100 in einer Stunde, gibt der Gruppe ein Ziel, das fruchtbares Denken fördert.
 - Die Ideen sind sichtbar festzuhalten, etwa auf Papier an den Wänden, damit sie gruppiert werden und das räumliche Gedächtnis der Teilnehmer genutzt wird.
+- Ist eine Leistungsänderung erkannt, wird die aktuelle Methode mit dem Verhalten in der Gewinnphase verglichen. Manchmal werden aus Langeweile oder Übervertrautheit Abkürzungen genommen. Findet sich kein Unterschied, holt man eine zweite Meinung ein.
+- Alle Trades haben vorher festgelegte Ziele, sodass die Wörter Erfolg und Scheitern im Voraus definiert sind.
 
 ## Risiken und Grenzen
 

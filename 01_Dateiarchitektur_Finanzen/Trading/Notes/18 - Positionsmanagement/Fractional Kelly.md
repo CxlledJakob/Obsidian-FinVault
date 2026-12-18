@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Fractional Kelly
@@ -175,6 +175,17 @@ aktualisiert: 2026-12-14
 - Überschussrendite-Schätzungen an der Börse sind eher zu hoch als zu niedrig: Regression zum Mittel, nichtstationäre Drifts und Varianzen, Data Mining, Regeländerungen und Kapital, das erfolgreiche Systeme anzieht.
 - Fractional Kelly senkt das Risiko erheblicher Verluste, das bei der Kelly-Strategie in einem kleinen Prozentsatz der Zeit auftritt.
 - Diese Risikosenkung kostet ein geringeres erwartetes Endvermögen.
+- Für den Bruchteil der Kelly-Quote gibt es keinen zwingenden theoretischen Grund. Fractional Kelly maximiert keine Nutzenfunktion.
+- Zwei praktische Gründe: ein Mittelweg zwischen dem Wachstum der vollen Kelly-Quote und ihrer hohen Volatilität, und ein behelfsmäßiger Bayes-Schritt. Half-Kelly mittelt die eigene Edge-Schätzung mit der Null-Edge, dass der Markt künftige Werte perfekt vorhersagt.
+- Die Wachstumsrate beim Bruch f der Kelly-Quote ist (f minus f quadrat durch 2) mal r quadrat durch σ quadrat, Gleichung 8.15. Maximum bei f gleich 1 mit r quadrat durch 2 σ quadrat, null bei f gleich 0 und f gleich 2. Dieselbe Rate gilt bei 1 minus x und bei 1 plus x, Unterschätzen der Edge ist besser.
+- Mehr als Kelly zu setzen ist schlechter als weniger: höhere Volatilität und niedrigere Rendite. Abbildung 8.5 zeigt einen Pfad für halbes, volles und doppeltes Kelly.
+- Tabelle 8.1, Wahrscheinlichkeit zu verdoppeln bevor halbiert wird: 1 ergibt 0,667, 0,8 ergibt 0,739, 0,6 ergibt 0,834, 0,4 ergibt 0,941, 0,2 ergibt 0,998.
+- Drawdowns über einen kleineren Bruch zu senken ist kein Geschenk. Die erwartete Zeit bis zum Ziel oder zum Stopp ist 1 durch die Wachstumsrate mal dem Logarithmus von B hoch P durch A hoch (P minus 1), Gleichung 8.18.
+- Abbildung 8.7: halbes Kelly verschiebt den Gipfel der Vermögensverteilung nach rechts und behält die Schiefe, die große Gewinne möglich macht. Abbildung 8.8: doppeltes Kelly zieht die Verteilung mit der Zeit gegen null.
+- Ein Bruchteil von Kelly erlaubt, das gewünschte Risiko auf Kosten niedrigerer erwarteter Rendite zu justieren.
+- Handelskonto 1 Million Dollar und Nettovermögen 5 Millionen: Bankroll 5 Millionen und Kelly-Multiplikator 0,1 statt Bankroll 1 Million und Multiplikator 0,5. Bei kleiner Edge ist der Unterschied gering, bei großer Edge sichtbar.
+- Institutionell oder mit fremdem Kapital ist Kelly vermutlich nicht interessengleich, weil sicherer kurzfristiger Gewinn vor maximalem langfristigem Wachstum geht. Bei sehr vielen Trades in kurzer Zeit kann ein Kelly-Bruch passen, weil der lange Lauf eher eintrifft.
+- Wird statt des logarithmischen Nutzens eine Prospect-Funktion maximiert, erscheinen Verluste größer, als sie bei voller Rationalität wären, und müssen schwerer gewichtet werden. Das ist gleichbedeutend damit, die Verluste um einen Faktor zu vergrößern, und ergibt dasselbe Ergebnis wie ein Fractional-Kelly-Kriterium.
 
 ## Funktionsweise
 
