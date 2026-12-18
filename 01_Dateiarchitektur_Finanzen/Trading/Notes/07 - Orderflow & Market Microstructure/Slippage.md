@@ -25,6 +25,7 @@ aktualisiert: 2026-12-18
 - Die Verzögerung liegt zwischen dem Senden der Order an den Broker und der Ausführung an der Börse und kommt von Internet- oder Softwareproblemen.
 - Slippage ist die Differenz zwischen dem Preis, der das Handelssignal auslöst, und dem durchschnittlichen Ausführungspreis der gesamten Order.
 - Slippage ist die Preisdifferenz zwischen dem, was man beim Markteintritt zu zahlen erwartet, und dem, was man tatsächlich zahlt. Wer bei 15 kaufen will und bei 15,5 kauft, hat einen halben Punkt Slippage.
+- Slippage liegt vor, wenn eine Market Order zu einem anderen Preis ausgeführt wird als dem angefragten, weil der Markt schwankt.
 
 ## Kernaussagen
 
@@ -104,6 +105,11 @@ aktualisiert: 2026-12-18
 - Deshalb brauchen sie Liquiditätszonen an den Pivots, weil nur dort alle Orders liegen, die sie zum Aufbau der Position brauchen.
 - Slippage und ein großer Spread sind zwei stille Killer für Kurzfristtrader, weil Market Maker die Gewinne aufzehren.
 - Deshalb verlangt Steve Ryans Scan ein durchschnittliches Tagesvolumen von 1 Million oder mehr.
+- Gebühren und Slippage können sich beim Handel schnell summieren.
+- Die Kreuzung exponentieller gleitender Durchschnitte lässt Gebühren und Slippage aus; die eingezeichneten Ein- und Ausstiege sehen dann funktionierend aus, die Durchrechnung nicht.
+- Ursachen sind zu wenig Liquidität am gewünschten Preis, also zu wenig Limit-Orders, um die Order zu decken, der Bid-Ask-Spread, eine schnelle Wegbewegung des Preises oder die Verzögerung zwischen Absenden und Ausführung.
+- Limit-Orders haben keinen Slippage, können aber aus denselben Gründen nur teilweise gefüllt werden.
+- Slippage kann positiv sein, wenn der erhaltene Preis besser ist als der ursprünglich angeforderte.
 
 ## Funktionsweise
 
@@ -130,6 +136,7 @@ aktualisiert: 2026-12-18
 - Geht es nur darum, Signale mit Prognoseinformation zu finden, können Handelskosten den Wert einer häufig umkehrenden Regel verdecken.
 - Die Regelstudien dieses Buches setzten keine Handelskosten an, weil sie Prognosekraft suchten und nicht eigenständige Handelsstrategien.
 - Nähert sich der First Notice Day und beginnt das Open Interest des Frontmonats zu fallen, während das des nächsten Monats steigt, ist das das Signal, die Position in den nächsten Monat zu rollen.
+- Ein korrekter Strategietest muss Slippage einbeziehen, zusammen mit Gebühren, niedrigeren Timeframes, der Bewegung innerhalb der Kerze, Repainting und Drawdown.
 
 ## Risiken und Grenzen
 

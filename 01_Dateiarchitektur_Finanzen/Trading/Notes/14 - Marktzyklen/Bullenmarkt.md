@@ -19,6 +19,8 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Ein langfristiger Bullenmarkt ist ein Relative-Return-Markt, in dem man voll investiert den stetigen Anstieg mitgeht.
+- Ein Bullenmarkt ist ein Zeitraum von Monaten oder Jahren, in dem der Preis eines Assets über seinen historischen Wert steigt.
+- Ist der Zeitraum kleiner als einige Monate, heißt er bullischer Trend.
 
 ## Kernaussagen
 
@@ -257,6 +259,21 @@ aktualisiert: 2026-12-18
 - Seit dem Renditehoch 1981 hatten Treasury-Anleihen einen 30-jährigen Bullenmarkt, weil fallende Renditen steigende Anleihekurse bedeuten. Die 30-Jahres-Rendite fiel von über 15 Prozent 1981 auf unter 3 Prozent 2012.
 - Deflationäre Trends seit 2000 halfen Anleihen, Aktien über dieses Jahrzehnt zu schlagen. Das Verhältnis S&P 500 zum Treasury-Kurs begünstigte von 1980 bis 2000 Aktien, von 2000 bis 2008 Anleihen und seit 2009 wieder Aktien.
 - Aktien stiegen in den meisten 1940er Jahren und nahmen erst richtig Fahrt auf, als die Fed 1951 die Anleiherenditen steigen und die Anleihekurse fallen ließ. Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus und blieb bis in die späten 1960er im Aufwärtstrend.
+- Kennzeichen sind positive Nachrichten, bullische News genannt, viele große Investments und Geld, das auch in mittelmäßige Geschäfte geworfen wird.
+- Der Beginn eines Bullenmarktes lässt sich gewöhnlich erst erkennen, wenn man schon darin ist.
+- Die meisten Menschen fangen in Bullenmärkten mit dem Handel an, weil optimistische Nachrichten allgegenwärtig sind und die Wirtschaft stark genug ist, dass Geld zum Investieren übrig bleibt.
+- Nachzügler steigen genau am Hoch oder am Ende des Bullenmarktes ein.
+- Der Name kommt vom Bullen, der die Hörner nach oben stößt und den Gegner in die Luft wirft.
+- Wer im Bärenmarkt ausgestiegen ist, sagt beim neuen Bullenmarkt, alles sei eine Lüge und man werde Geld verlieren.
+- Ein Filter kann einen Bullenmarkt noch anzeigen, während der Markt schon bärisch geworden ist und die Strategie weiterläuft, weil die Erkennung des Richtungswechsels Zeit braucht.
+- Die Mehrheit der Strategien war nur in bestimmten Marktbedingungen profitabel, entweder in Bullenmärkten oder in Bärenmärkten, mit moderaten monatlichen Renditen oder mit hoher Profitabilität bei erheblichem anfänglichem Drawdown.
+- Gewinne über ein oder zwei Monate waren zeitweise dem allgemeinen bullischen Trend von Bitcoin zuzuschreiben und nicht der Strategie.
+- Im Bullenmarkt ist derselbe Regelsatz ein klarer Gewinn, im Bärenmarkt ein klarer Verlust.
+- Die meisten Strategien, die in Bullenmärkten funktionieren, funktionieren in Bärenmärkten nicht. Statt einer neuen Strategie kann die Zeit in die richtige Bestimmung des Trends gehen, bullisch oder bärisch, mit Alarm beim Wechsel, und danach werden die zum aktuellen Markt passenden Strategien gehandelt.
+- Für diese Trendbestimmung werden ADX, Kreuze und Lücken gleitender Durchschnitte, Hidden Markov Models und der Hurst-Exponent genannt.
+- Die meisten Tokens haben beim Listing eine Liquiditätseinlage. Danach fällt der Preis, weil Investoren der Public Round verkaufen, und er fällt weiter, wenn Public-, Private- und Seed-Runde verkaufen. Sind die Kassen leer, steigt der Token oder bleibt unten.
+- Eine der besten manuellen Strategien des Autors ist zu erkennen, wann ein Token weit genug geleert ist und zu steigen beginnt. Getrennt zu prüfen ist, wie der Token in Bullenmärkten und in Bärenmärkten reagiert.
+- Im Bullenmarkt fehlt dem Autor die Zeit zum Schreiben, die er im Bärenmarkt hat, und Geld zu verdienen ist im Bullenmarkt leichter.
 
 ## Funktionsweise
 
@@ -326,6 +343,7 @@ aktualisiert: 2026-12-18
 - Die Rally der Wohnungsbauaktien half der Wirtschaft, in der folgenden Rezession schwereren Schaden zu vermeiden.
 - Das Dollartief 1980 platzte die Rohstoffblase und leitete große Bullenmärkte bei Anleihen ab 1981 und bei Aktien ab 1982 ein.
 - Im Rohstoffbullenmarkt ab 2002 stieg das Verhältnis der Goldminen zum Barren zunächst, wie in den ersten Jahren eines neuen Bullenmarkts üblich, und die Minen schlugen den Barren in den ersten Jahren des Jahrzehnts.
+- PrivateMACross lieferte im Bullenmarkt auf BTC/BUSD vom 27. März 2020 bis 28. März 2021 einen klaren Gewinn: 8 Einstiege, 62,5 Prozent Trefferquote, 25,36 Prozent Gesamtgewinn, 253,35 Prozent kumuliert und 0,39 Prozent Drawdown, weil der gesamte Bullenlauf im Zeitraum lag.
 
 ## Unterschiedliche Quellenpositionen
 

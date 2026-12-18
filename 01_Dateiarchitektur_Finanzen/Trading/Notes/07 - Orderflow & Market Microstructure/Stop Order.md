@@ -83,6 +83,10 @@ aktualisiert: 2026-12-18
 - Ein Sell Stop ist eine schwebende Order unter dem aktuellen Preis und dient dem Verkaufs-Einstieg sowie dem Schließen einer Long-Position als Stop Loss.
 - Eine Stop-Limit-Order erzeugt nach Erreichen eines Stop-Niveaus eine Order auf einem bestimmten Limit-Niveau und arbeitet operativ wie eine Limit Order.
 - Ein Buy Stop Limit ist eine schwebende Order unter dem Preis nach Erreichen eines bestimmten Limits und dient dem Kauf-Einstieg sowie dem Take-Profit-Schließen einer Short-Position.
+- Eine Stop-Limit-Order hat einen Stop-Preis und einen Limit-Preis und wird erst zur Limit-Order, wenn der Kurs den Stop erreicht.
+- Eine Stop-Market-Order gibt es nur im Futures-Markt: am Stop wird eine Market Order gelegt, und der Verkauf läuft ab diesem Preis zum Markt, bis die Position ganz verkauft ist.
+- An manchen zentralen Börsen lassen sich Stop-Limit und Stop-Market mit einer Zeitgrenze versehen oder als Good-Till-Canceled markieren; Good-Till-Canceled bleibt aktiv, bis die Order von Hand gestrichen wird.
+- Eine OCO-Order gibt es nur in Spot und Margin. Sie verbindet ein Stop-Limit mit einer Limit-Order; wird eine ausgelöst, auch wenn sie nicht gefüllt wird, wird die andere gestrichen, damit keine vergessene Order später Geld kostet.
 
 ## Voraussetzungen
 
@@ -123,6 +127,11 @@ aktualisiert: 2026-12-18
 - Nach der bullischen 15-Minuten-Umkehr im ES liegt der Buy-Stop für den Long bei 1441,75, einen Tick über dem Hoch des letzten abgeschlossenen Bars, und der Schutz-Sell-Stop bei 1435,25, einen Tick unter dem Tief.
 - Ein Buy-Stop für mehr als zwei Kontrakte ist bei diesem 20.000-Dollar-Konto nicht zulässig.
 - Beim Google-Swing-Einstieg liegt der anfängliche Schutz-Sell-Stop einen Tick unter dem kleineren Swing-Tief bei 505,79.
+- Kauf an der Unterstützung: der Stop liegt über der Linie, das Limit auf der Linie. Ein Fall durch die Unterstützung löst nichts aus; ein Prall bis zum Stop legt die Limit-Order nahe der Unterstützung.
+- Momentum bei ETH von 1.100 Dollar: Stop 1.150 Dollar, Limit 1.200 Dollar. Die Limit-Order wird erst bei 1.150 Dollar gelegt und kauft bis 1.200 Dollar.
+- Schutzverkauf nach einem Kauf bei 42.000 Dollar: Stop 40.500 Dollar, Limit 40.400 Dollar. Die Verkaufsorder bei 40.400 Dollar wird erst aktiv, wenn der Preis 40.500 Dollar erreicht, und verkauft bis 40.400 Dollar, weil ein schnelles Limit allein oft nicht voll gefüllt wird.
+- Range-Kauf bei ETH zwischen 1.100 und 1.200 Dollar per OCO: Limit-Kauf bei 1.100 Dollar, Stop-Limit mit Stop 1.210 Dollar und Limit 1.220 Dollar. Gekauft wird entweder unten in der Range oder beim Ausbruch, nicht beides.
+- Schutz-OCO nach Kauf bei 1.100 Dollar und Ziel 1.200 Dollar: Verkaufslimit bei 1.200 Dollar, Stop und Limit beide bei 1.050 Dollar. Das Limit verkauft zu jedem Preis von mindestens 1.050 Dollar, sobald der Stop dort auslöst.
 
 ## Unterschiedliche Quellenpositionen
 

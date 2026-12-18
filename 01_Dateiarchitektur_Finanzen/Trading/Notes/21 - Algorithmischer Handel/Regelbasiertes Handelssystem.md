@@ -33,6 +33,7 @@ aktualisiert: 2026-12-18
 - Ein vollständiges System hat typischerweise Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
 - Systematisches Trading, im Text auch algorithmisches Trading, ist Handel oder Investieren auf Basis wohldefinierter Regeln.
 - Algorithmischer Handel führt Orders auf Basis klar definierter und kodierter Regeln automatisch durch einen Computer aus und vermeidet damit menschliche Beteiligung.
+- Eine Handelsstrategie sind die konkreten Filter und die Ein- und Ausstiegskriterien. Eine TradingView-Strategie ist ein Skript, das die Ergebnisse anzeigt, wenn bei den vom Skript genannten Ein- und Ausstiegen gehandelt worden wäre.
 
 ## Kernaussagen
 
@@ -410,6 +411,19 @@ aktualisiert: 2026-12-18
 - Dass der größte Teil des Volumens von Hochfrequenzalgorithmen kommt, beeinflusst die strukturbasierte Analyse nicht stark, weil nicht dieselben Anomalien ausgebeutet werden.
 - Seit 2007 sind die Börsen von Menschen kontrolliert zu einer vollautomatischen elektronischen Umgebung geworden, in der Computer die Orders verarbeiten und matchen.
 - Die Elektronifizierung beträgt bei Futures 90 Prozent, bei Aktien 80 Prozent und bei Index-CDS 80 Prozent, bei Unternehmensanleihen 40 Prozent und 25 Prozent.
+- Freqtrade ist ein quelloffener Python-Bot für Kryptowährungen und kein Abo-Dienst, der einen profitablen Bot verkauft. Solche Bots waren in den Tests des Autors überhypt oder kontextabhängig. Freqtrade ist der Werkzeugkasten zum Prüfen, Backtesten und automatischen Ausführen.
+- Die Strategie erbt von IStrategy, die Interface-Version ist 3, und der Klassenname, hier PrivateMACross, ruft sie von der Kommandozeile.
+- Pine Script in Version 5 läuft auf den Servern von TradingView, belastet den eigenen Rechner nur mit der Anzeige, speichert die Skripte dort und bleibt über neue Versionen rückwärtskompatibel. Zugang besteht zu über 100.000 Community-Skripten.
+- Viele Strategien von Kunden, die über ein oder zwei Monate manuell und im Backtest profitabel schienen, verloren über längere Zeiträume und größere Stichproben. Der Verlust kam aus der Statistik.
+- vFMSS, die vaidab Faster Momentum Scalping Strategy, geht auf den Hinweis von @EmperorBTC zurück, Tom DeMark und die Theorie um dessen Sequential-Indikator zu studieren.
+- Die Werte werden verändert, um den Indikator an den schnelleren Kryptomarkt anzupassen.
+- Die modifizierte Fassung wurde monatelang gehandelt und Schritt für Schritt an den Kryptomarkt angepasst.
+- Als die Theorie tragfähig war, entstand ein privates TradingView-Skript, das die private Gruppe nutzte.
+- Der Code wurde mit Schutzmechanismen und Filtern ergänzt und filtert den Markt durch eine eigene Perspektive.
+- Mit dem Wechsel zu Freqtrade wurde der Code nach Python migriert.
+- Der Indikatorcode ist privat; er wird nicht verkauft, und es werden keine Signale geliefert.
+- Im ersten vFMSS-Trade gelten keine anderen Regeln als das, was der Indikator sagt.
+- Fast alle übrigen Trades dieses Kapitels sind rein diskretionär, lassen sich nicht backtesten, und die eigenen Regeln zu Confluence und Backtest werden dort bewusst ignoriert.
 
 ## Funktionsweise
 
@@ -477,6 +491,12 @@ aktualisiert: 2026-12-18
 - Man handelt nicht die Märkte, sondern die eigenen Überzeugungen über die Märkte.
 - Ein gutes System arbeitet in vielen verschiedenen Märkten. Marktforschung läuft fort, weil sich die Märkte mit den Teilnehmern ändern.
 - Das System ist vollständig, wenn für jede durchdachte Katastrophe die Handlungen festgelegt und geprobt sind.
+- Eine Strategie muss so klar definiert sein, dass ihr Setup um drei Uhr nachts aus einem Albtraum aufgesagt werden kann; sie wird gebacktestet, forward-getestet, auf Papier gehandelt und live beobachtet, wenn das Geld hochskaliert wird. Von null entwickelt werden muss sie dafür nicht.
+- Die Vorlage enthält Filter, Setup, Entry-Trigger mit Bestätigung und Re-Entry, den Stop mit Bestätigung, risikofreier Bedingung und früher Invalidierung, den Take-Profit einschließlich geteilter Ziele, optional weitere Indikatoren oder eine Größenteilung, die Kennzeichnung als diskretionär oder automatisierbar, den Status von Backtest bis Ausführung und ein Review.
+- Filter, Setup, Trigger, Stop und Take-Profit müssen festliegen, bevor getestet wird.
+- Drei Indikatoren aus drei verschiedenen Kategorien, zum Beispiel Unterstützung und Widerstand, RSI und Keltner Channels, werden kombiniert; nach 20 Trades wird entschieden, ob ab 100 Trades je Richtung aufsteigend, absteigend und seitwärts richtig getestet oder weiter geändert wird.
+- Die Kategorien sind Trendanalyse, Trendindikatoren, Momentum, Volatilität und Volumen. Drei Trendindikatoren in einer Strategie sollen nicht zusammen verwendet werden, weil sie dieselben Daten dasselbe sagen lassen.
+- Ein paralleler Kanal ist nie perfekt, seine Linien müssen laufend nachgezogen werden, und diese diskretionäre Form lässt sich nicht automatisieren.
 
 ## Voraussetzungen
 
@@ -502,6 +522,7 @@ aktualisiert: 2026-12-18
 - Mit mehr Ertrag lässt sich der Betrieb so weit automatisieren, dass Programme sich selbst starten, Daten laden, Nachrichten deuten, handeln und nach Börsenschluss enden.
 - Der Tagesbetrieb kann dann auch im Urlaub weiterlaufen, solange bei Störungen das Handy oder ein technischer Support alarmiert wird.
 - Vieles in diesem Buch behandelt diskretionäres Trading, die Werkzeuge lassen sich aber auch mechanisch nutzen. Elder hat das Buch für beide Typen geschrieben.
+- Der übliche Anfang sind Indikatoren aus dem Preis. Danach kommen Daten, die nicht direkt aus Open, High, Low und Close stammen, darunter News, Marktsentiment, Social Media, Wirtschaftskalender und Ankündigungen der Federal Reserve. Viele Trader bleiben bei den OHLC-Daten.
 
 ## Regeln und Kriterien
 
@@ -563,6 +584,10 @@ aktualisiert: 2026-12-18
 - Bei Vollzeitjob passt ein langfristiges System mit etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
 - Bei Verlusttrades ist zu prüfen, ob das System nachlässig ausgeführt oder die Risikoparametrierung falsch war, oder ob das Handeln korrekt war und der Verlust vom Zufall des Marktes kam.
 - Der endgültige Stopp des Systems wird vorher festgelegt und kann beispielsweise bei einem Drawdown von 30 Prozent liegen.
+- Das System soll so festliegen, dass ein handelnder Freund die Ergebnisse mit denselben Bedingungen reproduzieren kann und dass es automatisch testbar ist, zum Beispiel als TradingView-Skript.
+- Ist ein profitabler Indikator gefunden, lassen sich in Pine Script Alarme setzen, die 3Commas-Signale auslösen, und daraus wird ein automatisierter Bot.
+- Die zehn Schritte bis zur laufenden Freqtrade-Instanz umfassen Server, Docker, Installation, Konfiguration, Start, Oberfläche, Daten der gehandelten Paare und Timeframes, die Strategie, die Schleife aus Backtest, Plot und Optimierung und eine Live-Instanz mit Telegram-Benachrichtigungen.
+- Hyperopt braucht viel Rechenleistung. Ist die Strategie profitabel, kann eine eigene virtuelle Maschine mit mehreren Kernen Hyperopt dauerhaft laufen lassen.
 
 ## Risiken und Grenzen
 
@@ -598,6 +623,9 @@ aktualisiert: 2026-12-18
 - Behavioral-Finance-Modelle sollen die Vielzahl der Indikatoren auf eine handhabbare Zahl eindampfen und Systeme meiden, die im Backtest glänzen und live explodieren.
 - Zu den offenen Spannungen gehören mechanisch gegen urteilend, Setup gegen Trigger gegen Follow-through, rechtes Großbild gegen linke Analyse und das Lebenszyklusmodell gegen Data-Mining.
 - Viele käufliche Systeme haben nicht alle diese fünf Bestandteile.
+- Eine TradingView-Strategie, die nicht profitabel ist, wird durch bloßes Umkehren nicht sicher profitabel; die angezeigten Ergebnisse sind nicht die korrekte Profitabilität der Methode und garantieren keine künftige.
+- Die Performance darf nicht wahlweise gegen Bitcoin oder gegen den Dollar gezeigt werden, je nach dem schmeichelhafteren Maß: verliert die Strategie 1 Prozent im Monat und steigt BTC um 4 Prozent, sind das 3 Prozent Gewinn in Dollar.
+- Eine winzige Stichprobe wie 15 Minuten Live-Handel oder eine Aufnahme im Bärenmarkt, die im aktuellen Bullenmarkt nicht mehr gilt, taugt nicht als Beleg des Systems.
 
 ## Beispiele
 

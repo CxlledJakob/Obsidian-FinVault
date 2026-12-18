@@ -21,6 +21,8 @@ aktualisiert: 2026-12-18
 - Bei den Turtle Tradern ist N der 20-Tage-exponentielle gleitende Durchschnitt der True Range und steht für die durchschnittliche Preisbewegung des Assets über 20 Tage, also seine Volatilität.
 - Die Average True Range mittelt die True Ranges über eine gewählte Periode, zum Beispiel 13 Tage, und macht die Volatilität sichtbar.
 - Die Average True Range nach Wells Wilder ist der Durchschnitt der True Range über die letzten X Tage.
+- Die Average True Range stammt von J. Welles Wilder Jr. aus New Concepts in Technical Trading Systems und schätzt, wie volatil der Markt ist.
+- Kurz gefasst ist sie der Durchschnitt aus Hoch minus Tief, geglättet, sodass jüngere Werte mehr Gewicht haben, und sie zeigt die Schwankung zwischen diesen beiden.
 
 ## Kernaussagen
 
@@ -54,6 +56,16 @@ aktualisiert: 2026-12-18
 - Normale Bewegungen bleiben tendenziell im 1-ATR-Kanal. Nur extreme Bewegungen gehen über drei ATRs hinaus, und das zeigt eine nahe Umkehr an.
 - Wilder empfiehlt, die Average True Range mit der Konstanten 3,0 zu multiplizieren, genannt ARC, und das Ergebnis als Trailing Stop vom Schluss zu nutzen. Dieser Punkt ist zugleich Ausstieg aus der laufenden Position und Einstieg in eine neue Position.
 - Dieser Ausstieg ist nahezu derselbe wie der Ausstieg des Random-Entry-Systems, nämlich das Dreifache der Average True Range.
+- ATR = (PrevATR * (n - 1) + TR) / n; PrevATR ist die ATR der Vorperiode, n die Periode, typischerweise 14, und TR die True Range der aktuellen Periode.
+- Die True Range ist der größte von drei Werten: aktuelles Hoch minus aktuelles Tief, der Betrag aus aktuellem Hoch minus vorherigem Schluss und der Betrag aus aktuellem Tief minus vorherigem Schluss.
+- Die erste ATR ist (1/n) mal der Summe der True Ranges von i = 1 bis n.
+- Bei Volatilität und einer Börse mit Handel rund um die Uhr entfallen die beiden Abstände zum vorherigen Schluss, weil dieser Schluss das aktuelle Open ist und schon zwischen Hoch und Tief liegt; auf Binance ist die True Range Hoch minus Tief.
+- ATR = (PrevATR * (n - 1) + TR) / n; n steht typischerweise auf 14 Perioden.
+- Bei Volatilität und einer Börse mit 24-Stunden-Handel ist auf Binance die True Range Hoch minus Tief, weil der vorherige Schluss das aktuelle Open ist und schon zwischen Hoch und Tief liegt.
+- Kurz gefasst ist die ATR der Durchschnitt aus Hoch minus Tief, geglättet zugunsten der jüngeren Werte, und sie zeigt die Schwankung zwischen Hoch und Tief.
+- ATR Bands von TheTrdFloor zeichnen zwei Bänder, eines über und eines unter dem Preis, auf Basis der Average True Range.
+- Im gesetzten Beispiel wird die ATR über 14 Kerzen berechnet, das Ergebnis mit 2 multipliziert und auf beide Seiten des Close geplottet.
+- Zusätzlich lässt sich ein Take-Profit-Band auf Basis der ATR anzeigen. Der Autor nutzt es zunächst nicht.
 
 ## Voraussetzungen
 
@@ -94,6 +106,19 @@ aktualisiert: 2026-12-18
 - Den idealen Abstand eines Trailing Stop automatisch festzulegen ist nicht leicht, weil es wegen der ständig wechselnden Märkte und Kursbewegungen keinen idealen Abstand gibt; der ATR ist in dieser Anwendung besonders nützlich.
 - Feste Stop-Methoden passen sich den laufenden Verschiebungen in der Aktivität der Marktspekulanten nicht an.
 - Ein adaptiver Trader braucht eine Berechnung von Preiszielen und Stop-Niveaus, die zu den sich entwickelnden Marktbedingungen passt; jede einheitliche Methode neigt dazu, schlechter abzuschneiden, wenn sich die Bedingungen ändern.
+- Der Autor nutzt sie vor allem, um Stop-Losses so zu setzen, dass die Volatilität den Stop nicht auslöst, bevor der Trade Zug bekommt.
+- In seiner Volatilitätskategorie stehen unter anderem Keltner-Kanäle, Bollinger-Bänder, die Average True Range, die Standardabweichung, Volatility Channels, der Rate of Change und Donchian-Kanäle.
+- Eine Prognose bestätigt er gewöhnlich mit Information aus mindestens drei Kategorien, die einander wenig beeinflussen; zwei Indikatoren auf demselben Teil der Tickerdaten liefern kaum mehr als einer.
+- Eine Ausstiegsregel schließt den Trade mit Verlust, sobald der Kurs um das Zweifache der Average True Range unter den Einstieg fällt; das heißt ein Stop bei 2 ATRs.
+- Der Standard-ATR liegt als rote Linie im unteren Fenster, und die ATR Trailing Stops von HPotter legen ATR-Vielfache auf den Hauptchart, wo ein Stop-Loss sitzen kann.
+- Stellt man das Smoothing auf SMA, ändert das die Formel; ein externer ATR aus Python-Bibliotheken bekommt dieses Smoothing nicht noch einmal auf das Ergebnis.
+- Der anfängliche Stop kann auf einem Vielfachen der Average True Range liegen, neben Unterstützung oder Widerstand, einem Fibonacci-Niveau, einer runden Zahl oder einer Bedingung aus dem Orderbuch.
+- Im Beispiel steht der Stop 2,5 ATR vom Einstieg entfernt.
+- Der Autor hält die ATR sowie Unterstützung und Widerstand für die besten Grundlagen gewöhnlicher Stop-Losses.
+- Mit gleitendem Durchschnitt, RSI, ATR und On-Balance Volume soll vertraut gehandelt werden, bevor ein Indikator außerhalb dieser Gruppe hinzukommt.
+- Die ATR liefert die Volatilitätsdaten einer Strategie; die übrigen Kategorien sind Trendanalyse, Trendindikatoren, Momentum und Volumen, und drei Trendindikatoren zugleich sollen nicht verwendet werden, weil sie dieselben Daten dasselbe sagen lassen.
+- Die ATR-Bänder helfen bei der Platzierung des Stop-Loss. Der Stop liegt mindestens beim Doppelten des ATR-Volatilitätsbands.
+- Beim DATA/BUSD-Trade wurde ein Chance-Risiko-Verhältnis von 1,6 angestrebt, der Abstand vom Take-Profit zum Einstieg geteilt durch den Abstand vom Einstieg zum Stop, bei einem Stop von mindestens dem Doppelten des ATR-Bands.
 
 ## Regeln und Kriterien
 
@@ -110,9 +135,11 @@ aktualisiert: 2026-12-18
 - Volatilitätsstops setzen voraus, dass die Volatilität zum Teil Marktrauschen ist. Ein Stop beim Mehrfachen der Average True Range, im Beispiel das Dreifache, liegt wahrscheinlich jenseits des unmittelbaren Rauschens. Nach der Erfahrung des Autors gehören Volatilitätsstops zu den besten Stops.
 - Der Volatilitäts-Trailing-Stop, den Wilder als Erster vertrat, soll irgendwo zwischen dem 2,7- und dem 3,4-Fachen der Average True Range der letzten 10 Tage liegen. Im Random-Entry-System wurde 3,0 benutzt. Das Dreifache der Tagesvolatilität hält den Stop aus dem Rauschen.
 - Wer die Wochenvolatilität nutzt, kommt wahrscheinlich mit einem Stop zwischen dem 0,7- und dem 2-Fachen der Wochenvolatilität aus.
+- Die Zahl rechts vom Ersteller, hier 3467 bei ATR Bands, zählt, wie viele Nutzer den Indikator hinzugefügt haben. Eine größere Zahl spricht gewöhnlich für einen besseren Indikator. Bei kleiner Zahl finden sich meist Indikatoren mit Fehlern, gelegentlich auch brauchbare Ausnahmen.
 
 ## Risiken und Grenzen
 
+- Eine Linie bei 2,5 ATRs unter dem Kurs wirft die Frage auf, wie oft sie berührt wird und ob die ATR den Trade vor normalen Preisschwankungen schützt.
 
 ## Beispiele
 

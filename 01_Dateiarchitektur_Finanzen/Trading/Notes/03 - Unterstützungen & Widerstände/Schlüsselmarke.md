@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Schlüsselmarke
@@ -24,6 +24,13 @@ aktualisiert: 2026-10-30
 ## Kernaussagen
 
 - Gaps und andere Formen von Excess sind solche Referenzpunkte. Aktivität darum herum wird auf Fortsetzung oder Ablehnung gelesen.
+- 30.000 ist eine runde Zahl, deshalb wird in diesem Bereich standardmäßig gekämpft.
+- Wöchentliche Unterstützung liegt im Bereich 30.000.
+- Eine schwächere wöchentliche Unterstützung bei 25.900 wurde nicht bestätigt.
+- Jede SR-Linie unter 25.000 wird vorerst ignoriert, versteckt oder gelöscht.
+- Der Widerstandsbereich 32.290 besteht seit Januar 2021 und kann wegen Juli 2021 etwas tiefer auf 31.791 verschoben werden.
+- Das aktualisierte Volume Profile passt zu den SR-Linien.
+- Am 20. Juni rallierte BTC durch seine monatliche Unterstützung.
 
 ## Funktionsweise
 

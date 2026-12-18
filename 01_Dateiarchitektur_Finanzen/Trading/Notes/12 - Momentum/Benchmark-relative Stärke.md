@@ -101,6 +101,11 @@ aktualisiert: 2026-12-18
 - Verhältnisanalyse macht es relativ leicht zu erkennen, welche Anleihekategorie am stärksten ist.
 - Das Verhältnis aus dem Preis der zehnjährigen Treasury Note und dem S&P 500 zeigt, ob Anleihen oder Aktien die stärkere Anlageklasse sind. Ein fallendes Verhältnis begünstigt Aktien, ein steigendes Anleihen.
 - Das Verhältnis CRB zu Treasury-Anleihen hilft zu bestimmen, welcher der beiden Märkte stärker ist, und beeinflusst die Aktienrichtung, die Sektorrotation und die Richtung der Schwellenländer.
+- Was im Bullenmarkt funktioniert hatte, schlug weiter Bitcoin, während Bitcoin sich selbst schlug; die Strategien waren dennoch unprofitabel geworden.
+- Im Bullenlauf stieg das Vermögen gegenüber dem Dollar schon durch Halten von Bitcoin ohne Handel; gegenüber Bitcoin verlor das gehandelte Portfolio, weil Bitcoin schneller wuchs.
+- Die meisten Copy-Trading-Plattformen zeigen nicht, wie der Trader gegenüber Bitcoin abgeschnitten hat, liefern keine ordentlichen Statistiken und zeigen nicht, wie viel nach Steuern und Gebühren übrig geblieben wäre.
+- Dollar-Gewinne im Bullenmarkt sind wenig aussagekräftig, weil bloßes Halten von Bitcoin dasselbe Ergebnis gegenüber dem Dollar bringen kann.
+- Copy-Trader, die nur in den Terra-Stablecoin mit 10 Prozent Staking-Rendite investierten, schlugen den Dollar um 10 Prozent, und die Charts sahen stark aus.
 
 ## Funktionsweise
 

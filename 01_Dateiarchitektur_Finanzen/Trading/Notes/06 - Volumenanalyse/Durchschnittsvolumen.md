@@ -65,6 +65,9 @@ aktualisiert: 2026-12-18
 - Der Vergleich des aktuellen Volumens mit diesen Durchschnittsniveaus zeigt, wann Märkte wirklich aus einer Spanne ausbrechen und große Teilnehmer bei der Neubewertung des Werts einsteigen.
 - Verlangsamt sich der Markt in diesem Verlauf, kann man vorbereitet sein und den Handel entsprechend zurücknehmen.
 - Die Excel-Fertigkeiten aus Kapitel 10 helfen, durchschnittliches Volumen und durchschnittliche Volatilität über vergangene Marktperioden zu verfolgen.
+- Der Autor legt auf das Volumen einen MA30, um die historische Richtung des Volumens zu sehen und nicht nur die letzten Kerzen.
+- Ohne genau die Einstellungen, die der Trader an seinem Indikator gesetzt hat, lassen sich dieselben Ergebnisse nicht nachbauen; beim Volumen handelt er auch die Richtung dieses MA30.
+- Es zählt deshalb nicht nur die Methode, sondern die präzise Konfiguration des Werkzeugs.
 
 ## Regeln und Kriterien
 

@@ -224,6 +224,10 @@ aktualisiert: 2026-12-18
 - Zusätzlich lässt sich ein festes Profil des letzten Impulses ziehen und dessen VPOC als Wartezone markieren.
 - Low Volume Nodes im gehandelten Kontext lassen sich über ein Composite-Profil, das Profil des vorherigen Momentums und die Profile vorheriger Sessions identifizieren.
 - Je mehr Handelsniveaus zugunsten des Trades liegen, desto besser. Konfluenz, besonders von VPOC und VWAP, ist für Einstiege besonders empfohlen.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam.
+- Gewinnmitnahme ist in einem Trendmarkt oder bei langfristigem Vorgehen weniger wirksam als bei Mean-Reversion oder einer Kurzfriststrategie.
+- Bei einem schnell steigenden Token ist die Frage, ob die Gesamtmarktrichtung oder ein eigener Katalysator den Preis treibt.
+- Was als Trendwechsel gelesen wird, kann ein längerer Pullback sein, nach dem der Aufwärtstrend weiterläuft.
 
 ## Risiken und Grenzen
 

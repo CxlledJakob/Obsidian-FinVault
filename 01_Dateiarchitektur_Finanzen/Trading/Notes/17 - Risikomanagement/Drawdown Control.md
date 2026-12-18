@@ -177,6 +177,7 @@ aktualisiert: 2026-12-18
 - Dieser Plan verlangt hohe Aufmerksamkeit, Fokus und Ausdauer, und in einem großen Aufwärtstrend ist mehr als einmal zu kaufen und zu verkaufen.
 - Swing-Trades erzeugen keine zermürbenden Drawdowns von Positionstrades.
 - Je Underlying werden Betrag und Dauer des maximalen Drawdowns festgehalten. Das erfasst eine Pfadabhängigkeit des Ergebnisses, die im Histogramm der Tagesrenditen nicht sichtbar ist.
+- Eine Trendfolge lässt sich mit einer Mean-Reversion-Strategie ergänzen, die negativ zu ihr korreliert. Alternativ wird Rendite geopfert, um das Risiko zu senken, oder Positionen werden im Drawdown langsam geschlossen. Dieselbe Ergänzung kann Overfitting sein.
 
 ## Regeln und Kriterien
 
@@ -233,6 +234,8 @@ aktualisiert: 2026-12-18
 - Ein Nettogewinn bei enormen Drawdowns und/oder niedrigem Recovery Factor zeigt eine sehr schlechte, wenn auch positive Performance.
 - Als grobe Faustregel, abhängig von vielen Variablen, wirft ein Drawdown von 10 Prozent Vermarktungsprobleme und unangenehme Fragen auf, und ein Drawdown von 30 Prozent stellt die Frage des Überlebens.
 - Es muss bekannt sein, wie viele Verlusttage in Folge typisch sind, weil das die schwersten Arbeitsphasen sind. Ähnliche frühere Perioden anzusehen hilft zu sehen, dass das aktuelle Elend nicht das Ende bedeuten muss.
+- Der Autor hält den Drawdown im Backtest unter 20 Prozent und erhält damit im Live-Handel weniger als 30 Prozent Drawdown. Das ist keine Regel.
+- Es gibt High-Risk-High-Reward-Strategien mit größerem Drawdown.
 
 ## Risiken und Grenzen
 
@@ -254,6 +257,10 @@ aktualisiert: 2026-12-18
 - Der Stop ist nur der Preis, zu dem der Broker verkaufen soll, und garantiert diesen Preis nicht. Drei Prozent Risiko können je nach Stop eine oder 30 Einheiten sein.
 - Ein Kontrakt mit 500 Dollar Risiko ist deutlich weniger riskant als zwei Kontrakte mit je 250 Dollar Risiko. Deshalb empfiehlt Tharp bei engen Stops das Prozent-Volatilitätsmodell.
 - Ein System, das den Markt perfekt folgt, immer recht hat, große Gewinne macht und einen Drawdown von null hat, existiert nicht.
+- Ein profitabler Backtest mit riesigem Drawdown kann live genau in eine Verlustserie fallen. Dann braucht es 100 Prozent Gewinn, um 50 Prozent Verlust aufzuholen, und 400 Prozent Gewinn, um 80 Prozent Verlust aufzuholen.
+- Ein Drawdown von 25 Prozent im ersten Monat senkt 10.000 Dollar auf 7.500 Dollar und verlangt 34 Prozent Rendite nur für den Breakeven.
+- Ein Drawdown gleich zu Beginn des Tests senkt das Startguthaben und macht das Aufholen der Verluste schwerer.
+- Tage im Drawdown oder Wochen ohne Trades können die Psyche im Live-Handel belasten.
 
 ## Beispiele
 

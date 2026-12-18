@@ -202,6 +202,10 @@ aktualisiert: 2026-12-18
 - Dieselbe Überlegung lässt sich auf einen Stopp der Bankroll zusätzlich zum Oberziel erweitern.
 - Die Restzeit bis zum Ziel ist T, das Zielvermögen B, das aktuelle Vermögen W und der Zinssatz r. Der optimale investierte Anteil ist f* gleich 1 geteilt durch σ mal Wurzel T, mal B mal exp von minus rT, geteilt durch W, mal n von N hoch minus 1 von (W mal exp(rT) geteilt durch B). n ist die Dichte der Standardnormalverteilung und N die im Kapitel dazu gesetzte Integralfunktion, Gleichungen 8.33, 8.34a und 8.34b.
 - Das Ziel wird mit Wahrscheinlichkeit V erreicht, der Bankrott mit Wahrscheinlichkeit 1 minus V. V ist N von dem Ausdruck N hoch minus 1 von (W exp(rT) geteilt durch B) plus (μ minus r) geteilt durch σ mal Wurzel T. μ ist die erwartete Drift des Assets, Gleichung 8.39.
+- Die Take-Profit-Sektion im SmartTrade von 3Commas arbeitet mit Limit-Order oder Market Order, mit geteilten Zielen, also mehrfacher Gewinnmitnahme, und mit einem Trailing Take Profit, analog zum Trailing Stop.
+- Das Chance-Risiko-Verhältnis nutzt den Abstand vom Take-Profit zum Einstieg im Zähler und den Abstand vom Einstieg zum Stop im Nenner.
+- ATR Bands können ein Take-Profit-Band auf Basis der ATR anzeigen. Der Autor lässt es zunächst aus.
+- Take-Profit und Stop-Loss werden aus den Long- oder Short-Positionsfeldern von TradingView übernommen und direkt in 3Commas eingesetzt.
 
 ## Voraussetzungen
 
@@ -366,6 +370,23 @@ aktualisiert: 2026-12-18
 - Für den eher intradayen Handel sind ungetestete DVPOCs Ziele. Bereits getestete DVPOCs sind für die Zielsetzung ungültig.
 - Naked VPOCs, die endgültigen und noch ungetesteten VPOCs früherer Sessions, sind fast ausschließlich als mögliches Zielniveau nützlich. Angeführte Statistiken sagen, dass VPOCs früherer Sessions an den Folgetagen mit hoher Wahrscheinlichkeit getestet werden.
 - Als frühere Gewinnwege werden die klimatische Bar, besonders ohne Referenz links im Chart, der Stop nach der Phase A der vorherigen Trendbewegung und Liquiditätszonen aus relevanten Preiswenden an früheren Hochs und Tiefs genannt.
+- Liegt im Depth of Market eine große Verkaufswelle, die die Orders abfängt, soll das Take-Profit nicht hoch auf dieser Welle liegen, weil der Preis an den vielen Limit-Verkäufen schwer vorbeikommt.
+- Der Take-Profit kann auf R basieren, im Beispiel 2:1 vom Stop-Loss, auf einer Widerstandslinie, einer Fibonacci-Folge oder auf anderen Bedingungen.
+- Geteilte Ziele auf 4 Stunden: der erste Teil an der lokalen 4-Stunden-Widerstandslinie, der nächste vor dem Wochenwiderstand, der letzte vor einem sehr starken Monatswiderstand.
+- Fast immer bleiben 10 Prozent des ursprünglichen Einstiegs für eine höhere Widerstandslinie oder als Tokenbestand liegen, um exponentielle Krypto-Anstiege mitzunehmen; das schmälert den ausgewiesenen Gewinn wie eine Steuer und ist erst für den gedacht, der schon profitabel ist.
+- Ein Take-Profit bei 0 Prozent holt nur den Einsatz heraus und ersetzt dabei nicht die Variante, den Rest als Investment liegen zu lassen; der Trade wird im Journal trotzdem als Verlust geführt.
+- Im Forward-Test liegt das Take-Profit nach einem schon gelaufenen Move eher höher als im normalen Plan; ob das noch die Strategie oder eine Abwandlung ist, muss anders gekennzeichnet werden, damit die Ergebnisse nicht in die Originalstatistik eingehen.
+- Die Mittellinie des Kanals kann als Widerstand wirken, und der Preis kehrt dann zur unteren Kanallinie zurück.
+- Gewinn wird immer auf dem Anstieg mitgenommen.
+- Die erwartete konservative Monatsrendite liegt bei etwa 1 bis 3 Prozent auf 10.000 Dollar. Bei 1 Prozent sind das 100 Dollar im ersten Monat, bei 3 Prozent 300 Dollar.
+- Bei 3 Prozent im Monat nennt das Buch nach zwölf Monaten etwa 4.257 Dollar Gewinn und ein Endkapital von 14.257 Dollar aus 10.000 mal 1,03 hoch 12. Bei 1 Prozent sind es 1.268 Dollar Gewinn nach zwölf Monaten.
+- Gehandelt wird ohne Hebel, Bots oder andere Tricks und mit 24 Trades in diesem Monat. Mehr Trades, passender Hebel mit höherem Risiko und der Zinseszins können die Rendite verzehnfachen.
+- Die Präferenz sind große Take-Profits bei sehr engen Stops; dadurch liegt R gewöhnlich über 1,5 bis 2.
+- Werden Shorter, die dem Trend folgen, per SL-Hunting aus dem Markt genommen, nehmen die Long-Positionen Gewinne mit.
+- Gewinnmitnahme nützt einer Mean-Reversion- oder Kurzfriststrategie und ist in einem Trendmarkt oder bei langfristigem Ansatz weniger wirksam.
+- Bei KEY/BUSD stand ein Gewinn von 30 Prozent einem riskierten Verlust von 10,74 Prozent gegenüber, bei R gleich 2,79.
+- Ein Ziel bei 0,1743 wird verfehlt, wenn das Tief der Kerze nur 0,1748 erreicht; solche knappen Differenzen lassen sich nicht vorhersagen und gehören zum Handel.
+- Ein Einstieg auf 1R riskiert denselben Betrag, wie die mögliche Belohnung ausmacht.
 
 ## Risiken und Grenzen
 
@@ -449,6 +470,10 @@ aktualisiert: 2026-12-18
 - Dort kann die gesamte Position geschlossen oder ein Kontrakt gelassen werden. Mindestens wird der Stop auf den Einstieg gezogen.
 - Im Pfund/Dollar vom 3. August 2020 liegt ein mögliches Take-Profit an dem alten Niveau, das VPOC war und seiner Natur nach auch kurzfristig eine Zone hohen Handels darstellt.
 - Nach dem 80-Prozent-Prinzip ist das Ziel das gegenüberliegende Ende der Value Area, im Beispiel der Lauf zum Value Area High.
+- Im Demo-Short auf BTC/USDT werden Take Profit und Stop Loss zusammen aktiviert; auf dem Chart liegen dann drei Linien, vier wenn ein zusätzliches Take Profit eingeschaltet ist, verschiebbar von Hand oder über die Eingabefelder.
+- Im BTC-Long liegt das Take-Profit bei 27.271 und ein Teilziel bei 26.277, falls der Preis die Kanalmitte abweist.
+- Beim Listing einer neuen Münze auf Binance wurde bei 20 Prozent und mehr verkauft.
+- Trade 1 hatte zwei Take-Profits. Das erste wurde getroffen, danach kehrte der Preis zum Einstieg zurück, und der auf Breakeven gezogene Stop schloss mit Gewinn.
 
 ## Unterschiedliche Quellenpositionen
 

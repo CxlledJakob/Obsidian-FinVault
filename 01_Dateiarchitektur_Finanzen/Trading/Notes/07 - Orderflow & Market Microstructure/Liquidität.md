@@ -26,6 +26,7 @@ aktualisiert: 2026-12-18
 - Ein Markt heißt illiquide, wenn ein Handelsversuch den Preis stark bewegt oder Handel unmöglich ist, weil keine Gegenpartei die andere Seite des Geschäfts übernehmen will.
 - Dark-Pool-Liquidität entsteht aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders und wird nicht als Bid und Ask angezeigt.
 - Liquidität ist hier die Menge Volumen, die ein Asset handelt, und sie besteht aus den Limit-Orders, die in BID und ASK auf Ausführung warten.
+- Liquidität meint hier, wie leicht eine Order gefüllt wird beziehungsweise wie aktiv das Orderbuch ist.
 
 ## Kernaussagen
 
@@ -369,6 +370,17 @@ aktualisiert: 2026-12-18
 - Die meisten Märkte zeigen auf Level II nur zehn Liquiditätsebenen über und unter dem Preis; dahinter liegt weitere Liquidität für Level III, vor allem bei den Liquiditätsprovidern.
 - Wartende Liquidität kann vor der Ausführung jederzeit entfernt werden.
 - Spoofing stellt falsche Liquidität als scheinbar unüberwindliche Barriere in BID oder ASK und löscht sie vor der Ausführung, damit der Preis auf die andere Seite läuft.
+- Wichtige Nachrichten in Krypto erzeugen Volatilität; viele Spekulanten handeln dann diese Volatilität, und Commercials suchen dort die Liquidität, an die sie große Orders verkaufen können.
+- Commercials, darunter Versicherungsfonds, Pensionsfonds, Hedgefonds und Institute, schützen Kapital über ein Portfolioprofil und können mit dem Markt gehen; der aktuelle Preis zählt wenig, etwa wenn bis Quartalsende ein Bitcoin-Anteil gehalten werden muss, und ihre Einstiege beeinflussen den Preis der gehandelten Kryptowährung.
+- Spekulanten, manuelle und algorithmische Trader, achten auf den Preis, berücksichtigen das Risiko ihrer Einstiege und handeln Marktanomalien; ihre Einstiege beeinflussen den Preis gewöhnlich nicht.
+- High-Frequency-Trader, Bots und andere Automationen, machen 90 Prozent des Handels, mit klar definierten Ein- und Ausstiegen für den höchsten Gewinn bei geringstem Risiko; diese Einstiege beeinflussen die Spekulanten, weil beide dieselben kurzfristigen Ziele haben.
+- Price Action ist am deutlichsten in Märkten mit hoher Liquidität und hoher Preisvolatilität.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze bedeutet hohe Liquidität: Käufer und Verkäufer sind beide im Spiel, und der Token ist leicht zu handeln.
+- Wo Volumen ist, können große Orders genommen werden; Banken, Fonds und andere große Spieler legen dort ihre größeren Orders dazu.
+- An kleineren zentralen Börsen zeigt ein starres Buch mit Kauforders zu tiefem Preis, Verkaufsorders zu höherem Preis und ohne laufende Abschlüsse einen Token ohne Liquidität.
+- Im Bild des Textes sind Limit-Orders Eisberge auf dem Kursweg: große sind schwer zu durchstoßen, eine Market Order schmilzt sie ab, und nach dem Durchbruch liegt der nächste Eisberg.
+- Der Futures-Markt ist liquider als der Spotmarkt, weil gehebelte Händler größere und häufigere Transaktionen ermöglichen und Orders schneller gefüllt werden.
+- Eine TWAP-Order verteilt einen großen Einstieg über die Zeit, damit er die Liquidität nicht zerstört.
 
 ## Funktionsweise
 
@@ -387,6 +399,8 @@ aktualisiert: 2026-12-18
 - Negotiable Certificates of Deposit sind Ansprüche auf Termineinlagen, die vor Fälligkeit verkauft werden dürfen. Die Einlage selbst hat eine feste Frist, der Satz hängt an der Laufzeit, und sie darf nicht vorzeitig abgezogen werden. Die Handelbarkeit gibt praktisch dieselbe Liquidität wie ein Abzug und erlaubt die höheren Sätze längerer Einlagen.
 - Direkt platziertes Commercial Paper wird so verkauft, dass es an jedem vom Geber gewünschten Tag in 3 bis 270 Tagen fällig wird. Einen Sekundärmarkt gibt es nicht; in der Not kann der Emittent früh zurückkaufen. Händlerplatziertes Papier verlangt, dass der Emittent offene Banklinien hält, um die Rückzahlung zu sichern.
 - Eine Privatplatzierung wird in der Regel bis zur Fälligkeit von den Ersterwerbern gehalten. Für die fehlende Marktgängigkeit gibt es einen etwas höheren Kupon und die Möglichkeit, einen größeren Teil der Emission zu zeichnen.
+- Ein großer oberer Docht auf dem 1-Sekunden-Timeframe nur an einer Börse kann ein einmaliger großer Ausstieg eines Commercials sein: jemand verkauft viel, und die anderen Teilnehmer kaufen die Orders zurück; das muss keinen Markttrend abbilden.
+- Mehrere solche Dochte lassen vermuten, dass jemand eine sehr große Order fortlaufend zu diesem Preis in kleine Orders aufteilt; dort ist mehr Verkaufsdruck zu erwarten als bei einem einzelnen Docht.
 
 ## Voraussetzungen
 

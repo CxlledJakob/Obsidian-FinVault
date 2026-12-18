@@ -289,6 +289,12 @@ aktualisiert: 2026-12-18
 - Der Weis-Wave-Indikator summiert das während einer Preisbewegung gehandelte Volumen und stellt es als Welle dar; er misst das kumulierte Volumen je Welle.
 - Alle Wellen starten an einer Grundlinie bei 0, wie das normale vertikale Volumen; grüne Wellen sind Aufwärtsbewegungen, rote Wellen Abwärtsbewegungen.
 - An den Wellen lässt sich die Beteiligung je Bewegung lesen und prüfen, ob nach dem Gesetz von Aufwand gegen Ergebnis Harmonie oder Divergenz vorliegt.
+- Je höher das Volumen einer Kerze, desto heftiger war der Kampf in dieser Kerze.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze heißt: der Kampf war heftig und die Bullen haben klar gewonnen; der Token war interessant, die Liquidität hoch, Käufer und Verkäufer waren da, und der Token ist leicht zu handeln.
+- Steigt das Volumen zusammen mit dem Preis, ist der Preis getragen: trotz heftigem Kampf steigt der Token, und der Anstieg gilt als gesund.
+- Fällt das Volumen, während der Preis steigt, ist der Anstieg nicht getragen; die Bullen gewinnen, aber das Interesse ist gering, und wenn die Bären in den Kampf eintreten, kann das Ergebnis anders ausfallen. Das gilt als ungesunder Anstieg.
+- Steigt das Volumen, während der Preis fällt, trägt das Volumen den Preis, und die Bären gewinnen.
+- Fällt das Volumen, während der Preis fällt, ist der Fall nicht getragen, weil die Bullen nicht im Kampf waren.
 
 ## Voraussetzungen
 
@@ -420,6 +426,7 @@ aktualisiert: 2026-12-18
 - Auf dem Retest der Unterstützung werden die Bars enger und zeigen, dass der Verkaufsdruck nicht an Fahrt gewinnt. Die letzte Down-Bar um 11:25 hält über dem Tief, zieht keinen schweren Verkauf an und schließt in der Mitte der Spanne.
 - Im Euro/Dollar vom 2. bis 6. Juli 2020 folgt auf eine bärische Kerze mit weiter Spanne und hohem Volumen keine Fortsetzung, sondern eine ebenso aggressive Drehung nach oben. Das wird als Divergenz von Aufwand und Ergebnis gelesen.
 - Dass das Volumen im Profil von Tag 3 eine potenziell abgeschlossene Auktion darstellt und mit einem potenziellen Spring zusammenfällt, wird als fehlendes Interesse gelesen, weiter zu fallen.
+- Ein neues lokales Hoch oder Tief auf fallendem Volumen lässt eine Umkehr erwarten: in der Abbildung wurde das Tief um 13:00 bei fallendem Volumen berührt, erneut um 15:00, und danach drehte der Kurs bei steigendem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 

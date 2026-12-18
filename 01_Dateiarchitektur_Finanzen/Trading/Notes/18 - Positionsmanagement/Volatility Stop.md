@@ -61,9 +61,12 @@ aktualisiert: 2026-12-18
 - Ein Ausstieg bei einem ungewöhnlich großen Move gegen die Position, im Beispiel dem Zweifachen der durchschnittlichen Tagesvolatilität an einem Tag, ist einer der besten Ausstiege und zugleich ein bekannter Einstieg, der Volatility Breakout. Als einziger Ausstieg taugt er nicht, weil er mit dem Schluss nachzieht.
 - Das skizzierte Trendfolgesystem nutzt das Dreifache der Volatilität als Worst-Case-Stop und als täglich vom Schluss nachgezogenen Stop, dazu den Ausstieg, wenn der Markt an einem Tag um das Zweifache der Tagesvolatilität vom Schluss des Vortags gegen die Position läuft. Nach 4 R wird der Trailing Stop auf das 1,6-Fache der Average True Range verengt.
 - Für Kaufmans adaptiven Durchschnitt, Gallachers Fundamentalhandel und Ken Roberts’ 1-2-3-Methode empfiehlt der Text unter anderem einen Volatilitätsstop, einen MAE-Stop oder einen Dev-Stop statt des einfachen ursprünglichen Stops.
+- Ein Stop bei 2 ATRs ist der Ausstieg mit Verlust, wenn der Kurs um das Zweifache der Average True Range unter den Einstieg fällt.
+- ATR Trailing Stops von HPotter färben die Stop-Orte nach ATR-Vielfachen auf dem Hauptchart ein, zusätzlich zur roten Standard-ATR im unteren Fenster.
 
 ## Risiken und Grenzen
 
+- Der Autor lässt prüfen, wie oft eine Linie bei 2,5 ATRs unter dem Kurs berührt würde und ob die ATR den Trade so vor normalen Schwankungen schützt.
 
 ## Beispiele
 

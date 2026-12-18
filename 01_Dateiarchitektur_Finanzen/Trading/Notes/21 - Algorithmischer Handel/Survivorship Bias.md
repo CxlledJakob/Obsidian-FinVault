@@ -147,6 +147,10 @@ aktualisiert: 2026-12-18
 - Bei einer günstig kaufenden Strategie mit starker veröffentlichter Performance ist zu fragen, ob sie auf biasfreien Daten getestet wurde; sonst sind die Ergebnisse skeptisch zu sehen. Eine Spielzeugstrategie steht in Beispiel 3.3.
 - Bei niedrigem Kapital bleiben oft tägliche Daten mit Survivorship Bias, eine Nachrichtenquelle mit geringer Abdeckung oder Verzögerung und keine historische Nachrichten- oder Fundamentaldatenbank.
 - Bei hohem Kapital werden hochfrequente historische Daten ohne Survivorship Bias, eine Echtzeit-Nachrichtenquelle mit hoher Abdeckung sowie biasfreie historische Nachrichten- und Fundamentaldaten erschwinglich.
+- Ein Rücktest muss Token berücksichtigen, die von der Börse genommen wurden, und Token, die abverkauft wurden.
+- Bei Copy-Tradern ist zu fragen, ob sie die letzten zwei Bärenmärkte durchlaufen haben oder das Konto erst kürzlich eröffnet haben und die größeren kurzfristigen Gewinne daher kommen, dass sie mehr riskieren.
+- Beim Test in verschiedenen Märkten ist einzurechnen, dass Tokens delisted oder abverkauft werden können.
+- Ein Filter kann das berücksichtigen, indem zum Beispiel nur Large Caps gehandelt werden.
 
 ## Risiken und Grenzen
 
@@ -192,6 +196,7 @@ aktualisiert: 2026-12-18
 - Dieselbe Regel auf einer Datenbank, die alle in dem Jahr delisteten Titel auslässt, wählt MDM von 0,3125 auf 0,49, ENGA von 0,8438 auf 0,44, NEOF von 0,875 auf 27,9, ENP von 0,875 auf 0,05, MVL von 0,9583 auf 2,5, URBN von 1,0156 auf 3,0688, FNV von 1,0625 auf 0,81, APT von 1,125 auf 0,88, FLIR von 1,2813 auf 9,475 und RAZF von 1,3438 auf 0,25. Die Portfoliorendite beträgt 388 Prozent.
 - Minus 42 Prozent ist die Rendite, die ein Händler mit dieser Strategie erlebt hätte. 388 Prozent sind eine wegen des Survivorship Bias fiktive Rendite.
 - Die Mitgliederliste des S&P 500 wechselt ständig. Die im Beispiel gespeicherte Liste ist die vom 21. November 2007. Eine später geladene Liste unterscheidet sich davon.
+- Dieselben Copy-Trader, die vor dem Terra-Crash an der Spitze der Plattform gestanden hätten, zeigen danach schlechte Gesamtergebnisse.
 
 ## Unterschiedliche Quellenpositionen
 

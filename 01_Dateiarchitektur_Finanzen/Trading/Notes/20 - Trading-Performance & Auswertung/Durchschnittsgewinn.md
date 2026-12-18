@@ -88,6 +88,7 @@ aktualisiert: 2026-12-18
 - Über die 100 Trades wurde der Edge oder sein Fehlen sichtbar. Unterwegs lagen überraschend Auf- und Abwärtsläufe, die rein zufällig waren.
 - Viele Läufe des Forecasters zeigen, wie viele Wege bei konstantem Edge zu einem relativ konstanten Endpunkt führen und dabei äußerst verschiedene Pfade haben.
 - Im IBM-Beispiel der Tabelle 9.1 beträgt der gesamte Gewinn 7.852 Dollar, der durchschnittliche Tagesgewinn oder -verlust 356,90 Dollar, der größte Tagesgewinn 1.063 Dollar und der durchschnittliche Gewinn 620 Dollar.
+- Im Beispiel mit 75 Prozent Trefferquote beträgt der Gewinn je Gewinntrade 1 Dollar, bei 10 Dollar Verlust je Verlusttrade, und über 1.000 Trades entsteht ein Verlust von 1.750 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

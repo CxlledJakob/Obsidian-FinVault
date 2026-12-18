@@ -108,6 +108,10 @@ aktualisiert: 2026-12-18
 - Junge Menschen gehen oft mit Träumen und Ansprüchen an den Beruf und sind in ihre Arbeit verliebt. Mit der Zeit verblasst das und wird durch Meetings, Projektfristen und Büropolitik ersetzt. Im Alter werden Menschen weniger enthusiastisch und weniger kühn in den Zielen, weniger verliebt in ihr Leben, ohne notwendig deprimiert oder unglücklich zu sein.
 - Dankbarkeit ist eng mit Optimismus verbunden, und Optimismus ist eine Schlüsselkomponente emotionalen Wohlbefindens. Dankbarkeit lenkt den Blick natürlich auf den halbvollen Teil des Bechers, nicht auf den halbleeren.
 - Dankbarkeit macht besser darin, positive Information abzurufen. Depression führt typischerweise dazu, negative Aspekte des Lebens zu fokussieren und negative Information selektiv abzurufen.
+- Manche Muster erzählen eine Geschichte der Hoffnung, andere eine von Euphorie, von Angst, von Verrat oder von Panik.
+- Es geht nicht um die einzelne Kerze, deren High mit dem Close identisch ist, sondern um den Optimismus, den sie hervorruft.
+- Wenn drei solche Kerzen nacheinander das tun, entsteht das Muster Three White Soldiers, und die Emotion hinter dem Chart wechselt von Depression zu Hoffnung oder bis zum Glauben an gute Zeiten voraus.
+- Optimismus und der Glaube an bessere Zeiten können in schwierigen Phasen in Angst, Verleugnung und Panik umschlagen.
 
 ## Funktionsweise
 

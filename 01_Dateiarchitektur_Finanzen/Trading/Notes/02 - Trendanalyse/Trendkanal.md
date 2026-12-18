@@ -63,6 +63,15 @@ aktualisiert: 2026-12-18
 - Vier Kanäle sind möglich: Akkumulation aufwärts, Akkumulation abwärts, Distribution abwärts und Distribution aufwärts.
 - In der abwärts geneigten Akkumulation fluktuiert der Preis zwischen oberem und unterem Extrem des Kanals, bis ein Fehlschlag den Boden nicht mehr besucht.
 - In der abwärts geneigten Distribution ist der bärische Kanal die Form, an deren Extremen der Preis abprallt, ohne Shortening of the Thrust und ohne strukturellen Fehlschlag.
+- Parallele Kanäle findet man in Übersichten von Chartmustern selten; sie und die Keile sind die Lieblingsmuster des Autors.
+- Aufsteigende und absteigende Kanäle werden wie der horizontale Kanal gehandelt und sind schwächer als dieser.
+- Auf dem 4-Stunden-Chart von BTC liegen parallele Kanäle. Der zweite setzt den ersten fort. Ein weiterer Kanal ist schwerer zu bestimmen und weniger flüssig.
+- Kurzfristig liegt BTC in einem Abwärtskanal. Um 27.000 wird viel gekämpft, und die Volatilität ist hoch.
+- Setzt sich der Abwärtstrend fort, wird der parallele Kanal gehandelt, mit mehr Gewicht auf Short-Trades. Bricht BTC aus, wird starkes Momentum bis etwa 29.000 erwartet, ein guter Long.
+- Die nächsten Kanäle überlappen etwas und bleiben beide auf dem Chart.
+- Der zuvor bestimmte Kanal funktionierte, und an seinen Unterstützungs- und Widerstandsbereichen reagierte der Preis wie erwartet.
+- Auf die aufsteigende Trendlinie, die zu Jahresbeginn begann, wurde ein paralleler Kanal gelegt.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
@@ -100,6 +109,18 @@ aktualisiert: 2026-12-18
 ## Anwendung im Trading
 
 - Gängige Theorie im Aufwärtstrend: einen Rücksetzer zur Untergrenze kaufen und eine Rally zur Obergrenze verkaufen.
+- Bei drei Kontaktpunkten nahe starken Unterstützungs- und Widerstandslinien wird der parallele Kanal aus diesen Punkten gezeichnet.
+- Longs werden genommen, wenn der Kurs den Boden trifft, und Shorts, wenn er die Decke trifft.
+- Nach dem Autor stimmen diese Einstiege, bis der Kanal endet; dann kommt ein schlechter Trade.
+- Manchmal steigt der Kurs, bevor er den Boden erreicht, und manchmal fällt er nur bis zur Mitte und kehrt um.
+- Der Autor lehrt den Kanalhandel, weil er leicht zu fassen ist und leicht erste Gewinne bringt.
+- Im Seitwärtsmarkt ist ein paralleler Kanal leichter zu handeln als in den Trendmärkten: Long an der Unterseite und Short an der Oberseite.
+- Ein Filter findet den Kanal, das Setup wartet, bis der Preis nahe an einer der parallelen Unterstützungs- oder Widerstandslinien ist.
+- Ein Beispielplan handelt einen parallelen Kanal ohne Hebel; ein genanntes Ausstiegsziel ist das Kanalhoch, ein anderes der Schluss nach zwei roten Kerzen.
+- In einem seit Monatsbeginn kanalartig laufenden Aufwärtstrend wird der obere Teil des Kanals geshortet und der untere Teil long gegangen.
+- Voraussetzung ist, dass die Historie des Paares die RSI-Signale für überkauft und überverkauft sehr gut befolgt.
+- Ein paralleler Kanal, der mit den überkauften und überverkauften RSI-Signalen synchron läuft, gilt als extrem leicht zu handeln.
+- Nach einem Spike nach oben wird dieser Kanal für einen Short vorbereitet und der Einstieg schnell genommen.
 
 ## Regeln und Kriterien
 
@@ -129,6 +150,12 @@ aktualisiert: 2026-12-18
 - Wer ohne Absicherung bis zur Untergrenze im Markt bleibt und dort nach unten ausgebrochen wird, hat den Gewinn auf diesem Weg bereits abgegeben.
 - Jeder Bruch erzeugt einen anderen Kanal, mit anderem Momentum und anderer Dauer. Das Lehrbuchbild ist nicht der Normalfall.
 - Eine erst hinterher gezeichnete statische Linie beschreibt den Kanal, hilft beim Einstieg aber nicht.
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein paralleler Kanal ist nie perfekt; die Unterstützungs- und Widerstandslinien, die den aktuellen Kanal fassen, müssen laufend fein justiert werden, und diese diskretionäre Strategie lässt sich nicht automatisieren.
+- Chartanalyse kann sich selbst erfüllen, wenn Trader an den theoriebasierten Linien des Kanals kaufen und verkaufen und den Preis zur erwarteten Reaktion zwingen.
 
 ## Beispiele
 
@@ -155,6 +182,10 @@ aktualisiert: 2026-12-18
 - Das Shortening of the Downward Thrust in dieser Oversold-Lage im Abwärtskanal legte nahe, dass ein Spring entstehen konnte.
 - Bei Deere lag vor dem Liftoff keine Oversold-Lage in den Abwärtskanälen vom Hoch im Dezember 2002.
 - IBM lief nach dem Schluss über dem Hoch vom 11. August zur Abwärtstrendlinie, bevor nahe 85 Widerstand kam.
+- Der Long entstand, weil der Preis auf die untere Kanalunterstützung gefallen war. Einstieg 25.643, Stop 25.012, Ziel 27.271, Teilziel 26.277, weil die Mittellinie als Widerstand wirken und der Preis zur unteren Linie zurückkehren kann.
+- ETH handelte in einem parallelen Kanal. Steigendes Volumen im Bruch aus dem Kanal war der Einstiegsgrund und zugleich ein Hedge, weil BTC schon long war. Der Trade wurde storniert, weil er davonlief.
+- Bei DATA/BUSD sprach für den Trade, dass BTC auf der Unterstützungslinie des parallelen Kanals lag und mit guter Wahrscheinlichkeit steigen würde. BTC auf der Unterseite des Kanals ließ eine Umkehr erwarten.
+- Ein kurzer Rutsch unter den Kanal bei Trade 1 war in der Vergangenheit gut sichtbar. Ein Stop-Timeout hätte ihn verhindert.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -192,3 +223,6 @@ aktualisiert: 2026-12-18
 - Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

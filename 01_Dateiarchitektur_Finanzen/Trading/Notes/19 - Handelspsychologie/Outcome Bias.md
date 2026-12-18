@@ -18,6 +18,7 @@ aktualisiert: 2026-12-18
 
 ## Kurzdefinition
 
+- Random Reinforcement liegt vor, wenn ein Trader ein zufälliges Ergebnis der eigenen Fähigkeit oder dem Mangel an Fähigkeit zuschreibt.
 
 ## Kernaussagen
 
@@ -93,6 +94,9 @@ aktualisiert: 2026-12-18
 - Das Gedächtnis kann täuschen, weil wenige herausragende Fälle die Erinnerung verzerren. Metriken geben eine objektive Sicht darauf, wo die eigenen stärksten Zonen liegen.
 - Ein guter Trade ist einer, der aus einem guten Grund gemacht wurde, gleich welches Ergebnis er hat. Selbst ein verlierender Short-Volatilitäts-Trade bleibt ein guter Trade, wenn er auf einem vernünftigen Gedankengang beruht.
 - Gewinnende Trades hängen typischerweise von vielen Faktoren ab, und Glück ist die größte Komponente jedes einzelnen Trades. Selbst nach Abzug des Glücks bleiben viele Faktoren, die in der Analyse vor dem Trade nie bedacht wurden.
+- Der Markt belohnt manchmal auch schlechte Spieler, und statistisch werden manche schlechten Trader stärker belohnt als andere; das erzeugt die Illusion, sie seien fähig.
+- Das zugehörige Beispiel lautet: Ich bin ein erfolgreicher Trader wegen guter Handelsfähigkeiten, und nicht, weil ich Glück hatte.
+- Fünf aufeinanderfolgende erfolgreiche Anwendungen, die ein Influencer zeigt, sind statistisch irrelevant.
 
 ## Funktionsweise
 

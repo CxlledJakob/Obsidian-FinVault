@@ -439,6 +439,19 @@ aktualisiert: 2026-12-18
 - Ein Pb stärkt die gesuchte bärische Drehung: es ist eine Distribution, bestätigt durch die Value-Bildung im b, und tiefere Preise können folgen.
 - Schafft ein möglicher Spring den Wiedereintritt nicht über den VWAP oder nicht über Strukturende, Value Area Low und Wochen-VWAP, wird das Muster als distributiv behandelt und kann ein echter bärischer Ausbruch sein.
 - Überlappende und gegen den Trend wandernde Value Areas kündigen den Change of Character und die Konsolidierung an, in der die Richtung der nächsten Imbalance gesucht wird.
+- Ein Hammer im Abwärtstrend ist ein bullisches Umkehrmuster; ein Shooting Star nach einem Aufwärtstrend ist ein Zeichen von Schwäche und einer Trendumkehr.
+- Ein Inverted Hammer im Abwärtstrend ist ein bullisches Umkehrmuster, weil die Bullen den Kampf aufnehmen und das Kräfteverhältnis sich zu verschieben beginnt.
+- Der Hanging Man nach einem klaren Aufwärtstrend legt durch eine plötzliche bärische Aktion eine bärische Umkehr nahe.
+- Mehrere Dojis nach einem starken Trend können eine Trendwende anzeigen.
+- Der Morning (Doji) Star nach einem Abwärtstrend signalisiert das mögliche Ende des bärischen Trends und den Beginn eines bullischen Trends; der Evening (Doji) Star arbeitet umgekehrt nach einem Anstieg.
+- Beide Sternmuster legen die Umkehr nur nahe und versprechen sie nicht.
+- Dragonfly Doji und Gravestone Doji gelten als etwas kraftvoller als Hammer und Shooting Star.
+- Der Preis folgt dem Trend, bis der Trend aufhört zu existieren; danach kann er seitwärts laufen oder einem anderen Trend folgen.
+- Die Kerzenbedingungen der vFMSS zielen auf starke Pullbacks oder eine Trendwende.
+- Das vFMSS-Signal meldet die Zeit für einen Pullback oder eine Preisumkehr.
+- Läuft der Kurs danach doch in die zuerst erwartete Richtung, muss der Indikator nicht falsch sein: die Lage kann Verlustszenarien ähnlich genug sein, dass schnelles Schließen besser ist.
+- Ein als Trendwechsel gelesener Move kann nur ein längerer Pullback sein; der Aufwärtstrend läuft dann weiter.
+- Der Trend kann die Richtung wechseln und den Trade in den Verlust führen.
 
 ## Funktionsweise
 
@@ -482,6 +495,11 @@ aktualisiert: 2026-12-18
 - Bei hohem Splitting-Faktor erzeugt die Cusp-Katastrophe einen unstetigen Sprung statt einer glatten Fortsetzung; Sprünge hinauf und hinunter liegen bei unterschiedlichem Niveau des Normalfaktors, das ist Hysterese.
 - Änderungen in den Summen des Position Sheets sind wichtig, weil sie vor dem Nahen einer Trendänderung warnen.
 - Die summierten Zahlen des Position Sheets werden auf dem Technical Position Barometer Chart eingetragen. Ein Barometer Chart zeigt diese Änderungen am besten, eine Tabelle der Summen ist ebenfalls einfach und wirksam.
+- Ein Anstieg mit fallendem Volumen ist ungetragen und deutet auf eine Trendumkehr; dasselbe gilt umgekehrt für den Fall.
+- Ein neues lokales Hoch oder Tief auf fallendem Volumen lässt eine Umkehr erwarten.
+- Ein plötzlicher scharfer Anstieg von Volumen und Preis kann das Ende des Trends bedeuten, weil alle aus Angst, etwas zu verpassen, dabei sind und danach wenige Käufer übrig bleiben; dasselbe gilt für den Fall des Marktes.
+- Reguläre Divergenzen sind Umkehrsignale: die bärische zeigt ein lokales Top, die bullische ein lokales Tief.
+- Die Annahme einer Divergenz ist, dass das Ungleichgewicht zwischen Kurs und Indikator in eine Trendumkehr führt; wie lange das dauert, weiß man nicht.
 
 ## Voraussetzungen
 
@@ -640,6 +658,10 @@ aktualisiert: 2026-12-18
 - Bei einem plötzlichen Spike kann der längerfristige ADX einen trendfreien Markt anzeigen und einen substanziellen Abwärtstrend vollständig übergehen.
 - Ken Roberts nimmt an, dass der Markt nach einem langfristigen Trend und einem 1-2-3-4-Muster dreht, wobei 4 ein neues Extrem in der Gegenrichtung ist. Oft dreht er nicht und geht stattdessen in eine lange Konsolidierung mit vielen Sägezähnen.
 - Top- und Bodenmuster wie Doppeltops und -böden, Kopf-Schulter, runde Formationen, Dreiecke, Keile und Island Reversals sind Signale für Top- und Bodenpicker. Tests zeigen nach dem Text keine höhere Zuverlässigkeit als 50 Prozent.
+- Auch ein im Abwärtstrend erkannter Hammer kann von weiter fallenden Preisen gefolgt werden, und dasselbe gilt für die anderen Muster: sie zeigen nur einen Aspekt, der Kampf geht weiter, und andere Faktoren können das Gebiet kurz danach erobern.
+- Zur höheren Verlässlichkeit werden die Muster mit mindestens drei weiteren Konfluenzpunkten eines anderen Typs kombiniert.
+- Die Geschichte ändert sich mit dem Muster; Optimismus kann in Angst, Verleugnung und Panik umschlagen, und der Preis kann in die Gegenrichtung laufen.
+- Die Muster sind extrem schwer zu testen, und ein vor mehr als fünf Jahren für Aktien beschriebenes Umkehrmuster gilt im Kryptomarkt erst nach eigenem Test.
 
 ## Beispiele
 
@@ -700,6 +722,8 @@ aktualisiert: 2026-12-18
 - Eine Wanderung kann durch die folgende Reaktion verworfen werden, wenn die Session fern dieser Niveaus schließt, weil der bestätigende Zeitverbrauch fehlt.
 - Im bärischen Beispiel erscheinen Kauf-Übernahme und Verkäuferinitiative auf zwei benachbarten Kerzen, mit einer Delta-Rotation von plus 197 auf minus 171 und Schluss der zweiten Kerze am Tief.
 - Im theoretischen bullischen Chart reicht Delta minus 536 mit folgendem Anstieg als erster Übernahmehinweis nicht, weil die nächste Kerze wenig Commitment zeigt. Die wirksame Drehung ist das Zwei-Kerzen-Muster mit Delta minus 312 und danach plus 607.
+- Das Tief der Abbildung wurde um 13:00 und erneut um 15:00 auf fallendem Volumen berührt und drehte danach auf steigendem Volumen.
+- Die bullische RSI-Divergenz verlängert sich über weitere neue Tiefs, bevor der Kurs in der letzten Abbildung endlich nach oben dreht.
 
 ## Unterschiedliche Quellenpositionen
 

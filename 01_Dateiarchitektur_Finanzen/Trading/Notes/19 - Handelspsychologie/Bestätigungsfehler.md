@@ -23,6 +23,7 @@ aktualisiert: 2026-12-18
 - Bestätigungsfehler ist die Tendenz, nach der verfügbaren Oberflächeninformation zu wählen und diese Wahl weiter zu verteidigen, auch wenn andere Bedingungen alle bisherigen Überzeugungen entwerten.
 - Belief Bias ist nach Evans und Curtis-Holmes (2005) die Neigung, die Gültigkeit eines Arguments danach zu beurteilen, ob man der Schlussfolgerung zustimmt, und nicht danach, ob sie logisch aus den Prämissen folgt.
 - Der Conservatism Bias: Sobald ein Handelskonzept feststeht, wird widersprechende Evidenz nicht erkannt und nicht gesehen.
+- Bestätigungsfehler ist die Tendenz, Information so zu suchen, zu deuten, zu bevorzugen und abzurufen, dass sie die bisherigen Überzeugungen oder Werte bestätigt oder stützt.
 
 ## Kernaussagen
 
@@ -283,6 +284,19 @@ aktualisiert: 2026-12-18
 - Der Bestätigungsfehler tritt oft dort auf, wo die Evidenz echt gemischt ist und die richtige Antwort nicht völlig offensichtlich ist.
 - Bei der Suche nach Ideen und Strategien flexibel sein, beim Testen starr dogmatisch. Übersteht eine Idee den aktiven Versuch, sie zu diskreditieren, ist das Vertrauen in ihre Gültigkeit größer als nach einer Suche nur nach bestätigender Evidenz.
 - Aggressiv nach Evidenz suchen, die der eigenen Sicht oder Position widerspricht.
+- Das Beispiel lautet: Sieh, wie richtig der Markt vorhergesagt wurde; dieser Indikator beweist die eigene Sicht zusätzlich.
+- Eine Echokammer verstärkt Überzeugungen durch Kommunikation und Wiederholung in einem geschlossenen System, das von Widerspruch abgeschirmt ist.
+- Wer in einer Echokammer mitmacht, sucht Information, die bestehende Sichtweisen verstärkt, ohne gegenteilige Sichtweisen zu treffen; das kann unbeabsichtigt ein Bestätigungsfehler sein.
+- Ein Influencer betreibt eine eigene Echokammer: die Gemeinschaft stützt ihn und glaubt ihm, auch wenn er falsch liegt.
+- Bei einer profitablen Strategie zeigt die Glockenkurve, dass die meisten Anwender Gewinn machen, ein kleiner Prozentsatz aber nicht, und ein noch kleinerer sehr stark profitiert.
+- Postet ein Influencer eine ungetestete Strategie, profitieren die meisten nicht, und nach derselben Glockenkurve profitiert trotzdem ein kleiner Prozentsatz.
+- Die Kommentare über den Misserfolg laufen nicht über, weil die Anhänger dem Influencer schon glauben.
+- Die Mehrheit, bei der die Technik nicht funktioniert hat, hält das für den eigenen Fehler, geht zum nächsten Video oder fragt nach weiteren Details.
+- Die Echokammer gibt die Überzeugungen des Influencers wieder und verbreitet auf der Plattform ein Gefühl von Erfolg, auch wenn nur einige mit der Technik Erfolg haben.
+- Der Bestätigungsfehler ist zu prüfen, wenn eine Erklärung den Trade nachträglich trägt: der Preis trendete nicht und ging nirgendwohin, und trotzdem wurde ein Pullback gesucht.
+- Bei klarem Kopf und genommener Zeit wäre dieser Trade nicht genommen worden.
+- Dieselbe Prüfung gilt beim Lesen dieses und jedes anderen Buchs, weil Annahmen nach dem bekannten Ausgang entstehen können.
+- Fehler werden gemacht, das Nicht-Wiederholen wird versprochen, und dieselben Fehler kehren wieder; das kennzeichnet diskretionäres Trading.
 
 ## Funktionsweise
 
@@ -396,6 +410,7 @@ aktualisiert: 2026-12-18
 - Eileen sah, dass ihre Kollegen in der Short-Idee feststeckten: Die Aktie fiel kurz und sprang jedes Mal auf neue Hochs, und sie shorteten wieder und wieder.
 - Die Händler schrieben die Verluste schlechter Disziplin zu; die eigentliche Ursache war, dass sie die Veränderung des Marktcharakters nicht erkannten und so handelten, als funktionierten ihre Setups zu jeder Zeit in jedem Markt.
 - Zusätzliche passende Daten, etwa Aussagen von Notenbankern oder Konjunkturdaten unter dem Konsens, beweisen eine Idee nicht endgültig, geben aber die Zuversicht zum Handeln, sofern vorher feststeht, was bei einer richtigen Idee auffallen müsste.
+- Wer eine Technik vor sehr vielen Followern zeigt, im Titel eine erfolgreiche Strategie ankündigt und nur einen Chart präsentieren kann, wählt den Chart mit 10 Erfolgen und 2 Misserfolgen statt den mit 7 Misserfolgen und 3 Erfolgen; die Übung ordnet das dem Bestätigungsfehler zu, weil die Information so präsentiert wird, dass sie die eigene Überzeugung bestätigt.
 
 ## Unterschiedliche Quellenpositionen
 

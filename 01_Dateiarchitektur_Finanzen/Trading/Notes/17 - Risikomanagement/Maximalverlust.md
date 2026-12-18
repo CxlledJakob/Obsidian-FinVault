@@ -83,6 +83,9 @@ aktualisiert: 2026-12-18
 - Der Autor will an einem Tag nie so viel verlieren, dass die Woche nicht profitabel werden kann.
 - Er will in einer Woche nie so viel verlieren, dass der Monat nicht aufholbar ist, und keinen Verlustmonat, der ein Verlustjahr erzwingt.
 - Trockenes Pulver nach einer Verlustphase zu behalten stützt Optimismus, weil ein Comeback möglich bleibt.
+- Die Liquidation im Krypto-Futures-Markt setzt das betroffene Guthaben auf null, sobald die Verluste die Maintenance Margin übersteigen.
+- Nur das Geld auf dem meist vom Spot getrennten Futures-Konto kann bei diesem Handel verloren gehen.
+- Missbrauch des Hebels kann das gesamte Guthaben in zehn Sekunden vernichten.
 
 ## Funktionsweise
 
@@ -122,6 +125,9 @@ aktualisiert: 2026-12-18
 - Eine Strategie mit 7000 Dollar Gewinn in der Hälfte der Fälle und 5000 Dollar Verlust in der anderen Hälfte endet, wenn der erste Ausgang der Verlust ist und nur 3000 Dollar Kapital da sind.
 - Wird ein anfangs 20-mal verkaufter Strangle durch weiteres Verkaufen überteuerter Optionen auf 48 mal 31 vergrößert, sind die Folgen einer heftigen Bewegung stark vergrößert. Eine sehr schnelle Bewegung kann dann das Ende sein.
 - Ohne Zinsen addieren sich die Werte eines Call- und eines Put-Verticals mit demselben Strike-Paar bei Verfall auf den Strike-Abstand. Bei einem Höchstwert von 5,00 muss der Put-Spread 2,00 kosten, wenn der Call-Spread 3,00 kostet. Der Call-Spread wird als Debit gehandelt, der Put-Spread als Kredit. Bei Zins ungleich null und Stock-Type-Settlement addieren sich die heutigen Werte auf den Barwert von 5,00.
+- Eine Position um 11.000 Dollar mit 100 Dollar Einsatz und noch 1 Dollar Collateral wird bei einem Kursrückgang von 0,86 Prozent liquidiert.
+- 1.000 Dollar BTC bei 5x und nur 200 Dollar Collateral werden laut Binance-Rechner bei einem Fall auf 803,21 Dollar liquidiert; 3,21 Dollar davon sind Gebühren inklusive Liquidationsgebühr.
+- Liegen 1.000 Dollar auf dem Konto einschließlich der offenen Position von 1.000 Dollar, gibt es keine Liquidation, weil selbst ein voller Kursverlust nur dieses Guthaben trifft.
 
 ## Unterschiedliche Quellenpositionen
 

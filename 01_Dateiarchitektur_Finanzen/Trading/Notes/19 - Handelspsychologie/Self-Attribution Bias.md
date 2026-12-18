@@ -20,6 +20,7 @@ aktualisiert: 2026-12-18
 
 - Der Self-Attribution Bias ist die Neigung, vergangene Erfolge und Misserfolge verzerrt und selbstgerecht auszulegen.
 - Self-Attribution lässt Menschen sich Ergebnisse als Verdienst anrechnen, auch wenn sie durch Glück entstanden sind, und die Verantwortung für schlechte Ergebnisse abstreiten, indem sie sie auf Pech zurückführen.
+- Das Fragment beschreibt den Attribution Bias als systematische Fehler, wenn Menschen das eigene Verhalten und das Verhalten anderer bewerten oder Gründe dafür suchen.
 
 ## Kernaussagen
 
@@ -120,6 +121,9 @@ aktualisiert: 2026-12-18
 - Seine Prognosen beruhten auf subjektiver technischer Analyse, die Bewertungskriterien waren aber im Voraus objektiv definiert; erst eine beträchtliche Menge negativen Feedbacks erschütterte den Glauben an die eigenen Fähigkeiten.
 - Joe hielt sich für einen sehr erfolgreichen Trader und schrieb die jüngste schwache Performance einem Einbruch zu. Deshalb suchte er Hilfe für die Psyche, obwohl er eine Anpassung an die veränderte Market-Making-Umgebung brauchte.
 - Maxwell deutete den Rückgang als Stress, Burnout, Hochgeschwindigkeitsalgorithmen und pures Pech.
+- Das Beispiel lautet: Dieser eine Trade gelang wegen der eigenen Technik, und nicht wegen zufälliger Marktbewegungen.
+- In der Verlustserie fällt der Autor in den Attribution Bias und begründet seine Verluste weg.
+- Er notiert den Vorgang, weil er während des Tradings ablief. Dieselben Prozesse entstehen beim Leser und müssen durchdacht werden, damit man ihnen nicht zum Opfer fällt.
 
 ## Unterschiedliche Quellenpositionen
 

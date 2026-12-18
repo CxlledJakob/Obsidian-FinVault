@@ -138,6 +138,7 @@ aktualisiert: 2026-12-18
 
 ## Beispiele
 
+- Im Beispiel wird einer kleinen eigenen Änderung an einem Indikator zugeschrieben, dass die Strategie funktioniert, und nicht der kleinen Stichprobe, in der überangepasst wurde.
 
 ## Unterschiedliche Quellenpositionen
 

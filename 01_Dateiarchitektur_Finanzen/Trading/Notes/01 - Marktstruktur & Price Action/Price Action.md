@@ -22,6 +22,10 @@ aktualisiert: 2026-12-18
 - Die Methode beurteilt den Aktienmarkt nach seiner eigenen Aktion und ist für Investoren ebenso gedacht wie für Trader.
 - Charts sind das grundlegende Werkzeug der technischen Analyse und stellen vor allem Preisdaten dar: die Zeit liegt auf der waagerechten Achse, der Preis auf der senkrechten.
 - Price Action ist die reine Analyse der Information aus Preisdaten auf Balken- oder Kerzencharts, verwendet keine Indikatoren, und ihre Prinzipien gelten für jedes Asset und jeden Zeitrahmen.
+- Price Action ist die Geschichte, die der Preis im Chart erzählt: eine Geschichte der Begeisterung, der Enttäuschung oder der Unentschlossenheit.
+- Price Action ist schlicht, wie sich Preise ändern, die Aktion des Preises.
+- In der einfachsten Beschreibung versucht sie, die menschlichen Denkprozesse zu fassen, die erfahrene, nicht-disziplinäre Trader auslösen, wenn sie ihre Märkte beobachten und handeln.
+- Am deutlichsten ist sie in Märkten mit hoher Liquidität und hoher Preisvolatilität; alles, was in einem Markt frei im Preis gehandelt wird, zeigt von sich aus Price Action.
 
 ## Kernaussagen
 
@@ -191,6 +195,13 @@ aktualisiert: 2026-12-18
 - Der Körper, die Differenz von Open und Close, zeigt das Ausmaß der Dominanz: mindestens zwei Drittel der Gesamtspanne bedeuten Absicht und Aggressivität und werden oft hochwertige Käufer oder Verkäufer genannt; ein Drittel der Spanne bedeutet mangelndes Interesse und Überzeugung und wird minderwertige Käufer oder Verkäufer genannt.
 - Der Spread ist die Distanz von Hoch zu Tief und steht für Volatilität oder Teilnahme: weit bedeutet unter normalen Bedingungen Interesse in diese Richtung, sofern der Körper groß ist; eine weite Spanne zur Zeit bedeutender Nachrichten gilt gewöhnlich als Rauschen, und hinter der Bewegung soll keine Absicht angenommen werden.
 - Ein enger Spread unter normalen Bedingungen, in regulären Stunden, wenn alle Trader anwesend sind, wird als niedrige Teilnahme aus mangelndem Interesse gelesen.
+- Dieser Chart heißt auch Open-High-Low-Close-Chart, weil Open, High, Low und Close jeder Kerze sichtbar sind.
+- Weiße oder grüne Kerzen zeigen steigende Preise, Close größer als Open; schwarze oder rote Kerzen zeigen fallende Preise, Open größer als Close.
+- In Aktien kann es Gaps zwischen Kerzen geben, weil Märkte zu anderen Preisen öffnen können, als sie geschlossen haben; in Krypto geschieht das normalerweise nicht, weil 24/7 gehandelt wird und der Schluss einer Kerze der Preis ist, mit dem die nächste öffnet.
+- Der Abstand von einer Eröffnung zur nächsten ist die Zeitlänge der Kerze; je nach Einstellung reichen die Kerzen von 1 Sekunde bis 1 Monat und darüber hinaus.
+- Eine 1-Stunden-Kerze beginnt bei Minute 0 und endet bei Minute 59 und liegt auf dem 1-Stunden-Timeframe; eine 1-Tages-Kerze beginnt um 00:00 und endet um 23:59 und liegt auf dem 1D-Timeframe.
+- Eine Kerze auf 1D entspricht 24 Kerzen auf 1H, weil ein Tag 24 Stunden hat.
+- Der Open der höheren Zeitebene ist der Open der ersten niedrigeren Kerze, das Low ist der tiefste Punkt der Gruppe, und High sowie Close können beide in der letzten Kerze der Gruppe liegen.
 
 ## Voraussetzungen
 
@@ -280,6 +291,9 @@ aktualisiert: 2026-12-18
 - Bei U.S. Steel hielten der feste Schluss und die Outside-Aufwärtsumkehr die bullische Geschichte offen, bis die Outside-Abwärtsumkehr am 18. Februar sie brach.
 - Ein bullisches Engulfing auf dem 4-Stunden-Chart an einer Support-Zone sähe auf dem 8-Stunden-Chart wie ein Hammer mit bullischem Sentiment aus.
 - Der untere Docht, gleich dem Engulfing, zeigt im Beispiel, wie ein Abwärtstrend in einen Aufwärtstrend gedreht wurde.
+- Die Tageskerze von BTC am 7. Juli 2022 im Markt BTCUSD auf Bitstamp hat die Werte O 20546, H 21847, L 20238 und C 21644.
+- Derselbe Tag besteht aus sechs 4-Stunden-Kerzen; die letzte, schwarze, steht bei 20:00 und umfasst die Spanne 20:00 bis 23:59.
+- Der Tages-Open 20546 ist der Open der ersten 4-Stunden-Kerze, das Tages-Low 20238 ist das Low der zweiten schwarzen 4-Stunden-Kerze, und Tages-High 21847 sowie Tages-Close 21644 liegen beide in der letzten 4-Stunden-Kerze.
 
 ## Unterschiedliche Quellenpositionen
 

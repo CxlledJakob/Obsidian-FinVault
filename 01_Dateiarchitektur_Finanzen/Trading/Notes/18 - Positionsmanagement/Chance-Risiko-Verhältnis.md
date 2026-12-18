@@ -26,6 +26,8 @@ aktualisiert: 2026-12-18
 - Das Chance-Risiko-Verhältnis ist die durchschnittliche Kontorendite auf Jahresbasis geteilt durch den maximalen Peak-to-Trough-Drawdown. Jedes so bestimmte Verhältnis über drei ist ausgezeichnet.
 - Es kann auch die Größe des durchschnittlichen Gewinntrades geteilt durch die Größe des durchschnittlichen Verlusttrades meinen.
 - Das Chance-Risiko-Verhältnis ist das Verhältnis des geschätzten Gewinns zum möglichen Verlust.
+- Ein Chance-Risiko-Verhältnis von 4:1 heißt hier, dass je Trade 1 Dollar riskiert wird, um 4 Dollar zu gewinnen.
+- Das Chance-Risiko-Verhältnis ist hier der Abstand vom Take-Profit zum Einstiegspreis geteilt durch den Abstand vom Einstiegspreis zum Stop-Loss.
 
 ## Kernaussagen
 
@@ -424,6 +426,16 @@ aktualisiert: 2026-12-18
 - Die erwartete Zeit bis zum Ziel B mal Startkapital oder bis zum Stopp bei A mal Startkapital ist 1 durch die Wachstumsrate mal dem Logarithmus von B hoch P(A,B) durch A hoch (P(A,B) minus 1), Gleichung 8.18. Kleinere Einsätze verlängern die Zeit bis zum Oberziel stark.
 - Institutionell oder mit fremdem Geld wird das maximale langfristige Wachstum gegen eine bessere Chance auf kurzfristigen Gewinn getauscht. Theoretisch ist ein Totalverlust unter proportionalen Schemata unmöglich, praktisch kostet ein Drawdown von 90 Prozent die Stelle so schnell wie einer von 100 Prozent.
 - Oscars System tauscht eine hohe Chance auf eine kleine Zieleinheit gegen seltene sehr große Verluste. In Brauns Simulation, Hauslimit 500 Einheiten, Trefferwahrscheinlichkeit 244/495, 280.000 Versuche, gab es 66 Katastrophen mit einem mittleren Verlust von 13.000 Einheiten.
+- R ist hier die Standardeinheit für mögliche Belohnung und Risiko einer Strategie und eines einzelnen Trades und wird als der optimale Risikobetrag, die Standardpositionsgröße im Tradingplan, definiert.
+- Das R-Multiple ist Gewinn oder Verlust eines Trades geteilt durch den geplanten Risikobetrag: 500 Dollar Risiko und 2.000 Dollar Gewinn sind 4R, ein Verlust von 750 Dollar bei geplanten 500 Dollar ohne Stop ist minus 1,5R.
+- Vorgeschlagen wird ein R von 1,5 bis 2, also bei 200 Dollar Risiko eine Gewinnchance von 300 bis 400 Dollar; dieses Verhältnis verändert den Gewinn nicht, weil auch ein R von 0,2 profitabel sein kann, wenn auf 200 Dollar Risiko nur 40 Dollar Gewinn stehen und die Trefferquote sehr hoch ist.
+- Das 1,5- bis 2-fache Chance-Risiko dient den Emotionen: selbst bei einer Trefferquote unter 50 Prozent bleibt eine Gewinnchance, während eine von Hand gehandelte Strategie mit R 0,2 in einer Verlustserie abgelehnt werden kann.
+- Die Berechnung des Chance-Risiko-Verhältnisses eines Trades hängt in diesem Text unmittelbar mit den Emotionen zusammen.
+- Das Take-Profit kann auf R beruhen, im Beispiel 2:1 vom Stop-Loss, oder auf einer Widerstandslinie, einer Fibonacci-Folge oder anderen Bedingungen.
+- R ist der riskierte Betrag. Bei 2:1 wird 1R für mögliche 2R riskiert, zum Beispiel 50 Dollar für 100 Dollar Gewinn.
+- Wird 1R für einen 4R-Gewinn riskiert und der Gewinn realisiert, wurde 1R riskiert; geht der Trade verloren, bleibt der Strategie ein Netto von 3R aus 4 minus 1. Das R der Strategie zeigt, wie gut sie in der Praxis arbeitet.
+- Im Backtest werden das R, die Zahl der Treffer, die Zahl der Fehlschläge und die Erfolgsquote zusammen gerechnet.
+- Forward-Testing dient nicht dazu, das R und die Profitabilität zu berechnen, sondern die Strategie an einem echten Ablauf nachzuschärfen; das anschließende Paper-Trading bringt das Ergebnis so nah wie möglich an das echte R.
 
 ## Funktionsweise
 
@@ -661,6 +673,16 @@ aktualisiert: 2026-12-18
 - Stalking verkürzt den Zeitrahmen, um Einstiegsbedingungen mit noch niedrigerem Risiko zu finden. Kurze Setups sind dafür das beste Werkzeug.
 - Eine neue Idee kann zu einem schlechten Trade werden, wenn sie nicht so ausgedrückt und ausgeführt wird, dass ein günstiges Verhältnis von Belohnung zu Risiko entsteht.
 - Sawyer nennt das Externalisieren, die Umsetzung der Idee in ein fertiges Produkt, als achten Schritt des kreativen Prozesses; im Handel ist das die Ausführung mit günstigem Reward-to-Risk.
+- Der Fragebogen fragt nach der Trefferquote für Breakeven, also 0 Dollar Gewinn, bei Trades mit Chance-Risiko 4:1 und stellt die Antworten 20 Prozent, 25 Prozent und 33 Prozent zur Wahl.
+- Die Präferenz sehr enger Stops und großer Take-Profits ist der Grund, dass das Chance-Risiko-Verhältnis R gewöhnlich größer als 1,5 bis 2 ist.
+- Der enge Stop ist die riskantere Wette gegenüber einem weiteren Stop und wird gewöhnlich genommen, weil ein Verlierer schnell verlassen und zu einem besseren Preis neu eröffnet werden kann, ohne im Fall viel verloren zu haben.
+- Dafür entgehen mehr Gelegenheiten.
+- Das Chance-Risiko-Verhältnis des KEY/BUSD-Trades betrug 2,79: riskiert wurden 10,74 Prozent Verlust für 30 Prozent Gewinn.
+- Die meisten Trader nehmen 1,5 bis 2 R; das ist nur ein psychologischer Faktor.
+- Strategie und Markt bestimmen, wo Stop und Take-Profit liegen, nicht ein vordefiniertes Chance-Risiko-Verhältnis.
+- Zehnmal 1 Dollar zu verlieren und beim elften Mal 30 Dollar zu gewinnen wird als zulässiges Bild genannt.
+- Ein Einstieg auf 1R riskiert denselben Betrag wie die mögliche Belohnung.
+- Der Trade mit R 2,79 war hochriskant, lief in die andere Richtung und wird auf Statistik und wahrscheinlich fehlende gründliche Planung zurückgeführt.
 
 ## Risiken und Grenzen
 
@@ -708,6 +730,9 @@ aktualisiert: 2026-12-18
 - Climax-Setups versuchen, einen sehr schnellen Trend für einen kurzen Gegenlauf zu nutzen, wohl wissend, dass er mit derselben Geschwindigkeit weiterlaufen kann. Sie sind gefährlich und vor allem etwas für mutige Kurzfristhändler. Langfristhändler lernen sie, um in der Nähe solcher Bewegungen nicht einzusteigen, weil die Wahrscheinlichkeit einer kurzfristigen Umkehr hoch ist.
 - Der zweite Weg, Einstiege zu suchen, zielt auf Signale mit hohem R-Multiple und nicht auf die Trefferquote. Dieser Weg kann die Vorstellung davon ändern, was für große Gewinne wichtig ist; beide Wege sind gültig.
 - Bei der weicheren Martingale-Variante kompensiert das Erscheinen eines Gewinntrades die vorherigen Verluste nicht.
+- Identische Muster, die den Move von BTC spiegeln, auf denselben Timeframes und um dieselbe Zeit, verdoppeln das Geld auf demselben Ereignis. Ohne sauberen Test kann das Kapital kosten.
+- Altcoins bieten größere Belohnungen, sind volatiler und riskanter. Fällt BTC, fallen sie weiter. Erholt sich BTC, erholen sie sich stärker. Manchmal korrelieren sie nicht wie erwartet.
+- Sind die Gründe für den Trade nicht deutlich größer als die dagegen, ist es sicherer, zum Schutz des Kapitals draußen zu bleiben.
 
 ## Beispiele
 
@@ -815,6 +840,10 @@ aktualisiert: 2026-12-18
 - Für eine Long-Sicht auf US-Aktien nutzte Dale die Optionspreise, auch wegen bevorstehender geldpolitischer Sitzungen und Datenveröffentlichungen. Er wollte vom Anstieg der Volatilität und von der Aufwärtsbewegung der Aktien profitieren. Die Verbindung beider Edges war dem Trade überlegen, den über 90 Prozent der Trader genommen hätten.
 - Oskar verkaufte einen Teil seiner Kassapositionen und rollte die Optionen in neue Strikes mit solidem Chance-Risiko.
 - Nach dreimal gehaltenem Tief, nachlassendem Volumen und bescheidenem Uptick-zu-Downtick-Verhältnis auf dem dritten Prall sieht das Faden des Pralls, angelehnt gegen die jüngsten Hochs, wegen der Aussicht auf Preisausdehnung nach einem Abwärtsbruch nach Chance zu Risiko gut aus.
+- Eine Strategie mit 75 Prozent Trefferquote, die in 75 Prozent der Fälle 1 Dollar gewinnt und in 25 Prozent der Fälle 10 Dollar verliert, macht über 1.000 Trades einen Verlust von 1.750 Dollar.
+- Über lange Zeit ist die 20-Prozent-Strategie die profitablere Wahl; in den ersten Trades kann sie hinter der 75-Prozent-Strategie zurückbleiben, so wie ein Münzwurf bei 50 zu 50 vier-, fünf- oder sechsmal hintereinander Kopf liefern kann.
+- Im DATA/BUSD-Trade wurde 1,6 angestrebt, und der Stop-Loss lag mindestens beim Doppelten des ATR-Volatilitätsbands.
+- Wegen des höheren Risikos wurden nur 440 Dollar eingesetzt, die Hälfte der üblichen 880 Dollar. Der Rest kann später nachgelegt werden, wenn BTC einen unteren Docht bildet, den DATA spiegelt, und die Preisaktion das Vertrauen erhöht.
 
 ## Unterschiedliche Quellenpositionen
 

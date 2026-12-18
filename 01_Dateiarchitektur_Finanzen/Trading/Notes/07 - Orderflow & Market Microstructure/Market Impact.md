@@ -188,6 +188,10 @@ aktualisiert: 2026-12-18
 - Studien zufolge reagieren die Akteure der öffentlichen Märkte auf den Bericht ausgeführter Dark-Pool-Orders, sobald er erscheint, und können die Analyse der Interaktion bis zu diesem Zeitpunkt erheblich verändern.
 - Bietet der Eigentümer des Marktes den endgültigen Preis und ist er zugleich die Gegenpartei, ist der Retail-Trader der Gefahr ausgesetzt, dass die Preisbewegungen manipuliert werden.
 - Bei einem Market Maker mit Dealing Desk öffnet die Möglichkeit, die Gegenseite der Kundengeschäfte zu übernehmen, einen Interessenkonflikt: Gewinnt der Kunde, verliert der Broker, und umgekehrt.
+- Die Markttiefe, das Gesamtvolumen der Limit-Orders im Buch, misst, ob der Markt große Market Orders aufnehmen kann, ohne den Tokenpreis wesentlich zu bewegen.
+- Eine Iceberg-Order zerlegt eine sehr große Summe in wiederholte kleinere Limits desselben Werts, damit der Markt nicht beeinflusst wird.
+- TWAP verteilt die Order über die Zeit, damit eine große Summe die Liquidität nicht zerstört und ein schlechter Kauf durch die Mittelung der Einstiege vermieden wird.
+- Eine Wallet-to-Wallet-Transaktion außerhalb des Buchs, etwa der Verkauf eines NFT-Marktplatzes samt Tokens, bewegt den Buchpreis nicht; die öffentliche Ankündigung des Verkaufs würde ihn belasten, die Ankündigung einer Übernahme kann den Impact mindern oder bullisch drehen.
 
 ## Funktionsweise
 

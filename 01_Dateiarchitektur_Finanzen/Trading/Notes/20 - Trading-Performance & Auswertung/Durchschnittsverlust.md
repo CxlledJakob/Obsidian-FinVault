@@ -84,6 +84,7 @@ aktualisiert: 2026-12-18
 - Bei 50 Prozent Gewinnquote ist der Edge negativ, wenn die durchschnittliche Gewinngröße 90 Prozent der durchschnittlichen Verlustgröße beträgt, und positiv, wenn sie 110 Prozent beträgt. Sind beide Größen gleich, liegt kein Edge vor.
 - Über 100 Trades spielt sich dieser Edge aus. Auf dem Weg bleiben zufällige Schwankungen, auch wenn der Endpunkt bei konstantem Edge relativ konstant ist.
 - Im IBM-Beispiel der Tabelle 9.1 ist der größte Tagesverlust 896 Dollar und der durchschnittliche Verlust 344 Dollar, bei 6 Verlusttagen.
+- Im Beispiel mit 75 Prozent Trefferquote beträgt der Verlust je Verlusttrade 10 Dollar und fällt in 25 Prozent der Fälle an; über 1.000 Trades entsteht ein Verlust von 1.750 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

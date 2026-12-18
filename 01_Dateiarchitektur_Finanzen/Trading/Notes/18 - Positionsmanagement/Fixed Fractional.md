@@ -23,6 +23,7 @@ aktualisiert: 2026-12-18
 - Eine Constant-Proportions-Strategie ist ein Vektor λ mit strikt positiven Komponenten, die sich zu eins summieren. In jeder Periode wird der konstante Anteil λk des aktuellen Vermögens in das k-te Asset investiert.
 - Fixed Fraction heißt, in jedem Versuch den festen Bruch f des dann aktuellen Kapitals zu setzen: B_i = f X_{i−1} mit 0 ≤ f ≤ 1.
 - Im Exponentialmodell bleibt der riskierte Betrag proportional zur Equity, im Anstieg wie im Fall.
+- Fixed Fractional Position Sizing, hier auch Fixed-Risk-Position-Sizing genannt, rechnet nur den Verlust, der entstünde, wenn der Trade am Stop-Loss schließt, und eignet sich damit für Futures; es misst das Risiko des einzelnen Trades und ist auch außerhalb von Krypto nutzbar.
 
 ## Kernaussagen
 
@@ -243,6 +244,12 @@ aktualisiert: 2026-12-18
 - Wer fremdes Geld handelt, sollte je Position weniger als 1 Prozent riskieren. Mit eigenem Geld ist alles unter 3 Prozent wahrscheinlich in Ordnung. Wer über 3 Prozent riskiert, ist ein Gunslinger und muss das gesuchte Verhältnis von Risiko zu Gewinn verstehen.
 - Stops, die kleiner sind als die Tagesspanne, brauchen Richtwerte von etwa der Hälfte der genannten Prozentsätze oder weniger. Liegen Zuverlässigkeit über 50 Prozent und das Verhältnis von Gewinn zu Risiko bei 3 oder besser, kann ein höherer Prozentsatz ziemlich sicher riskiert werden.
 - Mit einer Million Dollar und 1 Prozent Risiko entsprechen die Einsatzgrößen dem Handel eines Kontos von 100.000 Dollar mit 10 Prozent Risiko. Der Text folgert, dass man dieses System wohl nicht handeln sollte, ohne mindestens 100.000 Dollar zu haben.
+- Bei 10.000 Dollar und den genannten klassischen 2 Prozent stehen im ersten Trade 200 Dollar im Risiko; begonnen werden soll konservativ bei 1 Prozent und erst bei Vertrauen in die eigenen Trades erhöht werden.
+- Zusätzlich wird das Risiko je Monat auf etwa 6 Prozent des Portfolios begrenzt, im Beispiel höchstens drei gleichzeitige Trades zu je 200 Dollar Risiko.
+- Die Max Heat dieser Methode ist ein Prozentsatz des aktuellen Saldos, nicht der Ersteinlage; die verbleibende Heat ist diese Max Heat abzüglich des Risikos aller offenen Trades, das feste Risiko ist ein Prozentsatz des aktuellen Saldos, und die Zahl der noch möglichen Positionen ist die verbleibende Heat geteilt durch das feste Risiko.
+- Bei 10.000 Dollar, 6 Prozent Max Heat gleich 600 Dollar und 1,5 Prozent festem Risiko gleich 150 Dollar sind höchstens vier Positionen offen.
+- Die Profit-Risk-Methode ist eine genannte Alternative: sie startet wie Fixed Fractional und riskiert mehr, sobald mehr gewonnen wurde.
+- Der Autor nutzt diese Methode, weil sie statistisch zu seiner Performance passt; ihr Problem ist, dass dabei viel Geld zugleich in Trades und auf zentralen Börsen liegen kann.
 
 ## Risiken und Grenzen
 
@@ -280,6 +287,10 @@ aktualisiert: 2026-12-18
 - Tabelle 12-5 setzt 10.000 Dollar Risiko so um: ATT bei 61,625 Dollar, Stop 2 Punkte, 5.000 Aktien, Positionswert 308.125 Dollar.
 - Lucent steht in Tabelle 12-5 bei 106,250 Dollar, Stop 3 Punkte, 3.300 Aktien, Positionswert 350.625 Dollar.
 - Merck steht in Tabelle 12-5 mit einem Stop von 2,5 Punkten, 4.000 Aktien und einem Positionswert von 499.500 Dollar.
+- Long auf CAS bei 10 Dollar mit Stop bei 9 Dollar, also 1 Dollar Verlust je Token: bei 50.000 Dollar Portfolio und 1,5 Prozent festem Risiko, 750 Dollar, dürfen 750 CAS gekauft werden, der Maximalverlust ist 750 Dollar oder 1,5 Prozent.
+- Short auf DAB bei 230 Dollar mit Stop bei 240 Dollar, 10 Dollar Risiko je Token und 150 Dollar festem Risiko: 15 Tokens, Einsatz 3.450 Dollar, Steuern ignoriert. Danach Saldo 6.550 Dollar, Max Heat 393 Dollar, verbleibende Heat 243 Dollar, festes Risiko 98,25 Dollar, noch zwei Positionen.
+- Long auf CAF bei 15 Dollar mit Stop bei 13 Dollar, 2 Dollar Risiko je Stück und festem Risiko 98,25 Dollar: 49,13 Stück für 736,95 Dollar. Danach Saldo 5.813,05 Dollar, Max Heat 348,78 Dollar, verbleibende Heat 100,53 Dollar nach Abzug von 150 und 98,25 Dollar, festes Risiko 87,20 Dollar, noch eine Position.
+- Schließt die erste Position mit 600,95 Dollar Gewinn und fließen 4.050,95 Dollar zurück, steht der Saldo bei 9.864 Dollar, die Max Heat bei 591,84 Dollar, die verbleibende Heat bei 493,59 Dollar nach Abzug der noch offenen 98,25 Dollar, das feste Risiko bei 147,96 Dollar und es bleiben drei Positionen; gerundet wird auf zwei Dezimalstellen.
 
 ## Unterschiedliche Quellenpositionen
 

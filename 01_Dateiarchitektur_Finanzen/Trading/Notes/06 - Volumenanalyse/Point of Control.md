@@ -87,6 +87,8 @@ aktualisiert: 2026-12-18
 - Wäre dieser bärische Impuls Teil einer einzigen Kerze, wäre das meistgehandelte Niveau darin derselbe VPOC.
 - Zusätzliche Stärke für die Akzeptanz nach einem Ausbruch gibt die Wanderung des VPOC in das neue Gebiet.
 - Die Handelsniveaus neben den Zonen sind VAH, VAL, VPOC und VWAP.
+- Der Volume Point of Control gehört zur Monatsanalyse von BTC, zusammen mit Unterstützung und Widerstand, runden Zahlen und dem Fibonacci Golden Channel.
+- Auf dem 4-Stunden-Chart werden der Volumenindikator und das VPOC ergänzt, zusammen mit den nächsten Kanälen.
 
 ## Regeln und Kriterien
 
@@ -127,6 +129,8 @@ aktualisiert: 2026-12-18
 
 ## Risiken und Grenzen
 
+- Das VPOC des Volume Profile während des BTC-Falls von April bis Juni 2022 gilt als wenig relevant, weil es eine einmalige Situation war.
+- Wird das Volume Profile erst nach dem Fall gezeichnet, liegt das VPOC unter den letzten beiden Unterstützungs- und Widerstandslinien und ist für den Handel irrelevant. Deshalb kommt es im Wochen-Timeframe nicht auf den Chart.
 
 ## Beispiele
 

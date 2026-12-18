@@ -25,6 +25,7 @@ aktualisiert: 2026-12-18
 - Eine Oversold-Position-Line läuft parallel zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs.
 - Unterstützung ist das Preisniveau, auf dem die Käufer eintreten, die Angebote absorbieren, die Verkäufer überwältigen und die Preise nach oben schieben; das gilt auch für die seitliche Preisaktion.
 - Ein Unterstützungsniveau ist ein früheres Korrekturtief.
+- Unterstützung ist die Zone, in der Käufer kaufen wollen und die Nachfrage das Angebot überwältigt.
 
 ## Kernaussagen
 
@@ -359,6 +360,20 @@ aktualisiert: 2026-12-18
 - In einer Wyckoff-Struktur sind Value Area High und Value Area Low die Niveaus, an denen der Test nach dem Ausbruch gesucht wird.
 - Liegt der Preis über der Value Area der vorherigen Session, ist das Value Area High dieses Profils das erste Niveau, an dem ein Test für die bullische Fortsetzung erwartet wird.
 - Frühere Balancezonen, die High Volume Nodes, ziehen den Preis an und halten ihn, weil der Konsens sich wiederholen soll.
+- Starke Unterstützung liegt um 23.000, gute Unterstützung um 24.000.
+- Eingezeichnet werden die Hauptunterstützungen vor und nach großen Swings und nur die zwei nächsten Linien um den aktuellen Preis. Eine Spanne, die BTC im nächsten Jahr nicht erreicht, wird nicht analysiert.
+- Gesucht wird die Reaktionszone, nicht der exakte Preis. Die Linien werden auf dem 4-Stunden-Chart und darunter nachgezogen.
+- Die monatliche Linie wird behalten, wenn sie stärker und näher ist als die wöchentliche, um den frühesten Reaktionsmoment zu erkennen.
+- Die Fläche des Fibonacci Golden Channel ist eine mögliche Abprallzone nach schnellem Rückgang und verliert an Relevanz, wenn der Preis lange darin bleibt.
+- Am 20. Juni rallierte BTC durch seine monatliche Unterstützung, wahrscheinlich weil die Deutsche Bank, Deutschlands größte Bank, eine Krypto-Lizenz beantragte.
+- Der Schub folgt auf größere Aufmerksamkeit institutioneller Anleger. Nach BlackRock haben Invesco und WisdomTree Anträge für Spot-Bitcoin-ETFs gestellt, und die Deutsche Bank hat in Deutschland eine Lizenz zur Verwahrung digitaler Assets beantragt.
+- Wöchentliche Unterstützung liegt im Bereich 30.000.
+- 30.000 ist eine runde Zahl, deshalb wird in diesem Bereich standardmäßig gekämpft.
+- Die Bullen gewinnen die 30.000, weil die Bären eine Pause gemacht haben.
+- Eine schwächere wöchentliche Unterstützung bei 25.900 wurde nicht bestätigt.
+- Jede SR-Linie unter 25.000 wird vorerst ignoriert, versteckt oder gelöscht.
+- An der Unterstützung des zuvor bestimmten Kanals reagierte der Preis wie erwartet.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
@@ -391,6 +406,8 @@ aktualisiert: 2026-12-18
 - In der Range gilt der untere Bereich als billig, sodass dort Käufer erscheinen.
 - Ein Markt testete ein Abwärtsniveau dreimal und prallte jedes Mal ab; am dritten Prall ließ das Volumen nach, und das Verhältnis von Upticks zu Downticks unter den Aktien, der Anteil der Käufer zu den Verkäufern, war recht bescheiden.
 - Daraus folgen zwei Feststellungen: Die tiefen Preise ziehen das Kaufinteresse längerer Zeitebenen nicht an, und ein Bruch der Unterstützung, die dreimal gehalten hat, bringt frische Verkäufer herein, die diese Dips zuvor gekauft haben.
+- Zu viel Nachfrage bei zu wenig Angebot heißt überverkauft oder Unterstützung gegen einen möglichen Kursfall und hilft dem Kurs zu steigen, weil der Preis attraktiv wird und die Orders gefüllt werden.
+- Wird diese Linie gebrochen, wandern die Kräfte auf das tiefere Niveau, und die bisherige Unterstützung wird die neue Widerstandslinie.
 
 ## Voraussetzungen
 
@@ -423,6 +440,18 @@ aktualisiert: 2026-12-18
 - Konnten Käufer ein vorheriges Hoch nicht nehmen oder Verkäufer ein vorheriges Tief, nahm er schnell die Gegenseite.
 - Sein Handel beruhte zu einem guten Teil darauf, zu erkennen, wann Trader falsch lagen, bevor sie es selbst merkten.
 - Bei reduziertem Kauf auf dem Prall und der Aussicht auf Preisausdehnung nach dem Bruch sieht das Faden des Pralls, angelehnt gegen die jüngsten Hochs, nach Chance zu Risiko gut aus.
+- Gekauft wird, wenn der Kurs eine Unterstützungszone betritt.
+- Ein Chart-Setup-Filter kann verlangen, dass eine bestimmte Unterstützungslinie berührt wird, bevor überhaupt nach einem Einstieg gesucht wird.
+- Beim parallelen Kanal findet der Filter den Kanal, und das Setup wartet auf die Nähe zur Unterstützung oder zum Widerstand.
+- Die Bestätigung kann die Einstiegsgröße erhöhen, wenn der Preis an einer Pivot-Unterstützung liegt.
+- Der anfängliche Stop kann auf einer Unterstützungs- oder Widerstandslinie liegen; zusammen mit der ATR hält der Autor das für die beste Grundlage gewöhnlicher Stops.
+- Der Stop wird auf den Einstieg gezogen, wenn der Preis über die lokale Unterstützung steigt, neben den Auslösern erstes Take-Profit und ein bestimmter prozentualer Anstieg.
+- Monats- und Wochenlinien von Unterstützung und Widerstand werden auf den BTC-Chart gelegt, um zu sehen, wie der Preis sich an ihnen verhält, bevor RSI oder Keltner Channels dazukommen.
+- Die Linien, die den aktuellen Kanal als Unterstützung und Widerstand fassen, müssen laufend nachgezogen werden.
+- Ein Pullback wird gekauft, wenn der Preis exakt an einer historischen Unterstützung steht, der RSI überverkauft ist und der Preis am unteren Keltner-Band kämpft.
+- Die zur Unterstützung gewordene Widerstandslinie ist der Ort des ersten Take-Profits.
+- Für Longs wird der Stop gewöhnlich unter eine lokale Unterstützungslinie gelegt.
+- Das gilt als ausreichend sicher, außer bei SL-Hunting.
 
 ## Regeln und Kriterien
 
@@ -488,6 +517,11 @@ aktualisiert: 2026-12-18
 - Dort wird zuerst die Preisdynamik bestimmt, das Extrem abgewartet und dann eine Akkumulationsstruktur gesucht.
 - Nach einem Test der Hochs wird die Aufnahme der Short-Stops bestätigt, wenn der Preis Unterstützung findet und nicht weiter fallen kann.
 - Auf dem übergeordneten Chart an einem solchen Extrem kann die Zeitebene gesenkt werden, um die kleinere Akkumulation zu handeln, die die Wendung zum anderen Extrem erzeugt.
+- Unterstützungsbereiche erkennt man an horizontalen Linien, den häufigsten und stärksten, an runden Zahlen, an Trendlinien, an gleitenden Durchschnitten, an Fibonacci-Retracements und an anderen Indikatoren.
+- Sie liegen auf allen Zeitebenen; je höher die Zeitebene, desto stärker sind sie.
+- Halten sie, werden sie stärker, weil mehr Teilnehmer sie kennen, danach handeln und sie durchsetzen.
+- Hat der Kurs früher auf sie reagiert, werden sie stärker: je öfter er ein Niveau im selben Muster berührt, desto stärker wird es.
+- Eine Trendlinie zeigt ein beständiges Muster, in dem eine Seite fortlaufend um ungefähr dasselbe Maß verliert.
 
 ## Risiken und Grenzen
 
@@ -497,6 +531,9 @@ aktualisiert: 2026-12-18
 - Sie passen sich den laufenden Verschiebungen der Spekulantenaktivität nicht an.
 - Steigt das Volumen, werden solche Stops vom zufälligen Rauschen getroffen; trocknet es aus, werden die Gewinnziele nie erreicht.
 - Der Abwärtsbruch beschleunigt das Verkaufen der Überhebelten, die Longs per Stop verlassen müssen, und zieht das frische Verkaufen der Breakout-Spieler an.
+- Die Linie bei 23.000 im Beispiel wird nicht respektiert; Linien werden ignoriert, und Zufall sowie fehlende Information mischen sich ein.
+- Man findet immer eine zufällige Linie, an der der Kurs zu reagieren scheint; echt ist sie, wenn die Theorie sie trägt, etwa als besonders runde Zahl mit emotionaler Wirkung auf Käufer und Verkäufer.
+- Im Forward-Test kann die Unterstützung weiter vom Preis entfernt sein als beim ursprünglichen Plan; ob der Stop trotzdem dort bleibt, entscheidet, ob es noch dieselbe Strategie ist oder eine getrennt zu kennzeichnende Abwandlung.
 
 ## Beispiele
 
@@ -577,6 +614,13 @@ aktualisiert: 2026-12-18
 - Die France iShares blieben über ihren Tiefs vom Frühjahr 2011, während der CAC-Kassaindex unter dieses frühere Stützniveau fiel. Das Abprallen der iShares von der Unterstützung war das ermutigendere Zeichen für den französischen Markt. Deutsche und spanische iShares blieben ebenfalls über ihren Tiefs vom Frühjahr 2010.
 - Die EMU iShares prallten von der Chartunterstützung aus dem Sommer 2010 ab. Die EWU war 2011 der Ausgangspunkt der globalen Schuldenprobleme. Das Halten über dieser Unterstützung nährte die Hoffnung, die Eurokrise lasse sich eindämmen.
 - EAFE iShares und Emerging Markets iShares hielten sich über ihren Tiefs vom Frühjahr 2010. Beide mussten diese Gewinne 2012 ausbauen, um einen Boden Ende 2011 zu bestätigen, und mindestens über ihren Tiefs von 2011 bleiben.
+- Die Unterstützungslinie wurde von 19.960 auf 20.000 Dollar verschoben, damit die runde Zahl auf dem niedrigeren Timeframe hervortritt.
+- Der Long bei 25.643 nutzte die untere Kanalunterstützung nach dem Fall des Preises dorthin.
+- BTC auf der Unterstützungslinie des parallelen Kanals, mit guter Wahrscheinlichkeit zu steigen, war ein Pro-Argument für DATA/BUSD. BTC lag auf der Unterseite des Kanals.
+- POLS ist ein Launchpad, das im letzten Bullenmarkt sehr erfolgreich war. Ein Long gilt auch fundamental als sicher, weil viele Käufer zu tieferen Preisen kaufen wollen.
+- Der kurze Rutsch unter die Kanalunterstützung bei Trade 1 war historisch sichtbar. Ein Timeout auf dem Stop hätte ihn ausgespart.
+- Eine mögliche Rückkehr zur Unterstützungslinie bei 0,1734 gehört zu den Einstiegsgründen.
+- Das Take-Profit lag bei 0,1743 und das Tief der Kerze bei 0,1748; das Ziel nahe dieser Unterstützung wurde knapp verfehlt.
 
 ## Unterschiedliche Quellenpositionen
 

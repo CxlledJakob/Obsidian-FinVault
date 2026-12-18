@@ -177,6 +177,10 @@ aktualisiert: 2026-12-18
 - Ausführungskosten jenseits der Kommission sind die Bid-Ask-Differenz und die Kosten hoher Volatilität. Monroe Trout maß die Slippage je Broker und kaufte am Ende eine eigene Brokerfirma.
 - Kurzfristige Trader zahlen die vollen Steuern auf ihre Gewinne. Futures-Positionen werden am Jahresende zum Markt bewertet, und auf unrealisierte Gewinne ist Steuer zu zahlen. 20.000 Dollar offener Gewinn am 31. Dezember können besteuert werden, danach können 15.000 Dollar dieses offenen Gewinns wieder abgegeben werden, die Steuer kommt erst im nächsten Jahr zurück.
 - Immobilienanleger umgehen einen Teil der Gewinnsteuer mit Formular 1031 und dem Kauf eines teureren Objekts. Langfristige Aktienanleger wie Warren Buffett zahlen keine Steuer auf unrealisierte Aktiengewinne. Börsengebühren kommen auf jede Transaktion und auf die Datenkosten. Steuern gehören in die Planung, das Thema overall liegt außerhalb des Buches.
+- Die Handelsgebühren liegen je nach Börse etwa zwischen 0,1 und 1 Prozent des gehandelten Betrags.
+- Bei einer Order von 100 Dollar gehen 0,10 bis 1 Dollar an die Börse.
+- Die Gebühr fällt beim Kauf und beim Verkauf an und verdoppelt sich dadurch.
+- Bei einem Take-Profit von 1 Prozent nimmt eine Gebühr von 0,1 Prozent 20 Prozent des Gewinns; man muss den Markt deutlich schlagen, auch wenn die Gebühr klein wirkt.
 
 ## Risiken und Grenzen
 
@@ -202,6 +206,8 @@ aktualisiert: 2026-12-18
 - Kurzfristiger Handel mit vielen Gelegenheiten hat hohe psychologische Kosten. Man muss dauernd in Höchstform sein, sonst wird ein potenziell großer Trade nicht eröffnet oder ein Fehler kostet Jahre von Gewinnen.
 - Daytrader berichten, fast jeden Tag Geld zu verdienen und an einem Tag fast einen Jahresgewinn zurückzugeben. Solche Fehler kommen aus großen psychologischen Patzern oder aus einem Spiel mit negativem Erwartungswert, das meist gewinnt und gelegentlich gewaltige R-Multiples gegen einen hat.
 - Auch langfristige Trader haben den Faktor: Der Erfolg hängt an wenigen hohen R-Multiples im Jahr. Fehlt der größte Trade, ist das Jahr oft nicht profitabel. Ein mechanischer Plan auf dem britischen Pfund wurde ausgelassen, und genau dieser Trade hätte das Jahr gemacht. Psychologie wirkt, weil die Trades ausgeführt werden müssen.
+- Ein geplotteter gleitender Durchschnitt enthält diese Gebühren nicht, sodass der am Chart geschätzte Gewinn größer sein kann als der des Trades.
+- Tests der besten Durchschnittskreuzung auf BTCUSD, die die Börsengebühren einbeziehen, liefern andere Zahlen als das visuell gerundete Chart.
 
 ## Beispiele
 

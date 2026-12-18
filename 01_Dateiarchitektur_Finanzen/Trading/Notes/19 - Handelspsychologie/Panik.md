@@ -90,6 +90,9 @@ aktualisiert: 2026-12-18
 - Wie oft gibt man die Position in Panik genau zum schlechtesten Zeitpunkt auf. Solche Verlustausstiege sind nicht selten profitable Einstiege.
 - Man gerät kaum in Panik und trifft kaum überstürzte Entscheidungen, wenn man körperlich ruhig und kognitiv fokussiert ist.
 - Sobald Herzfrequenz, Muskelspannung und Schwitzen Fight-or-Flight anzeigen, senken langsameres Atmen und der Abruf vorher geprobter entspannender Bilder die Erregung.
+- Die Geschichte eines Musters kann Panik sein, neben Hoffnung, Euphorie, Angst oder Verrat.
+- Optimismus und der Glaube an bessere Zeiten schlagen in schwierigen Phasen in Angst, Verleugnung und Panik um.
+- Dieselben Wechsel können im Handel geschehen: die Emotionen ändern sich zusammen mit den Preisbewegungen oder vielleicht schon in Erwartung davon.
 
 ## Funktionsweise
 
@@ -134,6 +137,7 @@ aktualisiert: 2026-12-18
 - 2002 war keine Kapitulation zu sehen. Die meisten Strategen waren noch erstaunlich bullisch, und die Umsätze blieben sehr hoch. Die falschen Akteure des Bullenmarkthochs wurden gerade bloßgestellt, und eine starke Liquiditätspräferenz bestand bereits.
 - Unmittelbar nach der Chapter-11-Anmeldung von Texaco 1987 stürzten Aktien und Anleihen, obwohl die Assets selbst im Worst Case alle Verbindlichkeiten zu decken schienen. Die 11,875-prozentigen Anleihen handelten nach dem Börsencrash vom Oktober 1987 bei 90.
 - Bei Harcourt Brace Jovanovich setzte breiter Verkauf ein, sobald die ernste Überverschuldung klar war; die gesamte Marktkapitalisierung aus Schuld und Eigenkapital fiel bis zum 31. Januar 1990 auf 1 Milliarde Dollar, mehr als zwei Drittel unter der nur vier Monate zuvor implizierten Kapitalisierung von 3,6 Milliarden, erklärbar nur durch das Zerbrechen der Wahrnehmung als gutes Junk.
+- Die Titanic galt 1912 bei Bau und Jungfernfahrt als unsinkbar, und der Optimismus schlug nach dem Eisberg rasch in Panik um, als die Menschen die Schwere der Lage erkannten und um die wenigen Rettungsboote kämpften; das Beispiel erinnert an die Folgen von Überkonfidenz.
 
 ## Unterschiedliche Quellenpositionen
 

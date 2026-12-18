@@ -47,6 +47,10 @@ aktualisiert: 2026-12-18
 
 ## Regeln und Kriterien
 
+- In der Prozent-vom-Equity-Variante trifft das feste Risiko die Anfangssumme der Position, nicht die Differenz zum Stop-Loss plus Gebühren.
+- Bei 10.000 Dollar und 15 Prozent Max Heat, also 1.500 Dollar, sind 2,5 Prozent gleich 250 Dollar und damit höchstens sechs Positionen; sechs solche Trades riskieren genau die 15 Prozent.
+- Live wird mit einem kleineren Betrag begonnen, zum Beispiel 15 Dollar je Einstieg, und dieser Betrag fortlaufend bis zum festen Risikoprozentsatz erhöht.
+- Der feste Risikoprozentsatz liegt bei 1,5 bis 2 Prozent des Kapitals.
 
 ## Risiken und Grenzen
 
@@ -54,10 +58,16 @@ aktualisiert: 2026-12-18
 
 ## Beispiele
 
+- Nach einem Trade über 250 Dollar nennt das Beispiel Saldo 9.750 Dollar, verbleibende Heat 1.250 Dollar, festes Risiko 195 Dollar und weiter sechs Positionen.
+- Nach einem zweiten Trade über 195 Dollar stehen Saldo 9.555 Dollar, verbleibende Heat 1.055 Dollar, festes Risiko 191,1 Dollar und fünf Positionen.
+- Fließen beim Schließen des ersten Trades 695 Dollar zurück, steht das Portfolio bei 10.250 Dollar, die verbleibende Heat bei 1.537,5 Dollar, das feste Risiko bei 205 Dollar und die Zahl der verbleibenden Positionen bei sieben.
+- Der aktuelle Saldo in diesem Beispiel schließt den offenen Trade aus, und die Max Heat in Dollar ist die Ersteinlage mal dem Heat-Prozentsatz.
 
 ## Unterschiedliche Quellenpositionen
 
 - In diesem Abschnitt ist das feste Risiko ein konstanter Geldbetrag, dessen Prozentsatz am Konto sich mit dem Kontostand ändert, und nicht ein fester Prozentsatz des Eigenkapitals.
+- In diesem Text heißen drei Prozentsätze des Eigenkapitals feste Risiken: konservativ 2,5 Prozent, moderat 5 Prozent und aggressiv 10 Prozent, Letzteres selten genutzt.
+- Fixed Fractional Position Sizing wird hier zugleich Fixed-Risk-Position-Sizing genannt und meint den auf den Stop-Loss begrenzten Verlust, nicht eine immer gleiche Stückzahl.
 
 ## Eigene Erkenntnisse
 

@@ -45,6 +45,9 @@ aktualisiert: 2026-12-18
 - In einem analysierten Asset können sehr bedeutende Transaktionen verborgen stattgefunden haben, und die Absicht des Käufers lässt sich dann nicht einmal einschätzen.
 - Diese Geschäfte werden nicht durch Angebot und Nachfrage des öffentlichen Marktes bestimmt und haben keinen unmittelbaren Einfluss auf die Preisbildung.
 - Studien sagen, dass die Akteure der öffentlichen Märkte auf den Bericht der im Dark Pool ausgeführten Orders reagieren, sobald er veröffentlicht wird, und die bis dahin gelesene Interaktion erheblich verändern können.
+- Wer mehr Tokens handeln will als die üblichen Trader, tut das außerhalb des klassischen Orderbuchs, in Dark Pools, an privaten Börsen oder in alternativen Handelssystemen, ohne den Tokenpreis zu bewegen.
+- Im Beispiel läuft der Verkauf eines NFT-Marktplatzes samt Tokens als Wallet-to-Wallet-Transaktion und nicht als Dump ins öffentliche Buch.
+- Die Ankündigung eines solchen Verkaufs würde den Preis belasten; die Ankündigung einer Übernahme durch ein größeres Unternehmen mindert den Impact oder dreht ihn in eine bullische Nachricht.
 
 ## Funktionsweise
 

@@ -182,6 +182,14 @@ aktualisiert: 2026-12-18
 - Das Gewinn-und-Verlust-Profil aller Trades muss unbedingt bekannt sein.
 - Ohne das Gewinn-und-Verlust-Profil aller Trades gibt es keinen Weg, sich zu verbessern, weil nicht bekannt ist, wie gut man handelt.
 - Aufzeichnungen zu führen macht wenig Spaß, Geld zu haben macht Spaß, und Aufzeichnungen sind unerlässlich, um es zu bekommen.
+- Ein Trading-Journal ist hier für jeden Pflicht, der sich Trader nennt: es braucht die historische Sicht auf jede genutzte Methode, wie gut sie war, wie sie sich in vergangenen Märkten verhielt, und die Gesamtleistung.
+- Eine Technik, die im Bärenmarkt funktioniert, muss im Bullenmarkt nicht funktionieren; das wird an den vergangenen Trades notiert. Der Autor hat eigene Strategien für Bullen-, Bären- und Seitwärtsmärkte, im Seitwärtsmarkt zum Beispiel Long unten und Short oben in einem parallelen Kanal.
+- Manche Strategien laufen ab, wenn der Markt sich an sie anpasst; die nachlassende Leistung wird notiert, die Strategie an den Markt angepasst oder als veraltet markiert, sobald etwas Neues besser arbeitet.
+- Verschiedene Zeitrahmen bieten verschiedene Gelegenheiten, Volatilität wirkt auf die Stop-Loss-Orders, und die Handelsdauer kann zeigen, dass vor dem geplanten Ausstieg geschlossen werden sollte.
+- Das Journal zeigt, wenn der Strategieeinstieg dauernd zu früh, zu spät oder mit größerem Betrag als vorgesehen genommen wird, und hilft, Gedanken und Emotionen zu ordnen.
+- Vor dem Einstieg wird die ganze Lage dokumentiert, einschließlich eines Chartbildes, damit am Ende der gesehene Anfang mit dem Ergebnis verglichen werden kann; daraus entsteht mit der Zeit ein Gefühl dafür, wie der Markt sich verhält.
+- Das Journal erlaubt Paper-Trading über ein bis zwei Monate ohne Geld, indem der Trade nur eingetragen und auf dem Chart wie ein echter Trade verfolgt wird.
+- Mit der Aufzeichnung fühlt sich Gewinn verdient an und nicht wie ein Zufallsabschnitt, Verluste bekommen einen Grund im größeren Bild, und der eigene Erfolg lässt sich an den Zahlen belegen.
 
 ## Funktionsweise
 
@@ -307,6 +315,16 @@ aktualisiert: 2026-12-18
 - Nach jedem Verfallszyklus wird jeder Trade als ein abgeschlossenes Ereignis gesehen und in Long-Volatilität, Short-Volatilität und Sektoren zerlegt.
 - Urteilssprüche und abgelehnte Trades werden vollständig erfasst, nicht nur die ausgeführten. Ob Verkauf der Offerte und Kauf des Bids hilft oder in die Jagd auf tiefere Bids umschlägt, wird gezählt.
 - Für Aktienoptionen ist der Montag nach dem Verfall ein guter Prüftermin. Einmal im Monat wird jeder Teil des Betriebs aufgeschrieben und auf Verbesserung geprüft: Clearing, Courtage, Software, Hardware, Datenfeeds.
+- Vor dem Einstieg wird die ganze Lage dokumentiert, einschließlich eines Chartbildes, damit am Schluss der gesehene Anfang mit dem Ergebnis verglichen werden kann.
+- Eine Technik, die im Bärenmarkt trägt und im Bullenmarkt nicht, wird an den vergangenen Trades notiert; manche Strategien laufen ab, wenn der Markt sich anpasst, und werden angepasst oder als veraltet markiert.
+- Das Journal zeigt dauernd zu frühe, zu späte oder zu große Einstiege und gibt Verlusten einen Grund im größeren Bild.
+- Ein verspäteter Einstieg, obwohl die Bedingungen schon früher erfüllt waren, wird als nicht perfektes Timing markiert, damit die Automatisierung später nicht dieselben verspäteten Preise unterstellt.
+- Trades, die nur deshalb genommen werden, weil ein knapp verpasstes Signal noch ähnlich aussieht, werden als emotionale Strategie markiert und am Ende getrennt ausgewertet.
+- Liegt der erlaubte Einstieg zwischen 10 und 16 Dollar, Mittel 13 Dollar, wird ein Einstieg bei 17 Dollar als 4 Dollar über dem mittleren Einstieg festgehalten und nicht als 1 Dollar über der Obergrenze.
+- Abwandlungen im Forward-Test, etwa ein verschobener Stop oder ein höheres Take-Profit, werden anders gekennzeichnet, damit ihre Ergebnisse nicht in die Statistik der Originalstrategie eingehen.
+- SHIELD-Trades, bei denen der Stop nur auf dem Chart markiert und nicht ausgeführt wird, werden im Journal trotzdem als Verlust gebucht.
+- Das Journal erlaubt, eine Strategie ein bis zwei Monate ohne Geld zu prüfen, indem der Trade nur eingetragen und auf dem Chart verfolgt wird.
+- Im Review gibt es neben dem emotionalen Teil eine Spalte für technische Nebenbedingungen, etwa ob ein EMA-Schnitt eine RSI-Strategie mit Pivot-Points verbessert hätte, ohne danach zu handeln, eine Spalte für Verbesserungsideen und einen Verweis auf die Backtest-Ergebnisse und ihre Testbedingungen.
 
 ## Risiken und Grenzen
 

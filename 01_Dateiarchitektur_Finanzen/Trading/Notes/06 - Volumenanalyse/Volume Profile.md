@@ -118,6 +118,7 @@ aktualisiert: 2026-12-18
 - Das 80-Prozent-Prinzip stammt aus dem Market Profile: Scheitert der Versuch, eine Value Area zu brechen, und der Preis tritt wieder ein, besteht eine Chance von 80 Prozent, das gegenüberliegende Ende zu erreichen.
 - Wegen der ähnlichen Theorien gilt dasselbe Prinzip beim Arbeiten mit dem Volume Profile.
 - Profile früherer Sessions als Rahmen lassen die Wyckoff-Prinzipien nicht beiseite. Der Unterschied liegt im verwendeten Zeitrahmen.
+- Das aktualisierte Volume Profile passt zu den SR-Linien.
 
 ## Funktionsweise
 
@@ -193,6 +194,12 @@ aktualisiert: 2026-12-18
 - Nur ungetestete DVPOCs werden für Ziele berücksichtigt.
 - Naked VPOCs früherer Sessions, die nicht getestet wurden, werden laut angeführten Statistiken an den Folgetagen mit hoher Wahrscheinlichkeit getestet.
 - Empfohlen wird, DVPOC und Naked VPOC beide zu zeigen, weil beide vorherige Zonen hohen Handels sind.
+- Neben volumenbasierten Ideen stehen Market Profile, Time-Price-Opportunity-Charts und Volume Profile. Die meisten Trader ignorieren diesen Bereich.
+- Tokens mit normalem Handelsvolumen laufen in der Marktrichtung und werden von Hochfrequenzalgorithmen und institutionellen Tradern dominiert. Sie werden ignoriert, und vor dem Trade wird eine große Volumenänderung gesucht.
+- Tokens mit hohem Volumen relativ zu ihrer eigenen Historie können sich unabhängig vom Markt bewegen.
+- Auf dem 4-Stunden-Chart von BTC werden der Volumenindikator und das VPOC ergänzt.
+- Ein Power Play im Crypto Pairs Screener filtert auf ein Relative Volume von mindestens 1,5, hohen ATR, großes Volumen und eine hohe prozentuale Änderung.
+- Beim Live-Handel gehören das Volume Profile, der S&P, der globale Trend und die BTC-Korrelation zu den Hintergrundinformationen des Einstiegs.
 
 ## Regeln und Kriterien
 
@@ -246,6 +253,8 @@ aktualisiert: 2026-12-18
 - Im Zielbeispiel sucht die P-förmige Verteilung einen alten ungetesteten DVPOC und dreht von dort in V-Form zu einem anderen DVPOC der laufenden Session.
 - Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 wird innerhalb der Value Area des Vortags die Reversion an Value Area Low und Value Area High gearbeitet, solange keine neue Information die Bewertungen ändert.
 - Im Pfund/Dollar vom 3. August 2020 ist das Handelsprofil das der vorherigen Session. Neuer Value in der Lateralisierung wird als Akzeptanz der vorherigen Distribution gelesen.
+- Beim BTC-Fall von April bis Juni 2022 zeigte das Volume Profile viel Handel. Das zugehörige VPOC ist wenig relevant, weil die Lage einmalig war, und nach dem Fall gezeichnet läge es unter den letzten beiden Linien und kommt im Wochenchart nicht vor.
+- Zwischen 28.000 und 29.000 fehlt Volumen im Volume Profile, deshalb gilt der Handel dort als dünn und der Widerstand um 29.000 als stark.
 
 ## Unterschiedliche Quellenpositionen
 

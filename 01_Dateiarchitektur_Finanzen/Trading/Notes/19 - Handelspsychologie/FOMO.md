@@ -18,6 +18,7 @@ aktualisiert: 2026-12-18
 
 ## Kurzdefinition
 
+- Market Orders, um einen Preis noch zu erwischen, bedeuten gewöhnlich Fear of Missing Out.
 
 ## Kernaussagen
 
@@ -98,6 +99,9 @@ aktualisiert: 2026-12-18
 - Nach einem erheblichen Gewinn in einem auslaufenden Markt wird nicht eilig wieder eingestiegen, um die letzten Punkte mitzunehmen. Den letzten Achtel überlässt man einem anderen. Zurückgekauft wird, wenn die Aktie sich richtig verhält, auch wenn das tiefer und erst nach sechs Monaten oder einem Jahr ist.
 - Überschüssiges Bargeld ist kein Grund, eilig in den Markt zu gehen. Auf eine wirkliche Gelegenheit wird gewartet. 5.000 Dollar, die drei Monate liegen, kosten bei 6 Prozent 75 Dollar Zins. Ein hastiger Trade kann zwölf Monate Zins kosten und das Vertrauen erschüttern.
 - Der große Operator verbreitet zur Verkaufszeit bullische Tipps und optimistische Meldungen, damit andere kaufen und er in diesen Markt verkaufen kann.
+- Dem Trade wird nicht hinterhergerannt. Es werden Limit Orders gesetzt, und es wird akzeptiert, wenn sie nicht auslösen. Es gibt immer einen weiteren Trade.
+- Market Orders des Autors kommen gewöhnlich nur bei einem laufenden Trend, den er fangen will. Handeln aus dem Moment heraus wird nicht empfohlen.
+- Auszurechnen ist, wie viel der Einsatz von Market Orders statt Limit Orders verloren oder gewonnen hat.
 
 ## Risiken und Grenzen
 
@@ -110,6 +114,7 @@ aktualisiert: 2026-12-18
 - Im AUD/USD-Wochenchart sprangen Händler in den Anstieg, nachdem sie ihn lange hatten steigen sehen, just als zwei weite Kerzen fast kein Volumen mehr zeigten.
 - Im ES war die Falle nach oben in der Nacht vorbereitet und erschien zur Session-Eröffnung als weite Aufwärtskerze auf niedrigem bis durchschnittlichem Volumen.
 - In der flachen Gewinnphase jagte Calvin Trades, um Bewegungen nicht zu verpassen, und stoppte Positionen auf bloßes Rauschen aus, obwohl er ein erfahrener Money Manager war.
+- Der ETH-Trade wurde storniert, weil der Zug verpasst wurde, statt ihm mit einer Market Order hinterherzulaufen.
 
 ## Unterschiedliche Quellenpositionen
 

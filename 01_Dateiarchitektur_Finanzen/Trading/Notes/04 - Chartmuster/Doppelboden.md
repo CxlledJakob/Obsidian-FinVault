@@ -19,6 +19,8 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf demselben Niveau wie das vorherige Tief und dreht dann.
+- Double Bottom und Triple Bottom bedeuten eine bullische Trendumkehr.
+- Das Muster ähnelt dem Buchstaben W.
 
 ## Kernaussagen
 
@@ -35,6 +37,7 @@ aktualisiert: 2026-12-18
 
 ## Funktionsweise
 
+- Der Kurs trifft eine starke Unterstützungszone, prallt ab, trifft sie erneut und prallt wieder ab; das zeigt starke Unterstützung und starke Kursreaktionen in diesem Bereich.
 
 ## Voraussetzungen
 
@@ -53,6 +56,12 @@ aktualisiert: 2026-12-18
 ## Risiken und Grenzen
 
 - Nicht jede Aktie, die den Filter erfüllt, bietet eine Handelsgelegenheit; die Suche liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
+- Auch wer auf den Anstieg setzt, kann erleben, dass der Kurs die Unterstützung noch einmal testet und vor dem Anstieg einen Triple Bottom bildet.
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
 
 ## Beispiele
 
@@ -75,3 +84,6 @@ aktualisiert: 2026-12-18
 - Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

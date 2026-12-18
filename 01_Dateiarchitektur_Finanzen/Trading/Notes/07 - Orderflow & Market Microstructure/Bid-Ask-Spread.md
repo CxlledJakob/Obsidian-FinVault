@@ -225,6 +225,11 @@ aktualisiert: 2026-12-18
 - Der Spread ist die Differenz zwischen BID und ASK und ein Indikator, an dem die Liquidität des Assets beurteilt wird: Je niedriger der Spread, desto liquider ist das Asset.
 - Es gibt nicht einen einzigen Marktpreis; wer in den Markt geht, findet einen Kaufpreis und einen Verkaufspreis, und der Ausführungsmechanismus bestimmt den Preis.
 - Eine Market-Order wird zum besten verfügbaren Kauf- und Verkaufspreis, Best BID/ASK, ausgeführt, garantiert den Einstieg, aber nicht den konkreten Preis, weil die Notierung ständig wechselt und der Spread angewendet wird.
+- Der Spread ist die Differenz zwischen dem höchsten Bid, der letzten grünen Kauforder, und dem niedrigsten Ask, der ersten roten Verkaufsorder.
+- Viele klassische Broker verdienen am Bid-Ask-Spread, indem Market Maker die Liquidität stellen; im Krypto-Handel haben die Kunden meist direkten Zugang zum Orderbuch, die Börsen verdienen den Spread gewöhnlich nicht und nehmen stattdessen Handelsgebühren.
+- Bei sehr großen Kauforders kann der Spread so groß werden, dass ein Spike viele Limit-Sell-Orders mitnimmt und den eigenen Stop trotzdem verfehlt.
+- Das ist selten, kommt aber vor.
+- Der Spike, der viele Limit-Sell-Orders traf und den Stop verfehlte, dauerte weniger als eine Minute.
 
 ## Funktionsweise
 

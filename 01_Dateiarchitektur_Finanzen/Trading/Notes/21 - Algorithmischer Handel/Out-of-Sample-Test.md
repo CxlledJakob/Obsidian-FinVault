@@ -269,6 +269,12 @@ aktualisiert: 2026-12-18
 - Weitere Fehlermaße sind der durchschnittliche absolute Fehler, die Summe der Fehlerquadrate und der Root-Mean-Squared-Fehler.
 - Die Gewichte werden typischerweise mit kleinen Zufallswerten initialisiert. Stehen am Anfang alle Gewichte auf demselben Wert, lernt das Netz möglicherweise nie, weil die Fehleränderungen proportional zu den Gewichtswerten sind.
 - Nach der Modellwahl wird regelmäßig neu trainiert. Laufende Forschung ändert Eingaben, Ausgaben, Architektur und den Test- und Trainingsprozess, um Leistung und Vorhersagegenauigkeit zu verbessern.
+- Die Aufteilung ist 60 Prozent Training, 20 Prozent Validation und 20 Prozent Test.
+- Im Training wird das ganze Wissen genutzt, um die Strategie zu entwickeln und den Markt möglichst zu schlagen.
+- Auf den nächsten 20 Prozent der Zeitreihe wird getestet und modifiziert oder per Hyperopt verbessert.
+- Die letzten 20 Prozent werden nur einmal getestet, nachdem die Strategie ins private Repository committed wurde. Änderungen danach überanpassen die Strategie an dieses finale Testset.
+- Immer 100 Trades forward-testen, bevor paper-getradet und live gegangen wird.
+- Ein Freund, der mit denselben Bedingungen handelt, soll die Ergebnisse reproduzieren können.
 
 ## Risiken und Grenzen
 
@@ -288,6 +294,7 @@ aktualisiert: 2026-12-18
 - Die Verschlechterung der künftigen Performance gegenüber dem Backtest ist im Data Mining eine Tatsache: sie liegt aller Wahrscheinlichkeit nach unter der gebacktesteten Performance.
 - Das Absinken der Leistung im Testset ist das Signal, dass die Grenze zwischen Underfitting und Overfitting überschritten wurde und zusätzliche Komplexität begonnen hat, das Rauschen der Trainingsdaten anzupassen.
 - Übertraining zeigt sich als gute Leistung auf der Trainingsmenge und schlechte Leistung auf einer Out-of-Sample-Testmenge und später im echten Handel.
+- Liegen die 60 Prozent Training in einem Abwärtstrend und die letzten 40 Prozent in einem Aufwärtstrend, kann eine long-lastige Strategie besser aussehen, als sie ist. GroupTimeSeriesSplit verteilt die Daten besser.
 
 ## Beispiele
 

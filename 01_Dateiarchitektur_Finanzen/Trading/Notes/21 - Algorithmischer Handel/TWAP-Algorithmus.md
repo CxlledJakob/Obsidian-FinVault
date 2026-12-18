@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # TWAP-Algorithmus
@@ -45,6 +45,7 @@ aktualisiert: 2026-12-13
 
 - Ein dafür genanntes Machine-Learning-Feature prüft das Order-Ungleichgewicht zu Beginn jeder Minute auf eine persistente Komponente.
 - Der Text beschreibt, dass sich damit großen institutionellen Investoren zuvorkommen lässt, solange der größere Teil ihrer TWAP-Order noch aussteht.
+- TWAP-Orders verteilen die Order über die Zeit, um einen schlechten Kauf durch die Mittelung der Einstiege zu vermeiden oder mit einer großen Summe einzusteigen, ohne die Liquidität zu zerstören.
 
 ## Regeln und Kriterien
 

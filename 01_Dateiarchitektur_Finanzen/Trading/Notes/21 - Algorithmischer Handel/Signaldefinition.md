@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Signaldefinition
@@ -59,6 +59,8 @@ aktualisiert: 2026-12-17
 - Der Einstieg wird nicht vorweggenommen; gewartet wird, bis das Signal voll entwickelt ist.
 - Wie ein Scharfschütze wird gewartet, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abgedrückt.
 - Stimmen die Bedingungen nicht, ist Nichtstun besser; zweifelhafte Ausführungen sind das Produkt der Ungeduld.
+- Das vFMSS-Signal besteht aus Kerzenzählen und spezifischen Kerzenbedingungen für starke Pullbacks oder eine Trendwende.
+- Befolgt wird nur, was der Indikator sagt; RSI, Volumen und die übrigen Informationen werden ignoriert.
 
 ## Funktionsweise
 
@@ -157,6 +159,12 @@ aktualisiert: 2026-12-17
 - Der False Breakout erhält null, wenn keiner vorliegt, eins, wenn er schon geschehen ist, und zwei, wenn er kurz bevorsteht.
 - Perfection erhält null, wenn keine der zwei Zeitebenen perfekt aussieht, eins, wenn nur eine, und zwei, wenn beide. Für den Einstieg muss mindestens eine Zeitebene ein perfektes Muster der Strategie zeigen.
 - Diese fünf Fragen gelten für dieses eine System. Andere Systeme brauchen einen anderen Test. Eine rote Antwort kann um den Preis ergänzt werden, ab dem sie auf Gelb oder Grün springt; erst dieses Niveau hebt den Score.
+- Das Signal ist ausgelöst, sobald die Einstiegsbedingungen erfüllt sind, auch wenn der Preis schon 10 Prozent in Handelsrichtung gelaufen ist; der verspätete Einstieg wird im Journal als nicht perfektes Timing markiert, weil ein Bot den Zeitpunkt der Erfüllung genommen hätte.
+- Der Entry-Trigger ist die erste Bedingung, zum Beispiel ein RSI-Crossover bei einem Preis über dem VWAP; die Bestätigung ist ein zusätzliches Argument, der Re-Entry die Bedingung für einen neuen Einstieg nach dem Stop. Long und Short werden getrennt definiert.
+- Ein Nachkauf bei 17 Dollar, obwohl die Bedingungen nur zwischen 10 und 16 Dollar gelten und der mittlere Einstieg bei 13 Dollar liegt, ist kein Signal der Strategie, sondern der emotionalen Strategie, und wird getrennt ausgewertet.
+- Spielraum und Gefühl sind kein Signal, dessen Erfolg sich automatisieren oder in der Trefferstatistik abbilden lässt.
+- Drei Indikatoren aus drei Kategorien müssen konkrete Bedingungen liefern, sonst entsteht kein handelbares Signal; nach 20 Trades wird entschieden, ob ab 100 Trades je Richtung aufsteigend, absteigend und seitwärts getestet wird.
+- Ohne eine so klare Definition, dass das Setup aus dem Schlaf rezitiert werden kann, bleibt die gezeigte Performance mehrdeutig: sie kann gegen BTC oder gegen den Dollar gerechnet sein, auf 15 Minuten Live-Handel beruhen oder aus einem Marktregime stammen, das nicht mehr gilt.
 
 ## Risiken und Grenzen
 

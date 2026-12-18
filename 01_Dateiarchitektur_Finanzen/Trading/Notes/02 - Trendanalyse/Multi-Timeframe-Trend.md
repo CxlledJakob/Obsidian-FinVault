@@ -477,6 +477,11 @@ aktualisiert: 2026-12-18
 - Im Beispiel der Rotation wird die Automatic Rally der längeren Frist vom SC-Tief bis zum UA-Hoch der kleineren Struktur bestimmt, und der Jump Across the Creek wird zum einfachen Stärke-Test der größeren.
 - Der große BUEC liegt knapp über dem High Volume Node, der mit dem VPOC der gesamten Struktur zusammenfällt.
 - Die Hintergrundstärke zeigt sich an der Unfähigkeit, den Boden beider Strukturen zu besuchen.
+- Für einen Long auf 5 Minuten wird ein bullischer Trend auf der höheren Zeitebene verlangt, im Beispiel auf 1 Stunde; für einen Short wird dort ein bärischer Trend gesucht.
+- Ein Zeitrahmen-Filter kann Pivot Points auf 5 bis 30 Minuten beschränken oder eine Swing-Strategie nur im 4-Stunden-Rahmen zulassen.
+- Geteilte Gewinnziele staffeln eine lokale 4-Stunden-Widerstandslinie, danach den Wochenwiderstand und zuletzt einen starken Monatswiderstand.
+- Verschiedene Zeitrahmen bieten verschiedene Gelegenheiten, und die Volatilität des gewählten Rahmens wirkt auf die Stop-Loss-Orders.
+- Der Autor überfliegt etwa 10 bis 20 Tokens auf mehreren Zeitrahmen für seine drei wichtigsten Strategien und handelt nicht, wenn die Filter die ganze Liste ausschließen.
 
 ## Risiken und Grenzen
 

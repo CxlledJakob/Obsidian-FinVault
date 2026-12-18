@@ -133,6 +133,9 @@ aktualisiert: 2026-12-18
 
 ## Funktionsweise
 
+- Ein plötzlicher scharfer Anstieg von Volumen und Preis zugleich kann das Ende des Anstiegs sein: alle sind aus Angst, etwas zu verpassen, eingestiegen, und es bleiben nicht mehr viele Käufer.
+- Dieselbe Volumenspitze gilt für einen scharfen Fall des Marktes.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze zeigt einen heftigen Kampf, den die Bullen klar gewonnen haben.
 
 ## Voraussetzungen
 

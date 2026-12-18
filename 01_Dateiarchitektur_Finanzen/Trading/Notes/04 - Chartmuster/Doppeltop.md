@@ -19,6 +19,8 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf demselben Niveau wie das vorherige Hoch und dreht dann.
+- Double Top und Triple Top bedeuten eine bärische Trendumkehr, weil der Kurs starken Widerstand trifft und davon abprallt.
+- Das Muster ähnelt dem Buchstaben M.
 
 ## Kernaussagen
 
@@ -49,9 +51,18 @@ aktualisiert: 2026-12-18
 ## Regeln und Kriterien
 
 - Idealerweise ist das Volumen bei der Bildung des zweiten Tops deutlich geringer als beim ersten Top. Dieselbe Regel, deutlich weniger Volumen als bei der ersten Extremstelle, gilt für den zweiten Boden eines Doppelbodens.
+- Die zwei Gipfel liegen ungefähr auf demselben Preis; was ungefähr heißt, beurteilt der Händler, und nach Hunderten Trades und Tausenden Charts entsteht ein Gefühl für die Größe dieses Bereichs.
+- Die Unterstützungslinie heißt auch Nackenlinie und wird zur Widerstandslinie, sobald der Kurs sie durchbricht.
+- Mit Unterstützungslinie ist der Bereich um die gezeichnete Linie gemeint, nicht die exakte Linie.
 
 ## Risiken und Grenzen
 
+- Ob man das Doppeltop handelt oder auf das Triple Top wartet, klärt sich nicht durch einen perfekten Zeitpunkt; den gäbe es, würde jeder gewinnen.
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
 
 ## Beispiele
 
@@ -81,3 +92,6 @@ aktualisiert: 2026-12-18
 - Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

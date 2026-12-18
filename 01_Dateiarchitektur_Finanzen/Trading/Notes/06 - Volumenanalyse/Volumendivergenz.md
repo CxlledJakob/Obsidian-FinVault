@@ -136,6 +136,11 @@ aktualisiert: 2026-12-18
 ## Funktionsweise
 
 - Steigt ein positiv gelesener Bericht mit starkem und steigendem Volumen, ist die Nachricht bestätigt. Fehlt das Volumen, wird sie ignoriert.
+- Fällt das Volumen, während der Kurs steigt, ist der Anstieg nicht vom Volumen getragen und gilt als ungesund: die Bullen gewinnen, aber wenige Bären sind im Kampf.
+- Fällt das Volumen, während der Kurs fällt, ist der Fall nicht getragen, weil die Bullen nicht mitgekämpft haben.
+- Ein neues lokales Hoch oder Tief auf fallendem Volumen lässt eine Umkehr erwarten.
+- Steigt das Volumen mit dem Kurs, ist die Bewegung getragen und beim Anstieg bullisch; steigt es im Fall, gewinnen die Bären.
+- Bei niedrigem Volumen ist das Signal schwach.
 
 ## Voraussetzungen
 
@@ -170,6 +175,7 @@ aktualisiert: 2026-12-18
 - Ein Fehlausbruch an einem mit Volumen angelaufenen Niveau ist Divergenz: das Volumen hat gegen die Ausbruchsrichtung teilgenommen. Ein echter Ausbruch desselben Anlaufs ist Harmonie.
 - Fehlt nach einem Klimax die Fortsetzung und kommt eine Umkehr, ist das eine klare Divergenz nach dem Gesetz von Aufwand gegen Ergebnis.
 - Ob ein Volumeneinsatz ein Buying Climax war, bestätigt erst die Preisreaktion. Bestätigt ist er, wenn der Markt aufhört zu steigen und nach unten dreht.
+- Ein Ausbruch auf hohem Volumen bestätigt die Struktur eines Chartmusters durch mehr Handel; auf niedrigem Volumen schaut niemand hin, und eine spätere Hinwendung kann die Bewegung umkehren.
 
 ## Risiken und Grenzen
 

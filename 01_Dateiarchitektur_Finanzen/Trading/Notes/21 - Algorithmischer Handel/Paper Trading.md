@@ -79,11 +79,25 @@ aktualisiert: 2026-12-18
 - Dieses Nachspielen gibt ein Gefühl für die Märkte, ohne die Arbeit des Tages zu gefährden.
 - Market Replay zum simulierten Handel übt neue Muster und lernt aus Fehlern, ohne das Kapital oder den Arbeitsplatz zu riskieren.
 - Der Zeitrahmen lässt sich verlängern, sodass Entscheidungen am Marktschluss fallen, oder kürzerfristiges Trading wird per Replay geprobt, damit das Lernen in den bestehenden Job passt.
+- Im Trading Panel von TradingView lässt sich Paper Trading wählen und damit Trades simulieren; dasselbe Panel verbindet TradingView mit Brokern, sodass direkt auf TradingView gehandelt werden kann.
+- Paper Trading simuliert den Echtzeithandel, bevor die getestete Strategie in den Live-Markt geht.
+- Der Live-Handel bringt Emotionen, die beim Testen fehlten: Thrill, Euphorie, Panik und Sucht. Sie sind zu steuern, während der Handelsplan eingehalten wird.
 
 ## Funktionsweise
 
 - Das endgültige Modell wird zunächst im Demomodus und erst danach live eingesetzt.
 - Dieser Einsatz folgt auf die Arbeitshypothese, die vollständig objektive Kodierung, den In-Sample-Test, die Parameteroptimierung und die Out-of-Sample-Validierung.
+- Diese Phase testet die Strategien und schafft Vertrauen in die eigenen Fähigkeiten, ohne tatsächliches Kapital zu riskieren.
+- Wer Paper Trading zuerst beherrscht, kann die Verluste klein halten und die Erfolgschancen vergrößern, wenn der Handel mit echtem Geld beginnt.
+- Nach dem Anlegen des 3Commas-Kontos steht oben die Paper-Trading-Balance; ein Klick schaltet in eine Umgebung, in der ohne echtes Geld gehandelt und geübt wird, bis die Trades profitabel sind.
+- Die Übungen, welche Order 3Commas beim Kauf oder Verkauf an die Börse schickt, sollen immer im Paper Trading laufen.
+- Das Journal erlaubt Paper-Trading über ein bis zwei Monate ohne Geld: der Trade wird nur eingetragen und auf dem Chart verfolgt, als wäre er echt.
+- Paper Trading, der Trockenlauf, folgt auf das Forward-Testing; 3Commas erlaubt dafür Handel mit Papiergeld, bis das Kapital durch die eigene Fähigkeit steigt.
+- Neue Strategien werden auf Papier gehandelt, bis sie mindestens einen Monat profitabel sind; andere Trader nennen einen bis drei Monate.
+- Forward-Testing berechnet nicht das R, sondern schärft die Strategie am echten Ablauf nach; das Paper-Trading ist die Stelle, an der das Ergebnis so nah wie möglich an das echte R kommt.
+- Dieselbe Probe lässt das Journal über ein bis zwei Monate ohne Geld zu, indem der Trade nur eingetragen und auf dem Chart verfolgt wird.
+- Der vorgeschriebene Ablauf ist mindestens 100 Backtest-Trades je Markt, 100 Forward-Trades und danach mindestens ein Monat Paper-Trading, bevor echtes Geld eingesetzt wird.
+- Eine Strategie kann als noch im Paper-Trading markiert werden, neben den Ständen Backtesting, Forward-Testing und Ausführung.
 
 ## Voraussetzungen
 
@@ -135,6 +149,14 @@ aktualisiert: 2026-12-18
 - Zusätzlich wird in dieser Stufe das Marktverhalten gesucht und erkannt, auf dem der Tradingplan beruht, durch stundenlanges Studium historischer Preise und dessen, was man zum Ein- oder Ausstieg getan hätte.
 - Dieses Studium historischer Chancen am angehaltenen Chart heißt Analyse im Hindsight und ist nach dem Autor kein Trading.
 - Ziel der Stufe ist ein tieferes Verständnis der Plattform und mehr Erfahrung mit der Methode.
+- Zum korrekten Test einer Strategie gehört die Frage, ob sie vorwärts getestet, per Paper Trading geprüft und live getestet wurde und wie lange.
+- Mit echtem Geld soll erst gehandelt werden, wenn eine Paper-Trading-Phase von mindestens drei aufeinanderfolgenden Monaten erfolgreich abgeschlossen ist.
+- Nach mindestens 100 Backtest-Trades je Markt und 100 Forward-Test-Trades wird mindestens einen Monat paper-getradet, bevor echtes Geld eingesetzt wird.
+- Paper Trading und Forward-Test gleichzeitig erst, nachdem drei Strategien funktionieren und die Emotionen sowie die meisten Forward-Trading-Probleme schon durchgearbeitet sind.
+- Für die ersten drei Strategien wird dieses Überspringen nicht empfohlen. Der volle Ablauf baut mentale Standfestigkeit und eine Gewinnhistorie auf.
+- Nach dem Backtest eines einfachen profitablen Systems wird seine Leistung in einer Paper-Trading-Umgebung beobachtet, bevor weitere Regeln dauerhaft eingebaut werden.
+- Der Arbeitsablauf ist theoretisches Handelssystem, Backtest, Änderung, erneuter Backtest, In-Sample und Out-of-Sample, dann Dry-Run.
+- Eine Nachrichtenregel wird erst in die Praxis genommen, wenn vorher gezeigt ist, dass sie funktioniert.
 
 ## Risiken und Grenzen
 
@@ -159,6 +181,7 @@ aktualisiert: 2026-12-18
 - Ein separates kleines Handelskonto für längerfristige Ideen testet Research und mögliche Edges mit sehr kleinen Beträgen im Risiko. Die Mehrheit der Ideen in diesem Skizzenkonto kann ohne Frucht bleiben; eine vielversprechende öffnet neue Türen. Es hält den Kontakt zum größeren Bild, während die kürzeren Brot-und-Butter-Trades laufen, und zeigt, welche Ideen Interesse und Vorstellungskraft wirklich fangen.
 - Bei SpikeTrade.com werden die Gebühren für Mitglieder gesenkt, die Picks beisteuern, als Anreiz für die Hausaufgaben. Der wöchentliche Trade-Plan mit Einstieg, Ziel und Stop gewöhnt an Ordnung und Fokus. Wer in der Competition gut ist und im privaten Handel hinterherhinkt, sieht die Fähigkeiten einige Monate später in den echten Handel wandern, und der private Handel wird dann oft besser, weil echtes Geld mehr Aufmerksamkeit bekommt.
 - Tina zeigte im simulierten Handel eine positive Lernkurve und begann daraufhin live zu handeln. Die Live-Renditen waren gemischt: Sie verlor nicht viel und verdiente nicht viel.
+- Der erste Demo-Trade ist ein Short auf BTC/USDT im Abwärtstrend bei etwa 26.766,66 Dollar, über Smart Cover mit 2.482 Dollar zum damaligen Marktpreis von 26.759 Dollar, mit eingeschaltetem Take Profit und Stop Loss.
 
 ## Unterschiedliche Quellenpositionen
 

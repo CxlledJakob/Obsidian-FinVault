@@ -19,6 +19,8 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Ein Bärenmarkt liegt vor, wenn ein Markt 20 Prozent unter ein vorheriges Hoch fällt.
+- Ein Bärenmarkt ist gewöhnlich ein Zeitraum von Jahren, in dem der Preis eines Assets gegenüber seinem historischen Wert fällt.
+- Ist der Zeitraum kürzer, heißt er bärischer Trend.
 
 ## Kernaussagen
 
@@ -253,6 +255,17 @@ aktualisiert: 2026-12-18
 - Der Einbruch des Nasdaq im Frühjahr 2000 eröffnete den ersten Bärenmarkt des neuen Jahrhunderts und ein schlechtes Jahrzehnt für Aktien. Der Nasdaq verlor 78 Prozent seines Wertes.
 - Der Anstieg des Nasdaq Composite im ersten Quartal 2012 über das Hoch von 2007 auf ein Zwölfjahreshoch legt nahe, dass dieser säkulare Bärenmarkt beendet ist.
 - Banken waren seit 2007 eine schwere Last für den Aktienmarkt. Der Sturz der Bankaktien 2008 schadete dem übrigen Aktienmarkt besonders.
+- Kennzeichen sind negative Nachrichten, bärische News genannt, wenige Investments und kein Geld im Markt oder lange Zeiten ohne große Aktivität.
+- Neueinsteiger treffen nach dem Start gewöhnlich auf einen Bärenmarkt, in dem die Techniken, mit denen sie Geld verdient haben, plötzlich nicht mehr funktionieren; dort verlieren sie meist Geld und verlassen den Markt nach einer Weile.
+- Der Name kommt vom Bären, der mit den Pranken nach unten schlägt und den Gegner zu Boden drückt.
+- In langen Bärenmärkten, in denen viele Teilnehmer das Feld verlassen haben, sind auch Seitwärtstrends zu sehen.
+- Es dauert, bis ein Filter erkennt, dass der Markt bärisch geworden ist. Bis dahin läuft die Strategie weiter.
+- Ein Teil der Strategien zeigt seine Profitabilität im Bärenmarkt, mit moderaten Monatsrenditen oder mit hoher Profitabilität bei erheblichem anfänglichem Drawdown.
+- Eine Strategie, die besser abschneidet als BTC, während BTC im Abwärtstrend ist, ist damit noch nicht als gute Strategie entschieden.
+- Zum Schreibzeitpunkt ist der Kryptomarkt ein Bärenmarkt. Projekte bauen, Anleger schützen ihr Geld, und Trader verlieren einen Teil davon.
+- Der Bärenmarkt hat hohe Volatilitätsspitzen, in denen der Handel gegen gut definierte Strategien läuft, und Geld zu verdienen ist deutlich schwerer als im Bullenmarkt.
+- Die meisten Strategien, die im Bullenmarkt funktionieren, funktionieren im Bärenmarkt nicht und umgekehrt.
+- Der dokumentierte Monat liegt in dieser schlechten Phase zum Vorzeigen. Erwartet werden konservativ etwa 1 bis 3 Prozent auf 10.000 Dollar. Eine Verdopplung des Kontos würde der Autor eher nicht veröffentlichen, weil sie unglaubwürdig wäre und kein normaler Monat.
 
 ## Funktionsweise
 
@@ -336,6 +349,7 @@ aktualisiert: 2026-12-18
 - Wohnungsaktien profitierten von diesem Bärenmarkt nicht.
 - Der Bärenmarkt ab 2000 und die aggressive Lockerung der Fed halfen, den Wohnungsboom zu erzeugen, der mehrere Jahre hielt und später im Jahrzehnt platzte.
 - In den Bärenmärkten ab 2000 und 2007 fielen die Anleiherenditen zusammen mit den Aktien.
+- PrivateMACross verlor im Bärenmarkt vom 11. August 2021 bis 12. August 2022 auf BTC/BUSD im Tageschart: 8 Einstiege, 25 Prozent Trefferquote, minus 1,49 Prozent Gewinn und minus 14,93 Prozent kumuliert.
 
 ## Unterschiedliche Quellenpositionen
 

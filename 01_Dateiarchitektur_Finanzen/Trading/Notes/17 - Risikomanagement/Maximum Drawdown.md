@@ -242,6 +242,10 @@ aktualisiert: 2026-12-18
 - Ein bereits realisierter Verlust verbraucht einen Teil der 6 Prozent, auch wenn jeder einzelne offene Trade noch innerhalb der 2 Prozent liegt. Nach 2 Prozent realisiertem Verlust und 4 Prozent offenem Risiko ist ein weiterer Trade verboten.
 - Institutionelle Manager setzen je Trader einen maximal zulässigen monatlichen Drawdown. Wird er erreicht, ruht die Handelserlaubnis für den Rest des Monats.
 - Ein Beispiel für den vorher festgelegten endgültigen Stopp des Systems ist ein Drawdown von 30 Prozent.
+- Der Autor begrenzt den Backtest-Drawdown auf unter 20 Prozent und rechnet live mit unter 30 Prozent. Das ist keine Regel, und High-Risk-High-Reward-Strategien haben größere Drawdowns.
+- Hohe Profitabilität mit erheblichem anfänglichem Drawdown kam bei einem Teil der Strategien vor, die nur in Bullen- oder Bärenmärkten ihre Nische hatten.
+- Das Kernziel der eigenen Strategie ist ein Satz einfacher Regeln mit soliden Ergebnissen, ohne massive Drawdowns auszulösen.
+- Sauberes Testen rechnet den Drawdown neben Alpha, Beta, Sharpe Ratio, Transaktionskosten, Volatilität und annualisierten Renditen ein.
 
 ## Risiken und Grenzen
 
@@ -265,6 +269,10 @@ aktualisiert: 2026-12-18
 - Die meisten Drawdown-Probleme und der große Kapitalbedarf von Breakout-Systemen lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
 - Die Drawdowns einer reinen Varianz-Verkaufsstrategie wären so groß, dass die Strategie für eine Trading-Firma wegen der dort üblichen hohen Hebel wahrscheinlich kein gutes Verfahren wäre.
 - Für einen Hedgefonds wäre dieselbe reine Varianz-Verkaufsstrategie wahrscheinlich ungeeignet, weil große Drawdowns zu Anteilrückgaben und Rechtsstreitigkeiten führen.
+- Im Beispiel mit 374.353,5 Prozent Nettogewinn wurde der Maximum Drawdown ignoriert. Das gilt als amateurschaffenes Denken.
+- Ein profitabler Backtest kann einen riesigen Drawdown haben. Live in einer Verlustserie braucht es 100 Prozent Gewinn, um 50 Prozent Verlust aufzuholen, und 400 Prozent, um 80 Prozent aufzuholen.
+- Ein Drawdown ist ein Rückgang des Kapitals. Am Anfang des Tests senkt er das Startguthaben und erschwert die Aufholung.
+- 25 Prozent Verlust im ersten Monat senken 10.000 Dollar auf 7.500 Dollar und verlangen 34 Prozent Rendite für den Breakeven.
 
 ## Beispiele
 
@@ -323,6 +331,9 @@ aktualisiert: 2026-12-18
 - Bei 2,5 Prozent Volatilitätsallokation, wo das beste Chance-Risiko-Verhältnis liegt, beträgt der Drawdown 86 Prozent.
 - Kaufman: bei 40 Prozent Rendite und einer Standardabweichung der Drawdowns von 10 Prozent besteht je Jahr eine Chance von 16 Prozent auf einen Drawdown von 10 Prozent, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent, sofern die Renditen normalverteilt sind.
 - Gallacher setzt den erträglichen LEED vielleicht auf 25 oder auf 50 Prozent und verlangt, ihn als morgen eintretend anzunehmen. Die Mindesthandelsbeträge je Rohstoff sollen einen Drawdown von 50 Prozent vermeiden.
+- Die Beispielstrategie hat 13 Prozent Jahresgewinn, eine Gewinnquote von 53 Prozent und einen maximalen Drawdown von minus 50 Prozent.
+- Startet dieser Drawdown mit dem Lauf, fallen 10.000 Dollar auf 5.000 Dollar; 13 Prozent auf dem reduzierten Kapital sind etwa 650 Dollar im Jahr statt 1.300, und das Startkapital ist erst nach rund fünfeinhalb Jahren zurück.
+- Im Bullenmarkt-Backtest von PrivateMACross auf BTC/BUSD vom 27. März 2020 bis 28. März 2021 betrug der Drawdown 0,39 Prozent bei 25,36 Prozent Gesamtgewinn, weil der gesamte Bullenlauf im Zeitraum lag.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -399,3 +410,4 @@ aktualisiert: 2026-12-18
 
 - Die Burke Ratio von Burke (1994) teilt (rP minus rF) durch die Wurzel aus der Summe der quadrierten Drawdowns und bestraft große Drawdowns stärker als viele milde. Die Zahl der Drawdowns kann auf eine feste Zahl der größten beschränkt werden.
 - Die modifizierte Burke Ratio setzt die Drawdown-Abweichung in den Nenner. Ohne Beschränkung auf die größten Drawdowns erzeugen gewöhnliche und modifizierte Burke Ratio dieselbe Rangfolge.
+- Unter den genannten Verfahren der Positionsgröße steht eine Max-Drawdown-Methode neben festem Stück, festem Dollarwert, Equity-Prozent, Prozent-Volatilität, Kelly, Fixed Fractional, Profit-Risk, Margin-Ziel, Leverage-Ziel und Optimal f.

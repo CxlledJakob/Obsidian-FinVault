@@ -175,6 +175,8 @@ aktualisiert: 2026-12-18
 - Der erwartete Reversionsbetrag steuert den Gesamtgewinn einer Richtungswette. Das Verhältnis von Gewinn- zu Verlustbewegungen steuert einen Teil der Gewinnvolatilität. Bei gleicher unbedingter Preisverteilung senkt ein höheres Gewinner-Verlierer-Verhältnis die Gewinnvarianz.
 - Stop-Loss-Regeln und die Einsatzgröße verändern die Ergebnisse so stark, dass allgemeinere Absolutaussagen unklug sind.
 - Ohne aktienspezifische Ereignisse sollte höhere Spread-Volatilität aus einem gut kalibrierten Modell höhere Renditen erzeugen. 2000 lag über 2001 in Spread-Volatilität und Statistical-Arbitrage-Rendite.
+- Ein Trendhandelsalgorithmus lässt sich mit einer Mean-Reversion-Strategie ergänzen, die negativ zur Trendfolge korreliert.
+- Dieselbe Ergänzung, das Opfern von Rendite zur Risikosenkung oder das langsame Schließen von Positionen im Drawdown kann Overfitting sein.
 
 ## Regeln und Kriterien
 
@@ -305,6 +307,9 @@ aktualisiert: 2026-12-18
 - Die Position bleibt bestehen, bis der Basiswert zum fairen Wert zurückkehrt.
 - Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass das Skalierungsgesetz aus Gleichung 6.28 für diese Situation zu aggressiv ist.
 - Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
+- Ein Stop-Loss kann für ein Mean-Reversion-System ungeeignet sein, während er für ein Trendsystem in einem Trendmarkt wirksam ist.
+- Gewinnmitnahme ist für eine Mean-Reversion- oder Kurzfriststrategie nützlich.
+- Dieselbe Einschränkung des Stops gilt für einen nicht trendenden Markt.
 
 ## Risiken und Grenzen
 

@@ -40,6 +40,7 @@ aktualisiert: 2026-12-18
 - Der Schritt, also der Schwung, einer Aufwärtsbewegung ist der aufwärts gerichtete Winkel der täglichen Vertikalbalken; das Tempo einer Abwärtsbewegung ist ihr abwärts gerichteter Winkel.
 - Der technische Momentum-Indikator misst die Änderung des Kurses, gewöhnlich des Schlusskurses, von einem Zeitrahmen zum nächsten. Der Text nennt das Geschwindigkeit, nicht Momentum.
 - Geschwindigkeit ist Weg je Zeiteinheit. Wird eine feste Distanz wie 10 Tage in die Rechnung genommen, ist die Geschwindigkeit der in der gewählten X-Tage-Periode zurückgelegte Weg.
+- Der Trend ist die allgemeine Richtung über einen hinreichend langen Zeitraum, und Momentum ist ein kurzfristiger Schub, der gegen den aktuellen Trend laufen kann.
 
 ## Kernaussagen
 
@@ -322,6 +323,8 @@ aktualisiert: 2026-12-18
 - Momentum abwärts heißt: Kurs unter der SMA 50 und SMA 20 unter der SMA 50.
 - Awais Bokhari misst Momentum über den NYSE TICK zusammen mit der Preisaktion.
 - Trades in Momentumrichtung erreichen ihre Gewinnziele mit höherer Wahrscheinlichkeit. Gegen das Momentum ist die Trade Location konservativer zu wählen.
+- Der Relative Strength Index zeigt bullisches und bärisches Preismomentum.
+- Zu den Momentum-Indikatoren zählt der Autor Relative Strength Index, Stochastic, Stochastic RSI, Average Directional Index, Chande Momentum Oscillator, Commodity Channel Index, den Momentum-Indikator, den Awesome Oscillator und Williams %R.
 
 ## Funktionsweise
 
@@ -372,6 +375,9 @@ aktualisiert: 2026-12-18
 - Indikatoren wie Bollinger-Bänder fasste Steenbarger als Wege, Momentum und Beschleunigung zu erfassen; Verschiebungen in der Breite ihrer Kauf- und Verkaufssignale sollten Wendepunkten vorausgehen.
 - Die Verläufe des Momentums unterscheiden sich über die Indikatoren und erlauben eine abgestufte Lesart der Auf- und Abwärtsbeteiligung.
 - Die Anteile über den Durchschnitten von 3 bis 200 Tagen lassen sich als Momentumkurve lesen, analog zur Zinskurve; Form und tägliche Bewegung der Kurve zeigen Stärke und Schwäche über mehrere Zeitrahmen.
+- Der RSI ist ein Momentum-Oszillator und beruht standardmäßig auf den letzten 14 Kerzen, sodass sein Gedächtnis kurz ist.
+- Für diesen Oszillator erwartet der Autor eine Wirkung im Bereich von 15 bis 30 Kerzen.
+- Eine RSI-Divergenz, die vor 50 Kerzen auf einem 14-Kerzen-RSI begann, lässt sich so nicht nennen; man kann den Indikator auf mehr historische Kerzen umstellen und nachsehen, was dann sichtbar ist.
 
 ## Voraussetzungen
 
@@ -411,6 +417,10 @@ aktualisiert: 2026-12-18
 - Positive serielle Korrelation wird durch Kauf nach positiven Renditeperioden und Verkauf nach negativen genutzt, sofern die Korrelation die Transaktionskosten deckt.
 - Die Filterregel kauft bei einem Anstieg von X Prozent über ein früheres Tief und verkauft bei einem Rückgang von X Prozent unter ein früheres Hoch; sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus.
 - Relative Stärke setzt den jüngeren Preis ins Verhältnis zum Durchschnitt über eine Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
+- Zwei Indikatoren mit verschiedenen Namen, die denselben Teil der Tickerdaten lesen, liefern fast dasselbe wie einer allein und können eine Widerstandslinie direkt über dem Kurs oder einen Abwärtstrend übersehen.
+- Eine Prognose bestätigt der Autor gewöhnlich aus mindestens drei Kategorien, die einander wenig beeinflussen.
+- Professionelle Trader nutzen den Rate of Change, um zu bestimmen, wann das Momentum die Richtung wechselt.
+- Indikatoren so zu verändern, dass sie besser zur eigenen Hand passen, hält der Autor für richtig, weil man damit vielen Bots und Neulingen zuvorkommt.
 
 ## Regeln und Kriterien
 

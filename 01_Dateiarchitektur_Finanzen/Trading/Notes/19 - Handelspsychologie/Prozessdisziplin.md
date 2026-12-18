@@ -611,6 +611,8 @@ aktualisiert: 2026-12-18
 - Dieselben Lücken traten in diesen Marktlagen auf: langsam und still, choppy, der Markt bewegt sich ohne einen, ein großer Breakout zu den eigenen Gunsten, der Markt dreht gegen einen, ein Range-Trade.
 - Auf der Vorbereitungsseite gehörten dazu gehetzte und unvollständige Vorbereitung, zu viel Detail, kein frisches Lesen, keine frischen Gespräche, Informationsüberflutung und die Beschränkung auf ein einziges Gebiet.
 - Auf der Denkseite gehörten dazu Angst vor Verlust, der Druck, Geld machen zu müssen, Ablenkung, das Verriegeln auf einen Trade, Selbstbeschimpfung und die Sorge, die Bewegung zu verpassen.
+- Mit Bar Replay lässt sich an den Zeitpunkt gehen, an dem ein Muster entsteht; die frühen Stadien sind dann leicht zu übersehen, und ein anderes Muster kann zu diesem Zeitpunkt genauso gültig sein.
+- Bar Replay zeigt, wie ein Chart zu einem vergangenen Zeitpunkt aussah, und simuliert, wie Markt und Indikatoren sich damals verhalten haben; es ist ein Werkzeug zum Backtesten einer Strategie und hat zugleich Schwächen, die später behandelt werden.
 
 ## Voraussetzungen
 
@@ -1023,6 +1025,24 @@ aktualisiert: 2026-12-18
 - Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues.
 - Alle Trades haben vorher festgelegte Ziele, sodass Erfolg und Scheitern im Voraus definiert sind. Jede Übersteuerung eines Signals, durch Trader oder Manager, wird festgehalten, damit der Erfolg solcher Eingriffe bekannt ist.
 - Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie durchzusehen. Das allein zu tun garantiert die Verbesserung fast, weil es zwingt, Erfolge und Misserfolge als die eigenen anzunehmen. Bill Parcells sagte, man sei, was die eigene Bilanz sagt.
+- Vor jedem Trade steht eine Hypothese mit Gründen für den Einstieg und für den Ausstieg an den gewählten Niveaus; nach dem Trade wird die Hypothese mit dem Ergebnis aktualisiert.
+- Die Trades werden so gesetzt, dass sie zu einem bestimmten Preis einsteigen und zu konkreten Preisen aussteigen, mit Verlust oder mit Gewinn, ohne Micromanagement.
+- Beim Test ist zu klären, ob die Strategie klar definiert oder diskretionär ist, ob sie sich in klare Regeln codieren lässt und ob Risiko oder Drawdown genannt wird.
+- Bei manuellem Handel muss die Zeitverfügbarkeit genannt sein, die für die genannten Ergebnisse nötig ist.
+- Bevor einer Aussage über eine Handelstechnik geglaubt wird, ist zu verstehen, was dahintersteht, die Annahmen sind zu prüfen und die Ergebnisse selbst zu verifizieren.
+- Erstes Mustergebot: die Geschichte des Musters ist wichtiger als das Muster.
+- Zweites Mustergebot: die Geschichte ändert sich, während das Muster entsteht.
+- Drittes Mustergebot: jede einzelne Musterinstanz hat einen zufälligen Ausgang.
+- Viertes Mustergebot: gesucht wird Konfluenz, nicht Gewissheit.
+- Fünftes Mustergebot: es gibt immer ein Muster, das nicht bemerkt wurde.
+- Nicht nach einem einzelnen Kerzenmuster handeln; gehandelt wird eine Konfluenz aus Mustern und Indikatoren, damit die Erfolgschance steigt.
+- Gewöhnlich werden vier Konfluenzpunkte gesucht, und immer spricht ein Punkt gegen den Trade.
+- Gewissheit fällt aus dem Vokabular, weil jede Musterinstanz einen zufälligen Ausgang hat.
+- Mit einer profitablen Technik wird durch die Verluste gehandelt, im Wissen, dass man im Durchschnitt profitabel ist.
+- Alles wird getestet, bevor es berücksichtigt wird; ein Muster, das vor mehr als fünf Jahren in einem Aktienbuch als bullisch vorgestellt wurde, gilt im heutigen Kryptomarkt erst nach diesem Test.
+- Die Lage ist nicht fest; ihr Fortgang ist zu beobachten, und der Preis kann in die Gegenrichtung laufen.
+- Auf Information von Fremden wird nicht gehandelt; öffentliche Chats sind dafür zu zufällig und zu emotional.
+- Der Crypto Pairs Screener lässt sich auf konkrete Handelsszenarien stellen oder so filtern, dass Token ausgeschlossen werden, die man in den Strategien nicht handeln würde.
 
 ## Risiken und Grenzen
 
@@ -1067,6 +1087,13 @@ aktualisiert: 2026-12-18
 - Die härteste Lage ist ein langfristig gewinnender Trade, dessen Leistung nachlässt. Ob das Glück ist, wird mit derselben Sorgfalt von Zufall und Signal getrennt wie bei der Bewertung erfolgreicher Trades. Es ändern sich nicht nur die Trades. Der Akt des Handelns lässt den Vorteil am Ende verschwinden.
 - Sobald Trades als profitabel erkannt werden, steigen mehr Trader ein und die Gewinne sinken. Alle Geheimhaltung hält das nicht auf.
 - Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
+- Riskante Trades gegen den gesunden Menschenverstand entstehen hier daraus, für das Buch etwas beweisen zu wollen.
+- Das normale Handelsverhalten ist sehr langweilig und lässt sich schlecht beschreiben.
+- Ein Stop-Signal des Indikators um 8 Uhr UTC wurde verpasst, sodass der Trade bis zum Stop-Loss weiterlief.
+- Ein Verlust wird auf Statistik und wahrscheinlich fehlende gründliche Planung zurückgeführt.
+- Die Spikes der anderen Hochs hätten den Treffer des Stops erwarten lassen und wurden nicht beachtet.
+- Außer dem Widerstand wurde keine Bestätigung für einen Rücksetzer gesucht.
+- Stops in allen Beispieltrades sind Lernpraxis; im eigenen Handel werden sie nicht immer gesetzt, und die Praxis gilt nicht in jeder Lage.
 
 ## Beispiele
 

@@ -19,6 +19,7 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Das Orderbuch ist hier das Double-Auction-Buch, in dem Kaufquotes auf Bid-Niveaus und Verkaufsquotes auf Offer-Niveaus stehen.
+- Das Orderbuch ist die nach Zielpreis sortierte Liste der Kauf- und Verkaufsorders eines Assets.
 
 ## Kernaussagen
 
@@ -71,6 +72,13 @@ aktualisiert: 2026-12-18
 - Auf Märkten mit Zeitpriorität funktioniert Flipping über eine große Buy-Limit-Order am Best Bid, eine kleine Sell-Limit-Order am Best Ask und die anschließende Stornierung der großen Kauforder.
 - Private Feeds ITCH von Nasdaq, EDGX Book Feed von Direct Edge und PITCH von BATS zeigen die Lebensgeschichte einer Order inklusive Änderungen und Teilausführungen.
 - Wie oft ein großes Bid storniert statt gefüllt wird, ist daraus ablesbar und hilft, Flipping zu erkennen.
+- Eine Limit-Kauforder für BTC bei 42.000 Dollar wird ins Orderbuch gestellt.
+- Angezeigt wird von unten nach oben, vom niedrigen zum hohen Preis; zu sehen sind die Orders, die dem aktuellen Preis am nächsten liegen, das Buch selbst umfasst die gesamte Orderliste.
+- Jede Zeile hat den Preis der dort liegenden Limit-Orders, die Amount als Tokenmenge, den Total als Gesamtwert dieser Preisspanne, also den Betrag, der nötig ist, um alle diese Tokens zu kaufen, und die Menge als grünen oder roten Hintergrund; bei Binance ist der obere Teil rot und der untere grün.
+- Fährt man über die Tabelle, wird die Summe der Totals bis zu diesem Punkt gezeigt, also der Betrag, der den Preis bis dorthin anheben würde; die Hintergrundfarbe stellt denselben Total dar.
+- In der Mitte steht der letzte gehandelte Preis, manchmal mit einem Pfeil der Richtung seit dem vorigen Trade, danach der Mark Price.
+- Der Mark Price ist der globale Spotpreisindex plus einer abklingenden Funding-Basis-Rate.
+- Im Krypto-Handel legen die Kunden ihre Orders meist direkt ins Buch; Hidden Orders sind Limit-Orders, die dort nicht erscheinen.
 
 ## Voraussetzungen
 
@@ -83,6 +91,8 @@ aktualisiert: 2026-12-18
 - Zuverlässig liegen diese Daten vor, wenn das Asset in einem zentralisierten Markt analysiert wird; für EUR/USD ist das der Future mit dem Ticker 6E.
 - Reicht das Kapital für diesen Future nicht, kann die Analyse am Future bleiben und die Ausführung über einen CFD bei einem Broker laufen, der kein Market Maker ist; der Micro-Future hat den Ticker M6E.
 - Die Preisbewegungen von Future 6E und CFD EURUSD sind praktisch dieselben, obwohl es verschiedene Märkte sind, wegen eines Arbitrageprozesses von Hochfrequenzalgorithmen, der systematisch zwischen beiden Märkten läuft.
+- Viel Limit-Verkauf mit großem rotem Hintergrund markiert lokalen Widerstand; die eigene Verkaufsorder knapp darunter hat eine höhere Füllchance.
+- Eine Limit-Order bestimmter Größe, die gefüllt wird und sofort am selben Preis in exakt derselben Größe wieder erscheint, kann eine Iceberg-Order und eine versteckte Unterstützungs- oder Widerstandslinie anzeigen.
 
 ## Regeln und Kriterien
 

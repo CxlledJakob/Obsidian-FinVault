@@ -59,6 +59,7 @@ aktualisiert: 2026-12-18
 - Fill-Or-Kill erlaubt keine Teilausführung: Wird der Preis erreicht, geht die Order mit vollem Volumen in den Markt oder sie wird gestrichen.
 - Market-Orders sind im Orderbuch nirgends sichtbar, weil sie aus einer Initiative entstehen und sofort ausgeführt werden.
 - Stop-Orders werden zu Market-Orders, wenn sie gefüllt werden.
+- Eine Market Order, um einen Preis noch zu fangen, ist gewöhnlich Fear of Missing Out. Dem Trade wird nicht hinterhergerannt.
 
 ## Funktionsweise
 
@@ -79,6 +80,11 @@ aktualisiert: 2026-12-18
 - Initiative besteht aus großen Trades, die mit Market-Orders in der Spalte der gewünschten Einstiegsrichtung ausgeführt werden.
 - Die BID-Spur großer Trades ist objektiv die Ausführung aggressiver Sell-Market-Orders. Im Kontext wird gelesen, dass Herkunft und Absicht der direktionale Markteinstieg mit Verkaufsdruck sind.
 - Kaufinitiative ist die Aggression mit Market-Orders in der ASK-Spalte.
+- Eine Market Order kauft zum gerade geltenden Tokenpreis, egal welcher es ist, und garantiert die Ausführung, weil sie den Preis in diesem Moment akzeptiert.
+- Im Spot-Handel wird zum aktuellen Marktkurs, dem Spotpreis, gekauft und verkauft; die Order wird gewöhnlich sofort erfüllt.
+- Eine Long-Market-Order lässt die zentrale Börse den Token für das Konto kaufen; nach Ausführung einer Order über ein BTC besitzt das Konto ein BTC.
+- Beim Short zum Marktpreis kauft die Börse den Token und verkauft ihn sofort zum Kaufpreis; beim Schließen kauft sie zum neuen Preis zurück, und der Händler erhält die Differenz.
+- Eine Stop-Market-Order gibt es nur im Futures-Markt: erreicht der Kurs den Stop, wird statt einer Limit-Order eine Market Order gelegt, und der Verkauf läuft ab dem Stop zum Marktpreis, bis die ganze Position verkauft ist.
 
 ## Voraussetzungen
 
@@ -96,6 +102,8 @@ aktualisiert: 2026-12-18
 - Wird am Abend eine bärische Lage oder der Rand eines scharfen Rückgangs gesehen, geht der Leerverkauf bei der Eröffnung zum Markt hinaus. Eine limitierte Order wird in diesem Fall nicht verwendet.
 - Wenn Hoffnung oder Furcht das Urteil verziehen, werden alle Positionen zum Marktpreis geschlossen, unabhängig davon, ob Gewinn oder Verlust darin steht.
 - In fast allen Fällen, die Stop-Orders ausgenommen, ist die Order zum Markt der limitierten Order vorzuziehen, weil der Versuch, einen Bruchteil zu sparen, die ganze Bewegung verpassen kann.
+- Market Orders des Autors gelten einem laufenden Trend, den er fangen will. Handeln aus dem Augenblick wird nicht empfohlen.
+- Auszurechnen ist, wie viel Market Orders statt Limit Orders verloren oder gewonnen haben. Alternativ werden nur Limit Orders genutzt.
 
 ## Risiken und Grenzen
 
@@ -105,9 +113,12 @@ aktualisiert: 2026-12-18
 - Der historische Preis kann der Kurs der Primärbörse sein, zum Beispiel der New York Stock Exchange, oder ein Composite einschließlich aller Regionalbörsen. Je nach Routing weicht die Füllung von dem gezeigten Eröffnungs- oder Schlusskurs ab.
 - Diese Abweichungen bei Eröffnung und Schluss wirken gewöhnlich schwächer auf die Backtest-Performance als Fehler in Hoch und Tief, weil Letztere die Backtest-Renditen fast immer aufblähen.
 - Slippage entsteht vor allem bei großer Volatilität und bei großen Market Orders, wenn der Preis mehrere Niveaus durchlaufen muss, um Liquidität zu finden.
+- Shorten ist riskanter, weil ein gegenläufiger Trade das Collateral kosten kann.
+- Eine Market Order kann zu einem anderen Preis gefüllt werden als dem angefragten, wenn am Preis zu wenig Limit-Orders liegen, der Spread dazwischensteht, der Preis schnell wegläuft oder zwischen Absenden und Ausführung Zeit vergeht.
 
 ## Beispiele
 
+- Short von 1 BTC bei 42.000 Dollar und Schluss bei 40.000 Dollar: ein BTC wird bei 42.000 gekauft und sofort verkauft, bei 40.000 wird ein BTC zurückgekauft und die Schuld von einem BTC getilgt.
 
 ## Unterschiedliche Quellenpositionen
 

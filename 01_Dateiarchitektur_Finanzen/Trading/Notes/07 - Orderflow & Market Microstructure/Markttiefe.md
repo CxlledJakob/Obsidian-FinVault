@@ -18,6 +18,7 @@ aktualisiert: 2026-12-18
 
 ## Kurzdefinition
 
+- Die Markttiefe, Depth of Market oder DOM, ist das Gesamtvolumen der Limit-Orders im Orderbuch und damit die Fähigkeit des Marktes, große Market Orders aufzunehmen, ohne den Tokenpreis wesentlich zu bewegen; sie zeigt das Volumen auf den einzelnen Preisstufen und damit Angebot und Nachfrage.
 
 ## Kernaussagen
 
@@ -68,6 +69,11 @@ aktualisiert: 2026-12-18
 
 ## Funktionsweise
 
+- Auf Binance ist das DOM ein Bild aus zwei Wellen: links und grün die Käufer, rechts und rot die Verkäufer. Die größere Welle absorbiert die kleinere und schiebt den Preis in ihre Richtung.
+- Große Kauforders unter einem Preis absorbieren die Verkäufer und treiben den Preis nach oben.
+- Eine größere Verkaufswelle fängt die Orders ab, sodass der Preis an diesen Limit-Verkäufen schwer nach oben kommt.
+- Starke Kauf-Limits machen es schwer, den Preis nach unten zu treiben; dazu braucht es extrem starke Market Orders.
+- Das DOM kann eine Sperre zeigen, die die Bullen erst später trifft, während bis zu diesem Punkt noch Gleichgewicht herrscht.
 
 ## Voraussetzungen
 
@@ -79,6 +85,7 @@ aktualisiert: 2026-12-18
 - Als größere Handelsfirmen zunehmend Ausführungsalgorithmen nutzten, um den besten Preis zu bekommen, bewegten sich die Preise anders als früher, und die alten Arten, Kauf- und Verkaufsniveaus zu lesen, funktionierten nicht mehr.
 - Emotional Edgar liest an einem Blick auf den Markttiefe-Bildschirm, ob Market Maker den Markt dominieren oder ob directionale Spekulanten breit beteiligt sind. Das meiste Geld macht er, wenn die Spekulanten beteiligt sind.
 - Er fadet diese Spekulanten mit großer Größe, sobald sie offside sind und den Preis nicht mehr höher oder tiefer treiben können. In ruhigen Märkten kann er Kapital ausbluten; in beschäftigten, einseitigen Märkten kann er bedeutende Beträge verdienen.
+- Eine Limit-Order wird vor einen großen Unterstützungs- oder Widerstandsblock gelegt, damit sie schneller ausgeführt wird; dieselben Wellen dienen dazu, die kurzfristige Richtung aus der laufenden Bewegung und der Schwankung zu lesen.
 
 ## Regeln und Kriterien
 

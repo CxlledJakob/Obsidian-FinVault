@@ -107,9 +107,16 @@ aktualisiert: 2026-12-18
 - Die Regeln stufen einen Kandidaten eindeutig als Schulter-Kopf-Schulter oder als Nicht-Schulter-Kopf-Schulter ein.
 - Kennzeichnend sind schweres Volumen auf der linken Schulter und/oder dem Kopf und leichtes Volumen auf der rechten Schulter. Das Volumen des Abwärtsausbruchs ist dafür nicht maßgebend.
 - Ein Kopf-Schulter ist gewöhnlich verlässlicher als Dreiecke. Die Verlässlichkeit von Dreiecken steigt, je öfter die Begrenzungslinien berührt oder angenähert wurden.
+- Bestätigt ist das Kopf-Schulter-Muster, wenn der Kurs nach der rechten Schulter unter die Nackenlinie bricht, also unter die Unterstützung, die die Tiefs zwischen den Schultern und dem Kopf verbindet.
+- Die meisten Kopf-Schulter-Muster lassen sich auch diagonal erkennen; sie liegen nicht immer gerade.
 
 ## Risiken und Grenzen
 
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
 
 ## Beispiele
 
@@ -120,6 +127,7 @@ aktualisiert: 2026-12-18
 - Im Chart von Consol Stores CP ist ein Kopf-Schulter-Top markiert, zusammen mit einem Doppelboden und einem gescheiterten umgekehrten Kopf-Schulter.
 - 2011 bildete der S&P 500 drei Hochs im Februar, Mai und Juli. Die Zehnjahresrendite gipfelte im Februar und fiel den Sommer über. Der S&P trat erst im August in die Abwärtskorrektur ein, als die Preise unter die Nackenlinie fielen, sechs Monate nach dem Renditehoch.
 - Die bärische Warnung dieses Schulter-Kopf-Schulter-Tops wurde dadurch verstärkt, dass die Anleiherendite ebenfalls brach. Intermarket-Prinzipien ergänzten hier die klassische Chartanalyse.
+- Dieselbe Abbildung wird zuerst als Bullenflagge mit weiterem Anstieg nach kurzem Rücksetzer gelesen; der Autor widerruft das und nennt sie ein Kopf-Schulter-Muster.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -150,3 +158,5 @@ aktualisiert: 2026-12-18
 ## Verwandte Themen
 
 - Osler wird mit Identifying Noise Traders: The Head-and-Shoulders Pattern in U.S. Equities, Veröffentlichung der Federal Reserve Bank of New York, 1998, zum Schulter-Kopf-Schulter-Muster bei US-Aktien angeführt.
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

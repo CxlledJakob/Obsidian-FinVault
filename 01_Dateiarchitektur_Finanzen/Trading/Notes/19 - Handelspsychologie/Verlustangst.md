@@ -227,6 +227,8 @@ aktualisiert: 2026-12-18
 - Bei maximaler Positionsgröße wird Bewegung gegen die Position zur Bedrohung. Moderate Größe macht sie zur weiteren Gelegenheit und hält den Kopf im Spiel.
 - Norbert fragt, ob er Trades mit hoher Wahrscheinlichkeit gelegt hat, aus denen er sich nicht leicht herausschrecken lässt, und ob er auf Gewinn oder auf Nicht-Verlieren gehandelt hat.
 - Risikomanagement ist das beste psychologische Management, weil adverse Bewegungen es schwer machen, den Kopf im Spiel zu behalten.
+- Der Gambler fürchtet jedes Tief des Trades, und jeder Verlust schmerzt, besonders wenn er bereits nachgelegt hat.
+- Der vorsichtige Trader hat Angst, das ersparte Geld zu verlieren, besonders in Kryptowährungen, von denen er große Schwankungen gehört hat, und ihm ist wichtig, kein Geld zu verlieren.
 
 ## Funktionsweise
 

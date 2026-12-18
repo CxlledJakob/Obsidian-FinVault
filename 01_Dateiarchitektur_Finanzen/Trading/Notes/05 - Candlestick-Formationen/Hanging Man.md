@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Hanging Man
@@ -20,6 +20,7 @@ aktualisiert: 2026-10-30
 
 - Der Hanging Man ist die Hammer-Form am Hoch eines bullischen Trends und ein Zeichen möglicher Schwäche, nicht der Fortsetzung.
 - Ein Hanging Man mit deutlich überdurchschnittlichem Volumen an einer Stauzone ist das Signal, dass die Zone zur Umkehr wird.
+- Der Hanging Man ist das Gegenszenario zum Inverted Hammer und zum Hammer: nach einem klaren Aufwärtstrend erscheint eine plötzliche bärische Aktion in den Kerzen und legt eine bärische Umkehr nahe.
 
 ## Kernaussagen
 
@@ -47,9 +48,12 @@ aktualisiert: 2026-10-30
 - Bestätigt wird er durch überdurchschnittliches Volumen. Ohne dieses Volumen ist er nicht als Schwäche zu lesen.
 - Allein ist er kein starkes Signal. Folgen in den nächsten Kerzen ein Shooting Star, besonders mit überdurchschnittlichem oder hohem Volumen, ist die Bestätigung da.
 - Auch ein späterer Shooting Star mit hohem Volumen bleibt ein starkes Bestätigungssignal, wenn er nahe diesem Niveau erscheint.
+- Er hat einen unteren Docht, idealerweise mindestens zweimal so groß wie der Körper, und einen kurzen Körper.
 
 ## Risiken und Grenzen
 
+- Nicht nach der einzelnen Kerze handeln; mindestens drei weitere Konfluenzpunkte eines anderen Typs, und der Preis kann nach dem Muster weiter steigen.
+- Extrem schwer zu testen; ein altes Aktienmuster gilt im Kryptomarkt erst nach eigenem Test.
 
 ## Beispiele
 

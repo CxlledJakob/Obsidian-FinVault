@@ -27,6 +27,7 @@ aktualisiert: 2026-12-18
 - Ein Local ist ein unabhängiger Händler an einer Rohstoffbörse. Locals erfüllen Funktionen, die denen von Market Makern an Aktien- und Aktienoptionsbörsen ähnlich sind.
 - Ein Order Book Official ist ein Börsenbeamter, der Market- oder Limit-Orders für Publikumskunden ausführt.
 - Market Maker sind Finanzinstitute, die von den Aufsichtsbehörden des Marktes benannt werden, dem sie dienen.
+- Market Maker sind hier Firmen, die mit automatischen Algorithmen Limit-Orders ins Orderbuch einer zentralen Krypto-Börse legen und damit Liquidität stellen, damit Market Taker mit Market Orders ausgeführt werden.
 
 ## Kernaussagen
 
@@ -193,6 +194,9 @@ aktualisiert: 2026-12-18
 ## Anwendung im Trading
 
 - An den Hochs der Impliziten wollen Market Maker ihre Positionen gewöhnlich erleichtern; ein Positionstrader kann genau dort selektiv einsteigen.
+- Beim Listing fängt der Market Maker den Kaufdruck der Anhänger und den Verkaufsdruck der Investoren ab, damit der Tokenpreis steigen kann.
+- Wer Orders ins Buch legt, ist Market Maker und zahlt die niedrigere Gebühr; wer Orders aus dem Buch füllt, ist Market Taker. Post-only stellt die Order ins Buch, ohne sie zuerst zu matchen.
+- Klassische Broker verdienen am Spread, indem Market Maker die Liquidität stellen; Krypto-Börsen geben den Kunden meist direkten Buchzugang, verdienen den Spread gewöhnlich nicht und nehmen Handelsgebühren.
 
 ## Regeln und Kriterien
 

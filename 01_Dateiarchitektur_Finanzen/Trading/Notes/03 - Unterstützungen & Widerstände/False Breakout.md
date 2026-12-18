@@ -24,6 +24,7 @@ aktualisiert: 2026-12-18
 - Fehlausbrüche nach unten nennt Weis Springs, Fehlausbrüche nach oben Upthrusts.
 - Die Bären- oder Bullenfalle ist eine der vier Endformen einer Bewegung: Die Bewegung, die ein neues Hoch oder Tief erreicht, überschreitet das vorherige Hoch oder Tief nur leicht, um bis zu 20 Prozent, und dreht dann.
 - Die traditionelle VSA definiert den Fehlausbruch allgemein als weite Kerze oder weiten Bar, der ein neues Extrem erzeugt, auf der Gegenseite schließt und von hohem Volumen begleitet wird. Das Extrem ist ein Gipfel beim Upthrust und ein Tief beim Shakeout.
+- Ein Fakeout liegt vor, wenn das Momentum für den Austritt nicht reicht und der Kurs den Ausbruch nur vortäuscht.
 
 ## Kernaussagen
 
@@ -158,6 +159,8 @@ aktualisiert: 2026-12-18
 - Ein Gap-Climax: Der Markt gapt an ein neues Extrem, zeigt keine Fortsetzung, fällt zurück und schließt in der Gegenrichtung der Climax-Bewegung. Eine weitere Möglichkeit ist, dass er an einem Folgetag beginnt, die Lücke zu schließen.
 - Zwei Beobachtungen tragen das Setup: Lücken zu einem Extrem werden tendenziell geschlossen, und Tage, die von einem Marktextrem drehen, setzen die Drehung am nächsten Morgen tendenziell fort.
 - Der Ablauf ist: Der Markt erreicht ein neues Extrem. Optional ist die Average True Range der letzten 5 Tage das Zwei- bis Dreifache der letzten 50 Tage. Schwäche zeigt sich, wenn der Schluss am entgegengesetzten Ende der Spanne zum Extrem liegt oder die Lücke an einem Folgetag zuläuft. Dann wird eine Order für eine kurzfristige Bewegung gegen den vorherigen Trend gelegt.
+- Der Kurs fällt danach zurück oder kehrt den Trend sogar um.
+- Das kann in derselben Kerze geschehen, die die Linie gekreuzt hat, in den folgenden Kerzen oder während eines Retests der Linie.
 
 ## Voraussetzungen
 
@@ -170,6 +173,7 @@ aktualisiert: 2026-12-18
 - Ein Spring wird hier als bärischer Fehlausbruch zu den Tiefs der Struktur gesucht und über einen Doppelboden-Filter angenähert, weil der Preis dann mit einem relevanten vorherigen Tief in einer Support-Zone interagiert.
 - Ein Doppeltop kann auf einen Upthrust hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
 - Nicht jeder Filtertreffer ist eine Handelsgelegenheit; die Treffer werden mit Preis und Volumen weiter geprüft.
+- Die meisten Trader warten deshalb auf einen Retest der Unterstützungs- oder Widerstandslinie.
 
 ## Regeln und Kriterien
 
@@ -271,6 +275,7 @@ aktualisiert: 2026-12-18
 - Ein erwarteter Bruch nach oben trat nicht ein. Auf dem Bounce kam der NYSE TICK nicht über +500, der Preis nahm sein vorheriges Hoch nicht, und ein Schlüsselsektor bewegte sich während des Bounces des Gesamtmarkts kaum. Er stieg aus der Long-Position aus und drehte auf Short.
 - Die Session öffnet unter der vorherigen Value Area. Am Value Area Low wird das bärische Szenario aufgehoben und der Reversal ausgelöst. Am VPOC der vorherigen Session erscheinen Verkäufer, drücken den Preis wieder hinaus und lösen die gescheiterte Umkehr plus bärische Fortsetzung aus.
 - Danach entsteht ein erfolgreicher Test über dem Value Area Low. Mögliche Ziele der Abwärtsbewegung sind der wöchentliche VWAP und ein nackter VPOC darunter.
+- Die Abbildung zeigt ein aufsteigendes Dreieck zusammen mit einem Fakeout und einem anschließenden Breakdown.
 
 ## Unterschiedliche Quellenpositionen
 

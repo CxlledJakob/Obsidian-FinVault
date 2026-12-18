@@ -116,6 +116,10 @@ aktualisiert: 2026-12-18
 - Bei vollem Kelly ist die Chance ein Drittel, dass eine Verlustphase das Kapital halbiert, bevor es sich verdoppelt.
 - Schlechte Serien sind möglich, obwohl die langfristige Erwartung hoch ist. Die Zeit, bis der lange Lauf dominiert, kann sehr lang sein.
 - In Brauns 280.000 Versuchen sind die 66 Katastrophen die Läufe, die das Hauslimit von 500 Einheiten erreichen, bei einem mittleren Verlust von 13.000 Einheiten.
+- Der Autor hat eine Serie aufeinanderfolgender Verluste, und davon recht viele.
+- Ein Teil hängt mit Emotionen zusammen: Er will für das Buch etwas beweisen, geht riskante Trades ein und übergeht den gesunden Menschenverstand.
+- In der Monatsauswertung stehen 15 verlorene Trades gegen 10 gewonnene.
+- Er legt eine Handelspause ein, um den Kopf freizubekommen. Der Abstand gibt Perspektive und bei der Rückkehr eine frische Einstellung.
 
 ## Funktionsweise
 

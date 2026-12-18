@@ -128,6 +128,7 @@ aktualisiert: 2026-12-18
 - In der aufwärts geneigten Distribution machen neue Hochs nur wenig Distanz zu den vorigen Hochs und zeigen damit fehlendes Momentum.
 - Die Hochs der Automatic Rally in Phase A, des Upthrust in Phase B und des Upthrust After Distribution in Phase C können dieses Muster bilden: neue Hochs mit wenig Bewegung dazwischen.
 - Die Tiefs der Phasen A, B und C einer bärisch geneigten Akkumulation können nur eine sehr geringe Strecke nach unten zurücklegen und damit die bullische Implikation der Verkürzung anzeigen.
+- Der Trend schwächt sich, wenn das Volumen auf immer kleineren Kerzen steigt und untere Dochte abgewiesen werden.
 
 ## Funktionsweise
 
@@ -198,6 +199,8 @@ aktualisiert: 2026-12-18
 - Nach starker Eröffnung ließ der Kaufdruck relativ früh nach; die Zahl der steigenden Aktien und der Aktien auf neuen Tageshochs fiel, während der S&P 500 nahe dem Tageshoch blieb, und der Kommentar lautete, die Käufer verlassen diesen Markt.
 - Ein solcher lauter Kommentar ist das Signal, auf eine mögliche Änderung der eigenen Handelsweise zu achten.
 - Eine Dollarbewegung, die vor allem in einem oder zwei hoch gewichteten Crosses liegt, spricht für idiosynkratisches Verhalten und einen gemischteren weiteren Pfad statt für Fortsetzung.
+- Bei DATA/BUSD war diese Abschwächung ein Pro-Argument, neben überverkauftem RSI, der Kanalunterstützung von BTC und der RSI-Divergenz.
+- Bei POLS/BUSD lag der Abwärtstrend bei niedrigerem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 

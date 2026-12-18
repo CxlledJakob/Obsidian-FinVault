@@ -137,6 +137,8 @@ aktualisiert: 2026-12-18
 - Überlappende Value Areas oder Value Areas gegen die Trendrichtung nehmen der Bewegung die bisherige Dynamik und zeigen eine Konsolidierung.
 - Ein Control ist Teil der impulsiven Bewegung, der Test dieses Controls Teil der korrektiven Bewegung. Trendbewegungen bestehen aus Impulsen und Umkehren.
 - Ist ein Trend erkannt, wird nur in seine Richtung gehandelt und auf Rücksetzer für den Beitritt gewartet.
+- Ein Fortsetzungssignal liegt vor, wenn der Algorithmus den Trend als nach unten gedreht ansieht und die vorherigen Kerzen als den Pullback wertet; es ist dann kein Pullback-Signal.
+- Was als Trendwechsel erwartet wird, kann nur ein längerer Pullback sein, sodass der Aufwärtstrend weiterläuft.
 
 ## Funktionsweise
 
@@ -272,6 +274,11 @@ aktualisiert: 2026-12-18
 - Fern der Value Area, nach bestätigter Akzeptanz auf den neuen Niveaus, bleibt der Handel in dieser Richtung, und mitten in der Bewegung wird ein Rücksetzer für den Einstieg abgewartet.
 - Die erste Imbalance aus dem Beginn des Umkehrmusters kann als die Kontrolle dienen, an der der Test gesucht wird, und ist die erste projizierte Einstiegszone.
 - Drei Spuren sprechen für einen echten Ausbruch statt eines Shocks: ein möglichst tiefer totaler Shakeout, Kerzen mit gutem Displacement und hohem Volumen nach dem Shakeout und am Bruch, sowie danach Seitwärtsbewegung außerhalb der Range ohne Wiedereintritt, verstärkt durch die VPOC-Wanderung.
+- Ein Kursanstieg, den steigendes Volumen trägt, ist bullisch; ein fallendes Volumen während des Anstiegs ist ein ungetragener Anstieg und deutet auf eine Trendumkehr, und umgekehrt gilt dasselbe.
+- Bei niedrigem Volumen ist das Signal schwach.
+- Pullbacks, kurzfristige Kursrückgänge, sind bestätigt, wenn ihr Volumen niedriger ist; sonst können sie zu dauerhafteren Trendumkehren werden.
+- Ein Dreiecksausbruch auf hohem Volumen hat mehr Handel und mehr Potenzial für die Bewegung; auf niedrigem Volumen schaut niemand hin, und wenn doch, kann eine Umkehr kommen.
+- Verdeckte Divergenzen sind Fortsetzungssignale in einem bestehenden Trend, gewöhnlich nachdem ein Pullback darin beendet ist.
 
 ## Risiken und Grenzen
 

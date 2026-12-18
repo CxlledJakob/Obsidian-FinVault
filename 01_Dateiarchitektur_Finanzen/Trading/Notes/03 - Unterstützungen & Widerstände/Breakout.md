@@ -22,6 +22,8 @@ aktualisiert: 2026-12-18
 - Die Swing-Breakout-Einstiegsstrategie eröffnet long oder short einen Tick über dem jüngsten Swing-Hoch oder unter dem jüngsten Swing-Tief, sobald die Trade-Bedingungen erfüllt sind.
 - Die zwei in diesem Buch empfohlenen Einstiegsstrategien sind der Momentum-Reversal-Trailing-One-Bar-High/Low und der Swing-Breakout.
 - Der Channel-Breakout steigt long ein beim höchsten Hoch der letzten X Tage und short beim tiefsten Tief der letzten X Tage.
+- Ein Breakout ist der Kampf nahe dem Widerstand: die Richtung geht dann wahrscheinlich nach oben.
+- Long Buildup heißt die Formation, wenn der Kurs sich nahe einem Widerstand sammelt.
 
 ## Kernaussagen
 
@@ -315,6 +317,9 @@ aktualisiert: 2026-12-18
 - Vor dem Breakout-Signal empfiehlt der Text eine sequenzielle Preisbedingung, zum Beispiel ein enges Volatilitätsband, einen effizienten Markt oder einen klaren Trend über hohe Relative Strength. Hilfreiche Setups sind eine Folge von Preisänderungen vor dem Einstieg oder ein Element außer dem Preis.
 - Ein Volatility Breakout steigt ein, wenn der Markt sich vom Eröffnungskurs um einen bestimmten Betrag bewegt, bemessen an den vorherigen Tagesranges.
 - Beim 1,5-ATR-Volatility-Breakout ist dieser Betrag mehr als das 1,5-Fache der Average True Range der letzten X Tage vom heutigen Open, aufwärts oder abwärts.
+- Der Buildup frisst die Orders an der Linie, bis keine mehr liegt, und setzt danach die Bewegung fort.
+- Er nähert sich dem Widerstand nicht erst wie ein aufsteigendes Dreieck; er ist bereits dicht daran.
+- Er sieht aus wie ein bullisches Rechteck, ist aber kleiner gegenüber der vorherigen Kursbewegung, und der Kurs sammelt sich ganz oben.
 
 ## Voraussetzungen
 
@@ -383,6 +388,8 @@ aktualisiert: 2026-12-18
 - Nach dem Ausbruch eines laufenden Session-Profils kann sich das Niveau der Value Area verschieben, weil das Profil im Tagesverlauf weiterläuft. Dieselbe Handelszone kann bleiben, weil sie weiter ein Low-Volume-Node ist.
 - Im bullischen Akkumulationsbeispiel wird das Fortsetzungsszenario am Ende der Value Area aktiviert, am Value Area High.
 - Ist der Preis schon mitten in der Trendbewegung, wird im Kontext fern der Value Area auf einen Rücksetzer für den Einstieg in die laufende Bewegung gewartet.
+- Bricht BTC aus dem Kanal aus, wird starkes Momentum bis etwa 29.000 erwartet, und das gilt als guter Long-Trade.
+- Zu testen sind Momentum-Strategien und die Bull Flag auf kleinen Tokens, also Small Caps oder solchen mit niedrigem Volumen.
 
 ## Regeln und Kriterien
 
@@ -562,6 +569,8 @@ aktualisiert: 2026-12-18
 - Manchmal bleibt nach dem Bruch von VWAP oder VPOC kein Test, und das Momentum verschiebt den Preis schnell. Der aggressivere Einstieg liegt dann nach der Intentionalitätsbewegung, die diese Niveaus bricht.
 - Der VPOC der Range ist das letzte Handelsniveau, an dem nach dem Ausbruch der Pullback abgewartet wird. Liegt er weit vom gebrochenen Ende, wird das Szenario zurückgestellt, weil der Preis wieder in die Value Area eingetreten ist und schon Tiefe hat.
 - In diesem zurückgestellten Fall wird der Handel der gescheiterten Umkehr aktiviert, die das Ende der Value Area zurückerobert.
+- Ein Breakout ist das Entkommen aus zuvor aufgebautem Momentum.
+- Riskante Trader handeln den Austritt aus dem Muster, Trader mit mittlerem Risiko den Bounce, und die vorsichtigsten den Bounce über das lokale Hoch, von dem der Kurs in den Bounce gefallen ist.
 
 ## Risiken und Grenzen
 
@@ -588,6 +597,8 @@ aktualisiert: 2026-12-18
 - Momentum-Trader, die in Märkten mit niedriger Volatilität und seitlicher Spanne auf Breakouts spielen, sind bei Steenbarger ein Beispiel für das Scheitern, sich an veränderte Märkte anzupassen.
 - Nähert sich ein Markt der Ober- oder Unterseite einer Range, kann die Strategie, die in der zyklischen Umgebung Geld verdient hat, im Breakout-Modus in den Ruin führen.
 - Dauerhaft nur Momentum oder nur Mean Reversion zu sein, ist nicht der Ort des Erfolgs. Ausdauernde Bullen und Bären treffen am Ende auf Kummer. Der Schlüssel ist die Flexibilität, den Handel an wechselnde Umgebungen anzupassen.
+- Reicht das Momentum nicht, täuscht der Kurs den Austritt vor; die meisten Trader warten deshalb auf einen Retest der Linie.
+- Chartanalyse kann sich selbst erfüllen, weil Trader die Ausbrüche kaufen und den Preis zwingen, so zu reagieren, wie es das Muster sagt.
 
 ## Beispiele
 

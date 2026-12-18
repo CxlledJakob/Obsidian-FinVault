@@ -790,6 +790,14 @@ aktualisiert: 2026-12-18
 - Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
 - Flexibilität bei der Wahl der Produkte ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt. Selbst als hypothetische Frage, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum, deckt sie Änderungen auf, an die anzupassen ist.
 - Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues. Einen Schlagdurchschnitt von 0,400 in den Minor Leagues zu treffen ist nicht dasselbe wie in den Major Leagues; im Handel sind alle Profis.
+- Verluste werden strategisch begrenzt, indem die Anlagearten gemischt, über verschiedene Märkte gehandelt und eine Überexposure in Trades oder auf zentralen Börsen vermieden wird; zu dünne Streuung erhöht das Risiko bei kleinerem Ertrag.
+- Je nach Kapital kann in Immobilien, Aktien, Anleihen und Krypto gestreut werden oder über Länder und Branchen; die Papiere dürfen nicht zu stark korrelieren, sonst wird im selben Pool gefischt.
+- Krypto-Kategorien bei CoinGecko sind unter anderem Exchange-Tokens wie BNB, Blockchain-Tokens wie AVAX, Meme-Coins wie DOGE, NFTs wie AXS und SAND, Privacy Coins, Yield Farming, dezentrale Börsen und Gaming, oder die Trennung in Large Caps, Mid Caps und Small Caps.
+- Manche Low-Cap-Coins haben den Bärenmarkt 2022 gut überstanden, wurden aber nicht an zentralen Börsen gehandelt.
+- Begonnen werden soll mit BTC, weil der größte Teil des Marktes an BTC hängt, danach mit ETH und wenigen weiteren Blockchain-Tokens hohen Volumens, und nicht sofort mit vielen Tokens über viele Kategorien.
+- Der Großteil des Portfolios darf weder in offenen Trades noch auf einer einzigen zentralen Börse liegen.
+- Das Geld soll über mehrere Börsen verteilt oder besser im On-Chain-Wallet liegen und nur zum Handel an die Börse geschickt werden.
+- Die Heat des Gesamtportfolios soll zwischen 15 und 30 Prozent bleiben, sodass ein plötzlicher Crash höchstens 30 Prozent kostet, falls die Trades keine Liquidität für den Stop-Loss finden.
 
 ## Risiken und Grenzen
 
@@ -931,6 +939,9 @@ aktualisiert: 2026-12-18
 - Ende 2008 verloren auch viele Alternative-Investoren 20 bis 30 bis 40 Prozent, bei gleichzeitig stark gestiegener Risikoprämie, Volatilität und Korrelation.
 - Im April 2000 waren REITs die stärkste Aktiengruppe, während der Nasdaq einbrach.
 - REITs begannen im April 2000 absolut zu steigen, gerade als der Nasdaq gipfelte, und schnitten nicht nur relativ besser ab.
+- Copy-Trader investierten nur in den Terra-Stablecoin mit 10 Prozent Staking-Rendite; das Portfolio war nicht diversifiziert.
+- Als das Terra-Ökosystem zusammenbrach, verloren die Trader, die Copy-Trader, die Investoren und die anderen Beteiligten ihr Geld.
+- Vor dem Terra-Crash hätten dieselben Trader auf der Plattform an der Spitze gestanden; danach sind ihre Gesamtergebnisse schlecht, und sie gelten nicht als erfolgreiche Trader.
 
 ## Unterschiedliche Quellenpositionen
 

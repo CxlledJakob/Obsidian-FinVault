@@ -25,6 +25,8 @@ aktualisiert: 2026-12-18
 - Das Tagesvolumen ist die Zahl der an einem Tag gehandelten Aktien oder Kontrakte.
 - Joseph Granville sagte, Volumen sei der Dampf, der die Lokomotive antreibt.
 - Volumen ist die Zahl der Aktien, Kontrakte oder Einheiten, die zu einem gegebenen Zeitpunkt gehandelt worden sind.
+- Das Marktvolumen, auch Handelsvolumen, Volumen oder Volumenindikator, misst, wie viel der Token in jeder Kerze gehandelt hat.
+- Je höher das Volumen, desto heftiger war der Kampf in dieser Kerze.
 
 ## Kernaussagen
 
@@ -566,6 +568,17 @@ aktualisiert: 2026-12-18
 - Das Market Profile ist auf Zeit aufgebaut, das Volume Profile auf Volumen. Eine TPO-Anhäufung bedeutet lange Verweildauer, eine Volumenanhäufung viele getauschte Kontrakte.
 - Das meistgehandelte Niveau muss nicht das Niveau mit der meisten Zeit sein. Der Preis kann in wenigen Sekunden viele Orders sammeln und drehen; der Volume-Profile-POC liegt dann dort, der Market-Profile-POC nicht.
 - Angesichts der Bedeutung des Volumens erscheint die Kombination aus Preis und Volumen interessanter als Preis und Zeit. Die Zeit bleibt ein Schlüsselelement: Zeitverbrauch in einer Zone ist ein unbestreitbares Zeichen von Akzeptanz und Value-Aufbau.
+- Ein Hammer ist ein stärkeres Signal, wenn das Handelsvolumen deutlich gestiegen ist, weil dann mehr Marktteilnehmer am Konflikt beteiligt waren, als die Umkehr eintrat.
+- Der Morning (Doji) Star ist noch kraftvoller, wenn starkes Handelsvolumen ihn begleitet; das zeigt, dass der Kampf größer war.
+- Dieselbe Volumenbedingung gilt für den Evening (Doji) Star, weil er dieselben Prinzipien umgekehrt nutzt.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze heißt, dass die Bullen klar gewonnen haben, der Token interessant war und hohe Liquidität im Spiel war, also Käufer und Verkäufer, sodass der Token leicht zu handeln ist.
+- Wo Volumen ist, lassen sich große Orders unterbringen; Banken, Fonds und andere große Spieler können dort ihre größeren Orders dazulegen.
+- Der Autor nutzt Volumen vor allem im manuellen Handel und ignoriert es im automatischen, weil er dort sehr klare Zahlen und Bedingungen will, die er aus dem Volumen gewöhnlich nicht bekommt.
+- Als zweiten Standardindikator der Volumenkategorie nennt er On-Balance Volume.
+- Trades starten gewöhnlich im Minus, weil die Transaktionsgebühren sofort anfallen.
+- Die meisten Tokens an zentralen Börsen folgen BTC, unter anderem wegen Market Makern, Arbitrage, Korrelationshandel und Hochfrequenzalgorithmen.
+- Das Volumen ist sehr niedrig im Vergleich zum Jahresanfang. Die Bewegung wurde von den Bären nicht bekämpft, war ein leichter Gewinn und hat ein großes Risiko, bald zu fallen.
+- Der Trend hat sein Volumen verloren, deshalb ist sein Anstieg sehr riskant.
 
 ## Funktionsweise
 
@@ -657,6 +670,7 @@ aktualisiert: 2026-12-18
 - Muster im Volumen gaben brauchbare Hinweise auf zu- und abnehmendes Interesse an Aktien und halfen, die Wahrscheinlichkeit einzuschätzen, dass Bewegungen sich ausdehnen oder umkehren.
 - Am dritten Prall von einem dreimal getesteten Abwärtsniveau ließ das Volumen nach, und der Anteil der Käufer, gemessen am Verhältnis von Upticks zu Downticks, war recht bescheiden; die tiefen Preise zogen längere Zeitebenen nicht an.
 - Händler sollen das Volumen bei der Volatilitätsprojektion berücksichtigen, und sei es nur als letzter Filter gegen Fehlsignale.
+- Eine Prognose bestätigt er gewöhnlich mit Information aus mindestens drei Indikatorenkategorien.
 
 ## Regeln und Kriterien
 
@@ -776,6 +790,16 @@ aktualisiert: 2026-12-18
 - Nach Dow muss das Volumen den Trend bestätigen: Trendbewegungen werden von Volumen begleitet und zeigen Interesse in diese Richtung, korrektive Bewegungen von niedrigem Volumen und zeigen mangelnde Beteiligung; beides bestätigt die Gesundheit des Trends.
 - Erreichten Joes Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens zu dieser Zeit, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen.
 - In Phasen hohen Volumens und hoher Liquidität im Buch waren seine Trades, auch größere, eher profitabel.
+- Man schaut nicht auf einen einzelnen Volumenbalken, sondern auf die lokale Spanne der Balken; deshalb liegt der MA30 auf dem Volumenindikator.
+- War das Volumen vor 20 Kerzen hoch und ist es jetzt sehr niedrig, ist das erkannte Muster für die Trader noch nicht interessant.
+- Beginnt das Volumen gegenüber der letzten Periode auf einem bärischen Muster zu steigen, kann ein Marktrückgang folgen.
+- Zur Volumenkategorie zählt er Marktvolumen, On-Balance Volume, Open Interest, den volumengewichteten Durchschnittspreis, den Money Flow Index und Ease of Movement.
+- Fehlendes Volumen ist ein Grund gegen den Long.
+- Obere Dochte, die bei hohem Volumen abgelehnt werden, sind ein Einstiegsgrund gegen den Anstieg.
+- Steigt das Volumen im Anstieg und ist es auf den schwarzen oder roten Kerzen groß, die den Preis nicht herunterbringen, kämpfen die Bären und gewinnen nicht; das spricht dagegen, den Trade zu nehmen.
+- Eine sehr große Kauforder kann in weniger als einer Minute viele Limit-Sell-Orders mitnehmen.
+- Das Volumen einer noch offenen Kerze ist unvollständig: eine Tageskerze nach 6 Stunden und 30 Minuten hat weiteres Volumen vor sich, auch wenn sie bisher sehr niedrig aussieht.
+- Die Kerzendauer muss gelesen werden, bevor ein Urteil „sehr niedriges Volumen“ gilt.
 
 ## Risiken und Grenzen
 
@@ -857,6 +881,10 @@ aktualisiert: 2026-12-18
 - Winziges Volumen beim Bruch am 2. Januar sprach für ein Auswaschen schwacher Longs. Niedriges Volumen und enge Spanne am nächsten Tag unterstrichen das fehlende Angebot.
 - Am 29. Januar sprang das Eurodollar-Volumen auf den höchsten Stand im Chart, bei engerer Spanne, Schluss in der Mitte und geringem Abwärtsfortschritt.
 - Beim QQQ-Test am 26. Mai fiel das Volumen deutlich. Bei Caterpillar am 22. März sank es auf den niedrigsten Wert seit dem Bruch am 10. März. Am 15. März zeigte der Inside Day mit enger Spanne keinen aggressiven Verkauf.
+- Steigendes Volumen im Bruch aus dem parallelen Kanal von ETH war der Grund für diesen Trade.
+- Bei DATA/BUSD war steigendes Volumen bei fallendem Preis ein Argument gegen den Einstieg.
+- Nimmt das Volumen auf immer kleineren Kerzen mit unteren Dochten zu, die abgewiesen werden, schwächt das den Trend und sprach bei DATA für den Trade.
+- Bei POLS/BUSD lag der Abwärtstrend bei niedrigerem Volumen, zusammen mit einer bullischen Divergenz und einer Widerstandslinie.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -1002,3 +1030,4 @@ aktualisiert: 2026-12-18
 - Zur B-Seite des Finanzmarkts gehört die Natur dezentraler Märkte (OTC).
 - Zur B-Seite des Finanzmarkts gehört, was Dark Pools sind und wie sie den Markt beeinflussen.
 - Als Belege für den Volumen-Volatilitäts-Zusammenhang nennt der Text Tauchen und Pitts (1983) sowie Lee und Rui (2002).
+- Zum Weiterlesen nennt er Anna Coulling, A Complete Guide To Volume Price Analysis: Read the book then read the market.

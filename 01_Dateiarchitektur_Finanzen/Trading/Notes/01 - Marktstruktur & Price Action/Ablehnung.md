@@ -166,6 +166,11 @@ aktualisiert: 2026-12-18
 - Nach dem Bruch einer Value-Zone muss geprüft werden, dass es kein gescheiterter Ausbruch ist, der einen Shakeout mit Wiedereintritt in die Value-Zone erzeugt.
 - Relativ hohes Volumen und sichtbares Dochtverhalten an einer Liquiditätszone beim Ausbruch sind zunächst kein Shakeout. Übernahmeverhalten hat genau diese Merkmale. Entscheidend ist, was danach geschieht.
 - Die Reaktion nach dem Ausbruch sucht den Nicht-Wiedereintritt in die Range. Akzeptanz auf den neuen Niveaus zeigt sich zunächst als Seitwärtsbewegung außerhalb der Range.
+- Obere Dochte, die bei hohem Volumen abgelehnt werden, gelten als Ablehnung des höheren Preises und als Einstiegsgrund.
+- Eine lange obere Dochtkerze, die den Preisanstieg ablehnt, kann einen Short begründen, noch bevor die Stundenkerze schließt; im Beispiel waren es 13 Minuten vor dem Schluss der 1-Stunden-Kerze.
+- Viele abgelehnte Kerzen sind ein Grund, die Position zu schließen.
+- Der Schluss kann auf dem Docht der Ablehnung erfolgen.
+- Bevor eine bullische Kerze mit scheinbar sehr niedrigem Volumen als Ablehnung gilt, muss ihre Dauer gelesen werden: eine Tageskerze nach 6 Stunden und 30 Minuten hat noch Volumen vor sich.
 
 ## Risiken und Grenzen
 

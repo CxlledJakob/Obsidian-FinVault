@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Rollenwechsel
@@ -71,9 +71,16 @@ aktualisiert: 2026-12-17
 - Ein erneutes Scheitern an einer Decke, die schon früher gehalten hat, bedeutet, dass der Rollenwechsel ausbleibt und der Markt extrem schwach sein kann.
 - Der Stop wird auf die andere Seite der Stauzone gelegt, also hinter die Grenze, die ihre Rolle gewechselt hat.
 - Im aufsteigenden Dreieck dient die alte Decke nach dem Bruch als natürliche Preisbarriere für den Stop.
+- Eine Widerstandslinie, die zur Unterstützung geworden ist, ist der Grund für den ersten Take-Profit.
 
 ## Regeln und Kriterien
 
+- Beim Doppeltop heißt die Unterstützungslinie auch Nackenlinie und wird zur Widerstandslinie, sobald der Kurs sie durchbricht.
+- Eine Unterstützungslinie meint den Bereich um die gezeichnete Linie, nicht die exakte Linie.
+- Hält die Linie beim Retest, gilt die frühere Widerstandslinie als neue Unterstützung oder umgekehrt.
+- Bricht der Kurs eine Widerstandslinie, wird sie die neue Unterstützung; fällt er durch eine Unterstützung, wird sie der neue Widerstand.
+- Wird ein Bereich gebrochen, wird er zum Gegenteil: alter Widerstand wird die neue Unterstützung, alte Unterstützung der neue Widerstand.
+- Wird die Unterstützung gebrochen, wandern die Kräfte von Angebot und Nachfrage auf das tiefere Niveau, und die bisherige Unterstützung wird der neue Widerstand.
 
 ## Risiken und Grenzen
 
@@ -96,6 +103,7 @@ aktualisiert: 2026-12-17
 - Bonds konsolidierten auf der Widerstandslinie über dem Hoch von 1986, nachdem der Ausverkauf 1987 auf den Hochs von 1982 und 1983 Unterstützung gefunden hatte.
 - Die frühere Unterstützungslinie über dem Tief von 4b dient auf 8b als Widerstand. Der Kurs klärt sie nicht, obwohl das Volumen das zweitschwerste aller Aufwärtstage ist.
 - Nachfrage, die auf dem Anstieg von Tag 7 im Kreuzungsbereich um 962 erschien, erscheint auf der Reaktion an Tag 27 wieder.
+- Dieselbe horizontale Linie wird nach dem Bruch zum Widerstand, nach dem nächsten Bruch wieder zur Unterstützung und danach erneut zum Widerstand.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -49,6 +49,9 @@ aktualisiert: 2026-12-18
 - Über jede Serie von etwa 10 oder 20 Trades liegen zufällige Folgen von Gewinn- und Verlustwetten, die der Psyche zusetzen können, auch wenn über 100 Trades ein konstanter Edge sichtbar wird.
 - Viele Läufe des P/L Forecasters zeigen, wie viele Wege bei konstantem Edge zu einem relativ konstanten Endpunkt führen und dabei äußerst verschiedene Pfade haben.
 - Ein kleiner Edge wird nach genügend Fällen sichtbar. Überwältigt der Zufall den Edge nicht nur über ein Dutzend Trades, sondern über 20, 40, 60, 80 und 100, hat sich etwas geändert.
+- Serien von Gewinnen, gefolgt von Serien von Verlusten, gehören zur erwarteten Dynamik des Marktes.
+- Nach der Sorge vor einem ungewöhnlich profitablen Monat kippt das Ergebnis in eine Phase von Verlusten.
+- Eine längere Verlustserie kann mit Emotionen zusammenhängen, etwa mit riskanten Trades, die den gesunden Menschenverstand ignorieren.
 
 ## Funktionsweise
 

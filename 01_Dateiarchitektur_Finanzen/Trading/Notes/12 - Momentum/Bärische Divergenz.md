@@ -27,6 +27,8 @@ aktualisiert: 2026-12-18
 - Eine Preis-Momentum-Divergenz nach unten liegt vor, wenn der Preis ein neues Hoch macht, der Momentum-Indikator aber ein tieferes Hoch.
 - Eine negative Divergenz ist das Zeichen eines möglichen Gipfels.
 - Zeichnet der NH-NL einen tieferen Gipfel, während der Markt auf ein neues Hoch rallyt, entsteht eine bärische Divergenz. Die bullische Führung schwächt sich ab, obwohl der breite Markt höher steht.
+- Die reguläre bärische Divergenz der Klasse A liegt vor, wenn der Kurs höhere Hochs und der Oszillator tiefere Hochs hat.
+- Eine Divergenz ist das Ungleichgewicht zwischen dem, was der Kurs zeigt, und dem, was ein Indikator zeigt, mit der Annahme einer Trendumkehr; neben Oszillatoren kann das auch On-Balance Volume sein.
 
 ## Kernaussagen
 
@@ -64,6 +66,8 @@ aktualisiert: 2026-12-18
 - Der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt fiel zur Mitte 2007 scharf. Als der NYSE Composite im Oktober ein neues Hoch machte, kam der Breitenindikator nicht annähernd mit, und nur zwei Drittel der Aktien waren noch in Aufwärtstrends.
 - Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch. Diese Divergenz war die Dow-Theorie-Warnung für den Aufwärtstrend.
 - Die Retail-Ratio und der Housing Index gipfelten gemeinsam Mitte 2005 und fielen danach zusammen. Die relative Schwäche des Konsums lief dem absoluten Hoch der Einzelhändler voraus.
+- Divergenzen sind vorhersagend und damit führend; wie lange die Kursreaktion braucht, ist unbekannt.
+- Sie gehören zu den mächtigsten Werkzeugen, werden oft missverstanden, und ihre Automatisierung bleibt schwer fassbar.
 
 ## Funktionsweise
 
@@ -82,6 +86,11 @@ aktualisiert: 2026-12-18
 - Mehrere Wochen lang kamen aus den 500 S&P-Werten auf Wochen- und Tagescharts 70 bis 80 bärische Kandidaten und nur vier bis fünf bullische. Dieses Ungleichgewicht las Elder als einen Markt an der Klippe und suchte Shorts.
 - Neben dem Hauptsystem werden gelegentlich Rallyes in Abwärtstrends geshortet. Selten wird gegen das Extrem gehandelt: Aktien, deren wilde Rallye ins Stocken gerät.
 - Die Wochenliste wird auf fünf oder sechs Werte mit den attraktivsten Mustern und den besten Chance-Risiko-Verhältnissen gekürzt.
+- Klasse A sind die starken Divergenzen.
+- Klasse B, mittel, hat den Kurs an einer Unterstützungslinie und gilt im Text als bärisch, wie in einem Doppelboden; Klasse C hat den Oszillator an einer Unterstützungslinie und gilt als bärisch.
+- Klasse B und C sind schwächer, der Autor handelt sie gewöhnlich nicht und will sie trotzdem bemerken.
+- Die reguläre bärische Divergenz ist ein Umkehrsignal und zeigt auf ein lokales Top.
+- Bärische Divergenzen liest man an den Hochs.
 
 ## Voraussetzungen
 
@@ -90,6 +99,10 @@ aktualisiert: 2026-12-18
 
 - Eine negative Divergenz wird nicht sofort verkauft. Verkauft wird, wenn ein Trendbruch im Preis die Divergenz bestätigt, weil sich noch eine weitere Divergenz entwickeln kann.
 - Das Trade Apgar zum Shorten nutzt die Strategie „divergence with a false breakout“ und ist das Spiegelbild des Trade Apgar für Käufe derselben Strategie.
+- Ohne Oszillator sucht man im Aufwärtstrend gutes Aufwärtsmomentum, danach einen Gipfel und dann schwaches Aufwärtsmomentum; das schwache Momentum nach dem starken erzeugt die Divergenz, weil der RSI fällt, wenn der Kurs Kraft verliert.
+- Eine bärische Divergenz der Klasse B auf dem RSI wird als Grund im Trade-Entscheid genannt, zusammen mit Vierfach-Top, einem Bear-Flag-ähnlichen Muster und nachlassendem Momentum.
+- Eine kleine Divergenz neben einem überkauften RSI und bei hohem Volumen abgelehnten oberen Dochten stützt den Einstieg.
+- Eine RSI-Divergenz am oberen Band des Keltner Channels wird zusammen mit dem überkauften RSI-Signal für einen Short genutzt.
 
 ## Regeln und Kriterien
 

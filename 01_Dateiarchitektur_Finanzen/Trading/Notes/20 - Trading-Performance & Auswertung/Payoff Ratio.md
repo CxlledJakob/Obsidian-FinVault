@@ -72,6 +72,7 @@ aktualisiert: 2026-12-18
 - Der Unterschied zwischen dem profitablen und dem mittelmäßigen Trader läuft oft auf die strenge Kontrolle des negativen Schwanzes der P&L-Verteilung hinaus.
 - Zu enges Risikomanagement kann verhindern, die Oberseite der eigenen Ideen angemessen zu nutzen.
 - Man kann erfolgreich darin sein, kein Geld zu verlieren, und zugleich darin scheitern, sich eine faire Chance zu geben, zu gewinnen.
+- Eine hohe Trefferquote bedeutet keinen hohen Gewinn.
 
 ## Funktionsweise
 
@@ -119,6 +120,8 @@ aktualisiert: 2026-12-18
 - Der Market Maker gewinnt etwa 8 Cent in 90 Prozent der Fälle und verliert in 5 Prozent der Fälle etwa 1 Dollar, wenn der Markt ihn mitreißt.
 - Bei 50 Prozent Gewinnquote beschreibt Steenbarger drei Fälle über 100 Trades: kein Edge, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist; negativer Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt; positiver Edge, wenn er 110 Prozent beträgt.
 - Viele Läufe des P/L Forecasters von Henry Carstens zeigen, dass ein konstanter Edge bei relativ konstantem Endpunkt äußerst verschiedene Pfade erzeugen kann.
+- 75 Prozent Treffer mit 1 Dollar Gewinn und 10 Dollar Verlust ergeben über 1.000 Trades einen Verlust von 1.750 Dollar.
+- Über lange Zeit ist die zweite Variante profitabler; die ersten Trades können trotzdem schlechter ausfallen als bei der ersten, analog zu mehreren Köpfen in Folge bei 50 zu 50.
 
 ## Unterschiedliche Quellenpositionen
 

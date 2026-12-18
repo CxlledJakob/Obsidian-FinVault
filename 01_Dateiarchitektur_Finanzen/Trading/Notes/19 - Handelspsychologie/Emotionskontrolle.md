@@ -710,6 +710,32 @@ aktualisiert: 2026-12-18
 - Wer die tiefsten Werte und die größten Fähigkeiten anzapft, wird dadurch mit Energie versorgt und wirklich selbsterhaltend.
 - Im Leben gilt nutzen oder verlieren: Entweder werden die Stärken gepflegt und eingesetzt, oder man lässt sie verkümmern.
 - Die Arbeit am Trading ist die Arbeit an sich selbst, und diese Arbeit bringt einen der Person näher, die man sein soll.
+- Der Risikofragebogen soll helfen, sich selbst zu verstehen und die Emotionen zu handhaben, die beim Handel auftreten.
+- Der Gambler hat einen Score unter 17: im Trade läuft die Emotion hoch, jedes Hoch wird gelebt, jedes Tief gefürchtet, der Gewinn lässt an alle künftigen Erträge denken, und beim Verlust ist oft schon nachgelegt worden, sodass jeder Verlust schmerzt.
+- Für den Gambler wird Swing Trading ohne Micromanagement empfohlen: Einstieg zu einem bestimmten Preis, Ausstieg zu konkreten Preisen, ob mit Verlust oder mit Gewinn.
+- Vor jedem Trade braucht der Gambler eine Hypothese mit Gründen für den Einstieg und für den Ausstieg an den gewählten Niveaus; nach dem Trade wird die Hypothese mit dem Ergebnis aktualisiert, damit Abstand zwischen Emotion und Trade entsteht und eine Strategie bis zum Erfolg verfolgt werden kann.
+- Als Ventil für die Emotion kann ein anderes Konto dienen, oder die Trades werden als spontan markiert und mit einem kleineren Geldbetrag gemacht.
+- Der vorsichtige Trader hat einen Score über 23 und will das Geld schützen, bevor er etwas gewinnt.
+- Der Wechsel vom Paper Trading zum Handel mit echtem Geld lässt viele Emotionen kreisen, die auf eine Lücke warten.
+- Im Paper Trading lässt sich ein Trade starten und abwarten; im echten Handel verführt der Chart dazu, ständig zu prüfen, ob der Trade funktioniert.
+- Fällt der Preis, friert das Denken des vorsichtigen Traders ein, weil zugleich Gründe für Gewinn und Gründe für Scheitern sichtbar sind und offen ist, ob früh ausgestiegen oder der gesetzte Stop-Loss abgewartet wird.
+- Diese Emotionen lassen nach, wenn Risiko als Teil der Handelskarriere akzeptiert und rational und vorhersehbar gemanagt wird.
+- Der ausgeglichene Trader liegt mit dem Score zwischen 18 und 23; Gewinnen ist bei ihm ein langsamer, stetiger Prozess, und die Emotionen behindern den Handel dann nicht stark.
+- Der vorsichtige Trader kommt langsamer voran und verliert weniger Geld; der Gambler kann frühe Gewinne bekommen, die ihn den Unterschied zwischen Trading und Glücksspiel lernen lassen, oder frühe Verluste, die ihn die Märkte verlassen lassen.
+- Der ausgeglichene Trader kommt langsam und stetig voran und wundert sich dabei, wie andere so viel gewinnen.
+- Jeder Typ hat eigene Fragen und Emotionen, die beim Handel helfen oder behindern.
+- Nicht alle psychologischen Probleme müssen gelöst sein, um erfolgreich zu handeln; die psychologischen Faktoren, die den Erfolg verhindern, sind neben den technischen Faktoren zu bearbeiten.
+- Wer seine Emotionen nicht beherrscht, verliert mit der Zeit mehr, als er gewinnt.
+- Trading ist kein Schnell-reich-Schema; neben den Verlustregeln braucht es gesunden Menschenverstand und den Umgang mit den Gefühlen.
+- Gezeigte Hebelgewinne, etwa 50x aus 100 Dollar gleich 5.000 Dollar, verschweigen die Verluste bis zu diesem Gewinn und oft den anschließenden Einsatz der 5.000 Dollar wieder mit 50x; statistische Ausreißer gewinnen trotz Zockens, die Chance, selbst dort zu liegen, ist gering.
+- Ein Chance-Risiko von 1,5 bis 2 hilft den Emotionen und nicht der mathematischen Notwendigkeit: ein R von 0,2, also 40 Dollar Gewinn auf 200 Dollar Risiko, bleibt bei sehr hoher Trefferquote profitabel, eine Verlustserie von Hand lässt dieselbe Strategie aber hassen.
+- Ein Journal macht sichtbar, wenn der Einstieg der Strategie dauernd zu früh, zu spät oder mit größerem Betrag als vorgesehen erfolgt, und ordnet damit Gedanken und Emotionen im laufenden Markt.
+- Mit dem Journal fühlt sich Gewinn verdient an und nicht wie ein Zufallsabschnitt, und Verluste haben einen Grund im größeren Bild.
+- Die besten Trader folgen ihren Trades nicht Sekunde für Sekunde, sondern nutzen Alarme, mehrere Take-Profits oder Stop-Losses.
+- Ein Teil der Verluste hängt mit Emotionen zusammen: Der Autor will für das Buch etwas beweisen, geht riskante Trades ein und übergeht den gesunden Menschenverstand.
+- Dieselben Gedankenprozesse entstehen auch beim Leser. Sie sind zu verarbeiten und in ihrer Ursache zu verstehen, damit man ihnen nicht zum Opfer fällt.
+- Eine Handelspause räumt den Kopf. Der Schritt zurück gibt Perspektive und die Rückkehr mit frischer Einstellung.
+- Sein gewöhnliches Handeln ist sehr langweilig und ergäbe im Buch endlose Abschnitte derselben zwei oder drei Muster.
 
 ## Funktionsweise
 
@@ -964,6 +990,13 @@ aktualisiert: 2026-12-18
 - Wer zu Ärger, Frustration und negativen Zuständen neigt, kann Routinen bauen, die häufig Zeit weg von den Bildschirmen vorsehen, um zu dekomprimieren und das Gleichgewicht zurückzugewinnen. Den Set-Point zu verschieben verlangt Lebensstile, die das Wohlbefinden maximieren.
 - Was oft wie ein Motivationsproblem aussieht, ist die Passung zu den Stärken. Meditation, Yoga und ähnliche Achtsamkeitsübungen bleiben meist ohne Folge, wenn die Stärke der Transzendenz fehlt. Bei einem Studenten mit schwerer Prüfungsangst halfen Standardübungen wenig; Gebet mit der Bibel zu Beginn jeder Stunde, passend zu seinem evangelikalen Glauben, setzte die Sorgen in Perspektive und kann physiologisch ähnlich wirken wie eine Atemübung, indem es die Konzentration bündelt und Denken und Erregung verlangsamt.
 - Das Fordyce-Programm bestand aus 14 Komponenten: aktiv bleiben; mehr Zeit mit Sozialkontakten; die Produktivität bei sinnvoller Arbeit verbessern; Planung und Organisation verbessern; Sorgen reduzieren; Erwartungen auf ein realistisches Maß senken; positives, optimistisches Denken steigern; sich auf die Gegenwart ausrichten statt auf Vergangenheit oder Zukunft; an einer gesunden Persönlichkeit arbeiten, einschließlich sich mögen und sich unterstützen; ausgehender und geselliger werden; Anstrengungen, man selbst zu sein; negative Gefühle und Probleme reduzieren; enge Beziehungen pflegen; Glück zur obersten Priorität machen.
+- Bei Frage 8 steht Logik gegen Psychologie: Nichts tun ist, was ein Low-Risk-Investor tun würde, obwohl finanziell der Verkauf riskanterer Assets und der Kauf sichererer Assets das ist, was ein Low-Risk-Investor tun sollte; der Test ist zugunsten psychologischer Genauigkeit verzerrt.
+- Im Review werden Situationen notiert, in denen ein Fehler passierte oder der Impuls da war, gegen die Strategie zu handeln.
+- Ein knapp verpasster Trade, der nachgeholt wird, weil er nur etwas anders aussieht, wird als emotionale Strategie markiert und am Ende getrennt ausgewertet.
+- Liegt der gültige Einstieg zwischen 10 und 16 Dollar, im Mittel bei 13 Dollar, dann ist ein Einstieg bei 17 Dollar nicht 1 Dollar über der Bedingung, sondern 4 Dollar über dem mittleren Einstieg.
+- Diskretion, Intuition und Gefühl gehören erst nach mindestens einem Jahr technischen Handelns dazu; diese Intuition ist nicht angeboren.
+- Live-Handel erzeugt Emotionen, die es im Test nicht gab, nämlich Rausch und Euphorie, Panik und Sucht, und sie müssen gemanagt werden, während der Plan eingehalten wird.
+- Das Journal zeigt, wenn Einstiege dauernd zu früh, zu spät oder mit zu großem Betrag erfolgen, und gibt den Verlusten einen Grund im größeren Bild, sodass Gewinn sich verdient anfühlt und nicht wie Zufall.
 
 ## Risiken und Grenzen
 
@@ -1026,6 +1059,10 @@ aktualisiert: 2026-12-18
 - Oskar war mitten im Geldverdienen auf das Besserwerden gerichtet, nicht auf das verdiente Geld. Er hatte eine wiederkehrende Aktienidee wegen früherer Verluste ausgelassen und wollte genau diese Resilienz verbessern. Ihn trieb die Selbstverbesserung, nicht das Trading selbst.
 - Perfektionismus untergräbt nicht nur durch unrealistische Erwartungen und Frustration, sondern auch, weil er Dankbarkeit sabotiert. Wer nur auf das schaut, wo man zu kurz kommt, verliert den Zugang zu Freude, Zufriedenheit und Wertschätzung. Ohne diese Puffer versinkt man in Negativität, und die Batterien laufen leer.
 - Wer sich nicht aktiv in Quellen von Freude, Zufriedenheit, Energie und Verbundenheit taucht, ist Zufallsereignissen und ihrer Wirkung auf die Stimmung ausgeliefert. Kognitive, emotionale und körperliche Realitäten lassen sich in viel höherem Grad formen, als gewöhnlich erkannt wird.
+- SHIELD handelt nur Märkte, in die man derzeit auch investieren würde, markiert den Stop nur auf TradingView und verkauft bei Treffer nicht von Hand, sondern behandelt das Geld als im Token angelegt; der Trade wird im Journal trotzdem als Verlust gebucht. Die Methode lehrt nicht das bessere Traden, bindet Kapital und kann am Anfang eines Bärenmarktes Coins über Jahre entwerten.
+- Wer den Druck auf das Kapital scheut, kann statt der Investment-Variante ein Take-Profit bei 0 Prozent setzen und nur den Einsatz herausholen.
+- Ein Teil der Verlustserie hängt an Emotionen: es werden riskante Trades eingegangen, um für das Buch etwas zu beweisen, und der gesunde Menschenverstand wird ignoriert.
+- Das normale Handelsverhalten ist sehr langweilig und lässt sich schlecht beschreiben.
 
 ## Beispiele
 

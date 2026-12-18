@@ -52,6 +52,10 @@ aktualisiert: 2026-12-18
 - Der Grund liegt im Kreuzungsmechanismus: In den Spalten steht nur die Aggressivität, nicht die Absicht hinter der Order.
 - Dieselbe Handlung, das Schließen einer Position, kann je nach Ordertyp im BID oder in der ASK erscheinen.
 - Der Footprint macht das Ungleichgewicht zwischen den Teilnehmern und die Spalte mit mehr gehandeltem Volumen sichtbar, bleibt aber sehr subjektiv, wenn sonst nichts berücksichtigt wird.
+- Viel Limit-Verkauf mit großem rotem Hintergrund im Buch markiert lokalen Widerstand; eine eigene Verkaufsorder knapp darunter hat eine höhere Chance, gefüllt zu werden.
+- Hat die Verkaufsseite im Depth of Market die größere Welle, fängt sie die Orders ab, und der Preis kommt an diesen Limit-Verkäufen schwer vorbei.
+- Starke Kauf-Limits im Buch machen es schwer, den Preis nach unten zu treiben; dazu braucht es extrem starke Market Orders.
+- Eine Limit-Order bestimmter Größe, die gefüllt wird und sofort am selben Preis von einer Order exakt derselben Größe abgelöst wird, ist ein Ungleichgewicht, das eine Iceberg-Order und damit eine versteckte Unterstützungs- oder Widerstandslinie anzeigen kann.
 
 ## Funktionsweise
 

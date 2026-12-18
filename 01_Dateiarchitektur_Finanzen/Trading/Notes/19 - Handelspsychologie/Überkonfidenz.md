@@ -25,6 +25,7 @@ aktualisiert: 2026-12-18
 - Die Knowledge Illusion ist ein falsches Vertrauen in Umfang und Qualität des eigenen Wissens und beruht auf der Prämisse, mehr Information ergebe mehr Wissen.
 - Überkonfidenz ist das Gefühl der Unverwundbarkeit in einer Gewinnserie; Zuversicht in die Strategie und in die Fähigkeit, sie auszuführen, ist dagegen gut.
 - Der Overconfidence-Bias heißt bei Steenbarger, die Wahrscheinlichkeit gegebener Ergebnisse zu überschätzen und ebenso die eigene Fähigkeit, Ergebnisse vorherzusagen.
+- Der Overconfidence Effect ist ein belegter Bias, bei dem das subjektive Vertrauen in die eigenen Urteile verlässlich größer ist als die objektive Genauigkeit dieser Urteile, besonders wenn das Vertrauen relativ hoch ist.
 
 ## Kernaussagen
 
@@ -467,6 +468,7 @@ aktualisiert: 2026-12-18
 - Es ist nicht klar und wahrscheinlich nicht wahr, dass Wissen über diese Biases das eigene Verhalten ändert. Dass es hilft, ähnliche eigene Fehler zu vermeiden, ist durch Evidenz nicht eindeutig gestützt. Die systematischen Fehler anderer zu kennen, hilft dagegen, Gelegenheiten zu sehen.
 - Eine genaue Einschätzung der eigenen Lage ist mit Depression verknüpft (Alloy und Abramson 1988 und die dort genannte Literatur). Überkonfidenz scheint ein Merkmal erfolgreicher Paarungsstrategien zu sein (Perilloux, Easton und Buss 2012). Durchbrüche gegen die Chancen nützen der Menschheit, im Trading führt Überkonfidenz höchstwahrscheinlich nur zum Scheitern ohne Nebennutzen.
 - Wir sehen immer mehr und bessere Handelsgelegenheiten, als tatsächlich existieren. Das kann die anhaltende Beliebtheit von Anlageberatung, Newslettern und Fernsehsendungen mit Handelstipps teilweise erklären.
+- Dieselben Wechsel können im Handel geschehen, wo sich Emotionen zusammen mit den Preisbewegungen oder vielleicht schon in Erwartung davon ändern.
 
 ## Funktionsweise
 
@@ -520,6 +522,7 @@ aktualisiert: 2026-12-18
 - Wo andere sich auf wenige High-Conviction-Trades beschränkten, nahm der fluente Händler alles mit vernünftiger Begründung ins Buch und hielt drei- bis fünfmal so viele Einzelpositionen.
 - Der Händler bestand nach schwachen Schlagzeilendaten auf der Preisbestätigung eines großen Bruchs, sah den Markt eindimensional und wurde binnen Minuten ausgestoppt, als die Verkäufer der Nachricht von Käufen gefangen wurden.
 - Zuversicht gehört zu den Stimmungslagen, die mit Disziplinlücken einhergehen, im Raster neben einem Markt, der gegen einen dreht, Informationsüberflutung und Selbstbeschimpfung.
+- Extreme Erfolgsbeispiele wie Bill Gates und Steve Jobs enthalten ein Glückselement, möglicherweise ein extremes; das realistische Ziel sind die mäßig erfolgreichen Leute.
 
 ## Beispiele
 
@@ -557,6 +560,11 @@ aktualisiert: 2026-12-18
 - Joes Coach verlangte, das Risiko an die Überzeugung zu knüpfen, und sagte, man müsse dabei sein, um zu gewinnen. Gerade wenn Joe dabei war, verlor er. Trefferquote und Profitabilität der hochüberzeugten Ideen lagen unter denen der randständigeren Trades, und am überzeugtesten war er in einer Serie.
 - Trader, die ihre Fähigkeiten überschätzen, erkennen wahrscheinlich nicht von sich aus den Bedarf, sich anzupassen. Joe nannte die schwache Phase einen Einbruch und suchte psychische Hilfe, obwohl die Market-Making-Umgebung sich geändert hatte.
 - Die Frage, was nötig sei, um ein Weltklasse-Händler zu werden, führte bei Verlusten zu Frustration und dem Gefühl, weiter zurückzufallen; der Fortschritt kam, als diese ferne Zielmarke nicht mehr der Maßstab war.
+- Das Beispiel lautet: Nach 10 Trades lässt sich sagen, dass die Strategie korrekt funktioniert.
+- Optimism Bias lässt jemanden glauben, ein negatives Ereignis treffe ihn weniger wahrscheinlich; das Beispiel ist, die Strategie nicht über einen größeren Zeitraum zu testen, weil die ersten Trades ziemlich erfolgreich waren und man weiß, dass sie funktioniert.
+- Die Titanic galt bei Bau und Jungfernfahrt 1912 als technisches Wunder und als unsinkbar; Passagiere und Besatzung waren optimistisch über die scheinbar sichere Reise.
+- Nachdem das Schiff einen Eisberg getroffen hatte und zu sinken begann, schlug dieser Optimismus rasch in Panik um.
+- Das Unglück dient als Erinnerung an die möglichen Folgen von Überkonfidenz.
 
 ## Unterschiedliche Quellenpositionen
 

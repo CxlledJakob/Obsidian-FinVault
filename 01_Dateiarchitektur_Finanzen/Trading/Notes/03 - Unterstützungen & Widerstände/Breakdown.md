@@ -18,6 +18,8 @@ aktualisiert: 2026-12-18
 
 ## Kurzdefinition
 
+- Ein Breakdown ist der Kampf nahe der Unterstützung: die Richtung geht dann wahrscheinlich nach unten.
+- Short Buildup heißt die Formation, wenn der Kurs sich nahe einer Unterstützung sammelt.
 
 ## Kernaussagen
 
@@ -90,6 +92,10 @@ aktualisiert: 2026-12-18
 - Testet ein Markt ein Abwärtsniveau dreimal und prallt jedes Mal ab, das Volumen am dritten Prall lässt nach und der Anteil der Käufer an den Verkäufern, gemessen am Verhältnis von Upticks zu Downticks, bleibt recht bescheiden, dann ziehen die tiefen Preise das Kaufinteresse längerer Zeitebenen nicht an.
 - Bricht dann die Unterstützung, die dreimal gehalten hat, kommen frische Verkäufer herein, die zuvor die Dips gekauft haben.
 - Ein Abwärtsbruch der Unterstützung beschleunigt das Verkaufen derer, die überhebelt sind und Longs per Stop verlassen müssen, und er zieht das frische Verkaufen derer an, die den Breakout-Trade spielen.
+- Der Buildup frisst die Orders an Unterstützung oder Widerstand, bis keine Order mehr liegt, und setzt danach Fall oder Anstieg fort.
+- Anders als das absteigende Rechteck prallt dieser Buildup nicht von der Unterstützung ab, sondern bleibt dicht an ihr.
+- Anders als das aufsteigende Dreieck nähert sich der Buildup der Linie nicht erst an; er liegt schon dicht daran.
+- Breakdown und Breakout sehen aus wie ein bärisches oder bullisches Rechteck, sind aber kleiner im Verhältnis zur vorherigen Kursbewegung: der Kurs sammelt sich ganz unten oder ganz oben und bildet kein großes Muster.
 
 ## Voraussetzungen
 
@@ -136,11 +142,13 @@ aktualisiert: 2026-12-18
 - Schweres Volumen und eine weite Spanne machen es nahezu sicher, dass ein früheres Tief durchschlagen wird.
 - Halten die Preise danach elf Sitzungen innerhalb der Spanne dieser Abwärtsbar, ohne weiteren Abwärtsfortschritt, ist der Bruch noch nicht vollzogen.
 - Auf der Reflexrally zum Test des vorherigen Breakdowns verengt sich die Spanne und das Volumen fällt scharf.
+- Ein Breakdown ist das Entkommen aus zuvor aufgebautem Momentum.
 
 ## Risiken und Grenzen
 
 - Ein Abwärtsausbruch an der Untergrenze eines Aufwärtskanals gibt den Gewinn ab, der auf dem Weg dorthin nicht abgesichert wurde.
 - EAFE iShares und Emerging Markets iShares müssen über ihren Tiefs von 2011 bleiben. Ein Scheitern daran hätte sehr negative Folgen für Aktien überall auf der Welt, einschließlich der USA.
+- Reicht das Momentum nicht, täuscht der Kurs den Austritt vor, fällt zurück oder kehrt den Trend um; das kann in der Kerze des Kreuzens, in späteren Kerzen oder beim Retest geschehen und heißt Fakeout.
 
 ## Beispiele
 

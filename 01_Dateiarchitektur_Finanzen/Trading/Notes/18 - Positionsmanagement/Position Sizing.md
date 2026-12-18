@@ -535,6 +535,12 @@ aktualisiert: 2026-12-18
 - Derselbe Trade wird von verschiedenen Händlern unterschiedlich groß gesetzt, je nachdem ob sie Gewinne maximieren, ein bestimmtes Gewinnziel in einer gegebenen Frist erreichen oder einen anderen Portfolioteil absichern wollen.
 - Wie jeder einzelne Trade ausgeht, ist unbekannt; mit Erfahrung wächst die Sicherheit über die statistische Wahrscheinlichkeit, dass er gewinnt.
 - Ein durchdachtes Größenschema kann eine Folge hoch unsicherer Ereignisse, etwa einzelner Optionstrades, in ein beständig profitables Geschäft verwandeln.
+- Genannte Verfahren der Positionsgröße sind YOLO ohne Methode, emotionsgetriebenes Zocken, feste Größe wie 0,05 BTC je Trade, fester Wert wie 1.000 Dollar je Trade, ein fester Equity-Betrag, ein Prozentsatz des Equity, Prozent-Volatilität, die Kelly-Formel, die Max-Drawdown-Methode, Fixed Risk beziehungsweise Fixed Fractional, die Profit-Risk-Methode, ein Margin-Ziel, ein Leverage-Ziel und Optimal f.
+- Der Autor nutzt zu verschiedenen Zeiten zwei Methoden: Prozent des Equity, für Krypto über eine Max Heat von 15 bis 30 Prozent und drei feste Risiken von 2,5, 5 und 10 Prozent abgewandelt, und Fixed Fractional, das nur den Verlust bis zum Stop zählt.
+- Bei Prozent des Equity ist der Positionswert gleich dem gewählten Prozentsatz des Kontokapitals; das Risiko dieser Variante trifft die Anfangssumme, nicht die Differenz zum Stop plus Gebühren.
+- Fixed Fractional nimmt nur den Betrag, der am Stop-Loss verloren wäre, und begrenzt im klassischen Rahmen zusätzlich das Monatsrisiko auf etwa 6 Prozent, mit einem empfohlenen Start bei 1 Prozent statt bei 2 Prozent.
+- Ein genannter Rechner bestimmt die Größe aus Kontowert, riskierbarem Prozentsatz, Einstiegspreis und anfänglichem Schutzstop.
+- Die Profit-Risk-Methode startet wie Fixed Fractional und riskiert mehr, nachdem mehr gewonnen wurde.
 
 ## Funktionsweise
 
@@ -935,6 +941,10 @@ aktualisiert: 2026-12-18
 - Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
 - Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass dieses Skalierungsgesetz bei t-verteiltem Rauschen, das Exzess-Kurtosis einführt, zu aggressiv ist.
 - Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
+- Live wird mit einem kleineren Einsatz begonnen, zum Beispiel 15 Dollar je Trade, und der Betrag steigt fortlaufend bis zum festen Risikoprozentsatz von 1,5 bis 2 Prozent des Kapitals.
+- Jeder Trade wird mit 880 Dollar eröffnet, mit wenigen Ausnahmen, in denen einem gegenläufigen Trade Kapital nachgelegt wird. Die feste Summe macht die Ergebnisse über verschiedene Zeiträume vergleichbar.
+- Beim höheren Risiko von DATA/BUSD wurde die Hälfte eingesetzt, 440 Dollar. Der Rest kann später kommen, wenn BTC einen unteren Docht bildet, den DATA spiegelt, und die Preisaktion das Vertrauen erhöht.
+- Identische Muster zur selben Zeit verdoppeln den Einsatz auf derselben Strategie. Stattdessen bestimmt das Risikomanagement die Stake-Größe, nachdem der Trade gründlicher geprüft wurde.
 
 ## Risiken und Grenzen
 
@@ -1118,6 +1128,8 @@ aktualisiert: 2026-12-18
 - Der Manager schlug nicht eine Kelly-Kürzung vor, weil das Konto durch die Verluste kleiner geworden war, sondern eine willkürliche Kürzung der Größe um 50 Prozent. Kleiner zu handeln zeigte nur, dass er mit dem Trade nicht wirklich einverstanden war.
 - Zwischen einem Verlust von 200.000 Dollar und einem Gewinn von 400.000 Dollar wird die Größe eines neuen Betriebs zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
 - Nach einem Quartal können Gewinne über 400.000 Dollar mehr Kapital für diesen Trade rechtfertigen. Gewinne zwischen 0 und 200.000 Dollar lassen die Zuteilung auf dem Anfangsniveau. Verluste über 250.000 Dollar sind Anlass, den Handel zu stoppen.
+- default_qty_value gleich 100000 in der Strategy-Funktion ließ dieselbe Kreuzungsstrategie 374.353,5 Prozent Nettogewinn anzeigen.
+- Bei POLS/BUSD wurden aus Versehen 850 statt 880 Dollar eingesetzt, und gehandelt wurde das USDT-Paar im Hauptkonto statt der vorgesehenen Paarung.
 
 ## Unterschiedliche Quellenpositionen
 

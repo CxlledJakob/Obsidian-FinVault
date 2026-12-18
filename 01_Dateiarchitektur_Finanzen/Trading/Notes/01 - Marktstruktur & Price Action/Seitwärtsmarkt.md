@@ -22,6 +22,9 @@ aktualisiert: 2026-12-18
 - Ein Bracket-Markt ist ein Markt in Balance: die aktuelle Information ist aufgenommen, langfristige Käufer und Verkäufer teilen ein Wertempfinden, und der Markt wartet auf neue Information.
 - In einer Trading Range stoppen die meisten Rallyes ungefähr am selben Hoch, und die Rückgänge laufen ungefähr am selben Tief aus.
 - Neben Bullenmarkt und Bärenmarkt wird ein Trading-Range-Markt als dritter Primärtrend angenommen.
+- Ein Seitwärtsmarkt, auch lateraler Markt oder Ranging-Markt genannt, ist ein Zeitraum, in dem der Preis innerhalb einer bestimmten Spanne bleibt.
+- Ist der Zeitraum kürzer als einige Monate, heißt er Seitwärtstrend.
+- Märkte können steigen, fallen oder in einer Spanne bleiben; diese drei heißen Bullenmarkt, Bärenmarkt und Seitwärts- oder Ranging-Markt.
 
 ## Kernaussagen
 
@@ -144,6 +147,10 @@ aktualisiert: 2026-12-18
 - Die seitliche Preisentwicklung, die fortlaufende Rotation in Preisspannen, ist die visuelle Form des Gleichgewichts und der Beleg, dass die Verhandlung erleichtert wird.
 - Der Markt sucht diesen Zustand stets und verbringt dort den größten Teil seiner Zeit; dort finden Akkumulation und Distribution statt.
 - Eine Effizienz- oder Gleichgewichtszone verbraucht mehr Zeit als eine Zone der Imbalance.
+- Über Seitwärtsmärkte wird gewöhnlich nicht gesprochen, weil dort entweder keine besondere Aktivität ist oder die Nachrichten polarisiert sind und Unsicherheit erzeugen.
+- Seitwärtstrends erscheinen auch in langen Bärenmärkten, in denen viele Marktteilnehmer das Feld verlassen haben.
+- Handelt eine Kryptowährung fortlaufend in einer Preisspanne, nach oben und wieder zurück, können automatische Algorithmen sich in einer Schleife selbst füttern.
+- Der Preis trendete beim Einsatz des Indikators nicht und ging nirgendwohin; trotzdem wurde ein Pullback gesucht.
 
 ## Funktionsweise
 
@@ -178,6 +185,8 @@ aktualisiert: 2026-12-18
 - In nicht trendenden Märkten lassen sich Spread-Ideen und volatilitätsbasierte Trades erzeugen, die mit den Positionen der anderen Teammitglieder nicht korreliert sind.
 - Für den Intraday-Ansatz wird das Profil der vorherigen Session als Referenz empfohlen.
 - Nach dem vollständigen Durchlauf zeigt sich totale Balance als fortlaufender Abprall zwischen den Extremen der Value Area.
+- Wer diese Schleife rechtzeitig erkennt, kann long gehen, wenn der Preis niedrig ist, an der Obergrenze der Spanne verkaufen und shorten, bis der Preis wieder unten ist.
+- Der Autor hält eigene Strategien für Bullen-, Bären- und Seitwärtsmärkte; im Seitwärtsmarkt ist ein paralleler Kanal leichter zu handeln, mit Long an der Unterseite und Short an der Oberseite.
 
 ## Regeln und Kriterien
 
@@ -247,6 +256,7 @@ aktualisiert: 2026-12-18
 - Die operative Idee lautet dann, tief zu kaufen und hoch zu verkaufen.
 - Solange sich die Stimmung nicht ändert, wird die Umkehr an den Extremen der Value Area des Vortags gesucht.
 - Das Mindestziel dieser Umkehr ist der Test des VPOC, das ehrgeizigste Ziel der vollständige Durchlauf bis zum gegenüberliegenden Extrem.
+- Die Beispielstrategie wird nicht nur über ein Jahr gebacktestet, sondern zusätzlich über einen Bärenmarkt, einen Seitwärtsmarkt und einen Bullenmarkt.
 
 ## Risiken und Grenzen
 
@@ -259,6 +269,7 @@ aktualisiert: 2026-12-18
 - Sobald die Volumen anzogen und die Indizes trendeten, war dasselbe Stocken keine Range mehr, sondern eine Pause in einer impulsiven Bewegung nach oben, und die alten Setups wurden zu Desastern.
 - Zu den Marktlagen, die mit dem Nichtumsetzen von Handelsplänen einhergingen, gehören ein langsamer, stiller Markt, ein choppyer Markt und ein Range-Trade.
 - Langeweile, ein choppyer Markt, gehetzte Vorbereitung und der Zwang, Geld machen zu müssen, ergeben den Versuch, zu hart etwas zu erzwingen, in einem Markt, der wenig Richtungsbewegung bietet und für den man schlecht vorbereitet ist.
+- Für einen nicht trendenden Markt kann ein Stop-Loss ungeeignet sein, während er für ein Trendsystem in einem Trendmarkt wirksam ist.
 
 ## Beispiele
 
@@ -282,6 +293,7 @@ aktualisiert: 2026-12-18
 - Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der Tag ein Trendtag sei; damit war wahrscheinlich, in einer Range zu handeln, oszillierend um einen zentralen Durchschnittspreis.
 - Der Long im S&P-E-Mini wurde gesetzt, als die Preisaktion unter diesen Kandidatenpreis lief, in einer Weise, die zu einem Range-Trade passte, und sparte mehrere Punkte.
 - Der Pfad ohne Drift in Tabelle 7.2 hat dieselbe Jahresvolatilität von 23,44 Prozent wie der driftende Pfad. Hedge zur impliziten Volatilität: 6.765 Dollar. Hedge zur realisierten Volatilität: 3.078 Dollar.
+- Das Beispiel einer solchen Spanne hat niedriges Volumen, ein Steigen und Fallen um 8 Prozent, und jede Kerze steht für 1 Stunde.
 
 ## Unterschiedliche Quellenpositionen
 

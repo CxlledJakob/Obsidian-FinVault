@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/12 - Momentum/12 - Momentum|12 - Momentum]]"
 weitere_hauptthemen: []
 unterthema: "Divergenzen"
@@ -10,22 +10,26 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-18
 ---
 
 # Verdeckte bullische Divergenz
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die verdeckte bullische Divergenz der Klasse A liegt vor, wenn der Kurs höhere Tiefs und der Oszillator tiefere Tiefs hat.
 
 ## Kernaussagen
 
+- In derselben Class-A-Liste steht eine weitere Zeile, im Wortlaut erneut Hidden bullish: der Kurs hat tiefere Hochs und der Oszillator höhere Hochs.
+- Verdeckte Divergenzen sind wie die regulären vorhersagend; wie lange der Kurs für die angezeigte Bewegung braucht, ist unbekannt.
 
 ## Funktionsweise
 
+- Verdeckte Divergenzen sind Fortsetzungssignale und treten während eines bestehenden Trends auf, gewöhnlich wenn ein Pullback in diesem Trend beendet ist.
+- Bullische Divergenzen liest man an den Tiefs.
+- Klasse A sind die starken Divergenzen.
 
 ## Voraussetzungen
 

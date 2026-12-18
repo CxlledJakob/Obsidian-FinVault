@@ -31,6 +31,7 @@ aktualisiert: 2026-12-18
 
 ## Funktionsweise
 
+- Eine Iceberg-Order wird eingesetzt, wenn die Summe sehr groß ist und den Markt nicht beeinflussen soll: sie stellt eine kleinere Limit-Order und nach jeder Ausführung erneut eine Limit-Order desselben Werts.
 
 ## Voraussetzungen
 
@@ -40,6 +41,7 @@ aktualisiert: 2026-12-18
 
 ## Regeln und Kriterien
 
+- Wird eine Limit-Order einer bestimmten Größe gefüllt und sofort am selben Preis von einer Order exakt derselben Größe abgelöst, kann das eine Iceberg-Order anzeigen und eine versteckte Unterstützungs- oder Widerstandslinie markieren.
 
 ## Risiken und Grenzen
 

@@ -308,6 +308,30 @@ aktualisiert: 2026-12-18
 - Gute Trader schließen die Position, wenn sie glauben, unrecht zu haben; große Trader drehen sie um.
 - Nach einem verlorenen Trade wird nicht hinterhergejagt, und ein Trade wird nicht vorweggenommen.
 - Im Tab „Normal Noise simple“ wird die Position gehalten, bis der Basiswert zum fairen Wert zurückkehrt.
+- Einen perfekten Ausstieg gibt es ebenso wenig wie einen perfekten Einstieg; ausgestiegen wird nach den Bedingungen der Strategie.
+- Der Take-Profit kann auf R im Verhältnis 2:1 zum Stop, auf einer Widerstandslinie, einer Fibonacci-Folge oder auf anderen Bedingungen beruhen.
+- Geteilte Ziele auf dem 4-Stunden-Chart: der erste Gewinn an einer lokalen 4-Stunden-Widerstandslinie, der nächste vor einer Wochenlinie, der letzte vor einer sehr starken Monatslinie.
+- Wegen exponentieller Anstiege von Krypto-Tokens, die es so im klassischen Aktienhandel nicht gibt, lässt der Autor fast immer 10 Prozent des ursprünglichen Einstiegs bis zu einer höheren Widerstandslinie laufen oder behält sie als Tokens; das schmälert den Gewinn wie eine Steuer. Gedacht ist das erst, wenn man bereits profitabel ist und diese Läufe vermisst.
+- Eine frühe Exit-Bedingung oder Trade-Invalidierung liegt vor, wenn im Long ein Doppeltop oder eine starke Widerstandslinie erscheint oder der Trade zu lange läuft, ohne dass der Preis sich in eine Richtung bewegt.
+- Im Forward-Test kann der Preis schon gelaufen sein, die Unterstützung weiter weg liegen und das Take-Profit dadurch höher ausfallen als im Plan; ist das eine Abwandlung, wird sie anders gekennzeichnet, damit ihre Ergebnisse nicht zur Originalstrategie zählen.
+- Im Nur-Long-Beispiel von TradingView wird über strategy.exit geschlossen, wenn die Positionsgröße größer als null ist und der kurze Durchschnitt den langen nach unten kreuzt, mit Stop gleich Close.
+- In Freqtrade hängt die Ausstiegsbedingung daran, dass der lange SMA den kurzen nach oben kreuzt, ohne die Verschiebung um eine Kerze, die der Einstieg verwendet.
+- Im Code stehen minimal_roi von 0 auf 10,5, stoploss auf minus 1,0, trailing_stop auf False, process_only_new_candles auf False, use_exit_signal auf True, exit_profit_only auf False und ignore_roi_if_entry_signal auf False. Der Text sagt, minimal_roi, stoploss und trailing_stop würden nicht genutzt.
+- Ausstiege sind Market Orders mit Time in Force GTC.
+- Ausgestiegen wird, wenn MA 9 unter MA 21 kreuzt. Im Code kreuzt SMA 21 über SMA 9, und exit_long wird auf 1 gesetzt.
+- Ein Volatilitätsausstieg ersetzt die Ausstiegsbedingung: nach Y Kerzen, sobald mindestens Z Prozent Gewinn erreicht sind, wenn das System X Prozent volatil ist.
+- Am Anfang sind Indikatoren vorzuziehen, die Information über die Preisbewegung liefern, und keine Indikatoren, die Ein- und Ausstiegsorte vorgeben, bis ein Gefühl für die Bewegung da ist.
+- Verschwindet das Einstiegssignal, der graue oder orange Pfeil und die graue oder grüne Fläche, gilt der Trade als gegen die Position gelaufen und wird geschlossen.
+- Bei diesem Ausstieg war ein SL-Timeout von 300 Sekunden gesetzt.
+- Läuft der Kurs danach doch in die erwartete Richtung, muss der Indikator nicht falsch sein: die Bedingungen können Verlustlagen ähnlich genug sein, dass schnelles Schließen besser ist.
+- Sieht man SL-Hunting, lässt sich der Ausstieg mit einem SL-Timeout oder einem höher gezogenen Stop anpassen, oder das Ereignis bleibt Teil der Statistik, einschließlich der Fälle, in denen man davon profitiert.
+- Viele abgelehnte Kerzen sind ein Grund zu schließen, und der Schluss kann auf dem Docht liegen.
+- Ein verlierender Trade wird bevorzugt schnell verlassen, auch wenn dadurch mehr Gelegenheiten entgehen, und später zu einem besseren Preis wieder eröffnet.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam und kann für einen nicht trendenden Markt oder ein Mean-Reversion-System ungeeignet sein.
+- Gewinnmitnahme nützt einer Mean-Reversion- oder Kurzfriststrategie und ist in einem Trendmarkt oder bei langfristigem Vorgehen weniger wirksam.
+- Zu Lernzwecken stehen in allen Trades dieses Buchs Stops; im eigenen Handel setzt der Autor sie nicht immer, und die Praxis gilt nicht in jeder Lage.
+- Wird das Stop-Signal des Indikators verpasst, hier um 8 Uhr UTC, läuft der Trade weiter, bis der eigene Stop-Loss greift.
+- Ohne weitere Bestätigung eines möglichen Rücksetzers außer dem Widerstand läuft ein Spike durch diese Linie, ohne dort zu reagieren.
 
 ## Risiken und Grenzen
 
@@ -322,6 +346,9 @@ aktualisiert: 2026-12-18
 - Die Frage, wann eine Katastrophenbewegung vorbei ist, ist nicht mit dem Erfolg beantwortet, den der Autor in anderen Bereichen der Statistical-Arbitrage-Modellierung erreicht hat.
 - Für Modellierung und Vorschrift der Handelsregel bleibt an dieser Stelle viel Raum zur Verbesserung.
 - Traditionelle Durchschnittssysteme steigen oft mehrere Tage nach der Richtungsänderung aus, geben Gewinne zurück und können Gewinner in Verlierer drehen.
+- SHIELD markiert den Stop nur auf dem Chart und verkauft bei Treffer nicht von Hand, sondern behandelt die Position als Investment; alternativ holt ein Take-Profit bei 0 Prozent den Einsatz heraus. In beiden Fällen wird der Trade im Journal als Verlust gebucht. Die Investment-Variante bindet Kapital und kann am Beginn eines Bärenmarktes über Jahre entwertete Coins hinterlassen.
+- Bedingungen werden am Kerzenschluss berechnet, sodass Ausstiege, die live auslösen würden, im Skript fehlen können.
+- Trades auf höheren Timeframes dauern länger, binden Kapital und können bei plötzlichen Marktereignissen ausgestoppt werden, auch mit guter Strategie.
 
 ## Beispiele
 
@@ -332,6 +359,7 @@ aktualisiert: 2026-12-18
 - Beim Kauf von Molycorp (MCP) hieß die Strategie „pullback to value“. Am Folgetag wurde mit kleinem Gewinn verkauft. Die Nachschau zeigte, dass die Wiederaufnahme des Bärentrends verpasst wurde; der kleine Gewinn war richtig, ein großer Trade wurde übersehen. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
 - O’Neils grundlegende Gewinnregel nimmt 20 Prozent Gewinn mit, sobald er erreicht ist. Bei einem Stop von etwa 8 Prozent ist das ein 2,5-R-Gewinn und damit ein Ziel. Er mildert die Regel mit 36 weiteren Verkaufsregeln und acht weiteren Regeln, wann eine Aktie zu halten ist.
 - Der Besucher aus Australien hatte nur Einstiege erforscht. Der Autor verlangte mindestens ebenso viel Zeit für Gewinnausstiege wie für den Einstieg und mindestens ebenso viel, eher mehr, für das Position Sizing.
+- Beim Listing einer neuen Münze auf Binance kaufte der Autor nach dem ersten Dump-Loch und verkaufte bei 20 Prozent und mehr.
 
 ## Unterschiedliche Quellenpositionen
 

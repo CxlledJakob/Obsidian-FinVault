@@ -92,6 +92,10 @@ aktualisiert: 2026-12-18
 - Am Anfang eines Impulses steht gewöhnlich ein relativ hohes Volumen. Am Anfang einer Korrektur ist dieses Volumen nicht zu sehen.
 - Eine Divergenz im Vergleich liegt vor, wenn ein Impuls von kleinerem Volumen begleitet wird als zuvor gesehen, oder wenn eine Korrektur relativ höheres Volumen zeigt.
 - Harmonie im Vergleich heißt, dass die bullischen Impulse von Aufwärtswellen mit größerem Volumen begleitet werden als die bärischen Korrekturen und dass neue Hochs mit steigendem Wellenvolumen entstehen.
+- Der Vergleich läuft über die lokale Spanne der Volumenbalken, nicht über einen einzelnen Balken; der MA30 zeigt die historische Richtung.
+- Hohes Volumen vor 20 Kerzen und sehr niedriges Volumen jetzt heißt, dass das erkannte Muster für die Trader noch nicht interessant ist.
+- Steigt das Volumen gegenüber der letzten Periode auf einem bärischen Muster an, kann ein Marktrückgang folgen.
+- Dieselbe Methode lässt sich ohne die gesetzte MA-Länge 30 und ohne die mitgehandelte Richtung dieses Durchschnitts nicht nachbauen.
 
 ## Risiken und Grenzen
 

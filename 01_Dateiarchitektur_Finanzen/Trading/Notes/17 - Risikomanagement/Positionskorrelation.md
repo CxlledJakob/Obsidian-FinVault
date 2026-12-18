@@ -89,6 +89,8 @@ aktualisiert: 2026-12-18
 - Weil niemand das Gesamtportfolio streng beaufsichtigte, gingen die großen Trader zeitweise überlappende oder identische Positionen ein.
 - Durch diese überlappenden Positionen trug die Firma weit mehr Risiko, als die Manager erkannten.
 - Die verdeckte Häufung derselben Risiken endete in einem steilen Verlust und der Entlassung vieler Trader.
+- Die meisten Tokens an zentralen Börsen folgen BTC. Wer identische Muster handelt, die den BTC-Move auf demselben Timeframe und zur selben Zeit spiegeln, setzt das Geld doppelt auf die Strategie.
+- Altcoins korrelieren nicht immer wie erwartet. Fällt BTC, fallen sie oft weiter. Erholt sich BTC, erholen sie sich oft stärker.
 
 ## Funktionsweise
 
@@ -125,6 +127,7 @@ aktualisiert: 2026-12-18
 - In den Phasen überlappender Positionen trug die Firma weit mehr Risiko, als die Manager erkannten.
 - Das endete in einem steilen Verlust und der Entlassung vieler Trader.
 - Ohne strenge Aufsicht über das Risiko und ohne Best Practices wurde die Verwundbarkeit zu spät erkannt.
+- Token, die BTC spiegeln, auf demselben Muster zu handeln, multipliziert das Investment und das Risiko.
 
 ## Beispiele
 
@@ -141,6 +144,9 @@ aktualisiert: 2026-12-18
 - Ein Händler mit vielen Titeln und Optionen für Hedging und Richtung war oberflächlich breit aufgestellt, aber alle Positionen hingen vom Aufwärtstrend ab; in der Range und im Bärenmarkt endeten die Gewinne.
 - Hochfrequente Daytrader senken die Gleichläufigkeit durch eine relativ ausgeglichene Mischung aus Long- und Short-Positionen, durch verschiedene Zeitrahmen oder durch verschiedene Aktien.
 - Im Paarbeispiel stehen der Russell 2000 und der Dow Jones Industrial in gleichen Dollarbeträgen gegeneinander, ausgelöst durch relative Stärke des NYSE TICK gegenüber dem Dow TICK, sodass die beiden Seiten nicht dieselbe Wette auf die Richtung des S&P 500 sind.
+- Der ETH-Trade war ein Hedge gegen den Trend, weil bereits eine Long-Position in BTC lief.
+- DATA/BUSD und GRT/BUSD spiegelten einander. Zwei solche Trades sind keine zwei unabhängigen Ergebnisse, sondern eine Verdopplung auf demselben Ereignis, und hätten beide Verluste sein können.
+- In der Zwischenbilanz der ersten Trades waren es zwei riskante Gewinne und ein Teilgewinn. Der verpasste zweite Trade zählt neutral. Vier Gewinne waren es nicht.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Notional Exposure
@@ -61,6 +61,9 @@ aktualisiert: 2026-12-17
 - Ein Kontrakt ist eine Einheit eines Rohstoffs oder Futures. Ein Maiskontrakt umfasst 5.000 Bushel.
 - Eine Tagesbewegung von 4 Cent im Mais entspricht bei 5.000 Bushel einer Preisvariation von 200 Dollar.
 - Ein Goldkontrakt umfasst 100 Unzen, und ein Punkt ist 100 Dollar wert. Bei einer Tagesrange von 3 Dollar hat ein Kontrakt 300 Dollar Tagesvolatilität.
+- Im Krypto-Futures-Handel ist die gesteuerte Positionsgröße der gehebelte Nominalwert: an Binance können 100 Dollar bei bis zu 125x eine Position um 11.660 Dollar kontrollieren, etwas weniger wegen der Gebühren.
+- 300 Dollar bei 10x und 3.000 Dollar bei 1x sind im Ergebnis dieselbe Position; der Hebel ändert hier den Kapitaleinsatz, nicht den Nominalwert.
+- Für eine Position von 1.000 Dollar bei 10x beträgt der eigene Einsatz 100 Dollar und der geliehene Teil 900 Dollar; bei 5x sind mindestens 200 Dollar eigener Einsatz nötig.
 
 ## Funktionsweise
 

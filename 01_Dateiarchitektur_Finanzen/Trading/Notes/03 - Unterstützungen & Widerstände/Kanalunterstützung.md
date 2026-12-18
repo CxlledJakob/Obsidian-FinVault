@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Kanalunterstützung
@@ -28,6 +28,9 @@ aktualisiert: 2026-12-14
 - Fallen die Preise unter ihren gleitenden Durchschnitt, steigen Schnäppchenjäger ein. Deren Käufe und das Decken der Bären stoppen den Rückgang und heben die Preise.
 - Ist der Kanal relativ flach, ist der Markt nahe dem Boden seines Handelskanals fast immer ein guter Kauf.
 - Ein Rückgang, der bei minus 2 ATRs stoppt, ist ein Zeichen der Bodenbildung. Ein falscher Abwärtsausbruch bis minus 3 ATRs, der dieses Tief verwirft, ist ein Kauf.
+- Kurzfristig liegt BTC in einem Abwärtskanal. Der zweite parallele Kanal setzt den ersten fort. Ein weiterer paralleler Kanal ist schwerer zu bestimmen und weniger flüssig.
+- Der zuvor bestimmte Kanal funktionierte, und an der identifizierten Unterstützung reagierte der Preis wie erwartet.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
@@ -37,6 +40,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Der BTC-Long entstand, weil der Preis auf die untere Kanalunterstützung gefallen war. Der Einstieg lag bei 25.643 und der Stop bei 25.012.
+- Weist die Mittellinie ab, kann der Preis zur unteren Kanallinie zurückkehren. Deshalb liegt ein Teilziel bei 26.277.
 
 ## Regeln und Kriterien
 

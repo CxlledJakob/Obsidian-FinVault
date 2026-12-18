@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bullish Engulfing
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Eine Engulfing-Kerze ist eine Kerze, deren Spanne die Spanne der vorherigen Kerze vollständig umschließt.
+- Bullish Engulfing ist ein Zwei-Kerzen-Muster, in dem die bullische Kerze die bärische Kerze umschließt und enthält.
 
 ## Kernaussagen
 
@@ -33,6 +34,7 @@ aktualisiert: 2026-12-17
 
 ## Funktionsweise
 
+- Die Geschichte lautet: die Bären versuchen, den Preis nach unten zu nehmen, dann reagieren die Bullen kraftvoll und bringen den Preis deutlich über den Punkt, an dem die Bären zu kämpfen begonnen haben.
 
 ## Voraussetzungen
 
@@ -42,9 +44,13 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Was vor dem Muster geschieht, wird immer berücksichtigt; Muster aus einer Kerze sind nur im passenden Kontext gültig, so wie ein Inverted Hammer nur in einem Abwärtstrend gültig ist.
 
 ## Risiken und Grenzen
 
+- Nicht allein nach diesem Kerzenmuster handeln; eine Konfluenz aus Mustern und Indikatoren und mindestens drei weitere Konfluenzpunkte eines anderen Typs erhöhen die Verlässlichkeit.
+- Extrem schwer zu testen; Bulkowski hat das für Aktien versucht, der passende Ein- und Ausstieg bleibt strittig, und ein vor mehr als fünf Jahren in einem Aktienbuch gezeigtes Muster gilt im heutigen Kryptomarkt erst nach Test.
+- Der Preis kann danach weiter in die alte Richtung laufen; das Muster zeigt nur einen Aspekt der Lage.
 
 ## Beispiele
 

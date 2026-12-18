@@ -28,6 +28,7 @@ aktualisiert: 2026-12-18
 - Eine bärische Momentumumkehr ist der Wechsel von einem bullischen zu einem bärischen Momentumtrend; bei einem Zweilinien-Indikator kreuzt die schnelle Linie unter die langsame.
 - Eine bullische Momentumumkehr ist der Wechsel von einem bärischen zu einem bullischen Momentumtrend; die schnelle Linie kreuzt über die langsame.
 - Momentum-Trendumkehren sind neben den Momentum-Eigenschaften eine der zwei großen Gruppen der Momentum-Deutung.
+- Momentum ist ein kurzfristiger Schub, der gegen den aktuellen Trend laufen kann; der Trend ist die allgemeine Richtung über einen hinreichend langen Zeitraum.
 
 ## Kernaussagen
 
@@ -115,6 +116,8 @@ aktualisiert: 2026-12-18
 
 ## Anwendung im Trading
 
+- Professionelle Trader nutzen den Rate of Change, um den Punkt zu bestimmen, an dem das Momentum die Richtung wechselt.
+- In der Kategorieliste des Autors steht der Rate of Change unter der Volatilität.
 
 ## Regeln und Kriterien
 

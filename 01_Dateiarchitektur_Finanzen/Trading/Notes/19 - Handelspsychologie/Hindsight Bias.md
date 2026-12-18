@@ -21,6 +21,7 @@ aktualisiert: 2026-12-18
 - Hindsight Bias zeigt sich daran, dass der passende Trade im Rückblick leicht zu sehen ist, während das Ausführen in der Lage selbst extrem schwer war.
 - Der Hindsight Bias erzeugt die Illusion, die Vorhersage eines unsicheren Ereignisses sei leichter gewesen, als sie wirklich war, sobald der Ausgang im Rückblick bekannt ist.
 - Hindsight-Bias heißt bei Steenbarger, die eigenen Vorhersagefähigkeiten zu überschätzen, nachdem man die Bewertung der Information geändert hat, sobald die Ergebnisse bekannt sind.
+- Hindsight Bias heißt auch Knew-it-all-along-Phänomen oder schleichender Determinismus: Menschen halten vergangene Ereignisse für vorhersagbarer, als sie waren, und glauben nach dem Ereignis oft, sie hätten den Ausgang schon vorher mit hohem Grad an Gewissheit vorhergesagt oder gekannt.
 
 ## Kernaussagen
 
@@ -84,6 +85,14 @@ aktualisiert: 2026-12-18
 - Das gilt auf jeder Ebene einer Handelsoperation. Bei einem neuen Trade oder einem neuen Trader braucht es klar definierte Zeitpläne und Ziele.
 - Die größte Gefahr des Hindsight im Handel ist, zu groß zu handeln. Es ist leicht, das Ergebnis anzusehen, zu denken, man habe gewusst, dass es so kommt, und beim nächsten Mal viel größer zu handeln.
 - Der Bias führt dazu, Menschen nach dem Ereignis ungebührlich zu tadeln, weil im Rückblick jede Marktentwicklung offensichtlich wirkt. Wer andere Trader führt, muss das besonders beachten, sonst wirkt er nur als jemand, der am Montagmorgen das Offensichtliche erklärt.
+- Im Rückblick auf einen Chart sind Muster sehr leicht zu sehen; es gibt immer eine bullische Flagge, die nicht bemerkt wurde, oder einen parallelen Kanal, der handelbar gewesen wäre.
+- Geht man mit Bar Replay an den Zeitpunkt, an dem ein Muster entsteht, sind die frühen Stadien leicht zu übersehen, oder ein anderes Muster ist zu diesem Zeitpunkt genauso gültig wie das, das sich danach gebildet hat.
+- Chartlesen ist kein klar definierter Prozess; es bleibt immer Mehrdeutigkeit, und Muster werden übersehen.
+- In jeder Analyse werden Dutzende Muster verpasst, und das soll nicht stören, solange das Handelsergebnis netto positiv ist.
+- Kommentare und Erklärungen, die nach dem Trade ergänzt werden, sind standardmäßig verzerrt.
+- Die Gründe für den Einstieg wurden beim Einstieg notiert und danach nicht aktualisiert; deshalb bleiben Feststellungen wie „das habe ich nicht bemerkt“ stehen.
+- Erklärungen können Annahmen sein, die erst nach dem bekannten Ausgang gebildet werden.
+- Mehr Gewinne als Verluste in der nachträglichen Darstellung widersprechen der zuvor betonten Verluststatistik; der Autor hatte mehr Glück als gewöhnlich und hatte diese Ergebnisse nicht erwartet.
 
 ## Funktionsweise
 
@@ -147,6 +156,11 @@ aktualisiert: 2026-12-18
 - Ganze Pläne auf Preis-Momentum-Divergenz mit gut gewählten Beispielen hat er nie Geld verdienen sehen; sie werden an naive Trader verkauft, die nicht selbst prüfen, wie nützlich oder nutzlos die Setups sind.
 - Systeme, die Einstellungen an historischen Daten optimieren und erstaunliche Ergebnisse behaupten, hält er für Unsinn in Handelspublikationen.
 - Wer die TMT-Blase der späten 1990er als Blase bezeichnete, galt als Trottel. Heute meint jeder, es gewusst zu haben, obwohl er damals voll investiert war.
+- Das Chart-Beispiel lautet, man sehe, wie oft sich die Strategie anwenden lässt, hier, hier und hier.
+- Die Übung ordnet das „Ich hab’s dir gesagt“ nach einer Trennung und das „Ich wusste, sie gewinnen“ nach dem Spiel dem Hindsight Bias zu, wenn vor dem Ereignis nur die offene Frage stand, ob sie gewinnen.
+- Die Auflösung der Übung lautet, die Antwort auf eine bereits vergangene Lage sei leicht zu kennen, den Ausgang zu bestimmen, solange die Lage noch in der Zukunft liegt, gelinge daraus nicht.
+- In den überlappenden Abbildungen sind Bullenflagge und Schulter-Kopf-Schulter beide vorhanden; je nachdem, welche Abbildung man ansieht, wirkt die andere Lesart klar falsch.
+- Der Hindsight Bias sabotiert dazu, sich für falsch zu halten, obwohl beide Muster da waren.
 
 ## Unterschiedliche Quellenpositionen
 

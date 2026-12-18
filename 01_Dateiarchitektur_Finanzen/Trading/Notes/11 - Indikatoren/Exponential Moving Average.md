@@ -72,6 +72,11 @@ aktualisiert: 2026-12-18
 - Mit einem einzelnen Indikator oder auch nur einem Paar gleitender Durchschnitte lässt sich nicht erfolgreich handeln; Märkte sind dafür zu komplex. Nötig sind mehrere Indikatoren und mehr als eine Zeitebene.
 - Wer den Wert definieren kann, zielt darauf, auf oder unter dem Wert zu kaufen und über dem Wert zu verkaufen.
 - Neben dem einfachen gibt es gewichtete, exponentielle, verschobene und adaptive gleitende Durchschnitte. Jede Art soll bestimmte Probleme der anderen lösen und erzeugt eigene Probleme.
+- Die Kreuzung exponentieller gleitender Durchschnitte funktioniert in der Theorie und auch, wenn Ein- und Ausstiege auf dem Chart eingezeichnet werden, aber nicht, wenn die Zahlen durchgerechnet werden.
+- Der Indikator repaintet den Chart, zeichnet die Linien also nachträglich neu, und lässt die niedrigeren Timeframes außer Acht.
+- Dieselbe Kreuzung berücksichtigt Gebühren und Slippage nicht, und beides kann sich beim Handel schnell summieren.
+- Der Text sagt, dass dasselbe für jede andere Strategie gelten kann, nicht nur für die Kreuzung des exponentiellen gleitenden Durchschnitts.
+- Der exponentielle gleitende Durchschnitt gehört zusammen mit dem Relative Strength Index zu den meistgenutzten Indikatoren im Handel.
 
 ## Funktionsweise
 

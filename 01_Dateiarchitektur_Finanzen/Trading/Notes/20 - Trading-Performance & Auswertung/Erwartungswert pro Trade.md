@@ -135,6 +135,18 @@ aktualisiert: 2026-12-18
 - Über 100 Trades wird dieser Edge sichtbar. Über etwa 10 oder 20 Trades dominieren zufällige Serien.
 - Ein kleiner Edge wird nach genügend Fällen sichtbar. Deshalb ist weiteres Setzen in Las Vegas sinnvoll, solange die Odds mit einem sind.
 - Alles auf eine einzelne Wette zu setzen, sucht den Ruin, weil die Zufälligkeit des Pfades aus dem Spiel nehmen kann. Mäßige Einsätze bei konstantem Edge lassen mehr Wetten den Zufall überwinden.
+- Eine hohe Trefferquote bedeutet keinen hohen Gewinn: 75 Prozent Treffer mit 1 Dollar Gewinn und 10 Dollar Verlust ergeben über 1.000 Trades minus 1.750 Dollar, 20 Prozent Treffer mit 10 Dollar Gewinn und 1 Dollar Verlust ergeben plus 1.200 Dollar.
+- Über lange Zeit ist die zweite Strategie profitabler; in den ersten Trades kann sie hinter der ersten liegen, analog zu vier, fünf oder sechs Köpfen in Folge bei einem fairen Münzwurf.
+- Zufällig meint hier nicht eine 50-zu-50-Chance: selbst ein Trade mit 99 Prozent Erfolgsquote scheitert über die Zeit in 1 von 100 Fällen, und jeder einzelne genommene Trade kann dieser eine sein.
+- Der Ausgang eines einzelnen Trades bleibt zufällig, weil sich nicht alle Faktoren berücksichtigen lassen, die in diesen Trade eingehen.
+- Fünf aufeinanderfolgende erfolgreiche Anwendungen einer Strategie sind statistisch irrelevant und sehen in einem Video trotzdem gut aus.
+- Venture-Capital-Firmen verlieren bei der Mehrheit ihrer Investments viel, holen alles wieder herein und kommen aus den besten 3 bis 4 Prozent der Investments mit Gewinn heraus.
+- Jeder Trade ist zufällig, weil sich nie alles berücksichtigen lässt, was in ihn eingeht: immer kann eine Nachricht, gehandelte Insiderinformation oder ein großer Venture-Capital-Fonds etwas tun, das nicht erwartet werden konnte.
+- Selbst wenn das gehandelte Muster Gewinn bringt, hatte dieser eine Trade einen zufälligen Ausgang.
+- Das Muster ist profitabel wegen der Statistik: über die Zeit wird das Handeln des Musters profitabel, nicht weil dieser eine Trade mit dem Muster profitabel ist.
+- Gegen einen zufälligen Markt wird mit einer profitablen Technik durch die Verluste hindurch gehandelt, im Wissen, dass man im Durchschnitt profitabel ist.
+- Zehn Verluste von je 1 Dollar und ein Gewinn von 30 Dollar beim elften Mal werden als tragfähiges Bild eines hohen R genannt.
+- Ein hochriskanter Trade, der in die andere Richtung läuft, wird auf Statistik und wahrscheinlich fehlende gründliche Planung zurückgeführt.
 
 ## Funktionsweise
 
@@ -215,6 +227,7 @@ aktualisiert: 2026-12-18
 - In 100 Zügen dieses Spiels treten wahrscheinlich sechs oder sieben Verluste in Folge auf, und diese Serie kann den 5-zu-1-Verlust enthalten.
 - Am Ende verliert gewöhnlich die Hälfte Geld, und viele gehen wegen schlechten Money Managements pleite.
 - Das Spiel auf der Website gibt eine positive Erwartung vor und betont nur Positionsgröße und das Laufenlassen der Gewinne. Wer dort nicht gewinnt, hat nach Tharp im Markt keine Chance.
+- Beim Replay zufälliger vergangener Kerzen und beim Handel auf der Stelle gelingen meist die Trades, und es gibt immer einen Tag, an dem die meisten Trades scheitern, gewöhnlich wegen der Zufälligkeit des Marktes und nicht, weil die Einstiege nicht gut genug waren.
 
 ## Unterschiedliche Quellenpositionen
 

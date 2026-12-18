@@ -211,6 +211,13 @@ aktualisiert: 2026-12-18
 - Je Underlying wird der Anteil der Tage festgehalten, die Gewinner oder Verlierer sind.
 - Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben.
 - Ein Short-Straddle gewinnt an mehr Tagen, als er verliert, seine Verluste sind aber tendenziell größer als seine Gewinne.
+- Eine hohe Trefferquote bedeutet keinen hohen Gewinn.
+- Selbst eine Erfolgsquote von 99 Prozent scheitert über die Zeit in 1 von 100 Fällen, und der einzelne Trade kann genau dieser eine sein.
+- Fünf aufeinanderfolgende Erfolge sind statistisch irrelevant.
+- Die Trefferquote lag bei 38,46 Prozent: 10 Trades gewonnen, 15 verloren, und einen Trade hat der Autor nicht erwischt.
+- Die niedrige Quote folgt daraus, dass in diesem Kapitel absichtlich riskantere Trades gewählt wurden, um verschiedene Perspektiven und Winkel zu zeigen.
+- Kalkulierte Risiken können wertvolle Lernerfahrung bringen, auch wenn die Trefferquote dadurch niedriger liegt.
+- Nur die sicherste Strategie für optimale Ergebnisse zu handeln kann eintönig sein und die Tiefe der gelernten Lektionen begrenzen.
 
 ## Funktionsweise
 
@@ -259,6 +266,9 @@ aktualisiert: 2026-12-18
 - Maxwell verdiente im Scalp-Modus überraschend konsistent und verdiente nicht mehr, wenn er Positionen über Stunden oder Tage auf vorhergesagten Niveaus hielt.
 - Sind 55 Prozent der Tage Gewinner, wird es nicht einfach dadurch besser, dass man diese Quote auf 65 Prozent hebt. Viele der Kennzahlen hängen zusammen.
 - Manche Trader brauchen die regelmäßigen Gewinne der Short-Volatilität, andere kommen mit langen Verlustphasen und großen Gewinnen der Long-Volatilität zurecht. Beides gleich gut zu können ist unwahrscheinlich.
+- Aus den letzten 50 Trades zu schließen, die Strategie funktioniere, ist Unempfindlichkeit gegenüber der Stichprobengröße: die Wahrscheinlichkeit einer Stichprobenstatistik wird ohne Rücksicht auf die Stichprobengröße beurteilt.
+- Nach 10 Trades zu sagen, die Strategie funktioniere korrekt, überschätzt, was diese Trefferquote trägt.
+- Über lange Zeit liegt die 20-Prozent-Variante vorn; in den ersten Trades kann die 75-Prozent-Variante trotzdem besser dastehen.
 
 ## Beispiele
 
@@ -316,6 +326,9 @@ aktualisiert: 2026-12-18
 - Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar, besonders außerhalb von Strategien mit hoher Trefferquote und hohem Blowup wie dem nackten Optionsverkauf. Über etwa 10 oder 20 Trades können zufällige Serien das Bild beherrschen.
 - Im IBM-Beispiel der Tabelle 9.1 stehen 16 Gewinntagen 6 Verlusttage gegenüber.
 - Ein Scalper von Commodity-Future-Spreads hatte 80 Prozent Gewinntage, also 20 Prozent Verlusttage. Zwei Verlusttage in Folge waren deshalb nicht ungewöhnlich.
+- 75 Prozent Treffer, 1 Dollar Gewinn in 75 Prozent der Fälle und 10 Dollar Verlust in 25 Prozent der Fälle, ergeben über 1.000 Trades minus 1.750 Dollar.
+- PrivateMACross hatte im Bullenmarkt-Backtest auf BTC/BUSD vom 27. März 2020 bis 28. März 2021 bei 8 Einstiegen eine Trefferquote von 62,5 Prozent.
+- Im Bärenmarkt-Backtest vom 11. August 2021 bis 12. August 2022 lag die Trefferquote bei denselben 8 Einstiegen bei 25 Prozent, bei minus 1,49 Prozent Gewinn.
 
 ## Unterschiedliche Quellenpositionen
 

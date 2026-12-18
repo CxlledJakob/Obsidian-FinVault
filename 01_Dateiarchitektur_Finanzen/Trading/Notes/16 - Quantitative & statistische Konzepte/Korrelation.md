@@ -780,6 +780,11 @@ aktualisiert: 2026-12-18
 - Alle globalen Aktienmärkte sind eng miteinander korreliert.
 - Anleihe- und Rohstoffkurse wichen 2002 und von Mitte 2007 bis 2008 von ihrer normalen inversen Beziehung ab. Ab Mitte 2008 galt die inverse Beziehung wieder und blieb bis 2012 intakt.
 - Die direkteste Verwendung des CRB/Treasury-Verhältnisses ist zu bestimmen, welche der beiden Anlageklassen zu einem Zeitpunkt die stärkere ist.
+- Der Wechsel von Pine Script zu Python erschließt Korrelationsstudien neben statistischer Analyse und fortgeschrittenen mathematischen Modellen.
+- Die meisten Tokens an zentralen Börsen folgen BTC, wegen Market Makern, Arbitrage, Korrelationshandel und Hochfrequenzalgorithmen.
+- Altcoins fallen weiter, wenn BTC fällt, und erholen sich stärker, wenn BTC sich erholt. Manchmal korrelieren sie nicht wie erwartet. Sie sind volatiler und riskanter und bieten größere Belohnungen.
+- Identische Muster, die den Move von BTC spiegeln, auf denselben Timeframes und zur selben Zeit, setzen das Geld doppelt auf dieselbe Strategie.
+- Liegt BTC ebenfalls außerhalb der Spanne 20 bis 80 des RSI 14, findet der Screener gewöhnlich mehr Token; diese Token spiegeln BTC.
 
 ## Funktionsweise
 
@@ -869,6 +874,10 @@ aktualisiert: 2026-12-18
 - Steenbarger aktualisiert jeden Tag Tabellen, die Volatilität, Korrelation und Breite über mehrere Indizes und Aktienmarktsektoren verfolgen.
 - Ein Risk-off-Gedanke, verstärktes Aktienverkaufen und Anleihekaufen, führt dazu, die Korrelation zwischen diesen Anlageklassen genauer anzusehen und zu prüfen, ob ähnliche Korrelationen dazukommen.
 - Das Aufmischen der Chartprüfung, mal über Anlageklassen und mal innerhalb einer Anlage, zeigt, wann Themen über Zinsen, Währungen und Aktien laufen und wann eine Geschichte nur einen Markt betrifft, etwa eine sich abflachende Zinskurve in einem Land und nicht in anderen.
+- Eine Trendfolge lässt sich mit einer Mean-Reversion-Strategie ergänzen, die zur Trendfolge negativ korreliert.
+- Zuerst werden die Fähigkeiten an BTC geschärft, danach kommen die Altcoins.
+- Der ETH-Trade war ein Hedge gegen den Trend, weil BTC bereits long war.
+- GRT/BUSD war ein fast identischer Trade zu DATA/BUSD und damit eine Verdopplung auf demselben Ereignis, keine zweite unabhängige Gelegenheit.
 
 ## Regeln und Kriterien
 
@@ -916,6 +925,7 @@ aktualisiert: 2026-12-18
 - Die Aktie mit der höheren Varianz der simulierten Werte kann mit den übrigen Anlagen eines diversifizierten Portfolios unkorreliert sein und kaum marginales Risiko beitragen. Sie nur wegen dieser Varianz abzulehnen, führt den Portfoliomanager in die Irre.
 - Als Erweiterung lässt sich argumentieren, dass die Wachstumsraten einer Firma korreliert sind: Rückgänge des Wachstums werden tendenziell von weiteren Rückgängen begleitet, und umgekehrt.
 - Hohe und statistisch signifikante R²-Werte lassen sich erzeugen, indem beliebige Variablen korreliert werden. Eine Umsatzprognose aus den Mondphasen bliebe ohne ökonomische Erklärung dennoch kaum zu verteidigen, selbst bei sehr gutem Fit.
+- Die Indikatoren in Freqtrade sind nicht immer zu 100 Prozent mit den Indikatoren von TradingView korreliert. Kleine Unterschiede im Algorithmus können völlig andere Ergebnisse erzeugen.
 
 ## Beispiele
 

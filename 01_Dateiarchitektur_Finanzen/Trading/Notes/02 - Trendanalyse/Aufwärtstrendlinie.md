@@ -70,6 +70,8 @@ aktualisiert: 2026-12-18
 - Eine steigende Trendlinie wird unter frühere Reaktionstiefs gezogen. Je länger sie gilt und je öfter sie berührt wurde, desto wichtiger wird sie, und desto wichtiger wird ihr Bruch.
 - Die steigende Linie unter den Tiefs des PHLX Housing Index von 2003, 2004 und 2005 wurde dreimal berührt, zuletzt im Oktober 2005, und brach im zweiten Quartal 2006.
 - Dieser Bruch machte klar, dass im Wohnungsbau eine große Trendwende nach unten stattgefunden hatte. Ein zweites Signal war der Fall unter das Tief vom Oktober 2005.
+- Auf die aufsteigende Trendlinie, die zu Jahresbeginn begann, wurde ein paralleler Kanal gelegt.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise diese Trendlinie.
 
 ## Funktionsweise
 

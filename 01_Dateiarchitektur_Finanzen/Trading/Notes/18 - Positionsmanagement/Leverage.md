@@ -25,6 +25,7 @@ aktualisiert: 2026-12-18
 - Der Hebel folgt aus dem Verhältnis zwischen dem Geldbetrag, den man aufbringen muss, um etwas zu besitzen, und dem zugrunde liegenden Wert. Hoher Hebel vergrößert die mögliche Höhe von Gewinnen und Verlusten.
 - Hebel- oder Margin-Handel gibt größere Marktexposition, indem nur ein Teil des gesamten Positionswerts gezahlt wird; der Broker leiht Kapital, damit die Positionsgröße steigen kann.
 - Gehebelte ETFs sollen die Tagesrendite eines Referenzprodukts vervielfachen; SSO liefert zum Beispiel das Doppelte der Tagesrendite des S&P 500.
+- Im Krypto-Handel ist Leverage der Handel mit geliehenem Geld, um Gewinn- und Verlustpotenzial zu steigern; übliche Verhältnisse sind 1:2 (2x), 1:5 (5x), 1:50 (50x) und an den meisten zentralen Börsen bis 100x.
 
 ## Kernaussagen
 
@@ -444,6 +445,9 @@ aktualisiert: 2026-12-18
 - Gehebelte Fonds sind darauf ausgelegt, zwei- oder dreimal so schnell wie ihr Benchmark zu laufen. Sie bleiben besser erfahrenen Händlern mit kurzem Zeithorizont überlassen und sind für den durchschnittlichen Anleger wahrscheinlich zu riskant.
 - ProShares ist der weltweit größte Anbieter gehebelter und inverser Fonds, mit Exposure zu US- und ausländischen Aktien, Marktsektoren, Festzins, Rohstoffen und Währungen.
 - Der ProShares Ultra Short QQQ, QID, läuft invers zum Nasdaq 100 und doppelt so schnell. Der ProShares Short S&P 500, SH, läuft in die entgegengesetzte Richtung des S&P 500.
+- In diesem Monat hat der Autor keinen Hebel und kein Compounding eingesetzt.
+- Zusätzliche Trades, der Hebel und das Compounding würden die Gewinne erhöhen und ebenso das Risiko.
+- Es waren nur 24 Trades, obwohl er gewöhnlich rund 67 Trades im Monat hat.
 
 ## Funktionsweise
 
@@ -483,6 +487,14 @@ aktualisiert: 2026-12-18
 - Setzt man g(S) = L und wählt c = 0, so gilt O(g) = 2 (L0/S0) exp(−σ²t) mal dem Integral von c bis ∞ von C(X) dX (Gleichung 13.13).
 - Für λ > 0 und einen Strike k, gemessen in Einheiten von L, ist die Payoff-Funktion g(S) = [L0 (S/S0)^λ exp((λ − λ²/2) σ²t) − k]+ (Gleichung 13.14).
 - Für λ > 0 ergibt Ableiten und Einsetzen in Gleichung 13.11 den Call auf L in Calls auf S: CL = (L0/S0) λ exp((λ − λ²/2) σ²t) mal [k*^(λ−1) CS(S0 k*, t) + (λ − 1) mal dem Integral von k* bis ∞ von X^(λ−2) CS(S0 X, t) dX] (Gleichung 13.15).
+- Das Verhältnis multipliziert den Einstieg: 100 Dollar bei 2x ergeben eine Position von 200 Dollar, bei 5x von 500 Dollar, finanziert durch Kredit gegen das Guthaben.
+- Das geliehene Geld heißt Collateral und muss vor dem gehebelten Handel auf dem Futures-Konto liegen; dieses Konto ist meist vom Spot-Konto getrennt, sodass nur das übertragene Geld verloren gehen kann.
+- Margin Trading heißt, gegen das Collateral Geld zu leihen und damit eine Position zu eröffnen; Margin ist das Collateral beziehungsweise die Differenz aus Gesamtwert und Kreditbetrag.
+- Für 1.000 Dollar BTC bei 10x werden 100 Dollar Collateral gebraucht und 900 Dollar geliehen; dieselbe Rechnung bei 5x verlangt mindestens 200 Dollar.
+- Die Maintenance Margin, bei Binance die Margin Threshold, verlangt Nachschuss, sobald die Margin unter diese Schwelle fällt; Binance schickt vorher eine E-Mail, das Konto aufzufüllen.
+- Binance-Perpetual-Futures haben kein Verfallsdatum; Delivery-Handel behandelt dieser Text nicht.
+- Im Futures-Handel kann in beide Richtungen verdient werden, und neben den Gebühren fällt die Carrying Cost an, die auch negativ sein und damit eine Gutschrift sein kann; eine Overnight-Gebühr kann bei längerem Halten anfallen, bei den Perpetual Futures von Binance aber nicht.
+- Der Futures-Markt ist liquider als der Spotmarkt, weil gehebelte Händler größere und häufigere Abschlüsse ermöglichen und Orders schneller gefüllt werden.
 
 ## Voraussetzungen
 
@@ -654,6 +666,11 @@ aktualisiert: 2026-12-18
 - Der Mythos, gehebelte ETFs gingen gegen null, entsteht aus einem Missverständnis der Folgen des Volatilitätsdrag.
 - Die Vorstellung hinter diesem Mythos ist, dass der Hebel des Volatilitätsdrag den ETF gegen null zieht.
 - Zu klären ist, warum ein Hebel von eins kein Problem ist und welcher kritische Hebel gilt, falls es einen gibt.
+- Liquidation im Krypto-Futures-Markt ist der Schutzmechanismus, der greift, wenn die Verluste die Maintenance Margin übersteigen; bei Binance gehören dazu ein Insurance Fund, Auto-Deleveraging und die Unified Maintenance Margin Ratio.
+- Der Hauptnachteil des Futures-Handels ist das höhere Verlustrisiko, weil die Börse die Position verkauft, wenn der Trade bei hohem Hebel und kleinem Collateral gegenläufig läuft.
+- Shorten ist riskanter als Long, weil ein gegenläufiger Trade das Collateral kosten kann.
+- Missbrauch des Hebels kann das gesamte Guthaben in zehn Sekunden vernichten; begonnen werden soll erst nach durchgehend profitablen Trades ohne Hebel und nur mit Multiplikatoren zwischen 2x und 4x.
+- Viele setzen Hebel gleich mit dem Verzehnfachen der üblichen Positionsgröße; das erhöht Risiko und Gebühren, während der Autor Hebel vor allem als Verstärkung von Ausschlägen versteht.
 
 ## Beispiele
 
@@ -746,6 +763,11 @@ aktualisiert: 2026-12-18
 - Tabelle 13.1 zeigt die Renditen von FXI und FXP vom 27. Oktober 2008 bis zum 20. November 2008.
 - TLT soll die Tagesrendite und UBT das Zweifache der Tagesrendite des Barclays Capital U.S. 20+ Year Treasury Index liefern.
 - Vom 1. Juni 2011 bis zum 1. Juni 2012 gewann TLT 37,9 Prozent und UBT 82,1 Prozent, eine Überperformance von 6,3 Prozent.
+- Eine Position von 1.000 Dollar mit 100 Dollar Einsatz, also 10x, bringt bei plus 10 Prozent 100 Dollar Gewinn statt 10 Dollar ohne Hebel; bei minus 10 Prozent und nur 90 Dollar Margin wird das Guthaben liquidiert und geht auf null.
+- Liegen bei 1.000 Dollar Positionsgröße 1.000 Dollar auf dem Konto, gibt es keine Liquidation, weil selbst ein voller Verlust von 1.000 Dollar nur dieses Guthaben trifft; liegen nur die 200 Dollar des 5x-Einstiegs dort, liquidiert der Binance-Rechner bei einem Fall auf 803,21 Dollar, wovon 3,21 Dollar Gebühren inklusive Liquidationsgebühr sind.
+- An Binance sind bis 125x möglich: 100 Dollar können eine Position um 11.660 Dollar steuern, etwas weniger wegen der Gebühren.
+- Eine Position um 11.000 Dollar mit 100 Dollar Einsatz und noch 1 Dollar Collateral wird bei einem Kursrückgang von 0,86 Prozent liquidiert, weil das Collateral die Position nicht mehr trägt.
+- 300 Dollar bei 10x und 3.000 Dollar bei 1x sind im Ergebnis dieselbe Position; der Hebel dient hier dazu, die gewünschte Größe ohne viel Kapital voraus zu halten, etwa um nicht 50.000 Dollar an der Börse liegen zu lassen, und nicht dazu, die übliche Größe einfach zu verzehnfachen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Polarity Principle
@@ -45,6 +45,8 @@ aktualisiert: 2026-12-17
 
 ## Funktionsweise
 
+- Wird die Unterstützung gebrochen, wandern die Kräfte, die Angebot und Nachfrage erzeugt haben, auf das tiefere Niveau, und die bisherige Unterstützungslinie wird die neue Widerstandslinie.
+- In der Abbildung wechselt dieselbe horizontale Linie vom Bruch zur Widerstandslinie, beim nächsten Bruch zurück zur Unterstützung und beim weiteren Bruch wieder zum Widerstand.
 
 ## Voraussetzungen
 

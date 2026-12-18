@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Initial Stop
@@ -192,6 +192,13 @@ aktualisiert: 2026-12-17
 - Aus Sicht der technischen Analyse ist das der empfohlene Weg, weil sie die Zonen liefert, in die die Orders gelegt werden.
 - Als Faustregel liegt der anfängliche Stop am entgegengesetzten Ende der Kerze oder des Kerzenmusters, das den Einstiegstrigger geliefert hat.
 - Der genaue Punkt hängt von der eingesetzten Strategie ab.
+- Ein Stop bei 2 ATRs schließt den Trade mit Verlust, sobald der Kurs um das Zweifache der Average True Range unter den Einstieg fällt.
+- Das ist eine Technik, die Trader beim Ausstieg nutzen, und sie wird vom Einstiegspunkt aus gemessen.
+- Der anfängliche Stop kann auf der Average True Range, auf Unterstützung oder Widerstand, einem Fibonacci-Niveau, einer ganzen Zahl, einer Orderbuch-Bedingung oder anderen konkreten Auslösern liegen.
+- Im Beispiel steht der Stop 2,5 ATR vom Einstieg; ATR sowie Unterstützung und Widerstand hält der Autor für die besten Grundlagen gewöhnlicher Stops.
+- Auch der Stop hat eine Bestätigung, analog zur Bestätigung des Einstiegs.
+- Die risikofreie Bedingung schiebt diesen Stop auf den Einstieg, wenn der Preis über die lokale Unterstützung steigt, das erste Take-Profit auslöst oder ein bestimmter prozentualer Anstieg erreicht ist.
+- Im Forward-Test bleibt die Frage, ob der Stop weiter unter der jetzt entfernteren Unterstützung liegt, so wie die Strategie ihn vorgeschrieben hat, oder ob das Verschieben schon eine andere Strategie ist.
 
 ## Risiken und Grenzen
 

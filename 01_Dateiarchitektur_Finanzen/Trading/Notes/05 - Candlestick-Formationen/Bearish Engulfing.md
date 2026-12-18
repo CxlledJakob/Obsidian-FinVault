@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Bearish Engulfing
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Das Bearish Engulfing besteht aus zwei Kerzen: die Bären zeigen Kraft und bringen den Preis vom bullischen Schluss nach unten, unter den Körper der bullischen Kerze.
 
 ## Kernaussagen
 
@@ -36,9 +37,14 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Was vor dem Muster geschieht, zählt immer mit; auch Muster aus nur einer Kerze gelten nur wegen dieses Kontexts.
 
 ## Risiken und Grenzen
 
+- Nicht nach einem einzelnen Kerzenmuster handeln; die Erfolgschance steigt durch eine Konfluenz aus Mustern und Indikatoren, und zur höheren Verlässlichkeit gehören mindestens drei weitere Konfluenzpunkte eines anderen Typs.
+- Die vorgestellten Muster sind extrem schwer zu testen; Thomas N. Bulkowski hat das für Aktien versucht, und selbst mit den Statistiken bleibt der richtige Ein- und Ausstieg strittig.
+- Alles ist zu testen, bevor es berücksichtigt wird; ein Muster, das vor mehr als fünf Jahren in einem Aktienbuch vorgestellt wurde, gilt im heutigen Kryptomarkt erst nach diesem Test.
+- Auch ein erkanntes Muster kann von einer Fortsetzung der bisherigen Richtung gefolgt werden; es zeigt nur einen Aspekt, der Kampf geht weiter, und andere Faktoren können das Gebiet kurz danach doch erobern.
 
 ## Beispiele
 

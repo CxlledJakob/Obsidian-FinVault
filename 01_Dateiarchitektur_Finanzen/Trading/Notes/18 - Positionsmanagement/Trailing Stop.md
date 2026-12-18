@@ -87,6 +87,10 @@ aktualisiert: 2026-12-18
 - Am wirksamsten ist eine bedingte Order, die dem Preis progressiv folgt: der Anfangsabstand wird in Geldeinheiten oder als Prozentsatz festgelegt und hält ständig denselben Abstand zum aktuellen Preis.
 - Der Trailing Stop bewegt sich nur in die eigene Richtung; in einem Long kann er, einmal höher gelegt, nicht wieder sinken.
 - Es gibt zwei Arten: Aktivierung direkt beim Einstieg, und Aktivierung erst nach einem bestimmten Gewinnniveau; im zweiten Fall gibt es bis zu diesem Gewinn keinen Trailing Stop.
+- Ein Trailing Stop ähnelt einer Stop-Limit-Order, hält aber einen festen prozentualen Abstand zum aktuellen Marktpreis und zieht dem Preis nur in der gewünschten Richtung nach.
+- Bewegt sich der Preis günstig, bleibt der Abstand gleich; läuft der Preis gegen die gewünschte Richtung, bleibt der Stop stehen und kann ausgeführt werden, sobald der Kurs ihn erreicht.
+- Im SmartTrade von 3Commas heißt die Nachzieh-Funktion beim Kauf Trailing Buy und ist der Trailing Stop aus dem Ordnungskapitel; dieselbe Oberfläche hat zusätzlich einen Trailing Take Profit und einen Trailing Stop Loss.
+- Die Benennung wechselt von Börse zu Börse: aus der Stop-Limit-Order wird bei 3Commas eine Conditional Limit Order und aus dem Trailing Stop ein Trailing Buy.
 
 ## Voraussetzungen
 
@@ -230,6 +234,7 @@ aktualisiert: 2026-12-18
 - Beim ES lag der nachgezogene Stop zuerst 10 Punkte unter dem jüngsten Hoch und danach bei 1356,25.
 - Bei den Bohnen wanderte er von Break-even auf 823 und dann auf 875.
 - Im USD/CAD wurde eine Einheit 10 Pips über dem Markt nachgezogen; die Restposition endete wenige Pips über 0,9972.
+- Ein Trailing Stop von 2 Prozent unter dem Preis folgt einem Anstieg von 5 Prozent und hält den Ausstieg 2 Prozent unter dem neuen Preis, bis der Fall einsetzt und er 2 Prozent unter dem erreichten Hoch greift.
 
 ## Unterschiedliche Quellenpositionen
 

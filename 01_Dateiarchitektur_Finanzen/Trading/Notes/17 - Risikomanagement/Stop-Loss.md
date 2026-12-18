@@ -338,6 +338,8 @@ aktualisiert: 2026-12-18
 - Die übrigen operativen Niveaus schützen, weil dort viel Volumen gehandelt wird und sie als Hebel eine Preisdrehung verursachen können.
 - Auch wenn diese Niveaus wegen der dort liegenden Liquidität als Magneten wirken, bleibt der Stop dahinter: zum Einstieg wird ein Ungleichgewicht auf Fortsetzung gehandelt, und der Preis entfernt sich von Niveaus, die Gleichgewicht und Akzeptanz darstellen.
 - Ist das Ungleichgewicht keines, können an diesen Niveaus wieder eintretende Teilnehmer den Markt drehen und die Position retten.
+- Die Stop-Loss-Sektion im SmartTrade von 3Commas nutzt eine bedingte Limit- oder Market-Order, ein Stop-Loss-Timeout für den Fall eines plötzlichen Spike oder Liquidity Grab, der schnell korrigiert wird, einen Trailing Stop Loss und Move to Breakeven nach dem ersten Gewinnziel.
+- Im Demo werden Take Profit und Stop Loss gemeinsam gesetzt und als Linien auf dem Chart von Hand oder über die Felder verschoben.
 
 ## Voraussetzungen
 
@@ -395,6 +397,8 @@ aktualisiert: 2026-12-18
 - Gebraucht wird eine Berechnung von Preiszielen und Stop-Niveaus, die zu den sich entwickelnden Bedingungen passt.
 - Steady Eddy plant die Trades mit Zielen und Stops, damit Gewinnen und Verlieren beide Teil des Spiels sind. Er erlebt dabei keine großen Ausschläge der positiven oder negativen Emotion und ändert die Einsatzgröße kaum.
 - Stops werden im Positions- und Risikomanagement geführt, zusammen mit Gewinnzielen, der Positionsgröße und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
+- Die Average True Range nutzt der Autor vor allem, um den Stop-Loss so zu legen, dass die Volatilität ihn nicht auslöst, bevor der Trade Zug bekommt.
+- ATR Trailing Stops von HPotter zeigen auf dem Hauptchart, wo ein Stop-Loss anhand von ATR-Vielfachen liegen kann.
 
 ## Regeln und Kriterien
 
@@ -676,6 +680,32 @@ aktualisiert: 2026-12-18
 - Die Logik ist, dass große Händler, die in diesen Entwicklungen aktiv eingestiegen sind, ihre Position verteidigen, wenn der Preis gegen sie läuft.
 - Zusätzlich soll der Stop-Loss auf der anderen Seite von möglichst vielen Niveaus und Handelszonen liegen.
 - Die erste gesuchte Zone dafür ist ein Low Volume Node.
+- Die Ausstiegsregel verlässt den Trade mit Verlust, wenn der Kurs um das Zweifache der Average True Range unter den Einstieg fällt; das heißt ein Stop bei 2 ATRs und ist eine Technik beim Ausstieg.
+- Der anfängliche Stop kann ein Vielfaches der ATR, eine Unterstützungs- oder Widerstandslinie, ein Fibonacci-Niveau, eine ganze Zahl oder eine Orderbuch-Bedingung sein; im Beispiel liegt er 2,5 ATR vom Einstieg. ATR sowie Unterstützung und Widerstand gelten als die besten gewöhnlichen Grundlagen.
+- Risikofrei wird der Stop auf den Einstieg gezogen, wenn der Preis über die lokale Unterstützung steigt, das erste Take-Profit kommt oder ein bestimmter prozentualer Anstieg erreicht ist.
+- Eine frühe Invalidierung liegt im Long bei einem Doppeltop oder einer starken Widerstandslinie, oder wenn der Preis zu lange weder in die eine noch in die andere Richtung läuft.
+- Volatilität wirkt auf die Stop-Loss-Orders, und die Handelsdauer kann einen Ausstieg vor dem Stop nahelegen.
+- Im Forward-Test bleibt offen, ob der Stop unter der jetzt weiter entfernten Unterstützung stehen bleibt, so wie die Strategie ihn definiert, oder ob das Verschieben eine Abwandlung ist, die getrennt gekennzeichnet werden muss.
+- In Freqtrade steht stoploss auf minus 1,0, der Stop-Loss-Ordertyp auf market und stoploss_on_exchange auf False. Der Text sagt, der stoploss werde nicht genutzt.
+- Die ATR-Bänder helfen beim Setzen des Stops. Der Stop liegt mindestens beim Doppelten des ATR-Volatilitätsbands.
+- Das Verhältnis 1,6 ist der Abstand vom Take-Profit zum Einstieg geteilt durch den Abstand vom Einstieg zum Stop.
+- Take-Profit und Stop-Loss werden aus den Long- oder Short-Positionsfeldern von TradingView kopiert und direkt in 3Commas eingesetzt.
+- Es gibt mehrere Arten, einen Stop zu setzen; gewählt wird, was in der Backtesting-Periode funktioniert hat.
+- Ohne eine bestimmte Strategie sind Stops diskretionär.
+- Üblich ist der Stop unter einer lokalen Unterstützung bei Longs und an einer Widerstandslinie bei Shorts; das gilt als ausreichend sicher, außer bei SL-Hunting.
+- Die Präferenz sind sehr enge Stops, um einen Verlierer schnell zu verlassen, selbst wenn mehr Gelegenheiten verloren gehen.
+- Der enge Stop erlaubt den Wiedereinstieg zu einem besseren Preis, ohne im Fall viel verloren zu haben, und ist riskanter als ein weiterer Stop.
+- Deshalb liegt R gewöhnlich über 1,5 bis 2.
+- Ein SL-Timeout von 300 Sekunden wird gesetzt.
+- Die Kerze des Einstiegs kann den Stop auslösen und den Trade mit einem sehr kleinen Verlust beenden, ohne dass die beabsichtigte Bewegung gefangen wird.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam und kann für einen nicht trendenden Markt oder ein Mean-Reversion-System ungeeignet sein.
+- Zu Lernzwecken stehen in allen Trades dieses Buchs Stops; im eigenen Handel setzt der Autor sie nicht immer, und gute Praxis gilt nicht in jeder Lage.
+- Wird das Stop-Signal des Indikators verpasst, hier um 8 Uhr UTC, läuft der Trade bis zum eigenen Stop-Loss.
+- Ein Spike in den Stop lässt sich aus den Spikes der anderen Hochs erwarten.
+- Riskiert wurden 10,74 Prozent Verlust für 30 Prozent Gewinn, R gleich 2,79; der Trade wurde ausgestoppt.
+- Der Widerstand um 0,1898 lag vor dem Stop; nach dem Bruch dieser Linie stoppte der Preis um 0,2, mit Spikes darüber.
+- Liegt der Stop-Loss an der Börse, fängt ihn der Docht. Bei 3Commas setzt der Autor ein Timeout von 300 Sekunden, damit Spikes auf sehr niedrigen Timeframes den Stop nicht auslösen.
+- In der Trade-Bestätigung prüft er, dass das Timeout von 300 Sekunden gesetzt ist.
 
 ## Risiken und Grenzen
 
@@ -720,6 +750,18 @@ aktualisiert: 2026-12-18
 - Jede einheitliche Methode neigt dazu, schlechter abzuschneiden, wenn sich die Marktbedingungen ändern.
 - Werden Sichten und Positionen überfüllt, läuft der Markt in heftigen Kauf- und Verkaufswellen, und Trendfolge-Manager halten schwer an den Beständen fest.
 - Die Hackigkeit, verschärft durch Positionierungsextreme, spielt mit den Stops und mit solider Einstiegsausführung Havoc und erschwert kleine Drawdowns beim Reiten längerfristiger Bewegungen.
+- Bei schnellem Fall füllen große reine Verkaufs-Limits oft nicht vollständig, weil der Preis das Limit überrennt und Limit-Orders nur zum Limit oder besser verkaufen.
+- Volatilität wirkt auf die Stop-Loss-Orders, und die Dauer eines Trades kann anzeigen, dass vor dem Stop ausgestiegen werden sollte.
+- Fehlt im Crash die Liquidität, wird ein Stop-Loss nicht ausgeführt; die Heat von 15 bis 30 Prozent des Portfolios ist die Obergrenze für das, was in diesem Fall verloren gehen darf.
+- SHIELD markiert den Stop nur auf TradingView und verkauft bei Treffer nicht von Hand, sondern wechselt von der Trader-Rolle in die Investor-Rolle; der Trade wird im Journal trotzdem als Verlust geschrieben. Die Methode lehrt das Verlieren-Begrenzen nicht und kann Kapital über Jahre in entwerteten Coins binden.
+- Auf dem Weg vom Stundenchart zu 15 Minuten kann die Volatilität von BTC den Stop-Loss treffen, bevor der Preis in die gewünschte Richtung läuft. Diese tieferen Charts werden deshalb gewöhnlich an Altcoins genutzt.
+- Auf höheren Timeframes können plötzliche Marktereignisse selbst bei guter Strategie ausstoppen, weil der Trade länger Kapital bindet.
+- Wird ein Trade zu lange gehalten, kann die Volatilität eines unvorhergesehenen Ereignisses den Stop oder das Ziel auslösen, zum Beispiel eine FTC-Anhörung am dritten Tag. Ausnahmen sind Trendfolge-Systeme.
+- Ein Stop kann von einem Docht getroffen werden; als Ursachen werden Volatilität und SL-Hunting genannt.
+- Ohne gesetztes SL-Timeout wird ein Spike, der den Stop berührt, als Ausstoppung erwartet.
+- Bei sehr großen Kauforders kann der Spread so groß sein, dass der Spike viele Limit-Sell-Orders mitnimmt und den eigenen Stop verfehlt; das ist selten.
+- Der Spike, der den Stop verfehlte, dauerte weniger als eine Minute.
+- SL-Hunting zielt darauf, den Preis dorthin zu drücken, wo andere Teilnehmer ihre Stops platziert haben könnten.
 
 ## Beispiele
 
@@ -797,6 +839,13 @@ aktualisiert: 2026-12-18
 - Beim Short unter der SOWbar liegen mögliche Stops knapp über ihrem Hoch, am höchsten Hoch der Drehung oder jenseits des VPOC, geschützt durch die Kerze, einen VWAP und das Value Area Low, das mit dem Ice zusammenfällt.
 - Liegt der VPOC weiter weg, wird geprüft, ob der Stop dort noch ein akzeptables Chance-Risiko-Verhältnis hat.
 - Konvergieren alle Niveaus in einer engen Spanne, steigt das Vertrauen. Liegen sie getrennt, wird der optimalere Ort gewählt und geprüft, ob das Risiko sich lohnt.
+- Nach einem Kauf von ETH bei 1.100 Dollar mit Ziel 1.200 Dollar schützt eine OCO-Order das Geld mit einem Verkaufs-Limit bei 1.200 Dollar und einem Stop-Limit, dessen Stop und Limit beide bei 1.050 Dollar liegen; das Limit verkauft zu jedem Preis von mindestens 1.050 Dollar, und die andere Order wird gestrichen, sobald eine Seite auslöst.
+- Im BTC-Long liegt der Stop-Loss bei 25.012, der Einstieg bei 25.643 und das Take-Profit bei 27.271.
+- Move to Breakeven zieht den Stop-Loss auf den Einstiegspreis, sobald 3Commas das erste Take-Profit erreicht.
+- Die Preise können sich durch Slippage beim Market-Einstieg, durch den Tabwechsel und durch Gebühren leicht ändern.
+- Trade 1 schloss im Stop-Loss und trotzdem mit Gewinn, weil nach dem ersten Take-Profit der Stop auf den Einstieg gezogen war und der Preis dorthin zurückkehrte.
+- Ein Timeout auf dem Stop-Loss hätte den kurzen, in der Vergangenheit sichtbaren Rutsch unter den Kanal verhindert.
+- Bei XLM/BUSD verlor der Trade, weil der Preis den Widerstand jenseits des Stop-Loss testete. Danach folgte ein SL-Hunt.
 
 ## Unterschiedliche Quellenpositionen
 

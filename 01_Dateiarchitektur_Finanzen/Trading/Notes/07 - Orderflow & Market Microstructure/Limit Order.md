@@ -89,6 +89,12 @@ aktualisiert: 2026-12-18
 - Passive Orders allein können den Preis nicht bewegen. Dafür ist Aggressivität nötig.
 - Aggressive Käufe kreuzen mit Limit-Verkäufen, und diese Interaktion erscheint in der ASK-Spalte. Begrenzte Verkäufe großer Händler liegen auf hohem Preisniveau, nach dem Grundsatz, tief zu kaufen und hoch zu verkaufen.
 - Alle Verkaufsorders, die das BID angreifen, werden bei der Verkaufs-Übernahme mit Kauf-Limit-Orders gematcht und machen eine Abwärtsbewegung unmöglich.
+- Eine Limit-Order liegt im Orderbuch und wird nur ausgeführt, wenn der Marktpreis das gesetzte Limit erreicht oder überschreitet; damit lässt sich tiefer kaufen oder höher verkaufen, sobald der Preis dort ankommt.
+- Beim Kauf legt die Limit-Order den Höchstbetrag fest, den man zu zahlen bereit ist, beim Verkauf den Mindestbetrag, den man zu akzeptieren bereit ist.
+- Limit-Orders haben keinen Slippage, können aber aus denselben Gründen nur teilweise gefüllt werden: zu wenig Liquidität am Preis, der Spread, eine schnelle Wegbewegung des Preises oder die Verzögerung bis zur Ausführung.
+- Fällt der Preis sehr schnell, werden große Verkaufs-Limits oft nicht vollständig gefüllt, weil der Kurs das Limit überrennt und eine Limit-Order nur zum Limit oder besser verkauft.
+- Post-only-Orders werden ins Buch gestellt, ohne sie zuerst mit einer bestehenden Order zu matchen, und senken die Gebühr, weil der Absender Market Maker ist und nicht Market Taker.
+- Im Convert-Fenster von Binance kann eine Umwandlung als Limit-Order auf einen bestimmten Preis beschränkt werden.
 
 ## Voraussetzungen
 
@@ -118,6 +124,9 @@ aktualisiert: 2026-12-18
 - Der Verlust selbst gehört zum Geschäft. Der schwächere Punkt ist, dass der Grundansatz nicht der solideste war.
 - Wer beim Erkennen des Spring-Potenzials eine Buy-Limit legt, wettet auf zwei Bewegungen: die bärische zum Test und die bullische bis zur Oberseite der Range. Vorgeschlagen werden darf nur die Entwicklung einer Bewegung.
 - Eine Limit-Order auf einen möglichen Pullback kann ebenso gültig sein wie eine Market-Order nach dem Schluss der Trigger-Kerze oder ein Einstieg nach einer Aggression im Tape, ohne den Kerzenschluss abzuwarten.
+- Das Kauf-Limit für BTC lag bei 25.643, während BTC bei 25.656 handelte. Gewartet wurde, bis der Preis das Limit erreicht.
+- Limit Orders werden gesetzt, und es wird akzeptiert, wenn sie nicht auslösen. Es gibt immer einen weiteren Trade.
+- Der Vergleich von Market Order und Limit Order soll ausrechnen, wie viel durch Market Orders statt Limit Orders verloren oder gewonnen wurde.
 
 ## Risiken und Grenzen
 
@@ -130,6 +139,7 @@ aktualisiert: 2026-12-18
 - Joe ließ relativ große ruhende Orders im Buch. Sie wurden ausnahmslos getroffen, und der Markt handelte danach schnell gegen ihn. Seine Klage: Wird man nicht gefüllt, verpasst man die Bewegung. Wird man gefüllt, will man die Stücke nicht.
 - Eine ruhende Order von vielen hundert ES-Kontrakten oder mehr war für Market-Making-Algorithmen, die das Buch laufend modellieren, eine leichte Beute.
 - Erreichte die Order oder Position einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, stiegen die Chancen dramatisch, dass der Trade gegen ihn lief. Bei hohem Volumen und hoher Liquidität im Buch waren auch größere Trades eher profitabel.
+- Eine Market Order, um einen noch nicht erreichten Preis zu fangen, ist gewöhnlich Fear of Missing Out. Dem Trade wird nicht hinterhergerannt.
 
 ## Beispiele
 

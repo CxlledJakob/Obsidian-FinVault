@@ -588,6 +588,15 @@ aktualisiert: 2026-12-18
 - Sobald eine Strategie funktioniert, wird als Regel nichts hinzugefügt, ohne zugleich etwas wegzunehmen.
 - Backtests weisen zeitweise persistente Markteffekte als profitabel aus. Ohne wenigstens teilweises Verständnis der Fehlbewertungsquelle, sei es Arbitrage oder ein psychologischer Grund, soll der Trade gemieden werden, weil sonst unbekannt bleibt, wann er aufhört zu funktionieren.
 - Vor einem Experiment oder einem Backtest einer Handelsidee müssen die Kriterien feststehen, nach denen die Ergebnisse bewertet werden. Danach ist aktiv nach falsifizierender Evidenz zu suchen.
+- Eine Strategie bietet nur dann einen Vorteil gegenüber dem Markt, wenn sie korrekt getestet wurde.
+- Fünf Minuten auf einen Chart zu sehen und Stellen für erfolgreiche Trades zu markieren ist kein ausreichender Test.
+- Der Autor hält den Drawdown im Backtest unter 20 Prozent, was ihm live einen Drawdown unter 30 Prozent gibt. Das ist keine Regel, und High-Risk-High-Reward-Strategien haben einen größeren Drawdown.
+- Ein Drawdown ist ein Rückgang des Kapitals. Tritt er am Anfang des Tests auf, senkt er das Startguthaben und erschwert die Aufholung. 25 Prozent Verlust im ersten Monat senken 10.000 Dollar auf 7.500 Dollar und verlangen 34 Prozent Rendite nur für den Breakeven.
+- Liegt das Training in einem Abwärtstrend und Validation plus Test in einem Aufwärtstrend, kann eine long-lastige Strategie besser wirken, als sie ist. GroupTimeSeriesSplit kann die Daten besser verteilen.
+- Fast alle in diesem Kapitel besprochenen Trades sind rein diskretionär und lassen sich nicht backtesten.
+- Die sonst empfohlene Praxis ist, Confluence zu suchen und Strategien zu backtesten; beim diskretionären Handel dieses Kapitels werden diese Regeln ignoriert.
+- Auch neben automatischem Backtesting hat manuelles Testen seinen Platz, weil es zeigt, wie die Strategie sich unter verschiedenen Marktbedingungen verhält.
+- Jede Variation der vFMSS wurde auf verschiedenen Märkten getestet und an Marktveränderungen angepasst.
 
 ## Funktionsweise
 
@@ -663,6 +672,13 @@ aktualisiert: 2026-12-18
 - Die kodierte Idee wird an historischen In-Sample-Daten auf die vergangene Performance getestet.
 - Die Optimierung identifiziert die Parameter, die die Performance verbessern, und jene, die sie verschlechtern.
 - Die Validierung prüft die Performance an unverarbeiteten Out-of-Sample-Daten.
+- Der beschriebene Backtest läuft nicht automatisch über viele Bedingungen, sondern trennt Strategien, die nicht funktionieren könnten, von solchen, die es könnten.
+- Vor dem Test müssen Filter, Setup, Entry-Trigger, Stop-Loss und die Take-Profit-Punkte festliegen.
+- Gebraucht werden je eine Phase im Aufwärtstrend, im Abwärtstrend und im Seitwärtstrend, mit gleicher Spanne und demselben Zeitrahmen wie die Strategie.
+- Auf TradingView markieren zwei senkrechte Linien Anfang und Ende der Phase; Bar Replay spielt die historischen Daten Kerze für Kerze wie in Echtzeit ab, und die Strategie wird Kerze für Kerze im Fenster angewendet.
+- Zuerst werden 20 Trades getestet, nicht als statistischer Beweis, sondern um kleine Änderungen aus der Intuition abzuleiten; danach erneut 20 Trades, und das für jede weitere Änderung.
+- Ist die Strategie stimmig, folgen mindestens 100 Trades in allen drei Marktrichtungen, dazu andere Zeitrahmen und andere Märkte.
+- Ausgezählt werden die erfolgreichen Trades, die fehlgeschlagenen Trades, das R der Strategie und die Erfolgsquote; der Chart der Tests wird als Referenz gespeichert.
 
 ## Voraussetzungen
 
@@ -826,6 +842,32 @@ aktualisiert: 2026-12-18
 - Verschiedene Positionsgrößen-Modelle werden angewendet und getestet, bis eines genau zu dem passt, was man erreichen will.
 - Eine neue Modellvariable, milderer, durchschnittlicher oder strengerer Winter, gespeist aus längerfristigen Wetterprognosen, wird auf ihre Vorhersagekraft gebacktestet und nur dann fester Modellteil, wenn sie eindeutig zu genaueren Schätzungen von Gewinnen und Preisbewegung beiträgt.
 - Verifikation hat nicht immer die Form eines formalen Backtests; manchmal entsteht sie über die Zeit, indem Beobachtungen gesammelt werden, die zur Einsicht passen oder nicht.
+- Vor der Anwendung ist zu fragen, ob über 30, über 100 oder über 10.000 Trades getestet wurde und ob der Test im Bullenmarkt und im Bärenmarkt lief.
+- Der Rücktest muss einen ausreichenden Zeitraum umfassen und Token einbeziehen, die von der Börse genommen wurden, Token, die abverkauft wurden, Richtungswechsel des Marktes, neue Listings und die Frage, ob neue Token erst im Markt altern müssen.
+- Zu prüfen ist, ob vorwärts getestet, per Paper Trading geprüft und live getestet wurde, wie lange, und ob jemand anderes die Ergebnisse mit denselben Schritten reproduzieren kann.
+- Zu prüfen ist, ob die Strategie auf allen Token-Paaren funktioniert oder nur auf Large-Cap, Mid-Cap, Small-Cap, bestimmten Blockchains oder volatilen Assets.
+- Einzubeziehen sind niedrigere Timeframes, die Bewegung innerhalb der Kerze, Repainting, Slippage, Gebühren und Drawdown.
+- Zu klären ist, ob automatisch oder manuell getestet wurde, ob die Strategie klar definiert oder diskretionär ist, ob sie sich in klare Regeln codieren lässt und ob Risiko oder Drawdown genannt wird.
+- Wird manuell gehandelt, etwa bei diskretionären Strategien, muss die Zeitverfügbarkeit genannt sein, die für diese Ergebnisse nötig ist.
+- Einzubeziehen sind Marktverzögerungen, API-Verzögerungen, Overfitting und Underfitting, außerdem ob die Strategie detrended oder in eine Marktrichtung verzerrt ist und ob sie im aktuellen Markt und in Krypto funktioniert.
+- Immer mindestens 100 Trades je Markt backtesten, immer 100 Trades forward-testen und danach mindestens einen Monat paper-traden.
+- Die Aufteilung ist 60 Prozent Trainingsdaten, 20 Prozent Validierungsdaten und 20 Prozent Testdaten. Die letzten 20 Prozent werden nur einmal getestet, nachdem die Strategie ins private Repository committed wurde.
+- Änderungen an den letzten 20 Prozent würden die Strategie auf das finale Testset überanpassen.
+- Im Training wird das vorhandene Wissen genutzt, um die Strategie zu bauen und den Markt möglichst zu schlagen. Auf den folgenden 20 Prozent der Zeitreihe wird getestet, geändert oder per Hyperopt verbessert.
+- Ein Test über drei Monate mit drei Trades sagt etwas anderes als ein Test über eine Woche mit 100 Trades.
+- Zu prüfen ist der Lauf durch aufsteigende, absteigende und seitwärts laufende Trends, durch die vorherigen Tage, Wochen oder Monate je Timeframe und durch einen Richtungswechsel, bei dem der Filter den Markt noch als bullisch führt, obwohl er schon bärisch ist.
+- Zu prüfen sind ein detrended Datensatz, eine Verzerrung auf Bedingung, Richtung, Timeframe oder Markt, Delistings und Dumps von Tokens, niedrigere Timeframes, Intraday-Kerzen, Repainting, Slippage, Gebühren, Drawdown, Black Swans, verspätete Marktdaten, API-Verzögerungen, Overfitting, Underfitting und der Unterschied zwischen Live-Handel und Backtest.
+- Die Strategie soll automatisch testbar sein, etwa als TradingView-Skript, ein handelnder Freund soll die Ergebnisse mit denselben Bedingungen reproduzieren können, und sie kann in anderen Märkten wie Forex oder Aktien geprüft werden.
+- Das Kernziel ist ein Satz einfacher Regeln mit soliden Ergebnissen ohne massive Drawdowns. Gescheiterte Trades werden analysiert und durch zusätzliche Regeln ausgefiltert, ohne zu überanpassen.
+- Begonnen wird mit einem einfachen profitablen System, dann folgt der Backtest und die Beobachtung im Paper Trading. Danach kommen Regeln, die das System immer befolgen oder meiden muss. Jede objektive Ergänzung wird auf positive Wirkung getestet, bevor sie dauerhaft bleibt, weil genau diese Zusätze im Backtest zum Overfitting führen.
+- Der Ablauf des Autors ist ein theoretisches System, Backtest, Änderung, erneuter Backtest, In-Sample und Out-of-Sample und danach ein Dry-Run.
+- Sauberes Testen berücksichtigt Alpha, Beta, Drawdown, Sharpe Ratio, Transaktionskosten, Volatilität und annualisierte Renditen.
+- Liefert eine Strategie sehr schlechte Ergebnisse, können die Bedingungen invertiert werden. Das ist nicht einfach, unter anderem wegen der Gebühren.
+- Die meisten Indikatoren sind auf den Aktienmarkt zugeschnitten, der am Wochenende geschlossen ist und typischerweise 22 Tage handelt. Krypto handelt 30 bis 31 Tage, und mehr historische Kerzen können den Indikator an einen solchen Zyklus anpassen.
+- Der Autor hat über 100 Strategien in einem Friedhof, sortiert nach Indikatorkategorie und Trend, und versucht gelegentlich, eine wiederzubeleben.
+- Die Art des Stop-Loss wird danach gewählt, was in der Backtesting-Periode funktioniert hat.
+- Wird keine bestimmte Strategie angewandt, sind Stop-Losses diskretionär.
+- Wiederholt sich eine Lage, in der schnelles Schließen besser war, wird ein Filter ergänzt, der solche Trades hervorhebt; die Bedingungen werden leicht angepasst und alles neu getestet, oder die Regel bleibt unverändert.
 
 ## Risiken und Grenzen
 
@@ -991,6 +1033,25 @@ aktualisiert: 2026-12-18
 - Diese Ein-Markt-Tests erzeugen sehr optimistische Ergebnisse, weil die Ergebnisse an den Markt kurvenangepasst sind.
 - Vergangene Ergebnisse garantieren keine künftigen; der Einstieg mit einer Strategie, die eine gute Rendite nachgewiesen hat, ist dennoch der bessere Weg.
 - Zu oft strukturieren Händler die Verifikation nicht und halten die Einsicht für gültig, nur weil sie sich so anfühlt; das ist gefährlich wegen der Neigung zu kognitiven Verzerrungen und der typischen blinden Flecken dafür.
+- Selbst eine erfolgreich getestete Strategie, die funktioniert, garantiert keine künftigen Ergebnisse, weil sich Märkte ändern; sie ist von Zeit zu Zeit nachzustimmen und nötigenfalls gegen Strategien zu tauschen, die besser zu den vorgefundenen Märkten passen.
+- Selection Bias liegt im Beispiel vor, wenn die Strategie zu funktionieren scheint, weil sie in einem günstigen Markt getestet wurde, und nicht, weil sie gut getestet wurde.
+- Eine Strategie, die nur einen Monat lang gezeigt wird, kann immer noch mit großer Wahrscheinlichkeit scheitern, wenn sie nicht algorithmisch geprüft wurde.
+- Eine Strategie darf nicht nur aus einem Blickwinkel beurteilt werden, weil Gewinnquote und Jahresrendite den Drawdown zum Startzeitpunkt nicht zeigen.
+- Bar Replay testet nicht innerhalb der Kerze: ein Signal kann während der Bildung ausbleiben, obwohl es in Echtzeit ausgelöst worden wäre, und die Darstellung der Strategieergebnisse in TradingView kann von der eigenen Rechnung abweichen.
+- Manche Strategien funktionieren nur in bestimmten Momenten, Märkten und Zeitrahmen; funktioniert sie an einer Stelle nicht, bleibt die Entscheidung, die anderen Lagen überhaupt zu testen.
+- Eine in TradingView angezeigte Strategie zeigt die Profitabilität der Methode nicht korrekt, und selbst wenn die Zahlen stimmen, garantieren sie keine weitere Profitabilität; eine unprofitable Strategie umzukehren macht sie nicht sicher profitabel.
+- Wer jede Woche eine neue Strategie zeigt, hat sie nach diesem Text nicht sauber getestet; Kommentare von Leuten, die damit Geld gemacht haben, können Ausreißer sein.
+- Eine vorgezeigte Performance kann gegen Bitcoin oder gegen den Dollar gerechnet sein, je nachdem was besser aussieht, auf einer Stichprobe von 15 Minuten Live-Handel beruhen oder aus einem Bärenmarkt stammen und im aktuellen Bullenmarkt nicht mehr gelten.
+- Vor echtem Geld kommen mindestens 100 Forward-Trades, weil dort Fragen auftauchen, die der Backtest nicht zeigt; der volle Ablauf ist mindestens 100 Backtest-Trades je Markt, 100 Forward-Trades und danach mindestens ein Monat Paper-Trading.
+- Auch eine veraltete Strategie kann nach einem Marktzyklus wieder brauchbar werden.
+- Ein Backtest kann eine profitable Strategie mit riesigem Drawdown zeigen. Wird live genau in einer Verlustserie gehandelt, braucht es 100 Prozent Gewinn, um einen Verlust von 50 Prozent aufzuholen, und 400 Prozent Gewinn, um einen Verlust von 80 Prozent aufzuholen.
+- Strategien, die über ein oder zwei Monate in der manuellen Entwicklung und im Backtest vielversprechend waren, scheiterten oft live. Gewinne waren zeitweise eher dem allgemeinen bullischen Bitcoin-Trend zuzuschreiben als der Strategie.
+- Zu viele Tage im Trade können Spikes, News, Volatility Grabs und Stop-Loss-Hunting einfangen. Das kann im Backtest gut aussehen und im Live-Lauf schlecht sein.
+- Pine-Script-Bedingungen werden am Bar-Close berechnet, sodass Einstiege und Ausstiege, die live auslösen würden, im Skript fehlen können. Forward-Testing mit calc_on_every_tick umgeht das.
+- Es fehlt die Intrabar-Rechnung, ob der Preis vom Open zuerst zum High oder zuerst zum Low gelaufen ist. Zusammen mit der Berechnung am Bar-Close führt das zum Repainting: der Indikator zeigte einen Einstieg und später einen anderen und hat in die Zukunft gesehen.
+- Freqtrade-Indikatoren sind nicht immer zu 100 Prozent mit den TradingView-Indikatoren korreliert. Kleine Algorithmusunterschiede können völlig andere Ergebnisse erzeugen, deshalb wird über Freqtrade geplottet, wenn darüber gehandelt wird.
+- Ein oder zwei Monate im Jahr mit negativer Rendite traten gewöhnlich beim algorithmischen Handel auf. Black Swans, Delistings und API-Ausfälle sind einzurechnen.
+- Im Bullenfenster ist PrivateMACross ein klarer Gewinn und im Bärenfenster ein klarer Verlust.
 
 ## Beispiele
 
@@ -1078,6 +1139,18 @@ aktualisiert: 2026-12-18
 - Daraus folgte keine signifikante Kante darin, dem Abwärtsmarkt nach einer vollen Woche breiter Schwäche hinterherzujagen.
 - Über die Sortierfunktion von Excel ließen sich die früheren Fälle ungewöhnlich hohen Uptickings isolieren; ihnen folgte im Schnitt positives Aufwärtsmomentum.
 - Deutlich erhöhtes Upticking nach überverkauften Marktbedingungen hatte andere Vorwärtsergebnisse als Upticking in einem Markt, der schon anhaltende Stärke gezeigt hatte.
+- Eine über ein Jahr sowie über Bärenmarkt, Seitwärtsmarkt und Bullenmarkt gebacktestete Strategie mit 13 Prozent Jahresgewinn, 53 Prozent Gewinnquote und maximalem Drawdown von minus 50 Prozent bringt bei 10.000 Dollar Startkapital und vollem Einsatz etwa 1.300 Dollar im Jahr.
+- Beginnt derselbe Drawdown mit dem Start und fällt das Kapital auf 5.000 Dollar, bringen 13 Prozent nur noch etwa 650 Dollar im Jahr, und die Rückkehr zum Startkapital dauert rund fünfeinhalb Jahre.
+- Als Aufwärtsfenster dient BTC/USDT vom 4. Oktober 2020 bis zum 9. Januar 2021, rund drei Monate, auf dem Tageschart.
+- Bei einem Chance-Risiko von 2:1 wird 1R für mögliche 2R riskiert, zum Beispiel 50 Dollar für 100 Dollar Gewinn. Wer 1R für 4R Gewinn riskiert und gewinnt, hat 1R eingesetzt; geht der Trade verloren, bleibt der Strategie ein Netto von 3R, nämlich 4 minus 1.
+- Mit dem Fenster vom 1. Januar 2022 bis 31. Dezember 2022 zeigte die Long-und-Short-Kreuzung von SMA 9 und SMA 21 auf BTCBUSD minus 1 Prozent Nettogewinn im 4-Stunden-Chart und 0,02 bis 0,03 Prozent im Stundenchart.
+- Noch mit Long und Short lag der Nettogewinn im Fenster vom 27. März 2020 bis 27. März 2021 auf BTCBUSD im Tageschart bei 2,61 Prozent. Nach dem Entfernen der Shorts und dem Ausstieg beim Kreuzen nach unten lag er im 4-Stunden-Chart bei 3,74 Prozent in einem Jahr. Die Prozente können leicht abweichen.
+- Der Zusatz default_qty_value gleich 100000 ließ dieselbe Strategie 374.353,5 Prozent Nettogewinn anzeigen. Den Maximum Drawdown dabei zu ignorieren gilt als amateurschaffen, und fremde Ergebnisse sind nicht zu vertrauen, sondern nachzubauen.
+- PrivateMACross auf BTC/BUSD im Tages-Timeframe vom 27. März 2020 bis 28. März 2021 hatte 8 Einstiege, 62,5 Prozent Trefferquote, 25,36 Prozent Gesamtgewinn, 253,35 Prozent kumulierten Gewinn und 0,39 Prozent Drawdown, weil der gesamte Bullenlauf im Zeitraum lag.
+- Derselbe Test vom 11. August 2021 bis 12. August 2022 hatte wieder 8 Einstiege, aber 25 Prozent Trefferquote, minus 1,49 Prozent Gewinn und minus 14,93 Prozent kumulierten Gewinn.
+- Gekauft wird, wenn SMA 9 den SMA 21 nach oben kreuzt, im Fenster vom 27. März 2020 00:00 bis 27. März 2021 23:59 auf BTCBUSD im Tageschart, und verkauft, wenn SMA 21 den SMA 9 nach oben kreuzt.
+- Der Zusatz --timeframe-detail 30m am Backtest ändert die Ergebnisse plötzlich.
+- Der Autor handelt eine auf ATR gestützte Strategie für Volatilitätsspitzen bei Small Caps und nennt sie ziemlich erfolgreich.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -127,6 +127,9 @@ aktualisiert: 2026-12-18
 - Im Louisiana-Pacific-Beispiel war das Volumen an Tag 45 viel niedriger als an den Penetrationen der Tage 24 und 39.
 - Schießt das Volumen an, während die Käufer nach dem Gap und zwei Inside Days anziehen, bestätigt das die Nachfrage; hier geschah das an Tag 53.
 - Ein großer Breakdown muss von schwerem Volumen begleitet sein, auch wenn das Volumen im Forex nur über die True Range erschlossen wird.
+- Chartmuster lassen ihre Struktur durch das Volumen bestätigen.
+- Ein Ausbruch aus einem Dreieck auf hohem Volumen bedeutet mehr Handel an dieser Stelle und damit mehr Potenzial für die Bewegung.
+- Derselbe Ausbruch auf niedrigem Volumen heißt, dass niemand hinschaut; schauen die Teilnehmer hin, kann eine Umkehr kommen.
 
 ## Risiken und Grenzen
 
@@ -152,6 +155,8 @@ aktualisiert: 2026-12-18
 - Das schwerste Stundenvolumen erscheint normalerweise in der ersten Stunde. Späteres schwerstes Stundenvolumen markiert Weis mit einem Doppelpfeil.
 - Am 26. April warnen bei Freeport enge Stundenspannen und relativ niedriges Volumen am leichten neuen Hoch. Das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai ist ein gescheiterter Spring, großer Aufwand ohne Ertrag. Am 3. Mai übersteigt das Volumen der zweiten Stunde das der ersten und setzt den Abwärtsmove in Gang.
 - Auf dem Kupfer-Abverkauf von August bis September erschien Rekordverkauf.
+- ETH handelte in einem parallelen Kanal. Steigendes Volumen im Bruch aus diesem Kanal war der Grund, den Bruch zu handeln, und der Trade war zugleich ein Hedge, weil BTC schon long war.
+- Der ETH-Trade wurde storniert, weil der Zug verpasst wurde.
 
 ## Unterschiedliche Quellenpositionen
 

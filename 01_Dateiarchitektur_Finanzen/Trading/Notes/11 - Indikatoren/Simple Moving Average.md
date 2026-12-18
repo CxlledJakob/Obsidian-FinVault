@@ -188,6 +188,16 @@ aktualisiert: 2026-12-18
 - Beim Kreuz zweier Durchschnitte ist der Ausstieg ein Umkehrsignal: Kreuzt der kurze den langen, während man in der Position ist, ist das zugleich der Stop aus der laufenden Position und der Einstieg in die Gegenrichtung. Das Problem solcher Systeme ist, dass man immer im Markt ist und oft sägezahnartig getroffen wird.
 - Bei R. C. Allens drei Durchschnitten kommt der Einstieg, wenn beide kürzeren den langen gekreuzt haben, der kürzeste also oben oder unten liegt. Der Stop kommt, wenn der kürzeste den mittleren kreuzt. Ein Umkehrsignal in den Short kommt erst, wenn kurzer und mittlerer Durchschnitt beide den langen kreuzen.
 - LeBeau und Lucas testeten jede Kombination von Kreuzungen gleitender Durchschnitte, die sie sich vorstellen konnten. Alle funktionierten in Trendmärkten recht gut, scheiterten in Seitwärtsmärkten, und keine war viel besser als ein Zufallseinstieg.
+- Bei drei Kerzen mit den Schlüssen 2, 4 und 6 ist der MA3 (2+4+6)/3 = 4.
+- Für die ersten zwei Kerzen lässt sich ein MA3 nicht berechnen, weil dafür drei Schlüsse fehlen.
+- Ist auf dem Vierstundenchart nach 30 Minuten der laufende Schluss 8, wird der MA3 (4+6+8)/3 = 6, und die Linie läuft vom Wert 4 an der dritten Kerze zum Wert 6 und mit jeder neuen Kerze weiter.
+- Fällt dieser Schluss zum Kerzenende auf 2, wird der MA3 auf (4+6+2)/3 = 4 umgezeichnet und liefert während der vier Stunden bei jedem Blick andere Werte.
+- Er heißt nachlaufend, weil er nur auf vergangenen Preisen beruht und auf den Schluss der aktuellen Kerze warten muss, um den richtigen Wert zu zeigen.
+- Ein längerer Durchschnitt, zum Beispiel MA250, hinkt stärker, weil er mehr Vergangenheit nutzt.
+- Dieser stärkere Nachlauf kann große Bewegungen hervorheben und kleinere übergehen, und er ist nicht unbedingt schlecht.
+- TradingView glättet die Linie zusätzlich, nimmt Rauschen heraus und vermeidet abrupte Sprünge von einem Wert zum nächsten.
+- Im Beispiel ist der kurze einfache gleitende Durchschnitt der Close über 9 Kerzen und der lange der Close über 21 Kerzen.
+- Der Indikator Private MA Cross liegt nicht als Overlay und setzt Kreuze auf den Schnitt von MA 9 und MA 21. Die Alert-Bedingung heißt Enter trade.
 
 ## Voraussetzungen
 
@@ -222,6 +232,11 @@ aktualisiert: 2026-12-18
 - Ein langsamer gleitender Durchschnitt läuft hinter einem gerichteten Kurs her und kann als Trailing Stop dienen. Die Periodenzahl muss bestimmt werden. Ein 200-Tage-Durchschnitt hätte einen in den drei Jahren 1995 bis 1997 im Aktienmarkt gehalten und signifikante Gewinne erlaubt.
 - Als Trailing Stops kommen einfache, exponentielle, verschobene und adaptive Durchschnitte in Frage.
 - Ein Channel-Breakout-Stop kann der Ausstieg sein, wenn nach einem Einstieg auf einem neuen 40-Tage-Hoch ein neues Tief der letzten 10 Tage entsteht. Er gibt dem Kurs viel Raum und liegt gut jenseits des Rauschens, gibt aber viel Gewinn zurück, weil er zugleich Worst-Case-Schutzstop und Gewinnausstieg ist.
+- Pandas-Tests der besten Kreuzung auf BTCUSD über mehrere Zeitebenen fanden Zahlen, die auf keinem YouTube-Kanal stehen, weil die Tests die Börsengebühren einbezogen und nicht die visuelle Rundung des Charts.
+- Diese Zahlen waren korrekt und zeigten sich auf dem Chart nicht; beim Handel ist alles doppelt zu testen.
+- Eine Prognose bestätigt der Autor gewöhnlich aus mindestens drei Indikatorenkategorien, die einander wenig beeinflussen.
+- Für die Trendbestimmung werden unter anderem Kreuze und Lücken gleitender Durchschnitte genannt, neben ADX, Hidden Markov Models und dem Hurst-Exponenten.
+- Auf großen Tokens werden Strategien mit gleitenden Durchschnitten und Preisumkehr getestet, auf mittleren Tokens Unterstützung und Widerstand, auf kleinen Tokens Momentum und die Bull Flag.
 
 ## Regeln und Kriterien
 
@@ -268,6 +283,12 @@ aktualisiert: 2026-12-18
 - Colby und Meyers fanden in ihrer Encyclopedia of Technical Market Indicators, dass Kaufen beim Kreuzen über den Ein-Jahres-Durchschnitt und Verkaufen beim Kreuzen darunter eine Buy-and-Hold-Strategie mit großem Abstand schlug.
 - Donchian ging long, wenn der 5-Tage-Durchschnitt über den 20-Tage-Durchschnitt kreuzte, und drehte auf short, wenn der 5-Tage-Durchschnitt unter den 20-Tage-Durchschnitt kreuzte. Das funktioniert in reinen Trendmärkten und wird in der Konsolidierung fortlaufend sägezahnartig getroffen, weil Märkte nur etwa 15 Prozent der Zeit trendeten und 85 Prozent konsolidieren.
 - R. C. Allen popularisierte Anfang der 1970er Jahre den 4-, 9- und 18-Tage-Durchschnitt. Eingestiegen wird, wenn 4- und 9-Tage-Durchschnitt beide den 18-Tage-Durchschnitt gekreuzt haben, long bei Aufwärtsbewegung und short bei Abwärtsbewegung. Der Ausstieg kommt, wenn der 4-Tage-Durchschnitt zurück über den 9-Tage-Durchschnitt kreuzt. Ein neuer Einstieg kommt erst, wenn 4 und 9 auf derselben Seite des 18-Tage-Durchschnitts liegen. Das ergibt eine neutrale Zone.
+- Long, wenn der kurze Durchschnitt den langen nach oben kreuzt, Short, wenn er nach unten kreuzt, jeweils nur innerhalb des gesetzten Datumsbereichs.
+- In Freqtrade ist das Standard-Timeframe der Tag, die Perioden sind 9 und 21, geplottet rot und gelb. Der Long prüft das Kreuzen der um eine Kerze verschobenen kurzen Reihe über die verschobene lange Reihe.
+- Mindestens 21 Kerzen müssen geladen sein, bevor eine Aktion erfolgt, und die Strategie kann nicht shorten.
+- Standard ist der Tages-Timeframe mit den einfachen gleitenden Durchschnitten 9 und 21. Mindestens 21 Kerzen müssen geladen sein, und die Strategie kann nicht shorten.
+- Der Long kommt, wenn der um eine Kerze verschobene SMA 9 den verschobenen SMA 21 nach oben kreuzt.
+- Verkauft wird, wenn SMA 21 den SMA 9 nach oben kreuzt, also wenn SMA 9 unter SMA 21 kreuzt. Dieser Ausstiegsvergleich ist nicht verschoben.
 
 ## Risiken und Grenzen
 
@@ -282,6 +303,9 @@ aktualisiert: 2026-12-18
 - Manche Signale treffen Umkehren pünktlich, andere markieren nur vorübergehende Pausen in großen Trends. Nie sich auf einen einzelnen Indikator verlassen.
 - Im späteren 2013, als der Markt fast ohne Rücksetzer stieg, kamen Kaufsignale aus Aufwärtsumkehren auf Niveaus, die höher lagen als 25 Prozent.
 - In seitwärts oder nicht trendenden Märkten erzeugen Kreuzungen Fehlsignale und Sägezähne.
+- Die Behauptung, das Berühren bestimmter gleitender Durchschnitte erzeuge einen handelbaren Bounce, hält der Autor für falsch.
+- Solange die letzte Kerze einbezogen wird, ist der angezeigte Wert nicht der Endwert.
+- Der gezeichnete Durchschnitt enthält die Börsengebühren nicht; selbst wenn der Kurs ihn trifft und das Repainting bedacht wird, kann der Gewinn kleiner sein als der Chart nahelegt.
 
 ## Beispiele
 
@@ -302,6 +326,12 @@ aktualisiert: 2026-12-18
 - Die Bänder des CAL–AMR-Tagesspreads sind Mittel plus oder minus eine Standardabweichung über 60 Tage; die frühere Regel nutzte über dasselbe Fenster die Grenzen Maximum minus 20 Prozent und Minimum plus 20 Prozent der Spanne.
 - Beim Stufensprung ist der Unterschied von MA und EWMA ohne Eingriff vernachlässigbar: die Long-Wette vom 7. September schloss am 11. Oktober mit 11 Dollar Verlust.
 - Abbildung 35.1 zeigt den S&P 500 weekly mit einem 26-Wochen-MA und den Indikator Aktien über dem 50-Tage-MA mit Referenzlinien bei 75 und 25 Prozent.
+- Mit dem Fenster vom 1. Januar 2022 bis 31. Dezember 2022 brachte die Long-und-Short-Fassung auf BTCBUSD minus 1 Prozent Nettogewinn im 4-Stunden-Chart und 0,02 bis 0,03 Prozent im Stundenchart.
+- Noch mit Long und Short lag der Nettogewinn vom 27. März 2020 bis 27. März 2021 auf dem Tageschart bei 2,61 Prozent. Nach dem Entfernen der Shorts und dem Ausstieg beim Kreuzen nach unten lag er auf dem 4-Stunden-Chart bei 3,74 Prozent in einem Jahr. Die Prozente können leicht abweichen.
+- Im Fenster vom 27. März 2020 00:00 bis 27. März 2021 23:59 auf BTCBUSD im Tageschart ist das der Kauf beim Kreuz nach oben und der Verkauf, wenn SMA 21 über SMA 9 kreuzt.
+- Der Bullenmarkt-Backtest vom 27. März 2020 bis 28. März 2021 lieferte 8 Einstiege, 62,5 Prozent Trefferquote, 25,36 Prozent Gewinn, 253,35 Prozent kumuliert und 0,39 Prozent Drawdown.
+- Der Bärenmarkt-Backtest vom 11. August 2021 bis 12. August 2022 lieferte 8 Einstiege, 25 Prozent Trefferquote, minus 1,49 Prozent und minus 14,93 Prozent kumuliert.
+- Mit --timeframe-detail 30m variieren diese Backtest-Ergebnisse.
 
 ## Unterschiedliche Quellenpositionen
 

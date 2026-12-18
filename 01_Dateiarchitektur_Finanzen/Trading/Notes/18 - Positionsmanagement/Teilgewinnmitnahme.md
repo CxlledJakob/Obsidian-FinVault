@@ -68,6 +68,8 @@ aktualisiert: 2026-12-18
 - Nach der ersten Realisierung ist der Trade unabhängig vom weiteren Verlauf mit einem kleinen Gewinn abgesichert, wenn der Stop der zweiten Einheit ebenfalls Gewinn sichert.
 - Selbst ein Fehlschlag der größeren These lässt einen kleinen Nettogewinn, wenn die erste Einheit schon realisiert ist und die zweite nur wenig zurückgibt.
 - Die zweite Einheit wird auch vor dem ursprünglichen Ziel geschlossen, wenn die neue Marktinformation eine Korrektur statt der erwarteten Trendfortsetzung anzeigt.
+- SmartTrade erlaubt geteilte Ziele, also mehrfache Gewinnmitnahme in einer Position, einschließlich eines Trailing Take Profit.
+- Move to Breakeven verschiebt den Stop-Loss auf den Einstand, nachdem das erste Gewinnziel getroffen wurde.
 
 ## Voraussetzungen
 
@@ -97,6 +99,17 @@ aktualisiert: 2026-12-18
 - Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing-Position gehalten, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
 - Ein Stück der Position kann zu einem möglichen, relativ fernen Ziel laufen gelassen werden, damit man sich eine Chance lässt, zu gewinnen.
 - Zu enges Risikomanagement schneidet die Oberseite der Idee ab, auch wenn dabei kein Geld verloren wird.
+- Geteilte Gewinnziele auf dem 4-Stunden-Chart: zuerst die lokale 4-Stunden-Widerstandslinie, dann vor dem Wochenwiderstand, zuletzt vor einem sehr starken Monatswiderstand.
+- Fast immer bleiben 10 Prozent des ursprünglichen Einstiegs bis zu einer höheren Widerstandslinie oder als Tokens liegen, um exponentielle Anstiege mitzunehmen; das schmälert den Gewinn wie eine Steuer auf 10 Prozent und ist erst für den gedacht, der schon profitabel ist und diese Läufe vermisst.
+- Ein Take-Profit bei 0 Prozent holt nur den Einsatz heraus und ist die Alternative dazu, den Rest als Investment liegen zu lassen.
+- Die optionale Größenteilung beim Einstieg ist etwas anderes als die Teilmitnahme: drei erfüllte Trigger bedeuten einen Einstieg mit X Dollar, zwei weitere Trigger addieren 0,5 mal X.
+- Nach dem ersten Take-Profit zieht Move to Breakeven den Stop-Loss auf den Einstieg.
+- Gewinn wird immer auf dem Anstieg mitgenommen. Beim Pseudo-Grid wird der mitgenommene Gewinn auf andere gute Coins umgeschichtet.
+- Es werden zwei Gewinne genommen, weil nahe dem ersten Take-Profit eine Widerstandslinie liegt.
+- Dieselbe Linie, nachdem sie zur Unterstützung geworden ist, ist der Grund für den ersten Teilgewinn.
+- Weil die Kraft der Bewegung unsicher ist, werden Teilgewinne vor jedem lokalen Widerstand genommen.
+- Bei KEY/BUSD lagen diese Linien bei 0,0095 und 0,008.
+- Gewinnmitnahme nützt einer Mean-Reversion- oder Kurzfriststrategie und ist in einem Trendmarkt oder bei langfristigem Ansatz weniger wirksam.
 
 ## Risiken und Grenzen
 
@@ -120,6 +133,10 @@ aktualisiert: 2026-12-18
 - Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants, die 1929 bis 69,50 Dollar je Vorzugsaktie notierten. Der Verkauf dieser spekulativen Komponente ließ die Vorzugsaktie zurück, die bis zur Kündigung zu 110 am 1. April 1933 Anlagecharakter behielt. Die Stammaktie stand damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wandlung und Behalten der Stammaktie hätten statt eines großen Gewinns einen erheblichen Verlust bedeutet.
 - Bei SLB begann die Gewinnmitnahme, als der Kurs sich der oberen Kanallinie und dem vorherigen Top näherte. Von 2.000 Stück wurden 1.000 zu 66,55 Dollar verkauft und der Rest am folgenden Tag zu 67 Dollar. Der Einstieg lag bei 60,80 Dollar. Das waren nahezu 6 Dollar je Aktie und 11.950 Dollar vor Kommissionen in fünf Handelstagen.
 - Der erste Teilverkauf und der Rest am nächsten Tag sind zwei getrennte Ausführungspunkte, nicht ein einziger Schluss der ganzen Position.
+- Neben dem Take-Profit bei 27.271 liegt ein Teilziel bei 26.277, falls der Preis die Kanalmitte abweist und zur unteren Kanallinie zurückkehrt.
+- Trade 1, BTC/BUSD, hatte ein Teil-Take-Profit. Das erste Ziel wurde getroffen, danach lief der Preis zum Einstieg zurück, und der Stop schloss mit Gewinn.
+- In der Zwischenbilanz waren es zwei riskante Gewinne und ein Teilgewinn. Der verpasste zweite Trade zählt als neutrales Ergebnis, nicht als vier Gewinne.
+- Die zwei spiegelnden Trades in DATA und GRT hätten beide Verluste sein können.
 
 ## Unterschiedliche Quellenpositionen
 

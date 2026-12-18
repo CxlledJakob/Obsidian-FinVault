@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Hammer
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-17
 - Der Hammer ist die zweite der drei führenden Kerzen und die klassische Kerze der Stärke, entweder vorübergehend oder als Signal einer längerfristigen Umkehr.
 - Ein Hammer mit hohem Volumen signalisiert Kauf und mögliches Stopping-Volumen. Die Kerze allein ist noch kein Einstieg.
 - Ein Hammer zeigt die Stärke der einen oder der anderen Seite durch einen sehr langen Docht an einem seiner Enden.
+- Ein Hammer in einem Abwärtstrend ist ein bullisches Umkehr-Kerzenmuster.
 
 ## Kernaussagen
 
@@ -40,6 +41,9 @@ aktualisiert: 2026-12-17
 - Die Insider müssen Inventar räumen, das sie im Abverkauf aufgenommen haben. Der erste Pause-Hinweis ist der Hammer, wenn sie den Markt vorübergehend stützen.
 - Sie können ihn danach mit einem Shooting Star noch höher schieben und dort verkaufen. Sonst bliebe ihnen Inventar zu hohen statt zu Großhandelspreisen.
 - Steigt das Volumen im Preiswasserfall, ist weitere Schwäche zu erwarten. Ob Pause oder echte Umkehr vorliegt, zeigen die folgende Preisaktion, die anderen Zeitebenen und naher Preisstau.
+- Der Preis ist in den vorherigen Kerzen gefallen, die Bären hatten die Kontrolle; nach einer Serie, in der die Verkäufer dominierten, kaufen die Bullen genug, um den Preis nach oben und nahe an das Hoch und an den Open des Tages zu schließen.
+- Ein langer Docht bedeutet einen ausgedehnten Kampf und damit ein stärkeres Signal, besonders wenn das Handelsvolumen deutlich gestiegen ist und noch mehr Marktteilnehmer am Konflikt beteiligt waren, als die Umkehr geschah.
+- Auf einem niedrigeren Timeframe setzt sich der Hammer aus mehreren Kerzen zusammen: auf dem Tageschart besteht er aus drei Kerzen des 8-Stunden-Charts, etwa aus zwei bärischen Kerzen gefolgt von einer bullischen, oder aus einer anderen Folge, die die Geschichte etwas verändert.
 
 ## Voraussetzungen
 
@@ -57,6 +61,9 @@ aktualisiert: 2026-12-17
 - Es gibt nie eine Anomalie beim Hammer. Die Preisaktion ist Stärke, und das Volumen zeigt nur, wie weit diese Stärke reicht.
 - Niedriges Volumen heißt, dass eine Umkehr voraussichtlich klein bleibt, weil nach oben wenig Interesse besteht.
 - Durchschnittliches Volumen spricht stärker für eine mögliche Umkehr. Ultra-hohes Volumen ist der schwere Kauf im Buying Climax.
+- Das Muster gilt als gültig, wenn der Docht mindestens zweimal so groß ist wie der Körper.
+- Allein die Information dieses einen Timeframes trägt den Trade nicht; hineingezoomt wird, oder es kommt weitere Information dazu, bevor ein Schluss gezogen wird.
+- Zur höheren Verlässlichkeit wird der Hammer mit mindestens drei weiteren Konfluenzpunkten eines anderen Typs kombiniert.
 
 ## Risiken und Grenzen
 
@@ -64,6 +71,8 @@ aktualisiert: 2026-12-17
 - Es ist leicht, beim ersten Hammer in eine vermeintliche Trendwende zu springen. Die fünf Kerzenprinzipien gelten auch hier, einschließlich der Abhängigkeit vom Ort im Trend.
 - Die erste Antwort auf den Hammer kann eine Aufwärtskerze auf niedrigem Volumen sein. Das ist kein Zeichen von Stärke.
 - Selbst Hammer und zugehöriges Volumen reichten im GLD nicht, das Abwärtsmomentum zu bremsen.
+- Auch ein im Abwärtstrend erkennbarer Hammer kann von weiter fallenden Preisen gefolgt werden; das Muster zeigt nur einen Aspekt, der Kampf geht weiter, und andere Faktoren können das Gebiet kurz danach erobern.
+- Die Muster sind extrem schwer zu testen; Thomas N. Bulkowski hat das für Aktien versucht, Ein- und Ausstieg bleiben strittig, und ein vor mehr als fünf Jahren in einem Aktienbuch als bullisch gezeigtes Muster gilt im heutigen Kryptomarkt erst nach eigenem Test.
 
 ## Beispiele
 

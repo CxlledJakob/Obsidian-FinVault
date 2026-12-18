@@ -160,6 +160,8 @@ aktualisiert: 2026-12-18
 - Delta-Divergenzen identifizieren implizit eine Absorption, im Text Takeover. An der richtigen Stelle kündigen sie gewöhnlich interessante Wendungen an.
 - Nicht jede Divergenz setzt eine Wendung, weil sie manchmal über einer Zone geringen Interesses und ohne Absicht einer Absorption entsteht; willkürlicher Gebrauch ist deshalb problematisch.
 - Eine der Lesarten einer Ask-Imbalance an der Spitze ist der passive Einstieg von Verkäufern, eine Übernahme durch Sell-Limit-Orders.
+- Im Depth-of-Market-Chart absorbiert die größere Welle aus Limit-Orders die kleinere Gegenwelle und schiebt den Preis in ihre Richtung.
+- Große Kauf-Limit-Orders unter einem bestimmten Preis absorbieren die Verkäufer und treiben den Preis nach oben.
 
 ## Funktionsweise
 

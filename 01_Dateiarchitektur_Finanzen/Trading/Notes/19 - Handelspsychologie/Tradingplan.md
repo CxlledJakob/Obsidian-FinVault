@@ -23,6 +23,8 @@ aktualisiert: 2026-12-18
 - Ein Tradingplan legt fest, wie das Trading-Geschäft geführt wird, einschließlich der Einstiegsbedingungen, der Strategien vom Einstieg bis zum Ausstieg, der maximalen Kapitalbindung und des Trade-Managements.
 - Ein System ist ein Satz Regeln, um Trades zu finden, einzusteigen und auszusteigen. Jeder ernsthafte Trader hat eines oder mehrere.
 - Der Tradingplan ist ein Dokument mit zwei Grundaspekten: dem System oder der Methodik, die Kauf- und Verkaufssignale erzeugt, und dem Risikomanagement, das alle Regeln der Kapitalverwaltung festlegt.
+- Ein Tradingplan setzt die Bedingungen für Ein- und Ausstieg, legt fest, wie viel Geld riskiert wird, und bereitet einen Weg mit einer Gewinnerwartung.
+- Ein Tradingplan setzt die Bedingungen für Ein- und Ausstieg, bestimmt das riskierte Geld und bereitet einen Weg mit einer Gewinnerwartung.
 
 ## Kernaussagen
 
@@ -619,6 +621,15 @@ aktualisiert: 2026-12-18
 - Das Risiko wird fortlaufend im Kontext des Gesamtportfolios bewertet.
 - Statt eines rein auf Gewinn und Verlust gestützten Stops gilt ein Plan aus der Edge-Bewertung und der anfänglichen Trade-Größe.
 - Gefällt der Trade nach der fortlaufenden Neubewertung von Prognosevolatilität, impliziter Volatilität und verbleibendem Vega noch, wird er behalten oder aufgestockt.
+- R, der optimale Risikobetrag, wird in diesem Plan als Standardpositionsgröße definiert.
+- Die besten Trader wissen vor dem Trade, wann sie einsteigen, wann sie aussteigen und in welchen Situationen sie davon abweichen; die meisten folgen dem Trade nicht sekündlich, sondern über Alarme, mehrere Take-Profits oder Stops.
+- Bausteine sind der Zeitrahmen, also Positions-, Swing- oder Daytrading, der Markttyp Bulle, Bär oder Seitwärts, der Einstieg, etwa ein Ausbruch oder ein Kanal ohne Hebel, die Ausstiegsbedingung, etwa nach zwei roten Kerzen oder am Kanalhoch, die Positionsgröße, etwa 2 Prozent Risiko, die Erwartung, etwa eine wöchentliche Profitabilität über x Prozent beim Daytrading, und die Auswertung aller Trades eine Woche nach dem Schluss.
+- Ein Plan kann ein einzelner Satz sein: ein Swing-Trade im Bullenmarkt, Einstieg mit 2 Prozent Risiko jedes Mal, wenn BTC um 10 Prozent fällt, Ausstieg bei 10 Prozent Gewinn. Oder jeden Monat 1.000 Dollar in einen Fonds einzahlen und einen Prozentsatz entnehmen, wenn er um X Prozent gewachsen ist.
+- Die persönlichen Pläne des Autors hängen an der Profitabilität: liegt sie über dem erwarteten Prozentsatz, wird nichts zu genau geprüft; liegt sie darunter, auch wenn noch Gewinn dasteht, wird untersucht, was nicht ging oder ob sich Markt oder eine emotional wirkende Nachricht geändert haben.
+- Die ausführliche Vorlage umfasst Filter, Setup, Trigger, Stop, Take-Profit, optionale Größe, den Status von Backtest bis Ausführung und ein Review mit emotionalem Teil, technischen Nebenbedingungen, Ideen und den Backtest-Ergebnissen.
+- Das Konto wird in Dollar gemessen, nicht in BTC und nicht in Euro oder anderen Währungen, weil die Charts sonst anders aussehen und nicht mehr erkennbar ist, warum runde Zahlen von der Price Action ignoriert werden.
+- Im Bullenmarkt kann ein in BTC gehaltenes Konto bei 13 Prozent BTC-Anstieg und minus 2 Prozent Systemgewinn in Dollar um 11 Prozent wachsen und in BTC zugleich 2 Prozent verlieren; im Bärenmarkt sind minus 5 Prozent BTC und plus 1 Prozent System in Dollar minus 4 Prozent und in BTC plus 1 Prozent. Die Messung muss festlegen, welche der beiden Sichten gilt.
+- Live wird der Plan eingehalten, obwohl Rausch, Euphorie, Panik und Sucht erst mit echtem Geld auftreten.
 
 ## Risiken und Grenzen
 

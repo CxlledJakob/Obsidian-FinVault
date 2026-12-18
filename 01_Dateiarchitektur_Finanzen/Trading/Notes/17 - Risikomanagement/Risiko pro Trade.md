@@ -264,6 +264,14 @@ aktualisiert: 2026-12-18
 - Der Stop-Loss soll in dieser Stufe nur Cents oder höchstens wenige Euro oder Dollar kosten.
 - Danach steigt das Risiko auf mehrere Zehner oder Hunderte Euro, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
 - Manchen Tradern sind 40 oder 50 Euro Verlust je Trade erträglich, risikoscheueren schon 15 oder 20 Euro nicht.
+- In der Prozent-vom-Equity-Methode des Textes sind die festen Risiken je Trade 2,5 Prozent konservativ, 5 Prozent moderat und 10 Prozent aggressiv, Letzteres selten; dieses Risiko trifft die Anfangssumme, nicht den Abstand zum Stop-Loss plus Gebühren.
+- Bei 10.000 Dollar und 2,5 Prozent sind das 250 Dollar je Trade; zusammen mit 15 Prozent Max Heat, 1.500 Dollar, ergeben sich höchstens sechs solche Positionen.
+- Fixed Fractional riskiert je Trade nur den Betrag bis zum Stop. Begonnen werden soll bei 1 Prozent, die klassischen 2 Prozent erst später; im Beispiel sind 1,5 Prozent von 50.000 Dollar ein Maximalverlust von 750 Dollar.
+- Wächst das Portfolio noch im selben Monat, darf der Dollar-Risikobetrag anteilig zum Zuwachs steigen.
+- Zusätzlich bleibt das Risiko eines Monats bei etwa 6 Prozent des Portfolios, im klassischen Beispiel bei 10.000 Dollar also 600 Dollar und höchstens drei Trades zu je 200 Dollar.
+- Das feste Risiko je Einstieg wird bis auf 1,5 bis 2 Prozent des Kapitals erhöht.
+- Begonnen wird mit einem kleineren Betrag, zum Beispiel 15 Dollar, der fortlaufend bis zu diesem Prozentsatz steigt.
+- Im Live-Handel steht echtes Geld auf dem Spiel.
 
 ## Risiken und Grenzen
 

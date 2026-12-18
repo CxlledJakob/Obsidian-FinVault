@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Relative Strength Index
@@ -24,6 +24,8 @@ aktualisiert: 2026-12-17
 - Der RSI ist nicht mit der vergleichenden Relative Strength zu verwechseln.
 - Der Relative Strength Index ist ein Oszillator von J. Welles Wilder, Jr. Er misst die Stärke eines Handelsvehikels über die Änderungen seiner Schlusskurse und ist ein führender oder gleichlaufender Indikator, nie ein nachlaufender.
 - Der RSI schwankt zwischen 0 und 100. Die Beobachtungsperiode ist die vom Trader gewählte Zahl von Tagen.
+- Der Relative Strength Index zeigt die relative Stärke des Preises und gehört mit dem exponentiellen gleitenden Durchschnitt zu den meistgenutzten Indikatoren.
+- Er wurde 1978 von J. Welles Wilder Jr. entwickelt und stellt bullisches und bärisches Preismomentum dar.
 
 ## Kernaussagen
 
@@ -77,6 +79,12 @@ aktualisiert: 2026-12-17
 - Der RSI nutzt ausschließlich Schlusskurse und ist weniger verrauscht als der Stochastic.
 - Der Schluss ist der wichtigste Konsens des Tages, weil die Abrechnung der Konten davon abhängt. In den Futures wird am Ende jedes Handelstags Geld von Verlierern zu Gewinnern gebucht. Der RSI zeigt, ob Bullen oder Bären zur Abrechnungszeit stärker sind.
 - Überkaufte und überverkaufte RSI-Niveaus unterscheiden sich von Markt zu Markt und sogar von Jahr zu Jahr im selben Markt. Es gibt keine magischen Stände für alle Hochs und Tiefs. Dieselben Stände bedeuten zu verschiedenen Marktzeiten Verschiedenes, wie dieselbe Temperatur im Sommer und im Winter.
+- Die Formel im Buch lautet RSI = 100 - [100 / (1 + ((Prev AvgGain x Period) + CrtGain) / ((Prev AvgLoss x Period) + CrtLoss))].
+- Prev AvgGain ist der durchschnittliche Gewinn der vorherigen Perioden, Period die Zahl der Perioden, typisch 14 Kerzen, und CrtGain der aktuelle Gewinn, der 0 ist, wenn die aktuelle Preisänderung negativ oder null ist.
+- CrtLoss ist der aktuelle Verlust und ist 0, wenn die aktuelle Preisänderung positiv oder null ist.
+- Der erste RSI ist 100 - [100 / (1 + AvgGain / AvgLoss)]; ist AvgGain 0, wird der RSI auf 0 gesetzt, und ist AvgLoss 0, wird er auf 100 gesetzt.
+- Sind AvgGain und CrtGain hoch und der RSI über 70, haben nach dieser Lesart zu viele den Token gekauft, er ist überkauft und muss verkauft werden.
+- Sind AvgLoss und CrtLoss höher und der RSI unter 30, haben zu viele verkauft, der Token ist überverkauft und kann wieder steigen.
 
 ## Voraussetzungen
 
@@ -101,6 +109,28 @@ aktualisiert: 2026-12-17
 - Dieser Ablauf kann ein hoch zuverlässiges Signal mit sehr kleinem Stop am Extrem der Gegenbewegung erzeugen. Das Risiko ist klein, das mögliche Verhältnis von Gewinn zu Risiko sehr hoch. Es ist ein Retracement-Setup und nach der Meinung des Autors der beste Gebrauch von Oszillatoren.
 - Steigt der ADX, funktionieren Overbought- und Oversold-Oszillatoren nicht. Sie funktionieren nur, wenn der ADX fällt.
 - Unter den besten Einstiegen steht ein Oszillator, der ein Extrem gegen den Haupttrend anzeigt und dem eine klare Wiederaufnahme des Trends folgt.
+- Eine Prognose bestätigt der Autor gewöhnlich mit mindestens drei Indikatorenkategorien, die einander wenig beeinflussen.
+- Ein dem Autor bekannter Trader handelt einen längeren RSI, um der allgemeinen Tradermasse voraus zu sein; die Tests hat der Autor nicht angesehen.
+- Indikatoren an die eigene Hand anzupassen, hält er für eine gute Richtung, weil man vielen Bots und Neulingen zuvorkommt.
+- Ohne den Oszillator erkennt man die RSI-Divergenz an gutem Aufwärtsmomentum, einem Gipfel und danach schwachem Aufwärtsmomentum: die Formel fällt, wenn der Kurs Kraft verliert, und das schwache Momentum nach dem starken erzeugt die Divergenz.
+- Ein Entry-Trigger kann ein Crossover des RSI sein, zusammen mit einem Preis über dem VWAP.
+- Die Bestätigung kann die Einstiegsgröße erhöhen, wenn der RSI nicht überkauft ist.
+- Mit gleitendem Durchschnitt, RSI, ATR und On-Balance Volume soll vertraut gehandelt werden, bevor ein Indikator außerhalb dieser Vorschläge hinzukommt.
+- Beim eigenen Aufbau werden Monats- und Wochenlinien von Unterstützung und Widerstand auf den BTC-Chart gelegt und der RSI nur bei einem bestimmten Signal genutzt: überverkauft, überkauft oder eine Divergenz.
+- Im Review kann neben dem Handel nach RSI und Pivot Points geprüft werden, ob ein Schnitt der exponentiellen gleitenden Durchschnitte die Strategie verbessert; damit wird nicht gehandelt, sondern nur auf eine mögliche Korrelation gesehen, bevor sie getestet wird.
+- Eine öffentliche RSI-Strategie auf TradingView ist ein genanntes Beispiel, dessen Ein- und Ausstiege und Ergebnisse zu verstehen sind, neben Supertrend und Parabolic SAR.
+- RSI-Divergenzen oder Oversold-Signale filtern, welche Coins für Einstiege geprüft werden.
+- Eine bärische Divergenz der Klasse B auf dem RSI wird als Entscheidgrund geführt.
+- Überkaufte und überverkaufte RSI-Signale steuern im Kanal den Short am oberen und den Long am unteren Teil, wenn die Historie des Paares diese Signale sehr gut befolgt.
+- Fehlt ein tatsächlich gefangenes Oversold-Signal, läuft man dem Trade hinterher, und der Preis kann noch tiefer gehen.
+- Ein überkaufter RSI und eine kleine Divergenz stehen zusammen mit bei hohem Volumen abgelehnten oberen Dochten als Einstiegsgründe.
+- Eine RSI-Divergenz am oberen Keltner-Band plus ein überkauftes RSI-Signal begründen einen Short.
+- Unter vFMSS wird der RSI ignoriert; es gilt nur das Signal des eigenen Indikators.
+- Der Crypto Pairs Screener sucht Binance-Spot-Token gegen BUSD, die außerhalb der Spanne 20 bis 80 des RSI 14 liegen, also überverkauft oder überkauft sind.
+- Liegt BTC ebenfalls in dieser Lage, finden sich gewöhnlich mehr Token, die BTC spiegeln; Investment und Risiko werden dann auf demselben Muster multipliziert.
+- Ein paralleler Kanal, der mit überkauften und überverkauften RSI-Signalen synchron läuft, gilt als extrem leicht zu handeln; nach einem Spike nach oben wird geshortet.
+- Ein überkaufter RSI gehört zu den Einstiegsgründen, zusammen mit starker Überdehnung, unentschlossenen Dojis und einem Widerstand vor dem Stop.
+- Der stetige Anstieg von 13 Kerzen im Tages-Timeframe und der überdehnte RSI gaben einen ausreichend starken Grund für ein Retracement, als der Preis den Widerstand traf.
 
 ## Regeln und Kriterien
 
@@ -119,6 +149,11 @@ aktualisiert: 2026-12-17
 - Gekauft wird, wenn der RSI unter seine untere Referenzlinie fällt und dann wieder darüber steigt. Geshortet wird, wenn er über seine obere Referenzlinie steigt und dann darunter kreuzt.
 - Signale des täglichen RSI werden mit dem Wochentrend gefiltert: gekauft wird nur bei Aufwärtstrend der Woche, geshortet nur bei Abwärtstrend der Woche.
 - RSI-Signale erscheinen früher als die des Stochastic. Beide arbeiten gut in Trading Ranges und geben verfrühte, gefährliche Signale, sobald die Preise zu trenden beginnen. Schutzstops sind nötig, weil der letzte Trade einer Range beim neuen Trend leicht einen Verlust erzeugt.
+- Typisch gilt ein RSI unter 30 als überverkauft und ein RSI über 70 als überkauft.
+- Trader kaufen typischerweise im überverkauften Bereich, gewöhnlich im Zusammenfluss mit anderen Indikatoren, und verkaufen im überkauften Bereich.
+- Da der RSI standardmäßig auf den letzten 14 Kerzen beruht, ist sein Gedächtnis kurz, und eine Divergenz darauf wird im Bereich von 15 bis 30 Kerzen erwartet.
+- Begann sie vor 50 Kerzen auf einem 14-Kerzen-RSI, nennt der Autor das keine RSI-Divergenz.
+- Man kann die Historie des Indikators verlängern und prüfen, was dann sichtbar wird.
 
 ## Risiken und Grenzen
 
@@ -130,6 +165,8 @@ aktualisiert: 2026-12-17
 - Die meisten Trader kennen die richtige Lookback-Einstellung nicht, sodass der präzise Indikator je nach Parametern fast alles zeigen kann.
 - Ein konventioneller RSI und ein konventioneller Stochastic auf demselben Chart scheinen verschiedene Informationen zu liefern. Ein Teil des Grundes ist, dass keiner für spektrale Dilatation kompensiert ist; im Kontext betrachtet zeigen beide fast dasselbe.
 - Der RSI legt sich bei längeren Lookbacks naturgemäß nicht fest, weil sich die Summe der Aufwärtsschlüsse über den längeren Durchschnitt der Summe der Abwärtsschlüsse annähert.
+- Ein Einstieg links im Chart auf einem überverkauften Signal und das Warten auf den überkauften Bereich zum Verkauf endete im Beispiel mit Verlust, weil der Kurs dagegen lief.
+- Deshalb braucht es den Zusammenfluss und den Backtest; allein auf das Signal des Indikators zu kaufen, sieht nur leicht aus.
 
 ## Beispiele
 
@@ -141,6 +178,10 @@ aktualisiert: 2026-12-17
 - Mit 13 Tagen roher Lookback-Periode war der DTosc unter den drei geprüften Einstellungen die beste für diese Daten.
 - Auf Dollar General (DG) über etwa ein Jahr erreicht der adaptive RSI 0 oder 1 nur, wenn die Preise einen zyklischen Schwung über die halbe dominante Zyklusperiode hatten. Das geschieht relativ selten und zeigt, dass der Indikator richtig abgestimmt ist (Abbildung 11.1).
 - Von zwei RSIs im selben Chart ist der volatilere im mittleren Panel der wahrscheinlichere 6-Tage-RSI, weil die kürzere Zeitspanne den Indikator volatiler macht.
+- Bei DATA/BUSD zeigte der RSI oversold, und es gab eine RSI-Divergenz zum letzten Oversold-Abschnitt. Sie lag weit auseinander und deutete auf ein längerfristiges Umkehrpotenzial.
+- Für den Trade sprachen überverkaufter RSI, BTC auf der Kanalunterstützung, die RSI-Divergenz und ein schwächer werdender Trend. Dagegen sprachen steigendes Volumen im Preisrückgang und ein fallendes Messer ohne Umkehrbestätigung.
+- Zehn Tage später gab der RSI bei DATA/BUSD ein Overbought-Signal, und der Trade war beendet.
+- Gültige Gründe gegen den Einstieg lassen sich immer finden. Gehandelt wird, wenn eine Seite deutlich größer ist. Sonst bleibt man draußen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -178,3 +219,5 @@ aktualisiert: 2026-12-17
 - Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
+
+- Professionelle Trader nutzen den Rate of Change, um den Wechsel der Momentumrichtung zu bestimmen, und der Autor legt ihn neben die Divergenzen.

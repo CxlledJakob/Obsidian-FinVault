@@ -22,6 +22,7 @@ aktualisiert: 2026-12-18
 - Der Test ist eines der zentralen Werkzeuge der Insider in allen Märkten und allen Zeitebenen.
 - Der Test prüft die Absicht der großen Händler, in dieser Richtung weiterzumachen. Er gilt als erfolgreich, wenn eine Kerze fehlende Beteiligung des Smart Money zeigt. Ohne diese Beteiligung kommt der Markt nicht weit.
 - Der Test der Kontrolle prüft eine frühere Zone, in der aggressive Händler, die Controls, potenziell eingestiegen sind.
+- Der Bounce, auch Retest genannt, bestätigt eine Bewegung und wird in den Musterbildern meist nicht gezeigt, im Text aber gewöhnlich erwähnt.
 
 ## Kernaussagen
 
@@ -153,6 +154,8 @@ aktualisiert: 2026-12-18
 - Ideal verengt sich die Tagesspanne und das Volumen läuft auf dem sekundären Test aus. Auf genaue Einhaltung des Ideals soll sich niemand verlassen.
 - Springs nach einem Bruch auf niedrigem Volumen werden seltener getestet. Über Springs und sekundäre Tests bleibt viel Mehrdeutigkeit.
 - Der sekundäre Test kann auf einem höheren Niveau halten, statt näher ans eigentliche Tief zurückzukehren.
+- Der Kurs ist dem Muster gefolgt und in die erwartete Richtung ausgebrochen; zur Prüfung der Absicht wartet man auf einen kurzen Bounce an der gebrochenen Widerstands- oder Unterstützungslinie.
+- Hält die Linie bei diesem Retest, ist die frühere Widerstandslinie die neue Unterstützung oder umgekehrt.
 
 ## Voraussetzungen
 
@@ -163,6 +166,7 @@ aktualisiert: 2026-12-18
 - Der Test liefert das natürliche Schutzniveau der Ausbruchsposition. Der Stop kann darunter, im unteren Bereich der verlassenen Zone, liegen.
 - Volumen trennt den echten Test von der Falle: niedrig auf dem Rücktest nach gültigem Bruch, hoch und steigend auf dem Bruch selbst.
 - Eine Strategie kauft den Rücksetzer nach der Hochvolumen-Rally vom Tief, oft eine flache Korrektur in die Spanne der Hochvolumen-Tage, im Beispiel nach dem 5. Dezember, dem 2. Januar und dem 6. Februar. Weitere Trades liegen in Absorptionszonen oder auf Tests von Ausbrüchen.
+- Riskante Trader handeln den Austritt aus dem Muster, Trader mit mittlerem Risiko den Bounce, und die vorsichtigsten den Punkt, an dem der Kurs über sein lokales Hoch bounce, also über die Stelle, von der er in den Bounce gefallen ist.
 
 ## Regeln und Kriterien
 
@@ -229,6 +233,7 @@ aktualisiert: 2026-12-18
 ## Risiken und Grenzen
 
 - Wer auf die Testkerze wartet, bleibt manchmal außen vor, weil sie nicht immer erscheint. Ist der Markt durch Momentum wirklich bereit, startet er den Impuls ohne Test. In den zuvor gezeigten echten Charts ist eine Kerze mit diesen Merkmalen schwer zu finden.
+- Ein Fakeout kann während des Retests der Linie auftreten, nicht nur in der Kerze des Kreuzens oder in den Kerzen danach.
 
 ## Beispiele
 

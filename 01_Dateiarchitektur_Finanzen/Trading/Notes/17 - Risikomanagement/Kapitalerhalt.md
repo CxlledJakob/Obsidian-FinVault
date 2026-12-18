@@ -415,6 +415,10 @@ aktualisiert: 2026-12-18
 - Die Praxis ist, auf das Beste zu hoffen, das Schlimmste zu planen und durch Sparen im Spiel zu bleiben, für den Tag, an dem auch dieser Erfolg vorübergeht.
 - Märkte ändern sich fortlaufend, und das Einkommen ändert sich mit. Wer auf magere Zeiten finanziell vorbereitet ist, ist am besten aufgestellt, den neuen Erfolg zu finden.
 - Im Erfolg hören Trader oft auf, sich anzupassen, und spüren keinen Bedarf mehr an Reviews und Übung. Was funktionierte, bringt dann Verluste.
+- Der vorsichtige Trader kommt langsamer voran und verliert dabei weniger Geld.
+- Auch wenn in kurzer Zeit theoretisch viel gewonnen werden kann, ist das Startkapital begrenzt und kann verloren sein, bevor das Gewinnen beginnt.
+- Martingale verdoppelt den Einsatz nach jedem Verlust: von 10 Dollar auf Rot wird bei Schwarz auf 20, dann auf 40 Dollar erhöht. Nach zehnmal Schwarz in Folge summiert der Text die nötigen Einsätze 20 plus 40 plus 80 plus 160 plus 320 plus 640 plus 1.280 plus 2.560 plus 5.120 plus 10.240 auf 20.460 Dollar, nur um die ursprünglichen 10 Dollar zu gewinnen.
+- Eine Strategie mit 13 Prozent Jahresgewinn, 53 Prozent Gewinnquote und minus 50 Prozent Maximal-Drawdown kann aus 10.000 Dollar Einsatz zuerst 5.000 Dollar machen; 13 Prozent auf 5.000 Dollar sind etwa 650 Dollar im Jahr statt 1.300, und das Startkapital ist erst nach rund fünfeinhalb Jahren zurück.
 
 ## Funktionsweise
 
@@ -566,6 +570,21 @@ aktualisiert: 2026-12-18
 - Der Markt wird nicht kontrolliert. Die Aufgabe ist, Szenarien mit der höchstmöglichen Wahrscheinlichkeit aufzusetzen.
 - Verpasst wird dann nur der genaue Besuch der erwarteten Zone oder ein echter Trigger zum Senden der Orders.
 - Richtig zu liegen darin, wer den Markt kontrollierte und welche Bewegung am wahrscheinlichsten war, gilt für sich als Beleg, dass das Wissen sitzt.
+- Der vorsichtige Trader will das Geld schützen, bevor er etwas gewinnt.
+- Die Empfehlung an vorsichtige Trader lautet, Geld für Verluste zu reservieren: zum Verlieren, und nicht zum Riskieren.
+- Der ausgeglichene Trader hält eine finanzielle Reserve, die er nicht anrührt, für den Fall, dass Trading nicht zu ihm passt.
+- Das Futures-Konto ist meist vom Spot-Konto getrennt, sodass nur das dorthin übertragene Geld verloren gehen kann.
+- Mit Hebel soll erst begonnen werden, nachdem ohne Hebel durchgehend profitable Trades stehen, und dann nur mit kleinen Multiplikatoren zwischen 2x und 4x.
+- Nicht das ganze Geld auf eine Börse legen: über mehrere Börsen verteilen oder im On-Chain-Wallet halten und nur zum Handel überweisen, damit ein Ausfall wie der von FTX am 11. November 2022 nur das dort liegende Geld trifft.
+- Die Heat des Gesamtportfolios soll zwischen 15 und 30 Prozent bleiben, sodass ein plötzlicher Crash ohne Liquidität für den Stop-Loss höchstens 30 Prozent kostet.
+- Klassisch werden je Trade höchstens 2 Prozent des Equity und im Monat höchstens 6 Prozent des Portfolios riskiert; bei 10.000 Dollar sind das 200 Dollar je Trade und 600 Dollar im Monat, und wächst das Portfolio noch im selben Monat, darf anteilig mehr riskiert werden.
+- Für den API-Zugang von 3Commas zur Börse dürfen keine Auszahlungen freigeschaltet werden, nur der minimale Zugriff, den das Werkzeug braucht.
+- Sind die Gründe für den Trade nicht deutlich größer als die dagegen, bleibt man zum Schutz des Kapitals draußen.
+- Jeder Trade wird mit festen 880 Dollar eröffnet, mit wenigen Ausnahmen, in denen einem Trade Kapital nachgelegt wird, der gegen die Position läuft. Die feste Summe macht Trades über verschiedene Zeiträume vergleichbar.
+- Beim riskanteren DATA/BUSD-Trade wurden nur 440 Dollar eingesetzt.
+- Statt identische Muster auf demselben Ereignis zu doppeln, wird mehr Zeit in die Prüfung gelegt und die Stake-Größe über das Risikomanagement bestimmt.
+- Unter normalen Umständen wird nicht das gesamte Kapital in Trades gelegt, um es vor unerwarteten Marktverschiebungen zu schützen.
+- Für die Darstellung weiterer Trades setzt der Autor diese übliche Regel beiseite und handelt mit frei gewordenem Kapital weiter, obwohl er mit dem gesamten Kapital im Markt gerechnet hatte.
 
 ## Risiken und Grenzen
 
@@ -636,6 +655,11 @@ aktualisiert: 2026-12-18
 - Dafür ist eine zweite Schutzschicht aus persönlichen Versicherungen nötig, zugeschnitten auf Alter, Familienstand, unterhaltsberechtigte Angehörige, Einkommen, Vermögen und Gesundheit.
 - Die Lebensversicherung bietet Schutz bei Tod und Invalidität, die Angehörigen sind begünstigt, und sie soll ausstehende Kredite wie eine Hypothek einschließen.
 - Eine Haftpflichtversicherung schützt das persönliche Vermögen vor Ansprüchen wegen wirtschaftlicher, sachlicher oder persönlicher Schäden, die einem Kunden durch Fehler oder Fahrlässigkeit in der beruflichen Tätigkeit entstehen.
+- Missbrauch des Hebels kann das gesamte Guthaben innerhalb von zehn Sekunden vernichten.
+- Liquidation ist der Schutzmechanismus des Krypto-Futures-Marktes gegen weitere Verluste und greift, wenn die Verluste die Maintenance Margin übersteigen.
+- Ein Trade soll nicht lange gehalten werden, außer bei Trendfolge, weil Kriege, US-Präsidentschaftswahlen, Pandemien oder eine FTC-Anhörung am dritten Tag den Stop oder das Ziel auslösen können. Selbst bei einem Ausgang von 50 zu 50 beeinflusst so ein Ereignis die Rendite.
+- Preisschocks sind selbst im Backtest schwer zu erkennen. Eine auf einem Timeframe mit zwei Schocks überangepasste Strategie fängt deren Gewinn, der nichts mit den Indikatoren zu tun hat, und kann mit echtem Kapital das andere Ende erwischen.
+- Identische, nicht sauber getestete Muster, die denselben BTC-Move spiegeln, können zum Kapitalverlust führen.
 
 ## Beispiele
 

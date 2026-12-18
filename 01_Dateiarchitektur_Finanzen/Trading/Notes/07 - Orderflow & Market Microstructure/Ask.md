@@ -95,6 +95,7 @@ aktualisiert: 2026-12-18
 - Wer eine bärische Bewegung sucht oder bereits short ist, liest große Ask-Orders leicht als gefangene Käufer, weil das die bärische These stützt.
 - Auch Orders aus Hedging, Spekulation und Arbitrage erscheinen im Ask, und nicht alle haben eine direktionale Absicht.
 - Order Flow bleibt ein hochgradig subjektives Werkzeug, besonders ohne genaues Verständnis der Orderkreuzung, und ist dem Wyckoff-Kontext unterzuordnen, weil solche Imbalances überall im Chart auftreten und allein keinen Vorteil bieten.
+- Das niedrigste Ask ist die erste rote Verkaufsorder im Orderbuch, also die Verkaufsseite, die dem letzten Preis am nächsten liegt.
 
 ## Funktionsweise
 

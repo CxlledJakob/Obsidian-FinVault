@@ -202,6 +202,7 @@ aktualisiert: 2026-12-18
 - Verkleinert man die Position und verlängert die Haltedauer, um einen Trend zu reiten, kann die Position ohne klar definierte Haltedauer und ohne Stop über den verlängerten Zeitraum trotzdem bedeutsame Verluste erleiden.
 - Historisch fundierte Stresstests sollen zeigen, wie weit der Markt in der gewählten Haltedauer und bei absehbaren Volatilitätsniveaus gegen einen laufen kann.
 - Es ist nicht ungewöhnlich, dass ein Trader Einstiegspunkte gut trifft und an kurzfristigen Bewegungen verdient, den Edge aber verliert, wenn er Positionen länger hält.
+- Die Tage im Trade gehören zu den Kennzahlen des fortgeschrittenen Testens, neben Expectancy, Drawdown und Overfitting.
 
 ## Funktionsweise
 
@@ -256,6 +257,9 @@ aktualisiert: 2026-12-18
 - Bei kurzfristigen Strategien wie dem AUD-CAD-Beispiel mit ungleichem Hedge ist die Wirkung der Rollover-Zinsen meist nicht groß; Overnight-Strategien müssen sie in den Backtest nehmen.
 - Lange Lookbacks und Haltedauern ergeben wenige unabhängige Signale und damit eine niedrigere Sharpe Ratio.
 - Wer eine gute langfristige Gelegenheit verpasst, kann aus einem Gewinnjahr ein Verlustjahr machen. Langfristige Trades sind selten.
+- Bleibt eine Strategie zu viele Tage im Trade, kann sie Marktspikes, News, Volatility Grabs und Stop-Loss-Hunting einfangen und sich zu zufällig verhalten.
+- Dieselbe Zufälligkeit kann im Backtest gut aussehen und im Live-Lauf schlecht sein.
+- Wochen ohne Trades können die Psyche im Live-Handel belasten.
 
 ## Beispiele
 

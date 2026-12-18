@@ -50,6 +50,9 @@ aktualisiert: 2026-12-18
 
 ## Anwendung im Trading
 
+- Seine Pandas-Tests zur besten Kreuzung gleitender Durchschnitte auf BTCUSD über verschiedene Zeitebenen lieferten Zahlen, die auf keinem YouTube-Kanal genannt werden, weil die Börsengebühren eingingen und nicht das visuell gerundete Chart.
+- Diese Zahlen waren nach seinen Tests korrekt und zeigten sich auf dem Chart nicht.
+- Beim Chartlesen darf jeder sinnvolle Indikator genutzt werden; beim Handel ist alles doppelt zu testen, weil kleine Unterschiede große Wirkung haben.
 
 ## Regeln und Kriterien
 
@@ -69,6 +72,7 @@ aktualisiert: 2026-12-18
 
 ## Unterschiedliche Quellenpositionen
 
+- Die verbreitete Behauptung, bestimmte gleitende Durchschnitte erzeugten beim Berühren einen handelbaren Bounce, hält der Autor für falsch.
 
 ## Eigene Erkenntnisse
 

@@ -19,6 +19,7 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Dark-Pool-Orders werden nicht als Bid und Ask angezeigt. Sie entstehen aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders.
+- Hidden Orders sind Limit-Orders, die nicht ins Orderbuch gestellt werden.
 
 ## Kernaussagen
 
@@ -41,6 +42,8 @@ aktualisiert: 2026-12-18
 - Spoofing legt riesige Kontraktmengen in BID und ASK, ohne sie ausführen zu wollen, und löscht sie, kurz bevor der Preis das Niveau erreicht.
 - Eine Iceberg-Order zerlegt eine große Limit-Order in kleinere Teile, damit die wirkliche Größe verborgen bleibt, und legt nach der Füllung des sichtbaren Teils schnell nach.
 - Die meiste Orderbuch-Software hat nur Level II und zeigt in den meisten Märkten nur zehn Liquiditätsebenen über und unter dem aktuellen Preis; dahinter liegt weitere Liquidität, sichtbar vor allem für Liquiditätsprovider mit Level III.
+- Eine Iceberg-Order zeigt bei einer sehr großen Summe nur eine kleinere Limit-Order und legt nach jeder Ausführung erneut eine Limit-Order desselben Werts, damit der Markt nicht bewegt wird.
+- Eine Wallet-to-Wallet-Transaktion außerhalb des Buchs, etwa der Verkauf eines NFT-Marktplatzes samt Tokens, bleibt dem öffentlichen Orderbuch verborgen und bewegt den Tokenpreis nicht.
 
 ## Funktionsweise
 

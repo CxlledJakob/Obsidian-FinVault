@@ -25,6 +25,7 @@ aktualisiert: 2026-12-18
 - Die objektivste Beschreibung eines Aufwärtstrends ist eine Serie wachsender Impulse und Korrekturen, deren Gipfel und Täler immer höher liegen.
 - Der Trend ist die Linie des geringsten Widerstands.
 - Ein Aufwärtstrend entsteht als Ergebnis zweier aufeinanderfolgender Bewegungen in derselben Richtung.
+- Ein bullischer Trend ist ein Zeitraum, der kleiner ist als einige Monate und in dem der Preis eines Assets gegenüber seinem historischen Wert steigt; dauert derselbe Anstieg Monate oder Jahre, heißt er Bullenmarkt.
 
 ## Kernaussagen
 
@@ -267,6 +268,16 @@ aktualisiert: 2026-12-18
 - Ein Anstieg über das Hoch einer Bodenbildung dreht diese in einen neuen Aufwärtstrend. Die Home Construction iShares ITB handelten seit 2009 seitwärts; der Anstieg über das Hoch von 2010 im Juni 2012 vollzog diese Drehung. Bis August 2012 stand der Index so hoch wie seit 2008 nicht und hatte sich innerhalb von zehn Monaten nach dem Tief vom Oktober 2011 verdoppelt.
 - Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus.
 - Das Verhältnis S&P 500 zum CRB-Index steigt seit Mitte 2008. Gegen Ende des ersten Quartals 2012 lag es so hoch wie seit fast fünf Jahren nicht und über einer bis 1999 zurückreichenden fallenden Trendlinie. Das legt nahe, dass Aktien gegenüber Rohstoffen die Führung zurückgewinnen können.
+- In einem Aufwärtstrend haben die Bullen die Kontrolle.
+- Große langfristige Investoren starten und stoppen Trends mit ihren Ein- und Ausstiegen, beeinflussen den Markt, füllen Orders oft über Tage und bleiben Jahre in den Trades; sie arbeiten mit Fundamentalanalyse.
+- Gewinne einer Strategie können dem allgemeinen bullischen Trend von Bitcoin zuzuschreiben sein und nicht der Wirksamkeit der Strategie.
+- Liegen Validation und Test in einem Aufwärtstrend, während die 60 Prozent Training in einem Abwärtstrend lagen, kann eine long-lastige Strategie besser wirken, als sie ist.
+- BTC befindet sich seit Jahresbeginn in einem aufsteigenden Trend.
+- Der Trend hat sein Volumen verloren, deshalb ist der Anstieg sehr riskant.
+- Die Bullen gewinnen die Marke 30.000, weil die Bären eine Pause gemacht haben.
+- Gegenüber dem Jahresanfang ist das Volumen sehr niedrig, die Bären haben die Bewegung nicht bekämpft, und sie gilt als leichter Gewinn mit großem Risiko, bald zu fallen.
+- Es besteht ein hohes Fallrisiko. Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
+- Für die letzte Juniwoche und den Beginn des Juli ist der Autor short-biased.
 
 ## Funktionsweise
 
@@ -311,6 +322,7 @@ aktualisiert: 2026-12-18
 - Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. Gute Einstiege sind in der Range viel wichtiger, weil dort das Gewinnpotenzial begrenzt ist.
 - Im Trendfolgen werden kleinere Positionen mit weiteren Stops genommen.
 - Eine Strategie kauft auf dem Rücksetzer nach der Hochvolumen-Rally vom Tief. Oft sind das flache Korrekturen in die Spanne des Hochvolumen-Tages, im Eurodollar nach dem 5. Dezember, dem 2. Januar und dem 6. Februar.
+- Ein einfacher Indikator, der bullische, bärische und seitwärts laufende Trends unterscheidet, kann für die Strategie wertvoll sein.
 
 ## Regeln und Kriterien
 
@@ -418,6 +430,14 @@ aktualisiert: 2026-12-18
 - Akkumulation oder Aufwärtstrend gelten als Kaufposition.
 - Hat der Preis einen vollen Zyklus abgeschlossen und folgt auf den Aufwärtstrend ein Abwärtstrend, ist jeder bullische Pivot im Abwärtstrend weniger bedeutsam, besonders wenn er weit zurückliegt.
 - Nach dem Bruch des Referenz-Pivots, der das letzte Hoch oder Tief erzeugt hat, wird zunächst die Fortsetzung des bisherigen Trends angenommen und nicht die Umkehr.
+- Ein aufsteigender Trend, gewöhnlich in einem Bullenmarkt, ist ein möglicher Filter, bevor nach einem Setup gesucht wird.
+- Für einen Long auf 5 Minuten wird ein bullischer Trend auf der höheren Zeitebene verlangt, im Beispiel auf 1 Stunde.
+- Als Aufwärtsfenster für einen Backtest nennt der Text BTC/USDT vom 4. Oktober 2020 bis zum 9. Januar 2021, rund drei Monate, auf dem Tageschart.
+- Der saubere Einstieg in einen laufenden Aufwärtstrend wartet auf den Pullback in eine Zone, in der der Preis zurücksetzt, bevor er den Trend wieder schiebt.
+- Daneben gibt es den schnellen Einstieg, ohne diesen Pullback abzuwarten.
+- Höhere Zeitrahmen sind für den Autor leichter, weil sie viel Rauschen beseitigen und der Trend klarer ist.
+- Niedrigere Zeitrahmen werden gewöhnlich nicht gehandelt; die Trades werden höchstens zweimal am Tag geprüft, um nicht den ganzen Tag am Bildschirm zu hängen.
+- Was als Trendwechsel erwartet wird, kann nur ein längerer Pullback sein, nach dem der Aufwärtstrend weiterläuft.
 
 ## Risiken und Grenzen
 
@@ -498,6 +518,9 @@ aktualisiert: 2026-12-18
 - Der Kupferanstieg im Februar 2011 bis an das Top des Aufwärtskanals und über das vorige Hoch beendete den Aufwärtstrend nicht.
 - Auf dem Fünf-Minuten-Chart war der zugrunde liegende Bullentrend zu stark, um aus dem falschen Upthrust einen größeren Abschwung werden zu lassen.
 - Die Händler in Eileens Firma shorteten gegen diesen Aufwärtstrend und kämpften damit gegen die Strömung.
+- Im Bullenmarkt, bei 13 Prozent BTC-Anstieg im Monat und minus 2 Prozent Gewinn des Handelssystems, wächst das Dollarkonto um 11 Prozent, während in BTC jeden Monat 2 Prozent verloren werden.
+- Steigt BTC in einem Monat um 4 Prozent und verliert die Strategie insgesamt 1 Prozent, bleibt in Dollar ein Gewinn von 3 Prozent.
+- Videos von sichtbar wachsenden Konten gibt es in diesem Text fast nur im Bullenmarkt und selten im Bärenmarkt, weil in BTC gehaltene Bestände den Dollar-Stand auch bei schwachem System heben.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -541,6 +541,15 @@ aktualisiert: 2026-12-18
 - Die Methode identifiziert dieses Eingreifen der Profis, um zu klären, wer den Markt kontrolliert, mit dem Ziel, mit ihnen zu handeln.
 - Als drei grundlegende Gesetze werden Angebot und Nachfrage, Ursache und Wirkung sowie Aufwand und Ergebnis genannt. Der Text nennt dies die einzige diskretionäre Methode mit einer zugrunde liegenden Logik.
 - Die Lesart, weil sie auf der fortlaufenden Interaktion von Käufern und Verkäufern beruht, gilt unabhängig vom Asset und von der Saisonalität. Die Grundvoraussetzung ist ausreichende Liquidität des jeweiligen Assets.
+- Das Gesetz der Nachfrage ist eine inverse Beziehung zwischen Preis und nachgefragter Menge.
+- Ein 4K-Fernseher zum halben üblichen Marktpreis bei sonst gleichen Eigenschaften lässt die Nachfrage steigen; steigt der Preis, fällt die Nachfrage.
+- Das Gesetz des Angebots ist eine direkte positive Beziehung zwischen Preis und angebotener Menge: wird das Gut teuer und man bietet mehr davon an, verdient man mehr.
+- Der Market-Clearing-Preis ist der Schnittpunkt von Angebots- und Nachfragekurve, das Gleichgewicht, an dem die Nachfrage dem Angebot gleicht.
+- Ist der Preis zu niedrig, entsteht ein Mangel, zu wenig Angebot für zu viel Nachfrage, und der Preis wird zum Steigen gezwungen.
+- Ist der Preis zu hoch, entsteht ein Überschuss, zu viel Angebot für zu wenig Nachfrage, und der Preis wird zum Fallen gezwungen.
+- In einem freien Markt erreicht der Preis das Gleichgewicht.
+- Angebot und Nachfrage reagieren nicht proportional zur Preisbewegung; dieses Maß heißt Preiselastizität und erklärt die Schwankungen.
+- Diese Gesetze helfen Investoren, weil sich damit die Makrobedingungen vorhersagen lassen, und dieselben Kräfte sind am Kauf von Bitcoin zu prüfen.
 
 ## Funktionsweise
 
@@ -577,6 +586,17 @@ aktualisiert: 2026-12-18
 - Zu den theoretischen Prinzipien der Wyckoff-Methode gehören die drei Grundgesetze.
 - Zu den theoretischen Prinzipien der Wyckoff-Methode gehören die Prozesse der Akkumulation und der Distribution.
 - Eigene Handelselemente der Wyckoff-Methodik sind Ereignisse, Phasen und Strukturen.
+- Der Substitutionseffekt: wird der 4K-Fernseher zu teuer, wird ein 8K-Gerät erschwinglich, und umgekehrt.
+- Der Einkommenseffekt: steigt der Preis, können ihn weniger Menschen bezahlen; fällt er, können es mehr.
+- Der abnehmende Grenznutzen: ein zweites Gerät ist nicht nötig, fällt der Preis tief genug, kommt der Kauf für den anderen Raum infrage.
+- Die fünf Verschieber der Nachfrage sind Präferenzen, die Zahl der Käufer, der Preis verwandter Güter, das Einkommen und die Erwartungen.
+- Erwartet jemand niedrigere Preise zu Black Friday, wartet er und senkt so die Nachfrage in den Wochen davor.
+- Die fünf Verschieber des Angebots sind der Ressourcenpreis, die Technologie, staatliche Eingriffe, die Zahl der Verkäufer und die Erwartungen der Produzenten.
+- Mehr Verkäufer senken den Preis, weil einige über den Preis konkurrieren; weniger Verkäufer lassen ihn steigen.
+- Wetten Produzenten auf einen späteren Preisanstieg, halten sie das Angebot jetzt zurück, um dann einen größeren Bestand zu haben.
+- Treffen die Gesetze auf dem Chart aufeinander, ist zu viel Nachfrage bei zu wenig Angebot überverkauft oder Unterstützung gegen einen Fall und hilft dem Kurs nach oben, weil der Preis für Käufer attraktiv wird und die Orders gefüllt werden.
+- Zu viel Angebot bei zu wenig Nachfrage ist überkauft oder Widerstand gegen einen Anstieg und verleitet den Kurs zum Fallen; der Preis ist zu teuer, und die Verkäufer legen tiefere Verkaufsorders.
+- Wann der Preis zu hoch ist, bestimmt der Markt: die Käufer füllen ein Niveau und kaufen danach höher, bis sie nicht mehr kaufen wollen.
 
 ## Voraussetzungen
 

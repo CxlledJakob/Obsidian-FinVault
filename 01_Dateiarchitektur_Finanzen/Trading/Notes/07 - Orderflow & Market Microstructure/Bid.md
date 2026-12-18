@@ -72,6 +72,7 @@ aktualisiert: 2026-12-18
 - Der Stop Loss einer Kaufposition, Sell Market, gekreuzt mit dem Take Profit einer Verkaufsposition, Buy Limit, erscheint im Bid, obwohl beide draußen sind und kein neuer Verkaufsdruck entsteht.
 - Wenig Nachfrage im Bid, also wenige Buy Limits, lässt wenige aggressive Verkäufe den Preis nach unten bewegen, nachdem passive Verkäufe aggressive Käufe im Ask blockiert haben.
 - Orders aus Hedging, Spekulation und Arbitrage erscheinen ebenfalls im Bid, und nicht alle haben eine direktionale Absicht.
+- Das höchste Bid ist die letzte grüne Kauforder im Orderbuch, also die Kaufseite, die dem letzten Preis am nächsten liegt.
 
 ## Funktionsweise
 

@@ -91,6 +91,7 @@ aktualisiert: 2026-12-18
 - Das Nicht-Hinterherjagen ist in dieser Phase ein Fehler, auch wenn es sich falsch anfühlt, weil man den Boden verpasst hat.
 - Steigt der Kauf- oder Verkaufsdruck, die rollierende Summe der Upticks beziehungsweise Downticks, setzen sich Bewegungen in diese Richtung tendenziell fort.
 - Abnehmender Kauf- oder Verkaufsdruck geht Umkehren generell voraus.
+- Verdeckte Divergenzen sind Fortsetzungssignale und treten während eines bestehenden Trends auf, gewöhnlich wenn ein Pullback in diesem Trend beendet ist.
 
 ## Funktionsweise
 
@@ -125,6 +126,9 @@ aktualisiert: 2026-12-18
 - Trocknet das Volumen kurz nach dem Ausbruch aus, nimmt er schnell Gewinne mit.
 - Weitet sich das Volumen am Ausbruch aus, hält er den Trade eher als Swing-Position, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
 - Der Junior-Trader des Teams handelt die Momentum-Muster, die aus seinen quantitativen Studien stammen.
+- Ein Kursanstieg, den ein Anstieg des Volumens trägt, ist bullisch; fällt das Volumen während des Anstiegs, ist der Anstieg ungetragen.
+- Pullbacks sind bei niedrigerem Volumen als Fortsetzung bestätigt; bei höherem Volumen können sie zur Trendumkehr werden.
+- Bei niedrigem Volumen ist das Signal schwach.
 
 ## Risiken und Grenzen
 

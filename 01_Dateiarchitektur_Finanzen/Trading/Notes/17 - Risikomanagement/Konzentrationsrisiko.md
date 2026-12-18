@@ -134,6 +134,10 @@ aktualisiert: 2026-12-18
 - Es war nur eine Frage der Zeit, bis daraus ein steiler Verlust und die Entlassung vieler Trader wurden.
 - Ohne jemanden, der das Risiko streng beaufsichtigte und Best Practices anwandte, erkannte die Firma ihre Verwundbarkeit zu spät.
 - Die großen Trader hatten zwar Positionsgrößenlimits, damit einzelne Verluste nicht aus dem Ruder liefen. Diese Limits erfassten die gleichzeitige Häufung derselben Risiken nicht.
+- Zu dünne Streuung über zu viele Anlagen erhöht das Risiko bei kleinerem Ertrag; der Mittelweg zwischen Konzentration und Zersplitterung ist der Punkt, den es zu treffen gilt.
+- Liegt der Großteil des Portfolios in Trades oder auf einer einzigen zentralen Börse, trifft ein Hack, eine Insolvenz oder fehlende Ausstiegsliquidität diesen einen Bestand.
+- Fixed Fractional kann dazu führen, dass viel Geld zugleich in Trades und auf zentralen Börsen liegt; das muss bei der Größe mitgerechnet werden.
+- Die Heat des Gesamtportfolios zwischen 15 und 30 Prozent begrenzt, wie viel bei einem Crash ohne Liquidität für den Stop-Loss verloren gehen darf.
 
 ## Funktionsweise
 

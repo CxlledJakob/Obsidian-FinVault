@@ -405,6 +405,10 @@ aktualisiert: 2026-12-18
 - Der Übergang zu echtem Geld soll nicht zu schnell gehen; das im Tradingplan festgelegte Risikomanagement wird nicht sofort vollständig angewendet.
 - Das Risiko wird in kleinen Schritten gesteigert, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
 - Für diesen Anpassungsprozess gibt es keine feste Dauer: bei manchen dauert er Wochen, bei anderen Monate oder Jahre, abhängig von der Stärke der Strategie, der Klarheit des Tradingplans, der verfügbaren Zeit sowie von Risikoaversion und Emotionskontrolle.
+- BTC handelte bei 25.656, während das Kauf-Limit bei 25.643 lag. Gewartet wurde, bis der Preis den Trade erreicht.
+- Limit Orders werden akzeptiert, auch wenn sie nicht auslösen, und dem Preis wird nicht hinterhergerannt.
+- Vorsichtige Trader warten auf die Erholung, statt ein fallendes Messer zu fangen. Der Autor stimmt zu und nutzt trotzdem einen möglichen Pullback, auch wenn der Preis weiter fällt.
+- Ein Trade soll nicht über längere Zeit gehalten werden, außer in einem Trendfolge-System.
 
 ## Risiken und Grenzen
 

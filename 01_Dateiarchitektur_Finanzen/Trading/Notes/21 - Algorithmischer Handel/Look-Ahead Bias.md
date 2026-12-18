@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Look-Ahead Bias
@@ -89,11 +89,24 @@ aktualisiert: 2026-12-17
 - Weil die höchsten Preise in den Daten fast immer von niedrigeren Preisen gefolgt werden, lassen sich hohe Preise in eine Regel schmuggeln, die dann großartig funktioniert, aber nur im Nachhinein.
 - Sind die Testergebnisse zu gut, um wahr zu sein, sind sie es wahrscheinlich, und sie kommen dann durch postdiktive Fehler.
 - Wer den heutigen Schluss in die Analyse einbezieht, schneidet im Test wahrscheinlich sehr gut ab, besonders wenn der Ausstieg vor dem Schluss liegt.
+- Repainting heißt, dass der Indikator den Chart nachträglich neu zeichnet, die Linien also nach dem Ereignis neu zieht.
+- Eine Kreuzung exponentieller gleitender Durchschnitte sieht funktionierend aus, wenn Ein- und Ausstiege auf dem Chart eingezeichnet werden, und scheitert in der Durchrechnung, weil der Indikator repaintet und die niedrigeren Timeframes außer Acht lässt.
+- Repainting liegt vor, wenn der Indikator einen bestimmten Einstieg zeigte und später einen anderen anzeigt. Er hat in die Zukunft gesehen.
+- Peeking into the future erzeugt unrealistisch gute Strategieresultate.
 
 ## Funktionsweise
 
 - Der Abschlusscheck speichert die Positionen eines Laufs auf allen historischen Daten als Datei A. Dann werden die jüngsten N Tage abgeschnitten, N von 10 bis 100. Endet das Original bei T, endet der Schnitt bei T−N. Ein zweiter Lauf speichert die Positionen als B. Die jüngsten N Zeilen von A werden abgeschnitten, sodass A und B gleich viele Zeilen haben und beide bei T−N enden. Sind A und B nicht identisch, steckt Look-ahead Bias im Programm: die Unterschiede zeigen, dass der abgeschnittene Teil nach T−N die Positionen in A mitbestimmt hat.
 - Im GLD-GDX-Programm wird dieser Check mit einem Schnitt von 60 Tagen ausgeführt. Die Meldung, das Programm habe Look-forward-Bias, erscheint nicht. Der Algorithmus besteht den Test.
+- Im Rückblick zeigt der Indikator nur die Signale zum Kerzenschluss, nicht die Signale während der Kerze.
+- Er stiehlt in jeder Kerze Information aus der Zukunft, und die daraus gerechnete Profitabilität ist falsch.
+- Solange die letzte Kerze einbezogen wird, zeigen Indikatoren nicht den Endwert; manche berechnen mit ihr etwas für frühere Kerzen und zeigen dann auch für diese falsche Information.
+- Während der offenen Kerze wird die Linie auf einen anderen Wert umgezeichnet; das heißt Repainting.
+- Zeichnet der Indikator die Information nicht neu, repaintet er nicht, und vor der Nutzung muss man wissen, welche der beiden Arten vorliegt.
+- Pine-Script-Bedingungen werden am Bar-Close berechnet, sodass Einstiege und Ausstiege, die im echten Handel auslösen würden, im Skript fehlen können.
+- Es fehlt die Intrabar-Rechnung, ob der Preis vom Open zuerst zum High oder zuerst zum Low gelaufen ist. Beides führt zum Repainting.
+- Forward-Testing mit calc_on_every_tick umgeht die Beschränkung auf die Berechnung am Bar-Close.
+- Zu den Fallstricken gehört auch der Test mit anderen Kerzentypen.
 
 ## Voraussetzungen
 
@@ -156,6 +169,8 @@ aktualisiert: 2026-12-17
 - Cash-Statistiken von Publikumsfonds, die mit zwei Wochen Verzögerung veröffentlicht werden, verlangen, dass die Signale um diese zwei Wochen verzögert werden.
 - Die Einstiegsregel, zu kaufen, wenn die Aktie innerhalb von 1 Prozent des Tagestiefs liegt, nutzt das Tagestief, das erst zum Schluss dieses Tages bekannt ist.
 - Regressionskoeffizienten aus der gesamten Historie zweier Preisreihen, die danach die täglichen Signale steuern, führen Look-ahead Bias ein.
+- Im MA3 auf dem Vierstundenchart ist nach 30 Minuten der laufende Schluss 8 und der MA3 gleich 6; eine Kaufregel bei MA3 von mindestens 6 gibt dann ein Signal.
+- Schließt dieselbe Kerze bei 2, fällt der MA3 auf 4, und das Kaufsignal verschwindet vom Chart.
 
 ## Unterschiedliche Quellenpositionen
 

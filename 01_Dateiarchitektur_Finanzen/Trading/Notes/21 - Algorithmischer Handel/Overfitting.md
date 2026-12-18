@@ -271,6 +271,12 @@ aktualisiert: 2026-12-18
 - Vermieden wird das, indem das Training periodisch an festgelegten Intervallen stoppt, im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien geprüft wird und weiterläuft, bis die Testleistung sich verschlechtert. Das deutet an, dass das Übertraining begonnen hat.
 - Genetische Algorithmen und Simulated Annealing beschleunigen die Suche in den Parameterräumen aus Trainingsparametern, Vorverarbeitung und Architektur. Bei hoher Temperatur lernt das Netz schnell, sinkt die Temperatur, verlangsamt sich das Lernen, während das Netz sich auf eine Lösung setzt.
 - Anpassbare Trainingsparameter sind Lernrate, Temperatur, Gain und Rauschen. Die Gewichtsänderungen sind proportional zur Lernrate.
+- Ein korrekter Strategietest berücksichtigt Overfitting und Underfitting zusammen mit Marktverzögerungen und API-Verzögerungen.
+- Änderungen, nachdem die letzten 20 Prozent einmal getestet und die Strategie committed wurde, überanpassen an das finale Testset.
+- Die Test-Checkliste verlangt, Overfitting und Underfitting einzurechnen, neben verspäteten Marktdaten und API-Verzögerungen.
+- Zusätzliche Regeln, die gescheiterte Trades ausfiltern, sind so zu bauen, dass Overfitting vermieden wird.
+- Jede objektive Ergänzung wird streng auf positive Wirkung getestet, bevor sie dauerhaft eingebaut wird. Genau diese Elemente können beim Backtesting zum Overfitting führen.
+- Begonnen wird mit einem einfachen profitablen System. Die Regeln, die das System immer befolgen oder meiden muss, kommen danach, erhalten den profitablen Kern und sollen die Rendite steigern.
 
 ## Risiken und Grenzen
 
@@ -332,6 +338,9 @@ aktualisiert: 2026-12-18
 - Nach 2004 verdoppeln beide Strategien ihr Equity-Niveau.
 - Die Turbulenz von 2008 lässt sich mit fast jeder Wahl des gleitenden Durchschnitts vergleichsweise einfach vermeiden.
 - Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind damit nicht einfach zu handhaben.
+- Preisschocks sind selbst beim Backtesten sehr schwer zu erkennen.
+- Wird eine Strategie auf einem Timeframe mit zwei Preisschocks überangepasst und fängt beide, wirkt sie sehr gut, fängt aber den Gewinn einer volatilen Lage, die nichts mit den Indikatoren zu tun hat.
+- Mit echtem Kapital kann dieselbe Strategie ebenso das andere Ende des Schocks erwischen.
 
 ## Beispiele
 
@@ -347,6 +356,9 @@ aktualisiert: 2026-12-18
 - Colonel Leonard P. Ayres von der Cleveland Trust Company: die Aktienkurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent der Gesamtzahl fällt, und einen Hochpunkt, wenn er im Aufschwung die Marke von 60 Prozent durchläuft. Bulletin der Cleveland Trust Company vom 15. Juli 1924, zitiert bei David F. Jordan, Practical Business Forecasting, S. 203, Anmerkung, New York 1927.
 - Eine begleitende These von Ayres lautet, der Höchststand der Anleihekurse liege etwa 14 Monate nach dem Tief der Roheisenproduktion und der Höchststand der Aktienkurse etwa zwei Jahre nach diesem Tief. Pamphlet Business Recovery Following Depression, Cleveland Trust Company 1922, die Schlüsse sind auf S. 31 zusammengefasst.
 - Diese einfache Hochofen-Regel steht stellvertretend für alle mechanischen Prognosesysteme.
+- Im Beispiel der Kontrollillusion ist die kleine Änderung am Indikator nicht der Grund, dass die Strategie funktioniert, sondern die kleine Stichprobe, an die überangepasst wurde.
+- Eine Strategie auf 20 oder sogar 100 Prozent Profitabilität zu tweaken, indem nur der gerade getestete Markt angepasst wird, ist Overfitting an diesen Markt.
+- Der Parameter default_qty_value gleich 100000 verwandelte die MA-Cross-Strategie in eine Anzeige von 374.353,5 Prozent Nettogewinn.
 
 ## Unterschiedliche Quellenpositionen
 

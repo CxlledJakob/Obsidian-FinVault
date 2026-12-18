@@ -84,6 +84,9 @@ aktualisiert: 2026-12-18
 
 ## Funktionsweise
 
+- Steigt der Markt und sieht man einen plötzlichen scharfen Anstieg von Volumen und Preis zugleich, kann der Trend enden und eine Umkehr möglich sein, weil alle aus Angst, etwas zu verpassen, eingestiegen sind und nicht mehr viele Käufer übrig bleiben.
+- Dasselbe gilt für einen Marktrückgang.
+- Erreicht der Preis ein neues lokales Hoch oder Tief auf fallendem Volumen, kann eine Umkehr erwartet werden.
 
 ## Voraussetzungen
 
@@ -139,6 +142,7 @@ aktualisiert: 2026-12-18
 - Zwei Tage nach dem Fehlausbruch über Linie C zeigte die enge Spanne müde Nachfrage. Am Junihoch zeigten enge Spanne und schwacher Schluss eine ermüdete Rally.
 - Der QQQ verengte am 10. März am Kanaltop die Tagesspanne und schloss nahe dem Tief. Am 24. März kamen Overbought, Schluss in der Spannenmitte und verminderter Fortschritt zusammen. Der Folgetag hob die Preise nur mit enger Spanne, niedrigem Volumen und schwachem Schluss.
 - Der Kakaoanstieg bis 1998 blieb zu mühsam, obwohl sich die Preise fast verdoppelt hatten, und nach dem kleinen Ausbruch 1997 fehlte die Folge.
+- In der Abbildung wurde das Tief um 13:00 auf fallendem Volumen berührt, erneut um 15:00, und danach drehte der Kurs auf steigendem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 
