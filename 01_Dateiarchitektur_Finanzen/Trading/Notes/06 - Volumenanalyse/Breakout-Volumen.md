@@ -175,5 +175,6 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
 
 ## Verwandte Themen

@@ -117,5 +117,6 @@ aktualisiert: 2026-12-17
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-016-p286-p305|S. 286–305]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
 
 ## Verwandte Themen
