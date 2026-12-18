@@ -135,6 +135,7 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen
 
