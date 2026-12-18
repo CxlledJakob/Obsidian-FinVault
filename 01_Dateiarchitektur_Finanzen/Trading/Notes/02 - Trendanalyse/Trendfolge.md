@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendfolge
@@ -343,6 +343,17 @@ aktualisiert: 2026-12-17
 - Al Brooks nennt als wichtigste Faustregel, gegen den Trend nur nach einem bedeutsamen Bruch der Trendlinie zu erwägen, und selbst dann weiter mit dem Trend zu schauen, weil der Markt nach dem ersten Gegenimpuls fast immer das letzte Hoch oder Tief testet.
 - Trendfolge-Strategien haben tendenziell niedrigere Trefferquoten und ein höheres Chance-Risiko-Verhältnis.
 - Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Verhältnis.
+- Ab 2013 neigte Fünf-Tage-Stärke dazu, weitere Stärke zu bringen, und Trader, die Bewegungen nicht hinterherjagten, wurden von den Rallyes abgehängt.
+- Kurzfristige Trader sind oft Momentum-Trader und brauchen die Fortsetzung der Bewegung, um zu verdienen; sie verdienen, wenn die Volatilität anzieht, und geben in langsamen Phasen zurück.
+- Einer der häufigsten Fehler kurzfristiger Trader ist, sich auf kurzfristige Setups zu fokussieren und dann von größeren Trendbewegungen überrollt zu werden.
+- Idealerweise hat man Trend und Momentum im Rücken. Zumindest kämpft man nicht gegen die Marktgezeiten.
+- Das Verständnis längerer Zeitebenen setzt die kurzfristige Bewegung in Perspektive.
+- Sieht man einen Trendtag, will man früh in der Session Käufer oder Verkäufer auf der Trendseite sein und die Richtungsbewegung reiten.
+- Frühe Stärke zu kaufen oder frühe Schwäche zu verkaufen ist an einem Trendtag nicht notwendig eine schlechte Strategie.
+- Erkennt man einen Range-Tag, will man Stärke und Schwäche faden und nicht hinterherjagen.
+- Dasselbe Setup kann sehr verschiedene Ausgänge haben, je nachdem ob die Marktgezeiten mit einem laufen, gegen einen laufen oder gar nicht laufen.
+- Ein Ausbruch der Zahl neuer Hochs oder Tiefs nach einer Konsolidierung kann den Übergang vom Range- in den Trendmodus anzeigen.
+- Divergenzen der Breite bereiten eine Umkehr des Trends vor, führen aber nicht notwendig sofort dazu.
 
 ## Funktionsweise
 
@@ -407,6 +418,9 @@ aktualisiert: 2026-12-17
 - Läuft der Preis nach einem Zeichen zugrunde liegender Stärke schon mit dem Trend, werden zwei Bedingungen bestätigt: das Stärkezeichen und die Trendbewegung.
 - Eine Umsetzung ist der Filter Doppelboden zusammen mit einem Preis über einem gleitenden Durchschnitt von zum Beispiel 20 Perioden.
 - Reicht 20 nicht, wird auf 50 oder mehr Perioden erhöht; je mehr Perioden, desto weiter ist der Preis gelaufen, desto zuverlässiger das Signal und desto weniger Gewinn bleibt übrig.
+- Unter den Anpassungen steht mehr relativer Handel gegenüber direktem, direktionellem Handel und mehr Gewicht auf Mean-Reversion-, Spannen- und Umkehrmustern gegenüber Momentum-, Trend- und Fortsetzungsmustern.
+- Der eigene Handel ging von kürzeren Fristen zu längeren, variableren Haltedauern über, erst nachdem die Zyklusforschung in Echtzeit aufgegangen war.
+- Viele kurzfristige Muster, die zuverlässig gewesen waren, waren nicht mehr profitabel, besonders die kurzfristige Mean Reversion in Aktien, und der kürzerfristige Handel, der das täglich Brot gewesen war, wurde zugunsten größerer Zyklusideen beiseitegelegt.
 
 ## Regeln und Kriterien
 
@@ -514,6 +528,8 @@ aktualisiert: 2026-12-17
 - Keine bedeutsame Trendlinie ist gebrochen, und gebrochene kleinere führen zu seitlichen Korrekturen.
 - Keine Bewegung bricht die Kanallinie in eine Overbought- oder Oversold-Lage, die einen Trendklimax nahelegen könnte.
 - Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt eine Umkehr.
+- Nach Ehlers soll man als Trendfolger handeln, soweit die lineare Trendkomponente die Zeitreihe dominiert, und Stärke wie Schwäche faden, soweit die zyklische Komponente dominiert.
+- Große Trader sind weder der Long- noch der Short-Seite verheiratet. Sie folgen dem Hinweis des Marktes.
 
 ## Risiken und Grenzen
 
@@ -555,6 +571,12 @@ aktualisiert: 2026-12-17
 - Das Ziel des Trendfolgers ist der Mond. Er hatte noch keins dort ankommen sehen. Passt der Markt, bliebe er lebenslang im Trade, sobald die Trendkriterien erfüllt sind. Der Trend endet gewöhnlich irgendwann.
 - Skalper auf dem Floor, Hedger mit passivem ökonomischem Hedge und Daytrader, die zum Tagesende glattstellen müssen, sind Fälle, in denen Trendfolge nicht passt.
 - Am Aktienmarkt sind die Schwierigkeiten, dass manchmal sehr wenige Titel aufwärts trenden und die besten Chancen nur short liegen, dass viele Shorten nicht verstehen und dass die Börsenaufsicht Shorten erschwert: die Aktie muss leihbar sein, und der Short erfolgt auf einem Uptick.
+- Erfolg liegt nicht darin, Momentum-Trader zu sein. Wer sich als Trendfolger identifiziert, setzt sich in Märkten mit niedriger Volatilität und seitlicher Spanne der Frustration aus.
+- Momentum-Trader, die in solchen Märkten auf Breakouts spielen, sind ein Fall von Fehlanpassung.
+- Ausdauernde Bullen und Bären treffen am Ende auf Kummer. An der Kante einer Range kann die zuvor passende Strategie im Breakout-Modus in den Ruin führen.
+- Sichten und Positionen werden zeitweise so überfüllt, dass Trendfolge-Manager schwer an den Beständen festhalten, weil die Märkte in heftigen Wellen von Kauf und Verkauf laufen.
+- Die Hackigkeit, verschärft durch Positionierungsextreme, spielt mit Stops und Einstiegsausführung Havoc und erschwert es, Drawdowns klein zu halten, während längerfristige Bewegungen geritten werden.
+- Über mehrere Jahre fehlte die Fortsetzung für Trader, die sich auf Momentum und Preisausweitung verließen, nachdem aktivistische Zentralbanken die Volatilität über die Assets zerdrückt hatten.
 
 ## Beispiele
 
@@ -571,6 +593,10 @@ aktualisiert: 2026-12-17
 - Bei etwa 3 Punkten durchschnittlicher Tagesvolatilität ist ein 4-Punkte-Move wenig bedeutsam, ein 30-Punkte-Move über etwa einen Monat ist handelbar, und ein 20-Punkte-Move an einem Tag macht das Tagesrauschen von 3 Punkten wenig bedeutsam.
 - Ein Zufallseinstieg mit Stop beim Dreifachen eines exponentiellen 10-Tage-Durchschnitts der Average True Range, nachgezogen nur zugunsten der Position, und mit 1 Prozent Risiko verdiente auf 10 Märkten in 100 Prozent der Läufe Geld, bei 38 Prozent Trefferquote, etwa dem Durchschnitt der Trendfolge. Mit nur einem Kontrakt waren es 80 Prozent der Läufe, inklusive 100 Dollar je Kontrakt Slippage und Kommissionen.
 - Gallacher kritisiert den Systemhandel und zeigt eine einfache Umkehrmethode, die trotz ihrer Mängel 350 Prozent zu bringen scheint. Umkehrsysteme bleiben die ganze Zeit im Markt und haben keine ausgefeilten Ausstiege; Tharp hält eine deutliche Verbesserung für möglich.
+- Bei Oren war die an die Bedingungen angepasste Strategie eine Kern-Long-Position, Erleichtern um die Monatshochs und Aufstocken um die Monatstiefs, begleitet von einem deutlichen Aufwärtstrend und einem dominanten Zyklus von 20 bis 30 Handelstagen.
+- Der Versuch, Intraday-Bewegungen und Wochenschwünge zu timen, ließ ihn von der längerfristigen Direktionalbewegung überrollen.
+- Aus Frustration kämpfte er gelegentlich gegen den Trend, indem er sich sagte, ein Rücksetzer sei fällig; reichte die Bewegung über den Swing-Horizont hinaus, konnte er die Anpassung nicht machen.
+- Trendfolger und Ausbruchstrader kämpften in unfreundlichen Marktperioden, während Jeff dorthin ging, wo die ungewöhnliche Aktivität am größten war.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Multi-Timeframe-Trend
@@ -294,6 +294,8 @@ aktualisiert: 2026-12-17
 - Eine Aktie kann zugleich bullisch für einen kurzen Anstieg und bärisch für einen langen Abwärtsschwung sein: American Radiator in der vierten Spalte hat einen abwärts gerichteten Haupttrend und ist dennoch eine Rally schuldig.
 - Westinghouse steht in den Positionen 2 und 3: langer Move aufwärts, im Zeitpunkt des Eintrags aber eine Reaktion wert.
 - Vor dem Engagement muss die einzelne Aktie mit dem Trend des Gesamtmarkts harmonieren.
+- Die Anteile der Aktien über dem 3-, 5-, 10-, 20-, 50-, 100- und 200-Tage-Durchschnitt lassen sich als Momentumkurve lesen; Momentum auf den verschiedenen Zeitrahmen gibt ein breites Bild von Stärke und Schwäche, analog zur Form der Zinskurve.
+- Nicht nur die Form dieser Kurve, sondern ihre Bewegung von Tag zu Tag zeigt Stärke und Schwäche aus mehreren Zeitperspektiven.
 
 ## Voraussetzungen
 
@@ -446,6 +448,8 @@ aktualisiert: 2026-12-17
 - Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts sind auf fünf bis sechs Monate Daten formatiert.
 - Weekly Impulse und Daily Impulse werden getrennt bewertet, jeder mit null für Rot, eins für Grün und zwei für Blau. Beim Long verbietet Rot den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren und eine gute Kaufzeit ist.
 - Für längere Zeitebenen, Wochen oder Monate, wird die logarithmische Skala empfohlen, für den kurzfristigen Handel inklusive Intraday jede der beiden Skalen, weil der Chart dann aus wenigen Kerzen besteht und der Unterschied gering ist.
+- Eine sehr steile Kurve, sehr überverkauft auf den kurzen Zeitrahmen und stark auf den langen, hat in der Vergangenheit im Allgemeinen zu einer Rally geführt, weil sie einen Dip in einem Aufwärtstrend fasst.
+- Überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent auf den 100- und 200-Tage-Perioden ist die gegenläufige Kurve.
 
 ## Risiken und Grenzen
 
@@ -492,6 +496,8 @@ aktualisiert: 2026-12-17
 - Der scheinbar kleine Tages-Spring bei Union Pacific im März 2000 wusch auf dem Monatschart das Tief vom August 1998 aus und war damit ein Spring viel größeren Grades. Die sechsmonatige Range von April bis September 2000 war der sekundäre Test dieses größeren Springs.
 - Im September 2000 war die Preisspanne die kleinste in fünf Jahren, der Verkauf war erschöpft, und die Aktie stand auf dem Springboard für einen viel größeren Anstieg.
 - Viele Springs erzeugen schnelle Trades für Schwünge von 1 bis 10 Tagen, ohne größere Moves auszulösen. Mehrjährige Trading Ranges enthalten oft zahlreiche Springs mit hochprofitablen Zwischenanstiegen, ohne je einen großen Ausbruch zu erzeugen.
+- Käufer und Verkäufer waren völlig verschiedene Teilnehmer, sahen die Märkte verschieden und arbeiteten auf verschiedenen Zeitebenen.
+- Am dritten Prall zogen die tiefen Preise das Kaufinteresse der Teilnehmer längerer Zeitebenen nicht an.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ankereffekt
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Anchoring ist die Tendenz, die zuerst gelernte Information überzugewichten.
 - Der Ankereffekt, im Glossar auch Adjustment Effect, bedeutet, sich zu stark auf ein Informationsstück zu stützen und die eigene Sicht bei neuer Information nur teilweise zu aktualisieren.
 - Debbie Galant nennt Anchoring 1995 in Institutional Investor als Theorie der Behavioral Finance: Hat ein Anleger einmal eine Entscheidung über die Aussichten einer Aktie getroffen, beherrscht diese Entscheidung weiter, auch wenn frische Evidenz dagegen spricht.
+- Steenbarger fasst Anchoring- und Availability-Bias zusammen: Entscheidungen stützen sich zu stark auf einzelne verfügbare Informationsstücke.
 
 ## Kernaussagen
 
@@ -125,6 +126,9 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- In jedem dieser Fälle wird die Informationsverarbeitung verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Stimmungszustände beeinflussen die Anfälligkeit für solche Verzerrungen stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Wohlbefinden allein macht nicht erfolgreich. Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen.
 
 ## Beispiele
 

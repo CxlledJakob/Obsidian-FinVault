@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Trenddauer
@@ -55,9 +55,16 @@ aktualisiert: 2026-12-13
 - Ein säkularer Preistrend dauert über mehrere Konjunkturzyklen, nicht ein bis zwei Jahre, und ist wegen der längeren Dauer wichtiger als der Primärtrend.
 - Die Vorläufe nach drei Anhebungen des Diskontsatzes haben seit Gründung der Federal Reserve von Zyklus zu Zyklus erheblich geschwankt.
 - Der Crash 1987 erfüllte die Größenordnung eines Bärenmarkts und nicht die Dauer.
+- Der Aktienmarkt verbringt nicht dieselbe Menge an Tagen, Monaten und Jahren mit Steigen und mit Fallen.
+- Wer den Markt beobachtet, weiß, dass er typischerweise schnell fällt und allmählicher steigt.
+- Misst man die Zeit dagegen über die Preisbewegung oder das gehandelte Volumen, beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
 
 ## Funktionsweise
 
+- Der Preis bleibt auf der y-Achse, die x-Achse stellt Ereignisse dar und nicht die Zeit.
+- Das einfachste Beispiel für Ereigniszeit statt chronologischer Zeit ist der Point-and-Figure-Chart: Das Ereignis ist die Preisbewegung, und ein neuer Balken entsteht jedes Mal, wenn der Markt eine bestimmte Schwelle überschreitet.
+- Viele mögliche Ereignisse können die x-Achse verankern: die Preisänderung, die relative Preisänderung, das gehandelte Volumen, Aufwärts- und Abwärtsticks und ausgeführte Trades.
+- Löst man sich von der Uhr und definiert die Zeit in Ereignissen, werden neue Beziehungen sichtbar.
 
 ## Voraussetzungen
 

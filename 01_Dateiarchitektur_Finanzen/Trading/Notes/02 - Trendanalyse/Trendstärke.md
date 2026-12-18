@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendstärke
@@ -94,6 +94,13 @@ aktualisiert: 2026-12-17
 - Langsame Trends, deren Korrekturen unter die Hochs der vorherigen Impulse fallen, gehören zu dieser Schwäche.
 - Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt die Umkehr.
 - Je mehr Elemente mit der Trendlinie zusammenlaufen, desto größer das Vertrauen in die gelesene Stärke.
+- Neben der Frage, ob ein Trend oder eine Spanne vorliegt, ist die grundlegendste Bestimmung, ob der Markt Stärke gewinnt oder verliert.
+- Ein steigender Markt sollte die New Highs ausweiten, ein fallender die New Lows. Scheitert das, nimmt die breite Liste an der Bewegung nicht teil.
+- Die Steigung der kumulativen TICK-Linie, Abflachen oder Versteilen, zeigt Verschiebungen im Sentiment institutioneller Teilnehmer.
+- Die Zahl der teilnehmenden Sektoren misst die Stärke. Ein solider Trend bewegt die große Mehrheit der Sektoren.
+- Sektoren, die dem Index entgegenlaufen, sind ein beachtenswertes Zeichen nachlassender Breite.
+- Werden die Maße eines Trendtages moderat, verliert der Trend oft Stärke und geht in Konsolidierung.
+- An Aufwärts-Trendtagen bleiben die extremen Zahlen steigender Titel, TICK-Werte von +800 und mehr und ein Anteil über VWAP von über 50 Prozent durch den Tag bestehen.
 
 ## Funktionsweise
 

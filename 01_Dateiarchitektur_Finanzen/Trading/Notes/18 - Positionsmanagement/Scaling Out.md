@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Scaling Out
@@ -26,6 +26,9 @@ aktualisiert: 2026-12-13
 - Immer zwei Units handeln und die erste an einem Ziel der kleineren Korrektur herausnehmen. Über die Zeit sollen die Nettoergebnisse mit dieser Strategie für alle Trades viel größer sein.
 - Im Einzelfall wäre der Gewinn größer, wenn beide Units wie die zweite geführt würden. Vorher ist nicht bekannt, ob nur eine kleinere Korrektur entsteht, obwohl alle Faktoren auf den größeren Trend zeigen.
 - Die erste Unit wird sehr schnell an einem kleineren Retracement mit kleinem Gewinn geschlossen. Der Stop der zweiten geht auf Breakeven und sichert damit mindestens diesen kleinen Gewinn, falls der Ausblick falsch ist.
+- Gus Joury skaliert am ersten und am zweiten Ziel aus.
+- Die letzte Position zieht er einen Tick unter das Tief oder über das Hoch des vorigen Bars nach, nachdem frühere Gewinne bereits realisiert sind.
+- Das macht ihn weniger ängstlich, Gewinne mitzunehmen, hilft, die Position länger zu halten, und lässt Gewinner viel größer werden als Verlierer.
 
 ## Funktionsweise
 
@@ -49,6 +52,10 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Manche der Trader, die sich erfolgreich an das fehlende Momentum anpassten, stiegen groß ein und stiegen fortschreitend aus, wenn die Trades in ihre Richtung liefen.
+- Andere gingen zu volatileren Assets, in denen Momentum-Muster wahrscheinlich ausspielten.
+- Diese andere Einstiegsausführung antwortete darauf, dass das Hineinskalieren in Gewinntrades gerade dann ins Minus drehte, wenn die Märkte nach dem Aufstocken umkehrten.
+- Das schrittweise Aussteigen aus Trades wird im Positions- und Risikomanagement geführt, zusammen mit Stops, Gewinnzielen, der Positionsgröße und dem schrittweisen Einsteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 

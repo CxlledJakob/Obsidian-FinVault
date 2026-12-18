@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ask
@@ -75,6 +75,7 @@ aktualisiert: 2026-12-17
 
 ## Funktionsweise
 
+- Ob eine Aktientransaktion näher am damaligen Best Bid oder am Best Offer stattfand, ergibt summiert über die Zeit ein Maß dafür, wie dringlich Käufer oder Verkäufer akkumulieren oder verteilen.
 
 ## Voraussetzungen
 

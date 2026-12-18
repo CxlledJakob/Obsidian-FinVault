@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ablehnung
@@ -41,6 +41,9 @@ aktualisiert: 2026-12-17
 - Jede Marktaktion muss von der Preisaktion selbst bestätigt oder verworfen werden. Ansätze, die Angebot und Nachfrage studieren, können in Echtzeit nicht anzeigen, was wirklich geschieht.
 - Die Marktstimmung lässt sich nur daran bestätigen, wie der Markt auf die Schlüsselaktion reagiert.
 - Das Volume Profile misst das Interesse an einer Preiszone über die dort erzeugte Aktivität, also das gehandelte Volumen, und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses abgelehnt wird.
+- Erfolgreiche elektronische Market-Maker lesen am Volumen je Preisniveau, ob Preise abseits der Value die Aktivität abschalten.
+- Weniger erfolgreiche Trader konzentrieren sich auf den Preis allein und behandeln jeden höheren oder tieferen Preis als Zeichen von Trendaktivität.
+- Dadurch werden sie von Marktumkehren häufig verwirrt.
 
 ## Funktionsweise
 

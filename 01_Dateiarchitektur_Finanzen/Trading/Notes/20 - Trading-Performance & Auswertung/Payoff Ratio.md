@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Payoff Ratio
@@ -68,6 +68,10 @@ aktualisiert: 2026-12-17
 - Die senkrechte Achse der Erwartungswertgrafik ist die Größe der durchschnittlichen Belohnung im Vergleich zum durchschnittlichen Risiko.
 - Die meisten Trendfolger haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5 bei 40 bis 50 Prozent Gewinntrades. Liegt das Verhältnis bei 3 oder besser und die Zuverlässigkeit über 50 Prozent, ist ein höherer Risiko-Prozentsatz ziemlich sicher tragbar.
 - Im Prozent-Risiko-Test des 55/21-Systems liegt das beste Verhältnis von Gewinn zu Risiko bei etwa 25 Prozent Risiko je Position.
+- Es ist sehr üblich, dass Trader bei etwa der Hälfte ihrer Trades Geld verlieren.
+- Der Unterschied zwischen dem profitablen und dem mittelmäßigen Trader läuft oft auf die strenge Kontrolle des negativen Schwanzes der P&L-Verteilung hinaus.
+- Zu enges Risikomanagement kann verhindern, die Oberseite der eigenen Ideen angemessen zu nutzen.
+- Man kann erfolgreich darin sein, kein Geld zu verlieren, und zugleich darin scheitern, sich eine faire Chance zu geben, zu gewinnen.
 
 ## Funktionsweise
 
@@ -89,6 +93,8 @@ aktualisiert: 2026-12-17
 - Anleger bevorzugen mehr Gewinn- als Verlustwetten und deuten das als stabilen Prozess. Ohne die Beträge von Gewinn und Verlust ist dieser Schluss unzureichend. Präferenzen bleiben oft unausgesprochen und werden leicht falsch weitergegeben, weil sie stark variieren.
 - Selbst bei ausschließlich profitablen Round-Trips schwankt der Tagesgewinn typischerweise stark. Der Anteil der Gewinn-Tage kann bei 52 Prozent liegen, während 75 Prozent der Wetten gewinnen.
 - Kurzfristige Modelle haben Mühe, Kommissionen und Slippage der vielen Trades zu überwinden. Längerfristige Trendfolge-Indikatoren haben niedrigere Transaktionskosten.
+- Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar, besonders wenn man keine Strategie mit hoher Trefferquote und hohem Blowup fährt, wie das nackte Verkaufen von Optionen.
+- Über etwa 10 oder 20 Trades können zufällige Serien den Pfad prägen, auch wenn das Verhältnis von durchschnittlichem Gewinn zu durchschnittlichem Verlust konstant ist.
 
 ## Beispiele
 
@@ -111,6 +117,8 @@ aktualisiert: 2026-12-17
 - Die Überschrift des Standard-Trendfolgers nennt 40 Prozent Zuverlässigkeit und ein Verhältnis von Gewinn zu Risiko von 2 zu 1. Die durchgerechneten Werte sind ein durchschnittlicher Gewinn von 2,4 R, ein durchschnittlicher Verlust von 0,5 R und etwa 44 Prozent Gewinntrades.
 - Trader 3 setzt das Gewinnziel auf das 0,6-Fache der Average True Range und den Anfangsstop auf das 0,4-Fache. Das Ziel wird in mindestens 60 Prozent der Fälle erreicht.
 - Der Market Maker gewinnt etwa 8 Cent in 90 Prozent der Fälle und verliert in 5 Prozent der Fälle etwa 1 Dollar, wenn der Markt ihn mitreißt.
+- Bei 50 Prozent Gewinnquote beschreibt Steenbarger drei Fälle über 100 Trades: kein Edge, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist; negativer Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt; positiver Edge, wenn er 110 Prozent beträgt.
+- Viele Läufe des P/L Forecasters von Henry Carstens zeigen, dass ein konstanter Edge bei relativ konstantem Endpunkt äußerst verschiedene Pfade erzeugen kann.
 
 ## Unterschiedliche Quellenpositionen
 

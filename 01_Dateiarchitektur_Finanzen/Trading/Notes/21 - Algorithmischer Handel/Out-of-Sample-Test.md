@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Out-of-Sample-Test
@@ -195,6 +195,10 @@ aktualisiert: 2026-12-17
 - Die Daten von Aqueduct, Santa Anita und Exhibition Park 1978 wurden nach Saisonschluss gesammelt; Exhibition Park 1980 und die Kentucky-Derby-Tage wurden Rennen für Rennen an der Bahn erfasst.
 - Ritter prüft verwandte Schwellen an 229 Trabrennen in Chicago, außerhalb der Kalibrierungsbahnen, und findet mit 2-Dollar-Wetten Gewinne von 24 und 16 Prozent.
 - Dieselbe 15-Prozent-Kante fällt auf minus 1 Prozent, sobald zwischen Entscheidungszeitpunkt und Wettende ein Zufallsschock liegt.
+- Zusätzliche Prädiktoren in quantitativen Marktgleichungen schienen in der Stichprobe Vorhersagekraft zu geben und fielen out-of-sample und besonders in Echtzeit vollständig auseinander, weil die Gleichungen kompliziert waren.
+- Was in der Stichprobe durch zusätzliche Prädiktoren vorhersagestark schien, brach out-of-sample und besonders in Echtzeit vollständig zusammen.
+- Die komplizierten Gleichungen waren passgenau auf die historischen Daten zugeschnitten und deshalb schlecht geeignet, sich an neue Daten anzupassen.
+- Gleichungen mit weniger, aber starken Prädiktoren waren fast immer am robustesten und lieferten eher künftigen Vorhersagewert.
 
 ## Funktionsweise
 

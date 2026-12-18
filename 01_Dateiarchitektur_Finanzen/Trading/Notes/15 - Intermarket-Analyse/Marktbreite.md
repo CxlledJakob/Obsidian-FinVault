@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Marktbreite
@@ -81,6 +81,69 @@ aktualisiert: 2026-12-15
 - Im Beispiel stehen 40 Aktien in Position 2 und 10 in Position 4. Die 10 verteilen sich auf 7 in der ersten Spalte, keine in der zweiten, 1 in der dritten und 2 in der vierten. Das ist 4 zu 1 für die Bullenseite, und die Summary wird mit einem Kreuz unter Position 2 als aufwärts eingetragen.
 - Zeigt der Trendchart der Durchschnitte ebenfalls aufwärts, kommt auch dort ein Kreuz unter Position 2, und die Position soll long sein; Short und Neutral werden gestrichen.
 - Widersprechen Summary und Trendchart, Position 2 gegen Position 4 oder umgekehrt, werden die Schlüsse sorgfältig neu geprüft. Ein so glatter Widerspruch ist nicht wahrscheinlich.
+- Bis 2013 gab es nach einem großen Anteil von S&P-500-Aktien, die auf Fünf-Tage-Hochs schlossen, eine deutliche Tendenz zur Mean Reversion: Die folgenden Fünf-Tage-Renditen waren klar unternormal.
+- Ab 2013 neigte solche Fünf-Tage-Stärke dazu, weitere Stärke zu bringen; es gab Evidenz für Momentum.
+- Während die Zentralbanken ihre Nullzinspolitik fortsetzten und Geld eine Heimat in Aktien suchte, änderte sich dieses grundlegende Handelsmuster.
+- Trader, die sich jahrelang darauf etwas eingebildet hatten, Bewegungen nicht hinterherzujagen, wurden von den Rallyes abgehängt.
+- Während andere Advance-Decline-Linien als Zeichen der Breite ansehen, werden Aktien über alle US-Börsen und der Prozentsatz verfolgt, der über den gleitenden Durchschnitten handelt.
+- Dieser Prozentsatz ist ein weit empfindlicheres und informativeres Maß der Breite als der Standardindikator.
+- Phasen nachlassender Breite, bullischen Sentiments und niedriger Volatilität bei Aktien führen typischerweise zu unternormalen Renditen.
+- Anhaltende Marktanstiege folgen häufig auf heftige Ausverkäufe; wenn die Mehrheit des Publikums bärisch und defensiv ist, haben Märkte oft ihr größtes Aufwärtspotenzial.
+- Wesentlich für Steenbargers Verständnis des Aktienmarkts ist ein querschnittlicher Blick auf die Breite: Bei jeder Marktbewegung will er wissen, ob sie über die meisten oder alle Komponenten läuft oder ob die Beteiligung gemischter ist.
+- Das fortlaufende Aktualisieren der Sicht auf Indizes und Sektoren zeigt, wann Bewegungen an Stärke gewinnen und wann sie sie verlieren.
+- Oft zeigt sich ein Muster in wenigen Sektoren, die zu Leitthemen des Gesamtmarkts werden, etwa wenn ein Segment vor den anderen auf neue Hochs oder Tiefs ausbricht.
+- Die besten Trades entstanden, wenn die Muster verschiedener Breitenmaße übereinstimmten.
+- Die schlechtesten Trades entstanden, wenn ohne Aufmerksamkeit für diese Muster gehandelt wurde.
+- Diese Beobachtung führte dazu, die Breitenmaße genauer zu prüfen und die Trade-Ideen sorgfältiger im Licht dieser Muster zu bauen.
+- Die Aufmerksamkeit für eine Vielfalt von Breitenmaßen hing mit der Profitabilität zusammen.
+- Die für die Recherche des Trades aufgewendete Zeit hing ebenfalls mit der Profitabilität zusammen.
+- Jeden Tag werden die Tabellen der Intermarket-Maße und der Breitenmaße mit dem größten Interesse aktualisiert und danach die Gedanken spontan ausgeschrieben.
+- Steenbarger verfolgt New Highs und New Lows auf Ein-Monats- und Drei-Monats-Basis, um Titel zu erkennen, die in einem schwachen Markt Stärke und in einem starken Markt Schwäche zeigen.
+- Jede einzelne Aktie kann den Gesamtmarkt aus idiosynkratischen Gründen unterlaufen. Bewegen sich dagegen mehrere Titel entgegen den breiten Durchschnitten, ist das oft ein beachtenswertes Signal.
+- Machen die kapitalisierungsgewichteten Dow- und S&P-Durchschnitte ein neues Hoch, bleibt aber ein großer Anteil der Einzeltitel in einer Spanne, ist der scheinbare Ausbruch oft infrage zu stellen.
+- Sein Korb enthält je zehn Aktien in neun Sektoren plus zehn Sektor- und Spezialindex-ETFs.
+- Die Aktien jeder Gruppe stellen größtenteils mehr als die Hälfte der Gesamtgewichtung des jeweiligen Sektor-ETF. Jede breite Sektorewegung oder jede breite Aktienmarktbewegung schließt diese Titel deshalb ein.
+- Der erste Screen geht die Charts rasch durch: wie viele Titel frische Hochs oder Tiefs machen, wie viele über früherer Unterstützung oder unter früherem Widerstand halten und wie viele nahe den Tageshochs oder Tagestiefs schließen.
+- Beim Toppen des breiten Marktes ist es üblich, dass Titel in einem oder mehreren Sektoren keine frischen Hochs machen, während Aktien anderer Sektoren weiter steigen. Das warnt vor einem nahen Top und markiert die im Rücksetzer verwundbarsten Titel.
+- Im Korb bedeutet Grün eine Aktie über der Markteröffnung und Rot eine Aktie darunter. Fast alle Titel auf einer Seite sind ein schneller Hinweis auf einen Trendtag, ein gemischtes Rot-Grün eher auf einen range-gebundenen Markt.
+- Der NYSE TICK summiert jede Sekunde die Upticks minus die Downticks der Aktien im NYSE Composite Index.
+- Die neun Sektorgruppen des Korbs sind zyklischer Konsum (XLY), Basiskonsum (XLP), Finanzen (XLF), Technologie (XLK), Industrie (XLI), Materialien (XLB), Energie (XLE), Versorger (XLU) und Gesundheit (XLV).
+- Die zehn Spezial- und Indexprodukte sind IYR für Immobilien, KRE für Regionalbanken, SMH für Halbleiter, XME für Bergbau, IJR für Small Caps, MDY für Midcaps, QQQ für den NASDAQ 100, IWC für Microcaps, IWM für den Russell 2000 und XHB für Homebuilder.
+- Ein NYSE TICK von +800 oder mehr oder von -800 oder weniger heißt, dass ein großer Anteil der Aktien gleichzeitig aufwärts oder abwärts tickt und in großen Körben gehandelt wird.
+- Solche Korbaktivität können nur große institutionelle Teilnehmer tragen. Hohe oder niedrige TICK-Werte sind deshalb eine Fußspur großer Marktteilnehmer.
+- Sehr viele sehr hohe TICK-Werte und wenige niedrige machen einen Aufwärts-Trendtag wahrscheinlich, und umgekehrt.
+- Sieht man nicht viele hohe oder niedrige TICK-Werte, ist eher ein volatilitätsarmer, range-gebundener Markt im Gang.
+- An einem Trendtag verbringt der TICK die meiste Zeit über oder unter null, und der kumulative TICK steigt oder fällt stetig. Range-Märkte erzeugen eine relativ flache kumulative TICK-Linie um null.
+- Der kumulative TICK gipfelt nicht selten vor dem Preis, einzelne TICK-Werte bilden vor dem Preis einen Boden, und das x-Tage-Momentum des kumulativen TICK neigt dazu, in mittleren Zyklen vor dem Preis zu wenden.
+- Das Symbol $TICK.US-ST bei e-Signal misst Upticks und Downticks aller an US-Börsen gelisteten Aktien, nicht nur der NYSE, und ist empfindlich für kleinere Titel und NASDAQ-Notierungen.
+- Divergenzen zwischen NYSE TICK und diesem US-weiten TICK spiegeln meist die relative Stärke großer gegen kleiner Kapitalisierung und können anzeigen, ob eine Sicht eher im Russell 2000 oder im S&P 500 auszudrücken ist.
+- $TICK.NQ-ST misst Upticks und Downticks der Aktien im NASDAQ 100 und ist nützlich, wenn er vom NYSE TICK divergiert.
+- Bleiben alle diese TICK-Maße konsistent über oder unter null, ist das generell ein starkes Zeichen eines trendenden Marktes.
+- Verschiebungen der Verteilung auf Ein- oder Fünf-Minuten-Charts des TICK sind ein Hinweis auf Intraday-Verschiebungen von Angebot und Nachfrage und können Ein- und Ausstiege liefern.
+- Der Dow TICK ist volatiler als andere TICK-Maße, weil die Dow-30-Aktien viele Male je Minute handeln. In einer gegebenen Minute kann der Wert von +18 auf -16 schwingen.
+- Dow-TICK-Werte über +18 oder unter -18 bedeuten, dass eine Mehrheit der Dow-Aktien gleichzeitig tickt, typischerweise durch Programmhandel.
+- War der Dow TICK über Tage ungewöhnlich schwach, während der kumulative NYSE TICK frische Hochs machte, blieb der Verkaufsdruck auf die Large Caps begrenzt.
+- Bei einem schwachen Markt und einem Rückprall waren die Dow-TICK-Werte stark, der NYSE TICK überschritt aber nie +500. Das war Short-Eindeckung der Large Caps, nicht frisches breites Kaufen, und half, den Rückprall zu faden.
+- An wichtigen Tiefs trifft der NYSE TICK extreme negative Zahlen und fällt bei weiterer Schwäche auf höhere Tiefs. Scheitert das Verkaufen daran, frische Preistiefs zu erzeugen, sind die Verkäufer oft erschöpft.
+- Im Anstieg von den Tiefs schwindet die Zahl der Aktien mit frischen neuen Tiefs rasch, und die meisten Aktien nehmen an der Stärke teil.
+- Steenbarger bildet aus den Hochs der Fünf-Minuten-Werte von $TICK und der Ein-Minuten-Werte von $TICKI die Upticks und aus den Tiefs die Downticks und hält je eine rollierende Summe über einen Tag.
+- Der Kaufdruck, die kumulative Summe dieser Upticks, fällt sehr häufig, während Märkte toppen, auch wenn der Verkaufsdruck steigt.
+- Steigt der Kauf- oder Verkaufsdruck, setzen sich Bewegungen in diese Richtung tendenziell fort. Abnehmender Druck geht Umkehren generell voraus.
+- Ein steigender Markt sollte die New Highs ausweiten, ein fallender die New Lows. Scheitert das an einem Tag, an dem der Index in diese Richtung läuft, nimmt die breite Liste nicht teil.
+- Divergenzen der Breite bereiten eine Umkehr vor, führen aber nicht notwendig sofort dazu.
+- Ein Rückgang der New Highs in einem steigenden Markt ist nicht dasselbe wie eine Ausweitung der New Lows, und umgekehrt.
+- Umkehren von Trend zu Range sind am häufigsten, wenn signifikant viele Aktien entgegen den Durchschnitten laufen, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Ein Ausbruch der Zahl neuer Hochs oder Tiefs nach einer Konsolidierung kann den Übergang von Range zu Trend anzeigen.
+- Eine laufende Summe von Upticks minus Downticks, wie eine Advance-Decline-Linie, misst wachsende und schwindende Stärke.
+- Die Steigung der kumulativen TICK-Linie ist besonders wertvoll. Abflachen und Versteilen zeigen Sentimentverschiebungen der institutionellen Teilnehmer, die am meisten zum breiten Upticken und Downticken beitragen.
+- Ein solider Trend bewegt die große Mehrheit der Sektoren. Sektor-ETFs, die einer Indexbewegung entgegenlaufen, sind oft beachtenswert.
+- Range-Märkte zeichnen sich durch Sektorrotation aus. Manche Sektoren stark und manche schwach heißt, Kapital wird umgeschichtet und nicht frisch in Trends gesteckt.
+- $ADD bei e-Signal zählt steigende gegen fallende Titel der Tagessession relativ zum Vortagsschluss. Extreme, die früh entstehen und durch den Tag halten, kennzeichnen Trendtage. Ausgeglichene Zahlen machen ein Range-Umfeld viel wahrscheinlicher.
+- Die Watchlist über oder unter der Eröffnung ist an Aufwärts-Trendtagen ganz grün, an Abwärts-Trendtagen ganz rot und an Range-Tagen gemischt.
+- Aufwärts-Trendtage zeigen früh viele NYSE-TICK-Werte von +800 und mehr und wenige oder keine von -800 und darunter. Abwärts-Trendtage zeigen das Spiegelbild. Wenige Extreme deuten oft einen langsamen, range-artigen Markt an.
+- $PCTABOVEVWAP.NY-ST, der Anteil der Aktien über ihrem volumengewichteten Durchschnittspreis des Tages, bleibt an Aufwärts-Trendtagen anhaltend über 50 Prozent, an Abwärts-Trendtagen anhaltend darunter und hovert an Range-Tagen nahe 50 Prozent.
+- $ATHI.NY-ST zählt frische Tageshochs und $ATLO.NY-ST frische Tagestiefs. Trendtage zeigen Extreme, Range- und Rotationstage ausgeglichene Zahlen.
+- Moderation zuvor starker oder schwacher Werte auf diesen Maßen zeigt oft, dass ein Trend Stärke verliert und in Konsolidierung geht. Extremere Werte nach der Moderation zeigen oft den Ausbruch aus der Konsolidierung.
 
 ## Funktionsweise
 
@@ -111,6 +174,12 @@ aktualisiert: 2026-12-15
 - An den Kurven ist auf einen Blick zu sehen, ob die Zahl der Aktien für kleine Moves oder für große Schwünge von Tag zu Tag zu- oder abnimmt, und daraus, ob die Marktposition stärker oder schwächer wird. Engagements im Handel und Investment richten sich danach. Das Barometer warnt vor bevorstehenden kleinen und intermediären Moves im Markt.
 - Vor jeder Änderung der Einzelpositionen oder der Summary eines Tages wird die Summary tabelliert oder gechartet, weil diese fortlaufende Aufzeichnung ein wertvoller Trend-Vorhersager ist.
 - Wahlweise kommen Doppelspalten für die erwartete Punktzahl jedes Titels hinzu, damit auf einen Blick sichtbar wird, welche Gruppe und welche Aktien die größte wahrscheinliche Punktzahl auf jeder Marktseite bieten, für kleine oder große Schwünge. Dieselbe Punktzahl kann auch farbig an die Stelle des Kreuzes treten. Täglich wird sie auf die noch offenen Punkte des ursprünglichen Ziels gekürzt oder, wenn nötig, erhöht.
+- Die Daten der Site Index Indicators, der Anteil der Aktien gegebener Indizes über ihrem 3-, 5-, 10-, 20-, 50-, 100- und 200-Tage-Durchschnitt, lassen sich als Ganzes als Momentumkurve lesen, analog zur Zinskurve.
+- Nicht nur die Form der Momentumkurve, sondern auch ihre Bewegung von Tag zu Tag trägt Information und zeigt Stärke und Schwäche aus mehreren Zeitperspektiven.
+- Jahrelang diente der NYSE TICK als eindimensionales Maß von Kauf- gegen Verkaufsstärke; Upticks und Downticks getrennt als eigene Zeitreihen ergeben vier Lagen: hoher Kauf und hoher Verkauf, niedriger Kauf und niedriger Verkauf, hoher Kauf und niedriger Verkauf, niedriger Kauf und hoher Verkauf.
+- Die Kombinationen von Kauf- und Verkaufsaktivität waren entscheidend dafür, vorauszusehen, wann Stärke und Schwäche zur Fortsetzung oder zur Umkehr bereit waren.
+- Jede Aktie eines Durchschnitts kann höher oder tiefer und auf höherem oder tieferem Volumen handeln, und die einzelne Aktie ist wenig komplex; im Ganzen entstehen Muster, die in keiner einzelnen Aktie sichtbar sind, und die Information liegt in der Kombination der Bewegungen.
+- Das Dashboard zeigt auf einen Blick verschiedene Maße der Aktienmarktbreite sowie die Preisaktion über Schlüsselsektoren, Indizes und Anlageklassen.
 
 ## Voraussetzungen
 
@@ -128,6 +197,12 @@ aktualisiert: 2026-12-15
 - Bei einer Stunde oder mehr am Tag lässt sich das Blatt neben den anderen Aufzeichnungen leicht führen und sollte geführt werden. Wer den Markt gründlich versteht und wenig Zeit hat, kann später darauf verzichten und dieselben Ergebnisse über Gruppendurchschnitte holen.
 - Die Kreuze werden täglich eingetragen, oder alle zwei bis drei Tage, mindestens einmal je Woche. Täglich ist am besten, weil eine Aktie ihre Position jederzeit wechseln kann. Ein Wechsel ist immer zu erwarten.
 - Vor einem Engagement muss die Position der einzelnen Aktie mit dem Trend des Gesamtmarkts harmonieren; sonst werden andere gesucht, die im vorherrschenden Trend liegen.
+- Wer Aufwärts- und Abwärtsticks über alle den Tag handelnden Aktien aggregieren kann, hat einen möglichen Informationsvorsprung gegenüber Tradern, die nur Balkencharts ansehen.
+- Verkauft der Markt auf neue Tiefs bei gestiegenem Volumen aus, während etliche Sektoren an der frischen Schwäche nicht teilnehmen, führten diese Sektoren sehr oft die Rally aus den folgenden Tiefs an.
+- Steenbarger verfolgt jeden Tag eine Reihe von Breitenmaßen, von denen er viele im TraderFeed-Blog aktualisiert. Ein Datensatz wird seit 2006 täglich von Hand nachgeführt.
+- In der Zeit der ausgedruckten Charts entdeckte er den NYSE TICK und den Wert, Marktsektoren zu verfolgen. In späteren Datenarbeiten lernte er, den Markt in Transaktionen über ein weites Aktienuniversum zu zerlegen und Kaufdruck und Verkaufsdruck getrennt zu bewerten.
+- Im Beispieltrade prüfte er verschiedene Indizes und Sektoren und die jüngsten Upticks und Downticks, um zu sehen, ob die Marktteilnahme breit umschlug.
+- Auf dem Bounce kam der NYSE TICK nicht über +500, und ein Schlüsselsektor bewegte sich während des Bounces des Gesamtmarkts kaum. Daraus sagte er laut, das Kaufen sei versiegt, stieg aus der Long-Position aus und drehte auf Short.
 
 ## Regeln und Kriterien
 
@@ -145,6 +220,11 @@ aktualisiert: 2026-12-15
 - Der 20-Tage-NH-NL vergleicht nur mit dem Vormonat, der 65-Tage-NH-NL mit dem Vorquartal. Der gewöhnliche Tages-NH-NL nutzt das 52-Wochen-Fenster. Die kürzeren Fenster sind empfindlicher und dienen dem kurzfristigen Timing.
 - Bevor eine Aktie ein Jahreshoch erreicht, muss sie zuerst ein Monatshoch und dann ein Quartalshoch machen. Nach einem Abwärtstrend kann das Jahreshoch lange dauern, Monats- und Quartalshochs kommen früher.
 - Ein sehr scharfes kurzfristiges Kaufsignal entsteht, wenn der 20-Tage-NH-NL unter minus 500 fällt und dann darüber rallyt. Der Markt hat ein kurzfristiges bärisches Extrem berührt und verworfen. Danach startet gewöhnlich eine kurzfristige Rally. Das heißt Spike Bounce.
+- Eine sehr steile Momentumkurve, sehr überverkauft auf den kurzen Zeitrahmen und stark auf den langen, hat in der Vergangenheit im Allgemeinen zu einer Rally geführt, weil die Kurve einen Dip in einem Aufwärtstrend fasst.
+- Die gegenläufige Kurve, überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent auf den 100- und 200-Tage-Perioden, ist etwas anderes.
+- Verschiebungen in der Breite der Kauf- und Verkaufssignale technischer Indikatoren, etwa der Bollinger-Bänder, über NYSE-Aktien sollten Wendepunkten vorausgehen; tatsächlich unterscheiden sich die Momentumverläufe der Indikatoren und erlauben eine abgestufte Lesart der Auf- und Abwärtsbeteiligung.
+- Steigt der Markt bei sich ausweitender Breite, mehr Aktien auf neuen Hochs, weniger auf neuen Tiefs und Kaufdruck stetig vor dem Verkaufsdruck, sind Aufwärts-Momentum-Renditen viel wahrscheinlicher als bei einem Anstieg auf schwächer werdender Breite und zunehmendem Verkaufsdruck.
+- Der Weg zu einem überkauften oder überverkauften Niveau ist so wichtig wie das Niveau selbst; die ergiebigere Frage ist, ob der Markt über die Zeit stärker oder schwächer wird.
 
 ## Risiken und Grenzen
 
@@ -160,6 +240,12 @@ aktualisiert: 2026-12-15
 - In dieser Tabelle nimmt die Zahl der Aktien in Position 2 allmählich ab und die Zahl in Position 4 tendenziell zu. Das warnt, gegenüber der Bullenseite des Gesamtmarkts vorsichtig zu werden, besonders bei den Einzeltiteln, die Position 4 entwickeln.
 - Position 1 nimmt vom 1. bis 12. März beharrlich ab und Position 3 tendenziell beharrlich zu; das warnt im Voraus vor einem bevorstehenden Rücksetzer im Gesamtmarkt.
 - Ein Muster des Technical Position Barometer beruht auf der täglichen Analyse von 360 einzelnen Aktien von Ende Februar bis Anfang August 1929.
+- Weniger als die Hälfte aller S&P-500-Aktien schloss an fünf Sitzungen in Folge über dem Dreitage-Durchschnitt; 27 Fälle in acht Jahren, 20 davon schlossen zwei Tage später höher, mit beträchtlichem Durchschnittsgewinn, und dem Abwärtsmarkt nach einer vollen Woche breiter Schwäche hinterherzujagen hatte keine signifikante Kante.
+- Eine ungewöhnlich schwache Datenveröffentlichung, bei der die bärische Aktivität nicht deutlich stieg, wurde zum Hinweis, wie die Bullen sich später verhalten könnten.
+- Deutlich erhöhtes Upticking führte im Schnitt zu weiterem Aufwärtsmomentum; Upticking nach überverkauften Bedingungen hatte andere Vorwärtsergebnisse als Upticking bei schon anhaltender Stärke.
+- Der Tag eröffnete stark, der Kaufdruck ließ relativ früh nach, und die Zahl der an dem Tag steigenden Aktien und der Aktien auf neuen Tageshochs begann zu fallen, während der S&P 500 nahe seinem Tageshoch blieb; der laute Kommentar lautete, die Käufer verlassen diesen Markt.
+- Ein Händler fand Signale, die Breite und Volatilität kombinierten und Momentum-Trades mit einer Kante lieferten; sie feuerten nur wenige Male im Monat, waren dann aber recht verlässlich.
+- Die Breite einer Dollarbewegung über viele Crosses, gelesen als Diffusionsindex, sagte mehr über Trendstärke als die jüngste Bewegung des Dollarindex: die meisten oder alle Crosses sprachen für einen Trend und höhere Fortsetzungschancen, ein oder zwei hoch gewichtete Crosses für idiosynkratisches Verhalten und einen gemischteren Pfad.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aggressive Sellers
@@ -39,15 +39,37 @@ aktualisiert: 2026-12-17
 - Halten die Teilnehmer ein Asset für teuer, verkaufen sie es, und der Preis fällt, bis er Niveaus erreicht, die sie nach ihren Bewertungen für fair halten.
 - Eine Sell-Market-Order ist eine aggressive Order zum aktuellen Preis und dient dem Einstieg zum Verkauf sowie dem Schließen einer Kaufposition, mit Gewinn oder mit Verlust.
 - Sie wird ausgeführt, sobald der beste Kauf- und Verkaufspreis, Best BID/ASK, verfügbar ist.
+- Der NYSE TICK zeigt aggressives Verkaufen als Downticks, wenn Verkäufer dominieren und mit Dringlichkeit die Bids treffen.
+- TICK-Werte nahe null zeigen keine besondere Dominanz der Verkäufer und sind in ruhigen Märkten üblich.
+- Trendbewegungen setzen oft mit sehr niedrigen TICK-Werten ein.
+- Extremes Verkaufen, während die Preise neue Tiefs erreichen, hilft einzuschätzen, wie viel Interesse und Beteiligung hinter der Abwärtsbewegung stehen.
+- Ein NYSE TICK von -800 oder weniger bedeutet, dass ein großer Anteil der Aktien gleichzeitig abwärts tickt. Das ist eine Fußspur großer institutioneller Korbverkäufe.
+- Sehr viele sehr niedrige TICK-Werte und wenige hohe machen einen Abwärts-Trendtag wahrscheinlich.
+- An wichtigen Tiefs ist das großflächige Abstoßen von Aktien das, was längerfristige Value-Käufer anzieht. Sehr niedrige TICK-Werte, denen sehr hohe folgen, sind dort ein häufiges Muster.
+- An einem Abwärts-Trendtag verbringt der TICK die meiste Zeit unter null, und der kumulative TICK fällt stetig.
+- Der kumulative TICK gipfelt nicht selten vor dem Preis.
+- Dow-TICK-Werte unter -18 zeigen, dass eine Mehrheit der Dow-Aktien gleichzeitig abwärts tickt, typischerweise durch Programmhandel.
+- Ein leichter Weg, Aktien zu verkaufen, ist, die liquidesten Namen abzustoßen, direkt oder indirekt über Index-Futures oder ETFs. Beides kann die liquiden Namen gleichzeitig ticken lassen.
+- Steenbarger verkauft auf Stärke des Dow TICK, die keine neuen Preishochs erzeugt, weil die Käufer den Markt dann nicht höher bewegen können.
+- Über mehrere Tage war der Dow TICK ungewöhnlich schwach, während der kumulative NYSE TICK frische Hochs machte. Der Verkaufsdruck blieb auf die Large Caps begrenzt, und darunter lag breite Stärke.
 
 ## Funktionsweise
 
+- Die Summe der Ausführungen näher am Best Bid oder am Best Offer zeigt über die Zeit, in welchem Grad Verkäufer ihre Anteile mit Dringlichkeit verteilen.
+- Aus der Trade-für-Trade-Zeitreihe ließ sich mit einem bedeutsamen Grad an Genauigkeit erkennen, ob Verkäufer zu einem Zeitpunkt mit besonderer Dringlichkeit ausführten.
+- Das Aggregieren ergab Maße des Verkaufsdrucks, die traditionelle Preis- und Volumencharts nicht lieferten.
+- Die Fußabdrücke kamen von den Ausführungsalgorithmen, über die ein wachsender Anteil der Geschäfte großer diskretionärer Trader lief.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Maxwells Muster war, Pukes zu faden. Sah er den Markt eine wichtige Unterstützung brechen und Trader aus ihren Positionen flüchten, wusste er, dass Angst den Trade trieb und bald die Gelegenheit auf der Gegenseite lag.
+- Konnten Verkäufer ein vorheriges Tief nicht nehmen, nahm er schnell die Gegenseite.
+- Im Dollar-Beispiel trifft der Trader nach der unerwartet lockeren Fed Bids und steigt aus den langen Dollar-Positionen aus.
+- Wer Aufwärts- und Abwärtsticks über alle den Tag handelnden Aktien aggregieren kann, hat einen möglichen Informationsvorsprung gegenüber dem Blick auf Balkencharts.
+- Kevin erkannte die meiste Zeit handwerklich die Verkäufer in der Tiefe der Marktbildschirme.
 
 ## Regeln und Kriterien
 

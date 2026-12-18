@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Risiko pro Trade
@@ -134,6 +134,14 @@ aktualisiert: 2026-12-17
 - Dem vorab festgelegten Betrag, den man zu riskieren bereit ist, wird gefolgt, und er wird nicht willkürlich erhöht.
 - Rache nach einem Verlust führt dazu, mehr Risiko zu nehmen als anfangs geplant, und führt gewöhnlich zu größeren Verlusten.
 - Angst vor Geldverlust kann einen engen Stop-Loss veranlassen oder den Trade schließen, bevor er eine Chance hatte.
+- Vlad begrenzt den Verlust auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat, damit kein einzelner Trade und keine Serie ihn zu Fall bringen können.
+- Nicht mehr als 1 Prozent des Kapitals je Trade lässt eine erwartbare Serie von Verlierern Konto und Psyche wahrscheinlich unversehrt.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss, nur um breakeven zu sein.
+- Bei 50 Trades im Jahr und 50 Prozent Trefferquote sind vier und fünf aufeinanderfolgende Verlierer fast sicher. Die Chancen betragen etwas über 3 Prozent für fünf, 6,25 Prozent für vier, 12,5 Prozent für drei und 25 Prozent für zwei.
+- Harte Regeln sollen das Risiko je Trade, je Trade-Idee, je Zeitraum und je Portfolio regeln.
+- Keine Trade-Idee ist so gut, dass sie die Zukunft zu verspielen wert ist.
+- Verliert man auf der ersten von drei guten Ideen viel, handelt man die nächsten zwei wahrscheinlich kleiner und nervöser.
+- Der Einstieg in längerfristige Trades mit einem Bruchteil der maximalen Größe hält das anfängliche Risiko bescheiden, weil ein Irrtum gewöhnlich früh im Trade sichtbar wird.
 
 ## Funktionsweise
 

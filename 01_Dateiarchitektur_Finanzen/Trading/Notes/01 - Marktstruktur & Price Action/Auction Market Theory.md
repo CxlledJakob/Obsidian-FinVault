@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Auction Market Theory
@@ -86,6 +86,9 @@ aktualisiert: 2026-10-30
 - Im One-Timeframe-Markt auktioniert der Preis über längere Zeit in eine Richtung und wird fast ganz von einer Seite kontrolliert.
 - Zeit ist der Regler des Marktes und erzeugt die Strukturen, die später gelesen werden. Zeit gibt das Signal, die Struktur die Bestätigung.
 - Steht die versuchte Richtung fest, wird die direktionale Performance an drei Vergleichsgrößen gemessen: Volumen, Lage der Value Area und Breite der Value Area.
+- Das Market Profile hielt den Denkprozess der erfolgreichen Market-Maker fest: umgesetztes Volumen auf den Preisniveaus verankerte die Wahrnehmung von Value und von Bewegungen weg von der Value.
+- Daran sahen sie, ob höhere oder tiefere Preise Geschäft anziehen oder ob Preise abseits der Value die Aktivität abschalten.
+- Wer nur den Preis liest und jede höhere oder tiefere Notierung als Trendaktivität nimmt, wird von Marktumkehren häufig verwirrt.
 
 ## Voraussetzungen
 

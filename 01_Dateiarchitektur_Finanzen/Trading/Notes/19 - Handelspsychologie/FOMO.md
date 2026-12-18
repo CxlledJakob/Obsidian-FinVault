@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # FOMO
@@ -61,6 +61,13 @@ aktualisiert: 2026-12-17
 - Die Angst, eine Bewegung zu verpassen, kann einen Trader, der aus dem Markt draußen war, in einer sehr schlechten Position einsteigen lassen, gerade wenn der Markt kurz vor der Drehung steht.
 - Diese Angst steht neben der Angst vor Zurückweisung, vor Geldverlust, unrecht zu haben, vor Unwissenheit und davor, schon verdientes Geld zu verlieren.
 - Der erste Schritt ist, diese Angst wahrzunehmen und zu wissen, wann sie aufgetreten ist; danach wird der Tradingplan weiter ausgeführt.
+- Unerträglich wird die Lage, wenn andere online oder auf dem Floor mit einer weit geteilten Idee Geld verdienen, an der man nicht beteiligt ist, und man selbst verliert, während andere Münze prägen.
+- Dann jagen Händler lieber Trades, die sich schon bewegt haben, um an dem Erfolg um sie herum teilzuhaben, statt passiv zuzusehen, wie die relative Performance nachgibt.
+- Emotionen im Moment können Fear of Missing Out erzeugen und dazu führen, schlechten Gelegenheiten hinterherzulaufen.
+- Die Angst, nichts zu tun, kann so groß sein, dass gehandelt wird, nur um die Angst zu stoppen und sofortige Erleichterung zu bekommen. John Hope-Robinson nennt das den Kernfehler.
+- Ein System mit kleinem Gewinnvorteil genügt, solange seine Regeln befolgt werden. Viele Trader sind nicht geduldig genug zu warten.
+- Meditation lehrt, in den nötigen Zeiten nichts zu tun außer zu warten, und nimmt über Ruhe und Klarheit den wahrgenommenen Drang zu handeln.
+- Norbert Beckstrom zählt im Review, wie viele Trades des Tages aus Angst gelegt wurden, eine Bewegung zu verpassen.
 
 ## Funktionsweise
 
@@ -95,11 +102,14 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Dieser volle Einstieg bricht die Kapitalgrenze: Schon 73 statt höchstens 72 Aktien riskieren mehr, als ein logischer Tradingplan erlaubt, und führen nach dem Text schließlich zum Verlust des größten Teils oder des ganzen Kontos, auch wenn Google zunächst Glück bringt.
+- In der Faktorenmatrix der Disziplinlücken gehört der Gedanke, die Bewegung nicht verpassen zu dürfen, zu den Denkprozessen, die mit dem Nichtumsetzen der Handelspläne einhergehen, ebenso wie die Marktlage, dass sich der Markt ohne einen bewegt.
+- Andere Händler scheuten sich, Trades zu jagen, die sich schon bewegt hatten, und nahmen nie teil; der fluente Händler war in ungewöhnlichen Ideen dabei, weil er viele Mutationen erzeugt hatte und die Auslese des Marktes wirken ließ.
 
 ## Beispiele
 
 - Im AUD/USD-Wochenchart sprangen Händler in den Anstieg, nachdem sie ihn lange hatten steigen sehen, just als zwei weite Kerzen fast kein Volumen mehr zeigten.
 - Im ES war die Falle nach oben in der Nacht vorbereitet und erschien zur Session-Eröffnung als weite Aufwärtskerze auf niedrigem bis durchschnittlichem Volumen.
+- In der flachen Gewinnphase jagte Calvin Trades, um Bewegungen nicht zu verpassen, und stoppte Positionen auf bloßes Rauschen aus, obwohl er ein erfahrener Money Manager war.
 
 ## Unterschiedliche Quellenpositionen
 

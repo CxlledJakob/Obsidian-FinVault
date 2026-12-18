@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Durchschnittsgewinn
@@ -41,6 +41,9 @@ aktualisiert: 2026-12-17
 - In Formel 6-1 ist AW der durchschnittliche Gewinn.
 - Im Beispielsystem über zwei Jahre beträgt der durchschnittliche Gewinn 1.353,68 Dollar.
 - Der Vergleich der durchschnittlichen Größe der Gewinntrades mit der der Verlusttrades bleibt grob, sobald ein einzelner sehr großer Gewinn neben vielen kleinen Verlusten steht.
+- Ryan Worch erhebt am Monatsende in der Post-Analyse aller Trades unter anderem Average Win versus Loss.
+- Daneben stehen der Prozentsatz der Gewinner gegen die Verlierer, der prozentuale Equity-Einsatz, der prozentuale Equity-Gewinn oder -Verlust und der prozentuale Gewinn oder Verlust je Trade.
+- Er fragt, welche Merkmale die Gewinner hatten, zeichnet das auf und leitet daraus ab, was in der jeweiligen Umgebung belohnt wird, etwa Breakouts, Mean Reversion oder Pullback-Trades.
 
 ## Funktionsweise
 
@@ -77,6 +80,9 @@ aktualisiert: 2026-12-17
 - Freds Optionssystem vom 1. Mai bis 31. August hat neun Gewinne mit zusammen 10.129,04 Dollar; der Durchschnitt dieser Gewinne ist 1.125,45 Dollar.
 - Ethels Aktientrades über ein Jahr haben zehn Gewinne mit zusammen 19.396 Dollar; der Durchschnitt dieser Gewinne ist 1.939,60 Dollar.
 - Ethels einzelner Gewinn von 7.358 Dollar war größer als ihr gesamter Jahresnettogewinn von 7.175 Dollar. Der gesamte Überschuss des Beispielsystems von etwa 10.000 Dollar geht auf den einen Trade mit 14.256 Dollar Gewinn zurück.
+- Am P/L Forecaster von Henry Carstens auf Vertical Solutions verglich Steenbarger drei Kurven über 100 Trades, alle mit 50 Prozent Gewinnquote: ohne Edge, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist; mit negativem Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt; mit positivem Edge, wenn der durchschnittliche Gewinn 110 Prozent des durchschnittlichen Verlusts beträgt.
+- Über die 100 Trades wurde der Edge oder sein Fehlen sichtbar. Unterwegs lagen überraschend Auf- und Abwärtsläufe, die rein zufällig waren.
+- Viele Läufe des Forecasters zeigen, wie viele Wege bei konstantem Edge zu einem relativ konstanten Endpunkt führen und dabei äußerst verschiedene Pfade haben.
 
 ## Unterschiedliche Quellenpositionen
 

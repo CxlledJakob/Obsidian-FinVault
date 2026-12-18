@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Zyklusphase
@@ -46,6 +46,37 @@ aktualisiert: 2026-12-13
 - Ein säkularer Aktien-Bullenmarkt kann beginnen, wenn das langfristige Rohstoff-Momentum gipfelt, das Shiller-KGV 7 bis 8 beträgt und die Dividendenrendite 6 bis 7 Prozent beträgt.
 - Überraschungen kommen in Richtung des dominanten Trends: Primärtrends mit dem säkularen Trend dauern überdurchschnittlich, und ein Bärenmarkt im säkularen Aufwärtstrend kann auf der Unterseite überraschend begrenzt sein.
 - Unter dem Kondratieff-Szenario beginnt die Aufwärtswelle, nachdem der strukturelle Überbau des vorigen Zyklus weitgehend abgebaut ist.
+- Nach der Rückkehr zum Handel wurden die zyklischen Aufs und Abs des Aktienmarkts verfolgt.
+- Die Zyklen dauerten länger, als der bisherige Handel umfasste, und hingen stärker mit Volatilität, Korrelation und Sentiment zusammen als mit bestimmten festen Dauern.
+- Die Zyklen erschienen und waren aperiodisch: Sie traten über variierende Zeitrahmen auf.
+- Die Zyklusphasen zeigten strukturelle Ähnlichkeiten, an denen sich schätzen ließ, ob der Markt in einer steigenden, toppenden, fallenden oder bodenbildenden Phase war.
+- Der Markt bewegt sich in Zyklen ohne feste Dauer und ohne feste Amplitude. Länge sowie Ausmaß von Anstieg und Fall variieren, die Struktur ist aber gemeinsam.
+- Aktien bilden ein Tief typischerweise bei erhöhter Korrelation unter den Aktien sowie bei erhöhtem Volumen und erhöhter Volatilität.
+- Der Absprung der breiten Durchschnitte aus dem Tiefbereich erfolgt typischerweise bei fortgesetzt erhöhtem Volumen und erhöhter Volatilität.
+- In der kräftigen Aufwärtsphase nehmen die meisten Aktien an der Stärke teil, und Stärke führt zu weiterer Stärke.
+- Ein Momentum-Hoch ist erreicht, wenn ein großer Anteil der Aktien auf solidem Kaufvolumen frische neue Preishochs macht.
+- Danach beginnt die Distribution schwächerer Aktien und Sektoren, auch wenn die Gesamtdurchschnitte noch höher driften können.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend, und die Korrelationen sinken, weil die Sektoren eigene Wege gehen.
+- Scheitert eine kritische Masse von Aktien daran, den Anstieg zu tragen, folgen verstärktes Verkaufen und ein Anstieg von Volumen, Volatilität und Korrelation.
+- Fallende Volatilität und Korrelation über gleitende 20-Tage-Perioden warnen vor Topping-Märkten.
+- Gestreckte Volatilität und Korrelation über dieselben 20-Tage-Perioden warnen vor Bodenbildungen.
+- Backtests zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
+- Steenbarger hat über Jahre keine verlässliche Regularität fester Zyklusdauern oder fester Wellenschemata gefunden. Im Rückblick lassen sich immer Zählungen bauen, für die Vorwegnahme künftiger Preise hat er sie nicht nützlich gefunden.
+- Zyklen in Marktpreisen existieren, sind aber aperiodisch. Sie variieren in Dauer und Amplitude.
+- Was den Zyklen an zeitlicher Regularität fehlt, gleichen sie durch strukturelle Ähnlichkeit aus. Unterschiedliche Frequenzen und Amplituden, aber ähnliche Strukturen.
+- Der typische Aktienmarktzyklus startet an einem Preistief nach einer Phase hohen Volumens, hoher Volatilität und hoher Korrelation.
+- An diesen Tiefs sieht man typischerweise breites Verkaufen. Der NYSE TICK trifft extreme negative Zahlen und fällt bei weiterer Schwäche auf höhere Tiefs.
+- Scheitert die Verkaufsaktivität daran, frische Preistiefs zu erzeugen, ist das oft ein Zeichen, dass die Verkäufer erschöpft sind.
+- Danach bleiben Volatilität und Korrelation hoch, und Käufer längerer Zeitebenen nutzen den Rückzug der Verkäufer. Es entstehen sehr hohe Uptick-Werte, und Stärke folgt auf weitere Stärke.
+- Im Anstieg von den Tiefs nehmen die meisten Aktien teil, und die Zahl frischer neuer Tiefs schwindet rasch. Dieser Anstieg setzt sich tendenziell fort.
+- Auf den nächsten Rücksetzer zu warten verpasst oft einen guten Teil der Aufwärtsbewegung.
+- Der Kaufdruck, die rollierende Tagessumme der Upticks, fällt sehr häufig, während Märkte toppen, auch wenn der Verkaufsdruck steigt.
+- Bei steigendem Kauf- oder Verkaufsdruck setzen sich die Bewegungen tendenziell fort. Abnehmender Druck geht Umkehren generell voraus.
+- Sehr starker oder schwacher Druck nur beim Dow TICK und nicht beim NYSE TICK tritt nach seinem Befund häufig nahe zyklischen Wendepunkten auf, weil die Aktivität auf Large Caps begrenzt bleibt.
+- Zyklen ändern sich, weil sich Makroökonomie, Geldpolitik oder Geopolitik unter den Preistreibern ändert. Dann ändert sich typischerweise das Verhalten der Assetklassen.
+- Zeichen von US-Wirtschaftsstärke und höherer eingepreister Fed-Hike-Wahrscheinlichkeit, mit starkem Dollar sowie Verkauf von Festzins und Aktien, waren ein Hinweis auf einen möglichen Zykluswechsel bei Aktien.
+- 2000 führte Technologieschwäche und 2007 Finanzschwäche die späteren breiten Rückgänge. 2003 und 2009 half die Fed-Lockerung, und an den Tiefs machten weniger Aktien frische 52-Wochen-Tiefs als Monate zuvor.
+- Selbst wer nur eine Assetklasse handelt, nutzt Breite und Intermarket-Korrelationen, um zyklische Verschiebungen von Richtung und Volatilität vorwegzunehmen.
 
 ## Funktionsweise
 
@@ -62,6 +93,10 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Der Even Better Sinewave Indicator scheint auf Intraday-Futures-Daten gut zu funktionieren, was Ehlers nicht ausführlich untersucht hat: Er nimmt eine Position in der richtigen Richtung ein und bleibt ohne übermäßiges Whipsawing in guten Trades.
+- Erst nachdem diese Forschung in Echtzeit aufging, ging der Handel von kürzeren Fristen zu längeren, variableren Haltedauern über.
+- Der kürzerfristige Handel, der das täglich Brot gewesen war, wurde beiseitegelegt, und der Fokus lag auf größeren Ideen aus der Zyklusarbeit.
+- Wurde die unmittelbare Preisaktion nicht in den größeren Kontext der längerfristigen Zyklen gestellt, wurde das Konto wahrscheinlich zerhackt.
+- Die Verlustwahrscheinlichkeit war direkt proportional zur Häufigkeit des Handelns, wenn ohne Synthese zu übergreifenden Szenarien gehandelt wurde.
 
 ## Regeln und Kriterien
 

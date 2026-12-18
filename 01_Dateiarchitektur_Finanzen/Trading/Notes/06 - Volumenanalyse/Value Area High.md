@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Value Area High
@@ -26,6 +26,9 @@ aktualisiert: 2026-10-30
 - Die Grenze entsteht vom Point of Control aus: Die Summe der zwei Preise darüber wird mit den zwei darunter verglichen, die höhere Seite wird aufgenommen, bis 70 Prozent des Volumens erreicht sind.
 - Akzeptanz darüber sammelt TPOs auf dem neuen Niveau und verschiebt die Value Area. Ablehnung führt den Preis in die Area zurück, fast ohne Änderung der Volumenverteilung.
 - Die Lage der Value Area zum Vortag gehört zur Beurteilung, wer im Day-Timeframe die Kontrolle hat.
+- Chris Britton markiert vor dem Markt das Value Area High des Vortags als wichtiges Unterstützungs- oder Widerstandsniveau.
+- Zusammen damit markiert er das Value Area Low und den VPOC des Vortags.
+- Die Markttiefe und ein Chart werden zusätzlich gelesen, um entstehende Niveaus um diese Marken zu sehen.
 
 ## Funktionsweise
 

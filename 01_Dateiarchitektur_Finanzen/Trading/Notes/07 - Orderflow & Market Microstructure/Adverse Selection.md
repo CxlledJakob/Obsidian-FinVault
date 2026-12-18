@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Adverse Selection
@@ -54,12 +54,17 @@ aktualisiert: 2026-12-13
 
 - In Volumenbars wird der Kaufanteil bestimmt, über q-Quantile in disjunkte Teilmengen quantisiert und die so entstandene Nachricht mit Kontoyiannis' Lempel-Ziv-Algorithmus auf ihre Entropie geschätzt.
 - Die Zeitreihe der kumulativen Verteilungsfunktion dieser Entropie ist das Merkmal zur Prognose von Adverse Selection.
+- Market-Making-Algorithmen, die das Orderbuch laufend überwachen und modellieren, erkennen Ungleichgewichte von Angebot und Nachfrage schnell und nutzen sie auf sehr kurzen Zeitebenen aus.
+- Eine große ruhende Order, bei Joe viele hundert ES-Kontrakte oder mehr, war für ausgefeilte Market Maker eine leichte Beute.
+- Erreichten seine Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens zu dieser Zeit, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen.
+- In Phasen hohen Volumens und hoher Liquidität im Buch waren seine Trades, auch die größeren, eher profitabel.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Abhilfe hatte mit Überzeugung und Psychologie nichts zu tun. Joe musste sich dem neuen Market-Making-Regime anpassen und besser ausführen, indem er die Orders über die Zeit verteilte und so wenig sichtbar wie möglich machte.
 
 ## Regeln und Kriterien
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-18
 ---
 
 # Realisierte Volatilität
@@ -127,6 +127,19 @@ aktualisiert: 2026-12-01
 - Eine realisierte Volatilitätsposition, positives oder negatives Gamma, lässt sich mit Variance-Kontrakten absichern. Eine implizite Volatilitätsposition, positives oder negatives Vega, lässt sich mit VIX-Kontrakten absichern.
 - Dieselbe Strip erzeugt keine konstante Volatilitätsexposition. Steigt oder fällt die realisierte Volatilität, ist unsicher, ob sie eine Volatilitätsposition genau ausgleicht. Diese Unsicherheit ist der Grund, solche Kontrakte gewöhnlich in Varianzpunkten abzurechnen.
 - Bei einer realisierten Varianz von 400, entsprechend 20 Prozent Volatilität, sind Varianz- und Volatilitätsergebnis gleich. Je größer der Abstand zwischen dem Kontraktpreis 400 und der realisierten Varianz, desto größer der Unterschied der beiden Ergebnisse.
+- Steenbarger verfolgt die realisierte Volatilität jedes Sektors seines Korbs in einer Excel-Arbeitsmappe.
+- Realisierte Volatilität und Korrelation werden typischerweise über gleitende 20-Tage-Perioden verfolgt.
+- Fallende realisierte Volatilität zusammen mit fallender Korrelation ist ein Vorwarnsignal für Topping-Märkte.
+- Gestreckte realisierte Volatilität zusammen mit gestreckter Korrelation ist ein Vorwarnsignal für Bodenbildungen.
+- Backtests zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
+- Er arbeitete an einem Volatilitätsmaß, das realisierte und implizite Volatilität verbindet.
+- Volatilität ist hoch mit dem Volumen korreliert und zeigt, wann große Marktteilnehmer aktiv sind.
+- Aktien bilden ein Tief typischerweise bei erhöhter Volatilität, erhöhtem Volumen und erhöhter Korrelation.
+- Der Absprung der breiten Durchschnitte aus einem Tief setzt typischerweise die erhöhte Volatilität und das erhöhte Volumen fort.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend. Nach dem Scheitern einer kritischen Masse von Aktien steigen Volumen, Volatilität und Korrelation.
+- Höhere Volatilität unterscheidet Bewegungen, die sich eher ausdehnen, von niedrigerer Volatilität, bei der sie eher auslaufen und umkehren. Das gilt besonders an frischen Hochs oder Tiefs und beim Verlassen früherer Spannen.
+- Unsicherheit lässt sich an der realisierten Volatilität ablesen, also daran, wie stark sich die Märkte bewegen, neben der impliziten Volatilität, die über Optionen eingepreist ist.
+- Historische Analysen aller früheren Gelegenheiten, die der heutigen Marktlage ähneln, zeigen die Spannweite der künftigen Ergebnisse: manchmal mit Richtungsvorteil, manchmal zufällig, manchmal hoch variabel, manchmal enger begrenzt.
 
 ## Funktionsweise
 
@@ -148,6 +161,8 @@ aktualisiert: 2026-12-01
 ## Anwendung im Trading
 
 - Beim Labeln kann eine variable Schwelle aus der rollierenden exponentiell gewichteten Standardabweichung der Renditen an die Stelle eines festen Tau treten.
+- Das Testen führte dazu, die Beziehung zwischen realisierter und impliziter Volatilität bei Aktien zu untersuchen.
+- Momentum-Gelegenheiten wurden identifiziert, wenn die implizite Volatilität, also die in der Optionspreisbildung antizipierte Volatilität, hoch ist relativ zu der Volatilität, die tatsächlich realisiert wurde.
 
 ## Regeln und Kriterien
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Breakout-Volumen
@@ -52,6 +52,8 @@ aktualisiert: 2026-12-17
 - Ein Bruch aus der Handelszone nach unten auf entschieden steigendem Volumen, im Beispiel 7 1/2 Punkte bei 3.000.000 Aktien, zeigt, dass die Liquidation wieder aufgenommen wird.
 - Stark erhöhtes Volumen beim Sprung in neues Hochgebiet über der vorigen Zone betont die Bedeutung dieses Ausbruchs.
 - Volumen wird mit der Masse eines Fahrzeugs verglichen: Ein schwerer Lastwagen, der schnell in Fahrt kommt, bleibt wahrscheinlicher in Bewegung als ein kleines Auto, das auf der Stelle wenden oder stehen bleiben kann.
+- Das Volumen der Bewegung gehörte zu den Faktoren, die fortlaufende Ausbrüche von solchen unterschieden, die in die vorherige Range zurückkehrten, neben der Lage zur Aktivität der längeren Zeitebene und der Tageszeit des Ausbruchs.
+- Diese Faktoren wurden zur täglichen Checkliste, und nur Ausbrüche mit hohem Score wurden gehandelt.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Teilgewinnmitnahme
@@ -93,6 +93,10 @@ aktualisiert: 2026-12-17
 - Sobald der ADX nach unten dreht, werden Gewinne mitgenommen und Positionen verkleinert.
 - Gewinnpositionen lassen sich in Schritten schließen: ein Drittel bei 1 ATR, ein weiteres Drittel bei 2 ATR und der Rest bei 3 ATR über dem EMA.
 - Dreht der wöchentliche Stochastic, warnt das, dass das MACD-Histogramm in der nächsten Woche wahrscheinlich dreht: Stops enger ziehen oder mit der Gewinnmitnahme beginnen.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, werden die Gewinne schnell mitgenommen.
+- Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing-Position gehalten, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- Ein Stück der Position kann zu einem möglichen, relativ fernen Ziel laufen gelassen werden, damit man sich eine Chance lässt, zu gewinnen.
+- Zu enges Risikomanagement schneidet die Oberseite der Idee ab, auch wenn dabei kein Geld verloren wird.
 
 ## Risiken und Grenzen
 

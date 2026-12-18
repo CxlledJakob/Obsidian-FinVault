@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Liquidität
@@ -328,6 +328,12 @@ aktualisiert: 2026-12-17
 - Fehlausbrüche funktionieren in Liquiditätszonen gut, weil dort viele Limit Orders auf Ausführung warten.
 - Als Abhilfe liegt der Trailing Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
 - Breakeven wird diskretionär gesetzt, wenn der Preis in eine Liquiditätszone läuft, deren Reaktion nicht erkennbar ist.
+- In Phasen hohen Volumens und hoher Liquidität im Buch waren Joes Trades, auch die größeren, eher profitabel. Erreichten Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, liefen die Chancen dramatisch gegen ihn.
+- Market-Making-Algorithmen nutzen Angebots- und Nachfrageungleichgewichte auf sehr kurzen Zeitebenen aus. Die Sichtbarkeit großer ruhender Orders ist dabei die Verwundbarkeit.
+- Für einen Daytrader und Swingtrader zehren Market Maker die Gewinne auf, wenn die Liquidität fehlt.
+- Slippage und ein großer Spread sind zwei stille Killer für Kurzfristtrader.
+- Steve Ryans Scan verlangt deshalb Liquidität über ein durchschnittliches gehandeltes Tagesvolumen von 1 Million oder mehr.
+- Der Scan stellt Volatilität, Liquidität und Trend zugleich auf seine Seite, damit Größe und Richtung der Tagesbewegungen wahrscheinlicher erfasst werden.
 
 ## Funktionsweise
 
@@ -398,6 +404,7 @@ aktualisiert: 2026-12-17
 - Eurodollar-Anlagen sind aus Sicht des Gebers der Kauf von Dollar-CDs bei Banken außerhalb der USA. Regulierung, Offenlegung und Einlagensicherung lassen zu wünschen übrig.
 - Der Devisenterminmarkt der meisten Währungen wird jenseits von sechs Monaten dünn, und selbst in den aktivsten Währungen ist eine Bindung über wenige Jahre hinaus schwer.
 - Hochfrequenzstrategien handeln Wertpapiere typischerweise in bescheidenen Größen. Ohne große Bestände, die abzubauen wären, ist das Risikomanagement vergleichsweise einfach.
+- Besonders in den Mittagsstunden reichte die Zahl der gehandelten Kontrakte in den Futures, die sehr aktive Daytrader handelten, oft nicht für ihre Positionsgrößen. Das Warten auf größere Liquidität war für sie quälend.
 
 ## Beispiele
 
@@ -419,6 +426,8 @@ aktualisiert: 2026-12-17
 - Westinghouse Preferred notierte 1929 gewöhnlich 5 bis 10 Punkte unter der Stammaktie, obwohl der innere Wert je Aktie nicht geringer sein konnte als der der nachrangigen Aktie.
 - Bei White Rock Mineral Springs war der Abstand zwischen beteiligter Vorzugsaktie und Stammaktie 1929 und 1930 noch viel größer. Nahezu alle Inhaber der beteiligten Vorzugsaktien nahmen den Umtausch in Stammaktien an, obwohl das Einkommen nicht stieg und die Senior-Position verloren ging.
 - Der anhaltend weite Spread zwischen der Stammaktie und der Class B von R. J. Reynolds Tobacco beruht darauf, dass Führungskräfte und Angestellte, die die Stammaktie besitzen, Gewinnbeteiligungen erhalten, die den Inhabern der Class B nicht zustehen.
+- Nach 2000 verlor Daytrading für das Publikum an Reiz, und der Eigenhandel sank im Gefolge des automatisierten Market Making. Einzeltrader wurden weniger dominant, und Maxwells Profitabilität ging langsam und stetig zurück.
+- Größere Firmen stützten sich zunehmend auf Ausführungsalgorithmen, um den besten Preis zu bekommen. Die Preise bewegten sich anders als früher, und die alten Arten, Kauf- und Verkaufsniveaus zu lesen, funktionierten nicht mehr.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Chance-Risiko-Verhältnis
@@ -391,6 +391,30 @@ aktualisiert: 2026-12-17
 - Eine Möglichkeit, das Chance-Risiko-Verhältnis zu verbessern, ist, je nach Vertrauen in den einzelnen Trade eine größere oder kleinere Positionsgröße zuzuweisen.
 - Ein Signal unterliegender Stärke, das nicht substantiell genug ist oder substantieller sein könnte, ist ein Grund, die Positionsgröße zu reduzieren.
 - Eine Stärkeanzeige in der passenden Handelszone, im richtigen Kontext und im Einklang mit dem langfristigen Richtungsbias erlaubt, das Risiko nur für diesen Trade zu erhöhen.
+- Der Spieler auf Tilt macht überdimensionierte Wetten bei unterdimensionierten Odds; der erfolgreiche Spieler weiß, wann er eine Hand faltet oder keine große Wette macht.
+- Eine der fünf Tätigkeiten ist, Ideen als Trades mit überlegenem Chance-Risiko auszudrücken und sie zu Portfolios zusammenzufügen, die überlegenes Chance-Risiko bieten.
+- Die Zeit für eine saubere Einstiegsausführung hing mit profitablem Trading zusammen.
+- Auf Schwäche zu warten, um zu kaufen, und auf Erholungen, um zu verkaufen, verbesserte das Chance-Risiko.
+- Gute Handelsverhalten können zu niedrigerer absoluter Profitabilität bei höherer risikoadjustierter Rendite führen, weil je Einheit übernommenen Risikos mehr Geld aus den Märkten geholt wird.
+- Manche Verhaltensweisen erscheinen nicht direkt in der Profitabilität und erhöhen sie doch, indem sie aus schlechten Trades heraushalten oder Überhandeln verhindern.
+- Wer ein extremes Verhältnis von Belohnung zu Risiko sucht, gleicht große Positionen oft mit zu engen Stops aus und wird häufig auf bloßem Rauschen ausgestoppt.
+- Ein Verhältnis von 5:1 ist nicht attraktiv, wenn die Chance, vor dem Ziel ausgestoppt zu werden, 8:1 beträgt.
+- Diese Rechnung unterstellt eine Timing-Expertise, die selbst die größten Profis nicht haben.
+- Eine einfache historische Prüfung zeigt die Wahrscheinlichkeit, von einem gegebenen Einstieg ein gegebenes Abwärtsniveau zu treffen.
+- Ziele und Stops sehr weit vom Einstieg zu legen, um die Haltedauer zu strecken, überschätzt die Marktvolatilität auf der gewählten Haltedauer. Die Position läuft dann oft zunächst in die richtige Richtung und kehrt danach um.
+- Weitere Stops und Ziele erlauben, im Trade zu bleiben, müssen aber die Chancen widerspiegeln, die gewünschte Richtungsbewegung durchzuhalten.
+- Awais Bokhari nutzt Reward-to-Risk als Filter und als Voraussetzung für jeden Einstieg. Das Verhältnis ist subjektiv.
+- Gus Joury startet klein, kauft in die eigene Richtung nach, steigt am ersten und zweiten Ziel aus und zieht den Rest nach. Das gibt ihm gutes Risikomanagement und lässt Gewinner viel größer werden als Verlierer.
+- Risiko zu kontrollieren und das Chance-Risiko zu eigenen Gunsten zu legen ist eine der stärksten psychologischen Interventionen für Trader.
+- Trades in Richtung der Intraday-Kontrolle, des Momentums und der größeren Zeitebene haben eine höhere Wahrscheinlichkeit, ihre Gewinnziele zu erreichen.
+- Gegentrades zur Intraday-Kontrolle, zum Momentum oder zur größeren Zeitebene brauchen eine konservativere Trade Location.
+- Der PlayBook-Checkup von SMB hilft Tradern, gute Chance-Risiko-Trades von Kollegen zu lernen.
+- Ryan Worch erfasst im Monatsreview unter anderem den Prozentsatz des riskierten Eigenkapitals und den prozentualen Equity-Gewinn oder -Verlust je Trade.
+- Jeder einzelne Trade muss das Mindest-Chance-Risiko von 2:1 erfüllen.
+- Weil das Verhältnis subjektiv ist, darf es nie der einzige Grund für den Einstieg sein.
+- Es ist notwendig, aber allein nicht hinreichend.
+- Steve Spencer verlangt, dass jede Handelsidee Entry, Stop, Ziel und Risikobetrag enthält.
+- Pier Luigi Pellegrino bestimmt in der Kapitalallokation die dem Trade zugeteilte Stückzahl und das Stop-Niveau und handelt nur die besten Setups mit der größten Gelegenheit.
 
 ## Funktionsweise
 
@@ -429,6 +453,7 @@ aktualisiert: 2026-12-17
 - Regionen guter Location aus Excess, Balance-Bereichen und Brackets werden in der Vorbereitung bestimmt, und die Orders werden vorab gelegt.
 - Je mehr Elemente zusammenlaufen, etwa das Verhalten zusammen mit der Trendlinie der Marktdynamik, desto größer das Vertrauen in den Trade.
 - In einer automatischen Strategie wird der Stop Loss auf Breakeven gelegt, wenn der Preis ein Verhältnis von 1:1 erreicht, dieselbe Distanz zugunsten wie der Abstand zwischen Einstiegspreis und Stop.
+- Die Trade-Strukturierung sucht tragfähige Chance-Risiko-Ausdrücke der Trade-Ideen und ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -625,6 +650,8 @@ aktualisiert: 2026-12-17
 - Rücksetzer-Setups erlauben enge Stops und damit Trades mit hohem Verhältnis von Gewinn zu Risiko. Sie eignen sich für kurzfristiges Swing-Trading und für langfristiges Positionstrading, für einen verpassten Markt und für den Wiedereinstieg nach einem Stop.
 - Ein Engpass-Setup zusammen mit einem guten Einstieg kann in einem langfristigen Trendfolgesystem leicht 10 bis 15 Cent je riskiertem Dollar zum Erwartungswert beitragen.
 - Stalking verkürzt den Zeitrahmen, um Einstiegsbedingungen mit noch niedrigerem Risiko zu finden. Kurze Setups sind dafür das beste Werkzeug.
+- Eine neue Idee kann zu einem schlechten Trade werden, wenn sie nicht so ausgedrückt und ausgeführt wird, dass ein günstiges Verhältnis von Belohnung zu Risiko entsteht.
+- Sawyer nennt das Externalisieren, die Umsetzung der Idee in ein fertiges Produkt, als achten Schritt des kreativen Prozesses; im Handel ist das die Ausführung mit günstigem Reward-to-Risk.
 
 ## Risiken und Grenzen
 
@@ -775,6 +802,10 @@ aktualisiert: 2026-12-17
 - Trader 3 will in mindestens 60 Prozent der Fälle recht haben und opfert dafür die Gewinngröße. Stop beim 0,4-Fachen der Average True Range, Ziel beim 0,6-Fachen, erreicht in mindestens 60 Prozent der Fälle. Erwartungswert 50 Cent, nach Kosten 30 Cent je riskiertem Dollar.
 - Der Market Maker gewinnt etwa 8 Cent in 90 Prozent der Fälle, verliert etwa 8 Cent in 5 Prozent und etwa 1 Dollar in den letzten 5 Prozent. Erwartungswert etwa 1,8 Cent, nach Kosten etwa 1,2 Cent je riskiertem Dollar.
 - Im 55/21-System mit volatilitätsbasierter Positionsgröße liegt das beste Chance-Risiko-Verhältnis bei einer Allokation von 2,5 Prozent. Den zugehörigen Drawdown von 86 Prozent ertragen wenige.
+- Dale drückte eine Short-Sicht auf US-Festverzinsliche so aus, dass sie gut trug und ein weit besseres Chance-Risiko-Profil hatte als eine schlichte Short-Position im Futures-Markt. Als Shorts gequetscht wurden, verloren viele Manager Geld; Dales Team verlor keines, weil die Sicht relativ und an falsch bepreisten Punkten der Kurven ausgedrückt war.
+- Für eine Long-Sicht auf US-Aktien nutzte Dale die Optionspreise, auch wegen bevorstehender geldpolitischer Sitzungen und Datenveröffentlichungen. Er wollte vom Anstieg der Volatilität und von der Aufwärtsbewegung der Aktien profitieren. Die Verbindung beider Edges war dem Trade überlegen, den über 90 Prozent der Trader genommen hätten.
+- Oskar verkaufte einen Teil seiner Kassapositionen und rollte die Optionen in neue Strikes mit solidem Chance-Risiko.
+- Nach dreimal gehaltenem Tief, nachlassendem Volumen und bescheidenem Uptick-zu-Downtick-Verhältnis auf dem dritten Prall sieht das Faden des Pralls, angelehnt gegen die jüngsten Hochs, wegen der Aussicht auf Preisausdehnung nach einem Abwärtsbruch nach Chance zu Risiko gut aus.
 
 ## Unterschiedliche Quellenpositionen
 

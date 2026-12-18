@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Zinsstrukturkurve
@@ -206,6 +206,8 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Fallen die Zinsen und steigen die Festzinspreise, wird als Erstes das Verhalten der Zinsen am kurzen und am langen Ende der Kurve angesehen, dazu Währungen und Aktien, um zu unterscheiden, ob ein Makro-Trade vorliegt, Märkte thematisch nach makroökonomischen Fundamentaldaten, oder ein idiosynkratischer.
+- Die Teilnehmer an Makrobewegungen sind andere als die an idiosynkratischen, und die Folgen für das kurzfristige Follow-through können sich deutlich unterscheiden.
 
 ## Risiken und Grenzen
 
@@ -225,6 +227,11 @@ aktualisiert: 2026-12-13
 - Die Interborough Rapid Transit 7s fällig 1932 waren durch Hinterlegung von 1.736 Dollar First and Refunding 5s fällig 1966 derselben Firma je 1.000-Dollar-Note besichert und in dieses Pfand wandelbar, zuletzt 1.000 Dollar der 5s für 900 Dollar der 7-Prozent-Notes.
 - Shawinigan Water and Power 7,5-Prozent-Gold-Notes, 1920 begeben und 1926 fällig, waren in First and Refunding 6s Series B fällig 1950 wandelbar, die als Sicherheit hinterlegt waren. San Joaquin Light and Power Convertible Collateral Trust 8s, 1920 begeben und 1935 fällig, waren in die verpfändeten Series C First and Refunding 6s fällig 1950 wandelbar. Great Western Power of California Convertible Gold 8s, 1920 begeben und 1930 fällig, waren in verpfändete First and Refunding 7s Series B fällig 1950 wandelbar.
 - Die Dawson Railway and Coal 5s fällig 1951 sind in El Paso and Southwestern First 5s fällig 1965 wandelbar. Solche Fälle sind selten und laden nicht zur Verallgemeinerung ein.
+- Sehr unterschiedliche Geldpolitik der Notenbanken führte in vielen Regionen zu Negativzinsen; Firmen-Geldmanager und Pensionsfonds mussten aus diesen Regionen weichen und Kapital dort anlegen, wo die Zinsen positiv waren, was einen historischen Anstieg des US-Dollars begleitete.
+- Eine Mindmap zum erwarteten Anstieg der US-Zinsen verknüpft Notenbankpolitik, Wirtschaftsstärke, Inflationserwartungen, das Preisverhalten über die Festzinsmärkte und die Währungsbewegungen gegen den Dollar.
+- Die Stärke der Lohndaten blieb hinter dem zurück, was die jüngste BIP-Stärke erwarten ließ; das Fragezeichen führte dazu, andere Daten darauf zu prüfen, ob das Bild der Wirtschaftsstärke konsistent oder gemischt ist.
+- Beim automatischen Schreiben entstand die Frage, ob die Fed die Zinsen anheben will, wenn die Zinsdifferenzen bereits eine ungewöhnliche Dollarstärke tragen, und ob US-Aktien wirklich auf Verkauf treffen, wenn die Fed relativ akkommodierend bleibt; das lief dem Konsens entgegen, Zinserhöhungen könnten die Aktienrally ersticken.
+- Stark rallyendes Festverzinsliches, solides Kaufinteresse an High-Yield-Anleihen und taubenhafte Kommentare globaler Notenbanken sprachen für eine Jagd nach Rendite und nicht bloß für eine defensive Neupositionierung bei den Aktien.
 
 ## Unterschiedliche Quellenpositionen
 

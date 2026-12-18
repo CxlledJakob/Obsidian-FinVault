@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Herdenverhalten
@@ -549,6 +549,24 @@ aktualisiert: 2026-12-17
 - Das verursacht große Anstiege und Abstiege am Markt, etwa Blasen.
 - Social Proof bedeutet, das Verhalten anderer nachzuahmen, die dasselbe tun, in dem Glauben, sie täten es so, weil sie etwas wissen, das man selbst nicht weiß.
 - Das ist klassisches Herdenverhalten und geht Hand in Hand mit dem Authority Bias, dem Einfluss anderer auf die eigenen Entscheidungen.
+- Jeffs Überzeugung war, dass das handelnde Publikum zu Überreaktion neigt und damit Gelegenheiten entstehen, in die andere Richtung zu gehen.
+- Das Verhalten von Herden hat eine Beständigkeit; sein Verhaltensvorsprung sollte deshalb bleiben.
+- Waren die Herden aktiv, war er aktiv; in langsamen Zeiten konnte er zurücktreten.
+- Über völlig verschiedene Firmen hinweg, deren Händler nicht miteinander sprechen, hört Steenbarger oft dieselben Trade-Ideen und dieselben Trades.
+- Die Idee in Eileens Umfeld war immer, dem heißen Geld zu folgen, weil dort Bewegung und Gelegenheit auftauchen.
+- Verlieren Händler, während andere online oder auf dem Floor mit einer weit geteilten Idee Münze prägen, wird die Lage unerträglich, und sie jagen lieber schon gelaufene Trades, um am Erfolg um sie herum teilzuhaben, als zuzusehen, wie die relative Performance nachgibt.
+- Groupthink heißt hier, dass die Mehrheit der Trader ähnliche Sichtweisen und ähnliche Trades teilt.
+- Trader kopieren die Trades der anderen aus Angst, Gelegenheiten zu verpassen, die ihre Peers nutzen könnten.
+- Trader halten einen Research-Bericht für zutreffend, ohne Beobachtungen und Schlüsse selbst zu prüfen.
+- Trader nehmen ein Chartmuster als bullisch oder bärisch an, ohne einen einzigen Backtest.
+- Der Zweck gemeinsamer Gespräche ist, die Bandbreite zu erweitern, und nicht Groupthink bei den Trade-Ideen zu erzeugen.
+- Selbst wenn Daytrader bewegte Aktien aufrufen, liegt der Fokus auf dem Beobachten dieser Aktie und nicht auf einer konkreten Kaufanweisung zu einem genannten Preis.
+- Studien des Junior-Traders legten nahe, dass ungewöhnlich bullisches Put/Call-Sentiment im Aktienmarkt mit kurzfristiger Schwäche einhergegangen ist.
+- Kreativität kann beim Konsens ansetzen: Sentimentmaße und das Trader-Sentiment in Chats und sozialen Medien verfolgen, und annehmen, die Herde müsse aus überfüllten Trades aussteigen.
+- Die Frage ist dann, wonach man in einem Run auf die Ausgänge sucht und wie man davon profitiert.
+- Wer von den Fight-or-Flight-Reaktionen der Herde erfasst wird, wird Teil der Herde. Verlustausstiege sind dann nicht selten die profitablen Einstiege anderer.
+- Self-Talk, der einen mit anderen vergleicht, kann dazu führen, Trades nur deshalb zu setzen, weil andere sie setzen.
+- Der Herde zu folgen kann besondere Frustration bringen, wenn man bei einem Rush zu den Ausgängen zertrampelt wird, und verstärkt den Mangel an Vertrauen in das eigene Urteil.
 
 ## Funktionsweise
 
@@ -584,6 +602,10 @@ aktualisiert: 2026-12-17
 - Die Zahl der Adopter je Periode bildet eine Glockenkurve, die kumulierte Zahl eine S-Kurve. Geteilt nach Standardabweichungen von der mittleren Adoptionszeit: Innovatoren 2,5 Prozent, frühe Adopter 13,5 Prozent, frühe Mehrheit 34 Prozent, späte Mehrheit 34 Prozent, Nachzügler 16 Prozent.
 - Die S-Kurve zeigt das kumulative Herdenverhalten vom frühen Smart Money bis zu den Odd-Lottern, die zuletzt eintreten. Theodore Modis argumentiert, solche Modelle könnten Aufstieg und Fall von fast allem prognostizieren.
 - Tulpenmanie, South Sea Bubble, Mississippi Scheme und die von Edward Chancellor beschriebenen Fälle von Kamikaze- und Cowboy-Kapitalismus lassen sich mit diesem Adoptionsmodell fassen, ebenso kürzere und kleinere Marktzyklen.
+- Ein hoher Volumenausschlag in einer populären Aktie führt zu einem Ansturm von Daytradern; eine Notenbankentwicklung führt zu einem Konsenstrade in Zinsen oder Währungen.
+- Viele ahmten die Trades der als besonders profitabel geltenden Händler auf dem Floor nach; andere folgten erfolgreichen Händlern über StockTwits und Twitter.
+- Weil dieselbe Screening-Software wie in anderen Proprietary-Firmen lief, wurden oft dieselben Aktien und dieselben möglichen Trades verfolgt.
+- StockTwits liefert eine fortlaufende Zählung der Social-Media-Erwähnungen von Aktien und ETFs; solche Social-Sentiment-Maße lassen sich zu konventionellen Stimmungsmaßen wie Put/Call-Ratios legen, um bullische und bärische Extreme und deren Umkehren zu erkennen.
 
 ## Voraussetzungen
 
@@ -597,6 +619,18 @@ aktualisiert: 2026-12-17
 - Eine Aktie auf den New Highs wird von einer Herde eifriger Bullen gejagt. Eine Aktie auf den New Lows zeigt eine Menge aggressiver Bären, die ihre Anteile verkauft.
 - Der New-High-New-Low-Index vergleicht die Zahl der stärksten und der schwächsten Aktien und zeigt das Kräfteverhältnis ihrer Führung. Breite Indizes wie der S&P 500 folgen tendenziell seinem Trend.
 - Die Moral für den Trader lautet, hartnäckig genug zu sein, um Positionen gegen die vorherrschende Mehrheitsmeinung einzunehmen, und sich nicht von den Emotionen der Menge mitreißen zu lassen.
+- Maxwell lebte davon, die ängstliche Herde zu faden. Der Markt belohnt nach seinem Satz keine Idioten.
+- Sein Schlüsselmuster war das Faden von Pukes: Bruch einer wichtigen Unterstützung, Flucht aus Positionen, Angst als Treiber, und danach die Gegenseite.
+- Andere Trader jagten Märkte, legten Stops auf offensichtliche Niveaus und wiederholten Verhalten, das ihm die Edge lieferte. Er handelte zu einem guten Teil darauf, zu erkennen, wann Trader falsch lagen, bevor sie es selbst merkten.
+- Er verglich die Spieler im S&P-500-E-Mini mit Neulingen am Pokertisch. Während er die Wahrscheinlichkeiten der Blätter kannte, kam sein Vorteil aus der Wahrnehmung der Gegner: wann sie blufften, auf Tilt waren oder die Nuts hielten.
+- Je größer der Orderflow, desto größer war für ihn die Gelegenheit, Bullen und Bären in schlechten Positionen zu finden.
+- Er handelte nur Aktien mit starker und emotionaler öffentlicher Gefolgschaft und suchte sie auf Twitter, StockTwits und populären Handelsseiten; viele davon waren Momo-Aktien.
+- Waren Trader in einem populären Namen short, achtete er auf Käufer, die den Verkäufern entgegenkamen, und schloss sich dem Kauf an; lag er richtig, machte das Short Covering die Position schnell zum Gewinner.
+- Er hatte keinen Druck, long oder short zu sein, und keine vorgefasste Meinung, welche Aktien er handeln sollte.
+- Emotional Edgar erkennt am Markttiefe-Bildschirm, ob Market Maker den Markt dominieren oder ob directionale Spekulanten breit beteiligt sind. Das meiste Geld macht er im zweiten Fall.
+- Seine bevorzugten Trades kommen, wenn die Spekulanten offside sind und den Preis nicht mehr höher oder tiefer treiben können. Dann fadet er die Herde mit großer Größe.
+- Der soziale Trader ist oft genau darauf eingestellt, was andere an den Märkten tun. Daraus kann ein Edge entstehen, wenn die Herde kurz davor ist, die Richtung zu wechseln.
+- Social Sarah spricht routinemäßig mit Dutzenden Kollegen am Tag und bleibt dadurch auf dem Laufenden, wer was tut. Das sagt ihr, wann ein Markt sich wahrscheinlich bewegt und wann er wahrscheinlich dreht.
 
 ## Regeln und Kriterien
 
@@ -624,6 +658,12 @@ aktualisiert: 2026-12-17
 - Manche Berater sind sehr geschickt im Doppelreden. Wer von beiden Seiten des Mundes spricht, kann behaupten, er habe recht gehabt, egal was der Markt tat. Die Redakteure der Tracking-Dienste haben Erfahrung darin, solche Eidechsen festzunageln.
 - Sentiment kann ein Fortsetzungsmuster von einem Umkehrmuster trennen, ist aber elastisch, tückisch und widersprüchlich: was unter einem Umstand normal ist, kann in etwas Fantastisches und scheinbar Irrationales umschlagen.
 - Das klassische Beispiel extremer Massenverhaltens in einem spekulativen Bullenmarkt ist die Tulpenmanie in Charles Mackays Extraordinary Popular Delusions and the Madness of Crowds; für die Analyse verweist der Text auf Gustave Le Bons The Crowd von 1896.
+- Steenbarger zählt Bandwagon-Effekte zu den anspruchsvolleren Verzerrungen der Behavioral-Finance-Forschung. Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Stimmungszustände beeinflussen die Anfälligkeit für solche Verzerrungen stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Der Druck, Geld zu verdienen und Verluste zu begrenzen, lässt Händler und Manager trendähnlich aussehende Trades jagen und sie schnell verlassen, sobald die Trends zu enden scheinen; diese Herdeneffekte erhöhen die Zerrissenheit und erschweren das Risikomanagement.
+- Chatrooms können zu Echokammern werden und tragen zu massiven Bestätigungsfehlern bei.
+- Selbst Rookies verstehen, dass es eine eigene Kante braucht, und doch enden viele Händler, die erkennen, dass sie einzigartig sein müssen, als Teil von Herden; kognitive Verzerrungen spielen dabei eine Rolle.
+- Andere Händler scheuten sich, Trades zu jagen, die sich schon bewegt hatten, und nahmen an ungewöhnlichen Ideen nie teil.
 
 ## Beispiele
 
@@ -700,6 +740,9 @@ aktualisiert: 2026-12-17
 - Am 29. Mai 2006 war das gesamte Put/Call-Verhältnis das höchste der Geschichte und gab eine bullische Lesart von plus 4; Rekord-Put-Käufe Ende Mai und Anfang Juni 2006 zeigten Odd-Lotter auf dem Bären-Bandwagon, und die Angst war von Preis und Volumen des Index abgekoppelt.
 - Ein Bär auf dem Cover des Economist vom 27. Mai bis 2. Juni 2006 ist Contrary Opinion und eine weitere Lesart von plus 4; viele verkaufen darauf, und genau das wünscht der Wyckoff Composite Man.
 - Auf einer Konferenz etwa ein Jahr nach 1995 hörten 600 Menschen einen Vortrag über Einstiegstechniken mit hoher Wahrscheinlichkeit. Der Redner verkaufte danach in etwa einer halben Stunde Bücher für 10.000 Dollar. Zum Vortrag über Money Management auf derselben Konferenz kamen 30 Menschen, und etwa vier kauften ein Buch.
+- Als das Ebola-Virus die Nachrichten beherrschte, bekamen Firmen für Schutzausrüstung und Impfstoffforschung starke Aufmerksamkeit von den Händlern.
+- Zum Jahresende, nach einem bescheidenen Performancejahr mit nur kleiner Kapitalrendite vieler Manager, waren mehrere Positionen überfüllt und folgten dem Konsens zu den Notenbankentscheidungen.
+- Als eine Datenveröffentlichung die Bewegung nicht brachte, die den überfüllten Positionen nützte, konnte die Enttäuschung in einen Lauf zu den Ausgängen umschlagen; große Manager stiegen aus, als die Abwärts-Stops getroffen wurden.
 
 ## Unterschiedliche Quellenpositionen
 

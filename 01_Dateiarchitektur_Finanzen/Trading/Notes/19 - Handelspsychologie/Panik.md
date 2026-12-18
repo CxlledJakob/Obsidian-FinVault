@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Panik
@@ -85,6 +85,11 @@ aktualisiert: 2026-12-17
 - Die Teilnehmer erreichen ein Angstniveau, das sie nicht mehr aushalten, und verkaufen ihre Positionen.
 - Dieses Panikverkaufen erzeugt die Oversold-Bedingung.
 - Phasen übermäßigen Kaufens oder Verkaufens, die die Preisbewegung anhalten, können in jedem Zeitrahmen auftreten.
+- Katastrophisieren mit einem Gefühl von Drohung und Panik erzeugt einen großen Teil des Fight-or-Flight-Stresses.
+- Die Frage, was passiert, wenn der Markt dreht und den Gewinn auslöscht, kann eine vernünftige Erwägung sein. Mit Drohung und Panik erwogen, ist sie Katastrophisieren.
+- Wie oft gibt man die Position in Panik genau zum schlechtesten Zeitpunkt auf. Solche Verlustausstiege sind nicht selten profitable Einstiege.
+- Man gerät kaum in Panik und trifft kaum überstürzte Entscheidungen, wenn man körperlich ruhig und kognitiv fokussiert ist.
+- Sobald Herzfrequenz, Muskelspannung und Schwitzen Fight-or-Flight anzeigen, senken langsameres Atmen und der Abruf vorher geprobter entspannender Bilder die Erregung.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trailing Stop
@@ -47,6 +47,11 @@ aktualisiert: 2026-12-17
 - Im Zweifel wird nicht ausgestiegen, sondern der Stop angepasst, um Risiko zu senken und den Komfort zu erhöhen.
 - Für das größere Potenzial wird knapp über dem 50-Prozent-Niveau geschützt, etwa 10118 aus 10200 bis 10105 oder präzise 10119 aus 10201 und 10105, ersatzweise über dem Regal 10116 bis 10115.
 - Bei der klimaktischen Euro-Abwärtswelle von 19 Pips in 4 Minuten zieht der Short die Buy-Stops auf wenige Ticks an den letzten Print heran und nimmt Gewinne mit.
+- Gus Joury zieht die letzte Position einen Tick unter das Tief oder über das Hoch des vorigen Bars nach, nachdem er am ersten und zweiten Ziel ausgestiegen ist.
+- Der nachgezogene Stop macht ihn weniger ängstlich, Gewinne mitzunehmen, und hilft, die Position länger zu halten.
+- Der nachgezogene Rest soll den Gewinn im Trade maximieren, nachdem frühere Gewinne bereits realisiert sind.
+- Pier Luigi Pellegrino nutzt als Ordermanagement eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
+- Dieses Element steht unter der fehlerfreien Ausführung, neben der klaren Umsetzung des Trades und dem Fokus auf die eigene Strategie unter Verwerfen anderer Methoden.
 
 ## Funktionsweise
 

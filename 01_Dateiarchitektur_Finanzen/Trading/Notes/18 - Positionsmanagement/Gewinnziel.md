@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Gewinnziel
@@ -176,6 +176,9 @@ aktualisiert: 2026-12-17
 - Der Tradingplan soll genau sagen, wo bei jedem Trade die Gewinne mitgenommen werden.
 - Die Angst, einen Gewinn in einen Verlust umschlagen zu lassen, lässt Geld auf dem Tisch, weil der Gewinn zu früh mitgenommen wird.
 - Es kann schwer sein, aus einer gut aussehenden Position auszusteigen, die in die eigene Richtung läuft; meist ist genau dann der Ausstieg richtig.
+- Pier Luigi Pellegrino nutzt als Ordermanagement eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
+- Steve Spencer verlangt in jeder Handelsidee neben Entry, Stop und Risikobetrag ein Ziel, bevor die Idee ins Journal kommt.
+- Dieselben Auswahlkriterien auf alle Trades anzuwenden erlaubt, Gewinner und Verlierer am Tagesende objektiv zu bewerten.
 
 ## Funktionsweise
 
@@ -204,6 +207,14 @@ aktualisiert: 2026-12-17
 - Auch wenn ein Großteil der Position vor dem geplanten Ziel herausgenommen wird, kann ein kleines Reststück stehen bleiben, das entweder das Ziel erreicht oder auf null ausgeht. Mit der Zeit kann dieses Stück größer werden.
 - Statt einer klassischen Take-Profit-Order kann ein Trailing Stop die Gewinne mitnehmen, damit der Preis so weit wie möglich in die eigene Richtung läuft und ein zu frühes Take Profit die möglichen Gewinne nicht begrenzt.
 - Der Trailing Stop ist dafür besonders nützlich bei Trendfolge-Trades oder bei Trades, die einen langen Lauf suchen.
+- Trocknet das Volumen aus, sorgt die fehlende Volatilität dafür, dass Gewinnziele nie erreicht werden.
+- Eine adaptive Weise ist, die jüngste mediane Marktvolatilität zu verfolgen und die Chancen zu berechnen, bestimmte Aufwärts- und Abwärtsziele zu treffen, falls diese mediane Volatilität für den laufenden Tag hält.
+- Ist die Session belebter als in der jüngeren Vergangenheit, ist mehr Bewegung zu erwarten, und entferntere Ziele werden angesteuert.
+- Läuft der Handel langsamer als in der jüngeren Vergangenheit, bleiben die Preisziele konservativ.
+- Ohne Anpassung an die wechselnde Marktteilnahme bleiben Gewinne liegen, wenn der Handel anzieht, und in langsameren Märkten werden Gewinne nicht mitgenommen.
+- Wer Ziele und Stops an aktualisierte Schätzungen der Marktvolatilität anpasst, ist zugleich diszipliniert und flexibel.
+- Steady Eddy plant die Trades mit Zielen und Stops. Er sucht weder große Gewinne noch große Verluste, sondern moderate Einsätze mit möglichst viel Beständigkeit und eine positiv geneigte Gewinn-Verlust-Kurve. Gewinnen und Verlieren gehören beide zum Spiel.
+- Gewinnziele werden im Positions- und Risikomanagement geführt, zusammen mit Stops, der Positionsgröße und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -334,6 +345,7 @@ aktualisiert: 2026-12-17
 - Nach einem 4-R-Gewinn kann der Volatilitäts-Trailing-Stop vom Dreifachen auf das 1,6-Fache der Average True Range verengt werden, damit wenig Gewinn zurückgegeben wird.
 - Trader 1 hat ein anfängliches Gewinnziel von mindestens 10 R. Entweder wird er mit Verlust ausgestoppt oder er erreicht 10 R. Danach gilt ein Retracement-Stop von 30 Prozent: 30 Prozent des Gewinns werden zurückgegeben, bevor ausgestiegen wird. Die Gewinne sind gewöhnlich 20 R oder größer.
 - Trader 3 ist mit dem 0,6-Fachen der Average True Range der letzten 5 Tage als Gewinnziel zufrieden, weil dieses Ziel in mindestens 60 Prozent der Fälle erreicht wird. Entweder greift der Stop mit Verlust oder das Gewinnziel wird genommen.
+- Calvin und sein Assistent legten fest, dass jeder Trade ein konkretes Ziel, einen Stop und eine Größe hat. Geändert werden durfte das nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
 
 ## Risiken und Grenzen
 

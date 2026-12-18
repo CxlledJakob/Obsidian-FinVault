@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Preismomentum
@@ -315,6 +315,13 @@ aktualisiert: 2026-12-17
 - Diese Stückzahlen sind kein dauerhafter Maßstab; entscheidend ist die relative Änderung.
 - Trendlinien definieren den Schritt und lenken die Aufmerksamkeit auf einen nahenden Tempowechsel oder eine tatsächliche Umkehr.
 - Wird der Schwung von Angebot und Nachfrage so deutlich, dass sich eine klar begrenzte Aktivitätszone bildet, entsteht ein Kanal aus nahezu parallelen Linien.
+- Die vier Kombinationen aus hohem oder niedrigem Kauf und Verkauf führten zu quantitativen Modellen, die Momentum gegen Mean Reversion prognostizieren.
+- Deutlich erhöhtes Upticking führte im Schnitt zu positivem Aufwärtsmomentum und nicht zu einem überverkauften Rücksetzer.
+- Steve Ryan handelt vor allem Nachrichtenaktien und Momentumaktien, weil sie sich auch an einem choppy Tag am stärksten bewegen sollen.
+- Momentum aufwärts im Scan heißt: Kurs über der SMA 50 und SMA 20 über der SMA 50.
+- Momentum abwärts heißt: Kurs unter der SMA 50 und SMA 20 unter der SMA 50.
+- Awais Bokhari misst Momentum über den NYSE TICK zusammen mit der Preisaktion.
+- Trades in Momentumrichtung erreichen ihre Gewinnziele mit höherer Wahrscheinlichkeit. Gegen das Momentum ist die Trade Location konservativer zu wählen.
 
 ## Funktionsweise
 
@@ -362,6 +369,9 @@ aktualisiert: 2026-12-17
 - Elder nutzt es für alle seine Trades. Öffentlich vorgestellt wurde es 2002 in Come into My Trading Room.
 - Es schärft jede Methode der Tradesuche, ob technisch oder fundamental, und zwingt zu warten, bis es den geplanten Einstieg nicht mehr verbietet.
 - In der Physik ist Momentum Masse mal Beschleunigung. Das Marktäquivalent könnte Beschleunigung auf einem großen Aktienvolumen sein.
+- Indikatoren wie Bollinger-Bänder fasste Steenbarger als Wege, Momentum und Beschleunigung zu erfassen; Verschiebungen in der Breite ihrer Kauf- und Verkaufssignale sollten Wendepunkten vorausgehen.
+- Die Verläufe des Momentums unterscheiden sich über die Indikatoren und erlauben eine abgestufte Lesart der Auf- und Abwärtsbeteiligung.
+- Die Anteile über den Durchschnitten von 3 bis 200 Tagen lassen sich als Momentumkurve lesen, analog zur Zinskurve; Form und tägliche Bewegung der Kurve zeigen Stärke und Schwäche über mehrere Zeitrahmen.
 
 ## Voraussetzungen
 
@@ -416,6 +426,9 @@ aktualisiert: 2026-12-17
 - Eine komplexe Divergenz wird erkannt, wenn zwei Indikatoren mit weit auseinanderliegenden Zeitspannen übereinandergelegt sind.
 - Ein gleichzeitiger Bruch der Trendlinien von Preis und Momentum ergibt gewöhnlich ein viel stärkeres Signal.
 - Nulllinien-Kreuze werfen meist zu viele Whipsaws ab, um praktisch nützlich zu sein. Ausnahmen liegen vor allem bei langfristigen Zeitrahmen und werden an der langfristigen Historie des Titels und des Zeitrahmens geprüft.
+- Signale aus der Kombination von Breite und Volatilität lieferten Momentum-Trades mit einer Kante, feuerten nur wenige Male im Monat und waren dann recht verlässlich.
+- Ob der Markt über die Zeit stärker oder schwächer wird, ist ergiebiger als die Frage, ob er überkauft oder überverkauft ist, weil der Weg zum Niveau so wichtig ist wie das Niveau.
+- Ein Anstieg bei sich ausweitender Breite, mehr neuen Hochs, weniger neuen Tiefs und Kaufdruck vor dem Verkaufsdruck macht Aufwärts-Momentum-Renditen viel wahrscheinlicher als ein Anstieg auf schwächerer Breite und steigendem Verkaufsdruck.
 
 ## Risiken und Grenzen
 
@@ -481,6 +494,8 @@ aktualisiert: 2026-12-17
 - Auf dem Figure Chart kamen E-F und G-H als steilere Winkel späterer Phasen des Bärenzyklus nach der anfänglichen Linie D-E, und B-C nach A-B wegen des zunehmenden Bullenschwungs.
 - Dieselben Mais-Schlusskurse 1995 bis 1996 zeigen die durchschnittliche Änderungsrate der Kurse, also die Geschwindigkeit, über 20 Tage. Eine positive 20-Tage-Geschwindigkeit beginnt am 24. Februar, sieben Handelstage vor dem Channel-Breakout am 6. März.
 - Geschwindigkeit und Beschleunigung setzen auf der Zeitgrafik viel früher ein als der Channel-Breakout, der am Tag 46 beginnt. Kurz vor dem Ausbruch fallen beide, bleiben aber positiv, bis auf ein kurzes Abtauchen der Zehn-Tage-Beschleunigung ins Negative.
+- Eine sehr steile Momentumkurve, sehr überverkauft kurz und stark lang, hat in der Vergangenheit im Allgemeinen eine Rally gebracht, als Dip in einem Aufwärtstrend; überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent bei 100 und 200 Tagen ist die gegenläufige Kurve.
+- Zeigten ein oder zwei Trades ungewöhnlich günstige Preisaktion, wurde der Händler in diesen Positionen aggressiver.
 
 ## Unterschiedliche Quellenpositionen
 

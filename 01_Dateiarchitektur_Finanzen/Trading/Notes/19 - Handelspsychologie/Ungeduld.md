@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ungeduld
@@ -113,9 +113,14 @@ aktualisiert: 2026-12-17
 - Nach einem verlorenen Trade wird nicht hinterhergejagt, und der Einstieg wird nicht vorweggenommen; gewartet wird, bis das Signal voll entwickelt ist.
 - Stimmen die Bedingungen nicht, ist Nichtstun besser.
 - Geduld zahlt sich aus.
+- Viele Trader sind nicht geduldig genug zu warten. Die Angst, nichts zu tun, ist so groß, dass gehandelt wird, nur um die Angst zu stoppen und sofortige Erleichterung zu bekommen.
+- Das ist der Kernfehler, denn ein System mit kleinem Vorteil genügt, wenn die Regeln befolgt werden.
+- Emotionen im Moment führen zu FOMO und zum Hinterherlaufen schlechter Gelegenheiten sowie zum vorzeitigen Ausstieg aus Angst vor Verlust.
+- David Blair erzeugte durch mangelnden Fokus Angst, Verwirrung, Furcht und Ungeduld. Je mehr Information, Monitore und Material hinzukamen, desto schlechter wurde die Performance, und schlechtere Performance führte zu noch mehr Zugaben.
 
 ## Funktionsweise
 
+- Verlangsamung von Geist und Körper ist unvereinbar mit der Impulsivität, die typischerweise aus negativer emotionaler Erregung folgt.
 
 ## Voraussetzungen
 
@@ -149,6 +154,8 @@ aktualisiert: 2026-12-17
 
 ## Beispiele
 
+- Daytrader, die im Schnitt 100 Trades pro Tag oder mehr machten, fanden es schwer, in Phasen niedriger Volatilität zurückzuschalten. Das Warten auf mehr Liquidität, besonders in den Mittagsstunden, war quälend.
+- Langsame Märkte brachten viele von ihnen auf Tilt. Ohne Action-Fix versuchten sie verzweifelt, Action herzustellen.
 
 ## Unterschiedliche Quellenpositionen
 

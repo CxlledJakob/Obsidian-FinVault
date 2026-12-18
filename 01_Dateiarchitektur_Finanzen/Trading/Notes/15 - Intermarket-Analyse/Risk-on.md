@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Risk-on
@@ -43,6 +43,11 @@ aktualisiert: 2026-12-13
 - Die implizite Drei-Monats-Volatilität von AUD/USD gibt fast dieselbe Anzeige wie der VIX, weil beide hoch korreliert und invers zum S&P 500 sind, Abbildung 8.18. In Stress springt ihre Änderungsrate plötzlich und aggressiv. Der VIX ist der wirksamere Einzelfaktor, beide zusammen auf absoluter Basis glätten Fehler.
 - Bei niedrigem VIX haben Anleger mehr Risikoappetit und sehen Ausfallrisiken niedriger. Das gehört zur hohen Korrelation des CDX High Yield Five-Year mit dem VIX.
 - Nehmen Bond-Trader Risiko an, lässt sich daraus Kauf von Aktien antizipieren.
+- Überseeische Aktienmärkte, Rohstoffe und Festzins können zusammen eine allgemeine Risk-on-Tendenz zeigen, die den Orderflow einer einzelnen Aktie überrollt.
+- Ein Daytrader las Verkaufsdruck im Orderbuch richtig, die Aktie fiel zur Eröffnung etwas und drehte dann scharf höher, sodass er ausgestoppt wurde.
+- Der Orderflow wurde von ETF-getriebener Nachfrage überrollt, weil die Aktie ein wichtiger Bestandteil mehrerer ETFs und Sektorfonds war.
+- Märkte können thematisch laufen, etwa wenn Aktien zusammen mit anderen Assets auf Zentralbankhandeln steigen. Dieses thematische Verhalten führt zu einigen der besten Trendtrades.
+- Märkte können auch idiosynkratisch laufen, etwa wenn Aktien auf gute Gewinnnachrichten steigen.
 
 ## Funktionsweise
 
@@ -55,6 +60,7 @@ aktualisiert: 2026-12-13
 - Steigt GBP/USD, ist das typischerweise ein Risk-on-Tag, und der S&P 500 sollte ebenfalls steigen.
 - Die großen Paare EUR/USD, GBP/USD und USD/JPY sowie die Stärke des US-Dollars allein sind der Ausgangspunkt für Währungen, weil sie nach Volumen am meisten gehandelt werden. Mit ihnen lassen sich Risk-on und der Rentenmarkt einschätzen.
 - Sector-ETFs im Tagesverlauf zeigen, ob Aktien sich in eine gemeinsame Richtung bewegen, also trendieren, oder innerhalb einer Spanne verschiedene Wege nehmen.
+- Als die Märkte korrelierter wurden, schien Nolan alles entweder Risk-off oder Risk-on zu sein. Mehrere Märkte zu handeln half weniger, weil die Positionen sich gemeinsam bewegten, und die risikoadjustierten Renditen mehrerer Jahre erodierten langsam.
 
 ## Regeln und Kriterien
 

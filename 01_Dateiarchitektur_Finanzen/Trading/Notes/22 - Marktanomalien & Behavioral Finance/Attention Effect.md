@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Attention Effect
@@ -53,6 +53,9 @@ aktualisiert: 2026-12-15
 
 ## Funktionsweise
 
+- Nach Zabelina und Robinson zeigen kreative Personen Flexibilität der kognitiven Kontrolle: in der Vorbereitung fokussierte Aufmerksamkeit und serielle Verarbeitung, in der Inkubation defokussierte Aufmerksamkeit und parallele Verarbeitung.
+- Csikszentmihalyi (2013) nennt als Bedingungen gelingender Vorbereitung Intensität des Fokus, Ausschluss von Ablenkung aus dem Bewusstsein und Abwesenheit der Sorge um die Leistung; wirksame Vorbereitung erreicht den Flow, ein Eintauchen in die Gegenwart.
+- Nach Sawyer (2012, S. 97) inkubiert das Unbewusste viele Projekte parallel, während das bewusste Denken nur eines zur Zeit bearbeitet; kreative Personen arbeiten deshalb an mehreren Projekten zugleich.
 
 ## Voraussetzungen
 
@@ -69,6 +72,9 @@ aktualisiert: 2026-12-15
 ## Beispiele
 
 - Geld fließt in Penny Stocks, wenn der Markt steigt, und trocknet aus, wenn er fällt. Nach neuen Hochs und guten Nachrichten springt das Volumen dieser Lotterielose oft nach oben. Rutscht der Aktienmarkt ab, trocknet ihr Volumen aus.
+- Ein Händler sah beunruhigende Zeichen wirtschaftlicher Schwäche in mehreren Emerging Markets und war überrascht, dass niemand hinsah; der Fokus lag ganz auf Europa und den USA und auf den Aktivitäten ihrer Notenbanken und Volkswirtschaften.
+- Das fehlende Augenmerk auf die Emerging Markets überzeugte ihn, dass die beobachtete Schwäche zu bedeutsamen Trends führen könne, sobald die Aufmerksamkeit umschwenkt.
+- Die fortlaufenden Gespräche zeigten ihm auch, wann die Emerging Markets mehr Beachtung fanden, und er konnte auf guten Niveaus zu den Positionen zukaufen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Vorheriges Tief
@@ -45,6 +45,8 @@ aktualisiert: 2026-12-17
 
 - Ein Doppelboden-Filter zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage, einen Spring.
 - Die beste Absicherung des Einstiegssignals ist der Schluss der Trigger-Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik.
+- Konnten Verkäufer ein vorheriges Tief nicht nehmen, nahm Maxwell schnell die Gegenseite.
+- Den Bruch einer wichtigen Unterstützung mit angstgetriebener Flucht aus Positionen fadete er, weil er bald die Gegenseite erwartete.
 
 ## Regeln und Kriterien
 

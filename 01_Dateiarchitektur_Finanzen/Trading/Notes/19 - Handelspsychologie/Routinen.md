@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Routinen
@@ -72,6 +72,117 @@ aktualisiert: 2026-12-17
 - Zur mentalen Probe hört ein Klient im Super-Trader-Programm täglich ein 60-Minuten-Band mit der Aufgabe, dem passenden Zustand, Musik und Gedicht.
 - Langfristige Klienten stufen eine neue Position an den ersten drei Tagen dreimal täglich danach ein, wie leicht sie sich anfühlt: zu Beginn, in der Mitte und am Ende des Tages.
 - Zur Detailüberwachung wird je nach Zeitebene einmal am Tag oder alle drei Tage zurückgewechselt, außerdem sobald irgendeine Handlung bald nötig werden könnte.
+- Von der Organisation der Tagesroutinen bis zur Leistungsrückschau wird Lernen, unabhängiges Denken und Produktivität selten optimiert. Die Folge, Menge an die Stelle von Qualität zu setzen, ist die Lücke zwischen dem realen und dem möglichen Selbst.
+- Erfolgreiche Trader organisieren ihre Zeit und setzen Prioritäten so, dass sie effizient sind, also viel je Zeiteinheit schaffen, und wirksam, also die richtigen Dinge schaffen.
+- Sie wühlen sich durch Daten und nutzen gepflegte Informationsnetze, weil höhere Qualität der Inputs bessere Outputs liefert.
+- Sie bauen Routinen, die sie im geeigneten Zustand für Handelsentscheidungen halten, oft durch das Optimieren des Lebens außerhalb der Märkte.
+- In Handelsroutinen gefangen, verfehlt man die Brücken in die Zukunft und kocht weiter die Gerichte, die man liebt, bis niemand mehr an den Tisch kommt.
+- Anpassung an veränderte Märkte heißt, bereit zu sein, zu ändern, wer man ist und was man tut. Emils neues Restaurant trug neue Praktiken und neue Prozesse, und frisch zu bleiben, nie statisch, war der Schlüssel.
+- Sein Leitsatz war nicht: Wenn du es baust, werden sie kommen. Er fand heraus, weshalb die Leute kamen, und baute das Restaurant darum.
+- Zwischen den Hochs und Tiefs bleibt nur Routine. Bei Chris und Gina hatte das Fehlen von Hochs und Tiefs Stabilität geschaffen, und diese Stabilität erstickte die Ehe. Viele Routinen, die die Beziehung gekittet hatten, hatten keinen Zweck mehr.
+- Routine ist für Effizienz nötig. Routine zu brechen ist für Anpassung nötig.
+- Routine ist für Effizienz nötig. Die Routinen anzupassen ist für Wirksamkeit nötig.
+- Ein Körper in Bewegung, auf den keine äußere Kraft wirkt, bleibt in Bewegung, und Menschen sind nicht anders. Wir sind darauf verdrahtet, Energie zu sparen, weil ständige Änderung störend, erschöpfend und ineffizient wäre. Was das Überleben ermöglicht hat, wird zum Default.
+- Der Rat, nicht zu reparieren, was nicht kaputt ist, hält den Status quo, solange man sich einredet, nicht kaputt zu sein.
+- Routine fühlt sich nicht wie Routine an, wenn Verbindung, Beitrag oder ein tiefer Zweck in der Tätigkeit liegen.
+- Der kreative Trader hatte das Entdecken zur Routine gemacht und pflegte einen robusten Prozess des Innovierens.
+- Emil machte Flexibilität zur Routine, indem er Gäste fortlaufend befragte und die Information in Geschäft und Speisekarte einspeiste; den Anpassungsprozess fand er an sich belohnend.
+- Verluste anzunehmen macht die Trade-Review zur Gewohnheit und die Anpassung zu einer fortlaufenden Routine, sodass Flexibilität selbst die Routine wird.
+- Die besten Prozesse umarmen Flexibilität: Gewohnheitsmuster, die wechselnde Bedingungen erkennen und sich ihnen anpassen, verbinden robusten Prozess mit Anpassungsfähigkeit.
+- Die Herausforderung der Anpassung tritt auf allen Zeitskalen auf, im Handelstag, wenn Volumen steigt und fällt und Trends weiterlaufen oder umkehren, und über ganze Handelskarrieren.
+- Wandel ist nach Duhigg eine Funktion der Gewohnheitsbildung; Handlungsmuster, die mit den richtigen Hinweisreizen automatisch anspringen, sind effizienter, als jedes Mal Motivation aufzubringen.
+- Besonders anpassungsfähige Menschen haben kleine Siege zur Gewohnheit gemacht, unternehmen viele neue Herausforderungen und setzen regelmäßig bedeutsame, machbare Ziele.
+- Kleine Siege lösen Handlung aus, Handlung kann zur Gewohnheit werden, und diese Gewohnheit erhält den Wandel.
+- Ist das neue Muster zur Gewohnheit geworden, braucht das Durchhalten keine Willenskraft mehr.
+- Der Slogan der Anonymen Alkoholiker lautet einen Tag nach dem anderen: Einen Tag nüchtern zu bleiben und die Schritte zu arbeiten, macht den nächsten Tag denkbar.
+- Wir leisten am besten, wenn die Umgebung an den eigenen Stärken ausgerichtet ist. Kleine Umgebungsänderungen, die diese Stärken nutzen, können die Produktivität stark verändern.
+- Enge Beziehungen sind vielleicht die wichtigste Umgebungsvariable für den Zugang zu den Stärken. Wer am besten in stabiler emotionaler Umgebung arbeitet, verliert bei Drama die Leistung; andere brauchen soziale Reizung und finden Alleinsein schädlich.
+- Steenbarger arbeitet am besten bei hohem Reizpegel. Elektronische Musik mit hohen Schlägen je Minute, etwa EBM, energetisiert ihn und beruhigt ihn zugleich; Musik, die ihm nicht zusagt, ist nur ein Störfaktor. Ein Kollege hört klassische und ruhige Instrumentalmusik über Kopfhörer, um die Welt auszufiltern, weil seine Stärke anhaltende Konzentration ist.
+- Eine Stärke, die aufgebaut werden soll, muss Teil der täglichen und wöchentlichen Routinen sein. Steht sie nicht im Terminkalender, ist sie keine harte Verpflichtung und wird nicht Teil der Person.
+- Exzellenz entsteht nur, wenn sie in die täglichen Routinen eingebaut ist. Ist im täglichen Leben nichts auf außergewöhnliche Weise getan, ist man im Gewöhnlichen verankert; die Fähigkeit zur Exzellenz wird genutzt oder mit der Zeit verloren.
+- In der Zeiteinteilung werden bestimmte Fähigkeiten aufgebaut und andere unterentwickelt gelassen. Sehr oft bleibt so viel Zeit im Erhaltungsmodus, dass die Stärken nicht wirklich gestärkt werden.
+- Elite-Leister formen ihre Gewohnheiten bewusst. Bei Olympioniken ist die Arbeit an sich selbst das vorherrschende Muster und die Norm im Wochenkalender, nicht die Ausnahme.
+- Ericsson: Elite-Leister verbringen mehr Zeit mit dem, was ihnen schwerfällt. Die Prüfung des Wochenkalenders gilt den Einträgen, die eigens Grenzen verschieben, und den Tätigkeiten, die über das Komfortniveau hinaus ausgeführt wurden.
+- Den Set-Point des Wohlbefindens zu verschieben verlangt Lebensstile, die das Wohlbefinden maximieren. Von Woche zu Woche und von Monat zu Monat ändert sich der Set-Point kaum radikal.
+- Wer zu Ärger, Frustration und negativen Zuständen neigt, kann Routinen mit häufiger Zeit weg von den Bildschirmen bauen, um zu dekomprimieren und das emotionale Gleichgewicht zurückzugewinnen.
+- Der gewissenhafte Trader bleibt über Regeln und Routinen fokussiert und relativ frei von emotionalen Impulsen.
+- Man wird von seinen Routinen trainiert. Man wird zu dem, was man konsistent tut; das kultiviert positive Gewohnheiten oder schädliche.
+- Glück ist eine Gewohnheit, kein zufälliges emotionales Ereignis, das einem widerfährt.
+- Gewohnheiten werden Teil der Person und ziehen zu den richtigen Verhaltensweisen. Loehr und Schwartz betonen Rituale, um hohe Energie in den vier Bereichen zu halten. Das ist wirksamer, als darauf zu hoffen, dass knappe Willenskraft ständig das Richtige erzwingt.
+- Routinetätigkeiten, routinemäßig ausgeführt, energetisieren nicht. Bleibt man in der Routine, fällt man der Unternutzung zum Opfer, und die Batterien laufen leer. Frische Vitalität kommt aus besonderen körperlichen, emotionalen, mentalen und spirituellen Aktivitäten.
+- Am wenigsten fällt man in schlechte Gewohnheiten und handelt impulsiv, wenn man auf hohem Niveau von Energie und Wohlbefinden arbeitet.
+- Dankbarkeit und jede Form subjektiven Wohlbefindens lassen sich durch gerichtetes Üben aufbauen. Glück, Lebenszufriedenheit, Energie und Zuneigung sind Ergebnisse von Gewohnheiten. Wer sich nicht aktiv in Freude, Zufriedenheit, Energie und Verbundenheit taucht, ist Zufallsereignissen und ihrer Wirkung auf die Stimmung ausgeliefert.
+- Bewegung ist der Schlüssel, bessere Ideengeber, Trader und Risikomanager zu werden. Das meint nicht nur körperliche Bewegung, sondern das systematische Üben kognitiver, emotionaler, sozialer und körperlicher Kapazitäten. Man wächst das, was man übt.
+- Routine hat viel für sich, weil die Stütze auf Gewohnheiten frei macht, sich den frischen Herausforderungen des Tages zu widmen.
+- Wird das Leben nur eine Abfolge von Routinen, fehlt die Quelle, diese Herausforderungen auf neue und aussichtsreiche Weise anzugehen.
+- Ein kreatives Leben ist schwer zu führen, wenn man von Tag zu Tag in wiederholten Routinen festhängt.
+- Elemente von Kreativität gehören in die täglichen und wöchentlichen Routinen, sonst hält die geistige Verspieltheit nicht, mit der man über Märkte kreativ nachdenkt.
+- Ohne neue Lektüre, neue Gespräche, neue Eindrücke oder neue Untersuchungsrichtungen ist diese Verspieltheit unwahrscheinlich.
+- Manche Elemente des Tradings lohnt es, zur Routine zu machen und sogar zu automatisieren.
+- Die wesentliche Arbeit, Gelegenheit zu finden, bleibt grundsätzlich kreativ.
+- Tragen die Lebensgewohnheiten kein offenes, frisches Denken, geht man im Schlaf durch die Routinen und verpasst die besonderen Gelegenheiten.
+- Praktiken in eine Folge zu legen und zu einem Arbeitsprozess zu verbinden macht aus vielen Praktiken einen einzigen wiederholbaren Prozess.
+- Dieses Bündeln verwandelt anstrengende Handlungen in Gewohnheiten und Routinen, die man verinnerlicht.
+- Der Rechercheprozess ist sehr strukturiert, ist ein natürlicher Teil des Tages und lässt sich dadurch effizient und wirksam abschließen.
+- Jeden Tag wird Material aus ausgewählten hochwertigen Quellen gelesen, die Tabellen der wichtigsten Intermarket- und Breitenmaße werden aktualisiert, und die Gedanken werden spontan ausgeschrieben, um das eigene Denken zu aktualisieren.
+- Die Einstiegskriterien werden durch Wiederholung so vertraut, dass gute Ausführung eher automatische Gewohnheit als aktiver Entscheid ist.
+- Einer Routine zu folgen macht nicht prozessgetrieben.
+- Gut organisiert zu sein ist etwas anderes, als prozessgetrieben und in Best Practices gegründet zu sein.
+- Die Einheiten der Firma liefen nach Routinen und hatten Best und Worst Practices nie systematisch untersucht; die Prozesse zielten nicht auf stetige Qualitätsverbesserung.
+- Viele Trader halten ein Journal am Ende des Tages oder der Woche, mit Fehlern und Zielen, für höchste Disziplin; für die Prozesskontrolle reicht das nicht.
+- Die Einstellungsroutinen blieben statisch und fehlerhaft, weil gescheiterte Einstellungen nicht systematisch ausgewertet wurden und über die Zeit kein Lernen entstand.
+- Eines der größten Missverständnisse ist, Routine mit Prozess gleichzusetzen.
+- Grüßen und Füttern der Katzen, Kaffee, Märkte prüfen, Sport und Duschen sind eine Morgenroutine und noch keine Prozessorientierung.
+- Prozessorientierung entsteht, wenn jeder Teil zerlegt, variiert, verfolgt und mit dem psychischen Zustand und der Produktivität des Tages korreliert und die Routine danach verfeinert wird.
+- Mehr und kräftigere Sportzeit hing in diesem Beispiel mit höherem Energieniveau über den Tag und mit größerer Produktivität zusammen.
+- Mehr Zeit mit den Katzen hing mit mehr Ruhe und Zufriedenheit und mit besseren Handelsentscheidungen zusammen.
+- Sagen die meisten Trader, sie folgten einem Prozess, meinen sie regelmäßige Routinen. Das kann die Effizienz stützen, macht sie über die Zeit aber nicht wirksamer.
+- Ein erfolgreicher Trader handelt nur zu bestimmten Tageszeiten, wenn bestimmte Muster sich aufsetzen.
+- Ein anderer handelt durch den Tag, legt aber eine längere Mittagspause ein, um Sport zu treiben, die Konzentration zu erneuern, die Leistung zu prüfen und Anpassungen zu machen.
+- Ein ungewöhnlich disziplinierter Trader beobachtet die Märkte den ganzen Tag, handelt aber nur wenige Male im Monat, wenn kürzere und längere Indikatoren und Zeitebenen sich ausrichten.
+- Für Trader mit Tagesjob muss der Ansatz um den Job herum passen und kann nicht den ganzen Tag die volle Bandbreite belegen. Längere Zeitebenen oder kurze Zeitebenen in begrenzten Handelsstunden werden dann zwingend.
+- Nachhaltigkeit verlangt, dass der Ansatz Zeit und Energie für durchdachte Leistungsreviews lässt und die gelernten Lektionen in künftige Prozesse und Entscheidungen eingehen.
+- Sind die gewählten Best Practices zu laufenden Routinen geworden, ist man bereit für die nächste Runde von Prozessverbesserungen.
+- Enis Taner trainiert 30 bis 45 Minuten hochintensiv an fünf bis sechs Tagen, trifft Freunde oder Familie nicht seltener als dreimal pro Woche und nimmt sich fünf Minuten jeden Morgen für Dankbarkeit.
+- Mental wechselt er wochenweise zwischen Abschlüssen und Conference Calls für langfristige Anlagen und dem Testen von Korrelationen kurzfristiger technischer Indikatoren.
+- Konditionierung wird priorisiert und die Arbeitslast darin eingepasst, nicht in Restmomente am Tages- und Wochenende gelegt.
+- Norbert Beckstroms Review vor der Eröffnung hält die Antworten frischer und senkt die Wahrscheinlichkeit von Handelsfehlern gegenüber dem Review am Abend.
+- Rahul Rijhwani analysiert Aktien nur nach Börsenschluss, setzt dann Alerts und Positionsgrößen, und führt während der Handelszeit nur aus.
+- Yvan Byeajee, Pazifikzeit, montags bis freitags: 5:30 bis 5:50 positive Affirmationen, 5:50 bis 6:30 Frühstück mit Marktnachrichten, 6:30 Marktöffnung und Beobachten der Preisaktion.
+- Um 8:00 ist er aus den Daytrades draußen und hat Orders für neue Swing-Ideen und zum Schließen bestehender Swingtrades gelegt. Danach liest er 8:00 bis 8:30 Trading-Blogs und hört 8:30 bis 9:00 einen Podcast.
+- Von 9:00 bis 12:00 läuft er und macht eine Stunde Yoga. Von 12:00 bis 13:00 sieht er die letzte Stunde vor dem Schluss und schließt oder eröffnet Positionen.
+- Von 13:00 bis 14:00 aktualisiert er Trading-Journal und Log und speichert die Charts der genommenen oder beendeten Setups. Von 14:00 bis 15:30 recherchiert er für den nächsten Tag, inklusive möglicher Entries, Exits, Positionsgrößen und Risikoparameter.
+- Von 21:30 bis 22:00 liest er ein Kapitel handelsbezogener Lektüre, von 22:00 bis 22:20 meditiert er. Samstags wiederholt er nur Kapitel und Meditation in denselben Abendzeiten.
+- Sonntags liest er 13:00 bis 14:30 Journal, Logs und gespeicherte Charts, mit dem Ziel, Marktverhalten und das eigene Tun zu sehen. Von 14:30 bis 16:00 backtestet er frühere Chartmuster und aktualisiert das Positive-Expectancy-Modell, abends wieder ein Kapitel und Meditation.
+- Er bereitet die Trades am Vorabend vor und nutzt die Handelszeit zur Ausführung. Die Zeit abseits der Bildschirme verhindert Overtrading und lässt Arbeit an sich selbst zu.
+- Neue Trader sollen ihre Praktiken testen, ändern und an die eigenen Bedürfnisse anpassen. Einmal gesetzt, wird die Aufgabe im gesetzten Zeitrahmen durchgezogen.
+- Ein Ritual ist eine Tätigkeit mit besonderer Bedeutung, jedes Mal gleich und zur gleichen Zeit, und schaltet psychologisch auf das Bedeutsame um. Konsistenz macht aus der Praxis ein Ritual.
+- Der Autor prüfte früher den Markt erst unmittelbar vor der New Yorker Eröffnung, nach langem Weg und Gesprächen auf dem Floor, und war dann abgelenkt, müde und unter Zeitdruck, was zu Handelsfehlern führte.
+- Steve Spencers Morgenroutine beginnt beim Betreten des Büros und bereitet Fokus und den US-Aktienmarkt zur Eröffnung um 9:30 vor.
+- Die Folge beginnt mit Wasserkanne, weil Hydration zur geistigen Wachheit gehört, Rechnerneustart, Gr8Trade, LiveVol und bei Optionsideen die Level-II-Boxen, eSignal und SMB RT.
+- Dann öffnet er den Game Plan, trägt Second-Day- und technische Plays ein, setzt Alerts in Gr8Trade, öffnet den SMB Scanner und füllt das Sheet mit Stocks in Play.
+- Die Top-Ideen gehen ins Journal mit Entry, Stop, Ziel und Risikobetrag, Optionsideen an den Seitenrand, danach das AM-Meeting und Orders samt Autoscripts für die Eröffnung.
+- Vor der Eröffnung folgen zwei Minuten Atmung, das RT-Mikrofon, das Besprechen der Top-Ideen per Audio und das Teilen interessanter Aktien und Levels aus dem Chat.
+- Skripte erlauben, in beschäftigten Eröffnungen Setups zu handeln, die sonst verpasst würden. Ein verpasster Entry direkt zur Eröffnung kann die Risikobereitschaft für den Rest des Tages senken.
+- Die Routine mischt eigene Informationsverarbeitung mit der Gruppe, sodass er an einem Tag mehr Gelegenheiten sieht als die meisten.
+- Daniel Martin Schulz wiederholt unmittelbar vor dem Einschlafen eine Handvoll Ausdrucke der Märkte, die er eng verfolgt, gehandelt hat oder am nächsten Tag handeln will.
+- Er nutzt vier Zeitebenen, Tag, Stunde, 15 Minuten und 5 Minuten. Die Zeitebenen können je Trader anders sein, die kleine Menge statt einer großen Chartmenge nicht.
+- Der Schlaf dient als Inkubationsphase nach intensivem Eintauchen, mindert die Störung durch spätere Ereignisse und stützt Erinnerung sowie neue Handelsideen.
+- Danny Shcharinsky liest den Journal-Eintrag der Nacht als Erstes am Morgen vor dem Handelstag und führt das Journal jeden Tag oder so beständig, dass es einen Unterschied macht.
+- Pier Luigi Pellegrino richtet die tägliche Routine auf die strukturierte Umsetzung von 24 Leistungselementen und wiederholt eine kohärente Tagesroutine als Ritual.
+- Der Morgen setzt den Ton des Tages. Erfolgreiche Trader erkennt man mit daran, was sie tun, wenn sie nicht handeln.
+- Chris Britton spielt die auf 10 bis 30 Minuten geschnittenen Videos in ruhigen Phasen oder am Wochenende ab, und der innere Dialog nimmt eine Instruktorenrolle an.
+- Eine Prozessverbesserung nach der anderen erlaubt zu wissen, was wirkt. Mehrere Änderungen zugleich machen das unkenntlich.
+- Eine Prozessorientierung ist weit mehr, als nur einen Satz von Routinen zu befolgen.
+- Die Verbesserung des Tradings beginnt mit einem Ablaufdiagramm davon, wie man handelt, wenn man am besten ist.
+- Für jeden Bereich wird festgehalten, was man am besten tut; diese Best Practices werden als Checkliste erfasst und zu Routinen verknüpft, die ausnahmslos befolgt werden.
+- Befolgt wird dabei nicht ein Prozess, sondern Folgen von Prozessen für jeden Aspekt des Tradings, und jede Folge ist in den eigenen Best Practices verankert.
+- Werden diese Folgen streng definiert, lässt sich ein Ablaufdiagramm erzeugen, das beschreibt, was man tut und wie man es tut.
+- Die meisten Trader bleiben weit davon entfernt, Ablaufdiagramme zu erstellen, die Best Practices zu Best Processes verknüpfen.
+- Solche Ablaufdiagramme sind der Weg, auf die eigenen Stärken aufzubauen, sich veränderlichen Märkten anzupassen und den Leistungserfolg über die Zeit zu halten.
+- Erfolg stellt sich ein, wenn die Best Practices zu positiven Gewohnheiten werden.
+- Ein Best-Practices-Rahmen ermöglicht, die eigenen Stärken in jedem Teil des Tradings zu erkennen und diese Praktiken zu belastbaren Prozessen zu verbinden.
+- Eine der vier Best Processes ist, Best Practices über jeden Teil des Tradings zu entwickeln.
 
 ## Funktionsweise
 
@@ -96,9 +207,26 @@ aktualisiert: 2026-12-17
 - Das Trading Journal gehört zur Nachmarkt-Routine und dient später der Überprüfung, der Analyse, den Schlüssen und, wo möglich, der Verbesserung des Handelsansatzes.
 - Die periodische Auswertung prüft zuerst das Trading Journal und danach den Tradingplan, abseits der Bildschirme, mit klarem Kopf und nur auf eine umfassende objektive Prüfung gerichtet.
 - Aus Journal und Performance werden Stärken, Schwächen und gemeinsame Verhaltensmuster gezogen; nötige Änderungen werden anschließend im Tradingplan umgesetzt.
+- Nach Duhigg hat jede Gewohnheit einen Auslöser und eine Auszahlung. Eine frische Routine, die beides verknüpft, schafft ein neues Muster. Gewohnheit entsteht durch Wiederholung und ist eine der stärksten Änderungstechniken.
+- Die Hirnteile der Gewohnheit sind nicht die exekutiven Zentren für Schlussfolgern und Planen. Gewohnheit macht den Kopf frei für die langsameren Tätigkeiten Planen, Schließen und Analysieren.
+- Ein Alkoholiker gibt die Trinkkumpane an der Bar vielleicht nicht auf, findet aber einen Ersatz und neue Kumpane bei den Anonymen Alkoholikern. Eine Aufschiebegewohnheit weicht der Vernunft nicht und wird von einem neuen Muster überwunden, das die tiefsten Verpflichtungen anzapft.
+- Neujahrsvorsätze, Affirmationen und Journale bleiben liegen, wenn sie die Kernmotive nicht treffen. Sind die richtigen Gewohnheiten gebaut, muss man sich nicht mehr zum Richtigen disziplinieren.
+- Tag für Tag wiederholt, verknüpft die Anfangsphase aus Atmung, Haltung und Achtsamkeit sich mit der Vorbereitung auf das Speed-Workout, und das Workout mit Achtsamkeit unter physiologischer Erregung. Motivation für Bewegung oder für einen eigenen Meditationsblock wird entbehrlich, weil die ganze Folge eine Kette positiver Gewohnheiten wird.
+- Yoga zeigt, dass man körperlich hoch aktiv und zugleich ruhig, kontrolliert und achtsam sein kann. Durch Wiederholung lernen Übende, bestimmte Haltungen mit bestimmten Zuständen zu verbinden.
+- Lesen und Recherchieren: Allen verfolgt Berichte, Empfehlungen, Eilmeldungen, Weltereignisse, Konjunkturdaten und frische Gewinne und hält neben dem Portfolio einen Bullpen von Firmen, deren Kauf oder Verkauf von Geschäft, Preis und Volumen abhängt.
+- Datenbanken: eine große Firmendatenbank und eine eigene zu Akkumulation und Distribution; die Modelle werden bei Gewinnberichten oder Guidance aktualisiert, Preis und Volumen intraday und zum Tagesende, für Buch und Bullpen.
+- Täglich gehen Allen und Misha vom Tisch weg, sichten Nachrichten und Firmenereignisse, fassen Akkumulation und Distribution zusammen und setzen Prioritäten für bestehende und erwogene Positionen.
+- Täglich spricht Allen mit Kollegen seines Netzes, die seinen Eignungstest bestanden haben; viele decken Firmen und Sektoren ab, die er nicht verfolgt, und ihre Sicht hilft bei der Gesamtwirtschaft.
+- Zur Ideenerzeugung nimmt er sich Zeit außerhalb des Büros und schreibt ein fortlaufendes Journal im Bewusstseinsstrom.
+- Jede Woche prüfen sie das Portfolio, besonders die Korrelationen; bei jeder Änderung des Buchs laufen Stresstests; ein zweites Journal prüft die Entscheidungen und die ausgelassenen Gelegenheiten.
+- Nach Artikeln, vielen Charts oder Gesprächen folgt automatisches Schreiben im Bewusstseinsstrom, ohne Zensur, bis nichts Neues mehr kommt.
+- Vor dem Dashboard aus Breite, Sektoren, Indizes und Anlageklassen wird laut kommentiert, sobald etwas nicht zum Gesamtbild passt.
+- Den Handelsplan in ein Aufnahmegerät sprechen und ihn vor der Eröffnung anhören bereitet auf Was-wäre-wenn-Szenarien vor.
+- Neben einer Vollzeitstelle kann die Entwicklungszeit vor allem der Musterrecherche und dem Test auf einer Plattform für simulierten Handel gelten.
 
 ## Voraussetzungen
 
+- Die Rollen mindestens: ein Assistent für Nachrichten, Fundamentales, das Informationsnetz und Preis-Volumen-Muster; ein Researcher; ein Trader, der Ideen in Trades mit attraktivem Chance-Risiko-Verhältnis gießt und sie ausführt, überwacht und führt; ein Risikomanager; ein Technologiemanager mit Backups für Daten, Geräte und Software; ein Coach für Lernen und Höchstleistung.
 
 ## Anwendung im Trading
 
@@ -130,6 +258,14 @@ aktualisiert: 2026-12-17
 - Lernt man mit einem Handelspartner, werden die Vorstellungen der besten Setups für die gehandelten Märkte verglichen; die Märkte mit den Augen der anderen zu sehen bereichert die eigene Mustererkennung.
 - Das Medium ist nebensächlich, ob Heft, Texteditor, Excel oder speziellere Werkzeuge; entscheidend ist, alle Trades festzuhalten und Fotos dazuzulegen.
 - Häufig genutzte Online-Werkzeuge für Plan, Journal und Auswertung sind Chartlog, Edgewonk, TraderSync und Tradervue.
+- Steenbarger nennt außergewöhnlich originelle Trader Ideenfabriken, weil sie robuste Routinen entwickeln, mit denen sie Gelegenheit finden, wo andere keine sehen.
+- Die Großen erledigen von Tag zu Tag und von Woche zu Woche schlicht mehr als ihre Kollegen.
+- Typische Verschwendung ist, gedankenlos auf Bildschirme zu starren, mit Leuten zu reden, die wenig Einsicht bieten, und E-Mails und Berichte niedriger Priorität und armen Informationsgehalts zu lesen.
+- Metaprozesse sind robuste Routinen dafür, die eigenen Routinen zu ändern und den Handel an wechselnde Märkte anzupassen.
+- Die Aktivitäten vor, während und nach dem Handelstag, die die Performance energetisieren, bilden die Grundlage der Rituale, die Qualität und Produktivität der Zeit maximieren.
+- Eine kurze Biofeedback-Übung, um in den Flow zu kommen, ist ein wirkungsvoller Start des Handelstages und eine nützliche Pause, wenn man gesättigt ist und Willenskraft verliert.
+- Die größte mentale Energie im Trading kommt nicht vom langen Starren auf Bildschirme und vom Mikromanagen der Positionen, sondern davon, Gelegenheiten sich aufbauen zu sehen und einen Rahmen zu haben, der die Ereignisse sich über die Zeit entfalten lässt.
+- Hohe mentale Energie mit Optimismus und anhaltendem Fokus stellt sich ein, wenn der Tag im Voraus gelegt ist und die Arbeit selbst geplant und gern getan ist. Steenbarger arbeitet mental am besten frühmorgens zu Hause, in einer anregenden, aber nicht unterbrechenden Umgebung. Ein abgeteilter Block Zeit für eine neue Marktidee, ein Vormittag oder ein Nachmittag, steigert die mentale Energie stark.
 
 ## Regeln und Kriterien
 
@@ -161,11 +297,50 @@ aktualisiert: 2026-12-17
 - Auf dieser Mindestzahl wird die Wiederholung festgelegt, wöchentlich oder monatlich, oder jedes Mal nach 30, 40 oder 50 neuen Trades.
 - Die Profitabilitätskurve ist ein weiterer Hinweis, wann eine Neubewertung ansteht, neben einem festen Zeit- oder Trade-Abstand.
 - Ist die Zahl der Trades zu niedrig, lohnt die weitere Kennzahlenanalyse nicht, weil die Zuverlässigkeit voraussichtlich nicht statistisch signifikant ist; 50 oder weniger Trades können ein statistischer Zufall sein, und 30 Trades sind nicht dasselbe wie 300.
+- Die Übung zu den Stärken: zehn der erfüllendsten und bedeutsamsten Erfahrungen aufschreiben, für jede die drei relevantesten der 34 StrengthsFinder-Stärken von Buckingham und Clifton benennen und über die zehn Erfahrungen die wiederkehrenden Stärken ablesen. Eine Stärke, die in mehreren Gipfelerfahrungen auftaucht, ist sehr wahrscheinlich ein wichtiger Teil der Person.
+- Die Wochenübersicht bildet Morgen, Nachmittag und Abend jedes Tages ab und zeigt die Zeit für Beziehung, Freunde, Familie, neue Marktinformation, Gespräche mit Trading-Kollegen, Erholung, eigene Interessen, Spiritualität, die Arbeit an der Trading-Leistung, Bewegung, Kunst und Kultur, Schlaf, Lernen um des Lernens willen, politisches, mildtätiges oder Dienst-Tun und gesellschaftliches Ausgehen.
+- Das Emotionsjournal wird sieben Tage geführt. Jeden Tag wird die Tageserfahrung eingeschätzt, nicht die einzelne Stunde, auf den Skalen freudig, zufrieden, enthusiastisch, liebevoll, entmutigt, ängstlich, frustriert und selbstanklagend, jeweils von sehr selten bis sehr oft.
+- Wer zu Wut, Frustration und negativen Zuständen neigt, baut Routinen mit häufiger Zeit weg vom Bildschirm, um zu dekomprimieren und die emotionale Balance zurückzugewinnen.
+- Steenbargers körperliche Routine: Der Tag beginnt mit anstrengender Bewegung, die zum Schwitzen und außer Atem bringt. Leicht essen, besonders früh. Kaffee streng auf eine Tasse am Morgen begrenzen; mehr macht aufgedreht, danach kommt ein Rebound der Müdigkeit. Nicht lange sitzen, sondern häufig aufstehen. Essen und Trinken zu nah an der Schlafenszeit unterbricht den Schlaf; zu wenig Schlaf, meist durch zu langes Aufbleiben, lässt den nächsten Tag müde. Lesen vor dem Schlafengehen beschleunigt das Einschlafen. Am Ende des Arbeitstages lädt ein zügiger Gang oder kräftiges Dehnen wieder auf.
+- Die Selbsthypnose aus The Daily Trading Coach: sitzen, die Hände vorn, die Handflächen zueinander, tief und langsam atmen, die ganze Aufmerksamkeit auf die Hände. Dann sich sagen, Magnete zögen die Hände langsam zusammen. Je näher die Hände, desto entspannter, fokussierter, geduldiger und kontrollierter. Der Blick bleibt auf den Händen. Berühren sie sich, ist man ganz in der Gegenwart, mit klarem, ruhigem Fokus. Die Suggestionen können innerlich gesprochen oder als Aufnahme abgespielt werden.
+- Die zusätzliche Suggestion lautet: Die Hände sind ein Tor zur Zone. Wann immer man die Hände zusammenführt, verlangsamt sich die Atmung und man kehrt zum klaren, ruhigen Fokus zurück. Zwei Programme greifen: entspannt und fokussiert werden, wenn die Hände zusammenkommen, und dasselbe, wann immer man die Hände fokussiert zusammenführt. Die Geste verschiebt den kognitiven, emotionalen und körperlichen Zustand von niedrigerem zu höherem Wohlbefinden.
+- Mit Wiederholung werden Trader darin sehr geschickt. Steenbarger erreicht hohen Fokus typischerweise in ein oder zwei Minuten. In Meetings oder langen Arbeits- und Handelsphasen führt er die Hände langsam zusammen, wenn die Aufmerksamkeit wandert.
+- Eine Variante für Energie: einen einzigen visuellen Punkt fokussieren und dabei Kraftübungen machen, die Hände mit Kraft gegeneinander drücken oder die Finger verhaken und mit Kraft nach außen ziehen. Sich sagen, jede Wiederholung mache energetisierter und fülle mit Energie und Enthusiasmus. Danach suggerieren, dass Fokus plus diese Übungen die Energie zurückbringen, als sei man an eine Stromquelle angeschlossen. Bei niedrigem Stand macht er eine Pause, steht auf, geht herum und macht wenige solche Übungen bei fokussierter Aufmerksamkeit.
+- Das Speed-Workout beginnt mit tiefer Atmung, konzentriertem Fokus und sitzender Ruhe in aufrechter Haltung. Bei jedem Einatmen „Energy in“ und den Körper sich energetisieren fühlen, bei jedem Ausatmen „Energy out“ und sich entspannen fühlen. Nach wenigen Minuten typischerweise zentriert und energetisiert.
+- Danach 5 bis 10 Minuten Dehnen, von Händen und Armen über Rücken und Taille zu den Beinen, am Ende Sit-ups. Dann 10 Minuten Kraft an der Maschine, Sätze für Nacken und Schultern, Arme und Brust, und Beine. Die letzten 15 Minuten Ausdauer auf dem Laufband bei einer Zielherzfrequenz.
+- Zwei Regeln über Dehnen, Kraft und Laufen: minimale Pause zwischen den Aktivitäten, zügig von einer zur nächsten, damit man über eine halbe Stunde zunehmend hochfährt und Grenzen schiebt, ohne einen einzelnen Körperteil zu überlasten. Währenddessen dieselbe zentrierte Achtsamkeit halten, Atmung und Haltung bewusst, das Mantra durch jede Aktivität. Das Ziel ist, in der Zone zu bleiben, während man schnell wechselt und die Grenzen des Körpers testet.
+- Nolans Aufladung: nach der Arbeit ein Power-Nap von etwa 20 Minuten, dann eine kurze, kräftige Übung mit der Suggestion, jede Wiederholung lade Energie und erneuere Willenskraft. Je energetisierter, desto schneller und anstrengender die Wiederholungen. Die Einheiten blieben kurz, die Anstrengung stieg über die Einheit. Der frühe Abend fühlte sich dann an wie sonst der frühe Morgen.
+- Emmons’ erste Übung ist ein Dankbarkeitstagebuch: täglich die Positiva des Lebens benennen und sich ihnen mit Wertschätzung verbinden. Das fördert Glück und Zufriedenheit.
+- Die zweite Übung ist, sich das Schlechte zu erinnern. Dankbarkeit für die Gegenwart fällt leichter, wenn man sich vor Augen führt, wie schlecht es sein könnte.
+- Die dritte Übung stellt drei Fragen aus einer buddhistischen Meditation: was man von anderen erhalten hat, was man anderen gegeben hat, und welche Probleme und Schwierigkeiten man anderen bereitet hat.
+- Dankbarkeitsgebete bitten nicht um Gefallen und Belohnungen, sondern danken für das, was man hat. Gebet führt nach Emmons zu mehr Zielerreichung, aber nur bei Menschen, die im Modus der Dankbarkeit beten.
+- Die Sinne Geruch, Geschmack, Sehen, Hören und Tasten nutzen, um die Welt wertzuschätzen. Den Zustand des Körpers fühlen und für die Gesundheit dankbar sein macht aus etwas, das man für selbstverständlich hält, eine fortlaufende Quelle von Wohlbefinden.
+- Visuelle Erinnerungen im Haus halten Dankbarkeit wach. Accountability-Partner helfen, auf dem dankbaren Weg zu bleiben, analog zum Trainingspartner, der einen im Fitnessstudio hält. Ein öffentliches Gelübde, Dankbarkeit zu üben, macht verantwortlich und wandelt eine gute Absicht in eine Verpflichtung.
+- Die Wörter, die man benutzt, formen die Realität. Wörter wie fortunate und blessed sind bei Menschen häufig, die Dankbarkeit halten. Bei negativer Sprache ist Dankbarkeit schwer zu halten.
+- Dankbareres Verhalten führt zu mehr Gefühl von Dankbarkeit; der Geist muss manchmal dem Körper nachkommen. Dankbarkeit lässt sich auch in negativen Ereignissen finden, etwa in dem, was man aus schlechten Trades lernt, oder in Tugenden, die im Umgang mit Menschen entstehen, die einem schaden.
+- Das Peak-Performance-Programm legt jeden Arbeitstag im Voraus an, maximiert die Umgebung als Mischung aus Ruhe und Anregung, bewertet positive Performance und Fehler, netzwerkt regelmäßig, schafft täglich Zeit für die engsten Beziehungen und übt täglich Freude, Dankbarkeit, Verbindung, körperliche Bewegung und herausfordernde mentale Aktivität, jeweils so, dass die Grenzen erweitert werden.
+- Steht im Tageskalender nicht jeder Baustein, der zum Erfolg nötig ist, bleibt der Erfolg dem Zufall überlassen; echte Betriebe wie FedEx, UPS, Walmart, Target oder ein Capella-Hotel haben jeden Prozess fest abgebildet und mit den anderen synchronisiert.
+- Die Übung dazu: die großen Rollen auflisten, daneben die konkreten Tätigkeiten schreiben und im Tageskalender prüfen, welche Bausteine fest verdrahtet sind.
+- Tägliche Produktivitätsquoten machen Kreativität zur Gewohnheit, weil man am produktivsten ist, wenn Produktivität ein bewusstes Ziel ist.
+- Edisons Quote für sich und seine Assistenten war eine kleine Erfindung alle 10 Tage und eine große alle 6 Monate.
+- Eine Quote kann verlangen, jeden Tag eine unterscheidende Idee aus Gesprächen mit anderen Händlern aufzuschreiben, oder dass jedes Meeting eine Niederschrift einer neuen, vielversprechenden Idee ergibt.
+- Eine weitere Quote verlangte jeden Tag genau eine gute Handelsidee aus den Artikeln, die Abnormal Returns an dem Tag führte.
+- Der fluente Händler erwartete von sich jede Woche frische Ideen und behandelte die Suche wie eine Ostereiersuche.
+- Eine selbst gesetzte Quote verlangt einen Beitrag am Tag, fast immer in den frühen Morgenstunden, und der übrige Tag beginnt erst, wenn etwas Lohnendes über Märkte, Psychologie oder Trading geschrieben ist.
+- Diese Quote zwingt dazu, Neues anzusehen, frische Marktdaten zu sammeln und zu untersuchen; mehrere Datenbanken werden gehalten, weil neue Daten oft neue Fragen und lohnende Untersuchungen bringen.
+- In dem funktionierenden Team bringt jeder zu jedem Meeting mindestens ein Stück eigene oder veröffentlichte Recherche mit, das für das Portfolio relevant ist und konkrete Folgen für das Handeln hat.
+- Die Recherche wird auseinandergenommen, wertvolle und verwundbare Punkte werden markiert, und das Meeting endet nicht, bevor etwas Neues und Werthaltiges dasteht.
+- Meetings ohne feste Tagesordnung und ohne fokussierte Vorbereitung, in denen reihum ähnliche Sichtweisen kommen und wenig gestritten wird, erzeugen wenig Neues.
 
 ## Risiken und Grenzen
 
 - Ist die Umgebung bequem, ist sie der Veränderung wahrscheinlich nicht zuträglich.
 - In der Verzweiflung wird es schwer, die Recherche und die morgendlichen Vorbereitungsroutinen durchzuhalten.
+- Tödliches Versinken in Routine ist das Fehlen von Gipfelerfahrung. Der Fokus auf die Probleme des Paares hätte die Identität als gestört nur bestätigt.
+- Was das Überleben ermöglicht hat, wird zum Default und zum Status quo. Die Leidenschaft des früheren Restaurantbesitzers für Speisekarte und Service tötete das Geschäft, weil er sich so mit dem Modell identifizierte, dass er kein anderes bauen konnte.
+- Eine standardisierte Routine für das Platzieren und Verfolgen von Trades entzog dem kreativen Trader den Sauerstoff; er brauchte Freiheit zum Innovieren.
+- Für den kreativen Trader war der größere Teil des Prozesses, die Kreativität zu erhalten, mit der sich immer neue Gelegenheit finden lässt.
+- Viel Zeit und Energie gehen verloren, wenn man auf die Bildschirme starrt und Positionen Tick für Tick verfolgt, ohne im Management dieser Trades oder in neuen Ideen etwas Neues zu leisten.
 
 ## Beispiele
 
@@ -175,6 +350,28 @@ aktualisiert: 2026-12-17
 - Corey Rosenbloom trifft sich fast jeden Abend mit einem erfahrenen Trader vor Ort, um die Ereignisse des Tages zu besprechen, Ideen zu teilen und Märkte zu studieren.
 - Charles Kirk hält das BOO-Buch fortlaufend, einschließlich neuer Strategieideen, die er in den eigenen Handel integrieren will, und betrachtet sich als dauernden Schüler des Marktes.
 - Henry Carstens' Auftrag ist, genau eine neue Ideenquelle fest in die Erzeugung der Handelsideen einzubauen, eine Website, einen Newsletter oder einen Kollegen. Auf www.verticalsolutions.com teilt er Erfahrung einschließlich eines Rahmens zum Testen von Handelsideen.
+- Maxwell blieb bei dem, was funktioniert hatte, und bei seinem Vertrauen darin, auch nachdem es ihn nicht mehr dorthin brachte, wo er hinwollte. Stress, Burnout, Algorithmen und Pech dienten als Rationalisierungen.
+- Über 4000 TraderFeed-Einträge, bei einem am Tag mehr als zehn Jahre tägliches Schreiben, trug eine Morgenroutine, die den Wunsch anzapft, möglichst viele Menschen zu erreichen.
+- Im Callcenter aus Grants Give and Take (2013) genügten zehn Minuten mit einer Person, der die gesammelten Mittel geholfen hatten. In den folgenden Monaten schoss die Produktivität hoch, weil der Sinn über die tägliche Routine und die häufige Ablehnung hinausführte. Boni waren nicht besonders wirksam gewesen.
+- Nach wenigen Tagen gewöhnten sich Steenbargers Katzen an die morgendliche Übungsroutine und trotteten nach dem Fressen zur Kellertür.
+- Jeff hatte eine Routine, die Aktien zu identifizieren, die den Tag mit ungewöhnlichem Volumen und ungewöhnlicher Bewegung eröffneten.
+- Nach der Verschiebung der Liquidität über den Tag begann die profitabelste Zeit um 3 Uhr EST mit der Londoner Eröffnung.
+- Eine einzelne Erfahrung, die Übung mit der Zeit bei den Katzen zu verweben, gab die Motivation zur Wiederholung, und daraus wurde ein neues Gewohnheitsmuster.
+- Larry verinnerlichte die Änderung über mehrere Tage schriftlicher Vor- und Nachteile und mentaler Probe, indem er auf das verdoppelte, was ihn zum Handel gebracht hatte.
+- Ein Trader verbrachte fast den ganzen Handelstag im aktiven Chat mit anderen Tradern. Für ihn war der Chat anregend, so wie die Musik für Steenbarger. Steenbarger hätte denselben Chat nach wenigen Minuten als zermürbend empfunden.
+- Steenbarger hielt ein Trainingsprogramm erst durch, als die Übung Teil der Routine der Katzen wurde: Nach dem Fressen liefen sie zur Kellertür. Die Stärke, für andere zu sorgen, stützte die eigene Routine ohne komplizierte psychologische Technik.
+- Tinas Teilzeitjob lag weitgehend in der Schulzeit der Kinder; früher Morgen sowie später Nachmittag und Abend blieben für Trading und Vorbereitung. Die längere Zeitebene verlagerte Recherche und Vorbereitung auf die Wochenenden.
+- Erfolgreiche Trader stehen mitten in der Nacht auf, um Märkte in Asien und Europa zu verfolgen, und nutzen lange Wochenendstunden für Recherche, Portfolioprüfung und die Vorbereitung der kommenden Woche. Die Entwicklung des Tradings bei geschlossenen Märkten ist arbeitsvermeidenden Tradern zuwider, die den Handel als Alternative zur normalen Arbeit betreten haben.
+- Ein Konferenzredner stellte Trading als Lebensstil ohne 40 Wochenstunden dar und mahnte, am Trading zu arbeiten, damit man nicht in Berufen von 8 bis 5 lande. In dieser Haltung hält niemand die Pflege der Stärken und die Anpassung an die Märkte durch.
+- Trader A führt das Journal routinemäßig und übersetzt die Beobachtungen nicht in konkrete Ziele. Trader B prüft jede Woche die Faktoren ihrer schlechtesten Trades und setzt konkrete Ziele für die folgende Woche. Nur B ist auf einer echten Lernkurve.
+- Oskar wurde nach einer Gewinnphase unruhig, forschte andere Märkte und Ideen und suchte in der eigenen Leistung nach Arbeitspunkten. Die Märkte waren für ihn ein Trainingsraum.
+- Use it or lose it gilt auch im Ruhestand: Wer fürsorgliche Tätigkeiten nicht mehr übt, wird weniger fürsorglich; wer nicht mehr zusammenarbeiten muss, wird mürrischer und weniger kooperationsfähig. Ein Ruheständler kappte Beruf und Familie, isolierte sich, aß übermäßig und verlor mit den Jahren die Stärken, die ihn getragen hatten.
+- Steady Eddy handelt nur, wenn seine wenigen Muster da sind, und weicht kaum davon ab.
+- Research Rachel hält die Umgebung leise, mit leiser Musik, und schaltet in intensiven Arbeitsphasen die Bildschirme aus und das Telefon stumm, weil sie die besten Ideen erzeugt, wenn sie zufrieden und ungestört ist.
+- Social Sarah bleibt selten auf dem Sitz, spricht mit Tradern auf dem Parkett und am Telefon und sieht die Finanznachrichten. Dutzende Kollegen am Tag sind ihr Informationsnetz.
+- Manche Trader nutzen die Mittagsstunden für hartes Training im Fitnessstudio. Das verbindet sie mit Kollegen und setzt Endorphine frei, die in Recherche und Trading hinüberwirken.
+- Für Calvin wurde je ein tägliches Ritual für Bewegung, Essen und Sozialleben gebaut. Trinken bis zum Exzess wurde durch Zeit mit Freunden ersetzt. Der erste Schritt nach dem Gespräch war, das Trading auszusetzen und ein langes Wochenende mit dem Sohn in einem Freizeitpark zu verbringen.
+- Als ein Trade gegen ihn lief, setzte sich Steenbarger ohne vorherigen Plan aufrechter hin, in die Sitzhaltung unmittelbar vor dem Speed-Workout, regulierte die Atmung und hielt den Fokus auf dem Markt. Die Herzfrequenz war erhöht und er fühlte sich angespannt, aber eher als Beobachter des Stresses. Er stieg aus der Long-Position aus und drehte auf Short, statt wie sonst erst auszusteigen und den Markt neu zu bewerten.
 
 ## Unterschiedliche Quellenpositionen
 

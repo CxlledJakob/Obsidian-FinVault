@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Akkumulation
@@ -217,6 +217,9 @@ aktualisiert: 2026-12-17
 - Zonen hohen Handelsvolumens im Volume Profile sind im Wesentlichen alte Akkumulations- oder Distributionsstrukturen und dienen als Gewinnzonen.
 - Der erste Take Profit kann in der unmittelbarsten Liquiditätszone liegen, die mit dem oberen Teil der Akkumulationsstruktur zusammenfällt.
 - Ein Pivot nach einer Akkumulationsstruktur kann den Einstieg in eine Long-Position bieten und den Aufwärtstrend fortsetzen; derselbe Preis kann aber auch noch die zweite Handelszone besuchen.
+- Allen sucht die frühesten Phasen, in denen unterbewertete Unternehmen akkumuliert werden, statt Namen nur deshalb ins Buch zu nehmen, weil sie unterbewertet sind.
+- Ist ein Long nicht unter Akkumulation, ist er aus dem Trade.
+- Sobald seine Kennzahlen für die Longs keine deutliche Akkumulation mehr anzeigen, fährt er die Wetten zurück.
 
 ## Funktionsweise
 
@@ -278,6 +281,10 @@ aktualisiert: 2026-12-17
 - Phase D ist der bullische Trend innerhalb der Range. Das Sign of Strength, auch Jump Across the Creek, erreicht nach dem Test der Phase C die Oberseite der Range. Die Last Points of Support sind die steigenden Tiefs auf dem Weg zum Widerstand. Das Back Up, auch Back Up to the Edge of the Creek, ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
 - Phase E ist der bullische Trend außerhalb der Range, eine Folge von Signs of Strength und Last Points of Support mit steigenden Hochs und Tiefs.
 - Das erste Change of Character in Phase A wechselt vom Abwärtstrendumfeld in die Konsolidierung. Das zweite läuft vom Tief der Phase C zum Hoch des Sign of Strength und wechselt in das Aufwärtstrendumfeld.
+- Volumen ist wichtig, aber entscheidend ist, wie das Volumen auf dem Tape erscheint.
+- Die großen Akteure, die Bewertungen letztlich steuern, bauen Positionen auf charakteristische Weise auf und ab, besonders vor Gewinnveröffentlichungen.
+- Allen führt eine eigene Datenbank zur Akkumulation und Distribution und verfolgt Preis- und Volumenmuster intraday und zum Tagesende, um zu sehen, ob Aktien gute Nachfrage finden oder unter überhängendem Angebot stehen.
+- Täglich fassen Allen und Misha abseits des Tisches die Akkumulations- und Distributionsinformation aus den Datenbanken zusammen und setzen Prioritäten für bestehende und erwogene Positionen.
 
 ## Voraussetzungen
 
@@ -293,6 +300,8 @@ aktualisiert: 2026-12-17
 - Derselbe Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Lage, BUEC, anzeigen.
 - Ein großer Kauf eines wichtigen Firmeninsiders zusammen mit einem Preis, der eine mögliche Akkumulationsstruktur ausbildet, ist eine praktische Anwendung der Insider-Meldungen.
 - Liegt eine mögliche Akkumulation oder ein Zeichen zugrunde liegender Stärke vor und stehen in der Optionskette viele offene CALL-Kontrakte über dem aktuellen Preis, verstärkt das das Szenario; diese CALLs werden dann als Käufe gelesen, der Strike ist aus dem Geld, und die Erwartung ist bullisch, besonders wenn der Chart dieselbe Idee stützt.
+- Die Berechnungen laufen für die Firmen im Buch und für die im Bullpen; oft kommen Titel wegen wesentlicher Updates aus dem Bullpen ins Portfolio oder aus dem Portfolio an die Seitenlinie.
+- Ein Muster unter den Aktien, die akkumuliert oder distribuiert werden, führt zu weiterer Recherche und kann mehrere frische Portfolioideen erzeugen.
 
 ## Regeln und Kriterien
 

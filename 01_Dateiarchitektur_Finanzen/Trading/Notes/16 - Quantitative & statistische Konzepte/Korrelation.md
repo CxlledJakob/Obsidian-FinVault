@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Korrelation
@@ -657,6 +657,36 @@ aktualisiert: 2026-12-17
 - Sind die Bewegungen eines Assets ohne Bezug zu denen des anderen, liegt die Korrelation bei 0, unkorrelierte Assets.
 - Die ideale Korrelation für ein diversifiziertes Portfolio ist null; je näher an 0, desto besser, weil das Portfolio sich unabhängig vom Marktgeschehen bewegt.
 - Historisch sind nicht alle Märkte gleichzeitig gestiegen oder gefallen; ein schlecht laufender Markt konnte neben einem unkorrelierten Markt stehen, der sich verbesserte.
+- In dem Aktienindex-Regime, das während der Arbeit an diesem Kapitel dominierte, waren Sentiment und Positionierung statistisch signifikante Treiber der künftigen Preisaktion.
+- Hohe Put/Call-Ratios auf Aktien zusammen mit Anstiegen der sektorübergreifenden Volatilität und der Korrelationen gingen tendenziell mit Erholungen der S&P-500-Index-Futures einher.
+- Niedrige Put/Call-Ratios und bescheidene Volatilität und Korrelationen führten zu unterlegenen Renditen des Index.
+- In anderen Marktperioden waren Sentiment und Positionierung nicht so wichtig. Momentum und Marktbreite waren dann als Prädiktoren weit wertvoller.
+- Ilmanen hält fest, dass die Treiber der Preisaktion über die Zeit wechseln.
+- Die Korrelation zwischen dem SPY-Volumen und der Average True Range für SPY betrug über das Jahr vor dem Schreiben 0,82.
+- Über 64 Prozent der Schwankung der Tagespreisbewegung lassen sich auf Änderungen des Volumens zurückführen.
+- Die gemeinsame Bewegung von Assetklassen ist der Grad, in dem verschiedene Märkte zur selben Zeit ähnlich laufen.
+- Steenbarger berechnet die Korrelation jedes Sektors seines Korbs mit jedem anderen Sektor und daraus einen laufenden Durchschnitt, typischerweise über gleitende 20-Tage-Perioden.
+- Fallende Volatilität und fallende Korrelation sind ein Vorwarnsignal für Topping-Märkte.
+- Gestreckte Volatilität und gestreckte Korrelation sind ein Vorwarnsignal für Bodenbildungen.
+- Backtests hoher und niedriger Korrelations- und Volatilitätswerte zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
+- Korrelation zeigt, wann Märkte im Gleichschritt laufen und sich wie ein Aktienmarkt verhalten, und wann sie idiosynkratisch laufen und sich wie ein Markt einzelner Aktien verhalten.
+- Starke Trends weisen typischerweise starke Korrelationen auf.
+- Range-Märkte treten häufig bei zurückhaltenderen Korrelationen auf.
+- Volatilität ist hoch mit dem Volumen korreliert und hilft zu sehen, wann große Marktteilnehmer aktiv sind.
+- Eine Bewegung mit hoher Korrelation und hoher Volatilität hat mehr Schub und eine höhere Fortsetzungswahrscheinlichkeit als eine Bewegung mit niedrigeren Werten beider Größen.
+- Aktien bilden ein Tief typischerweise bei erhöhter Korrelation unter den Aktien sowie bei erhöhtem Volumen und erhöhter Volatilität.
+- In der Topping-Phase sinken die Korrelationen, weil die Sektoren eigene Wege gehen.
+- Scheitert eine kritische Masse von Aktien am weiteren Anstieg, steigen Verkauf, Volumen, Volatilität und Korrelation.
+- Die Zählung von Titeln über und unter der Markteröffnung gibt auf der Tageszeitebene ein grobes Maß der Korrelation.
+- Wer die Korrelation der eigenen Aktie zum breiteren Markt nicht verfolgt, bleibt verwundbar, wenn der Orderflow der Aktie von der Nachfrage über ETFs und Sektorfonds überrollt wird.
+- S&P-Index und NASDAQ sind hoch korreliert und werden in Risk-off-Phasen besonders hoch korreliert. Long in beiden verdoppelte im Beispiel die Verluste im Abverkauf gegenüber der Erwartung.
+- Korrelationen zwischen Assetklassen nehmen zu und ab. Wer das nicht historisch prüft, kann bei einem unerwarteten Ereignis eine Korrelationskonvergenz und übergroße Verluste erleben.
+- Der typische Aktienmarktzyklus startet an einem Preistief, das typischerweise auf eine Phase hohen Volumens, hoher Volatilität und hoher Korrelation folgt.
+- In der Phase nach diesem Tief bleiben Volatilität und Korrelation hoch, während Käufer längerer Zeitebenen einsteigen.
+- Divergenzen, bei denen der Dow TICK sehr starken oder schwachen Druck zeigt und der NYSE TICK nicht, fand Steenbarger häufig nahe zyklischen Wendepunkten.
+- Die Zerlegung eigener Gewinner und Verlierer deckt manchmal Korrelationen von Märkten und Trades auf, die man nicht erwartet hatte.
+- Korrelationsbrüche können einen Wechsel des Marktregimes signalisieren.
+- 2000 führte die relative Schwäche der Technologieaktien und 2007 die der Finanzaktien den späteren breiten Marktrückgang an.
 
 ## Funktionsweise
 
@@ -731,6 +761,15 @@ aktualisiert: 2026-12-17
 - Bei hoher Korrelation wird das niedriger bewertete Instrument gekauft und gleichzeitig das teurer gehandelte verkauft, in der Hoffnung auf eine baldige Anpassung der Märkte.
 - Das gilt für dasselbe Asset an verschiedenen Orten oder in verschiedenen Märkten, etwa Derivatemarkt und Kassamarkt.
 - Die beiden Transaktionen müssen gleichzeitig erfolgen, damit kein Risiko bleibt, dass sich ein Preis ändert, bevor beide Geschäfte abgeschlossen sind.
+- Steenbarger wählt eine kleine, niedrig korrelierte Menge möglicher Markttreiber und prüft, welche in der jüngsten stabilen Periode die Preise beeinflussen.
+- Risiko in als diversifiziert bezeichneten Portfolios zu erhöhen, während Korrelationen und Volatilitäten ansteigen, ist ein Fall von Fehlanpassung.
+- Ein einfaches Maß aus Geldströmen und dieser gemeinsamen Bewegung erlaubte Einstiege danach, wie sich die Märkte bewegten, und nicht nur nach der Uhr.
+- Märkte verschieben sich von stärker korreliert zu weniger korreliert, von volatiler zu weniger volatil und von direktionaler zu weniger direktional; ein einheitlicher Ansatz führt dann zu suboptimalen Ergebnissen.
+- Als die Märkte korrelierter wurden, fand Nolan weniger Nutzen darin, mehrere Märkte zu handeln. Alles schien Risk-off oder Risk-on zu sein.
+- Die Diversifikationsvorteile schwanden. Er verdiente entweder an allen Trades oder verlor an allen, und die soliden risikoadjustierten Renditen mehrerer Jahre erodierten langsam.
+- Steenbarger aktualisiert jeden Tag Tabellen, die Volatilität, Korrelation und Breite über mehrere Indizes und Aktienmarktsektoren verfolgen.
+- Ein Risk-off-Gedanke, verstärktes Aktienverkaufen und Anleihekaufen, führt dazu, die Korrelation zwischen diesen Anlageklassen genauer anzusehen und zu prüfen, ob ähnliche Korrelationen dazukommen.
+- Das Aufmischen der Chartprüfung, mal über Anlageklassen und mal innerhalb einer Anlage, zeigt, wann Themen über Zinsen, Währungen und Aktien laufen und wann eine Geschichte nur einen Markt betrifft, etwa eine sich abflachende Zinskurve in einem Land und nicht in anderen.
 
 ## Regeln und Kriterien
 
@@ -882,6 +921,7 @@ aktualisiert: 2026-12-17
 - Im Fallbeispiel mit Log-Nutzen liegen die Portfolio-Betas gegen GBP, JPY, EUR, CAD und CHF bei allen betrachteten Funding Ratios nahe null.
 - Die Bewegung des Spreads zwischen September 1996 und September 1997 Euromark war ein guter führender Indikator dafür, was in den einzelnen Monaten bevorstand.
 - Beispiele für gehandelte Beziehungen sind der Cross aus D-Mark und Yen, Kassaanleihen gegen Anleihefutures, der Basis-Trade, S&P gegen T-Bonds, Eurodollar gegen Euromark und Gold gegen Silber.
+- Die meisten Trades in Eileens Firma waren hoch mit dem Gesamtaktienmarkt korreliert, besonders mit den Small-Cap- und NASDAQ-Indizes, die beide in soliden Aufwärtstrends lagen und beträchtliches Kaufinteresse sahen.
 
 ## Unterschiedliche Quellenpositionen
 

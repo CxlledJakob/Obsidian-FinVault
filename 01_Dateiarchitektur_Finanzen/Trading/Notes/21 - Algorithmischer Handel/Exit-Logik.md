@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Exit-Logik
@@ -128,6 +128,10 @@ aktualisiert: 2026-12-17
 - Neben dem anfänglichen Stop-Loss gibt es Ausstiege, die einen Verlust erzeugen, aber das anfängliche Risiko verkleinern, Ausstiege, die Gewinne maximieren, Ausstiege, die zu viel Rückgabe verhindern, und psychologische Ausstiege. Die Kategorien überlappen.
 - Um Gewinne zu maximieren, muss man bereit sein, einen großen Teil der schon aufgelaufenen Gewinne zurückzugeben.
 - Im Systemdesign funktionieren einfache Konzepte am besten, weil sie auf Verstehen statt auf Optimierung beruhen und sich über viele Märkte verallgemeinern lassen. Mehrere Ausstiege können trotzdem einfach sein. Im Markt liegt jeweils nur der Ausstieg, der dem aktuellen Kurs am nächsten ist.
+- Systeme brauchen spezifische Regeln für den Ausstieg mit Verlust und den Ausstieg mit Gewinn.
+- Sieht der Autor in den Eröffnungsminuten deutlich unterdurchschnittliches Volumen und sehr wenig Kauf- oder Verkaufsdruck, wird die Gewinnmitnahme opportunistischer und oft wird an dem Tag nicht gehandelt.
+- Norbert Beckstrom fragt im Tagesreview, wie viele Trades vor dem Stop oder dem Gewinnziel verlassen wurden und wie das ausgegangen ist.
+- Yvan Byeajee ist um 8:00 Uhr Pazifikzeit aus den Daytrades des Tages draußen und hat die Orders gelegt, um neue Swing-Ideen zu öffnen und bestehende zu schließen.
 
 ## Funktionsweise
 

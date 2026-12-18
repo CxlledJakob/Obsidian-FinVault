@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Frustration
@@ -74,6 +74,41 @@ aktualisiert: 2026-12-13
 - Mit Wiederholung erlischt das alte Muster allmählich.
 - Konfrontation mit dem Auslöser eignet sich für Frustration und Ärger ebenso wie für Angst.
 - Je besser die Übung gemacht wird, desto unangenehmer wird sie, und durch Unbehagen coacht man sich nur, wenn man es direkt angeht.
+- Fehlanpassung zeigt sich als Frustration und als mögliche emotionale Störung künftiger Entscheidungen. Die Wurzel dieser Frustration ist logisch und nicht psychologisch: sie ist die Folge davon, sich einer veränderten Welt nicht anzupassen.
+- Emotionale Störungen des Tradings liefern Information und signalisieren oft, dass eine Anpassung an veränderte Märkte nötig ist.
+- Wenn reife Profis aus Frustration handeln und das Geschäft aufgeben wollen, liegt mit hoher Wahrscheinlichkeit ein Scheitern der Evolution vor und nicht bloß ein Scheitern der Psyche. Erfolgreiche Geldmanager werden nicht plötzlich zu emotionalen Fällen.
+- Die Mehrheit der Trader scheitert nach Steenbargers Erfahrung mit professionellen Managern nicht am Mangel psychologischer Mittel, sondern daran, dass sie sich nicht an das anpassen, was Victor Niederhoffer ever-changing cycles nennt. Die Frustration ist Folge des starren Handels und nicht die primäre Ursache.
+- Frustration ist die Mutter der Anpassung.
+- Frustration führt zu impulsiven Entscheidungen, Angst zu Lähmung; beides drängt von den besten Handelspraktiken weg.
+- Starres Handeln in wechselnden Märkten führt zu Verlusten, diese zu Frustration, diese zu schlechterem Handel und noch weiteren Verlusten.
+- Für einen erfahrenen Trader, der früher beständig handelte und nun von Frustration geplagt ist, kann der Markt, der ihn verdienen ließ, inzwischen ein anderer Markt sein; weitere Disziplin bringt dann wahrscheinlich nur marginale Vorteile.
+- In dem Tageszeit-Beispiel war die Frustration emotionale Information, dass der falsche Weg verfolgt wurde.
+- Viele Trader sind von Natur aus wettbewerbsorientiert und werden frustriert, wenn sie Geld verlieren oder schlechte Entscheidungen treffen.
+- Diese Frustration lässt sich nach außen kanalisieren, die Märkte seien manipuliert, oder nach innen, man könne nichts richtig; beides ist nicht konstruktiv und führt nicht zu kleinen Siegen.
+- Eine Opferhaltung, der zufolge schlechte Dinge einem zustoßen, entmachtet den Trader systematisch.
+- Verluste frustrieren einen wettbewerbsorientierten Trader, und Frustration muss dabei nicht lähmend sein.
+- Depression und die Sorge der Angst halten vom Wandel ab und sind sehr oft Weisen, Frustration zu kanalisieren.
+- Zu versuchen, jemand zu werden, der man nicht ist, ist ein Rezept für Frustration und Scheitern.
+- Nicht ausgedrückte, unerfüllte Stärken bringen die Leistung zum Entgleisen. Arbeit, die die Kernstärken nicht anspricht, kann die tiefsten Motive nicht ansprechen; die Stärken werden dann zur Schwäche.
+- Desengagement im Trading entsteht allgemein aus einer Fehlpassung zwischen dem Trading und den Stärken oder zwischen dem verfolgten Ansatz und diesen Stärken. Wir engagieren uns natürlich für Tätigkeiten, die Werte, Interessen und Fähigkeiten maximieren.
+- Ist der Ausdruck der verschiedenen Stärken blockiert, entstehen Konflikt und Frustration.
+- Romantische Beziehungen, die die Stärken durchkreuzen statt sie zu nutzen, erzeugen mehr Konflikt und Frustration als Freude.
+- Was oft wie ein Motivationsproblem aussieht, ist eine Frage der Passung zu den Stärken. Eine Disziplin, die keinen Stärkebereich ausdrückt, wird in der Regel nicht durchgehalten, auch wenn sie Nutzen verspricht.
+- Störungen entstehen auch, wenn Ärger und Frustration die positiven Emotionen dominieren. Neugier und Kreativität zu halten ist sehr schwer, wenn Energie fehlt und frustrierte Gefühle überfluten.
+- Emotionen von Gier, Angst und Frustration entziehen Energie und senken die Fähigkeit, Absicht aufrechtzuerhalten.
+- Steckt man in den falschen Aktivitäten, folgt auf Negativität weitere Negativität. Fokussieren die Aktivitäten auf Wohlbefinden, dreht die Spirale nach oben, und Energie führt zu neuer Energie.
+- Es genügt nicht, sich nur darauf zu trainieren, negative Emotionen wie Angst und Frustration zu reduzieren. Man kann lernen, optimale emotionale Zustände aufzurufen und zu halten.
+- Fühlt man Dankbarkeit, fokussiert und schätzt man, was man hat, und versinkt nicht in Frustration über das, was fehlt.
+- Perfektionismus untergräbt Trader, weil er unrealistische Erwartungen setzt und Frustration fördert, und weil er Dankbarkeit sabotiert. Der Perfektionist ist definitionsgemäß auf das fokussiert, was nicht gut läuft.
+- Wer Perfektion von sich verlangt, zeigt Undankbarkeit gegenüber Leistungen, die hinter der Perfektion zurückbleiben.
+- Der beste einzelne Prädiktor des Handelsversagens, den Steenbarger gefunden hat, tritt ein, wenn die psychologischen Negative des Handels die Positive zu überwiegen beginnen.
+- Die Frustrationen können die Positive übersteigen, weil man kein Geld verdienen kann oder weil das Auf und Ab der Leistung emotional erschöpfend wird. Danach sind Konzentration und Arbeitsethos nicht mehr leicht zu halten.
+- Ein Trader verlor in einer langen schwierigen Leistungsphase die Begeisterung, verbrachte die Zeit auf dem Floor mit Gesprächen, fand Gründe, kein Risiko zu nehmen, und kündigte für ein anderes Berufsfeld.
+- Nach einem herben Verlust versuchen manche Trader aus Frustration zu hart, das Geld zurückzuholen, überhandeln und verlängern ihre Verluste.
+- Andere verkleinern nach einem steifen Verlust die nächste gute Gelegenheit oder verpassen sie ganz.
+- Verluste als Misserfolge zu erleben führt dazu, das Risiko zu begrenzen. Das kann realisierte Verluste kürzen und stutzt zugleich den Erfolg.
+- Ein Trader, der bei einem Verlust unglücklich ist und bei einem Gewinn unerfüllt, weil die Größe zu klein war, steckt in einer Lose-lose-Haltung.
+- Werden die Positive, die einen an die Märkte gebracht haben, nicht gepflegt, verliert der Handel viel von seinem Reiz, und die Leistung leidet. Wer die ganze Zeit nur handelt und Märkte beobachtet, verliert den Kontakt zu dem, was ihn ursprünglich interessierte.
 
 ## Funktionsweise
 
@@ -95,6 +130,9 @@ aktualisiert: 2026-12-13
 - Die Frage lautet, was man vermeiden will, indem man andere beschuldigt oder vom Bildschirm weggeht.
 - Ertappt man sich dabei, wie der Markt sich verhalten sollte, es aber nicht tut, lässt sich die Frustration in eine andere Richtung lenken: längere Zeitebenen desselben Marktes, frische Recherche oder andere Instrumente und Märkte.
 - Wütendes Selbstgespräch kann zu anschließenden Rachetrades führen, die noch mehr Geld verlieren.
+- Ein Prozess, der routinemäßig nach Fehlern sucht und sie zum Treibstoff der Selbstverbesserung macht, macht jeden Fehler zur Gelegenheit und zur Verpflichtung, etwas anderes und Besseres zu tun.
+- Die halbe Schlacht ist, sich dabei zu erwischen, in frustriertem Selbstgespräch zu versinken; Aufschreiben oder sich die eigene Tirade anzuhören macht das Gesagte objektiv.
+- Eine der wichtigsten Gewohnheiten ist, so zu verlieren, dass Energie entsteht und die Initiative bleibt.
 
 ## Regeln und Kriterien
 
@@ -107,11 +145,39 @@ aktualisiert: 2026-12-13
 
 - Bei Erschöpfung wird man ungewöhnlich gereizt, wenn etwas nicht nach Wunsch läuft, isst aus Langeweile oder gerät in negative Denkweisen. Man wird passiv und antwortet auf Ereignisse, statt sie zu machen.
 - Rückfälle in alte Muster können entmutigen und frustrieren. Als eigener Coach bleibt die Aufgabe, die Beziehung zu sich selbst konstruktiv zu halten, auch wenn ein vermiedenes Muster nur von einem anderen abgelöst wird.
+- Keine psychologischen Übungen für sich drehen das Geschäft um, wenn die Anpassung fehlt, so wenig wie beim Großflächenhändler, der Online-Handel ignoriert, oder bei der Spielefirma, die virtuelle Realität ignoriert.
+- Wer sich als Trendfolger definiert, setzt sich in Märkten mit niedriger Volatilität und seitlicher Spanne der Frustration aus. Wer sich als Fader von Extremen definiert, öffnet sich dem Überrolltwerden durch starke Momentum-Bewegungen.
+- Beim beschriebenen Value-Long/Short-Manager wurde die Aktie, die 20 Prozent unter dem Hoch ein großer Kauf war, zur Last für das Portfolio, sobald sie 35 Prozent unter dem Hoch lag. Daraus folgten quälende Entscheidungen zwischen dem Verkauf guter Firmen zu Schnäppchenpreisen und dem Halten von Verlierern mit dem Risiko schlechter Performance und Mittelabflüsse.
+- Calvins erste Reaktion auf die Abwärtsspirale war, härter zu arbeiten: früher aufstehen, mehr Research, Positionen enger führen. Das zehrte mehr Ressourcen, als es gab. Mit geleckter Energie hätte der Versuch, Disziplin über Journale und Pläne anzustoßen, keine Durchführung gehabt.
 
 ## Beispiele
 
 - Ein Trader erlebte sich als schlampig und undiszipliniert, im Trading, in der körperlichen Verfassung und im Zustand der Wohnung. Der Durchbruch kam mit einem Fitnessclub und einem Personal Trainer. Mehr Energie und ein besseres Selbstgefühl führten von selbst dazu, die Wohnung zu putzen und die Tradingregeln zu schärfen.
 - Von drei Tradern mit denselben verlierenden Trades reagiert der zweite mit Frustration, schwört, das Geld zurückzuholen, handelt aggressiver und verliert an dem Tag ein Bündel.
+- Die Frustration darüber, dass scheinbar gute Morgen-Trades schlecht liefen, führte dazu, das Marktverhalten als Funktion der Tageszeit zu untersuchen.
+- Oren sagte sich aus Frustration gelegentlich, ein Rücksetzer sei fällig, kämpfte damit gegen den Markt und gegen den Trend.
+- Feste Stops an Unterstützung, Widerstand, Retracement-Prozenten oder Fibonacci-Niveaus sind ein fruchtbarer Boden für Handelsfrustration.
+- Ohne Anpassung an die wechselnde Marktteilnahme bleiben Gewinne liegen, wenn der Handel anzieht, und in langsameren Märkten werden sie nicht mitgenommen; das kann Frustration erzeugen und den folgenden Handel stören.
+- Beim Perfektionismus bekommt nach mehreren Gewinntagen und einem Verlusttag der Verlusttag den Fokus und die Frustration; die Botschaft, nicht gut genug zu sein, erzeugt kleine Niederlagen.
+- Auf Stress folgt Angst oder Frustration, und der Körper geht in den Overdrive für Kampf oder Flucht.
+- Larry wurde erheblich frustriert, weil er sein Potenzial nicht lebte: Er recherchierte Chancen und mied im Handel den Verlust.
+- Steenbarger redete sich jahrelang ein, er solle so handeln wie andere, die er beobachtet und bewundert hatte. In der Theorie war das stimmig, es passte nicht zu ihm und führte in Sackgassen und Verluste.
+- Tina traf aus der Frustration unerfüllter familiärer Stärken schlechte Entscheidungen und erlitt Verluste. Ein flüchtiger Beobachter hätte fehlende Emotionskontrolle und Disziplin geschlossen; sabotiert hatten das Daytrading die unerfüllten Bedürfnisse.
+- Steenbarger fand den Vollzeit-Handel allein vor dem Bildschirm unerträglich steril, weil die Stärke, anderen zu ihrem Potenzial zu verhelfen, leer ausging. Der Psychologe in ihm drängte in den Online-Chat und ließ ihn eigene Setups verpassen.
+- Dale legte das eigene Trading ganz beiseite, weil es ihn von Recherche und dem Dienen im Team wegzog. Weder Rampenlicht noch der Druck, Kapital zu verwalten, motivierten ihn; Freude kam aus Ideen, die für das Team aufblühten.
+- Wer Beziehungen und Körper über der Arbeit verkümmern lässt, bekommt Konflikt, Ablenkung und nachlassende Arbeitsqualität. Steenbargers eigenes Trading brach ein, als er die sozialen Stärken vernachlässigte, die ihn zur Psychologie gebracht hatten.
+- Ein Trader und eine kulturell und künstlerisch interessierte Partnerin drifteten auseinander. Geld stand bei ihr nicht hoch, sein manchmal obsessives Kreisen um Märkte und Performance verstand sie nicht, er sah mangelnde Unterstützung und zog sich von Musik und Theater zurück. Die Politik trennte sie zusätzlich. Die Beziehung zerfiel, weil die unterschiedlichen Stärken nicht integriert wurden.
+- Ein Trader beklagte Verluste und fand, dass er zu viele Trades auf zu viele Arten nahm. Ein Teil war leidlich profitabel, ein anderer verheerend. Mit mehreren gleichzeitigen Trades schnitt er deutlich schlechter ab als mit einem, weil die Aufmerksamkeit zerriss.
+- Calvin, ein erfahrener Money Manager, reagierte auf eine flache Gewinn- und Verlustphase mit hoher Frustration, obwohl er viele frühere flache Phasen und Drawdowns ohne übermäßigen emotionalen Verschleiß gemeistert hatte.
+- Aus dieser Frustration handelte er wie ein Anfänger: Er zweifelte an sich, jagte Trades, um Bewegungen nicht zu verpassen, und stoppte Positionen auf bloßes Rauschen.
+- Der Assistent plante die Trades mit ihm, und am nächsten Tag nahm Calvin sie ab, sobald sie 25 Basispunkte tiefer standen. Er stimmte zu, dem Prozess zu folgen, und dieselben Fehler wiederholten sich.
+- Der Verlust an Wohlbefinden traf speziell seine Regelbefolgung. Verminderte Energie führte zu größerer Impulsivität und schlechteren Entscheidungen; normalerweise gewissenhaft fiel er in reaktive Muster, die er Rookie-Trading nannte.
+- Ein sehr fähiger Trader im Drawdown war besonders frustriert über zwei verpasste Trades. Beide Ideen hatte er recherchiert und zurückgestellt, weil die Preisaktion fundamental noch nicht bestätigte, was er bemerkte. Als er zu den Ideen zurückkehrte, hatten sie sich bereits ohne ihn bewegt.
+- Das war ein uncharakteristischer Verlust an Schärfe, und er war hoch kritisch gegenüber seiner eigenen Leistung. Die Ursache waren neue junge, gesprächige Trader auf dem Floor, die ihn ablenkten.
+- Viele Trader schreiben ins Journal nur, wenn sie schlecht handeln. Sie lassen Frustration mit sich und mit den Märkten ab und schreiben nicht über positive Performance.
+- War ein Trade profitabel, hätte er nach der Logik des Perfektionisten länger für größere Gewinne gehalten werden können. War der Ausstieg gut, wäre er besser gewesen, wenn die Position größer gewesen wäre.
+- Ein Trader schrieb routinemäßig alles auf, was im Trading nicht perfekt gelaufen war, wie die Probanden bei Emmons, die nur Lasten und nie Segnungen schrieben. Er bestand darauf, Zufriedenheit mache ihn faul und selbstzufrieden, und war stolz, sich nie mit weniger als Größe zufriedenzugeben.
+- Er fühlte nie Dankbarkeit und in wichtigem Sinn nie Erfolg. Das Trading brachte wenig Wohlbefinden und zehrte über die Zeit an den Ergebnissen. Lange erfolgreich, ließ der Fokus nach, Trades wurden verpasst, und das führte zu weiterer Selbstkritik, noch weniger Dankbarkeit und immer niedrigerem Wohlbefinden.
 
 ## Unterschiedliche Quellenpositionen
 

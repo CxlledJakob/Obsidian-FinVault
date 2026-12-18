@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Equity Curve
@@ -54,6 +54,10 @@ aktualisiert: 2026-12-17
 - Mit wachsendem Kapital gewinnen die Trades eine zunehmende Fähigkeit, die Equity Curve zu beeinflussen.
 - Das beste Performancemaß ist hier die Profitabilitätskurve selbst; sie zeigt das Eigenkapital des Kontos.
 - Die Kurve warnt vor einer deutlichen Verschlechterung der Strategieperformance und ist ein Hinweis, wann die Strategie neu zu bewerten ist.
+- Selbst bei einem deutlichen und konsistenten Edge können die Pfade der Profitabilität hoch variabel sein.
+- Über die lange Strecke, 100 oder mehr Trades, wird ein Edge tendenziell sichtbar, besonders wenn keine Strategie mit hoher Trefferquote und hohem Blowup gefahren wird, etwa das nackte Verkaufen von Optionen.
+- Über jede Serie von etwa 10 oder 20 Trades liegen zufällige Gewinn- und Verlustfolgen, die der Psyche zusetzen können.
+- Drei Kurven am P/L Forecaster von Henry Carstens, alle mit 50 Prozent Gewinnquote: kein Edge bei gleicher durchschnittlicher Gewinn- und Verlustgröße, negativer Edge bei einem durchschnittlichen Gewinn von 90 Prozent der durchschnittlichen Verlustgröße, positiver Edge bei 110 Prozent. Über 100 Trades zeigt sich der Edge, der Pfad dazwischen ist zufällig verschieden.
 
 ## Funktionsweise
 
@@ -83,6 +87,11 @@ aktualisiert: 2026-12-17
 
 - Die gezeigte Kurve enthält keine Transaktionskosten, benutzt den In-Sample-Lookback aus der Halbwertszeit und begrenzt den Portfoliomarktwert nicht.
 - Eine Strategie an ihrer historischen Equity-Kurve zu beurteilen, kann zu unberechtigter Begeisterung oder, seltener, zum Verwerfen einer guten Strategie führen, weil die Equity-Kurven bei gegebenem Profit Factor und gegebener Trefferquote stark streuen.
+- Trader überdeuten diese zufälligen Auf und Abs. Nach Gewinnserien überzeugen sie sich, sie läsen die Märkte gut, und erhöhen das Risiko. Nach Verlustserien sorgen sie sich um Einbrüche und senken das Risiko. Diese Anpassungen kosten am Ende Geld.
+- Jemand wie Maxwell tut gut daran, tägliches, wöchentliches oder monatliches P/L nicht zu überdeuten, sondern die Elemente des Prozesses von der Ideenerzeugung bis zur Ausführung zu prüfen und inkrementell zu verbessern. Solange das Paradigma arbeitet, ist stetiges Verfeinern der konstruktive Weg.
+- Gelegentlich werden aus 20 Trades 40, 60, 80 und 100, und die Evidenz häuft sich, dass das Handelsparadigma nicht mehr tragfähig ist. Überwältigt der Zufall den Edge nicht nur über ein Dutzend Trades, sondern über eine große Zahl, hat sich etwas geändert.
+- Bei niedriger Handelsfrequenz, einigen Trades je Woche oder Monat, kann ein ganzes Jahr schwacher Performance nichts weiter als zufälliges Pech sein. Eine Firma, die dem Manager mit dem guten Jahr mehr Kapital gibt und dem Underperformer nicht, kann die Performance über die Zeit ebenso ausbluten wie die Hot-Hand-Anpassung des einzelnen Traders.
+- Michael Mauboussin zeigt in The Success Equation (2012), dass das Nichterkennen von Glück die objektive Leistungsbewertung erschwert. Eine Überbetonung der jüngsten Performance lässt Trader den jüngsten Gewinn- und Verlustläufen zu viel Bedeutung geben.
 
 ## Beispiele
 

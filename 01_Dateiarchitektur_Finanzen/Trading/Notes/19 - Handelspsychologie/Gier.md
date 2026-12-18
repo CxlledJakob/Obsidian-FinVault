@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Gier
@@ -194,6 +194,7 @@ aktualisiert: 2026-12-17
 - Es kann schwer sein auszusteigen, wenn die Position gut aussieht und in die eigene Richtung läuft; meist ist genau dann der Ausstieg richtig.
 - Nicht realisierte Gewinne sind nur potenzielle Gewinne auf dem Papier; ein Trade ist nur ein Gewinner, wenn die Position geschlossen und der Gewinn festgeschrieben ist.
 - Der Tradingplan soll genau sagen, wo die Gewinne jedes Trades mitgenommen werden.
+- Emotionen von Gier, Angst und Frustration entziehen Energie und senken die Fähigkeit, Absicht aufrechtzuerhalten.
 
 ## Funktionsweise
 
@@ -248,6 +249,7 @@ aktualisiert: 2026-12-17
 - Bei den U.S. Open saß Greenberg neben zwei Hedgefonds-Managern, die er nicht kannte; ihr Gespräch während des Matches kreiste ausschließlich um verwaltetes Vermögen und Gebühren, eine Anlageidee kam nicht vor.
 - Ein Stuhl-Muster aus mindestens sechs Bars in einer Stauzone und einem siebten Ausbruchs-Bar wurde mit 92.000 Dollar Gewinn pro Jahr aus 10.000 Dollar Einsatz über zehn Jahre gezeigt. Beim typischen Anleger wurden aus denselben 10.000 Dollar große Verluste.
 - Heiße Investmentbücher sind voller Einstiegsstrategien, die 80 Prozent Zuverlässigkeit oder große Gewinne versprechen, jeweils mit einem Best-Case-Chart, auf dem der Markt gerade abhebt.
+- Mehrere sehr aktive Daytrader beschrieben sich offen als Trading-Junkies. Wie manche Spieler wurden sie high von hochriskanter Action; das Wohlbefinden, das sie aus der Marktteilnahme zogen, bestand aus Aktivität und Aufregung.
 
 ## Unterschiedliche Quellenpositionen
 

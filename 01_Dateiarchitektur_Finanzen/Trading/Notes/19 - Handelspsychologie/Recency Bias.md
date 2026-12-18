@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Recency Bias
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Recency Bias ist die Neigung, in einem Strom widersprüchlicher Information das jüngste Stück überzugewichten.
+- Recency Bias heißt bei Steenbarger, sich bei der Antizipation künftiger Ereignisse zu stark auf jüngste Ereignisse zu stützen.
 
 ## Kernaussagen
 
@@ -136,6 +137,11 @@ aktualisiert: 2026-12-17
 - Ein einzelner jüngster Verlust kann dabei überbewertet werden; die Statistik kann zeigen, dass dieselbe Aktie außer diesem einen Tag gut gehandelt wurde.
 - Umgekehrt kann die Statistik zeigen, dass Aktien, die man zu dominieren glaubt, es nicht tun.
 - Der Text nennt dies Experience Bias: Die jüngsten Erfahrungen beeinflussen die künftigen Entscheidungen enorm.
+- Viele bekannte kognitive Verzerrungen, darunter der Recency Bias und die Verfügbarkeitsheuristik, entstehen nach Kahneman, weil schnelle Verarbeitung Entscheidungen und Handlungen übernimmt.
+- Schnelles Denken ist Oberflächendenken: etwas wahrnehmen, die Relevanz für einen selbst rasch einschätzen und schnell reagieren.
+- Mauboussin schreibt in The Success Equation (2012), dass eine Überbetonung der jüngsten Performance Trader dazu bringt, jüngsten Gewinn- und Verlustläufen zu viel Bedeutung zu geben und die Rolle des Glücks in diesen Läufen nicht zu erkennen.
+- Antworten darauf, wie sich die Märkte entwickeln und wo die größten künftigen Chancen liegen, sind bei vielen Tradern allgemein und extrapolieren die klarsten, jüngsten Trends in die Zukunft.
+- Diese Trends können weiter gelten und sind trotzdem keine neue Information; die Erfolgsgeschichten von heute erkannten die Entwicklungen vor einem Jahrzehnt oder früher, als sie Zugkraft gewannen, und nicht erst, als sie fest etabliert waren.
 
 ## Funktionsweise
 
@@ -146,6 +152,8 @@ aktualisiert: 2026-12-17
 - Wer Denken und Gefühl auf die heutigen Nachrichten stützt, ist aus dem Tritt, weil erfahrene Teilnehmer ständig Künftiges vorwegnehmen und die ersten groben Bilder der Zukunft schnell in die aktuellen Kurse übersetzt werden.
 - Es stellt sich ein Lern- oder Anpassungsprozess ein, der die Fortsetzung des laufenden Trends nach oben oder unten erwarten lässt. Dieselbe Konditionierung zeigt sich über den Zyklus: nach monatelangem Anstieg kühn, am Beginn des Anstiegs vorsichtig.
 - In der Guyon-Studie änderte sich die Handelsmethode mit dem Fortschreiten des Bullenmarkts von Stufe zu Stufe unbeabsichtigt: Der als vernünftig geltende Gewinn wurde angehoben, und das Vertrauen wuchs mit dem schon erreichten Niveau.
+- DeVries und Kollegen fanden, dass die Entscheidung in einer regelbasierten Aufgabe in fröhlicher Stimmung schlechter war als in traurigerer. Je positiver der Stimmungszustand, desto früher wechselten die Personen vom dominanten, besten Gamble zum dominierten, schlechtesten (2012, S. 3).
+- Der Grund war, dass die fröhlichen Probanden sich eher von den jüngsten Ergebnissen beeinflussen ließen als von irgendeiner logischen Analyse der Regeln, die die Ergebnisse letztlich bestimmten.
 
 ## Voraussetzungen
 
@@ -168,6 +176,13 @@ aktualisiert: 2026-12-17
 - Graham und Dodd hielten die Überbetonung des Oberflächlichen und Vorübergehenden für die Täuschung und den Nemesis der Finanzwelt.
 - 25 Jahre historisch starker Aktienperformance hatten den Markt weit von Schnäppchenpreisen entfernt.
 - Sorgen um die Profitabilität und Aufregung über erwartete Gewinne sind Trigger. Alles, was einen während des Tuns darüber nachdenken lässt, wie gut oder schlecht man gerade abschneidet, kann aus der Zone drängen.
+- Über etwa 10 oder 20 Trades sind Gewinn- und Verlustserien zufällig und können die Psyche zerrütten. Trader erhöhen nach Gewinnserien das Risiko und senken es nach Verlustserien. Diese Anpassungen kosten Geld.
+- Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar. Überdeutet wird der kurze Pfad, nicht die lange Serie.
+- Bei nur einigen Trades je Woche oder Monat kann ein ganzes Jahr schwächerer Performance nichts weiter als zufälliges Pech sein. Kapital an den Manager mit dem guten Jahr zu geben und nicht an den Underperformer ist die institutionelle Form derselben Anpassung.
+- Den Geistesrahmen zu verbessern, verbessert das Trading nicht notwendig. Stimmungen beeinflussen die Anfälligkeit für Verzerrungen stark, und nach Verlusten und Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Ohne echtes Eintauchen in Preis- und Volumendaten und ohne Inkubation der Beobachtungen kann das Gefühl, ein Chartmuster habe eine sichere Richtung, kaum mehr sein als ein Recency Bias, der die künftige Preisaktion aus der letzten Marktbewegung fortschreibt.
+- Der Verifikationsprozess soll sicherstellen, dass die neue Idee wirklich tragfähig ist und nicht nur die jüngste Bewegung extrapoliert.
 
 ## Beispiele
 
@@ -185,6 +200,12 @@ aktualisiert: 2026-12-17
 - Im ES-Beispiel hielten die Futures in den ersten Handelsminuten die Overnight-Hochs trotz kurzer Kaufschübe nicht. Große Händler trafen Bids. Die Hypothese war, die Stärke halte nicht, der Markt kehre in die Preisspanne des Vortags zurück und treffe dort den durchschnittlichen Handelspreis. Der Einstieg war ein Verkauf, als ein Aufwärtsprall im NYSE TICK kein frisches Preishoch machte.
 - Während der Position in die gewünschte Richtung lief, drang der Gedanke ein, schnelle Gewinne mitzunehmen, weil die Woche bisher verloren war. Ein Buy-Programm hob den Markt, ein Teil des Buchgewinns schmolz, und es wurde ein kleiner Gewinn realisiert. Danach schwächte sich der Markt deutlich und erreichte das ursprüngliche Kursziel.
 - Der kurze Anstieg durch das Buy-Programm hatte die Idee nicht widerlegt. Er war die Gelegenheit, eine zweite Einheit hinzuzufügen.
+- Jedes Mal, wenn Maxwell sinnvolle Änderungen ansetzen wollte, traf er eine Gewinnserie und überzeugte sich, der Markt komme zurück. Erst nach vielen Malen gehobener und enttäuschter Hoffnung suchte er Hilfe.
+- Joe war am überzeugtesten, wenn er in einer Serie war, und vergrößerte dann die Positionen.
+- Eine der häufigsten Annahmen zum Zeitpunkt des Schreibens war, die finanzielle Repression der Zentralbanken, das Niederhalten der Zinsen und der fortgesetzte Kauf von Staatsschulden, werde sich abwickeln und Bärenmärkte in Anleihen und Aktien bringen.
+- Das mag schließlich eintreten, und das Operieren aus diesem Rahmen blendete Anleger über viele Jahre gegen bedeutsame Renditen in Segmenten der Aktien- und Anleihenmärkte.
+- Oskar ließ eine wiederkehrende Aktienidee aus, weil sie früher im Jahr Verluste gebracht hatte. Wäre er eingestiegen, wären die jüngsten Gewinne größer gewesen. Ihm missfiel, gute Ideen nur deshalb zu meiden, weil sie zuvor nicht aufgegangen waren.
+- Junge Trader nach einer schwierigen Phase wollten auf der emotionalen Ebene als Letztes ihre Schwierigkeiten wieder aufsuchen. Indem sie weiterzogen, verstärkten sie einen verletzlichen Status quo und vermieden systematisches Lernen aus den Drawdowns.
 
 ## Unterschiedliche Quellenpositionen
 

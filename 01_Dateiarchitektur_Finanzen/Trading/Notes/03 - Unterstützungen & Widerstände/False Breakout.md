@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # False Breakout
@@ -141,6 +141,16 @@ aktualisiert: 2026-12-17
 - Als Abhilfe wird der Trailing Stop auf den zweitnächsten Pivotpunkt gelegt statt auf den nächsten, weil die Chance groß ist, dass dieser nähere Preis erreicht wird.
 - Kehrt der Preis in die Range zurück, weil in der zweiten Handelszone kein Einstiegstrigger erscheint, war die ganze Bewegung nur ein False Breakout.
 - Vorher muss die maximale Zone oder das Niveau feststehen, bis zu dem der Preis wieder eintreten darf; an diesem Punkt wird die Position ohne Zögern geschlossen.
+- Machen die kapitalisierungsgewichteten Dow- und S&P-Durchschnitte ein neues Hoch, bleibt aber ein großer Anteil der Einzeltitel in einer Spanne, ist der scheinbare Ausbruch oft infrage zu stellen.
+- Beim Toppen des breiten Marktes ist es üblich, dass Titel in einem oder mehreren Sektoren keine frischen Hochs machen, während Aktien in anderen Sektoren weiter steigen. Solche Divergenzen warnen vor einem nahen Markttop.
+- Volumen hilft, Bewegungen zu frischen Preishochs oder -tiefs und aus früheren Preisspannen zu beurteilen: Höhere Volatilität spricht dafür, dass die Bewegung sich ausdehnt, niedrigere dafür, dass sie ausläuft und umkehrt.
+- Ein Trader unterschied Preisausbrüche, die in Ausbruchsrichtung weiterliefen, von solchen, die in die vorherige Range zurückkehrten.
+- Differenzierend zwischen Breakout und Fakeout waren das Volumen der Bewegung, die Lage der Bewegung zur Aktivität der längeren Zeitebene und die Tageszeit des Ausbruchs.
+- Aus diesen Faktoren wurde eine Checkliste, und es wurden nur Ausbruchstrades mit hohem Score genommen, was viele Verlierer fernhielt.
+- Im Video-Review werden erfolgreiche Ausbrüche an einem Widerstandsniveau mit Failed Breakouts verglichen.
+- Entscheidend ist, was der Orderflow in der Markttiefe unterschiedlich tat.
+- Die Bibliothek hält eigene Best Setups und vermeidbare Fallen fest. Erklärt das Können den Unterschied nicht, bleibt das Material für später.
+- Jitender Yadav plant am Vorabend die Reaktion auf ein Breakout-Failure, auch wenn die Wahrscheinlichkeit gering ist. Spielt das Szenario, liegt der Plan bereit.
 
 ## Funktionsweise
 
@@ -246,6 +256,8 @@ aktualisiert: 2026-12-17
 - Der Schluss von Silver Wheaton am 11. April unter den Tiefs vom 8. und 7. April löscht den Ausbruch völlig.
 - Auf dem Fünf-Minuten-Chart kann ein einzelner Bar die Widerstandslinie durchstoßen und nach unten drehen. Der zugrunde liegende Bullentrend war zu stark, es war ein falscher Upthrust, der bei vernünftigem Risiko trotzdem einen schnellen Gewinn erlaubte.
 - Acht potenzielle Upthrusts im 60-Monats-Anstieg des S&P brachten keine ernste Abwärtswende, bis der siebte und der achte 2007 den schweren Rückgang einleiteten. Der achte überstieg das vorige Hoch nur um 21 Punkte und das Hoch von 2000 um 24 Punkte.
+- Beim täglichen Studium der Fünf-Minuten-Charts über zwei Jahre begann Steenbarger, Unterschiede zwischen Fakeout-Märkten und echten Breakout-Märkten zu beobachten.
+- Ein erwarteter Bruch nach oben trat nicht ein. Auf dem Bounce kam der NYSE TICK nicht über +500, der Preis nahm sein vorheriges Hoch nicht, und ein Schlüsselsektor bewegte sich während des Bounces des Gesamtmarkts kaum. Er stieg aus der Long-Position aus und drehte auf Short.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Implizite Volatilität
@@ -204,6 +204,8 @@ aktualisiert: 2026-12-17
 - Gute Schreiber verfolgen die Volatilität, um zu sehen, wie weit eine Aktie wahrscheinlich läuft, und verkaufen Optionen außerhalb dieser Spanne.
 - Beginnt ein langfristiger Aufwärtstrend zu drehen, entsteht nahe dem Top massive Turbulenz, ähnlich einem Ozeandampfer, der den Kurs ändert. Geht die Volatilität durch die Decke, haben selbst gut ausgestattete Trader Mühe, Stops auf Shorts zu setzen. Der Kauf von Puts umgeht dieses Problem.
 - Je weiter der Ausübungspreis aus dem Geld liegt, desto billiger die Option, weil der Basiswert eine längere Strecke zurücklegen muss, bevor sie verfällt. Je näher der Verfall, desto billiger die Option.
+- Die implizite Volatilität ist die Volatilität, die in der Preisbildung der Optionen antizipiert wird.
+- Unsicherheit im Markt lässt sich an der impliziten Volatilität ablesen, also daran, wie viel Volatilität über Optionen eingepreist ist, neben der realisierten Volatilität, also wie stark sich die Märkte bewegen.
 
 ## Funktionsweise
 
@@ -231,6 +233,8 @@ aktualisiert: 2026-12-17
 - Hielten Fondsmanager die Preise schützender Puts für aufgebläht, konnten sie die Puts per dynamischem Hedging zum geschätzten theoretischen Wert selbst erzeugen, statt sie zu kaufen.
 - Kennt der Hedger einen Kurs, ab dem sein Geschäft bedroht ist, kann der Kauf der schützenden Option zu diesem Ausübungspreis sinnvoll sein, auch wenn die implizite Volatilität die Option theoretisch teuer macht.
 - Mit diesem Index lassen sich Stimmung oder Erwartungen des Marktes analysieren, der Grad der kurzfristigen Unsicherheit messen, die Volatilität der Assetrenditen vorhersagen und Teilnehmern sowie Aufsehern Information geben.
+- Das Testen der Beziehung zwischen realisierter und impliziter Volatilität bei Aktien identifizierte Momentum-Gelegenheiten, wenn die implizite Volatilität hoch ist relativ zu der Volatilität, die tatsächlich realisiert wurde.
+- Ein Trader nutzte den VIX als Maß und zog den Aktienindexhandel zurück, sobald der VIX unter ein bestimmtes Niveau fiel, und suchte dann Setups in Einzelaktien mit überdurchschnittlichem Volumen.
 
 ## Regeln und Kriterien
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Konsolidierung
@@ -87,6 +87,13 @@ aktualisiert: 2026-12-17
 - Die Korrekturbewegung wird hier als Zustand der Pause oder Konsolidierung gelesen, der Impuls als Zustand der Trendkontinuität.
 - Der Einstieg kann den zusätzlichen Filter haben, dass die sich bildende Trendlinie oder das Konsolidierungsmuster bricht.
 - Der neue Impuls nach diesem Bruch soll den Übergang von der Pause oder Konsolidierung in die Trendkontinuität erzeugen.
+- Werden starke oder schwache Tage auf Advancing und Declining, auf dem TICK, auf dem Anteil über VWAP und auf Tageshochs und Tagestiefs moderat, verliert ein Trendmarkt oft Stärke und geht in Konsolidierung.
+- Wird diese Moderation der Indikatoren wieder extremer, bricht die Konsolidierung oft in eine Richtungsbewegung aus.
+- Ein Ausbruch in der Zahl der Aktien mit neuen Hochs oder Tiefs nach einer Konsolidierungsphase kann den Übergang vom Range-Modus in einen Trendmodus anzeigen.
+- Umkehren vom Trendmodus in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Aktien in einer Preisbox haben konsolidiert. Direktionalität und Volatilität sind beide auf reduziertem Niveau.
+- Ausbrüche aus dieser Box stellen den Trader auf die richtige Seite von Richtung und Volatilität, sodass der Markt nicht nur in seine Richtung läuft, sondern mit einem Maß an Impulsivität.
+- Eine gründliche Durchsicht einzelner Aktien zeigt Stärke, Schwäche und Konsolidierung, statt nur die vermutete Marktstärke oder Marktschwäche.
 
 ## Funktionsweise
 

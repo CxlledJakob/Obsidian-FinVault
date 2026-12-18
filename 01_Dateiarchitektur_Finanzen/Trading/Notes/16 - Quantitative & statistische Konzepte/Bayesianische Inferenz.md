@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bayesianische Inferenz
@@ -117,6 +117,7 @@ aktualisiert: 2026-12-14
 - Bei Fondsmanagern und ihren Anlegern ist der Benchmark ein beobachtbares Portfolio, im Beispiel der S&P 500; eine Anzeige von Standard and Poor's nennt unabhängig erhobene 3,5 Billionen Dollar, die professionell mit dem Ziel angelegt sind, diesen Index zu schlagen.
 - In diesem Fall hat das Kriterium keinen justierbaren Parameter und macht die schärfsten überhaupt möglichen Prognosen.
 - Die Likelihoods müssen berechnet werden, bevor die Entscheidung beobachtet wird: Parameter nachträglich so zu setzen, dass sie die Beobachtung exakt erklären, und die Likelihood dann auf 1 zu setzen, macht eine hinreichend flexible Hypothese nach Popper (1977) unwiderlegbar und damit unwissenschaftlich.
+- Der Schlüssel des volatilitätsbasierten Ansatzes ist eine Art bayesianisches Schließen, das die Schätzungen von Volumen und Volatilität mit jedem frischen Satz von Marktbeobachtungen aktualisiert.
 
 ## Funktionsweise
 
@@ -139,6 +140,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Ohne diese fortlaufende Anpassung an die wechselnde Marktteilnahme bleiben Gewinne liegen, wenn der Handel anzieht, und in langsameren Märkten werden Gewinne nicht mitgenommen.
+- Das kann Frustration erzeugen und den folgenden Handel stören.
 
 ## Regeln und Kriterien
 

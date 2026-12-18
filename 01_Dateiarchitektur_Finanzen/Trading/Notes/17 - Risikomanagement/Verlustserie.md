@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verlustserie
@@ -100,6 +100,15 @@ aktualisiert: 2026-12-17
 - In Wahrheit ist jeder Trade unabhängig, und das Ergebnis des letzten hat keinerlei Bedeutung.
 - Nach einer Verlustserie wird das Risiko nicht erhöht, weil nichts garantiert, dass der nächste Trade ein Gewinner ist.
 - Die Verzerrungen in Schach zu halten und eine statistische Denkweise sichern, dass man vom korrekten Anwenden des Plans nicht abweicht.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen zwei aufeinanderfolgender Verlusttrades 25 Prozent, drei 12,5 Prozent, vier 6,25 Prozent und fünf etwas über 3 Prozent.
+- Bei 50 Trades im Jahr trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
+- Diese Serie muss das Konto überleben können.
+- Verliert man je Trade 10 Prozent des Anfangskapitals, muss man das verbleibende Geld wahrscheinlich verdoppeln, nur um breakeven zu sein.
+- Höchstens 1 Prozent des Kapitals je Trade lässt eine erwartbare Serie Konto und Psyche wahrscheinlich unversehrt.
+- Vlads Grenzen von 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat sollen sicherstellen, dass keine Serie ihn zu Fall bringt.
+- Verliert man auf der ersten von drei guten Ideen viel Geld, stehen die Chancen gut, die nächsten zwei kleiner und nervöser zu handeln.
+- Zwei oder mehr Methoden mit positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die Verlustserie einer Methode durch die Renditen der anderen.
+- Verluste, die das Portfolio zurückwerfen, werfen auch den Trader zurück und beeinträchtigen tendenziell den folgenden Handel.
 
 ## Funktionsweise
 

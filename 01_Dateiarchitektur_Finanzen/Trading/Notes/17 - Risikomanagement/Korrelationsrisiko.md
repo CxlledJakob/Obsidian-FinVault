@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Korrelationsrisiko
@@ -119,6 +119,10 @@ aktualisiert: 2026-12-14
 - Ende 2008 war die Korrelation über Aktien, Unternehmensanleihen aller Art, Rohstoffe und Mortgage-backed Securities sehr hoch, bei gleichzeitig stark gestiegener Risikoprämie und Volatilität.
 - In scharfen Abschwüngen wird die Korrelation von S&P 500 und langlaufenden US-Staatsanleihen in der Regel negativ, vor allem durch Flucht in Qualität in einer Rezession; Modelle mit konstanter Korrelation verfehlen das.
 - Scharfe Marktkorrekturen fallen mit steigender Volatilität und Korrelation zusammen, sodass Diversifikation zwischen Wertpapieren dann ausfällt.
+- ETFs haben zu höheren Korrelationen beigetragen, die Long/Short-Investing herausfordernder machen.
+- In Phasen hoher Marktvolatilität stiegen die Korrelationen zwischen den Positionen eines Managers deutlich, und das diversifiziert aussehende Portfolio verhielt sich nicht mehr als eines.
+- Wegen dieser Korrelationen nahm er in Phasen steigender Volatilität viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
+- Die Zyklen nach der Rückkehr an die Märkte hingen stärker mit den strukturellen Faktoren Volatilität, Korrelation und Sentiment zusammen als mit festen Zeitdauern und waren aperiodisch.
 
 ## Funktionsweise
 
@@ -129,6 +133,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Das sorgfältigere Überwachen der Volatilitätstrends und das Anpassen des Buchs an die Verschiebungen der Regime schwächten die Verluste deutlich ab.
+- Er hatte die wiederkehrenden Drawdowns für ein psychologisches Problem gehalten; sie kamen daher, dass Volatilitäts- und Korrelationsverschiebungen nicht erkannt und nicht angepasst wurden.
 
 ## Regeln und Kriterien
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Widerstand
@@ -314,6 +314,16 @@ aktualisiert: 2026-12-17
 - Ob der Bruch echt oder falsch ist, zeigt erst die Reaktion beim Test der Zone.
 - Die große Mehrheit solcher Ausbrüche scheitert, weil große Profis damit Liquidität aufbauen.
 - Die Handelszone ist der weiter zurückliegende Pivot oder die frühere Imbalance-Zone, in der mehrere Schwankungspunkte zusammenlaufen.
+- Gute Trade Location ist eine vorher festgelegte Unterstützungs- oder Widerstandszone, objektiv mit Ja oder Nein beantwortet.
+- Die Location allein kann den Einstieg begründen.
+- Gegentrades zur Intraday-Kontrolle, zum Momentum nach dem NYSE TICK oder zur größeren Zeitebene auf 30-Minuten- und Tageschart brauchen eine konservativere Location an dieser Zone.
+- Trades in Richtung der jeweiligen Kontrolle haben eine höhere Wahrscheinlichkeit, die Gewinnziele zu erreichen.
+- Mindestens zwei der Komponenten Location, Intraday-Kontrolle, Momentum und größere Zeitebene müssen auf jedem Trade zugunsten liegen.
+- Chris Britton vergleicht den Orderflow erfolgreicher Ausbrüche an einem Widerstandsniveau mit dem Orderflow von Failed Breakouts an diesem Niveau.
+- Der Unterschied ist, was der Orderflow tat.
+- Vor dem Markt markiert er Widerstand aus dem Value Area High, dem Value Area Low und dem VPOC des Vortags.
+- Am Chart und in der Markttiefe sucht er entstehende Widerstandsniveaus.
+- Das Video zeigt, warum an diesen Niveaus ein- oder nicht eingestiegen und warum ausgestiegen wurde.
 
 ## Funktionsweise
 
@@ -426,6 +436,10 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Je näher man dem Widerstandsniveau kommt, an dem logisch eine Reaktion zu erwarten ist, und je weiter man von der ursprünglichen Support-Zone entfernt ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
+- Stops werden überraschend oft an offensichtliche Widerstandsniveaus im Chart gelegt.
+- Zusammen mit Stops an Unterstützung und an festen Preisen aus Retracement-Prozenten oder Fibonacci-Niveaus sind diese Methoden ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Verschiebungen der Spekulantenaktivität nicht an.
+- Steigt das Volumen, werden solche Stops vom zufälligen Rauschen getroffen.
 
 ## Beispiele
 
@@ -496,6 +510,7 @@ aktualisiert: 2026-12-17
 - Bei Kupfer zeigte die Bündelung der Schlüsse zwischen Dezember 2010 und Februar 2011 auf Nettobasis, dass der Markt am Top des Aufwärtskanals nicht höher konnte.
 - Der September-2011-S&P bildete die Range um die Achse 1202,75 und machte um 13:55 ein Hoch bei 1212,50 ohne Follow-through. Der Upthrust testete den Punkt, an dem die Preise zuvor gebrochen waren.
 - Die Freeport-Range zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April hielt den größten Teil der nächsten fünf Sitzungen. Die Ausbruchsversuche am 26. und 28. April hielten nicht.
+- Die an Orens Markt angepasste Führung war, um die monatlichen Hochs zu erleichtern und um die monatlichen Tiefs aufzustocken.
 
 ## Unterschiedliche Quellenpositionen
 

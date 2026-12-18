@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Rebalancing
@@ -275,6 +275,8 @@ aktualisiert: 2026-12-17
 - Der Anfangsanteil der Equities beträgt 30 Prozent des Gesamtvermögens.
 - Hebt ein Anstieg des Marktniveaus diesen Anteil auf 40 Prozent, wird ein Achtel jedes Aktienbestands in Anleihen getauscht.
 - Senkt ein Marktrückgang den Anteil auf 15 Prozent, werden Anleihen verkauft und von jeder Aktie ein zusätzliches Drittel gekauft.
+- Nach größeren Läufen der Aktien im Buch sieht Allen die relativen Positionsgrößen an und entscheidet, ob das Portfolio neu gewichtet werden muss.
+- Auch wenn Trades im Portfolio bleiben, wird das Buch ständig angepasst, um verschobene Korrelationen und Faktorexposures auszugleichen.
 
 ## Risiken und Grenzen
 
@@ -315,6 +317,7 @@ aktualisiert: 2026-12-17
 - Die empfohlene Politik ohne Rebalancing hätte +117,6 Prozent gebracht, mit einem Rebalancing am 6. Oktober 1997 +199,4 Prozent; die Mehrgewinne gegen die Board-Politik betragen 475.935 und 1.359.826 Dollar.
 - In 0,62 Jahren stieg Berkshire um 60,4 Prozent und BioTime um 62,9 Prozent.
 - Der erwartete Medianunterschied zwischen 50 Prozent Margin und keinem Kredit beträgt 1.080.736 Dollar mal [exp(0,62 × 0,62) − exp(0,36 × 0,62)] = 236.316 Dollar oder 21,9 Prozent.
+- Die unerwünschte implizite Wette, long Midcaps und short Large Caps, wurde schnell rebalanciert.
 
 ## Unterschiedliche Quellenpositionen
 

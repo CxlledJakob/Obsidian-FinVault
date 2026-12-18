@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Fixed Fractional
@@ -168,6 +168,14 @@ aktualisiert: 2026-12-17
 - Das Konto soll trotzdem aktiv geführt und geschlossen werden, bevor diese Lage eintritt.
 - Das Exponentialmodell gehört zu den am weitesten verbreiteten, wegen seiner Einfachheit und weil es das Risiko relativ optimal zuteilt.
 - Bei niedrigem Kapital ist die Wirkung der Serien auf die Ertragskurve geringer; mit wachsendem Kapital beeinflussen die Trades die Equity Curve stärker.
+- Vlad, ein diskretionärer Trader von Devisen, Gold und DAX, setzt das maximale Verlustlimit auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat.
+- Diese Grenzen haben nach seiner Erklärung einen großen Teil des Stresses genommen, weil kein einzelner Trade und keine Serie von Trades ihn zu Fall bringen können.
+- Wer für Hedgefonds mit gehebeltem Kapital handelt, setzt fast sicher andere Prozentsätze. Ein Monatsverlust von 10 Prozent wäre an den meisten Orten, an denen Steenbarger gearbeitet hat, völlig unakzeptabel.
+- Drei Monate am unteren Verlustlimit würden verlangen, auf dem verbleibenden Kapital über 40 Prozent zu machen, nur um breakeven zu sein. Das will Steenbarger persönlich nicht.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen auf zwei aufeinanderfolgende Verlusttrades 25 Prozent, auf drei 12,5 Prozent, auf vier 6,25 Prozent und auf fünf etwas über 3 Prozent.
+- Setzt man 50 Trades im Jahr, trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
+- Erlaubt man sich, je Trade 10 Prozent des Anfangskapitals zu verlieren, kommt man wahrscheinlich an den Punkt, das verbleibende Geld verdoppeln zu müssen, nur um breakeven zu sein.
+- Erlaubt man sich, je Trade nicht mehr als 1 Prozent des Kapitals zu verlieren, beeinträchtigt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich nicht.
 
 ## Funktionsweise
 

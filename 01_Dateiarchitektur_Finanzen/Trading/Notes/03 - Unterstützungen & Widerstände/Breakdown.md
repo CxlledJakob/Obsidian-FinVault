@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Breakdown
@@ -81,6 +81,9 @@ aktualisiert: 2026-12-17
 
 ## Funktionsweise
 
+- Testet ein Markt ein Abwärtsniveau dreimal und prallt jedes Mal ab, das Volumen am dritten Prall lässt nach und der Anteil der Käufer an den Verkäufern, gemessen am Verhältnis von Upticks zu Downticks, bleibt recht bescheiden, dann ziehen die tiefen Preise das Kaufinteresse längerer Zeitebenen nicht an.
+- Bricht dann die Unterstützung, die dreimal gehalten hat, kommen frische Verkäufer herein, die zuvor die Dips gekauft haben.
+- Ein Abwärtsbruch der Unterstützung beschleunigt das Verkaufen derer, die überhebelt sind und Longs per Stop verlassen müssen, und er zieht das frische Verkaufen derer an, die den Breakout-Trade spielen.
 
 ## Voraussetzungen
 
@@ -92,6 +95,8 @@ aktualisiert: 2026-12-17
 - War der Tag vor dem Bruch sehr eng, legt ein Stop direkt über seinem Hoch den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
 - Die Breakout-Technik bleibt gültig, Elder nutzt sie aber selten.
 - Shorts auf einem Stop unter Tag 18 werden mit einem Stop über dem Hoch von Tag 17 geschützt. Der Stop wird danach auf das Hoch von Tag 19 gesenkt.
+- Bei nachlassendem Kauf auf dem Prall und der Aussicht auf eine Preisausdehnung nach dem Abwärtsbruch sieht das Faden des Pralls, angelehnt an die jüngsten Hochs, nach Chance zu Risiko gut aus.
+- Die Hypothese ist situativ und nicht allgemein und prognostisch: Sie synthetisiert die Lage mit dem Wissen, wie Händler denken.
 
 ## Regeln und Kriterien
 

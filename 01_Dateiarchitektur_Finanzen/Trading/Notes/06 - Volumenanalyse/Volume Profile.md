@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volume Profile
@@ -90,6 +90,12 @@ aktualisiert: 2026-12-17
 - Das Composite soll das Rauschen kurzer Zeitrahmen beseitigen und den längerfristigen Kontext besser zeigen.
 - Das feste Composite zeigt die Volumenverteilung über einen vorher bestimmten Zeitraum und ändert sich nicht, außer der gewählte Zeitraum läuft noch.
 - Das variable Composite zeigt das gehandelte Volumen aller Preisniveaus, die aktuell im Chart liegen; wird der Chart verschoben, ändert sich das Profil.
+- Die Market-Profile-Darstellung half den elektronischen Market-Makern, ihren Denkprozess festzuhalten.
+- Verankert wurde er durch das Volumen, das auf den Preisniveaus umgesetzt wurde, und damit die Wahrnehmung von Value und von Bewegungen weg von der Value.
+- Daran sahen sie, wann höhere oder tiefere Preise Geschäft anziehen und wann Preise abseits der Value die Aktivität abschalten.
+- Was die belasteten Trader vor allem brauchten, war eine Auffassung der Aktion von Volumen am Preis, die erklärt, warum der Markt sich so bewegt.
+- Bleiben Orderflow und die Dynamik von Preis und Volumen unverständlich, helfen psychologische Interventionen bei den Handelsentscheidungen nicht.
+- Weniger erfolgreiche Trader konzentrierten sich auf den Preis allein, lasen jeden höheren oder tieferen Preis als Trend und wurden von Umkehren häufig verwirrt.
 
 ## Voraussetzungen
 

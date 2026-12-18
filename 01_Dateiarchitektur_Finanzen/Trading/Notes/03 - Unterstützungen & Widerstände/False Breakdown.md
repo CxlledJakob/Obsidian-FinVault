@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # False Breakdown
@@ -110,6 +110,9 @@ aktualisiert: 2026-12-17
 - Kakao brach am 18. Mai unter 2196 auf 2170 und schloss wieder darüber, ohne scharfe Volumenausweitung und ohne Zustrom neuen Verkaufs. Am 2. Juli fiel der Kurs auf 2158, einen Punkt unter das vorige Tief, bei mäßigem Volumenanstieg.
 - Am 6. August 2003 schloss IBM nach dem Bruch unter die zweimonatige Range deutlich über dem Tagestief und auf der Höhe des Rangebodens, ohne Volumenanstieg. Der versuchte Bruch war ein Fehlschlag.
 - Am 2. Januar sprach das winzige Volumen beim leichten Bruch für ein Auswaschen schwacher Longs und nicht dafür, dass Angebot die Nachfrage überwand.
+- Nach schwachen Schlagzeilendaten fielen die Aktien sofort, und der Händler sagte einen großen Preisbruch an; Festverzinsliches lief bereits Richtung unverändert, NASDAQ-Aktien hielten deutlich über den Overnight-Tiefs, und eine der Schlüsselzahlen der Veröffentlichung war nicht besonders schwach.
+- Aus dieser Sicht sah die Verkaufsreaktion eher wie ein Fakeout aus als wie ein tragfähiger Shakeout, der Händler bestand aber auf der Preisbestätigung.
+- Binnen Minuten wurde er zum Stop gezwungen, weil die Verkäufer der Nachricht von einer Kaufwelle gefangen wurden.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Point of Control
@@ -35,6 +35,8 @@ aktualisiert: 2026-12-17
 - Der Point of Control ist der fairste Preis, zu dem im Day-Timeframe gerade Geschäft gemacht wird.
 - Der VPOC, Volume Point of Control, ist das Niveau mit dem höchsten Handelsvolumen des gesamten Profils.
 - Im Beispiel wird der zweite Take Profit am VPOC der alten Hochvolumen-Zone gesetzt, die der Distributionsstruktur entspricht.
+- Chris Britton markiert vor dem Markt den VPOC des Vortags zusammen mit Value Area High und Value Area Low als wichtige Unterstützungs- und Widerstandsniveaus.
+- Die Markttiefe wird zusätzlich zum Chart gelesen, um entstehende Niveaus um diese Marken zu sehen.
 
 ## Funktionsweise
 

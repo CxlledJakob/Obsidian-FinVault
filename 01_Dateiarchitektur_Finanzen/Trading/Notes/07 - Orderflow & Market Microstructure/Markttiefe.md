@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Markttiefe
@@ -37,6 +37,21 @@ aktualisiert: 2026-12-11
 - Dem Kapitalmarkt fehlt im technischen Sinn meist die Breite und Tiefe des Geldmarkts: die Spanne zwischen Bid und Asked ist größer, und die Preisänderung aufeinanderfolgender Abschlüsse ist in der Regel größer.
 - Ein aktiver Sekundärmarkt setzt eine große ausstehende Menge voraus. Jede wöchentliche Treasury-Bill-Auktion umfasst mehrere Milliarden Dollar, sodass ein Geschäft über mehrere Millionen den Markt kaum stören sollte. Länger laufende Emissionen sind kleiner, und eine große Order kann den Preis dann deutlich bewegen.
 - Ratings machen dünne Märkte effizienter, weil der Käufer auf andere Papiere derselben Rating- und Laufzeitklasse ausweichen kann, statt eine einzelne kleine Emission leerzukaufen. Im Beispiel sind das Aa-geratete Industrieanleihen mit Fälligkeit in den nächsten 10 bis 15 Jahren.
+- Klassische Scalper beziehen ihre Hinweise aus schnellen Verschiebungen auf dem Markttiefe-Bildschirm. Diese zeigen, wie Nachfrage und Angebot an wichtigen Preisniveaus aufgereiht sind.
+- Diese schnelle Lesart der Markttiefe ist der Kern der Mustererkennung: sich rasch bewegende Märkte lesen und entschlossen handeln.
+- Kingstree in Chicago stellte ab 2003 Liquidität in elektronischen Futures-Märkten, besonders in Produkten von CME und CBOT, und die Trader platzierten hunderte Geschäfte am Tag.
+- Dafür war das Lesen des Orderflows aus den Bildschirmen der Markttiefe nötig und das gleichzeitige Führen von Bids und Offers im Buch.
+- Die sehr erfolgreichen Trader verfolgten große Trades und hohes Volumen auf bestimmten Preisniveaus und reagierten schnell auf Angebot und Nachfrage dort.
+- Sie hatten ein klares Bild, wer im Markt war und was diese taten, und teilten das oft mit engen Kollegen.
+- Weniger erfolgreiche Trader benannten nicht, wer im Markt war und was diese taten, und wurden von Marktumkehren häufig verwirrt.
+- Zog das Volumen an und wurden die Preise volatil, wurden die weniger erfolgreichen überwältigt und schalteten ab, sobald der Markt ungewöhnlich geschäftig wurde.
+- Chris Britton, diskretionärer Daytrader in 10-Jahres-Note und 30-Jahres-Bond-Futures, liest für das Handelsgefühl die Markttiefe.
+- Ein Chart stützt die Markttiefe, um entstehende Unterstützungs- und Widerstandsniveaus zu sehen.
+- Die Voranalyse markiert wichtige Unterstützung und Widerstand, darunter Value Area High, Value Area Low und VPOC des Vortags.
+- Das Video zeigt den Orderflow in der Markttiefe, warum ein- oder nicht eingestiegen wurde und in manchen Fällen, warum ausgestiegen wurde.
+- Der Vergleich des Orderflows erfolgreicher und gescheiterter Ausbrüche trainiert das Lesen der Markttiefe.
+- Die Bibliothek hält Best Setups und vermeidbare Fallen fest.
+- Das fertige Video ist 10 bis 30 Minuten lang, je nach Zahl der Trades, und enthält Notizen zu Hinweisen, die er erkannt oder verpasst hat.
 
 ## Funktionsweise
 
@@ -46,6 +61,11 @@ aktualisiert: 2026-12-11
 
 ## Anwendung im Trading
 
+- Maxwell las am Depth-of-Market-Schirm, wann Käufer auf einem bestimmten Niveau hereinkamen oder es verließen und ob Käufer ein vorheriges Hoch oder Verkäufer ein vorheriges Tief nehmen konnten.
+- Je größer der Orderflow, desto größer die Gelegenheit, Bullen und Bären in schlechten Positionen zu finden. In langsamen Phasen saß er überwiegend, weil dort niemand im Markt war.
+- Als größere Handelsfirmen zunehmend Ausführungsalgorithmen nutzten, um den besten Preis zu bekommen, bewegten sich die Preise anders als früher, und die alten Arten, Kauf- und Verkaufsniveaus zu lesen, funktionierten nicht mehr.
+- Emotional Edgar liest an einem Blick auf den Markttiefe-Bildschirm, ob Market Maker den Markt dominieren oder ob directionale Spekulanten breit beteiligt sind. Das meiste Geld macht er, wenn die Spekulanten beteiligt sind.
+- Er fadet diese Spekulanten mit großer Größe, sobald sie offside sind und den Preis nicht mehr höher oder tiefer treiben können. In ruhigen Märkten kann er Kapital ausbluten; in beschäftigten, einseitigen Märkten kann er bedeutende Beträge verdienen.
 
 ## Regeln und Kriterien
 

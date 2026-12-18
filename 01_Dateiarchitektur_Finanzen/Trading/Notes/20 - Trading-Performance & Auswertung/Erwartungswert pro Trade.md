@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Erwartungswert pro Trade
@@ -131,6 +131,10 @@ aktualisiert: 2026-12-17
 - Für nachhaltige Profitabilität muss dieser durchschnittliche Gewinn je Trade größer als null sein; der Wert muss positiv sein, und je höher er ist, desto besser.
 - Bei 80 Prozent Verlusten und einem Verhältnis über 4 bleibt der Wert positiv, weil jeder Verlust 1 abzieht und jeder Gewinn 4 addiert.
 - Bei einer Trefferquote von 70 Prozent und einem Verhältnis von 0,4 ist der Wert negativ, weil jeder Gewinn 0,4 addiert und jeder Verlust 1 abzieht.
+- Im Beispiel ist der Edge positiv bei 50 Prozent Gewinnquote und einem durchschnittlichen Gewinn von 110 Prozent des durchschnittlichen Verlusts, negativ bei 50 Prozent und 90 Prozent, und null, wenn Gewinn- und Verlustgröße gleich sind.
+- Über 100 Trades wird dieser Edge sichtbar. Über etwa 10 oder 20 Trades dominieren zufällige Serien.
+- Ein kleiner Edge wird nach genügend Fällen sichtbar. Deshalb ist weiteres Setzen in Las Vegas sinnvoll, solange die Odds mit einem sind.
+- Alles auf eine einzelne Wette zu setzen, sucht den Ruin, weil die Zufälligkeit des Pfades aus dem Spiel nehmen kann. Mäßige Einsätze bei konstantem Edge lassen mehr Wetten den Zufall überwinden.
 
 ## Funktionsweise
 
@@ -164,6 +168,10 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Bei den meisten kurzfristigen Systemen sind die Gewinne kleiner als die Verluste, manchmal entsteht ein negativer Erwartungswert, und ein einzelner großer Verlust kann das ganze System ruinieren.
+- Die Sichtbarkeit des Edge über 100 oder mehr Trades gilt besonders dann, wenn keine Strategie mit hoher Trefferquote und hohem Blowup gefahren wird, wie das nackte Verkaufen von Optionen.
+- Bei einer rein diskretionären Strategie lässt sich über eine begrenzte Zahl von Trades nicht wirklich wissen, ob die Performance auf Glück oder Können beruht.
+- Lässt sich eine Strategie objektiv und ohne Overfitting historischer Daten backtesten, kann man einen vernünftigen Satz von Leistungserwartungen bilden, auch ohne jüngsten Echtzeithandel.
+- Bei nur einigen Trades je Woche oder Monat kann ein ganzes Jahr schwächerer Performance Zufallspech sein.
 
 ## Beispiele
 

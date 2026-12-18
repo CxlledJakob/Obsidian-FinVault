@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Regelbasiertes Handelssystem
@@ -385,6 +385,17 @@ aktualisiert: 2026-12-17
 - Drei Methoden sind Price Action, Volume Spread Analysis und die Wyckoff-Methode; zuerst ein Plan und eine Strategie, später mehr als ein System.
 - Was in den Werkzeugkasten kommt und was verworfen wird, wird ohne Shortcut durch Analysieren und Ausprobieren jeder Option bestimmt, bis die passendste feststeht.
 - Der Plan ist lebend und wird mit Erfahrung und erlebten Situationen aktualisiert.
+- Regeln verwandeln Best Practices in Gewohnheiten, und Gewohnheiten geben Konsistenz in sich ändernden Märkten.
+- Ein System besteht aus spezifischen Regeln für Einstieg, Ausstieg mit Verlust, Ausstieg mit Gewinn und Positionsgröße.
+- Die Regeln können zu Persönlichkeit und Temperament passen und sollen testbar sein.
+- Backtests haben Grenzen, einige Backtests helfen aber zu wissen, was zu erwarten ist, damit normale Drawdowns nicht überraschen.
+- Den Markt täglich oder wöchentlich ohne Regeln anzugehen wäre ein Fehler.
+- Der Trader kontrolliert nur die eigenen Reaktionen, deshalb sollen Systeme angewendet werden, und die besten Systeme sind oft einfach.
+- Tabellenkalkulationen können als Umsetzungswerkzeug dienen, und leichte Programmierkenntnisse tragen weit.
+- Viele der besten Trader entscheiden diskretionär, geleitet von expliziten und getesteten Regeln.
+- Aus Volumen, Lage zur längeren Zeitebene und Tageszeit wurde eine Checkliste, die nur hoch bewertete Breakout-Trades zuließ. Durch tägliche Wiederholung wurden die Kriterien zu Handelsgewohnheiten.
+- Regeln zu Volumen und direktionaler Schiefe in den Eröffnungsminuten steuern, ob der Tag selektiv, opportunistisch oder gar nicht gehandelt wird.
+- David Blairs Prozess sucht Ausbrüche aus Preisboxen zur Fortsetzung oder Umkehr, ausgelöst auf Wochen- und Tageszeitebene, mit Watchlist und eigens gebauten Indikator-Alerts.
 
 ## Funktionsweise
 

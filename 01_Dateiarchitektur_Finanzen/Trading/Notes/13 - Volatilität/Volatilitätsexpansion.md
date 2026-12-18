@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätsexpansion
@@ -31,6 +31,14 @@ aktualisiert: 2026-12-15
 - Die Volatilität steigt typischerweise, wenn ein Markt populär wird und Massenhysterie herrscht. Es kann dann viel Gewinnpotenzial geben, das Risiko ist aber viel größer als der mögliche Gewinn.
 - Eine dramatisch geänderte Volatilität verändert die Risikoparameter des Trades. Steigende Volatilität nach dem Einstieg ist deshalb ein Grund, Gewinne mitzunehmen.
 - Im San-Francisco-Fall bereitet sich der Trader auf den Ausstieg vor, während die Preisvolatilität in die Zielzone um 49 Dollar beschleunigt, nach dem Lauf von 43 auf 49 Dollar und bei extrem großem Volumen.
+- Wer Volumen und Volatilität im Verlauf des Trades nicht verfolgt, steigt leicht zu früh aus, wenn die Volatilität expandiert.
+- Bewegungen höherer Volatilität dehnen sich eher aus als Bewegungen niedrigerer Volatilität, die eher auslaufen und umkehren.
+- Das gilt besonders bei frischen Preishochs oder -tiefs und beim Verlassen früherer Preisspannen.
+- Nach dem Scheitern einer kritischen Masse von Aktien, den Anstieg zu tragen, steigen Verkauf, Volumen, Volatilität und Korrelation.
+- Der Absprung der breiten Durchschnitte aus einem Tief setzt typischerweise erhöhtes Volumen und erhöhte Volatilität fort.
+- Dorthin zu gehen, wo das Volumen ist, kann die Volatilität auf die Seite des kurzfristigen Traders bringen.
+- Ideal sind Gelegenheiten, in denen Richtung und Volatilität gemeinsam zugunsten der Position laufen.
+- Backtests zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
 
 ## Funktionsweise
 

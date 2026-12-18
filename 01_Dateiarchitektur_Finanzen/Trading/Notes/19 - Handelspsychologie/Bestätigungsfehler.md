@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bestätigungsfehler
@@ -257,6 +257,19 @@ aktualisiert: 2026-12-17
 - Weil man den Fehler nicht zugeben will, sucht man selektiv Information, die zum eigenen Denken passt, und ignoriert alles, was den Überzeugungen widerspricht.
 - Das verstärkt die Meinung und erlaubt, weiter an der ursprünglichen Idee zu glauben.
 - Damit verwandt gibt Anchoring der zuerst erhaltenen Information größeres Gewicht als späterer Information, die der ersten widerspricht.
+- Ein Bestätigungsfehler liegt vor, wenn Information ausgewählt verarbeitet wird, die die eigene Sicht stützt.
+- Die Verhaltensfinanzierung findet bei Investoren und Tradern durchgängig Bestätigungs- und Überkonfidenzverzerrungen.
+- Park und Kollegen untersuchten südkoreanische Investoren auf Online-Foren. Die Verarbeitung der Beiträge spiegelte Bestätigungsfehler: Die Trader lasen vorzugsweise Beiträge, die ihrer Sicht am meisten zustimmten.
+- Wer den stärkeren Bestätigungsfehler zeigte, zeigte auch größere Überkonfidenz in seinen Ideen, handelte tendenziell häufiger und verlor tendenziell mehr Geld als Teilnehmer mit geringerer Überzeugung.
+- Chatrooms können zu Echokammern werden und massive Bestätigungsfehler erzeugen.
+- Wenn die Kollegen mit einer Idee Geld zu verdienen beginnen, ist es schwer, sich als der Einzige zu fühlen, der den Trade verpasst.
+- Die tägliche Durchsicht der Charts der besten Aktien bekämpft den Bestätigungsfehler, weil eine gründliche Prüfung einzelner Aktien Stärke, Schwäche und Konsolidierung zeigt, statt die eigene These eines starken oder schwachen Marktes aufzuzwingen.
+- Wer den Märkten erlaubt, ihre Geschichte zu erzählen, erfasst eher entstehende Muster, als eigene Muster aufzuzwingen.
+- Wer auf den Basisfall fixiert und im Bestätigungsfehler verriegelt ist, erwägt keine alternativen Szenarien und keine Reaktion darauf.
+- Die Überraschung durch Möglichkeiten, die vorhersehbar waren, versetzt in Stress, beeinträchtigt die Wahrnehmung und senkt die Fähigkeit, ruhig nach dem vorherigen Plan zu handeln.
+- Ein Verstoß gegen den Tradingplan geht oft auf fehlende Planung zurück, die Überraschung, Frustration und emotionale Störung erzeugt.
+- Handlungen, die im Rückblick unfassbar wirken, entstehen oft daraus, so auf die kurzfristige Aktion und ein einziges Marktszenario verriegelt zu sein, dass die Gesamtlage und mehrere Möglichkeiten nicht geplant werden.
+- Szenarioplanung am Vorabend, unabhängig von der Wahrscheinlichkeit, hält die Offenheit für mehrere Möglichkeiten und wirkt dem Verriegeln auf einen Basisfall entgegen.
 
 ## Funktionsweise
 
@@ -329,6 +342,9 @@ aktualisiert: 2026-12-17
 - Zuerst eine unvoreingenommene Entscheidung auf dem langfristigen Wochenchart treffen, bevor man den Tageschart auch nur ansieht.
 - Es sieht gut aus ist kein System. Nach einem Aktientipp oder einem davonlaufenden Trend leicht in Begeisterung zu geraten ersetzt keine definierte Strategie.
 - Eine schlechte Lage ist in dem Augenblick zu verlassen, in dem man sieht, dass man falsch liegt, statt hartnäckig zu wünschen und zu hoffen, am Ende doch bestätigt zu werden.
+- Die Heath-Brüder nennen in Decisive (2013) gegen Überkonfidenz unter anderem Multitracking, also das gleichzeitige Erwägen mehrerer Alternativen, und das aktive Prüfen der Gegenseite der eigenen Überzeugungen. Das gemeinsame Element ist kognitive Flexibilität.
+- Eine alternative Zukunft lässt sich erst verfolgen, wenn Alternativen überhaupt vorstellbar sind. Das gilt, sobald man nicht mehr funktional fixiert ist wie die Versuchspersonen in Dunckers Studie.
+- Wer festlegt, was er bemerken müsste, wenn die Idee stimmt, prüft die Idee wirklich und fällt nicht dem Bestätigungsfehler zum Opfer.
 
 ## Risiken und Grenzen
 
@@ -338,6 +354,12 @@ aktualisiert: 2026-12-17
 - Begeisterung macht für Suggestion und sensationelle Information empfänglich und lässt Schlagzeilen und Trader-Chat nachahmen. Die Reaktionen werden viszeraler und weniger zerebral, je weiter der Kurs negativ vom Einstieg weg läuft.
 - Ehrgeiz und Durchhaltevermögen, die im Unternehmen helfen, werden im Markt zur Weigerung, die Position zu ändern, obwohl der Trend sich geändert hat.
 - Von 2003 bis 2006 erreichten den Autor viele Nachrichten mit der These, der Markt müsse fallen, während er weiter stieg.
+- Gerade wenn man sich beim Trading am besten fühlt, fällt man Überkonfidenz, Bestätigungsfehlern und Kontrollillusionen zum Opfer.
+- Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen. Man wird Opfer von Bias-Blindspots, wenn das Bewusstsein für Faktoren verloren geht, die einen verzerren können.
+- Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird. Stimmungen ändern die Anfälligkeit stark: Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- DeVries und Kollegen: In einer regelbasierten Aufgabe war die Entscheidung in fröhlicher Stimmung schlechter als in traurigerer, weil die Personen sich eher von jüngsten Ergebnissen leiten ließen als von der logischen Analyse der Regeln (2012, S. 3).
+- Zu oft gilt eine kreative Einsicht als gültig, nur weil sie sich so anfühlt; das ist gefährlich wegen der Neigung zu kognitiven Verzerrungen und der blinden Flecken gegenüber den eigenen Verzerrungen.
+- Händler können sich einreden, bestimmte Chartmuster hätten bullische oder bärische Bedeutung; ohne echtes Eintauchen in Preis- und Volumendaten und ohne Inkubation der Beobachtungen kann das Gefühl von Richtungssicherheit kaum mehr sein als ein Recency Bias.
 
 ## Beispiele
 
@@ -355,6 +377,12 @@ aktualisiert: 2026-12-17
 - Graham misstraute Führungskräften und besuchte das Management ungern; manche Führungskräfte lügen.
 - Ein demoralisierter Trader zahlt für ein backgetestetes, computergestütztes System, das für 3.000 Dollar als unfehlbar angeboten wird, und nach dessen Selbstzerstörung erneut für ein Handbuch, das Gewinnen über Mond, Sterne oder Uranus verspricht.
 - Glaubt man, eine Aktie werde steigen, sucht und akzeptiert man jede Information, die diese Annahme bestätigt, auch dann, wenn sie sachlich keine Grundlage hat.
+- Maxwell erklärte den Rückgang seiner Profitabilität als Stress, Burnout, Hochgeschwindigkeitsalgorithmen und pures Pech. Jede dieser Deutungen hielt den Status quo.
+- Jedes Mal, wenn er an den Punkt kam, seinen Marktansatz wirklich zu ändern, traf er auf eine Gewinnserie und redete sich ein, der Markt komme zurück. Erst nachdem Hoffnung viele Male geweckt und enttäuscht worden war, suchte er Hilfe.
+- Niemand wollte den Short in der gehypten Aktie verpassen, falls sie endlich brach, und deshalb gaben die Händler die Idee nur ungern auf, während die Gewinne erodierten.
+- Eileen sah, dass ihre Kollegen in der Short-Idee feststeckten: Die Aktie fiel kurz und sprang jedes Mal auf neue Hochs, und sie shorteten wieder und wieder.
+- Die Händler schrieben die Verluste schlechter Disziplin zu; die eigentliche Ursache war, dass sie die Veränderung des Marktcharakters nicht erkannten und so handelten, als funktionierten ihre Setups zu jeder Zeit in jedem Markt.
+- Zusätzliche passende Daten, etwa Aussagen von Notenbankern oder Konjunkturdaten unter dem Konsens, beweisen eine Idee nicht endgültig, geben aber die Zuversicht zum Handeln, sofern vorher feststeht, was bei einer richtigen Idee auffallen müsste.
 
 ## Unterschiedliche Quellenpositionen
 

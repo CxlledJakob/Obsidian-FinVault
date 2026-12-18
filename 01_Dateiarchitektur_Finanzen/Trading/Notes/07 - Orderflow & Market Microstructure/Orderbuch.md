@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-18
 ---
 
 # Orderbuch
@@ -53,9 +53,13 @@ aktualisiert: 2026-11-01
 
 ## Anwendung im Trading
 
+- Klassische Scalper lesen das Orderbuch über schnelle Verschiebungen der Markttiefe, die zeigen, wie Nachfrage und Angebot an wichtigen Preisniveaus stehen, und handeln darauf entschlossen.
+- Was für den Scalper das Signal aus dem Orderbuch ist, ist für den Investor Rauschen. Schon der kurzfristige Positionstrader, der Stunden bis wenige Tage hält, muss die kurzfristigen Muster übersehen, die das tägliche Brot des Scalpers sind.
 
 ## Regeln und Kriterien
 
+- Bei hohem Volumen und hoher Liquidität im Buch waren auch größere Trades eher profitabel.
+- Die Ausführung wurde besser, indem er die Orders über die Zeit verteilte und so wenig sichtbar wie möglich ließ.
 
 ## Risiken und Grenzen
 
@@ -65,6 +69,11 @@ aktualisiert: 2026-11-01
 - Die NBBO-Sizes sind allgemein gesunken; bei AAPL oft nur ein paar hundert Aktien, bei SPY auf ARCA oft unter 10.000.
 - Große institutionelle Orders werden in winzige Child Orders zerlegt und über den Tag sowie verschiedene Plätze gestreut.
 - Selbst historische Daten des gesamten Orderbuchs bestimmen den Gewinn einer Hochfrequenzstrategie nicht, weil er von den Reaktionen der anderen Marktteilnehmer abhängt und die eigene Order dieses Verhalten ändern kann.
+- Joes relativ große ruhende Orders im Buch wurden ausnahmslos getroffen, und der Markt handelte danach schnell gegen ihn.
+- Algorithmen, die das Buch laufend überwachen und modellieren, erkennen Ungleichgewichte und nutzen sie auf sehr kurzen Zeitebenen aus. Viele hundert ES-Kontrakte oder mehr als ruhende Order waren eine leichte Beute.
+- Ab einem bestimmten Anteil der Order oder Position am durchschnittlichen Ein-Minuten-Volumen stiegen die Chancen dramatisch, dass der Trade gegen ihn lief.
+- Größere Size in hochüberzeugten Ideen erhöhte die Sichtbarkeit und die Verwundbarkeit im Buch. Trefferquote und Profitabilität dieser Ideen lagen unter denen der randständigeren Trades.
+- Nach einer Serie kleiner Gewinner vergrößerte er die Positionen und wurde aus dem Buch herausgepickt, sodass die früheren Gewinne ausgelöscht wurden.
 
 ## Beispiele
 

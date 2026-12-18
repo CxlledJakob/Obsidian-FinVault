@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Lead-Lag-Beziehung
@@ -94,6 +94,21 @@ aktualisiert: 2026-12-17
 - Am 25. September 2012 mussten Hunderte Aktien auf Wellen- oder Renko-Charts dieselbe bärische Botschaft zeigen wie der S&P.
 - Der Abverkauf von Union Pacific zum Tief um 11:54 Uhr EDT begann etwa acht Minuten nach dem Fall des S&P unter 1455; UNP hielt weitere 21 Minuten, bevor es dem S&P folgte, und diese Verzögerung hätte dem UNP-Handel genutzt.
 - Das Volumen eines einzelnen 10-Cent-Abwärts-Bricks von UNP, 128k um 11:54 Uhr, übertraf die 60-Cent-Aufwärtswelle mit 104k; das Wellenvolumen des Rückgangs übertraf die beiden vorherigen Aufwärtswellen zusammen.
+- Was der breite Markt künftig vorbereitet, wird oft von dem telegrafiert, was führende Aktien jetzt tun.
+- 2007 führten Finanzaktien die Marktschwäche an, die sich 2008 voll zeigte.
+- Die Wirkung aktivistischer Zentralbanken, die Anleihen kaufen und Liquidität zuführen, zeigte sich zuerst im Devisenhandel und erst mit der Zeit in den Aktien.
+- Globale wirtschaftliche Schwäche kann zuerst in den Emerging Markets oder in einer bestimmten Region Europas erscheinen und sich erst später auf andere Volkswirtschaften ausbreiten.
+- Schwäche im Ausland ist oft ein Vorbote heimischer Schwäche.
+- Ein Makrothema ist häufig in einem oder zwei Märkten am deutlichsten und noch nicht in dem Markt, auf den man selbst schaut.
+- Steigen Aktien in Europa und Asien, prüft Steenbarger, wie diese Hausse auf die US-Eröffnung übergreift.
+- Sehr oft führt ein Sektor oder eine Assetklasse die breite Änderung an und liefert Hinweise auf die spätere Marktänderung.
+- 2000 führte die relative Schwäche der Technologieaktien den späteren breiten Rückgang an, 2007 die relative Schwäche der Finanzaktien.
+- 2003 und 2009 half die Lockerung der monetären Bedingungen durch die Fed, die Aktien höher zu treiben.
+- An diesen Markttiefs machten weniger Aktien frische 52-Wochen-Tiefs als Monate zuvor. Die Aufwärtsverschiebung der Breite nahm die späteren Rallyes vorweg.
+- Der kumulative TICK gipfelt nicht selten vor dem Preis, und einzelne TICK-Werte bilden vor dem Preis einen Boden.
+- Das Momentum des kumulativen TICK, gemessen als Änderung über x Tage, neigt dazu, in mittleren Zyklen vor dem Preis zu gipfeln und zu boden.
+- Ist der US-Dollar gegenüber dem Euro oben, prüft Steenbarger andere Dollar-Kreuzungen, um allgemeine Dollarstärke von Euroschwäche zu unterscheiden.
+- US-Wirtschaftsstärke ließ Trader eine höhere Wahrscheinlichkeit von Fed-Zinserhöhungen einpreisen: Der Dollar blieb wegen erwarteter Zinsdifferenzen stark, Festzins wurde im Hinblick auf höhere Zinsen verkauft, und Aktien im Hinblick auf den Entzug der monetären Stimuli.
 
 ## Funktionsweise
 

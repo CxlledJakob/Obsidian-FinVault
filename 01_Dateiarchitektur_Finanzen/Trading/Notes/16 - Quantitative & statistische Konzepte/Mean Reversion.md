@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Mean Reversion
@@ -515,6 +515,16 @@ aktualisiert: 2026-12-17
 - Gelegentlich ist dieser Trade der Start einer vollen Umkehr, in den meisten Fällen aber nicht.
 - Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Chance-Risiko-Verhältnis.
 - Trendfolge-Strategien haben im Vergleich dazu tendenziell niedrigere Trefferquoten und ein höheres Verhältnis.
+- John Ehlers, bekannt für seine MESA-Arbeit zu Marktzyklen, definiert die Zeitreihe eines Assets als Ergebnis einer linearen Trendkomponente und einer zyklischen Mean-Reversion-Komponente.
+- Dominiert die zyklische Komponente, soll man Stärke und Schwäche faden. Dominiert die lineare Komponente, soll man als Trendfolger handeln.
+- Erfolg liegt weder im dauerhaften Momentum-Trader noch im dauerhaften Mean-Reversion-Trader. Ausdauernde Bullen und Bären treffen am Ende auf Kummer. Der Schlüssel ist Flexibilität gegenüber wechselnden Umgebungen.
+- Bis 2013 waren die folgenden Fünf-Tage-Renditen klar unternormal, nachdem ein großer Anteil der S&P-500-Aktien auf Fünf-Tage-Hochs geschlossen hatte; das war eine deutliche Tendenz zur Mean Reversion.
+- Ab 2013 brachte solche Fünf-Tage-Stärke weitere Stärke, also Momentum, während die Zentralbanken die Nullzinspolitik fortsetzten und Geld in Aktien suchte.
+- Nach der Rückkehr zum Handel waren viele kurzfristige Muster, die zuverlässig gewesen waren, nicht mehr profitabel, besonders die kurzfristigen Mean-Reversion-Muster in Aktien.
+- Phasen nachlassender Breite, bullischen Sentiments und niedriger Volatilität bei Aktien führen typischerweise zu unternormalen Renditen.
+- Anhaltende Marktanstiege folgen häufig auf heftige Ausverkäufe, wenn die Mehrheit des Publikums bärisch und defensiv ist.
+- Im Beispiel des quantitativen Aktienhändlers zeigen historische Analysen, dass Preise über die Zeit zu einem bestimmten Vielfachen der realisierten Gewinne zurückkehren; nach einem geopolitischen Abverkauf, der die Firma mitzog, war sie aus Sicht des Modells fundamental unterbewertet, und der Trade war long.
+- Die Kombinationen von Kauf und Verkauf führten zu quantitativen Modellen, die Momentum gegen Mean Reversion prognostizieren.
 
 ## Funktionsweise
 
@@ -635,6 +645,8 @@ aktualisiert: 2026-12-17
 - Für einen Trade gegen den Trend ist der naheliegendste Filter ein Preis, der weit von einem gleitenden Durchschnitt entfernt ist.
 - Für eine mögliche überkaufte Lage und eine Verkaufsgelegenheit werden Titel gesucht, die 40 oder 50 Prozent über dem gleitenden Durchschnitt von 50 Perioden liegen.
 - Der Markt muss dann noch nicht zur Rückkehr zum Mittel bereit sein; wenn die Rückkehr eintritt, ist ein erheblicher Abstand zu einem solchen Durchschnitt aber eine notwendige Bedingung, und der Filter ist dafür eine gute Prämisse.
+- Für kurzfristige Trader, die in ruhigen, nichtvolatilen Phasen Gewinne zurückgeben, ist eine Anpassung, die relativen Bewegungen der Instrumente zu folgen und Gelegenheiten zu faden, wenn diese in nichtvolatilen Umgebungen aus dem Lot geraten.
+- Unter den Anpassungen, die ein bedrohtes Geschäft erwägen kann, steht der Handel von Mean-Reversion-, Spannen- und Umkehrmustern gegenüber Momentum-, Trend- und Fortsetzungsmustern.
 
 ## Regeln und Kriterien
 
@@ -747,6 +759,10 @@ aktualisiert: 2026-12-17
 - Die lehrbuchmäßige Reversion des Paares FRE und SAI endet mit der Übernahmeankündigung vom 20. August 1998. Bis zum 6. August hatte sich der Spread auf mehr als das Doppelte des jüngeren historischen Maximums geweitet.
 - Das neue Paradigma ist noch unausgeformt und mischt bei steigender Interstock-Volatilität eine fortgesetzte Variante des alten Reversionsparadigmas mit dem neuen Trend- und Umkehrparadigma.
 - Eine Kontertrend-Strategie läuft Gefahr, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
+- Wer sich als Fader von Marktextremen definiert, öffnet sich dem Überrolltwerden durch starke Momentum-Bewegungen.
+- Nähert sich der Markt der Ober- oder Unterseite einer Range, kann die Strategie, die im zyklischen Umfeld Geld verdient hat, im Breakout-Modus in den Ruin führen.
+- Deutlich erhöhtes Upticking führte zu weiterer Stärke der Aktien und nicht zu einem überverkauften Rücksetzer; im Schnitt folgte positives Aufwärtsmomentum.
+- Deutlich erhöhtes Upticking nach überverkauften Bedingungen hatte andere Vorwärtsergebnisse als Upticking in einem Markt, der schon anhaltende Stärke gezeigt hatte.
 
 ## Beispiele
 
@@ -804,6 +820,9 @@ aktualisiert: 2026-12-17
 - An der stationären Normalstichprobe verschiebt die Medianbereinigung über die vorangehenden 10 Punkte den Anteil von 74 auf 77 Prozent, die reine Reversion von 952 auf 900 und die offenbarte von 794 auf 753. Mit Rohpreisbeträgen steigt die reine Reversion auf 906, bleibt unter 952, und die offenbarte fällt auf 733.
 - Im AR(1) mit r gleich 0,71 sind 62 Prozent der Bewegungen reversionär, die offenbarte Reversion ist 315 gegen theoretisch 592 aus der Randverteilung, die reine 601. Nach Medianbereinigung, Fenster 10: 65 Prozent, offenbarte Reversion 342, reine 605.
 - Die Beispielpfade nutzen a = 0,5, b = 0,2, Sigma = 0,1, Zins 0,03, Startpreis 10 und Startvermögen 10.
+- Maxwell fadete angstgetriebene Verkäufe, wenn der Markt eine wichtige Unterstützung brach und Trader ausstiegen, weil er bald die Gegenseite erwartete.
+- Eine sehr steile Momentumkurve, sehr überverkauft auf kurzen Zeitrahmen und stark auf langen, hat in der Vergangenheit im Allgemeinen eine Rally gebracht, weil sie einen Dip in einem Aufwärtstrend fasst.
+- In 20 von 27 Fällen der letzten acht Jahre, in denen weniger als die Hälfte der S&P-500-Aktien an fünf Sitzungen in Folge über dem Dreitage-Durchschnitt schloss, lag der Schluss zwei Tage später höher; dem Abwärtsmarkt nach einer vollen Woche breiter Schwäche hinterherzujagen hatte keine signifikante Kante.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Crowded Trade
@@ -113,6 +113,15 @@ aktualisiert: 2026-12-14
 - Hohe Short-Zahlen markieren jede Aktie als gefährlichen Short. Legen die Indikatoren einen Kauf nahe, wird das hohe Short Interest ein zusätzlicher positiver Faktor, weil mehr Treibstoff für eine Rally da ist.
 - Short Percent of Float läuft tendenziell bei etwa ein oder zwei Prozent. Days to Cover schwankt normalerweise zwischen einem und zwei Tagen. Die üblichen Werte sagen wenig, die Abweichungen von der Norm oft etwas Nützliches.
 - Angst ist eine stärkere Emotion als Gier. Bullen suchen Schnäppchen, versuchen aber nicht zu viel zu zahlen. Ausgequetschte Bären mit unbegrenzten Verlusten zahlen jeden Preis, um zu decken. Deshalb sind Short-Eindeckungsrallys besonders scharf.
+- Portfoliomanager von Hedgefonds waren untereinander verbunden, innerhalb der Firmen, über Firmen hinweg und über Kontinente; in New York, im suburbanen Connecticut und in London kamen dieselbe Recherche und dieselben Positionen vor.
+- Viele der bestperformenden Trader waren die am stärksten verbundenen, weil sie Positionen am behendesten ein- und aussteigen konnten, indem sie die Anlageherde lasen.
+- Weniger verbundene Trader, besonders ältere ohne nennenswerte Beteiligung an sozialen Medien, kamen ins Straucheln, wenn Positionierungsextreme zu Massenläufen auf die Ausgänge führten.
+- Verbundenheit war für manche Manager eine Chance und für andere eine Bedrohung.
+- Sichten und Positionen werden zeitweise so überfüllt, dass Trendfolge-Manager schwer an den Beständen festhalten, weil die Märkte in heftigen Wellen von Kauf und Verkauf laufen.
+- Mit Chat und mehreren Echtzeit-Nachrichtenquellen schöpfen alle aus derselben Informationsbasis; Positionen werden deshalb heute viel schneller überfüllt als früher, als Handel über Telefon und Tickertape lief und kaum zu sehen war, was andere taten.
+- Innerhalb von Handelsfirmen und zwischen ihnen sind die Korrelationen nach Steenbargers Erfahrung erschreckend hoch.
+- Bei Groupthink bringen Händler ihren Firmen keine eigenen Ideen und Trades, und Handelsfirmen bringen den Anlegern keine eigenen Renditen.
+- Das frische Verständnis der Gewinn-und-Verlust-Dynamik zum Jahresende lieferte einen eigenen Einblick in situative Preistreiber mehrerer Märkte.
 
 ## Funktionsweise
 
@@ -123,6 +132,9 @@ aktualisiert: 2026-12-14
 - Die Rückgaben zwingen die Manager, Positionen zu verkaufen; der Verkaufsdruck drückt die Preise und verschärft die schlechte Performance, bis viel des heißen Geldes das Feld verlässt und die kleinere verbleibende Zahl die bestehenden Gelegenheiten und die neuen Schnäppchen aus dem Zwangsverkauf nutzen kann.
 - Short Percent of Float setzt die leerverkauften Aktien ins Verhältnis zum Float, der Zahl öffentlich gehaltener und handelbarer Aktien.
 - Days to Cover fragt, wie viele Tage es brauchte, das Short Interest auf null zu bringen, wenn alle Shorts decken, alle anderen Käufer beiseite stehen und das Tagesvolumen unverändert bleibt.
+- Dieselbe Screening-Software, ähnlich der anderer Proprietary-Firmen, führte dazu, dass oft dieselben Aktien und dieselben möglichen Trades verfolgt wurden.
+- Händler mit dem Ruf besonderer Profitabilität wurden nachgeahmt; andere folgten erfolgreichen Händlern über StockTwits und Twitter.
+- Der Druck, Geld zu verdienen und Verluste zu begrenzen, lässt Händler und Manager Trades jagen, die wie Trends aussehen, und sie schnell verlassen, sobald die Trends zu enden scheinen.
 
 ## Voraussetzungen
 
@@ -149,6 +161,11 @@ aktualisiert: 2026-12-14
 - Ein großes Equity-Statistical-Arbitrage-Portfolio ist bei der Liquidation so gebaut, dass es für andere Statistical-Arbitrage-Portfolios Verlustbedingungen erzeugt, weil Verkauf der Longs und Rückkauf der Shorts über den natürlichen Zyklus der anderen Spieler anhalten müssen.
 - Hält die Liquidation nicht über diesen Zyklus an, werden anfängliche Verluste umgekehrt, bevor bestehende Trades abgewickelt sind; der Schaden bleibt dann weitgehend auf die Gewinn-und-Verlust-Volatilität beschränkt.
 - Die Zerstörung ist überladen, weil beide Seiten der Spread-Wetten gleichzeitig nachteilig getroffen werden.
+- Die Hackigkeit, verschärft durch Positionierungsextreme, spielt mit Stops und mit solider Einstiegsausführung Havoc und macht es schwer, Drawdowns klein zu halten, während längerfristige Bewegungen geritten werden.
+- Der weitere Aufstieg von Social Trading und Social Investing verspricht, die schon beobachtete Vernetzung der Handelswelt zu erhöhen.
+- Bei Motif Investing kaufen Anleger für eine einzige Retail-Kommission Körbe aus Aktien und ETFs, um Themen auszudrücken; die Themen und Portfolios werden geteilt, und es entstehen Reputationen und Gefolgschaften.
+- Diese Herdeneffekte erhöhen die Zerrissenheit der Märkte und erschweren das Risikomanagement.
+- Die gehandelten Ideen waren nicht nur populär, sondern ultra-populär; die Volumen weiteten sich deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität, sodass sie eine steigende Rakete fadeten.
 
 ## Beispiele
 
@@ -172,6 +189,11 @@ aktualisiert: 2026-12-14
 - Um den Erwartungswert je Dollar auf 1,10 zu drücken, braucht es bei diesen vier Vermögensständen 1.757, 623, 372 und 201 Systemwetter; für 1,06 sind es 3.743, 1.328, 792 und 429, für 1,02 sind es 6.219, 2.207, 1.316 und 713.
 - Am Tag der Bearbeitung des Kapitels lag Short Percent of Float bei Apple bei 1,86 Prozent und Days to Cover bei 0,9. Bei Green Mountain Coffee Roasters lag der Short-Anteil bei fast 26 Prozent und Days to Cover bei über 15.
 - Diese Zahlen spiegeln ein viel aggressiveres Shorten von GMCR. Rallyt die Aktie auch nur wenig, laufen viele Bären in die Deckung, und die Aktie kann davonfliegen, was immer ihre langfristigen Aussichten sind.
+- Die meisten Trades in Eileens Firma waren hoch mit dem Gesamtaktienmarkt korreliert, besonders mit den Small-Cap- und NASDAQ-Indizes.
+- Gegen Jahresende waren mehrere Positionen überfüllt und spiegelten den Konsens zu anstehenden Notenbankentscheidungen; es war ein bescheidenes Performancejahr, viele Manager hatten nur eine kleine Rendite auf ihr Kapital gemacht.
+- Diese Manager können es sich in den letzten Handelswochen nicht leisten, ihr Jahr zu verlieren, und sind deshalb risikosensitiver als sonst.
+- Bleibt nach einer Datenveröffentlichung die Bewegung aus, die den überfüllten Positionen nützt, kann die Enttäuschung leicht in einen Lauf zu den Ausgängen umschlagen.
+- Der qualitative Händler verkaufte die Konsenstrades und profitierte davon, dass große Manager ausstiegen, als die Abwärts-Stops getroffen wurden.
 
 ## Unterschiedliche Quellenpositionen
 

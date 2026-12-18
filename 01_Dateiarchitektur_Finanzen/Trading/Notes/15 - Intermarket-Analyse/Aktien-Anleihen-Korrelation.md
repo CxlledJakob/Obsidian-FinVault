@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Aktien-Anleihen-Korrelation
@@ -80,6 +80,9 @@ aktualisiert: 2026-12-14
 - In Japan fällt die Korrelation der Anleihe- und Aktienrenditen negativ, just als die Deflation auf ziemlich dauerhafter Basis einsetzt. Das ist kein Zufall.
 - Wenn sich die Korrelation so drastisch verschiebt, brechen Modelle, die auf positiver Korrelation von Anleihen und Aktien beruhen. Das japanische Bond-Equity-Earnings-Yield-Ratio bricht zusammen, sobald die Deflation kommt und die illusorische Korrelation sichtbar wird.
 - In Deutschland und in den USA ist die Korrelation der Anleihe- und Aktienrenditen negativ. Bullische Strategen zeichnen trotzdem Bond-Equity-Earnings-Yield-Charts, um Aktien als billig darzustellen. Alte Bewertungsbänder gelten nicht mehr.
+- Nachdem die Fed schwächere Wirtschaftszeichen nennt und erneute Unterstützung für zurückhaltende Zinsen ausdrückt, verkauft der Dollar scharf und prallt nur schwach, während Aktien schwach bleiben und Anleihen steigen.
+- Diese Intermarket-Aktion liest der Beispiel-Trader als Neubewertung der Wachstumsaussichten anhand der Fed-Erklärung.
+- Der schnelle Ausstieg gibt ihm Zeit und geistige Klarheit, Märkte zu suchen, die diese Neubewertung langsam vollziehen, sodass aus dem Verlusttag noch ein Gewinntag werden kann.
 
 ## Unterschiedliche Quellenpositionen
 

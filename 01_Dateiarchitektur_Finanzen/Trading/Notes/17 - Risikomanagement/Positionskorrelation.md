@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Positionskorrelation
@@ -86,6 +86,9 @@ aktualisiert: 2026-12-17
 - Die ideale Korrelation der Anlagen ist null; je näher an 0, desto unabhängiger bewegt sich das Portfolio vom Marktgeschehen.
 - Historisch steigen und fallen die Märkte nicht alle gleichzeitig, sodass ein schlecht laufender Markt neben einem unkorrelierten stehen kann, der sich verbessert.
 - Diese Streuung garantiert keine Verlustvermeidung, kann die Verluste auf Portfolioebene aber erheblich senken.
+- Weil niemand das Gesamtportfolio streng beaufsichtigte, gingen die großen Trader zeitweise überlappende oder identische Positionen ein.
+- Durch diese überlappenden Positionen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Die verdeckte Häufung derselben Risiken endete in einem steilen Verlust und der Entlassung vieler Trader.
 
 ## Funktionsweise
 
@@ -99,15 +102,29 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Emotional ausgeglichene Trader konstruieren relativ ausgeglichene Positionen und Portfolios, indem sie Hedges, unkorrelierte Positionen und Optionen nutzen, um das Risiko zu begrenzen und das Drama hoher Risikobereitschaft und volatiler Märkte zu meiden.
+- Das Portfolio mit unabhängigen Wetten auszubalancieren gilt Allen als Schlüsselbestandteil; dafür kommen Themen in Bullpen und Buch.
+- Das Portfolio- und Risikomanagement, eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes, kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
 
 ## Regeln und Kriterien
 
 - Long Gold und gleichzeitig ein Short in einer anderen Aktie oder einem anderen Sektor nach schlechten Nachrichten zählen als verschiedene Ideen.
 - Ohne vier unkorrelierte Ideen wird nicht die ganze Kaufkraft eingesetzt.
 - Liegen vier unkorrelierte Ideen vor, wird das Kapital gleichmäßig über die Setups verteilt, darunter kurze Scalps und längere Zeitebenen sowie Long und Short.
+- Jede Woche prüfen Allen und Misha das Portfolio und besonders die Korrelationen unter den Positionen.
+- Auch wenn Trades im Buch bleiben, wird das Buch fortlaufend angepasst, um verschobene Korrelationen und Faktorexposures auszugleichen.
 
 ## Risiken und Grenzen
 
+- Als die Märkte korrelierter wurden und alles Risk-off oder Risk-on schien, verdiente Nolan entweder an allen seinen Trades oder verlor an allen. Die Streuung über mehrere Märkte, die ihm lange genutzt hatte, half nicht mehr, und die risikoadjustierten Renditen erodierten.
+- Steigende Korrelationen in Risk-off-Phasen können die Diversifikation im Buch stark senken.
+- Die meisten Trades in Eileens Firma waren hoch mit dem Gesamtaktienmarkt korreliert, besonders mit den Small-Cap- und NASDAQ-Indizes, die in soliden Aufwärtstrends lagen.
+- Korrelationen innerhalb von Handelsfirmen und zwischen ihnen sind nach Steenbargers Erfahrung erschreckend hoch, wenn alle aus derselben Echtzeit-Informationsbasis schöpfen.
+- Fehlende Aufsicht über das Gesamtportfolio erlaubte, dass große Trader zeitweise überlappende oder identische Positionen eingingen.
+- Jeder einzelne hatte Grenzen der Positionsgröße, damit Verluste nicht außer Kontrolle geraten.
+- In den Phasen überlappender Positionen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Das endete in einem steilen Verlust und der Entlassung vieler Trader.
+- Ohne strenge Aufsicht über das Risiko und ohne Best Practices wurde die Verwundbarkeit zu spät erkannt.
 
 ## Beispiele
 

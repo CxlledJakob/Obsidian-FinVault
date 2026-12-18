@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendmarkt
@@ -72,6 +72,32 @@ aktualisiert: 2026-12-17
 - Korrekturen scheitern in diesem Kontext wahrscheinlich und sind Gelegenheiten mit dem Trend.
 - Die Handelszonen liegen um frühere Pivotpunkte, Achsenlinien, oder um neu erzeugte Pivotpunkte.
 - Ideal ist die Konfluenz mit der Trendlinie, die die Dynamik des Marktes zeigt; je mehr Elemente zusammenlaufen, desto mehr Vertrauen.
+- Ein schneller Hinweis auf einen Trendtag ist, dass die große Mehrheit der Titel über oder unter ihrer Markteröffnung handelt.
+- Starke Trends weisen typischerweise starke Korrelationen auf.
+- Trendbewegungen setzen oft mit sehr hohen oder sehr niedrigen NYSE-TICK-Werten ein.
+- Eine Bewegung mit hoher Korrelation und hoher Volatilität hat mehr Schub und eine höhere Fortsetzungswahrscheinlichkeit als eine mit niedrigeren Werten.
+- Eine Marktbewegung zu halten braucht ein gesundes Maß an Beteiligung großer, gerichteter Akteure.
+- Das thematische Verhalten der Märkte, etwa wenn Aktien zusammen mit anderen Assets auf Zentralbankhandeln steigen, führt zu einigen der besten Trendtrades.
+- Eine Datenveröffentlichung mit unerwarteter Schwäche der US-Wirtschaft, auf die Aktien fielen, der Dollar schwächte und Anleihen sowie Gold stiegen, war ein Hinweis auf einen trendenden Daytrade, weil Makro-Trader die Märkte neu bepreisten.
+- In der kräftigen Aufwärtsphase nehmen die meisten Aktien teil, und Stärke führt zu weiterer Stärke.
+- Sehr viele sehr hohe TICK-Werte und nicht viele niedrige machen einen Aufwärts-Trendtag wahrscheinlich, und umgekehrt für den Abwärts-Trendtag.
+- An einem Trendtag verbringt der TICK die meiste Zeit über oder unter null, und der kumulative TICK bewegt sich stetig in diese Richtung.
+- Bleiben NYSE-TICK, der US-weite TICK und der NASDAQ-100-TICK konsistent über oder unter null, ist das ein starkes Zeichen eines trendenden Marktes.
+- Der Anstieg von wichtigen Tiefs setzt sich fort. Darauf zu warten, den nächsten Rücksetzer zu kaufen, verpasst oft einen guten Teil der Aufwärtsbewegung.
+- Steigt der Kauf- oder Verkaufsdruck, setzen sich Bewegungen in diese Richtung tendenziell fort.
+- Manche Trader schneiden in Trendbedingungen bewundernswert ab und werden in Ranges zerhackt.
+- Ob der kumulative Dow TICK über mehrere Tage steigt und ob der Dow TICK im Tagesverlauf mehr positive als negative Werte druckt, hilft, Trendbewegungen der Large Caps zu erkennen.
+- Ein steigender Markt sollte die New Highs ausweiten, ein fallender die New Lows. Scheitert die Breite, ist eine Umkehr möglich, aber sie folgt der Divergenz nicht notwendig sofort.
+- Ein Rückgang der New Highs ist nicht dasselbe wie eine Ausweitung der New Lows.
+- Der Wechsel vom Trend in die Range ist am häufigsten, wenn signifikant viele Aktien entgegen den Durchschnitten laufen, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Ein Ausbruch neuer Hochs oder Tiefs nach einer Konsolidierung kann den Übergang von der Range in den Trend anzeigen.
+- Ein Aufwärts-Trendtag startet mit viel mehr steigenden als fallenden Titeln relativ zum Vortagsschluss, die Watchlist ist ganz grün, der NYSE TICK zeigt früh viele Werte von +800 und mehr und wenige oder keine von -800, und der Anteil über VWAP bleibt über 50 Prozent.
+- Ein Abwärts-Trendtag ist das Spiegelbild: Watchlist rot, TICK-Werte von -800 und darunter, Anteil über VWAP anhaltend unter 50 Prozent und Extreme bei den frischen Tagestiefs.
+- Ausgeglichene Advancer und Decliner, eine gemischte Watchlist, wenige TICK-Extreme, ein VWAP-Anteil nahe 50 Prozent und ausgeglichene Tageshochs und -tiefs kennzeichnen die Range statt den Trend.
+- Werden diese zuvor extremen Maße moderat, verliert der Trend oft Stärke und geht in Konsolidierung. Werden sie danach wieder extremer, bricht die Konsolidierung oft in eine Richtungsbewegung aus.
+- An einem Trendtag steigt man früh in Trendrichtung ein und reitet die Bewegung. An einem Range-Tag fadet man Stärke und Schwäche.
+- Ein solider Trend bewegt die große Mehrheit der Sektoren.
+- Die Steigung des kumulativen TICK, also Abflachen oder Versteilen, zeigt Verschiebungen im Sentiment der institutionellen Teilnehmer.
 
 ## Funktionsweise
 
@@ -162,6 +188,9 @@ aktualisiert: 2026-12-17
 - Welches Timeframe kontrolliert, ist vorrangig.
 - Ob ein Hammer oder ein Shooting Star nur eine Pause im längerfristigen Trend oder die echte Umkehr ist, bleibt die wiederkehrende Frage.
 - Die Antwort kommt aus der folgenden Preisaktion, aus Volumen, aus den zugehörigen Zeitebenen und aus nahem Preisstau.
+- Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der betrachtete Tag ein Trendtag sei; daraus folgte ein wahrscheinlicher Handel in einer Range um einen zentralen Durchschnittspreis.
+- Lief eine Auf- oder Abwärtsbewegung des Dollars über die meisten oder alle Crosses, trendete der Dollar, und die Chancen der Fortsetzung stiegen; lag sie vor allem in einem oder zwei hoch gewichteten Crosses, war das Verhalten idiosynkratisch und der weitere Pfad gemischter.
+- Die jüngsten Marktreaktionen auf Datenveröffentlichungen sind danach zu trennen, wann sie zu Trendbewegungen führten und wann sie am Ende zurückgenommen wurden.
 
 ## Risiken und Grenzen
 
@@ -172,6 +201,8 @@ aktualisiert: 2026-12-17
 - Der ursprüngliche Sinewave Indicator schwingt immer zwischen −1 und +1 und gibt daher keinen direkten Hinweis, wann der Markt im Trendmodus ist.
 - Eine längere Duration-Einstellung beim Even Better Sinewave bedeutet, dass man während des Trades zusätzliche Drawdowns durchsteht, dafür aber nicht aus einem profitablen Trendtrade geworfen wird.
 - Bei kürzerer Duration sind die kürzeren Trades empfindlicher für Ein- und Ausstiegstiming und für die Rechenverzögerung des Indikators.
+- Schwache Schlagzeilendaten und ein sofortiger Aktienrückgang wurden als großer Preisbruch gelesen; Festverzinsliches Richtung unverändert, NASDAQ deutlich über den Overnight-Tiefs und eine nicht besonders schwache Schlüsselzahl machten daraus einen Fakeout, und der Händler wurde binnen Minuten ausgestoppt.
+- Ein Anstieg mit sich ausweitender Breite macht Aufwärts-Momentum-Renditen viel wahrscheinlicher als ein Anstieg auf schwächerer Breite und steigendem Verkaufsdruck.
 
 ## Beispiele
 

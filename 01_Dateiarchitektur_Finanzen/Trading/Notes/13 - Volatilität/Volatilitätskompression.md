@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätskompression
@@ -35,6 +35,13 @@ aktualisiert: 2026-12-17
 - Penny-Bewegungen beseitigen die Preisfriktion und den Widerstand gegen wiederholte kleine Bewegungen; die Geduld der Algorithmen hat die Wechselwirkung so geändert, dass die beschriebenen Katastrophenbewegungen entstehen.
 - Ein Maß dafür, dass der Markt in einer sehr engen Spanne liegt, kann eine Bewegung von einiger Kraft ankündigen. Zusammen mit einem guten Einstieg ist die Chance auf einen Trade mit hohem Verhältnis von Gewinn zu Risiko groß.
 - Ein solches Engpass-Setup kann den Erwartungswert eines langfristigen Trendfolgesystems leicht um 10 bis 15 Cent je riskiertem Dollar erhöhen.
+- In dem beschriebenen Indexregime gingen Anstiege der sektorübergreifenden Volatilität und der Korrelationen zusammen mit hohen Put/Call-Ratios tendenziell mit Erholungen der S&P-500-Futures einher. Niedrige Put/Call-Ratios und bescheidene Volatilität und Korrelationen gingen mit unterlegenen Indexrenditen einher.
+- Auf Breakouts zu spielen, während Volatilität niedrig und der Markt seitlich ist, ist ein Beispiel für Fehlanpassung.
+- Fallende Volatilität und fallende Korrelation sind ein Vorwarnsignal für Topping-Märkte.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend.
+- In Märkten mit schrumpfender Volatilität bleibt man leicht zu lange in der Position.
+- Renditen bei niedrigen Niveaus von Korrelation und Volatilität waren in den Backtests signifikant weniger positiv als bei hohen Niveaus.
+- Range-Märkte treten häufig bei zurückhaltenderen Korrelationen auf, während die Topping-Phase zugleich zurückhaltendere Volatilität zeigt.
 
 ## Funktionsweise
 
@@ -64,6 +71,8 @@ aktualisiert: 2026-12-17
 - Im Beispiel hielt diese Phase etwa vier Monate in einer Spanne von ungefähr fünf Dollar.
 - Im Mai 2008, bei deutlich niedrigerem VIX als im Januar, schrumpfte die mediane 30-Minuten-Hoch-Tief-Spanne im S&P-E-Mini von 0,60 Prozent auf 0,28 Prozent. Die Märkte liefen für den aktiven Daytrader nur halb so weit.
 - Liegt die durchschnittliche Tagesvolatilität bei etwa 3 Punkten, ist eine Bewegung von 4 Punkten wenig bedeutsam und kann ins Rauschen zurücklaufen. Eine Bewegung von 30 Punkten über etwa einen Monat ist vor diesem Hintergrund handelbar, und ein Tageslauf von 20 Punkten macht das Rauschen von 3 Punkten wenig bedeutsam.
+- Während der Bullenmarkt weiterlief, fiel der VIX stetig und die durchschnittlichen Tagesspannen schrumpften. Maxwell fand weniger Gelegenheiten.
+- Verschärft wurde das, weil Einzeltrader weniger dominant wurden: Daytrading verlor nach 2000 an Reiz für das Publikum, und der Eigenhandel sank im Gefolge des automatisierten Market Making. Mit weniger fehlgeleiteten Gegenspielern begann seine Profitabilität einen langsamen, stetigen Rückgang.
 
 ## Unterschiedliche Quellenpositionen
 

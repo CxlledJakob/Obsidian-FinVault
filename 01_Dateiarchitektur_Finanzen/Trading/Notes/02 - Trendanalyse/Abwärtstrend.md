@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Abwärtstrend
@@ -224,6 +224,17 @@ aktualisiert: 2026-12-17
 - Springs werden im Abwärtstrend nicht gesucht.
 - Long-Trades zugunsten einer identifizierten Akkumulation enden, sobald ein Distributionsprozess dagegen oder ein bestätigter Abwärtstrend erscheint; dann werden Short-Trades gesucht.
 - Liegt der Preis schon in Phase E in der Trendbewegung, wird nur noch in dieser einen Richtung gehandelt.
+- Ein fallender Markt sollte die New Lows ausweiten. Nimmt die breite Liste an der Indexbewegung nicht teil, ist auf eine mögliche Umkehr zu achten.
+- Divergenzen bereiten eine Umkehr vor, führen aber nicht notwendig sofort dazu.
+- Für einen fallenden Markt ist ein Rückgang der New Lows nicht dasselbe wie eine Ausweitung der New Highs.
+- Umkehren vom Trendmodus in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Marktdurchschnitten läuft, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Ein Abwärts-Trendtag zeigt früh viele mehr fallende als steigende Aktien relativ zu den Vortagsschlusskursen, und diese extremen Zahlen halten durch den Tag. $ADD bei e-Signal zählt Advancing versus Declining der Tagessession.
+- An Abwärts-Trendtagen steht die Watchlist rot, also Preise unter der Eröffnung.
+- An Abwärts-Trendtagen zeigt der NYSE TICK früh in der Session viele Werte von -800 und darunter und wenige oder keine Werte von +800 und darüber.
+- Der Anteil der Aktien über ihrem volumengewichteten Durchschnittspreis des Tages, $PCTABOVEVWAP.NY-ST, liegt an Abwärts-Trendtagen anhaltend unter 50 Prozent.
+- $ATLO.NY-ST, die Zahl der Aktien mit frischen Tagestiefs, zeigt an Abwärts-Trendtagen Extreme.
+- Werden zuvor schwache Werte auf diesen Maßen moderat, verliert ein Abwärtstrend oft Stärke und geht in Konsolidierung.
+- An einem Trendtag will man früh in der Session auf der Trendseite sein und die Richtungsbewegung reiten. Frühe Schwäche zu verkaufen ist nicht notwendig eine schlechte Strategie.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Rachetrading
@@ -56,6 +56,15 @@ aktualisiert: 2026-12-17
 - Rache am Markt nach einem Verlust führt dazu, aus Emotionen zu handeln und mehr Risiko zu nehmen als anfangs geplant, und führt gewöhnlich zu größeren Verlusten.
 - Jeder neue Trade ist unabhängig von den anderen zu behandeln.
 - Trading ist kein Ereignis, das einen Tag, eine Woche oder einen Monat dauert; wichtig ist, langfristige Schlüsse zu ziehen.
+- Nach einem herben Verlust versuchen manche Trader aus Frustration zu hart, das Geld zurückzuholen, überhandeln und verlängern ihre Verluste.
+- Andere verkleinern nach einem steifen Verlust die nächste gute Gelegenheit oder verpassen sie ganz.
+- Ein großer, ungeplanter Verlust lenkt die Aufmerksamkeit auf den P&L und weg von den Märkten und wirft aus der Zone ruhigen Fokus.
+- Eldad Nahmnay sah viele Wiederholungstrades: weniger als fünf Minuten nach dem Schließen war er in einem neuen Trade, gewöhnlich nach einem Verlust.
+- Der Verlust war nicht vollständig akzeptiert, und es wurde eine Art Rache gesucht.
+- Die Fünf-Minuten-Regel schließt nach jedem Trade das System für fünf Minuten.
+- Die Fragen lauten: Was wurde in diesem Trade gut gemacht, was ist für spätere Trades mitzunehmen, gibt es offene Emotionen, die später wirken, und wurde eine Handelsregel verletzt.
+- Danach folgt ein bis zwei Minuten weg vom Bildschirm. Die Zahl schlechter Trades sank um mehr als 70 Prozent.
+- Die Pause unterbricht, dass aus einem schlechten Trade eine Serie wird, und macht das Unterbrechen negativer Zyklen zur Gewohnheit.
 
 ## Funktionsweise
 

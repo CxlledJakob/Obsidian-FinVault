@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Self-Attribution Bias
@@ -70,6 +70,11 @@ aktualisiert: 2026-12-15
 - Verlierer schreiben das Scheitern der Kontogröße zu; sich unterkapitalisiert zu nennen, vermeidet die Anerkennung von Overtrading, schlampigem Money Management und fehlender Disziplin.
 - Nach dem Ausstoppen gilt die verspätete Marktwende als Beweis, die eigene Methode sei richtig gewesen und nur das zu kleine Konto schuld.
 - Elder verlangt, mit dem Beschuldigen aufzuhören und die Verantwortung für die eigenen Handelsergebnisse zu übernehmen.
+- Positive Attributionsverzerrungen schreiben positive Ausgänge uns selbst zu und negative Ausgänge den Umständen. Einen guten Marktcall klopft man sich auf die Schulter, wenn man Geld verdient, und beklagt manipulierte Märkte, wenn man verliert.
+- Dieselbe Verzerrung lässt Menschen sich im Vergleich mit anderen ungewöhnlich günstig sehen.
+- In einer Medizinstudentenklasse bewerteten die Teilnehmer sich gegenüber den Kommilitonen auf einer Fünf-Punkte-Skala, auf der 1 weit unter dem Durchschnitt, 3 Durchschnitt und 5 weit über dem Durchschnitt bedeutet, für Eigenschaften wie fürsorglich und motiviert. Sehr wenige setzten sich auf Durchschnitt oder darunter. Durchgängig hielten sich 90 Prozent der Gruppe für besser als der Durchschnitt.
+- Dieselbe Übung in Tradergruppen zeigte die positive Attributionsverzerrung ebenso klar. Die meisten Trader bewerten sich in der Fähigkeit über dem Durchschnitt, obwohl die Ergebnisse diese Sicht im Allgemeinen nicht tragen.
+- Nach der Kluft zwischen Selbstbild und tatsächlicher Performance gefragt, nennen sie ihr Potenzial, ihre jüngste Verbesserung und situative Einflüsse, die die Performance behindern.
 
 ## Funktionsweise
 
@@ -91,6 +96,9 @@ aktualisiert: 2026-12-15
 
 ## Risiken und Grenzen
 
+- Trader, die ihre Fähigkeiten überschätzen, werden wahrscheinlich nicht von sich aus erkennen, dass sie sich an verschobene Marktbedingungen anpassen müssen.
+- Der Glaube an sich selbst ist für Erfolg nötig. Flexibilität in diesem Glauben ist für fortdauernden Erfolg nötig.
+- Dieselbe Verzerrung, die einzelne Trades trifft, kann Handelskarrieren bedrohen.
 
 ## Beispiele
 
@@ -102,6 +110,8 @@ aktualisiert: 2026-12-15
 - So nähren am Ende sowohl Gewinne als auch Verluste das Kompetenzgefühl, und der Glaube an die eigene Fähigkeit bleibt trotz wachsender Verluste erhalten.
 - Aronson hörte als Händler häufig solche Rationalisierungen und war selbst daran beteiligt, bis er früh ein Handelslogbuch mit vorher festgelegten Ausstiegspunkten führte, an denen er eine frühere Prognose als falsch anerkennen musste.
 - Seine Prognosen beruhten auf subjektiver technischer Analyse, die Bewertungskriterien waren aber im Voraus objektiv definiert; erst eine beträchtliche Menge negativen Feedbacks erschütterte den Glauben an die eigenen Fähigkeiten.
+- Joe hielt sich für einen sehr erfolgreichen Trader und schrieb die jüngste schwache Performance einem Einbruch zu. Deshalb suchte er Hilfe für die Psyche, obwohl er eine Anpassung an die veränderte Market-Making-Umgebung brauchte.
+- Maxwell deutete den Rückgang als Stress, Burnout, Hochgeschwindigkeitsalgorithmen und pures Pech.
 
 ## Unterschiedliche Quellenpositionen
 

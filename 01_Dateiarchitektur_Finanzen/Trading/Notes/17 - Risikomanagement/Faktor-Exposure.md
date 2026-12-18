@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Faktor-Exposure
@@ -295,6 +295,8 @@ aktualisiert: 2026-12-14
 - Ohne Bewertungsfaktoren, n gleich 0, folgen die riskanten Titel einer geometrischen Brownschen Bewegung mit Driftvektor μ, der Geldmarkt ist das risikofreie Asset mit a tief 0 gleich r und A tief 0 gleich 0, und ΣA' ist 0. Fonds C liegt dann vollständig im risikofreien Asset.
 - Sobald θ ungleich 0 ist, liefert die klassische Aufteilung zwischen Kelly-Portfolio und Kurzfristzins im faktorbasierten risikosensitiven Modell keine optimalen oder nahezu optimalen Allokationen.
 - Beim Alpha-Omega-Benchmark bleibt die Variabilität von Alpha unkorreliert mit den Faktoren und den Assets: das letzte Element von ξ ist 0 und die ersten n plus m Elemente von w sind 0.
+- Allen und Misha überwachen versteckte Faktorisiken im Buch.
+- Auch wenn Trades im Portfolio bleiben, wird das Buch fortlaufend nachgeschärft, um verschobene Korrelationen und Faktorexposures auszugleichen.
 
 ## Funktionsweise
 
@@ -336,6 +338,7 @@ aktualisiert: 2026-12-14
 - Im Zwei-Aktien-Beispiel ist r1,t = mt plus ηt und r2,t = mt minus ηt; der Markt ist im Wesentlichen der Durchschnitt, die spezifischen Renditen sind gleich groß und entgegengesetzt gesetzt, und ein Portfolio long die eine und short die andere Aktie gewinnt im Schnitt, sobald η besser als zufällig prognostiziert wird, unabhängig vom Markt.
 - Bei vielen Wetten und etwas Prognosekraft im Modell der defaktorisierten Renditen, etwa EWMA oder Autoregression, soll die Strategie gewinnen; Wetten nach der Größe der Prognose und Risikooptimierung sollen das Verhältnis verbessern.
 - Eine Prognose der Faktorreihen ersetzt die Prognose der defaktorisierten Komponente nicht; sind die Marktfaktoren erratischer als diese Komponente, sind Faktorprognosen für die Renditeausbeutung nachrangig, aber nützlich, um Strukturbrüche des Marktes zu überwachen.
+- Nach größeren Läufen der Aktien im Buch sieht Allen die relativen Positionsgrößen an und entscheidet, ob neu gewichtet werden muss.
 
 ## Regeln und Kriterien
 
@@ -389,6 +392,7 @@ aktualisiert: 2026-12-14
 - Im Beispiel 3.35 strebt die Varianz der gleichgewichteten Portfoliorendite var(Z(d)) = ρ + (1 − ρ)/d für wachsendes d gegen ρ.
 - Die Parameter von Duffie und Gârleanu in Tabelle 9.1 sind κ = 0,6, langfristiges Niveau 0,02, σ = 0,14, Sprungintensität 0,2 und mittlere Sprunghöhe 0,1; die mittlere Wartezeit auf einen Sprung im systematischen Faktor ist 1/0,2 = 5 Jahre.
 - Tabelle 9.2 stellt drei Sätze gegenüber: reine Diffusion mit Niveau 0,0505, σ = 0,141 und ohne Sprünge; Base Case mit Niveau 0,02, σ = 0,141, Sprungintensität 0,2 und Sprunghöhe 0,1; hohe Sprungintensität mit Niveau 0,0018, σ = 0,141, Sprungintensität 0,32 und Sprunghöhe 0,1. κ ist in allen drei Sätzen 0,6.
+- Einmal wogen die Midcap-Longs schwerer als die Shorts, das Team war implizit long Midcaps und short Large Caps; diese Wette wollten sie nicht und gewichteten die Bestände schnell um.
 
 ## Unterschiedliche Quellenpositionen
 

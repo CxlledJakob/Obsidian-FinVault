@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Maximalverlust
@@ -70,6 +70,19 @@ aktualisiert: 2026-12-17
 - Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades möglich, bevor der Drawdown 20,6 Prozent erreicht; bei 2 Prozent sind es 12 Trades, bei 5 Prozent überschreiten schon 5 Verlusttrades das Limit.
 - Ein Limit, die Strategie zu stoppen und das ganze System neu zu bewerten, kann bei 30 Prozent Drawdown liegen; lässt sich kein Fehler beheben, wird die Strategie voraussichtlich verworfen.
 - Handelskosten und Gebühren verschlechtern die Aufholrechnung zusätzlich.
+- Vlad setzt den maximalen Verlust auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen auf zwei, drei, vier und fünf aufeinanderfolgende Verlusttrades 25 Prozent, 12,5 Prozent, 6,25 Prozent und etwas über 3 Prozent.
+- Bei 50 Trades im Jahr trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss, nur um breakeven zu sein.
+- Höchstens 1 Prozent des Kapitals je Trade lässt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich unversehrt.
+- Ein Monatsverlust von 10 Prozent wäre an den meisten Orten, an denen Steenbarger gearbeitet hat, völlig unakzeptabel.
+- Drei solche Monate am unteren Limit verlangten über 40 Prozent auf dem verbleibenden Kapital, nur um breakeven zu sein.
+- Verliert man auf der ersten von drei guten Ideen viel, handelt man die nächsten zwei wahrscheinlich kleiner und nervöser.
+- Gus Joury hört auf zu handeln, sobald der tägliche Stop-Loss erreicht ist.
+- Er hört auch auf, wenn 50 bis 75 Prozent der Intraday-Gewinne verloren sind.
+- Der Autor will an einem Tag nie so viel verlieren, dass die Woche nicht profitabel werden kann.
+- Er will in einer Woche nie so viel verlieren, dass der Monat nicht aufholbar ist, und keinen Verlustmonat, der ein Verlustjahr erzwingt.
+- Trockenes Pulver nach einer Verlustphase zu behalten stützt Optimismus, weil ein Comeback möglich bleibt.
 
 ## Funktionsweise
 

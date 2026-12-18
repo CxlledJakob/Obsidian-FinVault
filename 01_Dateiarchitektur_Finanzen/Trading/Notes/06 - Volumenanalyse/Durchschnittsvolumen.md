@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Durchschnittsvolumen
@@ -49,6 +49,9 @@ aktualisiert: 2026-12-14
 - Gegen den Durchschnitt derselben Tageszeit lässt sich in Echtzeit beurteilen, ob die institutionelle Teilnahme mit der Marktrichtung zu- oder abnimmt.
 - Dieselbe Filterung liefert den Durchschnitt jeder anderen Halbstunde, nicht nur der ersten.
 - Für 20 Werte ist der Durchschnitt das Mittel dieser 20 Volumenzahlen der gefilterten Tageszeit.
+- Steve Ryans Scan verlangt ein durchschnittliches Tagesvolumen von 1 Million oder mehr, damit Daytrading und Swingtrading nicht von Market Makern aufgezehrt werden.
+- Das durchschnittliche Tagesvolumen, die Preisschwelle oder die ATR lassen sich anpassen, um mehr Treffer zu bekommen.
+- Der Scan liefert gewöhnlich 150 bis 210 Aktien pro Nacht.
 
 ## Funktionsweise
 

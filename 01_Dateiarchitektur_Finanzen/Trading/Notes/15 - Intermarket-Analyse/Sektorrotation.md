@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Sektorrotation
@@ -94,6 +94,19 @@ aktualisiert: 2026-12-15
 - Am Boden hält die fortdauernde Schwäche anderer Aktien die Pessimismus-Atmosphäre, und das Publikum verkauft weiter. Große Operatoren können kaufen, ohne die Preise hochzubieten. An den Hochs ermöglicht die Rotation der Stärke auf andere Aktien, die auf das Ziel markierte Aktie unter deren Deckung abzuladen, ohne die Angebote auf den Markt zu drücken.
 - Deshalb toppen oder runden Aktien einer Gruppe eine nach der anderen aus, berühren Hochs und Tiefs nicht gemeinsam, und manche Führer einer Bullenphase führen oder beteiligen sich in späteren Stadien nicht mehr.
 - Erschöpfte Nachfrage zeigt sich, wenn die Mehrheit auf Hochtreiben weniger Aktien träge antwortet, bei wiederholten Rotationsversuchen schnell zurückfällt, die Führung von den anerkannten Führern zu zweitrangigen Werten und Cats and Dogs wechselt, oder repräsentative Aktien der Stärke einiger stimulierten schnellen Movers nicht folgen.
+- Neue Kombinationen können so einfach sein wie die relative Preisbewegung eines Assets gegen ein anderes und einen Rotationstrade zeigen, der Teil eines größeren Musters sein kann.
+- Consumer Staples und Utilities begannen, Consumer Discretionary und Tech zu schlagen; das ist normalerweise Teil eines defensiven Musters, in dem abschwungresistentere Sektoren spät im Zyklus die wachstumsorientierten schlagen.
+- Zieht ein Sektor ungewöhnlich hohes Volumen gegenüber anderen Sektoren an, kann das ein Hinweis auf einen Rotationstrade sein.
+- In der Topping-Phase beginnt die Distribution schwächerer Aktien und Sektoren, auch wenn die Gesamtdurchschnitte noch höher driften können.
+- In dieser Phase sinken die Korrelationen, weil die Sektoren eigene Wege gehen, während Volumen und Volatilität zurückhaltender sind.
+- Bewegen sich manche Märkte und andere rühren sich nicht, kann das ein frühes Zeichen sein, dass Geld aus manchen Märkten in andere mit größerer wahrgenommener Gelegenheit rotiert.
+- Divergenzen, bei denen Titel in einem oder mehreren Sektoren keine frischen Hochs machen, während andere Sektoren weiter steigen, markieren die Titel, die in einem Rücksetzer am verwundbarsten sein könnten.
+- Range-Märkte neigen dazu, Märkte mit Sektorrotation zu sein.
+- Sind manche Sektoren stark und manche schwach, schichten die Teilnehmer Kapital um und setzen nicht frisches Kapital auf der Suche nach Trends ein.
+- Ein solider trendender Markt bewegt die große Mehrheit der Aktiensektoren.
+- Laufen Sektor-ETFs einer Bewegung der breiten Indizes entgegen, ist diese Divergenz oft beachtenswert.
+- Umkehren von Trend zu Range sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Die Zahl der Sektoren, die an einer Bewegung teilnehmen, ist ein schneller Maßstab der Marktstärke.
 
 ## Funktionsweise
 
@@ -116,12 +129,16 @@ aktualisiert: 2026-12-15
 - Kurzfristige Trader lesen Themen daran, wie Europa und Asien vor der US-Eröffnung handeln, ob Zinsen, Rohstoffe und der Dollar steigen oder fallen, ob die Overnight-Trader risikoavers sind oder riskantere Assets kaufen und sicherere verkaufen, und ob asiatische oder europäische Märkte auf Wirtschaftsdaten oder Zentralbankentscheidungen neue Value-Niveaus ausbrechen.
 - Diese Overnight-Ereignisse färben oft den Morgenhandel in den USA und setzen Ideen dazu auf, ob ein Markt relativ zum Vortag neue Hochs oder Tiefs anläuft.
 - Wer Aktien und Sektoren verfolgt, die häufig neue Hochs und neue Tiefs machen, und wer führende und nachlaufende Sektoren bei aktuellen Nachrichten beobachtet, hebt die gerade aktiven Themen hervor.
+- Allen wollte prüfen, ob Zu- und Abflüsse in den Sektoren wechselnde Sektorallokationen nachzeichnen, und ob ein sentimentgetriebenes Long/Short-Sektorbuch neben dem Einzeltitelbuch Alpha liefert.
+- Die tägliche Zahl ausstehender Anteile großer ETFs erfasst die tatsächlichen Angebots- und Nachfragekräfte für Indizes und Sektoren und damit die relative Sektorstimmung.
+- Der fluente Händler beschränkte sich auf keine Anlageklasse und war so bereit, einen Relative-Value-Trade zu erwägen wie einen direktionalen, Rohstoffe so wie Aktien oder High-Yield-Anleihen.
 
 ## Regeln und Kriterien
 
 
 ## Risiken und Grenzen
 
+- Themen zu verpassen, die am Ende Sektor- und Unternehmensperformance treiben, zählt Allen zu seinen zwei größten Fehlerklassen.
 
 ## Beispiele
 
@@ -130,6 +147,11 @@ aktualisiert: 2026-12-15
 - Nach einer Kreditklemme können Bankaktien neue Tiefs machen.
 - Ist ein Konjunkturbericht stärker als erwartet und folgt anhaltendes Kaufen, werden die Sektoren und Aktien verfolgt, die die Bewegung früh anführen, und für einen Trend gehandelt, besonders wenn sie Marktrücksetzer gut halten. Viele solcher Themen laufen mehrere Tage und setzen Swing-Bewegungen auf.
 - Schwächt die Wirtschaft und muss die Federal Reserve die Zinsen senken, hat das Folgen für Anleihen und den US-Dollar; niedrigere Zinsen und ein schwächerer Dollar können Unternehmen stützen, die im Ausland Geschäfte machen, weil ihre Güter für Verbraucher in anderen Ländern billiger werden.
+- Wachsendes Kaufinteresse im Consumer-Discretionary-Sektor und ein deutlicher Ölpreisrückgang: Ein Kollege für Energie und Rohstoffe überzeugte Allen, dass Angebots- und geopolitische Gründe die Rohölschwäche andauern ließen und das den US-Konsumenten nützte.
+- Longs in Leitaktien des Consumer Discretionary, die von höherem Verbrauchervertrauen und höherer Liquidität profitieren sollten, gepaart mit Shorts in Energie und Rohstoffen, liefen recht gut.
+- Nach stärkerer Notenbankabdeckung setzte er mehrere Longs in Aktien im Ausland gegen Shorts derselben Branchen in den USA auf; diese QE-Trades sollten dem Buch eine eigene Performance geben.
+- Über die Assets hinweg rallyte Festverzinsliches stark, High-Yield-Anleihen sahen solides Kaufinteresse, und globale Notenbanken kommentierten taubenhaft; das überzeugte davon, dass eine Jagd nach Rendite vorlag und nicht bloß eine defensive Neupositionierung.
+- Defensiv bei den Aktien zu werden war der falsche Spielzug; es war Zeit für die Offensive bei Aktien mit sicheren, wachsenden Dividenden.
 
 ## Unterschiedliche Quellenpositionen
 

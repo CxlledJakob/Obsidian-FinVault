@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Distribution
@@ -229,6 +229,10 @@ aktualisiert: 2026-12-17
 - Das Ice ist das Unterstützungsniveau von Distributions- oder Redistributionsstrukturen.
 - Alte Distributionsstrukturen entsprechen im Volume Profile Zonen mit hohem Handelsvolumen und dienen als Gewinnzonen.
 - Der zweite Take Profit kann gesetzt werden, wenn der Preis die alte Hochvolumen-Handelszone der Distributionsstruktur erreicht, konkret am VPOC, dem Niveau mit dem höchsten Handelsvolumen des gesamten Profils.
+- Allen kauft unterbewertete Unternehmen mit soliden Wachstumsaussichten und verkauft reich bewertete, die schlecht für Wachstum positioniert sind; der Schlüssel ist, wann Anleger die einen zu akkumulieren und die anderen zu distribuieren beginnen.
+- Er sucht die frühesten Phasen, in denen überbewertete Unternehmen distribuiert werden, und kauft oder verkauft nicht allein, weil etwas sich bewegt oder fehlbewertet ist.
+- Wird ein Short nicht distribuiert, ist er aus dem Trade.
+- Sobald die Kennzahlen für die Shorts keine deutliche Distribution mehr anzeigen, fährt er die Wetten zurück.
 
 ## Funktionsweise
 
@@ -274,6 +278,7 @@ aktualisiert: 2026-12-17
 - In dieser Phase kommen die letzten gierigen Käufer sowie informierte Händler, die zum Verkauf eingestiegen sind.
 - Haben sie geprüft, dass der Weg des geringsten Widerstands nun abwärts führt, starten sie die Abwärtsphase.
 - Besteht die Nachfrage weiter und will nicht weichen, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
+- Er studiert seit Jahren die Fußabdrücke von Akkumulation und Distribution und hält dafür eine eigene Datenbank, neben der Firmendatenbank.
 
 ## Voraussetzungen
 
@@ -295,6 +300,7 @@ aktualisiert: 2026-12-17
 - Distribution oder Abwärtstrend gelten als Verkaufsposition.
 - In einer bärischen Phase nach der Distribution sollte man Longs meiden.
 - Hinter einem seitwärtigen Trend kann Distribution in Vorbereitung einer Abwärtsbewegung stehen.
+- Hält die fundamentale Kernthese des Trades nicht mehr, jagt er die Aktie nicht mit Käufern oder Verkäufern hinterher.
 
 ## Risiken und Grenzen
 

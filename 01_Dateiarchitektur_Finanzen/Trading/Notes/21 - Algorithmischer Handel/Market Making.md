@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Market Making
@@ -111,6 +111,11 @@ aktualisiert: 2026-12-17
 - Der Market Maker versucht, auf jedem Trade den Bid-Ask-Spread zu bekommen. Im Beispiel sind das etwa 8 Cent Gewinn in etwa 90 Prozent der Fälle, kleine Verluste von etwa 8 Cent in 5 Prozent und große Verluste von etwa 1 Dollar in den letzten 5 Prozent, wenn der Markt ihn mitreißt.
 - Die Erwartungswertformel liefert etwa 1,8 Cent je riskiertem Dollar, nach Transaktionskosten etwa 1,2 Cent. Er lebt von der Gelegenheit: 500 Trades am Tag. Der Gesamtvorteil beim Dollarvolumen gehört ihm, und ein kluger Market Maker sollte selten einen Verlusttag haben.
 - Der Market Maker muss seinen Vorteil bekommen. Ist er nicht sicher, die Position mit Gewinn weiterzugeben, weil der Markt läuft, steigt die Ausführungskosten typischerweise, um sein Risiko zu decken.
+- Market Making ist etwas ganz anderes als globales Makro-Portfoliomanagement, und beides ist etwas ganz anderes als der Handel von Optionsvolatilität. Trading ist wie die Medizin eine breite Menge von Tätigkeiten und Spezialgebieten mit sehr verschiedenen Fertigkeiten.
+- Market-Making-Algorithmen überwachen und modellieren das Orderbuch fortlaufend, erkennen Ungleichgewichte von Angebot und Nachfrage schnell und nutzen sie auf sehr kurzen Zeitebenen aus.
+- Eine große ruhende Order von vielen hundert ES-Kontrakten oder mehr ist für solche Market Maker eine leichte Beute.
+- Floor-Trader gerieten in Schwierigkeiten, als ein wachsender Teil des Market Making elektronisch wurde. Anblicke und Geräusche der Pits gaben Hinweise auf Volumen und Kauf- und Verkaufsinteresse. Vor dem Bildschirm ohne diese Hinweise verloren sie ihr Gefühl für die Märkte.
+- In Steenbargers Bild einer Ausbildung, die durch viele Märkte und Stile rotiert, tendieren Trader mit gut entwickelten intuitiven Fähigkeiten zum Market Making und zum kurzfristigen Handel.
 
 ## Funktionsweise
 
@@ -197,6 +202,10 @@ aktualisiert: 2026-12-17
 - Für Prognose 0, Halbwertszeit 5 und Sigma 1 erreichen die Sharpe Ratios etwa 3,2.
 - Ein Floor Trader im Supertrader-Programm startet jedes Jahr mit 100.000 Dollar Handelskapital, Ziel Lebensunterhalt plus so viel wie möglich, und machte 1997 in etwas über drei Monaten 1,7 Millionen Dollar.
 - Die meisten Floor Trader schaffen es nicht. Sie gehen innerhalb eines oder zweier Jahre bankrott oder verlieren zumindest ihr Kapital, weil sie ihren Vorteil nicht verstehen oder nicht wissen, wie sie ihn kapitalisieren.
+- Automatisiertes Market Making ließ den Eigenhandel absinken und machte Einzeltrader weniger dominant. Mit weniger Gegenspielern, die an offensichtlichen Chartniveaus überreagierten, sank Maxwells Profitabilität langsam und stetig. Früher konnte er auf ein Chartniveau zeigen und vorwegnehmen, wie der Markt sich bei Berührung verhielte. Diese Tage waren vorbei.
+- Seine Rückschläge begannen in niedrigvolatilen Märkten, die zunehmend von Market-Making-Algorithmen dominiert waren. Er versuchte, sich anzupassen, indem er Haltedauern verlängerte und strategischer statt taktischer handelte, und verließ damit seine Zone.
+- Als er Market Maker auf seine Kosten verdienen sah, fühlte er sich als der Idiot. Die Ausführung großer Firmen über Algorithmen zum besten Preis ließ die Preise sich anders bewegen, und die alten Kauf- und Verkaufsniveaus funktionierten nicht mehr.
+- Ein starker Turnier-Pokerspieler gab das Onlinespiel auf, weil sein Edge das Lesen der Tells am Tisch war. Online waren diese Hinweise begrenzt, und allein aus den Wahrscheinlichkeiten der Blätter fand er keinen Edge. Er glich den Floor-Tradern, die ohne die Hinweise der Pits ihr Gefühl verloren.
 
 ## Unterschiedliche Quellenpositionen
 

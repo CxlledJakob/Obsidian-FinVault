@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-18
 ---
 
 # Dollarindex
@@ -38,12 +38,17 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Fragen nach der Stärke oder Schwäche des US-Dollars waren wenig ergiebig; ergiebiger war die Breite der Dollarbewegung über eine große Zahl von Dollar-Crosses, gelesen als Diffusionsindex, statt die jüngste Bewegung des Dollarindex selbst.
+- Lief die Bewegung über die meisten oder alle Crosses, trendete der Dollar, und die Chancen der Fortsetzung stiegen.
+- Lag die Bewegung vor allem in einem oder zwei Crosses, die im Dollarindex hoch gewichtet sind, sprach das für idiosynkratisches Verhalten und einen gemischteren weiteren Pfad.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Wer Negativzinsen aus der Sicht von Firmen-Geldmanagern und Pensionsfonds rahmte, sah, dass diese aus den Negativzinsregionen weichen und Kapital in Regionen mit positiven Zinsen legen mussten; diese Rahmung half, einen historischen Anstieg des US-Dollars zu nutzen.
+- Beim automatischen Schreiben entstand die Frage, ob die Fed die Zinsen wirklich anheben will, wenn die Zinsdifferenzen bereits eine ungewöhnliche Stärke des US-Dollars tragen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätsindex
@@ -118,6 +118,9 @@ aktualisiert: 2026-12-17
 - Das Kapitel zur Mean Reversion von Währungen und Futures gipfelt im VX-Future, der die Grundlage einiger recht lukrativer Strategien bilden kann.
 - Hohe VIX-Stände zeigen nach jüngeren Studien zum VIX und zum S&P 500 gewöhnlich einen überverkauften Markt an, fallen mit Markttiefs zusammen und bieten Gelegenheiten für Long-Positionen.
 - Niedrige Indexstände signalisieren einen überkauften Markt, fallen gewöhnlich mit einer Marktdecke zusammen und sind ein Zeitpunkt, Short-Positionen zu suchen.
+- Ein Trader nutzte den VIX als Maß: Fiel er unter ein bestimmtes Niveau, zog er den Aktienindexhandel zurück und suchte Setups in Einzelaktien, die überdurchschnittliches Volumen handelten.
+- Diese Regel antwortete auf das Zerdrücken der Volatilität über die Assets im Gefolge aktivistischer Zentralbankpolitik, bei dem die Momentum-Fortsetzung über Jahre fehlte.
+- In ruhigen Märkten mit niedrigem VIX wird ein Momentum-Trader, der Ausbrüche in Richtung von Volumen und Volatilität reitet, häufig hin- und hergeworfen und aus Trades genommen.
 
 ## Regeln und Kriterien
 

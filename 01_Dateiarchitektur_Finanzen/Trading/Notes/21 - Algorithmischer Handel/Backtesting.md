@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Backtesting
@@ -569,6 +569,23 @@ aktualisiert: 2026-12-17
 - Dieselbe Strategie, dieselben Märkte und dieselben Jahre können bei zwei Datenanbietern verschiedene Ergebnisse liefern. Das trifft historische Tests und den laufenden Handel.
 - Ein systematisches Modell gilt als quantitativ, wenn es zuvor einer statistischen Untersuchung oder einem Backtest unterzogen wurde.
 - Der Backtest prüft mit historischen Daten sowie einem Optimierungs- und Validierungsprozess, ob das Modell langfristig profitabel ist und damit einen statistischen Vorteil hat.
+- Trader nehmen an, ein gegebenes Chartmuster sei bullisch oder bärisch, ohne auch nur einen einzigen Backtest zu machen.
+- Ein vielversprechendes gebacktestetes Handelssystem ist geistiges Eigentum; niemand Vernünftiges erwartet, dass der Code geteilt wird.
+- Systemtrader teilen untereinander Signale und entwickeln im Brainstorming Ideen für künftige Systeme.
+- Backtests haben Grenzen, einige Backtests helfen dem Trader aber zu wissen, was zu erwarten ist, damit normale Drawdowns nicht überraschen.
+- Beruhen die Trades auf gebacktesteten Regeln und Beziehungen, lautet die erste Hypothese bei einem Verlust, dass etwas Wichtiges und Eigenartiges im Markt übersehen wurde.
+- Muster aus der täglichen Durchsicht der Charts der besten Aktien können sich für Backtests eignen und als systematische Inputs in das diskretionäre Trading eingehen.
+- In Yvan Byeajees Sonntagsritual von 14:30 bis 16:00 Uhr Pazifikzeit ist Backtesting die statistische Analyse früherer Chartmuster und ihrer Häufigkeiten sowie die Aktualisierung des Positive-Expectancy-Modells und möglicher neuer Modelle.
+- Bryan Lee fasst im Teil Forschung und Entwicklung das Studium von Handelsmethoden, die Forschung, die Entwicklung und das Backtesting neuer Strategien zusammen.
+- Das Risikomanagement des gesamten Portfolios gehört ebenfalls in diesen Teil, nicht in die Ausführung.
+- Seine Systeme nutzen End-of-Day-Daten und erzeugen Handelssignale nur vor der jeweiligen Markteröffnung.
+- Er steht um 5 Uhr Malaysia-Zeit auf, lässt das System laufen und legt die Signale als Orders in die Plattform.
+- Er führt die Rollen Forscher, Ausführender und Prüfer nur nacheinander aus, nie zugleich, weil gleichzeitige Rollen Konflikte erzeugen und das Trading beeinträchtigen.
+- Gleichungen mit mehr Prädiktoren waren passgenau auf die historischen Daten zugeschnitten und damit schlecht geeignet, sich an neue Daten anzupassen.
+- Dieses Overfitting erzeugte ein falsches Sicherheitsgefühl.
+- Gleichungen mit weniger, aber starken Prädiktoren waren fast immer die robustesten und lieferten eher Vorhersagewert nach vorn. Sie waren einfach in ihrer Raffinesse.
+- Charles Kirk nennt zusätzliches Backtesting neben mehr Indikatoren, mehr Bildschirmen und mehr Beobachtern als etwas, das eine Zeit lang hinzugefügt wird und dessen Komplexität selbst zur großen Ablenkung wird.
+- Sobald eine Strategie funktioniert, wird als Regel nichts hinzugefügt, ohne zugleich etwas wegzunehmen.
 
 ## Funktionsweise
 
@@ -805,6 +822,8 @@ aktualisiert: 2026-12-17
 - Gute Aufzeichnungen führen. Bleiben die Ergebnisse mit echtem Geld positiv, die Größe in Schritten bis zur normalen Trade-Größe erhöhen.
 - Ausstiege werden einzeln getestet, und zwar mit allem, was bis zu diesem Schritt schon steht, um zu sehen, was sie mit dem Erwartungswert machen.
 - Verschiedene Positionsgrößen-Modelle werden angewendet und getestet, bis eines genau zu dem passt, was man erreichen will.
+- Eine neue Modellvariable, milderer, durchschnittlicher oder strengerer Winter, gespeist aus längerfristigen Wetterprognosen, wird auf ihre Vorhersagekraft gebacktestet und nur dann fester Modellteil, wenn sie eindeutig zu genaueren Schätzungen von Gewinnen und Preisbewegung beiträgt.
+- Verifikation hat nicht immer die Form eines formalen Backtests; manchmal entsteht sie über die Zeit, indem Beobachtungen gesammelt werden, die zur Einsicht passen oder nicht.
 
 ## Risiken und Grenzen
 
@@ -969,6 +988,7 @@ aktualisiert: 2026-12-17
 - Die meiste Software optimiert Ergebnisse so, dass ein großartiges System erscheint, obwohl vielleicht nicht einmal ein profitables vorliegt. Sie testet typischerweise einen Markt über viele Jahre, und so handeln Profis nicht.
 - Diese Ein-Markt-Tests erzeugen sehr optimistische Ergebnisse, weil die Ergebnisse an den Markt kurvenangepasst sind.
 - Vergangene Ergebnisse garantieren keine künftigen; der Einstieg mit einer Strategie, die eine gute Rendite nachgewiesen hat, ist dennoch der bessere Weg.
+- Zu oft strukturieren Händler die Verifikation nicht und halten die Einsicht für gültig, nur weil sie sich so anfühlt; das ist gefährlich wegen der Neigung zu kognitiven Verzerrungen und der typischen blinden Flecken dafür.
 
 ## Beispiele
 
@@ -1052,6 +1072,10 @@ aktualisiert: 2026-12-17
 - Exhibition Park 1978: 110 Tage, 1.065 Rennen, Take 18,1 Prozent, Schwelle 1,20, 174 Wetten, 97 gewonnen, 56 Prozent und größengewichtet 72 Prozent, Einsatz 49.991 Dollar, Gewinn 5.198 Dollar, 3,08 Dollar je 2 Dollar, Rendite 10,4 Prozent.
 - In Prudens Umfrage der frühen 1980er an 82 Wendepunkten des Wyckoff Wave mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
 - Lag die anfängliche Zuverlässigkeit bei 60 Prozent, fällt sie wahrscheinlich auf 50 bis 55 Prozent, sobald Stop und Transaktionskosten zu jedem Trade addiert werden.
+- Weniger als die Hälfte aller S&P-500-Aktien schloss an fünf aufeinanderfolgenden Sitzungen über ihrem Dreitage-Durchschnitt; in den letzten acht Jahren gab es 27 solche Fälle, und 20 dieser 27 schlossen zwei Tage später höher, mit einem beträchtlichen Durchschnittsgewinn.
+- Daraus folgte keine signifikante Kante darin, dem Abwärtsmarkt nach einer vollen Woche breiter Schwäche hinterherzujagen.
+- Über die Sortierfunktion von Excel ließen sich die früheren Fälle ungewöhnlich hohen Uptickings isolieren; ihnen folgte im Schnitt positives Aufwärtsmomentum.
+- Deutlich erhöhtes Upticking nach überverkauften Marktbedingungen hatte andere Vorwärtsergebnisse als Upticking in einem Markt, der schon anhaltende Stärke gezeigt hatte.
 
 ## Unterschiedliche Quellenpositionen
 

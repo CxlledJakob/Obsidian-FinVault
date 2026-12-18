@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Defensiv-Zyklisch-Ratio
@@ -33,6 +33,7 @@ aktualisiert: 2026-12-13
 - Liquiditätsgetrieben sind Utilities, Tobacco, Soft Drinks und Property-Casualty-Versicherer.
 - Gewinngetrieben sind Mines, Oils und Chemicals.
 - Gipfelt der Markt, haben Electric Utilities und Versicherungen ihren primären Bärenmarkt wahrscheinlich schon begonnen.
+- Dass Consumer Staples und Utilities beginnen, Consumer Discretionary und Tech zu schlagen, ist normalerweise Teil eines defensiven Marktmusters: Sektoren, die Abschwüngen der Wirtschaft relativ standhalten, schlagen wachstumsorientierte Sektoren spät im Zyklus.
 
 ## Funktionsweise
 
@@ -48,6 +49,8 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Derselbe Sektorvergleich war in diesem Fall keine bloße defensive Neupositionierung, weil Festverzinsliches stark rallyte, High-Yield-Anleihen solides Kaufinteresse sahen und die Kommentare globaler Notenbanken taubenhaft waren; das sprach für eine Jagd nach Rendite.
+- Defensiv bei Aktien zu werden war deshalb der falsche Spielzug; angebracht war die Offensive bei Aktien mit sicheren, wachsenden Dividenden.
 
 ## Beispiele
 

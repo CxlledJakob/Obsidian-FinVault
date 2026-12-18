@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Kapitalerhalt
@@ -394,6 +394,27 @@ aktualisiert: 2026-12-17
 - Diese Strategie ist weit entfernt von dem, was professionelle Manager tun; Trading soll so professionell wie möglich angegangen werden.
 - Viele der besten Strategien auf Plattformen, über die man in andere Trader investieren kann, nutzen diese Art Management; sie zu erkennen hilft, ein unannehmbares Risiko wie das des Martingale zu vermeiden.
 - Beim linearen Modell für Entnahmekonten werden Gewinne regelmäßig abgezogen und das Konto je Periode auf das Anfangskapital zurückgesetzt, damit nicht viel Geld beim Broker liegt.
+- Die Vermeidung tiefer Drawdowns ist viele Pfund Comeback-Heilung wert, weil Verluste, die das Portfolio zurückwerfen, auch den Trader zurückwerfen und den folgenden Handel beeinträchtigen.
+- Verliert man auf der ersten von drei guten Ideen viel Geld, stehen die Chancen gut, dass man die nächsten zwei kleiner oder nervöser handelt.
+- Alle drei Ideen mit klar definiertem Chance-Risiko zu handeln optimiert die Renditen über die Zeit fast sicher.
+- Bei 50 Prozent Trefferquote und 50 Trades im Jahr trifft man fast sicher vier und fünf aufeinanderfolgende Verlierer.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss. Höchstens 1 Prozent je Trade lässt eine erwartbare Serie Konto und Psyche wahrscheinlich unversehrt.
+- Drei Monate bei einem Monatsverlust von 10 Prozent würden über 40 Prozent auf dem verbleibenden Kapital zum Breakeven verlangen.
+- Längerfristige Trades steigt Steenbarger mit einem Bruchteil seiner maximalen Positionsgröße ein, weil er, wenn er falsch liegt, gewöhnlich früh im Trade falsch liegt.
+- Bescheidenes anfängliches Risiko verliert weniger, wenn er schnell ausgestoppt wird, und erlaubt zuzukaufen, wenn das Szenario wie geplant läuft.
+- Ist er maximal bemessen, werden Bewegungen gegen ihn zur Bedrohung. Ist er maßvoller bemessen, können sie weitere Gelegenheit sein.
+- In einem Positionstrade will er nie so groß sein, dass er normale und erwartbare Hitze gegen die Position nicht aushält.
+- Sein Handelskapital ist nur ein Bruchteil des Familienvermögens. Festzins und andere ertragsbringende Anlagen werfen jährlich eine vernünftige Rendite ab, sodass ein verlustreiches Handelsjahr dieses Einkommen nicht auslöscht.
+- Risikomanagement ist das beste psychologische Management. Man kann das Spiel nicht gewinnen, wenn man nicht im Spiel bleibt.
+- Keine Trade-Idee ist so gut, dass sie die Zukunft zu verspielen wert ist.
+- In der Erfolgsphase sparen Trader selten, geben frei aus und staffeln Gewinne in immer größere Trades.
+- Wenn der Edge erodiert, sind sie im Trading, mental, emotional und finanziell unvorbereitet.
+- Die Notiz auf dem Bildschirm lautet, dass auch dies vorübergeht. Nach Verlusten ist man nie so schlecht, wie man sich fühlt, und nach Gewinnen nie so gut, wie man glaubt.
+- Fette Zeiten folgen magere, und magere können wieder ertragreich werden, wenn das Geld der fetten Zeiten das Umlernen und die Anpassung finanziert.
+- Einst erfolgreiche Trader werden frühere Trader, weil sie ihre neue Lernkurve nicht finanzieren können.
+- Die Praxis ist, auf das Beste zu hoffen, das Schlimmste zu planen und durch Sparen im Spiel zu bleiben, für den Tag, an dem auch dieser Erfolg vorübergeht.
+- Märkte ändern sich fortlaufend, und das Einkommen ändert sich mit. Wer auf magere Zeiten finanziell vorbereitet ist, ist am besten aufgestellt, den neuen Erfolg zu finden.
+- Im Erfolg hören Trader oft auf, sich anzupassen, und spüren keinen Bedarf mehr an Reviews und Übung. Was funktionierte, bringt dann Verluste.
 
 ## Funktionsweise
 

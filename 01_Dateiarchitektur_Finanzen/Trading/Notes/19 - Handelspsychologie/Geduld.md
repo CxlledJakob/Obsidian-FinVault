@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Geduld
@@ -263,6 +263,20 @@ aktualisiert: 2026-12-17
 - Die Ausführung zweifelhafter Trades ist das Produkt der Ungeduld.
 - Geduldig zu sein ist schwerer, als es klingt; es verlangt, der natürlichen menschlichen Neigung zu widerstehen, häufiger zu handeln, und Geduld zahlt sich aus.
 - Wer nur wenig Zeit am Tagesende hat und längerfristig handelt, muss mehr an der Geduld arbeiten; langfristiges Trading braucht weniger Zeit, im Tausch gegen mehr Geduld.
+- Veränderung tritt erst ein, wenn die angehäuften Probleme den Griff nach neuen Lösungen erzwingen.
+- Angela Duckworth von der University of North Carolina nennt diese Resilienz Grit: die Fähigkeit, nach einem Niederschlag wieder aufzustehen und noch eine Chance auf den Sieg zu haben.
+- Die kleinen Rückschläge zu meistern gibt die Werkzeuge und das Vertrauen für die viel größeren. Ohne solche Grit-Erfahrungen wird Wandel zur Bedrohung und nicht zur Herausforderung.
+- Hoch- und Tiefpunkte des Lebens sind oft ungefähr proportional. Wie Märkte durchlaufen Menschen Phasen hoher und niedriger Volatilität, und oft gehen die Hochvolatilitätsphasen den größten langfristigen Gelegenheiten voraus.
+- Nicht wenige der von Jack Schwager interviewten Market Wizards sind früh in der Karriere hochgegangen. Es brauchte große Täler, um die Selbsteinschätzungen und Neuordnungen zu erzwingen, aus denen später die großen Hochs entstanden.
+- Der Set-Point des Wohlbefindens ändert sich von Woche zu Woche und von Monat zu Monat kaum radikal. Über 17 Jahre änderte rund ein Viertel der Befragten die Lebenszufriedenheit vom ersten zum letzten Fünfjahresabschnitt dramatisch. Ihn zu verschieben verlangt Lebensstile, die das Wohlbefinden maximieren, nicht einen kurzen Schub.
+- Wer auf einer positiven Lernkurve ist, sollte über ein Jahr oder zwei die Trading-Praxis wachsen sehen und nicht nur die Profitabilität. Lassen sich keine wichtigen positiven Änderungen von Stil, Märkten und Prozessen benennen, spielt das Trading die Stärken nicht an oder die Umgebung übt sie nicht.
+- Biofeedback und Meditation lassen sich als Training für Aufmerksamkeit, Konzentration, Geduld, Achtsamkeit und ruhige, gelassene Zufriedenheit verstehen.
+- Wiederholtes Biofeedback macht nicht nur gut darin, die Zone aufzurufen, sondern trainiert auch, in dieser Zone gut zu funktionieren.
+- Ein System mit kleinem Gewinnvorteil genügt für Erfolg, solange die Regeln befolgt werden. Der Fehler vieler Trader ist, nicht geduldig genug zu warten.
+- Die Angst, nichts zu tun, kann so groß sein, dass aus dem Bedürfnis nach sofortiger Erleichterung gehandelt wird.
+- Meditation macht die nötigen Wartezeiten erträglich, in denen nichts zu tun ist außer zu warten.
+- In längerfristigen Trades steigt der Autor mit einem Bruchteil der maximalen Positionsgröße ein, weil er bei einem Fehler meist früh falsch liegt und weniger verliert, wenn er schnell ausgestoppt wird.
+- Die kleinere Anfangsgröße erlaubt zuzukaufen, wenn das Szenario wie geplant läuft, und normale, erwartbare Gegenbewegung auszuhalten.
 
 ## Funktionsweise
 
@@ -290,6 +304,11 @@ aktualisiert: 2026-12-17
 - Wer geduldiger und fokussierter werden will, nimmt ein Meditationstraining auf oder arbeitet mit jungen Kindern, die ihm etwas bedeuten.
 - Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten. Eine Rolle, die das gewünschte Verhalten routinemäßig verlangt, macht diese Person zur eigenen.
 - In der Tabelle zum langfristigen Handel steht ausdrücklich, dass man geduldig sein muss, und dass ein oder zwei Trades das ganze Jahr profitabel machen können, ein verpasster guter Trade aber ein Gewinnjahr in ein Verlustjahr drehen kann.
+- Maxwell saß lange und wartete, bis der Markt sich aufsetzte, und beobachtete in dieser Zeit den Volumenfluss auf den einzelnen Preisniveaus.
+- Ein wichtiger Teil seiner Edge war, nicht zu handeln, wenn er im Markt keinen Vorteil sah. Das meiste Sitzen fiel in langsame Phasen, in denen nach seiner Einschätzung niemand im Markt war.
+- Die kurzen Lebenszyklen der Marktregime sorgen dafür, dass die erfolgreichen Trader die schnellsten bei der Anpassung an veränderte Bedingungen sind.
+- In der Selbsthypnose mit den Händen sagt man sich, während die Hände näher kommen, man fühle sich immer entspannter, immer fokussierter und immer geduldiger und kontrollierter.
+- Minuten täglicher Übung tragen durch den Tag. Im Gefecht können Geübte ein paar Atemzüge nehmen, sich zentrieren und auf die Märkte fokussiert bleiben, statt auf die Erregung zu reagieren und sich aufzuziehen.
 
 ## Regeln und Kriterien
 
@@ -399,6 +418,8 @@ aktualisiert: 2026-12-17
 - Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil, der letzte hatte höchst beunruhigende Folgen. Der richtige Zeitpunkt bleibt auch in kleineren Zyklen zweifelhaft.
 - Ein Daytrader, der überzeugt war, mit mehrtägigem Halten deutlich Geld zu machen, wurde in Echtzeit von Gegentrendbewegungen herausgeschüttelt, weil er auf den Tag geeicht war. Schlimmer mischte er die Zeitebenen und versuchte, verlierende Daytrades in längere Holds umzuwandeln, und handelte außerhalb der Nische mit Anfängergebnissen.
 - Es liegt in der menschlichen Natur, den Einstieg aufzuschieben und auf einen Rücksetzer zu warten, der vielleicht nie kommt. Wer in einem schon laufenden Markt mit großem fundamentalem Potenzial zögert, verpasst den Trade.
+- Wer Wohlbefinden nicht ohne Drama erzeugen kann, gravitiert zum Drama. Das wird über die Zeit der emotionalen Gesundheit und dem Tradingvermögen gefährlich.
+- Daytrader, die sich an ein Tempo von durchschnittlich 100 Trades pro Tag oder mehr angepasst hatten, fanden es quälend, in Phasen niedriger Volatilität zurückzutreten und auf mehr Liquidität zu warten. Viele scheiterten nicht an geschäftigen, sondern an langweiligen Märkten.
 
 ## Beispiele
 

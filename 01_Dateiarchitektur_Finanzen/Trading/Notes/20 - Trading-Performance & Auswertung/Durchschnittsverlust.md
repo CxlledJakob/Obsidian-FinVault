@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Durchschnittsverlust
@@ -41,6 +41,8 @@ aktualisiert: 2026-12-17
 - In Formel 6-1 ist AL der durchschnittliche Verlust.
 - Im Beispielsystem über zwei Jahre beträgt der durchschnittliche Verlust 721,73 Dollar. Der ausgewiesene Gesamtverlust ist 43.304 Dollar bei 43 Verlusttrades.
 - Der typische kleinste Verlust, nicht die Scratch-Trades, ist das, was man als Mindestrisiko eines Trades sucht. Scratch-Trades sind schnelle Ausstiege oder Ausstiege, nachdem der Stop auf Breakeven gezogen wurde.
+- Ryan Worch stellt in der monatlichen Post-Analyse Average Win versus Loss neben den Prozentsatz Gewinner gegen Verlierer.
+- Er fragt, welche Merkmale die Verlierer hatten und ob ein Muster erkennbar ist, und zeichnet das für spätere Märkte und Trades auf.
 
 ## Funktionsweise
 
@@ -75,6 +77,8 @@ aktualisiert: 2026-12-17
 - In Freds Tabelle liegt der Durchschnitt der elf Verluste bei 746,96 Dollar. Der Mindestverlust scheint etwa 150 Dollar zu betragen; Scratch-Trades unter 75 Dollar wurden gestrichen, sodass 18 Trades in der Matrix bleiben.
 - In Ethels Tabelle liegt der Durchschnitt der acht Verluste bei 1.527,63 Dollar, die Verluste summieren sich auf 12.221 Dollar. Drei Mindestverluste lagen bei 477, 501 und 589 Dollar, das angenommene Mindestrisiko ist etwa 500 Dollar.
 - Im Beispielsystem wurden Gewinne und Verluste in Spannen von 500 Dollar gruppiert, weil 500 Dollar den Mindestverlust am besten beschrieb. Ein einzelner Verlust von 3.221 Dollar fällt in die Gruppe um 3.000 Dollar.
+- Bei 50 Prozent Gewinnquote ist der Edge negativ, wenn die durchschnittliche Gewinngröße 90 Prozent der durchschnittlichen Verlustgröße beträgt, und positiv, wenn sie 110 Prozent beträgt. Sind beide Größen gleich, liegt kein Edge vor.
+- Über 100 Trades spielt sich dieser Edge aus. Auf dem Weg bleiben zufällige Schwankungen, auch wenn der Endpunkt bei konstantem Edge relativ konstant ist.
 
 ## Unterschiedliche Quellenpositionen
 

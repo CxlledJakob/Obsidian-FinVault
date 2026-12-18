@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Slippage
@@ -102,6 +102,8 @@ aktualisiert: 2026-12-17
 - Slippage wird gewöhnlich als negatives Ereignis aus der Dynamik des Orderflusses gesehen, kann aber auch zu den eigenen Gunsten eintreten und indirekt nützen.
 - Steigen große Trader in einer Zone niedriger Liquidität ein, verursachen sie Slippage, die den erzielten Durchschnittspreis negativ beeinflusst.
 - Deshalb brauchen sie Liquiditätszonen an den Pivots, weil nur dort alle Orders liegen, die sie zum Aufbau der Position brauchen.
+- Slippage und ein großer Spread sind zwei stille Killer für Kurzfristtrader, weil Market Maker die Gewinne aufzehren.
+- Deshalb verlangt Steve Ryans Scan ein durchschnittliches Tagesvolumen von 1 Million oder mehr.
 
 ## Funktionsweise
 

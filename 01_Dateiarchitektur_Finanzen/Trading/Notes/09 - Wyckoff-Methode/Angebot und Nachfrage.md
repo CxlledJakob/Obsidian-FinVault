@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Angebot und Nachfrage
@@ -478,6 +478,17 @@ aktualisiert: 2026-12-17
 - Die drei Grundgesetze bilden einen Rahmen aus realer Logik. Der Text nennt sie den Grundstein und die einzige Form, die logisch erklärt, was im Markt geschieht.
 - Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
 - Die Wyckoff-Methode beruht darauf, diese Intervention der Profis zu erkennen, um zu klären, wer den Markt kontrolliert, und mit ihnen zu handeln.
+- Fundamentales zählt für Allen erst, wenn Anleger danach handeln; der Schlüssel ist, wann Angebot und Nachfrage für seine Unternehmen deutlich kippen.
+- Die tägliche Zahl ausstehender Anteile großer ETFs ist für Steenbarger ein ausgezeichnetes Stimmungsmaß, weil sie die tatsächlichen Angebots- und Nachfragekräfte für Indizes und Sektoren erfasst.
+- Sehr erfolgreiche Market-Maker haben ein klares Bild, wer im Markt ist und was diese tun, verfolgen große Trades und hohes Volumen auf bestimmten Preisniveaus und reagieren schnell auf Angebot und Nachfrage dort.
+- Sie teilen diese Wahrnehmungen oft mit engen Kollegen und nutzen die Mustererkennung erfahrener Peers.
+- Weniger erfolgreiche Trader benennen nicht, wer im Markt ist und was diese tun.
+- Cara hielt über Branchenkontakte den Kontakt zu Nachfrage und Angebot, mit Schwerpunkt Edelmetalle und Energieprodukte.
+- Sie kannte die Futures-Kurven über die Produkte hinweg und empfahl Spreads ebenso wie Richtungstrades.
+- In nicht trendenden Märkten ließen sich daraus Spread-Ideen und volatilitätsbasierte Trades erzeugen, die mit den Positionen der anderen Teammitglieder nicht korreliert waren.
+- Ein Brent-WTI-Spread passte zu den Fundamentaldaten dieser Ölmärkte und drückte zugleich die relative wirtschaftliche Schwäche oder Stärke zwischen Europa und den USA aus.
+- Der Portfolio-Manager ging keine Position ein, solange keine zwingende fundamentale These vorlag, die vom Preisverhalten gestützt war.
+- Der Assistent mit technischer Analyse verfolgte, wann das Marktverhalten begann, sich mit den fundamentalen Ideen der Gruppe zu decken.
 
 ## Funktionsweise
 
@@ -531,6 +542,9 @@ aktualisiert: 2026-12-17
 - Die Wyckoff-Methode ermöglicht, die Handelszonen mit hoher Wahrscheinlichkeit zu kennen.
 - Die Wyckoff-Methode ermöglicht, auf Grundlage eines festgelegten Fahrplans Szenarien vorzuschlagen.
 - Die Wyckoff-Methode ermöglicht, das Risiko zu steuern und passend zu handeln.
+- Allen screenet jeden Tag Kauf- und Verkaufsaktivität, um zu bestimmen, wann Angebot und Nachfrage deutlich kippen können.
+- Er aktualisiert fortlaufend, ob Aktien gute Nachfrage finden oder unter überhängendem Angebot stehen, für das Buch und für den Bullpen.
+- Allen wollte prüfen, ob sich die ausstehenden ETF-Anteile nutzen lassen, um Long/Short-Sektortrades zu informieren.
 
 ## Regeln und Kriterien
 

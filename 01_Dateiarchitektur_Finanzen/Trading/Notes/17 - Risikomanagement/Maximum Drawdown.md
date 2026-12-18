@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Maximum Drawdown
@@ -181,6 +181,18 @@ aktualisiert: 2026-12-17
 - Ein Drawdown von 50 Prozent verlangt eine Verdopplung des Kontos und gilt als nahezu sicher unmöglich, weil er auf eine langfristig verlierende Strategie ohne Vorteil hindeutet.
 - Bei 1 Prozent Risiko je Trade führt eine Serie von 23 Verlusttrades zu einem Drawdown von 20,6 Prozent; bei 2 Prozent ist diese Prozentmarke nach 12 Trades erreicht, bei 5 Prozent überschreiten 5 Verlusttrades das Limit.
 - Bei ordentlichem Risikomanagement ist ein Drawdown von 30 Prozent groß genug, die Strategie zu stoppen und das gesamte System neu zu bewerten.
+- Ein Drawdown von 10 Prozent verlangt eine Rendite von 11 Prozent auf das verbleibende Kapital, um zum Breakeven zurückzukehren.
+- Verliert man die Hälfte des Geldes, muss man das verbleibende Kapital verdoppeln, nur um zum Ausgangspunkt zurückzukommen.
+- Geplante und bekannte Verluste stellen sicher, dass man mit dem Drawdown leben kann und genug trockene Munition für das Zurückkommen behält.
+- Ein großer, ungeplanter Verlust führt leicht zu anschließendem schlechtem Handel.
+- Nach einem steifen Verlust verkleinern viele Trader die nächste gute Gelegenheit oder verpassen sie ganz.
+- Andere versuchen aus Frustration, das Geld zurückzuholen, überhandeln und verlängern die Verluste.
+- Große Verluste lenken die Aufmerksamkeit auf den P&L und weg von den Märkten.
+- Im Drawdown soll man klüger arbeiten, nicht härter, damit ein Kapital-Drawdown nicht zum psychologischen Drawdown wird.
+- Die Vermeidung tiefer Drawdowns ist viele Pfund Comeback-Heilung wert, weil Portfolioverluste auch den folgenden Handel beeinträchtigen.
+- Drei Monate bei einem Monatsverlust von 10 Prozent würden verlangen, auf dem verbleibenden Kapital über 40 Prozent zu machen, nur um breakeven zu sein.
+- Erlaubt man 10 Prozent Verlust des Anfangskapitals je Trade, muss man das verbleibende Geld wahrscheinlich verdoppeln, nur um breakeven zu sein.
+- Verliert man auf der ersten von drei guten Ideen viel Geld, werden die nächsten beiden wahrscheinlich kleiner und nervöser gehandelt, und der Drawdown verlängert sich über den ersten Verlust hinaus.
 
 ## Funktionsweise
 

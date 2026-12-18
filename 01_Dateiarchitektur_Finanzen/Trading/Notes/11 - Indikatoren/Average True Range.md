@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Average True Range
@@ -29,6 +29,16 @@ aktualisiert: 2026-12-17
 - Faktoren der Average True Range gehören zu den über etwa 20 Jahre getesteten automatischen Verfahren für Zyklushochs und -tiefs, zusammen mit prozentualer Preisänderung, Gann-Swing-Charts und Momentumzyklen. Keines erwies sich als zufriedenstellend.
 - Jeder dieser Ansätze hat Schwächen, die relevante Pivots verfehlen oder irrelevante einschließen.
 - Volatilität ist in den meisten Fällen nur die Differenz zwischen Tageshoch und Tagestief. Die Average True Range berücksichtigt zusätzlich Gap-Eröffnungen.
+- Über das Jahr vor dem Schreiben betrug die Korrelation zwischen dem SPY-Volumen und der Average True Range für SPY 0,82.
+- Damit lassen sich über 64 Prozent der Schwankung der Tagespreisbewegung auf Änderungen des Volumens zurückführen.
+- Das durchschnittliche Tagesvolumen in SPY lag über dieses Jahr etwas über 122 Millionen Aktien, bei einer Standardabweichung von fast 43 Millionen Aktien.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden.
+- Trocknet das Volumen aus, sorgt die fehlende Volatilität dafür, dass Gewinnziele nie erreicht werden.
+- Steve Ryans Finviz-Scan für den nächsten Tag verlangt eine Average True Range von 1,5 oder höher.
+- Daneben verlangt der Scan ein durchschnittliches Tagesvolumen von 1 Million oder mehr, einen Kurs über 20 Dollar und die Lage von Preis und SMA 20 zur SMA 50.
+- Durchschnittliches Tagesvolumen, Preisschwelle oder ATR lassen sich ändern, um mehr Aktien zu erhalten.
+- Der Scan liefert nachts gewöhnlich 150 bis 210 Aktien. Danach werden Tages-, Stunden-, 15-Minuten- und 5-Minuten-Charts auf die besten Werte für den nächsten Tag geprüft.
+- Volatilität und Liquidität stehen im Scan zusammen mit dem Trend, damit Größe und Richtung der Bewegungen in der Tagessession wahrscheinlicher erfasst werden.
 
 ## Funktionsweise
 
@@ -82,6 +92,8 @@ aktualisiert: 2026-12-17
 - Ein Volatility Breakout von 1,5 ATR steigt ein, wenn der Markt vom heutigen Eröffnungskurs um mehr als das 1,5-Fache der Average True Range der letzten X Tage nach oben oder unten läuft.
 - Manche Trader setzen den Trailing Stop mit gleitenden Durchschnitten oder mit fortgeschritteneren Volatilitätswerkzeugen wie dem ATR.
 - Den idealen Abstand eines Trailing Stop automatisch festzulegen ist nicht leicht, weil es wegen der ständig wechselnden Märkte und Kursbewegungen keinen idealen Abstand gibt; der ATR ist in dieser Anwendung besonders nützlich.
+- Feste Stop-Methoden passen sich den laufenden Verschiebungen in der Aktivität der Marktspekulanten nicht an.
+- Ein adaptiver Trader braucht eine Berechnung von Preiszielen und Stop-Niveaus, die zu den sich entwickelnden Marktbedingungen passt; jede einheitliche Methode neigt dazu, schlechter abzuschneiden, wenn sich die Bedingungen ändern.
 
 ## Regeln und Kriterien
 

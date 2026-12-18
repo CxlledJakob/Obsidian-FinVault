@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Diversifikation
@@ -644,6 +644,30 @@ aktualisiert: 2026-12-17
 - Auch die Aufteilung des gesamten Kapitals auf verschiedene Tätigkeiten ist Diversifikation, also Finanzanlagen, Immobilien und andere Geschäfte.
 - Die Aufteilung eines Portfolios ist persönlich und hängt vom Profil des Anlegers, seiner Risikotoleranz und dem Zeithorizont ab.
 - Das Alter gehört zu den einflussreichsten Faktoren der Allokation: ein längerer Zeithorizont bevorzugt meist einen Großteil in riskanteren Aktien mit höherer potenzieller Rendite, ältere Anleger gewichten weniger volatile Assets wie Festverzinsliche stärker.
+- Das Ideal einer Handelsfirma ist eine Gruppe von Tradern, von denen jeder überlegene risikobereinigte Renditen auf relativ unkorrelierte Weise liefert.
+- Diese Diversifikation gibt dem Geschäft eine relativ glatte Equity-Kurve und erlaubt, das Kapital wirksam zu hebeln.
+- Als die Märkte korrelierter wurden, schwanden die Diversifikationsvorteile, die Nolans Trading lange geholfen hatten. Er fand weniger Nutzen darin, mehrere Märkte zu handeln, und verdiente entweder an allen Trades oder verlor an allen.
+- Die soliden risikoadjustierten Renditen, die er einige Jahre genossen hatte, erodierten langsam.
+- Allen sieht seinen Erfolg darin, viele relativ unabhängige Wetten zu erzeugen, die Geschäftsgrundlagen und Marktdynamik verbinden.
+- Themen in Bullpen und Buch aufzunehmen ist ein zentraler Bestandteil, das Portfolio mit unabhängigen Wetten auszubalancieren.
+- Ein Händler kombinierte Paartrades, die von steigenden Märkten profitierten, mit solchen, die von fallenden profitierten, und traf damit auf den Wert der Portfoliokonstruktion: das Gesamtrisiko zu begrenzen, indem gegenläufige Trades gefunden werden, jeder mit eigener Kante.
+- Long S&P und zusätzlich Long NASDAQ zu nehmen diversifiziert nicht, weil die beiden Indizes hoch korreliert sind und in Risk-off-Phasen besonders hoch korreliert werden.
+- Im Abverkauf wurden beide Positionen getroffen, und die Verluste waren doppelt so groß wie der Trader erwartet hatte.
+- Positionen in zwei Assetklassen anzunehmen, sie seien diversifiziert, ohne das Zu- und Abnehmen ihrer Korrelationen historisch zu prüfen, ist dieselbe Art Fehler.
+- Ein unerwartetes Marktereignis kann eine scharfe Bewegung über die Märkte hinweg und eine Konvergenz der Korrelation auslösen und damit übergroße Verluste erzeugen.
+- Assets, die auf nicht hoch korrelierte Weise zulegen können, glätten die Gewinnkurven und erlauben, mehr bei niedrigerem Risiko anzulegen.
+- Diversifikation in Festzins und defensive Assets, etwa eine Kombination aus Long- und Short-Positionen, erlaubt, an Trends auf weniger zerrende Weise teilzunehmen.
+- Emotionale Diversifikation heißt, Quellen des Wohlbefindens außerhalb der Märkte aktiv zu verfolgen, damit Selbstwert und Energieniveau nicht mit Gewinnen und Verlusten steigen und fallen.
+- Auf Marktschwierigkeiten mit mehr Zeit am Handel zu antworten kann überwältigen. Im Drawdown soll man klüger arbeiten, nicht härter, damit ein Kapital-Drawdown nicht zum psychologischen Drawdown wird.
+- Zwei oder mehr Handelssysteme oder Methoden mit je positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die erwartbare Verlustserie einer Methode durch die Renditen der anderen.
+- Steenbargers Handelskapital ist nur ein Bruchteil des gesamten Anlagekapitals der Familie.
+- Festzins und andere ertragsbringende Anlagen der Familie werfen jedes Jahr eine vernünftige Rendite ab.
+- Ein verlustreiches Handelsjahr würde das Einkommen aus diesem größeren Portfolio nicht auslöschen.
+- Wer für Hedgefonds mit gehebeltem Kapital handelt, setzt fast sicher andere Verlustprozentsätze als ein Privatlimit von 10 Prozent im Monat.
+- Ein Monatsverlust von 10 Prozent wäre an den meisten Orten, an denen Steenbarger gearbeitet hat, völlig unakzeptabel.
+- Verlustvermeidung wird stark durch Diversifikation gestützt: zwei oder mehr Systeme oder Methoden mit jeweils positivem Erwartungswert und relativ unkorrelierten Renditeströmen puffern die erwartbare Verlustserie einer Methode durch die Renditen der anderen.
+- Diversifikation kann auch im größeren Geldmanagement liegen. Das Handelskapital ist nur ein Bruchteil des gesamten Anlagekapitals der Familie, und festverzinsliche sowie andere ertragsbringende Anlagen werfen jährlich eine vernünftige Rendite ab, sodass ein verlustreiches Handelsjahr weiter Einkommen aus dem größeren Portfolio erntet.
+- Ist ein einzelnes Muster beherrscht, lässt sich zu weiteren übergehen und so eine diversifizierte Menge von Gelegenheiten aufbauen.
 
 ## Funktionsweise
 
@@ -703,6 +727,19 @@ aktualisiert: 2026-12-17
 - Asset Allocation kann heißen, die Hälfte des Kapitals in einer aktiven Anlage wie einem Aktienportfolio zu handeln und den Rest in kurzfristigen zinstragenden Papieren wie Staatsanleihen zu halten.
 - Asset Allocation kann auch heißen, viele Vehikel dynamisch zu verbinden, also Aktien, Rohstoffe und Devisen aktiv zu handeln.
 - Bei Gallacher sinkt das nötige Kapital je Einheit mit der Zahl gleichzeitiger Instrumente: je 1.000 Dollar Tagesrange eine Einheit je 40.000 Dollar, wenn das Instrument allein läuft, je 28.000 Dollar mit einem weiteren und je 20.000 Dollar mit drei weiteren.
+- Steenbarger sucht aus der Menge technischer Indikatoren eine kleine, niedrig korrelierte Gruppe möglicher Markttreiber und prüft, welche die Preisaktion in der jüngsten stabilen Marktperiode beeinflussen.
+- Antti Ilmanen zerlegt Märkte in Expected Returns in Bausteine und erklärt Renditen aus ihrem Zusammenspiel. Ein erfolgreicher Investor findet Werkzeuge, die eine Bandbreite von Treibern erfassen, und erntet so Gewinne über Marktregime hinweg.
+- Sorgfältigeres Überwachen der Volatilitätstrends und das Anpassen des Buchs an Verschiebungen der Volatilitätsregime schwächten seine Verluste deutlich ab.
+- Ein Trader, der in Microcaps erfolgreich war, weil Market-Making-Algorithmen dort weniger dominierten und Angebot und Nachfrage sich sauberer lesen ließen, sah den Markt in einer Risk-off-Phase fast austrocknen; die spekulative Aktion war im Bullenmarkt in Ordnung und gehörte zu dem Ersten, das in defensiven Phasen verschwand, sodass er andere Quellen der Gelegenheit brauchte.
+- Zum Zeitpunkt des Schreibens underperformten Large Caps die kleineren Kapitalisierungen, weil die Stärke des US-Dollars große Exporteure anders traf als kleine Binnenfirmen.
+- Emotional ausgeglichene Trader bauen relativ ausgeglichene Positionen und Portfolios und nutzen Hedges, unkorrelierte Positionen und Optionen, um das Risiko zu begrenzen.
+- Statt Diversifikation über mehrere Märkte zu suchen, begann Nolan, Volatilitätshandel als Quelle einzigartiger Renditen zu prüfen. Eine Priorität wurde, sich den Optionshandel beizubringen, weil er darin einen Teil der fehlenden Diversifikationsvorteile sah.
+- Ein sentimentgetriebenes Long/Short-Sektorbuch, zusätzlich zum Long/Short-Buch der Einzeltitel, sollte nach Allens Frage Alpha zur Performance liefern.
+- Er begrenzt sich nicht starr auf einen Sektor und nicht starr auf ein Netto-Long oder Netto-Short; das Buch soll die beste Kombination der gerade vorliegenden Gelegenheiten abbilden.
+- Diese Flexibilität erlaubte ihm, in der Immobilien- und Bankenkrise 2008 netto short und in der von den Notenbanken getragenen Erholung deutlich long zu sein.
+- Sein Gesamtrisiko war im Paarhandel geringer als im direktionalen Handel, und das erlaubte ihm, bei den Sichten länger zu bleiben.
+- Bald handelte er viele Trades in vielen Räumen, Zinsen und Rohstoffe eingeschlossen, und jeder lieferte Information, die ihm half, das Buch zu führen.
+- Das Portfolio- und Risikomanagement, eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes, kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
 
 ## Regeln und Kriterien
 
@@ -809,6 +846,14 @@ aktualisiert: 2026-12-17
 - Alle Aktien heißen aktiv, wenn irgendein maximierendes Portfolio überall positive Gewichte hat, und strikt aktiv, wenn das für jedes solche Portfolio gilt. Dominierte Aktien sind oft inaktiv. Fehlender voller Rang der Kursvektoren senkt die wirksame Dimension von m auf eine kleinere Zahl.
 - Private Märkte lassen sich wegen ihrer Illiquidität nur schwer an veränderte Bedingungen anpassen, und die Spanne zwischen dem obersten Dezil und dem durchschnittlichen Manager ist dort groß.
 - Gallacher: verschiedene Anlagen zu handeln beschleunigt nur die Wirkung der Zeit. N Positionen über ein Jahr zu handeln entspricht beim möglichen Equity-Drawdown dem Handel einer Position über N Jahre.
+- Geldmanager, die das Risiko in als diversifiziert bezeichneten Portfolios erhöhen, während Korrelationen und Volatilitäten ansteigen, passen sich nach Steenbarger nicht an die veränderte Lage an.
+- ETFs haben die Möglichkeit geschaffen, viele Aktienmarktsektoren und Assetklassen kostengünstig zu handeln, und sie haben zu höheren Korrelationen beigetragen, die Long/Short-Investing herausfordernder machen.
+- In Phasen hoher Marktvolatilität stiegen bei einem Manager die Korrelationen zwischen den Positionen deutlich, und das Portfolio, das diversifiziert aussah, verhielt sich nicht mehr als eines.
+- Wegen dieser Korrelationen nahm er in Phasen steigender Volatilität viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
+- Die schmerzhaften Drawdowns dieses Managers, der in den meisten Monaten profitabel war und eine solide Trefferquote hatte, fielen in genau diese Phasen hoher Volatilität.
+- Ein Trader schnitt deutlich schlechter ab, wenn mehrere Trades gleichzeitig liefen, als wenn er sich auf einen Trade konzentrierte. Mehrere Positionen teilten seine Aufmerksamkeit und nahmen ihn aus jedem möglichen Flow-Zustand.
+- Steigende Korrelationen in Risk-off-Phasen können den Diversifikationsgrad im Buch stark senken; Allen und Misha prüfen die Korrelationen deshalb jede Woche.
+- Versteckte Faktorwette: Die Midcap-Longs wogen einmal schwerer als die Shorts, das Team war implizit long Midcaps und short Large Caps, und das war keine gewünschte Wette.
 
 ## Beispiele
 

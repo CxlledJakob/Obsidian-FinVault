@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Value Area Low
@@ -25,6 +25,8 @@ aktualisiert: 2026-10-30
 - Unterhalb dieser Grenze liegt der Preis von der Value entfernt, innerhalb sind Preis und Value dasselbe. Preise unter der Value schrecken Verkäufer ab.
 - Die Grenze entsteht vom Point of Control aus: Die Summe der zwei Preise darunter wird mit den zwei darüber verglichen, die höhere Seite wird aufgenommen, bis 70 Prozent des Volumens erreicht sind.
 - Akzeptanz darunter sammelt TPOs auf dem neuen Niveau und verschiebt die Value Area. Ablehnung führt den Preis in die Area zurück, fast ohne Änderung der Volumenverteilung.
+- Chris Britton markiert vor dem Markt das Value Area Low des Vortags als Schlüsselniveau, zusammen mit Value Area High und VPOC.
+- Die Markttiefe stützt den Chart beim Erkennen entstehender Niveaus um dieses Tief der Value Area des Vortags.
 
 ## Funktionsweise
 

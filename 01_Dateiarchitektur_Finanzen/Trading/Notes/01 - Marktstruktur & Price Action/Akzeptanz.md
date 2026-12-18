@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Akzeptanz
@@ -36,6 +36,8 @@ aktualisiert: 2026-12-17
 - Die Value Area des Vortags ist der verlässlichste jüngste Bereich, in dem der Preis über die Zeit akzeptiert wurde.
 - Wird eine Eröffnung innerhalb der Value so akzeptiert, ist der Markt in Balance, die Stimmung hat sich nicht deutlich geändert, und Chance wie Risiko sind relativ niedrig.
 - Das Volume Profile misst Interesse über das an einer Preiszone gehandelte Volumen und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses akzeptiert wird.
+- Erfolgreiche elektronische Market-Maker sehen am Volumen je Preisniveau, wann höhere oder tiefere Preise Geschäft anziehen.
+- Das auf den Preisniveaus umgesetzte Volumen verankert ihre Wahrnehmung von Value und von Bewegungen weg von der Value.
 
 ## Funktionsweise
 

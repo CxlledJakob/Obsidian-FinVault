@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Stop-Loss
@@ -274,6 +274,22 @@ aktualisiert: 2026-12-17
 - Hoffnung kann Trader veranlassen, den Stop-Loss weiter wegzuschieben, ihn zu streichen oder ohne ihn zu handeln, weil sie erwarten, der Markt drehe zu ihren Gunsten.
 - So gehen Handelskonten schnell bankrott.
 - Die Angst, einen Gewinn in einen Verlust umschlagen zu lassen, führt dazu, den Gewinn zu früh mitzunehmen und Geld auf dem Tisch zu lassen.
+- Einen kurzfristigen Trade in eine längerfristige Position zu verwandeln, statt auf einem vorher gewählten Niveau auszusteigen, erhöht die Variabilität der Renditen und lässt einen ungeplanten großen Verlust zu.
+- Zu enge Stops bei großen Positionen berücksichtigen die zugrunde liegende Volatilität nicht, und die Positionen werden häufig auf bloßem Rauschen ausgestoppt.
+- Ein Stop-Abstand, der ein Verhältnis von 5:1 erzeugen soll, ist nicht attraktiv, wenn die Chance, vor dem Ziel ausgestoppt zu werden, 8:1 beträgt.
+- Eine einfache historische Prüfung zeigt, wie wahrscheinlich ein gegebenes Abwärtsniveau von einem gegebenen Einstieg getroffen wird.
+- Ziele und Stops sehr weit vom Einstieg überschätzen oft die Volatilität der gewählten Haltedauer. Die Position läuft zunächst richtig und kehrt danach um.
+- Ohne klar definierte Haltedauer und ohne Stop kann auch eine verkleinerte, zeitlich gestreckte Position bedeutsame Verluste erleiden.
+- Geplante Ausstiege mental zu proben zeigt, ob man mit dem Stop leben kann. Ist man unwohl, läuft man Stops und Zielen voraus und höhlt den Edge aus.
+- Gus Joury hört für den Tag auf, sobald der tägliche Stop-Loss erreicht ist.
+- Er hört auch auf, wenn 50 bis 75 Prozent der Intraday-Gewinne verloren sind.
+- Die Abendroutine von MPortfolios scannt alle Positionen gegen ihre regelbasierten Stop-Niveaus, ob eines ausgelöst hat.
+- Dieselbe Routine prüft, ob Positionen über die maximalen Allokationsniveaus gestiegen sind, und legt fest, ob und welche Ersatzpositionen angezeigt sind.
+- Diese Abendroutine setzt die ersten Handlungen des nächsten Morgens.
+- Steve Spencer nimmt in jede Idee den Stop neben Entry, Ziel und Risikobetrag auf, bevor die Idee ins Journal kommt und Orders für die Eröffnung gelegt werden.
+- Pier Luigi Pellegrino legt bei der Kapitalallokation Stückzahl und Stop-Niveau fest.
+- Beim Ordermanagement nutzt er eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
+- Fehlt die Planung alternativer Szenarien, werden Pläne im Stress eher verletzt, weil Überraschung durch vorhersehbare Möglichkeiten Frustration und emotionale Störung erzeugt.
 
 ## Funktionsweise
 
@@ -298,6 +314,8 @@ aktualisiert: 2026-12-17
 - Take Profit und Stop Loss sind dieselben Grundordertypen und heißen beim Schließen nur anders, um Gewinn und Verlust zu unterscheiden.
 - Ein Buy Stop, eine schwebende Order über dem aktuellen Preis, schließt eine Verkaufsposition als Stop Loss.
 - Ein Sell Stop, eine schwebende Order unter dem aktuellen Preis, schließt eine Kaufposition als Stop Loss.
+- Ein Abwärtsbruch einer Unterstützung, die dreimal gehalten hat, beschleunigt das Verkaufen der überhebelten Händler, die aus Longs per Stop aussteigen müssen.
+- Derselbe Bruch zieht zusätzlich das frische Verkaufen derer an, die den Breakout-Trade spielen.
 
 ## Voraussetzungen
 
@@ -349,6 +367,12 @@ aktualisiert: 2026-12-17
 - Die Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April wird über dem Hoch vom 31. März geschützt.
 - Der Stop der Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April liegt über dem Hoch vom 31. März.
 - Der Spring erlaubt den Einstieg am Gefahrenpunkt mit minimalem Risiko, weil der Ausgang schnell feststeht.
+- Ist die Session belebter als in der jüngeren Vergangenheit, sollten die Stops weiter sein.
+- Läuft der Handel langsamer als in der jüngeren Vergangenheit, werden die Stops entsprechend enger an die konservativeren Ziele gesetzt.
+- Wer Ziele und Stops an aktualisierte Schätzungen der Marktvolatilität anpasst, ist zugleich diszipliniert und flexibel.
+- Gebraucht wird eine Berechnung von Preiszielen und Stop-Niveaus, die zu den sich entwickelnden Bedingungen passt.
+- Steady Eddy plant die Trades mit Zielen und Stops, damit Gewinnen und Verlieren beide Teil des Spiels sind. Er erlebt dabei keine großen Ausschläge der positiven oder negativen Emotion und ändert die Einsatzgröße kaum.
+- Stops werden im Positions- und Risikomanagement geführt, zusammen mit Gewinnzielen, der Positionsgröße und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -616,6 +640,10 @@ aktualisiert: 2026-12-17
 - Der Plan legt fest, ob ein Trailing Stop gesetzt wird, bis wohin und wie, und ob Breakeven gilt.
 - Der Plan legt fest, ob aktiv gemanagt wird und ob und wo Teilgewinne genommen werden.
 - Absolut alles davon muss im Plan stehen, kein Szenario bleibt ausgespart.
+- Danach hatte jeder Trade einen konkreten Stop. Ziel, Stop und Größe durften nur geändert werden, wenn Calvin und der Assistent gemeinsam konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Ein Stop-Loss-Niveau soll abbilden, wann die Trade-Idee falsch ist, und nicht bloß eine Schmerzschwelle.
+- Aus einem Trade ausgestoppt zu werden ist ein Erfolg des Money Managements.
+- Aus einer Verlustlage auszusteigen ist der erste Schritt dahin, eine Gewinnlage zu finden.
 
 ## Risiken und Grenzen
 
@@ -654,6 +682,12 @@ aktualisiert: 2026-12-17
 - Ein Kontrakt mit 500 Dollar Risiko ist weniger riskant als zwei Kontrakte mit je 250 Dollar. Für enge Stops empfiehlt Tharp deshalb das Prozent-Volatilitätsmodell.
 - Ein sehr enger Stop-Loss an der richtigen Stelle kann bessere Verhältnisse bieten, bleibt aber eine eher riskante Methode, weil die Marktumgebung volle Unsicherheit ist und der Auslöser annimmt, der Preis laufe in die erhoffte Richtung.
 - Der Markt kann die Einstiegsorder mit einem Docht ausführen und danach das Schutzniveau erreichen, und das immer wieder.
+- Stops werden überraschend oft an offensichtliche Unterstützungs- oder Widerstandsniveaus oder an feste Preise aus Retracement-Prozenten oder Fibonacci-Niveaus gelegt, und diese Methoden sind ein fruchtbarer Boden für Handelsfrustration.
+- Feste Methoden passen sich den laufenden Echtzeit-Verschiebungen in der Aktivität der Marktspekulanten nicht an.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden.
+- Jede einheitliche Methode neigt dazu, schlechter abzuschneiden, wenn sich die Marktbedingungen ändern.
+- Werden Sichten und Positionen überfüllt, läuft der Markt in heftigen Kauf- und Verkaufswellen, und Trendfolge-Manager halten schwer an den Beständen fest.
+- Die Hackigkeit, verschärft durch Positionierungsextreme, spielt mit den Stops und mit solider Einstiegsausführung Havoc und erschwert kleine Drawdowns beim Reiten längerfristiger Bewegungen.
 
 ## Beispiele
 
@@ -717,6 +751,13 @@ aktualisiert: 2026-12-17
 - An der nicht genommenen Stelle bei 31 Dollar hätte der Stop 3 Punkte entfernt bei 28 liegen müssen; an Punkt 28 oder 31 betrug das Risiko 3 bis 4 Punkte.
 - Im Beispiel vom 4.8.1997 liegt der Stop beim Dreifachen der Average True Range. Die Average True Range beträgt 104 Punkte, der Einstieg 2.511, der anfängliche Ausstieg 2.407.
 - Ein Stop, der einen Verlust bei 500 Dollar beendet, damit er nicht größer wird, legt das Basisrisiko dieses Trades auf 500 Dollar fest.
+- Kevin hielt sich bei normaler Größe religiös an seine Stops.
+- Bei übergroßer Größe in der Euphorie einer heißen Serie hielt er Positionen weit über die Niveaus, an denen er sonst ausgestoppt hätte, und wurde stur.
+- Es war die Zuversicht, mit der Sicht recht zu haben, die ihn die Niederlage spät eingestehen ließ, und nicht der Distress des Verlierens.
+- Die Makro-Traderin hielt längerfristige Sichten durch, indem sie die Positionen verkleinerte, die Stops weitete und Optionen nutzte. Vorher nahm die Zerhacktheit sie auf schlechten Niveaus aus den besten Ideen, weil das Risiko nach Verlusten von nur einigen Prozent des Kapitals gekürzt werden konnte.
+- In der Frustration stoppte Calvin Positionen auf bloßes Rauschen aus.
+- Der Assistent berichtete, Calvin nahm die geplanten Trades am nächsten Tag ab, sobald sie 25 Basispunkte tiefer standen.
+- Zum Jahresende profitierte der Verkauf der Konsenstrades davon, dass große Manager ausstiegen, als die Abwärts-Stops getroffen wurden, nachdem eine Datenveröffentlichung die erhoffte Bewegung nicht gebracht hatte.
 
 ## Unterschiedliche Quellenpositionen
 

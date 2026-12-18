@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bid
@@ -65,6 +65,7 @@ aktualisiert: 2026-12-17
 - Bewegt sich der Bid nicht oder bleibt die Verkaufs-Limit-Order ungefüllt, lässt sich wegen der großen Bid-Size voraussichtlich noch zum ursprünglichen Best Bid verkaufen, mit Verlust nur in Höhe der Kommission.
 - Beim Ticking liegt die Kauforder auf dem Best Bid plus einem Tick.
 - Beim Flipping auf Märkten mit Zeitpriorität wird eine große Buy-Limit-Order auf den Best Bid gelegt, um Kaufdruck vorzutäuschen, und nach Füllung der kleinen Gegenseite sofort storniert.
+- Die Lage jeder Transaktion näher am Best Bid oder am Best Offer, über die Zeit summiert, zeigt den Grad dringlicher Akkumulation oder Distribution.
 
 ## Voraussetzungen
 
@@ -72,6 +73,7 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Um bei negativem Gamma eher zu kaufen, kann er Bid und Offer gemeinsam anheben, von 63,00 bis 65,00 auf 63,50 bis 65,50, wenn der theoretische Wert 64,00 ist.
+- Nach der tauben Fed-Mitteilung trifft der Beispiel-Trader Bids und schließt damit die langen Dollar-Positionen.
 
 ## Regeln und Kriterien
 

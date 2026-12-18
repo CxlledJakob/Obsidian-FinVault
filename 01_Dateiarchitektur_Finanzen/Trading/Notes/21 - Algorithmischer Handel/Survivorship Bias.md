@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Survivorship Bias
@@ -111,6 +111,11 @@ aktualisiert: 2026-12-13
 - Eine Mean-Reversion-Strategie leerverkauft die übernommenen Titel und kauft die konkursreifen und verliert in beiden Fällen.
 - Diese Aktien fehlen in einer historischen Datenbank mit Survivorship Bias vollständig. Die Backtest-Performance wird dadurch künstlich aufgebläht.
 - Tabelle 3.1 weist aus, welche Datenbank Survivorship Bias hat.
+- Der Fokus auf Überzeugung als Erfolgstreiber spiegelt zum Teil die kognitiven Folgen von Survivorship Bias.
+- In jeder Tradergruppe sind die Spitzenreiter der absoluten Rendite fast sicher hohe Risikonehmer. Die Kohorte der schlechtesten Trader enthält die hohen Risikonehmer ebenfalls, denn wenige sprengen ihre Bücher mit kleinen Einsätzen und Trades niedriger Überzeugung.
+- Sucht man die erfolgreichen Market Wizards, identifiziert man gewöhnlich die, die das meiste Geld gemacht haben, und im Gespräch stellt sich im Allgemeinen heraus, dass sie bei mindestens einigen Trades alles gesetzt haben.
+- Diese Rückschau führt leicht zu der Annahme, ein definierendes Element des Handelserfolgs seien höchste Zuversicht und Risikobereitschaft.
+- Höchste Zuversicht erlaubt selten höchste Flexibilität.
 
 ## Funktionsweise
 

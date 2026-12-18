@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Win-Loss-Streak
@@ -46,6 +46,9 @@ aktualisiert: 2026-12-17
 - Das Martingale und seine weichere Variante konzentrieren sich mehr auf die Verlustserien als auf die Gewinnserien, und ein Gewinntrade der weicheren Variante kompensiert die vorherigen Verluste nicht.
 - Gewinn- und Verlustserien werden als die Zahl der Gewinn- beziehungsweise Verlusttrades in Folge ausgewertet.
 - Die größte Verlustserie steht immer noch bevor.
+- Über jede Serie von etwa 10 oder 20 Trades liegen zufällige Folgen von Gewinn- und Verlustwetten, die der Psyche zusetzen können, auch wenn über 100 Trades ein konstanter Edge sichtbar wird.
+- Viele Läufe des P/L Forecasters zeigen, wie viele Wege bei konstantem Edge zu einem relativ konstanten Endpunkt führen und dabei äußerst verschiedene Pfade haben.
+- Ein kleiner Edge wird nach genügend Fällen sichtbar. Überwältigt der Zufall den Edge nicht nur über ein Dutzend Trades, sondern über 20, 40, 60, 80 und 100, hat sich etwas geändert.
 
 ## Funktionsweise
 
@@ -69,9 +72,15 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Nach Gewinnketten überzeugen sich Trader, sie sähen die Märkte gut, und erhöhen das Risiko. Nach Verlustketten sorgen sie sich um Einbrüche und senken das Risiko. Beide Anpassungen kosten am Ende Geld, so wie ein Schlagmann, der alle 20 At-Bats den Schwung ändert.
+- Mauboussin zeigt, dass die Überbetonung jüngster Läufe die Rolle des Glücks in diesen Läufen verkennt.
+- Bei niedriger Frequenz kann ein ganzes Jahr schwacher Performance zufälliges Pech sein. Mehr Kapital an den Manager mit dem guten Jahr zu geben ist die institutionelle Form der Serienjagd.
+- Strategien mit hoher Trefferquote und hohem Blowup, etwa das nackte Verkaufen von Optionen, sind der Fall, in dem die Sichtbarkeit eines Edge über 100 oder mehr Trades besonders eingeschränkt wird.
 
 ## Beispiele
 
+- Maxwell traf, sobald er sinnvolle Änderungen ansetzen wollte, auf eine Gewinnserie und schloss, der Markt komme zurück. Hoffnung wurde viele Male geweckt und enttäuscht, bevor er Hilfe suchte.
+- Joe war in einer Serie am überzeugtesten, verdiente an kleinen Trades und vergrößerte dann die Positionen, bis sie herausgepickt wurden und die früheren Gewinne auslöschten.
 
 ## Unterschiedliche Quellenpositionen
 

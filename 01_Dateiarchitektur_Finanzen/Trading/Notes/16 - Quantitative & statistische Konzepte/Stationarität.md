@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Stationarität
@@ -374,6 +374,12 @@ aktualisiert: 2026-12-14
 - Gesetze der großen Zahlen für den Binomialprozess und für realistischere Prozesse liefern die Konvergenz des mittleren Logarithmus gegen seinen Erwartungswert; nicht-IID-ergodische Prozesse haben ebenfalls solche Zeitmittel.
 - Das Prognosemodell unterstellt keinen stationären Prozess; Risikoprämie sowie Volatilität und Korrelation durchlaufen Schübe hoher Turbulenz, wie 2008 und in früheren Episoden.
 - Viele Portfoliomodelle halten die Korrelation von Aktien und langlaufenden Staatsanleihen konstant, obwohl sie in scharfen Abschwüngen das Vorzeichen wechselt.
+- Regime heißen hier die Tatsache, dass das, was den Preis in einer Periode treibt, die Märkte zu anderen Zeiten nicht bewegt.
+- Ein Trade wettet nicht nur darauf, dass der Markt steigt oder fällt. Er nimmt zusätzlich an, dass das stabile, stationäre Regime der jüngsten Vergangenheit in die unmittelbare Zukunft fortbesteht.
+- In dem beschriebenen Aktienindex-Regime waren Sentiment und Positionierung statistisch signifikante Treiber. In anderen Perioden waren Momentum und Marktbreite weit wertvoller.
+- Jeder Markt lässt sich als Summe einer Trendkomponente und einer oder mehrerer zyklischer Komponenten modellieren.
+- Eine stabile, stationäre Periode ist eine, die konsistentes Verhalten zeigt.
+- Nach dem Entfernen des Trends einer Marktzeitreihe lassen sich dominante Zyklen in jeder stabilen Rückblickperiode identifizieren.
 
 ## Funktionsweise
 
@@ -397,6 +403,8 @@ aktualisiert: 2026-12-14
 - Ein AR(1) yt = β mal yt−1 plus εt wird dynamisch zu yt = βt mal yt−1 plus εt und βt = βt−1 plus ωt; die Varianz von ωt steuert, wie schnell sich der Koeffizient ändern darf.
 - Ist ωt identisch null, fällt das dynamische Modell auf das statische zurück; bei großer Varianz von ωt wird die Historie sofort diskontiert, sodass βt = yt geteilt durch yt−1.
 - Das Dynamic Linear Model enthält ARIMA, EWMA und Regression als Sonderfälle; Monitoring und Intervention lassen sich je Komponente getrennt und kombiniert definieren.
+- Innerhalb eines stationären Regimes lässt sich trennen, wie viel der Preisaktion einem Trend, wie viel zyklischem Verhalten und wie viel unerklärtem Rauschen zuzuschreiben ist.
+- Trader, die handelbare Systeme suchen, überanpassen oft nichtstationäre Märkte, indem sie universelle Muster über sehr verschiedene Märkte hinweg suchen.
 
 ## Voraussetzungen
 
@@ -422,6 +430,8 @@ aktualisiert: 2026-12-14
 - Die Informationsfelder müssen monoton wachsen. Information über die Vergangenheit darf nicht gelöscht werden, und nach Verschiebung auf eine gemeinsame Referenzperiode müssen spätere Anleger einen Informationsvorteil haben. Die Geschichte der skalierten Renditen muss in dem jeweiligen Informationsfeld enthalten sein.
 - Die empirische Verteilung der letzten n Perioden erzeugt nichtstationäre Szenarien der möglichen Ausgänge und kann mit Stein-Schätzern oder einem Inflationsadapter verändert werden.
 - Im Konsummodell mit geschlossener Lösung werden Zinsen und Arbeitseinkommen als deterministisch angenommen. Sind Einkommensströme, Zahlungsverpflichtungen und Zinsen stochastisch, gibt es in der Regel keine geschlossene Lösung.
+- Bevor sich Muster oder Regeln identifizieren lassen, braucht es eine stabile Analyseperiode.
+- Enthält die untersuchte Periode wild verschiedene Bedingungen, zum Beispiel 2008 und 2014 bei Aktien, werden Äpfel mit Birnen verglichen.
 
 ## Anwendung im Trading
 

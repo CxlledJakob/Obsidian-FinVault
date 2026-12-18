@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätsregime
@@ -99,6 +99,27 @@ aktualisiert: 2026-12-13
 - Dieses Muster sagte ihm, wann und wo Risiko zu nehmen ist.
 - Trader performen häufig in manchen Marktumfeldern besser als in anderen.
 - Steenbarger taggte jeden Trade danach, ob er in einem aufwärts trendenden, einem abwärts trendenden oder einem nicht trendenden Markt platziert wurde, bei seinem kurzfristigen Handel einfach danach, wie die laufende Session relativ zur vorherigen handelte.
+- Bis 2013 folgte auf einen großen Anteil von S&P-500-Aktien an Fünf-Tage-Hochs eine Mean Reversion mit klar unternormalen folgenden Fünf-Tage-Renditen; ab 2013 brachte dieselbe Stärke weitere Stärke, während die Nullzinspolitik anhielt.
+- Märkte verschieben sich von volatiler zu weniger volatil, von stärker korreliert zu weniger korreliert und von direktionaler zu weniger direktional.
+- Oren verlor Geld, als die Volatilität niedriger wurde, in den Daytrades und in den Swingtrades zugleich; Setups, die früher gut funktioniert hatten, ließen ihn um die Null kämpfen.
+- In seinem Kernmarkt lag ein deutlicher Aufwärtstrend mit einem dominanten Zyklus von 20 bis 30 Handelstagen; passend war eine Kern-Long-Position, Erleichtern um die Monatshochs und Aufstocken um die Monatstiefs.
+- Kurzfristige Trader verdienen oft, wenn die Volatilität anzieht, und geben Gewinne in langsamen, nichtvolatilen Phasen zurück, weil sie Momentum-Trader sind.
+- Eine Marktbedrohung der jüngeren Zeit war das Zerdrücken der Volatilität über die Assets im Gefolge aktivistischer Zentralbankpolitik.
+- Über mehrere Jahre fehlte dadurch die Fortsetzung für Trader, die auf Momentum und Preisausweitung setzten.
+- Die schmerzhaften Drawdowns eines sonst in den meisten Monaten profitablen Managers fielen in Phasen hoher Marktvolatilität, in denen die Korrelationen zwischen den Positionen deutlich stiegen.
+- Die gefundenen Zyklen hingen stärker mit Volatilität, Korrelation und Sentiment zusammen als mit festen Dauern und waren aperiodisch: Sie traten über variierende Zeitrahmen auf.
+- Phasen nachlassender Breite, bullischen Sentiments und niedriger Volatilität bei Aktien führen typischerweise zu unternormalen Renditen.
+- Es wird immer Niedrigvolatilitätsmärkte geben, die nicht aufregend sind, und immer Phasen des Drawdowns.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays nach dem Stocken sehr gut.
+- Sobald die Volumen anzogen und die Indizes trendeten, wurden dieselben Setups zu Desastern; was wie ein Auslaufen aussah, war eine Pause in einer impulsiven Bewegung nach oben.
+- Dieselben Momentum-Fades, die bei niedriger Volatilität außerhalb des Trendmodus nach dem Stocken sehr gut gelangen, wurden zu Desastern, sobald die Volumen anzogen und die Indizes trendeten.
+- Für eine über Nacht gehaltene S&P-Futures-Position sind Worst-Case-Bewegungen für das aktuelle Volatilitätsregime anzusehen. Sie können eine adverse Excursion von 1 Prozent sein.
+- Zu enge Stops bei großen Positionen ignorieren die herrschende Volatilität und stoppen häufig auf bloßem Rauschen aus.
+- Ziele und Stops, die relativ zur erwarteten Haltedauer zu weit liegen, überschätzen die Marktvolatilität auf dieser Haltedauer.
+- Stresstests sollen zeigen, wie weit der Markt bei absehbaren Volatilitätsniveaus in der gewählten Haltedauer gegen einen laufen kann.
+- Volatilität ist oft ein wichtiger Vermittler der Performance. Manche Trader handeln in volatileren Umgebungen besser als in weniger volatilen.
+- Der typische Zyklus startet an einem Preistief nach einer Phase hohen Volumens, hoher Volatilität und hoher Korrelation. In der nächsten Phase bleiben Volatilität und Korrelation hoch.
+- Wenige hohe oder niedrige TICK-Werte machen einen volatilitätsarmen, range-gebundenen Markt wahrscheinlicher.
 
 ## Funktionsweise
 
@@ -109,6 +130,13 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Carstens' erstes Prognosetool zeigt, wie der Renditepfad mit Änderungen der Volatilität variiert und wie viel Drawdown zu einem Volatilitätsniveau gehört; die Verschiebung kann vom Markt kommen oder davon, dass in jedem Trade mehr Risiko genommen wird.
+- Bei guter Volatilität oder in der Berichtssaison war Jeff aktiver; an langsamen Sommersessions handelte er die Eröffnungen und beendete den Tag früh.
+- Werden Märkte überfüllt und die Preisaktion hackig, kann der Stil kurzfristiger und opportunistisch werden; ist die Positionierung geräumt, kann der Handel längerfristig und thematischer werden.
+- Innerhalb eines stationären Regimes lässt sich der Anteil von Trend, Zyklus und unerklärtem Rauschen trennen; 2008 und 2014 sind bei Aktien verschiedene Marktbedingungen.
+- Das sorgfältigere Überwachen der Volatilitätstrends und das Anpassen des Buchs an Verschiebungen der Volatilitätsregime schwächten die Verluste dieses Managers deutlich ab.
+- Manche gingen zu volatileren Assets, in denen Momentum-Muster wahrscheinlich ausspielten.
+- Fiel der VIX unter ein bestimmtes Niveau, wurde der Aktienindexhandel zurückgenommen und nach Setups in Einzelaktien mit überdurchschnittlichem Volumen gesucht.
+- Steenbarger aktualisiert jeden Tag Tabellen, die Volatilität zusammen mit Korrelation und Breite über mehrere Indizes und Aktienmarktsektoren verfolgen.
 
 ## Regeln und Kriterien
 
@@ -122,6 +150,8 @@ aktualisiert: 2026-12-13
 
 - In langen Phasen niedriger Volatilität soll der Trader noch vorsichtiger sein. Wirken die letzten 500 Handelstage zahm, rund zwei Jahre bei etwa 252 Handelstagen im Jahr, unterschätzt der Blick auf die schlechtesten Tage den möglichen Verlust.
 - Dann werden extreme historische Tage herangezogen, etwa der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA, weil diese Verluste im gewöhnlichen VaR und im Stresstest der ruhigen Phase fehlen können.
+- Die Ideen waren ultra-populär, die Volumen weiteten sich deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität; das schiere Volumen und die Volatilität arbeiteten gegen sie, sie fadeten eine steigende Rakete.
+- Weil sie Trends von Volumen oder Volatilität nicht ansahen und nur auf hohe Niveaus screenten, erkannten sie nicht, dass sie ungewöhnlich kräftige Trends bekämpften.
 
 ## Beispiele
 

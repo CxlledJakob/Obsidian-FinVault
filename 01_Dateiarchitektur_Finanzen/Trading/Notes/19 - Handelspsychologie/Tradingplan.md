@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Tradingplan
@@ -270,6 +270,34 @@ aktualisiert: 2026-12-17
 - Die Marktwahl, von Aktien über Futures, Optionen, CFDs und Kryptowährungen bis zu Rohstoffen und Währungen, hängt zuerst von den verfügbaren Stunden und den Mitteln ab.
 - Die Strategie muss sich auf den gewählten Markt richtig anwenden lassen: für Wyckoff wird der nicht zentralisierte Forex-Markt gemieden, weil die Volumendaten nicht völlig verlässlich sind, und es werden liquide Aktien- oder Futures-Märkte gesucht.
 - Der Ansatz des Autors beruht auf Price Action, VSA, Wyckoff und Volume Profile und nutzt nur die Mindestzahl an Werkzeugen, die die Analyse mit möglichst hoher Sicherheit tragen.
+- Was Trader gut macht, sind Best Practices: tragfähige Methoden, Kapital einzusetzen und Risiko zu steuern.
+- Einen Edge zu besitzen erklärt den Erfolg der besten Trader nicht allein. Sie hatten Wege gefunden, diesen Edge fortlaufend zu schärfen und auszuweiten.
+- Sie waren anpassungsfähig und flexibel, empfindlich für Marktumgebungen und änderten den Handel, damit er zur veränderten Landschaft passte. Oft änderten sie die Risikoexposition schnell, je nachdem ob die Marktaktion ihre Erwartungen bestätigte oder nicht.
+- Sie passten sich wechselnden Regimen an, indem sie neue Fertigkeiten lernten, das Handelsuniversum verbreiterten und ihre Analytik überarbeiteten.
+- Schwager (2012) fand, dass jeder Market Wizard einen Ansatz fand, der zur eigenen Persönlichkeit passte. Erfolgreiche Trader besaßen nicht einen einzigen Persönlichkeitstyp und nicht einen einheitlichen Satz von Eigenschaften, sondern ausgeprägte Stärken und einen Weg, sie in der Marktteilnahme auszudrücken.
+- Der gewissenhafte Trader führt den Plan als klare, explizite Regeln und Prozesse, methodisch, manchmal als Handelssystem oder als Verbindung diskretionärer Entscheidungen mit rückgetesteten Signalen.
+- Leidenschaftliche Trader lieben das Erzeugen von Ideen, das Finden von Ausdrücken dieser Ideen, das Führen der zugehörigen Risiken und Erträge und den Verbesserungsprozess. Der Geldanreiz allein ist die extrinsische Motivation.
+- Erfolg verlangte bei einem Trader nicht, sich zu ändern, sondern mehr von dem zu sein, was er schon war, wenn er gut handelte. Er hörte auf, Trading im Allgemeinen auf zu viele Arten betreiben zu wollen, und fokussierte das Trading, das zu seinen Fähigkeiten passte.
+- Folgt stetige Profitabilität nur aus der treuen Ausführung der Absichten, würden ein guter Plan und ein paar psychologische Übungen für ein Leben Erfolg genügen; der Handel verlangt aber die Integration vieler Rollen, von der Ideenerzeugung über die Recherche bis zum Risikomanagement.
+- Händler haben Probleme an den Märkten nicht einfach, weil ihnen Disziplin oder Pläne fehlen, sondern weil sie schlecht ausgerüstet sind, ein Weltklasse-Geschäft zu führen.
+- Tadas Viskanta legt im Tradingplan die Instrumente fest, wann sie gehandelt werden und mit welcher Methode ein- und ausgestiegen wird.
+- Noch wichtiger kann die Strategie sein, Verluste im einzelnen Trade und im Gesamtportfolio zu begrenzen.
+- Ein Plan je Trade kann wichtiger sein als der Gesamtplan.
+- Trading ist ein Geschäft mit Erlösen, Gemeinkosten und variablen Kosten. Aus dem Handgelenk ohne Plan und ohne Messung der Performance ist ein Rezept für Enttäuschung.
+- Manche scheuen den Plan, weil er Kreativität oder die Reaktion auf schnelle Marktänderungen ersticken könnte.
+- Erfahrene Trader schnitzen Ideen über die Zeit zu einem Plan, der für sie funktioniert und vielleicht für niemand sonst.
+- Ein robuster Prozess liegt erst vor, wenn er sich in Checklisten fassen lässt und diese die Entscheidungen leiten. Checklisten diktieren nicht, sie sichern die Ausführung.
+- Das Kennzeichen eines gut gebauten Systems kann die Erstellbarkeit einer Checkliste sein. Je erfahrener, desto einfacher das System.
+- Die befragten Trader brachten Jahresziele und Listen von Richtig und Falsch mit, aber keine konkreten Pläne, wie das Lernen des Vorjahres auf die neuen Ziele hinarbeitet.
+- Charles Kirk fügt einer funktionierenden Strategie nichts hinzu, ohne zugleich etwas wegzunehmen.
+- Steve Spencer füllt den Game Plan mit Second-Day- und technischen Plays und verlangt zu jeder Idee Entry, Stop, Ziel und Risikobetrag.
+- Pier Luigi Pellegrino zerlegt das Trading in 24 Leistungselemente unter Vision, Strategie, Ausführung und Feedback und richtet die Tagesroutine auf deren Umsetzung.
+- Märkte ändern sich auf jeder Zeitebene ständig. Erfolg im Trading ist deshalb keine Folge davon, eine feste Edge zu finden und auszunutzen, sondern kommt vom Anpassen an die Marktveränderungen und vom ständigen Erneuern der Quellen der Edge.
+- Der Übergang von Best Practices zu Best Processes beginnt damit, das Trading in sieben Grundtätigkeiten zu teilen: Recherche, Ideengenerierung, Trade-Strukturierung, Positions- und Risikomanagement, Portfolio- und Risikomanagement, Selbstmanagement und Performance-Management.
+- Leistung lässt sich nicht verbessern, wenn die Treiber der eigenen Leistung nicht klar benannt sind. Es geht nicht um Disziplin und nicht darum, angelernte Setups mechanisch abzuarbeiten, sondern darum, zu verstehen, wie Märkte funktionieren, und Strategien zu definieren, die dieses Verständnis ausnutzen.
+- Der am meisten vernachlässigte Entwicklungsbereich unter Tradern ist die Kreativität. Der Schwerpunkt liegt auf dem Ausführen der Trades und dem Steuern des Risikos, selten auf der Erweiterung der kreativen Fähigkeit, Ideen zu erzeugen.
+- Im Trading-Geschäft wird an der Erzeugung von Ideen gearbeitet, an der Führung der Trades und an der eigenen Person und der eigenen Leistung.
+- Die vier Best Processes sind die Anpassung an sich ständig ändernde Märkte, der Aufbau sozialer, emotionaler, kognitiver und persönlicher Stärken, die Pflege der Kreativität und die Entwicklung von Best Practices in jedem Teil des Tradings.
 
 ## Funktionsweise
 
@@ -304,6 +332,20 @@ aktualisiert: 2026-12-17
 - Geprüft wird abseits der Bildschirme und mit klarem Kopf; die Unterlagen sind zuerst das Trading Journal und danach der Tradingplan.
 - Nach der Prüfung von Performance, Stärken, Schwächen und gemeinsamen Mustern werden nötige Änderungen im Tradingplan umgesetzt.
 - Der Tradingplan wird im Lauf der Laufbahn mehrfach geändert, wenn Wissen dazukommt und der Ansatz verfeinert wird.
+- Ein Flussdiagramm des Handelsprozesses reicht von der Ideenfindung über die Ausführung bis zum Positionsmanagement und soll so detailliert sein, dass ein Leser vieles vom Handel nachbilden kann.
+- Lineare Diagramme laufen von A nach B nach C; andere sind voller Schleifen und Wenn-dann-Zweige: Tut der Markt X, folgt Y, tut er X nicht, wird Y gemieden und Z getan.
+- Stark verzweigte Diagramme enthalten Regeln für Kauf und Verkauf und für das Risikomanagement.
+- Manche Diagramme sind Sätze verschachtelter Diagramme, ein Zweig für längerfristige Trends und ein anderer für kurzfristiges taktisches Handeln.
+- Ein Diagramm aus vielen Diagrammen erfasst mehrere Arten zu gewinnen und nicht nur eine Strategie, die auf die Mitwirkung des Marktes angewiesen ist.
+- Wer mehrere Modalitäten nutzt, macht aus dem Plan ein blutleeres Schriftstück zu einem lebendigen Handlungsführer und reagiert auf ein Ereignis flexibler als der eindimensionale Händler.
+- Zu den Modalitäten gehören: das Instrument über mehrere Zeitebenen zu verfolgen und die jüngste Aktion in den weiteren Preisverlauf zu setzen; es gegen verwandte Instrumente zu halten, ob sie gemeinsam oder getrennt laufen und ob sie mit bekannten Nachrichten sympathisieren; die Begründung, das zusätzliche Vertrauen und den Ausstieg schriftlich zu skizzieren; die Idee mit einem kundigen Kollegen zu besprechen; den Plan in ein Aufnahmegerät zu sprechen und ihn vor der Eröffnung anzuhören.
+- Recherche heißt, marktbezogene Information zu sammeln.
+- Ideengenerierung heißt, Information zu Trade-Ideen zu verdichten.
+- Trade-Strukturierung heißt, tragfähige Chance-Risiko-Ausdrücke der Trade-Ideen zu finden.
+- Positions- und Risikomanagement führt Stops, Gewinnziele, die Positionsgröße und das schrittweise Ein- oder Aussteigen.
+- Portfolio- und Risikomanagement kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
+- Selbstmanagement hält den mentalen, emotionalen und körperlichen Zustand auf dem Höchstniveau für optimale Entscheidungen.
+- Performance-Management prüft die Leistung in jedem dieser Bereiche, lernt aus guter und aus schlechter Leistung, setzt Ziele für die künftige Leistung und folgt Plänen, um diese Ziele zu erreichen.
 
 ## Voraussetzungen
 
@@ -321,6 +363,7 @@ aktualisiert: 2026-12-17
 - Wer Trading lernt, ist mit Schlusskurs-Charts viel besser bedient. Daytrading erst erkunden, wenn man ein durchgehend profitabler Swingtrader ist. Ein Neuling, der ins Daytrading stolpert, ist ein Geschenk an die Profis.
 - Vor dem Scan brauchen Strategie und Tradingplan eine grundsätzliche Festlegung, einschließlich Range oder Trend und, bei Trends, mit oder gegen den Trend; ohne diese Festlegung ist unklar, wonach gesucht wird.
 - Scanner und Watchlist sind auf mittel- und langfristigen Handel ausgerichtet; wer intraday handelt, hat das Asset oder die Assets vorher festgelegt, scannt den Markt dafür nicht und sortiert sie nicht nach Einstiegspriorität, weil er sie in den Stunden vor dem Schirm aktiv beobachtet.
+- Mindestrollen: Assistent für Nachrichten, Fundamentales, Kollegennetz und Marktaktion; Researcher, der Gelegenheiten untersucht, testet und neue Ideen entwickelt; Trader, der Ideen in Trades mit attraktivem Chance-Risiko-Verhältnis strukturiert und sie ausführt, überwacht und führt; Risikomanager für die Exposition innerhalb und zwischen den Positionen; Technologiemanager mit Backups; Coach für Lernen und Höchstleistung.
 
 ## Anwendung im Trading
 
@@ -364,6 +407,10 @@ aktualisiert: 2026-12-17
 - Open Interest allein zeigt nicht, ob die offenen Kontrakte Käufe oder Verkäufe sind; eine viel größere Order als das bestehende Open Interest ist am ehesten eine Eröffnung, eine ähnliche Order am selben Preis am ehesten eine Schließung, und dieselbe Menge mit späterer Fälligkeit am ehesten ein Roll, bei dem die Stimmung bleibt und der Zeithorizont sich verlängert.
 - Community-Quellen, Foren, Twitter, YouTube und Telegram sparen Suchzeit, bleiben aber der eigenen Analyse untergeordnet; Unabhängigkeit geht vor, weil die meisten dieser Quellen schwach oder irreführend sind und ihre Bewertung nicht zum eigenen Plan passen muss.
 - Listen nach Asset-Typ sind optional; der Autor führt fünf Listen, darunter Aktien, Kryptowährungen, Dividendenaktien, Futures und Aktien vom Optionsradar, und färbt niedrige Priorität rot, mittlere orange und hohe Priorität sowie offene Positionen grün.
+- An einem Handelsplan festzuhalten ist leichter, wenn der Nutzen konkret sichtbar auf einen zukommt.
+- Ist das neue Verhaltensmuster zur Gewohnheit geworden, braucht das Durchhalten keine Willenskraft mehr.
+- Mehrere Trader teilten ihre Bücher in Strategien; die experimentelleren nahmen weniger Positionen mit weniger Risiko, und gute Ideen erzeugten kleine Siege, die ein Hochskalieren trugen.
+- Handelnswert waren bei einem Trader nur getestete Muster, die zu bestimmten Tageszeiten und ab einem Schwellenwert des Volumens auftraten.
 
 ## Regeln und Kriterien
 
@@ -520,6 +567,24 @@ aktualisiert: 2026-12-17
 - Insider-Meldungen sind nur ein weiteres Zeichen von Stärke oder Schwäche und bestätigen oder verwerfen die eigene Hypothese; ausschließlich danach wird nicht gehandelt, und der Chart aus Preis und Volumen entscheidet.
 - Die Watchlist bekommt drei Prioritäten: hoch, wenn der Titel in der Trading-Zone auf den Trigger wartet; mittel, wenn der Preis auf die Zone zuläuft; niedrig, wenn er weit weg ist und noch zwei Bewegungen bis zum Niveau fehlen.
 - Alarme liegen bei mittlerer Priorität auf der Zone, auf die der Trend zuläuft, und bei hoher Priorität auf dem Niveau, das die Trigger-Kerze erreichen soll; entschieden wird erst nach dem Schluss, und die beste Absicherung ist Schluss über dem vorherigen Pivot plus Bruch der laufenden Abwärtsdynamik.
+- Strikte Befolgung mittelmäßiger Pläne schreibt mittelmäßige Ergebnisse fest.
+- Es gibt viele Formen des Tradings, und jede verlangt eigene Fertigkeiten und Lernprozesse.
+- Steenbarger hat nie einen außerordentlich erfolgreichen Trader gekannt, der in seinem Marktzugang nicht außerordentlich originell war. Solche Trader sehen Märkte einzigartig, finden eigene Wege, Ideen zu erzeugen, und drücken ihre Sicht so aus, dass die Belohnung relativ zum Risiko maximal wird.
+- Bei erfolgreichen Tradern ist Flexibilität von Anfang an in die Handelspläne eingebaut. Der Schlüssel ist, den Trade flexibel zu planen, also Plan B aktiv zu bauen und zu proben.
+- Plan A im Dollar-Beispiel: Das Modell aus Trend und Momentum, Zinsdifferenzen und ökonomischen Überraschungen gibt ein starkes Kaufsignal, lange Dollar-Positionen gegen einen Korb anderer Währungen werden eröffnet, und die Fed-Mitteilung am Nachmittag wird verfolgt. Bleibt die Politik unverändert und die Sprache hawkisch wie erwartet, wird auf Dips der Dollarstärke aufgestockt.
+- Plan B: Die Positionen verlassen und sogar umkehren, wenn die Fed unerwartet geldpolitische Lockerung stützt. Dann treten die historischen Odds des Modells hinter das idiosynkratische Risiko der Gegenwart zurück, weil eine taubenhafte Neigung voraussichtlich eine neue Klasse von Dollar-Verkäufern anzieht.
+- Unerschütterliche Überzeugung, der Dollar müsse wegen Momentum oder Zinsen im Makromodell steigen, macht Plan B unmöglich.
+- Das Diagramm soll die Vorbereitung des Tages, die Nachbereitung des Handels und die Zeiten erfassen, in denen nicht gehandelt werden sollte.
+- Ist der Prozess auf dem Papier nicht flexibel, liefert er in der Hitze des Gefechts keine tragfähigen Alternativen.
+- Probleme entstehen, wenn die Flexibilität des Marktes größer ist als die Flexibilität in den Prozessen.
+- Selbst erfolgreiche kurzfristige Teilnehmer brauchen Differenzierung, und sei es nur die Abbildung, wie ruhige gegen belebte oder seitwärts laufende gegen trendende Märkte gehandelt werden.
+- Einheitsgröße funktioniert in vollkommen statischen Märkten; verschieben sich Märkte in Korrelation, Volatilität oder Direktionalität, führt ein starrer Ansatz zu suboptimalen Ergebnissen.
+- Die erste Priorität von Calvin und seinem Assistenten war, während des Tages vom Desk und von den Bildschirmen wegzugehen, um Ideen und Positionen zu prüfen und Handlungen zu planen, statt auf Preisoszillationen zu reagieren.
+- Sie setzten sehr konkrete Regeln für die Einstiegsausführung: Aufstocken nur auf Rücksetzern, Ersteinstiege in einer Schwellengröße, und jeder Trade mit konkretem Ziel, Stop und Größe. Geändert werden durfte das nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Bildet der Tageskalender nicht alles ab, was zum Erfolg als Händler nötig ist, bleibt das Nötige dem Zufall überlassen.
+- Best Practices der Ideenerzeugung, der Übersetzung in Trades und der Ausführung und Führung müssen zu konkreten, wiederholbaren Prozessen verflochten werden.
+- Vor einer Datenveröffentlichung werden Szenarien geprobt, zur Schlagzeile und zu den für die Fed relevanten Komponenten, die jüngsten Reaktionen werden in Trendbewegungen und später zurückgenommene Bewegungen getrennt, und der Spielplan wird aufgeschrieben, besprochen und in den Minuten davor laut durchgegangen.
+- Die Mindmap einer Trade-Idee, etwa eines erwarteten Anstiegs der US-Zinsen, macht die Annahmen sichtbar und warnt vor Evidenz, die sie stützt oder untergräbt.
 
 ## Risiken und Grenzen
 
@@ -537,6 +602,13 @@ aktualisiert: 2026-12-17
 - Die Kosten der richtigen Werkzeuge sind im Verhältnis zum Handelsgeschäft gering; es gibt keine Ausrede, sie nicht zu haben.
 - Bei Anleihen fehlt ein dem Gewinnquoten-Test der Aktien entsprechender Maßstab für billig und teuer. Verkauf nahe dem Hoch und Rückkauf nahe dem Tief der Anleihezyklen ist im typischen Fall zweifelhaft, auch wegen des Zinsverlusts zwischen den Zeitpunkten und wegen der psychologischen Gefahren, die entstehen, wenn der Anleger Marktbewegungen betont.
 - Daten, Software, Testverfahren, Orderausführung, Portfoliodesign, die Verwaltung fremden Geldes und der Handelsprozess mit seiner Disziplin sind in diesem Buch nur angerissen.
+- Flexibilität in einem einzelnen Trade genügt nicht, wenn der ganze Ansatz und die ganze Karriere keinen Plan B haben, so wie eine Pharmafirma ohne Pipeline, während die Patente auslaufen.
+- In Handelsroutinen gefangen, entstehen keine Brücken in die Zukunft.
+- Das Versprechen schneller Belohnung aus einem kurzfristigen Trade überwältigt vorübergehend das längerfristige Glück, einen soliden Geschäftsplan für den eigenen Handel zu befolgen.
+- In der kurzfristigen Marktaktion gefangen gehen Trader Positionen ein, die sie bei achtsamer Planung nie erwogen hätten.
+- Bei geleckter Energie fehlt die Durchführung der Pläne. Der Versuch, Calvin über das Planen des Tradings gewissenhafter zu machen, wäre an der fehlenden Energie gescheitert.
+- Wenn sich Märkte ändern, hält starre Disziplin am Plan fest, der die falschen Dinge tut; Eileens Firma hatte keinen Prozess, den Stil an andere Marktbedingungen anzupassen.
+- Handelspläne zu erzeugen, sie aber nicht verlässlich umzusetzen, ist die Lücke, deren Situationsfaktoren die Matrix aus Stimmung, Markt, Vorbereitung und Denkprozess auflistet.
 
 ## Beispiele
 
@@ -548,6 +620,15 @@ aktualisiert: 2026-12-17
 - Ford 2007: nach dem neuen CEO, der zuvor Boeing mitgerettet hatte, sah Elder einen falschen Abwärtsausbruch mit bullischer Divergenz, kaufte und hielt durch den Bärenmarkt, mit dem Ziel des alten 30-Dollar-Hochs.
 - 2011 nahm er Gewinne mit, als Ford über den damaligen engeren Monatskanal ausschlug, einen Kangaroo Tail zeichnete und das monatliche MACD schwächer wurde, und kaufte zurück, als die Monatspreise sich in der Value Zone stabilisierten.
 - Abbildung 38.1 ist ein Trade-Plan, den Elder mehrere Tage vor dem Schreiben des Kapitels zeichnete. Die Umsetzung steht in Kapitel 55. Bei SpikeTrade gehört in den wöchentlichen Plan Einstieg, Ziel und Stop.
+- Am 10. November 2014 nahm Steenbarger die Zeit von den x-Achsen seiner Marktcharts und ersetzte sie durch eine Ereignisuhr. In vergangenen Märkten fand er dabei Regelmäßigkeiten, die er zuvor nicht gesehen hatte, und wollte prüfen, ob sie in Echtzeit handelbare Einsichten geben.
+- Ein Trader nahm Zweige für Aufstocken und Abbauen auf und hatte mehr Wege zum Gewinn, weil das Positionsmanagement ausdrücklicher Teil seines Vorsprungs war.
+- Ein bekannter Trader hat eine Kernstrategie für den Aktienindex; sind die Bedingungen dafür ungünstig, prüft er Chancen in Einzelaktien.
+- Gute Trader finden mehrere Wege zu gewinnen; der Neuling bleibt auf wenige mechanische Chart-Setups beschränkt.
+- Gute Mannschaften haben ein Spielbuch aus Lauf- und Passspielen und ziehen flexibel daraus, um die Verteidigung auf dem Feld auszunutzen.
+- Steady Eddys Plan umfasst wenige Muster, Ziele und Stops, kaum abweichende Ausführung, moderate beständige Einsätze und die Regel, nicht zu handeln, wenn die Muster fehlen. Der Plan hält sein emotionales Gleichgewicht.
+- Billy verarbeitet neue Entwicklungen, bewertet ihre Relevanz und passt den Tag über seine Tradingpläne und Positionen an, um schnelle Entwicklungen zu erfassen. Der Stil funktioniert über verschiedene Marktzyklen und erzeugt zugleich niedrige Herzratenvariabilität.
+- Die Frage nach dem Ausführungsort der E-Mini-Order blieb ohne Lösung; die Frage, ob es ein Trendtag sei, verneinte die Checkliste einhellig, und der Long unter dem zentralen Durchschnittspreis, passend zum Range-Trade, sparte mehrere Punkte.
+- Die Eintrittsregel des fluenten Händlers verlangte eine fundamentale Geschichte und günstige Preisaktion; die Ideen sollten fundamentale Entwicklungen weltweit und Preistrends in den Märkten nutzen, die Größe war moderat, Stops und Kursziele waren leidlich weit, und er blieb länger bei den Ideen als der durchschnittliche Geldmanager.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -555,6 +636,8 @@ aktualisiert: 2026-12-17
 - Lehrt ein Buch oder Kurs, ein Indikator und eine Einstellung erzeugten verlässlich Umkehren an Hochs und Tiefs, ist das Buch wegzulegen oder der Raum zu verlassen.
 - Kein Handelsbuch und kein Kurs sollte nur Beispiele zeigen, in denen jeder Markt auf das gelehrte Signal reagiert; dieses Buch stellt auch Fälle vor, die nicht aufgehen.
 - Sagt ein Autor oder Lehrer nicht klar, dass die gelehrte Strategie nicht bei jedem Trade profitabel ist, und zeigt er keine fehlgeschlagenen Beispiele, ist so schnell wie möglich auszusteigen, bevor viel verdientes Geld verloren geht.
+- Die alte Handelspsychologie verlangte, Trades zu planen und die Pläne zu handeln; Trading Psychology 2.0 verlangt frische Pläne für neue Eventualitäten, weil die Märkte sich ändern.
+- Erfolg für den Händler-Unternehmer ist weit mehr, als einen Plan zu haben und ihn zu handeln: Es ist, eine Vision zu haben und sie zu verwirklichen.
 
 ## Eigene Erkenntnisse
 

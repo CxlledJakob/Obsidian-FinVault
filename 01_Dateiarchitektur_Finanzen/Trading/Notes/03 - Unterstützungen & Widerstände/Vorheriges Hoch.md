@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Vorheriges Hoch
@@ -53,6 +53,8 @@ aktualisiert: 2026-12-17
 - Im bullischen Beispiel wird der Trailing Stop unter den letzten Pivotpunkt gelegt, sobald die laufende Bewegung das vorherige Hoch erreicht.
 - Diese Platzierung speist die am Pivot erwartete Liquidität; der Preis kann dorthin laufen, einen Fehlausbruch erzeugen und in der alten Richtung weiterlaufen.
 - Als Abhilfe liegt der Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
+- Konnten Käufer ein vorheriges Hoch nicht nehmen, nahm Maxwell am Depth-of-Market-Schirm schnell die Gegenseite.
+- Beim Value-Manager war die Aktie 20 Prozent unter dem Hoch noch ein großer Kauf und wurde zur Last für das Portfolio, sobald sie 35 Prozent unter dem Hoch lag.
 
 ## Regeln und Kriterien
 
@@ -102,6 +104,8 @@ aktualisiert: 2026-12-17
 - Baumwolle thrustete 1995 das Hoch von 1980. Sojaöl thrustete 1974 und 1984 das Hoch von 1947.
 - Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 über der Range um die Achse 1202,75, und der Markt lief nicht nach.
 - An Rekordhochs wird die Volatilität gewöhnlich größer als in vielen Monaten, sodass ein Upthrust auf dem Stundenchart einen Abwärtsmove größer als die Spanne des vorigen Jahres erzeugen kann.
+- Auf dem Bounce konnte der Preis sein vorheriges Hoch nicht nehmen. Zusammen damit, dass der NYSE TICK nicht über +500 kam und ein Schlüsselsektor während des Bounces des Gesamtmarkts kaum zuckte, sagte Steenbarger, das Kaufen sei versiegt, stieg aus der Long-Position aus und drehte auf Short.
+- Normalerweise wäre er ausgestiegen und hätte den Markt danach neu bewertet. Diesmal schien das Verhalten klar. Kurz darauf kamen die Verkäufer zurück, der Markt lief zu den Tagestiefs, und er deckte dort, in dem, was die ganze Zeit ein Range-Trade gewesen war.
 
 ## Unterschiedliche Quellenpositionen
 

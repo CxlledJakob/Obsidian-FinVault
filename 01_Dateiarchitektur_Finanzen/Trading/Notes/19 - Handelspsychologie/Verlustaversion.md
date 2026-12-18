@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verlustaversion
@@ -202,6 +202,10 @@ aktualisiert: 2026-12-17
 - Verlustaversion heißt hier, eine schlechte Anlage zu halten, um einen Verlust nicht akzeptieren zu müssen.
 - Sie geht Hand in Hand mit der Sunk-Cost-Fallacy, an einer verlierenden Idee oder Position festzuhalten, nur mit minimaler Erwartung künftiger Verbesserung.
 - Sie geht mit dem Status-Quo-Bias einher, bei dem jede Änderung gegenüber der Basislinie als Verlust wahrgenommen wird.
+- Der besorgte Trader ist dem möglichen Verlust psychologisch näher als der Belohnung und nimmt den sicheren Weg des Nicht-Handelns.
+- Solange die Drohung des Verlierens größer erscheint als die Drohung des Nicht-Handelns, bleibt die Lähmung bestehen, auch bei als solide erkannten Ideen.
+- McGonigal: Was sich sofort belohnend anfühlt, liefert nicht das Glück und kann die längerfristige Zufriedenheit sabotieren; das Gehirn verwechselt das Belohnungsversprechen mit einer Glücksgarantie.
+- Die schnelle Belohnung eines kurzfristigen Trades überwältigt vorübergehend das längerfristige Glück, einen soliden Geschäftsplan zu befolgen.
 
 ## Funktionsweise
 
@@ -234,6 +238,8 @@ aktualisiert: 2026-12-17
 - Normale und Patientenkontrollen wichen nach einem Verlust und auch nach einem Gewinn eher vom Risiko zurück. Die Reaktion hängt mit dem X-System zusammen, dem schnellen und groben Entscheidungswerkzeug des Gehirns. Verlustaversion scheint damit fest verdrahtet.
 - Von 1900 bis 2013 betrug die Risikoprämie von US-Aktien über den risikofreien Satz im Schnitt 6,5 Prozent annualisiert, von Nicht-US-Aktien 4,5 Prozent.
 - Wer stärker auf das große Bild und weniger auf kurzfristige Volatilität schaut, kann länger im Markt bleiben und diese hohe Aktienrisikoprämie erfassen; absolutes und Dual Momentum können das unterstützen.
+- Larry hielt eine Idee mit positivem Carry in Währungen starker Schwellenländer zurück, weil er den Verlust höher gewichtete als das Verpassen; nach der Umrahmung war der Verrat an der Recherche das größere Risiko als das Geldverlieren.
+- Der Perfektionist gewichtet den liegengelassenen Mehrgewinn und den einen Verlusttag schwerer als die Gewinntage; gemacht zu haben genügt nicht, weil mehr möglich gewesen wäre.
 
 ## Unterschiedliche Quellenpositionen
 

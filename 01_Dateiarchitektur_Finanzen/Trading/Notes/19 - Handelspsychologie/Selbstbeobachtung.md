@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Selbstbeobachtung
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Selbstbeobachtung ist nötig, um Selbstverständnis zu entwickeln. Eine der wirksamsten Methoden ist ein ehrlich und beständig geführtes Handelsjournal.
+- Achtsamkeit ist ein Zustand, in dem man sich seiner selbst als emotional neutraler Beobachter bewusst ist: Man reagiert nicht nur, man beobachtet sich beim Reagieren.
 
 ## Kernaussagen
 
@@ -229,6 +230,40 @@ aktualisiert: 2026-12-17
 - Mangelnder Glaube an sich selbst zeigt geringes Selbstvertrauen und geringes Selbstwertgefühl; eine zuversichtliche Haltung führt zu einer positiven Interpretation der Wirklichkeit.
 - Der beste Lernweg ist der Handel in echten Situationen und die Beobachtung der eigenen Emotionen und ihrer Wirkung auf die Entscheidungen.
 - Ein schwebender Demoverlust von 10.000 Euro ist nicht dasselbe wie ein realer Verlust von 2 Euro; diese zwei Euro lösen Emotionen aus, die zuvor nicht bekannt waren.
+- Ein Hauptziel der Handelspsychologie ist nach The Daily Trading Coach das Selbstcoaching. Wer sich besser beobachtet und beste wie schlechteste Praktiken im Augenblick ihres Auftretens fasst, kann das Marktrauschen mit größerer Selbstbestimmung überwinden.
+- Die wichtigste Rückschau gilt nicht der Forschungsliteratur, sondern einem selbst. Wer den besten eigenen Handel unters Mikroskop legt, startet diese Rückschau.
+- Besonders im Drawdown ist schwer zu würdigen, dass man zu manchen Zeiten und auf manche Weise schon der Trader ist, der man werden will.
+- Eine lösungsfokussierte Übung in solchen Lagen ist die Rückschau auf die Gewinntrades. Sie erinnert entmutigte Trader daran, dass sie nicht durchweg dysfunktional sind und dass Talente, Fertigkeiten und Erfahrung neu eingesetzt werden können.
+- Viel von der Coach-Rolle ist, die Beladenen zu trösten und die Bequemen zu belasten. Bei Verleugnung, in der immer mehr von dem getan wird, was nicht funktioniert hat, wird das Belasten der Bequemlichkeit nützlich.
+- Solange das Paradigma arbeitet, werden die Elemente des Prozesses von der Ideenerzeugung bis zur Ausführung geprüft und inkrementell verbessert, statt tägliches, wöchentliches oder monatliches P/L zu überdeuten.
+- Mauboussin zeigt 2012, dass das Nichterkennen von Glück die objektive Leistungsbewertung erschwert. Bei rein diskretionärem Handel lässt sich über eine begrenzte Tradezahl nicht wirklich trennen, ob Glück oder Können vorliegt.
+- Die Art des Traders zeigt sich daran, wie die Zeit außerhalb der Marktzeiten verbracht wird.
+- Positive Motivation, die intellektuelle Neugier auf das globale Makrobild, das Entdecken neuer Beziehungen, das Teilen im Kollegennetz oder die Arbeit an der eigenen Leistung, verblasst nicht, wenn die Märkte geschlossen sind oder keine Gewinne liefern.
+- Negative, vermeidende Motivation findet außerhalb des unmittelbaren Aufsetzens von Trades und des Geldverdienens wenig Anziehung, weil die Märkte der Selbstbestätigung dienen sollen.
+- Mit Evernote wurden die Marktideen bewusstseinsstromartig und für kein Publikum ausgeschrieben; Verbindungen, die abstraktes Denken nicht gezeigt hatte, kamen im Schreibmodus, und kein Trade ging ins Buch ohne diese Synthese.
+- Es ist entscheidend, die eigenen Wohlbefindens-Setpoints zu verstehen, die eigene einmalige Balance emotionaler Erfahrung, und innerhalb dieser zu arbeiten. Von Woche zu Woche und von Monat zu Monat ändern sich diese Setpoints kaum radikal; über die ersten fünf gegen die letzten fünf Jahre können sich Zufriedenheitsniveaus ändern.
+- Die Balance, die zählt, ist, ob jeder Tag den Energiespeicher gefüllt oder zu seiner Leerung beigetragen hat.
+- Bias-Blindspots heißen, kognitive Verzerrungen bei sich selbst nicht sehen zu können. Man wird ihr Opfer, wenn das Bewusstsein für Faktoren verloren geht, die einen verzerren können.
+- Emotionale Reaktionen sind als Information zu nutzen. Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen.
+- Die Metafolge eines umfassenden Aufbaus von Stärken und Wohlbefinden ist erweiterte Achtsamkeit. Jede Hauptaktivität übt die Selbstwahrnehmung und die Fähigkeit, sich umfassend und genau zu beobachten.
+- Best Practices lassen sich aus den Gewinntrades von verlierenden Tradern lesen, damit sie verstehen, wie sie ihre Stärken benutzt haben, die großen Informationsmengen bewegter Märkte zu deuten.
+- Liegt man mit einem Trade falsch, kann der Verlust im Allgemeinen etwas Wichtiges lehren.
+- Manchmal gibt der Verlust Anlass, die eigenen Annahmen über den Markt zu prüfen.
+- Manchmal führt der Verlust dazu, die eigenen Handelspraktiken neu zu bewerten.
+- Werden Verlusttrades zum Anstoß für das Lernen, ist nicht alles verloren, und Verlieren kann Kreativität anstoßen, wenn es neue Denkweisen anregt.
+- Über Jahre der Arbeit mit Tradern fiel das relative Fehlen eigenen, unabhängigen, kritischen Denkens auf.
+- Trader halten einen Research-Bericht für zutreffend, ohne die Zeit zu nehmen, Beobachtungen und Schlüsse selbst zu prüfen.
+- Außerhalb des Tradings zeigten die belasteten Trader keine fortlaufenden Muster emotionaler Störung; die Probleme blieben auf die Handelssituation beschränkt.
+- Wer die Qualität verbessern will, ist zugleich der, der in den Märkten handelt; Performer und Leistungsforscher zugleich zu sein ist schwierig, weil die Trennung fehlt.
+- Der erfolgreiche Trader verbringt so viel Zeit mit dem Studium seines eigenen Tradings wie mit dem Studium der Märkte.
+- Vieles, was zum Erfolg beiträgt, geschieht außerhalb der Handelszeit.
+- Während jedes Abschnitts des Handelsprozesses ist festzuhalten, was man tut und wie, damit die Variabilität des eigenen Prozesses und ihre Wirkung auf die Ergebnisse sichtbar werden.
+- Niedrige Werte im Selbstmanagement, also nicht gehaltener Schlaf, fehlende Bewegung oder Ernährung oder Konflikte in Familie oder Beziehung, können mit niedrigen Werten bei der Ideenfindung und beim Risikomanagement einhergehen.
+- Über die Zeit zeigen sich auch Zusammenhänge zwischen den Handelsverhalten; solche Cluster weisen auf Muster in den persönlichen Prozessen hin.
+- Eine allgemeine Disziplin kann sowohl das Trading als auch die Bereiche außerhalb des Tradings heben.
+- Kurzfristige Profitabilität kann aus zufälligen Glücks- oder Pechsträhnen kommen; Muster zwischen Handlungen und Renditen zeigen sich über eine erhebliche Zahl von Trades.
+- Denkprozess und Handelshandlungen eines disziplinierten Traders wurden über Gewinn- und Verlustzeiträume hinweg verfolgt.
+- Dabei zeigte sich, dass er annahm, Trends setzten sich fort, was in manchen Zeiträumen trug und in anderen nicht.
 
 ## Funktionsweise
 
@@ -262,6 +297,20 @@ aktualisiert: 2026-12-17
 - Neurolinguistische Programmierung ist hier die Wissenschaft des Modellierens. Können mehrere Leute etwas gut, lässt sich die Fertigkeit kopieren und lehren. Gesucht wird, was sie gemeinsam tun. Sonst findet man nur Eigentümlichkeiten, die gewöhnlich unwichtig sind.
 - Tharp hat über 12 Jahre in einer Coaching-Rolle mit Hunderten hervorragender Händler und Investoren gearbeitet und daraus das Zwölf-Schritte-Modell der Handelsforschung gezogen.
 - Leute, die gegenüber den Ideen verschlossen sind, brauchen das Material gewöhnlich am meisten. Manche lernen erst genug, wenn sie vorher einige psychologische Themen bearbeitet haben.
+- Steenbarger hat über ein Jahrzehnt Coaching etwa ein Dutzend der besten Trader, mit denen er eng gearbeitet hat, daraufhin befragt, was sie antreibt. An der Oberfläche waren sie verschieden.
+- Manche waren Daytrader in elektronischen Futures, andere Portfoliomanager in Währungen und Renten. Einige waren hoch quantitativ, andere rein diskretionär über Mustererkennung. Manche waren nach außen gewandt, manche introvertiert, manche hoch emotional bei Gewinn und Verlust, andere relativ ruhig.
+- Beim Blick darauf, was sie taten, fand er nur Vielfalt. Beim Blick darauf, wie sie es taten, traten Anpassungsfähigkeit, Kreativität, Produktivität und Selbststeuerung als gemeinsame Merkmale hervor.
+- Erfolgreiche Bemühungen, Märkte zu beherrschen, führen auf Wege der Selbstbeherrschung. Es bleibt immer eine Lücke zwischen dem, der man ist, und dem, der man werden kann.
+- Wer sagt, er sei ein totaler Versager, identifiziert sich mit der Botschaft; wer sagt, er sage sich jetzt, er sei ein totaler Versager, nimmt eine selbstbeobachtende Haltung ein.
+- Kognitive Therapie wirkt zum Teil, weil sie depressive Menschen über ihr Denken nachdenken lässt.
+- Was wiederholt erfahren wird, wird verinnerlicht.
+- Alles, was man tut, und jeder, mit dem man umgeht, ist ein Spiegel, eine Weise, sich selbst zu erfahren; mehr und bessere Spiegel schaffen mehr Gelegenheit, emotional umzuschalten.
+- Lösungsfokussierte Fragen lauten, welche jüngeren Aktivitäten mehr körperliche, mehr emotionale, mehr mentale und mehr spirituelle Energie gegeben haben. Daraus entsteht ein eigener Speiseplan. Besonders zu beachten sind die Aktivitäten vor, während und nach dem Handelstag, die die Performance energetisieren.
+- Über die Zeit würde man sehr gut darin, die Zeit zu organisieren und damit Leistungsaspekte aufzubauen. Man würde den eigenen körperlichen und psychischen Zustand sehr bewusst wahrnehmen und auf die sozialen Beziehungen hoch abgestimmt sein.
+- Am wichtigsten würde man im Führen der Tage immer absichtsvoller und würde die Selbstwahrnehmung nutzen, um zu leiten, wie die Zeit am besten verwendet wird. Statt das Leben auf sich zukommen zu lassen, würde man es aktiv steuern.
+- Das zweite Journal verfolgt besonders Entscheidungen, die sich als nicht gut erwiesen, und auch das Auslassen von Gelegenheiten.
+- Er prüft das Ideenjournal darauf, wo er Themen besser hätte erkennen können, und verfolgt darüber seine Leistung als Forscher und Ideengeber und als Händler.
+- Eine der Rollen im Handelsgeschäft ist der Coach, der persönliche und Handelsinformation prüft und Lernen sowie Höchstleistung führt.
 
 ## Voraussetzungen
 
@@ -316,6 +365,19 @@ aktualisiert: 2026-12-17
 - Equity-Kurve, Zahl der Gewinn- versus Verlusttrades, durchschnittliche Größe der Gewinner und Verlierer, durchschnittlicher Gewinn oder Verlust je Trade und die Variabilität der Tagesrenditen gehören nach Steenbargers Einschätzung in die Journale jedes ernsthaften Traders.
 - Reicht die Kapazität, hält ein eigener Abschnitt den emotionalen Zustand vor, während und nach dem Trade fest, einschließlich Gefühlen, Intuitionen und Bauchgefühlen, um darin ein wiederkehrendes Muster zu suchen.
 - Die periodische Auswertung prüft neben der Trade-Performance die eigenen Stärken und Schwächen, um objektive Schlüsse und gemeinsame Verhaltensmuster zwischen den Trades zu ziehen.
+- Die halbe Schlacht ist, sich beim Versinken in frustriertem Selbstgespräch zu erwischen; das Aufschreiben des Denkens und das Anhören der eigenen Tirade machen objektiv.
+- Die Mehrheit des Handelstags geht auf Märkte, Recherche und Leistungsrückblick, und die Bildschirmzeit übersteigt bedeutsame Interaktion mit anderen.
+- Die meisten Kontakte in sozialen Medien sind zu kurz, um als wirksame Spiegel zu dienen; ohne frische soziale Interaktion fehlt der Input, der von der Kontemplation zur Handlung führt.
+- Der isolierte Trader ist allzu oft der statische Trader und tut dasselbe weiter, auch wenn es nicht mehr funktioniert.
+- Networking kann sehen-fühlen-ändern stellvertretend machen: Den Erfolg anderer durch ihre Ideen zu sehen, zeigt, was möglich ist, und kann direkt in die eigene Prüfung der Idee führen.
+- Kevin nahm morgens, mittags und nachmittags mit einem gezeichneten Thermometer seine emotionale Temperatur; Aufregung und Zuversicht zählten als heiß.
+- Sobald er den heißen Zustand explizit benannte, konnte er korrigierend abkühlen, mit geschlossen Augen, tiefem Atem und dem Mantra chill beim Einatmen und out beim Ausatmen.
+- Eine sorgfältige Bestandsaufnahme, wo und wie Geld verloren und wo und wie Geld verdient wird, zeigt Bedrohungen und Chancen im eigenen Handelsuniversum.
+- Oft sind anpassungsfähige Änderungen schon im eigenen Handel vorhanden und werden nicht erkannt.
+- Die Verlustwahrscheinlichkeit war direkt proportional zur Häufigkeit des Handelns; mit Zeit für die Synthese der Recherche zu übergreifenden Szenarien war die Teilnahme an bedeutsamen Bewegungen viel wahrscheinlicher, und der Handel von Mustern ohne größeren Kontext verlor unweigerlich.
+- Was wie zufällige Performance aussah, wurde bedeutsam, sobald die erfolgreichen und die erfolglosen Trades herausgezogen waren; es wirkten kognitive Faktoren.
+- Beim Prüfen eines Trader-Journals achtet Steenbarger zuerst auf das Verhältnis positiver zu negativer Einträge. Viele schreiben nur bei schlechtem Handel und sehen damit nicht, was gut lief.
+- Emmons’ drei Fragen lenken die Beobachtung auf das, was man von anderen erhalten hat, was man anderen gegeben hat, und welche Schwierigkeiten man anderen bereitet hat.
 
 ## Regeln und Kriterien
 
@@ -348,11 +410,22 @@ aktualisiert: 2026-12-17
 - Tom Bassos Übung ist, sich vorzustellen, die andere Seite jedes Trades einzunehmen: gekauft statt verkauft oder verkauft statt gekauft, und dann Gefühl und Denken zu prüfen. Tharp hält das für eine der wichtigsten Übungen.
 - Ist die Plattform unter Kontrolle, baut weiteres Demo-Trading die emotionale Grundlage nicht auf; die entsteht im Handel mit echtem Geld.
 - Wie lange die schrittweise Risikoanpassung dauert, hängt unter anderem vom Grad der Risikoaversion und der Emotionskontrolle ab, außerdem von der Stärke der Strategie, der Klarheit des Plans und der verfügbaren Zeit.
+- Die Verhaltensfrage zum Engagement lautet, wie intensiv Planung, Recherche, Positionsführung und Leistungsauswertung besetzt sind. Das Verhältnis von Vorbereitungs- und Verbesserungszeit zur Bildschirmzeit und die Arbeit bei geschlossenen Primärmärkten messen das Engagement.
+- Die Wochenkarte von Morgen bis Abend macht sichtbar, welche Fähigkeiten die Zeiteinteilung aufbaut und welche sie liegen lässt. Danach ist zu zählen, wie viele Tätigkeiten Grenzen verschieben und wie viele über das Komfortniveau hinaus ausgeführt wurden.
+- Drei Fragen verschieben Trading von Job oder Karriere zur Berufung: Was wurde heute mit Exzellenz unternommen, wie wird Exzellenz morgen verkörpert, und wie dehnt man sich in der nächsten Woche wirklich aus.
+- Die Übung zu den Charakterstärken nach Peterson und Seligman verlangt zwei Listen der fünf zentralsten Stärken, eine für das Trading und eine für die engsten Beziehungen, und danach den Vergleich, wie ähnlich die Stärken des Handelserfolgs und die des Beziehungsglücks sind.
+- Peterson und Seligman (2004) ordnen 24 Charakterstärken in sechs Domänen: Weisheit und Wissen, Mut, Menschlichkeit, Gerechtigkeit, Mäßigung und Transzendenz. Der VIA-IS erfasst Stärken, die über Kulturen hinweg geschätzt werden. Unter Mäßigung steht Humility als Genauigkeit der Selbstwahrnehmung und als Fähigkeit, Fehler anzuerkennen.
+- Das einfachste Barometer, ob verschiedene Stärken gelingend verbunden sind, ist der Grad des persönlichen Wohlbefindens. Happiness, Zufriedenheit und Sinn entstehen, wenn mehrere Stärken Ausdruck finden; blockierter Ausdruck erzeugt Konflikt und Frustration.
+- Die Kurzbefragung lautet, wie genau sich das Trading heute von dem vor einem Jahr oder zwei unterscheidet und welche Änderungen an Stil, Märkten und Prozessen es im letzten Jahr gab. Wer das nicht mit wichtigen positiven Wegen beantworten kann, multipliziert die Stärken nicht.
+- Eine lösungsorientierte Übung inventarisiert die besten Trades und entschlüsselt sie rückwärts, samt den Ursachen des Absturzes in den schlechtesten Phasen.
+- Das Emotionsjournal über sieben Tage zeigt, ob positive Emotionen häufiger sind als negative. Die Streuung der acht Skalen über die Woche fasst die Volatilität der emotionalen Erfahrung. Einer der Big Five ist emotionales Gleichgewicht gegen Neurotizismus.
 
 ## Risiken und Grenzen
 
 - Roland Barachs Mindtraps beschreibt, wie wir kulturell und biologisch so verdrahtet sind, dass wir am Markt viel Geld verlieren. Diese Tendenzen lassen sich überwinden.
 - James Slomans Nothing handelt davon, mit dem Fluss zu gehen, When You’re Troubled davon, persönliche Themen loszuwerden, die ein optimales Arbeiten verhindern.
+- Die Händler in Eileens Firma waren so mit Screening, Filtern und Handeln beschäftigt, dass sie nicht zurücktraten und sahen, dass sich die Marktbedingungen geändert hatten.
+- Weil sie auf sehr kurzen Zeitrahmen Ideen erzeugten und handelten, hatten sie buchstäblich keinen Prozess für Forschung und Entwicklung.
 
 ## Beispiele
 
@@ -365,6 +438,25 @@ aktualisiert: 2026-12-17
 - Bei Ariely sagte die Gruppe, die mit Spickzettel besser abgeschnitten hatte, höhere Ergebnisse für den nächsten Test ohne Hilfe voraus und wollte glauben, sie sei sehr klug, obwohl diese falsche Vorhersage Geld kostete.
 - Die bestätigte Nachschau eines Shorts mit der Strategie „fading an extreme“ und der Ausstiegstaktik „started turning“ lieferte die Lehre, beim nächsten gleichen Muster einzusteigen.
 - Die Nachschau eines Kaufs mit der Strategie „pullback to value“, der am Folgetag mit kleinem Gewinn geschlossen wurde, lieferte die Lehre, geschlossene Trades noch etwa eine Woche zu beobachten und bereit zu sein, wieder einzusteigen oder umzukehren.
+- In Maxwells Rückschau fand sich eine ungewöhnliche Zahl kurz gehaltener Gewinntrades, die er Scalps nannte. Er sah, was im Markt geschah, und sprang darauf. Wenn er längerfristig bedeutsame Niveaus suchte und Stunden oder Tage hielt, verdiente er nicht mehr. Geblieben waren die Reflexe und die schnelle Markteinschätzung. Schief war sein Denken über Märkte, nicht die instinktive Mustererkennung.
+- Die Aufschlüsselung seiner Trades zeigte, dass er auf der Short-Seite mehr verlor als auf der Long-Seite, und das in längerfristigen Aufwärtstrends. Er versuchte, sich als Contrarian zu beweisen.
+- Er kam mit Problemen. Die Lösungen erzeugte sein gutes Trading.
+- In den Jahren, in denen er Geld verdiente, war Maxwell so zuversichtlich, dass er keinen Bedarf sah, Gewinne und Verluste zu analysieren oder sich an veränderte Marktbedingungen anzupassen, bis die Gewinne aufhörten.
+- Bei mehreren Trades am Tag ist der Edge relativ leicht zu verfolgen. Bei einigen Trades je Woche oder Monat kann ein ganzes Jahr schwacher Performance Zufallspech sein.
+- Bei einem Networking-Event handelte ein Trader nur ein sehr begrenztes Set getesteter Muster, und nur zu bestimmten Tageszeiten und ab einem Schwellenwert der Marktteilnahme, also des Volumens; daraus entstand die Idee, eigene Indikatoren nach dem Kontext zu qualifizieren.
+- Hätte man einem Handelskollegen nach einem Verlusttag nie gesagt, er handele wie ein Idiot, kann dieselbe Schonung im Selbstgespräch den Kreislauf kleiner Misserfolge unterbrechen.
+- Trader B zeichnet jeden Trade auf, wie er entstand und geführt wurde, welche Stimmung und welcher Energiezustand dabei waren und wie viel Geld gewonnen oder verloren wurde. Jede Woche untersucht sie die Faktoren der schlechtesten Trades und setzt konkrete Ziele für die nächste Woche.
+- Trader A notiert täglich einige Probleme und benotet die Leistung. Das Journal drückt Emotionen und Beobachtungen aus und übersetzt sie nicht in konkrete Ziele und Pläne. Beide würden sagen, sie führen ein Journal; nur B ist auf einer echten Lernkurve.
+- Oskar suchte auch in einer starken Gewinnphase nach Verbesserungen und wollte über den Trade sprechen, den er nicht eingegangen war. Der Fokus lag auf dem Besserwerden, nicht auf dem verdienten Geld.
+- Steenbargers Trading-Liste war Kreativität, Liebe zum Lernen, Aufgeschlossenheit, Beharrlichkeit und Hoffnung. Die Beziehungsliste war Liebe, Freundlichkeit, soziale Intelligenz, Integrität und Hoffnung. Nur Hoffnung überlappte. Trading zog auf Weisheit und Wissen, die Rolle als Psychologe, Partner und Elternteil auf Menschlichkeit.
+- Forschung mit Zwillingen und adoptierten Geschwistern legt eine starke genetische Basis des Temperaments nahe. Eltern mit großer emotionaler Spannweite bekommen am ehesten emotionale Kinder; ausgeglichene Eltern am ehesten ruhige Babys.
+- Das Inventar von Calvins Leben zeigte eine Scheidung zwei Jahre zuvor mit neuen rechtlichen Problemen um Unterhalt und Umgangsrecht wegen des Umzugs der Ex-Frau, weniger Besuche beim Sohn bei akuter Schuld, eine endende romantische Beziehung, vermutet wegen der langen Stunden, deutliche Gewichtszunahme und ein abgebrochenes Trainingsprogramm, vernachlässigte Freundschaften, über ein Jahr ohne längeren Urlaub, und nach der Arbeit Stress, Erschöpfung und Trinken bis zum Exzess.
+- Calvins Tradingprobleme waren die Folge breiterer Lebensprobleme. In fast jedem Lebensbereich war er reaktiv und versuchte, mit Negativem fertigzuwerden. Ihm fehlten Freude, Zufriedenheit, Energie und Zuneigung; ohne einen Vorrat positiver Erfahrung war er buchstäblich ein anderer Trader geworden.
+- Nolan schob am ehesten spät am Tag auf und am wenigsten am frühen Morgen. Wann immer er aufschob, fühlte er sich müde oder überwältigt, mit dem Gedanken „Not this, too!“. Es spielte keine Rolle, ob Rasen, Kinder oder Researcharbeiten verlangt wurden; nach einem Arbeitstag fühlte sich alles als Last.
+- Die Abende ohne Leere gingen meist mit einem Power-Nap von etwa 20 Minuten nach der Arbeit einher. Diese Ausnahme wurde zur Grundlage der Aufladung.
+- Im Trade, der gegen ihn lief, fühlte Steenbarger sich nach dem Wechsel in die aufrechte Sitzhaltung eher als Beobachter seines Stresses denn als Teilnehmer darin. Er bemerkte die erhöhte Herzfrequenz und die Anspannung und verarbeitete die Marktinformation trotzdem klar.
+- Beim Trader im Drawdown lag die Ursache nicht in nachlassender Ideengenerierung als Charaktereigenschaft, sondern in der Ablenkung durch neue gesprächige Kollegen. Er beobachtete, dass er Märkte liebte und seine Zeit des Beobachtens und Studierens brauchte, und zog sich zu Tagesbeginn in ein geschlossenes Büro zurück.
+- Erst die Prüfung der eigenen Performance und die ergänzte Notenbankabdeckung führten Allen zu den QE-Trades, Longs im Ausland gegen Shorts derselben Branchen in den USA.
 
 ## Unterschiedliche Quellenpositionen
 

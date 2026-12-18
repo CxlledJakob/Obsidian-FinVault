@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Risk of Ruin
@@ -222,6 +222,24 @@ aktualisiert: 2026-12-17
 - Diese Strategie ist weit entfernt von dem, was professionelle Manager tun.
 - Bei der weicheren Variante kompensiert ein Gewinntrade die vorherigen Verluste nicht.
 - Im linearen Modell steigt in einer Verlustserie der Risikoprozentsatz, obwohl der Geldbetrag konstant bleibt, weil das Konto sinkt.
+- Alles auf eine einzelne Wette zu setzen sucht den Ruin, weil die Zufälligkeit des Pfades aus dem Spiel nehmen kann.
+- Mäßige Einsätze bei konstantem Edge lassen mehr Wetten den Zufall überwinden.
+- Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar, besonders wenn keine Strategie mit hoher Trefferquote und hohem Blowup gefahren wird, wie das nackte Verkaufen von Optionen.
+- Selbst bei konstantem Edge und relativ konstantem Endpunkt können die Pfade über 100 Trades äußerst verschieden sein. Viele Läufe von Carstens' Forecaster zeigen, wie viele solche Wege es gibt.
+- Solange die Voraussicht unvollkommen ist, darf man bei keiner einzelnen Gelegenheit ein Ruinrisiko eingehen.
+- Ein überlegener Edge kann durch einen einzigen katastrophalen Verlust vollständig zunichtegemacht werden.
+- Ein probabilistischer Edge arbeitet über die Zeit, kann aber jederzeit Verlustserien erzeugen, die bei zu großer Größe das Konto ruinieren.
+- All-in auf einen einzelnen Trade ist unklug, auch wenn die Chancen günstig sind. Drei Könige im Poker kann man aggressiv setzen und trotzdem gegen ein Full House verlieren.
+- Bei aktivem Handel mit Dutzenden Trades im Monat oder Quartal tritt ein adverses Ereignis, das man sich als eines von zwanzig vorstellt, garantiert ein.
+- Eine adverse Overnight-Excursion von 1 Prozent kann bei einer hoch gehebelten S&P-Futures-Position lähmend sein.
+- Verliert man die Hälfte des Geldes, muss man das verbleibende Kapital verdoppeln, nur um zum Start zurückzukehren.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen zwei aufeinanderfolgender Verlusttrades 25 Prozent, drei 12,5 Prozent, vier 6,25 Prozent und fünf etwas über 3 Prozent.
+- Bei 50 Trades im Jahr trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern. Dieses Ruinrisiko muss man überleben können.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss, nur um breakeven zu sein.
+- Höchstens 1 Prozent je Trade lässt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich unversehrt.
+- Drei Monate am unteren Verlustlimit von 10 Prozent würden über 40 Prozent auf dem verbleibenden Kapital zum Breakeven verlangen.
+- Man kann das Spiel nicht gewinnen, wenn man nicht im Spiel bleibt.
+- Zwei oder mehr Methoden mit positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die Verlustserie einer einzelnen Methode.
 
 ## Funktionsweise
 
@@ -264,6 +282,10 @@ aktualisiert: 2026-12-17
 - Auf einen sehr billigen, weit aus dem Geld liegenden Put lässt sich kein Stop setzen. Liegt man falsch, verpufft die gesamte Prämie. Er verfällt wahrscheinlich wertlos. Der Einsatz zielt auf einen zehnfachen Gewinn oder besser, damit eine große Umkehr mehrere Verluste ausgleicht.
 - Ohne ausreichende Mittel lässt sich keine angemessene Positionsgröße praktizieren, und viele verlieren allein deshalb Geld.
 - Zieht eine Kundin das Geld nach Verlustmonaten ab und nach Gewinnserien wieder ein, verliert sie fortlaufend, während der Verwalter verdient. Die Abzüge unterbrechen das Verbleiben im System.
+- Wenige Marktteilnehmer sprengen ihre Bücher mit kleinen Einsätzen und Trades niedriger Überzeugung. Die schlechteste Kohorte enthält die hohen Risikonehmer ebenso wie die Spitze der absoluten Rendite.
+- Risiko, das der Überzeugung folgt, unterbricht Gewinnphasen mit übergroßen Drawdowns, weil die größten Positionen in die Phase der größten Überkonfidenz fallen.
+- Joes vergrößerte Positionen nach einer Serie kleiner Gewinner wurden herausgepickt und löschten die früheren Gewinne aus.
+- Erreichten seine Orders einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, stiegen die Chancen dramatisch, dass der Markt gegen ihn lief.
 
 ## Beispiele
 

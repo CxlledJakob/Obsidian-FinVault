@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Seitwärtsmarkt
@@ -113,6 +113,21 @@ aktualisiert: 2026-12-17
 - In der Range erzeugen ähnliche Bewertungen Effizienz oder Gleichgewicht, gezeigt durch fortlaufende Schwankungen, und die Extreme gelten als unfair.
 - Zwei Strategien gelten dort: Handel an den Extremen und Bruch mit anschließendem Retest.
 - Erscheint neue Information, ändern sich die Bewertungen, eine Seite hört auf zu handeln, weil sie Wert und Preis in dieser Zone zusammenlaufen sieht, und diese Ineffizienz zeigt sich als Ausbruch aus der Trading Range.
+- Range-Märkte treten häufig bei zurückhaltenderen Korrelationen auf.
+- Ein gemischtes Bild aus Titeln über und unter der Markteröffnung kennzeichnet eher einen gemischten, range-gebundenen Markt.
+- Fast alle Titel über oder alle unter der Eröffnung sind dagegen ein schneller Hinweis auf einen Trendtag.
+- Sieht man nicht viele hohe oder niedrige NYSE-TICK-Werte, ist es wahrscheinlicher, dass ein volatilitätsarmer, range-gebundener Markt vorliegt.
+- Range-Märkte zeigen zurückhaltende TICK-Aktion, ziemlich gleichmäßig um null verteilt, und erzeugen eine relativ flache kumulative TICK-Linie.
+- Manche Trader schneiden in Trendbedingungen bewundernswert ab und werden in Ranges zerhackt.
+- Die grundlegendste Bestimmung ist, ob der Markt trendet oder sich in einer Spanne bewegt und ob er Stärke gewinnt oder verliert.
+- Relativ ausgeglichene steigende und fallende Titel am Tag machen ein Range- und Rotationsumfeld viel wahrscheinlicher als einen Trendtag.
+- Eine gemischte Watchlist, teils über und teils unter der Eröffnung, kennzeichnet Range- und Rotationstage.
+- Der Anteil der Aktien über dem volumengewichteten Durchschnittspreis des Tages hovert an Range-Tagen nahe 50 Prozent.
+- Die Zahlen frischer Tageshochs und Tagestiefs sind an Range- und Rotationstagen ausgeglichen und an Trendtagen extrem.
+- Range-Märkte zeichnen sich durch Sektorrotation aus. Manche Sektoren stark und manche schwach heißt, dass Kapital umgeschichtet wird und nicht frisch in Trends fließt.
+- Erkennt man einen Range-Tag, will man Stärke und Schwäche faden und keiner Seite hinterherjagen.
+- Umkehren vom Trend- in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft angeführt von ungewöhnlich schwachen oder starken Sektoren.
+- Dasselbe Setup kann je nach Tagesstruktur sehr verschiedene Ausgänge haben.
 
 ## Funktionsweise
 
@@ -141,6 +156,10 @@ aktualisiert: 2026-12-17
 - Am Aktienmarkt ist das meist kein Problem, wenn long und short gehandelt wird. Es gibt Tausende Aktien, und es gibt immer gut trendende Märkte. Schwierig wird es, wenn sehr wenige Aktien aufwärts trenden und die besten Chancen nur auf der Shortseite liegen.
 - Der Trendfolge-Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne und kleine Verluste sind die Folge.
 - Idealerweise wird eine Strategie vollständig beherrscht, bevor die andere hinzukommt; mit Erfahrung lassen sich alle Strategietypen in jedem Marktumfeld nutzen.
+- Hatte eine Aktie in einer engen Spanne gehandelt und brach bei erhöhtem Volumen aus, sollte der erste Pullback gekauft werden, weil aus dem Range-Trade ein Trend wurde.
+- Ein Momentum-Trader sucht Aktien, die in Ranges handeln und ein anziehendes Volumen zeigen, als Kandidaten für Ausbruchstrades.
+- Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing gehalten, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- In nicht trendenden Märkten lassen sich Spread-Ideen und volatilitätsbasierte Trades erzeugen, die mit den Positionen der anderen Teammitglieder nicht korreliert sind.
 
 ## Regeln und Kriterien
 
@@ -203,12 +222,19 @@ aktualisiert: 2026-12-17
 - Mindestens zwei Rückprallpunkte von der Unterstützung werden abgewartet, bevor gehandelt wird.
 - Gehandelt werden Ranges mit genug Abstand zwischen den Extremen; enge Ranges aus überlappenden Kerzen und gestauten Bewegungen werden gemieden.
 - Die Handelszonen liegen an beiden Extremen, und der Einstieg wartet auf ein Umkehrmuster an einem erzeugten Pivot.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays, sobald sie stockten, sehr gut.
 
 ## Risiken und Grenzen
 
 - Eine einzelne Auktion genügt nicht, um ein neues Bracket festzustellen.
 - Ein Short am Bracket-Tief vor Akzeptanz und Folgeaktivität unter dem Bracket hat die schlechteste Location. Der Preis läuft dann höchstwahrscheinlich zum oberen Extrem zurück.
 - Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten falsche Signale. Abwechselnde Kauf- und Verkaufssignale entstehen, wenn die gleitenden Durchschnitte sich kreuzen, und das führt zu Sägezähnen.
+- Momentum-Trader, die in Märkten mit niedriger Volatilität und seitlicher Spanne auf Breakouts spielen, verfehlen nach Steenbarger die Lage.
+- Wer sich als Trendfolger definiert, bleibt in solchen niedrigvolatilen, seitigen Märkten für Frustration anfällig.
+- An der Ober- oder Unterkante einer Range kann die Strategie, die im zyklischen Umfeld verdient hat, im Ausbruchsmodus in den Ruin führen.
+- Sobald die Volumen anzogen und die Indizes trendeten, war dasselbe Stocken keine Range mehr, sondern eine Pause in einer impulsiven Bewegung nach oben, und die alten Setups wurden zu Desastern.
+- Zu den Marktlagen, die mit dem Nichtumsetzen von Handelsplänen einhergingen, gehören ein langsamer, stiller Markt, ein choppyer Markt und ein Range-Trade.
+- Langeweile, ein choppyer Markt, gehetzte Vorbereitung und der Zwang, Geld machen zu müssen, ergeben den Versuch, zu hart etwas zu erzwingen, in einem Markt, der wenig Richtungsbewegung bietet und für den man schlecht vorbereitet ist.
 
 ## Beispiele
 
@@ -228,6 +254,9 @@ aktualisiert: 2026-12-17
 - November-Sojabohnen arbeiten im February Break seitwärts bis tiefer, während die US-Produzenten die letzte Ernte vermarkten und Brasiliens Ernte rasch wächst.
 - Ed Seykota hängte den Chart an die Wand und ging auf die andere Seite des Raums. War der Trend von dort offensichtlich, kam der Markt in Betracht. Das hatte in den 1960er- und 1970er-Jahren viel für sich, als es viele lange Trends gab. Das Prinzip gilt weiter, kürzere Kriterien können heute passender sein, weil Trends tendenziell kürzer sind.
 - Die vorherrschende Richtung der letzten 6 Monate ist der langfristige Trend und sagt, mit was für einem Markt man es heute zu tun hat.
+- Der Bullenmarkt lief weiter, der VIX fiel stetig, und die durchschnittlichen Tagesspannen schrumpften. Maxwell fand dadurch weniger Gelegenheiten.
+- Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der Tag ein Trendtag sei; damit war wahrscheinlich, in einer Range zu handeln, oszillierend um einen zentralen Durchschnittspreis.
+- Der Long im S&P-E-Mini wurde gesetzt, als die Preisaktion unter diesen Kandidatenpreis lief, in einer Weise, die zu einem Range-Trade passte, und sparte mehrere Punkte.
 
 ## Unterschiedliche Quellenpositionen
 

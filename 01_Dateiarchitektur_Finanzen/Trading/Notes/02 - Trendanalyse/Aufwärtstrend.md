@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aufwärtstrend
@@ -240,6 +240,20 @@ aktualisiert: 2026-12-17
 - Upthrusts werden im Aufwärtstrend nicht gesucht.
 - Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, endet die Suche nach Upthrusts zugunsten einer Distribution, und es werden Springs gesucht.
 - In Phase A der Distribution stoppt der vorherige bullische Trend; der erste Change of Character führt den Preis aus dem Aufwärtstrendumfeld in ein Konsolidierungsumfeld.
+- Small-Cap- und NASDAQ-Indizes standen beide in soliden Aufwärtstrends und sahen beträchtliches Kaufinteresse; die steigende Flut hob auch Aktien geringerer Qualität.
+- Was wie ein Auslaufen aussah, war in diesem Umfeld eine Pause in einer impulsiven Bewegung nach oben.
+- Ein steigender Markt sollte die New Highs ausweiten. Scheitern sie daran, sich an einem Tag mit höheren Indexpreisen auszuweiten, nimmt die breite Liste nicht teil.
+- Ein Rückgang der New Highs in einem steigenden Markt ist nicht dasselbe wie eine Ausweitung der New Lows.
+- Divergenzen bereiten die Umkehr vor, führen aber nicht notwendig sofort zur Umkehr.
+- Ein Ausbruch in der Zahl der Aktien mit neuen Hochs nach einer Konsolidierung kann den Übergang vom Range-Modus in einen Aufwärtstrend anzeigen.
+- Ein Aufwärts-Trendtag startet mit viel mehr steigenden als fallenden Aktien relativ zu den Vortagsschlüssen, und die extremen Zahlen halten durch den Tag.
+- An Aufwärts-Trendtagen ist die Watchlist ganz grün, also Preise über der Eröffnung.
+- An Aufwärts-Trendtagen zeigt der NYSE TICK früh viele Werte von +800 und mehr und wenige oder keine Werte von -800 und darunter.
+- $PCTABOVEVWAP.NY-ST bleibt an Aufwärts-Trendtagen anhaltend über 50 Prozent.
+- $ATHI.NY-ST, die Zahl frischer Tageshochs, zeigt an Aufwärts-Trendtagen Extreme.
+- Ein solider Aufwärtstrend bewegt die große Mehrheit der Aktiensektoren. Laufen Sektor-ETFs der Indexbewegung entgegen, ist die Divergenz oft beachtenswert.
+- An einem Aufwärts-Trendtag früh Stärke zu kaufen ist nicht notwendig eine schlechte Strategie.
+- Einer der häufigsten Fehler kurzfristiger Trader ist, sich auf kurzfristige Setups zu fokussieren und dann von einem größeren Aufwärtstrend überrollt zu werden.
 
 ## Funktionsweise
 
@@ -396,6 +410,7 @@ aktualisiert: 2026-12-17
 
 - Die Composite-Analyse sagt nicht, wie gut der Versuch gelingt. Ein Markt kann höher gappen, den ganzen Tag abwärts auktionieren und trotzdem höhere Value bilden.
 - Das erste Pivot-Hoch nach dem Bruch könnte eine große Umkehr sein. Das ist angesichts des Volumenprofils und der gerade verlassenen Stauzone unwahrscheinlich, aber an dieser Stelle ist man nie sicher und bleibt geduldig.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays nach dem Stocken sehr gut; sobald die Volumen anzogen und die Indizes trendeten, wurden dieselben Setups zu Desastern.
 
 ## Beispiele
 
@@ -469,6 +484,7 @@ aktualisiert: 2026-12-17
 - Golds Abwärtsumkehr im Dezember 2009 von 1240 war kein Upthrust des Hochs vom März 2008 bei 1040, sondern das Top einer Rally im Aufwärtstrend.
 - Der Kupferanstieg im Februar 2011 bis an das Top des Aufwärtskanals und über das vorige Hoch beendete den Aufwärtstrend nicht.
 - Auf dem Fünf-Minuten-Chart war der zugrunde liegende Bullentrend zu stark, um aus dem falschen Upthrust einen größeren Abschwung werden zu lassen.
+- Die Händler in Eileens Firma shorteten gegen diesen Aufwärtstrend und kämpften damit gegen die Strömung.
 
 ## Unterschiedliche Quellenpositionen
 

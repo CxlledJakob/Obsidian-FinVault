@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Position Sizing
@@ -434,6 +434,70 @@ aktualisiert: 2026-12-17
 - Beim Pyramiding trifft ein Stop in der letzten Zone nur den zuerst eingesetzten Teil, nicht die ganze Position.
 - Läuft der Markt nach dem Einstieg ohne klare Richtung auf und ab, kann die Risikoexposition reduziert werden, bevor der Stop-Loss alles schließt; ein Prozentsatz kann geschlossen werden, und später kann bei weiteren Signalen wieder eingestiegen werden.
 - Bei einem Trendfolge-Trade, von dem ein langer Lauf erhofft wird, können 5 oder 10 Prozent als letzter Rest weiterlaufen, falls der Markt unerwartete Niveaus erreicht.
+- Trading-Stile handeln ebenso von der Emotionsführung wie vom Money Management.
+- Die Gewissenhaftigkeit des professionellen Spielers steuert, wann gespielt wird und wie viel gesetzt wird. Der Spieler auf Tilt macht überdimensionierte Wetten bei unterdimensionierten Odds.
+- Bei vielen Proprietary-Firmen läuft das Risikomanagement über einfache Heuristiken der Positionsgröße.
+- Große Trader hatten Grenzen der Positionsgröße, damit die Verluste nicht außer Kontrolle geraten.
+- Diese Grenzen je Trader verhinderten nicht, dass zeitweise überlappende oder identische Positionen das Gesamtportfolio mehr Risiko tragen ließen, als die Manager erkannten.
+- Fehlen Software oder Sachkenntnis im Risikomanagement, bleibt das Risiko bei informellen Größenrichtlinien und Verlustgrenzen.
+- Gute Handelsverhalten können je Einheit übernommenen Risikos mehr Geld aus den Märkten holen und damit die risikoadjustierte Rendite heben, auch wenn die absolute Profitabilität niedriger ausfällt.
+- Viele Proprietary-Firmen steuern das Risiko mit einfachen Heuristiken zur Positionsgröße. Einstellungsprozesse sind dort weder einheitlich noch durch die Verfolgung der Ergebnisse validiert.
+- Fehlen Risikomanagement-Software oder Expertise, bleibt das Risiko informellen Größenvorgaben und Verlustlimits überlassen.
+- Beim durchschnittlichen Einzeltrader ersetzen beiläufige Daumenregeln zur Positionsgröße rigorose Methoden des Risikomanagements.
+- In einer Proprietary-Firma hatten die großen Trader Positionsgrößenlimits, damit Verluste nicht aus dem Ruder liefen. Ohne Aufsicht über das Gesamtportfolio entstanden trotzdem überlappende Positionen und ein steiler Verlust.
+- Einer der häufigsten Fehler ist, die Positionsgröße nach dem Wunsch nach Gewinn zu wählen und nicht nach der eigenen Risikotoleranz.
+- X Kontrakte des ES werden dann gewählt, weil ein bestimmter Geldbetrag verdient werden soll, nicht danach, wie man auf ein Ausstoppen reagieren würde.
+- Die Größe muss das Überleben im Worst Case sichern. Bei Dutzenden Trades im Monat oder Quartal tritt ein Ereignis, das man für eines von zwanzig hält, garantiert ein.
+- Eine adverse Overnight-Bewegung von 1 Prozent im aktuellen Volatilitätsregime kann eine hoch gehebelte S&P-Futures-Position lähmen.
+- Ein Drawdown von 10 Prozent verlangt 11 Prozent Rendite auf das verbleibende Kapital, um zum Breakeven zurückzukehren.
+- Verliert man die Hälfte des Geldes, muss man das verbleibende Kapital verdoppeln, nur um zum Ausgangspunkt zurückzukommen.
+- Große Positionen mit zu engen Stops werden häufig auf Rauschen ausgestoppt, weil die zugrunde liegende Volatilität nicht berücksichtigt ist.
+- Ein Chance-Risiko-Verhältnis von 5:1 ist nicht attraktiv, wenn die Chance, vor dem Ziel ausgestoppt zu werden, 8:1 beträgt.
+- Die Zeitebene zu strecken ist gleichbedeutend mit dem Ausweiten der Positionsgröße. Eine langfristige Position mit X Kontrakten kann viel riskanter sein als eine kürzere mit einem Vielfachen von X.
+- All-in auf einen einzelnen Trade ist unklug. Ein überlegener Edge kann durch einen einzigen katastrophalen Verlust vollständig zunichtegemacht werden.
+- Ein probabilistischer Edge arbeitet über die Zeit, kann aber jederzeit Verlustserien erzeugen, die bei zu großer Größe das Konto ruinieren.
+- Der umgekehrte Fehler ist, die Chance zu klein zu bemessen. Weil kein Edge ewig hält, kann das Verpassen des Vorteils dem langfristigen Erfolg so schaden wie schlechtes Risikomanagement.
+- Für den neuen Trader ist bewusstes Unterbemessen richtig. Der Sprung von der Simulation zu bedeutsamem Risiko ist oft eine Brücke zu weit.
+- Ein häufiger früher Fehler ist, nach Gewinntrades größer und nach Verlusttrades kleiner zu handeln. Viele solcher Serien entstehen durch Zufall und spiegeln nicht die Erosion des längerfristigen Edge.
+- Wer so handelt, underperformt systematisch gegenüber dem eigenen Potenzial.
+- Fühlt man sich bei der Vorstellung geplanter Verluste unwohl, sind die Emotionen nicht am Plan ausgerichtet, und man läuft Stops und Zielen voraus.
+- Man will nie Verluste, die lähmen, und nie Größen, die so klein sind, dass ein Treffer des Ziels kein Gefühl der Leistung mehr lässt.
+- Das größte Risiko sollte den besten Gelegenheiten vorbehalten sein. Manche Trader sehen die Märkte objektiver, wenn der Blick nicht vom Leistungsdruck großer Größe getrübt ist.
+- Ist Überhandeln ein Thema, kann die Zahl der genommenen Trades invers mit der Profitabilität korrelieren.
+- Längerfristige Trades steigt Steenbarger mit einem Bruchteil seiner maximalen Positionsgröße ein.
+- Wenn er falsch liegt, liegt er gewöhnlich früh in diesem Trade falsch. Das bescheidene Anfangsrisiko verliert dann weniger beim schnellen Ausstoppen.
+- Läuft das Szenario wie geplant, erlaubt der kleinere Einstieg zuzukaufen.
+- Ist er maximal bemessen, werden Bewegungen gegen ihn zur Bedrohung. Ist er maßvoller bemessen, können sie weitere Gelegenheit sein.
+- In einem Positionstrade will er nie so groß sein, dass er normale und erwartbare Hitze gegen die Position nicht aushält.
+- Höchstens 1 Prozent des Kapitals je Trade lässt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich nicht beeinträchtigen.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss.
+- Bei 50 Prozent Trefferquote und 50 Trades im Jahr sind Serien von vier und fünf Verlierern fast sicher. Die Chancen betragen 6,25 Prozent für vier und etwas über 3 Prozent für fünf aufeinanderfolgende Verlierer.
+- Vlad begrenzt den Verlust auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat.
+- An den meisten Orten, an denen Steenbarger gearbeitet hat, wäre ein Monatsverlust von 10 Prozent völlig unakzeptabel. Drei solche Monate verlangten über 40 Prozent auf dem Rest zum Breakeven.
+- Junior-Teammitglieder erhalten oft kleine Kapitalallokationen, sobald Research und Ideengenerierung ein solides Niveau erreichen, um die eigene Positionsführung zu üben.
+- Überkonfidenter Self-Talk nach einer Gewinnserie kann zu unklugem Risikomanagement und schludriger Größe führen.
+- Längerfristige Trades werden mit einem Bruchteil der maximalen Positionsgröße eröffnet, weil der Autor bei einem Fehler meist früh falsch liegt.
+- Bescheidenes Anfangsrisiko verliert weniger, wenn schnell ausgestoppt wird, und erlaubt zuzukaufen, wenn das Szenario wie geplant läuft.
+- Bei maximaler Größe wird Gegenbewegung zur Bedrohung, bei moderater Größe zur weiteren Gelegenheit.
+- Harte Regeln bestimmen das Risiko je Trade, je Trade-Idee, je Zeitraum und je Portfolio.
+- Keine Trade-Idee ist so gut, dass sie das Verspielen der Zukunft rechtfertigt.
+- Systeme enthalten spezifische, testbare Regeln für die Positionsgröße, die zu Persönlichkeit und Temperament passen können.
+- Norbert Beckstrom fragt im Tagesreview, ob die Conviction-Trades genug Größe hatten.
+- Rahul Rijhwani berechnet die Positionsgröße nach Marktschluss und notiert sie im Tagebuch, bevor am nächsten Tag nur noch ausgeführt wird.
+- Yvan Byeajee notiert abends von 14:00 bis 15:30 Uhr Pazifikzeit mögliche Entries, Exits, Positionsgrößen und Risikomanagement-Parameter, um Entscheidungen während der Handelszeit zu minimieren.
+- Gus Joury startet den ersten Trade mit kleiner Größe, ein bis zwei Kontrakten, um zu prüfen, ob er im Einklang mit dem Markt und dem Umfeld ist.
+- Nach einem Gewinntrade erhöht er die Größe im folgenden Trade und kauft mit Buy- oder Sell-Stops nach, wenn der Markt in seine Richtung läuft.
+- Er steigt am ersten und zweiten Ziel aus und zieht die letzte Position einen Tick unter das Tief oder über das Hoch des vorigen Bars nach.
+- Das senkt die Angst, Gewinne mitzunehmen, hilft länger zu halten und lässt Gewinner viel größer werden als Verlierer.
+- Bryan Lee integriert eigene Risikomanagement-Algorithmen in alle Produkte des Portfolios. Das Portfoliorisiko gehört zum Forschungs- und Entwicklungsteil.
+- Im PlayBook-Checkup wird gefragt, wo man im Trade größer hätte sein können, und festgehalten, wenn Geld liegen bleibt, weil die Größe fehlt.
+- Ryan Worch erfasst im Monatsreview den Prozentsatz des riskierten Eigenkapitals und den prozentualen Equity-Gewinn oder -Verlust.
+- Pier Luigi Pellegrino bestimmt die dem Trade zugeteilte Stückzahl und das Stop-Niveau.
+- Er handelt nur die besten Setups mit der größten Gelegenheit.
+- Steve Spencer notiert zu jeder Idee Entry, Stop, Ziel und Risikobetrag, bevor er die besten Ideen ins Journal einträgt.
+- Verpasste Entries direkt zur Eröffnung können die Risikobereitschaft für den Rest des Tages beeinträchtigen.
+- Skripte helfen, Setups in beschäftigten Eröffnungen nicht zu verpassen, auch wenn andere Pflichten vom Desk wegziehen.
+- Im Erfolg staffeln Trader Gewinne in immer größere Trades und sind finanziell unvorbereitet, wenn der Edge erodiert.
 
 ## Funktionsweise
 
@@ -563,6 +627,18 @@ aktualisiert: 2026-12-17
 - Ein Teil von Ray Kellys Erfolg lag daran, zu wissen, wann er wirklich aufs Gas treten musste, neben besonderen Arbitragesituationen.
 - CFDs erlauben sehr kleine Positionen; manche Broker lassen Mikro-Lots mit Positionsgrößen aus sehr wenigen Einheiten zu.
 - CFDs haben bei manchen einen sehr schlechten Ruf; bei einem guten Broker sind sie für diese Lernumgebung eine sehr interessante Möglichkeit.
+- Ist die Session belebter als in der jüngeren Vergangenheit, sollten die Stops weiter sein, und diese weitere Distanz geht in die Positionsgröße ein.
+- Oren kürzte in der Durststrecke die Handelsgröße und vermied so Schaden am Konto, während Setups, die früher funktioniert hatten, ihn um die Null kämpfen ließen.
+- Ein Trader handelte den größten Teil des Jahres sehr vorsichtig und handelte die europäische Peripherie aggressiv, als dort politische Probleme aufkamen; er machte sein Jahr in wenigen Trades.
+- Ein Flussdiagramm enthielt Zweige für das Aufstocken von Positionen und für das Abbauen und machte das Positionsmanagement zu einem ausdrücklichen Teil des Vorsprungs.
+- Trader probieren etwas Neues oft in kleiner Größe und sehen über die Zeit, wie es funktioniert.
+- Mehrere Trader teilten ihre Bücher in Strategien, wobei die experimentelleren weniger Positionen mit weniger Risiko nahmen, um Ideen unbedrohlich zu testen.
+- Sind die Ideen gut, erzeugen sie die kleinen Siege, die ein späteres Hochskalieren der Strategie tragen können.
+- Larry handelte aus der Sorge, Geld zu verlieren, entweder sehr klein oder gar nicht, selbst wenn er die Ideen als solide erkannt hatte.
+- Zu enges Risikomanagement ließ die Oberseite der Ideen ungenutzt, obwohl kein Geld verloren wurde.
+- Die Positionsgröße lässt sich im Verlauf der Trades flexibler führen.
+- Ein Stück der Position kann dabei immer zu einem möglichen, relativ fernen Ziel laufen, damit die Idee eine Chance behält, zu gewinnen.
+- Die Positionsgröße wird im Positions- und Risikomanagement geführt, zusammen mit Stops, Gewinnzielen und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -793,6 +869,8 @@ aktualisiert: 2026-12-17
 - Begonnen wird mit Positionen, bei denen ein Stop-Loss nur Cents oder höchstens wenige Euro oder Dollar verlieren würde.
 - In den folgenden Stufen wird mit mehreren Zehnern oder Hunderten Euro gehandelt, bis das im Tradingplan festgelegte Anfangsrisiko erreicht ist.
 - Manche ertragen 40 oder 50 Euro Verlust je Trade, andere fühlen sich schon bei 15 oder 20 Euro unwohl; die Stufe ist persönlich und hängt stark vom Trader ab.
+- Calvin und sein Assistent durften Positionen nur auf Rücksetzern aufstocken, und die Ersteinstiege mussten eine Schwellengröße haben, damit Gewinner sich wirklich wie Gewinner anfühlten.
+- Jeder Trade hatte eine konkrete Größe. Ziel, Stop und Größe durften nur geändert werden, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
 
 ## Risiken und Grenzen
 
@@ -843,6 +921,15 @@ aktualisiert: 2026-12-17
 - Ein Schneeball, der größer ist als die Mauer, zerstört sie unabhängig vom Verhältnis weißer zu schwarzer Schneebälle.
 - Ein Konto unter 50.000 Dollar ist klein, das durchschnittliche Konto aber nur 1.000 bis 10.000 Dollar. Viele betreiben schon deshalb schlechtes Money Management, weil das Konto zu klein ist. Die mathematischen Chancen des Scheiterns sind allein wegen der Kontogröße sehr hoch.
 - Das Modell eine Einheit je festem Betrag lehnt nie einen Trade ab, weil er zu riskant ist. Es ist begrenzt, weil nicht alle Anlagen gleich sind, weil das Exposure mit wenig Geld nicht schnell steigt und weil immer eine Position genommen wird, auch wenn das Risiko zu hoch ist. Bei einem kleinen Konto ist es minimales Position Sizing.
+- Nach Gewinnserien erhöhen Trader oft das Risiko, nach Verlustserien senken sie es. Diese Anpassungen kosten am Ende Geld.
+- Alles auf eine einzelne Wette zu setzen sucht den Ruin, weil die Zufälligkeit des Pfades aus dem Spiel nehmen kann. Mäßige Einsätze bei konstantem Edge lassen mehr Wetten den Zufall überwinden.
+- Spiegelt die Risikohöhe die Überzeugung, ist man immer dann am verwundbarsten und am wenigsten anpassungsfähig, wenn man am stärksten überkonfident ist. In großen Positionen mit Über-Überzeugung werden auch flexible Trader unflexibel und unterbrechen Gewinnphasen mit übergroßen Drawdowns.
+- Viele Trader und selbst Coaches verlangen, Überzeugungen zu handeln und das Risiko in Zeiten hoher Überzeugung zu erhöhen. Wer das befolgt, nimmt das meiste Risiko genau dann, wenn die Überkonfidenz am größten ist.
+- In jeder Tradergruppe sind die Spitzenreiter der absoluten Rendite fast sicher hohe Risikonehmer. Die schlechteste Kohorte enthält die hohen Risikonehmer ebenfalls. Wenige sprengen ihre Bücher mit kleinen Einsätzen und Trades niedriger Überzeugung.
+- In Phasen steigender Volatilität nahm ein Manager wegen der deutlich höheren Korrelationen zwischen den Positionen viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
+- Das Hineinskalieren in Gewinntrades wurde zur Bedrohung, als die Momentum-Fortsetzung fehlte und die Märkte gerade nach dem Aufstocken drehten.
+- Calvin hatte beschlossen, sein Risikonehmen hochzufahren und wirklich signifikante Renditen zu verfolgen. Als die Trends, die ihn begünstigt hatten, in eine Konsolidierung gingen, flachte auch seine Profitabilität ab.
+- In den Mittagsstunden konnte das gehandelte Kontraktvolumen der Futures die Positionsgrößen der Daytrader oft nicht aufnehmen. Viele von ihnen machten im Schnitt 100 Trades pro Tag oder mehr.
 
 ## Beispiele
 
@@ -948,6 +1035,21 @@ aktualisiert: 2026-12-17
 - Ein Prozent Risiko, höchstens 10.000 Dollar anfängliche Risikoexposure je Aktie, brachte 1.840.493 Dollar, 20,92 Prozent jährliche zusammengesetzte Rendite und 14,14 Prozent maximalen Drawdown.
 - Ein halbes Prozent Volatilität über die Average True Range der letzten 10 Tage, höchstens 5.000 Dollar Exposure auf die laufende Volatilität je Position, brachte 2.109.266 Dollar, 22,93 Prozent jährlich und 16,61 Prozent maximalen Drawdown.
 - Dieselben Signale laufen damit von 32.567 Dollar bis 2.109.266 Dollar. Der gesamte Unterschied kommt von der Positionsgröße.
+- Joes früherer Coach riet, das Risiko an die Überzeugung zu knüpfen. Das scheiterte aus zwei Gründen. Erstens machte die größere Size in den hochüberzeugten Sichten ihn im Buch noch sichtbarer, und Trefferquote wie Gesamtprofitabilität lagen bei diesen Ideen niedriger als bei den randständigeren Trades. Zweitens war er am überzeugtesten in einer Serie, machte Geld mit kleinen Trades und vergrößerte dann erst, bis die Positionen herausgepickt wurden und die früheren Gewinne auslöschten.
+- Die historische Analyse zeigte: Erreichten Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, liefen die Chancen dramatisch gegen ihn. Bei hohem Volumen und hoher Buchliquidität waren auch größere Trades eher profitabel.
+- Eine Firma, die dem Portfoliomanager mit dem guten Jahr mehr Kapital zuteilt und dem Underperformer nicht, kann die Performance über die Zeit ebenso ausbluten wie die Hot-Hand-Anpassung des einzelnen Traders.
+- Kevin handelte in Zeiten maximaler Zuversicht die größte Größe, überzeugt, mit seiner Sicht recht zu haben, und ließ Trades weit gegen sich laufen, bevor er die Niederlage eingestand.
+- Bei normaler Größe war er gewissenhaft und hielt sich religiös an die Stops; am größten und damit am verwundbarsten für übergroße Drawdowns wurde er stur.
+- Der Eigentümer der Firma machte klar, dass dieses Verhalten aufhören müsse, sonst würde Kevin am Handel signifikanter Größe gehindert.
+- Eine Bestandsaufnahme zeigte Joe, dass das Hochskalieren der Positionen einen großen Teil seiner Verluste trug; ein Scalp in moderater Größe war viel wahrscheinlicher profitabel.
+- Dieses Muster war ihm vorher nicht aufgefallen, weil er die Muster hinter den erfolgreichen Trades nie aufgeschlüsselt hatte.
+- Charles begann in der neuen Firma mit nur bescheidenem Risiko und erhöhte es auch dann nicht deutlich, als er keine Zugkraft gewann. So blutete er langsam Kapital aus, statt tief in einem Loch zu stecken.
+- Je risikosensitiver Charles wurde und je länger er auf eine Bewegung in seine Richtung wartete, desto weiter sank die Trefferquote. Er verpasste gute Teile der Moves und setzte sich normalen, aber schmerzhaften Rücksetzern aus.
+- Die Makro-Traderin verkleinerte die Positionen, weitete die Stops und setzte Optionen ein, um längerfristige Sichten durchzuhalten. Anlass war, dass das Risiko nach Verlusten von nur einigen Prozent des Kapitals gekürzt werden konnte.
+- Tinas längerfristige Optionsstrukturen waren relativ risikoarm und brauchten nur minimale Zeit für Hedge oder Anpassung.
+- Steady Eddy ändert die Einsatzgröße kaum. Er sucht weder große Gewinne noch große Verluste, sondern moderate Einsätze mit möglichst viel Beständigkeit und eine positiv geneigte Gewinn-Verlust-Kurve. Das geht mit einer hohen Sharpe Ratio einher.
+- Emotional Edgar fadet die Herde mit großer Größe, wenn directionale Spekulanten offside sind. Er kann jederzeit einen guten Betrag verdienen und verlieren und erzielt überlegene absolute Renditen, während Eddy überlegene risikobereinigte Renditen erzielt.
+- Ein Trader schnitt deutlich schlechter ab, solange mehrere Trades gleichzeitig offen waren, als wenn er einen Trade fokussierte. Mehrere Positionen teilten die Aufmerksamkeit und nahmen ihn aus dem Flow.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Breakout
@@ -209,6 +209,16 @@ aktualisiert: 2026-12-17
 - Phase D beginnt nach dem Ende des Ausbruchstests und läuft, bis die Bestätigung voll entwickelt ist. Ohne sichtbaren Widerstand ist der Weg des geringsten Widerstands klar, der Markt ist im Ungleichgewicht, und das zeigt sich am Ausbruch.
 - Phase E beginnt nach der Bestätigung. Ein erfolgreicher Bruchtest, bei dem keine Händler in der Gegenrichtung erscheinen, bestätigt endgültig, dass eine Seite die absolute Kontrolle hat. Gehandelt wird nur in dieser Richtung.
 - Phase E besteht aus einer Folge von Impulsbewegungen und Reaktionen außerhalb der Range.
+- David Blair handelt Aktien, die aus Preisboxen ausbrechen, entweder um den vorherigen Trend fortzusetzen oder um ihn umzukehren, und lokalisiert die Trades, wenn sie auf der Wochen- und der Tageszeitebene auslösen.
+- Aktien in einer Preisbox haben konsolidiert, Direktionalität und Volatilität sind reduziert, und der Ausbruch stellt den Trader auf die richtige Seite von Richtung und Volatilität, sodass der Markt mit einem Maß an Impulsivität in seine Richtung läuft.
+- Ein Trader unterschied Ausbrüche, die in Ausbruchsrichtung weiterliefen, von solchen, die in die vorherige Range zurückkehrten. Differenzierend waren das Volumen der Bewegung, die Lage zur Aktivität der längeren Zeitebene und die Tageszeit des Ausbruchs.
+- Diese Faktoren wurden zur Checkliste, sodass nur hoch bewertete Ausbruchstrades genommen wurden und viele Verlierer ausblieben.
+- Ivaylo Ivanov sucht beim Durchgehen der Charts der besten Aktien Anticipation-Swing-Setups, die sich für einen möglichen Ausbruch aufbauen, und Branchenmomentum, das nicht nur die Ausbruchswahrscheinlichkeit, sondern auch größere Gewinne hebt.
+- Eine spezifische Methodik dieser Art senkt die Ablenkung, macht den Trader zum Spezialisten und lässt ihn schneller erkennen, wenn Setups nicht arbeiten, sodass Verluste begrenzt werden.
+- Chris Britton vergleicht im Video den Orderflow erfolgreicher Ausbrüche an einem Widerstandsniveau mit dem Orderflow gescheiterter Ausbrüche.
+- Der Unterschied liegt darin, was der Orderflow tat.
+- Kann das aktuelle Können den Unterschied nicht erklären, bleibt die Bibliothek für später, wenn das Lesen des Orderflows besser ist.
+- Jitender Yadav nimmt in die Abendszenarien die eigene Reaktion auf ein Breakout-Failure und den Plan bei einem Short Squeeze auf, unabhängig von der tatsächlichen Wahrscheinlichkeit.
 
 ## Funktionsweise
 
@@ -250,6 +260,7 @@ aktualisiert: 2026-12-17
 - Dann muss der Markt unter der Kontrolle gut informierter Profis stehen, die geprüft haben, dass die Richtung der Weg des geringsten Widerstands ist.
 - Haben die Profis akkumuliert, um die Preise höher zu schieben, prüfen sie zuerst, dass kein Verkauf den Anstieg stoppt, und starten die Bewegung erst, wenn der Weg frei ist.
 - Haben sie verteilt, um die Preise zu senken, müssen sie sicherstellen, dass die schwebende Nachfrage relativ gering ist.
+- Der Mentor erklärte, Aktien kleiner Unternehmen würden weit seltener vom Market-Making und vom kurzfristigen Handel der Algorithmen beeinflusst und bewegten sich deshalb glatter und trendstärker.
 
 ## Anwendung im Trading
 
@@ -301,6 +312,9 @@ aktualisiert: 2026-12-17
 - Manchmal bricht die Absichtskerze die Trendlinie zugleich, manchmal nicht. Für den Handelsansatz kann das ein nützlicher Faktor sein.
 - Ein Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Position, BUEC, identifizieren.
 - Steht die Trigger-Kerze bei einem hochprioren Asset endlich über einem vorherigen Pivot und hat sie die laufende Abwärtsdynamik gebrochen, können die Einstiegsorders in den Markt gelegt werden.
+- Jose handelt Ausbruchsmuster in Aktien und ETFs.
+- Ein Ruf des Senior-Traders, der über die Rohstoffe hinweg geht, kann für Jose ein Auslöser für Trades in ETFs auf energie- und rohstoffnahe Werte sein.
+- Ein einzelner Trader kann solche Querbeziehungen würdigen und kann doch nicht die ganze Information in Echtzeit so verarbeiten, dass die Improvisation eines verbundenen Teams entsteht.
 
 ## Regeln und Kriterien
 
@@ -455,6 +469,13 @@ aktualisiert: 2026-12-17
 - Solange der Preis das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn die Fortsetzung mit einem neuen Impuls Zeit braucht.
 - Die Regel gilt für horizontale, geneigte und dynamische Niveaus, darunter Trendlinien, Kanallinien, invertierte, konvergierende oder divergierende Linien, gleitende Durchschnitte, VWAP und Bänder.
 - Der Alarm auf das Niveau der Trigger-Kerze ersetzt nicht den Schluss: der Markt kann die Bewegung noch ändern, und die Entscheidung vor dem Kerzenschluss birgt dieses Problem.
+- Hatte eine Aktie kleiner Unternehmen in einer engen Spanne gehandelt und brach dann bei erhöhtem Volumen aus, lautete das Setup, den ersten Pullback für eine Fortsetzungsbewegung zu kaufen, weil aus dem Range-Trade ein Trend wurde.
+- Mel sucht als Momentum-Trader Aktien, die in Ranges handeln und ein anziehendes Volumen zeigen; das sind Kandidaten für Breakout-Trades.
+- Sieht er Ausbrüche, die zur allgemeinen Marktrichtung passen, hebt er Angebote oder trifft Bids und will das Momentum mitreiten.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, nimmt er schnell Gewinne mit.
+- Weitet sich das Volumen am Ausbruch aus, reitet er den Trade eher als Swing-Position, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- In der Regel verdient er in Märkten mit gutem Volumen und guter Volatilität, weil diese Bewegungen am ehesten Fortsetzung zeigen.
+- In ruhigen Märkten mit niedrigem VIX wird er häufig hin- und hergeworfen und aus Trades genommen.
 
 ## Risiken und Grenzen
 
@@ -478,6 +499,9 @@ aktualisiert: 2026-12-17
 - Erfolgreiches Handeln verlangt gewöhnlich viel Kapital. Tests mit Einstieg auf einem 55-Tage-Breakout und Ausstieg auf einem 13-Tage-Breakout, verschiedenen Position-Sizing-Algorithmen und einem Startportfolio von einer Million Dollar legten nahe, dass eine Million Dollar für diese Art System wohl eine optimale Kontogröße ist.
 - Ein Konto von 100.000 Dollar konnte nur wenige Märkte handeln, gegenüber den 15 bis 20 Märkten, die mit einem solchen System normalerweise gehandelt werden. Optimal braucht der Channel-Breakout mindestens 15 Märkte gleichzeitig.
 - Die meisten Probleme mit Drawdowns und großem Kapitalbedarf lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
+- Momentum-Trader, die in Märkten mit niedriger Volatilität und seitlicher Spanne auf Breakouts spielen, sind bei Steenbarger ein Beispiel für das Scheitern, sich an veränderte Märkte anzupassen.
+- Nähert sich ein Markt der Ober- oder Unterseite einer Range, kann die Strategie, die in der zyklischen Umgebung Geld verdient hat, im Breakout-Modus in den Ruin führen.
+- Dauerhaft nur Momentum oder nur Mean Reversion zu sein, ist nicht der Ort des Erfolgs. Ausdauernde Bullen und Bären treffen am Ende auf Kummer. Der Schlüssel ist die Flexibilität, den Handel an wechselnde Umgebungen anzupassen.
 
 ## Beispiele
 
@@ -562,6 +586,9 @@ aktualisiert: 2026-12-17
 - Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 ohne Follow-through und ohne schweren Volumenstoß. Zuerst kam nur eine kleine Reaktion.
 - Bei Freeport warnt am 26. April ein leicht neues Hoch bei engen Stundenspannen und relativ niedrigem Volumen. Am 28. April schloss die Aktie auf dem höchsten Preis, die Gewinne waren bis Tagesende weggefegt.
 - Im Beispiel entwickelt sich in der Handelszone am vorherigen Pivot eine Korrektur, die mit einem Fallenmuster endet. Eine bullische Kerze zeigt danach Stärke und bricht die Trendlinie dieser Korrektur.
+- Zwei Jahre lang lud Steenbarger täglich Charts großer Märkte und Indikatoren auf Fünf-Minuten-Basis herunter und sammelte sie. Er verfolgte, wie sich Märkte und Indikatoren an großen Wendepunkten, in Trends und in Ranges verhielten, und wie Breakouts abliefen.
+- In einem Trade hatte er einen Bruch nach oben erwartet, der nicht eintrat. Der Markt fiel, er spannte sich an, und der Geist begann zu rasen.
+- Der Breakout-Trade war das zweite Setup, das Eileen von ihrem Mentor lernte, neben dem Shorten von Pump-and-Dump-Kandidaten nach erschöpftem Kauf auf abnormal hohem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 

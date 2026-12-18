@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Tail Risk
@@ -348,6 +348,10 @@ aktualisiert: 2026-12-17
 - Die Verteilungen neigen zu unendlicher oder nahezu unendlicher Varianz. Statistiker nennen das long tails am Ende der Glockenkurve.
 - Extremere Szenarien, als man sich vorstellt, stehen unmittelbar bevor. Jede abgeleitete Risikoschätzung wird deutlich unterschätzt.
 - Die meisten nehmen trotzdem viel zu viel Risiko. Drei Prozent des Eigenkapitals auf eine Position gelten Seykota und Basso schon als Gunslinger.
+- Die Größe einer Position aus Tausenden Aktien berücksichtigt das Tail- und Gap-Risiko nicht, wenn die Aktie auf eine Gewinnwarnung tiefer gappt, und kann einen lähmenden Verlust erzeugen.
+- Worst-Case-Overnight-Bewegungen im aktuellen Volatilitätsregime können für S&P-Futures eine adverse Excursion von 1 Prozent sein.
+- Ein Ereignis, das man sich als eines von zwanzig vorstellt, ist bei Dutzenden Trades im Monat oder Quartal garantiert. Die Größe muss das Überleben in diesem Worst Case sichern.
+- Ein überlegener Edge kann durch einen einzigen katastrophalen Verlust vollständig zunichtegemacht werden.
 
 ## Funktionsweise
 

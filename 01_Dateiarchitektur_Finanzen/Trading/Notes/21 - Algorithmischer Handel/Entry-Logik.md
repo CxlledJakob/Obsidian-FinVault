@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Entry-Logik
@@ -123,6 +123,25 @@ aktualisiert: 2026-12-17
 - Der Einstieg bekommt von den meisten mehr Aufmerksamkeit als jeder andere Systemteil. Diese Aufmerksamkeit sitzt oft an der falschen Stelle und geht auf Kosten der entscheidenden Systemteile. Verdient ist sie, wenn gutes Timing die Zuverlässigkeit hebt, ohne das Verhältnis von Gewinn zu Risiko zu ändern.
 - Prognose hat nach der Überzeugung des Autors nichts mit gutem Handel zu tun. Viele gute Prognostiker haben große Mühe, an den Märkten Geld zu verdienen.
 - Ein vollständiges System hat neben dem Einstiegssignal Setup-Bedingungen, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
+- Die Zeit, die auf das Formulieren der Trade-Idee verwendet wurde, hing stark mit der Profitabilität des Tradings dieser Idee zusammen.
+- Informell und schnell formulierte Trades waren deutlich seltener erfolgreich.
+- Die profitablen Trades kamen aus mehr Analyse und aus anderen Formen der Analyse.
+- Bei den Gewinnideen wurden Intermarket-Sichten und Makroperspektiven mit technischen Überlegungen verbunden.
+- Die besten Trades fassten Analysen, die Wochen und sogar Monate der Marktaktion umspannten.
+- Die unprofitablen Trades betonten das große Bild nicht.
+- Zeit für eine saubere Einstiegsausführung hing mit profitablem Trading zusammen.
+- Auf Schwäche zu warten, um zu kaufen, und auf Erholungen, um zu verkaufen, verbesserte das Chance-Risiko.
+- Die Kriterien der Einstiegsausführung lassen sich als Checkliste festhalten, sodass der Einstieg den Best Practices folgt, indem die Liste abgearbeitet wird.
+- Durch Wiederholung werden die Kriterien so vertraut, dass gute Ausführung eher eine automatische Gewohnheit wird als ein aktiver Entscheidungsprozess.
+- In der quantitativen Finanzwirtschaft sind große Teile der Handelsprozesse von der Signalerzeugung bis zur Trade-Ausführung automatisiert.
+- Ein eigenes Ausführungsteam beobachtete Märkte und Aktien, lieferte Farbe zu Angebot und Nachfrage der Longs und Shorts und teilte die Zuständigkeit nach Sektoren, damit Orders bei Bedarf schnell gefüllt werden.
+- Dieses Ausführungsteam aktualisierte nicht regelmäßig Leistungskennzahlen, die gute und schlechte Fills und den Wert diskretionärer gegenüber systematischer Ausführung zeigen.
+- Systeme sollen aus spezifischen, testbaren Regeln bestehen, wann eingestiegen wird, wann mit Verlust ausgestiegen wird, wann mit Gewinn ausgestiegen wird und wie groß die Positionen sind.
+- Die Regeln können zu Persönlichkeit und Temperament des Traders passen.
+- Den Markt täglich oder wöchentlich ohne Regeln anzugehen wäre ein Fehler.
+- Ein Breakout-Trader nahm nur Ausbrüche, die auf einer Checkliste aus Volumen der Bewegung, Lage zur längeren Zeitebene und Tageszeit hoch abschnitten.
+- David Blair sucht Ausbrüche aus Preisboxen zur Fortsetzung oder Umkehr des vorherigen Trends, ausgelöst auf Wochen- und Tageszeitebene, mit Watchlist und Indikatoren, die eine mögliche Gelegenheit melden.
+- Rahul Rijhwani setzt nach Marktschluss Alerts an wichtigen Preisniveaus gemäß der Strategie und gibt die Order erst, wenn der Preis nahe dem Alert ist und das Chance-Risiko-Verhältnis günstig ist.
 
 ## Funktionsweise
 

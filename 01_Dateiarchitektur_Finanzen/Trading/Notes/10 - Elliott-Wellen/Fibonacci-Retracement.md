@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Fibonacci-Retracement
@@ -167,6 +167,11 @@ aktualisiert: 2026-12-17
 - Nicht jedes korrektive Tief liegt in der Zone von 38 bis 62 Prozent, aber die meisten einfachen Korrekturen tun es. Diese Zone ist zugleich das typische zeitliche Minimum: Ein neues Tief davor schließt eine Korrektur wahrscheinlich nicht ab.
 - Die Zone von 38 bis 62 Prozent kann zeitlich ziemlich breit sein. Ein neues Hoch jenseits des 100-Prozent-Zeitretracements macht die bis hier gelernte Dynamic Time Strategy für dieses Hoch wenig brauchbar.
 - Mit genug magischen Zahlen lassen sich viele Projektionen im Nachhinein belegen. Dass zwei von mindestens 33 Personen denselben Geburtstag haben, macht das Datum nicht magisch.
+- Stops werden überraschend oft an feste Preisniveaus gelegt, die aus Retracement-Prozenten einer Bewegung oder aus Fibonacci-Niveaus berechnet werden.
+- Diese festen Methoden, zusammen mit Stops an offensichtlichen Unterstützungs- oder Widerstandsniveaus, sind ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Echtzeit-Verschiebungen in der Aktivität der Marktspekulanten nicht an.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass solche Stops vom zufälligen Rauschen getroffen werden.
+- Jede einheitliche Methode der Ziel- und Stop-Berechnung neigt dazu, schlechter abzuschneiden, sobald sich die Marktbedingungen ändern.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendwende
@@ -411,6 +411,11 @@ aktualisiert: 2026-12-17
 - Ein deutlicher Volumenzuwachs zeigt professionelles Geld, das eine Bewegung erzeugen soll. Diese kann Fortsetzung oder Umkehr sein.
 - Bei einer Divergenz steht das Ergebnis in direktem Verhältnis zu ihr: kleinere Divergenz, kleineres Ergebnis, größere Divergenz, größeres Ergebnis.
 - Die vier Endmuster Klimax, Pullback, Doppeltop oder Doppelboden und Bullen- oder Bärenfalle bestätigen zusammen mit dem Bruch der Korrektur-Trendlinie eine Umkehr der Bewegung stärker, auch wenn der Einstieg später kommt.
+- Ein sehr prozessgetriebener und disziplinierter Trader nahm an, Trends würden sich fortsetzen.
+- Diese Annahme trug in manchen Zeiträumen und in anderen nicht.
+- Daraus wurden Best Practices der Trendbewertung gewonnen.
+- Seine Review-Prozesse wurden so geändert, dass er die Möglichkeit einer Trendwende bewusster im Blick behält.
+- Das fortlaufende Verfolgen von Praktiken, Prozessen und Ergebnissen diente dazu, sich wechselnden Märkten anzupassen, in den eigenen Stärken zu bleiben und die Kreativität im Betrachten und Handeln der Märkte zu erhalten.
 
 ## Funktionsweise
 

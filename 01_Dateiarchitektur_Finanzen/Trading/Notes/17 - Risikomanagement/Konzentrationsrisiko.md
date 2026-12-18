@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Konzentrationsrisiko
@@ -129,6 +129,11 @@ aktualisiert: 2026-12-17
 - Ein Grund für eine Positionsgrößenstrategie ist gleiche Gelegenheit und gleiches Exposure über alle Elemente des Portfolios. Sonst ist unklar, warum Elemente gehandelt werden, die wahrscheinlich wenig Gewinn bringen.
 - Das Modell ein Kontrakt je festem Dollarbetrag gibt diese gleiche Gelegenheit und dieses gleiche Exposure nach der Meinung des Autors nicht. Gleicher Wert, gleiches Risiko und gleiche Volatilität können die Elemente ausgleichen.
 - Für den Rest des Kapitels wird angenommen, dass alle Trades eines Portfolios beim Einstieg dieselbe Erfolgschance haben. Kann man erkennen, dass manche profitabler werden, will man auf diesen mehr Einheiten, vielleicht diskretionär.
+- In einer Proprietary-Firma fehlte die Aufsicht über das Gesamtportfolio der Trader, sodass die großen Trader zeitweise überlappende oder identische Positionen eingingen.
+- In diesen Phasen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Es war nur eine Frage der Zeit, bis daraus ein steiler Verlust und die Entlassung vieler Trader wurden.
+- Ohne jemanden, der das Risiko streng beaufsichtigte und Best Practices anwandte, erkannte die Firma ihre Verwundbarkeit zu spät.
+- Die großen Trader hatten zwar Positionsgrößenlimits, damit einzelne Verluste nicht aus dem Ruder liefen. Diese Limits erfassten die gleichzeitige Häufung derselben Risiken nicht.
 
 ## Funktionsweise
 
@@ -163,6 +168,13 @@ aktualisiert: 2026-12-17
 - Für mittlere und große Schwünge darf das Kapital so geteilt werden, dass in jedem Wert ungefähr gleich viele Dollar stecken, sofern es die bessere Klasse bleibt und kein übermäßig großer Anteil in billigen Aktien liegt.
 - Das andere Extrem, zu viele Positionen zugleich, verzieht das Urteil durch Sorge oder fehlende Zeit.
 - Der Rest des Kapitals wird nicht in die ersten ein oder zwei Werte nachgelegt. Er bleibt in Reserve, bis der Zeitpunkt für die weiteren Auswahlen da ist. Missfällt der fünfte, bleibt dieser Teil des Betriebskapitals unangetastet.
+- Bei einer Proprietary-Firma beherrschten wenige große Trader die P/L.
+- Jeder hatte Grenzen der Positionsgröße, damit Verluste nicht außer Kontrolle geraten, aber das Gesamtportfolio der Trader wurde kaum beaufsichtigt.
+- Zeitweise gingen die großen Trader überlappende oder identische Positionen ein.
+- In diesen Phasen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Es kam zu einem steilen Verlust und der Entlassung vieler Trader.
+- Ohne jemanden, der das Risiko streng beaufsichtigt und Best Practices anwendet, wurde die Verwundbarkeit zu spät erkannt.
+- Fehlen Risikomanagement-Software oder Sachkenntnis, bleibt das Risiko bei informellen Größenrichtlinien und Verlustgrenzen.
 
 ## Beispiele
 

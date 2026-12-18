@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Zykluslänge
@@ -104,6 +104,9 @@ aktualisiert: 2026-12-15
 - Die Fibonacci-Reihe trägt die drei aufsteigenden und zwei absteigenden Beine und die logarithmischen Wachstumskurven; Lebenszyklen können exponentiell, logistisch oder logarithmisch wachsen und die Stufen Geburt, Wachstum, Reife, Niedergang und Tod haben.
 - Zyklen sollen sich innerhalb der Zeitrahmen früherer Präzedenzfälle wiederholen, deshalb lassen sich künftige Tops und Böden zeitlich voraussagen.
 - Spekulation ist die Kunst, die Zukunft mit Gewinn zu diskontieren; die Kontrolle des Marktrisikos heißt Market Timing, und Zeit kann statisch oder dynamisch sein.
+- Misst man die Zeit über die Preisbewegung oder das gehandelte Volumen, erscheinen Zyklen mit größerer Regelmäßigkeit.
+- In dieser Messung beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
+- Der Aktienmarkt verbringt nicht dieselbe Menge an Tagen, Monaten und Jahren mit Steigen und mit Fallen; er fällt typischerweise schnell und steigt allmählicher.
 
 ## Funktionsweise
 

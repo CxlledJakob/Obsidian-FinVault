@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Unterstützung
@@ -330,6 +330,14 @@ aktualisiert: 2026-12-17
 - Bevor diese Range gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
 - Viele steigen beim Bruch der Unterstützung auf Momentum ein; dieser Text behandelt den Bruchpunkt nicht als Gelegenheit und wartet den Test der Zone ab.
 - Die Handelszonen bleiben die früheren Pivotpunkte, vorzugsweise der weiter zurückliegende, oder die frühere Imbalance-Zone.
+- Gute Trade Location heißt bei Awais Bokhari, an einer vorher festgelegten Unterstützungs- oder Widerstandszone einzusteigen.
+- Die Antwort darauf ist ein objektives Ja oder Nein, und die Location allein kann in vielen Situationen den Einstieg begründen.
+- Gegen die Intraday-Kontrolle, gegen das Momentum oder gegen die größere Zeitebene ist die Location konservativer zu wählen.
+- Die Intraday-Kontrolle wird am Hoch und Tief der ersten Stunde, am Mittelpunkt, an VWAP, am VPOC, am Overnight-Hoch und -Tief und am Hoch und Tief des Vortags gelesen.
+- Trades in Richtung dieser Kontrolle haben eine höhere Wahrscheinlichkeit, ihre Gewinnziele zu erreichen.
+- Chris Britton identifiziert vor dem Markt wichtige Unterstützung und Widerstand, darunter Value Area High, Value Area Low und VPOC des Vortags.
+- Zum Gefühl für die Marktaktion liest er die Markttiefe und einen Chart auf entstehende Unterstützungs- und Widerstandsniveaus.
+- Das Video hält fest, was der Orderflow an diesen Niveaus bei erfolgreichen Ausbrüchen und bei Failed Breakouts tat.
 
 ## Funktionsweise
 
@@ -360,6 +368,8 @@ aktualisiert: 2026-12-17
 - Fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
 - Besteht Nachfrage, die nicht weichen will, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
 - In der Range gilt der untere Bereich als billig, sodass dort Käufer erscheinen.
+- Ein Markt testete ein Abwärtsniveau dreimal und prallte jedes Mal ab; am dritten Prall ließ das Volumen nach, und das Verhältnis von Upticks zu Downticks unter den Aktien, der Anteil der Käufer zu den Verkäufern, war recht bescheiden.
+- Daraus folgen zwei Feststellungen: Die tiefen Preise ziehen das Kaufinteresse längerer Zeitebenen nicht an, und ein Bruch der Unterstützung, die dreimal gehalten hat, bringt frische Verkäufer herein, die diese Dips zuvor gekauft haben.
 
 ## Voraussetzungen
 
@@ -388,6 +398,10 @@ aktualisiert: 2026-12-17
 - Unterstützungs- und Widerstandsstops werden typischerweise an die Extreme dieser Zonen gelegt. Wirken sie zu offensichtlich, kann eine Konstante addiert werden, also ein Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
 - Weil O’Neil beim Ausbruch aus der Basis einsteigt, soll man wahrscheinlich aussteigen, wenn der Kurs in die Basis zurückkehrt, oder zumindest wenn er auf den Boden der Basis läuft.
 - Fällt der Preis unter eine Unterstützungslinie, weichen viele Trader aus Angst vor größerer Schwäche zurück. Der Profi achtet auf Zögern oder geringes Follow-through und nutzt die Lage schnell.
+- Maxwell fadete Pukes: Brachen die Kurse eine wichtige Unterstützung und stiegen Trader aus, las er Angst als Treiber und erwartete bald die Gelegenheit, die Gegenseite zu nehmen.
+- Konnten Käufer ein vorheriges Hoch nicht nehmen oder Verkäufer ein vorheriges Tief, nahm er schnell die Gegenseite.
+- Sein Handel beruhte zu einem guten Teil darauf, zu erkennen, wann Trader falsch lagen, bevor sie es selbst merkten.
+- Bei reduziertem Kauf auf dem Prall und der Aussicht auf Preisausdehnung nach dem Bruch sieht das Faden des Pralls, angelehnt gegen die jüngsten Hochs, nach Chance zu Risiko gut aus.
 
 ## Regeln und Kriterien
 
@@ -452,6 +466,11 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Nähert sich der Preis der Linie oder berührt er sie, werden zusätzliche Umkehrsignale gesucht; die Linie allein trägt die Entscheidung nicht.
+- Stops werden überraschend oft an offensichtliche Unterstützungsniveaus im Chart gelegt.
+- Zusammen mit Stops an Widerstand und an festen Preisen aus Retracement-Prozenten oder Fibonacci-Niveaus sind diese Methoden ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Verschiebungen der Spekulantenaktivität nicht an.
+- Steigt das Volumen, werden solche Stops vom zufälligen Rauschen getroffen; trocknet es aus, werden die Gewinnziele nie erreicht.
+- Der Abwärtsbruch beschleunigt das Verkaufen der Überhebelten, die Longs per Stop verlassen müssen, und zieht das frische Verkaufen der Breakout-Spieler an.
 
 ## Beispiele
 

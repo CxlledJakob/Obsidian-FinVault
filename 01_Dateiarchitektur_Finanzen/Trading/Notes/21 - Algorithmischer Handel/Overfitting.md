@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Overfitting
@@ -212,6 +212,17 @@ aktualisiert: 2026-12-17
 - Freiheitsgrade sind die Zahl der unabhängigen Beobachtungen minus der Zahl der zu schätzenden Parameter. Mehr Freiheitsgrade helfen allgemein, die vergangene Preisbewegung zu beschreiben, und schaden der Vorhersage der künftigen Preisbewegung.
 - Ein Post-dictive Error entsteht, wenn künftige Daten einfließen, die man nicht kennen darf. Wer jeden Tag zur Eröffnung kauft, falls der Schluss höher liegt, erhält potenziell ein großartiges System, aber nur wegen dieses Fehlers.
 - Ein Best-Case-Beispiel ist die ausgewählte Illustration, die den Markt scheinbar perfekt vorhersagt. Die meisten Beispiele desselben Punkts sind längst nicht so gut wie dieses eine.
+- Trader, die handelbare Systeme suchen, überanpassen oft nichtstationäre Märkte, indem sie universelle Muster über sehr verschiedene Märkte hinweg suchen.
+- Mehr Prädiktoren in den Gleichungen erzeugten in der Stichprobe scheinbare Vorhersagekraft, die out-of-sample und besonders in Echtzeit vollständig zusammenbrach, weil die Gleichungen kompliziert waren.
+- Overfitting entstand, weil komplizierte Gleichungen passgenau auf die historischen Daten zugeschnitten waren und sich schlecht an neue Daten anpassten.
+- Es erzeugte ein falsches Sicherheitsgefühl.
+- Die scheinbare Vorhersagekraft zusätzlicher Prädiktoren hielt in der Stichprobe und fiel out-of-sample und in Echtzeit auseinander.
+- Gleichungen mit weniger, aber starken Prädiktoren waren fast immer die robustesten und einfach in ihrer Raffinesse.
+- Charles Kirk beschreibt, dass eine Zeit lang Faktoren hinzugefügt werden: mehr zu beobachten, mehr Indikatoren, mehr Bildschirme, mehr Backtests, mehr Leute.
+- Die Komplexität selbst wird dann zur großen Ablenkung.
+- Als Regel wird einer funktionierenden Strategie nichts hinzugefügt, ohne zugleich etwas wegzunehmen.
+- Mut gehört dazu, das Nicht-Wesentliche zu streichen. Wer Krücken hinzufügt, dem fehlt oft das Vertrauen in die wenigen wesentlichen Bestandteile.
+- Vieles ist interessant, aber nicht hilfreich und nicht handlungsleitend, und wird ein weiteres Hindernis.
 
 ## Funktionsweise
 
@@ -310,6 +321,9 @@ aktualisiert: 2026-12-17
 - Märkte ändern sich mit dem Charakter der Teilnehmer. Der Aktienmarkt wird von professionellen Fondsmanagern beherrscht, und von den mehreren tausend haben weniger als zehn die langen Bärenmärkte der 1970er erlebt.
 - Der Futuresmarkt wird von professionellen CTAs beherrscht, die meist Trendfolgestrategien mit sehr großen Geldbeträgen einsetzen. In weiteren 10 bis 20 Jahren können die Teilnehmer und damit der Charakter der Märkte ganz anders sein.
 - Tharp stimmt nicht allen Schlüssen in Chandes Buch zu, besonders dort, wo Portfolios getestet und Schlüsse über die Positionsgröße gezogen werden.
+- Enthält der untersuchte Zeitraum wild verschiedene Marktbedingungen, zum Beispiel 2008 und 2014 bei Aktien, werden Äpfel mit Birnen verglichen.
+- Bevor sich Muster oder Regeln identifizieren lassen, braucht es eine stabile Analyseperiode.
+- Innerhalb eines stationären Regimes lässt sich trennen, wie viel der Preisaktion einem Trend, wie viel zyklischem Verhalten und wie viel unerklärtem Rauschen zuzuschreiben ist.
 
 ## Beispiele
 

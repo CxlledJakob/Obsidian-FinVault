@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Time and Sales
@@ -84,12 +84,18 @@ aktualisiert: 2026-12-17
 - Das Tickerband von 1974 wird auf der kurzen elektronischen Zeitskala durch das Chart ersetzt. Konzept und Prinzip bleiben dieselben.
 - Die schnelle Zeitebene ist der mikroskopische Blick, die längere der breitere Blick auf das Verhältnis von Volumen und Preis.
 - Die gemeinsame bedingte Dichte von (Δti, Ni, Di, Si) zerlegt sich in f(Si | Di, Ni, Δti, Fi−1) mal f(Di | Ni, Δti, Fi−1) mal f(Ni | Δti, Fi−1) mal f(Δti | Fi−1).
+- Das Studium der Abfolge der Transaktionen in einer Trade-für-Trade-Zeitreihe erlaubte, mit einem bedeutsamen Grad an Genauigkeit zu erkennen, ob Käufer oder Verkäufer zu einem Zeitpunkt mit besonderer Dringlichkeit ausführten.
+- Das Aggregieren dieser Information ergab Maße von Kaufdruck und Verkaufsdruck, die aus traditionellen Preis- und Volumencharts nicht möglich waren.
+- Alles Interessante geschah innerhalb der Ein-Minuten-Bar.
+- Die Fußabdrücke stammten von den Ausführungsalgorithmen, über die ein wachsender Anteil der Geschäfte großer diskretionärer Trader lief.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Wer Aufwärts- und Abwärtsticks über alle den Tag handelnden Aktien aggregieren kann, hat einen möglichen Informationsvorsprung gegenüber Tradern, die nur Balkencharts ansehen.
+- Kevin identifizierte die meiste Zeit handwerklich Käufer und Verkäufer in der Tiefe der Marktbildschirme.
 
 ## Regeln und Kriterien
 

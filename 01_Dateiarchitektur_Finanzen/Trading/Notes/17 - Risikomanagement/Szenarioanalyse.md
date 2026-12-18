@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Szenarioanalyse
@@ -138,6 +138,33 @@ aktualisiert: 2026-12-17
 - Schritt 12 ist die mentale Planung des schlimmsten Falls. Zu durchdenken ist, was das System unter vielerlei Umständen tun kann.
 - Erwartet werden muss die Leistung in hochvolatilen Märkten, in Konsolidierungen, in stark trendenden Märkten und in sehr dünnen Märkten ohne Interesse. Ohne dieses Bild weiß man nicht, was vom System zu erwarten ist.
 - Gebrainstormt wird jedes denkbare Szenario, das für das System katastrophal wäre. Für jedes werden mehrere Pläne entwickelt, im Kopf festgelegt und geprobt. Stehen die Handlungen, ist das System vollständig.
+- Imagery durch verschiedene Szenarien vor Handelsbeginn bereitet mental auf die richtigen Handlungen vor, besonders wenn das Bild die Lage emotional umrahmt.
+- Wer sich vorstellt, Verlusttrades auszustoppen, daraus zu lernen und sich für die nächsten Gelegenheiten zu erfrischen, macht das Ausstoppen weniger belastend.
+- Der Blick auf alle früheren Gelegenheiten, die der heutigen Marktlage ähneln, zeigt die Spannweite künftiger Ergebnisse: manchmal mit Richtungsvorteil, manchmal zufällig, manchmal hoch variabel, manchmal enger begrenzt.
+- Die Frage, was zu sehen wäre, wenn man völlig falsch liegt, definiert und plant Worst-Case-Szenarien und nimmt der Unsicherheit die Angst.
+- Ohne bewusst durchdachte Möglichkeit, falsch zu liegen, und ohne geplante Handlungen für diesen Fall ist Unsicherheit nicht akzeptiert.
+- Jonathan Frank unterscheidet nach Verbraucherausblick, Arbeitsmarktberichten und internationalen Ereignissen, ob der Markt in Fassung oder in Panik ist.
+- In einem normalen Umfeld wird angepasst weitergehandelt, statt jede vorhergesagte Störung als Grund zur Panik zu nehmen. Erst sehr bedrohliche Zeichen führen zu Vorsichtsmaßnahmen.
+- Paul Landry probt vor dem Handelstag sieben Szenarien mit je vier Teilen, analog zu militärischen Proben vor einer Operation, damit Marktentwicklungen ihn nicht überraschen.
+- Die sieben Szenarien sind eine bullische Bewegung, die zu einem langen Aufwärtstrend wird, eine bullische, die zu einem kurzen Aufwärtstrend wird, eine bärische, die zu einem langen Abwärtstrend wird, und eine bärische, die zu einem kurzen Abwärtstrend wird.
+- Dazu kommen eine Rückkehr zum Mittel mit Marktumkehr, die wahrscheinlichste Bewegung und die gefährlichste Bewegung.
+- Die vier Teile je Szenario sind die Wahrscheinlichkeit, was Charts und Indikatoren zur Identifikation zeigen, die wahrscheinliche kurzfristige Richtung und die eigene Reaktion.
+- Die Proben machen Entscheidungen schneller und qualitativ besser, weil die Lage schon einmal durchlebt wurde.
+- Das Zweifeln während und nach dem Trade nimmt ab, weil bei minimalem Handelsstress entschieden wurde.
+- Der Tag beginnt nicht auf ein einziges Szenario festgelegt. Alle wahrscheinlichen Lagen werden vorbereitet, und im Verlauf treten manche in den Vordergrund.
+- Nicht nur die Lage visualisieren, sondern die konkreten Schritte proben. Visualisieren, Aussprechen und Aufschreiben zusammen wirken stärker als ein einzelner Kanal.
+- Im Gefecht lässt sich eine Lage nicht zuverlässig genau und vollständig verarbeiten. Handlungen vor dem Heißwerden sichern das Handeln trotz unerwarteter Würfe des Marktes.
+- Auf vorweggenommene Lagen emotional überzureagieren ist sehr schwer. Mentale Vorbereitung ist damit ein Werkzeug der emotionalen Selbstkontrolle.
+- Vorbereitet ist man nur auf Lagen, die man vorwegnimmt.
+- Wer nur den Basisfall plant und im Bestätigungsfehler verriegelt bleibt, wird von Möglichkeiten überrascht, die vorhersehbar waren.
+- Jitender Yadav imaginiert am Vorabend alle möglichen Szenarien des nächsten Tages, unabhängig von ihrer tatsächlichen Wahrscheinlichkeit.
+- Dazu gehören die idealen Bedingungen für einen Long-Einstieg und die schlimmsten Bedingungen, um überhaupt zu handeln.
+- Dazu gehören die Reaktion auf ein Breakout-Failure und der Plan bei einem Short Squeeze.
+- Der Markt kann danach trotzdem etwas anderes bringen. Spielt aber eines der imaginierten Szenarien, liegt der Plan bereit.
+- Szenarioplanung verlangt Offenheit für mehrere Möglichkeiten und hält die kognitive Flexibilität.
+- Wer so auf die kurzfristige Aktion und ein einziges Szenario verriegelt ist, handelt am Tag oft so, dass es im Rückblick unfassbar wirkt.
+- Die Planung nimmt dem Markt einen großen Teil der Fähigkeit, mit Schock zu erfüllen, und erlaubt entschlossenes Handeln bei mehreren möglichen Ausgängen.
+- Die Überraschung versetzt in Stress, beeinträchtigt die Wahrnehmung und senkt die Fähigkeit, ruhig nach dem vorherigen Plan zu handeln.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Limit Order
@@ -88,6 +88,8 @@ aktualisiert: 2026-12-17
 - Steht eine Aktie am Abend bärisch oder am Rand eines scharfen Rückgangs, wird sie bei der Eröffnung zum Markt leerverkauft. In solchen Fällen wird nicht limitiert.
 - Besser heißt beim Kauf einen niedrigeren Preis als den genannten und beim Verkauf einen höheren Preis, wenn er möglich ist.
 - Die Zusatzlots einer Pyramide werden auf Stop gelegt, damit sie ausgeführt werden, sobald der Kurs den vorgesehenen Preis berührt.
+- Die nötige Änderung war bessere Ausführung im neuen Market-Making-Regime: die Orders über die Zeit verteilen und so wenig sichtbar wie möglich lassen.
+- Größere Size in den Ideen mit hoher Überzeugung erhöhte Sichtbarkeit und Verwundbarkeit im Buch. Trefferquote und Gesamtprofitabilität lagen bei den als hochüberzeugt markierten Ideen niedriger als bei den randständigeren Trades.
 
 ## Risiken und Grenzen
 
@@ -97,6 +99,9 @@ aktualisiert: 2026-12-17
 - Eine Kauf-Limitorder, die unter dem in den Tagesdaten verbuchten Hoch lag, muss historisch nicht gefüllt worden sein. Für eine Verkaufs-Limitorder über dem verbuchten Tief gilt dasselbe.
 - Gründe für eine ausgebliebene Füllung sind eine sehr kleine Ausführung genau am Hoch oder Tief, eine Ausführung an einem Markt, an den die eigene Order nicht geleitet wurde, oder ein falsch gemeldeter Tick, der nicht herausgefiltert wurde.
 - Ein Backtest auf Hoch und Tief ist deshalb weniger verlässlich als einer auf Eröffnung und Schluss. Fehler in Hoch und Tief blähen die Backtest-Renditen fast immer auf.
+- Joe ließ relativ große ruhende Orders im Buch. Sie wurden ausnahmslos getroffen, und der Markt handelte danach schnell gegen ihn. Seine Klage: Wird man nicht gefüllt, verpasst man die Bewegung. Wird man gefüllt, will man die Stücke nicht.
+- Eine ruhende Order von vielen hundert ES-Kontrakten oder mehr war für Market-Making-Algorithmen, die das Buch laufend modellieren, eine leichte Beute.
+- Erreichte die Order oder Position einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, stiegen die Chancen dramatisch, dass der Trade gegen ihn lief. Bei hohem Volumen und hoher Liquidität im Buch waren auch größere Trades eher profitabel.
 
 ## Beispiele
 

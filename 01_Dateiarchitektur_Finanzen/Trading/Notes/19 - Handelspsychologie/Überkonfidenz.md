@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Überkonfidenz
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-17
 - Der Optimism Bias ist Überkonfidenz, die sich zu einer allgemeinen und unberechtigten Zuversicht über die Zukunft ausweitet; die meisten Menschen erwarten für das eigene Leben mehr günstige und weniger ungünstige Ereignisse als für das Leben ihrer Peers.
 - Die Knowledge Illusion ist ein falsches Vertrauen in Umfang und Qualität des eigenen Wissens und beruht auf der Prämisse, mehr Information ergebe mehr Wissen.
 - Überkonfidenz ist das Gefühl der Unverwundbarkeit in einer Gewinnserie; Zuversicht in die Strategie und in die Fähigkeit, sie auszuführen, ist dagegen gut.
+- Der Overconfidence-Bias heißt bei Steenbarger, die Wahrscheinlichkeit gegebener Ergebnisse zu überschätzen und ebenso die eigene Fähigkeit, Ergebnisse vorherzusagen.
 
 ## Kernaussagen
 
@@ -410,6 +411,42 @@ aktualisiert: 2026-12-17
 - Gutes Vertrauen ruht auf einem System mit positivem, bewiesenem und langfristig profitablem Edge und wird durch wiederholte Nutzung auch in schwierigen Phasen gebaut, ohne übermäßig zu handeln oder zu viel zu riskieren.
 - Der Overconfidence Bias ist die Tendenz, das eigene Wissen zu überschätzen und eine falsche, irreführende Einschätzung der eigenen Fähigkeiten, des Intellekts oder Talents aufrechtzuerhalten; es ist der Glaube, besser zu sein, als man wirklich ist.
 - Deshalb kann der Bias dazu führen, größere Risiken einzugehen, weil die Entscheidungen nicht vorsichtig genug sind.
+- Zahlt sich der Ansatz in der Gegenwart aus, entsteht Vertrauen, und dieses Vertrauen kann zur Überkonfidenz werden. Man verhält sich, als habe man eine dauerhafte Lösung gefunden und könne im gegenwärtigen Modus weitergehen, ohne je wieder ein Verlustjahr zu erleben.
+- Überkonfidenzverzerrungen lassen die Odds überschätzen, dass ein erwarteter Trade oder ein Marktszenario aufgeht.
+- Scott, Stumpp und Xu schlossen 2003 nach der Literatur, eine beträchtliche Menge Forschung lege nahe, dass Menschen überkonfident seien und Investoren insbesondere überkonfident in ihrer Fähigkeit, die Zukunft vorherzusagen, Seite 80. Solche Verzerrungen finden sich über eine Vielfalt von Märkten und Ländern.
+- Spiegelt die Risikohöhe das Niveau der Überzeugung, ist man immer dann am verwundbarsten und am wenigsten fähig, sich an veränderte Märkte anzupassen, wenn man am stärksten überkonfident ist.
+- Der Glaube an sich selbst ist für Erfolg nötig. Flexibilität in diesem Selbstglauben ist für fortdauernden Erfolg nötig.
+- In Zeiten maximaler Zuversicht handelte Kevin seine größte Größe.
+- Überzeugt, mit seiner Sicht recht zu haben, ließ er Trades weit gegen sich laufen, bevor er die Niederlage eingestand.
+- Es war die Euphorie einer heißen Serie und einer vielversprechenden Idee, die ihn aus der Achtsamkeit schob, und nicht der Distress des Geldverlierens.
+- Jede Form emotionaler und physiologischer Erregung, auch Zuversicht und Aufregung, kann einen außer sich bringen.
+- Aufregung und Zuversicht waren auf dem emotionalen Thermometer ausdrücklich als heiße Zustände definiert.
+- Viele begabte Trader sind zugleich Vorsichtige und Kämpfer: Sie gehen Risiko ein und halten sich von Überkonfidenz-Verzerrungen frei, indem sie sich fortlaufend auf ungünstige Ausgänge vorbereiten.
+- Die Mischung aus positiver und negativer Emotion hilft ihnen zu überlegenen risikobereinigten Renditen. Positive Erfahrung kommt aus der Freude an Ideen, negative aus dem Risikomanagement und dem Blick auf Schwachstellen in und zwischen den Positionen.
+- Negative emotionale Erfahrung kann beim Führen von Tradingrisiken sehr nützlich sein.
+- Zuversicht zusammen mit einem großen Breakout zu den eigenen Gunsten, fehlenden Gesprächen in der Vorbereitung und dem Verriegeln auf den einen Trade wird als Spielen mit Hausgeld gelesen: Im Gewinn lässt die Wachsamkeit nach.
+- Eine prozessbasierte Scorecard soll sichern, dass die breite Sicht auch dann bleibt, wenn man sich im laufenden Trade wohlfühlt.
+- Self-Talk kann nach Erfolgen überschwänglich werden und die nüchterne Verarbeitung von Marktinformation entgleisen lassen.
+- Nach einer Serie oder einem großen Gewinn kann man sich sagen, man habe die Ecke umrundet, die Dinge durchschaut und sehe sie gut.
+- In diesem Modus projiziert man künftige Gewinne und hängt daran, den großen Score zu machen.
+- Das kann zu unklugem Risikomanagement und schludrigem Handel führen.
+- Ein kognitives Journal während des Handelstags hilft, diesen überkonfidenten Self-Talk zu erkennen, wenn er auftritt.
+- Nach Gewinnen wird man leicht überkonfident, nach Verlusten fehlt leicht das Vertrauen. Kippen Geist und Körper, geht der Zugang zu Denken und Planung der besten Trades verloren.
+- Der Wunsch, als geheimnisvolles Genie statt als erfolgreicher Trader zu gelten, stammt aus einem falschen Realitätsgefühl und verwechselt Intuition mit Wunschdenken.
+- Selbst bei dauerhaftem Edge sichert die Zufallsstreuung um diesen Edge einen erheblichen Anteil Verlusttrades.
+- Risikomanagement beginnt mit dem Eingeständnis, dass vieles an der Zukunft unbekannt ist und man in jedem Moment sehr wohl falsch liegen kann.
+- Aktienkurse lassen sich nicht vorhersagen, ganz gleich wie viel gelernt oder den Charts hinzugefügt wird.
+- Eine gründliche Chart-Durchsicht einzelner Aktien zeigt Stärke, Schwäche und Konsolidierung, statt die eigene Marktthese aufzuzwingen.
+- Overfitting durch passgenaue Gleichungen auf historischen Daten erzeugte ein falsches Sicherheitsgefühl.
+- Weniger, aber starke Prädiktoren waren fast immer robuster als die komplizierten, historisch passgenauen Gleichungen.
+- Wer einer Strategie Krücken hinzufügt, dem fehlt oft das Vertrauen in ihre wenigen wesentlichen Bestandteile.
+- Das Streichen des Nicht-Wesentlichen erzwingt das Commitment und das Setzen auf genau dieses Commitment.
+- Wetten gegen das eigene beste Urteil ist eine der zersetzendsten Handlungen.
+- Wer handelt, wer er ist, verstärkt, wer er ist, und das stützt das Vertrauen.
+- Schichten von Komplexität in der öffentlichen Darstellung sind ein Geständnis geringen Selbstvertrauens und geringer Selbstakzeptanz.
+- Im Erfolg glauben Trader oft, es halte ewig, hören auf sich anzupassen und spüren keinen Bedarf mehr an Reviews und Übung.
+- Nach Gewinnen ist man nie so gut, wie man glaubt, und nach Verlusten nie so schlecht, wie man sich fühlt.
+- Auch der Erfolg geht vorbei, und ohne Sparen aus den fetten Zeiten fehlt die Finanzierung für das Umlernen.
 
 ## Funktionsweise
 
@@ -448,6 +485,21 @@ aktualisiert: 2026-12-17
 - Ein Coaching-Ton, der Nachlässigkeit und die ruinierte Woche betont und das Schlimmste ausmalt, untergräbt Sicherheit und Zuversicht und führt zu weiterem schlechtem Trading. Ein Ton, der an eine Serie von Gewinntagen ohne große Positionsgröße erinnert, coacht die Rückkehr zum guten Handel.
 - Begeisterung blendet für Hindernisse, die man nicht überwinden kann, und macht für Suggestion empfänglich.
 - Beruflicher Erfolg aus Ehrgeiz wird im Markt zu Starrsinn, die Position nicht zu ändern, obwohl der Trend sich geändert hat.
+- Robert Anton Wilson notiert die Ähnlichkeit zwischen den völlig Überzeugten und den völlig Dummen. Überzeugungen machen zu Verurteilten: Man wird vom eigenen Glaubenssystem eingesperrt.
+- Ein Trader mit absoluter Überzeugung in ein statistisches Modell kann einen erheblichen Verlust erleiden, wenn die Gegenwart idiosynkratisch von der Vergangenheit abweicht. Verpflichtung sieht aus wie bewundernswerte Disziplin, bis sie zur Zwangsjacke wird.
+- Viele Trader und selbst Coaches bestehen darauf, Überzeugungen zu handeln und das Risiko bei hoher Überzeugung zu erhöhen. Wer das befolgt, nimmt das meiste Risiko genau bei der größten Überkonfidenz. In großen Positionen mit Über-Überzeugung werden auch flexible Trader unflexibel und unterbrechen Gewinnphasen mit übergroßen Drawdowns.
+- Der Fokus auf Überzeugung hält oft davon ab, Änderung zu verfolgen. In einer wechselnden, gefährlichen Umgebung bringt Überzeugung um. Zuversicht im Trading lässt sich nur verklären, wenn Märkte nicht mehr als gefährliche Umgebungen gelten, und das selbst ist ein Akt der Überkonfidenz.
+- Höchste Zuversicht erlaubt selten höchste Flexibilität. Der Blick nur auf die, die das meiste Geld gemacht und bei manchen Trades alles gesetzt haben, führt leicht zu der Annahme, höchste Zuversicht und Risikobereitschaft definierten den Erfolg. Das ist eine Folge von Survivorship Bias, weil die schlechteste Kohorte die hohen Risikonehmer ebenfalls enthält.
+- Kahneman, zitiert von den Heath-Brüdern in Decisive (2013) aus Thinking, Fast and Slow (2011), Seite 2: Ein bemerkenswerter Zug des geistigen Lebens ist, dass man selten ratlos ist. Gegenmittel sind Multitracking, also mehrere Alternativen zugleich zu erwägen, und das aktive Prüfen der Gegenseite. Eine alternative Zukunft lässt sich erst verfolgen, wenn Alternativen vorstellbar sind.
+- Bei normaler Größe hielt er sich an die Stops; bei der größten Größe, und damit am verwundbarsten für übergroße Drawdowns, wurde er stur.
+- Der Firmeninhaber machte klar, dass das Verhalten aufhören müsse, sonst würde der Handel in signifikanter Größe unterbunden.
+- Gerade wenn man sich beim Trading am besten fühlt, fällt man Überkonfidenz, Bestätigungsfehlern und Kontrollillusionen zum Opfer.
+- Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen. Den Geistesrahmen zu verbessern, verbessert das Trading nicht notwendig.
+- DeVries und Kollegen: Je positiver die Stimmung, desto früher wechselten die Personen in einer regelbasierten Aufgabe vom besten zum schlechtesten Gamble, weil jüngste Ergebnisse schwerer wogen als die logische Analyse der Regeln (2012, S. 3).
+- Stimmungszustände beeinflussen die Anfälligkeit stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend. Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Wo andere sich auf wenige High-Conviction-Trades beschränkten, nahm der fluente Händler alles mit vernünftiger Begründung ins Buch und hielt drei- bis fünfmal so viele Einzelpositionen.
+- Der Händler bestand nach schwachen Schlagzeilendaten auf der Preisbestätigung eines großen Bruchs, sah den Markt eindimensional und wurde binnen Minuten ausgestoppt, als die Verkäufer der Nachricht von Käufen gefangen wurden.
+- Zuversicht gehört zu den Stimmungslagen, die mit Disziplinlücken einhergehen, im Raster neben einem Markt, der gegen einen dreht, Informationsüberflutung und Selbstbeschimpfung.
 
 ## Beispiele
 
@@ -479,6 +531,12 @@ aktualisiert: 2026-12-17
 - Subprime-Anleihen galten bei Käufern und Ratingagenturen als sicher, weil die Annahmen über die Entwicklung der Hypotheken geteilt wurden. Die Sicherheiten waren viel riskanter und stärker nach unten ausgesetzt, als diese Käufer ursprünglich annahmen.
 - In der Guyon-Studie änderte sich die Methode mit dem Fortschreiten des Bullenmarkts unbeabsichtigt: Der als vernünftig geltende Gewinn wurde angehoben, Stops, die bei tiefen Preisen frei saßen, fehlten oben im Allgemeinen, und das erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten großen Rücksetzer von den Extremhochs.
 - Carter legte aus Begeisterung das ganze Konto von etwas über 150.000 Dollar in einen Trade und behielt 15.000 Dollar.
+- Park und Kollegen fanden bei südkoreanischen Investoren auf Online-Foren, dass größerer Bestätigungsfehler mit größerer Überkonfidenz, häufigerem Handel und höheren Verlusten einherging als bei Teilnehmern mit geringerer Überzeugung.
+- In der Medizinstudentenklasse hielten sich durchgängig 90 Prozent für besser als der Durchschnitt auf der Skala von 1, weit darunter, über 3, Durchschnitt, bis 5, weit darüber. In Tradergruppen war die Verzerrung ebenso klar: Die meisten bewerteten ihre Fähigkeit über dem Durchschnitt, obwohl die Ergebnisse das im Allgemeinen nicht trugen, und nannten Potenzial, jüngste Verbesserung und situative Hemmnisse.
+- Maxwell war in den Gewinnjahren so zuversichtlich, dass er keinen Bedarf sah, Gewinne und Verluste zu analysieren oder sich anzupassen, bis die Gewinne aufhörten.
+- Joes Coach verlangte, das Risiko an die Überzeugung zu knüpfen, und sagte, man müsse dabei sein, um zu gewinnen. Gerade wenn Joe dabei war, verlor er. Trefferquote und Profitabilität der hochüberzeugten Ideen lagen unter denen der randständigeren Trades, und am überzeugtesten war er in einer Serie.
+- Trader, die ihre Fähigkeiten überschätzen, erkennen wahrscheinlich nicht von sich aus den Bedarf, sich anzupassen. Joe nannte die schwache Phase einen Einbruch und suchte psychische Hilfe, obwohl die Market-Making-Umgebung sich geändert hatte.
+- Die Frage, was nötig sei, um ein Weltklasse-Händler zu werden, führte bei Verlusten zu Frustration und dem Gefühl, weiter zurückzufallen; der Fortschritt kam, als diese ferne Zielmarke nicht mehr der Maßstab war.
 
 ## Unterschiedliche Quellenpositionen
 

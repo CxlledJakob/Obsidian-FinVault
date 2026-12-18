@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Hedging
@@ -654,6 +654,7 @@ aktualisiert: 2026-12-17
 - Covered Writing war in den frühen Jahren börsengehandelter Optionen sehr profitabel. Inzwischen ist das Feld sehr voll, und die Renditen sind dünner geworden. Es ist mathematisch anspruchsvoll und kapitalintensiv.
 - Derivate werden auch genutzt, um von gerichteten Kursbewegungen zu profitieren, hauptsächlich aber von großen Instituten, um das Risiko von Preisbewegungen in ihren Portfolios durch Hedging-Geschäfte zu senken.
 - Futures- und Optionsmärkte sind eher spekulativ und werden von großen Akteuren häufig als Instrumente zur Risikoabsicherung eingesetzt.
+- Emotional ausgeglichene Trader meiden das Drama hoher Risikobereitschaft und volatiler Märkte. Sie bauen relativ ausgeglichene Positionen und Portfolios und nutzen Hedges, unkorrelierte Positionen und Optionen, um das Risiko zu begrenzen.
 
 ## Regeln und Kriterien
 
@@ -700,6 +701,8 @@ aktualisiert: 2026-12-17
 - Steigt das Open Interest, während die Preise in einer Trading Range liegen, ist das ein bärisches Zeichen, weil kommerzielle Hedger viel eher shorten als Spekulanten.
 - Ein scharfer Anstieg des Open Interest bei flachen Preisen zeigt, dass erfahrene Hedger den Markt wahrscheinlich shorten. Gegen Teilnehmer mit vermutlich besserer Information ist nicht zu handeln.
 - Fällt das Open Interest in einer Trading Range, zeigt das Short-Deckung großer kommerzieller Interessen und gibt ein Kaufsignal. Decken die Commercials Shorts, erwarten sie einen steigenden Markt.
+- Trifft im Long eine glaubwürdige Schlagzeile und handeln Institute nach der Nachricht, kann die Antwort ein Hedge der Position, eine Verkleinerung oder der vollständige Ausstieg sein, weil der gezählte Aufwärtstrend keine Gewissheit mehr ist.
+- Große Trader sind weder der Long- noch der Short-Seite verheiratet. Sie folgen dem Hinweis des Marktes, und das verlangt besondere Offenheit.
 
 ## Risiken und Grenzen
 

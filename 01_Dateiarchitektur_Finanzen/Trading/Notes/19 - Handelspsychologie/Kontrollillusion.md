@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Kontrollillusion
@@ -119,6 +119,10 @@ aktualisiert: 2026-12-17
 
 - Viele glauben, das Risiko komme davon, keine Aktien zu besitzen, und Aktien würden wie in der Vergangenheit die besten langfristigen Renditen liefern. Glauben das genug Anleger, können sie die Kurse auf Niveaus bieten, auf denen diese überlegene Rendite nicht mehr besteht.
 - Ein Versprechen ist nur so gut wie die Einheit, die es gibt. Das gilt für Zusicherungen, die Kapitalschutz vortäuschen.
+- Gerade wenn man sich beim Trading am besten fühlt, fällt man Überkonfidenz, Bestätigungsfehlern und Kontrollillusionen zum Opfer.
+- Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen. Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Stimmungszustände beeinflussen die Anfälligkeit stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Steenbarger nennt die Kontrollillusion unter den anspruchsvolleren Verzerrungen: den Glauben, Ergebnisse beeinflussen zu können, die nicht in der eigenen Kontrolle liegen. Wohlbefinden allein schützt davor nicht.
 
 ## Beispiele
 

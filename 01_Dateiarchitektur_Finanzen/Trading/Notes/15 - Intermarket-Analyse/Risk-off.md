@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Risk-off
@@ -41,6 +41,8 @@ aktualisiert: 2026-12-13
 - In Phasen hoher Risikoaversion meiden Trader oft Aktien und suchen die wahrgenommene Sicherheit von Anleihen und Gold.
 - Aktien, Festzins und Gold handeln in diesen Phasen hoch korreliert miteinander.
 - Statt über drei Märkte gestreut zu sein, ist das Kapital dann faktisch in einem Markt konzentriert.
+- Verstärktes Verkaufen von Aktien und Kaufen von Anleihen kann Teil einer Risk-off-Defensivhaltung der Anleger sein.
+- Consumer Staples und Utilities, die Consumer Discretionary und Tech schlagen, sind normalerweise Teil eines defensiven Marktmusters, in dem Sektoren mit relativer Resistenz gegen Wirtschaftsabschwünge spät im Zyklus die wachstumsorientierten Sektoren schlagen.
 
 ## Funktionsweise
 
@@ -51,12 +53,18 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Die verwandte Sicht prüft, ob ein breites Fixed-Income-Rally läuft oder ob sich die Zinskurve versteilt oder abflacht, damit man nicht in einer einzigen Denkweise eingeschlossen bleibt.
+- Als die Märkte korrelierter wurden, schien Nolan alles entweder Risk-off oder Risk-on zu sein. Der Nutzen, mehrere Märkte zu handeln, sank, die früheren Diversifikationsvorteile schwanden, und er verdiente entweder an allen Trades oder verlor an allen.
+- Dieser Einfall, entstanden beim Joggen nach dem Eintauchen in Aktienmarktdaten und dem überraschenden Anstieg der Anleihepreise, führt dazu, die Korrelation zwischen diesen Anlageklassen genauer zu prüfen und zu sehen, ob ähnliche Korrelationen dazukommen.
 
 ## Regeln und Kriterien
 
+- Allen und Misha sind bei der wöchentlichen Portfolioprüfung besonders empfindlich für diesen Anstieg der Korrelationen in Risk-off-Phasen.
 
 ## Risiken und Grenzen
 
+- In Risk-off-Phasen steigen die Korrelationen der Positionen, und das kann den Diversifikationsgrad im Buch stark senken.
+- Dieselbe Lage war keine bloße defensive Neupositionierung: Festverzinsliches rallyte stark, High-Yield-Anleihen sahen solides Kaufinteresse, und globale Notenbanken kommentierten taubenhaft, was für eine Jagd nach Rendite sprach.
+- Defensiv bei den Aktien zu werden war der falsche Spielzug; angebracht war die Offensive bei Aktien mit sicheren, wachsenden Dividenden.
 
 ## Beispiele
 

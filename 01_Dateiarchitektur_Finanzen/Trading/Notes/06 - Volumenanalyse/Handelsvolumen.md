@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Handelsvolumen
@@ -452,6 +452,42 @@ aktualisiert: 2026-12-17
 - Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
 - Wyckoff 2.0 führt zwei der stärksten Konzepte der technischen Analyse zusammen: die beste Preisanalyse und die beste Volumenanalyse.
 - Wyckoff 2.0 verbindet die Logik der Wyckoff-Methode mit der Objektivität des Volume Profile.
+- Volumen ändert sich häufig und spiegelt fortlaufende Verschiebungen der Marktteilnahme.
+- Das durchschnittliche Tagesvolumen in SPY lag über das Jahr vor dem Schreiben etwas über 122 Millionen Aktien, bei einer Standardabweichung von fast 43 Millionen Aktien.
+- Die Korrelation zwischen SPY-Volumen und der Average True Range für SPY betrug über dieses Jahr 0,82, und über 64 Prozent der Schwankung der Tagespreisbewegung lassen sich auf Volumenänderungen zurückführen.
+- Die zusätzlichen Teilnehmer an Tagen mit höherem Volumen sind tendenziell direktionale Spekulanten; ihr gemeinsames Handeln bewegt Märkte eher als die Bid-Offer-Teilnahme der Market Maker.
+- Niedriges Volumen heißt, dass relativ wenige Spekulanten im Markt sind, und die Chancen einer großen Bewegung sind verringert.
+- Volumen ist wichtig, aber alles entscheidend ist, wie das Volumen auf dem Tape erscheint.
+- Die großen Akteure, die Bewertungen letztlich steuern, steigen und aussteigen auf charakteristische Weise, besonders vor Gewinnveröffentlichungen.
+- Das auf den Preisniveaus umgesetzte Volumen verankerte bei den erfolgreichen Market-Makern die Wahrnehmung von Value und von Bewegungen weg von der Value.
+- Sie verfolgten große Trades und hohes Volumen auf bestimmten Preisniveaus und reagierten schnell auf Angebot und Nachfrage dort.
+- Weniger erfolgreiche Trader wurden überwältigt, wenn das Volumen anzog und die Preise sich volatil bewegten, und sie schalteten ab, wenn der Markt ungewöhnlich geschäftig wurde.
+- Aktien in Ranges mit anziehendem Volumen sind Kandidaten für Ausbruchstrades.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, werden die Gewinne schnell mitgenommen.
+- Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing-Position gehalten, besonders aus einer lang gezogenen Range.
+- Verdient wird in der Regel in Märkten mit gutem Volumen und guter Volatilität, weil diese Bewegungen am ehesten Fortsetzung zeigen.
+- Aktien bilden ein Tief typischerweise bei erhöhtem Volumen, erhöhter Volatilität und erhöhter Korrelation unter den Aktien.
+- Springen die breiten Durchschnitte aus einem Tiefbereich, geschieht das typischerweise bei fortgesetzt erhöhtem Volumen und erhöhter Volatilität.
+- Ein Momentum-Hoch ist erreicht, wenn ein großer Anteil der Aktien auf solidem Kaufvolumen frische neue Preishochs macht.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend.
+- Scheitert danach eine kritische Masse von Aktien daran, den Anstieg zu tragen, folgen verstärktes Verkaufen und ein Anstieg von Volumen, Volatilität und Korrelation.
+- Volumen und Volatilität sind so eng korreliert, dass der Vergleich des heutigen Volumens mit dem der jüngsten Tage die relative Beteiligung großer Trader anzeigt.
+- Eine Marktbewegung zu halten braucht ein gesundes Maß an Beteiligung großer, gerichteter Akteure.
+- Volumen hilft, Bewegungen zu trennen, die sich ausdehnen, von solchen, die eher auslaufen und umkehren. Höhere Volatilität spricht für Ausdehnung, niedrigere für Auslaufen und Umkehr.
+- Dieser Unterschied ist besonders hilfreich bei Bewegungen zu frischen Preishochs oder -tiefs und beim Verlassen früherer Preisspannen.
+- Das Wissen, welches durchschnittliche Volumen zu jeder Tageszeit üblich war, zeigt, ob der heutige Markt Geschäft anzieht oder abschneidet.
+- Ungewöhnlich hohes Volumen gegenüber vergleichbaren Titeln warnt, dass institutionelle Anleger Aktien aufnehmen oder abgeben.
+- Tritt ungewöhnlich hohes Volumen über mehrere Sektoren auf, kann es eine breitere Trendbewegung ankündigen.
+- Zieht ein Sektor ungewöhnlich hohes Volumen gegenüber anderen Sektoren an, ist das ein Hinweis auf einen Rotationstrade.
+- Der kurzfristige Trader braucht Bewegung, um zu verdienen. Dorthin zu gehen, wo das Volumen ist, kann die Volatilität auf die eigene Seite bringen.
+- Wer Volumen und Volatilität im Verlauf eines Trades nicht verfolgt, bleibt in Märkten mit schrumpfender Volatilität leicht zu lange und steigt zu früh aus, wenn die Volatilität expandiert.
+- Schon in den Eröffnungsminuten zeigt der Vergleich mit dem jüngeren Volumen die wahrscheinliche Volatilität und den Grad der direktionalen Beteiligung.
+- Deutlich unterdurchschnittliches Volumen und sehr wenig Kauf- oder Verkaufsdruck in den Eröffnungsminuten machen die Trade-Location selektiver und die Gewinnmitnahme opportunistischer, und oft wird der Tag ausgelassen.
+- Regeln zu Volumen und zur direktionalen Schiefe der Beteiligung helfen, Gelegenheiten zu nutzen und in langsamen Märkten nicht zerschnitten zu werden.
+- Das Volumen der Bewegung unterschied fortlaufende Ausbrüche von Rückläufen in die vorherige Range, zusammen mit der Lage zur längeren Zeitebene und der Tageszeit.
+- Gehandeltes Volumen ist ein Ereignis, das die x-Achse verankern kann, sobald die Zeit in Ereignissen und nicht nach der Uhr definiert wird.
+- Misst man die Zeit über das gehandelte Volumen oder die Preisbewegung, beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
+- In derselben Messung erscheinen Zyklen mit größerer Regelmäßigkeit.
 
 ## Funktionsweise
 
@@ -529,6 +565,19 @@ aktualisiert: 2026-12-17
 - Ob Insider-Meldung, Fondsposition oder eine andere Ideequelle: entschieden wird immer am Chart aus Price Action und Volumen, und dieser Chart bestätigt oder verwirft die Handelsidee.
 - Wyckoff 2.0 richtet sich an erfahrene und anspruchsvolle Trader, die mit fortgeschrittenen Volumenwerkzeugen wie Volume Profile und Order Flow einen Qualitätssprung im Handel suchen.
 - Die Universalität von Wyckoff 2.0 erlaubt die Umsetzung für kurz-, mittel- und langfristige Trader, wobei Daytrader einen größeren Nutzen ziehen können.
+- Maxwell beobachtete beim Warten den Volumenfluss auf den einzelnen Preisniveaus. Am Depth-of-Market-Schirm sah er, wann Käufer auf einem Niveau kamen oder gingen.
+- Je größer der Orderflow, desto größer die Gelegenheit, Bullen und Bären in schlechten Positionen zu finden. Ein wichtiger Teil der Edge war, nicht zu handeln, wenn er keinen Vorteil sah. Das meiste Sitzen fiel in langsame Phasen.
+- Seine Fähigkeit, Ebbe und Flut des Volumens zu lesen, hielt ihn aus Trades heraus, die in die falsche Richtung liefen, auch als Wendepunkte viel schwerer vorwegzunehmen waren.
+- Er definierte starke, neutrale und schwache Märkte anhand früher Lesungen, wie der Markt relativ zu seinem volumengewichteten Durchschnittspreis handelte, und fadete die sehr starken und sehr schwachen Märkte nicht.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden; trocknet es aus, werden Gewinnziele nie erreicht.
+- Adaptive Trader vergleichen in häufigen Abständen das Volumen der laufenden Session mit dem Medianvolumen derselben Tageszeit.
+- Der direktionale Appetit auf Aktien ließ sich daran messen, in welchem Grad überdurchschnittliche Volumenströme überwiegend Offers anhoben oder Bids trafen.
+- Jeff suchte Aktien, die den Tag mit ungewöhnlichem Volumen und ungewöhnlicher Bewegung eröffneten, und handelte nur Namen mit breiter öffentlicher Teilnahme.
+- Allen verfolgt Preis- und Volumenmuster intraday und zum Tagesende und aktualisiert, ob Aktien gute Nachfrage finden oder unter überhängendem Angebot stehen.
+- Eileen lernte, den Orderflow einzelner Aktien zu lesen und Plays zu finden, in denen Aktien kleiner Unternehmen auf abnormal hohem Volumen handelten; das galten als Pump-and-Dump-Kandidaten, die man steigen lässt und dann aggressiv shortet, wenn das Kaufen erschöpft ist.
+- Momo-Aktien sind die, die mit hohem Volumen und Momentum laufen, und die, die ihre Stärke verlieren; sie zogen viele Erwähnungen in den sozialen Medien.
+- Muster im Volumen gaben brauchbare Hinweise auf zu- und abnehmendes Interesse an Aktien und halfen, die Wahrscheinlichkeit einzuschätzen, dass Bewegungen sich ausdehnen oder umkehren.
+- Am dritten Prall von einem dreimal getesteten Abwärtsniveau ließ das Volumen nach, und der Anteil der Käufer, gemessen am Verhältnis von Upticks zu Downticks, war recht bescheiden; die tiefen Preise zogen längere Zeitebenen nicht an.
 
 ## Regeln und Kriterien
 
@@ -646,6 +695,8 @@ aktualisiert: 2026-12-17
 - Ein Auftrieb nach einem schwachen Spring mit kleinem Volumen und engen Spannen zeigt keine starke Nachfrage.
 - Bleibt das Volumen über eine Absorptionsrange etwa gleich und sticht nur die Abwärtsumkehr als höchstes Abwärtsvolumen seit dem letzten Hoch heraus, ohne Folge am nächsten Tag, ist das Bag-Holding.
 - Nach Dow muss das Volumen den Trend bestätigen: Trendbewegungen werden von Volumen begleitet und zeigen Interesse in diese Richtung, korrektive Bewegungen von niedrigem Volumen und zeigen mangelnde Beteiligung; beides bestätigt die Gesundheit des Trends.
+- Erreichten Joes Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens zu dieser Zeit, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen.
+- In Phasen hohen Volumens und hoher Liquidität im Buch waren seine Trades, auch größere, eher profitabel.
 
 ## Risiken und Grenzen
 
@@ -661,6 +712,9 @@ aktualisiert: 2026-12-17
 - Die Methode eignet sich nicht für Automatisierung.
 - Dark Pools schränken die Sichtbarkeit ein, weil große Transaktionen erst nach dem Abschluss öffentlich werden.
 - Die Analyse der Orderzusammenführung wirft Probleme auf.
+- Ein hoher Volumenausschlag in einer populären Aktie führt zu einem Ansturm von Daytradern.
+- Die Händler screenten nur auf hohe Niveaus von Volumen und Volatilität und nicht auf deren Trends und merkten deshalb nicht, dass sie ungewöhnlich kräftige Trends bekämpften.
+- Bei den ultra-populären Ideen weiteten sich die Volumen deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität.
 
 ## Beispiele
 

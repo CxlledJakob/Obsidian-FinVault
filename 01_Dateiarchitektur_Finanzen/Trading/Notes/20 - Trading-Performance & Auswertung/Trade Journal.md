@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trade Journal
@@ -136,6 +136,37 @@ aktualisiert: 2026-12-17
 - Die Analyse der Trades in Chartlog zeigt, was funktioniert und was nicht, und ermöglicht dadurch bessere Trades in der Zukunft.
 - Chartlog stellt die Werkzeuge bereit, um aus den eigenen Daten das Maximum herauszuholen.
 - Chartlog ist das leistungsstärkste und am einfachsten zu nutzende Trading Journal.
+- Viele Trading-Journale sind voll mit Beschreibungen von Problemen und Frustrationen. Wenige verfolgen Stärken und deren Anwendung auf das Trading.
+- Läuft das Trading gut, besteht oft kein starkes Bedürfnis, die eigene Leistung zu analysieren. Erst wenn es aus dem Ruder läuft, wird reflektiert, was schiefging. Das hält den Blick auf Probleme statt auf Lösungen und vom Kontakt mit den Treibern des Erfolgs fern.
+- Der gewissenhafte Trader führt eher ein Journal, setzt Ziele und lernt systematisch aus Erfahrung als der faule oder abgelenkte Mensch. Er sucht eher detailliertes Feedback zur Leistung und nutzt es für nachfolgende Verbesserungen.
+- Beim Prüfen eines Trader-Journals achtet Steenbarger zuerst auf das Verhältnis positiver Einträge zu negativen.
+- Viele Trader schreiben nur, wenn sie schlecht handeln. Sie lassen Frustration mit sich und mit den Märkten ab, schreiben nicht über positive Performance und würdigen nicht die Pässe, die zu ihren Punkten führten. Solche Journale sind voll Attitude, nicht Gratitude.
+- Die meisten Trader halten ein Handelsjournal am Ende des Tages oder der Woche, in dem Fehler und gesetzte Ziele stehen, für einen Akt höchster Disziplin.
+- Ein solches Abschlussjournal ist für die Prozesskontrolle unzureichend, weil es die Einzelheiten verliert, die an jeder Stelle des Ablaufs zu ändern wären.
+- Ein Tages- oder Wochenjournal erfasst kaum alle Best und Worst Practices der Recherche von Ideen, der Formulierung, des Ausdrucks als Trades, des Risikomanagements der Positionen und der Selbstführung.
+- Wirksamer ist, während jedes Abschnitts des Handelsprozesses festzuhalten, was man tut und wie, damit die Variabilität des Prozesses und ihre Wirkung auf die Ergebnisse verständlich werden.
+- Jeder Handelsprozess braucht sein eigenes Journal.
+- Manche Muster von Best Practices wären aus einem informellen Journal nicht hervorgegangen.
+- Ohne Rückmeldung über Erfolg und Misserfolg bleibt das Lernen bei der lückenhaften Sammlung von Eindrücken in Journalen.
+- Trader sammeln selten Ergebnisdaten, aus denen sich Best Practices bestimmen ließen; die meisten haben Gewinn und Verlust und kennen nicht die Profitabilität bestimmter Trade-Arten, bestimmter Recherchepraktiken und bestimmter Praktiken des Positionsmanagements.
+- Eine Checkliste oder ein Journal zu füllen hilft, Zustände und Handlungen bewusster zu halten, ist für sich aber keine Prozessorientierung.
+- Echte Prozess- und Qualitätskontrolle entsteht erst, wenn die Bewertung der Ergebnisse zu systematischen Anstrengungen führt, das eigene Vorgehen zu ändern.
+- Danny Shcharinsky unterscheidet das Journal von der Statistikausgabe der Plattform. Statistische Analyse verbessert Edge und Intuition, das Journal schreibt die Gefühle.
+- Aufgeschrieben werden Gefühle zu einem Trade, einem Muster und dem Gesamtmarkt, bis hin zum Frühstück.
+- Es gibt dafür keinen richtigen oder falschen Weg. Verluste, Wut, Freude und Inspiration kommen aufs Papier, damit man daran vorbeikommt und wächst.
+- Der Eintrag der Nacht wird als Erstes am Morgen vor dem Handel gelesen und setzt den Rahmen.
+- Er kristallisiert Begriffe, Ideen und beste Handlungen der vergangenen Woche, des Monats und des Jahres.
+- Das Journal wird jeden Tag geführt oder so beständig, dass es einen Unterschied macht, und macht Denken und Fühlen klarer.
+- Der Autor will Journale mit Beobachtungen, was richtig und falsch lief, mit Zielen der Verbesserung und mit konkreten Plänen, diese Verbesserung umzusetzen.
+- Journaling ist im besten Fall Echtzeit-Geschäftsplanung und trägt ein Gespräch zwischen dem Trader und dem eigenen Trading-Coach.
+- Steve Spencer trägt die Top-Handelsideen morgens ins Journal ein, jeweils mit Entry, Stop, Ziel und Risikobetrag, weil sie für den späteren Review wichtig sind.
+- Erinnerungen sind durch Emotionen, Hindsight und die Salienz einzelner Ereignisse verzerrt. Ohne genaue Erinnerung lässt sich nicht wirksam reviewen.
+- Chris Britton zeichnet die Sitzung auf und schneidet sie auf gemachte und verpasste Trades auf 10 bis 30 Minuten, mit Notizen an Hinweisen, die er erkannt oder verpasst hat.
+- Das Video zeigt den Kontext der Preisaktion, den Orderflow in der Markttiefe, warum ein- oder nicht eingestiegen wurde und in manchen Fällen, warum ausgestiegen wurde.
+- Daraus entsteht eine Bibliothek eigener Best Setups und vermeidbarer Fallen, etwa der Orderflow-Unterschied zwischen erfolgreichem Ausbruch an einem Widerstand und Failed Breakout.
+- Vor den Aufzeichnungen fürchtete er Verlust-Reviews, und Bias kam in die Erinnerung. Mit der Aufnahme bleibt die Verantwortung für Fehler unausweichlich.
+- Playback in ruhigen Zeiten oder am Wochenende hält den Kopf scharf. Der innere Dialog wird zum Instruktor, der die Aktion Zug um Zug erklärt.
+- Elite-Leistung umfasst Übung und Vorbereitung, Echtzeit-Leistung und Reviews, die die künftige Übung leiten. Wer danach die Muster fokussiert reviewed, hat mehr Lernexposition je Zeit.
 
 ## Funktionsweise
 
@@ -175,6 +206,9 @@ aktualisiert: 2026-12-17
 - Mindestens festzuhalten sind Ordernummer, Datum und Uhrzeit, Asset, Richtung long oder short, Strategietyp oder Einstiegstyp, Einstiegs-Trigger, übernommenes Risiko in Prozent, Chance-Risiko-Verhältnis, Größe, das Ergebnis wie Stop-Loss, Take-Profit, TP1 plus Breakeven oder TP1 plus TP2, Bruttoergebnis, Gebühren und Nettoergebnis sowie der Kontostand nach dem Trade.
 - Das Journal aktuell zu halten ist nur der erste Schritt; nützlich wird es erst durch die anschließende Auswertung.
 - Eine Spalte hält fest, was gelernt wurde, was hätte getan werden sollen und was in einer ähnlichen künftigen Lage zu tun ist.
+- Trader A führt täglich ein Journal, notiert einige Probleme des Tages und benotet die Leistung. Das geschieht routinemäßig und mit wenig grenzverschiebender Anstrengung: Emotionen und Beobachtungen werden nicht in konkrete Ziele und Pläne übersetzt.
+- Trader B verfolgt jeden Trade, wie er entstand und geführt wurde, Stimmung und Energiezustand während des Handels und den gewonnenen oder verlorenen Geldbetrag. Jede Woche untersucht sie die Faktoren ihrer schlechtesten Trades und setzt konkrete Ziele für die folgende Woche.
+- Fragen beide, ob sie ein Journal führen, sagen beide ja und halten sich für motiviert und fleißig. Nur Trader B ist auf einer echten Lernkurve und verringert Schwachstellen, indem sie Stärken stärkt.
 
 ## Voraussetzungen
 
@@ -199,6 +233,11 @@ aktualisiert: 2026-12-17
 - Ob Heft, Texteditor, Tabelle oder Spezialsoftware, ist nebensächlich; alle Trades werden festgehalten und mit Fotos ergänzt.
 - Häufig genutzt werden Chartlog, Edgewonk, TraderSync und Tradervue für Plan, Journal und die eingehende Datenprüfung.
 - Chartlog ist mit einer Vielzahl von Brokern integriert, sodass sich Trades manuell und automatisch importieren lassen.
+- Eine sorgfältige Bestandsaufnahme, wo und wie Geld verloren und verdient wird, zeigt die Bedrohungen und die Chancen im eigenen Handel.
+- Joe sah erst durch diese Aufschlüsselung, dass das Hochskalieren einen großen Teil der Verluste trug und Scalps in moderater Größe viel wahrscheinlicher profitabel waren; das Muster war ihm vorher nicht aufgefallen.
+- Die eigene Inventur zeigte, dass die Verlustwahrscheinlichkeit direkt proportional zur Häufigkeit des Handelns war, und dass die Synthese zu übergreifenden Szenarien die Teilnahme an bedeutsamen Bewegungen viel wahrscheinlicher machte.
+- Was wie zufällige Performance aussah, wurde bedeutsam, sobald die erfolgreichen und die erfolglosen Trades herausgezogen waren.
+- Mit Evernote wurden die Marktideen bewusstseinsstromartig und für kein Publikum aufgeschrieben; im Schreibmodus kamen Verbindungen ans Licht, die abstraktes Denken nicht gezeigt hatte, und kein Trade ging ins Buch ohne diese Synthese.
 
 ## Regeln und Kriterien
 
@@ -244,9 +283,17 @@ aktualisiert: 2026-12-17
 - Bei Verlusttrades wird geprüft, ob ein Fehler, nachlässige Systemausführung oder falsche Risikoparameter vorlagen oder ob das Handeln korrekt war und der Verlust Zufall war.
 - Ein Gewinner, der den Plan nicht strikt befolgt hat, ist ein schlechter Trade, weil der Markt eine schlechte Ausführung belohnt hat; ein gut ausgeführter Trade kann trotzdem verlieren.
 - Die periodische Prüfung nimmt zuerst das Journal und danach den Tradingplan; aus Performance, Stärken, Schwächen und gemeinsamen Mustern folgen nötige Planänderungen.
+- Emmons’ erste Übung ist ein Dankbarkeitstagebuch: täglich die Positiva benennen und sich ihnen mit Wertschätzung verbinden. Das fördert Glück und Zufriedenheit.
+- Im Peak-Performance-Programm bewertet man regelmäßig die positive Performance ebenso wie die Fehler, baut auf das, was man gut macht, und korrigiert die Fehler.
+- Dankbarkeit lässt sich auch in negativen Ereignissen finden, etwa in dem, was man aus schlechten Trades lernt.
 
 ## Risiken und Grenzen
 
+- Trader A, der sich sicher ist, ein Journal zu führen und bei der Disziplin zu bleiben, baut keine zusätzlichen Trading-Fähigkeiten auf. Weil der Status quo sich selbst weiterentwickelt, findet er sich mit einem schrumpfenden Arsenal wirksamer Methoden wieder.
+- Um die nächste Stufe der Verbesserung zu erreichen, hätten die jungen Trader nach den Drawdowns die schwierigen Trades wieder aufsuchen, mögliche Fehler benennen und korrigierende Schritte für das künftige Trading einsetzen müssen. Emotional wollten sie genau das als Letztes.
+- Bei geleckter Energie fehlt die Durchführung von Journalen und Plänen. Sich gewissenhafter machen zu wollen, indem man mehr Journale ausfüllt und mehr Trades analysiert, zehrt die Energie weiter auf.
+- Calvins Wendung begann nicht damit, an Journalen und am Trading zu arbeiten, sondern mit einer Pause von den Märkten. Erst das größere Wohlbefinden speiste die größere Disziplin.
+- Das liegen gelassene Journal gehörte zu dem Muster, die Schritte zu meiden, die nötig waren, als korreliertere Märkte eine Änderung des Tradings verlangten. Abends, besonders nach einem aktiven Tag, fehlte ihm die Energie für neue Anstrengung.
 
 ## Beispiele
 
@@ -268,6 +315,9 @@ aktualisiert: 2026-12-17
 - Die Nachschau des DISCA-Shorts, Strategie „fading an extreme“, Ausstieg „started turning“, bestätigte beide Entscheidungen. Die Lehre: beim nächsten gleichen Muster einsteigen.
 - Die Nachschau des MCP-Kaufs, Strategie „pullback to value“, der am Folgetag mit kleinem Gewinn geschlossen wurde, zeigte einen verpassten großen Trade. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
 - Dieselbe Nachschau machte zwei Methodenfehler sichtbar: etwas zu enge Stops, die sich durch einen leicht höheren Risikobetrag und deutlich weniger Whipsaws bessern ließen, und gute kurzfristige Swings, aus denen oft der größere Trend verpasst wurde.
+- Nolan wusste, dass er sein Trading prüfen und nachverfolgen sollte, aber andere Prioritäten kamen dazwischen. Er begann mehrere Male ein Journal und ließ es nach wenigen Tagen wieder liegen.
+- Emmons ließ eine Gruppe zehn Wochen lang tägliche Lasten aufschreiben und eine andere tägliche Segnungen. Die Gruppe der Segnungen hob ihr Glück um 25 Prozent über die Gruppe der Lasten, bewegte sich mehr und berichtete bessere Gesundheit. Glück und Zufriedenheit waren signifikant höher, die negative Emotion unterschied sich nicht signifikant.
+- Ein Trader schrieb routinemäßig alles auf, was nicht perfekt gelaufen war, und bestand darauf, Zufriedenheit mache ihn faul. Er fühlte nie Dankbarkeit und nie Erfolg. Der Fokus ließ nach, Trades wurden verpasst, die Selbstkritik stieg, und das Wohlbefinden sank weiter.
 
 ## Unterschiedliche Quellenpositionen
 

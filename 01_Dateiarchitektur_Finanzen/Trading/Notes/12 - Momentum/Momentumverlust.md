@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Momentumverlust
@@ -145,6 +145,7 @@ aktualisiert: 2026-12-17
 - Eine dritte Kaufwelle von nur fünf Minuten, 3/32 Gewinn, tieferem Hoch und vermindertem Volumen zeigt müde Kaufkraft, gegen frühere Rallys von 28 und 14 Minuten.
 - Fällt das Aufwärtsvolumen auf den niedrigsten Stand seit Beginn des Markups, steht ein Abschwung bevor.
 - Schwächere Nachfrage auf den Upticks nach dem Hoch zeigt, dass der Abverkauf nicht beendet ist.
+- Ein Anstieg auf schwächer werdender Breite und bei zunehmendem Verkaufsdruck macht Aufwärts-Momentum-Renditen viel unwahrscheinlicher als ein Anstieg, bei dem mehr Aktien neue Hochs machen, weniger neue Tiefs und der Kaufdruck den Verkaufsdruck stetig schlägt.
 
 ## Risiken und Grenzen
 
@@ -176,6 +177,9 @@ aktualisiert: 2026-12-17
 - Am Top-Tag, dem 24. März, lag der Schluss schwach, und zwei Tage später war ein großer Teil des Springs ausgelöscht.
 - Am 1. April fehlte das Follow-through-Kaufen, die Preise drehten und schlossen am Tief der drei vorigen Sitzungen.
 - Auf der Rally nach dem 2. April verengten sich die Tagesspannen, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
+- Nach starker Eröffnung ließ der Kaufdruck relativ früh nach; die Zahl der steigenden Aktien und der Aktien auf neuen Tageshochs fiel, während der S&P 500 nahe dem Tageshoch blieb, und der Kommentar lautete, die Käufer verlassen diesen Markt.
+- Ein solcher lauter Kommentar ist das Signal, auf eine mögliche Änderung der eigenen Handelsweise zu achten.
+- Eine Dollarbewegung, die vor allem in einem oder zwei hoch gewichteten Crosses liegt, spricht für idiosynkratisches Verhalten und einen gemischteren weiteren Pfad statt für Fortsetzung.
 
 ## Unterschiedliche Quellenpositionen
 

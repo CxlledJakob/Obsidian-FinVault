@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Gap Risk
@@ -49,6 +49,10 @@ aktualisiert: 2026-12-17
 - Weil in der realen Welt nicht stetig angepasst werden kann, wachsen die Gefahren mit dem Hebel schnell; das gilt besonders für den steuerlich hochgerechneten Bruch.
 - Das Overnight-Risiko, die Position zu halten während der Markt geschlossen ist, ist zu berücksichtigen.
 - Eröffnung und Schluss der Märkte erzeugen viel Volatilität, die die Position verkleinern kann, und in diesem Zusammenhang gehört das Halten über die Schließung dazu.
+- Tausende Aktien zu kaufen und sie dann auf eine Gewinnwarnung tiefer gappen zu sehen berücksichtigt das Tail- und Gap-Risiko in der Positionsgröße nicht und kann einen lähmenden Verlust erzeugen.
+- Für eine über Nacht gehaltene S&P-Futures-Position sind Worst-Case-Szenarien von Overnight-Bewegungen im aktuellen Volatilitätsregime zu prüfen.
+- Diese Szenarien können eine adverse Excursion von 1 Prozent sein. Hoch gehebelt kann das lähmend sein.
+- Die Größe muss das Überleben in einem solchen Worst Case sichern und nicht nur den augenblicklichen Gewinnwunsch erfüllen.
 
 ## Funktionsweise
 

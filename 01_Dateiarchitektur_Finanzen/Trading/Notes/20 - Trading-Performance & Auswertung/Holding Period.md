@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Holding Period
@@ -189,6 +189,19 @@ aktualisiert: 2026-12-17
 - Die Vorteile des Swing-Tradings sind ein Reichtum an Gelegenheiten und eine ziemlich enge Risikokontrolle. Der Nachteil ist, dass große Trends verpasst werden.
 - Daytrading misst die erwartete Dauer in Minuten, selten in Stunden.
 - Die Vorteile des Daytradings sind sehr viele Gelegenheiten und kein Übernachtrisiko. Die Nachteile sind, dass es sofortige Reflexe verlangt und Transaktionskosten ein Faktor werden.
+- Die Haltedauer zu wechseln ist ein häufiges Problem, sei es weil das Leben ein so enges Verfolgen der Märkte nicht mehr erlaubt oder weil Renditen aus längeren Bewegungen geerntet werden sollen. Der Wechsel der Zeitebene kostet sehr oft einen furchtbaren Preis.
+- Was für den Scalper Signal ist, ist für den Investor Rauschen. Mit der längeren Zeitebene verschiebt sich die kognitive Arbeit weg von der Mustererkennung hin zu einer Informationsverarbeitung, die oft nicht die kennzeichnende Stärke ist.
+- Verkürzen Investoren die Zeitebene, beschleunigen sie das Denken und können das explizite Schlussfolgern kurzschließen, das ihre Stärke ist.
+- Klassische Scalper handeln sehr kurze Zeitebenen von Sekunden bis Minuten. Der kurzfristige Positionstrader, der Positionen Stunden bis wenige Tage hält, muss die kurzfristigen Muster übersehen, die das tägliche Brot des Scalpers sind.
+- Die Mustererkennung des Scalpers ist implizit und wahrnehmungsbasiert. Die Arbeit des Investors, makroökonomische Trends oder überzeugende Bewertungen durch gründliche Recherche zu finden, ist explizit und in ausgiebiger Analyse begründet.
+- Lässt man einen kurzfristigen Trade zu einer längerfristigen Position werden, statt auf einem vorher gewählten Niveau auszusteigen, steigt mit der Haltedauer auch die Variabilität der Renditen.
+- Der Trader wird dadurch für einen ungeplanten großen Verlust verwundbar.
+- Die Zeitebene zu strecken ist gleichbedeutend mit dem Ausweiten der Positionsgröße.
+- Eine langfristige Position mit X Kontrakten kann viel riskanter sein als eine kürzere Position mit einem Vielfachen von X Kontrakten.
+- Liegen Ziele und Stops relativ zur erwarteten Haltedauer zu weit weg, überschätzt man die Volatilität dieser Haltedauer. Die Position läuft oft zunächst richtig und kehrt danach um.
+- Verkleinert man die Position und verlängert die Haltedauer, um einen Trend zu reiten, kann die Position ohne klar definierte Haltedauer und ohne Stop über den verlängerten Zeitraum trotzdem bedeutsame Verluste erleiden.
+- Historisch fundierte Stresstests sollen zeigen, wie weit der Markt in der gewählten Haltedauer und bei absehbaren Volatilitätsniveaus gegen einen laufen kann.
+- Es ist nicht ungewöhnlich, dass ein Trader Einstiegspunkte gut trifft und an kurzfristigen Bewegungen verdient, den Edge aber verliert, wenn er Positionen länger hält.
 
 ## Funktionsweise
 
@@ -269,6 +282,9 @@ aktualisiert: 2026-12-17
 - Bei SpikeTrade.com dauern die meisten Trades wenige Tage. Manche Mitglieder halten Wochen und sogar Monate, andere springen innerhalb von Stunden hinein und heraus.
 - Daytrading heißt, Trades innerhalb einer einzigen Marktsession zu eröffnen und zu schließen.
 - Der kurzfristige Devisenhändler hielt keinen Trade länger als ein oder zwei Tage und machte etwa sechs Trades täglich.
+- Eine Makro-Traderin mit überlegener Bilanz musste in der neuen Firma große Ideen auf kürzeren Zeitebenen führen, weil die Risikobereitschaft nach Verlusten von nur einigen Prozent des Kapitals gekürzt werden konnte. Die Zerhacktheit nahm sie zu schlechten Preisen aus den besten Ideen. Sie überwand das, indem sie die Positionen verkleinerte, die Stops weiterte und Optionen nutzte, um in den längerfristigen Sichten durchzuhalten.
+- Tina stieg vom Daytrading auf längerfristige Optionsstrukturen um. Die relativ risikoarmen Strategien ließen sie Positionen über Wochen halten, mit minimalem Zeitaufwand für Hedge oder Anpassung; Recherche und Vorbereitung lagen am Wochenende.
+- Ein deliberativer Trader fühlte sich bei schnellen chartbasierten Setups gehetzt, und die Entscheidungen wurden schlecht. Nach dem Wechsel auf eine längere Haltedauer und selektivere Kriterien für Ein- und Ausstieg war die Disziplin in Ordnung.
 
 ## Unterschiedliche Quellenpositionen
 

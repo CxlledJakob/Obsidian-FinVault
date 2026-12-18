@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Hindsight Bias
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Hindsight Bias zeigt sich daran, dass der passende Trade im Rückblick leicht zu sehen ist, während das Ausführen in der Lage selbst extrem schwer war.
 - Der Hindsight Bias erzeugt die Illusion, die Vorhersage eines unsicheren Ereignisses sei leichter gewesen, als sie wirklich war, sobald der Ausgang im Rückblick bekannt ist.
+- Hindsight-Bias heißt bei Steenbarger, die eigenen Vorhersagefähigkeiten zu überschätzen, nachdem man die Bewertung der Information geändert hat, sobald die Ergebnisse bekannt sind.
 
 ## Kernaussagen
 
@@ -65,6 +66,13 @@ aktualisiert: 2026-12-17
 - Ob ein Bullen- oder ein Bärenmarkt vorliegt, lässt sich erst im Rückblick feststellen.
 - Nach dem Zwangsverkauf dreht der Markt oft in die erwartete Richtung, und der Verlierer meint im Nachhinein, eine weitere Woche hätte ein Vermögen gebracht statt des Verlusts.
 - Dieselbe verspätete Wende gilt ihm als Bestätigung seiner Methode, und daraus entsteht die Fantasie, ein größeres Konto hätte erlaubt, länger im Markt zu bleiben und zu gewinnen, obwohl er bereits ausgestoppt war.
+- Perfektionismus schaut auf die eigenen Markthandlungen zurück, oft mit Hindsight Bias, und sagt, man hätte anders handeln sollen.
+- Das verstärkt nicht nur Bedauern, sondern auch Selbstbeschuldigung.
+- Über die Zeit höhlt das Gefühl, ständig zu kurz zu kommen, das Selbstvertrauen aus.
+- Erinnerungen sind verzerrt durch Emotionen, durch Hindsight und durch die Salienz einzelner Ereignisse.
+- Ohne genaue Erinnerung lässt sich das Trading nicht wirksam reviewen, besonders wenn an einem aktiven Tag Faktoren und die konkrete Begründung fehlen.
+- Vor den Aufzeichnungen fürchtete Chris Britton die Review von Verlusttrades und den Versuch, sich zu erinnern, was falsch lief. Das öffnete dem Bias die Tür und erschwerte das Lernen aus Fehlern.
+- Die Aufnahme macht die eigene Verantwortung für Fehler unausweichlich, weil Kontext der Preisaktion, Orderflow und Ausstiegsgrund sichtbar bleiben.
 
 ## Funktionsweise
 
@@ -105,6 +113,8 @@ aktualisiert: 2026-12-17
 - Man weiß nie, was auf der rechten Seite des Charts geschieht, der Seite ohne Balken; Entscheidungen gelten nur mit der Information bis zum letzten Preisbalken.
 - Bei der Auswahl von neun historischen Blasen besteht immer das Risiko eines Hindsight Bias, weil es selektive Episoden der Geschichte sind, und zusätzlich das Risiko der Repräsentativität, also der Beurteilung nach Ähnlichkeit statt nach statistischer Wahrscheinlichkeit.
 - Die Märkte wurden nach zwei Kriterien gewählt: ein frei gehandeltes Asset mit klarem Fall irrationaler Überschwänglichkeit und brauchbare Daten; das erste schloss Wohnimmobilien aus, das zweite berühmte Blasen wie die Tulpenmanie.
+- Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird. Stimmungen beeinflussen die Anfälligkeit stark: Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Man wird Opfer von Bias-Blindspots, wenn das Bewusstsein für Faktoren verloren geht, die einen verzerren können. Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen.
 
 ## Beispiele
 

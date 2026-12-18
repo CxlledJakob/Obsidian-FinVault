@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatility Stop
@@ -29,6 +29,7 @@ aktualisiert: 2026-12-17
 - Das Prozent-Volatilitätsmodell ist für Trader mit engen Stops gedacht und kann solche Trades angleichen, ohne große Positionen aufzubauen.
 - Die Tagesvolatilität ist dabei nicht das tatsächliche Risiko.
 - Der Dev-Stop von Cynthia Kase hängt von der Standardabweichung der Preisbewegung ab.
+- Die Korrelation zwischen SPY-Volumen und der Average True Range für SPY betrug 0,82; steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden.
 
 ## Funktionsweise
 
@@ -45,6 +46,11 @@ aktualisiert: 2026-12-17
 - Manche Trader setzen den Trailing Stop mit fortgeschritteneren Volatilitätswerkzeugen wie dem ATR oder mit gleitenden Durchschnitten.
 - Einen idealen Abstand automatisch festzulegen ist nicht leicht, weil Märkte und Aktienbewegungen sich ständig ändern und es keinen idealen Abstand gibt; der ATR ist in dieser Anwendung besonders nützlich.
 - Der automatische Trailing Stop hält einen anfangs festgelegten Abstand in Geldeinheiten oder als Prozentsatz zum aktuellen Preis und bewegt sich nur in die eigene Richtung.
+- Eine Weise, anpassungsfähig zu bleiben, ist, die jüngste mediane Marktvolatilität zu verfolgen und die Chancen zu berechnen, bestimmte Aufwärts- und Abwärtsziele zu treffen, falls diese mediane Volatilität für den laufenden Tag hält.
+- Ist die Session belebter als in der jüngeren Vergangenheit, sollten die Stops weiter sein, und das geht in die Positionsgröße ein.
+- Läuft der Handel langsamer als jüngst, werden die Stops zu den konservativeren Zielen passend gesetzt.
+- Die volatilitätsbasierte Setzung der Stops macht Flexibilität zur Routine.
+- Wer Ziele und Stops an aktualisierte Volatilitätsschätzungen anpasst, ist zugleich diszipliniert und flexibel.
 
 ## Regeln und Kriterien
 

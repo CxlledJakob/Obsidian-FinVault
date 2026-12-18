@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aggressive Buyers
@@ -45,9 +45,29 @@ aktualisiert: 2026-12-17
 - Fehlendes Interesse einer Seite kann die Bewegung in die Gegenrichtung erleichtern. Zum Schieben des Preises bleibt die Aggressivität der anderen Seite nötig.
 - Fehlendes Angebot kann einen Anstieg erleichtern. Ohne aggressive Käufer, die die zur Ausführung anstehenden Orders in der Ask-Spalte aufnehmen, kann der Preis nicht höher laufen.
 - Die bloße Zahl der Käufer gegen die Zahl der Verkäufer erklärt die Bewegung nicht. Beide Seiten sind immer gleich zahlreich, weil jeder Kauf einen verkaufsbereiten Kontrahenten braucht.
+- Der NYSE TICK zeigt, ob Käufer oder Verkäufer zu einem Zeitpunkt aggressiver sind.
+- Der NYSE TICK betrachtet jede Sekunde des Handelstags die Aktien des NYSE Composite Index. Sein Wert ist die Summe aller Upticks minus aller Downticks.
+- TICK-Werte nahe null zeigen keine besondere Dominanz von Käufern oder Verkäufern und sind in ruhigen Märkten üblich.
+- Trendbewegungen setzen oft mit sehr hohen oder sehr niedrigen TICK-Werten ein.
+- Extremes Kaufen, während die Preise neue Hochs erreichen, hilft einzuschätzen, wie viel Interesse und Beteiligung hinter der Bewegung stehen.
+- Steenbarger verfolgt den NYSE TICK bei der Ausführung in Echtzeit und für die Analyse auf Ein- und Fünf-Minuten-Basis.
+- Ein NYSE TICK von +800 oder mehr bedeutet, dass ein großer Anteil der Aktien gleichzeitig aufwärts tickt, und ist eine Fußspur institutioneller Korbkäufe, die einzelne Trader und kleine Firmen nicht tragen können.
+- Sehr viele sehr hohe TICK-Werte und nicht viele niedrige machen einen Aufwärts-Trendtag wahrscheinlich.
+- An wichtigen Markttiefs folgen auf sehr niedrige TICK-Werte oft sehr hohe. Das großflächige Abstoßen zieht längerfristige Teilnehmer an, die Value suchen.
+- Addiert man den TICK jeder Minute zu einer kumulierten Summe, dominieren die Käufer über die Zeit, wenn der TICK an einem Trendtag die meiste Zeit über null verbringt und der kumulative TICK stetig steigt.
+- Einzelne TICK-Werte bilden nicht selten vor dem Preis einen Boden.
+- Ein kurzfristiges Momentum des kumulativen TICK, die Änderung über x Tage, neigt dazu, in mittleren Marktzyklen vor dem Preis zu gipfeln und zu boden.
+- Werte des Dow TICK über +18 bedeuten, dass eine Mehrheit der Dow-Aktien gleichzeitig aufwärts tickt, typischerweise wegen Programmhandels, also Korbausführungen großer Teilnehmer.
+- Steenbarger kauft auf Schwäche des Dow TICK, die keine frischen Preistiefs bringt, weil die Verkäufer den Markt dann nicht tiefer bewegen können.
+- Bei einem Rückprall waren die Dow-TICK-Werte stark, der NYSE TICK überschritt aber nie +500. Das zeigte Short-Eindeckung unter den Large Caps und keine Aufnahme frischen Kaufens über das breite Universum.
 
 ## Funktionsweise
 
+- Jede Transaktion einer Aktie liegt näher am damaligen Best Bid oder am Best Offer. Über die Zeit summiert, zeigt diese Ausführungsinformation, wie stark Käufer oder Verkäufer ihre Stücke mit Dringlichkeit akkumulieren oder verteilen.
+- Ein wachsender Anteil der Geschäfte großer diskretionärer Trader lief über Ausführungsalgorithmen, und die meisten dieser Algorithmen hinterließen deutliche Fußabdrücke in den Märkten.
+- Aus der Abfolge der Transaktionen in einer Trade-für-Trade-Zeitreihe ließ sich mit einem bedeutsamen Grad an Genauigkeit erkennen, ob Käufer zu einem Zeitpunkt mit besonderer Dringlichkeit ausführten.
+- Das Aggregieren dieser Information ergab Maße des Kaufdrucks, die Einsichten gaben, die aus traditionellen Preis- und Volumencharts nicht möglich waren.
+- Alles Interessante geschah innerhalb der Ein-Minuten-Bar, weil andere Marktdaten angesehen wurden als zuvor.
 
 ## Voraussetzungen
 
@@ -55,6 +75,10 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Aus der Zeichenreihe {bt} lassen sich Features bilden, darunter ein Kalman-Filter auf den erwarteten Folgezustand, Strukturbrüche, die Entropie der Folge, t-Werte aus Wald-Wolfowitz-Runs-Tests und die fraktionale Differenzierung der kumulierten Zeichen.
+- Der Vorschlag an den fundamentalen Long/Short-Manager lautete, Positionen in fundamental starken Aktien erst aufzustocken, wenn frühe Zeichen der Akkumulation sichtbar sind. Das kann die Drawdowns begrenzen und die Wetten wirksamer hebeln.
+- Maxwell las am Depth-of-Market-Schirm, wann Käufer auf einem Niveau hereinkamen oder es verließen. Konnten die Käufer ein vorheriges Hoch nicht nehmen, nahm er schnell die Gegenseite.
+- Wer Aufwärts- und Abwärtsticks über alle den Tag handelnden Aktien aggregieren kann, hat einen möglichen Informationsvorsprung gegenüber Tradern, die nur Balkencharts ansehen.
+- Kevin erkannte die meiste Zeit handwerklich die Käufer in der Tiefe der Marktbildschirme.
 
 ## Regeln und Kriterien
 
