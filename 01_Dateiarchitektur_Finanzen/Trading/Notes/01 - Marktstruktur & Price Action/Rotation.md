@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Rotation
@@ -26,6 +26,9 @@ aktualisiert: 2026-10-30
 - Auktionsrotationen sind die strukturellen Spuren des Rotationskampfs zwischen den längeren Teilnehmern.
 - Ein Bracket ist ein langfristiger Two-Timeframe-Markt, ein Trend ein langfristiger One-Timeframe-Markt.
 - Im Bracket wirken die Sonden zur Akzeptanz von Value oft bis hin zur zufälligen Rotation ungeordnet. In manchen Fällen ist diese Zufälligkeit real.
+- Das Gleichgewicht ist im Chart als fortlaufende Rotation sichtbar, also als Preisspannen; diese Lateralisierung steht für erleichterte Verhandlung und für den Zustand, den der Markt sucht.
+- Sehr ähnliche Bewertungen der gerade handelnden Akteure verursachen innerhalb der Value Area eine fortlaufende Rotation um die zentrale Zone.
+- Unter der Hypothese anhaltenden Gleichgewichts ohne neue Information wird an den Extremen revertiert: Käufe am Value Area Low und Verkäufe am Value Area High.
 
 ## Funktionsweise
 
@@ -76,6 +79,7 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 besucht der Preis den Boden der Value Zone, testet präzise und startet zum gegenüberliegenden Extrem, quer durch die gesamte Value Area.
 
 ## Unterschiedliche Quellenpositionen
 

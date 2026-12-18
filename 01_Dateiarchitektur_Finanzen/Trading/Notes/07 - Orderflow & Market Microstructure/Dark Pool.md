@@ -21,6 +21,7 @@ aktualisiert: 2026-12-18
 - Dark Pools sind eine Einrichtung, mit der große Institute große Transaktionen verbergen. Die Details werden erst nach dem Abschluss veröffentlicht.
 - Dark-Pool-Liquidität entsteht aus institutionellen Orders, die abseits der Börsen zusammengeführt werden, oder aus dem Kreuzen interner Kundenorders des Brokers.
 - Diese Orders werden nicht als Bid- und Ask-Quotierungen angezeigt.
+- Ein Dark Pool ist ein privater Off-Exchange-Markt, der institutionelle Investoren zusammenbringt; die Transaktionen werden nicht sofort gemeldet, und das gehandelte Volumen ist erst 24 Stunden später bekannt.
 
 ## Kernaussagen
 
@@ -33,6 +34,17 @@ aktualisiert: 2026-12-18
 - Dark Liquidity bezeichnete ursprünglich das interne Kreuzen von Geschäften durch große Finanzinstitute. Die Bedeutung wurde seitdem auf jeden Handel ausgedehnt, der nicht direkt sichtbar ist.
 - Algorithmen, die das gesamte Geschäft nicht auf einmal dem Markt zeigen, waren früher eher ausgefeilten algorithmischen Hedgefonds vorbehalten und stehen jetzt den meisten institutionellen Händlern zur Verfügung.
 - Was zu einem Zeitpunkt im Orderbuch steht, ist unwahrscheinlich die gesamte handelbare Stückzahl. Zu sehen sind nur ruhende Limitorders. Dark Liquidity ist ein zunehmender Grund, warum die Ausführung oft besser ist als das sichtbare Buch.
+- Der Handel in nicht zentralisierten US-Aktienmärkten liegt bei ungefähr 35 Prozent, davon entfallen 16 bis 18 Prozent auf Dark Pools; einer Bloomberg-Studie zufolge macht der Dark-Pool-Handel insgesamt bereits über 30 Prozent des gesamten Handelsvolumens aus.
+- Der Dark-Pool-Anteil am europäischen Aktienhandel wuchs von 1 Prozent im Jahr 2009 auf 8 Prozent im Jahr 2016.
+- Große Institute gehen dorthin, weil sie am öffentlichen Markt schwer eine Gegenpartei finden, möglicherweise einen schlechteren Preis bekommen und Front Running durch Hochfrequenzalgorithmen ausgesetzt sind.
+- Im Dark Pool vermeiden sie diesen negativen Einfluss und erhalten bessere Kommissionen, weil sie die Gebühren der öffentlichen Märkte sparen.
+- Entgegen einer verbreiteten Ansicht sind Dark Pools stark reguliert: Ihre Eigentümer sind bei SEC und FINRA registriert und unterliegen regelmäßigen Audits und Prüfungen ähnlich einem öffentlichen Markt.
+- Neben privaten Instituten betreiben öffentliche Börsen eigene Dark Pools, darunter die NYSE, die meistgehandelte und liquideste Börse der Welt.
+- Die CME, der Markt mit der weltweit größten Zahl an Options- und Terminkontrakten, bietet diesen undurchsichtigen Handel über Block Trades an.
+- Die Aktivität in Dark Pools spielt eine wichtige Rolle für die Intraday-Renditen und die damit verbundene Unsicherheit und hat damit mikrostrukturelle Folgen.
+- In einem analysierten Asset können sehr bedeutende Transaktionen verborgen stattgefunden haben, und die Absicht des Käufers lässt sich dann nicht einmal einschätzen.
+- Diese Geschäfte werden nicht durch Angebot und Nachfrage des öffentlichen Marktes bestimmt und haben keinen unmittelbaren Einfluss auf die Preisbildung.
+- Studien sagen, dass die Akteure der öffentlichen Märkte auf den Bericht der im Dark Pool ausgeführten Orders reagieren, sobald er veröffentlicht wird, und die bis dahin gelesene Interaktion erheblich verändern können.
 
 ## Funktionsweise
 
@@ -48,6 +60,8 @@ aktualisiert: 2026-12-18
 
 ## Regeln und Kriterien
 
+- Ein Block Trade ist nach der CME eine privat gehandelte Termin-, Options- oder Kombinationstransaktion, die außerhalb der öffentlichen Auktion ausgeführt werden darf; die Teilnahme ist auf Teilnehmer an zulässigen Kontrakten im Sinne des Commodity Exchange Act beschränkt.
+- Rule 526 regelt Block Trades an CME, CBOT, NYMEX und COMEX: Sie sind nur in bestimmten Produkten erlaubt, die Mindestgröße variiert nach Produkt, Transaktionsart und Ausführungszeit, und sie dürfen jederzeit zu einem fairen und angemessenen Preis ausgeführt werden.
 
 ## Risiken und Grenzen
 

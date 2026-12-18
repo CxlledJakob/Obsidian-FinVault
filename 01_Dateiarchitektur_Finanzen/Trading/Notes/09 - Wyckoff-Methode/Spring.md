@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Spring
@@ -107,6 +107,40 @@ aktualisiert: 2026-12-17
 - Der Spring-Test ist die Abwärtsbewegung zu den Tiefs der Range, die danach die Verpflichtung der Verkäufer prüft.
 - Davon getrennt ist der Terminal Shakeout, auch Shakeout, der endgültige Fehlausbruch: eine abrupte Bewegung, die tief durch die Unterstützung bricht und sich schnell erholt.
 - Phase C beginnt mit diesem Fehlausbruch und endet mit seinem Test.
+- Ein potenzieller Spring an den Tiefs, von dem der Preis wieder die Oberseite der Struktur erreicht, zeigt, dass dort Käufer mit einiger Aggressivität eingestiegen sind; unbekannt bleibt, wann sie schließen.
+- Diese Käufer können kurzfristig an der nächsten Liquiditätszone schließen und das Aufwärtsmomentum verlieren, oder sie verteidigen eine längere Perspektive bis zur vollen Akkumulation.
+- Nach einem potenziellen Spring wird long positioniert, weil der letzte Shakeout die Richtung vorgibt, sofern die übrigen Spuren mitgehen.
+- Der Shakeout ist die bestimmendste Aktion im Funktionieren des Marktes.
+- Ein Move, der ein relevantes früheres Tief ausschüttelt und zugleich den Boden der Struktur nicht erreicht, ist ein potenzieller Spring mit größerer zugrunde liegender Stärke, weil er mit einem strukturellen Fehlschlag zusammenfällt.
+- Ein bärisches Short aus einem Shortening of the Thrust nach einem potenziellen Spring ist infrage zu stellen, weil der Shakeout den Richtungs-Bias setzt.
+- Alle Spuren können für die Käufer, den Spring und einen echten Aufwärtsausbruch sprechen und die Struktur im Test nach dem Bruch dennoch distributiv scheitern lassen.
+- Ein Shakeout mit Testfunktion in Phase C soll Ausbruch und Fortsetzung aus der Range einleiten; erst die folgende Preisaktion zeigt, ob es nur ein Test mit Intentionalität in diese Richtung war.
+- Entwickelt ein potenzieller Spring nicht einmal eine bullische Bewegung mit etwas Stärke, mindestens ein kleineres Sign of Strength, wird er als Schwächetest gelesen statt als bärischer Ruck mit Aufwärts-Bias.
+- Im Beispielchart gilt bei Punkt 1 ein potenzieller Spring; ohne Stärkezeichen und mit neuem Tief bei Punkt 2 wird das Label ein einfacher Test.
+- Nach bestätigtem Spring wird der bullische Ausbruch erwartet; läuft er mit steigendem Preis und Volumen, folgt der Pullback auf das gebrochene Niveau, und in der BUEC-Position wird der Trend aus der Range bewertet.
+- Test oben (UA) plus die Unfähigkeit, den Boden zu erreichen, macht den Spring am Boden unwahrscheinlich; der bullische Ausbruch kommt dann aus der Mitte als LPS.
+- War es wirklich der Schock in Phase C, sollte der Preis das gegenüberliegende Extrem wenigstens fast sofort erreichen.
+- Der Shakeout in Phase C ist der dritte und der wichtigste Fußabdruck und das dominante Ereignis der Analyse.
+- Schemata ohne vorherigen Shakeout an den vollen Enden der Range zeigen einen Test an einem Ende und danach strukturelles Scheitern am anderen, bevor der Trend die Range verlässt.
+- Ein Shakeout in eine Liquiditätszone plus Wiedereintritt zeigt starke Weigerung, in diese Richtung weiterzulaufen, und gibt beim Handel das meiste Vertrauen; der Weg des geringsten Widerstands liegt zur Gegenseite.
+- Das Mindestziel ist der Besuch des gegenüberliegenden Endes; als Phase-C-Test folgen wirksamer Ausbruch und Trend aus der Range.
+- Der Schock wiegt mehr als jede frühere Aktion in der Range und sollte genügen, die Richtung zu setzen. Er erscheint nicht immer an den Extremen.
+- Das Wichtigste ist, was der Preis jetzt im Verhältnis zum bisherigen Verlauf tut, das Zweitwichtigste das unmittelbar Davor. Geht dem aktuellen Move ein Schock voraus, ist dieser Schock das dominante Ereignis für den Richtungs-Bias.
+- Der echte Wert liegt in der Fortsetzung. Ohne folgenden Ausbruch ändert sich das Sentiment.
+- Der Shakeout sucht Liquidität und muss einen Move mit Momentum erzeugen, mindestens bis zum gegenüberliegenden Ende, vorzugsweise mit Ausbruch.
+- Fehlt der Spring zu den Tiefs, liegt aber ein Test oben plus strukturelles Scheitern unten vor, ist das Phase-C-Event ein einfaches LPS, und BUEC plus bullische Fortsetzung werden ebenso begünstigt.
+- Ein potenzieller Spring mit großer bullischer Weis-Welle, die den Creek bricht, begünstigt den BUEC; drückt starkes Volumen den Preis zurück und erscheint eine große bärische Welle, liegt nun ein potenzieller Upthrust nahe.
+- Auf der höheren Zeitebene in potenziellem Spring sind Käufer-Spuren in der kleinen Struktur ideal; die bestätigte kleine Akkumulation wirkt als Funktion dieses Springs.
+- Dieselbe Lage ist zugleich ein potenzieller wirksamer bärischer Ausbruch. Erscheint in der kleinen Struktur starker Verkauf, wird das bärische Szenario geprüft.
+- In Phase B wird an den Extremen die Ausbruch- oder Shakeout-Aktion gesucht. Ist der Shakeout zu bestätigen, wird gewartet, bis der Preis das gegenüberliegende Ende mit etwas Momentum erreicht.
+- Liegt im Composite-Profil ein großer Low Volume Node relativ nah an einer möglichen Akkumulationsstruktur, ist der Spring in Betracht zu ziehen, der die Imbalance der Struktur erzeugt.
+- Schafft es ein möglicher Spring, sich über dem VWAP zu positionieren, wird ein Long-Einstieg gesucht.
+- Liegt der VPOC des Profils noch gegen den markierten VWAP, hat der Kontext Vorrang vor der Regel, möglichst viele Niveaus in Handelsrichtung zu haben.
+- Der VPOC ist ein sehr wichtiges Balance-Niveau, der Markt beginnt aber über kurz oder lang eine Imbalance. Der Shakeout von unten legt den möglichen Beginn dieser Imbalance nach oben nahe, und der Entwicklung der Struktur über dem VPOC wird mehr Gewicht gegeben.
+- Hätte der Preis nach dem möglichen Spring nicht einmal die Kraft, über den VWAP zu laufen, würde dieser Mangel an Stärke bärische Kontrolle nahelegen, und ein Einstieg in die Gegenrichtung käme in Betracht, indem die beschriftete Bewegung als echter bärischer Ausbruch gelesen wird.
+- Jede solche Aktion wird durch die folgende Preisaktion bestätigt oder verworfen.
+- Im Beispiel versucht der Preis nach einem möglichen Spring, in die Range zurückzukehren, und schafft es nicht über das Extrem der Struktur, das Value Area Low des Profils und den Wochen-VWAP. Das ist deutliche Schwäche, und das Muster wird als distributiv behandelt.
+- Für den Strukturhändler wird der Wochen-VWAP zusammen mit dem VPOC der Struktur gelesen.
 
 ## Funktionsweise
 
@@ -126,6 +160,12 @@ aktualisiert: 2026-12-17
 - Gescheiterte Springs im Abwärtstrend sind kurzlebig, locken Bodensucher in die Aufwärtsumkehr und lassen sich für Shorts nutzen.
 - Eine einfache Suche ist ein technischer Filter auf das Muster Doppelboden: er zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
 - Nicht jeder Titel, der den Filter erfüllt, bietet eine Handelsgelegenheit; die Methode liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
+- Nach dem Spring erholt der Preis die Value Area. Nach Wyckoff wird der Test der Oberseite gesucht, nach dem Volume Profile der Besuch des gegenüberliegenden Endes. Genutzt wird der Lauf zuerst am Spring und danach innen, am möglichen Test des Spring oder an einem höheren LPS.
+- Am unteren Teil der Struktur wird in Phase C der Spring gesucht, am oberen der Upthrust. Die echte Entwicklung legt den Besuch des gegenüberliegenden Endes der Struktur nahe.
+- Der Shakeout ist die Schlüsselaktion, um einen echten Ausbruch von einem Shock zu unterscheiden, und er sucht Liquidität. Je tiefer er läuft, desto stärker ist das Szenario.
+- Zuerst wird der totale Shakeout abgewartet, weil er mehr Vertrauen gibt. Lokale Shakeouts an einem Hoch oder Tief innerhalb der Range kommen vor.
+- Preisaktion und Volumen nach dem Shakeout und am Ausbruch sollen Kerzen mit gutem Displacement und hohem Volumen zeigen, als Kontrolle einer Seite.
+- In einer potenziellen Spring-Lage mit SOSbar wird per Buy-Stop über der Kerze eingestiegen, der Stop unter der Trigger-Kerze oder unter der gesamten Struktur.
 
 ## Regeln und Kriterien
 
@@ -144,6 +184,15 @@ aktualisiert: 2026-12-17
 - Springs werden im Abwärtstrend nicht gesucht.
 - Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, werden Springs gesucht und keine Upthrusts zugunsten einer Distribution.
 - Die Strategie soll verhindern, auf der falschen Seite zu stehen: keine Springs im Abwärtstrend und keine Upthrusts im Aufwärtstrend.
+- An den Extremen der Range ist der klassische Wyckoff-Handel der mögliche Shakeout der Hochs oder Tiefs: der Shakeout selbst als aggressiverer Einstieg, der Test des Shakeouts als konservativerer.
+- Je tiefer der Shakeout, desto stärker das Szenario. Lokale Shakeouts an einem Hoch oder Tief in der Range kommen vor; zunächst wird der totale Shakeout abgewartet, weil er mehr Vertrauen gibt.
+- In einer Range mit potenziellem Spring wird ein Ein-Zug-Szenario gestellt: eine Bewegung, die den Test entwickelt, und danach der Kauftrigger.
+- Kommt der Preis aus einem potenziellen Spring und hat ernsthafte Chancen auf eine kumulative Range, wird der Kauf nach dem bullischen Ausbruch und dem anschließenden Test abgewartet, weil der Preis der Schlüsselzone entgegenläuft und ein Zwei-Zug-Szenario braucht.
+- Am Punkt des Ausbruchs kann der Preis einen Upthrust hinterlassen und in die Balancezone zurückkehren. Zunächst bleibt die Richtung nach oben voreingenommen, wenn der Downthrust und die bullische Ausbruchsbewegung die Merkmale erfüllen.
+- Eine Buy-Limit auf den Spring-Test wettet auf zwei Bewegungen. Erlaubt ist nur eine: zunächst die bärische Bewegung als Test, und erst in der Drehzone werden Preis und Volumen erneut gelesen, bevor der Lauf bis zum Creek vorgeschlagen wird.
+- Erscheinen im potenziellen Spring-Test aggressive Käufer und drücken den Preis nach oben, ist das der Fußabdruck, der die Analyse zu bestätigen scheint und eine Handelsgelegenheit bietet.
+- Dass der Einstiegstrigger über der vorgeschlagenen Zone erscheint, sagt nichts darüber, ob der Trade danach im Gewinn oder Verlust endet, weil ständig neue Information die Wahrnehmung der Teilnehmer ändern kann.
+- Außerhalb der Phase E werden gewöhnliche Shakeouts als neue Shakeouts gesucht.
 
 ## Risiken und Grenzen
 
@@ -179,6 +228,18 @@ aktualisiert: 2026-12-17
 - Der Abverkauf am 29. April ist zu tief, um als Spring zu gelten.
 - Bei Freeport ist das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai ein gescheiterter Spring und zusammen mit dem Stoß vom 29. April ein sekundärer Test des Upthrusts vom 28. April.
 - Nach dem gescheiterten dritten Spring unter dem August-Tief fiel U.S. Steel in den folgenden Monaten 90 Dollar, nachdem vom Juni-Hoch 2008 schon in etwa 20 Tagen über 60 Dollar abgegeben worden waren.
+- Im Euro/Dollar vom 2., 3. und 6. Juli 2020 leiten der Spring und sein Test das bullische Ungleichgewicht ein und heben den Markt mit relativer Leichtigkeit.
+- Auf dem Footprint fehlt an der bärischen Kerze ein klarer Übernahmeprozess. Nach weiter Spanne und hohem Volumen fehlt die Fortsetzung, und der Preis dreht ebenso aggressiv nach oben.
+- Ein potenziell abgeschlossenes Auktionsvolumen am Profil von Tag 3 in Konfluenz mit dem potenziellen Spring wird als fehlendes Interesse gelesen, weiter zu fallen.
+- Im Pfund/Dollar fällt die Spring-Potenzial-Position einer kleineren Struktur mit einem Test am operativen Niveau zusammen. Daraus entsteht das erste Aufwärtsungleichgewicht, das das Profil oben bricht.
+- Im S&P 500 vom 17. Juli 2020 ist der Stop der bärischen Bewegung nicht sehr echt. Trotzdem sind etwas Seitwärtslauf sowie der Spring und der Test zu sehen, die den bullischen Ausbruch erzeugen.
+- Nach diesem Ausbruch wird die Range nicht wieder betreten, und die Niveaus werden akzeptiert.
+- Dieselbe Spring-Lage erscheint je nach Moment verschieden. Die Methode beschriftet nicht jede Bewegung roboterhaft, und die Struktur braucht Flexibilität.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 lässt sich die Bewegung als potenzieller Spring lesen, weil sie die Tiefs der kleinen Struktur schüttelt, die über die zwei Tage entstanden ist.
+- Der Preis könnte vor der Drehung noch etwas weiter laufen oder die bärische Entwicklung fortsetzen. Deshalb wird der aggressive Kauf über dieser Zone gebraucht, bevor Orders gesendet werden.
+- Am Ort des potenziellen Spring erscheint das Ungleichgewicht in der ASK-Spalte.
+- Danach läuft der Preis durch die gesamte Value Area zum gegenüberliegenden Extrem. Bei richtiger Analyse müsste noch mindestens eine weitere Aufwärtsbewegung folgen; die erste Managementzone bleibt der Test des Value Area High.
+- Im Pfund/Dollar vom 3. August 2020 kann die Bewegung zum Value Area Low Teil eines Shakeouts der neu entstehenden Struktur sein und zugleich ein Test der alten gebrochenen Value Zone.
 
 ## Unterschiedliche Quellenpositionen
 

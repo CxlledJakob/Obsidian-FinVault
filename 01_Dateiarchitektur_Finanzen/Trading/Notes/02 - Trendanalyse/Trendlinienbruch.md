@@ -173,6 +173,10 @@ aktualisiert: 2026-12-18
 - Ein Change of Character, der auf Aggressivität beruht, verlangt den Bruch der Dynamik in der Gegenrichtung, etwa einer Trendlinie oder eines vorherigen Pivotpunkts.
 - Die beste Absicherung ist der Schluss der Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik; erst dann werden die Einstiegsorders gelegt.
 - Der Alarm allein genügt nicht, weil der Markt die Bewegung bis zum Kerzenschluss noch ändern kann.
+- Im Aufwärtstrend wird erst nach dem Bruch der Linien verkauft, die die bullische Dynamik bestimmen.
+- Eine Wendung vorwegzunehmen wird nicht empfohlen; das Minimum ist der Bruch der Trendlinie der letzten Dynamik, ein möglicher Fußabdruck nachlassenden Momentums, ohne weitere Belege bleibt der Trade zu riskant.
+- Ohne statistische Studie wird nicht gehandelt, nur weil der Preis eine Linie berührt hat.
+- Die Linien für sich haben wenig Vorhersagekraft; ihr Bruch wird zusammen mit dem weiteren Kontext gelesen, etwa einer Akkumulations- oder Distributionsstruktur.
 
 ## Risiken und Grenzen
 

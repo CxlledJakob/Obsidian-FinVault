@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Secondary Test
@@ -79,6 +79,11 @@ aktualisiert: 2026-12-17
 - Nach dem Secondary Test beginnt Phase B, die die Ursache der folgenden Wirkung aufbaut. In ihr können mehrere Tests an den Extremen der Struktur stattfinden.
 - In der Distributionsstruktur testet der Secondary Test das Nachfrageniveau im Verhältnis zur Klimaxaktion.
 - Er legt das Ende von Phase A und den Beginn von Phase B fest.
+- Der Secondary Test in Phase A ist der erste zu bewertende Hinweis der ganzen Struktur.
+- Die vertikale Distanz der Struktur wird in zwei Teile geteilt; wo der Secondary Test stattfindet, informiert über die Marktkondition bis zu diesem Punkt.
+- Liegt er am Boden oder unter dem unteren Ende, zeigt das zugrunde liegende Schwäche; endet er oben oder über dem oberen Ende, zeigt das zugrunde liegende Stärke.
+- Die Lage ist sehr früh in der Entwicklung und zeigt, mit welcher Kondition der weitere Verlauf startet; die Indizien werden zugunsten von Käufern oder Verkäufern addiert.
+- Im Distributionsbeispiel wird der Test am Boden als Secondary Test in der Funktion eines Sign of Weakness gelesen; bleibt der Test am oberen Ende aus, entsteht am wahrscheinlichsten ein LPSY als Testevent der Phase C.
 
 ## Funktionsweise
 

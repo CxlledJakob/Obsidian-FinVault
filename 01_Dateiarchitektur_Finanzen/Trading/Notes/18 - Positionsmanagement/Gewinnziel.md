@@ -356,6 +356,16 @@ aktualisiert: 2026-12-18
 - Trader 3 ist mit dem 0,6-Fachen der Average True Range der letzten 5 Tage als Gewinnziel zufrieden, weil dieses Ziel in mindestens 60 Prozent der Fälle erreicht wird. Entweder greift der Stop mit Verlust oder das Gewinnziel wird genommen.
 - Calvin und sein Assistent legten fest, dass jeder Trade ein konkretes Ziel, einen Stop und eine Größe hat. Geändert werden durfte das nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
 - Oscar wollte je Wochenende in Las Vegas genau eine Einheit gewinnen. Jede Sitzung beginnt mit einer Einheit. Bei Gewinn wird aufgehört. Bei Verlust bleibt die nächste Wette gleich groß. Nach einem Gewinn ist die nächste Wette eine Einheit höher als die letzte. Keine Wette ist so groß, dass sie das Ziel überschreitet. Beschrieben bei Wilson (1965), ausführlicher untersucht von Ethier (1996).
+- Take-Profits werden in Zonen hoher früherer Verhandlung gelegt. High Volume Nodes erzeugen eine Magnetwirkung auf den Preis und sind deshalb geeignete Zielzonen.
+- Das Mindestziel einer Umkehr an den Extremen der Value Area ist der Test der Kontrollzone, des VPOC. Das ehrgeizigste Ziel ist der vollständige Durchlauf bis zum gegenüberliegenden Extrem.
+- Jeder Trade wird am ersten relevanten Handelsniveau geführt. Ein potenzieller Kauf am Value Area Low wird zwingend am VPOC der vorherigen Session geführt.
+- Läuft der Preis in die Richtung, in der Gewinne mitgenommen werden sollen, liefern High Volume Nodes in Handelsrichtung ein zusätzliches, objektiveres Ziel, weil diese Gebiete magnetisch sind.
+- Nach einem Ungleichgewicht läuft der Preis dorthin, wo zuvor hoch gehandelt wurde, weil dort erneut Händler mit entgegengesetztem Bias erwartet werden.
+- Die letzten Handelsgebiete haben für die Preisanziehung höhere Relevanz als die älteren.
+- Der High Volume Node ist eine Zone, die Gewinnorder aber ein bestimmtes Preisniveau. Der VPOC dieser Value Zone legt den genauen Ort fest: der HVN die wahrscheinliche Besuchsregion, der VPOC die exakte Lage.
+- Für den eher intradayen Handel sind ungetestete DVPOCs Ziele. Bereits getestete DVPOCs sind für die Zielsetzung ungültig.
+- Naked VPOCs, die endgültigen und noch ungetesteten VPOCs früherer Sessions, sind fast ausschließlich als mögliches Zielniveau nützlich. Angeführte Statistiken sagen, dass VPOCs früherer Sessions an den Folgetagen mit hoher Wahrscheinlichkeit getestet werden.
+- Als frühere Gewinnwege werden die klimatische Bar, besonders ohne Referenz links im Chart, der Stop nach der Phase A der vorherigen Trendbewegung und Liquiditätszonen aus relevanten Preiswenden an früheren Hochs und Tiefs genannt.
 
 ## Risiken und Grenzen
 
@@ -430,6 +440,15 @@ aktualisiert: 2026-12-18
 - Tabelle 8.2, Wahrscheinlichkeit, das Ziel von einer Einheit zu erreichen, bevor das Hauslimit zum Abbruch zwingt. Für die Limits 50, 100, 150, 200, 250, 300 und 350: bei p gleich 9/19 die Werte 0,99078112, 0,99464246, 0,99587158, 0,99646866, 0,99681764, 0,99704404 und 0,99720107; bei p gleich 244/495 die Werte 0,99620367, 0,99841219, 0,99902785, 0,99930553, 0,99946077, 0,99955895 und 0,99962624; bei p gleich 1/2 die Werte 0,99734697, 0,99904342, 0,99947577, 0,99965833, 0,99975501, 0,99981337 und 0,99985174.
 - Im Zahlenbeispiel ist das Ziel, in einer Sitzung von 100 Handelstagen 50 Prozent zu verdienen. Sinclair nennt das nicht völlig unvernünftig, angesichts von Drift und Volatilität des Underlyings aber sehr optimistisch.
 - Die Browne-Strategie ist anfangs viel aggressiver und drosselt das Risiko deutlich, je näher das Ziel rückt. In der Praxis würden die Ziele laufend überwacht und angepasst; das behandelt Kapitel 9.
+- Im Beispiel der gescheiterten Umkehr liegen mögliche Ziele am wöchentlichen VWAP und an einem nackten VPOC darunter.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 ist das erste Ziel die frühere Hochhandelszone mit Developing VPOC. Ohne weitere Volumenreferenzen links sind die folgenden Ziele Liquiditätszonen an relevanten früheren Hochs.
+- Im Pfund/Dollar liegt das Gewinnziel an einem alten, noch nicht getesteten VPOC, ersatzweise an einem früheren Hoch als klarer Liquiditätszone.
+- Im S&P 500 vom 17. Juli 2020 ist das erste Ziel das gegenüberliegende Ende der Value Area, das Value Area High, in Konfluenz mit einem früheren VPOC-Gebiet.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 ist die Gewinnmitnahme der Test des Value Area High des Handelsprofils.
+- Erreicht der Preis diesen Punkt nach einem potenziellen Spring, der die Aufwärtskontrolle aus dem Gleichgewicht bringt, müsste noch mindestens eine weitere Aufwärtsbewegung folgen. Der Test des Value Area High bleibt die erste Managementzone.
+- Dort kann die gesamte Position geschlossen oder ein Kontrakt gelassen werden. Mindestens wird der Stop auf den Einstieg gezogen.
+- Im Pfund/Dollar vom 3. August 2020 liegt ein mögliches Take-Profit an dem alten Niveau, das VPOC war und seiner Natur nach auch kurzfristig eine Zone hohen Handels darstellt.
+- Nach dem 80-Prozent-Prinzip ist das Ziel das gegenüberliegende Ende der Value Area, im Beispiel der Lauf zum Value Area High.
 
 ## Unterschiedliche Quellenpositionen
 

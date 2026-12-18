@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Reakkumulation
@@ -61,6 +61,18 @@ aktualisiert: 2026-12-17
 - Eine Trading Range der Reakkumulation nach Wyckoff war abgeschlossen, mit einer Basis, die von Oktober zurück bis Februar–März reichte.
 - Hinter dem Trade lag eine substantielle Reakkumulationsbasis, und der größere Trend war weiter aufwärts.
 - Nach Abschluss dieser Range und dem Eintritt in die Markup-Phase werden die Stop-Loss-Orders des ersten und des zweiten Kaufs auf knapp unter den vorhergehenden Unterstützungspunkt angehoben.
+- Kann der Preis die Oberseite einer mehrfach validierten Struktur nicht mehr erreichen, kann das ein vorübergehender Halt sein, in dem Bestand reakkumuliert wird, um danach weiter zu steigen, und keine sofortige Abwärtsumkehr.
+- In einem potenziellen BUEC der Phase D nach bullischem Ausbruch wird eine kleine Reakkumulation als Test der gebrochenen Struktur gesucht, um danach die Trendbewegung aus der Range fortzusetzen.
+- Während Phase E eines Aufwärtstrends werden kleinere Akkumulationsstrukturen gesucht, um den Longs in Richtung der Bewegung beizutreten.
+- Die Dringlichkeit des Ungleichgewichts kann diese Strukturen schnell entstehen lassen; deshalb wird die Zeitebene gesenkt.
+- Entsteht an dieser Stelle statt der kleinen Akkumulation eine kleine Distribution, aktiviert das das Short-Szenario, und die kleine Struktur fungiert als Upthrust der großen Struktur.
+- Ein P-förmiges Profil ist kennzeichnend für bullische Bewegungen und steht für künftige distributive und reakkumulative Schemata.
+- Es zeigt Käuferstärke: der Preis wurde mit relativer Leichtigkeit nach oben geschoben, bis Verkäufer erscheinen und eine Rotation beginnt.
+- Die Muster b und P entsprechen den Phasen A und B der Strukturbildung nach Wyckoff und zeigen das Anhalten des vorherigen Trends samt neuem Seitwärtskontext.
+- Ein längerfristiger Aufwärtstrend setzt sich intern aus mehreren P-Profilen zusammen. Sie sind reakkumulative Muster und tragen die fortlaufende Aufwärtsentwicklung.
+- Das P-Profil ist kennzeichnend für bullische Bewegungen und steht für künftige distributive und reakkumulative Schemata. Es zeigt Käufer, die den Preis leicht nach oben schieben, bis Verkäufer erscheinen.
+- Operativ ist das Muster nur interessant, wenn die letzte Preisaktion die Bildung neuen Values ist, weil von dort die nächste Imbalance entsteht.
+- Ein theoretisches P, Imbalance links, erlaubt, die folgende Trendbewegung zu nutzen. Ein Spiegelbild mit der Imbalance rechts kommt für den Handel dieser Imbalance leicht zu spät.
 
 ## Funktionsweise
 

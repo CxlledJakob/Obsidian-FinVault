@@ -110,6 +110,24 @@ aktualisiert: 2026-12-18
 - Beim Silber beträgt die Aufwärtszeit an Punkt 5 nur vier Minuten, nachdem der Markt nach der Halteaktion an Punkt 4 nicht steigen konnte.
 - Auf dem 0,75-Punkt-Wellenchart zeigen die Verkürzung des Aufwärtsschubs und 59k auf der letzten Aufwärtswelle, dass die Kaufkraft auf größeres Angebot traf; der Preis übertraf das vorherige Hoch nur um einen halben Punkt.
 - Auf dem 5-Minuten-Chart stehen Upthrust und Schubverkürzung klar, und der Schluss des letzten Bars zum Hoch zeigt Verkauf; ein Volumenzuwachs, der die Verkäufer als führend ausweist, fehlt dort.
+- Shortening of the Thrust ist Wyckoffs Werkzeug, um den Momentumverlust oder die Erschöpfung einer impulsiven Bewegung zu messen: jedes neue Extrem legt eine kürzere Strecke zurück als das vorige.
+- Im Aufwärtstrend zeigt die kürzere Distanz jedes neuen Hochs eine Verschlechterung der Nachfrage und eine mögliche bärische Drehung.
+- Im Abwärtstrend zeigt die kürzere Distanz jedes neuen Tiefs eine Verschlechterung des Angebots und eine mögliche Aufwärtsdrehung.
+- Die Hauptidee ist fehlende Kontinuität und die Erschöpfung der Kräfte, die bisher die Kontrolle hatten; der Verlust kündigt einen größeren Rücksetzer und manchmal eine Trendumkehr an.
+- Gültig wird das Muster erst ab mindestens drei Thrusts in Trendrichtung; ab drei oder vier Momentum-Moves wird die Verkürzung im letzten Stoß gesucht.
+- Verkürzt sich der Vorstoß bei starkem Volumen, hat großer Aufwand wenig Ertrag gebracht; im bärischen Beispiel erscheint Nachfrage, im bullischen Angebot.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, liegt Erschöpfung vor: im bärischen Fall zieht sich das Angebot zurück, im bullischen die Käufer.
+- Halten mehr als vier Stöße an und bleibt die Verkürzung bestehen, kann der Trend zu stark sein, um dagegen zu handeln.
+- Bestätigt wird der Richtungswechsel durch einen starken Impuls in die Gegenrichtung mit hohem Volumen, das Absicht anzeigt; danach kann ein Pullback zum Einstieg in den neuen Impuls gesucht werden.
+- Nach einem Upthrust, bei dem der Preis die Oberseite einer Range bricht und umkehrt, ist ein kaufendes Shortening of the Thrust zu meiden oder bei schwacher Antwort schnell zu schließen, weil der weitere Fall wahrscheinlich ist.
+- Nach einem potenziellen Spring ist ein bärisches Short aus diesem Muster infrage zu stellen, weil der Shakeout die Richtung vorgibt.
+- Das Muster erscheint auch in einzelnen Balken, wenn aufeinanderfolgende Balken immer weniger Fortschritt machen, und ist ideal, wenn diese Zone nach dem Kontext einen Gegentrade erlaubt.
+- In der bärisch geneigten Akkumulation legen die neuen Tiefs eine abnehmende Distanz zurück; dieses Shortening of the Thrust ist ein häufiges Muster der Trenderschöpfung, und der Preis findet oft Unterstützung, bevor er den Boden besucht.
+- Bestätigt wird diese Verkürzung zusammen mit dem strukturellen Fehlschlag durch starkes Aufwärtsmomentum, das vorzugsweise die bärische Struktur bricht.
+- In der abwärts geneigten Distribution werden weder dieser Momentumverlust noch ein struktureller Fehlschlag beobachtet; das unterscheidet sie von der ebenfalls fallenden Akkumulation.
+- In der aufwärts geneigten Distribution machen neue Hochs nur wenig Distanz zu den vorigen Hochs und zeigen damit fehlendes Momentum.
+- Die Hochs der Automatic Rally in Phase A, des Upthrust in Phase B und des Upthrust After Distribution in Phase C können dieses Muster bilden: neue Hochs mit wenig Bewegung dazwischen.
+- Die Tiefs der Phasen A, B und C einer bärisch geneigten Akkumulation können nur eine sehr geringe Strecke nach unten zurücklegen und damit die bullische Implikation der Verkürzung anzeigen.
 
 ## Funktionsweise
 

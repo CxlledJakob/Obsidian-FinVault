@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Responsive Activity
@@ -26,6 +26,11 @@ aktualisiert: 2026-10-30
 
 - Der Aufwärtstrend endet, wenn keine Käufer mehr übrig sind. Der responsive Verkäufer auktioniert den Preis abwärts und beginnt damit das Bracket.
 - Im Bracket sind Käufer und Verkäufer des längeren Timeframes beide responsive. Diese Aktivität entwickelt sich gewöhnlich viel langsamer und allmählicher.
+- Passive Kauforders verlangsamen die Abwärtsbewegung, können den Preis aber nicht selbst nach oben treiben; passive Verkaufsorders verlangsamen nur den Aufwärtslauf.
+- Weil der fairste Wert in der Mitte liegt, gilt das obere Ende den Käufern als teuer und den Verkäufern als billig, und ihre Aktionen schicken den Preis dorthin zurück.
+- Ein Besuch des unteren Endes gilt den Käufern als billig und den Verkäufern als teuer, sodass die Drehung nach oben folgt.
+- Das Range-Trading kauft die Tiefs und verkauft die Hochs in der Erwartung fortgesetzter Ablehnung der Extreme, und das setzt sich normalerweise fort, bis die Marktbedingung wechselt.
+- Ausgeführte passive Orders können eine Bewegung stoppen; in Bewegung setzen kann sie nur Initiative.
 
 ## Funktionsweise
 

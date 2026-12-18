@@ -78,6 +78,14 @@ aktualisiert: 2026-12-18
 - Mit Aktienindex-Futures ist ein Wave Chart der Marktführer weniger zwingend; für einzelne Aktien oder Futures bleibt er nützlich. Wyckoff empfahl Wave Charts einzelner Aktien, ein veröffentlichtes Beispiel findet Weis nicht.
 - Die Auslegung ist vor allem einfache Logik aus Studium und Beobachtung und ergibt ein Gefühl dafür, was als Nächstes geschieht.
 - In den frühen Jahren der Wall Street lief die gesamte Intraday-Information über das Tickerband.
+- Time and Sales zeigt in Echtzeit alle Kreuzungen bereits ausgeführter Orders; die Analyse wird sehr komplex, weil die heutigen Märkte, vor allem die Futures, sehr schnell laufen.
+- Je nach Software unterscheiden sich die Angaben; üblich sind mindestens die Spalten Ausführungszeit, Preisniveau und Kontraktzahl.
+- Nützlich ist das Tape für große Volumen, die in einer einzigen Order ausgeführt werden, genannt Big Trade.
+- Modernere Fassungen können in Blöcken ausgeführte Orders gruppieren und denselben Händler als Ursprung zeitlich versetzter Transaktionen ausweisen.
+- Gegenüber dem Orderbuch stellt das Tape die Vergangenheit dar, die schon ausgeführten Orders, und ist deshalb nicht manipulierbar.
+- Nur nach dem Tape zu handeln liegt nicht in jedermanns Reichweite, weil es enorme Erfahrung und hohe Konzentration wegen der Geschwindigkeit verlangt.
+- Der Footprint zeichnet genau diese Tape-Daten der bereits ausgeführten Orders und stellt sie visueller dar.
+- Die Werkzeuge der Volumenanalyse trennen die Analyse wartender Orders, das Orderbuch oder Depth of Market, von der Analyse ausgeführter Orders, Time and Sales und Footprint.
 
 ## Funktionsweise
 

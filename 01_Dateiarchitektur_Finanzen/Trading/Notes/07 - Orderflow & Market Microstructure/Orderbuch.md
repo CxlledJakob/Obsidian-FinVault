@@ -44,6 +44,25 @@ aktualisiert: 2026-12-18
 - Iceberg-Orders und andere Algorithmen zeigen nicht die ganze Größe. Eine Iceberg-Order auf 1.000 Merrill Lynch kann die 700 bis 75,44 nehmen und danach wiederholt 100 zu 75,44 bieten. Zu jedem Zeitpunkt ist nur die Spitze im Buch.
 - Dark Liquidity, ursprünglich das interne Kreuzen großer Institute und inzwischen jeder nicht direkt sichtbare Handel, fehlt im Buch ebenfalls. Die eigene Interaktion verändert das Buch, analog zur Heisenbergschen Unschärfe.
 - Die kumulierte Größe im Buch gegen den Abstand vom Preis ist etwa V-förmig, Abbildung 6.9 zur Tiefe von Merrill Lynch.
+- OTC ist ein elektronischer Markt, in dem Finanzwerte zwischen zwei Parteien ohne Kontrolle und Aufsicht einer Regulierungsstelle gehandelt werden, anders als an Börsen und Terminmärkten.
+- Im zentralisierten Markt gibt es ein einziges Orderbuch, das alle Teilnehmer verknüpft; im nicht zentralisierten Markt gibt es mehrere Orderbücher, eines je Market Maker.
+- In den nicht zentralisierten Büchern ist von der Tiefe nur der BID- und der ASK-Preis sichtbar.
+- Die amerikanische Aktienliquidität verteilt sich auf etwa 88 Quellen, und fast 40 Prozent des Handels finden in nicht zentralisierten Märkten statt.
+- Wegen der Natur nicht zentralisierter Märkte kann es für dasselbe Asset verschiedene Preise geben: Jeder Market Maker bietet für EUR/USD einen anderen Preis und ein anderes Volumen.
+- In der BID-Spalte legen Käufer Limit-Kauforders, und Verkäufer matchen dort; das höchste Niveau ist der Best BID, der beste Preis zum Verkaufen.
+- In der ASK-Spalte legen Verkäufer schwebende Verkaufsorders, und Käufer finden dort die Gegenpartei; das niedrigste Niveau ist der Best ASK, der beste Preis zum Kaufen.
+- Der Ausführungsmechanismus bestimmt den Preis; die Differenz von BID und ASK ist der Spread, und ein niedrigerer Spread bedeutet ein liquideres Asset.
+- Angebot und Nachfrage sind die noch nicht ausgeführten Limit-Orders in diesen beiden Spalten.
+- Es gibt nicht einen einzigen Preis, sondern den Kaufpreis und den Verkaufspreis.
+- Das Orderbuch, auch Depth of Market, zeigt alle wartenden Orders in BID und ASK; das BID sind wartende Käufe, das ASK wartende Verkäufe.
+- Die Software hat nur Level II, und die meisten Märkte zeigen nur zehn Liquiditätsebenen über und unter dem aktuellen Preis; dahinter sieht vor allem Level III.
+- Sichtbare Liquidität ist nie die tatsächliche, sie kommt nur aus Limit-Orders; Market-Orders und Stop-Orders stehen nicht im Buch.
+- Erweiterte Anweisungen fehlen ebenfalls, sodass nur ein nicht sehr hoher Prozentsatz aller wartenden Orders analysiert wird.
+- Wartende Orders können vor der Ausführung jederzeit gelöscht werden, und daraus entstanden algorithmische Manipulationen.
+- Spoofing legt riesige Limit-Orders ohne Ausführungsabsicht als scheinbar unüberwindliche Barriere und löscht sie, kurz bevor der Preis sie erreicht, damit der Preis auf die Gegenseite läuft.
+- Limit-Orders bewegen den Markt nicht direkt, können ihn beim Spoofing aber indirekt beeinflussen; das Beispiel springt von etwa 50 Kontrakten je Niveau auf 500.
+- Iceberg-Orders zerlegen eine große Limit-Order, verbergen die Größe eines einzelnen großen Händlers und legen den sichtbaren Teil nach der Füllung schnell nach.
+- Gegenüber dem Tape hat das Buch den Nachteil, dass es noch nicht ausgeführte Orders zeigt und deshalb manipulierbar ist, während das Tape die Vergangenheit darstellt.
 
 ## Funktionsweise
 
@@ -61,6 +80,9 @@ aktualisiert: 2026-12-18
 
 - Klassische Scalper lesen das Orderbuch über schnelle Verschiebungen der Markttiefe, die zeigen, wie Nachfrage und Angebot an wichtigen Preisniveaus stehen, und handeln darauf entschlossen.
 - Was für den Scalper das Signal aus dem Orderbuch ist, ist für den Investor Rauschen. Schon der kurzfristige Positionstrader, der Stunden bis wenige Tage hält, muss die kurzfristigen Muster übersehen, die das tägliche Brot des Scalpers sind.
+- Zuverlässig liegen diese Daten vor, wenn das Asset in einem zentralisierten Markt analysiert wird; für EUR/USD ist das der Future mit dem Ticker 6E.
+- Reicht das Kapital für diesen Future nicht, kann die Analyse am Future bleiben und die Ausführung über einen CFD bei einem Broker laufen, der kein Market Maker ist; der Micro-Future hat den Ticker M6E.
+- Die Preisbewegungen von Future 6E und CFD EURUSD sind praktisch dieselben, obwohl es verschiedene Märkte sind, wegen eines Arbitrageprozesses von Hochfrequenzalgorithmen, der systematisch zwischen beiden Märkten läuft.
 
 ## Regeln und Kriterien
 
@@ -80,6 +102,10 @@ aktualisiert: 2026-12-18
 - Ab einem bestimmten Anteil der Order oder Position am durchschnittlichen Ein-Minuten-Volumen stiegen die Chancen dramatisch, dass der Trade gegen ihn lief.
 - Größere Size in hochüberzeugten Ideen erhöhte die Sichtbarkeit und die Verwundbarkeit im Buch. Trefferquote und Profitabilität dieser Ideen lagen unter denen der randständigeren Trades.
 - Nach einer Serie kleiner Gewinner vergrößerte er die Positionen und wurde aus dem Buch herausgepickt, sodass die früheren Gewinne ausgelöscht wurden.
+- Market Maker mit Dealing Desk stellen den endgültigen Preis des Assets, wodurch der Prozess weniger transparent wird.
+- Können sie die Gegenseite der Kundengeschäfte übernehmen, entsteht ein Interessenkonflikt, weil der Broker verliert, wenn der Kunde gewinnt, und er alles tun wird, um sein Geschäft profitabel zu halten.
+- Ist der Markteigentümer zugleich Preissteller und Gegenpartei, ist der Retail-Trader dem Risiko ausgesetzt, dass Preisbewegungen manipuliert werden.
+- Eine Analyse in diesem Markttyp stützt sich auf Daten, die eine sinnvolle Darstellung des Gesamtmarktes sein können, aber nicht wirklich alle Preis- und Volumendaten repräsentieren.
 
 ## Beispiele
 

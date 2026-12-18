@@ -350,6 +350,15 @@ aktualisiert: 2026-12-18
 - Der 200-Tage-Durchschnitt ist eine langfristige Unterstützungslinie. Eine Aktie darunter gilt als in einem großen Abwärtstrend. Alle US-Indizes fielen im vierten Quartal 2007 unter diese Linie, die meisten NYSE-Aktien früher.
 - Fällt der Anteil der NYSE-Aktien über dieser Unterstützung unter 40 Prozent, ist ein Bärenmarkt signalisiert. Im August 2007 war diese Schwelle unterschritten.
 - Währungseffekte laufen direkter durch ausländische Aktien-ETFs als durch den lokalen Kassaindex. Erfolgreiche Tests der Unterstützung bei den iShares können deshalb ein ermutigenderes Bild geben als ein Bruch im Kassaindex.
+- Value Area High und Value Area Low wirken als Unterstützungs- und Widerstandsbereiche, weil an ihnen eine Interaktion erwartet wird.
+- Eine vollendete Auktion am unteren Ende einer Gleichgewichtszone zeigt fehlendes Interesse, dort zu handeln, und stützt die Annahme, dass der Preis die Zone nach oben verlassen kann.
+- Eine mögliche unvollendete Auktion an diesem unteren Ende, oft an einer Value-Area-Grenze und als abnormaler Schnitt sichtbar, legt nahe, das Aufwärtsszenario zurückzustellen, weil vor dem Anstieg ein Test dieser Zone wahrscheinlich ist.
+- Im Zweifel wird die Auktion als vollendet behandelt. Die vollendete Auktion ist ein Low Volume Node mit abnehmendem Handel zum Extrem.
+- Low Volume Nodes sind Zonen für Unterstützung und Widerstand, an denen Einstiege gesucht werden, weil fehlender früher Konsens auch künftig Ablehnung erwarten lässt.
+- Beim V-Turn liegen passive Orders über der Zone und blockieren die Bewegung. Anschließende Aggression bestätigt die Drehung und die Rückkehr in die vorherige Value Area. Prominente Dochte zeigen die Ablehnung.
+- In einer Wyckoff-Struktur sind Value Area High und Value Area Low die Niveaus, an denen der Test nach dem Ausbruch gesucht wird.
+- Liegt der Preis über der Value Area der vorherigen Session, ist das Value Area High dieses Profils das erste Niveau, an dem ein Test für die bullische Fortsetzung erwartet wird.
+- Frühere Balancezonen, die High Volume Nodes, ziehen den Preis an und halten ihn, weil der Konsens sich wiederholen soll.
 
 ## Funktionsweise
 
@@ -474,6 +483,11 @@ aktualisiert: 2026-12-18
 - Solange der Preis die Unterstützung nicht zurückverliert, ist der Bruch im Grundsatz als echt zu behandeln, auch wenn der nächste Impuls Zeit braucht.
 - Ein Shakeout ist in einer Range im unteren Teil, in einer Unterstützungszone, an passender Stelle, sofern er ein vorheriges Tief bricht.
 - No Supply wird in einer Range in der Unterstützungszone als Test des Shakeout gesucht.
+- Eine berührte Unterstützungslinie ist ohne statistische Studie kein Kaufsignal für sich.
+- Am Boden eines Aufwärtskanals oder einer Aufwärtstrendlinie ist die Lage allein kein ausreichender Kaufgrund.
+- Dort wird zuerst die Preisdynamik bestimmt, das Extrem abgewartet und dann eine Akkumulationsstruktur gesucht.
+- Nach einem Test der Hochs wird die Aufnahme der Short-Stops bestätigt, wenn der Preis Unterstützung findet und nicht weiter fallen kann.
+- Auf dem übergeordneten Chart an einem solchen Extrem kann die Zeitebene gesenkt werden, um die kleinere Akkumulation zu handeln, die die Wendung zum anderen Extrem erzeugt.
 
 ## Risiken und Grenzen
 

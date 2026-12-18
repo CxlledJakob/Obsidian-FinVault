@@ -23,6 +23,11 @@ aktualisiert: 2026-12-18
 ## Kernaussagen
 
 - Solche Algorithmen, die das ganze Geschäft nicht auf einmal zeigen, waren früher eher ausgefeilten algorithmischen Hedgefonds vorbehalten und stehen jetzt den meisten institutionellen Händlern zur Verfügung.
+- Eine Iceberg-Order zerlegt eine große Limit-Order in kleinere Portionen, um die wirkliche Größe der ursprünglichen Order zu verbergen.
+- Genutzt wird sie vor allem von institutionellen Händlern, die eine riesige Zahl Kontrakte in einer gegebenen Preisspanne passiv ausführen wollen, über Algorithmen mit dieser Technik, ohne den Preis gegen sich zu drehen.
+- Hinter einer solchen Order steht nur eine Quelle, ein einzelner großer Händler, nicht eine Ansammlung von ihnen.
+- An der Oberfläche liegt eine scheinbar normale Kontraktzahl, aber sie ist nur ein Teil einer viel größeren Order, und nach der Füllung dieses Teils legt die große Order schnell nach.
+- Das klarste Bild einer Übernahme: Viele aggressive Käufer drücken die ASK, alle diese Buy-Markets kreuzen die Sell-Limits des Icebergs, und der Preis darf nicht nach oben.
 
 ## Funktionsweise
 

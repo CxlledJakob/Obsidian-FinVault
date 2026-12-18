@@ -38,6 +38,44 @@ aktualisiert: 2026-12-18
 - Das Volume Profile misst Interesse über das an einer Preiszone gehandelte Volumen und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses akzeptiert wird.
 - Erfolgreiche elektronische Market-Maker sehen am Volumen je Preisniveau, wann höhere oder tiefere Preise Geschäft anziehen.
 - Das auf den Preisniveaus umgesetzte Volumen verankert ihre Wahrnehmung von Value und von Bewegungen weg von der Value.
+- Sehen die Teilnehmer den erkundeten Preis als fair an, kommt es zur Verhandlung zwischen ihnen.
+- Eine Zone der Effizienz oder des Gleichgewichts verbraucht mehr Zeit; eine Zone der Ineffizienz oder Imbalance verbraucht wenig Zeit.
+- Eine horizontale Entwicklung, die Trading Range, steht für Akzeptanz in dieser Zone: Preis und Value fallen nach Ansicht der Teilnehmer zusammen.
+- Akzeptanz eines neuen Gebiets liegt vor, wenn der Preis sich hält, also Zeit verbraucht, und Kontrakte zwischen Käufern und Verkäufern getauscht werden; das zeigt sich als gewisse Lateralisierung des Preises.
+- Der Preis läuft voraus; die Zeit bestätigt die Akzeptanz als Erstes, das Volumen als Letztes.
+- Über den Preis entdeckt der Markt neue Niveaus, der Zeitverbrauch deutet auf eine gewisse Akzeptanz im neuen Gebiet, und das entstehende Volumen bestätigt, dass die Teilnehmer dort eine neue Value-Zone geschaffen haben, in der sie bequem handeln.
+- Jede vertikale Entwicklung endet, wenn der Preis eine Zone erreicht, in der wieder Einigkeit unter den Teilnehmern besteht.
+- Die fairste Value liegt in der Mitte der Gleichgewichtsrange; die Extreme darüber und darunter sind unfair oder nicht akzeptiert.
+- Alle horizontalen Entwicklungen enden, wenn über den Wert keine Einigkeit mehr besteht.
+- Die Value Area zwischen Value Area High und Value Area Low gehört zur ersten Standardabweichung und umfasst genau 68,2 Prozent des im Profil gehandelten Gesamtvolumens; sie ist der meistgehandelte Bereich und gilt als Akzeptanzzone.
+- Eine unvollendete Auktion erscheint als High Volume Node am Ende des Profils, zeigt Interesse, dort zu handeln, und legt einen späteren Besuch des Preises nahe, wenn er sich zuvor entfernt hat.
+- Beim späteren Besuch einer unvollendeten Auktion ist die Absicht zu prüfen: die Auktion kann beendet werden und drehen, oder der Handel läuft in dieser Richtung weiter.
+- Im Market Profile beginnt die unvollendete Auktion, Poor High und Poor Low, an einem Ende mit mindestens zwei TPOs; die vollendete Auktion ist ein einzelner TPO, ein Single Print.
+- Je länger der Preis von einer Akzeptanzzone entfernt war, desto geringer ist ihre Bedeutung. Die unmittelbar vorherige Gleichgewichtszone wird bei einer Imbalance zuerst berücksichtigt, weil sie den gegenwärtigen Value am besten darstellt.
+- Liegt keine andere Referenz vor, bleibt eine ältere Akzeptanzzone brauchbar; die unmittelbarsten Gleichgewichtszonen sucht der Markt zuerst.
+- Im Market Profile ist Ablehnung an einem Niveau 1 TPO, und 2 oder mehr TPOs beginnen Akzeptanz darzustellen. Diese Regel nimmt die Ermessensspanne heraus, die beim Volume Profile bleibt.
+- Der Zeitverbrauch in einer Zone ist ein unbestreitbares Zeichen von Akzeptanz und damit von Value-Aufbau.
+- Eine Anhäufung von TPOs zeigt, dass der Preis lange auf diesem Niveau verbracht hat. Eine Anhäufung von Volumen zeigt, dass dort viele Kontrakte getauscht wurden. Das meistgehandelte Niveau muss nicht das Niveau mit der meisten Zeit sein.
+- Im balancierten Markt gilt ein Preis unter dem VWAP als günstig und über ihm als teuer. Wird der Markt einseitig unbalanciert, stellt der VWAP keine Effizienz mehr dar, weil sich die Value-Wahrnehmung geändert hat.
+- Ein P-förmiges Profil entsteht, wenn Käufer den Preis mit relativer Leichtigkeit nach oben schieben, bis Verkäufer erscheinen und eine Rotationszone hoher Beteiligung die Profilglocke bildet.
+- Gesundheit einer bullischen Bewegung zeigt sich daran, dass die Value Areas und damit die VPOCs der Sessions immer höher entstehen. Der Value wird in den neuen Handelszonen akzeptiert, und der Trend setzt sich wahrscheinlich fort.
+- Gesundheit eines Abwärtstrends zeigt sich an immer tiefer liegenden Value Areas der Sessions, also an der Akzeptanz der tieferen Preise.
+- Überlappen mehrere Value Areas oder wandern einige gegen die Trendrichtung, verliert die Bewegung ihre bisherige Dynamik, und der Preis konsolidiert.
+- Wichtiger als das ideale Muster ist die Entwicklung der Value-Erzeugung, also die Rotation der Value Areas. Value über der vorherigen Zone stellt die Gesundheit der bärischen Bewegung infrage.
+- Überlappende Value Areas an den zwei Tagen nach einem P-Profil zeigen die Akzeptanz dieser Preise durch die große Mehrheit der Teilnehmer.
+- Die Musterimplication ist Ablehnung plus Rückkehr in die Value Area, unabhängig davon, wann die Imbalance auftritt. Ein Schluss außerhalb der Value Area am Sitzungsende ist dafür weniger brauchbar.
+- Alle kumulativen und distributiven Schemata tragen diese Änderung der Value-Wahrnehmung in sich, und die Drehmuster P und b werden mehr oder weniger deutlich sichtbar.
+- Das aktuelle VPOC-Niveau ist die Übereinkunft beider Seiten über den Wert des Assets. Eine VPOC-Wanderung ist eine Value-Zone, in der der Preis wegen des hohen Handels akzeptiert wurde.
+- Eine VPOC-Wanderung legt definitionsgemäß neue Akzeptanz auf diesen Preisniveaus nahe, weil dort mehr Kontrakte gehandelt wurden und die Wanderung deshalb stattfand.
+- Ein Wechsel in der Wertwahrnehmung entsteht nur, wenn Preis, Zeit und Volumen zusammenstimmen. Preisfindung und Volumen ohne den bestätigenden Zeitverbrauch reichen nicht.
+- Verlässt der Preis eine Value-Zone und erzeugt Akzeptanz, wird die Richtung des vorherigen Ausbruchs zur wahrscheinlichsten Richtung.
+- Schließt die Session fern der Wanderungsniveaus, bleibt die Aktion trotz der zwischenzeitlich höheren Kontraktzahl eine Ablehnung, weil die folgende Reaktion den Wertwechsel umkehrt.
+- Nach dem Ausbruch aus einer Value Zone wird Akzeptanz an den neuen Niveaus abgewartet; sie zeigt sich zunächst als Seitwärtsbewegung außerhalb der Range.
+- Zusätzliche Stärke für das Akzeptanzszenario gibt die Wanderung des VPOC in dieses neue Gebiet oder die Bildung eines neuen VPOC, möglicherweise der einer späteren Session.
+- Diese Wanderung oder Neubildung steht zunächst für Akzeptanz, die Aktion muss aber noch bestätigt werden.
+- Der letzte Fingerabdruck der Akzeptanz ist das Ausbleiben des Wiedereintritts in die Value Area und in die Range.
+- An diesem Punkt hat sich die Wertwahrnehmung aus Preis, Zeit und Volumen geändert, und die Wahrscheinlichkeit liegt in der Fortsetzung zugunsten der Ausbruchsbewegung.
+- Der Zeitverbrauch nach dem Ausbruch darf nicht übermäßig sein: genug, um einen neuen VPOC oder dessen Wanderung zu erzeugen, und sobald das geschieht, soll der Preis die Trendbewegung beginnen.
 
 ## Funktionsweise
 
@@ -110,12 +148,19 @@ aktualisiert: 2026-12-18
 - Wird der Preis außerhalb der Balance-Area akzeptiert, werden die Trades in Richtung der neuen Aktivität gelegt.
 - Ob ein Ausbruch echt ist, entscheidet sich daran, ob der Preis auf der anderen Seite des Niveaus hält.
 - Solange der Preis das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn es dauern kann, bis ein neuer Impuls in Ausbruchsrichtung folgt.
+- Bullische Kontrolle über der Value Area muss durch Akzeptanz des Ungleichgewichts bestätigt werden. Scheitert der Preis über dem Value Area High und tritt wieder ein, ist die bullische Preisfindung nicht akzeptiert.
+- Nach dem Ausbruch einer Value-Zone muss der Preis auf den neuen Handelsniveaus Akzeptanz gewinnen. Das zeigt sich zunächst als Seitwärtsbewegung außerhalb der Range.
+- Zusätzliche Stärke für das Akzeptanzszenario gibt die Wanderung des VPOC in dieses neue Gebiet.
+- Ist der wirksame Bruch der vorherigen Gleichgewichtszone bestätigt, trägt die Akzeptanz auf diesen neuen Niveaus den Handel in diese Richtung.
+- Die zugrunde liegende Logik der Wyckoff-Prinzipien ist die Auktionstheorie, also Akzeptanz und Ablehnung bestimmter Gebiete.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Im Pfund/Dollar vom 3. August 2020 beginnt der Markt am aktuellen Tag zu lateralisieren und erzeugt in diesem Gebiet neuen Value. Das ist ein Signal der Akzeptanz der vorherigen Distribution und ein weiterer Input für das bärische Szenario.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 startet der Preis innerhalb der Value Area des Vortags und läuft seitwärts. Die sehr ähnlichen Bewertungen der gerade handelnden Akteure erzeugen eine fortlaufende Rotation um die zentrale Zone.
 
 ## Unterschiedliche Quellenpositionen
 

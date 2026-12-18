@@ -32,6 +32,7 @@ aktualisiert: 2026-12-18
 - Ein Beispiel: eine Bank handelt Zinsfutures, um ihr Kreditportfolio abzusichern, und ein Lebensmittelverarbeiter handelt Weizenfutures, um die Risiken des Getreidekaufs auszugleichen.
 - Hedging bedeutet, eine Futures-Position zu eröffnen, die der eigenen Position in der physischen Ware entgegengesetzt ist.
 - Hedging heißt, eine gleichwertige Position in der entgegengesetzten Richtung zu einer Position einzugehen, die man bereits im Kassamarkt hält.
+- Hedging ist die Ausführung von Finanzgeschäften, die Risiko aufheben oder verringern, durch Kauf oder Verkauf eines Produkts, das mit dem abzusichernden Asset korreliert.
 
 ## Kernaussagen
 
@@ -574,6 +575,16 @@ aktualisiert: 2026-12-18
 - Den VIX kann man über eine Exchange-Traded Note kaufen, um sich gegen einen fallenden Aktienmarkt abzusichern.
 - TIPS bieten Anleihehaltern zusätzlichen Schutz, indem die Kapitalzahlungen an die Inflation angepasst werden.
 - Gold und TIPS liefen von Anfang 2010 bis Anfang 2012 eng zusammen und dienten als Inflationsschutz gegen die Möglichkeit, dass die ungewöhnlich lockere Haltung der Fed und anderer Zentralbanken am Ende zu höherer Inflation führt.
+- Diese Händler kümmert die Preisrichtung nicht, weil sie nicht das Kerngeschäft ihres Unternehmens ist. Sie handeln ohne direktionale Absicht und mit längerfristiger Sicht.
+- Die traditionellste Form ist das produzentenorientierte Hedging: eine Fluggesellschaft kauft Öl-Futures, um die Treibstoffkosten auszugleichen.
+- Ein großes internationales Import- und Exportunternehmen kauft Devisen, um sich gegen mögliche Preisänderungen abzusichern.
+- Market Maker fallen in diese Kategorie, weil sie je nach Bedarf an den Markt gehen, um ihre Gesamtpositionen risikoneutral zu halten.
+- Anders als Hedger, die das Risiko verringern, übernehmen spekulative Händler Risiko, wenn sie Positionen eröffnen, und nur sie treten mit dem direktionalen Ziel an, auf einer Seite Druck auszuüben.
+- Die übrigen Geschäfte haben andere Absicht und erscheinen am Ende trotzdem im Preis.
+- Nicht jeder Handel ist spekulativ; hinter den meisten Trades steht kein direktionales Interesse.
+- Zu den direktionalen Teilnehmern gehören Hedge Funds, Fonds, Trading-Firmen und allgemein Institutionen, die über verschiedene Zeitebenen und auch über Hochfrequenzalgorithmen handeln; sie sind die aktivsten und suchen Liquiditätszonen, weil ihr Volumen eine Gegenpartei braucht.
+- Die Vorstellung, alle Institutionen seien profitabel, trifft nicht zu; viele sind bevorzugte Opfer, weil sie signifikantes Volumen bewegen und möglicherweise einen unsoliden Ansatz haben.
+- Manche Optionshändler gehören dazu, weil sie bei einer großen offenen Optionsposition wahrscheinlich auch den Futures-Markt aufsuchen, um sie nötigenfalls zu verteidigen.
 
 ## Funktionsweise
 

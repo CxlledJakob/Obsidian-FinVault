@@ -52,6 +52,17 @@ aktualisiert: 2026-12-18
 - Die Oversold-Linie, parallel am Tief zwischen den zwei Hochs der Supply Line verankert, bildet mit der Supply Line einen absteigenden Kanal, der einen fallenden Markt anzeigt.
 - Trendlinien funktionieren auf Verhältnis-Charts sehr gut.
 - Das fallende Verhältnis aus S&P 500 und Treasury-Kurs war ab 2000 von zwei abwärts geneigten parallelen Trendlinien eingefasst. Es prallte Anfang 2009 von der unteren Linie ab und müsste die obere durchbrechen, um eine große Verschiebung zurück zu Aktien zu signalisieren.
+- Geneigte Wyckoff-Strukturen sind Kanäle: die Tiefs und Hochs der Phasen A, B und C werden verbunden, indem ein Ende gezeichnet und die Linie am gegenüberliegenden Ende geklont wird.
+- Der Kanal soll praktisch die gesamte Preisaktion enthalten; je mehr Berührungen die Extreme haben, desto stärker wird die Struktur respektiert.
+- Perfekte Preisberührungen sind nicht nötig; die Extreme dürfen als Zone bestimmter Breite verbunden werden, solange der Zusammenhang ins Auge fällt.
+- Die Identifikation ist subjektiv: die Struktur muss sehr visuell sein, nicht erzwungen, und den größten Teil der Preisaktion enthalten.
+- Aufwärtsneigung legt Stärke und größere Käuferkontrolle nahe, Abwärtsneigung Schwäche und größere Verkäuferkontrolle.
+- Mental lässt sich ein geneigtes Beispiel zur Horizontalen drehen; Verhalten, Events und Phasen entwickeln sich identisch, nur die anfängliche Kontrolle unterscheidet sich.
+- Die Grenzen der Phase A werden zuerst horizontal gezogen; erst wenn Phase B diese Extreme verlässt, wird der geneigte Kanal geprüft.
+- Horizontale Niveaus bleiben neben dem Kanal gültig, weil der Preis in die ursprüngliche Struktur zurückkehren kann und sie mehr Vertrauen geben.
+- Vier Kanäle sind möglich: Akkumulation aufwärts, Akkumulation abwärts, Distribution abwärts und Distribution aufwärts.
+- In der abwärts geneigten Akkumulation fluktuiert der Preis zwischen oberem und unterem Extrem des Kanals, bis ein Fehlschlag den Boden nicht mehr besucht.
+- In der abwärts geneigten Distribution ist der bärische Kanal die Form, an deren Extremen der Preis abprallt, ohne Shortening of the Thrust und ohne strukturellen Fehlschlag.
 
 ## Funktionsweise
 
@@ -105,6 +116,13 @@ aktualisiert: 2026-12-18
 - Nahe der Oberseite des Aufwärtskanals, der vom Tief der vorigen Korrektur gezogen ist, fehlt noch der Beleg, dass das Angebot die Nachfrage überwunden hat.
 - Überschreitet der Preis den oberen Teil des aufsteigenden Kanals, liegt Overbought vor; ist die Beschleunigung zu schnell, folgt allgemein eine abwärts gerichtete Korrektur.
 - Fällt der Preis unter den tiefsten Punkt des aufsteigenden Kanals, liegt nach diesem Abschnitt Oversold vor; ein zu schneller Abwärtstrend lenkt den Preis allgemein in eine aufwärts gerichtete Korrektur.
+- Ein klarer bullischer Kanal belegt Käuferkontrolle, ein klarer bärischer Kanal zwischen zwei Extremen Verkäuferkontrolle.
+- Besucht der Preis beide Extreme des Kanals, wird unter dem Prinzip der Fortsetzung am unteren Extrem ein Kauf in Richtung eines neuen Aufwärtsimpulses gesucht.
+- Die sinnvollsten Orte liegen an den Extremen; die Lage am Kanalboden allein ist kein Kaufgrund.
+- Die Kraft der Kanallinien endet bei Stimmungsfußabdruck und Richtungsvoreingenommenheit.
+- An der interessanten Lage wird auf eine Akkumulations- oder Distributionsstruktur gewartet, statt direkt zu handeln.
+- Liegt der Preis auf dem übergeordneten Chart an einem Extrem, das eine Wendung zum gegenüberliegenden Extrem nahelegt, wird die Zeitebene gesenkt, um die kleinere Struktur zu handeln, die diese Wendung erzeugt.
+- Die Vorhersagekraft des Kanals für sich überzeugt wenig.
 
 ## Risiken und Grenzen
 

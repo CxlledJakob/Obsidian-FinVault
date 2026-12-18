@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Level-II-Daten
@@ -21,6 +21,8 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Orderbuch-Software dieser Art hat nur Level II der Tiefe, und die meisten Märkte können nur zehn Liquiditätsebenen über und unter dem aktuellen Preis zeigen.
+- Jenseits dieser zehn Ebenen liegt weiterhin Liquidität, sichtbar aber nur für wen Level III hat, vor allem die Liquiditätsprovider.
 
 ## Funktionsweise
 

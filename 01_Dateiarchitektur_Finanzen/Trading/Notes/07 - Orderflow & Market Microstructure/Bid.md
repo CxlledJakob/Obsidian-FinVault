@@ -55,6 +55,23 @@ aktualisiert: 2026-12-18
 - Dieses Muster ist derselbe Grad von Distribution, den Wyckoff auf den Tape-Reading-Charts beobachtete.
 - Das Bid ist das Gebot des Käufers: Die Nachfrage bietet eine bestimmte Menge zu einem bestimmten Preis.
 - Der höchste Preis in der BID-Spalte heißt Best BID und ist der beste Preis, zu dem das Wertpapier verkauft werden kann.
+- Die BID-Spalte ist der Teil des Orderbuchs, in dem Käufer ihre Limit-Kauforders platzieren und Verkäufer ihre Verkaufsorders matchen.
+- Aggressive Verkäufer mit Eile greifen den Best BID an, wo die Limit-Orders liegen.
+- Käufer erzeugen Nachfrage, indem sie ihre Orders im BID liegen lassen.
+- Zieht sich die Nachfrage zurück, sinkt die Zahl der Kontrakte im BID, und der Preis kann mit sehr wenig Verkaufsinitiative fallen.
+- Es gibt nicht einen einzigen Preis, sondern Kauf- und Verkaufspreis; der Ausführungsmechanismus bestimmt den Preis.
+- Sell-Market kreuzt Buy-Limit und erscheint im BID, weil der aggressive Verkauf initiiert hat.
+- Eine Kreuzung im BID ist immer Sell-Market mit Buy-Limit, aber die Absicht dahinter ist nicht erkennbar.
+- Nicht alles im BID ist Verkauf mit der Absicht, Verkaufsdruck zu erzeugen.
+- Das manuelle Schließen eines Longs per Sell-Market und der Sell-Stop als dessen Stop-Loss erscheinen im BID.
+- Der Take-Profit eines Shorts ist eine Buy-Limit-Order und erscheint im BID.
+- Im BID stehen die wartenden Kauforders; jenseits der angezeigten Ebenen liegt weitere Liquidität, die nur Level III sieht.
+- Eine Kreuzung im Bid ist immer ein Sell Market gegen ein Buy Limit.
+- Nicht alles, was in der Bid-Spalte erscheint, ist Verkauf mit der Absicht, Verkaufsdruck aufzubauen.
+- Die Annahme, alles im Bid habe eine Verkaufsinitiative, ist die Hauptfehlerquelle der Orderflow-Analyse; die Software kann die Absicht hinter der Kreuzung nicht kennen.
+- Der Stop Loss einer Kaufposition, Sell Market, gekreuzt mit dem Take Profit einer Verkaufsposition, Buy Limit, erscheint im Bid, obwohl beide draußen sind und kein neuer Verkaufsdruck entsteht.
+- Wenig Nachfrage im Bid, also wenige Buy Limits, lässt wenige aggressive Verkäufe den Preis nach unten bewegen, nachdem passive Verkäufe aggressive Käufe im Ask blockiert haben.
+- Orders aus Hedging, Spekulation und Arbitrage erscheinen ebenfalls im Bid, und nicht alle haben eine direktionale Absicht.
 
 ## Funktionsweise
 
@@ -66,6 +83,10 @@ aktualisiert: 2026-12-18
 - Beim Ticking liegt die Kauforder auf dem Best Bid plus einem Tick.
 - Beim Flipping auf Märkten mit Zeitpriorität wird eine große Buy-Limit-Order auf den Best Bid gelegt, um Kaufdruck vorzutäuschen, und nach Füllung der kleinen Gegenseite sofort storniert.
 - Die Lage jeder Transaktion näher am Best Bid oder am Best Offer, über die Zeit summiert, zeigt den Grad dringlicher Akkumulation oder Distribution.
+- Käufer lassen Nachfrage passiv auf dem BID liegen. Verkäufer greifen das BID mit Market-Orders an.
+- Die Verkaufs-Übernahme erscheint als starke Aktivität in der BID-Spalte: angreifende Verkaufsorders werden mit Kauf-Limit-Orders gematcht, und der Preis kann nicht fallen.
+- Große Trades in der BID-Spalte sind objektiv die Ausführung aggressiver Sell-Market-Orders.
+- Bärische Kontrolle wird an Imbalances in der BID-Spalte auf einer bärischen Kerze mit hohem Volumen und Schluss im unteren Drittel gelesen.
 
 ## Voraussetzungen
 
@@ -96,6 +117,7 @@ aktualisiert: 2026-12-18
 ## Beispiele
 
 - Im Paarbeispiel hat X einen wahren Bid von 100 Dollar, während Y einen wahren Ask von 105 Dollar hat.
+- Im Beispiel mit 400 Prozent wurden im BID viermal so viele Kontrakte gehandelt wie im diagonal gegenüberliegenden ASK-Niveau.
 
 ## Unterschiedliche Quellenpositionen
 

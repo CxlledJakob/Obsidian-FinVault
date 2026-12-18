@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Change of Character
@@ -43,6 +43,22 @@ aktualisiert: 2026-12-17
 - Der erste Change of Character entsteht in Phase A, wenn der Preis aus einem Aufwärtstrendumfeld in ein Konsolidierungsumfeld wechselt.
 - Der zweite Change of Character verläuft vom Hoch der Phase C zum Tief des SOS und führt den Preis aus der Konsolidierung in ein Abwärtstrendumfeld.
 - Die Major Sign of Weakness ist die bärische Bewegung nach dem Upthrust After Distribution, die den Boden der Range erreicht und einen Change of Character erzeugt.
+- Ein Change of Character ist hier der objektive Stopp der Trendbewegung und die Wanderung vom Trend in die Seitwärtsphase, auch wenn Climax, Reaction und Test nicht eindeutig identifizierbar sind.
+- Die ersten vier Stop-Events der Phase A müssen nicht einzeln erkannt werden; entscheidend ist die Aktion als Ganzes, dass der Markt den Trend angehalten und die Lateralisierung begonnen hat.
+- Ein Change of Character liegt vor, wenn der Preis von einem Trendzustand in einen seitlichen Zustand übergeht und eine Ursache aufgebaut wird, die eine Wirkung haben wird; dieser Kontext hinter der Preisaktion ist das Maßgebliche.
+- Ob dieselbe Folge als BC, AR und ST beschriftet werden könnte, ist nicht das Relevante.
+- Lehrbuchstrukturen erscheinen laufend; die Lesart der Methodik ist ergiebiger, als nur auf das perfekte Phasenbild zu warten.
+- Ab einem gewissen Verständnis liegt der Fokus auf der Preisdynamik und nicht auf den Labels.
+- Labels werden geändert, weil jede Bewegung von der folgenden Preisaktion bestätigt oder verworfen werden muss; was die Bewegung nahelegt, bestimmt die Aktion, die ihr folgt.
+- Der Gegenwart kommt die größte Bedeutung zu, dem unmittelbar Vorhergehenden die zweitgrößte.
+- Ein Szenario bleibt nicht dauerhaft aktiv, weil der Markt nicht statisch ist und in jedem Moment ununterbrochen neue Daten eintreffen.
+- Ein potenzieller Spring ohne auch nur eine bullische Bewegung mit etwas Stärke, mindestens ein kleineres Sign of Strength, wird zum Schwächetest umbewertet; ein neues Tief danach trägt das Label eines einfachen Tests.
+- Überlappende Value Areas und Value Areas, die gegen die bisherige Trendrichtung wandern, zeigen eine Konsolidierung und können einen Change of Character ankündigen.
+- Nach Wyckoff ist dann oft schon ein Seitwärtsprozess erkennbar. Die Spuren der Struktur werden analysiert, um die Richtung der nächsten Imbalance zu bestimmen.
+- Erscheint in einem Abwärtstrend mit immer tieferen Value-Zonen ein bP-Muster, hat sich die Value-Wahrnehmung geändert. Zumindest vorübergehend will der Markt nicht mehr zu tieferen Preisen handeln, und ein Aufwärtstrend kann beginnen.
+- Nach einem P-Profil setzt ein Change of Character ein, und der Markt beginnt einen Rotationsprozess. Die Value Areas der folgenden zwei Tage überlappen und zeigen Akzeptanz, bevor ein b-Profil die bärische Imbalance auslöst.
+- Im Protokoll nach einer VPOC-Wanderung gehört zum Change of Character eine übermäßige Seitwärtsphase ohne die Fähigkeit, in der bisherigen Richtung weiterzulaufen, zusammen mit einer impulsiven Bewegung in die Gegenrichtung.
+- Value über der vorherigen Zone, auch ohne ideales Muster, stellt die Gesundheit der vorherigen Bewegung infrage und kann der Beginn der geänderten Wahrnehmung sein.
 
 ## Funktionsweise
 
@@ -61,6 +77,9 @@ aktualisiert: 2026-12-17
 - Das heißt, die Dynamik der Gegenrichtung zu brechen, etwa eine Trendlinie oder einen vorherigen Pivotpunkt.
 - Die beste Absicherung liegt vor, wenn die Kerze über einem vorherigen Pivotpunkt schließt und zugleich die laufende Abwärtsdynamik bricht; dann können die Einstiegsorders gelegt werden.
 - Der Markt kann sich noch ändern; wer nicht den Schluss der Kerze abwartet, setzt sich den Problemen aus, die daraus folgen.
+- Im Umkehrprotokoll nach der VPOC-Wanderung ist der Change of Character die übermäßige Lateralisierung ohne Fähigkeit, in der bisherigen Richtung weiterzulaufen, plus eine impulsive Bewegung in die Gegenrichtung.
+- Erst mit diesem Change of Character wird eine operative Umkehridee aufgestellt.
+- Im Intraday-Beispiel mit Muster b folgt auf VPOC-Wanderung, Rotation ohne Kontinuität und Zeitverbrauch der Change of Character als Aufwärts-Imbalance, danach der Test der alten VPOC-Zone für den Long-Einstieg.
 
 ## Risiken und Grenzen
 

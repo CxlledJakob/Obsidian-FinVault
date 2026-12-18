@@ -233,6 +233,79 @@ aktualisiert: 2026-12-18
 - Er sucht die frühesten Phasen, in denen überbewertete Unternehmen distribuiert werden, und kauft oder verkauft nicht allein, weil etwas sich bewegt oder fehlbewertet ist.
 - Wird ein Short nicht distribuiert, ist er aus dem Trade.
 - Sobald die Kennzahlen für die Shorts keine deutliche Distribution mehr anzeigen, fährt er die Wetten zurück.
+- Damit der Preis fällt, muss eine Distribution stattgefunden haben; die Form dieses Prozesses ist nicht das Entscheidende.
+- Distributionsprozesse können durch das Wechselspiel von Angebot und Nachfrage auf unendlich viele Arten entstehen und müssen dem Lehrbuchschema nicht entsprechen.
+- Eine gescheiterte Distribution ist stets eine Akkumulationsstruktur.
+- Sie liegt vor, wenn die Spuren für die Verkäufer sprechen, ein potenzieller Upthrust und ein echter bärischer Ausbruch entstehen, im Test nach dem Bruch aber aggressives Kaufen eintritt und die Struktur zur Akkumulation rotiert.
+- Gehandelt wird in Richtung des letzten Ungleichgewichts, also short nach einem Upthrust.
+- Zeigen die Spuren von Anfang an distributionelle Merkmale und steht der Preis an potenziellem bärischem Ausbruch und potenziellem Spring, bevorzugt der Kontext den bärischen Ausbruch, weil das Ungleichgewicht während der Range schon latent war.
+- Der Händler, der nur die Shocks an den Extremen handelt, nimmt in diesem Fall die entgegengesetzte Seite.
+- Distributionsprozesse können je nach Gleichgewicht oder Ungleichgewicht zugunsten von Käufern oder Verkäufern anders ablaufen; der Marktzustand bestimmt den Strukturtyp.
+- Die abwärts geneigte Distribution ist die distributive Struktur mit der größten Schwäche: nach den ersten Stopp-Events laufen fallende Hochs und Tiefs in einem bärischen Kanal, dessen Extreme der Preis respektiert.
+- Gegenüber der ebenfalls abwärts geneigten Akkumulation fehlen hier der Momentumverlust des Shortening of the Thrust und jeder strukturelle Fehlschlag.
+- Sie ist subjektiv schwer zu shorten, weil der Preis relativ tief wirkt; die Lesart soll diese Subjektivität ersetzen.
+- Wegen fast totaler Verkäuferkontrolle läuft der Preis sehr schnell; wer das bärische Ungleichgewicht gelesen hat und den Einstieg verpasst, steht wenigstens nicht kaufend auf der falschen Seite.
+- Charakteristische Spuren sind großes Volumen über die ganze Phase A, ungewöhnliche Volumenspitzen in Phase B und durchgehend überwiegende bärische Weis-Wellen.
+- Der Preis positioniert sich unter dem High Volume Node; der folgende Aufwärtsrücksetzer testet diese Zone, lässt den Last Point of Supply und erzeugt von dort den bärischen Ausbruch.
+- Der Upthrust After Distribution am VPOC, dem meistgehandelten Preis der Range, in Konvergenz mit der Oberseite ist der ideale Ort für einen Short-Trigger.
+- Die aufwärts geneigte Distribution zeigt zunächst Hintergrundstärke durch steigende Hochs und Tiefs, bis die Verkäufer die Struktur distributiv drehen.
+- Neue Hochs mit wenig Distanz zum vorigen Hoch und ein Fehlschlag, der die Oberseite nicht erreicht, legen nahe, dass die Kontrolle zu den Bären rotiert.
+- Klimatisches Volumen mitten in der Range ist ein Warnzeichen, weil es in kumulativen Schemata in der Regel nicht erscheinen soll, und eine Spur zugunsten bärischer Kontrolle.
+- Wird der Preis auf dem Test der Phase C aus der Value Area des Composite-Profils abgewiesen, hat der Markt kein Interesse, höher zu handeln.
+- Nach einem Rutsch unter den VPOC mit großer bärischer Weis-Welle ist der Richtungs-Bias klar genug für eine Short-Idee; der folgende Test sucht die Konfluenz aus gebrochener Struktur und VPOC für die Fortsetzung in Phase E.
+- Erreicht der Test der Phase C die Oberseite und schüttelt alle Hochs aus, stärkt das das bärische Szenario zusätzlich.
+- Volumenspitzen in Phase C können eine zunächst starke Aufwärtsneigung auflösen und blockieren.
+- Es gibt aufwärts geneigte Distribution auch ohne extremen Shakeout.
+- Kopf-Schulter, Keile, Dreiecke und andere ungewöhnliche Formen lassen sich im Nachhinein als Distributionsranges beschriften; das ist operativ ungültig, weil die Beschriftung vergangener Charts in Echtzeit nicht handelbar ist.
+- Der Vorteil liegt darin, auf klassische Strukturen mit strikter Event- und Phasenfolge zu warten und zugleich die besondere Marktbedingung zuzulassen.
+- Eine V-förmige, hypodermische Drehung im Nachhinein zu beschriften, hilft nicht, wenn sie in Echtzeit nicht handelbar ist.
+- Theorie und Praxis gehen in Echtzeit oft nicht zusammen; dafür braucht die Lesart einen ausreichend offenen Blick.
+- In Echtzeit lässt sich nicht erkennen, ob die Range Distribution oder Akkumulation ist; bestätigt wird das erst bei voller Entwicklung, wenn Ursache und Wirkung vollständig vorliegen.
+- Der Einstieg muss vor der vollen Entwicklung der Wirkung liegen; abgeschlossene Charts der Vergangenheit kommen dafür zu spät.
+- Szenarien werden bedingt mit dem Wort potenziell formuliert.
+- Im Distributionsbeispiel zeigt der Test am Boden, gelesen als Secondary Test in der Funktion eines Sign of Weakness, zusammen mit der Unfähigkeit, einen Test am oberen Ende zu entwickeln, viel Schwäche.
+- In diesem Fall entwickelt der Markt am wahrscheinlichsten ein LPSY als Testevent der Phase C.
+- Ein Secondary Test am unteren Ende oder unter dem unteren Ende zeigt zugrunde liegende Schwäche; ein Test am unteren Ende in Phase B zeigt Schwäche und, weil er früh liegt, große Marktschwäche.
+- Test an einem Ende und strukturelles Scheitern am anderen kennzeichnet Schemata, die den Trend aus der Range ohne vorherigen Shakeout an den vollen Enden starten.
+- In Distributionsprozessen lassen sich während der Range hohe oder ungewöhnliche Volumen identifizieren; das ist ein allgemeines Muster und gilt nicht immer.
+- Diese Schemata entwickeln sich tendenziell viel schneller als kumulative, mit großen Preisschwankungen und hohem, konstantem Volumen.
+- Die kürzere Dauer zwingt die Transaktionen zu einer gewissen Geschwindigkeit; die Dringlichkeit zu verkaufen erzeugt die rasche Entwicklung und die hohe Volatilität, während Akkumulation Zeit verbraucht, bis die Bestände erschöpft sind.
+- Auf einen potenziellen Upthrust After Distribution soll idealerweise ein Move mit starkem bärischem Momentum folgen, der die Tiefs der Struktur bricht und die distributive Entwicklung fortsetzt.
+- Bricht dieser Move die Struktur nicht, wird wenigstens verlangt, dass er das Tief erreicht und als kleineres Sign of Weakness stehen bleibt; sonst zeigt der Markt zugrunde liegende Stärke, und der Shakeout ist fraglich.
+- Auf niedrigeren Zeitebenen erscheint der Intentionalitätsmove als Folge tieferer Hochs und tieferer Tiefs.
+- Entsteht dort, wo eine kleine Akkumulation als BUEC der großen Struktur erwartet wird, stattdessen eine kleine Distribution, aktiviert das das Short-Szenario, und die kleine Struktur steht in der Funktion des Upthrust der großen.
+- Steigt der Markt in Phase E nach einer Akkumulation, kann ein distributives Muster als Buying Climax wirken, und dessen Wirkung als Automatic Reaction der höheren Zeitebene.
+- Bei der ersten Identifikation werden niedrigere Zeitebenen priorisiert, danach höhere, wenn der Preis es sagt.
+- Während der Effektbewegung dienen niedrigere Zeitebenen dazu, der Bewegung mit kleinen Strukturen beizutreten und das Stoppen des Trends zu erkennen.
+- Kleine Gegentrendstrukturen bleiben kurze Bewegungen, passend zur entwickelten Struktur.
+- Akkumulation und Distribution laufen in den Gleichgewichtsperioden, in denen der Markt den größten Teil seiner Zeit verbringt und auf die die Wyckoff-Methode ihren Fokus legt.
+- Für einen Trend als Wirkung muss zuerst eine Ursache vorliegen, und diese Ursache ist Akkumulation oder Distribution.
+- Die Umkehr einer Aufwärtsbewegung verbindet nachlassendes Kaufinteresse, den ersten passiven Verkauf großer Akteure und die aggressive Verkaufsinitiative.
+- Dieses Dreischritt-Protokoll aus Exhaustion, Absorption und Initiative ist Distribution, unabhängig vom Zeitmaßstab.
+- Alle horizontalen Entwicklungen enden, wenn die Teilnehmer über den Wert nicht mehr einig sind, und die folgende vertikale Bewegung kann die Fortsetzung oder die Umkehr des vorherigen Trends sein.
+- Ein P-förmiges Profil ist kennzeichnend für bullische Bewegungen und steht für künftige distributive und reakkumulative Schemata.
+- Es zeigt Stärke der Käufer, die den Preis mit relativer Leichtigkeit nach oben schieben, bis Verkäufer zu erscheinen beginnen.
+- Die Muster b und P entsprechen den ersten drei Phasen aus Steidlmayers frühen Studien und den Phasen A und B der Strukturbildung. Sie zeigen das Anhalten des vorherigen Trends und den neuen Seitwärtskontext.
+- Das P-Profil besteht aus zwei Teilen: zuerst die Aufwärts-Imbalance, danach die Rotation. Läuft der Prozess umgekehrt, zuerst Rotation und dann Abwärtstrend, sieht es weiter wie ein P aus, hat aber geringe Handelsgültigkeit.
+- P und b sind nur interessant, wenn die letzte Preisaktion neuer Value, also eine Range, ist, weil von dort die nächste handelbare Imbalance entsteht.
+- Ein vollständig erkennbares Spiegel-P am Ende einer bärischen Bewegung, mit der Imbalance rechts, kommt für den Handel dieser Imbalance zu spät. Die nächste unmittelbare Aktion ist wahrscheinlich eine neue Gleichgewichtszone.
+- Ein theoretisches P, mit der Imbalance links, erlaubt, die folgende Trendbewegung zu nutzen, die aufwärts oder abwärts laufen kann.
+- Nach einem anhaltenden Abwärtstrend kann ein theoretisches P zumindest vorübergehend das Ende des Abwärtstrends anzeigen. Ein Spiegel-P wäre eine Distribution, und der Abwärtstrend würde Stärke zeigen.
+- Ein b-Profil nach einer langen bullischen Bewegung kann das Ende dieser Bewegung und manchmal den Beginn einer neuen Bewegung zur Bärenseite anzeigen.
+- Nach dem Shock von oben, wenn der Preis Value-Zone, VPOC und VWAP schnell kreuzt, wird die Distribution bevorzugt. Der erste Short ist der Test nach dem Ausbruch, der LPSY, zuerst am Value Area Low und als nächstes und letztes Niveau am VPOC.
+- Eine bärische Drehung im Muster Pb ist eine Distribution von kürzerer oder längerer Dauer, bestätigt durch die Value-Bildung im b, und tiefere Preise können folgen.
+- Ideal ist zuerst die Ablehnung, weiter zu steigen, plus Value unter den vorherigen Sessions. Zuerst Value darunter und danach die Ablehnung höherer Preise legt dieselbe Änderung der Value-Wahrnehmung nahe.
+- Im Beispiel liegen zwei Sessions zwischen P und b, und das b erzeugt keinen Value unter der Value Area des P. Nach dem P beginnt die Rotation, zwei Tage überlappen die Value Areas, und das b löst die bärische Imbalance aus. Ein Short wird vorgeschlagen, wenn der Preis unter der Value Area des b liegt.
+- Im Beispiel entsteht die Imbalance des b nicht am Sitzungsanfang, sondern im letzten Teil. Entscheidend ist, dass sie abgelehnt wird und der Preis in die Value Area zurückkehrt. Ein Schluss außerhalb der Value Area wäre weniger brauchbar.
+- Schafft der Preis nach einem möglichen Spring den Wiedereintritt nicht über Strukturende, Value Area Low und Wochen-VWAP, wird das Muster als distributiv behandelt.
+- Alle distributiven Schemata tragen die Änderung der Value-Wahrnehmung in sich, und die Muster P und b werden mehr oder weniger deutlich sichtbar.
+- Damit ein bärischer Effekt stattfindet, muss zuerst ein distributiver Prozess stattgefunden haben. Wie sich dieser Prozess entwickelt, ist davon getrennt.
+- Eine Distributionsrange ist wie die Akkumulation eine Balancezone, in der Käufer und Verkäufer Kontrakte als Zeichen der Markteffizienz tauschen.
+- Auf größerer Skala ist der Übernahmeprozess die Akkumulations- oder Distributionsrange, und die Initiative ist die Trendbewegung.
+- Hält der Preis bei einem möglichen Abwärtsausbruch die Zone und tritt nicht wieder in die vorherige Balancefläche ein, wird der Prozess als distributiv identifiziert.
+- In diesem Fall wird der Trigger für eine Verkaufsposition gesucht, um die folgende Abwärtsbewegung zu nutzen.
+- Gehandelt wird weiter zugunsten der letzten Distribution, bis der Markt eine Struktur in die Gegenrichtung entwickelt oder die zuletzt identifizierte Value Zone verliert.
+- Im Ungleichgewicht weg von der Value Zone steht bereits ein High Volume Node zugunsten der Distribution.
 
 ## Funktionsweise
 
@@ -290,6 +363,8 @@ aktualisiert: 2026-12-18
 - Um eine mögliche laufende Distributionsstruktur zu finden, dient das Chartmuster Kopf-Schulter als technischer Filter.
 - Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
 - Die gefundenen Titel werden einzeln mit Preis- und Volumenanalyse auf die Qualität des Signals geprüft.
+- Liegt der Preis unter einem High Volume Node, wird dieser Node als Distribution gelesen, und Shorts zu begünstigen ist dann der passendere Weg.
+- Der VPOC eines bärischen Impulses kann als Kontrollzone der Verkäufer gelten. Diese Kontrolle entsteht durch ein kleineres Redistributionsschema, das den High Volume Node erzeugt.
 
 ## Regeln und Kriterien
 
@@ -321,6 +396,10 @@ aktualisiert: 2026-12-18
 - Am rechten Rand absorbierten die Verkäufer den gesamten Kauf, und die Preise liefen weiter nach unten.
 - Der Upthrust des Hochs vom Juni 2003 und das Shortening of the Upward Thrust im März malten über dem gescheiterten Spring das größere bärische Bild.
 - Ein Doppeltop kann auf eine mögliche Upthrust-Lage hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
+- Im Pfund/Dollar vom 3. August 2020 wird zunächst der Short bevorzugt, weil der Preis aus einer Distributionsstruktur kommt.
+- Die Lateralisierung am aktuellen Tag erzeugt neuen Value in diesem Gebiet und ist ein Signal der Akzeptanz der vorherigen Distribution, ein weiterer Input für das bärische Szenario.
+- Die erste interessante Zone, an der der Preis für den Trigger abgewartet wird, ist das Value Area Low des Profils.
+- In dieser Zone fällt ein Test der alten gebrochenen Value Zone mit einem möglichen Shakeout der neu entstehenden Struktur zusammen.
 
 ## Unterschiedliche Quellenpositionen
 

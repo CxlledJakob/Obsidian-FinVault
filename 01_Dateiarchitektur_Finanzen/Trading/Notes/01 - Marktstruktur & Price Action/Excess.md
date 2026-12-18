@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Excess
@@ -45,6 +45,8 @@ aktualisiert: 2026-10-30
 - Eine Gap entsteht, wenn die längere Zeitebene den Preis als von der Value entfernt ansieht und aggressiv eintritt. Das Excess hat dann die Form eines unsichtbaren Tails.
 - Eine Gap, die hält, soll signifikante Unterstützung oder signifikanten Widerstand bieten. Sie ist ein Leitfaden für Daytrader und ein Referenzpunkt für langfristige Trader.
 - Nonexcess-Hochs und -Tiefs sind Hochs und Tiefs ohne Buying- oder Selling-Tail, auch Poor oder Unsecured Highs und Lows genannt.
+- Eine beendete Auktion am Ende stärkt das Umkehrmuster. Sie signalisiert die Weigerung der Händler, in dieser Richtung weiter zu handeln, und das fehlende Interesse erleichtert die Drehung in die Gegenrichtung.
+- Ist die beendete Auktion in der Footprint-Analyse nicht erkennbar, wird das Volume Profile verwendet.
 
 ## Funktionsweise
 

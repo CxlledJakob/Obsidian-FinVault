@@ -53,6 +53,25 @@ aktualisiert: 2026-12-18
 - Liegen mehrere Pivots beisammen, platzieren Trader ihre Orders gewöhnlich im zeitlich am weitesten zurückliegenden Pivot; der ist vorrangig für die Handelszone und die Positionsführung.
 - Fehlausbrüche funktionieren in Liquiditätszonen so gut, weil dort immer eine große Zahl von Limit Orders auf Ausführung wartet.
 - Die übliche Trailing-Stop-Platzierung am nächsten Pivot speist genau die Liquidität, die an diesen Pivotpunkten erwartet wird.
+- Eine Limit-Order ist passiv und wird zu einem bestimmten Preis ausgeführt: Der Einstieg zu diesem Preis ist garantiert, die Ausführung nicht, weil der Preis das Niveau nie besuchen muss.
+- Solange sie nicht ausgeführt ist, kann sie jederzeit entfernt werden.
+- Angebot und Nachfrage sind genau diese noch nicht ausgeführten Limit-Orders in BID und ASK, also die Liquidität.
+- Verkäufer erzeugen Angebot, indem sie Verkaufsorders in der ASK liegen lassen; Käufer erzeugen Nachfrage im BID.
+- Passive Limit-Orders sind zunächst Absicht; ausgeführt können sie eine Bewegung stoppen, den Preis aber nicht selbst bewegen.
+- Eine Buy-Limit-Order liegt unter dem aktuellen Preis und dient dem Kauf-Einstieg oder dem Schließen einer Verkaufsposition per Take-Profit.
+- Eine Stop-Limit-Order verbindet Stop und Limit: Wird das Stop-Niveau erreicht, entsteht eine Order auf einem bestimmten Limit-Niveau, und operativ funktioniert sie genau wie eine Limit-Order.
+- Limit-Orders bleiben in einer der beiden Spalten liegen, bis ein aggressiver Händler kommt und sie matcht; bis dahin können sie jederzeit entfernt werden.
+- Von sich aus und ihrer Natur nach können Limit-Orders den Markt nicht bewegen, aber beim Spoofing beeinflussen sie den Preis indirekt, nicht durch Ausführung, sondern durch ihre Wirkung.
+- Spoofing platziert riesige Kontraktmengen als Limit-Orders in BID und ASK ohne Ausführungsabsicht, um eine unüberwindliche Barriere vorzutäuschen, und löscht sie, kurz bevor der Preis das Niveau erreicht.
+- Sieht man statt der üblichen etwa 50 Kontrakte je Preisniveau plötzlich 500, halten die meisten das für einen zu hohen Preis, um dieses Niveau zu kreuzen, das Interesse gegen diese Orders lässt nach, und der Preis läuft in die Gegenrichtung der großen Order.
+- Eine Iceberg-Order teilt eine große Limit-Order in kleinere Teile, verbirgt die wirkliche Größe und wird von institutionellen Algorithmen passiv eingesetzt, ohne den Preis gegen den einen großen Händler zu drehen.
+- Buy-Market kreuzt Sell-Limit und steht in der ASK; Sell-Market kreuzt Buy-Limit und steht im BID.
+- Eine Buy-Stop-Limit-Order ist eine schwebende Order unter dem Preis, nachdem ein Niveau erreicht wurde, und dient dem Kauf-Einstieg oder dem Schließen eines Verkaufs per Take-Profit.
+- Eine Sell-Limit-Order liegt über dem aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen eines Kaufs per Take-Profit.
+- Limit-If-Touched ist eine bedingte Order, die mit einer schwebenden Limit-Order handelt, sobald ein bestimmtes Niveau erreicht ist, und dient dem Kauf über dem aktuellen Preis und dem Verkauf unter dem aktuellen Preis.
+- Good-Til-Cancelled enthält eine zeitliche Ausführungsfrist, die gewöhnlich die Dauer der Sitzung ist; ist die Order dann nicht ausgeführt, wird sie gestrichen.
+- Good-Til-Date bleibt bis zu einem bestimmten Datum aktiv.
+- All-Or-None ähnelt Fill-Or-Kill, bleibt aber aktiv, wenn der Preis sie erreicht und das ganze Volumen keine Gegenpartei findet, bis entweder die volle Gegenseite da ist oder der Händler sie streicht.
 
 ## Funktionsweise
 
@@ -66,6 +85,10 @@ aktualisiert: 2026-12-18
 - Ein Buy Limit ist eine schwebende Order unter dem aktuellen Preis, zum Kauf-Einstieg und zum Schließen einer Short-Position als Take Profit.
 - Ein Sell Limit ist eine schwebende Order über dem aktuellen Preis, zum Verkaufs-Einstieg und zum Schließen einer Long-Position als Take Profit.
 - Ein Buy Stop Limit ist eine schwebende Order unter dem Preis nach Erreichen eines bestimmten Limits, zum Kauf-Einstieg und zum Take-Profit-Schließen einer Short-Position.
+- Absorption ist eine Blockade durch Limit-Orders. Große Händler, die den Preis nicht weiter in diese Richtung laufen lassen wollen, treten zunächst mit passiven Orders ein, damit die Bewegung stoppt.
+- Passive Orders allein können den Preis nicht bewegen. Dafür ist Aggressivität nötig.
+- Aggressive Käufe kreuzen mit Limit-Verkäufen, und diese Interaktion erscheint in der ASK-Spalte. Begrenzte Verkäufe großer Händler liegen auf hohem Preisniveau, nach dem Grundsatz, tief zu kaufen und hoch zu verkaufen.
+- Alle Verkaufsorders, die das BID angreifen, werden bei der Verkaufs-Übernahme mit Kauf-Limit-Orders gematcht und machen eine Abwärtsbewegung unmöglich.
 
 ## Voraussetzungen
 
@@ -90,6 +113,11 @@ aktualisiert: 2026-12-18
 - Die Zusatzlots einer Pyramide werden auf Stop gelegt, damit sie ausgeführt werden, sobald der Kurs den vorgesehenen Preis berührt.
 - Die nötige Änderung war bessere Ausführung im neuen Market-Making-Regime: die Orders über die Zeit verteilen und so wenig sichtbar wie möglich lassen.
 - Größere Size in den Ideen mit hoher Überzeugung erhöhte Sichtbarkeit und Verwundbarkeit im Buch. Trefferquote und Gesamtprofitabilität lagen bei den als hochüberzeugt markierten Ideen niedriger als bei den randständigeren Trades.
+- Mit einer Limit-Order auf die erwartete Bewegung einzusteigen setzt in einer völlig unsicheren Umgebung darauf, dass diese Bewegung eintritt.
+- Eine Buy-Limit-Order in einer potenziellen Spring-Lage, die den Spring-Test abwartet, führt zu einem Verlust, wenn der Test ausbleibt und der Preis weiter fällt.
+- Der Verlust selbst gehört zum Geschäft. Der schwächere Punkt ist, dass der Grundansatz nicht der solideste war.
+- Wer beim Erkennen des Spring-Potenzials eine Buy-Limit legt, wettet auf zwei Bewegungen: die bärische zum Test und die bullische bis zur Oberseite der Range. Vorgeschlagen werden darf nur die Entwicklung einer Bewegung.
+- Eine Limit-Order auf einen möglichen Pullback kann ebenso gültig sein wie eine Market-Order nach dem Schluss der Trigger-Kerze oder ein Einstieg nach einer Aggression im Tape, ohne den Kerzenschluss abzuwarten.
 
 ## Risiken und Grenzen
 

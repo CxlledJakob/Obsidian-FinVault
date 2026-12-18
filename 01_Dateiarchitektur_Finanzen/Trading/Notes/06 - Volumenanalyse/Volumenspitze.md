@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volumenspitze
@@ -124,6 +124,12 @@ aktualisiert: 2026-12-17
 - Der Klimax ist erst bestätigt, wenn nach dem Volumeneinsatz keine Fortsetzung kommt, sondern eine Umkehr.
 - Eine Volumenspitze kann einen Klimax nahelegen, dessen zugrunde liegende Stimmung der bisherigen Trendrichtung entgegensteht, auch wenn die Price Action noch einen frühen Trendabschnitt vermuten lässt. In derselben Richtung wird dann nicht einfach weitergehandelt.
 - Sehr hohes Volumen im Fehlausbruch zeigt viel Interesse in der Zone und macht eine spätere Rückkehr wahrscheinlich. Hohes Volumen heißt dort, dass große Händler stoppen und umkehren. Niedriges Volumen heißt, dass sie an einer Fortsetzung kein Interesse hatten.
+- Sehr hohes Volumen in einem scharfen Fall mit folgender Aufwärtsreaktion legt nahe, dass in diesem Volumen aggressiv Käufer eingestiegen sind, weil der Preis sonst nicht hätte steigen können.
+- Ein finaler Stopp ohne klimaktisches Volumen ist Selling Exhaustion und kann eine Folge steigender Hochs und Tiefs eröffnen.
+- Großes Volumen während der ganzen Phase A und ungewöhnliche Volumenspitzen in Phase B sind ein charakteristischer Fußabdruck distributiver Schemata, zusammen mit überwiegenden bärischen Weis-Wellen.
+- Klimatisches Volumen mitten in der Range ist ein Warnzeichen, weil es in kumulativen Schemata in der Regel nicht erscheinen soll, und kann eine Spur zugunsten bärischer Kontrolle sein.
+- Volumenspitzen während der Phase C können eine zunächst große bullische Hintergrundstärke einer aufwärts geneigten Distribution auflösen und blockieren.
+- Abnehmendes Volumen während der Phasen A und B legt Absorption nahe und steht den Volumenspitzen der Distribution gegenüber.
 
 ## Funktionsweise
 

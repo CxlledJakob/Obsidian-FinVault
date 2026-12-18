@@ -563,6 +563,10 @@ aktualisiert: 2026-12-18
 - Eine Strategie mit 6 Prozent Rendite kann tragfähig sein, wenn zu 5 Prozent geliehen wird und der Hebel den Vorteil bringt, und sie ist nutzlos, wenn der Leihsatz 6 Prozent beträgt.
 - Die Größe nach jüngsten Ergebnissen stark zu ändern ist suboptimal. Kontogröße und Sizing-Schema werden gewählt und gehalten.
 - Um Optionen auf Leveraged ETFs mit denen auf das Referenzprodukt zu vergleichen, muss man den wahrscheinlichsten Endpreis des ETF berechnen.
+- Liegt der Einstiegstrigger unter dem Wochen-VWAP, kann der Trade mit geringerem Hebel gefahren werden, zum Beispiel in einem CFD-Markt.
+- Dasselbe Asset lässt sich je nach Vertrauen in den Trade in verschiedenen Märkten handeln. Sprechen Elemente gegen das Szenario, wird ein gehebelter Markt wie der Futures-Markt gemieden und ein weniger gehebelter Handel wie CFDs vorgezogen.
+- Kürzerfristige Spekulation im Futures-Markt ist vereinbar mit mittelfristigen Szenarien über CFDs und mit längerfristigem Handel in Kassaktien oder börsengehandelten Fonds.
+- Die Lesart gilt unabhängig vom Asset und von der Saisonalität, sofern das jeweilige Asset ausreichend liquide ist.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Low Volume Node
@@ -30,15 +30,44 @@ aktualisiert: 2026-12-17
 - Fehlt die Volumenkonzentration in einem Preisabschnitt, fehlt dort die Dichte, die später als Barriere wirkt.
 - Im horizontalen Histogramm des Volume Profile steht eine kurze Linie für weniger Trades an diesem Preisniveau.
 - Geringere Aktivität, also weniger gehandeltes Volumen, markiert den Bereich geringeren Interesses.
+- Eine vollendete Auktion ist ihrer Natur nach ein Low Volume Node: zum Extrem hin nimmt das Handeln ab, weil das Interesse fehlt, je weiter der Preis von der Value-Zone entfernt ist.
+- Der Volumenrückgang am Extrem entsteht, weil eine Seite den Preis als vorteilhafte Gelegenheit nutzt und einsteigt, während die Gegenseite nicht teilnimmt.
+- Das außerhalb der Value Area gehandelte Volumen umfasst 31,8 Prozent, den am wenigsten gehandelten Bereich des Profils, und gilt als Ablehnungszone.
+- Im Market Profile entspricht die vollendete Auktion einem einzelnen TPO, einem Single Print, auf dem Preisniveau.
+- Low Volume Nodes sind Zonen der Imbalance und Ablehnung. Weder Käufer noch Verkäufer waren mit dem Handel einverstanden, die Preise gelten als unfair und erscheinen als Täler im Volume Profile.
+- Weil früher kein Konsens bestand, wird auch künftig keiner erwartet. Die Zone erzeugt Ablehnung und ist ein Bereich für Unterstützung, Widerstand und mögliche Einstiege.
+- Ablehnung kann der Preis auf zwei Arten zeigen.
+- Beim V-Turn hat sich die Value-Wahrnehmung gegenüber der vorherigen Gleichgewichtszone nicht geändert. Der Markt dreht vollständig und kehrt in die Zone zurück, in der sich beide Seiten wohlfühlen.
+- Auslöser des V-Turns sind zuerst passive Orders oberhalb der Zone, die die Bewegung blockieren, und danach eine Aggression, die die Drehung und die Rückkehr in die vorherige Value Area bestätigt.
+- Visuell zeigen prominente Dochte an den Kerzenenden diese Ablehnung.
+- Bei der schnellen Bewegung hat sich die Value-Wahrnehmung geändert. Der Markt lehnt den Handel auf den Low-Volume-Node-Niveaus ab und läuft anhand der neuen Information schnell hindurch.
+- Technisch verursachen das die Stop-Loss-Orders der gegensätzlich positionierten Seite und Momentum-Strategien, die aggressiv mit Market Orders einsteigen.
+- Visuell erscheinen weit gespreizte Kerzen, in der Regel mit hohem Volumen.
+- Wie bei High Volume Nodes kann dasselbe Profil mehr als einen Low Volume Node zeigen.
+- Liegt im Makrokontext des Composite ein großer Low Volume Node relativ nah an einer möglichen Akkumulationsstruktur, ist ein Spring in Betracht zu ziehen, der die Imbalance der Struktur erzeugt.
+- Die oberen und unteren Grenzen der Strukturen nach der Wyckoff-Methode sind ihrer Natur nach stets Zonen geringen Handels, also Low Volume Nodes.
+- Die Preisdrehungen, die diese Unterstützungen und Widerstände erzeugen, sind Bereiche, in denen der Preis nicht handeln wollte, und diese Ablehnung erscheint im Volume Profile als Low Volume Node.
+- Creek und Ice, die natürlichen Enden, fallen manchmal mit Value Area High und Value Area Low zusammen. Die Preisaktion innerhalb der Range gehört dann zur Value Area.
 
 ## Funktionsweise
 
+- Ein Low Volume Node wirkt seiner Natur nach wahrscheinlich als Ablehnung: Erreicht der Preis die Zone, soll eine V-Drehung entstehen, und diese Ablehnung schützt die Position.
+- Die andere Form der Ablehnung ist, dass der Preis die Niveaus schnell durchquert und den schützenden Stop erreicht und ausführt.
+- Weil unbekannt ist, was geschieht, wird die Zone mit der Prämisse genutzt, dass der spätere Besuch die V-Drehung bringt.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Der Stop-Loss wird in Zonen früherer Ablehnung gelegt, und das sind die Bereiche geringen Handels, die Low Volume Nodes. Der Preis drehte dort, und dasselbe Verhalten wird künftig erwartet.
+- Je mehr operative Niveaus zusätzlich zum Low Volume Node zugunsten des Stops liegen, desto besser.
+- Verschiebt sich nach dem Ausbruch die Value Area des laufenden Profils, kann dieselbe Handelszone bleiben, weil sie logisch weiter ein Low-Volume-Node und damit eine Zone möglicher Preisablehnung ist.
+- Innerhalb der Range sind Low Volume Nodes ihrer Natur nach ausgezeichnete Zonen für Gelegenheiten. Ideal werden sie über ein Profil erkannt, das die gesamte Range abdeckt.
+- Der gebrochene Creek oder das gebrochene Ice ist seiner Natur nach ein Low Volume Node.
+- Die erste Zone, hinter die der Stop-Loss gelegt wird, ist ein Low Volume Node.
+- Im Trend abseits der Value Area werden die Niedrigvolumenzonen über ein Composite-Profil, das Profil des vorherigen Momentums und die Profile vorheriger Sessions gesucht.
+- Composite-Profile sollen genug Preisaktion über und unter dem aktuellen Preis abdecken, damit Low Volume Nodes als zentrale Handelszonen erkennbar sind.
 
 ## Regeln und Kriterien
 
@@ -58,6 +87,9 @@ aktualisiert: 2026-12-17
 - Bei Microsoft dauerte die zweite Stauzone nur eine Handvoll Kerzen, höchstens ein paar Stunden, mit zwei überhaupt nennenswerten, aber unterdurchschnittlichen Balken.
 - Bei Procter & Gamble war das Volumen der zweiten, zweimonatigen Stauung relativ niedriger als das extreme Fundament darunter.
 - Zwei weite AUD/USD-Wochenkerzen mit fast keinem Volumen zeigten, dass die Preise ohne Volumen höher geschoben wurden.
+- Im bullischen Spring-Beispiel ist das Value Area Low des Strukturprofils im Wesen der Low Volume Node und schützt den Stop zusammen mit den Ungleichgewichten der Trigger-Kerze und einem entstandenen VWAP.
+- Im bärischen Beispiel ist das Value Area Low des Profils ein Low Volume Node und fällt mit dem Ice der Struktur zusammen.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 sind die Hochs der Struktur ihrer Natur nach ein Low Volume Node, wie das Profil des ersten Tages zeigt. Er wirkt wiederholt als Ablehnungszone, bis der Preis ihn mit Geschwindigkeit durchquert.
 
 ## Unterschiedliche Quellenpositionen
 

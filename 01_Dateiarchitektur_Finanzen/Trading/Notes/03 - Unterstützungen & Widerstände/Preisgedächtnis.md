@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Preisgedächtnis
@@ -32,6 +32,14 @@ aktualisiert: 2026-12-14
 - Die Stärke wächst mit jedem Treffer, weil Trader beim nächsten Erreichen auf eine erneute Drehung wetten.
 - Je länger eine Zone hält, desto stärker wird sie, bis sie sehr alt ist. Dann wird sie schwächer, weil die Verlierer aus dem Markt sind und Neue dasselbe Commitment nicht haben. Wer erst kürzlich verloren hat, erinnert sich noch und ist wahrscheinlich noch dabei.
 - Eine Zone von zwei Wochen gibt nur minimale Wirkung, eine von zwei Monaten eine mittlere, eine von zwei Jahren gilt als Wertstandard und gibt große Unterstützung oder Widerstand.
+- Die Grundsätze des Volume Profile ruhen darauf, dass der Markt ein Gedächtnis hat und Verhalten wiederholt. Bestimmte Zonen sollen sich künftig wieder so verhalten wie in der Vergangenheit.
+- Das Gedächtnis des Marktes ist vor allem kurzfristig. Jüngere Handelszonen sind wichtiger als ältere.
+- Startet der Preis eine Imbalance, ist die erste Zone die unmittelbar vorherige Balance-Zone.
+- Je länger der Preis von einer Akzeptanzzone entfernt war, desto geringer ist ihre Bedeutung. Ohne andere Referenz bleibt sie brauchbar, aber die unmittelbarsten Gleichgewichtszonen sucht der Markt zuerst, weil sie den gegenwärtigen Value am besten darstellen.
+- Frühere Balancezonen, in denen Käufer und Verkäufer Konsens hatten, sollen sich künftig genauso verhalten, den Preis anziehen und ihn dort halten.
+- Low Volume Nodes ohne früheren Konsens sollen auch künftig keinen Konsens bilden und Ablehnung erzeugen.
+- Der Zeitverbrauch in einer Zone ist ein unbestreitbares Zeichen, dass die Teilnehmer dort den Value festlegen.
+- Eine Anhäufung von TPOs bedeutet lange Verweildauer auf dem Niveau, eine Anhäufung von Volumen viele getauschte Kontrakte. Beides muss nicht auf dasselbe Niveau fallen.
 
 ## Funktionsweise
 

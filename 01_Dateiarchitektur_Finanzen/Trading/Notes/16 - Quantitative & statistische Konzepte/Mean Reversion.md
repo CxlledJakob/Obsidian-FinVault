@@ -710,6 +710,9 @@ aktualisiert: 2026-12-18
 - Liegt die operative Profitabilität vom Branchendurchschnitt entfernt, kehrt sie typischerweise zum Branchenmittel zurück. Dasselbe gilt für die Komponenten der RNOA und für deren Veränderungen.
 - Niedrige effektive Steuersätze auf den operativen Gewinn kehren gewöhnlich auf ein gemeinsames Niveau nahe dem gesetzlichen Satz zurück, weil die zugrunde liegenden Steuervergünstigungen befristet sind.
 - Ein in Zelle J3 gesetzter Wert von 2 bedeutet den Einstieg bei einer Abweichung von zwei Standardabweichungen vom fairen Wert.
+- Im Gleichgewicht, ohne neue Information, die die Bewertungen ändert, wird die Reversion an den Extremen gesucht: Käufe am Value Area Low und Verkäufe am Value Area High.
+- Das 80-Prozent-Prinzip besagt, dass der Preis nach einem gescheiterten Versuch, eine Value Area zu brechen, und dem Wiedereintritt eine Chance von 80 Prozent hat, das gegenüberliegende Ende der Value Area zu erreichen.
+- Das Prinzip stammt aus dem Market Profile und lässt sich wegen der ähnlichen Theorien mit dem Volume Profile nutzen.
 
 ## Risiken und Grenzen
 
@@ -843,6 +846,7 @@ aktualisiert: 2026-12-18
 - Eine sehr steile Momentumkurve, sehr überverkauft auf kurzen Zeitrahmen und stark auf langen, hat in der Vergangenheit im Allgemeinen eine Rally gebracht, weil sie einen Dip in einem Aufwärtstrend fasst.
 - In 20 von 27 Fällen der letzten acht Jahre, in denen weniger als die Hälfte der S&P-500-Aktien an fünf Sitzungen in Folge über dem Dreitage-Durchschnitt schloss, lag der Schluss zwei Tage später höher; dem Abwärtsmarkt nach einer vollen Woche breiter Schwäche hinterherzujagen hatte keine signifikante Kante.
 - Im Spielzeugmodell sind die Abweichungen vom Mittel normalverteilt und unabhängig. Die Wahrscheinlichkeit einer Abweichung von mehr als S ist 1 minus N(S). In T Zeitschritten wird 2 T mal (1 minus N(S)) mal gehandelt, jeder Trade bringt den Gewinn S, der Gesamtgewinn ist 2 T S mal (1 minus N(S)), Gleichung 8.45. Das Maximum liegt bei Smax gleich 0,75 σ, Gleichung 8.46.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 testet der Preis den Boden der Value Zone sehr präzise und startet zum gegenüberliegenden Extrem. Die Gewinnmitnahme ist der Test des Value Area High.
 
 ## Unterschiedliche Quellenpositionen
 

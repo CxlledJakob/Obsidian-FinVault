@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Stop Order
@@ -42,6 +42,17 @@ aktualisiert: 2026-12-17
 - Der Preis kann den Auslöser erzeugen und das Orderniveau dennoch verfehlen, dann drehen und zeigen, dass er für eine neue Bewegung noch nicht bereit ist.
 - Diese Stop-Order stellt sicher, dass nur bei einer gewissen Kontinuität der Bewegung eingestiegen wird.
 - Ein Einstieg per Market Order oder Limit Order brächte Verluste, wenn der Preis ein Fehlsignal gibt und dreht.
+- Eine Buy-Stop-Order liegt über dem aktuellen Preis und dient dem Kauf-Einstieg oder dem Schließen einer Verkaufsposition per Stop-Loss.
+- Stop-Losses auf Short-Positionen werden zu Buy-to-Market-Orders und gehören zu den Orders, die den Preis nach oben bewegen können.
+- Stop-Losses auf Long-Positionen werden zu Market-Sells und gehören zu den Orders, die den Preis nach unten bewegen können.
+- Eine Stop-Limit-Order erzeugt nach Erreichen des Stop-Niveaus eine Order auf einem bestimmten Limit-Niveau und funktioniert operativ genau wie eine Limit-Order.
+- Stop-Orders werden nicht im Orderbuch angezeigt, weil sie bei Erreichen ihres Preises zur Market-Order werden.
+- Stop-Limit-Orders werden zu Limit-Orders, wenn der vom Stop gesetzte Preis erreicht ist.
+- Eine Sell-Stop-Order liegt unter dem aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen einer Kaufposition per Stop-Loss.
+- Der Stop-Loss eines Shorts ist ein Buy-Stop und erscheint bei der Ausführung in der ASK; der Stop-Loss eines Longs ist ein Sell-Stop und erscheint im BID.
+- Eine Buy-Stop-Limit-Order liegt unter dem Preis, nachdem ein Niveau erreicht wurde, und dient dem Kauf-Einstieg oder dem Take-Profit eines Verkaufs.
+- Order-Sends-Order führt sekundäre Orders aus, wenn die erste ausgeführt wurde.
+- At-The-Opening führt eine Order zur Eröffnung der Sitzung aus und streicht sie, wenn das nicht möglich ist; At-The-Close führt sie zum Ende der Sitzung aus.
 
 ## Funktionsweise
 
@@ -93,6 +104,11 @@ aktualisiert: 2026-12-17
 - Fällt der Markt weiter, wird der Buy-Stop am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und jeden Tag weiter gesenkt, bis er ausgelöst wird oder der Wochenindikator das Kaufsignal aufhebt.
 - Die alternative Short-Order ist ein Sell-Stop einen Tick unter dem Tief des letzten Balkens. Die Drehung nach unten stoppt auf der Short-Seite ein.
 - Läuft die Rally weiter, wird die Verkaufsorder täglich angehoben. Diese nachgezogene Sell-Stop-Technik soll den Intraday-Abwärtsausbruch in Richtung des Wochentrends fangen.
+- In diesem Ansatz werden Stop-Orders verwendet: über dem aktuellen Preis zum Kauf und unter dem aktuellen Preis zum Verkauf.
+- Die signifikante Kerze zeigt Interesse, die Stop-Order dient als Filter, der eine gewisse Fortsetzung der mit der Trigger-Kerze begonnenen Bewegung nahelegt.
+- Dreht eine zunächst intentional wirkende Kerze direkt nach dem Schluss scharf um, hat auf diesen Preisniveaus ein Übernahmeprozess stattgefunden. Die Stop-Order bewahrt in vielen solchen Fällen vor dem Einstieg und schützt nicht vor jeder dieser Lagen.
+- Liegt wirklich ein Ungleichgewicht vor, drückt starkes Momentum weiter in diese Richtung, und der Einstieg läuft zugunsten dieses Momentums.
+- Eine Market-Order nach dem Schluss der Trigger-Kerze, ein Einstieg nach einer Aggression im Tape ohne den Schluss oder eine Limit-Order auf einen Pullback können ebenfalls gültig sein. Der Trader soll diesen Abschnitt vertiefen.
 
 ## Risiken und Grenzen
 

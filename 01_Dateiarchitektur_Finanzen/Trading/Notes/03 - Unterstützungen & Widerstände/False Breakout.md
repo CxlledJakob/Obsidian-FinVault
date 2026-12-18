@@ -210,6 +210,17 @@ aktualisiert: 2026-12-18
 - Bei einer Aktie um 60 Dollar gilt ein neues Hoch von 18 Cent selten als Upthrust, eher als sekundärer Test oder Doppeltop. Ein bruchteiliges neues Hoch bei einer Aktie von 2 Dollar kann ein Upthrust sein.
 - Ein Ausbruch mit enger Spanne ist kein Beweis aggressiver Nachfrage und immer misstrauisch zu betrachten.
 - Sieht die Ausbruchsbar höheres Volumen, können engere Spanne und Schluss die bullische Lesart außer Kraft setzen. Sammelt der Verkauf auf dem Retest keine Kraft, ist die Short-Position zu schließen.
+- Gelingt der Wiedereintritt in eine Value Area, wird der Preis aber am VPOC dieser Range stark abgelehnt, ist der Reversal-Trade aufgehoben, bis weitere Preisaktion vorliegt.
+- Erholt der Preis danach das Ende der Value Area, wird der Continuation-Trade aktiviert. Bricht er den VPOC wirksam, bleibt das Reversal-Szenario aktiv, mit dem Ziel, das gegenüberliegende Ende der Value Area zu testen.
+- Zuerst ist zu prüfen, dass neue Information keinen gescheiterten Ausbruch erzeugt, der einen Shakeout mit Wiedereintritt in die Value-Zone auslöst.
+- Hohes Volumen und Dochte an der Liquiditätszone des Ausbruchs sind zunächst kein Shakeout, weil Übernahmeverhalten genau diese Merkmale hat. Entscheidend ist der weitere Verlauf.
+- Nach einer Seitwärtsphase kann die Ineffizienz ein wirksamer Bruch oder ein Shock sein.
+- Kommt der Preis von einem Shock, liegt ein Umkehrkontext vor. Angewandt wird die angepasste 80-Prozent-Regel: nach dem Wiedereintritt in die Value Area liegt die Wahrscheinlichkeit beim Besuch des gegenüberliegenden Extrems.
+- Ein lokaler Shakeout an einem Hoch oder Tief innerhalb der Range gibt weniger Vertrauen als der totale Shakeout, der zuerst abgewartet wird.
+- Bei einem gescheiterten Ausbruch wird ein Test in die Gegenrichtung abgewartet, um short einzusteigen.
+- Relativ hohes Volumen und sichtbare Dochte am Ausbruch einer Liquiditätszone werden zunächst dem Übernahmeverhalten zugerechnet; erst der weitere Verlauf klärt, ob ein Shakeout vorliegt.
+- Tritt der Preis an der Oberseite einer Struktur wieder in die Range ein, verweigert den Anstieg stark und hinterlässt einen bullischen Ruck, einen Upthrust, wird das Szenario auf die Suche nach dem Short geändert.
+- Liegt der VPOC der Range nach dem Ausbruch weit vom gebrochenen Ende, ist der Preis mit Tiefe in die Value Area zurückgekehrt, und es wird der Handel der gescheiterten Umkehr aktiviert, die das Ende der Value Area zurückerobert.
 
 ## Risiken und Grenzen
 
@@ -258,6 +269,8 @@ aktualisiert: 2026-12-18
 - Acht potenzielle Upthrusts im 60-Monats-Anstieg des S&P brachten keine ernste Abwärtswende, bis der siebte und der achte 2007 den schweren Rückgang einleiteten. Der achte überstieg das vorige Hoch nur um 21 Punkte und das Hoch von 2000 um 24 Punkte.
 - Beim täglichen Studium der Fünf-Minuten-Charts über zwei Jahre begann Steenbarger, Unterschiede zwischen Fakeout-Märkten und echten Breakout-Märkten zu beobachten.
 - Ein erwarteter Bruch nach oben trat nicht ein. Auf dem Bounce kam der NYSE TICK nicht über +500, der Preis nahm sein vorheriges Hoch nicht, und ein Schlüsselsektor bewegte sich während des Bounces des Gesamtmarkts kaum. Er stieg aus der Long-Position aus und drehte auf Short.
+- Die Session öffnet unter der vorherigen Value Area. Am Value Area Low wird das bärische Szenario aufgehoben und der Reversal ausgelöst. Am VPOC der vorherigen Session erscheinen Verkäufer, drücken den Preis wieder hinaus und lösen die gescheiterte Umkehr plus bärische Fortsetzung aus.
+- Danach entsteht ein erfolgreicher Test über dem Value Area Low. Mögliche Ziele der Abwärtsbewegung sind der wöchentliche VWAP und ein nackter VPOC darunter.
 
 ## Unterschiedliche Quellenpositionen
 

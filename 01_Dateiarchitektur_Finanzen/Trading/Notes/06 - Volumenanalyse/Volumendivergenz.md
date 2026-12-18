@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volumendivergenz
@@ -120,6 +120,18 @@ aktualisiert: 2026-12-17
 - Divergenz einer kompletten Bewegung ist ein Impuls mit kleinerem Volumen als zuvor gesehen oder eine Korrektur mit relativ höherem Volumen. Bei der Korrektur ist zu prüfen, ob sie wirklich eine Korrektur ist.
 - In der Wellenanalyse liegt Divergenz vor, wenn der Preis steigt, die bullischen Wellen aber immer kleiner werden, oder wenn in diesem Anstieg die bärischen Wellen größere Stärke zeigen.
 - Die Dominanz von Käufern oder Verkäufern wird über Konvergenz oder Divergenz von Preis und Volumen beurteilt.
+- Verkürzt sich der Preisvorstoß bei starkem Volumen, hat großer Aufwand wenig Ertrag gebracht; das ist die Divergenz von Aufwand und Ergebnis.
+- Im bärischen Beispiel dieser Divergenz erscheint Nachfrage, im bullischen Beispiel erscheint Angebot.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, liegt keine solche Divergenz vor, sondern Erschöpfung: das Angebot beziehungsweise die Käufer ziehen sich zurück.
+- Der Impuls, der nach dem Shortening of the Thrust die Richtung wechselt, soll hohes Volumen haben und damit Absicht anzeigen.
+- Divergenz am Weis Wave: ein bullischer Move bricht einen vorherigen Widerstand, aber mit sehr kleiner Welle und damit sehr wenig gehandeltem Volumen; der große Professionelle stützt den Move nicht.
+- Harmonie dagegen: eine große bullische Welle, deren Preisbewegung die Widerstandszone bricht, liest sich als wirksamer Bruch des impulsiven Moves.
+- Die Grundregel: impulsive Bewegungen mit großen, zunehmenden Wellen, korrektive mit kleinen, abnehmenden Wellen.
+- Fehlendes Volumen auf einem Ausbruch ist unter normalen Bedingungen zunächst die Divergenz eines potenziellen Shakeouts, auch wenn ein echter Ausbruch auf niedrigem Volumen wegen fehlenden Interesses der Gegenseite möglich bleibt.
+- Die Lesart kann kippen: große bullische Welle durch den Creek, danach starkes Volumen zurück in die Range und eine große bärische Welle.
+- Im Footprint-Beispiel der Preisdivergenz liest der Preis-und-Volumen-Händler eine Divergenz von Aufwand und Ergebnis: die vielen ausgeführten Orders gehen höchstwahrscheinlich mit steigendem Volumen und enger Spanne einher.
+- Die folgende Abwärtsdrehung bestätigt diese Anomalie.
+- Ob die Ausführungen Stopps, Gewinnmitnahmen, Short-Einstiege oder gefangene Käufer waren, ist nachrangig. Relevant ist die finale Aktion, und ohne Orderflow kommt man zum selben Schluss.
 
 ## Funktionsweise
 

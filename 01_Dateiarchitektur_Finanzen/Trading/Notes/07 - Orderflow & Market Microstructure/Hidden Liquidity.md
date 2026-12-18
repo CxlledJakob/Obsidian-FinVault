@@ -29,6 +29,18 @@ aktualisiert: 2026-12-18
 - Dark Liquidity meinte ursprünglich das interne Kreuzen großer Institute und umfasst inzwischen jeden Handel, der nicht direkt sichtbar ist. Algorithmen, die das ganze Geschäft nicht auf einmal zeigen, sind nicht mehr auf ausgefeilte algorithmische Hedgefonds beschränkt.
 - Eine Iceberg-Order zeigt immer nur die Spitze. Der größere Teil bleibt verborgen. Deshalb ist die Ausführung oft besser als das sichtbare Buch, etwa beim Kauf von 1.000 Merrill-Lynch-Aktien, der im Buch einen Schnitt von 75,475 Dollar ergäbe.
 - Ähnlich der Heisenbergschen Unschärfe verändert die eigene Interaktion den Markt. Der Blick auf den aktuellen Markt genügt nicht, um den Market Impact zu schätzen.
+- In einem Dark Pool wird das gehandelte Volumen erst 24 Stunden später bekannt, weil die Transaktionen nicht sofort gemeldet werden.
+- Sehr bedeutende Transaktionen können verborgen stattfinden, und die Absicht des Käufers lässt sich dann nicht einschätzen.
+- Diese Geschäfte werden nicht durch Angebot und Nachfrage des öffentlichen Marktes bestimmt und haben keinen unmittelbaren Einfluss auf die Preisbildung.
+- Sobald der Bericht veröffentlicht wird, können die Akteure der öffentlichen Märkte darauf reagieren und die bis dahin gelesene Interaktion erheblich verändern.
+- In nicht zentralisierten Märkten gibt es so viele Orderbücher wie Market Maker, und von der Markttiefe ist nur der Preis von BID und ASK sichtbar.
+- Die im Orderbuch sichtbare Liquidität ist nie die Liquidität, die auf diesen Niveaus tatsächlich liegt; sichtbar sind nur Limit-Orders.
+- Market-Orders sind nirgends zu sehen, weil sie aus einer Initiative entstehen und sofort ausgeführt werden; Stop-Orders werden ebenfalls nicht angezeigt, weil sie bei Erreichen des Preises zur Market-Order werden.
+- Auch bestimmte erweiterte Orderanweisungen erscheinen nicht im Buch, sodass nur ein nicht sehr hoher Prozentsatz aller wartenden Orders analysiert wird.
+- Wartende Orders können bis zur Ausführung jederzeit von dem entfernt werden, der sie gelegt hat.
+- Spoofing legt riesige Kontraktmengen in BID und ASK, ohne sie ausführen zu wollen, und löscht sie, kurz bevor der Preis das Niveau erreicht.
+- Eine Iceberg-Order zerlegt eine große Limit-Order in kleinere Teile, damit die wirkliche Größe verborgen bleibt, und legt nach der Füllung des sichtbaren Teils schnell nach.
+- Die meiste Orderbuch-Software hat nur Level II und zeigt in den meisten Märkten nur zehn Liquiditätsebenen über und unter dem aktuellen Preis; dahinter liegt weitere Liquidität, sichtbar vor allem für Liquiditätsprovider mit Level III.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Balance
@@ -79,6 +79,42 @@ aktualisiert: 2026-12-17
 - Die gierigsten Teilnehmer erscheinen dort, kaufen an der Unterstützung und verkaufen am Widerstand und suchen die Rückkehr zum Mittel.
 - Ein Zeichen, dass die Range erreicht ist, ist der Bruch des Referenz-Pivots im vorherigen Trend.
 - Ein anderes Zeichen sind Schwankungen, die mehrdeutige Hochs und Tiefs erzeugen, aber nicht nennenswert aus der Range laufen.
+- Eine horizontale Seitwärtslage mit wiederholten Wendungen an zwei Extremen belegt das Gleichgewicht zwischen Käufern und Verkäufern.
+- Der maßgebliche Kontext ist der Wechsel des Preises von einem Trendzustand in einen seitlichen Zustand, in dem eine Ursache aufgebaut wird, die eine Wirkung haben wird.
+- Ob eine Folge aus Anstieg, breitem Abwärtsmove und weiterem Anstieg über das vorige Hoch BC, AR und ST sein könnte, ist nicht das Relevante; relevant ist dieser Wechsel des Charakters.
+- Gleichgewicht heißt, dass Käufer und Verkäufer bequem verhandeln, keine Seite klare Kontrolle hat und ihre Bewertungen unter den aktuellen Bedingungen sehr ähnlich sind.
+- Visuell ist das Gleichgewicht eine fortlaufende Rotation in Preisspannen; diese Lateralisierung ist der Zustand, den der Markt stets sucht.
+- Der Markt verbringt den größten Teil seiner Zeit in Gleichgewichtsperioden, weil seine Natur die Verhandlung begünstigt.
+- Eine Gleichgewichtszone verbraucht mehr Zeit, eine Imbalance-Zone wenig Zeit.
+- Der Markt rotiert ständig zwischen horizontaler Entwicklung, dem Gleichgewicht, und vertikaler Entwicklung, der Imbalance.
+- Horizontale Entwicklung bedeutet Einigkeit unter den Teilnehmern; bewegt sich der Preis bequem in einer Trading Range, fallen Preis und Value zusammen.
+- In der Gleichgewichtsarea liegt der fairste Preis in der Mitte, und die Extreme darüber und darunter sind unfair oder nicht akzeptiert.
+- Eine Effizienz- oder Gleichgewichtszone verbraucht mehr Zeit als eine Zone der Ineffizienz.
+- Alle horizontalen Entwicklungen enden, wenn über den Wert keine Einigkeit mehr besteht.
+- Steidlmayers Lateralsphase ist die horizontale Entwicklung: Handel um den Stop-Preis innerhalb der Grenzen der neuen Gleichgewichtsrange.
+- Über dem VWAP liegt dasselbe gehandelte Volumen wie darunter; er ist ein wichtiges Gleichgewichtsniveau, und am VWAP ist die Wahrscheinlichkeit eines Anstiegs und eines Rückgangs gleich.
+- Der VWAP ist der Durchschnittspreis aller in einem Zeitraum gehandelten Kontrakte: Anzahl der Kontrakte mal Preis des Assets, geteilt durch die Gesamtzahl der Kontrakte.
+- Der breite Konsens am VPOC zieht viel Handel an und erzeugt Schwankungen um dieses Niveau, bis neue Information die Wahrnehmung der Teilnehmer aus dem Gleichgewicht bringt. In seiner Nähe ist Handeln allgemein zu meiden.
+- Eine oder zwei Standardabweichungen um den VWAP zeigen, ob zu hoch gekauft oder zu tief verkauft wird. Liegt der Preis auf einer Standardabweichung, kann er in dieser Richtung weiterlaufen; das Niveau ist ein zusätzlicher Fußabdruck der Analyse.
+- In der Normalverteilung liegen die Werte symmetrisch um den zentralen Punkt nach oben und unten. Die Daten stehen auf einer vertikalen Preisachse und einer horizontalen Volumenachse.
+- Im balancierten Markt gilt ein Preis unter dem VWAP als günstig und über ihm als teuer. Wird der Markt einseitig unbalanciert, stellt der VWAP keine Effizienz mehr dar, weil sich die Value-Wahrnehmung geändert hat.
+- Je nach Zeitrahmen werden verschiedene VWAP-Niveaus genutzt. Am gebräuchlichsten sind der Session-VWAP für Intraday-Händler und der Wochen- und Monats-VWAP für mittel- und langfristige Händler.
+- High Volume Nodes sind Zonen der Balance und hohen Interesses aller Teilnehmer; Käufer und Verkäufer waren dort mit dem Handel einverstanden. Sie erscheinen als Peaks im Profil, und mehrere können im selben Profil liegen.
+- Frühere Balancezonen wirken als Magneten, ziehen den Preis an und halten ihn dort, weil der frühere Konsens künftig wieder erwartet wird. Sie eignen sich zur Zielsetzung.
+- Ein dauerhaftes D-Profil würde unendliches Gleichgewicht bedeuten. Der Markt entwickelt diese Form nicht durchgehend.
+- Trifft die Trendbewegung auf Teilnehmer, die in die Gegenrichtung handeln wollen, beginnt eine Gleichgewichtsrange hoher Beteiligung und erzeugt die Profilglocke.
+- P- und b-Profile sind operativ nur interessant, wenn die letzte Preisaktion die Bildung neuen Values, also einer Range, ist. Von dort entsteht die nächste handelbare Imbalance.
+- Ein relativ nah beieinanderliegender VWAP und VPOC bestätigt die Gesamtbalance des Marktes. Der Preis liegt dann möglicherweise in einer extrem engen Range, und der einzige Ansatz ist die Umkehr an den Extremen.
+- Im Tagesbeispiel bleiben der sich entwickelnde VPOC und der VWAP relativ nah, bis eine letzte Imbalance nach unten entsteht. Die ständigen Schwankungen zwischen beiden erzeugen einen Range-Tag.
+- An einem High Volume Node kehrt der Preis ins Gleichgewicht zurück, und die folgende Richtung ist erst nach bestätigtem Ausbruch dieser Zone bestimmbar.
+- Trifft die Trendbewegung auf Gegenparteien, beginnt eine Gleichgewichtsrange hoher Beteiligung und erzeugt die Profilglocke.
+- Überlappende Value Areas zeigen eine Konsolidierung. Nach Wyckoff ist dann oft schon der Seitwärtsprozess erkennbar.
+- Ein Preis innerhalb der Value Area des Vortags legt Balance nahe. Solange sich die Stimmung der Teilnehmer nicht ändert, wartet jede operative Idee auf die Umkehr an den Extremen dieser Value Area.
+- Solange sich die Marktbedingung nicht ändert, erzeugt der Markt weiter Value um den Mittelpunkt, und der Preis wird an den Extremen am wahrscheinlichsten abgelehnt.
+- Balance und Imbalance sind die Begründung hinter Seitwärts- und Trendbewegungen, auch wenn Wyckoff diese Begriffe nicht verwendete.
+- Akkumulations- und Distributionsranges sind Balancezonen, in denen der Tausch der Kontrakte die Markteffizienz anzeigt. Trendbewegungen stellen Ineffizienz und Imbalance dar.
+- Handel innerhalb einer Value Area legt totale Balance zwischen Käufern und Verkäufern nahe. Keine Seite hat die Kontrolle, und der Preis soll in derselben Dynamik weiterlaufen.
+- Der Markt ist nur in Balance oder in Imbalance. Die Strategie folgt aus der Antwort, in welchem dieser Kontexte er gerade steht.
 
 ## Funktionsweise
 
@@ -100,6 +136,12 @@ aktualisiert: 2026-12-17
 - Ein Markt in Balance bietet meist zwei Gelegenheiten: eine Auktion faden, die ein Bracket-Extrem erreicht und nicht fortgesetzt wird, oder den Breakout aus der Balance mitnehmen.
 - Ein Bracket wird enger geführt als ein Trend: die äußeren Grenzen werden bestimmt und die Gewinne dort schnell mitgenommen.
 - Wer mindestens diese drei Verläufe vorbereitet hat, bleibt beweglicher. Die Bewegung kann von Short Covering, Long Liquidation, einem externen Ereignis oder längeren Zeitebenen kommen.
+- Das Mindestziel der Umkehr an den Extremen ist ein Test der Kontrollzone, des VPOC. Das ehrgeizigste Ziel ist ein Lauf, der die Value Area vollständig durchquert und das gegenüberliegende Extrem erreicht.
+- Das größte Vertrauen haben Trades, deren Trigger in Konfluenz auf mehr als einem operativen Niveau liegt. Im Beispiel der Umkehr am VAL testet der Preis zugleich den wöchentlichen VWAP und eine frühere Kontrollzone, den Developing VPOC.
+- Nach dem vollständigen Durchlauf der Value Area kehrt totale Balance zurück, sichtbar am fortlaufenden Abprall zwischen den Extremen der Value Area.
+- Der Handelskontext bei totaler Balance begünstigt Umkehren an den Extremen.
+- Innerhalb einer weiten Range wird die Position an den Extremen der Balancezone geführt, weil zunächst weiter gilt, dass keine Seite die totale Kontrolle hat, bis das endgültige Ungleichgewicht ausgelöst wird.
+- Stoppt die vorherige Trendbewegung und folgt Lateralisierung, liegt ein Range-Kontext in einer Gleichgewichtszone vor. Gehandelt wird die Umkehr an den Extremen: tief kaufen, hoch verkaufen.
 
 ## Regeln und Kriterien
 
@@ -204,6 +246,9 @@ aktualisiert: 2026-12-17
 - Je näher die Eröffnung an der Mitte der Vortagesrange liegt, desto geringer ist der Anlass, früh zu handeln.
 - Je näher die Eröffnung an den Extremen des Vortags liegt, desto eher kann ein früher Einstieg nützen.
 - Bevor in diesem Gleichgewicht gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
+- Startet der Preis innerhalb der Value Area des Vortags und läuft seitwärts, legt das ein totales Gleichgewicht zwischen Käufern und Verkäufern nahe, weil die Bewertungen der gerade Handelnden sehr ähnlich sind.
+- Unter der Hypothese, dass dieser Gleichgewichtszustand anhält und keine neue Information die Bewertungen ändert, wird die Reversion an den Extremen gesucht: Käufe am Value Area Low und Verkäufe am Value Area High.
+- Dieser Plan ersetzt das reaktive Folgen des Preises per Momentum.
 
 ## Risiken und Grenzen
 
@@ -212,6 +257,7 @@ aktualisiert: 2026-12-17
 
 ## Beispiele
 
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 besucht der Preis schließlich den Boden der Value Zone, testet sehr präzise und startet zum gegenüberliegenden Extrem.
 
 ## Unterschiedliche Quellenpositionen
 

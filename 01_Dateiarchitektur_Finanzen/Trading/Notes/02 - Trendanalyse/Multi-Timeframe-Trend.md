@@ -450,6 +450,33 @@ aktualisiert: 2026-12-18
 - Für längere Zeitebenen, Wochen oder Monate, wird die logarithmische Skala empfohlen, für den kurzfristigen Handel inklusive Intraday jede der beiden Skalen, weil der Chart dann aus wenigen Kerzen besteht und der Unterschied gering ist.
 - Eine sehr steile Kurve, sehr überverkauft auf den kurzen Zeitrahmen und stark auf den langen, hat in der Vergangenheit im Allgemeinen zu einer Rally geführt, weil sie einen Dip in einem Aufwärtstrend fasst.
 - Überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent auf den 100- und 200-Tage-Perioden ist die gegenläufige Kurve.
+- Die Analyse beginnt auf höheren Zeitebenen und geht von dort nach unten. Im Allgemeinen zeigt der Wochenchart schon die relevante Preisaktion, der Monatschart ist dafür nicht nötig.
+- Solange der Kontext des oberen Charts nicht klar ist, wird die Zeitebene nicht gesenkt. Kontext ist die Kombination aus Strukturen und Handelszonen.
+- Der obere Chart setzt die Richtung der künftigen Szenarien, long oder short.
+- Als Zwischenzeitebene können der 8-Stunden-, der 4-Stunden- oder der 2-Stunden-Chart geöffnet werden.
+- Kleine Strukturen werden in große eingepasst. Größere Strukturen werden gegenüber kleineren bevorzugt; wie weit nach unten gegangen wird, liegt im Ermessen, und je tiefer, desto mehr Rauschen.
+- Potenzieller Spring der höheren Zeitebene: Käufer-Spuren in einer kleinen Struktur sind ideal, und die bestätigte kleine Akkumulation wirkt als Funktion dieses Springs.
+- Potenzieller BUEC nach bullischem Ausbruch: eine kleine Reakkumulation dient als Test der gebrochenen Struktur, danach läuft der Trend aus der Range.
+- In Phase E eines Aufwärtstrends werden kleine Akkumulationsstrukturen gesucht, um den Longs beizutreten; die Dringlichkeit kann schnelle Strukturen erzeugen, deshalb wird die Zeitebene gesenkt.
+- Die Richtungsvoreingenommenheit hebt die Objektivität bei der kleinen Struktur nicht auf, weil die Schlüsselzone eine Liquiditätszone ist und großes Volumen eintreten kann.
+- Ein potenzieller Spring ist zugleich ein potenzieller wirksamer bärischer Ausbruch. Fehlen die Kaufspuren und erscheint starker Verkauf, wird das bärische Szenario geprüft.
+- Ein potenzieller bullischer Ausbruch ist zugleich ein potenzieller Upthrust. Entsteht eine kleine Distribution statt der kleinen Akkumulation, aktiviert das das Short-Szenario, und die kleine Struktur steht in der Funktion des Upthrust der großen.
+- Long- und Short-Szenario werden beide vorbereitet.
+- Operativ interessiert Phase B. Nichts Klares oder noch ein Trend nach einer Gleichgewichtsrange: warten auf den Change of Character, der Phase A anzeigt. Stoppereignisse plus Ursache plus potenzielle Ausbruch- oder Shakeout-Lage sind der ideale Kontext, um die Zeitebene zu senken.
+- Je sauberer der Chart, desto besser. Sobald eine Struktur voll entwickelt ist, wird alles Beschriftete gelöscht; höchstens bleiben die Niveaus, um zu sehen, woher der Preis kommt.
+- Das Volume Profile markiert die Handelszonen über und unter der aktuellen Gleichgewichtszone als mögliche Ziele und ergänzt die Wyckoff-Lesart dazu, wer wahrscheinlich die Kontrolle hat.
+- Bei der Kontextanalyse werden große Strukturen priorisiert und kleine eingepasst; bei der ersten Identifikation werden die niedrigeren Zeitebenen priorisiert und dann höhere, wenn der Preis es sagt.
+- Während der Wirkung einer vorherigen Ursache werden niedrigere Zeitebenen aus zwei Gründen betrachtet: kleine Strukturen, um der Bewegung beizutreten, und das Erkennen des Stopps dieses Trends.
+- Eine schnelle kleine Akkumulation im Fall kann die Automatic Rally auf der höheren Zeitebene erzeugen.
+- Ein distributives Muster im Anstieg der Phase E kann als Buying Climax wirken, dessen Wirkung die Automatic Reaction der höheren Zeitebene ist.
+- Kleine Strukturen können der Ursprung größerer, auf höheren Zeitebenen sichtbarer Ereignisse sein.
+- Die Zeitebene muss dafür nicht gesenkt werden; das hängt vom Handelstyp ab. Kleine Gegentrendstrukturen sind kurze Bewegungen, passend zur entwickelten Struktur.
+- Long- und Short-Szenario werden beide vorbereitet, und die Richtungsvoreingenommenheit bleibt nicht starr.
+- Ist der Kontext unklar, wird die Zeitebene erhöht und auf der klarsten Ebene geblieben. Ist H1 klar und M15 unwohl, wird auf H1 zurückgegangen.
+- Was auf Intraday-Charts chaotisch wirkt, kann auf höheren Zeitebenen Sinn ergeben.
+- Im Beispiel der Rotation wird die Automatic Rally der längeren Frist vom SC-Tief bis zum UA-Hoch der kleineren Struktur bestimmt, und der Jump Across the Creek wird zum einfachen Stärke-Test der größeren.
+- Der große BUEC liegt knapp über dem High Volume Node, der mit dem VPOC der gesamten Struktur zusammenfällt.
+- Die Hintergrundstärke zeigt sich an der Unfähigkeit, den Boden beider Strukturen zu besuchen.
 
 ## Risiken und Grenzen
 

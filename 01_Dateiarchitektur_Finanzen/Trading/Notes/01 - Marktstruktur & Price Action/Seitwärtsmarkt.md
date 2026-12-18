@@ -134,6 +134,16 @@ aktualisiert: 2026-12-18
 - Das Verhältnis Nasdaq zum Treasury-Kurs läuft seitwärts zwischen dem Tief von 2002 und dem Hoch von 2007. 2009 prallte es vom Niveau des Tiefs von 2002 ab. Ein Überschreiten des Hochs von 2007 würde das Ende dieser Spanne und das Ende des Anleihenjahrzehnts anzeigen.
 - Der Dollarindex läuft seit 2008 seitwärts zwischen seinem Tief von 2008 und seinem Hoch von 2009, nachdem er die fallende Trendlinie des vorherigen Abwärtstrends überschritten hatte. Ein Anstieg über die obere Trendlinie der Hochs von 2009 und 2010 wäre nötig, um den Trend nach oben zu drehen.
 - Der Homebuilder-Korb ITB handelte seit 2009 seitwärts und testete im ersten Quartal 2012 das Hoch von 2010. Ein Anstieg über dieses Hoch war nötig, um die Bodenbildung in einen neuen Aufwärtstrend zu drehen. Das geschah im Juni 2012.
+- Stoppt eine Trendbewegung und beginnt eine Lateralisierung, liegt objektiv eine Seitwärtsphase vor, auch wenn die ersten vier Stop-Events nicht einzeln benennbar sind.
+- Einen Wert nur deshalb zu verwerfen, weil Climax, Reaction und Test nicht echt erkennbar sind, verpasst die Handelsgelegenheit in dieser Seitwärtsphase.
+- Der Übergang vom Trend in diese Seitwärtsphase ist der Change of Character.
+- Der maßgebliche Wechsel ist der vom Trendzustand in den seitlichen Zustand, in dem eine Ursache aufgebaut wird, die eine Wirkung haben wird.
+- Eine horizontale Seitwärtslage mit wiederholten Wendungen an zwei Extremen belegt das Gleichgewicht der beiden Teilnehmer.
+- Eine Struktur, die an den Tiefs verriegelt ist und steigende Hochs ausbildet, ist in Echtzeit praktisch nicht handelbar.
+- Sollen drei Bewegungen als SC, AR und ST gelten und ist der Shakeout der Phase C das einzige objektive Ereignis, wird Phase B sehr kurz, obwohl die Theorie Phase B länger als Phase A und Phase C erwartet.
+- Die seitliche Preisentwicklung, die fortlaufende Rotation in Preisspannen, ist die visuelle Form des Gleichgewichts und der Beleg, dass die Verhandlung erleichtert wird.
+- Der Markt sucht diesen Zustand stets und verbringt dort den größten Teil seiner Zeit; dort finden Akkumulation und Distribution statt.
+- Eine Effizienz- oder Gleichgewichtszone verbraucht mehr Zeit als eine Zone der Imbalance.
 
 ## Funktionsweise
 
@@ -166,6 +176,8 @@ aktualisiert: 2026-12-18
 - Ein Momentum-Trader sucht Aktien, die in Ranges handeln und ein anziehendes Volumen zeigen, als Kandidaten für Ausbruchstrades.
 - Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing gehalten, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
 - In nicht trendenden Märkten lassen sich Spread-Ideen und volatilitätsbasierte Trades erzeugen, die mit den Positionen der anderen Teammitglieder nicht korreliert sind.
+- Für den Intraday-Ansatz wird das Profil der vorherigen Session als Referenz empfohlen.
+- Nach dem vollständigen Durchlauf zeigt sich totale Balance als fortlaufender Abprall zwischen den Extremen der Value Area.
 
 ## Regeln und Kriterien
 
@@ -231,6 +243,10 @@ aktualisiert: 2026-12-18
 - Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays, sobald sie stockten, sehr gut.
 - In einem seitwärts laufenden, range-gebundenen Markt wird die Hedge-Volatilität bei Short Gamma nach oben und bei Long Gamma nach unten verzerrt, Tabelle 7.3.
 - In einem choppigen Markt ohne Trend gewinnen die Hedges einer Long-Gamma-Position tendenziell. Deshalb wird öfter gehedgt. Eine niedrigere Hedge-Volatilität liefert mehr Gamma.
+- Liegt der Preis innerhalb einer Value Area und ändert sich die Marktbedingung nicht, erzeugt der Markt weiter Value um den Mittelpunkt, und an den Extremen ist die Ablehnung am wahrscheinlichsten.
+- Die operative Idee lautet dann, tief zu kaufen und hoch zu verkaufen.
+- Solange sich die Stimmung nicht ändert, wird die Umkehr an den Extremen der Value Area des Vortags gesucht.
+- Das Mindestziel dieser Umkehr ist der Test des VPOC, das ehrgeizigste Ziel der vollständige Durchlauf bis zum gegenüberliegenden Extrem.
 
 ## Risiken und Grenzen
 

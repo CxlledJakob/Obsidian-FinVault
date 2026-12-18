@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trend-Exhaustion
@@ -70,6 +70,17 @@ aktualisiert: 2026-12-17
 - Fehlt ein Bruch der Kanallinie in eine solche Lage, liegt kein Hinweis auf einen Trendklimax vor, und der Handel mit dem Trend bleibt angezeigt.
 - Das Trendende und der Beginn des nächsten laufen über schnelle Muster, die vier Endformen auf höherer Ebene, oder über langsame Akkumulation und Distribution mit mehr Zeit.
 - Der frühe Klimax-Einstieg ist gelegentlich der Start einer vollen Umkehr, in den meisten Fällen aber nicht, solange die Dynamik nicht gebrochen ist.
+- Shortening of the Thrust misst die Erschöpfung einer impulsiven Bewegung daran, dass jedes neue Extrem eine kürzere Strecke zurücklegt als das vorige.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, bedeutet das Erschöpfung: im Abwärtstrend zieht sich das Angebot zurück, im Aufwärtstrend ziehen sich die Käufer zurück.
+- Verkürzt sich der Vorstoß bei starkem Volumen, ist das keine reine Erschöpfung, sondern großer Aufwand mit wenig Ertrag; im Abwärtstrend erscheint dann Nachfrage, im Aufwärtstrend Angebot.
+- Der Momentumverlust kündigt einen größeren Rücksetzer an und manchmal eine Trendumkehr.
+- Gesucht wird die Verkürzung ab drei oder vier Momentum-Moves im letzten Stoß; bei mehr als vier anhaltenden Stößen mit fortgesetzter Verkürzung kann der Trend zu stark sein, um gegen ihn zu handeln.
+- Die Erschöpfung der Richtung gilt erst als bestätigt, wenn ein starker Impuls in die Gegenrichtung mit hohem Volumen erscheint.
+- Erschöpfung ist das fehlende Interesse der Gegenseite und erleichtert die Preisbewegung, obwohl der Preis für seine Bewegung Aggressivität braucht.
+- Zieht sich das Angebot zurück, liegen weniger Kontrakte in der ASK, und der Preis kann mit sehr wenig Kaufkraft steigen.
+- Zieht sich die Nachfrage zurück, sinkt die Zahl der Kontrakte im BID, und der Preis kann mit sehr wenig Verkaufsinitiative fallen.
+- Der erste der drei Wendeschritte ist diese Erschöpfung: Die Käufer verlieren das Interesse weiterzukaufen, oder die Verkäufer sind erschöpft.
+- Mit steigendem Preis nimmt das Kaufinteresse ab, weil der Preis teurer wirkt, und das Verkaufsinteresse nimmt zu; mit fallendem Preis ist es umgekehrt.
 
 ## Funktionsweise
 

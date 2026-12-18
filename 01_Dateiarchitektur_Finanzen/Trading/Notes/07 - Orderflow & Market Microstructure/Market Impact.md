@@ -183,6 +183,11 @@ aktualisiert: 2026-12-18
 - Gleichung 6.21 schreibt die Renditevarianz als Alpha quadrat mal die Aktienzahl je Einheit tatsächlicher Zeit.
 - Das Modell ist einfach zu verstehen und zu schätzen. Es passt zur Intuition, dass mehr Aktivität in einer Aktie den eigenen Impact senkt. Einzeltransaktionen werden nicht gebraucht.
 - Es dient als Rahmen wie Black-Scholes-Merton und die Hedging-Modelle aus Kapitel 1 und wird je Markt mit einem Vorfaktor skaliert. DAX-Aktien können glatter sein als FTSE-Aktien.
+- Große Institute meiden den öffentlichen Markt, weil sie dort schwer eine Gegenpartei finden, möglicherweise einen schlechteren Preis erhalten und Front Running durch Hochfrequenzalgorithmen ausgesetzt sind; der Dark Pool vermeidet diesen negativen Einfluss.
+- Dark-Pool-Transaktionen haben keinen unmittelbaren Einfluss auf die Preisbildung, weil sie nicht durch Angebot und Nachfrage des öffentlichen Marktes bestimmt werden.
+- Studien zufolge reagieren die Akteure der öffentlichen Märkte auf den Bericht ausgeführter Dark-Pool-Orders, sobald er erscheint, und können die Analyse der Interaktion bis zu diesem Zeitpunkt erheblich verändern.
+- Bietet der Eigentümer des Marktes den endgültigen Preis und ist er zugleich die Gegenpartei, ist der Retail-Trader der Gefahr ausgesetzt, dass die Preisbewegungen manipuliert werden.
+- Bei einem Market Maker mit Dealing Desk öffnet die Möglichkeit, die Gegenseite der Kundengeschäfte zu übernehmen, einen Interessenkonflikt: Gewinnt der Kunde, verliert der Broker, und umgekehrt.
 
 ## Funktionsweise
 

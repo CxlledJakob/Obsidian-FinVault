@@ -560,6 +560,12 @@ aktualisiert: 2026-12-18
 - Wäre der Weg so leicht, würde ihn jeder gehen und viel Geld verdienen; das ist nicht der Fall.
 - Wer verspricht, man könne von den Anlagen leben, ist daran zu prüfen, ob er selbst von seinen Anlagen lebt.
 - Beim Eröffnen eines Brokerkontos, beim Abschluss eines Bankprodukts und bei Finanzberatung sind Interessenkonflikte zu erkennen.
+- Eine der Hauptregeln ist der Kapitalerhalt: Wird die erwartete Bewegung verpasst, war man wenigstens nicht auf der falschen Marktseite positioniert und fügt keinen Verlust hinzu.
+- Wenn der Preis ohne einen läuft, wird nicht aus dem Gefühl, die Bewegung verpasst zu haben, per Momentum eingestiegen. Verzweifeltes Eintreten ist auf lange Sicht im Allgemeinen keine gute Strategie.
+- Läuft der Preis ohne einen davon, gehört das zum Spiel wie ausgelöste Stop-Losses. Hat sich die zugrunde liegende Idee nicht geändert, wird der Einstieg in neuen Handelszonen weiter gesucht.
+- Der Markt wird nicht kontrolliert. Die Aufgabe ist, Szenarien mit der höchstmöglichen Wahrscheinlichkeit aufzusetzen.
+- Verpasst wird dann nur der genaue Besuch der erwarteten Zone oder ein echter Trigger zum Senden der Orders.
+- Richtig zu liegen darin, wer den Markt kontrollierte und welche Bewegung am wahrscheinlichsten war, gilt für sich als Beleg, dass das Wissen sitzt.
 
 ## Risiken und Grenzen
 

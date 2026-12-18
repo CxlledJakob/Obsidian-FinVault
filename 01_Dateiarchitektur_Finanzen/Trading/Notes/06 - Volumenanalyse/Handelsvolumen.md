@@ -510,6 +510,62 @@ aktualisiert: 2026-12-18
 - Wird die Zeittransformation rückgängig gemacht, sind sowohl die Volatilität als auch die je tatsächlicher Zeit gehandelte Aktienzahl Zufallsvariablen.
 - Das Modell lässt offen, ob die Handelszeit in der Zahl der Geschäfte oder im Aktienvolumen gemessen wird. In diesem Modell sind beide Wahlen gleichwertig.
 - Für die Schätzung des Market Impact genügt das je Zeiteinheit gehandelte Volumen. Daten einzelner Transaktionen sind nicht nötig.
+- Intraday-Volumen kann je nach Tageszeit irreführen: zur Eröffnung der amerikanischen Session des S&P 500 in lokaler Zeit (ETH) ist es stets deutlich höher als zuvor in den Regular Trading Hours (RTH).
+- Beim ES, dem Future auf den S&P 500, fallen die höchste Volatilität und die Preisbewegung in die amerikanische Session, während in den Regular Trading Hours die Teilnahme klar fehlt.
+- Niedriges Volumen in den Regular Trading Hours ist hier keine Interessenlosigkeit an der Bewegung, sondern die Abwesenheit von Händlern zu dieser Uhrzeit.
+- Zur Mittagspause fehlt die Teilnahme ebenfalls, und kurz vor dem letzten Tagesabschnitt steigt das Volumen wieder deutlich.
+- Wer auf Intraday-Zeitebenen handelt, muss Preis und Volumen der lokalen Stunden und der Regular Hours getrennt vergleichen.
+- Der Tageschart fasst ETH und RTH zusammen und macht diese Trennung unnötig, verlangt dafür aber einen anderen Handelsstil.
+- Der Preis ist die grafische Darstellung aller bereits ausgeführten Orders und bleibt ohne Wissen über die Sessionzeit lesbar; Preisdaten gelten hier als relevanter als Volumendaten.
+- Ohne Volumen fehlt ein großer Teil der Information; gehandelt werden soll trotzdem nicht ohne Volumenanalyse.
+- Tick-, Volumen- und Range-Charts reduzieren das Rauschen von Zeitcharts, weil sie die Zeitvariable streichen, und eignen sich, wenn der Markt unterschiedliche Aktivitätsumfelder umfasst.
+- Ein Tick ist eine Transaktion zwischen zwei Parteien; der Tick-Chart schließt die aktuelle Kerze und öffnet eine neue, sobald eine festgelegte Zahl von Transaktionen stattgefunden hat.
+- Die Tick-Zahl wird je Markt anders gewählt, weil die Volatilität sich unterscheidet, und durch Tests ermittelt.
+- Die Kerzen eines Tick-Charts haben im Allgemeinen sehr ähnliches Volumen, mit feinen Unterschieden, weil der Chart Transaktionen zählt und nicht die darin gehandelte Menge.
+- Ein auf 1000 Ticks gesetzter Chart erzeugt nach 1000 Ticks eine neue Kerze; die gehandelte Menge dieser Transaktionen unterscheidet sich, und eine Transaktion kann einen oder mehrere Kontrakte umfassen.
+- Volumen-Charts messen die Zahl der Kontrakte, Aktien oder Einheiten, die gehandelt werden, bevor eine neue Kerze entsteht, unabhängig von der Zahl der Trades.
+- Ein auf 1000 Volumen gesetzter Chart erzeugt eine neue Kerze, sobald diese Menge gehandelt ist.
+- Der Hauptnachteil von Volumen-Charts ist, dass sie die Techniken der Volumenanalyse unbrauchbar machen.
+- Range-Charts beruhen auf Preisdaten: alle Balken haben dieselbe Größe, unabhängig von der Entstehungszeit; bei hoher Volatilität erscheinen mehr Balken, bei niedriger weniger.
+- Ist der Range-Chart auf 15 gesetzt, erscheint ein neuer Balken, wenn der Preis 15 Ticks in eine Richtung läuft.
+- Beim Shortening of the Thrust bedeutet starkes Volumen bei verkürztem Vorstoß großen Aufwand mit wenig Ertrag, schwaches Volumen bei verkürztem Vorstoß bedeutet Erschöpfung.
+- Das Gesamtvolumen während der Range ist der drittwichtigste Fußabdruck: Akkumulation mit abnehmendem Volumen, Distribution mit hohen oder ungewöhnlichen Volumen. Das Muster gilt nicht immer.
+- Abnehmendes Volumen in der Akkumulation: anfangs viele Verkaufswillige, mehr Transaktionen, höheres Volumen; im Zeitverlauf sinkende Intensität, bis beim Phase-C-Test praktisch das frei schwimmende Angebot beseitigt ist.
+- Distribution läuft schneller, die Transaktionen mit einer gewissen Geschwindigkeit, bei hohem und konstantem Volumen und hoher Volatilität.
+- Der Weis-Wave-Indikator addiert das in einer Preisbewegung gehandelte Volumen und zeichnet es als Welle von einer Basis bei 0, wie das klassische vertikale Volumen; er gehört nicht zu den herkömmlichen Indikatoren.
+- Impulsive Bewegungen sollen große, zunehmende Weis-Wellen haben, korrektive kleine, abnehmende.
+- Eine große bullische Weis-Welle durch eine Widerstandszone ist Harmonie; eine sehr kleine Welle beim selben Bruch ist Divergenz und zeigt, dass der Professionelle den Move nicht stützt.
+- Die Preis- und Volumenaktion in Phase D, weite Spanne und hohes Volumen, ist nach dem Shakeout die zweitwichtigste Spur.
+- Fehlendes Volumen auf einem Ausbruch stellt die Aktion unter normalen Bedingungen zunächst als potenziellen Shakeout ein, auch wenn ein Ausbruch auf niedrigem Volumen wegen fehlenden Interesses der Gegenseite möglich ist.
+- Der große BUEC im Beispiel entwickelt sich knapp über dem High Volume Node, der zugleich mit dem VPOC der gesamten Struktur zusammenfällt.
+- Je höher das gehandelte Volumen eines Assets, desto mehr Intervention kommt von großen Teilnehmern.
+- Beim S&P 500 kommen 90 Prozent oder mehr des Volumens von großen Institutionen; es ist ein Kampf zwischen ihnen.
+- Kein Trade wird ausgeführt, ohne dass eine Institution eine Seite und eine andere die Gegenseite übernimmt. Der Markt läuft nicht den kleinsten Tick, wenn nicht hinter jeder Bewegung eine Institution steht.
+- Assets mit sehr wenig Volumen können von weniger fähigen Händlern beeinflusst werden.
+- Seit 2007 sind die Börsen vollautomatisch und elektronisch; Computer verarbeiten und matchen die Orders, und der elektronische Handel stellt die Mehrheit des gehandelten Volumens.
+- Die höchste Elektronifizierung zeigen Futures mit 90 Prozent, Aktien mit 80 Prozent und Index-CDS mit 80 Prozent. Unternehmensanleihen liegen als stärker maßgeschneiderte Produkte am unteren Ende, bei 40 Prozent und 25 Prozent.
+- High Frequency Trading stellt am amerikanischen Aktienmarkt noch über 50 Prozent des gesamten gehandelten Volumens; in Europa liegt der Anteil etwas niedriger.
+- Die Krise 2009 ließ die HFT-Beteiligung sinken, vor allem durch mehr Wettbewerb, hohe Kosten und niedrige Volatilität.
+- Dass heute der größte Teil des Volumens von Hochfrequenzalgorithmen kommt, beeinflusst die strukturbasierte Analyse nicht stark, weil nicht dieselben Anomalien ausgenutzt werden.
+- Volumen ist heute noch bedeutsamer als in früheren Jahrzehnten, weil immer mehr Geld durch alle Finanzmärkte läuft und das die Handelsweise sowie das Aufkommen neuer Werkzeuge verändert hat.
+- In den heutigen Märkten stammt der größte Teil des gehandelten Volumens von Hochfrequenzalgorithmen.
+- Die Krise 2009 ließ die Beteiligung des Hochfrequenzhandels sinken, vor allem wegen gestiegener Wettbewerbsintensität, hoher Kosten und niedriger Volatilität.
+- Hochfrequenzhandel kostet Millionen Dollar und wurde von großen Finanzfirmen entwickelt, um täglich mit bedeutenden Beträgen zu arbeiten.
+- Automatische Systeme eines Retail-Traders, etwa EAs, Roboter oder Bots, fallen eher unter algorithmischen Handel und sind in der Regel nicht sehr wirksam; sie sind nicht mit Hochfrequenzhandel zu verwechseln.
+- Anfang des 20. Jahrhunderts liefen die Märkte vollständig manuell und wurden vor allem von kognitiven Verzerrungen gelenkt; Angst und Gier verursachten einen großen Teil der Entscheidungen und schufen sehr profitable Lagen für die gut informierten Händler der Zeit.
+- Heute wird der weit überwiegende Teil des gehandelten Volumens elektronisch bewegt, täglich in riesigen Mengen; damit alle Orders gefüllt werden, zählen Gegenpartei, Liquidität und Order-Matching.
+- Volumen steht für die Aktivität, die getauschte Menge eines Assets, und zeigt Interesse oder Desinteresse auf bestimmten Niveaus.
+- Anhand des Volumens sind manche Zonen wertvoller als andere; die Grundregel lautet, je mehr Aktivität eine Zone sieht, desto höher ist der Value, den die Marktteilnehmer ihr zuweisen.
+- Preis plus Zeit plus Volumen ergibt Value.
+- Die Wyckoff-Methodik gibt einen strukturellen Rahmen, der das Rauschen der kleineren Skalen mindert und die aktuellen Bedingungen in einem größeren Kontext lesbar macht als der, den diese Algorithmen abdecken.
+- Das Volume Profile wurde nicht als Ersatz des klassischen Volumens entwickelt. Beide liefern verschiedene Information und ergänzen einander.
+- Volumen in der Zeit ist das klassische, vertikal gezeichnete Volumen: die Zahl der Kontrakte innerhalb eines Zeitraums. Es sagt, wann die großen Händler aktiv sind.
+- Volumen im Preis ist das Volume Profile in horizontalen Balken: die Zahl der Kontrakte auf einem Preisniveau. Es sagt, wo die Aktivität der großen Händler stattgefunden hat.
+- Das vertikale Volumen einer Kerze nennt die Kontraktzahl, aber nicht die Verteilung über die Preisniveaus. Diese Verteilung liefert das horizontale Volumen, das klassische Volumen nicht.
+- Solide Analysen sind ohne Volume Profile möglich. Entscheidend ist zu verstehen, welche Information die Auswertung hinzufügt.
+- Das Market Profile ist auf Zeit aufgebaut, das Volume Profile auf Volumen. Eine TPO-Anhäufung bedeutet lange Verweildauer, eine Volumenanhäufung viele getauschte Kontrakte.
+- Das meistgehandelte Niveau muss nicht das Niveau mit der meisten Zeit sein. Der Preis kann in wenigen Sekunden viele Orders sammeln und drehen; der Volume-Profile-POC liegt dann dort, der Market-Profile-POC nicht.
+- Angesichts der Bedeutung des Volumens erscheint die Kombination aus Preis und Volumen interessanter als Preis und Zeit. Die Zeit bleibt ein Schlüsselelement: Zeitverbrauch in einer Zone ist ein unbestreitbares Zeichen von Akzeptanz und Value-Aufbau.
 
 ## Funktionsweise
 
@@ -738,6 +794,8 @@ aktualisiert: 2026-12-18
 - Ein hoher Volumenausschlag in einer populären Aktie führt zu einem Ansturm von Daytradern.
 - Die Händler screenten nur auf hohe Niveaus von Volumen und Volatilität und nicht auf deren Trends und merkten deshalb nicht, dass sie ungewöhnlich kräftige Trends bekämpften.
 - Bei den ultra-populären Ideen weiteten sich die Volumen deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität.
+- Dass der größte Teil des Volumens von Hochfrequenzalgorithmen stammt, beeinflusst die strukturbezogene Analyse nicht stark, weil diese nicht dieselben Anomalien ausnutzen will.
+- Manche Algorithmen handeln direktional, um von Preisbewegungen zu profitieren, decken aber die kürzere Frist ab und können die Analyse verzerren.
 
 ## Beispiele
 

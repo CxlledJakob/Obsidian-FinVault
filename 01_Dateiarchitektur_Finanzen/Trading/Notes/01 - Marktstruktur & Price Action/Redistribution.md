@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Redistribution
@@ -38,6 +38,16 @@ aktualisiert: 2026-12-17
 - Weder das erreichte Aufwärtsziel noch der gebrochene Aufwärtsschritt sind notwendig relevant für die Analyse der Redistribution.
 - Eine Distribution nach einem Bullenmarkt-Anstieg kann ebenfalls mit Preliminary Supply und Buying Climax beginnen, deshalb trennt die Climax-Regel die Redistribution nicht eindeutig von der Reakkumulation.
 - Die neu eingeführten Tests sind für die Bullenseite ausgeführt und lassen sich umkehren, um die Bärenseite zu zeigen.
+- Eine Redistribution mit bärischer Neigung stoppt mit großem Volumen über die ganze Phase A; in Phase B erscheinen ungewöhnliche Volumenspitzen, ein charakteristischer Fußabdruck distributiver Schemata, und die bärischen Weis-Wellen überwiegen durchgehend.
+- Der Preis positioniert sich unter dem High Volume Node; der folgende Aufwärtsrücksetzer testet diese Zone, lässt den Last Point of Supply und erzeugt von dort den effektiven bärischen Ausbruch, danach einen neuen Test des unteren Strukturteils und die Fortsetzung des Falls.
+- Wer diese Dynamik nicht liest, sieht den Preis fern vom VWAP in möglicher Überverkauftheit und neigt zu einem bullischen Bias, obwohl Preisaktion und Volumen durchgehend Schwäche zeigen.
+- Ein b-förmiges Profil ist kennzeichnend für bärische Bewegungen und steht für künftige kumulative und redistributive Schemata.
+- Einzeln zeigt es eine Imbalance zugunsten der Verkäufer, die den Preis stark nach unten schieben, bis Teilnehmer kaufen und eine neue Rotation entsteht.
+- Im längerfristigen Abwärtstrend erscheinen diese Profile mit redistributivem Charakter und sind gute Zonen, um sich dem Trend anzuschließen.
+- Das theoretische b besteht zuerst aus der bärischen Imbalance und danach aus der Value-Bildung. Zuerst eine Rotation und danach eine bullische Imbalance sieht ebenfalls wie ein b aus, lässt die erste Imbalance aber operativ leicht verpassen und hat nicht dieselbe Bedeutung für die Gesundheit des vorherigen Aufwärtstrends.
+- Für die Gesundheit des vorherigen Aufwärtstrends werden die Ablehnung höherer Preise und die Value-Erzeugung darunter gesucht.
+- Ein b-Profil nach einer langen bullischen Bewegung kann deren Ende und manchmal den Beginn einer Bewegung zur Bärenseite anzeigen.
+- Eine bärische Drehung im Muster Pb ist eine Distribution, bestätigt durch die Value-Bildung im b, und tiefere Preise können folgen.
 
 ## Funktionsweise
 

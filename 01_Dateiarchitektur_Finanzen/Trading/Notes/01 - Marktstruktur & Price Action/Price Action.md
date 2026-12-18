@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Price Action
@@ -156,6 +156,26 @@ aktualisiert: 2026-12-17
 - Price Action ist eine von drei Methoden der technischen Analyse auf hohem Niveau, neben der Volume Spread Analysis und der Wyckoff-Methode.
 - Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
 - Wyckoff 2.0 führt zwei der stärksten Konzepte der technischen Analyse zusammen: die beste Preisanalyse und die beste Volumenanalyse.
+- Zwei Strukturen sind praktisch nie völlig gleich; Lehrbuchschemata erscheinen, meist entwickelt der Markt aber weniger konventionelle Strukturen, in denen die Events schwerer zu erkennen sind.
+- Nicht die exakte Suche nach den Events, vor allem nicht nach den Stop-Events der Phase A, ist entscheidend, sondern die Aktion als Ganzes.
+- Der Preis ist die grafische Darstellung aller bereits ausgeführten Orders und lässt sich ohne Vergleich der Sessionzeiten ablesen.
+- Preisdaten gelten als relevanter als Volumendaten, weil der Preis die Sessionzeit nicht kennen muss; ohne Volumen fehlt dennoch ein großer Teil der Information, und ohne Volumenanalyse soll nicht gehandelt werden.
+- Angebot und Nachfrage hinterlassen im Preis wiederkehrende Muster in der Substanz, nicht in der Form.
+- Tick-, Volumen- und Range-Charts nehmen die Zeitvariable heraus und reduzieren damit das Rauschen von Zeitcharts.
+- Die Lesart zielt darauf, anhand der Spuren zu erkennen, wer wahrscheinlich die Marktkontrolle gewinnt, statt jede Preisbewegung zu beschriften.
+- In liquiden Märkten entsteht nach Al Brooks jede kleinste Preisbewegung, weil ein großer Händler kauft und ein anderer verkauft; ein Teil dieser Kapitale erzeugt Verluste.
+- Die Methodik soll möglichst objektiv zeigen, wie der Markt sich bewegt, damit jeder Händler aus den Prinzipien eigene Strategien bauen kann.
+- Nur an den Extremen auf potenzielle Upthrusts und Springs zu warten vereinfacht die Analyse, lässt aber die Spuren vom Beginn der Struktur aus, die Szenarien höherer Wahrscheinlichkeit tragen.
+- Range-Charts stellen die Aktivität aus der Preisbewegung dar: alle Balken haben dieselbe Größe, unabhängig von der Entstehungszeit, und bei hoher Volatilität erscheinen mehr Balken als bei niedriger.
+- Ist der Range-Chart auf 15 gesetzt, erscheint ein neuer Balken, wenn der Preis 15 Ticks in eine Richtung läuft.
+- Strukturen sollen auch erkannt werden, wenn sie nicht ideal aussehen; dass sie oft nicht den klassischen Schemata entsprechen, ist kein Grund, den Ansatz zu verwerfen.
+- Der Rahmen sind die Art, wie Märkte sich bewegen, die Prozesse von Akkumulation und Distribution und die drei Grundgesetze.
+- Ab einem gewissen Verständnis der Methodik wird der Markt in Preisdynamik gelesen und nicht in Labels.
+- Preisaktion und Volumen werden fortlaufend neu bewertet, weil sich die Marktkontrolle während der Struktur ändern kann; der jüngsten Information wird das größte Gewicht gegeben, der unmittelbar vorhergehenden das zweitgrößte.
+- Jede Bewegung muss von der folgenden Preisaktion bestätigt oder verworfen werden; was sie nahelegt, bestimmt diese folgende Aktion.
+- Theorie und Praxis in Echtzeit gehen oft nicht zusammen; die theoretische Proportionalität der Phasen erschwert es, Entwicklungen zu erkennen, die davon abweichen.
+- Eine Struktur, die an den Tiefs verriegelt ist und zugleich steigende Hochs ausbildet, lässt sich in Echtzeit praktisch nicht handeln; beschriften lässt sich jede Bewegung erst nach Abschluss.
+- Es wird nur der nächste wahrscheinliche Move angesetzt, indem Preisaktion und Volumen in Echtzeit verfolgt werden, nichts darüber hinaus.
 
 ## Funktionsweise
 

@@ -62,6 +62,11 @@ aktualisiert: 2026-12-18
 - Ein neues Indexhoch ist kein Beleg, dass die meisten Aktien neue Hochs machen. Im Oktober 2007 machte der NYSE Composite ein neues Hoch, während nur zwei Drittel der Aktien noch in Aufwärtstrends waren und der Anteil über dem 200-Tage-Durchschnitt nicht mitzog.
 - Der S&P Retail Index erreichte in der ersten Hälfte 2007 ein neues Hoch und zeigte damit weiter steigende absolute Performance. Die Relative-Stärke-Ratio verfehlte das frühere Hoch deutlich.
 - Im Oktober 2007 machten die Dow Industrials ein neues Hoch. Die Transports blieben fast 10 Prozent unter ihrem Sommerhoch und bestätigten das Hoch nicht.
+- Die aufwärts geneigte Akkumulation zeigt nach dem Stopp der Phase A eine Serie steigender Hochs und steigender Tiefs.
+- Jedes Überwinden eines früheren Hochs wirkt dort wie ein Shock nach unten, ist aber die Natur der Bewegung aus Impulsen und Umkehrungen.
+- In der aufwärts geneigten Distribution können neue Hochs entstehen, die nur wenig Distanz zu den vorigen Hochs zurücklegen und damit fehlendes Momentum anzeigen.
+- Ein finaler Stopp ohne klimaktisches Volumen, Selling Exhaustion, kann den Start einer klaren Folge steigender Hochs und steigender Tiefs sein.
+- Die Hochs von Automatic Rally in Phase A, Upthrust in Phase B und Upthrust After Distribution in Phase C können neue Hochs mit nur wenig Bewegung dazwischen bilden.
 
 ## Funktionsweise
 

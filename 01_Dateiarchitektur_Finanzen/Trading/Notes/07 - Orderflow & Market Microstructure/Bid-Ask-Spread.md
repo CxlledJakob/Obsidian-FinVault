@@ -222,6 +222,9 @@ aktualisiert: 2026-12-18
 - Transaktionskosten lassen sich schätzen als Differenz zwischen eigenem Ausführungskurs und dem vorangegangenen Trade. Das ist eine Frage der Mikrostruktur. Was Mikrostruktur ist, unterscheidet sich: Fidelity sieht Transaktionskosten anders als ein Market Maker in der Rohöl-Pit an der NYMEX.
 - Ob die Geld-Brief-Spanne, der dominante Kostenblock, proportional zur Aktienzahl oder zum Aktienwert modelliert werden soll, ist umstritten. Whalley und Wilmott können beide Strukturen, dazu die meist unrealistische einzelne Fixgebühr, die einen Retail-Kunden treffen kann, einen Halbprofi aber nicht.
 - Jedes Hedge verursacht Ticketgebühren und den Bid-Ask-Spread. Jede einzelne Belastung ist klein, über die Laufzeit eines Trades summieren sie sich aber so weit, dass eine kostenminimierende Hedging-Strategie der wichtigste Teil des erfolgreichen Volatilitätshandels über Optionen sein kann.
+- Der Spread ist die Differenz zwischen BID und ASK und ein Indikator, an dem die Liquidität des Assets beurteilt wird: Je niedriger der Spread, desto liquider ist das Asset.
+- Es gibt nicht einen einzigen Marktpreis; wer in den Markt geht, findet einen Kaufpreis und einen Verkaufspreis, und der Ausführungsmechanismus bestimmt den Preis.
+- Eine Market-Order wird zum besten verfügbaren Kauf- und Verkaufspreis, Best BID/ASK, ausgeführt, garantiert den Einstieg, aber nicht den konkreten Preis, weil die Notierung ständig wechselt und der Spread angewendet wird.
 
 ## Funktionsweise
 

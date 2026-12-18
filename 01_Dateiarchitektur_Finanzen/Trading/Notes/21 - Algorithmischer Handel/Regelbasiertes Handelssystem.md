@@ -32,6 +32,7 @@ aktualisiert: 2026-12-18
 - Ein System ist ein Satz Regeln für das Trading.
 - Ein vollständiges System hat typischerweise Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
 - Systematisches Trading, im Text auch algorithmisches Trading, ist Handel oder Investieren auf Basis wohldefinierter Regeln.
+- Algorithmischer Handel führt Orders auf Basis klar definierter und kodierter Regeln automatisch durch einen Computer aus und vermeidet damit menschliche Beteiligung.
 
 ## Kernaussagen
 
@@ -396,6 +397,19 @@ aktualisiert: 2026-12-18
 - Aus Volumen, Lage zur längeren Zeitebene und Tageszeit wurde eine Checkliste, die nur hoch bewertete Breakout-Trades zuließ. Durch tägliche Wiederholung wurden die Kriterien zu Handelsgewohnheiten.
 - Regeln zu Volumen und direktionaler Schiefe in den Eröffnungsminuten steuern, ob der Tag selektiv, opportunistisch oder gar nicht gehandelt wird.
 - David Blairs Prozess sucht Ausbrüche aus Preisboxen zur Fortsetzung oder Umkehr, ausgelöst auf Wochen- und Tageszeitebene, mit Watchlist und eigens gebauten Indikator-Alerts.
+- Er nutzt komplexe statistische und ökonometrische Modelle auf fortgeschrittenen Plattformen, um Entscheidungen elektronisch und unabhängig zu treffen.
+- Als Variablen dienen vor allem Preis, Zeit und Volumen; entwickelt wurde er, um Geschwindigkeit und Datenverarbeitung der Computer gegenüber menschlichen Händlern zu nutzen.
+- Die Strategien interpretieren Marktsignale und setzen Handelsstrategien automatisch darauf um, mit Trades unterschiedlicher Länge.
+- Der Marktanteil ist in den letzten Jahren in allen Assetklassen spektakulär gestiegen, und die Prognosen folgen derselben Dynamik; ein Grund ist die künstliche Intelligenz im Finanzsektor.
+- High Frequency Trading ist algorithmischer Handel auf der Skala von Mikrosekunden und will aus sehr kleinen Preisänderungen Gewinn ziehen.
+- Mathematische Algorithmen analysieren und führen Orders nach den Marktbedingungen aus, Tausende Trades in kurzer Zeit, systematisch und mit hoher Wahrscheinlichkeit.
+- Der Hauptvorteil ist die Geschwindigkeit von Verarbeitung und Ausführung durch leistungsfähige Computer. Das Publikum von zu Hause hat die Mittel dafür nicht; der Stil ist fast ausschließlich institutionellen Händlern mit großem Kapital vorbehalten.
+- Hochfrequenzhandel ist von den automatischen Systemen zu unterscheiden, die ein Retail-Trader bauen kann und die ebenfalls unter algorithmischen Handel fallen können. Diese Werkzeuge, EAs, Roboter oder Bots, sind gewöhnlich wenig wirksam.
+- Hochfrequenzhandel kostet Millionen Dollar, wurde von großen Finanzfirmen entwickelt und handelt täglich signifikante Beträge.
+- Am amerikanischen Aktienmarkt liegt sein Anteil noch über 50 Prozent des gesamten Volumens, in Europa etwas niedriger. Die Krise 2009 senkte die Beteiligung vor allem durch mehr Wettbewerb, hohe Kosten und niedrige Volatilität.
+- Dass der größte Teil des Volumens von Hochfrequenzalgorithmen kommt, beeinflusst die strukturbasierte Analyse nicht stark, weil nicht dieselben Anomalien ausgebeutet werden.
+- Seit 2007 sind die Börsen von Menschen kontrolliert zu einer vollautomatischen elektronischen Umgebung geworden, in der Computer die Orders verarbeiten und matchen.
+- Die Elektronifizierung beträgt bei Futures 90 Prozent, bei Aktien 80 Prozent und bei Index-CDS 80 Prozent, bei Unternehmensanleihen 40 Prozent und 25 Prozent.
 
 ## Funktionsweise
 

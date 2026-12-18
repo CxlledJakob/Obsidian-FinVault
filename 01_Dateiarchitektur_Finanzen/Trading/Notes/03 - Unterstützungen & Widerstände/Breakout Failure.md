@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Breakout Failure
@@ -26,6 +26,22 @@ aktualisiert: 2026-10-30
 
 - Nach dem Scheitern jenseits eines Referenzpunkts wird der Preis oft schnell und mit Überzeugung gegen die Ausbruchsrichtung abgelehnt.
 - Materialisiert sich nach einem Aufwärtsausbruch der vorhergesagte Aufwärtstrend nicht, liegt ein Prognosefehler vor und keine nachträgliche Umbenennung des Musters.
+- Ein Kontinuitätsversagen oder eine gescheiterte Struktur liegt vor, wenn alle Spuren ein Ungleichgewicht zu einer Seite nahelegen, im entscheidenden Moment aber die Gegenseite aggressiver drückt.
+- Der Schlüssel ist, dass sämtliche Spuren für eine Richtung sprechen und im Test nach dem Bruch versagen, sodass ein Ungleichgewicht zugunsten der Gegenseite entsteht.
+- Die gescheiterte Akkumulation zeigt Käuferkontrolle, einen potenziellen Spring und einen nach Preisaktion und Volumen echten Aufwärtsausbruch, scheitert dann in der BUEC-Position und lässt die Struktur distributiv zurück.
+- Die gescheiterte Distribution zeigt Spuren für die Verkäufer, einen potenziellen Upthrust und einen echten bärischen Ausbruch; im Test nach dem Bruch tritt aggressiver Kauf ein und rotiert die Struktur zur Akkumulation.
+- Eine gescheiterte Akkumulation ist immer eine Distribution und eine gescheiterte Distribution immer eine Akkumulation.
+- Zu jedem Zeitpunkt kann ein Händler mit größerer Kapazität erscheinen und die Drehung verursachen; was zuerst zu einer Seite unausgeglichen schien, bestätigt sich dann zur Gegenseite.
+- Unbekannt bleiben die Absicht der aktuellen Händler, ob sie an der nächsten Liquiditätszone schließen oder die Struktur voll entwickeln, und ob stärkere Händler im Test nach dem Bruch eingreifen.
+- Im Beispiel entfalten sich alle Ereignisse einer kleinen kumulativen Struktur, und in der Lage eines potenziellen BUEC hinterlässt der Markt ein Fortsetzungsscheitern nach oben.
+- An diesem Scheitern wird die ganze Preisaktion logischer als Teil einer größeren Akkumulationsstruktur gelesen.
+- Der Jump Across the Creek wird dann als einfacher Test gelesen, der Stärke anzeigt (UA).
+- Die Unfähigkeit, den Boden beider Strukturen zu besuchen, belegt die Stärke im Hintergrund von Anfang an.
+- Die Lage eines potenziellen bullischen Ausbruchs ist zugleich eine potenzielle Upthrust-Lage; eine kleine Distribution an der Stelle des erwarteten BUEC aktiviert das Short-Szenario.
+- Das 80-Prozent-Prinzip des Market Profile sagt: Versucht der Preis, eine Value Area zu brechen, und scheitert, indem er wieder eintritt, hat er eine Chance von 80 Prozent, das gegenüberliegende Ende der Value Area zu erreichen.
+- Die Strategie stammt aus dem Market Profile. Dasselbe Prinzip lässt sich wegen der Ähnlichkeit der Theorien mit dem Volume Profile nutzen.
+- Der gescheiterte Reversal erzeugt oft größere Vertrauensprobleme, weil zuerst das Umkehrszenario priorisiert und der Bias danach geändert wird.
+- Handelsniveaus sollen die Position managen, während der Preis mit ihnen interagiert. Sie sind entscheidende Zonen, und kontrollierbar ist nur, das Risiko zu minimieren.
 
 ## Funktionsweise
 
@@ -70,6 +86,9 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 startet der Preis nach dem präzisen Test am Boden durch die gesamte Value Area zum gegenüberliegenden Extrem. Die Gewinnmitnahme liegt im Test des Value Area High.
+- Im Euro/Dollar vom 31. August 2020 versucht der Preis, die Value Zone nach oben zu verlassen, wird abgelehnt und tritt wieder in die Range ein. An diesem Punkt wird der Short zugunsten des Umkehrprinzips gesucht.
+- Sieht man knapp über der identifizierten Handelszone eine Umkehr wie im Footprint, kann der Short geschlossen werden, auch wenn der Stop schon auf Breakeven steht, oder es wird bei passendem längerfristigem Kontext ein Kauf zugunsten der gescheiterten Umkehr eingegangen.
 
 ## Unterschiedliche Quellenpositionen
 

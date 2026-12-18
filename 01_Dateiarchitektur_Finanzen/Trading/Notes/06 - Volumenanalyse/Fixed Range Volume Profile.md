@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Fixed Range Volume Profile
@@ -23,6 +23,11 @@ aktualisiert: 2026-12-17
 
 - Mit dem passenden Kurssystem lässt sich ein Profil über jede gewünschte Spanne von Tagen erzeugen.
 - Dieselbe feste Spanne zeigt als Balkenchart nur den Preis. Das Profil derselben Spanne ergänzt Zeit und, über Preis mal Zeit, Volumen.
+- Das Fixed-Range-Profil ist vielseitig, weil es manuell auf eine beliebige Preisaktion gelegt wird, und besonders nützlich, um Handelszonen in Trendbewegungen und in Ranges zu finden.
+- Anders als die anderen Profilarten wird es nicht fortgeschrieben und analysiert nur das in der bestimmten Zone gehandelte Volumen.
+- Über eine bärische Bewegung gelegt, markiert es die Zonen eines wahrscheinlichen bullischen Rücklaufs, an denen ein Einstieg in Trendrichtung vorbereitet wird. Im Beispiel testet der Preis den VPOC des bärischen Momentums und dreht in eine neue Abwärtsbewegung.
+- In einer Wyckoff-Seitwärtsstruktur zeigt es den VPOC der Marktkontrolle und die Value-Zone mit Value Area High und Value Area Low, die für den Test nach dem Ausbruch relevant sind.
+- Überlappen die Value Areas mehrerer Sessions, umfasst das Profil die gesamte Preisaktion, weil die Niveaus dann von Natur aus größere Relevanz haben. Das gilt mit und ohne Arbeit an Wyckoff-Strukturen.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Tick Volume
@@ -57,6 +57,11 @@ aktualisiert: 2026-12-17
 - Abbildung 10.1 konstruiert eine 3-Pip-Welle aus den Schlüssen von 250-Tick-Bars und trägt das gesamte Kontraktvolumen jedes Tick-Bars.
 - Das Tick-Bar-Volumen unterscheidet die Säulen kaum; das kumulierte Wellenvolumen zeigt den Rücksetzer von 1100 Kontrakten und den Abverkauf von 4100 Kontrakten.
 - Im programmierten Wellenchart spiegelt der Abstand zwischen den Wellen ihre Dauer, und die Breite der Volumenbalken ist eine Funktion der Zeit.
+- Ein Tick ist eine Transaktion, eine Verhandlung zwischen zwei Parteien; die aktuelle Kerze schließt und eine neue öffnet, wenn eine festgelegte Zahl von Ticks stattgefunden hat.
+- Die Zahl der Ticks wird von Markt zu Markt anders gesetzt, weil die Volatilität sich unterscheidet, und durch Tests gefunden.
+- Das Volumen der Kerzen ist im Allgemeinen sehr ähnlich; feine Unterschiede bleiben informativ, weil der Chart Transaktionen zählt und nicht die in diesen Transaktionen gehandelte Menge.
+- Ein Chart auf 1000 Ticks erzeugt eine neue Kerze nach 1000 Ticks; die Menge dieser 1000 Transaktionen unterscheidet sich, und eine Transaktion kann einen oder mehrere Kontrakte umfassen.
+- Gegenüber dem Volumen-Chart ignoriert der Tick-Chart, wie viele Kontrakte, Aktien oder Einheiten je Transaktion gehandelt wurden; der Volumen-Chart wartet, bis eine feste Menge gehandelt ist, unabhängig von der Zahl der Trades.
 
 ## Funktionsweise
 

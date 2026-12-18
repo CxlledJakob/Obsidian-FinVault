@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Strukturbruch
@@ -38,6 +38,11 @@ aktualisiert: 2026-12-17
 - Das Ende eines Trends und die Geburt des nächsten laufen über schnelle Muster, dieselben vier Endformen der Bewegungen auf höherer Ebene, oder über langsame Muster.
 - Die langsamen Muster sind komplexere Akkumulations- und Distributionsprozesse mit mehr Vorbereitungszeit und fallen in die Wyckoff-Methode.
 - Dass die Bewegung den Referenz-Pivot des vorherigen Trends bricht, ist ein zusätzliches Vertrauenszeichen der Umkehr.
+- Die Unfähigkeit, das gegenüberliegende Extrem zu besuchen, warnt vor einem strukturellen Scheitern und fügt Stärke in der Gegenrichtung hinzu; war es der Schock in Phase C, sollte der Preis dieses Extrem fast sofort erreichen.
+- Test an einem Ende und danach strukturelles Scheitern am anderen kennzeichnet Schemata, die den Trend aus der Range ohne vorherigen Shakeout an den vollen Enden starten.
+- Entwickelt sich der Ausbruch nach einem als Shakeout behandelten Move nicht, ändert sich das Sentiment.
+- Beim bullischen Ausbruchsversuch scheitert der Bruch, wenn die Käufer das Angebot nicht absorbieren können und der Preis wieder in die Range eintritt.
+- Eine sehr kleine Weis-Welle bei einem Bruch durch früheren Widerstand zeigt, dass der Bruch ohne Stützung des großen Professionellen erfolgt.
 
 ## Funktionsweise
 

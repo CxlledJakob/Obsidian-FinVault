@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aufwand und Ergebnis
@@ -240,6 +240,27 @@ aktualisiert: 2026-12-17
 - Eingeführt hat das Gesetz Richard Wyckoff. Tom Williams übernahm es als Grundlage der Volume Spread Analysis.
 - Weil es ein Grundstein der VSA ist, ist es der einzige Aspekt der Wyckoff-Methode, der dort bereits eingehend behandelt wurde. Der übrige Methodeninhalt wird auf das Buch La Metodología Wyckoff en Profundidad verwiesen.
 - Die drei Grundgesetze der Methode sind Angebot und Nachfrage, Ursache und Wirkung und Aufwand gegen Ergebnis.
+- Verkürzt sich der Preisvorstoß bei starkem Volumen, hat großer Aufwand wenig Ertrag gebracht; das ist eine Divergenz von Aufwand und Ergebnis.
+- Im bärischen Beispiel dieser Divergenz erscheint Nachfrage, im bullischen Beispiel erscheint Angebot.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, liegt Erschöpfung vor: im bärischen Fall zieht sich das Angebot zurück, im bullischen Fall ziehen sich die Käufer zurück.
+- Der Fußabdruck in Phase D wendet das Gesetz von Aufwand und Ergebnis an: nach dem Shakeout werden Kerzen mit Intentionalität gesucht, dargestellt durch weite Spannen und hohes Volumen, die Sign-of-Strength- oder Sign-of-Weakness-Bar.
+- Der echte Wert eines Schocks zeigt sich an der Fortsetzung; entwickelt sich der Ausbruch nicht, ändert sich das Sentiment, auch wenn die Aktion zunächst als Shakeout behandelt wurde.
+- Der Shakeout sucht Liquidität und muss danach einen Move mit Momentum erzeugen, der mindestens das gegenüberliegende Ende erreicht und vorzugsweise den Ausbruch verursacht.
+- Weite Spannen, gute Verschiebung und steigendes Volumen zeigen, dass große Händler den Move stützen; ohne ihre Intervention könnte der Markt solche Moves nicht entwickeln.
+- Auf niedrigeren Zeitebenen erscheint dieser Intentionalitätsmove als Folge tieferer Hochs und tieferer Tiefs, die Darstellung einer gesunden bärischen Trendbewegung.
+- Das sichtbarste Merkmal eines echten Ausbruchs ist eine Kerze mit weiter Spanne, die nahe dem Extrem schließt und von hohem Volumen begleitet wird; diese Spur ist nach dem Shakeout die zweitwichtigste.
+- Ein echter Ausbruch auf niedrigem Volumen ist möglich, weil die Gegenseite kein Interesse hat; unter normalen Bedingungen stellt fehlendes Volumen die Aktion zunächst als potenziellen Shakeout ein, bis die folgende Preisreaktion vorliegt.
+- Der Weis-Wave-Indikator sammelt das Volumen einer Preisbewegung: je nach Einstellung bestimmt der Code Start und Ende, addiert das gesamte gehandelte Volumen und zeichnet Wellen, die alle von einer Basis bei 0 starten, wie das klassische vertikale Volumen.
+- Er dient der Analyse nach Aufwand und Ergebnis und hat mit den herkömmlichen Indikatoren nichts zu tun.
+- Impulsive Bewegungen sollen große, gegenüber den vorherigen zunehmende Wellen zeigen, was steigendes Interesse in diese Richtung nahelegt; korrektive Bewegungen sollen kleine, abnehmende Wellen zeigen, was mangelndes Interesse nahelegt.
+- Harmonie an einer Handelszone: eine große bullische Welle, deren Preisbewegung einen Widerstand bricht, liest sich als wirksamer Bruch. Divergenz: derselbe Bruch mit sehr kleiner Weis-Welle, also sehr wenig Volumen, zeigt, dass der große Professionelle den Move nicht stützt.
+- Ein potenzieller Spring mit großer bullischer Weis-Welle, die den Creek bricht, begünstigt den BUEC; drückt danach starkes Volumen den Preis in die Range zurück und erscheint eine große bärische Welle, liegt ein potenzieller Upthrust nahe.
+- Fußabdrücke zugunsten des ersten Ansatzes müssen sich nicht entwickeln, weil laufend neue Information hereinkommt. Im potenziellen BUEC werden bärische Wellen mit mangelndem Interesse gebraucht, um das bullische Szenario sicherer zu stellen.
+- Im Beispiel der Preisdivergenz sieht der Händler, der nur Preis und Volumen liest, eine Anomalie als Divergenz von Aufwand und Ergebnis: die große Zahl ausgeführter Orders geht höchstwahrscheinlich mit steigendem Volumen und enger Spanne einher.
+- Eine folgende Abwärtsdrehung bestätigt diese Anomalie.
+- Ob Stopps gesprungen sind, Gewinne mitgenommen wurden, Shorts eingestiegen sind oder Käufer gefangen wurden, ist nachrangig; relevant ist die finale Aktion.
+- Wer den Orderflow nicht beobachtet, den Chart aber lesen kann, kommt zum selben Schluss, mit weniger Stress.
+- Ein Händler, der nur Preis und Volumen berücksichtigt, kann später einsteigen und hat die reale Interaktion der Teilnehmer nicht vorliegen; sein Handel bleibt ruhiger, weil er die Orderkreuzungen nicht deuten muss.
 
 ## Funktionsweise
 
@@ -397,6 +418,8 @@ aktualisiert: 2026-12-17
 - Der Schluss von Silver Wheaton am 11. April liegt unter den Tiefs vom 8. und 7. April und löscht den Ausbruch. Die True Range ist der größte Down-Bar seit dem 10. November 2010. Die Abwärtswoche zum 11. März um 7,74 Punkte war die größte der Aktiengeschichte und sticht auf dem Tageschart nicht hervor.
 - Bei Freeport ist das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai großer Aufwand ohne Ertrag. Die Mühe, am 29. April höher zu laufen, zieht keinen Folgekauf an. Am 28. April schloss die Aktie auf dem höchsten Preis, bis Tagesende waren die Gewinne weggefegt.
 - Auf dem Retest der Unterstützung werden die Bars enger und zeigen, dass der Verkaufsdruck nicht an Fahrt gewinnt. Die letzte Down-Bar um 11:25 hält über dem Tief, zieht keinen schweren Verkauf an und schließt in der Mitte der Spanne.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 folgt auf eine bärische Kerze mit weiter Spanne und hohem Volumen keine Fortsetzung, sondern eine ebenso aggressive Drehung nach oben. Das wird als Divergenz von Aufwand und Ergebnis gelesen.
+- Dass das Volumen im Profil von Tag 3 eine potenziell abgeschlossene Auktion darstellt und mit einem potenziellen Spring zusammenfällt, wird als fehlendes Interesse gelesen, weiter zu fallen.
 
 ## Unterschiedliche Quellenpositionen
 

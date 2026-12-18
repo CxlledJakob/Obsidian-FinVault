@@ -52,6 +52,22 @@ aktualisiert: 2026-12-18
 - Ein leichter Weg, Aktien zu verkaufen, ist, die liquidesten Namen abzustoßen, direkt oder indirekt über Index-Futures oder ETFs. Beides kann die liquiden Namen gleichzeitig ticken lassen.
 - Steenbarger verkauft auf Stärke des Dow TICK, die keine neuen Preishochs erzeugt, weil die Käufer den Markt dann nicht höher bewegen können.
 - Über mehrere Tage war der Dow TICK ungewöhnlich schwach, während der kumulative NYSE TICK frische Hochs machte. Der Verkaufsdruck blieb auf die Large Caps begrenzt, und darunter lag breite Stärke.
+- Aggressive Teilnehmer nehmen über Market-Orders Liquidität, greifen Best BID und Best ASK an und initiieren die Transaktionen; sie sind der Motor des Marktes.
+- Damit der Preis fällt, müssen die Verkäufer alle auf diesem Niveau liegenden Kauforders aufnehmen und weiter nach unten drücken, damit der Preis Käufer auf tieferen Niveaus sucht.
+- Passive Verkaufsorders bremsen den Anstieg, treiben den Preis aber nicht allein nach unten.
+- Nach unten bewegen den Preis nur Market-Sells oder Crossing-Orders, die zu Market-Sells werden, etwa der Stop-Loss von Long-Positionen.
+- Fehlende Nachfrage erleichtert den Fall: Zieht sie sich zurück, sinkt die Zahl der Kontrakte im BID, und der Preis kann mit sehr wenig Verkaufsinitiative tiefer laufen.
+- Solange die Verkaufsinitiative im Bärenmarkt die gesamte Liquidität, die Nachfrage, auf tieferen Niveaus verbraucht, fällt der Preis weiter.
+- Mit fallendem Preis sinkt das Verkäuferinteresse, und das Käuferinteresse steigt.
+- Die Umkehr einer Aufwärtsbewegung verbindet die Erschöpfung der Käufer, den ersten passiven Verkauf der großen Akteure und die aggressive Initiative der Verkäufer.
+- Eine Sell-Market-Order wird zum nächsten Preisniveau der BID-Spalte geführt und mit den dort wartenden Buy-Limits gematcht; angezeigt wird sie im BID, weil der aggressive Verkauf initiiert hat.
+- Nicht alles, was im BID ausgeführt erscheint, ist Verkauf mit der Absicht, Verkaufsdruck auf den Markt zu legen.
+- Das manuelle Schließen eines Longs, mit Verlust oder Gewinn, läuft über eine Sell-Market-Order und erscheint im BID.
+- Der Stop-Loss eines Longs ist ein Sell-Stop und erscheint ebenfalls im BID.
+- Der Hauptfehler der Orderflow-Analyse ist der Glaube, alles in der ASK habe eine Kaufinitiative und alles im BID eine Verkaufsinitiative.
+- Eine Sell-Market-Order ist aggressiv zum aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen einer Kaufposition, mit Gewinn oder mit Verlust.
+- In einer bestimmten Handelszone mit Kontextstütze wird die Initiative in der erwarteten Richtung wichtiger genommen als das Visualisieren der vorherigen Übernahme, weil diese nicht immer in der echtesten Form erscheint.
+- Die Initiative ist für Order-Flow-Trader unverzichtbar, die Übernahme nicht, weil am Ende auf die Spekulanten gewartet wird, die die Kontrolle endgültig aus dem Gleichgewicht bringen.
 
 ## Funktionsweise
 
@@ -59,6 +75,10 @@ aktualisiert: 2026-12-18
 - Aus der Trade-für-Trade-Zeitreihe ließ sich mit einem bedeutsamen Grad an Genauigkeit erkennen, ob Verkäufer zu einem Zeitpunkt mit besonderer Dringlichkeit ausführten.
 - Das Aggregieren ergab Maße des Verkaufsdrucks, die traditionelle Preis- und Volumencharts nicht lieferten.
 - Die Fußabdrücke kamen von den Ausführungsalgorithmen, über die ein wachsender Anteil der Geschäfte großer diskretionärer Trader lief.
+- Verkäufer treten ein, indem sie ihre Gebote auf dem ASK platzieren oder das BID mit Market-Orders angreifen.
+- Verkaufsinitiative sind große Trades in der BID-Spalte. Objektiv ist das die Ausführung aggressiver Sell-Market-Orders, und im Kontext wird die Absicht gelesen, direktional Verkaufsdruck aufzubauen.
+- Diese großen Trades sollen ideal oben im Footprint liegen. Folgt eine Abwärtsbewegung, erscheint das methodisch als Sign-of-Weakness-Bar.
+- Bei einer Verkaufsinitiative soll der Schluss zugunsten der Imbalance liegen, und die Imbalances bleiben im oberen Teil der Kerze.
 
 ## Voraussetzungen
 
@@ -77,6 +97,7 @@ aktualisiert: 2026-12-18
 - Steenbarger kauft den Markt erst, wenn die Verkäufer an der Reihe waren: der NYSE TICK muss negativ gewesen sein, und die letzten X Preisbalken müssen abwärts gezeigt haben.
 - Der Einstieg nach diesem Verkäuferzug, nachdem Programmtrades den Markt nach unten gestoßen haben, senkt die Hitze.
 - Gelegentlich wird ein Trade verpasst; die zusätzlichen Ticks auf den genommenen Trades wiegen das mehr als auf.
+- Eine bärische Kontrolle sind Imbalances in der BID-Spalte auf einer bärischen Kerze mit hohem Volumen, die im unteren Drittel ihrer Spanne schließt. Je höher die Kerzenspanne, desto besser.
 
 ## Risiken und Grenzen
 
@@ -84,6 +105,10 @@ aktualisiert: 2026-12-18
 ## Beispiele
 
 - Etwa gleich viel Volumen am Markt-Bid wie am Offer, bei leichtem Gesamtvolumen am oberen Rand einer breiten Range und ohne Ausbruch vieler Sektoren, spricht gegen ausreichende Nachfrage, die Value Area höher zu schieben.
+- Im bärischen Beispiel dreht das Delta von plus 197 auf minus 171. Die BID-Imbalance liegt auf der Hochseite, die Kerze schließt an den Tiefs.
+- Die bärische Kontrolle entsteht auf einer Kerze mit großem Displacement, hohem Volumen und großem negativem Delta.
+- Im Pfund/Dollar vom 3. August 2020 folgt auf die Übernahme der Käufe eine große Verkaufsbeteiligung, vor allem am großen negativen Delta, die eine Verkaufsinitiative und den möglichen Beginn des bärischen Ungleichgewichts nahelegt.
+- Die nächste bärische Kerze bestätigt die Verkäuferkontrolle: weite Spanne, gutes Volumen und Schluss an den Tiefs, eine SOWbar.
 
 ## Unterschiedliche Quellenpositionen
 

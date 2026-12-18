@@ -416,6 +416,29 @@ aktualisiert: 2026-12-18
 - Daraus wurden Best Practices der Trendbewertung gewonnen.
 - Seine Review-Prozesse wurden so geändert, dass er die Möglichkeit einer Trendwende bewusster im Blick behält.
 - Das fortlaufende Verfolgen von Praktiken, Prozessen und Ergebnissen diente dazu, sich wechselnden Märkten anzupassen, in den eigenen Stärken zu bleiben und die Kreativität im Betrachten und Handeln der Märkte zu erhalten.
+- Shortening of the Thrust ist ein Muster der Richtungsänderung; fehlende Kontinuität und die Erschöpfung der bisher kontrollierenden Kräfte kündigen einen größeren Rücksetzer und manchmal eine Trendumkehr an.
+- Bestätigt wird der Wechsel durch einen starken Impuls in die Gegenrichtung mit hohem Volumen; danach kann ein Pullback zum Einstieg in den neuen Impuls gesucht werden.
+- Ein struktureller Fehlschlag, bei dem der Preis die Gegenseite nicht mehr testet und vorher dreht, stärkt das Szenario zugunsten dieser letzten Drehung.
+- Schwäche- und Stärkesignale aus diesem Fehlschlag legen keine sofortige Umkehr nahe; die Schwäche kann nur eine Pause sein, in der reakkumuliert und danach weiter gestiegen wird.
+- Im Aufwärtstrend signalisiert die kürzere Distanz jedes neuen Hochs eine mögliche bärische Drehung, im Abwärtstrend die kürzere Distanz jedes neuen Tiefs eine mögliche Aufwärtsdrehung.
+- Eine Marktwende hat normalerweise drei Schritte: Exhaustion, Absorption und Initiative.
+- Die Aufwärtsumkehr verbindet fehlendes weiteres Kaufinteresse, den ersten passiven Verkauf der großen Akteure und die Aggressivität der Verkäufer.
+- Die Abwärtsumkehr, als bullisches Beispiel, verbindet die Erschöpfung der Verkäufer, die passive Absorption der Verkäufe und die Kaufinitiative mit Aggression im ASK.
+- Der Markt steigt auf der Suche nach Verkäufern und fällt auf der Suche nach Käufern, hin zum Punkt, an dem Angebot und Nachfrage gleich sind.
+- Mit steigendem Preis sinkt das Käuferinteresse und steigt das Verkäuferinteresse; mit fallendem Preis sinkt das Verkäuferinteresse und steigt das Käuferinteresse.
+- Jede horizontale Entwicklung endet, wenn die Einigkeit über den Wert aufhört; jede vertikale endet, wenn wieder eine Zone der Einigkeit erreicht ist.
+- In der Stopping-Phase erscheinen Händler der Gegenrichtung, der vorherige Trend stoppt, und die Range-Grenzen werden festgelegt.
+- Die Transitionsphase kann eine Umkehr oder eine Fortsetzung des vorherigen Trends sein.
+- Ein theoretisches P nach einem anhaltenden Abwärtstrend kann zumindest vorübergehend das bevorstehende Ende dieses Trends anzeigen. Ein Spiegel-P wäre eine Distribution, und der Abwärtstrend würde Stärke zeigen.
+- Ein b-Profil nach einer langen bullischen Bewegung kann deren Ende und manchmal den Beginn einer neuen Bewegung zur Bärenseite anzeigen.
+- Die VPOC-Wanderung wird von vielen als möglicher Ursprung einer Drehung gelesen, von vielen anderen als Fortsetzung. Die folgende Preisaktion bestätigt oder verwirft die vorherige Bewegung.
+- Fehlt nach der Wanderung die Fortsetzung in der bisherigen Richtung, ohne viel Zeit zu verbrauchen, wird die Gesundheit infrage gestellt. Je länger diese Pause dauert, desto wahrscheinlicher ist die Drehung gegenüber der Fortsetzung.
+- Für die Drehung wird beobachtet, dass der Preis seitwärts vergleichsweise viel Zeit verbraucht, gemessen an den vorherigen Fortsetzungen.
+- Zum Change of Character nach der Wanderung gehören eine übermäßige Seitwärtsphase ohne Fortsetzungsfähigkeit und eine impulsive Bewegung in die Gegenrichtung.
+- Ein bP in einem Abwärtstrend mit zuvor immer tieferen Value-Zonen kann das Ende oder zumindest eine Pause sein, weil die Value-Wahrnehmung sich geändert hat und ein Aufwärtstrend beginnen kann. Value über der vorherigen Zone genügt als Warnung und als Hinweis auf mögliche Akkumulation.
+- Ein Pb stärkt die gesuchte bärische Drehung: es ist eine Distribution, bestätigt durch die Value-Bildung im b, und tiefere Preise können folgen.
+- Schafft ein möglicher Spring den Wiedereintritt nicht über den VWAP oder nicht über Strukturende, Value Area Low und Wochen-VWAP, wird das Muster als distributiv behandelt und kann ein echter bärischer Ausbruch sein.
+- Überlappende und gegen den Trend wandernde Value Areas kündigen den Change of Character und die Konsolidierung an, in der die Richtung der nächsten Imbalance gesucht wird.
 
 ## Funktionsweise
 
@@ -580,6 +603,19 @@ aktualisiert: 2026-12-18
 - Mehr Vertrauen in die Umkehr, wenn die Bewegung aus Kerzen mit starker Absicht besteht und eine lange Distanz zurücklegt.
 - Mehr Vertrauen, wenn sie nach einem gescheiterten Ausbruch der Kanallinie entstanden ist und den Referenz-Pivot des vorherigen Trends bricht.
 - Mehr Vertrauen, wenn der Rücklauf zum letzten Hoch oder Tief kein Momentum hat, belegt durch viele überlappende Unentschlossenheitskerzen.
+- Nach einer gesunden Trendbewegung soll nach der VPOC-Wanderung neues Momentum ohne zu viel Zeitverbrauch entstehen. Fehlt diese Fähigkeit, wird die Kontinuität infrage gestellt.
+- Je länger der Preis nach der Wanderung ohne Fortsetzung in der alten Richtung bleibt und seitwärts vergleichsweise viel Zeit gegenüber früheren Fortsetzungen verbraucht, desto wahrscheinlicher ist die Wende.
+- Kommen übermäßige Lateralisierung und eine impulsive Gegenbewegung hinzu, wird eine operative Umkehridee aufgestellt. Das erste Niveau ist das Ende der gebrochenen Value-Zone, VAL oder VAH, das zweite der VPOC.
+- Nicht jede Wanderung mit Umkehrrichtung folgt dem Protokoll. V-Turns mit Dringlichkeit und wenig Vorbereitung sind praktisch nicht handelbar.
+- Das Protokoll objektiviert die Wende über das Gesetz von Ursache und Wirkung und bleibt ein kumulativer oder distributiver Prozess.
+- Gelingt der Eintritt in die Value Area und wird der Preis am VPOC stark abgelehnt, ist der Reversal-Trade aufgehoben, bis weitere Preisaktion vorliegt.
+- Bricht der Preis den VPOC danach wirksam, bleibt das Umkehrszenario mit dem Ziel des gegenüberliegenden Endes aktiv. Erholt er das Ende der Value Area, wird stattdessen die Fortsetzung aktiviert.
+- In potenziellen Handelssituationen werden die Ereignisse gesucht, die eine wirksame Marktdrehung nahelegen: mögliche Übernahme und danach Initiative.
+- Die Übernahme stoppt die Bewegung durch passive Limit-Orders auf relativ hohem Volumen, mit Schluss gegen die Imbalance. Die Initiative bestätigt die Drehung durch große Market-Orders in der Einstiegsrichtung, mit Schluss zugunsten der Imbalance, relativ hohem Volumen, weiter Spanne und Schluss am Extrem.
+- Die Drehung kann als V-Turn in ein oder zwei Kerzen erscheinen oder nach der Übernahme mehr Zeit verbrauchen. Seitwärtsbewegung und eine beendete Auktion am Ende stärken dann das Muster.
+- Für den bärischen Trigger werden große Trades in der ASK-Spalte oben, auf oder nahe der Handelszone, als Kauf-Übernahme gesucht, danach große Trades in der BID-Spalte oben als Verkaufsinitiative.
+- Für den bullischen Trigger werden starke BID-Aktivität unten als Verkaufs-Übernahme gesucht, danach Kaufinitiative in der ASK-Spalte mit Imbalances unter dem Schlusskurs.
+- Jede dieser Aktionen wird durch die folgende Marktreaktion bestätigt oder verworfen.
 
 ## Risiken und Grenzen
 
@@ -660,6 +696,10 @@ aktualisiert: 2026-12-18
 - Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten dieses Gipfels. Sojaöl thrustete das Hoch von 1947 in den Jahren 1974 und 1984, die Preise liefen 2008 und noch stärker 2011 und 2012 darüber hinaus.
 - Bei Silver Wheaton zeigte erst der Schluss der Woche zum 15. April den Upthrust an, nachdem der Schluss vom 8. April über dem Hoch vom 11. März gelegen hatte.
 - Die Outside-Abwärtsumkehr am 11. Oktober 2007 war zugleich ein 24-Punkte-Upthrust des Hochs von 2000 und leitete den Rückgang bis 2009 ein. Die früheren Upthrusts im Aufwärtstrend hatten längerfristig keine Umkehrbedeutung.
+- Im Beispiel mit Muster b folgt auf Fall, VPOC-Wanderung, Rotation und Zeitverbrauch die Aufwärts-Imbalance und der Test der alten VPOC-Zone für den Long.
+- Eine Wanderung kann durch die folgende Reaktion verworfen werden, wenn die Session fern dieser Niveaus schließt, weil der bestätigende Zeitverbrauch fehlt.
+- Im bärischen Beispiel erscheinen Kauf-Übernahme und Verkäuferinitiative auf zwei benachbarten Kerzen, mit einer Delta-Rotation von plus 197 auf minus 171 und Schluss der zweiten Kerze am Tief.
+- Im theoretischen bullischen Chart reicht Delta minus 536 mit folgendem Anstieg als erster Übernahmehinweis nicht, weil die nächste Kerze wenig Commitment zeigt. Die wirksame Drehung ist das Zwei-Kerzen-Muster mit Delta minus 312 und danach plus 607.
 
 ## Unterschiedliche Quellenpositionen
 

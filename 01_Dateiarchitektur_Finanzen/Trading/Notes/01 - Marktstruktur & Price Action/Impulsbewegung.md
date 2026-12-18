@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Impulsbewegung
@@ -92,6 +92,19 @@ aktualisiert: 2026-12-17
 - Ist die Analyse des kurzfristigen Ungleichgewichts am Einstiegstrigger richtig, soll die erhoffte Impulsbewegung beginnen.
 - Tritt sie nicht ein, ist der Markt noch nicht bereit, in die gesuchte Richtung zu laufen, und man bleibt nicht in der Position.
 - Der Stop liegt dafür als Faustregel am entgegengesetzten Ende der Kerze oder des Kerzenmusters, das den Einstieg ausgelöst hat.
+- Shortening of the Thrust misst den Momentumverlust oder die Erschöpfung einer impulsiven Bewegung: jedes neue Extrem legt eine kürzere Strecke zurück als das vorige.
+- Im Aufwärtstrend legt jedes neue Hoch eine kürzere Distanz zurück als das vorige Hoch und zeigt eine Verschlechterung der Nachfrage.
+- Im Abwärtstrend legt das neue Tief eine kürzere Distanz zurück als das vorige Tief und zeigt eine Verschlechterung des Angebots.
+- Gültig wird das Muster erst ab mindestens drei Thrusts in Trendrichtung; ab drei oder vier Momentum-Moves wird die Verkürzung im letzten Stoß gesucht.
+- Halten mehr als vier Stöße an und bleibt die Verkürzung bestehen, kann der Trend zu stark sein, um dagegen zu handeln.
+- Die Richtungsänderung bestätigt ein starker Impuls in die Gegenrichtung mit hohem Volumen; danach wird ein Pullback gesucht, um sich dem neuen Impuls anzuschließen.
+- Das Muster erscheint auch in einzelnen Balken, wenn aufeinanderfolgende Balken immer weniger Fortschritt machen; in einer Zone, in der der Kontext einen Gegentrade sucht, ist das die ideale Lage.
+- Der Momentumverlust kündigt einen größeren Rücksetzer an und manchmal eine Trendumkehr, weil die Kontinuität in der bisherigen Richtung fehlt.
+- Bewegungen, die zunächst als impulsiv behandelt werden, sollen von großen, gegenüber den vorherigen zunehmenden Weis-Wellen begleitet sein; das legt steigendes Interesse in Richtung dieser Bewegung nahe.
+- Weite Spannen, gute Verschiebung und steigendes Volumen zeigen, dass große Händler den Impuls stützen; ohne sie könnte der Markt solche Moves nicht entwickeln.
+- Auf niedrigeren Charts ist die Darstellung einer gesunden bärischen Impulsbewegung eine Folge tieferer Hochs und tieferer Tiefs.
+- Nach dem Shakeout muss dieser Impuls wenigstens das gegenüberliegende Ende der Struktur erreichen und vorzugsweise den Ausbruch verursachen.
+- Eine große bullische Weis-Welle, die eine Widerstandszone bricht, liest sich als wirksamer impulsiver Bruch.
 
 ## Funktionsweise
 

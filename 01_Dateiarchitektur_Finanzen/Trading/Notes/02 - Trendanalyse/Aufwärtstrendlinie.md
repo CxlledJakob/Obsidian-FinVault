@@ -105,6 +105,16 @@ aktualisiert: 2026-12-18
 - Trendlinien werden fortlaufend neu justiert auf die Linie, die die Preisaktion am besten trifft und am häufigsten berührt wurde.
 - Je öfter der Linie gefolgt wurde, desto stärker die Deutung bei der nächsten Berührung.
 - Die Verankerung muss nicht punktgenau sein; einige Punkte höher oder tiefer ändern die Grundlesart nicht.
+- Der Markt kümmert sich nicht darum, wie viele Linien auf dem Chart liegen und welche Dicke oder Farbe sie haben.
+- Ohne eine statistische Studie, die es belegt, werden Linien nicht isoliert gehandelt, und es wird nicht allein gekauft oder verkauft, weil der Preis eine Linie berührt hat.
+- Eine Aufwärtstrendlinie oder ein Aufwärtskanal belegt einen käuferkontrollierten Markt: Käufe werden begünstigt, Verkäufe erst nach dem Bruch dieser bullischen Dynamik.
+- Die sinnvollsten Handelsorte liegen an den Extremen des Kanals.
+- Eine Trendwende vorwegzunehmen wird nicht empfohlen; wenigstens ist der Bruch der Trendlinie abzuwarten, die die letzte Preisdynamik bestimmt. Das kann ein Fußabdruck nachlassenden Momentums sein, ohne weiteres bleibt der Trade zu riskant.
+- Am Boden des Kanals oder der Trendlinie zu stehen, ist allein kein ausreichender Kaufgrund, außer in der genannten Ausnahme einer statistisch belegten Linie.
+- Die Kraft der Linien endet bei einem Fingerabdruck der Marktstimmung und einer Richtungsvoreingenommenheit; ein interessantes Kaufgebiet heißt nicht, dass gekauft werden muss.
+- Zusammen mit der Wyckoff-Methode wird an dieser Lage auf ein Akkumulationsmuster gewartet, statt direkt zu kaufen.
+- Der Ablauf ist: Preisdynamik erkennen, ein Extrem abwarten, um die Richtung zu setzen, dann nach einer Akkumulations- oder Distributionsstruktur suchen.
+- Die Vorhersagekraft der Linien für sich überzeugt wenig; zusammen mit anderen Werkzeugen werden sie operativ brauchbar.
 
 ## Risiken und Grenzen
 

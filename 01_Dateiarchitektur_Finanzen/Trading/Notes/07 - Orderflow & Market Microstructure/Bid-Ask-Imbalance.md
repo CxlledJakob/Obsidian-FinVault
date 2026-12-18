@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bid-Ask-Imbalance
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Das Ungleichgewicht besteht darin, dass die Bid-Size viel größer ist als die Ask-Size oder umgekehrt.
+- Ein Ungleichgewicht im Footprint ist hoher Handel, also eine hohe Kontraktzahl, in einer Spalte und zugleich niedriger Handel in der diagonal gegenüberliegenden Spalte.
 
 ## Kernaussagen
 
@@ -46,11 +47,17 @@ aktualisiert: 2026-12-17
 - Order Flow wird nur empfohlen, wenn der Preis die Handelszonen erreicht, in denen diese Ungleichgewichte den Einstieg auslösen sollen.
 - Nach gründlichem Studium des Order Matching bleibt die Auswertung stark subjektiv.
 - Order Flow ist eines der fortgeschrittensten Analysewerkzeuge, die dem breiten Publikum zugänglich sind, und liest wie eine Lupe, wie die Orders innerhalb der Kerze gegeneinander ausgeführt werden; die Zahlen sind die je Preisniveau getauschten Kontrakte.
+- Ein verbreiteter Irrtum nennt alles auf der ASK gehandelte Volumen Käufe und alles auf dem BID Verkäufe mit direktionaler Absicht, auf eine Seite Druck zu legen.
+- Dagegen sprechen Abwärtsbewegungen mit positivem Delta und Aufwärtsbewegungen mit negativem Delta; wäre die einfache Lesart richtig, wäre das der Heilige Gral.
+- Der Grund liegt im Kreuzungsmechanismus: In den Spalten steht nur die Aggressivität, nicht die Absicht hinter der Order.
+- Dieselbe Handlung, das Schließen einer Position, kann je nach Ordertyp im BID oder in der ASK erscheinen.
+- Der Footprint macht das Ungleichgewicht zwischen den Teilnehmern und die Spalte mit mehr gehandeltem Volumen sichtbar, bleibt aber sehr subjektiv, wenn sonst nichts berücksichtigt wird.
 
 ## Funktionsweise
 
 - Auch ohne vorhandenes Ungleichgewicht lässt sich die Illusion von Kaufdruck herstellen; das heißt Momentum Ignition.
 - Der Ratio Trade tritt dem Bid nur bei, wenn die ursprüngliche Bid-Size viel größer ist als die Ask-Size.
+- Die Prüfung ist vergleichend und nachbarschaftlich. Sie nutzt das Niveau der Gegenspalte, und sie hängt vom Volumen genau dieser Kerze ab. Dieselbe Aktion zu einer Zeit allgemein höheren Volumens wäre vielleicht kein solches Ungleichgewicht.
 
 ## Voraussetzungen
 
@@ -60,12 +67,22 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Ein bloß höheres Volumen als in der Gegenspalte genügt nicht. Es braucht einen unverhältnismäßigen Volumenunterschied.
+- Die Plattform kann solche Ungleichgewichte bei 200, 300 oder 400 Prozent Unterschied anzeigen. Das heißt, auf einer Spalte wurde zwei-, drei- oder viermal so viel Volumen gehandelt wie auf der Gegenspalte.
+- Viele Händler ergänzen eine Mindestzahl von Kontrakten. Wer den gehandelten Markt genau kennt, verfeinert damit die Erkennung weiter.
+- Prozentwerte passen die Analyse besser an die Marktbedingungen an, weil es objektive Werte sind.
+- Verglichen wird diagonal nach oben, ein BID-Niveau mit einem höheren Niveau in der ASK-Spalte, weil es keinen einzelnen Preis gibt, an dem alle Teilnehmer gleichzeitig handeln.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Im Beispiel liegen Imbalances zugunsten des BID bei 400 Prozent: viermal so viele Kontrakte im BID wie im diagonal gegenüberliegenden ASK.
+- Im Pfund/Dollar der Woche vom 29. Juni bis 3. Juli 2020 hinterlassen zwei Kerzen mit positivem Delta von 685 und 793 Ungleichgewichte in der ASK-Spalte.
+- Im S&P 500 vom 17. Juli 2020 wiegt das Ungleichgewicht der bullischen Kerze, mit relativ höherem Volumen als dem Durchschnitt und vergleichsweise sehr positivem Delta, schwerer als die bloß visuelle Übernahme.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 erscheint am Ort des potenziellen Spring das Ungleichgewicht in der ASK-Spalte und kann einen spekulativen Kauf nahelegen.
+- Im Pfund/Dollar vom 3. August 2020 zeigen hohes Volumen und viele Ausführungen in der ASK-Spalte der letzten bullischen Kerze, ohne bullische Fortsetzung am oberen Docht, eine Übernahme der Käufe.
 
 ## Unterschiedliche Quellenpositionen
 

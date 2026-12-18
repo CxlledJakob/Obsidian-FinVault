@@ -86,6 +86,14 @@ aktualisiert: 2026-12-18
 - Der Fall der Wohnungsbauaktien 2006 unter das Tief vom Oktober 2005 vollendete ein bärisches Muster aus tieferen Hochs und tieferen Tiefs.
 - Die Retail-Ratio verfehlte nach dem Gipfel Mitte 2005 das frühere Hoch deutlich, sichtbar an einer fallenden Trendlinie, während der absolute Retail Index in der ersten Hälfte 2007 noch ein Rekordhoch machte.
 - Der Breitenindikator der NYSE kam im Oktober 2007 nicht annähernd an sein vorheriges Hoch heran, als der Index ein neues Hoch markierte.
+- Kann der Preis nach mehrfacher Validierung der Struktur deren Oberseite nicht mehr erreichen und dreht vorher, liegt ein struktureller Fehlschlag vor, der Schwäche anzeigt.
+- Die Käufer kontrollieren den Markt dann nicht mehr, und die Verkäufer erscheinen deutlicher.
+- Dieses tiefere Ausbleiben des Tests zur Oberseite ist keine sofortige Abwärtsumkehr und kann nur eine Pause zur Reakkumulation sein.
+- Im Aufwärtstrend des Shortening of the Thrust legt jedes neue Hoch eine kürzere Strecke zurück als das vorige Hoch und zeigt eine Verschlechterung der Nachfrage mit möglicher bärischer Drehung.
+- Die abwärts geneigte Akkumulation und die abwärts geneigte Distribution laufen als Dynamik fallender Hochs und Tiefs.
+- In der aufwärts geneigten Distribution können die Hochs noch steigen und dennoch nur wenig Distanz zurücklegen; das zeigt fehlendes Momentum.
+- Ein struktureller Fehlschlag der Schwäche erreicht die Oberseite der Struktur nicht und legt eine Rotation der Kontrolle zu den Bären nahe.
+- In der rein abwärts geneigten Distribution fehlt dieser Fehlschlag zur Oberseite; fallende Hochs und Tiefs laufen im Kanal weiter.
 
 ## Funktionsweise
 

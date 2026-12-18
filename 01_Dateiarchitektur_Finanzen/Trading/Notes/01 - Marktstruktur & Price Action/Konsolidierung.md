@@ -94,6 +94,7 @@ aktualisiert: 2026-12-18
 - Aktien in einer Preisbox haben konsolidiert. Direktionalität und Volatilität sind beide auf reduziertem Niveau.
 - Ausbrüche aus dieser Box stellen den Trader auf die richtige Seite von Richtung und Volatilität, sodass der Markt nicht nur in seine Richtung läuft, sondern mit einem Maß an Impulsivität.
 - Eine gründliche Durchsicht einzelner Aktien zeigt Stärke, Schwäche und Konsolidierung, statt nur die vermutete Marktstärke oder Marktschwäche.
+- Kann der Preis die Oberseite einer mehrfach validierten Struktur nicht mehr erreichen, muss das keine sofortige Abwärtsumkehr sein; es kann ein vorübergehender Halt des vorherigen Trends sein, aus dem eine Konsolidierung zur Reakkumulation und zum weiteren Anstieg entsteht.
 
 ## Funktionsweise
 

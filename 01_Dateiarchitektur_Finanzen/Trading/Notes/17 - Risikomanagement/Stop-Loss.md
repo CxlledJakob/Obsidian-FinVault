@@ -302,6 +302,10 @@ aktualisiert: 2026-12-18
 - Weil hohe Volatilität als vorübergehend erwartet wird, ist es keine gute Idee, sich nach jedem Schub hoher Volatilität herausstoppen zu lassen.
 - An die Stelle eines rein auf den Gewinn und Verlust gestützten Stops tritt ein Plan aus der Edge-Bewertung und der anfänglichen Trade-Größe.
 - Schlecht laufende Trades sollten nicht zu schmerzhaft sein, wenn sie klein genug gehalten werden.
+- Der Stop-Loss einer Short-Position ist ein Buy-Stop und erscheint bei der Ausführung in der ASK.
+- Der Stop-Loss einer Long-Position ist ein Sell-Stop und erscheint bei der Ausführung im BID.
+- Stop-Orders werden zu Market-Orders, wenn sie gefüllt werden, und stehen deshalb vorher nicht im Orderbuch.
+- Dieselbe Handlung, das Schließen mit Verlust, kann je nach Ordertyp in verschiedenen Spalten erscheinen, deshalb ist nicht jede ASK-Ausführung Kaufdruck und nicht jede BID-Ausführung Verkaufsdruck.
 
 ## Funktionsweise
 
@@ -329,6 +333,11 @@ aktualisiert: 2026-12-18
 - Ein Abwärtsbruch einer Unterstützung, die dreimal gehalten hat, beschleunigt das Verkaufen der überhebelten Händler, die aus Longs per Stop aussteigen müssen.
 - Derselbe Bruch zieht zusätzlich das frische Verkaufen derer an, die den Breakout-Trade spielen.
 - Die Browne-Überlegung lässt sich auf realistischere Fälle verallgemeinern, etwa einen Stop auf das Spielkapital zusammen mit einem Ziel auf der Oberseite.
+- Der Low Volume Node hinter dem Stop soll bei einem späteren Besuch eine V-Drehung erzeugen, und diese Ablehnung schützt die Position.
+- Durchquert der Preis die Niveaus schnell, erreicht und führt er den schützenden Stop aus. Genutzt wird die Zone mit der Prämisse, dass die Ablehnung die V-Drehung ist, weil unbekannt ist, was geschieht.
+- Die übrigen operativen Niveaus schützen, weil dort viel Volumen gehandelt wird und sie als Hebel eine Preisdrehung verursachen können.
+- Auch wenn diese Niveaus wegen der dort liegenden Liquidität als Magneten wirken, bleibt der Stop dahinter: zum Einstieg wird ein Ungleichgewicht auf Fortsetzung gehandelt, und der Preis entfernt sich von Niveaus, die Gleichgewicht und Akzeptanz darstellen.
+- Ist das Ungleichgewicht keines, können an diesen Niveaus wieder eintretende Teilnehmer den Markt drehen und die Position retten.
 
 ## Voraussetzungen
 
@@ -659,6 +668,14 @@ aktualisiert: 2026-12-18
 - Aus einer Verlustlage auszusteigen ist der erste Schritt dahin, eine Gewinnlage zu finden.
 - Willkürliche, preisbasierte Stops zu einem Handelssystem hinzuzufügen ist eine schlechte Idee. Ausgestiegen wird, wenn man falsch liegt.
 - Dass die Volatilität gegen die Position läuft, zeigt nicht an, dass man falsch liegt.
+- Der Stop-Loss wird in Zonen früherer Ablehnung gelegt, und das sind die Bereiche geringen Handels, die Low Volume Nodes.
+- Der Preis erzeugte dort eine Drehung, und es wird erwartet, dass er sich künftig ebenso verhält. Deshalb ist das eine geeignete Zone für den schützenden Stop.
+- Je mehr operative Niveaus zusätzlich zum Low Volume Node zugunsten des Stops liegen, desto besser.
+- Die zu nutzenden Niveaus hängen vom Profiltyp und vom Handelsstil ab. Die Logik von Einstieg, Stop-Loss und Take-Profit bleibt für alle dieselbe.
+- Aus reiner Wyckoff-Sicht wird der Stop-Loss auf die andere Seite der signifikanten Kerzen, der SOS- oder SOW-Bar, und der Strukturen gelegt.
+- Die Logik ist, dass große Händler, die in diesen Entwicklungen aktiv eingestiegen sind, ihre Position verteidigen, wenn der Preis gegen sie läuft.
+- Zusätzlich soll der Stop-Loss auf der anderen Seite von möglichst vielen Niveaus und Handelszonen liegen.
+- Die erste gesuchte Zone dafür ist ein Low Volume Node.
 
 ## Risiken und Grenzen
 
@@ -776,6 +793,10 @@ aktualisiert: 2026-12-18
 - Wäre der Trade am 3. Juli nicht geschlossen worden, hätte der 5. Juli einen empfindlichen Verlust gebracht.
 - Nach dem Verlust, der am 5. Juli ohne Ausstieg am 3. Juli entstanden wäre, wäre zu prüfen gewesen, ob bei der neuen Prognosevolatilität, der neuen impliziten Volatilität und dem noch verbleibenden Vega noch Edge besteht.
 - Der Verlust kam nicht von einer falschen Volatilitätsprognose: sie war fast genau richtig, aber eine große Bewegung führte vom Short-Strike weg, dort wo die Position short Gamma war, und danach war es ruhig, als kaum noch Volatilitätsexposure bestand.
+- Im Spring mit SOSbar liegt der Stop entweder unter der Trigger-Kerze oder unter der gesamten Struktur, geschützt durch die Ungleichgewichte der Kerze, einen VWAP und das Value Area Low, das im Wesen ein Low Volume Node ist.
+- Beim Short unter der SOWbar liegen mögliche Stops knapp über ihrem Hoch, am höchsten Hoch der Drehung oder jenseits des VPOC, geschützt durch die Kerze, einen VWAP und das Value Area Low, das mit dem Ice zusammenfällt.
+- Liegt der VPOC weiter weg, wird geprüft, ob der Stop dort noch ein akzeptables Chance-Risiko-Verhältnis hat.
+- Konvergieren alle Niveaus in einer engen Spanne, steigt das Vertrauen. Liegen sie getrennt, wird der optimalere Ort gewählt und geprüft, ob das Risiko sich lohnt.
 
 ## Unterschiedliche Quellenpositionen
 

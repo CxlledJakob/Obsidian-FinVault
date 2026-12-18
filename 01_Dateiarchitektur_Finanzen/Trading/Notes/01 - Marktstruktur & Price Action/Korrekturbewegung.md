@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Korrekturbewegung
@@ -294,6 +294,9 @@ aktualisiert: 2026-12-17
 - Bewegungen korrektiver Natur werden von geringerem Volumen begleitet. Harmonie liegt vor, wenn die Korrektur von fallendem Volumen begleitet wird.
 - Relativ höheres Volumen bei einer vermeintlichen Korrektur ist eine Divergenz. Dann ist zu prüfen, ob es wirklich eine Korrektur ist.
 - Harmonie im Anstieg verlangt, dass die bärischen Korrekturen von Wellen mit geringerem Volumen begleitet werden als die bullischen Impulse.
+- Korrektive Bewegungen sollen im Weis Wave mit kleinen und abnehmenden Wellen erscheinen, was mangelndes Interesse in diese Richtung nahelegt.
+- In einem potenziellen BUEC werden bärische Wellen mit mangelndem Interesse gesucht, um das bullische Szenario sicherer vorzuschlagen.
+- Nach einem potenziell echten Ausbruch wird ein Test der gebrochenen Struktur erwartet, bevor der Trend aus der Range weitergeht.
 
 ## Funktionsweise
 

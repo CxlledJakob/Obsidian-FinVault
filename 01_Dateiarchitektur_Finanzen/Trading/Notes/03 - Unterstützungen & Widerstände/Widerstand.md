@@ -337,6 +337,21 @@ aktualisiert: 2026-12-18
 - Das Hoch von 2010 der Home Construction iShares ITB begrenzte die seit 2009 laufende Seitwärtsphase. Erst der Anstieg darüber drehte die Bodenbildung in einen neuen Aufwärtstrend; das geschah im Juni 2012. Bis August erreichte der Index den höchsten Stand seit 2008.
 - Die obere Trendlinie über den Hochs des Dollarindex von 2009 und 2010 ist die Marke, über die der Kurs steigen muss, um den Dollartrend nach oben zu drehen. Darunter läuft der Index seit 2008 zwischen dem Tief von 2008 und dem Hoch von 2009 seitwärts.
 - Das Hoch von 2007 begrenzt das Nasdaq/Treasury-Verhältnis nach oben, das seitwärts zwischen diesem Hoch und dem Tief von 2002 läuft. Ein Überschreiten des Hochs von 2007 wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist.
+- Value Area High und Value Area Low wirken als Widerstands- und Unterstützungsbereiche, weil an ihnen eine Interaktion des Preises erwartet wird.
+- Eine unvollendete Auktion als High Volume Node am oberen Profilende zeigt Interesse, dort zu handeln, und legt einen späteren Besuch nahe. Dort kann die Auktion beendet und gedreht oder in derselben Richtung fortgesetzt werden.
+- Nahe dem VPOC ist Handeln allgemein zu meiden, weil der breite Konsens Schwankungen um dieses Niveau erzeugt, bis neue Information die Wahrnehmung aus dem Gleichgewicht bringt.
+- Eine vollendete Auktion am Extrem ist ein Low Volume Node mit abnehmendem Handel und klarer Ablehnung, weiter von der Value-Zone entfernt zu handeln.
+- Low Volume Nodes sind Zonen für Widerstand und Unterstützung. Fehlender früher Konsens lässt auch künftig Ablehnung erwarten, und dort werden Einstiege gesucht.
+- Beim V-Turn blockieren passive Orders die Bewegung. Die folgende Aggression bestätigt die Drehung zurück in die vorherige Value Area, sichtbar an prominenten Dochten.
+- Die schnelle Ablehnung eines Low Volume Node läuft mit weiten Kerzen und meist hohem Volumen durch das Niveau, wenn sich die Value-Wahrnehmung geändert hat.
+- In der Wyckoff-Struktur werden Value Area High und Value Area Low für den Test nach dem Ausbruch herangezogen.
+- Nach einem bullischen Ausbruch über die Value Area der Vortagssession ist deren Value Area High das erste Niveau für den Test der Fortsetzung.
+- Die Grenzen der Wyckoff-Strukturen sind Low Volume Nodes, weil der Preis an den Drehungen, die Unterstützung und Widerstand erzeugen, nicht handeln wollte.
+- Liegt der Preis die ganze Session unter VWAP und VPOC, wirken beide als Widerstand und stoßen neue bärische Bewegungen an.
+- Bei bärischer Kontrolle, erkennbar an immer tieferen Value Areas, werden mögliche Widerstandszonen für Shorts gesucht.
+- Nach dem Bruch des High Volume Node, der die Aufwärtsbewegung getragen hat, ist ein Short-Szenario zum Beispiel der Test dieses Node.
+- Der Test nach dem Ausbruch einer Distribution liegt zuerst am Value Area Low und danach am VPOC. Im bullischen Beispiel liegt er knapp über dem Value Area High.
+- Creek und Ice fallen manchmal mit Value Area High und Value Area Low zusammen und begrenzen dann die Value Area der Struktur.
 
 ## Funktionsweise
 
@@ -445,6 +460,11 @@ aktualisiert: 2026-12-18
 - Ein Upthrust ist in einer Range im oberen Teil, in einer Widerstandszone, an passender Stelle, sofern er ein vorheriges Hoch bricht.
 - No Demand wird in einer Range als Test des Upthrust in der Widerstandszone gesucht.
 - Im Abwärtstrend steht ein vertrauenswürdiger Upthrust nahe der Kanallinie und in überkauftem Zustand.
+- Eine berührte Widerstandslinie ist ohne statistische Studie kein Verkaufssignal für sich.
+- Im Aufwärtstrend wird erst verkauft, wenn die Linien der bullischen Dynamik gebrochen sind.
+- Ein Test, der die Hochs wenigstens leicht bricht, hat zwei Lesarten: Aufnahme der Short-Stops, danach Aufwärtsmove zu geringeren Kosten, oder Einstieg großer Händler in den Verkauf.
+- Die erste Lesart bestätigt später Unterstützung, ohne dass der Preis weiter fällt; die zweite bestätigt der Besuch der Tiefs.
+- Die Unfähigkeit, nach einem Test des Widerstands den Boden zu erreichen, fügt der Aufwärtsrichtung Stärke hinzu und legt den Ausbruch aus der Mitte nahe.
 
 ## Risiken und Grenzen
 

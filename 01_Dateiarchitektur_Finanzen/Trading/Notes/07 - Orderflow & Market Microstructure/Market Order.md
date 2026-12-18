@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Market Order
@@ -44,6 +44,21 @@ aktualisiert: 2026-12-17
 - Die Slippage von Market Orders steigt mit der Volatilität und schießt in die Höhe, wenn der Markt zu laufen beginnt.
 - Eine Market Order kauft zum Ask und verkauft zum Bid, also auf der schlechten Seite des Spreads.
 - Viele professionelle Trader leben gut davon, Market Orders zu füllen.
+- Eine Market-Order ist aggressiv und wird zum besten verfügbaren Kauf- und Verkaufspreis, Best BID/ASK, ausgeführt; die sofortige Ausführung garantiert den Einstieg, aber nicht den konkreten Preis, weil die Notierung ständig wechselt und der Spread angewendet wird.
+- Nur Market-Orders und Orders, deren Kreuzung zur Market-Order wird, können den Preis bewegen; sie initiieren die Transaktionen und sind der Motor des Marktes.
+- Nach oben wirken Buy-to-Market-Orders und Stop-Losses auf Shorts, die zu Buy-to-Market werden; nach unten wirken Market-Sells und Stop-Losses von Longs.
+- Eine Buy-Market-Order liegt zum aktuellen Preis und dient dem Kauf-Einstieg oder dem Schließen einer Verkaufsposition, mit Gewinn oder mit Verlust.
+- Eine Sell-Market-Order ist aggressiv zum aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen einer Kaufposition, mit Gewinn oder mit Verlust.
+- Eine Buy-Market-Order sucht im Buch die erste Sell-Limit in der ASK; eine Sell-Market-Order sucht im BID die wartenden Buy-Limits.
+- Unabhängig vom Ordertyp, mit dem jemand einsteigt, kreuzt am Ende immer eine aggressive Order eine passive, und die Spalte richtet sich nach der initiierenden Order.
+- Buy-Market mit Sell-Limit erscheint in der ASK, Sell-Market mit Buy-Limit im BID, aber die Absicht bleibt unbekannt.
+- Das manuelle Schließen eines Shorts per Buy-Market erscheint in der ASK, das manuelle Schließen eines Longs per Sell-Market im BID.
+- Market-To-Limit führt eine Market-Order aus und legt für den nicht vollständig ausgeführten Rest eine Limit-Order zum selben Preis.
+- Diese Quelle beschreibt Market-If-Touched mit derselben Anweisung: eine Market-Order, die bei unvollständiger Ausführung den Rest als Limit-Order zum selben Preis legt.
+- Bei Immediate-Or-Cancel bleibt ein Teilfüll bestehen, und nur der ungefüllt gebliebene Rest wird gestrichen.
+- Fill-Or-Kill erlaubt keine Teilausführung: Wird der Preis erreicht, geht die Order mit vollem Volumen in den Markt oder sie wird gestrichen.
+- Market-Orders sind im Orderbuch nirgends sichtbar, weil sie aus einer Initiative entstehen und sofort ausgeführt werden.
+- Stop-Orders werden zu Market-Orders, wenn sie gefüllt werden.
 
 ## Funktionsweise
 
@@ -60,6 +75,10 @@ aktualisiert: 2026-12-17
 - Sie heißt Sweep, weil sie die verfügbare Liquidität verbraucht und nötigenfalls in Blöcken auf verschiedenen Preisniveaus gefüllt wird, bis sie vollständig ist; das kann höhere Transaktionskosten erzeugen.
 - Buy Market dient dem Einstieg zum Kauf und dem Schließen einer Verkaufsposition, mit Gewinn oder Verlust.
 - Sell Market dient dem Einstieg zum Verkauf und dem Schließen einer Kaufposition, mit Gewinn oder Verlust.
+- Verkäufer können das BID mit Market-Orders angreifen, statt nur Gebote auf dem ASK zu platzieren.
+- Initiative besteht aus großen Trades, die mit Market-Orders in der Spalte der gewünschten Einstiegsrichtung ausgeführt werden.
+- Die BID-Spur großer Trades ist objektiv die Ausführung aggressiver Sell-Market-Orders. Im Kontext wird gelesen, dass Herkunft und Absicht der direktionale Markteinstieg mit Verkaufsdruck sind.
+- Kaufinitiative ist die Aggression mit Market-Orders in der ASK-Spalte.
 
 ## Voraussetzungen
 

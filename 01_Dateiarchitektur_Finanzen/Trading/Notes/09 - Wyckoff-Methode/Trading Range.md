@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trading Range
@@ -199,6 +199,44 @@ aktualisiert: 2026-12-17
 - Phase A wechselt vom Trendkontext in den Range-Kontext und stellt das Gleichgewicht von Angebot und Nachfrage wieder her. Sie ist ein Ort, um bei offener Position Gewinne mitzunehmen.
 - Phase B hält den Markt im Gleichgewicht und ist im Allgemeinen die längste Phase. Tests an den Extremen der Struktur sind darin möglich.
 - Die beschriebenen Grundstrukturen sind ideale Beispiele. Der Markt zeigt sie nicht immer gleich, und diese Flexibilität ist zuzulassen. Fest bleiben die Ereignisse und Phasen.
+- Ob in der Range Akkumulation oder Distribution stattgefunden hat, lässt sich erst bestätigen, wenn die Struktur voll entwickelt ist und Ursache und Wirkung vollständig vorliegen.
+- Ist alles abgeschlossen, ist es zu spät; genutzt wird der Markt, bevor die Wirkung der Ursache voll entwickelt ist.
+- Szenarien in der Range werden immer bedingt als potenzielle Szenarien gestellt.
+- Die Methode liefert eine Roadmap: nach bestätigtem Spring der Ausbruch mit steigendem Preis und Volumen, danach der Pullback auf die gebrochene Struktur, in der BUEC-Position der Trend aus der Range.
+- In Phase B schon die Art des Schemas festzulegen, ist fehl am Platz, weil nur der nächste Move solide angesetzt wird.
+- Die vertikale Distanz der Range wird für den Secondary Test in Phase A in zwei Hälften geteilt.
+- Eine an den Tiefs verriegelte Struktur mit steigenden Hochs ist in Echtzeit praktisch nicht handelbar.
+- Die Theorie erwartet eine längere Phase B als Phase A und Phase C; bleibt als objektives Ereignis nur der Shakeout der Phase C, kann Phase B sehr kurz sein.
+- Die allgemeine Entwicklung hat fünf Schritte: Stopp des vorherigen Trends, Aufbau der Ursache, Bewertung des Widerstands, Trendbewegung innerhalb der Range, Trendbewegung aus der Range.
+- In Phase B wird an den Extremen Ausbruch oder Shakeout gesucht. Nach bestätigtem Shakeout wird das gegenüberliegende Ende mit Momentum erwartet. Nach potenziell echtem Ausbruch wird ein Test der gebrochenen Struktur erwartet.
+- Ohne verinnerlichte Entwicklung von Akkumulation und Distribution lassen sich aus dieser Sicht keine urteilsfähigen Szenarien stellen.
+- Akkumulation zeigt in der Regel abnehmendes Volumen, Distribution hohe oder ungewöhnliche Volumen, schnellere Entwicklung, große Schwankungen und hohe Volatilität; das Muster gilt nicht immer.
+- Der Markt läuft von einer Gleichgewichtszone zur nächsten; die Zonen darüber und darunter sind mögliche Ziele.
+- Operativ interessiert, dass der Markt in Phase B die Ursache baut. Nichts Klares oder noch ein Trend nach einer Gleichgewichtsrange: warten auf den Change of Character, der Phase A anzeigt.
+- Sobald eine Struktur voll entwickelt ist, werden alle Labels gelöscht; höchstens bleiben die Niveaus der Strukturen sichtbar.
+- Je sauberer der Chart, desto besser, weil gezeichnete Objekte den Preis verdecken, und der Preis die eigentlich wichtige Information ist.
+- In einer Wyckoff-Seitwärtsstruktur markiert das Fixed-Range-Profil den VPOC der Marktkontrolle und die Value-Zone mit Value Area High und Value Area Low für den Test nach dem Ausbruch.
+- Erzeugen mehrere Sessions Value über derselben Preisspanne, umfasst ein Profil die gesamte Preisaktion, weil die Niveaus dann größere Relevanz haben.
+- Für Szenarien wird die Entstehung einer Value-Zone erkannt und der Preis fortlaufend an ihren Extremen auf Akzeptanz oder Ablehnung geprüft, statt Tagestypen nachträglich zu beschriften.
+- Die Wyckoff-Werkzeuge helfen zu bestimmen, wer während der Range wahrscheinlicher kontrolliert, Käufer oder Verkäufer, und wo der Weg des geringsten Widerstands liegt.
+- Das Beschriften von Phasen und Strukturen kann Anfängern die Formen von Akkumulation und Distribution einprägen und bestätigt sich für den Handel erst im Nachhinein.
+- Die Muster b und P zeigen das Anhalten des vorherigen Trends und den neuen Seitwärtskontext. Sie entsprechen Steidlmayers ersten drei Phasen und den Wyckoff-Phasen A und B. Die Gleichgewichtsrange hoher Beteiligung erzeugt die Profilglocke.
+- Ein dauerhaftes D-Profil wäre unendliches Gleichgewicht. Der Markt entwickelt diese Form nicht durchgehend.
+- Sind die Enden einer Struktur in unsauberer Preisaktion schlecht sichtbar, markiert das Volume Profile Value Area High und Value Area Low. Diese Zone wird als die Range gelesen, die die Ursache der folgenden Bewegung erzeugt.
+- Die oberen und unteren Grenzen der Wyckoff-Strukturen sind stets Low Volume Nodes. Creek und Ice fallen manchmal mit Value Area High und Value Area Low zusammen, und die gesamte Preisaktion in der Range gehört zur Value Area.
+- P und b sind operativ nur interessant, wenn die letzte Preisaktion die Bildung neuen Values ist, weil von dort die nächste Imbalance entsteht.
+- Ist ein Spiegel-P am Ende einer bärischen Bewegung schon vollständig, kommt der Handel dieser Imbalance zu spät, und die nächste unmittelbare Aktion ist wahrscheinlich eine neue Gleichgewichtszone.
+- Liegen VWAP und VPOC relativ nah, entsteht ein enger Range-Tag. Der Ansatz ist die Umkehr an den Extremen, solange keine abschließende Imbalance die beiden Niveaus trennt.
+- An einem High Volume Node ist der Preis im Gleichgewicht. Die folgende Richtung steht erst nach bestätigtem Ausbruch.
+- Überlappende Value Areas sind eine Konsolidierung. Die Struktur wird darauf gelesen, in welche Richtung die nächste Imbalance läuft.
+- Das Profil umfasst die Preisaktion vom Rotationsbeginn bis unmittelbar vor der Imbalance. Strukturen in Echtzeit sind selten so sauber wie Buchbeispiele und bleiben über diese Niveaus handelbar.
+- Nach einem P-Profil beginnt ein Rotationsprozess. Überlappende Value Areas der folgenden Tage zeigen die Akzeptanz dieser Preise durch die große Mehrheit.
+- Der erste Schritt jeder Chartanalyse ist zu bestimmen, ob der Preis in einer Range oder in einem Trend steht.
+- Die Trading Range ist der Aufbau der Ursache der folgenden Trendbewegung, die aufwärts oder abwärts läuft.
+- Diese Rotationsphase kann in einer oder mehreren Sessions, sogar über Wochen, erscheinen. Enthält sie mehrere Sessions, wird ein gemeinsames Volumenprofil gezogen, um die Handelszonen global zu identifizieren.
+- Handel innerhalb einer Value Area bedeutet totale Balance. Keine Seite hat die Kontrolle.
+- Der Markt zeigt dieselben Schemata auf verschiedene Weise. Die Methode beschriftet nicht jede Bewegung roboterhaft, sondern liest möglichst objektiv, was der Markt tut und was er unterlässt, um Käufern oder Verkäufern mehr Kontrolle zu geben.
+- Strukturen brauchen Flexibilität in ihrer Entwicklung.
 
 ## Funktionsweise
 
@@ -232,6 +270,23 @@ aktualisiert: 2026-12-17
 - Im Trendhandel ist ein Teil des Verlaufs schon verloren; die Range kann eine größere Bewegung einfangen.
 - Um am Trendstart richtig zu stehen, sind Price Action und Volumen zu analysieren, während sich die Range entwickelt.
 - Die Wyckoff-Methode bietet einen eigenen Satz von Leitlinien; das Erkennen der Ereignisse und die Analyse der Phasen sind wesentliche Werkzeuge für das richtige Lesen der Range.
+- Was der Preis testet, ist die vorherige Akkumulations- oder Distributionszone. Das Profil der Range stehen zu lassen ist ratsam.
+- Stoppt der vorherige Trend und folgt Lateralisierung, liegt eine Gleichgewichtszone vor. Gehandelt werden Umkehren an den Extremen: tief kaufen und hoch verkaufen.
+- Im Inneren einer großen Range mit genug Raum kann ebenfalls ein Trade zu den Extremen aufgesetzt werden, besonders nach einem vorherigen Shock, der einen klareren Richtungskontext gibt.
+- Nach Wyckoff ist das der Einstieg in den Shakeout der Phase C: oben der Upthrust, unten der Spring. Die echte Entwicklung legt den Besuch des gegenüberliegenden Endes der Struktur nahe.
+- Nach dem Volume Profile wird die Umkehr an den Grenzen der Value Area gehandelt: bärische Drehung über dem Value Area High, bullische über dem Value Area Low. Ablehnung dort legt den Besuch des gegenüberliegenden Endes nahe.
+- Ist die Range weit genug und hat der Preis das Testereignis der Phase C möglicherweise entwickelt, ist der Einstieg die Trendbewegung innen in Phase D. Der Filter ist genug verfügbare Strecke für ein gutes Chance-Risiko-Verhältnis.
+- Je mehr Handelsniveaus zugunsten der Position liegen, desto besser. Erreicht der Preis eines dieser Niveaus und bricht es wirksam, liegt Kontrolle in dieser Richtung vor. Ein zusätzlicher High Volume Node identifiziert die Neigung bereits.
+- Der letzte High Volume Node bestimmt die kurzfristige Richtung: darüber nur bullische, darunter nur bärische Szenarien. Darüber gelesen ist er eine Akkumulation, darunter eine Distribution.
+- Dieser Innenhandel führt die Position an den Extremen der Balancezone, weil keine Seite die totale Kontrolle hat, bis das endgültige Ungleichgewicht kommt.
+- Kommt der Preis von einem Shock, gilt die angepasste 80-Prozent-Regel: nach dem Wiedereintritt liegt die Wahrscheinlichkeit beim gegenüberliegenden Extrem.
+- An den Extremen der Range liegt der klassische Wyckoff-Handel im möglichen Shakeout der Hochs oder Tiefs.
+- Über VAH und VAL wird die Umkehr an den Extremen der Value Area gesucht. Diese fallen manchmal mit den Extremen der Struktur zusammen und gehören zum Range-Handel.
+- Innerhalb der Range wird zugunsten eines High Volume Node und mit genügend Abstand über einem Low Volume Node gewartet. Ideal deckt das Profil die gesamte Range ab.
+- VWAP und VPOC innerhalb der Range bestimmen die Marktkontrolle. Nach dem effektiven Bruch darüber folgt der erste Einstieg im Test.
+- In einer Range mit potenziellem Spring genügt ein Zug: der Test und danach der Kauftrigger.
+- Kommt der Preis aus einem potenziellen Spring mit ernsthafter Chance auf eine kumulative Range, werden der bullische Ausbruch und der anschließende Test abgewartet. Am Ausbruch kann ein Upthrust den Preis in die Balancezone zurückführen.
+- Steht der Markt an der Oberseite einer Struktur, ist das eine Handelszone mit möglichem bullischem Ausbruch oder Shakeout.
 
 ## Regeln und Kriterien
 
@@ -274,6 +329,10 @@ aktualisiert: 2026-12-17
 - Ein Ausbruch aus einer Trading Range in beide Richtungen ist gültig, wenn schweres Volumen und ein weiter Preisspread ihn begleiten; die weitere Bewegung folgt dann wahrscheinlich der Ausbruchsrichtung, Markup oder Markdown ist bestätigt.
 - Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
 - Ein Chart ohne Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Liegt der Preis innerhalb einer Value Area und ändert sich die Marktbedingung nicht, erzeugt der Markt weiter Value um den Mittelpunkt, und der Preis wird an den Extremen am wahrscheinlichsten abgelehnt.
+- Die operative Idee lautet dann, tief zu kaufen und hoch zu verkaufen.
+- Solange sich die Stimmung nicht ändert, wird die Umkehr an den Extremen der Value Area des Vortags gesucht.
+- Das Mindestziel ist der Test des VPOC, das ehrgeizigste Ziel der vollständige Durchlauf bis zum gegenüberliegenden Extrem.
 
 ## Risiken und Grenzen
 
@@ -338,6 +397,21 @@ aktualisiert: 2026-12-17
 - Am 5. August fällt der September-2011-S&P von einem Presession-Hoch. Das erste Tief bei 1202,75 dient später als Achsenlinie. Kurz vor 13:00 läuft der Markt auf 1210,25 und bildet eine Range auf beiden Seiten dieser Linie. Um 13:55 entsteht 1212,50 ohne Follow-through.
 - Bei Freeport bildete sich am 25. April eine Trading Range zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde. Diese enge Spanne enthielt den größten Teil der Preisaktion über die nächsten fünf Sitzungen.
 - Die Upthrusts im 60-Monats-Anstieg des S&P erzeugten entweder kurzlebige Rückgänge oder seitliche Bewegung.
+- Im idealen Akkumulationsschema passen die ersten drei Gelegenheiten an den Extremen zum Range-Prinzip des Volume Profile. Nach dem Spring treffen der Test der Struktur-Oberseite und der Reversal-Trade zum gegenüberliegenden Value-Area-Ende zusammen.
+- Im Euro/Dollar vom 2., 3. und 6. Juli 2020 stoppt die bärische Bewegung mit SC, AR und ST, und daraus entsteht eine neue Lateralisierung. Die UA in Phase B deutet Kaufintentionalität an, indem sie die Hochs der Struktur testet.
+- Das Volumen nimmt über die Entwicklung dieser Range ab, Kauf-Weis wird präsenter, und das Profil von Tag 3 lässt sich als abgeschlossene Auktion lesen.
+- Im Pfund/Dollar, Vorwochenprofil vom 29. Juni bis 3. Juli 2020, wird innerhalb der Range gehandelt. Das Profil soll abgeschlossen sein, damit sich die aktuellen Niveaus nicht ändern und verwirren.
+- Innerhalb der Value Area, knapp über dem VPOC, ist der Bias die bullische Fortsetzung. Eine kleinere Struktur im Spring-Potenzial testet das operative Niveau und bricht das Profil nach oben.
+- Die Checkliste klärt nacheinander die Richtung, den Ort, das Szenario und den Trigger. Weil der Preis schon zugunsten des Niveaus steht, wird ein einzelner Zug in die Konfluenz aus Value Area High, Wochen-VWAP und Creek abgewartet.
+- Im S&P 500 vom 17. Juli 2020 verlässt der Preis auf dem 15-Minuten-Chart die Value Area des Vortags nach unten und beginnt dort eine neue Range.
+- Zunächst wäre der Short im Test des Value Area Low bevorzugt worden, sofern der längerfristige Kontext nicht anders vorbelastet. Stattdessen tritt der Preis nach einem Ruck zu den Tiefs wieder ein und löst die bullische Bewegung aus.
+- Auf dem 5-Minuten-Chart sind Lateralisierung, Spring und Test erkennbar, und nach dem Ausbruch wird die Range nicht wieder betreten.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 ist der Kontext Range-Handel an den Extremen. Der Preis startet innerhalb der Value Area des Vortags und läuft seitwärts.
+- Die Arbeitshypothese bei anhaltendem Gleichgewicht ohne neue Information ist die Reversion an den Extremen.
+- Der Besuch des Bodens mit präzisem Test und der Lauf zum gegenüberliegenden Extrem wird als potenzieller Spring der kleinen Zweitagestruktur und als Handel nach dem 80-Prozent-Prinzip gelesen.
+- Im Pfund/Dollar vom 3. August 2020 wird das Profil der vorherigen Session als Rahmen genutzt. Die Wyckoff-Prinzipien bleiben dieselben, der Unterschied liegt im Zeitrahmen.
+- Am aktuellen Tag lateralisiert der Markt und erzeugt neuen Value, gelesen als Akzeptanz der vorherigen Distribution.
+- Im Euro/Dollar vom 31. August 2020, Range und Handel innen, Prinzip der gescheiterten Umkehr: der Preis versucht, die Value Zone nach oben zu verlassen, wird abgelehnt und tritt wieder ein.
 
 ## Unterschiedliche Quellenpositionen
 

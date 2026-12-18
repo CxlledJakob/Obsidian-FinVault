@@ -57,6 +57,14 @@ aktualisiert: 2026-12-18
 - Ein Kauf von 1.000 Merrill-Lynch-Aktien würde im sichtbaren Buch zu einem Schnitt von 75,475 gefüllt: 200 zu 75,44, 500 zu 75,45 und 300 zu 75,54. In der Wirklichkeit wird oft besser gefüllt.
 - Zwei Gründe: Sichtbar sind nur ruhende Limitorders. Kleinere Blöcke können neue Verkaufsorders anziehen, theoretisch die Aufgabe eines Specialists. Zunehmend wichtig ist Dark Liquidity, einschließlich Iceberg-Orders, die nur die Spitze zeigen.
 - Das gerade sichtbare Buch ist deshalb unwahrscheinlich die gesamte Stückzahl, die sich handeln ließe. Für den Market Impact genügt der Blick auf die aktuelle Tiefe nicht, weil die eigene Order den Markt verändert.
+- In zentralisierten On-Exchange-Märkten verknüpft ein einziges Orderbuch alle Teilnehmer; in nicht zentralisierten Off-Exchange-Märkten gibt es so viele Orderbücher wie Market Maker.
+- Die fehlende Transparenz der Markttiefe in diesen nicht zentralisierten Büchern zeigt sich daran, dass nur der Preis von BID und ASK angezeigt wird.
+- Die Liquidität amerikanischer Aktien verteilt sich auf etwa 88 Quellen, und fast 40 Prozent des Handels laufen in nicht zentralisierten Märkten.
+- Der US-Markt hat sich fragmentiert, und es sind immer mehr dezentralisierte Märkte entstanden.
+- Die Analyse wartender Orders heißt Orderbuch oder Depth of Market und zeigt die Liquidität in BID und ASK.
+- Mit Level II zeigen die meisten Märkte nur zehn Ebenen über und unter dem aktuellen Preis.
+- Jenseits dieser zehn Ebenen liegt weitere Liquidität, die nur Level III sieht, vor allem die Liquiditätsprovider.
+- Die sichtbare Tiefe stammt nur aus Limit-Orders und ist nie die tatsächlich liegende Liquidität, weil Market-Orders, Stops und manche Anweisungen fehlen und Orders vor der Ausführung gelöscht werden können.
 
 ## Funktionsweise
 

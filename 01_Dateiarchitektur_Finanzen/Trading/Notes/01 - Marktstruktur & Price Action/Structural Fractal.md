@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Structural Fractal
@@ -46,9 +46,20 @@ aktualisiert: 2026-12-17
 - Die Analyse mehrerer Zeitrahmen beruht auf dieser Fraktalität.
 - Fraktalität geht mit den Tradertypen einher: kurzfristig Scalper und Daytrader, mittelfristig Swingtrader, langfristig Positionstrader oder Investor.
 - Die Hauptbewegung sucht der Positionstrader, das Fraktal unmittelbar darunter der Swingtrader, das nächste der Daytrader.
+- Die Lesart von Dreh- und Fortsetzungsmustern ist grundsätzlich intraday orientiert und lässt sich genauso auf höhere Zeitrahmen übertragen.
+- Übernahme und Initiative im Order-Flow-Footprint sind die kleinste Darstellung dessen, was in einer anderen Zeitebene ein kumulatives oder distributives Schema ist.
+- Dieselbe Drehung über eine oder mehrere Sessions erscheint als P und b. Die Glocke darin ist ein Übernahmeprozess, und die Initiative ist danach der Ausbruch aus der Value-Zone.
+- Auf mittlerer und langer Skala, von mehreren Tagen bis Wochen, ist der Übernahmeprozess die Akkumulations- oder Distributionsrange und die Initiative die Trendbewegung, nur größer.
+- Der einzige Unterschied ist der Zeitverbrauch, den der Markt für den Übernahmeprozess braucht: drei Kerzen, der Verlauf einer Session oder mehrere Tage mit klarerer Struktur.
+- Die Verhaltensweisen bleiben dieselben, unabhängig von der Zeitvariable. Das erlaubt solideren Handel in verschiedenen Zeitrahmen.
+- Kleinere Strukturen passen in größere. Die Identifikation der sich in der Substanz wiederholenden Strukturen hilft, den Kontext zu erkennen.
 
 ## Funktionsweise
 
+- Ein Control ist Teil einer impulsiven Bewegung, ein Test dieses Controls Teil einer korrektiven Bewegung. Das ist die Dynamik von Trendbewegungen aus Impulsen und Umkehren.
+- Auf höherer Skala liegt der Control im VPOC eines Profils über das gesamte impulsive Bein und ist die Kontrollzone der ganzen Bewegung. Dort wird das Ende eines Rücksetzers und der Beginn eines neuen Impulses gesucht.
+- Auf noch längerer Skala wird die Kontrollfunktion den High Volume Nodes zugewiesen, die Akkumulations- und Distributionsstrukturen anderer Zeitrahmen darstellen.
+- Wäre der bärische Impuls Teil einer einzigen Kerze, wäre das meistgehandelte Niveau darin derselbe VPOC. Diese Kontrolle entsteht durch ein kleineres Redistributionsschema, das den High Volume Node erzeugt.
 
 ## Voraussetzungen
 

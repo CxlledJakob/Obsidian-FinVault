@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Test of Spring
@@ -31,6 +31,7 @@ aktualisiert: 2026-12-17
 - Über Springs und ihre Tests bleibt viel Mehrdeutigkeit. Dieselbe Lage lässt sich Test des Springs oder Springboard nennen. Entscheidend sind Preisspanne, Schluss und Volumen, nicht der Begriff.
 - Phase C beginnt mit dem Fehlausbruch unter die Tiefs der Phasen A und B und endet mit dem Test dieses Fehlausbruchs.
 - In derselben Phase kann der Last Point of Support als bärischer Test erscheinen, der das Tief der Range nicht erreicht.
+- Erscheinen im potenziellen Spring-Test aggressive Käufer und drücken den Preis nach oben, ist das der Fußabdruck, der die Analyse als Handelsgelegenheit bestätigt.
 
 ## Funktionsweise
 
@@ -67,6 +68,9 @@ aktualisiert: 2026-12-17
 - Auf dem sekundären Test des Union-Pacific-Springs entstand ein kleiner Spring. Der Pullback mit niedrigem Volumen lief in die Mitte der senkrechten Liftoff-Spanne. Die Spanne April bis September 2000 war der Test des größeren Springs, der das Tief vom August 1998 auswusch.
 - Beim Dow ist der Rücksetzer vom Maihoch der Test des Springs vom Märztief. Der Juni hielt das Tief und schloss weit darüber. Im August fiel der Index auf ein leicht neues Tief, und die Erholung über das Julihoch setzte den Spring in Gang.
 - Bei Deere blieb trotz gestiegenem Volumen auf dem Bruch vom 29. Mai ein Test aus. Auf den Julispring folgten hohes Volumen am Aufwärtstag und der Test am nächsten Tag.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 leiten der Spring und sein Test das bullische Ungleichgewicht ein und heben den Markt mit relativer Leichtigkeit.
+- Im Pfund/Dollar fällt die Position im Spring-Potenzial mit einem Test am operativen Niveau zusammen, und daraus bricht das Profil nach oben.
+- Im S&P 500 vom 17. Juli 2020 erzeugen der Spring und der Test den bullischen Ausbruch, obwohl der Stop der bärischen Bewegung nicht sehr echt ist.
 
 ## Unterschiedliche Quellenpositionen
 

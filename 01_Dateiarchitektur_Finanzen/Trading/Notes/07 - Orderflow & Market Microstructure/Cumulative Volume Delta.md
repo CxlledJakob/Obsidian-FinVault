@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Cumulative Volume Delta
@@ -42,6 +42,7 @@ aktualisiert: 2026-12-17
 - Ein höherer Schluss mit Schub im Netto-Aufwärtsvolumen legt weiteren Anstieg nahe; fehlt am nächsten Tag die Fortsetzung, gerät die Aktie in Gefahr.
 - Sind die Netto-Aufwärtsvolumina der wenigen Aufwärtsbars im Abverkauf klein gegen die Netto-Abwärtsvolumina, läuft die kumulative Netto-Volumenlinie im Gleichschritt mit dem Preis.
 - Im Abverkauf von Bar 1 bis Bar 22 gab es nur sieben Aufwärtsbars.
+- Neben dem normalen Delta, das auf einer horizontalen Achse mit dem Wert 0 positiv oder negativ gezeichnet wird, gibt es die akkumulierte Variante, die fortlaufend gezeichnet wird, ohne diese horizontale Achse zu berücksichtigen.
 
 ## Funktionsweise
 

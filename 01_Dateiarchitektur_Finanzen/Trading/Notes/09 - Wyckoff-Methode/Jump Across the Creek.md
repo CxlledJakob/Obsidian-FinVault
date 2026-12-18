@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Jump Across the Creek
@@ -44,6 +44,9 @@ aktualisiert: 2026-12-17
 - In der Akkumulationsgrundstruktur ist das Sign of Strength zugleich der Jump Across the Creek: die bullische Bewegung nach dem Test der Phase C, die die Oberseite der Range erreicht.
 - Das anschließende Back Up heißt auch Back Up to the Edge of the Creek und ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
 - Das zweite Change of Character läuft vom Tief der Phase C zum Hoch dieses Sign of Strength und wechselt von der Konsolidierung in den Aufwärtstrend.
+- Rotiert eine gescheiterte kleine Akkumulation nach einem Fortsetzungsscheitern im potenziellen BUEC in eine größere Struktur, wird der Jump Across the Creek als einfacher Test gelesen, der Stärke anzeigt (UA).
+- Von diesem umgelesenen Test an erscheinen die übrigen kumulativen Ereignisse der größeren Struktur.
+- Die Automatic Rally der längeren Frist läuft in diesem Beispiel vom Tief des SC bis zum Hoch des UA der kleineren Struktur.
 
 ## Funktionsweise
 

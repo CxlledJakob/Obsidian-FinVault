@@ -54,6 +54,12 @@ aktualisiert: 2026-12-18
 - Volumen wird mit der Masse eines Fahrzeugs verglichen: Ein schwerer Lastwagen, der schnell in Fahrt kommt, bleibt wahrscheinlicher in Bewegung als ein kleines Auto, das auf der Stelle wenden oder stehen bleiben kann.
 - Das Volumen der Bewegung gehörte zu den Faktoren, die fortlaufende Ausbrüche von solchen unterschieden, die in die vorherige Range zurückkehrten, neben der Lage zur Aktivität der längeren Zeitebene und der Tageszeit des Ausbruchs.
 - Diese Faktoren wurden zur täglichen Checkliste, und nur Ausbrüche mit hohem Score wurden gehandelt.
+- Unter normalen Bedingungen stellt fehlendes Volumen auf dem Ausbruch die Aktion zunächst als potenziellen Shakeout ein.
+- Ein echter Ausbruch auf niedrigem Volumen bleibt möglich, wenn die Gegenseite kein Interesse hat; die folgende Preisreaktion wird abgewartet.
+- Das sichtbarste Merkmal des echten Ausbruchs ist eine weite Kerze mit Schluss nahe dem Extrem und hohem Volumen.
+- Dieses hohe Volumen soll die Intentionalität und die Absorption aller passiven Orders in der Liquiditätszone anzeigen.
+- Eine große bullische Weis-Welle, die einen vorherigen Widerstand bricht, ist der harmonische wirksame Bruch; eine sehr kleine Welle beim selben Bruch zeigt sehr wenig gehandeltes Volumen und fehlende Stützung durch den großen Professionellen.
+- Die Ausbruchsspur aus Preis und Volumen in Phase D ist nach dem Shakeout die zweitwichtigste.
 
 ## Funktionsweise
 

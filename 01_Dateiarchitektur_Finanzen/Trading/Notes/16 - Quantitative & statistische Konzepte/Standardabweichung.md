@@ -465,6 +465,10 @@ aktualisiert: 2026-12-18
 - Die Downside-Abweichung in der Sortino Ratio ist die Standardabweichung aller Verluste.
 - Abbildung 9.5 zeigt zwei Dichten mit identischem Mittel und identischer Standardabweichung, deren Chance-Risiko-Profil Anleger nicht gleich bewerten würden.
 - Zwei Gewinnströme können dieselbe Menge von Tagesrenditen und damit dieselbe annualisierte Volatilität von 11,93 Prozent haben und sich trotzdem in der Reihenfolge stark unterscheiden.
+- Die Normalverteilung hat drei gleichabständige Standardabweichungen auf jeder Seite. Sie messen die Streuung um den Durchschnitt und zugleich die Volatilität. Mittelwert, Median und Modus fallen im Zentrum zusammen.
+- Die erste Standardabweichung umfasst 68,2 Prozent der Daten, bis zur zweiten Standardabweichung sind es 95,4 Prozent.
+- Die Value Area gehört zur ersten Standardabweichung und umfasst genau 68,2 Prozent des im Profil gehandelten Gesamtvolumens. Außerhalb liegen die übrigen 31,8 Prozent.
+- Eine oder zwei Standardabweichungen um den VWAP zeigen, ob zu hoch gekauft oder zu tief verkauft wird. Ein Preis auf einer Standardabweichung kann in dieser Richtung weiterlaufen; das Niveau ist ein zusätzlicher Fußabdruck der Analyse.
 
 ## Funktionsweise
 

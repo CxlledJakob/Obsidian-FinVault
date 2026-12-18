@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Composite Volume Profile
@@ -30,6 +30,13 @@ aktualisiert: 2026-12-17
 - Das Langfristprofil markiert die langfristigen Referenzpunkte, die sonst aus dem Tages-Bar-Chart gelesen werden. Über die TPOs ist der Erfolg der langfristigen Auktion ablesbar.
 - Ein Bracket ist darin ein Hochvolumenbereich, begrenzt durch langfristige Tails. Niedriges Volumen an den Extremen zeigt responsive Präsenz der längeren Zeitebene.
 - Im Trend ist das Langfristprofil relativ volumenarm und elongiert.
+- Profile wurden ursprünglich nur je Session gezeigt. Donald L. Jones führt die Gruppierung in Value-Based Power Trading als Overlay Demand Curve ein, um das Rauschen der kürzeren Frist zu verringern und Marktlage und Kontext besser zu verstehen.
+- Die feste Variante wählt den Datumsbereich, etwa die vergangene Woche, den vergangenen Monat oder das laufende Jahr. Die variable Variante zeigt das gehandelte Volumen aller Preisniveaus, die gerade im Chart sichtbar sind, und ändert sich, wenn der Chart verschoben wird.
+- Der beste Gebrauch, unabhängig vom gehandelten Zeitrahmen, ist die Analyse des Gesamtkontexts und das Erkennen der Handelszonen, vor allem der High und Low Volume Nodes, über und unter dem aktuellen Preis.
+- Diese Zonen zeigen den Bias im größeren Kontext und mögliche Zonen für Einstiege und Ausstiege.
+- In einer Struktur werden am Composite die längerfristigen High Volume Nodes gesucht, auf denen Ziele für die Gewinnmitnahme liegen.
+- Ein großer Low Volume Node im Makrokontext, relativ nah an einer möglichen Akkumulationsstruktur, legt den Spring in Betracht, der die Imbalance der Struktur erzeugt.
+- Die an einem Composite gezeigten Grundlagen der High Volume Nodes gelten ebenso für alle anderen Profile.
 
 ## Funktionsweise
 
@@ -44,6 +51,8 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Für längerfristige Ansätze können Wochenprofile oder Composite-Profile nützlich sein, die mehr Preisaktion einschließen.
+- Für einen Intraday-Ansatz wird das Profil der vorherigen Session empfohlen.
 
 ## Regeln und Kriterien
 

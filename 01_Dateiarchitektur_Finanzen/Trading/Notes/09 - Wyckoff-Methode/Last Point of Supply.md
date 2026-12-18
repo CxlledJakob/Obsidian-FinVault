@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Last Point of Supply
@@ -43,6 +43,20 @@ aktualisiert: 2026-12-17
 - Es sind die sinkenden Hochs in der Abwärtsbewegung zum Unterstützungsniveau.
 - In Phase D liegen diese sinkenden Hochs auf dem Weg zum Support, nach der Major Sign of Weakness.
 - In Phase E erzeugt die Folge von Sign of Weakness und Last Point of Supply außerhalb der Range die Dynamik sinkender Hochs und Tiefs.
+- Last Point of Supply und Last Point of Support sind strukturelle Fehlschläge: der Preis wird nach dem Shakeout in seinem Versuch blockiert weiterzulaufen und startet von diesem Punkt die Bewegung, die die Struktur bricht.
+- Der Fehlschlag der Schwäche liegt vor, wenn der Preis nach mehrfacher Validierung der Struktur deren Oberseite nicht mehr erreicht; die Käufer haben die Kontrolle verloren, und die Verkäufer erscheinen deutlicher.
+- Dieses Zeichen legt keine sofortige Abwärtsumkehr nahe, sondern ist ein weiteres Element der Kontextlesung.
+- In der abwärts geneigten Redistribution testet der Aufwärtsrücksetzer nach der Positionierung unter dem High Volume Node diese Zone und lässt den Last Point of Supply, von dem der effektive bärische Ausbruch kommt.
+- Der Test nach dem Bruch, der Last Point of Supply, sucht in der aufwärts geneigten Distribution die Konfluenz aus gebrochener Struktur und VPOC, um von dort die bärische Fortsetzung in Phase E zu starten.
+- Ist die zugrunde liegende Schwäche groß genug, kann dieser Test nach dem Bruch an der Unterseite der Struktur ganz ausbleiben.
+- In der rein abwärts geneigten Distribution fehlt der strukturelle Fehlschlag, der die Oberseite nicht erreicht; in der aufwärts geneigten Distribution ist genau dieser Fehlschlag ein Zeichen, dass die Kontrolle zu den Bären rotieren kann.
+- Folgt auf den Test am Boden, gelesen als Secondary Test in der Funktion eines Sign of Weakness, die Unfähigkeit, einen Test am oberen Ende zu entwickeln, zeigt das viel Schwäche, und am wahrscheinlichsten entsteht das LPSY als Testevent der Phase C.
+- Dieses Bild, Test an einem Ende und strukturelles Scheitern am anderen, kennzeichnet Schemata, die den Trend aus der Range starten, ohne vorherigen Shakeout an den vollen Enden.
+- War es wirklich der Schock in Phase C, sollte der Preis das gegenüberliegende Extrem wenigstens fast sofort erreichen; bleibt der Besuch aus, liegt ein strukturelles Scheitern vor.
+- Nach dem letzten Shock von oben wird die Distribution bevorzugt. Das erste Short-Szenario ist der Test nach dem Ausbruch, der LPSY, auf einem der operativen Niveaus.
+- Das erste dieser Niveaus ist das Value Area Low, weil der Markt es zuerst trifft. Im Beispiel wurde dieser Test gemacht, und die bärische Entwicklung setzte sich von dort fort.
+- Das nächste und letzte Niveau für einen möglichen LPSY ist der VPOC des Profils.
+- Das Profil wird so gelegt, dass der Test nach dem Ausbruch ein Handelsniveau der vorherigen Distribution sucht. Die Imbalance und der Weg bis zum Test bleiben dabei außen vor, auch wenn manche den Ausbruch in das Profil aufnehmen.
 
 ## Funktionsweise
 

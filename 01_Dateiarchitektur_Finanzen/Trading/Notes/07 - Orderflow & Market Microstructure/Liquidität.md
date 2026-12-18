@@ -25,6 +25,7 @@ aktualisiert: 2026-12-18
 - Ein Markt für ein Wertpapier heißt liquide, wenn Anleger große Beträge in kurzer Zeit kaufen oder verkaufen können, ohne den Preis stark zu beeinflussen.
 - Ein Markt heißt illiquide, wenn ein Handelsversuch den Preis stark bewegt oder Handel unmöglich ist, weil keine Gegenpartei die andere Seite des Geschäfts übernehmen will.
 - Dark-Pool-Liquidität entsteht aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders und wird nicht als Bid und Ask angezeigt.
+- Liquidität ist hier die Menge Volumen, die ein Asset handelt, und sie besteht aus den Limit-Orders, die in BID und ASK auf Ausführung warten.
 
 ## Kernaussagen
 
@@ -340,6 +341,34 @@ aktualisiert: 2026-12-18
 - Je mehr Aktivität in einer Aktie, desto kleiner der eigene Market Impact. Der Impact-Parameter ist die Volatilität geteilt durch die Wurzel aus den je Zeiteinheit gehandelten Aktien.
 - Das sichtbare Buch untertreibt die handelbare Größe. Ruhende Limits sind nicht die ganze Liquidität. Geteilte Orders können neue Gegenseite anziehen, und Dark Liquidity sowie Iceberg-Orders verbergen Größe. Merrill Lynch, 1.000 Stück, erschien im Buch zu 75,475 und wurde oft besser gefüllt.
 - Was als Mikrostruktur und damit als Liquiditätskosten gilt, hängt vom Händler ab. Fidelity sieht Transaktionskosten anders als ein Market Maker in der Rohöl-Pit der NYMEX.
+- Unbekannt ist, ob die Händler des aktuellen Moves kurzfristig an der nächsten Liquiditätszone schließen oder eine längere Sicht haben und die Bewegung bis zur vollen Entwicklung der Struktur tragen.
+- Ein Test, der die Hochs wenigstens leicht bricht und diese Liquiditätszone erreicht, kann die Stop-Loss-Orders der dort positionierten Shorts aufnehmen.
+- Beim bestätigenden Test nach dem Ausbruch können Händler mit größerer Fähigkeit und längerfristig anderer Sicht in die Gegenrichtung drücken.
+- Der elektronische Handel hat Liquidität hinzugefügt, Kosten gesenkt, die Ausführungsgeschwindigkeit erhöht, das Risikomanagement verbessert und den Zugang zu bestimmten Märkten ermöglicht.
+- Assets mit niedriger Liquidität werden im Allgemeinen nicht gehandelt, um mögliche Manipulationen zu vermeiden, weil sie von weniger fähigen Händlern beeinflusst werden können.
+- Die Teilnahme der Retail-Trader dient in diesem Aufbau als weitere, sehr kleine Quelle, dem Markt Liquidität bereitzustellen.
+- Die meisten Retail-Operatoren verlieren. Für einen Retail-Trader zu Hause mit Internet und Computer ist das Feld zu komplex, um eine Rendite auf sein Kapital zu erzielen, gegenüber großen Institutionen, die hohe Summen in Werkzeuge und die fähigsten Leute stecken.
+- Spekulative Händler sind die aktivsten und suchen Liquiditätszonen, weil sie wegen ihres Volumens eine Gegenpartei brauchen, die ihre Orders aufnimmt.
+- Beim S&P 500 kommen 90 Prozent oder mehr des Volumens von großen Institutionen, und ohne Institution auf beiden Seiten einer Position wird kein Trade ausgeführt; ohne Institution hinter der Bewegung läuft nicht der kleinste Tick.
+- Die Märkte sind in wenigen Jahren von vollständig persönlichen zu vollständig elektronischen Trades gewandert und haben den Zugang demokratisiert, der dem Retail-Trader noch vor nicht vielen Jahren versperrt war.
+- Seit 2007 verarbeiten und matchen Computer die Orders; Futures sind zu 90 Prozent, Aktien zu 80 Prozent und Index-CDS zu 80 Prozent elektronifiziert.
+- Die Liquidität amerikanischer Aktien ist auf etwa 88 verschiedene Quellen verteilt, und fast 40 Prozent des Handels finden in nicht zentralisierten Märkten statt.
+- Der Handel in nicht zentralisierten US-Aktienmärkten liegt bei ungefähr 35 Prozent; Dark Pools machen 16 bis 18 Prozent aus, und einer Bloomberg-Studie zufolge liegt der Dark-Pool-Handel insgesamt über 30 Prozent des gesamten Handelsvolumens.
+- Damit die großen elektronisch bewegten Ordermengen täglich gefüllt werden, sind Gegenpartei, Liquidität und Order-Matching nötig.
+- Hochfrequenzalgorithmen werden in Arbitrage, direktionale Strategien aus Momentum und Event-Driven sowie Market Making über die Liquidity Ratio eingeteilt.
+- Die NYSE wird als die meistgehandelte und liquideste Börse der Welt genannt und betreibt einen eigenen Dark Pool.
+- Je niedriger der Spread zwischen BID und ASK, desto liquider ist das Asset.
+- Gehandelt werden sollte möglichst liquides Material, weil es dann schwieriger ist, dass ein einzelner großer Händler den Preis bewegen kann; das ist ein Schutz vor möglicher Manipulation.
+- Handelt ein Asset sehr wenig Volumen, kann eine große Institution den Preis mit relativer Leichtigkeit bewegen, und solche Umfelder sollten gemieden werden.
+- Aggressive Orders nehmen Liquidität, passive Orders stellen sie her.
+- Im steigenden Markt steigt der Preis, solange die Kaufinitiative das Angebot auf höheren Niveaus vollständig verbraucht; im fallenden Markt fällt er, solange die Verkaufsinitiative die Nachfrage tiefer vollständig verbraucht.
+- Zieht sich Angebot oder Nachfrage zurück, kann der Preis mit sehr wenig Gegenkraft laufen, weil weniger Kontrakte in ASK oder BID liegen.
+- Das Orderbuch, auch Depth of Market genannt, identifiziert alle zur Ausführung wartenden Orders, die Liquidität, in den Spalten BID und ASK.
+- Die sichtbare Liquidität ist nie die tatsächlich auf diesen Niveaus liegende; sie stammt nur aus Limit-Orders.
+- Market-Orders, Stop-Orders und bestimmte erweiterte Anweisungen sind nicht sichtbar, sodass nur ein nicht sehr hoher Prozentsatz aller wartenden Orders analysiert wird.
+- Die meisten Märkte zeigen auf Level II nur zehn Liquiditätsebenen über und unter dem Preis; dahinter liegt weitere Liquidität für Level III, vor allem bei den Liquiditätsprovidern.
+- Wartende Liquidität kann vor der Ausführung jederzeit entfernt werden.
+- Spoofing stellt falsche Liquidität als scheinbar unüberwindliche Barriere in BID oder ASK und löscht sie vor der Ausführung, damit der Preis auf die andere Seite läuft.
 
 ## Funktionsweise
 
@@ -378,6 +407,8 @@ aktualisiert: 2026-12-18
 - Ein Wyckoff-Trader sucht liquide Märkte, um mögliche Manipulationen zu vermeiden.
 - Gemieden werden illiquide Assets wie sehr kleine Small Caps oder bestimmte Kryptowährungen.
 - Der Forex-Markt wird für Wyckoff gemieden, weil er nicht zentralisiert ist und die Volumendaten nicht völlig verlässlich sind; gesucht werden Aktien oder Futures.
+- Empfohlen wird ein Non-Dealing-Desk-Broker, der als Vermittler zwischen Kunde und übrigem Markt auftritt, und nicht ein Market Maker mit Dealing Desk.
+- Reicht das Kapital für den EUR/USD-Future mit dem Ticker 6E nicht, lässt sich das Asset im Future analysieren und über einen CFD bei einem Broker ausführen, der kein Market Maker ist; eine Zwischenstufe ist der Micro-Future mit dem Ticker M6E.
 
 ## Regeln und Kriterien
 

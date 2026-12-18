@@ -236,6 +236,53 @@ aktualisiert: 2026-12-18
 - Das Verhältnis S&P 500 zum CRB-Index stieg gegen Ende des ersten Quartals 2012 über eine fallende Trendlinie, die bis 1999 zurückreicht.
 - Ein Überschreiten des Hochs von 2007 im Verhältnis Nasdaq zu Treasury-Kurs wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist und ein neues Jahrzehnt für Aktien begonnen haben kann.
 - Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus.
+- Der entscheidende Moment einer Struktur ist der Test nach dem Bruch; scheitert er, entsteht ein Ungleichgewicht zugunsten der Gegenseite.
+- Ein Aufwärtsausbruch gilt als echt, wenn Preisaktion und Volumen ihn stützen; scheitert der Preis danach in der potenziellen BUEC-Position, wird die vermeintliche Akkumulation distributiv.
+- Ein bärischer Ausbruch gilt als echt, wenn die Spuren für die Verkäufer sprechen und ein potenzieller Upthrust vorausgeht; tritt im Test nach dem Bruch aggressiver Kauf auf, rotiert die Struktur zur Akkumulation.
+- Die Richtungsänderung nach einem Shortening of the Thrust bestätigt ein starker Impuls in die Gegenrichtung mit hohem Volumen, das Absicht anzeigt; danach kann ein Pullback gesucht werden, um sich dem neuen Impuls anzuschließen.
+- Bricht der Preis die Oberseite einer Range und kehrt um, ist das ein potenzieller Upthrust; ein danach erscheinendes Shortening of the Thrust, das einen Kauf nahelegt, ist zu meiden, weil der Preis wahrscheinlich weiter fällt.
+- In der aufwärts geneigten Akkumulation startet die Trendbewegung aus der Range von der BUEC-Zone zu höheren Liquiditätsniveaus, wenn es wirklich Akkumulation ist.
+- In der bärisch geneigten Akkumulation bestätigt starkes Aufwärtsmomentum das Shortening of the Thrust und den strukturellen Fehlschlag, vorzugsweise indem es die bärische Struktur bricht; danach wird der bärische Pullback zum Einstieg gesucht.
+- Der Schlüssel der abwärts geneigten Distribution ist das Test-Event der Phase C, das die bärische Ausbruchsbewegung auslöst; gesucht wird es als Upthrust After Distribution, und in den meisten Fällen wird auf sein Erscheinen gewartet.
+- Je auffälliger und übertriebener dieser Shakeout ist, desto mehr Liquidität wurde aufgenommen und desto mehr Momentum hat die folgende Bewegung.
+- Der Ausbruch kann ein Overshoot an der Oberseite sein, der Überkauftheit nahelegt, oder ein lokaler Shakeout an einem relevanten früheren Hoch.
+- Nach dem Last Point of Supply unter dem High Volume Node entsteht der effektive bärische Ausbruch als Sign of Weakness; unter der Struktur folgt ein neuer Test des unteren Teils und die Fortsetzung des Falls.
+- Wegen der fast totalen Verkäuferkontrolle läuft der Preis mit großer Geschwindigkeit; ein verpasster Einstieg lässt wenigstens den Kauf auf der falschen Seite vermeiden.
+- Ist die Schwäche groß genug, kann ein Test nach dem Bruch an der Unterseite der Struktur ganz ausbleiben.
+- Gute bullische Kerzen beim Aufwärtsbruch, nachdem der High Volume Node nach dem Shakeout überwunden wurde, werden als SOSbar gelesen.
+- Der Test nach dem Aufwärtsbruch sucht die Konfluenz aus Creek der gebrochenen Struktur, wöchentlichem VWAP und Value Area High.
+- Nach einem bestätigten Spring wird der folgende bullische Ausbruch erwartet; entwickelt er sich mit steigendem Preis und Volumen, wird der Pullback auf das Niveau der gebrochenen Struktur angesetzt, und in der BUEC-Position wird der anschließende Trend aus der Range bewertet.
+- Solide Szenarien gelten nur für den nächsten Move und nie darüber hinaus.
+- Test an einem Ende und danach strukturelles Scheitern am gegenüberliegenden Ende kennzeichnet Schemata, die den Trend aus der Range starten, ohne vorherigen Shakeout an den vollen Enden der Range.
+- Im kumulativen Fall mit Test oben (UA) und ohne Erreichen des Bodens entsteht der bullische Ausbruch am wahrscheinlichsten aus der Mitte der Struktur (LPS), ohne den Spring am Boden.
+- War der Move wirklich der Schock in Phase C, sollte der Preis das gegenüberliegende Extrem wenigstens fast sofort erreichen; bleibt das aus, warnt das vor strukturellem Scheitern und fügt Stärke in der Gegenrichtung hinzu.
+- Beim Test nach dem Ausbruch, der die Richtung bestätigen würde, können aggressivere Händler mit größerer Fähigkeit in die Gegenrichtung drücken, weil sie längerfristig eine andere Sicht haben können.
+- Unbekannt bleibt, ob die Händler, die den aktuellen Move stützen, kurzfristig an der nächsten Liquiditätszone schließen oder die Struktur bis zur vollen Entwicklung tragen.
+- Als Testevent der Phase C leitet der Shakeout den wirksamen Ausbruch und die Trendbewegung aus der Range ein; sein Mindestziel vorher ist der Besuch des gegenüberliegenden Endes.
+- Das sichtbarste Merkmal eines echten Ausbruchs ist eine weite Kerze, die nahe dem Extrem schließt und von hohem Volumen begleitet wird; diese Spur ist nach dem Shakeout die zweitwichtigste.
+- Hohes Volumen beim Ausbruch soll Intentionalität und die Absorption aller passiven Orders in der Liquiditätszone anzeigen.
+- Ein echter Ausbruch auf niedrigem Volumen ist möglich, wenn die Gegenseite kein Interesse hat; normalerweise wird fehlendes Volumen zunächst als potenzieller Shakeout behandelt, bis die folgende Reaktion da ist.
+- Eine weite Kerze mit oberem Docht beim bullischen Ausbruchsversuch kann zunächst einen Shakeout nahelegen, weil der Docht objektiv einen Verkaufseinstieg möglich macht; in der Liquiditätszone ist das erwartbar. Entscheidend ist, ob die Käufer das Angebot absorbieren und den Wiedereintritt verhindern.
+- Entwickelt sich der Ausbruch nach einem als Shakeout behandelten Move nicht, ändert sich das Sentiment.
+- In der Lage eines potenziell echten Ausbruchs wird ein Test der gebrochenen Struktur erwartet, bevor die Entwicklung aus der Range weitergeht.
+- Die Lage eines potenziellen bullischen Ausbruchs ist zugleich die eines potenziellen Upthrust.
+- Eine große bullische Weis-Welle durch eine Widerstandszone liest sich als wirksamer Bruch; dieselbe Bewegung mit sehr kleiner Weis-Welle zeigt, dass der große Professionelle den Move nicht stützt.
+- In einer Seitwärtsstruktur nach Wyckoff zeigt das Fixed-Range-Profil vor allem den VPOC, der die Marktkontrolle bestimmt, und die Value-Zone mit Value Area High und Value Area Low. Diese Extreme sind der Bezug für den Test nach dem Ausbruch der Struktur.
+- Überlappen die Value Areas mehrerer Sessions auf einer Preisspanne, wird ein Profil über die gesamte Preisaktion gelegt, weil die daraus abgeleiteten Handelsniveaus von Natur aus größere Relevanz haben.
+- Liegt der Preis über der Value Area der vorherigen Session, ist deren Value Area High das erste operative Niveau, an dem nach einem Ausbruch ein Test für die bullische Fortsetzung erwartet wird.
+- Ein Profil über ein ganzes bärisches Momentum markiert die Zonen, an denen ein bullischer Rücklauf wahrscheinlich ist und ein Einstieg in Trendrichtung geprüft wird. Im Beispiel testet der Preis den VPOC dieses Momentums und dreht in eine neue Abwärtsbewegung.
+- Gehandelt wird in Richtung des zuletzt entstandenen High Volume Node. Ein Szenario dagegen entsteht erst, wenn der Preis die Zone gebrochen hat, die die letzte Bewegung getragen hat.
+- Liegt der Preis über einem High Volume Node, haben die Käufer die Kontrolle. Ein Short-Szenario wird erst aufgesetzt, wenn diese Zone nach unten gekreuzt wird und die Kontrolle an die Verkäufer geht. Danach kann zum Beispiel der Test dieses Node das Ziel sein.
+- Im Abwärtstrend werden Shorts begünstigt, bis der zuletzt entstandene High Volume Node nach oben bricht. Das Profil wird fortgeschrieben, weil bei weiter fallendem Trend ein neuer letzter Node entsteht. Erst dessen Bruch nach oben lässt einen Long-Einstieg zu.
+- Der Node, der die Kontrolle bestimmt, muss nicht der VPOC sein. Es zählt der zuletzt entstandene, ob er der VPOC ist oder nicht.
+- Am Node selbst ist der Preis im Gleichgewicht, und die Richtung steht erst nach bestätigtem effektivem Ausbruch fest.
+- Nach dem letzten Shock von oben kreuzt der Preis im Distributionsbeispiel die ganze Value-Zone einschließlich VPOC und VWAP. Das erste Short-Szenario ist der Test nach dem Ausbruch, zuerst am Value Area Low, danach am VPOC.
+- Im anderen Beispiel liegt der Test nach dem Ausbruch knapp über dem Value Area High; dort wird der Long-Auslöser gesucht.
+- Das Profil umfasst die Rotation bis unmittelbar vor der Imbalance. Den Ausbruch einzubeziehen ist nicht falsch; der Test sucht ein Niveau der vorherigen Akkumulation oder Distribution.
+- Kontrolle der Käufer liegt vor, wenn der Preis über VWAP und VPOC steht, Kontrolle der Verkäufer, wenn er unter beiden steht.
+- Als Faustregel werden möglichst viele operative Niveaus in Handelsrichtung mitgenommen. Für einen Long liegen sie unter dem Preis, für einen Short darüber. Das legt eine Unbalance in diese Richtung und den Weg des geringsten Widerstands nahe.
+- Der Fortsetzungshandel ist der Test-Trade nach einem Ausbruch. Der Preis verlässt eine Value-Zone und erzeugt Akzeptanz, wodurch die Richtung des vorherigen Ausbruchs die wahrscheinlichste wird.
+- Der Preis kann von außerhalb oder von innerhalb dieser Value Area kommen. Die operative Logik bleibt dieselbe.
 
 ## Funktionsweise
 
@@ -332,6 +379,10 @@ aktualisiert: 2026-12-18
 - Jose handelt Ausbruchsmuster in Aktien und ETFs.
 - Ein Ruf des Senior-Traders, der über die Rohstoffe hinweg geht, kann für Jose ein Auslöser für Trades in ETFs auf energie- und rohstoffnahe Werte sein.
 - Ein einzelner Trader kann solche Querbeziehungen würdigen und kann doch nicht die ganze Information in Echtzeit so verarbeiten, dass die Improvisation eines verbundenen Teams entsteht.
+- Öffnet die Session über dem Value Area High, liegt zuerst ein Ungleichgewicht zur bullischen Seite vor. Das erste Szenario wartet auf einen Test, bevor die Entwicklung zugunsten des Ungleichgewichts weiterläuft.
+- Nach dem Ausbruch eines laufenden Session-Profils kann sich das Niveau der Value Area verschieben, weil das Profil im Tagesverlauf weiterläuft. Dieselbe Handelszone kann bleiben, weil sie weiter ein Low-Volume-Node ist.
+- Im bullischen Akkumulationsbeispiel wird das Fortsetzungsszenario am Ende der Value Area aktiviert, am Value Area High.
+- Ist der Preis schon mitten in der Trendbewegung, wird im Kontext fern der Value Area auf einen Rücksetzer für den Einstieg in die laufende Bewegung gewartet.
 
 ## Regeln und Kriterien
 
@@ -493,6 +544,24 @@ aktualisiert: 2026-12-18
 - Weitet sich das Volumen am Ausbruch aus, reitet er den Trade eher als Swing-Position, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
 - In der Regel verdient er in Märkten mit gutem Volumen und guter Volatilität, weil diese Bewegungen am ehesten Fortsetzung zeigen.
 - In ruhigen Märkten mit niedrigem VIX wird er häufig hin- und hergeworfen und aus Trades genommen.
+- Nach einer Seitwärtsphase wirft eine Ineffizienz den Preis aus der Gleichgewichtszone. Zu prüfen ist, ob ein wirksamer Bruch oder ein Shock vorliegt.
+- Legen die zuvor analysierten Spuren einen wirksamen Ausbruch nahe, wird der Bestätigungstest an der gebrochenen Struktur oder an einem näheren Handelsniveau gesucht.
+- Nach Wyckoff wird bei einer impulsiven Bewegung, die die Struktur absichtlich bricht, der Einstieg am Ausbruchstest der Phase D gesucht.
+- Dieselbe Logik gilt ohne Strukturen. Der Preis verlässt eine Value Area, und der Einstieg liegt im Test derselben. Das ist der Continuation-Trade nach den Volume-Profile-Prinzipien.
+- Drei Hauptspuren klären, ob der Ausbruch echt ist. Erstens der Shakeout als Suche nach Liquidität: je tiefer, desto stärker. Zuerst wird der totale Shakeout abgewartet. Lokale Shakeouts an einem Hoch oder Tief innerhalb der Range kommen vor.
+- Zweitens Preisaktion und Volumen nach dem Shakeout und am Ausbruch: Kerzen mit gutem Displacement und hohem Volumen zeigen Kontrolle einer Seite.
+- Am Ausbruch, vor einer Liquiditätszone, erscheint wahrscheinlich relativ hohes Volumen und sogar Dochtverhalten. Das ist zunächst kein Grund, einen Shakeout anzunehmen, weil Übernahmeverhalten genau hohes Volumen und mögliche Dochte hat. Entscheidend ist, was danach geschieht.
+- Drittens die Reaktion nach dem Ausbruch auf den Nicht-Wiedereintritt in die Range. Akzeptanz zeigt sich zunächst seitwärts außerhalb der Range, zusätzliche Stärke durch die Wanderung des VPOC in dieses neue Gebiet.
+- Als Hauptspuren eines echten Ausbruchs gelten der Shakeout, Preisaktion und Volumen nach dem Shakeout und am Ausbruch sowie die Reaktion danach mit dem Ausbleiben des Wiedereintritts in die Range.
+- Je tiefer der Shakeout, desto stärker das Szenario. Lokale Shakeouts an einem Hoch oder Tief innerhalb der Range kommen vor; zunächst wird der totale Shakeout abgewartet, weil er mehr Vertrauen gibt.
+- Kerzen mit gutem Displacement und hohem Volumen nach dem Shakeout und am Ausbruch zeigen die Kontrolle einer Seite, der Käufer oder der Verkäufer.
+- Am Ausbruch einer Liquiditätszone erscheinen wahrscheinlich relativ hohes Volumen und sichtbare Dochte. Das gehört zum Übernahmeverhalten; entscheidend ist, was danach geschieht.
+- Der Einstieg in den Test nach einem Ausbruch ist für den Strukturtrader einer der klassischen Wyckoff-Einstiege; zunächst wird der Preis im Bereich des gebrochenen Creek oder Ice erwartet.
+- Bricht der Preis den Creek, wird der Test für Käufe abgewartet. Bei einem gescheiterten Ausbruch wird ein Test in die Gegenrichtung für den Short abgewartet.
+- Steht der Markt an der Oberseite einer Struktur und der Kontext bevorzugt den bullischen Ausbruch, werden Käufe im Test gesucht. Tritt der Preis wieder in die Range ein, verweigert den Anstieg stark und hinterlässt einen Upthrust, wird das Szenario auf den Short umgestellt.
+- Manchmal bleibt nach dem Bruch von VWAP oder VPOC kein Test, und das Momentum verschiebt den Preis schnell. Der aggressivere Einstieg liegt dann nach der Intentionalitätsbewegung, die diese Niveaus bricht.
+- Der VPOC der Range ist das letzte Handelsniveau, an dem nach dem Ausbruch der Pullback abgewartet wird. Liegt er weit vom gebrochenen Ende, wird das Szenario zurückgestellt, weil der Preis wieder in die Value Area eingetreten ist und schon Tiefe hat.
+- In diesem zurückgestellten Fall wird der Handel der gescheiterten Umkehr aktiviert, die das Ende der Value Area zurückerobert.
 
 ## Risiken und Grenzen
 

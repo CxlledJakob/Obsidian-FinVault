@@ -68,6 +68,14 @@ aktualisiert: 2026-12-18
 - Am 19. Juni unterschreitet Welle drei den Boden von Welle eins, Welle fünf macht dagegen kein neues Tief.
 - Ein zweites Signal, dass im Wohnungsbau ein neuer Abwärtstrend begonnen hatte, war der Fall 2006 unter das Tief vom Oktober 2005.
 - Eine Market Message vom 5. Juni 2006 zeigte den PHLX Housing Index unter diesem Oktobertief und damit ein vollendetes Top.
+- Im Abwärtstrend des Shortening of the Thrust legt das neue Tief eine kürzere Distanz zurück als das vorige Tief und zeigt eine Verschlechterung des Angebots mit möglicher Aufwärtsdrehung.
+- Hat der Preis eine Serie tieferer Hochs und tieferer Tiefs innerhalb der Strukturgrenzen gebildet, wird ein erneuter Test der Unterseite erwartet.
+- Dreht der Preis auf diesem Weg, bevor er den Boden erreicht, liegt ein struktureller Fehlschlag und ein Zeichen von Stärke vor, weil die Käufer den weiteren Fall blockiert haben.
+- Nach den ersten Trendstopp-Events der schwächsten Akkumulationsvariante entstehen immer tiefere Tiefs, weil die Schwäche zu hoch für eine horizontale Struktur ist.
+- Diese neuen Tiefs legen eine abnehmende Distanz zurück und zeigen das Shortening of the Thrust.
+- Die Tiefs der Phasen A, B und C können nur eine sehr geringe Strecke nach unten zurücklegen und damit dieselbe Verkürzung mit bullischer Implikation anzeigen.
+- In der abwärts geneigten Distribution fehlen dieser Momentumverlust und der strukturelle Fehlschlag; die tieferen Tiefs laufen im bärischen Kanal weiter.
+- Findet der Preis in der bärisch geneigten Akkumulation Unterstützung, bevor er den Boden besucht, hat er die Folge tieferer Tiefs abgebrochen.
 
 ## Funktionsweise
 

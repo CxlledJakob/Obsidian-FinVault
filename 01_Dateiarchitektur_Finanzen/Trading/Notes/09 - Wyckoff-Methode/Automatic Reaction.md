@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Automatic Reaction
@@ -25,6 +25,10 @@ aktualisiert: 2026-12-17
 - In der Basisstruktur der Distribution steht sie in Phase A, die den vorherigen bullischen Trend stoppt.
 - Das Ice, das Unterstützungsniveau von Distributions- oder Redistributionsstrukturen, wird durch das Tief der Automatic Reaction und durch Tiefs festgelegt, die in Phase B entstehen können.
 - Die minor Sign of Weakness testet das von der Automatic Reaction erzeugte Tief als vorübergehenden Bruch des Supports mit Wiedereintritt in die Range.
+- Steigt der Markt in Phase E nach einer Akkumulation und erscheint ein distributives Muster, kann dieses Muster als Buying Climax wirken, und die Wirkung dieser Distribution als Automatic Reaction einer höheren Zeitebene.
+- Kleine Gegentrendstrukturen, die solche Ereignisse erzeugen, bleiben kurze Bewegungen, passend zur entwickelten Struktur.
+- Erfahrene Händler handeln sie mit diesem Bewusstsein; die Zeitebene muss für die Identifikation nicht gesenkt werden.
+- Der Wechsel auf die höhere Zeitebene dient dazu, die Gesamtanalyse klar zu haben, wenn kleine Strukturen der Ursprung größerer Ereignisse werden.
 
 ## Funktionsweise
 

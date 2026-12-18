@@ -104,6 +104,10 @@ aktualisiert: 2026-12-18
 - Zwei Pfade mit identischer Jahresvolatilität von 23,44 Prozent, einer mit Drift und einer ohne, erzeugen sehr verschiedene Gewinne. Auf dem driftenden Pfad bringt der Hedge zur impliziten Volatilität 9.821 Dollar und der zur realisierten 10.516 Dollar.
 - Wie der Gewinn ankommt, hängt vom Driftterm μ ab, Gleichung 7.14.
 - Aktienhändler handeln die Drift und sind zugleich Volatilitätsrisiko und Pfadabhängigkeit ausgesetzt. Ein glatter Anstieg von 100 auf 110 in Ein-Dollar-Schritten ist etwas anderes als ein Anstieg von 100 auf 110, der zwischendurch auf 50 fällt. Der Schlusskurs erzählt das Risiko nicht vollständig.
+- Ineffizienz oder Imbalance zeigt sich in den Trendbewegungen: Neue Information kann die Bewertungen von Käufern und Verkäufern ändern, eine Seite übernimmt die Kontrolle und entfernt den Preis vom vorherigen Gleichgewicht.
+- In diesem Zustand erleichtert der Markt die Verhandlung nicht, und die Entfernung vom Gleichgewicht bietet eine profitable Handelsgelegenheit.
+- Der Markt wandert von einer Gleichgewichtszone zur nächsten durch Trendbewegungen, die starten, wenn Käufer und Verkäufer über die aktuelle Value uneins sind.
+- Eine Imbalance-Zone verbraucht wenig Zeit; der Preis hält sich nur sehr kurz in Zonen, die nur einer Seite nützen.
 
 ## Funktionsweise
 
@@ -200,6 +204,26 @@ aktualisiert: 2026-12-18
 - Im Trend wird die Hedge-Volatilität bei Short Gamma nach unten und bei Long Gamma nach oben verzerrt, Tabelle 7.3.
 - Driftet der Basiswert und ist die Position long Gamma, verlieren die Hedges, weil in einen steigenden Markt verkauft wird. Deshalb wird seltener gehedgt. Eine höhere Volatilität senkt das Gamma und führt zu selteneren Hedges. Bei Short-Optionen gilt das Umgekehrte.
 - Das laufende Delta im Trend heißt bei Händlern Deltas laufen lassen, wenn sie long sind, und defensives Hedgen, wenn sie short Gamma sind.
+- Ist ein Trend erkannt, handelt der Trader nur in seine Richtung und wartet auf Rücksetzer, um dem Markt beizutreten.
+- Zwei Lagen werden unterschieden: der Trend interagiert mit der Value-Zone, oder er liegt fern von ihr.
+- Interagiert er mit der Value-Zone, hat eine Ineffizienz den Preis nach einer Seitwärtsphase aus dem Gleichgewicht geworfen. Zu prüfen ist, ob der Bruch wirksam ist oder ein Shock. Bei wirksamem Bruch wird der Bestätigungstest gesucht.
+- Fern der Value-Zone ist der wirksame Bruch der vorherigen Gleichgewichtszone bestätigt. Die Akzeptanz auf den neuen Niveaus trägt den Handel in diese Richtung.
+- Die ständige Frage ist, in welchem Kontext der Markt steht. Die Antwort bestimmt die Strategie. Die einzigen zwei Zustände sind Balance und Imbalance, also Range- und Trendhandel.
+- Aufwärts- und Abwärtstrendbewegungen stellen im Wesen Ineffizienz und Imbalance dar.
+- Mitten in der Trendbewegung, fern der Value Area, wird auf einen Rücksetzer gewartet, um der laufenden Bewegung beizutreten.
+- Neue Information erzeugt das Ungleichgewicht. Zuerst wird geprüft, dass es kein gescheiterter Ausbruch mit Shakeout und Wiedereintritt ist. Legen die Spuren einen wirksamen Ausbruch nahe, wird eine Handelsidee in diese Richtung gesucht.
+- Ist der Preis schon aus einer Value Area heraus und sucht eine neue Balancezone, wird im Trend ein Test an einem identifizierten Handelsniveau abgewartet.
+- Weiter gehandelt wird zugunsten der letzten Akkumulation oder Distribution, bis eine Struktur in die Gegenrichtung entsteht oder die letzte identifizierte Value Zone verloren geht.
+- Im Trend markiert der letzte relevante High Volume Node den Kontrollwechsel: unter dem Preis im Aufwärtstrend, direkt darüber im Abwärtstrend. Ein Gegentrend wird nur gestellt, wenn diese Zone bricht.
+- Volumenbasierte Niveaus geben klarere Orte für den Preis und einen weiteren Fußabdruck für die Gesundheit des Trends. Die Suche nach SOS- oder SOW-Bar, kleineren Strukturen und gewöhnlichem Shakeout oder Upthrust nennt den Ort dieser Verhaltensweisen nicht.
+- Das Idealszenario ist eine kleinere Struktur über der Zone eines Handelsniveaus wie dem Wochen-VWAP.
+- Nach Beginn des Ungleichgewichts wird der Pullback an der gebrochenen Struktur, an den Extremen der Value Area und am VPOC der Range bewertet.
+- Abseits der Value Area wird ein Pullback an einem Handelsniveau erwartet. Liegt das erste zu nah, sucht der Preis wahrscheinlich das nächste, damit der Rücksetzer zum vorherigen Momentum proportioniert ist.
+- Die zuerst getroffenen Niveaus entsprechen in der Regel denen der vorherigen Session: Extreme der Value Area, VWAP und VPOC. Im Tagesverlauf können Niveaus der laufenden Session hinzukommen.
+- Der Wochen-VWAP sucht in diesen Trendkontexten das Ende des Pullbacks und den Start des neuen Impulses.
+- Zusätzlich lässt sich ein festes Profil des letzten Impulses ziehen und dessen VPOC als Wartezone markieren.
+- Low Volume Nodes im gehandelten Kontext lassen sich über ein Composite-Profil, das Profil des vorherigen Momentums und die Profile vorheriger Sessions identifizieren.
+- Je mehr Handelsniveaus zugunsten des Trades liegen, desto besser. Konfluenz, besonders von VPOC und VWAP, ist für Einstiege besonders empfohlen.
 
 ## Risiken und Grenzen
 

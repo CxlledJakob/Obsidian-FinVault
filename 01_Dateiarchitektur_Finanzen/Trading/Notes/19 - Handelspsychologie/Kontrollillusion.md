@@ -98,6 +98,18 @@ aktualisiert: 2026-12-18
 - Menschen wollen den Markt kontrollieren und konzentrieren sich auf den Einstieg, wo sie den Markt zu vielem zwingen können, bevor sie eintreten.
 - Tops und Bottoms zu suchen kommt aus dem Wunsch, recht zu haben und den Markt zu kontrollieren, und aus der Projektion der eigenen Ideen auf den Markt. Das gelingt selten. Wer es versucht, erlebt viele Misserfolge.
 - Die Datenmanipulation selbst erzeugt oft das erhöhte Vertrauen, nicht ein besserer Inhalt der Daten.
+- Kontrolle ist eines der schädlichsten Wörter im Trading, weil sich absolut nichts kontrollieren lässt.
+- Der Fokus liegt darauf, nur die klarsten Setups mit dem bestmöglichen Chance-Risiko-Verhältnis zu handeln.
+- Nur ein Asset zu handeln, führt dazu, jede einzelne Preisbewegung kontrollieren zu wollen, und das kann für das Konto desaströs sein.
+- Wer nur ein Asset handelt, handelt oft auf kleinen Zeitebenen; diese Kombination führt in den Ruin.
+- Wer jede Bewegung mit Labels kontrollieren will, sitzt auf einem Chart von 1 oder 2 Minuten voller Labels und sieht praktisch nicht, was der Preis tut.
+- Der Energieaufwand ist brutal, und die Konzentration, um ein optimales Urteilsniveau zu halten, ist extrem hoch. Sehr wenige halten diese Art Handel aus; die große Mehrheit endet in schwerem Distress.
+- Der Timeframe wird angehoben und mehr Assets werden abgedeckt. In einem Markt zu spezialisieren ist sinnvoll, weil jeder eigene Zeiten und eine eigene Volatilität hat, aber nicht ausschließlich in einem. Verfolgt wird eine Liste von wenigen, auch drei oder vier.
+- Ist der Kontext unklar, gibt es zwei Wege: die Zeitebene erhöhen oder das Asset wechseln.
+- Je kleiner die Zeitebene, desto mehr Rauschen. Was auf Intraday-Charts chaotisch aussieht, kann auf höheren Zeitebenen Sinn ergeben.
+- Gehandelt wird auf der Zeitebene, auf der die Preisaktion am klarsten ist. Ist der Kontext in H1 klar und M15 unwohl, wird auf H1 zurückgegangen und die tiefere Analyse verworfen.
+- Ist auf keiner Zeitebene eine solide Lage zu erkennen, wird das nächste Asset genommen. Bei Aktien, Indizes, Währungen, Rohstoffen oder Kryptowährungen ist die Zahl groß genug, dass eine unklare Analyse nicht erzwungen werden muss.
+- Ein großer Teil der Bewegungen ist zufällig und hat keine direktionale Absicht; in solchen Ranges fehlt jeder klare Fußabdruck, und es lässt sich nicht urteilsfähig sagen, wer die Kontrolle hat.
 
 ## Funktionsweise
 

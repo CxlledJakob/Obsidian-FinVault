@@ -19,6 +19,7 @@ aktualisiert: 2026-12-18
 ## Kurzdefinition
 
 - Der Aggressor eines Kaufs ist die initiierende Seite: Der Käufer matcht ein Offer, und die Tick Rule labelt diesen Trade mit 1.
+- Aggressive Käufer sind Liquidity Taker: Sie nutzen Market-Orders, haben Eile einzusteigen und greifen Best BID und Best ASK an, wo die Limit-Orders liegen.
 
 ## Kernaussagen
 
@@ -60,6 +61,22 @@ aktualisiert: 2026-12-18
 - Werte des Dow TICK über +18 bedeuten, dass eine Mehrheit der Dow-Aktien gleichzeitig aufwärts tickt, typischerweise wegen Programmhandels, also Korbausführungen großer Teilnehmer.
 - Steenbarger kauft auf Schwäche des Dow TICK, die keine frischen Preistiefs bringt, weil die Verkäufer den Markt dann nicht tiefer bewegen können.
 - Bei einem Rückprall waren die Dow-TICK-Werte stark, der NYSE TICK überschritt aber nie +500. Das zeigte Short-Eindeckung unter den Large Caps und keine Aufnahme frischen Kaufens über das breite Universum.
+- Diese aggressiven Orders sind der eigentliche Motor des Marktes, weil sie die Transaktionen initiieren.
+- Damit der Preis steigt, müssen die Käufer alle auf diesem Niveau liegenden Verkaufsorders aufnehmen und zusätzlich aggressiv weiterkaufen, um den Preis ein Niveau höher zu neuen Verkäufern zu zwingen.
+- Passive Kauforders bremsen die Abwärtsbewegung, können den Preis aber nicht allein nach oben treiben.
+- Nach oben bewegen den Preis nur Buy-to-Market-Orders oder Crossing-Orders, die zu Buy-to-Market werden, etwa Stop-Losses auf Short-Positionen.
+- Fehlendes Angebot erleichtert den Anstieg: Zieht es sich zurück, liegen weniger Kontrakte in der ASK-Spalte, und der Preis kann mit sehr wenig Kaufkraft nach oben laufen.
+- Solange die Kaufinitiative im steigenden Markt die gesamte Liquidität, das Angebot, auf höheren Niveaus verbraucht, steigt der Preis weiter.
+- Mit steigendem Preis sinkt das Käuferinteresse, weil der Preis zunehmend teuer wirkt, und das Verkäuferinteresse steigt, weil er zunehmend billig wirkt.
+- Bei der bullischen Wende kommt die Kaufinitiative mit Aggression im ASK, nach der Erschöpfung der Verkäufer und der passiven Absorption der Verkäufe.
+- Eine Buy-Market-Order wird mit der ersten Sell-Limit-Order in der ASK gematcht und in der ASK-Spalte angezeigt, weil der aggressive Kauf die Transaktion initiiert hat.
+- Nicht alles, was in der ASK ausgeführt erscheint, ist Kauf mit der Absicht, Kaufdruck auf den Markt zu legen.
+- Das manuelle Schließen eines Shorts, mit Verlust oder Gewinn, läuft über eine Buy-Market-Order und erscheint in der ASK.
+- Der Stop-Loss eines Shorts ist ein Buy-Stop und erscheint ebenfalls in der ASK.
+- Viele aggressive Käufer können die ASK drücken und dennoch von den Sell-Limits einer Iceberg-Order aufgehalten werden, sodass der Preis nicht steigt.
+- Die Software bildet immer nur die Kreuzung von aggressiv und passiv ab und kann die Absicht hinter der Buy-Market-Order nicht kennen.
+- Erscheinen in einer potenziellen Spring-Test-Position aggressive Käufer und drücken den Preis nach oben, ist das der Fußabdruck, der die Analyse zu bestätigen scheint und eine Handelsgelegenheit bietet.
+- Dass dieser Einstiegstrigger über der vorgeschlagenen Zone erscheint, sagt nichts darüber, ob der Trade im Gewinn oder Verlust endet, weil neue Information jederzeit die Wahrnehmung der Teilnehmer ändern kann.
 
 ## Funktionsweise
 
@@ -68,6 +85,9 @@ aktualisiert: 2026-12-18
 - Aus der Abfolge der Transaktionen in einer Trade-für-Trade-Zeitreihe ließ sich mit einem bedeutsamen Grad an Genauigkeit erkennen, ob Käufer zu einem Zeitpunkt mit besonderer Dringlichkeit ausführten.
 - Das Aggregieren dieser Information ergab Maße des Kaufdrucks, die Einsichten gaben, die aus traditionellen Preis- und Volumencharts nicht möglich waren.
 - Alles Interessante geschah innerhalb der Ein-Minuten-Bar, weil andere Marktdaten angesehen wurden als zuvor.
+- Käufer beteiligen sich passiv, indem sie ihre Nachfrage auf dem BID liegen lassen, oder aktiv, indem sie das ASK angreifen.
+- Kaufinitiative sind große Trades mit Market-Orders in der ASK-Spalte, wenn der Einstieg long gesucht wird.
+- Bei einer Kaufinitiative soll der Schlusskurs zugunsten der Imbalance liegen, und die Imbalances sollen im unteren Teil der Kerze bleiben.
 
 ## Voraussetzungen
 
@@ -87,6 +107,8 @@ aktualisiert: 2026-12-18
 - Steenbarger verkauft den Markt erst, wenn die Käufer an der Reihe waren: der NYSE TICK muss positiv gewesen sein, und die jüngsten X Preisbalken müssen aufwärts gezeigt haben.
 - Der Einstieg nach diesem Käuferzug, also nachdem Short-Eindeckungen und Programmtrades den Markt nach oben gestoßen haben, senkt die Hitze auf dem Trade.
 - Gelegentlich wird dadurch ein Trade verpasst; die zusätzlichen Ticks auf den Trades, die zustande kommen, wiegen das mehr als auf.
+- Eine bullische Kontrolle sind Imbalances in der ASK-Spalte auf einer Kerze mit gutem Volumen, die im oberen Drittel der Gesamtspanne schließt. Je weiter unten in der Kerzenspanne die Imbalances liegen, desto stärker ist die Aktion.
+- Die Seite hat die aggressiv gehandelten Kontrakte gegenüber der Gegenspalte übertrieben übertroffen und genug Momentum für drei Imbalances hintereinander auf verschiedenen Preisniveaus.
 
 ## Risiken und Grenzen
 
@@ -95,6 +117,13 @@ aktualisiert: 2026-12-18
 
 - Oben an einer breiten Wochenrange, bei leichtem Volumen, ohne Ausbruch vieler Sektoren und bei etwa gleich viel Volumen am Bid wie am Offer, schließt der kurzfristige Trader, dass die Nachfrage nicht reicht, die Value Area höher zu schieben, und verkauft in Erwartung der Rückkehr in die Mitte der Range.
 - Market Delta, das Volumen der ES-Futures zum Offer minus dem Volumen zum Bid, zeigt zusammen mit dem NYSE TICK, ob die Käufer am Offer in der eigenen Richtung aggressiver sind.
+- Im bullischen Zwei-Kerzen-Muster folgt eine Initiative-Kerze mit ASK-Imbalances, relativ hohem Volumen und einem Delta von plus 607.
+- Die bullische Kontrollkerze hat weite Spanne, gutes Volumen und positives Delta. Das Imbalance-Niveau fällt mit dem VPOC der Kerze zusammen.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 stellt die Rotation des Delta von minus 240 auf plus 183 auf dem Footprint das Drehmuster zugunsten der Käufer dar.
+- Im Pfund/Dollar der Woche vom 29. Juni bis 3. Juli 2020 zeigen zwei Kerzen aggressive Käufer mit positivem Delta von 685 und 793 und hinterlassen Ungleichgewichte in der ASK-Spalte.
+- Im S&P 500 vom 17. Juli 2020 hat die bullische Kerze ein im Vergleich sehr positives Delta und relativ höheres Volumen als der Durchschnitt. Dieses Ungleichgewicht wiegt schwerer als die bloß visuelle Übernahme, und danach wird die Kauforder gesendet.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 muss über der Zone des potenziellen Spring der aggressive Kauf gesehen werden, bevor das Aufwärtsungleichgewicht beginnt, weil der Preis noch etwas weiter laufen oder die bärische Entwicklung fortsetzen kann.
+- Genau dort erscheint das Ungleichgewicht in der ASK-Spalte, was einen spekulativen Kauf nahelegen kann. Das ist das Signal, bevor Orders gesendet werden.
 
 ## Unterschiedliche Quellenpositionen
 

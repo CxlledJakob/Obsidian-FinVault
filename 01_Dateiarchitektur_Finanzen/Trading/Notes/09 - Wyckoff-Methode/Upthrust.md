@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Upthrust
@@ -109,6 +109,27 @@ aktualisiert: 2026-12-17
 - Die vereinfachte Strategie handelt Upthrusts im Abwärtstrend und mit einer Distribution darüber.
 - Upthrusts werden im Aufwärtstrend nicht gesucht.
 - Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, werden keine Upthrusts zugunsten einer Distribution mehr gesucht.
+- Nach einem Upthrust wird short positioniert, weil der letzte Shakeout die Richtung vorgibt, sofern die übrigen Spuren mitgehen.
+- Eine gescheiterte Distribution braucht einen potenziellen Upthrust, einen echten bärischen Ausbruch und im Test nach dem Bruch aggressiven Kauf, der die Struktur zur Akkumulation rotiert.
+- Bricht der Preis die Oberseite einer Range und kehrt um, ist das ein potenzieller Upthrust; ein danach erscheinendes Shortening of the Thrust, das einen Kauf nahelegt, wird gemieden oder bei schwacher Antwort schnell geschlossen, weil der weitere Fall wahrscheinlich ist.
+- Nur an den Extremen potenzielle Upthrusts und Springs zu handeln vereinfacht die Analyse; distributionelle Spuren vom Beginn der Struktur können diesen reinen Extrem-Handel widerlegen und den bärischen Ausbruch bevorzugen.
+- An der Oberseite einer aufwärts geneigten Akkumulation kann ein kleines Distributionsschema wie ein Upthrust After Distribution wirken und den bärischen Ausbruch nahelegen; bleibt danach jeder Fall aus, ist das ein struktureller Fehlschlag der Stärke und nicht der erwartete Verlauf nach dem Shakeout.
+- Jedes Überwinden eines früheren Hochs in dieser aufwärts geneigten Akkumulation wirkt wie ein Shock nach unten, ist aber die Natur aus Impulsen und Umkehrungen.
+- Ein interner Shakeout dient als Test-Event der Phase C und kann das endgültige Ungleichgewicht nach oben auslösen.
+- In der aufwärts geneigten Distribution liegen die Hochs von Automatic Rally, Upthrust und Upthrust After Distribution als aufeinanderfolgende Extreme mit wenig Bewegung dazwischen.
+- Der Test über der Struktur heißt im kumulativen Beispiel UA; gelingt es dem Preis danach nicht, den Boden zu erreichen, liegt viel zugrunde liegende Stärke vor, und der bullische Ausbruch kommt aus der Mitte als LPS, ohne Spring am Boden.
+- Ein Test, der die Hochs wenigstens leicht bricht und die Liquiditätszone erreicht, kann die Stops der Shorts aufnehmen oder von anderen großen Händlern für einen Abverkauf genutzt werden.
+- Die Aufnahme wird bestätigt, wenn der Preis Unterstützung findet und nicht weiter fällt; der Abverkauf wird bestätigt, wenn die Tiefs der Struktur besucht werden.
+- Was nach einem solchen Test geschieht, kann bereits das Testevent der Phase C sein.
+- Ein potenzieller Upthrust After Distribution soll von einem Move mit starkem bärischem Momentum gefolgt werden, der die Tiefs bricht und die Distribution fortsetzt.
+- Gelingt der Bruch nicht, muss er wenigstens das Tief als kleineres Sign of Weakness erreichen; sonst liegt zugrunde liegende Stärke vor, und der Shakeout ist fraglich.
+- Die Lage eines potenziellen bullischen Ausbruchs ist zugleich die eines potenziellen Upthrust.
+- Entsteht statt der kleinen Akkumulation als BUEC eine kleine Distribution, aktiviert das den Short, und die kleine Struktur fungiert als Upthrust der großen.
+- Ein potenzieller Spring, dessen bullische Weis-Welle den Creek bricht, kann kippen, wenn starkes Volumen den Preis in die Range zurückdrückt und eine große bärische Welle erscheint; dann liegt ein potenzieller Upthrust nahe.
+- Ein oberer Docht an einer weiten Kerze beim bullischen Ausbruchsversuch kann zunächst einen Shakeout und damit einen Verkaufseinstieg nahelegen; in der Liquiditätszone ist das erwartbar, entscheidend ist die Absorption.
+- Soll dort ein kleines kumulatives Schema als BUEC der großen Struktur begünstigt werden und erzeugt der Preis stattdessen eine kleine Distribution, aktiviert das das Short-Szenario, und die kleine Struktur steht in der Funktion des Upthrust der großen.
+- Long- und Short-Szenarien werden beide vorbereitet; die Richtungsvoreingenommenheit bleibt nicht starr, damit im Entscheid nicht gezögert wird.
+- Erscheint in der kleinen Struktur starker Verkauf, wird das kumulative Schema aufgegeben und das bärische Szenario geprüft.
 
 ## Funktionsweise
 
@@ -122,11 +143,19 @@ aktualisiert: 2026-12-17
 
 - Shorts unter Tag 18, zunächst geschützt über dem Hoch von Tag 17, werden mit dem Stop auf das Hoch von Tag 19 nachgezogen. Longs ziehen die Stops unter das Tief von Tag 18.
 - Ein Doppeltop kann auf eine mögliche Upthrust-Lage hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
+- Am oberen Teil der Struktur wird in Phase C der Upthrust begünstigt, am unteren Teil der Spring. Gesucht wird der Einstieg in diesen Shakeout.
+- Die echte Entwicklung legt den Besuch des gegenüberliegenden Endes der Struktur nahe.
+- Je tiefer der Shakeout, desto stärker das Szenario. Der totale Shakeout gibt mehr Vertrauen als ein lokaler an einem Hoch oder Tief innerhalb der Range.
+- Hohes Volumen und Dochte am Ausbruch einer Liquiditätszone sind zunächst das Merkmal von Übernahmeverhalten und nicht schon der Beweis, dass der Vorstoß ein Shakeout ist. Entscheidend ist, was danach geschieht.
 
 ## Regeln und Kriterien
 
 - Bei etwa 60 Dollar ist ein neues Hoch von 18 Cent selten ein Upthrust, eher ein sekundärer Test oder ein Doppeltop. Ein bruchteiliges neues Hoch bei einer Aktie von 2 Dollar kann einer sein.
 - Der Schluss unter den Tiefs der vorigen Sitzungen kann den Upthrust belegen, auch ohne scharf steigendes Volumen. Ein Schluss unter dem Tief der Ausbruchsbar und der Bar davor löscht den Ausbruch.
+- Außerhalb der Phase E werden gewöhnliche Upthrusts als neue Shakeouts gesucht.
+- Am Ausbruch einer als kumulativ gelesenen Range kann der Preis einen Upthrust hinterlassen und in die Balancezone zurückkehren. Zunächst bleibt die Richtung nach oben, wenn Downthrust und bullische Ausbruchsbewegung die Merkmale erfüllen.
+- Verweigert der Preis an der Oberseite einer Struktur den Anstieg, tritt wieder in die Range ein und hinterlässt einen bullischen Ruck, wird das Szenario auf den Short umgestellt.
+- Hohes Volumen und Dochte am Ausbruch einer Liquiditätszone werden zunächst als Übernahmeverhalten gelesen; erst der weitere Verlauf entscheidet über einen Upthrust.
 
 ## Risiken und Grenzen
 

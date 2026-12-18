@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ursache und Wirkung
@@ -187,6 +187,35 @@ aktualisiert: 2026-12-17
 - Vor jeder Trendbewegung liegt eine seitliche Bewegung. Das ist in jedem Asset und jedem Zeitrahmen zu beobachten und wiederholt sich.
 - Ein Trend endet und eine Ursache beginnt. Eine Ursache endet und ein Trend beginnt. Die Methode kreist um die Deutung dieser Bedingungen.
 - In den seitlichen Bedingungen werden die Trends geboren. Deshalb wird dort der Beginn neuer Strukturen gesucht.
+- Solange die Wirkung einer Ursache nicht sichtbar ist, lässt sich nicht bestimmen, ob die Ursache eine Akkumulation oder eine Distribution war.
+- Die drei Grundgesetze gehören mit der Art, wie Märkte sich bewegen, und mit den Prozessen von Akkumulation und Distribution zum theoretischen Rahmen, mit dem beurteilt wird, wer die Kontrolle hat.
+- Maßgeblich ist, dass der Preis vom Trend in die Seitwärtslage gewechselt hat und eine Ursache aufgebaut wird, die eine Wirkung haben wird.
+- Ob die Range Akkumulation oder Distribution war, bestätigt erst die volle Entwicklung, wenn Ursache und Wirkung vollständig vorliegen.
+- Der Einstieg muss erfolgen, bevor die Wirkung der Ursache voll entwickelt ist.
+- In Phase B die Art des Schemas schon festzulegen, ist fehl am Platz, weil solide Szenarien nur den nächsten Move betreffen.
+- Die Roadmap setzt nach bestätigtem Spring den Ausbruch, danach den Pullback und erst dann den Trend aus der Range als Wirkung an.
+- Operativ interessiert, dass der Markt die Ursache des folgenden Moves baut, also in Phase B steht.
+- Sieht man nichts Klares oder einen Trend, dem eine Gleichgewichtsrange vorausging, wird gewartet, bis der Change of Character Phase A anzeigt und danach die Ursache entsteht.
+- Die Folge ist: Stopp des vorherigen Trends, Aufbau der Ursache, Bewertung des Widerstands, Trend innerhalb der Range, Trend aus der Range.
+- Der Shakeout als Testevent der Phase C gibt den wirksamen Ausbruch und die anschließende Trendbewegung aus der Range frei, also die Wirkung.
+- Sein Mindestziel vor dieser Wirkung ist der Besuch des gegenüberliegenden Endes der Struktur.
+- Entwickelt der Markt die Wirkung, die Trendbewegung, einer vorherigen Ursache, der kumulativen oder distributiven Range, werden niedrigere Zeitebenen betrachtet, um der Bewegung beizutreten und das Stoppen des Trends zu erkennen.
+- Die Wirkung einer schnellen kleinen Akkumulation im Fall kann das Automatic-Rally-Ereignis der höheren Zeitebene sein.
+- Die Wirkung einer Distribution, die im Anstieg der Phase E als Buying Climax wirkt, kann die Automatic Reaction einer höheren Zeitebene sein.
+- Kleine Strukturen können der Ursprung größerer Ereignisse sein, die auf höheren Zeitebenen sichtbar werden.
+- Manche Ranges schwanken ohne Intentionalität und ohne eine Ursache zu bauen; das ist reine Zufälligkeit, ohne klaren Fußabdruck, wer die Kontrolle hat.
+- Die Marktlesung nach den Prinzipien der Wyckoff-Methode beruht auf einem deterministischen Ereignis, dem Gesetz von Ursache und Wirkung.
+- Damit der Markt eine Wirkung, den Trend, entwickelt, muss zuerst eine Ursache vorliegen, also Akkumulation oder Distribution.
+- Weitere deterministische Ereignisse können einen Vorteil bieten, etwa die Saisonalität.
+- Hochfrequenzalgorithmen sind das Gegenbeispiel zufälligen Verhaltens: Kräfte, die den Markt bewegen können, ohne notwendig eine direktionale Logik dahinter.
+- Die Wyckoff-Abfolge stoppt den vorherigen Trend, baut die Ursache, schätzt die Gegenseite ein, startet die Trendbewegung und bestätigt die Richtung.
+- Der Text setzt diese Abfolge mit Steidlmayers Vier-Schritte-Protokoll gleich, auch wenn Wyckoff und seine Schüler nur mit Werkzeugen der technischen Analyse arbeiteten und die Begriffe der Auktionstheorie nicht benutzten.
+- Das Bauen der Ursache ist der seitliche Abschnitt, bevor die Trendbewegung als Wirkung startet.
+- Dieser Ansatz gilt als der einzige der technischen Analyse mit einer wirklichen zugrunde liegenden Logik: Auction Theory und das Gesetz von Angebot und Nachfrage.
+- Akkumulation und Distribution gehen mit dem Gesetz von Ursache und Wirkung einher und geben ein Bild davon, wie sich der Markt bewegt.
+- Ein Effekt als Aufwärtstrend setzt zuerst eine kumulative Ursache voraus, ein bärischer Effekt zuerst einen distributiven Prozess. Wie sich diese Prozesse entwickeln, ist davon getrennt.
+- Die Trading Range ist der Aufbau der Ursache der folgenden Trendbewegung, die aufwärts oder abwärts läuft.
+- Diese Ursache kann sich im Verlauf einer Session, mehrerer Sessions oder sogar über Wochen bilden.
 
 ## Funktionsweise
 
