@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Preismomentum
@@ -31,6 +31,15 @@ aktualisiert: 2026-11-05
 - Bärisches Momentum heißt, der Indikator ist negativ; bei zwei Linien liegt die schnelle unter der langsamen.
 - Bullisch überkauft heißt, der Indikator ist bullisch und beide Linien haben die überkaufte Zone erreicht; bärisch überverkauft heißt, er ist bärisch und beide Linien haben die überverkaufte Zone erreicht.
 - Euphorie ist der Zustand, in dem zur Investition für Produktion und Absatz die Spekulation auf steigende Preise tritt. Das ist Momentum-Handel oder die Greater-Fool-Theorie. Adam Smith sprach von Overtrading.
+- Momentum ist Persistenz der Performance.
+- Momentum ist die Tendenz von Anlagen, in ihrer Performance zu verharren: Gutes bleibt gut, Schlechtes bleibt schlecht.
+- Momentum ist Persistenz der Performance: Assets, die in der jüngeren Vergangenheit höher oder tiefer tendiert haben, tendieren dazu, in naher Zukunft in derselben Richtung weiterzutrendieren.
+- Momentum ist ein allgemeiner Begriff. Die zwei großen Deutungsgruppen sind Momentum-Eigenschaften und Momentum-Trendumkehren.
+- Ein aus dem Preis gebauter Oszillator heißt Preismomentum. Ein aus einem Korb von Werten gebauter Oszillator heißt Breadth-Momentum. Die Deutung beider ist weitgehend gleich.
+- Das Impulse-System beschreibt jede Marktbewegung in jeder Zeitebene mit genau zwei Kriterien: Trägheit und Kraft.
+- Der Schritt, also der Schwung, einer Aufwärtsbewegung ist der aufwärts gerichtete Winkel der täglichen Vertikalbalken; das Tempo einer Abwärtsbewegung ist ihr abwärts gerichteter Winkel.
+- Der technische Momentum-Indikator misst die Änderung des Kurses, gewöhnlich des Schlusskurses, von einem Zeitrahmen zum nächsten. Der Text nennt das Geschwindigkeit, nicht Momentum.
+- Geschwindigkeit ist Weg je Zeiteinheit. Wird eine feste Distanz wie 10 Tage in die Rechnung genommen, ist die Geschwindigkeit der in der gewählten X-Tage-Periode zurückgelegte Weg.
 
 ## Kernaussagen
 
@@ -203,6 +212,109 @@ aktualisiert: 2026-11-05
 - Jedes Versagen des Preismomentums kann nach Abreu und Brunnermeier einen sich selbst erfüllenden Abschwung an den Aktienmärkten auslösen.
 - Das einfache Preismomentum des S&P 500 über 3, 6 und 12 Monate war zuletzt stark (Abbildung 40.8).
 - Berkelaar und Kouwenberg (2000): Verlustaverse Anleger sind in guten Weltzuständen Momentum-Händler.
+- Steigende Preise ziehen Käufer an und fallende Preise Verkäufer; Händler verstehen und nutzen diesen Effekt intuitiv.
+- Gebraucht wird ein Paradigma, das sich dynamisch an das Marktrisiko anpasst und langfristig über dem Markt liegende Renditen bei begrenztem Abwärtsrisiko ermöglicht; Momentum-Investing soll dieses Ergebnis herstellen.
+- Andrew Lo schrieb 2012, Buy and Hold funktioniere nicht mehr, die Volatilität sei zu bedeutend, und fast jedes Asset könne plötzlich viel riskanter werden.
+- Die Verwechslung von systematischem, regelbasiertem Momentum und diskretionärem Bauchgefühl-Momentum besteht bis heute; diskretionäre Dotcom-Trader der 1990er, die meinten, ein Pferd reite sich am leichtesten in der Richtung, in die es schon läuft, hießen oft Momentum Player.
+- Quantitative Forschung wandelte Momentum vom diskretionären zum regelbasierten Ansatz.
+- O’Neil: was der Mehrheit zu teuer und riskant scheint, steigt schließlich weiter, und was niedrig und billig scheint, fällt meist weiter.
+- Driehaus: mehr Geld lässt sich verdienen, indem man hoch kauft und noch höher verkauft, bei Aktien mit bereits guter Bewegung, neuen Hochs und positiver Relative Strength.
+- Der Autor fand nach fast 20 Jahren wieder eine Gelegenheit, Markttrends mit demselben Prinzip auszunutzen, systematischem Preismomentum.
+- Chen et al. messen Preismomentum an den vergangenen Aktienrenditen, Gewinn- und Umsatzmomentum an historischen Gewinnen und Umsätzen, US-Aktien 1974 bis 2007.
+- In Long-Short-Hedgeportfolios lieferte Preismomentum den größten Durchschnittsgewinn, gefolgt von Gewinnmomentum und dann Umsatzmomentum.
+- Keine der drei Strategien dominierte. Jede trug einen exklusiven Informationsgehalt.
+- Umsatz- und Gewinnmomentum zusammen erklärten nur 19 Prozent der Preismomentum-Effekte, sodass Preismomentum der wichtigste Faktor war.
+- Die Faktoren werden in Quintile sortiert und die oberen Quintile zu einer Doppelsortierung verbunden. Hedged Portfolios aus zwei der drei Faktoren schlugen im Schnitt die Einfachsortierung, und die Dreifachsortierung schlug alle Doppelsortierungen.
+- Eine Strategie, die vergangene Rendite, Gewinnmomentum und Umsatzmomentum kombiniert, schlägt Strategien auf nur einem oder zwei dieser Faktoren. Weil Gewinne und Umsätze eingehen, gilt das nur für Aktien und nicht für andere Assetklassen.
+- George und Hwang (2004), US-Aktien 1963 bis 2001: Die Nähe zum 52-Wochen-Hoch, das Verhältnis des aktuellen Kurses zum Hoch, dominierte die Prognosekraft der vergangenen Renditen. Nähe plus höchste Sechsmonatsrenditen schlugen die Sechsmonatsrenditen allein.
+- Absolutes Momentum reduziert Rauschen, indem es fragt, ob der heutige Preis höher oder niedriger ist als vor zwölf Monaten. Gleitende Durchschnitte reduzieren Rauschen, indem sie es durch Mittelung glätten.
+- In 5.400 Fällen über 25 Jahre, in denen eine Aktie an einem Tag um 10 Prozentpunkte gegenüber dem S&P 500 fiel, wurden vor dem Rückgang drei Faktoren gemessen: Momentum, Bewertung und Qualität.
+- Die Rückgänge wurden in Gewinnereignisse und Ereignisse ohne Gewinnmeldung sortiert.
+- Zusätzliche Faktoren verkleinern die Stichproben der Referenzklassen, erhöhen aber die Ähnlichkeit der Beobachtungen.
+- Berechnet wurden die durchschnittlichen Überschussrenditen der folgenden 30, 60 und 90 Handelstage.
+- Dieselbe Untersuchung umfasst 6.800 eintägige relative Kursgewinne von 10 Prozentpunkten oder mehr über ein Vierteljahrhundert. Gewinne sind heikler als Verluste, weil Anstiege infolge von Übernahmen entfernt werden müssen.
+- Bei Kursrückgängen und bei Kursanstiegen waren Kaufsignale häufiger für Aktien mit schwachem Momentum und attraktiver Bewertung.
+- Verkaufssignale waren häufiger für Aktien mit positivem Momentum und einer Bewertung, die hohe Erwartungen abbildet.
+- Der Durchschnitt ist nur eine naive Vorgabe der Kategorie, weil jede Kategorie eine Renditeverteilung hat und der Einzelfall vom Mittel abweichen kann.
+- Momentum verbindet in dieser Faktorzerlegung die vorangegangenen Aktienkursbewegungen und die Gewinnrevisionen.
+- Neben dem Momentum misst die Bewertung die Lücke zwischen Preis und Wert in einem Cashflow-Modell, und die Qualität prüft, ob die Investitionen eine Rendite über den Kapitalkosten erzielt haben.
+- Momentum und Trendfolge können auf lange Sicht eine profitable Handelsstrategie sein, besonders bei Rohstoffen.
+- Momentum wird als eigene Kategorie der Assetbewertung angesehen, ist aber letztlich ein technischer Indikator.
+- Bewegungen einzelner Aktienkurse über sechs bis zwölf Monate sagen künftige Bewegungen in derselben Richtung vorher (Jegadeesh und Titman 1993); diese kürzeren Trends setzen sich fort, während die langfristigen Trends von De Bondt und Thaler sich umkehren.
+- Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht.
+- Preismomentum setzt sich in künftige Perioden fort. Die erwartete Rendite ist höher für Aktien, die den Markt in der jüngeren Zeit geschlagen haben, und niedriger für Aktien, die zurückgeblieben sind.
+- Das ist einer der Proxys, die neben Gewinnmomentum und Liquidität nach dem Befund zu Größe und Kurs-Buchwert-Verhältnis in Modelle der erwarteten Rendite aufgenommen wurden. Der Zusammenhang kann am Zeitraum liegen und muss kein Risikoproxy sein.
+- Eine positive und statistisch signifikante serielle Korrelation aufeinanderfolgender Preisänderungen gilt als Beleg für Preismomentum.
+- Aktien, die in den letzten Wochen oder Monaten gestiegen sind, übertreffen den Markt in den nächsten Wochen oder Monaten tendenziell weiter, gefallene Aktien bleiben schwach.
+- Jegadeesh und Titman (1993, 2001) finden Preismomentum über bis zu acht Monate: Wer in den letzten sechs Monaten gestiegen ist, steigt tendenziell weiter, wer gefallen ist, fällt tendenziell weiter.
+- Der Effekt ist in Europa ebenso stark und in Emerging Markets schwächer; eine Erklärung ist, dass Fonds vergangene Gewinner kaufen und vergangene Verlierer verkaufen.
+- Über Minuten oder Stunden ist Preisabhängigkeit eher Liquidität und Bid-Ask-Spread als Ineffizienz, und nur wenige Chartisten dieser kurzen Bewegungen werden beständig erfolgreich.
+- Trendende Kurse haben Momentum, und die Strategie heißt Momentum-Strategie.
+- Gilt der Trend und ist der Kurs derzeit niedrig, wird jetzt leerverkauft und später noch tiefer zurückgekauft. Ist der Kurs hoch, gilt das Umgekehrte: jetzt kaufen und später höher verkaufen.
+- Im Durchschnitt liegen Aktienkurse nach der akademischen Forschung sehr nah am Random Walk. Unter besonderen Bedingungen und auf einem bestimmten Horizont können sie trotzdem trenden, auch gleichzeitig mit Mean Reversion auf einem anderen Horizont.
+- Momentum entsteht durch langsame Informationsdiffusion, durch geänderte Gewinnerwartungen einschließlich PEAD, durch die schrittweise Ausführung großer Orders und durch Herdenverhalten.
+- Die schrittweise Ausführung einer großen Order aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich mehr kurzfristiges Momentum als jede andere Ursache.
+- Wettbewerb verkürzt die Dauer des Trends. Nach Erreichen des Gleichgewichtspreises sind neue Trades unprofitabel.
+- Herd- und Liquiditätsmomentum haben keine zuverlässig schätzbare Dauer und sind deshalb nicht profitabel handelbar.
+- Eine Quelle von Momentum ist die langsame Diffusion von Information. Dieser Prozess hat eine endliche Lebensdauer, deren Mittelwert die optimale Haltedauer bestimmt.
+- Diese Haltedauer wird typischerweise kürzer, weil Information schneller diffundiert und mehr Händler aufspringen. Eine Woche im Backtest kann aktuell nur noch ein Tag sein, und die Strategie kann innerhalb eines Jahres unprofitabel werden.
+- Bei Momentum aus Nachrichten oder Ereignissen bleibt nur der Backtest, um die Haltedauer zu bestimmen, trotz Data-Snooping-Risiko wegen weniger Trades.
+- Zielpreise im Momentum-Modell brauchen eine fundamentale Bewertung und sind schwerer zu rechtfertigen als bei Mean Reversion, weil diese Bewertung ungenau ist.
+- Ein jüngeres Einstiegssignal gegen die offene Momentum-Position heißt, dass die Momentumrichtung gedreht hat und ein Drawdown entstanden ist. Der Ausstieg liegt nahe an einem Stop, ist aber aus der Modelllogik begründet und nicht ein willkürlicher Extra-Parameter.
+- Faktorrenditen sind oft stabiler als einzelne Aktienrenditen und haben Momentum. Man kann annehmen, dass sie von der laufenden zur nächsten Periode unverändert bleiben.
+- Die Hauptkomponentenanalyse schließt Momentum-Faktoren aus, weil sie konstante Faktor-Exposures im Schätzfenster verlangt, Momentum-Exposures aber von der Vorperiodenrendite abhängen.
+- Trendregime werden gewöhnlich ausgelöst durch die Diffusion neuer Information, die Ausführung einer großen institutionellen Order oder durch Herdenverhalten.
+- Mean-Reversion-Regime sind häufiger als Trendregime.
+- Wettbewerb unter Händlern verkürzt tendenziell die optimale Haltedauer eines Momentum-Trades.
+- Die Schätzung dieser optimalen Haltedauer kann fehleranfällig sein, weil es nur wenige Signale gibt.
+- Ausstiegssignale sollen für Momentum anders gebildet werden als für Mean Reversion. Ein Stop-Loss kann zu Momentum passen, zu Reversal nicht.
+- Muster der Aktienkursbewegungen innerhalb des Handelstags zeigen Momentum und nicht Reversion.
+- Reversionsmuster innerhalb des Tages scheinen schwer vorherzusagen, treten spasmodisch für breite Portfolios auf, und die Vorläufersignale sind nicht leicht zu identifizieren.
+- Die Bewegung Umkehr zu nennen, beschreibt die Dynamik treffender als Reversion.
+- Der Unterschied ist entscheidend: Reversion unterstellt ein Gleichgewicht, der Prozess aus Trend und Umkehr ist eine gedächtnislose Umschaltung ohne starke Kopplung von einem Lauf zum nächsten.
+- Dauer und Größe der Läufe müssen für eine systematische Ausbeutung reichen, trotz der Lags bei der Erkennung des Wendepunkts.
+- Die alte technische Analyse kann bei den neuen Intraday-Trendmustern etwas Wirksamkeit behalten; der größere Erfolg gehört Modellen, die die zugrunde liegenden Triebkräfte und die algorithmischen Handelstaktiken einbeziehen.
+- Penny-Bewegungen sind ein wichtiger Faktor, weil sie die Preisfriktion beseitigt haben.
+- Geduldige Algorithmen lassen nach, wenn sich die Kurse wiederholt bewegen, Cent für Cent; solche Bewegungen verfolgen Specialists nach der Dezimalisierung gern, und sie sind in manche Algorithmen einprogrammiert.
+- Seit Anfang 2004 gehören zur Beschreibung eine langsame stetige Divergenz, eine schnelle Konvergenz und wiederholte Bewegungen in dieselbe Richtung, die einen lokalen Trend zeichnen.
+- Dieser lokale Trend innerhalb der Periode, die klassisch als lokal konstant galt, ist Teil des Gelegenheitstreibers und darf nicht als Rauschen ignoriert werden.
+- Overbought und Oversold messen extreme Bewegungen.
+- Eine positive Divergenz ist das Zeichen eines möglichen Bodens, eine negative das Zeichen eines möglichen Gipfels.
+- Divergenzen zeigen, ob das zugrunde liegende Momentum schwächer oder stärker wird. Nur der Preis signalisiert eine Trendumkehr.
+- Ein Mega-Overbought verlangt einen vorangegangenen primären Bärenmarkt und einen überkauften Stand über mehrere Jahre. Ein Mega-Oversold ist ein mehrjähriger überverkaufter Stand, der auf einen primären Bullenmarkt folgt.
+- Fehlen Sentimentindikatoren, lässt sich ein Momentumindikator ersetzen, weil beide Reihen Stimmungsänderungen von Händlern und Anlegern spiegeln.
+- Beim saisonalen Momentum signalisiert ein hohes und dann umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
+- Große Rückgänge werden unter dem saisonalen Momentum manchmal vermieden, wenn der Herbst in den Sommer übergeht statt in den Winter.
+- Das MACD-Histogramm zeigt nicht nur, ob Bullen oder Bären kontrollieren, sondern ob diese Seite stärker oder schwächer wird.
+- Die Neigung des MACD-Histogramms ist wichtiger als die Lage über oder unter der Mittellinie; gehandelt wird in Richtung der Neigung.
+- Die besten Kaufsignale entstehen, wenn das Histogramm unter der Mittellinie liegt und die Neigung nach oben dreht, weil die Bären erschöpft sind; die besten Verkaufssignale entstehen über der Mittellinie, wenn die Neigung nach unten dreht, weil die Bullen erschöpft sind.
+- Läuft die Neigung mit den Preisen, ist der Trend sicher; läuft sie dagegen, verliert die dominante Menge die Begeisterung, und der Trend ist schwächer, als er aussieht.
+- Ein Dreimonatshoch des täglichen MACD-Histogramms zeigt sehr starke Bullen und wahrscheinlich höhere Preise; ein Dreimonatstief zeigt sehr starke Bären und wahrscheinlich tiefere Preise.
+- Ein neues Histogrammhoch in einer Rally bedeutet einen gesunden Aufwärtstrend, sodass die nächste Rally das alte Hoch erneut testet oder übertrifft; ein neues Tief im Abwärtstrend bedeutet, dass das letzte Tief erneut getestet oder unterschritten wird.
+- Nimmt der Abstand zwischen schneller MACD-Linie und langsamer Signallinie zu, wird das Histogramm höher oder tiefer; nähern sich die Linien, wird es kürzer. Die Neigung folgt aus zwei Nachbarbalken: der letzte höher bedeutet aufwärts, der letzte tiefer abwärts.
+- Das Histogramm gibt eine häufige Signalart an jedem Balken und eine seltene, extrem starke, die auf einem Tageschart nur wenige Male im Jahr vorkommt, auf Wochencharts seltener und auf Intraday-Charts häufiger.
+- Auf Tagescharts ist es unpraktisch, jede Drehung der Histogramm-Neigung zu handeln; auf Wochencharts sind die Neigungswechsel viel bedeutsamer.
+- Kreuzungen von MACD- und Signallinie erzeugen weniger Trades und Whipsaws als mechanische Systeme auf einem einzelnen gleitenden Durchschnitt.
+- Trendfolgeindikatoren wie MACD-Linien oder das Directional System erkennen Trends; Oszillatoren helfen, Wendepunkte zu fangen.
+- Oszillatoren messen die Geschwindigkeit eines Schubs und zeigen, wann das Momentum zu brechen beginnt. Sie identifizieren emotionale Extreme der Menge, nicht tragbare Optimismus- und Pessimismusgrade. Profis faden diese Extreme: sie wetten gegen die Abweichung und auf die Rückkehr zur Normalität.
+- Überkauft heißt, der Markt steht zu hoch und ist bereit zu fallen. Ein Oszillator wird überkauft, wenn er ein hohes Niveau erreicht, das in der Vergangenheit mit Gipfeln verbunden war. Überverkauft heißt zu tief und bereit zu steigen, ein tiefes Niveau, das mit Böden verbunden war.
+- Das sind keine absoluten Niveaus. Ein Oszillator kann zu Beginn eines starken Aufwärtstrends wochenlang überkauft bleiben und verfrühte Verkaufssignale geben, und in einem steilen Abwärtstrend wochenlang überverkauft bleiben und verfrühte Kaufsignale geben.
+- Überkauft und überverkauft werden mit waagerechten Referenzlinien markiert, die nur die höchsten Gipfel und tiefsten Täler der letzten sechs Monate schneiden. Der Oszillator soll nur etwa 5 Prozent seiner Zeit jenseits jeder Linie verbringen. Die Linien werden alle drei Monate neu gesetzt.
+- Steigt oder fällt ein Oszillator über seine Referenzlinie, kennzeichnet das ein nicht tragbares Extrem, dem wahrscheinlich ein Hoch oder Tief vorausgeht.
+- Oszillatoren arbeiten in Trading Ranges hervorragend und geben verfrühte, gefährliche Signale, wenn ein neuer Trend aus der Range ausbricht.
+- Der RSI ist ein führender oder gleichlaufender Indikator, nie ein nachlaufender.
+- Zeigen beide Stochastic-Linien in dieselbe Richtung, bestätigen sie den kurzfristigen Trend. Steigen Preise und beide Linien, läuft der Aufwärtstrend wahrscheinlich weiter; fallen Preise und beide Linien, läuft der kurzfristige Abwärtstrend wahrscheinlich weiter.
+- Der Stochastic gibt drei Signalarten, in der Reihenfolge ihrer Bedeutung: Divergenzen, das Niveau der Linien und ihre Richtung.
+- Freigesetzte Akkumulationsnachfrage gibt der Preisbewegung einen Schwung, den sie hält, bis die ursprüngliche Kraft nachlässt oder eine neue Kraft einen Trendwechsel erzwingt.
+- Eine Abwärtsbewegung bekommt ebenfalls Schwung, den sie hält, bis die Angebotskraft nachlässt oder eine neue Kraft den Trend wechselt.
+- Volumen ist das Benzin: vorübergehend mehr Volumen gibt wenig Schwung, und der Move stirbt wahrscheinlich schnell; stetig wachsendes Volumen baut Schwung auf, der sich nicht so rasch umkehrt.
+- Nach erheblichem Schwung läuft die Bewegung auf erworbenem Schwung weiter, so wie ein Wagen nach dem Auskuppeln weiterrollt; ein kurzes Antippen trägt nicht weit.
+- Das Tagesvolumen ist der Hinweis auf die Publikumsbeteiligung und den wahrscheinlichen Schwung.
+- Bei geringem Tagesvolumen um 700.000 bis 500.000 oder weniger ist der Handel weitgehend professionell; ein plötzlicher Tag mit 1.000.000 oder 1.250.000 markiert wahrscheinlich einen Wendepunkt, weil die Ausweitung vorübergehend ist.
+- Ein stetiger Aufbau von etwa 1.000.000 über 1.500.000 auf 2.000.000 bedeutet, dass die Bewegung längere Zeit trägt und nicht scharf umkehrt, bis der Schwung durch Abflachen gebremst wird, also kein weiterer Fortschritt bei noch relativ großem Volumen.
+- Diese Stückzahlen sind kein dauerhafter Maßstab; entscheidend ist die relative Änderung.
+- Trendlinien definieren den Schritt und lenken die Aufmerksamkeit auf einen nahenden Tempowechsel oder eine tatsächliche Umkehr.
+- Wird der Schwung von Angebot und Nachfrage so deutlich, dass sich eine klar begrenzte Aktivitätszone bildet, entsteht ein Kanal aus nahezu parallelen Linien.
 
 ## Funktionsweise
 
@@ -237,6 +349,19 @@ aktualisiert: 2026-11-05
 - Momentumtrends wechseln von niedriger Volatilität mit relativ seltenen Umkehren zu hoher Volatilität mit relativ häufigen Umkehren, und kein System warnt vor der Art der künftigen Zyklen.
 - Der Momentum-Filter im Growth- und Value-Test nutzt das Preismomentum der vergangenen sechs Monate, um einen Monat verzögert, und teilt das PE-Quintil in drei Gruppen.
 - Auf Sektorebene wird Momentum als 12-Monats-Gesamtrendite gemessen und das Universum in Tritiles sortiert.
+- Die Idee schließt an Newtons erstes Bewegungsgesetz an, dass ein Körper in gleichförmiger Bewegung in diesem Zustand bleibt; Newton verlor in der Südsee-Blase 1718 bis 1721 ein Vermögen, weil er zu spät kaufte und zu lange hielt.
+- Livermore führte ein, Aktien zu kaufen, wenn sie neue Hochs machen: Preise sind nie zu hoch, um zu kaufen, und nie zu niedrig, um zu verkaufen.
+- Value Line misst den Preis-Momentum-Faktor als letzte 10-Wochen-Durchschnitts-Relative-Performance geteilt durch die 52-Wochen-Durchschnitts-Relative-Performance und verbindet ihn mit beschleunigendem Gewinnwachstum.
+- Gartleys Velocity-Statistik misst den prozentualen Anstieg und Fall einer Aktie gegen einen Durchschnitt und ist ein technischer Faktor der Preisvolatilität, den Analysten neben den üblichen Bewertungsmethoden prüfen sollen.
+- Levy prägte relative strength für den systematischen quantitativen Stil; Akademiker benannten ihn später momentum, ein allgemeinerer Begriff, den Praktiker auch für den Kauf starker Aktien nutzen.
+- Die Look-back-Periode ist die Zahl der vorangegangenen Monate zur Bewertung der vergleichenden vergangenen Performance und zur Bestimmung der Momentum-Signale; Formation Period verweist darauf.
+- Relative Stärke misst, wie stark die Performance eines Assets im Verhältnis zu etwas anderem war.
+- Trägheit ist die Steigung des schnellen EMA, Kraft ist die Steigung des MACD-Histogramms.
+- Bullische Trägheit zusammen mit bullischer Kraft wird long gehandelt, bärische Trägheit zusammen mit bärischer Kraft wird geshortet.
+- Die Idee entstand Mitte der 1990er Jahre. Ein Backtest verwarf den automatischen Einsatz, weil das System in Trading-Ranges zwischen Grün und Rot zersägt wurde, obwohl es jeden Trend fing. Seitdem dient es als Zensur dessen, was nicht getan werden darf.
+- Elder nutzt es für alle seine Trades. Öffentlich vorgestellt wurde es 2002 in Come into My Trading Room.
+- Es schärft jede Methode der Tradesuche, ob technisch oder fundamental, und zwingt zu warten, bis es den geplanten Einstieg nicht mehr verbietet.
+- In der Physik ist Momentum Masse mal Beschleunigung. Das Marktäquivalent könnte Beschleunigung auf einem großen Aktienvolumen sein.
 
 ## Voraussetzungen
 
@@ -273,6 +398,9 @@ aktualisiert: 2026-11-05
 - Auf solchen Nachrichten lassen sich eigene Momentum-Strategien bauen. Das wird in Kapitel 7 behandelt.
 - Ein Kurs über einem langfristigen gleitenden Durchschnitt zieht Verkaufsdruck größerer Long-only-Fonds mit längerem Horizont an.
 - Ein Momentum-Filter auf Mean-Reversal-Strategien verbessert typischerweise ihre Stetigkeit.
+- Positive serielle Korrelation wird durch Kauf nach positiven Renditeperioden und Verkauf nach negativen genutzt, sofern die Korrelation die Transaktionskosten deckt.
+- Die Filterregel kauft bei einem Anstieg von X Prozent über ein früheres Tief und verkauft bei einem Rückgang von X Prozent unter ein früheres Hoch; sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus.
+- Relative Stärke setzt den jüngeren Preis ins Verhältnis zum Durchschnitt über eine Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
 
 ## Regeln und Kriterien
 
@@ -283,6 +411,11 @@ aktualisiert: 2026-11-05
 - Momentum, das bärisch bleibt und Oversold nicht erreicht, hält das Trailing-One-Bar-Low-Short-Setup am Leben. Oversold oder eine bullische Umkehr beendet es.
 - Für Daytrades liegen zwei höhere Zeitebenen im passenden Momentum, bevor die kleinste Zeitebene den Einstieg auslöst.
 - Der MACD hat keine Overbought- und Oversold-Zonen. Die Umkehr ist ein kürzerer Bar von unterhalb oder ein längerer Bar von oberhalb der Signallinie.
+- Eine negative Divergenz wird verkauft, nachdem ein Trendbruch im Preis sie bestätigt. Es ist offen, ob sich noch eine weitere Divergenz bildet.
+- Steigt der Oszillator nach einer negativen Divergenz kaum über das Gleichgewicht und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
+- Eine komplexe Divergenz wird erkannt, wenn zwei Indikatoren mit weit auseinanderliegenden Zeitspannen übereinandergelegt sind.
+- Ein gleichzeitiger Bruch der Trendlinien von Preis und Momentum ergibt gewöhnlich ein viel stärkeres Signal.
+- Nulllinien-Kreuze werfen meist zu viele Whipsaws ab, um praktisch nützlich zu sein. Ausnahmen liegen vor allem bei langfristigen Zeitrahmen und werden an der langfristigen Historie des Titels und des Zeitrahmens geprüft.
 
 ## Risiken und Grenzen
 
@@ -301,6 +434,9 @@ aktualisiert: 2026-11-05
 - Datenfehler dieser Art drücken die Backtest-Performance von Momentum-Strategien: der Backtest kauft im Beispiel um 11:01 bei 110 Dollar und wird um 11:02 bei 100 Dollar womöglich mit Verlust ausgestoppt.
 - Im Live-Handel lösen fehlerhafte Ticks auch bei Momentum-Strategien falsche Orders aus und sind für die Ausführung ebenso verlustbringend.
 - Datenfehler können Mean-Reversion-Backtests aufblähen, Momentum-Backtests dagegen nicht.
+- Nur die Filterregel mit X gleich 0,5 Prozent schlägt Buy-and-hold, mit 11,5 gegen 10,4 Prozent, und nur vor Kosten; 12.514 Trades erzeugen nach Kosten minus 103,6 Prozent.
+- Kleinere Filter erzeugen mehr Transaktionen je Periode und höhere Kosten, und die Anpassung um diese Kosten kann die Überschussrendite aufzehren.
+- Oszillatoren setzen voraus, dass der Preis einen normalen zyklischen Rhythmus hat. Sie arbeiten schlecht in linearen Aufwärtstrends, linearen Abwärtstrends und in jedem Trend ohne diese zyklische Aktivität. Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise, deshalb wird eine Bestätigung durch den Preis abgewartet.
 
 ## Beispiele
 
@@ -332,6 +468,19 @@ aktualisiert: 2026-11-05
 - Die erste Abbildung je Strategie setzt 1975 100 Einheiten in das obere und das untere Tritile und verfolgt sie bei monatlichem Rebalancing.
 - Die lange Aufwertung des Dollar gegen den Yen seit 1995 zog sämtliche trendfolgenden Momentum-Spieler in den Yen-Carry. Die Umkehr explodierte in der Woche ab dem 5. Oktober 1998 mit einem Wochenverlust des Dollar von 15 Prozent gegen den Yen.
 - Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses verstärkten den Crash von 1987, nach Shiller 1987 und 1989.
+- Value Line Group 1: von 1965 bis 2012 im Schnitt 12,9 Prozent p.a. vor Dividenden gegen 6,1 Prozent beim S&P 500, Group 5 minus 9,8 Prozent jährlich.
+- Levy, zunächst fünf Jahre und 625 NYSE-Aktien: stärkste 10 Prozent plus 9,6 Prozent über 26 Wochen, schwächste 10 Prozent plus 2,9 Prozent.
+- Ricardo sagte 1838, Verluste abzuschneiden und Gewinne laufen zu lassen, und zog sich mit 42 zurück, mit einem Vermögen von 65 Millionen Dollar in heutiger Kaufkraft.
+- Der Aufruhr im Januar 2008 um die Société Générale und eine mögliche Fed-Notzinssenkung um 75 Basispunkte vor der Eröffnung hat viele Momentum-Strategien niedergemacht.
+- Die Jahr-für-Jahr-Saisonstrategie nach Heston und Sadka 2007 kauft jeden Monat Titel, die im selben Monat ein Jahr zuvor am besten liefen, und verkauft die damals schlechtesten leer. Vor 2002 lag die durchschnittliche Jahresrendite über 13 Prozent vor Kosten. Der Autor findet den Effekt danach verschwunden.
+- Sein Backtest auf dem S&P 500 vom 23. November 2007, mit Survivorship Bias, ergibt eine durchschnittliche Jahresrendite von minus 0,9167 und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
+- Manche Hochfrequenzstrategien sind trendfolgend, andere mean-reverting. Manche sind marktneutrale Paar-Händler, andere direktionale Long-only-Händler.
+- Benannte Phänomene in den Charts sind die negative Preis-Diskrepanz-Divergenz und der bärische Extreme Swing. Beim Extreme Swing dauert die Preisaktion bis zum Startpunkt mindestens ein Jahr.
+- Der fast senkrechte Abstieg B-E bei American Tobacco B zeigte, dass die Aktie in eine überverkaufte Lage fiel.
+- Der zunehmende Schwung ab X verlangte die neue Support Line U-X; die Reaktion auf 47 1/2 brach die kleine Linie X-Y und warnte, dass das scharfe Tempo nicht anhalten müsse.
+- Auf dem Figure Chart kamen E-F und G-H als steilere Winkel späterer Phasen des Bärenzyklus nach der anfänglichen Linie D-E, und B-C nach A-B wegen des zunehmenden Bullenschwungs.
+- Dieselben Mais-Schlusskurse 1995 bis 1996 zeigen die durchschnittliche Änderungsrate der Kurse, also die Geschwindigkeit, über 20 Tage. Eine positive 20-Tage-Geschwindigkeit beginnt am 24. Februar, sieben Handelstage vor dem Channel-Breakout am 6. März.
+- Geschwindigkeit und Beschleunigung setzen auf der Zeitgrafik viel früher ein als der Channel-Breakout, der am Tag 46 beginnt. Kurz vor dem Ausbruch fallen beide, bleiben aber positiv, bis auf ein kurzes Abtauchen der Zehn-Tage-Beschleunigung ins Negative.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -389,6 +538,27 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 457–476 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-025-p457-p476|S. 457–476]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 476–495 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-026-p476-p495|S. 476–495]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 514–533 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-028-p514-p533|S. 514–533]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 1–20 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-001-p001-p020|S. 1–20]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 229–248 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-013-p229-p248|S. 229–248]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 248–262 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-014-p248-p262|S. 248–262]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 20–39 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-002-p020-p039|S. 20–39]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-005-p077-p096|S. 77–96]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 175–178 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-012-p175-p178|S. 175–178]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-008-p134-p153|S. 134–153]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 
 ## Verwandte Themen
 

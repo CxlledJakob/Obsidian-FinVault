@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Zyklusdominanz
@@ -27,6 +27,13 @@ aktualisiert: 2026-11-05
 - Ehlers zeigt drei Wege, die zeitvariable dominante Zyklusperiode mit analytischen Signalen zu messen: Dual Differentiator, Phase Accumulation und Homodyne. Alle messen im Kern die momentane Phase und summieren die Phasen zur Schätzung der Zyklusperiode.
 - Ein weit überlegener Ansatz zur Berechnung des dominanten Zyklus ist das Autokorrelations-Periodogramm.
 - Analytische Signale erlauben sehr schnelle Messungen der dominanten Zyklusperiode über die Änderungsrate des Phasenwinkels: Ändert sich der Winkel um 18 Grad pro Bar, beträgt der dominante Zyklus 20 Bars, weil das 360 Grad über 20 Bars ergibt.
+- Je länger der Zyklus, desto größer seine Bedeutung.
+- Je mehr Zyklen gleichzeitig einen Boden bilden, desto bedeutender ist das Tief wahrscheinlich.
+- Werden mehrere Zyklen zu einem verbunden, heißt das das Prinzip der Summation.
+- Zu jedem Zeitpunkt wirken mehrere Zyklen gleichzeitig; weil sie zu verschiedenen Zeiten verschiedene Kräfte ausüben, verzerrt ihr Zusammenspiel oft das Timing eines bestimmten Zyklus.
+- Relativ am zuverlässigsten hat sich der 4-Jahres-Zyklus erwiesen, vor Kondratieff-Welle, 18-Jahres-Zyklus und 9,2-Jahres-Zyklus; alle Zyklen scheitern von Zeit zu Zeit.
+- Zyklische Hochs können in regelmäßigen Abständen auftreten.
+- Zyklen sind nur ein weiteres technisches Werkzeug und alles andere als vollkommen; sie sind immer zusammen mit anderen Indikatoren zu nutzen.
 
 ## Funktionsweise
 
@@ -94,5 +101,6 @@ aktualisiert: 2026-11-05
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 140–159 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-012-p140-p159|S. 140–159]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 178–197 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-014-p178-p197|S. 178–197]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

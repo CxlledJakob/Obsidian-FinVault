@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Balance
@@ -65,6 +65,20 @@ aktualisiert: 2026-10-30
 - Ein Bracket im Langfristprofil ist ein klar abgegrenzter Hochvolumenbereich, begrenzt durch langfristige Tails.
 - Was als Balance-Area gilt, hängt vom Timeframe ab: eine Ledge für den Daytrader, etwa fünf Tage überlappender Value für den Swingtrader, ein großes Bracket für den langfristigen Trader.
 - Kommt der Markt aus der Balance, beginnt eine neue Auktion.
+- In der Safeway-Spanne 37 bis 42 von Januar bis September 1935 neutralisierten sich kleine Änderungen von Angebot und Nachfrage über längere Zeit, bis das Angebot die Oberhand gewann und der Kurs jäh zusammenbrach.
+- Von 10 Uhr bis 13 Uhr sind Volumen und Aktivität auf den kleinen Wellen sehr gering. Einer kleinen Rally folgt prompt ein kleiner Rücksetzer; Bullen und Bären sind gleich stark, Angebot und Nachfrage im Gleichgewicht, die Position ist neutral.
+- Am Ende von Periode 6 steht der Markt völlig still und liegt auf dem Scharnier. Der Stillstand warnt vor einem Wechsel. Alles hängt davon ab, ob eine Seite eine Gefolgschaft weckt, durch Bruch der Unterstützung oder durch Stoß durch das Vormittagshoch.
+- Die fünf Führer schwingen nach dem Tief vom 21. Juli, auf dem Rebound nach der Distributionskampagne des Sommers 1933, zwischen 409 und 419, direkt unter den Julitops.
+- Vom 25. bis 28. August flacht die Preisbewegung ab oder läuft seitwärts, die Aktion ist fiebrig bei vergleichsweise hoher Aktivität, und auf relativ schwerem Volumen fehlt der Fortschritt.
+- Linien zeigen Preise, die sich zu einem Gleichgewichtspunkt aufwickeln, dem Apex.
+- Kakao trat im Jahr 2000 knapp unter dem Tief von 1992 und der langfristigen Aufwärtstrendlinie auf der Stelle und bildete die engste Jahresspanne seit 1971.
+- Neun Monate Pump-Aktion in den Bonds von August 2002 bis April 2003 markierten den Beginn einer fünfjährigen Trading Range.
+- Der Markt kann nur in einem von zwei Zuständen sein: in der Range, also im Gleichgewicht, oder im Trend.
+- In der Trading Range führen sehr ähnliche Bewertungen der meisten Teilnehmer zu Effizienz oder Gleichgewicht, sichtbar an den fortlaufenden Preisschwankungen.
+- Solange dieses Gleichgewicht hält, erreicht der Markt die Extreme der Range, und diese Niveaus gelten als unfair.
+- Die gierigsten Teilnehmer erscheinen dort, kaufen an der Unterstützung und verkaufen am Widerstand und suchen die Rückkehr zum Mittel.
+- Ein Zeichen, dass die Range erreicht ist, ist der Bruch des Referenz-Pivots im vorherigen Trend.
+- Ein anderes Zeichen sind Schwankungen, die mehrdeutige Hochs und Tiefs erzeugen, aber nicht nennenswert aus der Range laufen.
 
 ## Funktionsweise
 
@@ -189,6 +203,7 @@ aktualisiert: 2026-10-30
 - In der Balance ist die Chance deutlich höher, dass der Day-Timeframe den Handel dominiert.
 - Je näher die Eröffnung an der Mitte der Vortagesrange liegt, desto geringer ist der Anlass, früh zu handeln.
 - Je näher die Eröffnung an den Extremen des Vortags liegt, desto eher kann ein früher Einstieg nützen.
+- Bevor in diesem Gleichgewicht gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
 
 ## Risiken und Grenzen
 
@@ -240,6 +255,10 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 317–336 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-021-p317-p336|S. 317–336]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-018-p324-p343|S. 324–343]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen
 

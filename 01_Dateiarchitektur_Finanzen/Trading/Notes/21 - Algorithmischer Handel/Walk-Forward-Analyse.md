@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Walk-Forward-Analyse
@@ -61,6 +61,20 @@ aktualisiert: 2026-11-05
 - Für die US-Arbeitslosenquote beginnen Montgomery et al. (1998) bei T = 83, dem zweiten Quartal 1968, dem in der Literatur üblichen Ursprung zum Vergleich ökonometrischer Modelle.
 - Jeder Schritt schätzt das lineare Modell, das TAR und das Markov-Switching-Modell mit den Daten von 1948.I bis einschließlich des Ursprungs, bildet Prognosen über 1 bis 5 Quartale und rückt den Ursprung um ein Quartal vor, bis alle Daten verwendet sind.
 - Die Prognosen der nichtlinearen Modelle werden mit dem parametrischen Bootstrap berechnet; verglichen werden der MSE und der mittlere Prognosefehler, insgesamt und getrennt nach Kontraktion und Expansion am Ursprung.
+- Praktischer Handel wendet stets die Vergangenheit auf die unbekannte Zukunft an. Die einmalige Analyse, die eine Regel auf dieselbe Historie anwendet, aus der sie abgeleitet wurde, ist davon verschieden.
+- Die Handelsgrenzen werden mit einem Rückblickfenster von drei Monaten fortgeschrieben: obere Grenze gleich Maximum minus 20 Prozent der Spanne, untere Grenze gleich Minimum plus 20 Prozent der Spanne.
+- An jedem Tag geht in diese Rechnung nur öffentlich verfügbare Historie ein. Die Grenzen sind damit Out-of-Sample-Projektionen und praktisch handelbar.
+- Regel 2 auf diesen rollierenden Grenzen des CAL-AMR-Spreads 2000 bis 2003 ergibt 19 Trades, das erste Quartal 2000 ausgenommen, weil die Grenzen dort auf unzureichenden Daten beruhen: 4 Verlusttrades und 15 Gewinntrades.
+- Dieselbe Historie mit einer feststehenden Kalibrierung aus dem Jahr 2000 im Handel 2002 bis 2003 zu benutzen, setzt keine Trades und versäumt Gelegenheiten; eine veraltete Preishistorie kann in anderen Fällen sehr teure Wetten setzen.
+- Credit Suisse First Boston sucht über eine Spanne von Fenstern fester Breite und wählt die Fensterlänge und die Bollinger-Bandbreite mit dem höchsten simulierten Gewinn. Sich allein auf diese Analyse zu verlassen, ist gefährlich.
+- Die Frage, wie viel Preishistorie das Fenster umfassen soll, ist fortlaufend entscheidend und nicht nur einmal je Paar zu entscheiden. Die illustrativen Beispiele nutzen zwei Jahre und ein Jahr.
+- Die Renditeverteilung der nächsten Periode wird gleitend aus den letzten n realisierten Perioden geschätzt und roh weiterverwendet.
+- Bei vierteljährlicher Revision verwendet Quartal t ausschließlich die davor beobachteten n Quartale, jede gemeinsame Realisation mit Wahrscheinlichkeit 1/n, plus den dann bekannten risikolosen Satz und den Call-Money-Satz plus 1 Prozent.
+- Bei einem Fenster von 32 Quartalen beginnt die erste Portfolioauswahl im ersten Quartal 1934, weil 1926 bis 1933 das Schätzfenster füllen.
+- Ohne Hebel beträgt das Schätzfenster 40 Quartale, mit Hebel 32 Quartale.
+- Am Ende der Periode werden die realisierten Renditen mit den zu Beginn gewählten Gewichten verbucht, danach rückt das Fenster weiter.
+- Die optimale isoelastische Politik ist myopisch und benutzt nur die Verteilung der laufenden Periode, nicht die Verteilung späterer Perioden.
+- Die jährliche Variante nimmt zu Jahresbeginn die Rendite der Staatsobligation, deren Fälligkeit dem Jahresende am nächsten liegt.
 
 ## Funktionsweise
 
@@ -75,6 +89,9 @@ aktualisiert: 2026-11-05
 - Solange der Testsatz nur einmal benutzt wird, sind 15 Prozent annualisierte Rendite dort eine unverzerrte Schätzung; sobald weitere Komplexitätsstufen denselben Testsatz erneut besuchen, entsteht der Data-Mining-Bias, den erst der Validierungssatz korrigiert.
 - Im ungleichen Währungspaar wird die Hedge Ratio an jedem Tag neu aus den vorangehenden 250 Handelstagen mit dem Johansen-Test geschätzt. Mittel und Standardabweichung bleiben bei 20 Tagen, und die ersten 250 Tage zählen nicht zur ausgewiesenen Performance.
 - Dieses feste Fenster von 250 Tagen wurde gewählt, weil es im Nachhinein bessere Ergebnisse lieferte als ein Lookback von 20 Tagen für die Hedge Ratio.
+- Ein strengeres Out-of-Sample-Verfahren optimiert die Parameter gleitend. Sie passen sich fortlaufend an die sich ändernden historischen Daten an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
+- In einem parameterlosen Modell werden Lookback, Schwellen und ähnliche Größen in einem gleitenden Lookback-Fenster dynamisch optimiert und sind keine festen Eingaben.
+- Im Backtest ist eine mehrdimensionale Optimierung für jeden historischen Bar oft noch schwerer, als alle Parameter rechtzeitig vor der nächsten Order zu optimieren.
 
 ## Voraussetzungen
 
@@ -106,6 +123,7 @@ aktualisiert: 2026-11-05
 - Eine Aktienstrategie, die ab dem 1. Januar 2007 per Walk-Forward auf S&P-500-Daten getestet wird, wird bis zum 15. März 2009 durch die Mischung aus Rallyes und Verkäufen auf markneutral und niedrige Konfidenz trainiert; danach dominiert die lange Rallye, und am 1. Januar 2017 überwiegen die Kaufprognosen.
 - Dieselbe Information rückwärts, vom 1. Januar 2017 zum 1. Januar 2007, ergäbe eine ganz andere Leistung, weil dann eine lange Rallye von einem scharfen Ausverkauf gefolgt wäre.
 - Wer eine bestimmte Folge ausnutzt, kann mit einer per Walk-Forward ausgewählten Strategie auf eine Niederlage zusteuern.
+- Der Autor hat solche Modelle selten gehandelt. Das fast parameterlose Regime-Switching-Modell in Beispiel 7.1 wurde auf Alphacet Discovery in wenigen Minuten gebacktestet. Einige Parameter blieben aus Zeitmangel außerhalb der Optimierung, nicht weil es technisch nicht ging.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -125,6 +143,9 @@ aktualisiert: 2026-11-05
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 33–51 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-003-p033-p051|S. 33–51]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 119–138 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-009-p119-p138|S. 119–138]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-013-p229-p248|S. 229–248]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 723–742 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-039-p723-p742|S. 723–742]]
 
 ## Verwandte Themen
 

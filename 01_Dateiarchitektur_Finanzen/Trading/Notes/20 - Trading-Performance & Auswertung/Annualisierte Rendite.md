@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Annualisierte Rendite
@@ -22,6 +22,7 @@ aktualisiert: 2026-11-05
 - Ist das Zeitintervall einer Rendite nicht angegeben, wird bei Diskussion und Vergleich implizit ein Jahr angenommen.
 - Wurde das Asset k Jahre gehalten, ist die annualisierte Durchschnittsrendite das geometrische Mittel der k Einperioden-Bruttorenditen minus eins: das Produkt von (1 + Rt−j) für j von 0 bis k−1, erhoben zu 1/k, minus 1.
 - Dieselbe annualisierte Rendite ist exp[(1/k) mal der Summe von ln(1 + Rt−j) über j von 0 bis k−1] minus 1.
+- Die geometrische Durchschnittsrendite oder annualisierte Rendite ist der konstante Satz, der mit sich selbst über die kumulierte Periode aufgezinst genau die kumulierte Rendite ergibt.
 
 ## Kernaussagen
 
@@ -105,6 +106,43 @@ aktualisiert: 2026-11-05
 - Die sechs dividendenstärksten Länder im MSCI schlugen den MSCI World um 6 Prozent pro Jahr und die sechs dividendenärmsten Länder um 7 Prozent pro Jahr, jeweils 1975 bis 2003.
 - Der säkulare US-Bärenmarkt hat fünf Rallyes von über 20 Prozent hervorgebracht. Bei 3 Prozent Langfristrendite entspricht ein solcher Anstieg mehr als sechseinhalb Jahresrenditen.
 - Bei 3 Prozent realer Aktienrendite und 2 Prozent Inflation sind 50 Basispunkte Indexgebühr 10 Prozent der voraussichtlichen Gesamtrendite. In den späten 1990ern lieferten Aktien 20 Prozent pro Jahr, sodass diese Gebühr leicht vergessen wurde.
+- Diese jährliche interne Rendite ist kapitalgewichtet, in den USA häufiger dollar-weighted genannt: jeder angelegte Betrag erzielt unabhängig vom Anlagezeitpunkt denselben Effektivsatz. Das Gewicht des jeweils angelegten Geldes bestimmt das Ergebnis, deshalb kommt es darauf an, dann gut abzuschneiden, wenn am meisten Geld investiert ist.
+- Arithmetische Mittel sind positiv verzerrt: sind die Renditen nicht konstant, liegt die annualisierte Rendite immer unter dem arithmetischen Mittel.
+- Mit sich selbst über die ganze Periode aufgezinst trifft die annualisierte Rendite die ursprüngliche kumulierte Rendite, das arithmetische Mittel nicht. Sie zeigt das Vermögen am Periodenende besser an. Performanceanalysten sollen annualisierte Renditen verwenden, nicht durchschnittliche.
+- Anlagerenditen zinsen sich auf. Für die historische Performance ist der konstante Satz nötig, der auf denselben Wert aufzinst wie die historische Reihe.
+- Überschussrenditen sollen wie Portfoliorenditen und Benchmarkrenditen annualisiert werden. Geometrische Überschussrenditen fügen sich in die Aufzinsung mehrperiodiger Renditen; arithmetische Überschussrenditen tun das nicht.
+- Für eine jährliche arithmetische Überschussrendite nennt Bacon drei Verfahren und hält die ersten beiden für falsch. Muss eine annualisierte arithmetische Überschussrendite berechnet werden, ist die arithmetische Differenz der annualisierten Jahresrenditen zu verwenden.
+- Im Beispiel von Exhibit 8.14 über 1999 bis 2003 betragen die kumulierten Renditen 18,2 Prozent für das Portfolio und 15,70 Prozent für die Benchmark, die kumulierte arithmetische Überschussrendite 2,5 Prozent und die geometrische 2,15 Prozent. Die Durchschnitte sind 4,3 Prozent und 3,70 Prozent, die annualisierten Renditen 3,4 Prozent und 2,96 Prozent.
+- Die drei arithmetischen Verfahren liefern im Beispiel verschiedene Werte: der Durchschnitt der kumulierten arithmetischen Überschussrendite 2,5 Prozent geteilt durch 5 gleich 0,5 Prozent; die Differenz der durchschnittlichen Jahresrenditen 4,3 Prozent minus 3,7 Prozent gleich 0,6 Prozent; die Differenz der annualisierten Renditen 3,4 Prozent minus 2,96 Prozent gleich 0,44 Prozent.
+- Geometrisch ergeben alle drei Verfahren im Beispiel 0,43 Prozent: das geometrische Mittel der kumulierten geometrischen Überschussrendite (1,0216)^(1/5) − 1; das geometrische Mittel der einzelnen geometrischen Überschussrenditen; die geometrische Differenz der annualisierten Renditen 1,034 / 1,0296 − 1. Das ist ein weiterer Grund, geometrische Überschussrenditen zu verwenden.
+- Die annualisierten Beiträge von Stock Selection, Asset Allocation und Währung zinsen sich zur annualisierten geometrischen Überschussrendite auf. In Exhibit 8.15 sind die annualisierten Wachstumsfaktoren 0,9976, 1,0072 und 0,9995, ihr Zusammenwirken ergibt 0,43 Prozent; kumuliert lauten die Faktoren 0,988, 1,0363 und 0,9976 und ergeben 2,15 Prozent.
+- Geometrische Überschussrenditen sind in sich konsistent und lassen sich über mehrere Perioden annualisieren. Je länger der Untersuchungszeitraum, desto weniger überzeugt die systematische Residuenverteilung nach Carino und Menchero und desto überzeugender wird die geometrische Aufzinsung.
+- Nach GIPS 5.A.3 dürfen Renditen von Portfolios und Composites für Zeiträume von weniger als einem Jahr nicht annualisiert werden.
+- GIPS 5.B.1 empfiehlt, annualisierte Composite- und Benchmark-Renditen für Perioden von mehr als 12 Monaten auszuweisen.
+- Die Private-Equity-Vorschriften gelten für andere Anlagen als Open-End- oder Evergreen-Fonds; diese müssen den allgemeinen GIPS-Vorschriften folgen. Firmen müssen den annualisierten Since-Inception Internal Rate of Return (SI-IRR) berechnen (7.A.2).
+- Der annualisierte SI-IRR muss entweder mit täglichen oder mit monatlichen Cashflows und mit der Bewertung der noch nicht liquidierten Restbestände am Periodenende berechnet werden. Aktienausschüttungen müssen zum Zeitpunkt der Ausschüttung bewertet werden (7.A.3).
+- Firmen müssen für jedes Jahr seit Auflage sowohl den Net-of-Fees- als auch den Gross-of-Fees-annualisierten SI-IRR des Composites ausweisen (7.A.20).
+- Wird ein Benchmark gezeigt, muss der kumulierte annualisierte SI-IRR eines Benchmarks derselben Strategie und desselben Vintage Year für dieselben Perioden ausgewiesen werden wie das Composite. Fehlt ein Benchmark, muss begründet werden, warum keiner offengelegt wird (7.A.23).
+- Firmen müssen offenlegen, ob die SI-IRR-Berechnung tägliche oder monatliche Cashflows verwendet (7.A.18). Wird kein Kalenderjahresende benutzt, muss das verwendete Periodenende offengelegt werden (7.A.19).
+- Für Immobilien empfiehlt 6.B.7, wenn der Manager den Zeitpunkt der Capital-Call-Tranchen in der anfänglichen Erwerbsphase steuern kann, brutto und netto Gebühren einschließlich Incentive Allocations die annualisierte Since-Inception Time-Weighted Rate of Return und die Internal Rate of Return bis zum letzten ausgewiesenen Jahr. Die eine Variante setzt den Terminal Value als Ending Market Value der Nettoaktiva des Composites an. Die andere beruht nur auf realisierten Cashflows und schließt unrealisierte Gewinne aus.
+- Im Sample 3 beruht der Terminal Value der annualisierten zeitgewichteten Rendite seit Auflage auf dem Ending Market Value der Nettoaktiva des Composites. Der Since-Inception-IRR verwendet Einlagen und Ausschüttungen seit dem 1. Januar 1995 und einen Terminal Value gleich dem Ending Market Value der Nettoaktiva zum 31. Dezember 2004 und wird mit monatlichen Cashflows gerechnet. Ausgewiesen werden annualisierte Since-Inception-Time-Weighted-Returns von 7,7 Prozent, 0,5 Prozent und 8,0 Prozent sowie ein annualisierter Since-Inception-IRR von 7,8 Prozent.
+- Im Sample-4-Buy-out-Composite, Vintage Year 1995, lauten die annualisierten SI-IRR brutto, netto und Benchmark in Prozent: 1995 minus 7,5 / minus 11,07 / minus 9,42; 1996 6,2 / 4,53 / 2,83; 1997 13,8 / 10,10 / 14,94; 1998 13,1 / 9,28 / 14,22; 1999 53,2 / 44,53 / 37,43; 2000 40,6 / 26,47 / 32,97; 2001 29,9 / 21,86 / 27,42; 2002 25,3 / 17,55 / 25,24. Die Berechnung verwendet monatliche Cashflows. Der Benchmark GP-BO ist der QRS-Index plus 500 Basispunkte und wird ebenfalls mit monatlichen Cashflows berechnet.
+- Anzeigen, die Compliance mit den GIPS Advertising Guidelines beanspruchen und Performance zeigen, müssen die Period-to-Date-Composite-Rendite und dazu entweder die kumulierten annualisierten Composite-Renditen über ein, drei und fünf Jahre mit klar genanntem Periodenende ausweisen oder, wenn die Auflage mehr als ein Jahr und weniger als fünf Jahre zurückliegt, die annualisierte Rendite seit Auflage. Zeiträume unter einem Jahr dürfen nicht annualisiert werden. Die annualisierten Renditen müssen über denselben Zeitraum berechnet sein wie in der zugehörigen GIPS-konformen Präsentation.
+- Alternativ dürfen solche Anzeigen die jährlichen Composite-Renditen mit klar genanntem Periodenende ausweisen oder, liegt die Auflage weniger als fünf Jahre zurück, die Renditen seit Auflage, ebenfalls über denselben Zeitraum wie die konforme Präsentation.
+- Die Beispielanzeige Global Equity Growth, Ergebnisse in US-Dollar vor Gebühren, mit den Stichtagen 31. März 2004 und 31. Dezember 2003, zeigt minus 3,84 Prozent Period-to-Date über drei Monate, minus 19,05 Prozent über ein Jahr, minus 14,98 Prozent per annum über drei Jahre und 0,42 Prozent per annum über fünf Jahre. Der MSCI World steht bei minus 4,94 Prozent, minus 19,54 Prozent, minus 16,37 Prozent und minus 1,76 Prozent.
+- Die GIPS Advertising Guidelines ersetzen die GIPS-Standards nicht. Sie gelten verpflichtend nur für Firmen, die in der Anzeige einen Compliance-Anspruch nach diesen Guidelines aufnehmen, und nur für Firmen, die die Standards bereits firmenweit erfüllen. Perioden unter einem Jahr bleiben auch in der Anzeige von der Annualisierung ausgenommen.
+- Das geometrische Mittel der Bruttorenditen ist höchstens so groß wie ihr arithmetisches Mittel, und die Compound Average Growth Rate liegt damit höchstens beim Durchschnitt der prozentualen Periodenrenditen.
+- Stets gilt, dass der terminale Bruttorenditefaktor höchstens so groß ist wie das arithmetische Mittel der Bruttorenditen, erhoben zur Zahl der Perioden. Dieses Mittel stellt den Endwert nicht wieder her.
+- Die CAGR wird manchmal interner Zinsfuß genannt. Der Text bevorzugt CAGR, weil der interne Zinsfuß zu dieser einfachen Analyse nicht vollkommen passt.
+- Um Über- oder Unterrenditen gegenüber dem Markt festzustellen, braucht man ein Maß der durchschnittlichen Aktienperformance. Einen vollkommenen Indikator gibt es nicht. Am weitesten verbreitet ist der DJIA, vor allem ein Blue-Chip-Maß, obwohl viele Anleger ihn für die gesamte Marktaktivität nutzen. Die S&P-Indizes haben eine breitere Basis als die Dow-Durchschnitte und sind der Dow-Rechnung statistisch überlegen.
+- Bei stetiger Aufzinsung und konstanten Sätzen mit g kleiner als i ist der Kurs einer Wachstumsaktie P0 gleich D geteilt durch (i minus g), und die Rendite zerfällt in die Dividendenrendite D/P0 plus das Wachstum der erwarteten Dividenden.
+- Die einfachste Rendite i gleich D/P0 gilt nur, wenn die Dividende über sehr lange Zeit hinreichend konstant bleibt, was bei manchen Income-Aktien und bestimmten Versorgern nicht völlig unrealistisch ist.
+- Ein Käufer von CEA zum Kurs von 138 Dollar am Ende von 2014 erwartet eine zusammengesetzte Jahresrendite von 12 Prozent, wenn die Dividende 2014 schon gezahlt ist und die Dividenden 2015 bis 2019 sowie der Endkurs von 199,40 Dollar mit 12 Prozent auf 138,03 Dollar barwertig werden.
+- Die durchschnittliche annualisierte Rendite ist das von Anlegern am häufigsten genannte Maß. Dieses Kapitel zählt sie nicht zu den zwei wichtigsten Backtest-Maßen, weil dazu der Nenner der Rendite angegeben werden muss.
+- Bei einer Long-Short-Strategie ist anzugeben, ob nur eine Kapitalseite oder beide Seiten im Nenner stehen.
+- Anzugeben ist, ob die Rendite gehebelt ist, der Nenner also das Kontokapital, oder ungehebelt, der Nenner also der Marktwert des Portfolios.
+- Ändern sich Eigenkapital oder Marktwert täglich, ist anzugeben, ob der Nenner ein gleitender Durchschnitt ist oder der Wert am Ende jedes Tages oder jedes Monats.
+- Die meisten dieser Vergleichsprobleme lassen sich vermeiden, indem Sharpe Ratio und Drawdown als Standardmaße genannt werden.
 
 ## Funktionsweise
 
@@ -121,6 +159,19 @@ aktualisiert: 2026-11-05
 - Die k-Perioden-Bruttorendite 1 + Rt[k] = Pt/Pt−k ist das Produkt der k Einperioden-Bruttorenditen und heißt Compound Return; die k-Perioden-Nettorendite ist (Pt − Pt−k)/Pt−k.
 - Die stetig verzinste Mehrperiodenrendite ist die Summe der stetig verzinsten Einperiodenrenditen: rt[k] = rt + rt−1 + … + rt−k+1.
 - Weil das arithmetische Mittel leichter zu rechnen ist und Einperiodenrenditen klein sind, nähert eine Taylor-Entwicklung erster Ordnung die annualisierte Rendite durch (1/k) mal der Summe der Rt−j an; die Genauigkeit dieser Näherung reicht in manchen Anwendungen nicht.
+- Die jährliche interne Rendite ist der Satz r, der statt der kumulierten internen Rendite über die ganze Messperiode die Gleichung VE = VS mal (1+r) hoch Y plus der Summe der externen Cashflows Ct mal (1+r) hoch W^y_t erfüllt. Y ist die Länge der Messperiode in Jahren.
+- Der Faktor W^y_t ist die nach dem Cashflow noch verfügbare Anlagezeit: W^y_t = Y minus Yt. Yt ist die Zahl der Jahre seit Beginn der Messperiode.
+- Liegt der Cashflow am 236. Tag des dritten Jahres und dauert die Messperiode fünf Jahre, ist W^y_t = 5 minus (2 plus 236/365) = 2 plus 129/365.
+- Bacon rechnet sie als r_G = Produkt von i = 1 bis n von (1+r_i), erhoben zu f/n, minus 1. n ist die Zahl der Perioden, f die Zahl der Perioden im Jahr, monatlich 12 und vierteljährlich 4.
+- Das arithmetische Mittel ist die Summe der Periodenrenditen geteilt durch n. Arithmetisch steht für additive Beziehungen, geometrisch für multiplikative oder aufzinsende Beziehungen.
+- Die 72er-Regel setzt die ungefähre Zahl der Jahre bis zur Verdopplung als 72 geteilt durch den Zinssatz an. Sie gibt nur eine grobe Vorstellung der Aufzinsung und führt zu Endwerten, die durchweg unanschaulich sind.
+- Der Grenzwert der unterjährigen Aufzinsung ist die stetige: (1 + r/m) hoch (m t) geht gegen e hoch (r t), der Endwert ist Anfangswert mal e hoch (r t).
+- Bei 12 Prozent wachsen 1.000 Dollar in einem Jahr jährlich auf 1.120, halbjährlich auf 1.123,60, vierteljährlich auf 1.125,51, täglich bei 360 Tagen auf 1.127,47 und stetig auf 1.127,50 Dollar. Der Schritt von 360 Tagen zur stetigen Aufzinsung ist klein.
+- Der stetige Faktor über 20 Jahre bei 12 Prozent ist e hoch (0,12 mal 20) = 11,0231. Denselben Endwert erreicht ein Satz von 5 Prozent erst nach 48 Jahren.
+- In den meisten praktischen Anwendungen genügt eine Aufzinsung im Halbquartal, im Quartal oder monatlich. Stetige Aufzinsung dient vor allem der Näherung und der Mathematik und ist im Financial Engineering weit verbreitet.
+- Bei Festzinsanlagen sind 360 und 365 Kalendertage die gebräuchlichsten Jahreskonventionen; welche gilt, sagt der Zusammenhang oder der Branchenstandard. Handelstage sind etwa 252 im Jahr. Die tatsächliche Jahreslänge 365,25 wird fast nie verwendet.
+- Treasury Bills werden auf Diskontbasis quotiert. Bei 3 Prozent und 300 Tagen ist der Diskont 3 Prozent mal 300/360 = 2,5 Prozent, der Preis 975 Dollar je 1.000 Dollar Nennwert. Die genäherte wahre Rendite ist (25/975) mal (365/300) = 3,12 Prozent. Die Näherung unterstellt jährliche Aufzinsung. Die äquivalente Anleiherendite rechnet die Regierung aufwendiger mit halbjährlicher Aufzinsung.
+- Wer Monatsrenditen benutzt, erhält die durchschnittliche Jahresrendite als das Zwölffache der durchschnittlichen Monatsrendite.
 
 ## Voraussetzungen
 
@@ -142,9 +193,14 @@ aktualisiert: 2026-11-05
 - Dieselbe Aussage bedeutet alternativ: Bei randomisierten Einstiegstagen erreicht nur eine von 100 Zufallspermutationen eine APR von mindestens 10 Prozent.
 - Ein Buy-and-Hold in einem Marktindex ist für einen Timing-Dienst, der Long- und Short-Positionen eingeht, möglicherweise kein geeigneter Vergleichsmaßstab.
 - Ein Maßstab, der die Nullhypothese für den Signifikanztest der Renditen von Long-Short-Signalen darstellt, ist ein Zufallssignal mit demselben Anteil von Long- und Short-Positionen.
+- Renditen für Zeiträume unter einem Jahr zu annualisieren ist schlechte Performancepraxis. Anzunehmen, die im Jahr bisher erzielte Rendite halte für den Rest des Jahres an, ist unangebracht.
+- Jede Lücke in der Performancehistorie, wie kurz auch immer, macht es unmöglich, die Lücke zu überbrücken und die Renditen zu kumulierten und damit annualisierten Renditen zu verketten. Einen Index für die Lücke einzusetzen ist nicht Best Practice.
+- Die 72er-Regel gibt Paciolis Zusammenfassung von 1494 grob so wieder: Wer wissen will, in wie vielen Jahren ein Kapital bei gegebenem Jahresprozentsatz sich verdoppelt, wenn der Zins dem Kapital zugeschlagen wird, behält 72 im Sinn, teilt sie durch den Zins, und in so vielen Jahren ist das Kapital verdoppelt.
 
 ## Risiken und Grenzen
 
+- Die interne Rendite, deren jährliche Form diese Gleichung löst, unterstellt eine einzige konstante Renditekraft über die ganze Messperiode. Die Annahme trifft selten zu, weil Anlagerenditen kaum konstant sind, und sie verhindert die Zerlegung der internen Rendite in Anlagekategorien.
+- Log-Renditen sind mathematisch nützlich, in der Finanzpraxis aber weniger verbreitet als Prozentzahlen. Der Text hält prozentuale Renditen von 10.500 Prozent für kognitiv bedeutungslos und verlangt eine andere Skala. Die Näherung des Logarithmus gilt nur für Beträge der prozentualen Rendite unter 1, und in vielen Jahren verlieren Hunderte von Aktien 50 Prozent oder mehr, während Dutzende über 100 Prozent gewinnen.
 
 ## Beispiele
 
@@ -206,6 +262,17 @@ aktualisiert: 2026-11-05
 - Die durchschnittliche jährliche einfache Bruttorendite des CRSP-Value-Weighted-Index ist das Produkt der 996 monatlichen Bruttofaktoren (1 plus Rt) von 1926 bis 2008, potenziert mit 12/996, minus 1, ungefähr 0,093, also etwa 9,3 Prozent pro Jahr.
 - Das Produkt der monatlichen Bruttofaktoren beträgt 1592,953, und 1592,953 hoch (12/996) minus 1 ergibt 0,0929.
 - Ein Dollar zu Beginn von 1926 wäre Ende 2008 etwa 1593 Dollar wert.
+- Im Beispiel der Jahresrenditen 2003 10,5 Prozent, 2002 minus 5,6 Prozent, 2001 23,4 Prozent, 2000 minus 15,7 Prozent und 1999 8,9 Prozent ist die kumulierte Rendite (1,105 mal 0,944 mal 1,234 mal 0,843 mal 1,089) minus 1 = 18,2 Prozent.
+- Das arithmetische Mittel dieser fünf Jahre ist 4,3 Prozent. Fünfmal mit sich selbst aufgezinst ergibt es 23,4 Prozent und liegt damit über der kumulierten Rendite von 18,2 Prozent.
+- Die annualisierte Rendite desselben Beispiels ist 3,4 Prozent. Fünfmal aufgezinst bleibt die kumulierte Rendite bei 18,2 Prozent.
+- Bei plus 20 Prozent und danach minus 20 Prozent wird aus 100 Pfund zuerst 120 Pfund und dann 96 Pfund. Das arithmetische Mittel ist 0 Prozent. Die annualisierte Rendite ist (1,2 mal 0,8) hoch 1/2 minus 1 = minus 2,02 Prozent und trifft aufgezinst den Endwert von 96 Pfund.
+- Bei den Bruttorenditen 1,10, 1,05, 0,95 und 1,20 ist der terminale Faktor 1,3167. Das arithmetische Mittel 1,075 ergibt zur vierten Potenz 1,3355. Das geometrische Mittel ist 1,07123, die CAGR 0,07123, und diese vierte Potenz trifft 1,3167. Der Durchschnitt der prozentualen Renditen ist 0,075.
+- Seit 1926 warf der durchschnittliche 30-Tage-Bill etwa 3 Prozent ab. Nach dem Kollaps 2007 hielt die Fed die Sätze extrem niedrig. 30-Tage-Bills warfen regelmäßig nur wenige Basispunkte ab, und an einigen Tagen wurden die Renditen negativ. Ein Basispunkt ist ein Hundertstel eines Prozents.
+- 2012 lag eine Bill-Rendite bei nur etwa 20 Basispunkten. Auf 100.000 Dollar sind das 200 Dollar im Jahr, nach 36 Prozent Bundeseinkommensteuer 128 Dollar oder 0,128 Prozent.
+- Elmira Gas zahlt seit 30 Jahren konstant 1 Dollar Dividende und soll das fortsetzen. Bei einem Kurs von 10 Dollar ist die Rendite 10 Prozent, und bei einer geforderten Rendite von 10 Prozent ist der Kurs 10 Dollar.
+- Fällt die von den Anlegern geforderte Rendite auf Elmira auf 9 Prozent, steigt der Kurs auf 11,11 Dollar. Der Käufer zu 10 Dollar erhält die Dividende von 1 Dollar und einen Kursgewinn von 1,11 Dollar, der allein aus der Änderung des allgemeinen Zinsniveaus stammt und ebenso auf Elmira-Anleihen hätte entstehen können.
+- Mrs. Ima Widow hält Grand Union Power fünf Jahre. Die Dividende ist 2 Dollar, der Kurs 23,375 Dollar, und bei einer erwarteten Rendite von 8 Prozent in fünf Jahren ist der Kurs dann 25 Dollar. Mit 12 Prozent kommt der Barwert auf 23,39 Dollar, die erwartete Rendite also auf etwa 12 Prozent.
+- Hat Grand Union die Dividende gerade gezahlt, liegt der Kurs um 2 Dollar niedriger bei 21,375 Dollar, und der Barwert bei 12 Prozent ist 21,39 Dollar, die Rendite bleibt also etwa 12 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -244,5 +311,18 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 324–343 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-018-p324-p343|S. 324–343]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 571–590 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-031-p571-p590|S. 571–590]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 590–609 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-032-p590-p609|S. 590–609]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 20–39 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-002-p020-p039|S. 20–39]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 39–58 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-003-p039-p058|S. 39–58]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 210–229 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-012-p210-p229|S. 210–229]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 305–324 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-017-p305-p324|S. 305–324]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 324–343 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-018-p324-p343|S. 324–343]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 58–77 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-004-p058-p077|S. 58–77]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 77–96 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-005-p077-p096|S. 77–96]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 286–305 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-016-p286-p305|S. 286–305]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 53–72 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-005-p053-p072|S. 53–72]]
 
 ## Verwandte Themen
+
+- Einfache Renditen sind positiv verzerrt, stetig verzinste Renditen nicht. Der stetige Satz ist der natürliche Logarithmus der Wealth Ratio, r̃ = ln(1+r), und 1+r = e hoch r̃. Für 12 Prozent effektiv ist der stetige Satz ln(1,12) = 11,33 Prozent.
+- Stetig verzinste Renditen sind additiv: ln(1+r) ist die Summe der ln(1+r_i). In der statistischen Analyse sollen sie verwendet werden, weil sie anders als einfache Renditen nicht positiv verzerrt sind.
+- Für 12 Prozent effektiv genügt je Halbjahr 5,83 Prozent, denn 1,0583 mal 1,0583 = 1,12. Der nominale Halbjahressatz ist 5,83 Prozent mal 2 = 11,66 Prozent. Der nominale Monatssatz für 12 Prozent effektiv ist 11,39 Prozent. Über n Perioden ist die Effektivrendite (1 + r̃/n) hoch n minus 1, mit r̃ als Nominalrendite.

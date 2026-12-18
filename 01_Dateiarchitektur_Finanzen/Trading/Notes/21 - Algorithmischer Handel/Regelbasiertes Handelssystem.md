@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Regelbasiertes Handelssystem
@@ -25,6 +25,13 @@ aktualisiert: 2026-11-05
 - Eine künstliche Handelsregel ist ein computersimuliertes Handelssignal, dessen Genauigkeit, der Anteil richtiger Signale, experimentell gesetzt werden kann, sodass die erwartete Rendite bekannt ist.
 - Eine Regel ist ein Eingabe-Ausgabe-Prozess. Sie verwandelt eine oder mehrere Zeitreihen in eine neue Zeitreihe aus +1 und −1, die Long- und Short-Positionen im gehandelten Markt, dem S&P 500, anzeigen.
 - Ein Handelssystem ist ein Satz vollständig objektiver Regeln, die die genauen Einstiegs-, Stop-Loss- und Ausstiegspreise bestimmen.
+- Systematisches Trading nutzt vordefinierte Regeln und Modelle, um ein gewünschtes Portfolio zu erzeugen, und findet Handelsgelegenheiten mit regelbasierten Modellen.
+- Quantitatives Trading, auch algorithmisches Trading, handelt Wertpapiere strikt nach den Kauf- und Verkaufsentscheidungen von Computeralgorithmen.
+- Die Algorithmen entwerfen und gegebenenfalls programmieren die Trader selbst, anhand der historischen Performance der kodierten Strategie, geprüft an historischen Finanzdaten.
+- Mechanische Trader nutzen streng definierte Systeme mit sehr wenig Raum für persönliches Urteil. Diskretionäre Trader nutzen Systeme mit viel Raum für persönliche Entscheidungen.
+- Ein System ist ein Satz Regeln für das Trading.
+- Ein vollständiges System hat typischerweise Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
+- Systematisches Trading, im Text auch algorithmisches Trading, ist Handel oder Investieren auf Basis wohldefinierter Regeln.
 
 ## Kernaussagen
 
@@ -200,6 +207,184 @@ aktualisiert: 2026-11-05
 - Leli und Filskov (1981) erkannten mit einer einfachen Regel auf Standardtests 83 Prozent neuer Fälle. Unerfahrene lagen bei 63 Prozent, erfahrene bei 58 Prozent, mit Modellausgabe bei 68 und 75 Prozent. Die Verbesserung hing davon ab, wie stark das Modell genutzt wurde.
 - Das Modell ist eine Decke der Leistung und kein Boden, auf den geschickte Nutzer qualitativ aufsetzen. Montier fragt, ob Fondsmanager aus der Liste eines Quant-Modells, etwa zur Little-Book-Strategie, nur die Titel herauspicken, die sie mögen, so wie die Psychologen die Goldberg-Regel nur selektiv als Eingabe nutzten.
 - Über die Hälfte der US-Bundesstaaten nutzt ein quantitatives Modell bei Bewährungsentscheidungen für Verurteilte.
+- Quantitative Forschung wandelte Momentum von einem diskretionären in einen regelbasierten Ansatz und mindert damit Verhaltensverzerrung und emotionale Fehlentscheidungen.
+- Levy prägte relative strength für den systematischen quantitativen Stil; die Verwechslung mit diskretionärem Momentum besteht bis heute, und Levys Begriff beschreibt das regelbasierte Vorgehen genauer.
+- Cowles und Jones lieferten 1937 die erste wirklich wissenschaftliche veröffentlichte Momentum-Studie, per Hand für 1920 bis 1935; Levy lieferte 1967 die erste computerbasierte Studie, zunächst über fünf Jahre und 625 NYSE-Aktien.
+- Bernhardt und Gartley waren frühe Pioniere quantitativer, regelbasierter Momentum-Strategien; Gartley führte 1935 trendfolgende gleitende Durchschnitte ein.
+- DWA führte 2007 das erste öffentlich verfügbare systematische Momentum-Programm ein.
+- Für die meisten Anleger ist ein disziplinierter, regelbasierter Ansatz vorzuziehen, wie ihn dieses Buch vorstellt.
+- Privatanleger reagieren überemotional auf Marktvolatilität, halten hochvolatile Lotterieaktien und unterdiversifizierte Portfolios, sind überkonfident, handeln zu viel und sind informational im Nachteil.
+- Smart Beta ist ein Sammelbegriff für regelbasierte Strategien, die nicht die üblichen Kapitalisierungsgewichte verwenden.
+- Marshall, Cahan und Cahan (2008) fanden über 7.000 quantitative Timing-Regeln auf 15 Rohstoffmärkten von 1984 bis 2005 nach Bootstrap und Data-Snooping-Bereinigung für sich genommen nicht profitabel.
+- Managed Futures nutzen typischerweise Trendfolgemethoden und sind auf der Long- und der Short-Seite der Rohstoff-Futures aktiv.
+- Vordefinierte Faktoren führen zum Kauf oder Verkauf eines bestimmten Assets.
+- Diskretionärer Makro lässt Raum für menschliche Emotion und kann deshalb oft weniger Risikokontrolle haben; das Vordefinieren von Regeln, Maß und Risiko nimmt die Emotion aus der Gleichung.
+- Die Modelle sind typischerweise computergestützt, und die Strategien werden streng gebacktestet, um Performance zu optimieren, Sharpe Ratios zu maximieren und Drawdowns zu minimieren.
+- Systematisches Trading hat weniger Variablen und bietet mehr Risikokontrolle als diskretionäres Trading.
+- Nach Cliff Asness in How I Became a Quant sind Quants Data Miner und haben große Vorteile bei Produktdesign und Risikokontrolle, etwa Marktneutralität und die Trennung von Alpha und Beta; die Nachteile sind die Grenzen, die der LTCM-Kollaps zeigt, und das Fahren mit dem Rückspiegel.
+- Systematische Makrostrategien sind das am schnellsten wachsende Teilsegment im Makro.
+- Expected Returns von Antti Ilmanen ist die genannte Quelle für den Hintergrund systematischen Makros.
+- Zuerst werden die Assetgruppen bestimmt, dann die Stile Value, Carry, Trend und Fundamentals, dann Risikofaktoren wie Handelskosten und Tail Risks; man beginnt beim ersten Asset, legt die Strategien darüber und dann die Risikofaktoren.
+- Die vier Assets in diesem Buch sind Währungen, Aktien, Festzins und Rohstoffe, und einsetzbar sind directional und relative value.
+- Die Summe der vier Stile auf einem Asset ist 100 Prozent.
+- Relative Value ist über die Zeit wünschenswerter, braucht aber größeren Hebel und größere Positionsgrößen als Directional-Trades.
+- Systematisches Trading kann relative und direktionale Trades zugleich enthalten.
+- Eine Strategie aus der technischen Analyse kann Teil eines quantitativen Systems sein, wenn sie sich vollständig als Computerprogramm kodieren lässt.
+- Charttechniken wie die Suche nach einer Kopf-Schulter-Formation bleiben draußen, wenn sie subjektiv und nicht quantifizierbar sind.
+- Viele quantitative Systeme verarbeiten Fundamentaldaten, darunter Umsatz, Cashflow und das Verhältnis von Schulden zu Eigenkapital.
+- Beim Vergleich der aktuellen Unternehmensleistung mit Wettbewerbern oder mit der eigenen Historie ist der Computer oft ebenso gut wie menschliche Analysten und kann Tausende Firmen gleichzeitig prüfen.
+- Fortgeschrittene Systeme können Nachrichten als Input nutzen, indem ein Computer Berichte einliest und ungefähr versteht.
+- Information, die sich in Bits und Bytes fassen lässt, die der Computer versteht, kann Teil des quantitativen Tradings sein.
+- Die intelligenteren Chartschüler geben zu, dass sich keine Verfahrensregeln aufstellen lassen, deren automatisches Befolgen Erfolg sichert. Marktprognose ist für sie eine Kunst aus Talent, Urteil, Intuition und anderen persönlichen Eigenschaften.
+- Daraus folgt in der Wall Street die Neigung zu einem zusammengesetzten Ansatz: ein sehr gründliches Studium der Marktperformance wird vor den allgemeinen wirtschaftlichen Hintergrund gestellt, und das Ganze wird mit erfahrenem Urteil bewertet.
+- Die zweite Art mechanischer Prognose baut Indizes wirtschaftlicher Faktoren, etwa Geldzinsen, Waggonladungen und Stahlproduktion, und leitet bevorstehende Marktänderungen aus einer jüngsten Änderung dieser Indizes ab. Werden die Indizes gezeichnet, nimmt die Prognose die Form des Chartlesens an.
+- Die Plausibilität des Chartlesens kommt nach Graham weitgehend von der Spielmaxime, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Sie verhindert gewöhnlich plötzliche große Verluste und erlaubt manchmal einen großen Gewinn. Das Ergebnis ist eher besser als das planlose Folgen von Markttipps.
+- Die Kardinalregel, Verluste zu kürzen und Gewinne zu sichern, indem man bei einsetzendem Rückgang verkauft, führt zum regen Handel. Die Kosten von Kauf und Verkauf werden dadurch in der Summe stark nachteilig. Geschäfte aus der Wertpapieranalyse sind gewöhnlich vom Anlagetyp und brauchen diesen Handel nicht.
+- Die einfachen Regeln, die zuerst in den späten 1980er-Jahren angewandt wurden, waren wirksam; ihr statistischer Gehalt beschränkte sich auf die Messung der Variationsspanne, ohne Verteilungsuntersuchung, Modellformulierung, Schätzung, Fehleranalyse oder Prognose, bevor die Beobachtung ausgebeutet wurde.
+- Verteilung, Modell, Schätzung, Fehleranalyse und Prognose folgten, nachdem die Gewinne sich häuften; zusammen mit Handelserfahrung an historischen Daten ergaben sie Einsicht in die Feinheiten der ausgenutzten Kursbewegungen und in die Marktkräfte der wiederkehrenden Gelegenheiten.
+- Kapitel 3 erweitert die Modellierung von einfachen Beobachtungsregeln für Paare auf formale statistische Modelle für allgemeinere Portfolios.
+- Mehrere gängige Zeitreihenmodelle werden beschrieben; der Schwerpunkt liegt auf gewichteten gleitenden Durchschnitten am einen Ende der Komplexität und auf der Faktorenanalyse am anderen.
+- Volatilitätsmodellierung und stochastische Resonanz werden in Kapitel 3 und Kapitel 6 gesondert behandelt; sonst geht die Diskussion im Prozess der Mittelprognose auf.
+- Der Satz aus Kapitel 4 beleuchtet, wie häufig Preisbewegungen vorkommen, die sich mit diesen einfachen Regeln ausbeuten lassen, und dient der Prüfung, ob Ergebnisse aus der Brillanz des Modellierers stammen oder aus längst öffentlicher struktureller Dynamik.
+- Computerprogramme verwalten nach Kapitel 10 über 60 Prozent der US-Aktiengeschäfte untereinander, und zum großen Teil haben die Algorithmen die Marktvolatilität aufgezehrt.
+- Der Handel ist von der NYSE-Parkettfläche auf interne Börsen gewandert, in Gestalt von Computeralgorithmen großer Brokerhäuser und Investmentbanken; der Wandel ist langsam, massiv und nicht aufzuhalten.
+- Eine strukturelle Folge, gespeist auch vom technischen Fortschritt der Kreditmärkte und von ETFs, ist die Neubildung von Preisverhaltensmustern durch das Zusammenwirken von Computeralgorithmen als Agenten der Aktiengeschäfte; zugleich ändern sich SEC-Vorschriften und NYSE-Regeln.
+- Modelle können nützlich sein, auch wenn sie falsch sind; die Struktur der Fehler, also der Abweichungen zwischen Beobachtung und Modellprognose, zeigt die Art des Falschseins, und den Nutzen eines Modells zu erhalten ist ein Thema des Buches.
+- Pole spricht absichtlich von Regeln und nicht von einem Modell: es wird kein Prozess zur Erklärung des Verhaltens ausgearbeitet, sondern nur auffällige Muster beschrieben. Die frühen Regeln waren mehrere Jahre außerordentlich profitabel.
+- Regel 1 für den CAL-AMR-Spread von minus 2 bis 6 Dollar: bei 4 Dollar die Spread-Wette eingehen und bei 0 Dollar auflösen. Daraus entsteht in den Jahren 2002 und 2003 ein einziger Trade.
+- Regel 2 ersetzt das Auflösen durch die Umkehr der Positionen, nach Art des Turtle Trade. Eine Position wird immer gehalten, auf steigenden Spread aus der Tiefe oder fallenden Spread aus der Höhe, mit mehr Trades und mehr Gewinn ohne Mehrarbeit.
+- Regel 3 legt einen zweiten, gestuften Einstieg: eine weitere Wette, wenn der Spread 6 Dollar erreicht. Die doppelten Schrumpfungswetten steigern den Gewinn um 150 Prozent; die Umkehrwette von Regel 2 bleibt unverändert, und 2003 wurde die Position ins Jahr 2004 getragen.
+- Der Begriff Statistical Arbitrage wurde Anfang der 1990er-Jahre geprägt, als die eingesetzten Modelle technischer wurden und Paarhandel als Bezeichnung nicht mehr genügte.
+- Die Verfahren reichen vom einfachen Paarschema bis zu dynamischen nichtlinearen Modellen mit neuronalen Netzen, Wavelets und Fraktalen; viele Mustertechniken aus Statistik, Physik und Mathematik wurden erprobt und aufgegeben.
+- Algorithmen haben keine Emotionen. Der algorithmische Handel beschleunigt sich, Werkzeuge bieten inzwischen mehr als 20 Anbieter an. Beginnend mit Goldman Sachs Ende 2006 kamen mindestens zwei Angebote einer allgemeinen Hedgefonds-Nachbildung auf algorithmischem Weg an den Markt.
+- Elektronische Börsen haben die meisten von Menschen besetzten Handelsplätze der Welt bereits verdrängt.
+- Kapitel 11 beschreibt die Statistical Arbitrage als Phoenix aus dem Feuer der technischen Entwicklung des algorithmischen Handels. Neue, anhaltende Muster der Aktienpreisdynamik entstehen. Der in Kapitel 11 für 2005 entworfene Aufschwung ist eingetreten: seit mindestens Anfang 2006 steigt die Leistung der Praktiker, die die Änderungen 2003 bis 2005 durchgehalten haben, und neben neuen Mustern relativer Aktienpreise haben auch alte wieder Kraft.
+- Die Black Box von Morgan Stanley, 1985 unter Tartaglia gebaut, kaufte und verkaufte Aktien in Paaren. Die SEC sah darin früh ein Mittel, ungewöhnliche und möglicherweise illegale Preisbewegungen zu markieren, noch vor neuronalen Netzen.
+- Algorithmen sind formelhaft, stumpfsinnig konsistent und einfallslos, während die meisten Händler inkonsistent und ihren Modellen untreu sind.
+- Bei vielen algorithmischen Interaktionen können emergente Verhaltensweisen entstehen, die aus der Analyse der einzelnen Interaktion von Algorithmus zu Algorithmus nicht vorhersagbar sind.
+- Die Interaktion von Algorithmus zu Algorithmus und die wachsende Verwendung von Handelsalgorithmen anstelle direkten menschlichen Handelns sind beobachtete Tatsachen.
+- Die bislang beste Regel für das Ende einer Katastrophenwette kombiniert die Dauer und die Größe der katastrophischen Bewegung.
+- Eine Wette wird erst gemacht, wenn die prognostizierte Rendite eine festgelegte Mindestrendite, die Hurdle, erreicht.
+- Bei erhöhtem allgemeinem Risiko, gezeigt durch gestiegene Volatilität, wird diese Hurdle angehoben; die Regel gilt breit, wenn die Variation allgemein steigt und nicht auf bestimmte Sektoren oder Aktien fokussiert ist.
+- Länger in einem lokalen Trend zu warten ist ein Dauerkriterium statt eines Kriteriums der erwarteten Rendite.
+- Algorithmen werden von Menschen entworfen und kodiert, deshalb steckt die Regel, auf einen deutlichen Rückgang zu warten, in ihrem Verhalten, auch ohne dass sie Furcht haben.
+- Mechanische Systeme ersetzen Urteil und Denken nicht.
+- Besser ist eine profitabel konsistente, unvollkommene historische Passung über viele Wertpapiere als eine perfekte Passung an einem Papier oder ein riesiger Gewinn aus einem oder zwei Signalen.
+- Gut entworfene mechanische Systeme entfernen die Subjektivität und lassen an jeder lohnenden Bewegung teilnehmen.
+- Nachteile automatisierter Systeme: Backtesting bildet nicht notwendig das tatsächliche Geschehen ab, Zufallsereignisse gefährden ein schlecht konzipiertes System, und auch die besten Systeme versagen über lange Phasen.
+- Ein Kaufsignal ohne gegenläufiges Verkaufssystem heißt, das System ist nicht präzise entworfen.
+- Geht mit einem bewährten System das ganze Kapital verloren, wurden wahrscheinlich nicht alle Signale fraglos befolgt, nicht genug Kapital für die schlimmste Verlustserie der Testperiode vorgehalten oder nicht über mehrere Systeme diversifiziert.
+- Hebel übertreibt Gewinne und Verluste, hängt von ihrer Reihenfolge ab und garantiert bei profitabel getesteten Systemen keine größeren Gewinne. Ein Kontountergang ist nicht ausgeschlossen.
+- Die schlimmste Verlustkette von einem Open-Equity-Hoch ist der größte Drawdown.
+- Eine konsistent steigende Equity-Kurve ist einer zu volatilen und einer verlierenden vorzuziehen.
+- Zu wenige Regeln machen Stichprobe und Echtzeit nicht unprofitabel, die Drawdown-Größe bleibt bei einem profitablen System wichtig, und ein großer Gewinn am Anfang der Echtzeit sichert das System nicht.
+- Jeff Miller: Ohne ein System oder eine Methode, der man vertraut, ist man treibend und hinterfragt sich bei jeder Gelegenheit; man muss wissen, dass die Grundmethode funktioniert.
+- Die Konzentration gilt dann den richtigen Entscheidungen, und die richtigen Entscheidungen sind nicht immer die gewinnenden.
+- Dave Mabe entfernt so viel Diskretion wie möglich; von manuellen Systemen bis zu vollständig automatisierten Systemen brachte mehr Automatisierung bessere Ergebnisse, mehr Konsistenz und weniger Fehler.
+- Auch diskretionärer Handel kann in der Ausführung automatisiert werden, damit die Entscheidungen strikt regelgebunden bleiben.
+- Mike Bellafiores Regeln aus den Trading-Tapes, wann eine Position zu halten, wieder einzugehen und zu verlassen ist, wurden zu Listen und damit zu seinem System.
+- Rob Hanna baut die Ideen nachts; die Handelszeit dient der Ausführung, ob Daytrading, mittelfristiges Momentum oder quantitatives Swing-Trading.
+- Research gilt nicht nur für mechanische Systeme: Rob hat Setups getestet und gehandelt und sich selbst und seinen Handel als Gegenstand der Untersuchung behandelt.
+- Wer historische Marktmuster mechanisch handelt, ist nach Beobachtung des Autors überdurchschnittlich oft hochgegangen.
+- Die Muster sind Hypothesen und keine festen Wahrheiten, die blind zu handeln wären.
+- Die hier beschriebenen Untersuchungen gelten diskretionären Tradern, die ihre Musterauswahl systematischer machen wollen, nicht formalen Systementwicklern.
+- Wer viele Variablen über viele Zeiträume testen will, braucht eine relationale Datenbank oder eine eigene Testplattform wie TradeStation; für wenige Variablen über einen überschaubaren Zeitraum genügt eine flache Excel-Datei.
+- Automatisierte algorithmische Strategien haben Marktmuster besonders auf kurzen Fristen vollständig umgebaut.
+- Das universelle Portfolio ist eine explizite nicht antizipierende Regel. Das Anfangsportfolio ist gleichgewichtet. Danach ist b_k der leistungsgewichtete Mittelwert aller Portfolios im Simplex B = {b ≥ 0, Summe der Gewichte = 1}, mit Gewichten proportional zum bisher erzielten Vermögen S_{k−1}(b).
+- Die Regel hängt nur von den vergangenen Kursvektoren x_1, …, x_{k−1} ab. Für jede beschränkte Folge erreicht sie dieselbe exponentielle Wachstumsrate wie das beste konstant rebalancierte Portfolio bei Kenntnis der ganzen Folge.
+- Cover und Gluss (1986) hatten ein entsprechendes Ziel für diskretwertige Märkte teilweise mit sequentiellen Bayes-Regeln nach Robbins (1951) und Hannan und Robbins (1955) sowie mit Blackwells Approachability-Excludability (1956) erreicht.
+- Die Handelsregel bildet b_k als leistungsgewichtetes Mittel aller Portfolios mit nichtnegativen Gewichten der Summe 1: Zähler und Nenner sind die Integrale von b S_{k−1}(b) und von S_{k−1}(b).
+- Zur Berechnung auf Kursdaten wird das Integral durch die Summe über die 21 Punkte b = i/20 ersetzt. Das Teleskop des Vermögensprodukts bleibt gültig, und das Ergebnis ist das arithmetische Mittel der konstanten Rebalancing-Vermögen.
+- Die Regel schätzt keine Verteilung F. Sie gewichtet nur die bis zum Vortag aufgelaufene Leistung jedes konstanten Mixes.
+- Die Strategie, die das Maximum in Theorem 1 erreicht, hängt vom Horizont n ab. Das Dirichlet-gewichtete universelle Portfolio ist eine einzelne Strategie mit unendlichem Horizont und liegt für jedes m im schlechtesten Fall innerhalb eines von n unabhängigen konstanten Faktors von V_n.
+- Cover und Gluss (1986) beschränken die Tagesrenditen auf eine endliche Menge und geben, gestützt auf Blackwells Approachability-Excludability-Satz, einen Algorithmus an, der für zwei Aktien ein Vermögensverhältnis von mindestens e hoch minus c mal Wurzel aus n erreicht, mit einer positiven Konstante c.
+- Cover (1991) zeigt für μ-gewichtete universelle Portfolios bei beschränktem Verhältnis von höchster zu niedrigster Tagesrendite eine untere Schranke der Ordnung n hoch minus (m minus 1)/2. Der Vorfaktor hängt von der Determinante einer Sensitivitätsmatrix ab, die die empirische Volatilität der Preisfolge misst.
+- Merhav und Feder (1993) beweisen unter denselben Schranken an die Tagesrenditen polynomielle Schranken für das Vermögensverhältnis.
+- Cover und Ordentlich (1996) erweitern die Einzel-Folgen-Analyse des universellen Portfolios auf die Anlage mit Side Information, mit analogen Resultaten.
+- Die Einzel-Folgen-Analyse ist verteilungsfrei und setzt keine Zufälligkeit der Preise voraus. Preise dürfen beliebig steigen, fallen oder auf null gehen.
+- Eine Fixed-Mix-Strategie ist eine vollständig festgelegte selbstfinanzierende Regel: die Anteile des Vermögens in den Assets werden durch Umschichten konstant gehalten.
+- Die Regel verkauft Assets, deren Portfoliowert über der Gewichtsvorgabe liegt, und finanziert damit den Kauf der Assets, deren Gewicht zu niedrig ist.
+- Untersucht werden beliebige solche Regeln, nicht nur die wachstumsoptimale Kelly-Mischung. Optimalität und erwarteter Nutzen werden nicht verwendet; verglichen wird mit Buy-and-hold.
+- Unter einer Stationarität der relativen Preise oder der Renditen haben diese Regeln die Eigenschaft, dass Vermögen aus Volatilität wachsen kann.
+- Das System vergleicht die geschätzten Wahrscheinlichkeiten aller Zieleinläufe mit den gesetzten Beträgen und bestimmt die Einsätze über ein nichtlineares Programm, weil der Log-Nutzen das langfristige Wachstum maximiert und die Einsatzgröße die Quoten verändert.
+- Getestet wurde mit der exakten Lösung und mit Näherungen, die das System bei knapper Zeit an der Bahn ausführbar machen; beide erzeugten substanzielle positive Gewinne.
+- An der Bahn genügt ein Blick auf Wi, W und auf Pi und P oder Si und S.
+- Bahnen haben typischerweise weder öffentliche Telefone noch Strom, deshalb bleiben höchstens batteriebetriebene Rechner, und das Eintippen der exakten Daten dauert mehr als eine Minute.
+- Nebenrechnungen lassen je Rennen gewöhnlich höchstens drei Wetten übrig, sodass die eigentliche Optimierung einfach wird.
+- Für das britische Place-System liefern die Erwartungswert- und Kelly-Gleichungen einfache Grafiken.
+- Das Papier von 1985 erweitert das System auf nahezu beliebige Bahnen und Vermögensstände, auf Coupled Entries, auf mehrere Wetten, auf Take und Breakage und auf die Frage, wie viel gesetzt werden kann, bevor der Markt effizient wird.
+- Die Regression mit acht Eingaben, Vermögen, Wi*, Pi*, Wj*, Sj*, W, P und S, läuft auf einem Taschenrechner in etwa 35 Sekunden.
+- Die Näherung unterstellt, dass nur das Pferd mit dem höchsten Place-Ineffizienzverhältnis und das Pferd mit dem höchsten Show-Ineffizienzverhältnis gesetzt werden.
+- Kalibriert wurde für Vermögen von 2.500 bis 7.500 Dollar, Q gleich 0,829 und einen Tageshandle von etwa 1,2 Millionen Dollar.
+- An der Bahn wurden die Schwellen der erwarteten Rendite nach der Qualität der Pferde gesetzt: 1,14 in Aqueduct und Santa Anita, 1,20 in Exhibition Park und 1,10 an den Kentucky-Derby-Tagen.
+- Das Dr.-Z-System ist die Place-und-Show-Strategie aus Hausch, Ziemba und Rubinstein 1981 sowie Hausch und Ziemba 1985, ausgeführt in Ziemba und Hausch 1984 und 1987.
+- Dieselbe Strategie mit kleinen Änderungen gilt für britische Place-Wetten und für Länder mit ähnlichen Regeln, darunter Singapur.
+- In Großbritannien ist das System leicht anzuwenden; wegen der deutlich höheren Takes gibt es möglicherweise nur wenige solcher Wetten.
+- An nordamerikanischen Bahnen dominiert der Totalisator; feste Quoten der Sportwettenanbieter gibt es dort nicht, in England und anderen Commonwealth-Ländern dominieren Buchmacher.
+- Der Tote-Take ist größer als die durchschnittliche Marge der Buchmacher, und die Takes vor Ort sind viel kleiner als die Takes außerhalb der Bahn.
+- Das System verlangt für die britische Umsetzung die Sieg-Quote, die Place-Quote, die Zahl der Starter und die daraus berechnete Platzierungswahrscheinlichkeit.
+- Die aktiven Strategien sind Power-Strategien von Power 1 bis Power −75, die das Portfolio aus der empirischen Vergangenheitsverteilung wählen; Power 0 ist der logarithmische Investor.
+- Ihnen gegenüber stehen zehn Fixed-Weight-Portfolios A bis J, deren geometrische Mittel und Standardabweichungen von ln(1+r) in denselben Tabellen ausgewiesen werden.
+- Märkte ändern sich ständig und besiegen automatische Handelssysteme; starre Regeln von gestern funktionieren heute schlechter und hören morgen wahrscheinlich auf zu funktionieren.
+- Ein fähiger Trader passt seine Methoden an, sobald er Schwierigkeiten erkennt; ein automatisches System ist weniger anpassungsfähig und zerstört sich selbst.
+- Es gibt gute Handelssysteme, aber sie müssen mit eigenem Urteil überwacht und angepasst werden; die Verantwortung lässt sich nicht an die Mechanik abgeben.
+- Bisher haben an Handelssystemen nur deren Verkäufer Geld verdient; funktionierten die Systeme, würden sie sie selbst nutzen, statt sie zu verkaufen.
+- Manche Systeme sind primitiv, andere aufwendig, mit eingebauter Optimierung und sogar Money-Management-Regeln; das ersetzt das menschliche Urteil nicht.
+- Komplexe Tätigkeiten lassen sich nicht automatisieren; die meisten verlangen Urteil, und Maschinen können helfen, aber nicht ersetzen.
+- Ein brillantes System genügt nicht: viele Trader mit guten Systemen werden ausgespült, weil sie psychologisch nicht aufs Gewinnen vorbereitet sind.
+- Die drei nötigen Stücke sind solide Psychologie, ein logisches Handelssystem und ein wirksamer Risikomanagementplan; fehlt eines, fällt das Ganze, und ein typischer Anfängerfehler ist, nur auf Indikatoren und Systeme zu schauen.
+- Der Edge einer neuen Methode, etwa Speedlines, Zyklen oder Market Profile, schwindet, sobald genug Leute sie kennen und testen; was gestern funktionierte, ist in einem Jahr höchst unwahrscheinlich.
+- Mechanische Trader liefern nach Elders Erfahrung stetigere Ergebnisse, die erfolgreichsten Trader nutzen diskretionäre Methoden.
+- Am oberen Leistungsende nähern sich die Ansätze an. Fortgeschrittene verbinden mechanische und diskretionäre Methoden.
+- Ein mechanisches System ist ein Handlungsplan, aber ein Maß an Urteil ist immer nötig. Ein Profi kann es sich leisten, gerade weil er diskretionär handeln kann.
+- Ein Freund, der ein durch und durch mechanischer Trader ist, nutzt drei Systeme in seinem Hedgefonds und schichtet Millionen Dollar zwischen ihnen um. Seine diskretionären Entscheidungen ergänzen sein systematisches Trading.
+- Das Triple Screen steht seit 1985, wurde im April 1986 in Futures magazine vorgestellt und ist eine Methode aus drei Leinwänden, nicht nur ein System.
+- Ein gutes System liefert über eine Zeitspanne mehr Gewinne als Verluste. Auch das sorgfältigste System garantiert nicht jeden Trade und nicht das Ausbleiben einer Verlustserie.
+- Der Vorteil ist ein System, das nach Slippage und Kommissionen über die Zeit mehr Gewinn als Verlust erzeugt. Handeln nach Bauchgefühl führt zu Verlusten.
+- Die besten Systeme sind einfach und robust und haben sehr wenige Bauteile. Je mehr Bauteile, desto höher das Risiko, dass eines bricht.
+- Systeme werden nicht an die Vergangenheit angepasst. Parameter, die den letzten Monat getroffen hätten, treffen den nächsten wahrscheinlich nicht. De-optimieren: Ein robustes System schlägt im echten Handel ein stark optimiertes.
+- Geldmanagement kann ein gutes System ausnutzen und ein schlechtes nicht retten. Voraussetzung ist ein positiver mathematischer Erwartungswert.
+- Sobald das System arbeitet, wird es nicht mehr verändert. Wer weiter basteln will, baut ein zweites System.
+- Ein frühes System des späteren Fondsmanagers verlangte mindestens 200.000 Dollar und war deshalb erst handelbar, als andere das Kapital gaben.
+- Kapitel 4 stellt die kritischen Aufgaben vor, die nötig sind, um ein System zu entwickeln, das zur Person passt. Es steht für Jahre der Arbeit darüber, wie die besten Trader und Investoren ihre Forschung genau betreiben.
+- Die Zielfragen setzen die Grenzen, innerhalb derer das System entworfen werden muss.
+- Wer den Fragebogen nicht zu seiner Zufriedenheit abgeschlossen hat, ist nicht bereit zu handeln. Danach muss das System noch zu den selbst entwickelten Kriterien passen.
+- Teil II soll helfen, das System zu konzipieren und das Fundament zu bauen. Kapitel 5 gibt einen Überblick über Konzepte, zu denen sehr kundige Leute beigetragen haben. Man kann eines oder mehrere übernehmen.
+- Tharps Schätzung ist, dass weniger als 20 Prozent der Leute, die Märkte handeln, ein System haben, das ihren Handel oder ihre Anlage leitet. Von diesen nutzen die meisten nur vordefinierte Indikatoren. Sehr wenige verstehen das Konzept hinter ihrem System.
+- Das Konzept, das zur Persönlichkeit passt, ist das, mit dem man den meisten Erfolg hat. Es muss gründlich verstanden sein, bevor daraus ein System entwickelt wird.
+- Je besser man das gehandelte Konzept versteht und wie es sich unter allen Arten von Marktbedingungen verhalten kann, desto weniger historische Tests sind nötig.
+- Jedes Konzept ist handelbar, solange der Erwartungswert positiv ist. Diese Annahme trägt das Denken über Systeme.
+- Fast alle später im Buch vorgestellten Systemmodelle funktionieren wegen der Trendfolge.
+- Es kann manuell oder automatisch ausgeführt werden; der Entscheidungsprozess ist vollständig vordefiniert.
+- Eine systematische Strategie ist nicht zwangsläufig quantitativ; quantitativ wird sie erst durch eine vorherige statistische Studie oder einen Backtest.
+- Der Backtest prüft mit historischen Daten sowie Optimierung und Validierung, ob das Modell langfristig profitabel ist und einen statistischen Vorteil hat.
+- Automatischer Handel kodiert objektive Regeln als Computerprogramm, Roboter oder Bot, das vollständig unabhängig läuft, sobald die Regeln erfüllt sind.
+- Ein solches System braucht menschliches Eingreifen höchstens bei der Ausführung der Einstiegsorders.
+- Die Entwicklung kodiert die Idee so, dass ihre Logik zu 100 Prozent objektiv ist, testet sie an In-Sample-Daten, optimiert die Parameter und validiert an Out-of-Sample-Daten.
+- Algorithmic Trading und High-Frequency Trading werden oft fälschlich als dasselbe verwendet.
+- HFT nutzt Algorithmen, die sich von denen unterscheiden, die Privattradern zugänglich sind.
+- Der zentrale Unterschied ist die Geschwindigkeit: HFT arbeitet in Mikrosekunden und schneller, Algorithmen von Privattradern gelten als nieder- oder mittelfrequent.
+- HFT-Algorithmen sind zudem komplexer, weil ihre Entwickler nahezu unbegrenztes Wissen, Mittel und Ressourcen haben.
+- Ein Niederfrequenzalgorithmus sucht andere Anomalien als HFT; gemeinsam ist nur die Steuerung durch Computercode.
+- Diskretionärer Handel stützt sich auf nicht quantitativ messbare Elemente: Intuition, Bauchgefühl, Erwartungen und andere subjektive Wahrnehmungen.
+- Die meisten Trader scheitern vor allem, weil sie mit einem schlechten System ohne Vorteil handeln oder nicht die Disziplin haben, die eigenen Regeln zu befolgen.
+- Automatisierte Strategien sind der beste Weg, die Märkte zu spielen, weil sie den menschlichen Faktor ausschalten, das schwächste Element eines Handelssystems.
+- Ein Edge ist nichts weiter als der Hinweis auf eine höhere Wahrscheinlichkeit, dass eines eher geschieht als ein anderes.
+- Für jeden Variablensatz, der einen Edge definiert, gibt es eine zufällige Verteilung zwischen Gewinnen und Verlusten.
+- Vertrauen ruht darauf, ein System mit positivem Edge zu haben, das bewiesen und langfristig profitabel ist.
+- Die Methode wird immer wieder gehandelt, um ihren Edge auszunutzen.
+- Eine Methodik muss zur Persönlichkeit passen; was für einen sehr erfolgreich ist, kann für einen anderen schlecht passen und schlecht ausgehen.
+- Der Abschnitt ist stark von Mark Douglas' Trading in the Zone geprägt; der Autor hält es für das einzige Buch, das nötig ist, um die Mentalität und Disziplin zu entwickeln, den Plan wirksam auszuführen, ohne sich selbst zu behindern.
+- Der Tradingplan legt zwei Grundaspekte fest: das System oder die Methodik, die Kauf- und Verkaufssignale erzeugt, und das Risikomanagement mit allen Regeln der Kapitalverwaltung.
+- Der Plan muss klar definiert sein, je mehr Detail desto besser, möglichst so, als führte ihn ein Roboter aus: keine Möglichkeit ununtersucht, kein Szenario unerklärt, und er sagt jederzeit, was zu tun ist und wie.
+- Er muss völlig objektiv sein, damit nicht gedacht und improvisiert wird, und so werden emotionale Entscheidungen vermieden.
+- Die Strategiedefinition enthält eine knappe Beschreibung, die Prinzipien, die Zeitrahmen, die Ziele und den Zeitrahmen der Arbeitssitzung.
+- Die Regeln beantworten, ob gekauft oder verkauft wird, in welchem Bereich auf den Trigger gewartet wird, wie der Preis sich vor der Zone bewegen muss und was er für das endgültige Einstiegssignal tun muss.
+- Mindestens aufgenommen werden Kontextanalyse, Marktstruktur, Handelszonen und Niveaus, Szenarioprognose, Trade-Arten, Einstiegstrigger sowie Lage von Stop-Loss und Take-Profit.
+- Entschieden wird, ob in der Range oder im Trend, mit oder gegen den Trend gehandelt wird und ob Volumenanalyse einbezogen wird.
+- Drei Methoden sind Price Action, Volume Spread Analysis und die Wyckoff-Methode; zuerst ein Plan und eine Strategie, später mehr als ein System.
+- Was in den Werkzeugkasten kommt und was verworfen wird, wird ohne Shortcut durch Analysieren und Ausprobieren jeder Option bestimmt, bis die passendste feststeht.
+- Der Plan ist lebend und wird mit Erfahrung und erlebten Situationen aktualisiert.
 
 ## Funktionsweise
 
@@ -241,10 +426,45 @@ aktualisiert: 2026-11-05
 - Die Little-Book-Strategie ist ein quantitatives Screening: zwei Ränge, Kapitalrendite und Earnings Yield, werden addiert, und es werden die 30 bestgereihten Titel gekauft, bei nur jährlichem Rebalancing.
 - Einem quantitativen Modell oder einem Satz Regeln zu folgen nimmt der Aktienanlage viel Aufregung, weil weder Firmen noch die Sell-Side getroffen werden müssen.
 - Keynes wird zitiert: das professionelle Anlagespiel sei unerträglich langweilig und übergenau für jeden, dem der Spieltrieb fehle; wer ihn habe, zahle den entsprechenden Zoll.
+- Absolute Momentum ist hier ein einfacher regelbasierter Ansatz und leicht umzusetzen.
+- Die Regel verlangt nur zu prüfen, ob die Renditen gegenüber Treasury Bills im vorangegangenen Jahr gestiegen oder gefallen sind.
+- Quantitatives Trading ist von Natur aus hoch automatisiert.
+- Je stärker die Entscheidung des Systems manuell übersteuert wird, desto schlechter kann die Performance werden.
+- Der tägliche Zeitbedarf hängt vom Automatisierungsgrad ab; in einem Hedgefonds kamen Kollegen nur einmal im Monat ins Büro und überwachten die handelnden Rechner sonst aus der Ferne.
+- Bei mittlerer Automatisierung dauern vor der Eröffnung Datendownload, Nachrichten auf dem Alert-Schirm, Ordererzeugung, das Starten der Orderkörbe, das Tagesprogramm und die Aufzeichnung der Vortages-P&L etwa zwei Stunden.
+- Nahe dem Schluss braucht es etwa eine halbe Stunde, um Positionen schließen zu lassen, die Exit-Orders zu prüfen und die Programme herunterzufahren.
+- Zwischen Eröffnung und Schluss soll der Betrieb auf Autopilot laufen.
+- Ein mechanischer Trader entwickelt Regeln, testet sie historisch und stellt das System auf Autopilot. Die Software zeigt Einstiege, Ziele und Stops, und er soll sie genau so platzieren. Ob er beim Plan bleibt oder die Signale verbiegt, ist eine andere Geschichte.
+- Ein diskretionärer Trader geht jeden Tag frisch an den Markt, prüft mehr Faktoren als ein mechanischer Trader, gewichtet sie zu verschiedenen Zeiten verschieden und ist näher an Änderungen des aktuellen Verhaltens.
+- Ein gutes diskretionäres System enthält bei aller Freiheit mehrere unverletzliche Regeln, besonders im Risikomanagement.
+- Das Spektrum läuft von nondiskretionär nach diskretionär: Black Box, mechanisches System, Decision-Support-System, diskretionäre Mustererkennung mit regelgeleiteten Checklisten und visuellen Schemata, subjektives Urteil und regelloses Improvisieren.
+- Konkret stehen der Primary Trend Projector als mechanisches System, das Life Cycle Model of Crowd Behavior als Decision Support und die Wyckoff-Methode als diskretionäre, regelbasierte Mustererkennung, visuell und analytisch.
+- Das Life Cycle Model ordnet Preis, Volumen, Sentiment und Zeit als voneinander unabhängige Dimensionen; ihre Indikatorwerte lassen sich zu einem umfassenderen Bild von Lage und wahrscheinlichem Trend zusammenziehen.
+- Weil der Markt dynamisch ist, kann an einer Stelle der Preis dominieren und das Sentiment zurücktreten, später das Sentiment; der Trader beurteilt die relativen Gewichte.
+- Das Decision-Support-System lässt sich zum halbmechanischen Pol schieben oder nur als Setup für Timing nutzen; zu starre Regeln nehmen den Flexibilitätsvorteil.
+- Ebene eins eines Decision-Support-Systems: Der Entscheider nutzt ein Modell, wie die Welt funktioniert, sammelt und korreliert Marktdaten; analytische, teils statistische Modelle bieten Timing-Wahlmöglichkeiten, und eine Optimierungsregel wählt den Kurs.
+- Ebene zwei verbindet visuelle Schemata, glockenförmige und S-förmige Kurven, mit analytischen Checklisten. Die Checklisten sind an jeder Position drei Ebenen tief und umfassen Checklist, Gewichtung und Entscheidungsschwelle.
+- Preis, Volumen, Sentiment und Zeit sind konzeptionell unabhängig, lassen sich quantifizieren und addieren und sollen so stärkere Kauf- oder Verkaufssignale geben.
+- Die Wyckoff-Methode verbindet rechtshemisphärische visuelle Chartmuster mit linkshemisphärischer Rechnung: Schemata für Akkumulation plus neun Kauf-Tests und Schemata für Distribution plus neun Verkaufs-Tests.
+- Der Primary Trend Projector ist vergleichsweise einfach und mechanisch; das umfassende Decision-Support-System ist komplex.
+- Das Modell der Systementwicklung hat zwölf Schritte: Bestandsaufnahme, offener Geist und Marktinformation, Ziele, Zeithorizont, die besten historischen Moves und ihre Gemeinsamkeiten, das Konzept und seine objektive Messung, Stops und Transaktionskosten, Gewinnausstiege und Erwartungswert, als Alternative die Suche nach sehr großen Belohnungen, Optimieren über die Positionsgröße, Verbesserung des Systems und mentale Planung des schlimmsten Falls.
+- Das System muss zur Person passen: Fertigkeiten, Temperament, Zeit, Mittel, Stärken und Schwächen. Ohne diese Bestandsaufnahme lässt sich keine passende Methode entwickeln.
+- Man handelt nicht die Märkte, sondern die eigenen Überzeugungen über die Märkte.
+- Ein gutes System arbeitet in vielen verschiedenen Märkten. Marktforschung läuft fort, weil sich die Märkte mit den Teilnehmern ändern.
+- Das System ist vollständig, wenn für jede durchdachte Katastrophe die Handlungen festgelegt und geprobt sind.
 
 ## Voraussetzungen
 
 - Benötigt werden Schätzwerte für Sigma und phi sowie der Einstiegspreis und die Prognose der Gelegenheit.
+- Ein richtiges System ist aufgeschrieben. Richard Weissmans Mechanical Trading Systems erörtert, den Persönlichkeitstyp zum Handelsstil zu passen.
+- Granvilles Baum von Indikatoren verteilte das Entscheidungsgewicht, damit nicht alles auf einem Ast lag, und trug in den weiten Trading Ranges der 1970er und frühen 1980er; der subjektive Zugang führte den Autor zum verhaltenswissenschaftlichen Life Cycle Model.
+- Ein Ingenieurkollege mit Spezialisierung auf Zuverlässigkeitsprüfung stufte die Wyckoff-Methode als solides Analysesystem und als gesamte Handelsphilosophie einschließlich Geldmanagement ein.
+- Man braucht mindestens ein unzweideutiges mechanisches System: Granville stellte die Dow-Theorie des Primärtrends voran, Ned Davis den 200-Tage-Durchschnitt der großen Indizes.
+- Der Autor misstraut dem bauchgesteuerten Vorgehen ohne System ebenso wie der automatischen Black Box, die Datenmengen oft uninformiert verarbeitet.
+- Wer das Modell zum nondiskretionären Ende schieben will, soll Kirkpatrick und Dahlquist, Kapitel 22, System Design and Testing, konsultieren.
+- Zur Bestandsaufnahme gehören Computerfertigkeit oder die Mittel, jemanden dafür zu holen, die Höhe des Kapitals und des Risikokapitals, die Toleranz für Verluste, die Mathematik und die Zeit.
+- Gehandelt wird mit eigenem oder mit fremdem Geld. Bei fremdem Geld kommt die Psychologie der Geldgeber zur eigenen hinzu.
+- Bei der Entwicklung automatischer Strategien zeigt der Drawdown im Backtest das nötige Mindestkapital: das Dreifache des schlimmsten Drawdowns zuzüglich der vom Broker verlangten Sicherheiten.
 
 ## Anwendung im Trading
 
@@ -253,6 +473,10 @@ aktualisiert: 2026-11-05
 - Ein Urteilspunkt ist ein bevorstehendes Großereignis, bei dem zu entscheiden ist, ob dem Modell getraut, der Hebel gesenkt oder das Modell vorübergehend abgeschaltet wird.
 - Ein zweiter ist, ob Kelly auf das Eigenkapital des Gesamtportfolios oder auf jede Strategie einzeln angewendet wird.
 - Die Mathematik bevorzugt die erste Lösung nur bei unveränderten erwarteten Renditen und Volatilitäten; der Autor bevorzugt praktisch die zweite, damit schwache Strategien schnell auslaufen.
+- Forschung und Backtests neuer Strategien sind nötig, damit Wettbewerb die laufenden Gewinne nicht auffrisst, und lassen sich zu selbst gewählten Zeiten erledigen.
+- Mit mehr Ertrag lässt sich der Betrieb so weit automatisieren, dass Programme sich selbst starten, Daten laden, Nachrichten deuten, handeln und nach Börsenschluss enden.
+- Der Tagesbetrieb kann dann auch im Urlaub weiterlaufen, solange bei Störungen das Handy oder ein technischer Support alarmiert wird.
+- Vieles in diesem Buch behandelt diskretionäres Trading, die Werkzeuge lassen sich aber auch mechanisch nutzen. Elder hat das Buch für beide Typen geschrieben.
 
 ## Regeln und Kriterien
 
@@ -281,6 +505,39 @@ aktualisiert: 2026-11-05
 - Dieselbe Kontraktregel ist nicht auf VX übertragbar über die Gleichung für gehandelte Basiswerte, weil VIX nicht gehandelt wird und die vorgeschlagenen Alternativformeln die Mean Reversion der VX-Spreads nicht erklären.
 - Die dargestellte Pairs-Regel kauft eine Aktie 1 und shortet γ Aktien 2, wenn der Spread wt gleich μw minus einer Zielabweichung ist, und löst auf, wenn der Spread μw plus dieser Zielabweichung erreicht, vorausgesetzt das Doppelte der Zielabweichung übersteigt die Kosten η.
 - Eine zweite Regel löst bereits bei wt = μw auf, wenn die Zielabweichung größer als η ist. Bei negativer Zielabweichung werden die Seiten getauscht: eine Aktie 1 short und γ Aktien 2 long. η hängt von Gebühren und Bid-Ask-Spreads ab.
+- Die Regel lautet, die stärksten 10 bis 30 Prozent der Aktien der letzten 6 bis 12 Monate zu kaufen, sie 1 bis 3 Monate zu halten und dann neu zu bewerten und zu rebalancieren.
+- Donchian veröffentlichte ab 1960 ein Trendfolgesystem aus 5- und 20-Tage-Durchschnitten und eine 4-Wochen-Kanalausbruchsmethode; Dennis lehrte den Turtles eine Version davon, Seykota entwickelte das erste großmaßstäbliche kommerzielle computergestützte Handelssystem.
+- Regeln 1 bis 3 behalten ihre Grundform, brauchen aber je Spread und je Epoche eine eigene Kalibrierung. Am 20-Dollar-Spread von CAL-AMR im Jahr 2000 sind die alten Schwellen 4 und 6 Dollar unbrauchbar.
+- Die automatische Kalibrierung nimmt Maximum und Minimum und eine Marge von 20 Prozent. Aus minus 2 und 7 Dollar werden Einstieg und Ausstieg 5 und 0 Dollar, aus 3 und 22 Dollar werden 18 und 7 Dollar.
+- Im Drei-Monats-Fenster ist die Short-Grenze das Maximum minus 20 Prozent der Spanne und die Long-Grenze das Minimum plus 20 Prozent der Spanne. Das ist ein Fünftel der Spanne und an jedem Tag nur aus öffentlicher Historie gerechnet.
+- Regel 2 auf diesen Grenzen über 2000 bis 2003, ohne das erste Quartal 2000, ergibt 19 Trades, 4 Verlierer und 15 Gewinner, mit Mark-to-Market-Verlusten auf beiden Seiten vor dem Gewinn am Ende des Trades.
+- Regel 4: bei einem Anstieg weit genug über das Mittel, etwa k Standardabweichungen, den Spread verkaufen, bei einem entsprechenden Rückgang kaufen, und auflösen, wenn der Spread zum Mittel zurückkehrt.
+- Der Popcorn-Prozess yt gleich It mal sin(t), It gleich 1 oder minus 1, ersetzt den Sinus yt gleich sin(t) als Archetyp. Der Turtle Trade macht im Bild einen Trade mit 2 Dollar, der Ausstieg am Mittel vier Trades mit 4 Dollar und Zeiten ohne Kapital. Viele spätere Modelle folgen dieser Rückkehr zum Mittel. Stochastische Resonanz ändert den Ausstieg von Regel 4.
+- Früh war jedes Paar innerhalb einer groben Branchengruppe ein Kandidat. Barra-Modelle maßen die Faktorexposures des gebauten Portfolios, der Ausgleich lag außerhalb des Paarbuchs.
+- Der frühe Korrelationsfilter rechnete zum Beispiel zwei Jahre Tagesdaten und behielt nur Paare über einem Minimum, unter der Annahme, vergangene Korrelation sage künftige voraus.
+- Der Wendepunktalgorithmus nutzt im General-Motors-Beispiel 20 Tage für die lokale Volatilität, den Annualisierungsfaktor 16 und 30 Prozent dieser Volatilität als Qualifikation. 25 und 20 Prozent lockern das Kriterium.
+- Credit Suisse First Boston sucht Fenster fester Breite und die Bollinger-Bandbreite mit dem höchsten simulierten Gewinn. Goldman Sachs, Reynders Gray und Lehman Brothers bieten Ähnliches. Allein auf diese flache Analyse zu setzen ist gefährlich. Werkzeuge für Wendepunkte und Korrelationen zwischen Ereignissen sind kommerziell nicht bekannt.
+- Regelsätze ohne explizite Prognosefunktion bauen zuerst das Portfolio und sichern danach die gemessenen Faktorexposures getrennt ab. Andere legen Exposure und Renditeprognose direkt in die Konstruktion, einschließlich des Defactor-Modells.
+- Die operative Zielfunktion maximiert p′f minus k p′Σp und zieht Markt- und Sektorneutralität sowie Market Impact der Umschichtung p minus c ab.
+- Als rohe Standardabweichungsregeln eine erwartete Traderendite unter den Transaktionskosten lieferten, bei sinkender Volatilität etwa der Versorger nach Gatev und anderen, behob eine Untergrenze der Mindestrendite das Problem und wurde später ein Risikowerkzeug.
+- In den späten 1980er- und frühen 1990er-Jahren war der praktische Wert der technischen Feinheiten gering, weil die Reversion so groß war, dass gute Renditen nur durch absichtlich schlechte Praxis ausblieben. Die Bereinigung der Preise um Unternehmenereignisse, einschließlich Dividenden und Splits, bleibt dagegen entscheidend für die Gewinnrechnung der Regeln.
+- Trades müssen auf klar definierten Regeln beruhen, und das Money Management muss so gebaut sein, dass keine Verlustserie einen aus dem Spiel wirft.
+- Jeder geplante Trade hat drei Forderungen. Erstens Einstieg, Ziel und Stop aufschreiben. Die mögliche Belohnung zum Risiko soll normalerweise besser als zwei zu eins sein, Abweichung nur bei besonders starken Signalen, und das Ziel nicht zurechtbiegen.
+- Zweitens vorher entscheiden, wie viele Dollar man riskiert, und diesen Betrag durch das Risiko je Aktie teilen. Das ergibt die Stückzahl.
+- Drittens muss jeder einzelne Trade auf einem bestimmten System oder einer bestimmten Strategie beruhen. Es sieht gut aus ist kein System.
+- Elder handelt nur Trades, die zu einer von drei Strategien passen. Die Lieblingsstrategie ist ein falscher Ausbruch mit Divergenz. Die zweite ist ein Rücksetzer zum Wert in einem kraftvollen Trend. Gelegentlich setzt er auf die Umkehr eines überdehnten Trends, fade an extreme.
+- Elder ist diskretionär, folgt aber mehreren strengen Regeln: nicht über der oberen Kanallinie kaufen, nicht unter der unteren Kanallinie shorten und keine Trades gegen das Impulse-System. Diese mechanischen Regeln verringern die Zahl schlechter diskretionärer Trades.
+- Ein gutes diskretionäres System lässt Freiheit und enthält unverletzliche Regeln, besonders im Risikomanagement. Ein mechanisches System ist ein Handlungsplan, verlangt aber immer ein Maß an Urteil.
+- Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade.
+- Je Handelssystem gibt es zwei getrennte Tradebills, eines zum Kaufen und eines zum Shorten.
+- Das Trade Apgar ist für ein System gebaut, „false breakout with a divergence“, zum Shorten „divergence with a false breakout“. Jedes andere System braucht einen anderen Test.
+- Weitere genannte Strategien sind „fading an extreme“ und „pullback to value“. Die Liste der Ausstiegstaktiken ist länger als die der Handelsstrategien.
+- Liegt die Equity-Kurve im Abwärtstrend, kann das System schuld sein oder das Risikomanagement oder die Disziplin; die Ursache ist zu finden und zu beheben.
+- Das Klären der Ziele soll 20 bis 50 Prozent der Zeit beim Systementwurf einnehmen. Die meisten ignorieren diese Aufgabe oder geben ihr nur wenige Minuten. Wer die Fragen an Tom Basso nur in 15 bis 30 Minuten beantwortet, macht keine ausreichende Arbeit.
+- Computer Analysis of the Futures Market von Charles LeBeau und David Lucas gehört zu den besten Büchern über den systematischen Prozess, ein Handelssystem zu entwickeln.
+- Bei Vollzeitjob passt ein langfristiges System mit etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
+- Bei Verlusttrades ist zu prüfen, ob das System nachlässig ausgeführt oder die Risikoparametrierung falsch war, oder ob das Handeln korrekt war und der Verlust vom Zufall des Marktes kam.
+- Der endgültige Stopp des Systems wird vorher festgelegt und kann beispielsweise bei einem Drawdown von 30 Prozent liegen.
 
 ## Risiken und Grenzen
 
@@ -304,6 +561,18 @@ aktualisiert: 2026-11-05
 - Eine nichtlineare Kombination einfacher Regeln kann informativer sein als die summierte Information ihrer einzelnen Bestandteile.
 - Evidence-based Technical Analysis hat als wichtigste Grenze, dass kontrollierte Experimente nicht möglich sind. Technische Analyse ist zwangsläufig eine Beobachtungswissenschaft, die neues Wissen in der Historie suchen muss.
 - Quant bleibt Randaktivität, weil Anwender glauben, dem Modell etwas hinzufügen zu können, weil das Modell eine bekannte Fehlerrate hat und die eigene unbekannt bleibt, weil 18 von 20 um ihren Platz fürchten, weil ein zwanzigjähriger Prozess kaum verschrottet wird und weil Black-Box-Vorwürfe den Verkauf erschweren.
+- Für das monatliche Rebalancing der Momentum-Portfolios und der Benchmark-Portfolios sind keine Transaktionskosten abgezogen.
+- Handelsmodelle auf Popcorn- und Katastrophendynamik haben unbestreitbare Track Records; das belegt die Wirksamkeit, nicht eine Theorie, warum die Muster so sind.
+- Für die Vorschrift der Handelsregel zum Ende einer Katastrophe bleibt viel Raum zur Verbesserung.
+- Das neue Paradigma ist noch unausgeformt und mischt eine fortgesetzte Variante des alten Reversionsparadigmas bei steigender Interstock-Volatilität mit dem neuen Trend- und Umkehrparadigma.
+- Marktbedingungen ändern sich, und mechanische Systeme kommen aus dem Tritt und verlieren Geld. Der Markt ist eine Menschenmenge und kein physikalisches Gebilde.
+- Mechanische Methoden können helfen, Handelsentscheidungen müssen die Psychologie berücksichtigen.
+- Bevor echtes Geld eingesetzt wird, ist das System zu testen, eigenes oder gekauftes. Nur das manuelle Ein-Balken-Testen kommt der echten Entscheidung nahe. Ein schöner Ausdruck bereitet nicht auf fünf Verluste in Folge vor.
+- Faktenwissen ersetzt nicht Urteil und Geschick. Bis heute gibt es keine verlässliche vollständige wissenschaftliche Technik, die diese persönlichen Elemente ersetzt. Schlecht gehandhabte Fakten führen nur zu schlechten Entscheidungen.
+- Für den Trader hat der Gebrauch der Charts Vorrang vor den bloßen Daten darin, auch bei Point-and-Figure-Charts.
+- Behavioral-Finance-Modelle sollen die Vielzahl der Indikatoren auf eine handhabbare Zahl eindampfen und Systeme meiden, die im Backtest glänzen und live explodieren.
+- Zu den offenen Spannungen gehören mechanisch gegen urteilend, Setup gegen Trigger gegen Follow-through, rechtes Großbild gegen linke Analyse und das Lebenszyklusmodell gegen Data-Mining.
+- Viele käufliche Systeme haben nicht alle diese fünf Bestandteile.
 
 ## Beispiele
 
@@ -335,6 +604,17 @@ aktualisiert: 2026-11-05
 - Diese Systeme synthetisieren per induktiver Verallgemeinerung eine komplexe nichtlineare Regel, indem sie aus einer großen Menge historischer Beispiele lernen; jedes Beispiel ist ein Fall mit Indikatorwerten zu einem Datum und dem Wert der vorherzusagenden Ergebnisvariable.
 - Komplexe nichtlineare Regeln ließen sich auf zwei Wegen ableiten: die Regeln in binärer Form als Kandidateneingaben vorlegen oder die von den Regeln verwendeten Indikatoren vorlegen.
 - Für BHP gegen VALE wird die Pairs-Regel mit γ̂ = 0,718, Spreadmittel 1,81 und Zielabweichung 0,045 kalibriert. Die Grenzen sind 1,81 plus und minus 0,045, der Logreturn je abgeschlossenes Geschäft ist 0,09, und die Wahl von 0,045 liegt knapp über dem Standardfehler 0,044 des Spreads.
+- Anfang der 1980er verteilte der Autor über Commodity Pools mit einem eigenen bayesianischen Portfoliooptimierungsmodell Kapital auf Trader wie Paul Tudor Jones, Louis Bacon, Richard Dennis, John W. Henry, Al Weiss, Tom Baldwin und Jim Simons, deren Ergebnisse wegen verschiedener Ansätze und Portfolios weitgehend unkorreliert waren.
+- Nach Dalbar 2014 erzielte der durchschnittliche US-Aktienanleger über 20 Jahre annualisiert 5,02 Prozent, 4,2 Prozentpunkte weniger als die 9,22 Prozent des S&P 500.
+- Im Bullenmarkt der letzten drei Jahre gewann dieser Anleger jährlich 10,87 Prozent und lag damit 5,31 Prozentpunkte hinter den 16,18 Prozent des S&P 500.
+- Der durchschnittliche Rentenanleger erzielte annualisiert nur 0,71 Prozent, 5,03 Prozentpunkte weniger als die 5,74 Prozent des Barclays US Aggregate Bond Index über 20 Jahre.
+- Aktien- und Rentenanleger lagen über 1, 3, 5, 10 und 20 Jahre hinter ihren Märkten, zu einem großen Teil wegen schlechten Timings aus emotionalen Reaktionen: sie verkaufen nach anhaltenden Verlusten und sind draußen, wenn der Markt steigt.
+- Ein frühes und sehr einfaches Verfahren dieser Art stammt von Colonel Leonard P. Ayres, Cleveland Trust Company: Kurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent fällt, und einen Hochpunkt, wenn er im Aufschwung durch 60 Prozent steigt. Der Höchststand der Anleihekurse liegt danach etwa 14 Monate und der Höchststand der Aktienkurse etwa zwei Jahre nach dem Tief der Roheisenproduktion.
+- Die A-, B- und C-Linien des Harvard Economic Service erschienen in wöchentlichen Briefen vom 3. Januar 1922 bis zum 26. Dezember 1931 und danach bis 1939 in größeren Abständen in The Review of Economic Statistics.
+- Der Independence Fund of North America, Inc. bot 1939 einen Investment Timing Service mit einer einzigen zusammengesetzten Indexlinie an.
+- Eine der Strategien ist ohne Unterbrechung in Small Stocks von Anfang 1942 bis zum ersten Quartal 1952, vom vierten Quartal 1963 bis zum zweiten Quartal 1974 und erneut ab dem dritten Quartal 1980.
+- Tom Basso ist der mechanischste Händler, den Tharp getroffen hat. Alles in seinem Büro ist computerisiert, und selbst die Orders gehen per computergeneriertem Fax an den Broker. Er handelt zwei computerisierte Trendfolgesysteme.
+- LeBeau will die besten verfügbaren Werkzeuge nutzen. Fundamentalist oder Techniker zu sein, ist eine unnötige Entweder-oder-Entscheidung. Zwei oder mehr gute Ideen zusammen sind besser als nur eine.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -380,6 +660,42 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 305–324 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-017-p305-p324|S. 305–324]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 324–343 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-018-p324-p343|S. 324–343]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 362–381 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-020-p362-p381|S. 362–381]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 58–77 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-004-p058-p077|S. 58–77]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 96–115 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-006-p096-p115|S. 96–115]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 23–30 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-002-p023-p030|S. 23–30]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 742–761 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-040-p742-p761|S. 742–761]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 1–20 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-001-p001-p020|S. 1–20]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-002-p020-p039|S. 20–39]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-011-p191-p210|S. 191–210]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-012-p210-p229|S. 210–229]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-013-p229-p248|S. 229–248]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 438–457 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-024-p438-p457|S. 438–457]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-037-p685-p704|S. 685–704]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 723–742 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-039-p723-p742|S. 723–742]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 742–761 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-040-p742-p761|S. 742–761]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The New Trading For a Living.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-016-p286-p305|S. 286–305]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 20–39 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-002-p020-p039|S. 20–39]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
 
 ## Verwandte Themen
 

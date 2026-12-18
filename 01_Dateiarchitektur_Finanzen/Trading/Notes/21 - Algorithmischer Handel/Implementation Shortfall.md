@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Implementation Shortfall
@@ -31,6 +31,10 @@ aktualisiert: 2026-10-30
 - Die Brokergebühren je Umschlag schließen die Börsengebühren ein.
 - Der durchschnittliche Slippage je Umschlag sind die Ausführungskosten ohne die Brokergebühren.
 - Dazu gehört der Kauf zu einem Fill-Preis über dem Mittelpreis in dem Moment, in dem die Order an den Broker geht.
+- Die Broker boten einfache automatische Handelstechnik an, die nicht systematisch Slippage erzeugte, an Kunden, die niedrigere Transaktionskosten oder marginale Verbesserungen des Ausführungspreises suchten.
+- Eine Order in der langsameren, dünner gehandelten Tageszeit zu füllen, verlangt entweder mehr Geduld bei gegebenem Slippage-Limit oder die Bereitschaft, dieses Limit zu erhöhen.
+- Anhaltender Abwärtsdruck auf Courtage und auf die Gebühren der Handelstechnik war und bleibt ein unvermeidliches Ergebnis der höheren Wettenzahl im Katastrophenprozess.
+- Die beschriebene Gelegenheit der Broker ließ sich ohne Kapitaleinsatz ernten; das Risiko des Eigenhandels entfiel, und das neue Geschäft wurde unendlich skalierbar.
 
 ## Funktionsweise
 
@@ -61,5 +65,6 @@ aktualisiert: 2026-10-30
 
 - Advances in Financial Machine Learning.pdf, S. 210–229 → [[Trading/Pilot/blocks/advances-in-financial-machine-learning-pdf/advances-in-financial-machine-learning-pdf-block-012-p210-p229|S. 210–229]]
 - Advances in Financial Machine Learning.pdf, S. 229–248 → [[Trading/Pilot/blocks/advances-in-financial-machine-learning-pdf/advances-in-financial-machine-learning-pdf-block-013-p229-p248|S. 229–248]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen

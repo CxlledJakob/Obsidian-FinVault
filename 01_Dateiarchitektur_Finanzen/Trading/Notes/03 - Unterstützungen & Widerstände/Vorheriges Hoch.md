@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Vorheriges Hoch
@@ -23,6 +23,24 @@ aktualisiert: 2026-10-30
 
 - Die Teilnehmer brauchen oft die Kenntnis dessen, was über den Hochs liegt, bevor sie den Markt mit Überzeugung in die Gegenrichtung bewegen.
 - Bekannte Referenzpunkte sind Kontrollpunkte. Das Verhalten dort zeigt die Richtungsüberzeugung, bevor die Gelegenheit entgleitet.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus.
+- Im Kupferbeispiel lag die nächste Unterstützung bei dem Niveau, an dem zwei frühere kleinere Tiefs zusammenfallen.
+- Fällt der Preis weiter, sucht er Unterstützung und nicht Widerstand; Unterstützung entsteht auf dem Weg nach unten, Widerstand auf dem Weg nach oben.
+- Die erste Voraussetzung eines Upthrusts ist ein vorheriges Hoch, über das eine Widerstandslinie gezogen wird. Ein Move über diese Linie ist ein potenzieller Upthrust.
+- Der Anstieg über das vorige Hoch muss nicht die entscheidende Preisaktion sein. Oft erzählen die Bars davor und besonders danach, ob der Upthrust sich entwickelt.
+- Im Abwärtstrend haben Upthrusts über das Hoch einer vorherigen Korrektur eine größere Wahrscheinlichkeit.
+- Ein neues Hoch um 10 bis 15 Prozent scheint eine vernünftige Obergrenze. Bei etwa 60 Dollar ist ein neues Hoch von 18 Cent selten ein Upthrust, eher ein sekundärer Test oder ein Doppeltop. Bei einer Aktie von 2 Dollar kann ein bruchteiliges neues Hoch genügen.
+- Livermore wird im laufenden Aufwärtstrend Käufer, sobald die Aktie nach einer normalen Reaktion ein neues Hoch macht. Das Publikum kauft neue Hochs bereitwillig.
+- Eine Trading Range gegen ein vorheriges Hoch, die dieses Hoch bis zum Breakout an der rechten Seite nicht überschreitet und steigende Unterstützungen zeigt, las Wyckoff als Absorption.
+- Im New-York-Times-Durchschnitt von 50 Aktien war das eine 13-Tage-Range gegen das Januarhoch 1931, mit zwei bedrohlichen Bars ohne Folgeverkauf und vier Schlüssen in einer Ein-Punkt-Spanne.
+- Arbeitet die Range hin und her über ein vorheriges Hoch, gilt das als Absorption, auch wenn die Schwünge beide Seiten der Widerstandslinie kreuzen.
+- Hält eine Seitwärtsphase von sieben Tagen auf dem vorherigen Hoch, bleibt die Lage zwischen Upthrust und Absorption offen; die schwersten Abwärtsvolumen und zwei ungenutzte Erholungen führten zu einem Abverkauf von 60 Punkten.
+- Wiederholte Angriffe auf ein Morgenhoch, deren Rücksetzer höher halten und flacher werden, zeigen, dass die Käufer das Angebot über diesem Hoch durcharbeiten.
+- Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf dem Niveau des vorherigen Hochs und dreht dann.
+- Beim Pullback erreicht die Bewegung das vorherige Hoch nicht und dreht vorher.
+- Bei der Bären- oder Bullenfalle überschreitet die Bewegung das vorherige Hoch nur leicht, um bis zu 20 Prozent, und dreht dann.
+- Der Klimax kehrt den vorherigen Impuls vollständig und kraftvoll um.
+- Der Referenz-Pivot ist der Pivot, der das letzte Hoch erzeugt hat; sein Bruch ändert die gelesene Natur des Trends.
 
 ## Funktionsweise
 
@@ -32,6 +50,9 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Im bullischen Beispiel wird der Trailing Stop unter den letzten Pivotpunkt gelegt, sobald die laufende Bewegung das vorherige Hoch erreicht.
+- Diese Platzierung speist die am Pivot erwartete Liquidität; der Preis kann dorthin laufen, einen Fehlausbruch erzeugen und in der alten Richtung weiterlaufen.
+- Als Abhilfe liegt der Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
 
 ## Regeln und Kriterien
 
@@ -60,6 +81,12 @@ aktualisiert: 2026-10-30
 - Das Hoch des Vortags und das Overnight-Hoch ziehen oft überdurchschnittlichen Handel an.
 - In der Aufwärtstrend-Bedingung von Chang und Osler muss die linke Schulter des Schulter-Kopf-Schulter-Tops über dem vorherigen Hoch, dem Prior Peak, liegen.
 - Liegt die linke Schulter nicht über diesem vorherigen Hoch, erfüllt der Kandidat die Grundregeln nicht.
+- Liegen mehrere Hoch-Pivots beisammen, liegen die Orders gewöhnlich im zeitlich am weitesten zurückliegenden, und der wird vorrangig genommen.
+- Ein bullischer Pivot, der nach dem Abschluss eines vollen Zyklus im folgenden Abwärtstrend liegt, ist weniger bedeutsam, besonders wenn er weit zurückliegt.
+- Ein Upthrust braucht den Bruch eines vorherigen Hochs und eine passende Lage: oben in der Range an einer Widerstandszone, im Aufwärtstrend nach einem Buying Climax unter den letzten Kerzen, oder im Abwärtstrend nahe der Kanallinie und überkauft.
+- Die Pivotpunkte der Price Action sind die kleineren Hochs, an denen als Liquiditätszonen auf den Fehlausbruch gewartet wird.
+- Manche lesen einen Hammer als Upthrust, auch wenn er nur die Hochs einiger vorheriger Kerzen bricht und keinen Pivot dieses Zeitrahmens. Die Garantie liegt darin, ob vorherige Hochs nach der Logik der Liquiditätszonen gebrochen werden.
+- Die beste Short-Stelle mit No Demand liegt in einem Abwärtstrend nach einem Upthrust, der irgendein vorheriges Hoch gebrochen hat.
 
 ## Risiken und Grenzen
 
@@ -68,6 +95,13 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Silver Wheaton schloss am 8. April über dem Hoch der Woche zum 11. März und war bis zum 15. April nach unten gedreht.
+- Das Gap von U.S. Steel am 15. Februar überstieg das Hoch vom 3. Januar bei 61,18. Am 2. Februar durchstieß die Aktie dieses Januarhoch kaum und drehte nach unten.
+- Der S&P machte im Oktober 2007 ein neues Hoch nur 21 Punkte über dem vorigen und zugleich 24 Punkte über dem Hoch von 2000.
+- Gold von 1240 im Dezember 2009 war kein Upthrust des Hochs von 1040 im März 2008. Kupfer überstieg im Februar 2011 das vorige Hoch am Top des Aufwärtskanals.
+- Baumwolle thrustete 1995 das Hoch von 1980. Sojaöl thrustete 1974 und 1984 das Hoch von 1947.
+- Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 über der Range um die Achse 1202,75, und der Markt lief nicht nach.
+- An Rekordhochs wird die Volatilität gewöhnlich größer als in vielen Monaten, sodass ein Upthrust auf dem Stundenchart einen Abwärtsmove größer als die Spanne des vorigen Jahres erzeugen kann.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -89,5 +123,11 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 153–172 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-009-p153-p172|S. 153–172]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 
 ## Verwandte Themen

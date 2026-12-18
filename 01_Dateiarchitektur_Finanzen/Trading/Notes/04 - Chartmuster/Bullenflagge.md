@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Bullenflagge
@@ -33,6 +33,9 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Eine typische Flagge auf dem Tageschart braucht etwa drei Wochen. Sie ist eine Phase kontrollierter Gewinn- oder Verlustmitnahmen.
+- Dauert die Formation länger als drei bis vier Wochen, zeigt das gewöhnlich etwas anderes als eine Flagge an.
+- Idealerweise fällt der Volumentrend deutlich und das Volumen schrumpft fast auf null. Das zeigt ein feines Gleichgewicht zwischen Käufern und Verkäufern.
 
 ## Risiken und Grenzen
 
@@ -53,5 +56,6 @@ aktualisiert: 2026-10-30
 ## Quellen und Fundstellen
 
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 39–58 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen

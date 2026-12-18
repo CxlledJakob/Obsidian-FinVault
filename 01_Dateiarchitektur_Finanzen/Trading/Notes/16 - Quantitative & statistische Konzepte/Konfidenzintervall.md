@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Konfidenzintervall
@@ -85,6 +85,35 @@ aktualisiert: 2026-11-05
 - Bei Torngren und Montgomery (2004) lagen professionelle Aktienwähler, die zu 100 Prozent sicher waren, in weniger als 15 Prozent der Fälle richtig.
 - Graham und Harvey werten die Duke-CFO-Umfrage aus. Die Manager nennen zu ihren Renditeprognosen 80-Prozent-Konfidenzintervalle. Nur in 30,5 Prozent der Fälle lag die tatsächliche Rendite innerhalb dieser Intervalle.
 - Bei Davis et al. (1994) steigerte redundante Information die selbst berichtete Konfidenz der Gewinnprognose signifikant über die Basis aus drei Quartalen EPS, Nettoumsatz und Kurs. Nicht-redundante Information steigerte die Konfidenz noch einmal deutlich über die redundante Information. In allen drei Bedingungen war die Überkonfidenz massiv.
+- Der Standardfehler der Betaschätzung übersetzt die Steigung der Regression in ein Konfidenzintervall für das wahre Beta.
+- Boeing, Regressionsbeta 0,56 und Standardfehler 0,23: eine Standardabweichung, 67 Prozent Konfidenz, von 0,33 bis 0,79; zwei Standardabweichungen, 95 Prozent, von 0,10 bis 1,02.
+- Solche Intervalle sind für die meisten US-Firmen nicht ungewöhnlich. Regressionsbetas sollen deshalb mit Vorsicht verwendet werden.
+- Ist die Populationsstandardabweichung unbekannt und wird die Stichprobenstandardabweichung s eingesetzt, ist (X quer − µ) / (s/√n) t-verteilt mit ν = n − 1 und nicht normal.
+- Die Standardabweichung des Stichprobenmittels ist σ/√n. Der Stichprobenmittelwert ist unverzerrt, E(X quer) = µ. Bei bekanntem σ ist das standardisierte Mittel normal mit Mittel null und Varianz eins.
+- Ein übliches Konfidenzintervall für t-verteilte Daten lautet µ ∈ x quer ± (t mit n−1 und α/2) mal (s/√n).
+- Bei sehr großen Stichproben nähert sich die t-Verteilung der Standardnormalverteilung. Bei kleinen wird sie platykurtischer, bis sie bei n = 1 zur Cauchy-Verteilung ohne endliche Momente wird.
+- Ist σ unbekannt, soll in der Zahlenarbeit fast immer die t-Verteilung benutzt werden. Unterschiede von vielen Millionen Dollar können an einer einzigen Dezimalstelle hängen.
+- Für striktes weißes Rauschen sollen etwa 95 Prozent der Stichprobenautokorrelationen im Intervall (−1,96/√n, 1,96/√n) liegen; Korrelogramme werden mit Konfidenzbändern an diesen Grenzen gezeichnet.
+- Die gestrichelten Linien in den Korrelogrammen der DAX-, Normal- und t-Reihen sind die üblichen 95-Prozent-Konfidenzintervalle für die Autokorrelationen eines iid-Prozesses mit endlicher Varianz.
+- Für weißes Rauschen im weiteren Sinn, einschließlich ARCH und GARCH, gelten diese gaußschen Bänder nicht in jedem Fall; beim GARCH hängt das davon ab, wie schwer der Rand der stationären Verteilung ist.
+- Mehr als 5 Prozent der geschätzten Korrelationen außerhalb dieser Bänder gelten als Evidenz gegen striktes weißes Rauschen.
+- Im Kreuzkorrelogramm werden die Bilder neben der Diagonale üblicherweise mit gaußschen Bändern bei −1,96/√n und +1,96/√n gezeichnet. Diese Bänder sind nur eine grobe Orientierung und sollen Schlussfolgerungen nicht allein tragen.
+- Für das GARCH(1,1) mit Leverage auf den Microsoft-Logrenditen 1997–2000 betragen die Standardfehler von µ, α0, α1, β und δ der Reihe nach 7,21×10^−4, 3,07×10^−5, 0,0369, 0,0673 und 0,123; der Standardfehler der t-Freiheitsgrade 6,30 ist 1,07. Die Verhältnisse aus Schätzung und Standardfehler sind 1,30, 2,54, 2,91, 11,57 und −1,45.
+- Konfidenzintervalle für Return Levels und Return Periods sollen den Fehler der Parameterschätzung der verallgemeinerten Extremwertverteilung abbilden. Dazu wird die Verteilung in der interessierenden Größe umparametrisiert, beim Return Level etwa φ gleich dem (1 − 1/k)-Quantil mit Parameter (φ, ξ, σ) statt (ξ, μ, σ), und das Intervall aus der Likelihood-Ratio-Statistik gebildet.
+- Für die S&P-Daten bis zum 16. Oktober 1987 ist die Punktschätzung des Zehnjahres-Return-Levels 4,3 % mit einem 95-Prozent-Konfidenzintervall (3,4; 7,1). Das 20-Semester-Return-Level ist 4,5 % mit Intervall (3,5; 7,4).
+- Die Punktschätzung eines 50-Jahres-Return-Levels aus 28 S&P-Jahresmaxima ist 7,0 % mit einem 95-Prozent-Konfidenzintervall (4,7; 22,2).
+- Die Return Period eines Tagesverlusts von 20,5 % hat aus den Jahresmaxima die Punktschätzung 2100 Jahre. Das 95-Prozent-Konfidenzintervall reicht von 45 Jahren bis im Wesentlichen nie. Aus den Halbjahresmaxima ist die Punktschätzung 1400 Semester, das Intervall reicht von 100 bis 1,6 Millionen Semestern.
+- Bei den 28 S&P-Jahresmaxima sind die Standardfehler von ξ̂, μ̂ und σ̂ gleich 0,21; 0,16 und 0,14. Bei 56 Halbjahresmaxima sind sie 0,15; 0,09 und 0,08.
+- Für die Schätzungen von Schwanzwahrscheinlichkeit, Value at Risk und Expected Shortfall aus der verallgemeinerten Pareto-Verteilung berücksichtigen die Konfidenzintervalle die Unsicherheit in ξ̂ und β̂ und vernachlässigen die Unsicherheit von Nu / n als Schätzer der Schwanzwahrscheinlichkeit über der Schwelle.
+- Für die wöchentlichen AT&T-Verluste über der Schwelle 2,75 % sind Punktschätzung und 95-Prozent-Konfidenzintervall des 99-Prozent-Quantils 11,7 % und (9,6; 16,1). Für den 99-Prozent-Expected-Shortfall sind sie 17,0 % und (12,7; 33,6).
+- Die Grenzen des 95-Prozent-Intervalls für den AT&T-Value-at-Risk sind die beiden Schnitte einer horizontalen Linie mit der Profil-Likelihood-Kurve des Value at Risk als Parameter der verallgemeinerten Pareto-Verteilung. Dieselbe Linie auf der Marke 99 % ergäbe ein 99-Prozent-Konfidenzintervall für die Schätzung des 99-Prozent-Quantils.
+- Für die AT&T-Wochenverluste bleibt die ξ-Schätzung über Schwellen mit 20 bis 150 Überschreitungen ungefähr bei 0,2. Ein symmetrisches 95-Prozent-Konfidenzintervall aus dem Standardfehler wird enger, wenn die Schwelle sinkt oder die Zahl der Überschreitungen steigt.
+- Ein asymptotisches 100(1 − α)%-Wald-Konfidenzintervall für die Komponente θj besteht aus den Werten θj,0, für die H0: θj = θj,0 nicht abgelehnt wird, und hat die Grenzen θ̂j ± se(θ̂j) Φ⁻¹(1 − α/2).
+- Der Standardfehler se(θ̂j) in diesem Intervall ist die Quadratwurzel des j-ten Diagonalelements von n⁻¹ I(θ̂)⁻¹ oder von n⁻¹ Ī(θ̂)⁻¹.
+- Eine asymptotische 100(1 − α)%-Konfidenzmenge für den q-dimensionalen Teilparameter θ1 ist die Menge aller θ1,0 mit ln L(θ1,0, θ̂2,0; x) ≥ ln L(θ̂1, θ̂2; x) − 0,5 c_{q, 1−α}; das sind die Werte, deren Nullhypothese der Likelihood-Ratio-Test nicht ablehnt.
+- Für q = 1 ist das Likelihood-Ratio-Konfidenzintervall die Menge aller θ1,0 mit ln L(θ1,0, θ̂2,0; x) ≥ ln L(θ̂1, θ̂2; x) − 0,5 c_{1, 1−α}.
+- Ein Likelihood-Ratio-Intervall liegt im Allgemeinen asymmetrisch um den Maximum-Likelihood-Schätzer θ̂1: der Abstand vom Schätzer zur oberen Grenze und der Abstand zur unteren Grenze sind verschieden.
+- Das Wald-Intervall liegt starr symmetrisch um θ̂j.
 
 ## Funktionsweise
 
@@ -100,6 +129,11 @@ aktualisiert: 2026-11-05
 - Efron und Tibshirani behandeln Bootstrap-Verfahren für Standardfehler, Konfidenzintervalle und andere Maße der statistischen Genauigkeit.
 - Efron wird mit Better Bootstrap Confidence Intervals als Quelle für Bootstrap-Konfidenzintervalle angeführt.
 - Die Standardfehler der Impulsantworten im S-Plus-Beispiel werden asymptotisch berechnet. Bei Lag 0 betragen sie 0,1569 für die IBM-Antwort auf den eigenen orthogonalen Schock, 0,1558 für die S&P-Antwort auf den IBM-Schock und 0,0948 für die S&P-Antwort auf den eigenen Schock.
+- Die Kurve (θ1,0, ln L(θ1,0, θ̂2,0; x)) heißt mitunter Profil-Log-Likelihood-Kurve für θ1 und erreicht ihr Maximum bei θ̂1.
+- Aus der für hinreichend großes n geltenden Näherung θ̂n ≈ Np(θ, n⁻¹ I(θ)⁻¹) werden asymptotische Konfidenzregionen für den Parametervektor θ und Intervalle für einzelne Komponenten θj gebildet.
+- Praktisch wird die erwartete Fisher-Information oft durch die beobachtete Informationsmatrix Ī(θ) = −(1/n) mal die Summe der zweiten Ableitungen ∂² ln L(θ; Xi) / (∂θ ∂θ′) ersetzt; nach dem Gesetz der großen Zahlen konvergiert Ī(θ) gegen die erwartete Information.
+- Efron und Hinkley (1978) führen an, dass die beobachtete Information in manchen Situationen zu genauerer Inferenz führt.
+- Beide Informationsmatrizen hängen von den unbekannten Parametern ab und werden üblicherweise an der Stelle θ̂ ausgewertet, als I(θ̂) oder Ī(θ̂).
 
 ## Voraussetzungen
 
@@ -109,10 +143,15 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- Eine untere Konfidenzgrenze lässt sich bei µ minus Kσ setzen. Portfolios mit niedriger Rendite, die von dieser Regel dominiert werden, können von der Effizienzgrenze gestrichen werden.
+- K ist eine Funktion der Risikoaversion des Anlegers. Kann die Rendite als normalverteilt gelten, bestimmt ein einseitiger Test den hingenommenen Anteil der Unterschreitungen: 16 Prozent bei K gleich 1 und 2 Prozent bei K gleich 2.
+- Wer niedrige Renditen ignorieren will, die höchstens 2 Prozent der Zeit auftreten, setzt K gleich 2, weil das dem linken Rand einer Normalverteilung zwei Standardabweichungen unter dem Mittel entspricht.
 
 ## Risiken und Grenzen
 
 - Die Monte-Carlo-Permutation kann im Vergleich zu White's Reality Check keine Konfidenzintervalle erzeugen, weil sie keine Hypothese über die mittlere Rendite der Regel testet; ihre Null lautet nur, dass die Ausgaben aller getesteten Regeln zufällig mit dem künftigen Marktverhalten korreliert sind.
+- Ein enges Intervall ist kein Beleg für ein brauchbares Beta, wenn der Index von der Aktie beherrscht wird. Nokia gegen den Helsinki-Index hat einen Standardfehler von nur 0,03, weil Nokia etwa 75 Prozent des Index stellte; das Beta ist eine Regression der Aktie auf sich selbst.
+- Wald- und Likelihood-Ratio-Intervalle sind asymptotische 100(1 − α)%-Bereiche und gelten für hinreichend großes n unter den Regularitätsbedingungen der Likelihood-Theorie.
 
 ## Beispiele
 
@@ -143,6 +182,11 @@ aktualisiert: 2026-11-05
 - Für die Trendkomponente reicht die obere Grenze bis 2,795702 und die untere bis −0,5948943.
 - Für die saisonale Komponente reicht die obere Grenze bis 0,3788652 und die untere bis −0,3552441.
 - Aufgabe 11.2 verlangt Zeitplots der gefilterten und geglätteten Zustände der Alcoa-Logvolatilität mit punktweisem 95-Prozent-Konfidenzintervall.
+- Auf einer Effizienzgrenze hat A µ gleich 4 Prozent und σ gleich 1, also µ minus 2σ gleich 2 Prozent. B hat µ gleich 10 Prozent und σ gleich 3, also µ minus 2σ gleich 4 Prozent.
+- Keiner der beiden Punkte ist ineffizient, weil B höhere Rendite bei größerem Risiko hat. Die wahrgenommene schlechteste Folge von B, die untere Konfidenzgrenze von 4 Prozent, liegt aber über der von A mit 2 Prozent, sodass A und andere Portfolios im unteren Bereich der Effizienzgrenze durch das Konfidenzgrenzenkriterium entfallen können.
+- Bei einem Stichproben-s von 1 Prozent und n = 10 ist die Wahrscheinlichkeit, dass der Satz hochwertiger Versorgeranleihen nicht unter 7 Prozent liegt, eine t-Wahrscheinlichkeit P(T > −1). Die Tabelle gibt für ν = 10 beim Wert 1,0 etwa 0,15, also 85 Prozent. Software nennt 0,1705 und damit 83 Prozent, etwas unter den 84 Prozent bei bekannter Normalverteilung, weil s zusätzliche Streuung in den Nenner bringt.
+- Für die Tagesrendite von CAT aus 20 Tagen, Mittel 0,000716, s = 2,212 Prozent, ist s/√n = 0,02212/√20 = 0,00507 und t mit 19 Freiheitsgraden und 0,05 gleich 1,729. Das 90-Prozent-Intervall ist 0,0716 ± 1,729 mal 0,5074 = (−0,81 Prozent, 0,95 Prozent). Weil es null enthält, ist nicht statistisch sicher, dass die wahre mittlere Rendite von null abweicht.
+- Mit einem Handelsjahr, ν = 251, gibt der Text den Standardfehler mit s/√251 = 0,0014 gegen 5,07 Basispunkte an und das 90-Prozent-Intervall der mittleren Tagesrendite mit 6,9 bis 7,4 Basispunkten.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -176,6 +220,13 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 115–134 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-007-p115-p134|S. 115–134]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 134–153 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-008-p134-p153|S. 134–153]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 153–172 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-009-p153-p172|S. 153–172]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 191–210 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-011-p191-p210|S. 191–210]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 552–571 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-030-p552-p571|S. 552–571]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 286–305 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-016-p286-p305|S. 286–305]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 514–533 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-028-p514-p533|S. 514–533]]
 
 ## Verwandte Themen
 

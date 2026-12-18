@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Kontrollillusion
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Die Kontrollillusion ist ein unberechtigter Glaube an die eigene Fähigkeit, Ergebnisse zu steuern.
+- Der Lotto-Bias ist das erhöhte Vertrauen, das entsteht, wenn man Daten selbst manipuliert, als sei die Manipulation bedeutsam und gebe Kontrolle über den Markt.
 
 ## Kernaussagen
 
@@ -64,6 +65,39 @@ aktualisiert: 2026-11-05
 - In der Euphorie der New Era lassen Überoptimismus und Überkonfidenz Menschen Renditen überschätzen, das Risiko unterschätzen und sich ihres Wissens und ihrer Fähigkeit, die Lage zu kontrollieren, viel zu sicher sein.
 - Tabelle 40.1 führt die Kontrollillusion als Verhaltensgrundlage von Mode-Blasen (Fads).
 - Längere Horizonte verlangen, die Kontrollillusion und die Wissensillusion zu zerstreuen, sodass Fondsmanager zugeben, Aktien oder Märkte auf kurze Sicht nicht treffen zu können.
+- Anlagerenditen sind keine direkte Funktion davon, wie lange oder hart man arbeitet oder wie viel man verdienen möchte. Ein Anleger kann nicht beschließen, härter nachzudenken oder Überstunden zu machen, um eine höhere Rendite zu erzielen.
+- Ein Ziel zu setzen, etwa 15 Prozent im Jahr, macht diese Rendite nicht erreichbar und sagt nichts darüber, wie sie zu erreichen wäre. Ganz gleich welches Ziel, es kann außer Reichweite liegen.
+- Weil Aktienkurse ungleichmäßig schwanken, lässt sich fast jede Prognose rechtfertigen. Es ist möglich, das Erreichen jeder gewünschten Rendite vorherzusagen, indem man nur die Schätzung der künftigen Kurse zurechtbiegt.
+- Niemand weiß, ob die Wirtschaft schrumpft oder wächst, wie hoch die Inflation sein wird und ob Zinsen und Kurse steigen oder fallen. Die Zukunft ist unvorhersehbar und kann sich stark von Gegenwart oder jüngerer Vergangenheit unterscheiden.
+- Selbst wenn alles über eine Anlage bekannt sein könnte, sind Unternehmenswerte nicht konstant. Wer des Werts nicht sicher sein kann, kann nicht sicher sein, mit einem Abschlag zu kaufen. Man kann es nicht.
+- Anleger können nicht vorhersagen, wann Unternehmenswerte steigen oder fallen. Die Bewertung soll deshalb immer konservativ erfolgen.
+- Nie ein Ziel setzen, dessen Erreichen nicht vollständig in der eigenen Kontrolle liegt. Ein Gewinntag ist kein solches Ziel, weil die normale Unsicherheit der Märkte einen ins Minus bringen kann.
+- Vorbereitung und Vertrautheit halten Stress davon ab, zu Distress zu werden, weil sie das Gefühl der Kontrolle stärken. Geplante und gründlich durchgesehene Verlustniveaus werden vertraut, und man ist vorbereitet.
+- Der panische Trader fühlt sich unfähig, Verluste zu kontrollieren. Der erfahrene Trader weiß, dass Verluste immer begrenzt werden können.
+- Entmutigung zeigt an, dass man in diesem Moment keine Kontrolle über die eigene Zukunft und über das Erreichen wichtiger Ziele mehr wahrnimmt. Die reale Person ist immer von den Idealen entfernt; die Frage ist, ob man sich für kompetent hält, die Lücke zu schließen.
+- Im Duke-Experiment erzeugte nicht das negative Feedback den Distress, sondern die Wahrnehmung, die Lage nicht ändern zu können, weil die Fähigkeit als unveränderlich dargestellt wurde.
+- Der Autopilot-Mythos ist der Glaube, die Jagd nach Reichtum lasse sich automatisieren und ein mechanisches System könne die Verantwortung für den Erfolg übernehmen.
+- Komplexe menschliche Tätigkeiten verlangen Urteil; Maschinen und Systeme können helfen, aber Menschen nicht ersetzen.
+- Das eigene Geld auf ein automatisches System zu setzen, gleicht der Wette, das Leben einem Autopiloten anzuvertrauen; das erste unerwartete Ereignis lässt das Konto abstürzen.
+- Fluggesellschaften zahlen Piloten trotz Autopilot hohe Gehälter, weil nur Menschen unvorhergesehene Lagen bewältigen, etwa ein abgerissenes Dach über dem Pazifik oder den Ausfall beider Triebwerke durch Gänse über Manhattan.
+- Es gibt gute Handelssysteme, aber sie müssen beobachtet und mit eigenem Urteil angepasst werden; man kann die Verantwortung nicht abgeben.
+- Ein Verlierer verleugnet, die Kontrolle über sein Handelsleben verloren zu haben, und wechselt die Taktik, wie ein Alkoholiker von Schnaps zu Bier wechselt, solange er glaubt, das Unbeherrschbare steuern zu können.
+- Die Fantasie, ein Guru könne einen reich machen, nimmt das eigene Denken ab; Trader in Not suchen dann starke Führung statt eigener Entscheidungen.
+- Die Märkte lassen sich nicht steuern. Nur die Positionsgröße und die Entscheidung, ob und wann ein- oder ausgestiegen wird, liegen beim Trader.
+- Die Angst schwillt, weil die Preise nicht steuerbar sind. Diese Unsicherheit lässt die meisten nach einem Führer suchen, der ihnen sagt, was zu tun ist.
+- Wer auf den Preis starrt, merkt nicht, dass er sich den Führer selbst erschafft. Vom Preis gebannte Trader bauen sich ihre eigenen Idole.
+- Newsletter verkaufen den meisten Lesern die Illusion, Insider zu sein.
+- Bauchgefühl ist Glücksspiel auf Ahnungen. Die Alternativen sind Fundamentalanalyse und technische Analyse.
+- Die meisten Anleger wollen bei jedem Trade recht haben und suchen eine heiße Einstiegstechnik, die das Gefühl gibt, den Markt zu kontrollieren, etwa indem der Markt vor dem Einstieg vollständig nach ihrer Vorgabe laufen muss.
+- Wirkliches Geld entsteht durch intelligente Ausstiege. Die verlangen, im Einklang mit dem zu sein, was der Markt tut, nicht das Gefühl, ihn zu beherrschen.
+- Die meisten Anleger glauben, Märkte seien lebendige Wesen, die Opfer erzeugen. Wer das glaubt, für den gilt es. Märkte erzeugen keine Opfer. Anleger machen sich selbst dazu.
+- Beim Lotto glauben Menschen, ihre Chancen stiegen, weil sie die Zahlen selbst wählen. Die Chance auf eine Million in einer staatlichen Lotterie liegt bei etwa 1 zu 13 Millionen und ist noch kleiner, wenn mehr gewonnen werden soll. Selbst eine Million Lose mit verschiedenen Zahlen machen einen Gewinn unwahrscheinlich.
+- Etwa zehn Jahre vor dem Buch gewann ein Mann den Jackpot der spanischen Nationallotterie, weil er sieben Nächte von der 7 träumte, 7 mal 7 für 48 hielt und ein Los mit 4 und 8 wählte.
+- Im Markt entspricht das den Einstiegssignalen: Am gewählten Einstieg tut der Markt genau das, was man will, und das fühlt sich an wie Kontrolle über den Markt. Danach bleibt nur die Kontrolle über die Ausstiege.
+- Ein Klient: Der Lotto-Bias ist ein Umgang mit der Angst, keine Kontrolle zu spüren. Die meisten tun lieber so, als hätten sie Kontrolle, und liegen falsch, als diese Angst auszuhalten. Der große Schritt ist, Kontrolle über die eigenen Handlungen zu haben. Das genügt.
+- Menschen wollen den Markt kontrollieren und konzentrieren sich auf den Einstieg, wo sie den Markt zu vielem zwingen können, bevor sie eintreten.
+- Tops und Bottoms zu suchen kommt aus dem Wunsch, recht zu haben und den Markt zu kontrollieren, und aus der Projektion der eigenen Ideen auf den Markt. Das gelingt selten. Wer es versucht, erlebt viele Misserfolge.
+- Die Datenmanipulation selbst erzeugt oft das erhöhte Vertrauen, nicht ein besserer Inhalt der Daten.
 
 ## Funktionsweise
 
@@ -83,6 +117,8 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Viele glauben, das Risiko komme davon, keine Aktien zu besitzen, und Aktien würden wie in der Vergangenheit die besten langfristigen Renditen liefern. Glauben das genug Anleger, können sie die Kurse auf Niveaus bieten, auf denen diese überlegene Rendite nicht mehr besteht.
+- Ein Versprechen ist nur so gut wie die Einheit, die es gibt. Das gilt für Zusicherungen, die Kapitalschutz vortäuschen.
 
 ## Beispiele
 
@@ -105,5 +141,11 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 324–343 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-018-p324-p343|S. 324–343]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 495–514 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-027-p495-p514|S. 495–514]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 514–533 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-028-p514-p533|S. 514–533]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 96–115 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-006-p096-p115|S. 96–115]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-001-p001-p020|S. 1–20]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen

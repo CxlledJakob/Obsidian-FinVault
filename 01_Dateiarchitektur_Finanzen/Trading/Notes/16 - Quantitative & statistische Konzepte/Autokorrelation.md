@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Autokorrelation
@@ -24,6 +24,8 @@ aktualisiert: 2026-11-05
 - Die Lag-l-Autokorrelation ρl einer schwach stationären Renditereihe rt ist die Korrelation zwischen rt und rt minus l und hängt nur von l ab: ρl gleich Cov(rt, rt−l) geteilt durch Var(rt), also γl durch γ0.
 - Aus der Definition folgen ρ0 gleich 1, ρl gleich ρ minus l und minus 1 kleiner oder gleich ρl kleiner oder gleich 1.
 - Bei der Autokorrelation wird der jüngste Datenstrom eines Tickers mit demselben Datenstrom korreliert, der um einen Parameter namens Lag verzögert ist.
+- Autokorrelation ist im Glossar die Kreuzkorrelation der Renditen mit sich selbst, auch Autokovarianz genannt, also die Korrelation zwischen Werten eines Prozesses zu verschiedenen Zeiten.
+- Die serielle Korrelation misst die Korrelation der Preisänderungen aufeinanderfolgender Perioden, ob stündlich, täglich oder wöchentlich, und damit, wie stark die Preisänderung einer Periode von der vorangegangenen abhängt.
 
 ## Kernaussagen
 
@@ -195,6 +197,81 @@ aktualisiert: 2026-11-05
 - Bei einer Sinuswelle mit 20 Bars Periode ist die über eine Periode gemittelte Autokorrelation bei Lag 0 gleich 1, sinkt mit zunehmendem Lag bis zur perfekten Antikorrelation bei Lag 10 und ist bei Lag 20 wieder perfekt; die Korrelationswerte verlaufen als Funktion des Lags exakt sinusförmig.
 - Marktdaten sind deutlich unordentlicher als reine Zufallszahlen oder perfekte Sinuswellen, enthalten aber Merkmale von beiden.
 - Bei zyklischen Preisumkehren wechselt die Autokorrelation bei allen Lag-Werten von Grün zu Rot oder von Rot zu Grün; dieser dramatische Wechsel kann als zuverlässiger Umkehrindikator genutzt werden.
+- Antonacci definiert das Varianzverhältnis als das Verhältnis der k-Perioden-Rendite zu k mal der Varianz der Einperiodenrendite. Bei über die Zeit unkorrelierten Renditen sind Zähler und Nenner gleich, und das Verhältnis ist 1.
+- In einem Mean-Reversion-Markt sind die Renditen negativ korreliert, und das Varianzverhältnis ist kleiner als 1. In einem Trendmarkt sind die Renditen positiv korreliert, und das Varianzverhältnis ist größer als 1.
+- Für das Intervall 1999 bis 2013, die unterste Linie im Varianzverhältnis-Chart, war der S&P 500 über alle k-Perioden mean-reverting. In den anderen 15-Jahres-Intervallen von 1954 bis 2013 liegen die Werte überwiegend über 1 und zeigen Trendmärkte.
+- Bei absolutem Momentum besteht eine signifikante positive Autokovarianz zwischen der Rendite eines Assets im folgenden Monat und seiner Überschussrendite über das vergangene Jahr, nach Moskowitz, Ooi und Pedersen (2012).
+- Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
+- Zur Korrektur von Autokorrelation und Heteroskedastizität gibt es robuste Verfahren nach Newey und West (1987).
+- Finanzmärkte können autokorrelierte, voneinander abhängige Renditeverteilungen haben.
+- Cutler, Poterba und Summers (1991) untersuchen Autokorrelationen der Überschussrenditen von Aktien-, Anleihe- und Devisenindizes 1960 bis 1988 und finden über Horizonte von einem Monat bis einem Jahr überwiegend positive, oft statistisch signifikante Autokorrelationen.
+- Die durchschnittliche Einmonats-Autokorrelation der Aktien-Überschussrenditen liegt weltweit bei etwa 0,1 und in den USA ebenfalls bei etwa 0,1; bei Anleihe-Überschussrenditen liegt sie weltweit bei etwa 0,2 und in den USA bei etwa null.
+- Über Horizonte von drei bis fünf Jahren ist die Autokorrelation der Aktienrenditen in vielen Märkten relativ schwach negativ; frühe Belege geben Fama und French (1988), Poterba und Summers (1988) sowie Cutler et al. (1991).
+- Jegadeesh und Titman (1993) finden im Querschnitt US-amerikanischer Aktien zuverlässig positive Autokorrelation der Renditen über einen Sechsmonatshorizont und deuten das Momentum als Unterreaktion und langsame Einpreisung von Information.
+- Positive Autokorrelationen der Renditen über relativ kurze Horizonte können die langsame Aufnahme von Nachrichten in die Aktienkurse abbilden.
+- Bernard und Thomas (1990) messen 1974 bis 1986 an 2.626 Firmen die Autokorrelation der Gewinnänderung gegenüber demselben Quartal des Vorjahres: etwa 0,34 bei einem Quartal Lag, 0,19 bei zwei, 0,06 bei drei und −0,24 bei vier Quartalen.
+- Lehmann (1990) belegt Autokorrelationen der Renditen auf sehr kurzen Horizonten wie einem Tag; Shleifer hält sie für ein Verhaltensmodell nicht für wesentlich, weil sie sich über die Mikrostruktur, insbesondere das Pendeln der notierten Kurse zwischen Geld und Brief, erklären lassen.
+- Eine serielle Korrelation von null heißt, dass aufeinanderfolgende Preisänderungen unkorreliert sind, und weist die Hypothese zurück, Anleger könnten künftige Preisänderungen aus vergangenen lernen.
+- Eine positive und statistisch signifikante serielle Korrelation gilt als Beleg für Preismomentum: die Rendite einer Periode ist eher positiv, wenn die Vorperiode positiv war, und negativ, wenn sie negativ war.
+- Eine negative und statistisch signifikante serielle Korrelation kann Preisumkehrungen belegen: auf negative Renditen folgen eher positive und umgekehrt.
+- Positive serielle Korrelation wird durch Kauf nach positiven und Verkauf nach negativen Perioden genutzt, negative durch Kauf nach negativen und Verkauf nach positiven Perioden.
+- Weil diese Strategien Transaktionskosten erzeugen, müssen die Korrelationen groß genug sein, um die Kosten zu decken; serielle Korrelation kann bestehen, ohne dass die meisten Anleger Überschussrenditen erzielen.
+- Alexander (1964), Cootner (1962) und Fama (1965) finden bei großen US-Aktien kleine serielle Korrelationen; Fama sieht bei 8 der 30 Dow-Aktien negative Werte, die meisten Korrelationen liegen unter 0,05.
+- Jennergren und Korsvold (1974) berichten niedrige serielle Korrelationen für den schwedischen Aktienmarkt, Cootner (1961) ebenso für Rohstoffmärkte; selbst bei statistischer Signifikanz reicht die Korrelation voraussichtlich nicht für Überschussrenditen.
+- Über Wochen und Monate gibt es eine Tendenz zu positiver serieller Korrelation, über Jahre eine deutlich negative, die Märkte kehren sich also über lange Perioden um.
+- Fama und French (1988) finden für NYSE-Aktien 1941 bis 1985, dass die serielle Korrelation der Fünfjahresrenditen negativer ist als die der Einjahresrenditen und bei kleineren Aktien viel negativer als bei großen.
+- Die Standardfehler historischer Aktienrisikoprämien sind wahrscheinlich unterschätzt, weil sie unkorrelierte Jahresrenditen unterstellen. Es gibt erhebliche empirische Belege, dass Renditen über die Zeit korreliert sind; der Standardfehler wäre dann deutlich größer.
+- Fama und French (1988) finden niedrige Einjahreskorrelationen der Aktienrenditen, aber stark negative Fünfjahreskorrelationen in allen Größenklassen.
+- In vielen Immobilienrendite-Reihen, besonders in jenen auf Gutachtenbasis, besteht eine hohe positive serielle Korrelation, die Damodaran auf die Glättung der verwendeten Gutachten zurückführt.
+- Volatilität zeigt serielle Korrelation: ohne weitere Information ist die beste Schätzung für die nächste Periode das, was in der letzten Periode geschah.
+- Die Volatilität einer Periode hängt von der Volatilität der vorigen Periode gleicher Länge ab.
+- Lag die Volatilität der letzten vier Wochen bei 15 Prozent, liegt die der nächsten vier Wochen eher nahe bei 15 Prozent als weit davon entfernt.
+- Wegen dieser Korrelation erhält das historische Fenster das größte Gewicht, dessen Länge der Restlaufzeit der Optionen am nächsten kommt.
+- Das exponentiell gewichtete Mittel EWMA ignoriert die wahrscheinliche Korrelation aufeinanderfolgender Renditen.
+- GARCH enthält eine Korrelationskomponente, weil die Größe aufeinanderfolgender Renditen korreliert: große Renditen folgen auf große und kleine auf kleine.
+- Sind die jährlichen Cashflows über die Zeit abhängig, wie es in der Wirklichkeit wahrscheinlich ist, folgt auf ein schlechtes Jahr ein weiteres, und die Firma geht bald das Bargeld aus.
+- Unabhängigkeit der Jahresverteilungen würde bedeuten, dass ein ungewöhnlich niedriger Umsatz in einem Jahr durch einen ebenso hohen Umsatz in späteren Jahren wieder aufgefüllt werden kann.
+- Die Renditen von Wertpapieren scheinen über die Zeit unabhängig zu sein, mit wenig oder gar keiner seriellen Korrelation, und damit unabhängig von der Haltedauer. Trotzdem blieb die skizzierte Portfolio- und Kapitalmarkttheorie im Wertpapierbereich im Wesentlichen unumgesetzt.
+- Die frühen Random-Walk-Arbeiten wollten zeigen, dass aufeinanderfolgende Preisänderungen statistisch unabhängig sind und dass Preisänderungen von Transaktion zu Transaktion unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen sind.
+- Die verfeinerte Theorie nimmt keinen echten Random Walk mit Erwartungswert null an, sondern ein Submartingal mit Erwartungswert größer als null, und sie kann eine sehr bescheidene serielle Korrelation aufeinanderfolgender Preisänderungen akzeptieren.
+- Angesichts des allgemeinen Aufwärtstrends der Preise überraschte viele Beobachter, wie schwach der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war.
+- Für einen kovarianzstationären Prozess ist die Autokorrelationsfunktion ρ(h) = γ(h)/γ(0); die Untersuchung dieser seriellen Korrelationen heißt Analyse im Zeitbereich.
+- Ein kausaler Prozess Xt = Summe ψi εt−i mit absolut summierbaren Koeffizienten hat ρ(h) gleich der Summe ψi ψi+|h| geteilt durch die Summe der ψi².
+- Beim MA(q) ist ρ(h) = 0 für |h| > q, die Autokorrelationsfunktion bricht also beim Lag q ab; für |h| ≤ q ist ρ(h) die Summe θi θi+|h| von i = 0 bis q − |h|, geteilt durch die Summe θi² von i = 0 bis q, mit θ0 = 1.
+- Der AR(1) Xt = φ Xt−1 + εt ist genau dann kausal, wenn |φ| < 1; dann ist ρ(h) = φ hoch |h| und γ(h) = φ hoch |h| mal σε² geteilt durch (1 − φ²), also exponentiell abfallend und möglicherweise im Vorzeichen wechselnd, und der Prozess ist ein MA(∞).
+- Für den ARMA(1, 1) mit φ + θ ungleich 0 ist |φ| < 1 die Kausalitätsbedingung, und für h ungleich 0 gilt ρ(h) = φ hoch (|h| − 1) mal (φ + θ)(1 + φθ) geteilt durch (1 + θ² + 2φθ); |θ| < 1 ist die Invertierbarkeitsbedingung und liefert eine AR(∞)-Darstellung.
+- Die Stichprobenautokovarianz ist γ̂(h) = (1/n) mal der Summe von t = 1 bis n − h von (Xt+h − X̄)(Xt − X̄), und die Stichprobenautokorrelation ist γ̂(h)/γ̂(0).
+- Für striktes weißes Rauschen konvergiert die Wurzel aus n mal der Vektor der Stichprobenautokorrelationen gegen eine Standardnormalverteilung; etwa 95 Prozent der Schätzungen liegen in (−1,96/√n, 1,96/√n), und mehr als 5 Prozent außerhalb gelten als Evidenz gegen striktes weißes Rauschen.
+- Die Ljung-Box-Statistik QLB = n(n + 2) mal der Summe von j = 1 bis h von ρ̂(j)²/(n − j) ist unter striktem weißem Rauschen asymptotisch chi-quadrat-verteilt mit h Freiheitsgraden und wird der Box-Pierce-Statistik n mal Summe ρ̂(j)² vorgezogen, deren Chi-Quadrat-Näherung in kleinen Stichproben schlechter sein kann.
+- Tests auf striktes weißes Rauschen werden hier lieber auf die Beträge als auf die Quadrate angewandt, weil die quadrierte Reihe nach der verwendeten Definition nur dann striktes weißes Rauschen ist, wenn das vierte Moment endlich ist; tägliche Logrenditen deuten oft auf ein unendliches viertes Moment.
+- Für GARCH-Prozesse gelten die üblichen gaußschen Konfidenzbänder der Stichprobenautokorrelationen nicht immer; entscheidend ist die Schwere des Randes der stationären Verteilung.
+- Überlappende fünftägige Renditen aus täglichem weißem Rauschen mit Varianz σ² haben die Korrelationsstruktur eines MA(4): die Kovarianz im Abstand l ist (5 − l)σ² für l = 0 bis 4 und 0 für l mindestens 5.
+- Ist das vierte Moment eines kovarianzstationären ARCH(1) endlich, folgen die Quadrate einem AR(1) mit Mittel α0/(1 − α1) und Autokorrelation ρ(h) = α1 hoch |h|.
+- Ist das vierte Moment eines kovarianzstationären GARCH(1, 1) endlich, folgen die Quadrate einem ARMA(1, 1).
+- Ein quadrierter GARCH(p, q) hat die Struktur eines ARMA(max(p, q), q) und ist formal ein solcher Prozess, wenn das vierte Moment endlich ist.
+- Für ein ARMA(1, 1) mit Martingaldifferenz-Innovationen ist die h-Schritt-Prognose µ + φ hoch h mal (Xt − µ) + φ hoch (h − 1) mal θ εt, und sie konvergiert für wachsendes h fast sicher gegen den unbedingten Mittelwert µ.
+- Bei den Microsoft-Tageslogrenditen 1997 bis 2000, 1009 Werte, zeigen die Rohrenditen keine serielle Korrelation, die Beträge scheitern am Ljung-Box-Test auf den ersten zehn Korrelationen zum 5-Prozent-Niveau; die standardisierten Residuen eines GARCH(1, 1) mit Hebelterm zeigen weder in den Rohwerten noch in den Beträgen serielle Korrelation und bestehen die Ljung-Box-Tests.
+- Die Diagonaleinträge ρii(h) der Korrelationsmatrixfunktion P(h) einer kovarianzstationären multivariaten Zeitreihe sind die Autokorrelationsfunktion der i-ten Komponentenreihe.
+- Im Kreuzkorrelogramm ist die i-te Diagonalabbildung das Korrelogramm der i-ten Komponentenreihe, die Punkte (h, ρ̂ii(h)) für h = 0, 1, 2, ….
+- Für kausale Prozesse, die von multivariatem striktem weißem Rauschen getrieben werden, sind die Komponenten der Stichproben-Korrelationsmatrixfunktion konsistente Schätzer der theoretischen Größen.
+- Die asymptotische Verteilung von Kreuzkorrelationsschätzern ist im Allgemeinen komplizierter als das univariate Resultat für Autokorrelationsschätzer in Theorem 4.13; einschlägig sind Kapitel 11 von Brockwell und Davis (1991) und Kapitel 7 von Brockwell und Davis (2002).
+- Langfristige Korrelation einer Reihe mit ihrer eigenen Vergangenheit lässt sich direkt durch eine Autoregression sehr hoher Ordnung abbilden, die Schätzung scheitert aber an der hohen Parameterzahl.
+- ARFIMA-Modelle lösen dieses Zählproblem, indem sie nach fraktionaler Differenzenbildung ARMA-Modelle an die Reihe anpassen.
+- Die Rohreihe der täglichen Hoch-Tief-Spanne des Frontkontrakts auf US-30-Jahres-Treasuries zeigt über viele Lags Autokorrelationen im Bereich 0,15 bis 0,2.
+- Dieselbe Reihe, jeden Tag am Median der vorangegangenen 20 Handelstage ausgerichtet, zeigt keine signifikanten Autokorrelationen; die lokale Mediananpassung senkt also die serielle Abhängigkeit.
+- In einer AR(1)-Stichprobe von 1.000 Termen mit seriellem Korrelationsparameter r = 0,71 und normalen Fehlern sind 62 Prozent der Ein-Tages-Bewegungen reversiv; nach lokaler Mediananpassung mit Fenster 10 sind es 65 Prozent.
+- Sind die Anlagerenditen über die Perioden statistisch abhängig, induziert nur der logarithmische Nutzen des Endvermögens myopische Nutzenfunktionen des kurzfristigen Vermögens. Potenzfunktionen und die negativ-exponentielle Funktion tun das nicht, auch log(x plus μ) nicht, sobald μ von null verschieden ist und die Zinsen positiv und zustandsabhängig sind.
+- Renditen und Zins folgen in diesem Modell einem Markov-Prozess. Das Risiko aus der Gesamtwirtschaft, den Zuständen der Ökonomie, wird vom Risiko der einzelnen Anlagen und Perioden getrennt. Die gemeinsamen Verteilungen der zustandsbedingten Ausgänge sind bezüglich der Periode unabhängig, die serielle Abhängigkeit läuft über den Zustand.
+- Wegen der Schwierigkeit, künftige Renditen zu schätzen, und wegen ihrer offenkundigen seriellen Korrelation ist die Myopie des logarithmischen Nutzens von großem Gewicht.
+- Die Maximierung des erwarteten Logarithmus des Kapitalendstands unter den Leerverkaufs- und Solvenzschranken maximiert zugleich die erwartete Wachstumsrate des Kapitals, ob die Renditen seriell korreliert sind oder nicht.
+- Für einen kovarianzstationären normalen Logrenditeprozess mit absolut summierbaren Autokovarianzen ist die Decay Rate der Unterperformance (1/2) mal (E[log Rp] minus log r) zum Quadrat, geteilt durch die Summe aller Autokovarianzen von minus unendlich bis unendlich.
+- Der Nenner ist die asymptotische Varianz, gleich dem Grenzwert von Var[log(WT/W0)] geteilt durch T.
+- Die Partialsumme der Logrenditen ist normal mit Mittelwert T mal E[log Rp] und Varianz T mal Cov0 plus der Summe von r = 1 bis T minus 1 von (T minus r) mal (Cov r plus Cov minus r).
+- Im IID-Fall ist nur die Autokovarianz zum Lag 0 von null verschieden und gleich Var[log Rp]; die Decay Rate reduziert sich dann auf (1/2) mal (E[log Rp] minus log r) zum Quadrat geteilt durch diese Varianz.
+- Die maximierende Transformierte ist θmax = (log r minus E[log Rp]) geteilt durch die Summe aller Autokovarianzen und ist negativ, wenn die erwartete Logrendite über dem Ziel liegt.
+- Für die gaußsche Rate Function eines kovarianzstationären Prozesses bringt ein effizienter Schätzer des Nenners, etwa Newey-West, wenig, wenn die seriellen Korrelationen der Logrenditen klein sind.
+- Der Satz von Gartner-Ellis gilt unter zwei Bedingungen auch für viele abhängige Prozesse: Der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden existiert für alle θ, wobei unendlich als Grenzwert erlaubt ist, und diese Grenzfunktion ist überall dort differenzierbar, wo sie endlich ist.
+- Ergodische Prozesse, die nicht IID sind, besitzen weiterhin begrenzende unendliche Zeitmittel; diese Mittel wären anders zu bezeichnen als E[log Rp].
 
 ## Funktionsweise
 
@@ -231,6 +308,13 @@ aktualisiert: 2026-11-05
 - Für jede Periode von 10 bis 48 werden die Korrelationen der Lags 3 bis 48 mit Kosinus und Sinus der Periode multipliziert und summiert; die Summe der Quadrate beider Teile ergibt SqSum.
 - Das Spektrum wird geglättet als R = 0,2 · SqSum² + 0,8 · vorheriger R-Wert und auf die abklingende Maximalleistung normiert (Abklingfaktor 0,991 im RSI- und CCI-Code, 0,995 im Stochastic- und Bandpass-Code).
 - Der daraus per Schwerpunkt bestimmte dominante Zyklus wird im Code auf 10 bis 48 Balken begrenzt.
+- Handeln nicht alle Indexaktien in einer Periode, kann der Nachholhandel in der nächsten Periode positive serielle Korrelation in täglichen oder stündlichen Renditen illiquider Indizes erzeugen.
+- Der Bid-Ask-Spread verzerrt in die andere Richtung: Transaktionspreise enden mit gleicher Chance am Bid oder am Ask, der Bounce von Bid zu Ask zu Bid erzeugt negative serielle Korrelationen.
+- Roll (1984) verknüpft den Bid-Ask-Spread mit der seriellen Kovarianz der Renditen, also der Kovarianz der Renditeänderungen aufeinanderfolgender Perioden.
+- Bei sehr kurzen Renditeintervallen kann diese Bid-Ask-Verzerrung dominieren und den irrigen Eindruck erzeugen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
+- Ein AR(1) mit Autokorrelationsparameter r gleich 0,71 und normalverteilten Störungen, 1.000 Terme, zeigt 62 Prozent reversionäre Bewegungen. Ignoriert man die serielle Struktur und rechnet nur mit der empirischen Randverteilung, ist die theoretische offenbarte Reversion 592, fast doppelt so hoch wie der tatsächliche Wert 315.
+- Nach lokaler Medianbereinigung mit einem Fenster von 10 steigt der Anteil in diesem AR(1) leicht auf 65 Prozent. Die offenbarte Reversion ist 342 statt 315, die reine 605 statt 601.
+- Die theoretische Ausdehnung des Reversionsresultats auf serielle Korrelation steht in Abschnitt 4 von Kapitel 4.
 
 ## Voraussetzungen
 
@@ -254,9 +338,15 @@ aktualisiert: 2026-11-05
 - Die angezeigten Umkehren reagieren sehr empfindlich auf die Glättung der Preisdaten; über die Eingabe LPLength lässt sich die Zahl der angezeigten Umkehren verringern oder erhöhen, eine höhere LPLength verringert sie.
 - Auch AvgLength beeinflusst die Zahl der angezeigten Umkehren; bei einer Erhöhung ist Vorsicht geboten, weil der Lag des Indikators direkt proportional zu AvgLength steigt; bei AvgLength 3 beträgt die typische Verzögerung etwa drei Bars.
 - HPLength ist für volle Flexibilität als Eingabe verfügbar, eine Änderung wirkt sich aber nur relativ gering auf die angezeigten Umkehren aus.
+- Ein Runs-Test zählt Folgen von Anstiegen oder Rückgängen; mehr Runs als unter Zufälligkeit erwartet belegen negative Korrelation, weniger Runs positive Korrelation.
+- Niederhoffer und Osborne (1966) zählen bei den Dow-30-Aktien tatsächlich gegen erwartet: täglich 735,1 gegen 759,8, über vier Tage 175,7 gegen 175,8, über neun Tage 74,6 gegen 75,3 und über 16 Tage 41,6 gegen 41,7.
+- Daraus folgt Evidenz für positive Korrelation bei Tagesrenditen und keine Evidenz für Abweichungen von der Normalität bei den längeren Renditeintervallen.
+- Lange Ketten positiver und negativer Änderungen allein widerlegen den Zufall nicht, weil sie mit einem Random Walk vereinbar sind; erst ihre Wiederkehr spricht gegen Zufälligkeit.
 
 ## Risiken und Grenzen
 
+- Bei perfekter Korrelation, r gegen 1, bricht der 75-Prozent-Satz zusammen, weil zwei Tage zu einem Freiheitsgrad kollabieren und die Reversionsaussage unmöglich wird.
+- Serielle Korrelation vereitelt es in der Praxis, Tage mit abweichender Varianz, etwa Freitage mit stets doppelter Varianz, einfach aus der Reihe zu streichen und die iid-Resultate auf den Rest anzuwenden.
 
 ## Beispiele
 
@@ -291,9 +381,19 @@ aktualisiert: 2026-11-05
 - Bei Dollar General (DG) über etwa ein Jahr wird der Autokorrelationsindikator am unteren Rand bei jeder Preisumkehr rot und zwischen den Umkehren grün; nach oben wird die Darstellung wegen der stärkeren Glättung bei längeren Lags wolkenartig und liefert gemischte Signale, etwa Antikorrelation um 20 Bars und gute Korrelation bei 30 bis 40 Bars im selben Zeitraum.
 - Mit der minimalen Mittelungslänge von drei Bars zeigt der Indikator bei Preisumkehren für alle Lags einen scharfen Wechsel von Rot zu Grün bzw. Grün zu Rot sowie eine zeitlich variierende Dicke und Anzahl der Balken über die Lags.
 - Bei einer theoretischen 20-Bar-Sinuswelle erfolgen die scharfen Farbwechsel genau drei Bars nach Gipfeln und Tälern, und der Lag-Abstand vom unteren Rand eines roten Balkens zum nächsten roten Balken darüber beträgt genau 20 Bars, also die Periodizität der Welle.
+- In den Korrelogrammen der DAX-Logrenditen 1985 bis 1994 liegt bei den Rohdaten kaum serielle Korrelation vor, bei den Beträgen liegen deutlich mehr als 5 Prozent der Schätzungen außerhalb der 95-Prozent-Bänder für iid-Zufallsvariablen mit endlicher Varianz; dasselbe Bild ergäbe sich für die quadrierten Renditen.
+- Ljung-Box-Tests für die 30 Dow-Jones-Titel 1993 bis 2000 sprechen besonders bei den Beträgen der Tagesrenditen stark gegen die iid-Hypothese; bei nicht überlappenden Monatsrenditen wird die iid-Null für 20 der 30 Titel auf dem 5-Prozent-Niveau weder bei den Rohdaten noch bei den Beträgen verworfen.
+- Ein kleiner positiver erster Lag kann eine Tendenz andeuten, dass das Vorzeichen einer Rendite in der nächsten Periode erhalten bleibt; in den DAX-Daten ist das nicht zu sehen.
+- Das simulierte ARCH(1) mit α0 = α1 = 0,5 und gaußschen Innovationen ist kovarianzstationär mit Varianz eins und endlichem viertem Moment, weil α1 < 1/√3, und die Quadrate folgen einem AR(1).
+- Das simulierte GARCH(1, 1) mit α0 = 0,5, α1 = 0,1 und β = 0,85 hat endliches viertes Moment, und die Quadrate folgen einem ARMA(1, 1).
+- Die lokal medianbereinigte Schlusskursreihe von AA zeigt starke Autokorrelation auf einem Tag und auf zwei Tagen, sichtbar in der Autokorrelation und in der partiellen Autokorrelation.
+- Diese Autokorrelation erklärt zweifellos einen Teil, vermutlich den größten Teil, der Abweichung der tatsächlichen offenbarten Reversion vom theoretischen Wert unter Unabhängigkeit.
+- Dieselbe Reihe hat starke Autokorrelation erster Ordnung und eine schwächere, aber deutliche zweiter Ordnung. Das ist wahrscheinlich weitgehend verantwortlich für die Lücke zwischen theoretischen 75 Prozent und tatsächlichen 58 Prozent reversionärer Bewegungen.
 
 ## Unterschiedliche Quellenpositionen
 
+- Cootner (1964, S. 232): Außer der Wertsteigerung durch einbehaltene Gewinne ist die bedingte Erwartung des morgigen Preises, gegeben den heutigen Preis, der heutige Preis. Weil kein Grund besteht, dass neue Information nichtzufällig auftritt, sollten die Preisänderungen von Periode zu Periode zufällige, voneinander statistisch unabhängige Bewegungen sein.
+- Mossin behauptet, seine Myopie-Resultate gälten unabhängig davon, ob die Renditen seriell korreliert sind. Hakansson zeigt für alle nichtlogarithmischen Endnutzen das Gegenteil: schon eine Periode vor dem Horizont hängt das optimale Portfolio bei einer Potenzfunktion von den zustandsabhängigen Kennzahlen der nächsten Periode ab, sobald es mehr als einen Zustand gibt.
 
 ## Eigene Erkenntnisse
 
@@ -342,5 +442,27 @@ aktualisiert: 2026-11-05
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 97–116 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-009-p097-p116|S. 97–116]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 116–120 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-010-p116-p120|S. 116–120]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 140–159 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-012-p140-p159|S. 140–159]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 115–134 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-007-p115-p134|S. 115–134]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 172–191 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-010-p172-p191|S. 172–191]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 742–761 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-040-p742-p761|S. 742–761]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 400–419 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-022-p400-p419|S. 400–419]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 229–248 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-013-p229-p248|S. 229–248]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-027-p495-p514|S. 495–514]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-009-p153-p172|S. 153–172]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-009-p153-p172|S. 153–172]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-008-p134-p153|S. 134–153]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
 
 ## Verwandte Themen
+
+- Serielle Korrelation verweist im Glossar auf Autokorrelation.

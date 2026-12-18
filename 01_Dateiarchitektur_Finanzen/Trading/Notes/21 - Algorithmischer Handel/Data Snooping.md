@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Data Snooping
@@ -27,6 +27,8 @@ aktualisiert: 2026-11-05
 - Der Data-Mining-Bias ist die erwartete Differenz zwischen der beobachteten Leistung der Regel, die den Vergleich gewinnt, und ihrer wahren erwarteten Leistung.
 - Data Snooping meint hier, die Ergebnisse früherer Regelstudien anderer Forscher zu verwenden. Diese Studien legen typischerweise nicht offen, wie viel Data Mining zu der Entdeckung geführt hat, deshalb lassen sich die Effekte nicht berücksichtigen und die statistische Signifikanz nicht richtig beurteilen.
 - Data-Snooping-Bias, treffender als Prior-Research-Snooping-Bias bezeichnet, entsteht, wenn Data Miner die Ergebnisse früherer Forschung benutzen, um auszuwählen, welche Regeln sie testen, also Regeln, die zuvor erfolgreich waren.
+- Data Snooping, auch Data Dredging oder Data Torturing, ist der unangemessene Gebrauch von Data Mining, um irreführende Zusammenhänge aufzudecken, und verweist auf den Overfitting-Bias.
+- Data Mining ist eine Technik, Prognosemodelle zu bauen, indem Muster in vergangenen Daten erkannt werden.
 
 ## Kernaussagen
 
@@ -219,6 +221,86 @@ aktualisiert: 2026-11-05
 - Kein Finanzindikator sagt natürliche und andere nichtfinanzielle Katastrophen voraus.
 - Von 36 Regressionen zyklischer Frühindikatoren auf US-Aktienrenditen und Überrenditen 1984–2003 war nur eine statistisch signifikant: der OECD-Frühindikator erklärte 2 Prozent der Dreimonatsvariation der Überrendite von Aktien gegenüber Anleihen, t = 1,7.
 - Bei einem Data-Mining dieses Umfangs gilt dieses eine Ergebnis als zufällig verdächtig.
+- Dickson, Padmawar und Hammer (2012) schließen, dass Benchmarks für neue Indexprodukte oft wegen ihrer attraktiven vergangenen Historie gewählt werden.
+- Der durchschnittliche neue Indexfonds schlug den breiten US-Aktienmarkt vor dem Start um 10,3 Prozent jährlich und blieb danach um 1,0 Prozent zurück, sodass die gebacktestete Performance im Schnitt nicht über das Live-Datum hinaus besteht.
+- Kothari, Shanken und Sloan (1995) zeigen, dass die Befunde von Fama und French einem möglichen Sample-Selection-Bias unterliegen.
+- Mit einer anderen Datenquelle finden Kothari, Shanken und Sloan keine Evidenz für einen signifikanten positiven Zusammenhang zwischen dem Buch-zu-Markt-Verhältnis und den Durchschnittsrenditen.
+- Wer genug verschiedene Strategien ansieht, findet fast sicher einige, die attraktiv aussehen, allein durch Zufall. Beim Signifikanzniveau von 5 Prozent und 20 oder mehr getesteten Strategien erscheint wahrscheinlich eine signifikant, die es nicht ist, weil sie einmal in 20 Fällen durch Zufall auftritt.
+- Bailey et al. (2014) stellen fest, dass hohe Performance nach dem Backtest einer relativ kleinen Zahl alternativer Strategiekonfigurationen leicht erreichbar ist.
+- Dasselbe Data-Snooping-Problem besteht, nachdem ein Modell gewählt ist und seine Parameter bestimmt werden müssen. Beim Momentum gibt es nur einen Parameter, die Lookback-Periode, und sie ist vielfach validiert. Die meisten Modelle sind nicht so einfach.
+- Wegen der vielen Jahre Out-of-Sample-Validierung, absolutes Momentum zurück bis 1903 und relatives bis 1801, soll man sich beim Zwölfmonats-Lookback keine Sorgen über Data-Snooping-Bias machen.
+- Die In- und Out-of-Sample-Ergebnisse sowie Einfachheit und Robustheit von GEM minimieren Data-Mining- und Overfitting-Bias.
+- Brock et al. (1992) verringerten den Data-Snooping-Bias, indem sie alle möglichen Ergebnisse von 26 Regeln berichteten, einen sehr langen Datensatz von 1897 bis 1986 nutzten und Robustheit über Teilperioden prüften.
+- Park und Irwin (2007) fanden unter 95 modernen Studien zu technischen Handelsstrategien von 1988 bis 2004 56 positive, 29 negative und 19 gemischte Ergebnisse. Die meisten empirischen Studien litten unter Data Snooping, nachträglicher Regelauswahl und unzureichender Berücksichtigung von Risiken und Transaktionskosten.
+- Bajgrowicz und Scaillet (2012) wandten 7.846 Handelsregeln auf den täglichen Dow Jones von 1897 bis 2011 an. Nach Korrektur des Data-Snooping-Bias mit der False Discovery Rate hätten Anleger die besten Regeln nie im Voraus auswählen können, und Transaktionskosten hätten verbliebene Gewinne beseitigt.
+- Data Mining nach neuen Handelsregeln ist ein gefährliches Unterfangen.
+- Die Länge von 10 Monaten beziehungsweise 200 Tagen wirft Data-Mining-Bedenken auf. Brock et al. (1992), Siegel (2014) und Faber (2007) räumen ein, dass diese Länge historisch die populärste unter Praktikern war, und vor den Studien wurden vermutlich viele Längen getestet.
+- Mit Absolute Momentum lassen sich Data-Snooping-basierte Portfoliokonstrukte verringern oder beseitigen, die auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen beruhen.
+- Ein Verfahren der False Discovery Rate dient dazu, den Data-Snooping-Bias zu korrigieren.
+- Ein Vorteil der False Discovery Rate ist ihre Robustheit gegenüber querschnittlichen Abhängigkeiten.
+- Die False Discovery Rate ist ein statistisches Verfahren im Hypothesentest, das Mehrfachvergleiche berücksichtigt, indem es den erwarteten Prozentsatz falscher Vorhersagen angibt.
+- Sobald Vorhersagbarkeit belegt ist, folgt unvermeidlich die Data-Snooping-Frage, ob sie ein reales ökonomisches Phänomen oder einen Zufall abbildet (Merton 1987b, Black 1993, Fama 1998).
+- Viele der in Kapitel 5 besprochenen Befunde wurden außerhalb der Stichprobe repliziert, mit historischen und mit internationalen Daten, doch solche Replikation beseitigt die Sorge vor Data Snooping nie vollständig.
+- Proxy-Modelle der erwarteten Rendite sind statistische und keine ökonomischen Modelle. Je mehr Firmendaten zugänglich sind, desto mehr Variablen hängen mit Renditen zusammen. Viele davon sind keine Risikoproxys, und der Zusammenhang kann am betrachteten Zeitraum liegen. Es gibt keinen einfachen Weg, die relevanten Variablen von den belanglosen zu trennen.
+- Historische Prämien, etwa für Größe oder Buch zu Markt, tragen das Rauschen extrem volatiler Aktienrenditen und haben große Standardfehler. Die Standardfehler der Size- und Book-to-Market-Betas im Drei-Faktoren-Modell können so groß sein, dass der praktische Gebrauch fast so viel Rauschen erzeugt, wie er an Präzision gewinnt.
+- Die zirkuläre Logik dieser Modelle baut jede gefundene Mehrrendite als weiteren Risikoproxy in die erwartete Rendite ein. Märkte erscheinen dann immer effizient, weil jede Ineffizienz nur ein noch nicht eingebauter Proxy ist.
+- Ein komplexeres Modell soll das CAPM nur ersetzen, wenn es künftige Prognosen deutlich genauer macht und nicht nur vergangene Renditen besser erklärt.
+- Eine Kardinalsünde beim Testen ist, eine Anlagestrategie auf denselben Daten und demselben Zeitraum zu prüfen, aus dem sie gewonnen wurde.
+- Dabei wird ein Schema aus Hunderten durch Sichtung der Daten einer bestimmten Periode herausgefiltert und dann auf derselben Periode getestet, mit dem vorhersehbaren Ergebnis, dass es außerordentlich gut abschneidet und immense Renditen erzielt.
+- Data-Snooping-Bias ist selbst bei nur einem oder zwei Parametern, etwa Ein- und Ausstiegsschwellen, sehr schwer zu vermeiden.
+- Je mehr Regeln und je mehr Parameter, desto wahrscheinlicher wird dieser Bias; einfache Modelle bestehen oft über die Zeit.
+- In der Prognose von Finanzmärkten bleibt die Anpassung an historisches Rauschen ein verbreitetes Problem.
+- Statistisch unabhängige Finanzdaten sind weit knapper als die Milliarden unabhängiger Konsumenten- und Kredittransaktionen, und Tick-für-Tick-Daten sind seriell korreliert und weit von Unabhängigkeit entfernt.
+- Data-Snooping-Bias ist in der Finanzwelt besonders ernst, weil wenig unabhängige Daten vorliegen. Er ist bei prädiktiven Modellen auf historischen Daten allgegenwärtig.
+- Hochfrequente Daten sind reichlich, taugen aber nur für hochfrequente Modelle. Aktienmarktdaten reichen bis ins frühe 20. Jahrhundert, doch für prädiktive Modelle eignen sich wirklich nur die letzten 10 Jahre. Regimewechsel können selbst wenige Jahre alte Daten für Backtests veralten lassen.
+- Je weniger unabhängige Daten vorliegen, desto weniger justierbare Parameter darf das Modell haben.
+- Läuft Paper Trading einen Monat oder länger, kann es Data-Snooping-Bias aufdecken, weil es ein echter Out-of-Sample-Test ist.
+- Mit der Zeit sinkt die Aufmerksamkeit für das Paper-System, weil echte Handelsprogramme drängen. Vernachlässigung und Bedienfehler verschlechtern die Paper-Performance, sodass der Bias gewöhnlich erst beim Handel mit wenig echtem Kapital sichtbar wird.
+- Ob Data-Snooping-Bias die schwache Live-Performance erklärt, prüft man, indem möglichst viele Regeln und Parameter gestrichen werden. Fällt der Backtest dann vollständig auseinander, ist der Bias wahrscheinlich und eine neue Strategie zu suchen. Bleibt er vernünftig, kann es Pech sein.
+- Schwache Live-Performance dem Pech zuzuschreiben, gegenüber Data-Snooping-Bias oder einem Regimewechsel, bleibt eine Überzeugung ohne Beweis.
+- Strategien aus Machine Learning oder künstlicher Intelligenz sind dem Data-Snooping-Bias ausgesetzt.
+- Die Grundhaltung von Alphacet Discovery ist, den Bias zu verhindern. Theoretisch läuft die Optimierung über alle Regeln und Parameter in einem rückwärts blickenden gleitenden Fenster und nutzt keinerlei ungesehene künftige Daten. In der gezeigten GS-Illustration wurde das so nicht umgesetzt.
+- Der Bias dringt trotzdem ein, wenn bei schwacher Performance eine ganze Modellklasse verworfen und so lange eine neue probiert wird, bis sich das Ergebnis bessert. Sobald Backtests gebaut werden, ist das unvermeidbar.
+- Im GS-Beispiel durfte die Suche nur die verschiedenen Haltedauern optimieren. Das senkt die Gefahr des Data-Snooping-Bias zusätzlich.
+- Turning-Points-Modelle folgen einem Data-Mining-Ansatz nach Chai 2007: alle denkbaren Variablen, die einen Wendepunkt oder Regimewechsel vorhersagen könnten, gehen als Input hinein.
+- Die optimale Haltedauer aus dem Backtest der Handelsstrategie abzuleiten ist mit Data-Snooping-Bias behaftet, weil die Zahl historischer Trades begrenzt sein kann.
+- Bei einer Momentum-Strategie, deren Trades durch Nachrichten oder Ereignisse ausgelöst werden, gibt es dazu keine andere Möglichkeit.
+- Bei einer Mean-Reversion-Strategie gibt es einen statistisch robusteren Weg zur optimalen Haltedauer, der nicht von der kleinen Zahl tatsächlicher Trades abhängt.
+- Ein willkürlicher Stop-Loss-Preis führt einen zusätzlichen justierbaren Parameter ein und lädt damit Data-Snooping-Bias ein.
+- Saisonale Rohstoff-Futures werden typischerweise nur einmal im Jahr gehandelt. Deshalb ist schwer zu sagen, ob die Backtest-Leistung auf Data-Snooping beruht.
+- Um den Wettbewerb zu schlagen, greifen Händler zu immer komplizierteren Modellen, und diese Komplexität lädt den Data-Snooping-Bias ein.
+- Trotz wachsender Komplexität kann die fundamentale Marktineffizienz, die ausgenutzt werden soll, dieselbe bleiben.
+- Mechanische Prognosesysteme klingen aus Vorüberlegungen nur vage plausibel und stützen ihre Überzeugungskraft darauf, dass sie in einer Reihe vergangener Jahre funktioniert haben.
+- Viele Prognosedienste setzen voraus, dass Zeitabstände oder Koinzidenzen, die mehrfach vorgekommen sind oder mühsam durch Versuch und Irrtum ermittelt wurden, künftig in ähnlicher Weise wieder eintreten. Graham nennt das eine Art Pseudowissenschaft.
+- Das CSFB-Werkzeug sucht systematisch viele alternative Spezifikationen durch, nämlich Fensterlänge und Zahl der Standardabweichungen für die Einstiegsgrenzen, und maximiert den simulierten Handelsgewinn statt Maximum Likelihood oder Kleinste Quadrate.
+- Diese Auswahl wird durch den alleinigen Fokus auf In-Sample-Rechnungen untergraben; gesucht ist die Gewinnmaximierung out of sample unter Beachtung von Drawdown-Grenzen, was das Werkzeug in Richtung eines Strategiesimulators schiebt.
+- Je mehr Modelle an denselben Daten getestet werden, desto größer ist die Wahrscheinlichkeit, eine scheinbar gute Anpassung zu finden.
+- Das sind bekannte und oft ignorierte Einzelheiten guter angewandter Statistik.
+- Überspezifität, wo sie unnötig ist, führt zu übergroßer Prognosevarianz, weil ein endlicher Datenbestand kein unendlich teilbares Informationsreservoir ergibt.
+- Je feiner die Daten in verschiedene Gruppen zerschnitten werden, desto weniger Information bleibt über jede Gruppe; sind zwei oder mehr Gruppen für den Untersuchungszweck im Wesentlichen identisch, werden die Daten am besten gepoolt.
+- Ein für alle Aktien gleicher Volumenfußabdruck kann funktionieren, leidet aber unter unnötig großen Ungenauigkeiten, also unter Rauschen oder Fehlervarianz.
+- Die Reversionsmuster des ursprünglichen Pairs-Geschäfts hielten mit ökonomisch ausbeutbarer Häufigkeit und Größe anderthalb Jahrzehnte, bevor Technik und Marktentwicklung eine dramatische Änderung verursachten.
+- Das Tagesmuster von vor zehn Jahren liegt dem heutigen wahrscheinlich nicht nahe; das einfach anzunehmen, wäre unratsam.
+- Box und Luceño werden dahin zitiert, die Sorge um alles sei kontraproduktiv, weil sie zu fortwährendem Basteln an einem korrekt arbeitenden System als Reaktion auf eingebildete Phantome in den Daten führen kann.
+- Wer genug Hypothesen erzeugt, findet allein durch Zufall vielversprechende Muster; alle Kombinationen aus Dow-Aktien, Wochentag und Woche des Jahres liefern mit hoher Wahrscheinlichkeit irgendein verlockendes Muster, etwa dass eine Aktie am ersten Mittwoch der Sommermonate steigt.
+- Eine gute Hypothese braucht einen sachlichen Grund; ein Kauf an jedem zweiten Donnerstag in Monaten, die mit M beginnen, bleibt unsinnig, ganz gleich was die historischen Daten sagen.
+- Kaufen nach einer Schwächephase ist dagegen begründbar, weil Short-Covering und neues Geld von der Seitenlinie den Trade stützen können.
+- David Aronson fand unter mehr als 6.000 getesteten technischen Indikatoren keinen einzigen signifikanten Prädiktor künftiger Marktrenditen.
+- Jede zusätzliche Bedingung verkleinert die Stichprobe; eine Frage mit Monat, Gold und Anleihen zugleich kann über viele Jahre nur etwa drei Treffer liefern und lässt sich kaum verallgemeinern.
+- Muster mit mindestens 20 Vorkommen im Lookback verdienen die größte Aufmerksamkeit; kleines N sieht er sich gelegentlich nur an, um zu prüfen, ob der aktuelle Markt historisch ungewöhnlich ist.
+- Die einfachsten Muster sind tendenziell die robustesten.
+- Systeme, die funktioniert haben, können ganz oder teilweise auf Data Mining beruhen, sodass der wahre Drift wesentlich unter dem geschätzten liegt.
+- Systeme, die tragen, ziehen Kapital an, und das drückt außergewöhnliche Drifts in Richtung der Durchschnittswerte; die Drift nach unten macht einen geschätzten Drift über dem wahren wahrscheinlich.
+- Die Tabelle der XYZ-Schätzer stammt aus einem Abschnitt des größten Bullenmarkts 1982 bis 1997; die Mittel dürften die nahe Zukunft überschätzen, weil Renditen zum Mittel zurückkehren.
+- Die Stichprobe ist notwendigerweise kurz, weil sie durch die verfügbare BioTime-Historie begrenzt ist, und das erhöht die Unsicherheit der Punktschätzer.
+- Computer finden immer Korrelationen der Art, dass der Preis von X in 13 der letzten 14 Jahre am 13. April höher gelaufen ist. Ein Saisonmuster ohne logische Ursache-Wirkung-Beziehung wird nur auf eigenes Risiko gehandelt.
+- Das Phänomen Super-Bowl-Sieger und Aktienmarktrichtung ist eine statistische Koinzidenz, weil keine Ursache-Wirkung-Beziehung besteht. Die Ergebnisse des Super Bowls vom Januar 1998 scheinen einen Rückgang des Aktienmarkts 1998 vorherzusagen.
+- Statistik bestätigt die Vergangenheit und sagt von sich aus nicht voraus. Ein Muster, das in 14 der letzten 15 Jahre wiederkehrte, ist deshalb nicht notwendig gültig.
+- Wenn Computer nur Rohdaten sieben, bleibt die Frage, welche Funde Bedeutung haben.
+- Mit genug magischen Zahlen lassen sich viele Projektionen nachträglich belegen und in die Zukunft fortschreiben. Einige treffen dann ein, wenn das Arsenal groß genug ist.
+- Mindestens 33 Personen im Raum ergeben eine gute Chance, dass zwei denselben Geburtstag haben. Das gemeinsame Datum ist deshalb keine magische Zahl.
+- Best-Case-Beispiele reichen leicht, um physikalische Marktordnungen sich selbst oder anderen zu beweisen. Eine einfache Wahrnehmungsverzerrung überzeugt aus wenigen gut gewählten Beispielen.
+- Übertraining ist das Analogon zum Curve Fitting regelbasierter Handelssysteme. Das Netz merkt sich Feinheiten und Eigentümlichkeiten der Trainingsmenge und generalisiert schlechter auf neue Daten.
 
 ## Funktionsweise
 
@@ -227,6 +309,12 @@ aktualisiert: 2026-11-05
 - Kahneman schreibt 2011 in Thinking, Fast and Slow, Formeln mit gleichem Gewicht für alle Prädiktoren seien oft überlegen, weil Zufälle der Stichprobe sie nicht treffen.
 - Die Prognose der absoluten Renditen kann ungenau sein. Die der relativen Renditen zwischen Aktien ist oft gut genug: Long die oberste Dezile, Short die unterste, und die durchschnittliche Portfoliorendite ist oft positiv.
 - Geht es nur um die Rangfolge, werden je Faktor die Ränge einer Aktie mit dem Vorzeichen der Korrelation zwischen Faktor und erwarteter Aktienrendite multipliziert und über die Faktoren summiert. Die Gleichungen 1.1 und 1.2 entfallen dann.
+- Künstliche Intelligenz lässt sich als Anpassung vergangener Punkte an eine Funktion mit sehr vielen Parametern fassen; dazu gehören neuronale Netze, Entscheidungsbäume und genetische Algorithmen.
+- Mit vielen Parametern lassen sich kleine Muster erfassen, die kein Mensch sieht; sie können Zufallsrauschen sein, das nie wiederkehrt.
+- Sicherungen gegen die Anpassung an flüchtiges Rauschen wirken im Konsumentenmarketing und bei der Kreditkartenbetrugserkennung, weil diese Muster über die Zeit recht stabil sind; in Finanzmärkten wirken sie deutlich schwächer.
+- Eine strengere und rechenintensivere Form ist die gleitende Optimierung. Die Parameter passen sich fortlaufend an die historischen Daten an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
+- Ein Modell ohne freie Parameter hat trotzdem Lookbacks oder Schwellen. Der Autor hält ein Modell ganz ohne sie für unmöglich. Parameterlos heißt, dass alle solchen Größen in einem gleitenden Lookback-Fenster dynamisch optimiert werden. Ein Gewinn-Cap ist dann kein Eingabeparameter, sondern kommt aus dem Modell.
+- Der Vorteil des parameterlosen Modells ist, dass die Gefahr sinkt, an mehrere Eingabeparameter überanzupassen. Die Backtest-Performance sollte der späteren Performance viel näher kommen. Oft ist eine Entscheidung aus einer Art Mittel über verschiedene Parametersätze besser als der eine beste Satz.
 
 ## Voraussetzungen
 
@@ -240,6 +328,8 @@ aktualisiert: 2026-11-05
 - Traf eine dieser Regeln zufällig eine früher entdeckte Regel, war die Aufnahme Zufall; so wurde die volle Zahl der bis zur besten Regel untersuchten Regeln berücksichtigt.
 - Das Ausbleiben statistisch signifikanter Renditen nach Bereinigung um den Data-Mining-Bias unterstreicht, wie wichtig Inferenzmethoden sind, die die verzerrende Wirkung des Data Mining einrechnen.
 - Der Walk-Forward kann als Paper-Trading laufen, besser aber mit echtem Geld bei minimalem Hebel; die meisten Trader sind zufrieden, wenn die Live-Sharpe-Ratio besser als die Hälfte des Backtests ist.
+- Der ultimative Out-of-Sample-Test ist Paper Trading auf wirklich ungesehenen Daten, der verlässlichste Test außer dem echten Handel. Er deckt oft auch Look-ahead-Fehler und operative Fragen auf.
+- Stammt die Strategie aus einer Veröffentlichung und dient der Backtest nur der Nachrechnung, ist die ganze Spanne zwischen Veröffentlichung und eigenem Test ein echtes Out-of-Sample, solange die Parameter des veröffentlichten Modells auf dieser Spanne nicht optimiert werden. Das ist so gut wie Paper Trading.
 
 ## Regeln und Kriterien
 
@@ -257,6 +347,25 @@ aktualisiert: 2026-11-05
 - Die Prognose der absoluten Renditen kann ungenau sein, die der relativen Renditen zwischen Aktien ist oft gut genug: Long das obere Dezil und Short das untere Dezil liefert oft eine positive Durchschnittsrendite des Portfolios.
 - Out-of-Sample-Tests, Cross-Validation und hohe Sharpe Ratios mindern den Bias, nichts davon ist aber so endgültig wie ein Walk-Forward-Test; einfache Modelle sind ein einfaches Heilmittel.
 - CEP-Vertreter entgegnen, sie schürften keine beliebigen Regeln, sondern setzten um, was erfahrene Trader schon als profitabel kennen; der Autor ist davon nicht völlig überzeugt.
+- Ein Anlageschema soll immer auf einem anderen Zeitraum als dem seiner Herleitung getestet werden oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
+- Belastbare Verfahren haben eine ökonometrische oder rationale Grundlage, wenige an Vergangenheitsdaten anzupassende Parameter, nur lineare Regression, sind konzeptionell einfach, und jede Optimierung liegt in einem rückwärts gerichteten Fenster ohne künftige ungesehene Daten.
+- Die Wirkung dieser Optimierung muss fortlaufend an eben diesen künftigen ungesehenen Daten gezeigt werden.
+- Nur ein so eingeschränktes Modell wird auf den knappen historischen Daten getestet; Occams Rasiermesser gilt auch in der Finanzwelt.
+- Als Faustregel setzt der Autor höchstens fünf Parameter ein, einschließlich Einstiegs- und Ausstiegsschwellen, Haltedauer und Lookback gleitender Durchschnitte.
+- Auch qualitative Entscheidungen können den Bias aufnehmen, wenn sie durch wiederholtes Backtesten auf demselben Datensatz getroffen werden: Einstieg zum Open oder zum Close, Halten über Nacht, Large Caps oder Mid Caps. Sie können den Backtest verbessern und vorwärts trotzdem nicht optimal sein.
+- Die aus Erfahrung, nicht aus einer Literaturdurchsicht, angesetzte Zahl der Datenpunkte für die Parameteroptimierung ist 252 mal die Zahl der freien Parameter. Ein Tagesmodell mit drei Parametern braucht demnach mindestens drei Jahre täglicher Preise.
+- Ein Drei-Parameter-Modell, das die Position jede Minute aktualisiert, braucht nach derselben Faustregel mindestens 252/390 Jahr, etwa sieben Monate, einminütiger Backtestdaten.
+- Sieben Monate minutenweiser Daten helfen einem Tagesmodell nicht über die Zahl der Tage hinaus: effektiv bleiben etwa 7 mal 21 gleich 147 Punkte, weit zu wenig für ein Drei-Parameter-Modell.
+- Die Historie wird geteilt. Parameter und qualitative Entscheidungen werden auf dem älteren Trainingsset optimiert, das Modell auf dem jüngeren Testset geprüft. Die Teile sollen ungefähr gleich groß sein. Reichen die Trainingsdaten nicht, soll das Testset mindestens ein Drittel des Trainingssets umfassen. Die Mindestgröße des Trainingssets folgt aus der 252-Faustregel.
+- Der Parametersatz des ersten Abschnitts ist nur selten auch im zweiten optimal. Die Performance im zweiten Abschnitt soll wenigstens vernünftig sein. Sonst steckt der Bias im Modell, und ein Gegenmittel ist, das Modell zu vereinfachen und Parameter zu streichen.
+- Bedingungen, Nebenbedingungen und Parameter werden gestrichen, solange die Performance auf dem Testset nicht wesentlich sinkt, auch wenn das Training schlechter wird. Nichts darf hinzugefügt oder so justiert werden, dass das Testset besser wird: dann wäre das Testset zum Trainingsset geworden, und der Bias kann zurückkehren.
+- Ist der Satz auf das Minimum reduziert und ändern kleine Variationen die Out-of-Sample-Performance nicht drastisch, kann das Kapital über verschiedene Parameterwerte und Bedingungssets verteilt werden. Dieses Mitteln hält die echte Performance näher am Backtest.
+- Nach der Optimierung werden die Parameter und kleine qualitative Merkmale variiert. Fällt die Performance so stark, dass jeder Satz außer dem optimalen inakzeptabel ist, leidet das Modell sehr wahrscheinlich unter Data-Snooping-Bias.
+- Ein Weg, dieses Problem zu mildern, ist, etwas andere Ein- und Ausstiegsdaten zu prüfen und zu sehen, ob die Profitabilität hält.
+- Zusätzlich sollen nur Trades berücksichtigt werden, deren Saisonalität ökonomisch Sinn ergibt. Die Benzin- und Erdgas-Trades erfüllen das.
+- Fundamentgetriebene Muster geben mehr Vertrauen. Alle relevanten Fundamentaldaten jedes Marktes zu kennen, ist unpraktisch.
+- Ein Cluster historisch zuverlässiger Trends mit ähnlichen Ein- oder Ausstiegsdaten senkt die Chance einer statistischen Abirrung und impliziert wiederkehrende Fundamentalbedingungen, die den Markt vermutlich wieder treffen, in irgendeinem Grad und mehr oder weniger zeitgerecht.
+- Mehr Beobachtungen sind generell besser, aber für manche Zwecke ist die moderne Geschichte praktischer. Stichprobengröße und die Stichprobe selbst müssen zum Zweck passen. Beides darf willkürlich gewählt werden, aber nur von jemandem, der die Folgen kennt.
 
 ## Risiken und Grenzen
 
@@ -277,6 +386,9 @@ aktualisiert: 2026-11-05
 - Ohne diesen Schutz bleibt als Schutz nur eine anspruchsvolle Form des Out-of-Sample-Tests mit drei Datensätzen, Training, Test und Evaluation.
 - Darf die Suche die Komplexität einer Regel optimieren, steigt die Zahl der betrachteten Regeln stark, und damit die Chance, dass die beste Regel überangepasst ist; das ist ein Beispiel für Data-Mining-Bias.
 - Die Beispiel-Backtests optimieren Parameter und messen die Leistung oft auf denselben In-Sample-Daten und blähen die Ergebnisse damit auf.
+- Wer jede Position mit dem Kehrwert der Volatilität gewichtet, muss das beste Lookback-Intervall und die Frequenz der Volatilitätsmessung festlegen. Das führt Data-Snooping-Bias ein.
+- Neuronale Netze sind komplex, grenzen ans Curve Fitting, und viel Aufwand kann darauf gehen, nur vorherzusagen, ob ein Markt morgen höher oder tiefer steht, mit etwa 55 Prozent Genauigkeit.
+- Ein übertrainiertes Netz arbeitet auf der Trainingsmenge gut und auf einer Out-of-Sample-Testmenge und später im echten Handel schlecht.
 
 ## Beispiele
 
@@ -290,6 +402,17 @@ aktualisiert: 2026-11-05
 - Greenblatts Magic Formula rankt Aktien nach Kapitalrendite und Earnings Yield, kauft die 30 bestplatzierten und hält sie ein Jahr; die APR betrug 30,8 Prozent von 1988 bis 2004 gegen 12,4 Prozent des S&P 500.
 - Ein neuronales Netz mit etwa 100 Knoten kann jede Zeitreihe mit einer fantastischen Sharpe Ratio anpassen, weil die Zahl der In-Sample-Parameter proportional zur Knotenzahl ist, und hat wegen Data-Snooping-Bias wenig oder keine Prognosekraft.
 - Eine annualisierte Backtest-Rendite von 30 Prozent bei einer Sharpe Ratio von 0,3 und zwei Jahren maximaler Drawdown-Dauer ist wahrscheinlich Data-Snooping, und die lange Dauer macht das Bestehen einer Cross-Validation unwahrscheinlich.
+- Marshall, Cahan und Cahan (2008) wandten über 7.000 Handelsregeln aus fünf Familien, Filterregeln, gleitende Durchschnitte, Unterstützung und Widerstand, Channel-Breakouts und On-Balance-Volume, auf 15 große Rohstoffmärkte von 1984 bis 2005 an.
+- Mit zwei Bootstrap-Verfahren und nach Berücksichtigung des Data-Snooping-Bias waren diese Regeln für sich genommen nicht profitabel, trotz ihrer weiten Verbreitung.
+- Barras, Scaillet und Wermers (2010) untersuchten 2.076 US-Publikumsfonds von 1989 bis 2006 und fanden nach Bereinigung um den Data-Snooping-Bias, dass die Zahl der Fonds mit fähigen Managern, deren aktive Rendite die Kosten überstieg, statistisch von null nicht unterscheidbar war.
+- Der Anteil fähiger Manager fiel in dieser Studie von 14,40 Prozent im Jahr 1989 auf 0,60 Prozent im Jahr 2006.
+- Die Autoren führen die Verschiebung auf einen Zuwachs unfähiger Manager zurück, die dennoch hohe Gebühren in Fonds mit hohen Kostenquoten verlangten.
+- Im GLD-GDX-Paar mit Einstieg bei 2 und Ausstieg bei 1 Standardabweichung liegt die Sharpe Ratio im Training bei etwa 2,3 und im Test bei etwa 1,5. Der Autor hält die Strategie damit für frei von Data-Snooping-Bias. Einstieg bei 1 und Ausstieg bei 0,5 heben sie auf etwa 2,9 und etwa 2,1.
+- Oft senkt die Optimierung auf dem Training die Performance auf dem Test. Dann wird ein Satz gewählt, der auf beiden Mengen gut ist, nicht unbedingt der beste auf dem Training.
+- Brasiliens Aufstieg zum großen Sojaproduzenten 1980 war ein Hauptfaktor für die fast 180-Grad-Umkehr der Handelsmuster dieses Marktes gegenüber den 1970ern.
+- Sich allein auf die deflationären Muster von 1985 bis 1991 zu stützen, kann in einem inflationären Umfeld schaden. In historischen Übergängen kann die Relevanz jüngerer Muster nachhinken.
+- Forscher nahmen die Daten der schlimmsten Stürme von 1940 bis 1964 und rechneten die prozentuale Änderung des Dow Jones Industrial Average von 10 Tagen vor bis 10 Tage nach Sturmbeginn. Der Dow zeigt einen statistisch signifikanten Rückgang von 2 Tagen vor dem Sturm bis 3 Tage danach. Bei Neumond oder Vollmond ist der Effekt noch verstärkt. In einem großen Teil dieser Zeit war der Aktienmarkt aber schon in einem Bärenmarkt mit Abwärtsneigung.
+- Die Sonneneruption vom 5. bis 13. März 1989 war die größte in diesem Jahrhundert aufgezeichnete und größer als alle von Nelson berichteten Stürme. Soweit Tharp es sagen kann, hatte sie keinerlei Wirkung auf die Märkte.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -300,6 +423,8 @@ aktualisiert: 2026-11-05
 - White verwendet in A Reality Check for Data Snooping den Begriff Data Snooping in der Bedeutung von Data-Mining-Bias, wie das Buch den Begriff benutzt.
 - Hsu und Kuan verwenden Data Snooping so, wie Aronson Data Mining verwendet, und justieren den Data-Mining-Bias mit einer Fassung von Whites Reality Check, ohne die von Wolf und Romano vorgeschlagenen Erweiterungen.
 - Hansen kommentiert Whites Reality Check und legt einen Test auf überlegene Prognosefähigkeit vor, A Test for Superior Predictive Ability, Journal of Business and Economic Statistics 23 (2005), Seiten 365–380.
+- Nach Kurzweil sollen Maschinen eines neuen Hedgefonds Milliarden Markttransaktionen auf Muster prüfen, die Menschen nie sehen würden, zitiert nach Duhigg 2006; der Autor bleibt bei Handel auf Basis künstlicher Intelligenz skeptisch.
+- Ein Chaos-Theoretiker sagte Tharp, aus Vergangenheitsdaten lasse sich keinerlei Erwartungswert entwickeln. Tharps Annahme, jedes Konzept mit positivem Erwartungswert sei handelbar, bleibt selbst eine Annahme.
 
 ## Eigene Erkenntnisse
 
@@ -343,6 +468,28 @@ aktualisiert: 2026-11-05
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-011-p144-p163|S. 144–163]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 180–199 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-014-p180-p199|S. 180–199]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 590–609 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-032-p590-p609|S. 590–609]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 58–77 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-004-p058-p077|S. 58–77]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 153–172 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-009-p153-p172|S. 153–172]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 172–191 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-010-p172-p191|S. 172–191]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-005-p077-p096|S. 77–96]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 101–116 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-008-p101-p116|S. 101–116]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 179–198 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-013-p179-p198|S. 179–198]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 742–761 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-040-p742-p761|S. 742–761]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
 
 ## Verwandte Themen
 

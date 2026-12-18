@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/18 - Positionsmanagement/18 - Positionsmanagement|18 - Positionsmanagement]]"
 weitere_hauptthemen: []
 unterthema: "Positionsgröße"
@@ -10,45 +10,57 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Fixed Risk
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Das lineare Modell berücksichtigt das Geld auf dem Konto nicht und riskiert immer denselben Geldbetrag.
 
 ## Kernaussagen
 
+- Tom Basso handelt ein Portfolio von Instrumenten zu festgesetzten Risikogrenzen als Prozentsatz des Eigenkapitals und hält das anfängliche Risiko auf diesen Grenzen.
+- Das laufende Risiko bleibt ein fester Prozentsatz des Eigenkapitals, zusammen mit der laufenden Volatilität.
+- Dadurch weiß er, wie stark das Portfolio über Nacht schwanken kann, und das liegt innerhalb der Grenzen, bei denen er schlafen kann.
+- Der Stop hängt nur indirekt am Risiko, außer das Risiko ist zu groß, um überhaupt eine Position einzugehen. Das Risiko steuert er im Money Management.
 
 ## Funktionsweise
 
+- Es wird kein Prozentsatz des Vorhandenen riskiert, sondern ein fester Betrag, sodass der Prozentsatz je Trade sich verändert.
+- Das Risiko wird nur einmal im ersten Trade in Abhängigkeit vom Kapital bestimmt; der danach festgelegte Betrag je Trade bleibt künftig konstant.
+- In einer Verlustserie stellt dieser konstante Betrag jedes Mal einen höheren Risikoprozentsatz dar, weil der Kontostand sinkt.
+- In einer Gewinnserie sinkt der Prozentsatz, den jeder Trade am Kontokapital ausmacht, weil der Betrag konstant bleibt.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Das Modell wird vor allem für Entnahmekonten genutzt, bei denen Gewinne regelmäßig abgezogen werden und das Konto in jeder Periode auf das Anfangskapital zurückgesetzt wird, damit nicht viel Geld beim Broker liegt.
 
 ## Regeln und Kriterien
 
 
 ## Risiken und Grenzen
 
+- Der große Nachteil gegenüber dem Exponentialmodell ist, dass der Zinseszinseffekt nicht genutzt werden kann.
 
 ## Beispiele
 
 
 ## Unterschiedliche Quellenpositionen
 
+- In diesem Abschnitt ist das feste Risiko ein konstanter Geldbetrag, dessen Prozentsatz am Konto sich mit dem Kontostand ändert, und nicht ein fester Prozentsatz des Eigenkapitals.
 
 ## Eigene Erkenntnisse
 
 
 ## Quellen und Fundstellen
 
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 
 ## Verwandte Themen

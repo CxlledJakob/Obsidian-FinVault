@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Lower Low
@@ -19,6 +19,7 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Das isolierte Pivot-Tief ist die Drei-Kerzen-Umkehr, bei der die mittlere Kerze sowohl ein tieferes Tief als auch ein tieferes Hoch als die Nachbarn zeigt.
+- Im Abwärtstrend liegen die Täler immer tiefer, als Teil einer Serie abnehmender Impulse und Korrekturen.
 
 ## Kernaussagen
 
@@ -39,6 +40,32 @@ aktualisiert: 2026-10-30
 - Beim 15-Minuten-EUR/USD wurde ein Schwungtief genommen, was gewöhnlich den Abschluss der Korrektur signalisiert, und der Kurs machte ein neues Tief unter dem Beginn der Korrektur.
 - Beim 60-Minuten-Mini-Dow, dessen Überlappungen eine Korrektur im Aufwärtstrend nahelegten, entstand statt eines neuen Hochs ein starkes neues Tief.
 - Die Überlappung beim Philadelphia Gold and Silver Index warnte, dass kein Bärentrend zu neuen Tiefs lief, und der Markt handelte nicht unter das Tief des vorherigen Trends.
+- Eine Serie fallender Tiefs war bei D noch intakt; das Umkehrsignal lag deshalb bei E und nicht bei D.
+- Entwickelt sich das Zyklushoch kurz nach dem Zyklustief, ist der Aufwärtsteil schwach, die Stärke liegt auf der Abwärtsseite, und jedes Zyklustief liegt normalerweise tiefer als das vorige.
+- Für die Identifikation von Zyklen ist der Abstand zwischen den Tiefs wichtig, nicht ob aufeinanderfolgende Tiefs höher oder tiefer als der Vorgänger liegen.
+- In einem vollkommenen Abwärtstrend fällt jeder Rückgang auf ein tieferes Tief als der vorige Rückgang.
+- Vollkommene Muster aus tieferen Tiefs und tieferen Hochs sind an den Finanzmärkten nicht häufig.
+- Ein neuer Tiefpunkt unter dem vorigen Stützpunkt, hier einen Punkt darunter, bestätigt die bärische Position und legt weiteres Verkaufen auf späteren Rallyes nahe, wenn die Linie noch nicht voll ist.
+- Der Bruch in neues Tiefgebiet bestätigt die vorigen Schwächeanzeichen.
+- Verkürzen sich die Abwärtsstöße, flachen die Böden ab und nimmt die Rate des Rückgangs ab, warnt das bei vergleichsweise hohem Volumen vor einem möglichen kleineren Wendepunkt, auch wenn der Bruch der vorigen zyklischen Tiefs vom Haupttrend her bärisch bleibt.
+- Nur geringer Abwärtsfortschritt am zweiten Tag trotz schwerer Umsätze von 3.300.000 Aktien zeigt Widerstand und mögliches Kaufen substanzieller Interessen.
+- Unterstützung etwa zwei Punkte über dem vorigen Tief, bei Volumen, das auf der Abwärtsseite ausläuft, spricht noch nicht für den sofortigen Bruch. Geht der Preis danach auf erhöhtem Volumen unter die alte Stützlinie, stehen die Chancen auf einen tieferen Markt.
+- Ein Fall auf 58 oder 55 trüge Bethlehem durch die früheren Stützen bei 60 bis 59 auf ein neues Tief.
+- Das Tief bei 46 liegt unter dem vorherigen Tief von 48; es wird als absichtlicher Shake-out gelesen, weil die folgende Erholung deutlich mehr als die Hälfte des Verlusts auslöscht.
+- Stetig sich senkende Böden, 48, dann 46, dann 45, zeigen praktisch keine Unterstützung.
+- U.S. Steel fällt nach der schwachen Erholung auf 115 in neues Tiefgebiet bei 109 und später im Juni auf 84.
+- Nach zwei Rally-Versuchen auf 78 geht der dritte Anlauf durch die alte 75er-Linie bis auf das tiefe volle Niveau 63 Anfang Oktober.
+- Der Rückgang von der 70er-Formation bleibt 1 Punkt hinter der Anzeige und stoppt auf der vollen Zahl bei 64.
+- Im Bereich 73 bis 80 sinken die Böden des Durchschnitts von 75 auf 74 und dann auf 73.
+- Auf die Rally zu 84 folgt ein Einbruch auf ein neues Tief bei 72.
+- Der Rückgang läuft von 293 bis auf wenige Punkte an das kritische Niveau 290 heran.
+- Der erste schlimme Bruch Anfang Oktober bringt den Durchschnitt auf 273, und die Formation der folgenden Erholung bleibt sehr kurz.
+- Die Panik kulminierte bei 165, zwei Punkte neben dem aus der 299er-Linie angezeigten Ziel 167.
+- Die 40-Minuten-Verkaufswelle ist seit dem Tief bei 10105 die erste mit einem tieferen Tief und verliert nur 5/32.
+- Nach der schwachen Rally auf 10114 macht der Markt ein weiteres tieferes Tief; es gibt keinen Grund anzunehmen, 10105 werde nicht getestet oder ausgespült.
+- Um 13:53 fällt der Markt auf ein neues Tief im Chart; beobachtet wird, wie viel zusätzlicher Verkauf noch kommt.
+- Trotz schwerem Volumen und der größten Abwärtswelle seit 10105 liegt dieses Tief nur 3/32 darunter.
+- Am 19. Juni unterschreitet Welle drei den Boden von Welle eins, Welle fünf macht dagegen kein neues Tief.
 
 ## Funktionsweise
 
@@ -56,12 +83,20 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Position 4 wegen anhaltenden Fallens verlangt eine Serie tieferer Tiefs zusammen mit tieferen Hochs auf den aufeinanderfolgenden kleinen Moves, auch ohne klare vorherige Distribution.
+- In einer Trading Range zeigt die Unfähigkeit zu rallyen die Wahrscheinlichkeit eines kleinen Moves abwärts durch das vorherige Unterstützungsniveau und damit Position 3.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Der Abwärtstrend im Facebook-Chart war durch drei tiefere Tiefs definiert, markiert als 1, 3 und 5.
+- Drei 33er im Figure Chart sagen einen Dip zurück auf 30 voraus.
+- Die letzte Phase des Falls von D ist steil und schafft die Möglichkeit einer überverkauften Lage, wenn der Preis ein früheres Unterstützungsniveau trifft. Bei G wird die Position 3 zum Streichen vorbereitet, aber noch nicht gestrichen; das Volumen ist auf dem Fall eher scharf gestiegen.
+- Die Preisaktion im Baumwollchart dreht sich um tiefere Tiefs und tiefere Hochs an den Achsenlinien A und C.
+- Vom Hoch bei 71 Cent fiel der Kontrakt schnell auf 62,50 im November 2003.
+- Der Abverkauf am 29. April ist zu tief für einen Spring, und nach der Zone am rechten Rand, in der die Verkäufer den Kauf absorbierten, liefen die Preise weiter nach unten.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -75,5 +110,15 @@ aktualisiert: 2026-10-30
 - A Complete Guide to Volume Price Analysis.pdf, S. 96–115 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-006-p096-p115|S. 96–115]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 419–438 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-023-p419-p438|S. 419–438]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 63–82 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-006-p063-p082|S. 63–82]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-004-p058-p077|S. 58–77]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

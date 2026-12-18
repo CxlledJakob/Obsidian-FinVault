@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-17
 ---
 
 # Signaldefinition
@@ -26,6 +26,7 @@ aktualisiert: 2026-11-01
 - Eine Regel verwandelt Eingaben aus einer oder mehreren Zeitreihen in eine Ausgabe aus +1 und −1, die Long und Short im S&P 500 anzeigen. Definiert wird diese Verwandlung durch mathematische, logische oder Zeitreihen-Operatoren.
 - Die in der Fallstudie geprüften Regeln fallen in drei Themen der technischen Analyse: Trends, Extremwerte und Übergänge sowie Divergenz.
 - Die allgemeinste Form eines Indikatorausdrucks in der Scripting-Sprache ist Indicator gleich Operator(Argument1, Argument2, bis Argumenti), wobei i die Zahl der vom Operator verlangten Argumente ist.
+- Der Lookback oder die Formationsperiode ist die Historie, mit der Momentum gemessen und das Momentum-Portfolio ausgewählt wird.
 
 ## Kernaussagen
 
@@ -37,6 +38,27 @@ aktualisiert: 2026-11-01
 - Das Signal der VX-Kalenderspread-Strategie ist das Verhältnis aus Back- und Front-Kontrakt.
 - Gleitender Durchschnitt und Standardabweichungen dieses Verhältnisses verwenden einen Lookback von 15 Tagen.
 - Das Signal der ES-VX-Strategie ist die Abweichung des Portfoliowerts um mindestens eine Standardabweichung der Residuen, die im Trainingsset bestimmt wurden.
+- Im Beispiel der verrauschten Reihe signalisiert der Cuscore bis Zeitpunkt 15 eine hohe Wahrscheinlichkeit einer Trendzunahme und eine oder zwei Perioden später praktische Sicherheit.
+- Die modifizierte Cuscore-Statistik lautet Q als Summe der Terme (yt minus β̂t mal t) mal t, wobei β̂t der geschätzte aktuelle Steigungskoeffizient ist.
+- In den Beispielen mit konstantem bekanntem Trend wurde der Koeffizient β im Cuscore auf 1,0 gesetzt; Finanzreihen liefern diese Änderungsrate nicht fertig mit.
+- Liegt keine Steigungsänderung vor, ist Q identisch null; der Wendepunkt im Cuscore zeigt das Eintreten der Änderung.
+- Wird statt der wahren Steigungen durchgehend 1,0 unterstellt, zeigt der Cuscore zusätzlich, dass die Reihe mit kleinerer Steigung als unterstellt beginnt und zu einer größeren wechselt.
+- Katastrophenbewegungen werden fünf Zeitschritte nach Beginn identifiziert, und die Trendschätzung schließt mindestens die fünf jüngsten Beobachtungen aus.
+- Der Cuscore für das Ende sucht einen Spike in der Gegenrichtung des Katastrophenaufbaus, und ein Spike darf eine oder zwei Perioden umfassen.
+- Die lokale Steigung β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4) zeigt die Änderung ohne die Trägheit des EWMA-Cuscore, verschlechtert sich bei bescheidenem Rauschen aber erheblich.
+- Eine Analysemethode hat die Form: Wenn A geschieht, dann ist B wahrscheinlich.
+- Märkte haben viele Dimensionen; mehrere Analysemethoden sollen einen Trade bestätigen.
+- Alles zuerst an historischen Daten und danach im Markt mit echtem Geld testen.
+- Märkte ändern sich; man braucht verschiedene Werkzeuge für Bullenmärkte, Bärenmärkte und Übergangsphasen sowie eine Methode, diese Lagen zu unterscheiden.
+- Der ernsthafte technische Analyst sucht das Kräfteverhältnis von Bullen und Bären und setzt auf die stärkere Gruppe; sind beide etwa gleich stark, bleibt er draußen, bis einigermaßen klar ist, welche Seite gewinnt.
+- Jeder Preis ist ein momentaner Wertkonsens, und Preise sowie Volumen samt ihren Indikatoren spiegeln das Mengenverhalten.
+- Das System oder die Methodik des Tradingplans erzeugt die Kauf- und Verkaufssignale.
+- Die Regeln legen fest, was der Preis tun muss, um das endgültige Signal für den Markteinstieg zu geben, in welchem Bereich auf den Trigger gewartet wird und wie der Preis sich bewegen muss, bevor er die Zone erreicht.
+- Die Definition des Einstiegstriggers gehört mindestens in die Strategie, neben Kontextanalyse, Marktstruktur, Handelszonen, Szenarioprognose und Trade-Arten.
+- Auf H4, täglich und wöchentlich heißt Geduld, die Kerzen sich entwickeln zu lassen, bevor ausgeführt wird.
+- Der Einstieg wird nicht vorweggenommen; gewartet wird, bis das Signal voll entwickelt ist.
+- Wie ein Scharfschütze wird gewartet, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abgedrückt.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser; zweifelhafte Ausführungen sind das Produkt der Ungeduld.
 
 ## Funktionsweise
 
@@ -102,6 +124,39 @@ aktualisiert: 2026-11-01
 - Das Handelssignal eines Kalenderspreads hängt im Modell nicht vom Spot ab, nur von der Rollrendite. Der Z-Score wird auf diese Rollrendite gebildet, mit einem Lookback gleich ihrer Halbwertszeit von etwa 36 Tagen.
 - Ist dieser Z-Score positiv, wird die Ausgangsposition long fern und short nah umgekehrt. Ist er nicht endlich, ist die Position null.
 - Im ungleichen Währungspaar bleibt das Signal der negative Z-Score des Portfoliomarktwerts über 20 Tage, während die Hedge Ratio selbst aus 250 Tagen kommt.
+- Positives absolutes Momentum liegt vor, wenn die Überschussrendite, Rendite minus Treasury-Bill-Satz, über die letzten 12 Monate über null liegt, und negatives, wenn sie darunter liegt.
+- Für den S&P 500 heißt ein positives Signal, investiert bleiben, und ein negatives Signal, in den Barclays US Aggregate Bond Index zu wechseln.
+- Das relative Signal wählt den besseren von S&P 500 und ACWI ex-US nach der Performance des letzten Jahres.
+- Das GEM-Signal investiert in den so gewählten Index, wenn er die US-Treasury-Bills geschlagen hat, und sonst in US-Aggregate-Anleihen.
+- Das Vorzeichen der 12-Monats-Überschussrendite des S&P 500 bestimmt den Trend aller verwendeten Aktienindizes.
+- Beide Signale werden jeden Monat neu berechnet, ohne den letzten Monat auszulassen.
+- Absolutes Momentum ist positiv, wenn die Überschussrendite, Assetrendite minus Rendite der Treasury Bills, über die Formationsperiode positiv ist. In diesen Zeiten wird eine Long-Position in den gewählten Assets gehalten.
+- Wird die Überschussrendite negativ, wird das Asset verlassen und in 90-Tage-US-Treasury-Bills gewechselt, bis das absolute Momentum wieder positiv ist.
+- Die Positionen werden monatlich neu bewertet und angepasst.
+- Dual Momentum Sector Rotation ist vollständig in Aktiensektoren, solange absolutes Momentum keinen Abwärtstrend des US-Aktienmarktes anzeigt, und wechselt dann das gesamte Vermögen in den Barclays Capital U.S. Aggregate Bond Index. Die Sektoren selbst werden nach relativer Stärke gleichgewichtet ausgewählt.
+- Global Balanced Momentum wählt auf der Festzinsseite das über die Lookback-Periode stärkste Instrument aus Long Treasuries, globalen Staatsanleihen, US-High-Yield und 90-Tage-Treasury-Bills. Dieselbe Regel kann bei schwachen Aktien auch den Aktienanteil dorthin legen.
+- Das Absolute-Momentum-Signal verlangt nur zu prüfen, ob die Renditen gegenüber Treasury Bills im vorangegangenen Jahr gestiegen oder gefallen sind.
+- Die ersten Regeln für Paare sind mathematische Ausdrücke des sichtbaren Spread-Bildes, ohne einen erklärenden Prozess.
+- Für einen Spread von minus 2 bis 6 Dollar, wie CAL gegen AMR, lautet das Signal: die Wette eingehen, wenn der Spread 4 Dollar ist, und sie auflösen, wenn er 0 Dollar ist.
+- Das Paarsignal lautet: die niedriger notierte Aktie kaufen und die höher notierte leerverkaufen, wenn der Spread weit ist, und die Positionen auflösen, wenn der Spread sich schließt.
+- Regel 2 ändert das Signal am engen Spread: nicht auflösen, sondern Long und Short umkehren, sodass immer eine Position offen ist.
+- Regel 3 definiert ein zweites Signal: eine weitere Wette auf die Schrumpfung, sobald der Spread auf 6 Dollar steigt.
+- Die Grundwette ist die Konvergenz, nachdem die Preise eines historisch ähnlichen Paares auseinandergelaufen sind.
+- Ein A-Trade ist ein selbst definiertes Setup mit hoher Wahrscheinlichkeit eines exzellenten Trades. Kerry Lovvorn 2012: Wer seinen A-Trade nicht kennt, hat im Markt nichts zu suchen. Perfekt garantiert keinen Gewinn, meint aber einen starken positiven Erwartungswert und ein Muster, das man schon gehandelt hat und das sich vertraut anfühlt.
+- Elders A-Trades sind eine Divergenz zusammen mit einem falschen Bruch, oder ein Rücksetzer zur Value Zone. Sieht er keinen A-Trade, griff er früher zu B-Trades und an sehr ruhigen Tagen zu C-Trades. Die Frage, ob dies ein A-Trade ist, steht seitdem auf dem Bildschirm. Die Zahl der Nicht-A-Trades sank, und die Equity-Kurve stieg steiler.
+- Die Kaufnote lautet (Hoch minus Kaufkurs) geteilt durch (Hoch minus Tief). Beispiel: Hoch 20 Dollar, Tief 19 Dollar, Kauf 19,25 Dollar, Note 75 Prozent. Über 50 Prozent ist sehr gut. 100 Prozent ist der tiefste Tick des Tages und nicht einzuplanen. 0 Prozent ist der höchste Tick und die Mahnung, keine ausreißenden Kurse zu jagen.
+- Die Verkaufsnote lautet (Verkaufskurs minus Tief) geteilt durch (Hoch minus Tief). Beispiel: Hoch 20 Dollar, Tief 19 Dollar, Verkauf 19,70 Dollar, Note 70 Prozent. Über 50 Prozent ist sehr gut, also die obere Hälfte der Bar. 0 Prozent ist der Verkauf am tiefsten Tick und die Mahnung, früher zu verkaufen statt zu paniken.
+- Die Tradenote lautet (Verkauf minus Kauf) geteilt durch (Kanalhoch minus Kanaltief) am Einstiegstag. Ein Kanal, der 90 bis 95 Prozent der Preise der letzten 100 Bars enthält, begrenzt die normale Bewegung. Zulässig sind Kanäle parallel zum EMA, Autoenvelope, Keltner oder ATR, solange die Wahl gleich bleibt. 30 Prozent oder mehr der Kanalhöhe sind ein A-Trade. Auf das Maximum zu schießen, ist sehr gefährlich.
+- ADSK am 10. Februar 2014: Hoch 52,49 Dollar, Tief 51,75 Dollar, oberer Kanal 53,87 Dollar, unterer 47,61 Dollar, Kauf 51,77 Dollar, Kaufnote 97 Prozent. Verkauf am Donnerstag bei Hoch 54,49 Dollar und Tief 53,39 Dollar zu 53,78 Dollar, Verkaufsnote 35 Prozent, Tradenote 32 Prozent. Unter 400 Dollar Gewinn auf 200 Stück, aber 32 Prozent des Kanals sind ein A.
+- Die bullische Divergenz ist vollständig, wenn das MACD-Histogramm nach roten Bars auf der ersten blauen Bar nach oben tickt und der Schluss über dem Bruchniveau liegt. Ein Histogrammgebiet, das null nicht nach oben kreuzt, ist ein einziger Boden.
+- System und Strategie werden gleichbedeutend benutzt. Beide meinen einen Trade-Plan. Im September 2013 waren drei Systeme aktiv, nummeriert 1, 4 und 7. Die fehlenden Nummern sind aufgegebene Strategien. Eine Idee außerhalb der drei Systeme ist kein Signal.
+- Der Scanner definiert kein Einstiegssignal. Er markiert nur, dass Teil C einer möglichen Divergenz beginnt. Einstieg, Ziel und Stop schreibt der Händler selbst, nachdem er das Vollständigkeitsniveau bestimmt hat.
+- Ein handelbares Signal der Strategie „false breakout with a divergence“ ist ein Trade-Apgar von 7 oder höher ohne eine Zeile mit null. Darunter wird die Aktie verworfen.
+- Weekly Impulse: null bei Rot, eins bei Grün, zwei bei Blau auf dem Wochenchart. Rot verbietet den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot bedeutet, die Bären Kraft verlieren, und ist eine gute Kaufzeit. Der Daily Impulse nutzt dieselben Schwellen.
+- Der Tagespreis erhält null über dem Wert, eins in der Value-Zone und zwei unter dem Wert.
+- Der False Breakout erhält null, wenn keiner vorliegt, eins, wenn er schon geschehen ist, und zwei, wenn er kurz bevorsteht.
+- Perfection erhält null, wenn keine der zwei Zeitebenen perfekt aussieht, eins, wenn nur eine, und zwei, wenn beide. Für den Einstieg muss mindestens eine Zeitebene ein perfektes Muster der Strategie zeigen.
+- Diese fünf Fragen gelten für dieses eine System. Andere Systeme brauchen einen anderen Test. Eine rote Antwort kann um den Preis ergänzt werden, ab dem sie auf Gelb oder Grün springt; erst dieses Niveau hebt den Score.
 
 ## Risiken und Grenzen
 
@@ -148,5 +203,14 @@ aktualisiert: 2026-11-01
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 457–476 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-025-p457-p476|S. 457–476]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 119–138 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-009-p119-p138|S. 119–138]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 138–143 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-010-p138-p143|S. 138–143]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 96–115 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-006-p096-p115|S. 96–115]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-002-p020-p039|S. 20–39]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
+- The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 
 ## Verwandte Themen

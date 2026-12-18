@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Seitwärtsmarkt
@@ -20,6 +20,8 @@ aktualisiert: 2026-11-05
 
 - Ein Seitwärtsmarkt, auch Balancing-, Bracket-, range-bound- oder Trading-Markt, besteht aus mehreren Tagen mit überlappenden Ranges.
 - Ein Bracket-Markt ist ein Markt in Balance: die aktuelle Information ist aufgenommen, langfristige Käufer und Verkäufer teilen ein Wertempfinden, und der Markt wartet auf neue Information.
+- In einer Trading Range stoppen die meisten Rallyes ungefähr am selben Hoch, und die Rückgänge laufen ungefähr am selben Tief aus.
+- Neben Bullenmarkt und Bärenmarkt wird ein Trading-Range-Markt als dritter Primärtrend angenommen.
 
 ## Kernaussagen
 
@@ -64,6 +66,53 @@ aktualisiert: 2026-11-05
 - Die dismal years der USA sind ein Seitwärtsmarkt über 17 Jahre, im Text 1964–1982 und in der Tabelle 1964–1981, und zugleich der Testfall für Niedriginflation.
 - Dort erklärt die Steigung der Zinskurve etwa 15 Prozent der Einjahres-Aktienrendite, t = −3,01; der ISM erklärt sie nicht nutzbar, t = −0,79 und adjustiertes R² 0,08.
 - Die These lautet, der Zyklus zähle in Trading-Range- und Niedriginflationsmärkten deutlich mehr; die dismal years bestätigen das für die Zinskurve.
+- Neben Aufwärts- und Abwärtstrend gibt es den seitwärts oder horizontalen Trend.
+- Ein Seitwärtsmarkt ist gewöhnlich range-bound.
+- Abbildung 5.14 kennzeichnet am Nikkei von Anfang 1980 bis Anfang 1997 solche Abschnitte als No Trend.
+- Beim Einordnen hilft der Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
+- Im säkularen Bullenmarkt wird aus einem normalerweise konjunkturgebundenen Bärenmarkt des Vierjahreszyklus gelegentlich ein Trading-Range-Markt.
+- Choppy, richtungsloser Handel löst Frustration aus und damit Trades, die mit dem Markt quitt werden sollen.
+- Erfolgreiche Trades in den choppy Bedingungen eines zurückliegenden Monats waren selektiver, geringer an der Zahl und nahe den Rändern der Trading-Ranges.
+- Sie wurden kürzer gehalten, um Ausbrüche, Fehlausbrüche oder Bewegungen zurück in die Range zu nutzen.
+- Verlusttrades lagen in der Mitte der Range, wurden länger gehalten und drehten, bevor ferne Kursziele erreicht waren.
+- Mit Wiederholung wird die Range von einer Bedrohung zu einer Gelegenheit.
+- Corey Rosenbloom zählt Bracketing-Märkte, neben dem Trend Day und der Auktionsdynamik, zu den Market-Profile-Begriffen, über die er begann, Preisverhalten begrifflich zu lesen statt über Indikatoren.
+- Sind Bullen und Bären etwa gleich stark, bleibt der Preis in der Range. Shorts in die Rallye und Schnäppchenkäufe im Rückgang plus das Decken der Bären halten den Zyklus am Laufen.
+- Mengen verbringen die meiste Zeit mit ziellosem Umherlaufen, deshalb sind Ranges häufiger als Trends. Ein Trend braucht eine aufgeregte Menge, und die Aufregung hält nicht lange. Profis geben der Range den Vorteil des Zweifels.
+- Hat ein gleitender Durchschnitt in einem Monat kein neues Hoch oder Tief erreicht, ist der Markt wahrscheinlich in einer Range.
+- Am harten rechten Rand sind Trend und Range unscharf. Bis ein Trend vollkommen klar ist, ist ein gutes Stück schon gelaufen. Niemand zeigt an, wann ein Trend sich in eine Range auflöst.
+- Liegt der EMA flach und zappelt nur wenig, ist der Markt ziellos und ohne Trend. Mit einer Trendfolgemethode wird dann nicht gehandelt.
+- Was auf dem Tageschart flach aussieht, kann auf dem Stundenchart klare Auf- und Abwärtstrends enthalten.
+- Gleitende Durchschnitte helfen, Trends zu erkennen und zu folgen, führen in Trading Ranges aber zu Whipsaws.
+- Mechanische Filter beseitigen die Whipsaws der Range nicht: sie mindern Gewinne ebenso wie Verluste.
+- Der ADX fällt, wenn ein Trend umkehrt oder der Markt in eine Trading Range eintritt.
+- Fällt der ADX unter beide Directional Lines, kennzeichnet das einen flachen, schläfrigen Markt. Ein Trendfolgesystem wird dann nicht verwendet, aber die Bereitschaft zum Handel bleibt, weil große Trends aus solchen Flautephasen entstehen.
+- Zeigt der ADX nach unten, werden viele Whipsaws wahrscheinlich, und eine Trendfolgemethode wird nicht verwendet.
+- Oszillatoren arbeiten in Trading Ranges hervorragend und geben verfrühte, gefährliche Signale, wenn ein neuer Trend aus der Range ausbricht.
+- Solange eine Aktie in einer seitwärts laufenden Trading Range bleibt, trifft der Stochastic kurzfristige Hochs und Tiefs. Stochastic-Signale in der Range gleichen einem Geldautomaten; der Automat hört auf zu arbeiten und frisst die Karte, sobald ein Trend aus der Range ausbricht.
+- Wer sich in der Range auf den Stochastic stützt, setzt Schutzstops, weil der letzte Trade einer Range immer einen Verlust erzeugt, wenn ein Trend beginnt.
+- Überkauft- und Überverkauft-Signale des Stochastic funktionieren in Trading Ranges und versagen, sobald ein Trend entsteht. Im Aufwärtstrend wird er schnell überkauft und gibt weiter Verkaufssignale, während der Markt steigt. Im Abwärtstrend wird er schnell überverkauft und gibt weiter verfrühte Kaufsignale.
+- RSI und Stochastic arbeiten beide gut in Trading Ranges und geben verfrühte, gefährliche Signale, wenn die Preise zu trenden beginnen.
+- In Trading Ranges bleibt das Volumen gewöhnlich relativ niedrig, weil relativ wenig Schmerz entsteht. Mit kleinen Preisänderungen fühlen sich die Leute wohl, und flache Märkte können lange dauern.
+- Ein Ausbruch auf niedrigem Volumen zeigt wenig Engagement für den neuen Trend, und die Preise kehren wahrscheinlich in die Trading Range zurück.
+- Liegen die Preise in einer Trading Range und bricht das On-Balance Volume auf ein neues Hoch aus, ist das ein Kaufsignal; fällt es auf ein neues Tief, ist das ein Short-Signal.
+- Ein Ausbruch mit dramatisch steigendem Volumen entsteht, weil Verlierer die Range verlassen.
+- Große Trends und Trading Ranges können Jahre dauern, alle sind aber von kurzfristigen Auf- und Abwärtsschwüngen durchsetzt, und diese Schwünge erzeugen mehrere Handelsgelegenheiten.
+- Trendfolgende Indikatoren sind profitabel, wenn die Märkte sich bewegen, führen in Trading Ranges aber zu Whipsaws.
+- Oszillatoren sind in Trading Ranges profitabel, geben aber vorzeitige und gefährliche Signale, wenn die Märkte zu trenden beginnen.
+- Das Triple Screen ist gebaut, um die Nachteile von Trendfolgern und Oszillatoren auszufiltern und ihre Stärken zu behalten.
+- Die meisten Märkte verbringen einen großen Teil der Zeit in nicht trendenden Zuständen. Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen.
+- Der Trendfolger muss bereit sein, in diesen ungünstigen Märkten zu handeln, um den großen Trend nicht zu verpassen.
+- Das größte Problem der Trendfolge ist, dass Märkte nicht immer trenden.
+- Der Markt kann sich in drei Richtungen bewegen: aufwärts, abwärts oder seitwärts. Deutlich auf oder ab trendet er etwa 15 bis 20 Prozent der Zeit, die übrige Zeit läuft er seitwärts.
+- Wer Seitwärts als eigenen Zustand anerkennt, will ein System, das ihn in den etwa 70 Prozent der Zeit draußen hält, in denen wahrscheinlich kein Geld zu verdienen ist. Dafür braucht es ein Signal, das anzeigt, wann der Seitwärtszustand vorliegt.
+- Wer immer im Markt ist, verbringt viel Zeit in Seitwärtsmärkten. Das kann Verluste und hohe Kommissionen bedeuten. Seitwärtsmärkte zu meiden kann Teil der Methode sein.
+- Kaufmans adaptiver Ansatz soll den Einstieg beschleunigen, wenn der Markt läuft, und nichts tun, wenn er seitwärts läuft. Seine Efficiency Ratio ist das Mittel, den Seitwärtszustand zu erkennen.
+- Der Markt verbringt die meiste Zeit in einer Range, und diese Umgebung bietet die meisten Gelegenheiten, Trades auszuführen.
+- Der Markt ist nur in der Range oder im Trend; ohne den aktuellen Kontext lässt sich der passende Trade-Typ nicht wählen.
+- In der Range erzeugen ähnliche Bewertungen Effizienz oder Gleichgewicht, gezeigt durch fortlaufende Schwankungen, und die Extreme gelten als unfair.
+- Zwei Strategien gelten dort: Handel an den Extremen und Bruch mit anschließendem Retest.
+- Erscheint neue Information, ändern sich die Bewertungen, eine Seite hört auf zu handeln, weil sie Wert und Preis in dieser Zone zusammenlaufen sieht, und diese Ineffizienz zeigt sich als Ausbruch aus der Trading Range.
 
 ## Funktionsweise
 
@@ -83,6 +132,15 @@ aktualisiert: 2026-11-05
 - Eine treffende Bracket-Bestimmung macht die abgegrenzten Bewegungen innerhalb der Spanne handelbar.
 - Im Bracket ist eine Folge von Two-Way Auction zu erwarten. Die Strategie sucht Swing-Trades an den Extremen.
 - Im Bracket fehlt langfristige Richtungsüberzeugung, der Preis läuft in unruhigen Schüben. Gewinne an den äußeren Grenzen werden schnell mitgenommen.
+- In der Range werden enge Stops benutzt, und Positionen werden beim kleinsten Umkehrzeichen geschlossen. Im Trend sind die Stops weiter, und der Trend bekommt den Vorteil des Zweifels.
+- In der Range wird Schwäche gekauft und Stärke verkauft. Im Trend wird der Stärke gefolgt.
+- Es gibt keine einzelne Methode, die jede Range zuverlässig von jedem Trend trennt. Widersprechen sich Hoch-Tief-Muster, EMA, Oszillator und Directional System, wird der Trade ausgelassen.
+- In der Range sind gute Einstiege extrem wichtig und müssen präzise sein, weil das Gewinnpotenzial begrenzt ist. Ein Trend verzeiht einen unsauberen Einstieg in der richtigen Richtung.
+- In der Range dürfen die Positionen größer sein, aber die Stops sind enger. Im Trend sind die Positionen kleiner und die Stops weiter.
+- Wer auf den Ausbruch aus der Range wartet, wählt zwischen Kauf im Vorgriff, Kauf im Ausbruch und Kauf auf dem Rücksetzer nach einem gültigen Ausbruch. Bei Unsicherheit je ein Drittel.
+- Am Aktienmarkt ist das meist kein Problem, wenn long und short gehandelt wird. Es gibt Tausende Aktien, und es gibt immer gut trendende Märkte. Schwierig wird es, wenn sehr wenige Aktien aufwärts trenden und die besten Chancen nur auf der Shortseite liegen.
+- Der Trendfolge-Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne und kleine Verluste sind die Folge.
+- Idealerweise wird eine Strategie vollständig beherrscht, bevor die andere hinzukommt; mit Erfahrung lassen sich alle Strategietypen in jedem Marktumfeld nutzen.
 
 ## Regeln und Kriterien
 
@@ -125,11 +183,32 @@ aktualisiert: 2026-11-05
 - Eine zweite Seitwärtsphase mitten im Trend entsteht, wenn ein Pivot-Hoch nicht mehr höher liegt und das folgende Pivot-Tief auf ähnlichem Niveau bleibt.
 - Der Bruch dieser zweiten Phase nach oben ist eine Fortsetzung, der Bruch nach unten eine Umkehr.
 - Dauer und Enge sind relativ. Dieselben Regeln gelten von Minuten bis zu Monaten, weil Ursache und Wirkung zusammengehören.
+- Geht man mit einer Trading-Range in den Tag, wird ruhige Vorsicht nahe der Mitte geprobt und werden Einstiege nahe den Extremen mit bescheidenen Zielen geprobt.
+- Zuerst werden die Marktbedingungen gefunden, die am schwierigsten sind, und dann wird identifiziert, wie man sie am besten handelt.
+- Steigt das Open Interest, während die Preise in einer Trading Range liegen, ist das bärisch: kommerzielle Hedger shorten viel eher als Spekulanten, und ein scharfer Anstieg bei flachen Preisen zeigt, dass erfahrene Hedger wahrscheinlich shorten.
+- Fällt das Open Interest in einer Trading Range, identifiziert das Short-Deckung großer kommerzieller Interessen und gibt ein Kaufsignal.
+- Flaches Open Interest in einer Trading Range trägt keine neue Information bei.
+- Gerald Appel: Ist der Kanal relativ flach, ist der Markt fast immer ein guter Kauf nahe dem Boden seines Handelskanals und ein guter Verkauf nahe der Oberseite.
+- Es ist normal, dass Preise innerhalb eines gut gezeichneten Kanals bleiben. Nur ungewöhnliche Ereignisse drücken sie hinaus.
+- Der Kanal markiert die normalen Grenzen von Massenoptimismus und Massenpessimismus.
+- Profis handeln in dieser Lage gegen Abweichungen und für die Rückkehr zur Normalität, statt Ausbrüche zu jagen.
+- Nach der Moving-Average-Regel ist alles ein Trading-Range-Signal, was nicht die Bedingung erfüllt, dass mindestens zwei der drei Dow-Durchschnitte über ihrer steigenden oder unter ihrer fallenden 200-Tage-Linie liegen.
+- Definiert ist dieser Markt durch Indizes mit gemischten Signalen über und unter den gleitenden Durchschnitten und durch Indizes, die seitwärts oder gegen den vorangegangenen Primärtrend laufen.
+- In einer langgezogenen Trading Range, manchmal Dow Theory Line genannt, ist long und short an den Wendepunkten der Handel im Einklang mit diesem Primärtrend.
+- Als drittes, weniger wahrscheinliches Szenario bei laufendem bestätigtem Bullenmarkt kann eine Umkehr oder ein seitwärts laufender Markt an die Stelle der beiden bullischen Verläufe treten.
+- Ein Engpass-Setup verlangt einen Trend, zum Beispiel Preis über oder unter einem gleitenden Durchschnitt oder ein hohes ADX, und danach eine enge Spanne: die Spanne der letzten 5 Tage höchstens 60 Prozent der Spanne der letzten 50 Tage. Danach kommt ein Einstiegssignal.
+- Ein zweites Engpass-Setup ist ein Inside Day, dessen Preisspanne zwischen Hoch und Tief des Vortags liegt, und der zugleich die engste Spanne der vorangegangenen X Tage hat. Ein Ausbruch in beide Richtungen ist dann typischerweise ein gutes kurzfristiges Muster.
+- Steigt das Rauschen, ist ein langsamerer Trend nötig, damit man nicht im Seitwärtsmarkt hin- und hergeworfen wird. Eine verrauschte oder langsame Bewegung braucht einen längeren Zeitrahmen für den Einstieg.
+- Ein Zeichen der Range ist der Bruch des Referenz-Pivots des vorherigen Trends; ein anderes sind Schwankungen mit mehrdeutigen Hochs und Tiefs ohne nennenswerten Lauf aus der Range.
+- Mindestens zwei Rückprallpunkte von der Unterstützung werden abgewartet, bevor gehandelt wird.
+- Gehandelt werden Ranges mit genug Abstand zwischen den Extremen; enge Ranges aus überlappenden Kerzen und gestauten Bewegungen werden gemieden.
+- Die Handelszonen liegen an beiden Extremen, und der Einstieg wartet auf ein Umkehrmuster an einem erzeugten Pivot.
 
 ## Risiken und Grenzen
 
 - Eine einzelne Auktion genügt nicht, um ein neues Bracket festzustellen.
 - Ein Short am Bracket-Tief vor Akzeptanz und Folgeaktivität unter dem Bracket hat die schlechteste Location. Der Preis läuft dann höchstwahrscheinlich zum oberen Extrem zurück.
+- Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten falsche Signale. Abwechselnde Kauf- und Verkaufssignale entstehen, wenn die gleitenden Durchschnitte sich kreuzen, und das führt zu Sägezähnen.
 
 ## Beispiele
 
@@ -146,10 +225,16 @@ aktualisiert: 2026-11-05
 - In der Range machte das Tagesmomentum bullische Umkehren innerhalb von ein oder zwei Balken jedes Preistiefs; weil das Wochenmomentum bärisch war, wurden nur Short-Setups erwogen.
 - Ende August zu wissen, dass die Anleihen vier Monate klar abgegrenzte Range-Schwünge machen würden, hätte mit einer Range-Strategie viel Geld gebracht; dieses Wissen gibt es im Voraus nicht.
 - Der vierten bullischen 15-Minuten-Umkehr im EUR/USD folgten mehrere seitwärts bis abwärts laufende Balken, bevor das 60-Minuten-Momentum bärisch umkehrte.
+- November-Sojabohnen arbeiten im February Break seitwärts bis tiefer, während die US-Produzenten die letzte Ernte vermarkten und Brasiliens Ernte rasch wächst.
+- Ed Seykota hängte den Chart an die Wand und ging auf die andere Seite des Raums. War der Trend von dort offensichtlich, kam der Markt in Betracht. Das hatte in den 1960er- und 1970er-Jahren viel für sich, als es viele lange Trends gab. Das Prinzip gilt weiter, kürzere Kriterien können heute passender sein, weil Trends tendenziell kürzer sind.
+- Die vorherrschende Richtung der letzten 6 Monate ist der langfristige Trend und sagt, mit was für einem Markt man es heute zu tun hat.
 
 ## Unterschiedliche Quellenpositionen
 
 - Märkte verbringen etwa 70 Prozent der Zeit in einer Trading Range oder einem Bracket.
+- Jedes Handelsbuch sagt nach Chris Czirnich, das Aufstocken einer Verlustposition sei falsch und führe in die Katastrophe. Auf einem Range-Tag ist es für ihn die Art zu handeln, weil man sonst den Tod von tausend Stops stirbt.
+- Die Grenze auf diesem Range-Tag bleibt die Regel zweimal falsch, dann draußen: wirkt der Zusatz nicht, wird die Position geschlossen.
+- Zwei Signale in Folge gegen die Idee heißen, zurückzutreten und zu prüfen, warum die Signale nicht arbeiten.
 
 ## Eigene Erkenntnisse
 
@@ -183,6 +268,23 @@ aktualisiert: 2026-11-05
 - A Complete Guide to Volume Price Analysis.pdf, S. 134–153 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-008-p134-p153|S. 134–153]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 23–42 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-003-p023-p042|S. 23–42]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 590–609 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-032-p590-p609|S. 590–609]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 281–300 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-019-p281-p300|S. 281–300]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-008-p134-p153|S. 134–153]]
+- The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen
 

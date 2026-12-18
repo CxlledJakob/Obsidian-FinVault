@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Composite Volume Profile
@@ -19,6 +19,7 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Ein Langfrist-Profil trägt größere Zeiteinheiten gegen den Preis auf und ist die langfristige Form des Day-Timeframe-Market-Profile.
+- Das Composite Profile soll das Rauschen kurzer Zeitrahmen beseitigen und so den längerfristigen Kontext besser verständlich machen.
 
 ## Kernaussagen
 
@@ -34,6 +35,9 @@ aktualisiert: 2026-10-30
 
 - Es lässt sich aus Preis-Volumen-Daten oder ebenso aus TPOs bilden.
 - Die Marke an einem Preis zeigt das Volumen dort, relativ zum Volumen aller anderen Preise der gewählten Spanne.
+- Das feste Composite zeigt die Volumenverteilung über einen vorher bestimmten Zeitraum und ändert sich nicht, außer der gewählte Zeitraum läuft noch.
+- Das variable Composite zeigt das gehandelte Volumen aller Preisniveaus, die aktuell im Chart liegen; wird der Chart verschoben, ändert sich das Profil.
+- Das im Chartbeispiel gezeigte Composite ist das variable.
 
 ## Voraussetzungen
 
@@ -64,5 +68,6 @@ aktualisiert: 2026-10-30
 - Markets in Profile_ Profiting from the Auction Process.pdf, S. 80–97 → [[Trading/Pilot/blocks/markets-in-profile/markets-in-profile-block-007-p080-p097|S. 80–97]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 231–250 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-015-p231-p250|S. 231–250]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 250–269 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-016-p250-p269|S. 250–269]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
 
 ## Verwandte Themen

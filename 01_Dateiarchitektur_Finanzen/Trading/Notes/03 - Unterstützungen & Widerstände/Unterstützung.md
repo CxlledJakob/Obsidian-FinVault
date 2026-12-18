@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-17
 ---
 
 # Unterstützung
@@ -18,6 +18,12 @@ aktualisiert: 2026-11-01
 
 ## Kurzdefinition
 
+- Ein Unterstützungsniveau ist eine Linie, die Tiefs verbindet und das Preisniveau tendenziell stützt.
+- Auf einem Chart ist die Unterstützungslinie gewöhnlich eine untere Grenze, unter die die Preise kaum gehen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
+- Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Sie liegt wie ein Boden unter dem Preis.
+- Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen.
+- Eine Oversold-Position-Line läuft parallel zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs.
+- Unterstützung ist das Preisniveau, auf dem die Käufer eintreten, die Angebote absorbieren, die Verkäufer überwältigen und die Preise nach oben schieben; das gilt auch für die seitliche Preisaktion.
 
 ## Kernaussagen
 
@@ -78,6 +84,252 @@ aktualisiert: 2026-11-01
 - Forschung an Devisenmärkten zeigt, dass Preise nach einem Bruch der Unterstützung noch eine Weile weiter fallen (Osler, 2000, 2001).
 - Das kurzfristige Momentum entsteht, weil viele Stop-Orders auf oder nahe der Unterstützung liegen; ihr Auslösen treibt den Preis weiter nach unten.
 - High-Frequency-Händler können nahe der Unterstützung große Verkaufsorders legen, um den nächsten Tick nach unten zu treiben und diese Stops auszulösen.
+- Ist die fünfte Welle eines Anstiegs eine Extension, wird die folgende Korrektur scharf und findet Unterstützung auf dem Tief von Welle zwei dieser Extension. Manchmal endet die Korrektur dort.
+- Diese Leitlinie gilt nicht gesondert für Fünfte-Wellen-Extensionen innerhalb von Fünfte-Wellen-Extensionen. Der Rücklauf ist typischerweise schnell, und das Ziel ist im Voraus bekannt.
+- Das Tief der zweiten Welle einer Extension liegt gewöhnlich im oder nahe dem Preisgebiet der unmittelbar vorangehenden vierten Welle eines größeren Grades.
+- Korrekturen, besonders vierte Wellen, begrenzen ihren maximalen Rücklauf tendenziell auf die Spanne der vorherigen vierten Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- Ist die erste Welle erweitert, liegt die typische Grenze der Korrektur nach der fünften am Tief der zweiten Welle kleineren Grades. Im März 1978 endete der DJIA genau auf dem Tief der zweiten Welle vom März 1975.
+- A-Wellen sind am Tief von Welle zwei der vorangehenden Fünfte-Wellen-Extension mit bemerkenswerter Genauigkeit umgekehrt.
+- Zigzags können bis in das Gebiet der zweiten Welle kleineren Grades schneiden, fast nur wenn sie selbst zweite Wellen sind. Flats und Triangles nach Extensionen verfehlen das Gebiet der vierten Welle gelegentlich knapp.
+- Wegen Behavioral Finance fällt der Preis gewöhnlich nicht unter diese Linie.
+- Je länger die Unterstützungslinie besteht, desto größer ist die Bedeutung ihres Bruchs, und der Assetpreis fällt dann typischerweise.
+- Wird die Unterstützungslinie gebrochen, kann sie zum neuen Widerstandsniveau werden.
+- Unterstützung und Widerstand spielen in Trends eine Schlüsselrolle.
+- Ein Unterstützungsniveau ist eine Linie durch Tiefs, die den Preis tendenziell stützt; wegen Behavioral Finance fällt der Kurs gewöhnlich nicht darunter.
+- Je länger die Linie besteht, desto bedeutender ist der Bruch, und der Assetpreis fällt dann typischerweise.
+- In einem Aufwärtstrend verbindet die Trendlinie die Tiefs.
+- Beim Schulter-Kopf-Schulter-Top wirkt die Nackenlinie als Unterstützung.
+- Triple Bottoms haben eine Unterstützungslinie, sind selten und entsprechen dem Three-River-Bottom im Kerzenchart.
+- Die Distanz der Ausbruchsbewegung ist gewöhnlich gleich dem Abstand zwischen dieser Unterstützungslinie und dem Hoch der Spanne.
+- Wird die Unterstützung gebrochen, kann sie das neue Widerstandsniveau werden.
+- Unterstützung ist eine Konzentration von Nachfrage, die einen Rückgang vorübergehend aufhält.
+- Unterstützung entsteht auf dem Weg nach unten, Widerstand auf dem Weg nach oben.
+- Eine Konzentration von Angebot, die eine Rally vorübergehend anhält, ist Widerstand.
+- Technische Merkmale für einen Unterstützungs- oder Widerstandspunkt sind runde Zahlen, emotionale Punkte, bedeutende Trendlinien sowie proportionale Retracement- und Projektionsniveaus.
+- Mäßig overbought Niveaus haben keine große Bedeutung.
+- Die Bedeutung einer Zone kommt aus der Aktivität an dem Punkt und aus der Geschwindigkeit der vorangegangenen Bewegung, außerdem aus der Menge des zuvor gewechselten Assets, dem Ausmaß dieser Bewegung und der Zeit seit dem letzten Kontakt.
+- Die Zahl der Teilnehmer, die dort zuvor ausgestoppt wurden, begründet die Bedeutung nicht.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus; im Kupferbeispiel lag die nächste Unterstützung bei zwei früheren kleineren Tiefs.
+- Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützung, wenn der Preis in ihre Nähe fällt.
+- Ein 61,8-Prozent-Retracement kann Unterstützung sein und die Wahrscheinlichkeit einer Rally heben, garantiert sie aber nicht.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- Nach einer Verletzung wird die Trendlinie verlängert, um künftige Unterstützung oder künftigen Widerstand zu suchen.
+- Kehrt der Preis zur verlängerten Linie zurück, wird aus früherer Unterstützung Widerstand und aus früherem Widerstand Unterstützung.
+- Das Measuring Objective einer Trendlinie ist der maximale Abstand zwischen Preis und Linie; im Beispiel lag der Messpunkt am Bullenmarkt-Gipfel im März 2000.
+- Eine Kurslücke ist ein emotionaler Punkt im Chart. Obere und untere Begrenzung der Lücke werden oft zu späteren Unterstützungs- und Widerstandspunkten.
+- Point-and-Figure-Charts bilden Unterstützung und Widerstand gut ab.
+- Die künftige Ichimoku-Wolke zeigt mögliche Unterstützungs- und Widerstandsbereiche.
+- Eine Fibonacci-Fan-Linie ist eine vernünftige Stelle, eine Umkehr zu erwarten; andere Indikatoren sind zu prüfen, bevor gekauft wird.
+- Wird die Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, der Preis kann dort aber oversold sein.
+- Die 50-Prozent-Regel ist das bekannteste Prinzip der Proportion.
+- Die meisten Retracements sollten innerhalb der Zwei-Drittel-Regel liegen; ein Rücklauf darüber hinaus, auch von 100 Prozent und mehr, ist allein keine Trendumkehr.
+- Der Markt erinnert Preisniveaus. Horizontale Unterstützung ist deshalb sinnvoll, diagonale Trendlinien sind subjektiv.
+- Profis beobachten, ob die Menge jüngste Unterstützungsniveaus durchbricht.
+- Unterstützungszonen aus horizontalen Preisniveaus gehören zu den wenigen klassischen Chartmustern, die objektiv genug sind, um ihnen zu trauen.
+- Unterstützung ist dort, wo Käufer mit größerer Intensität kaufen, als Verkäufer verkaufen.
+- Rückgänge scheinen an unsichtbaren Böden zu stoppen. Kanäle zeigen, wo Unterstützung in der Zukunft zu erwarten ist.
+- Die untere Kanallinie markiert Erschöpfung der Bären und Unterbewertung. An ihr kämpfen die Bullen mit dem Rücken zur Wand.
+- Fallen die Preise unter den gleitenden Durchschnitt, stoppen Schnäppchenjäger und das Short-Decken der Bären den Rückgang.
+- Bei relativ flachem Kanal ist der Markt nahe dem Boden fast immer ein guter Kauf.
+- Ein Halt bei minus 2 ATRs zeigt Bodenbildung an. Ein falscher Abwärtsausbruch, der minus 3 ATRs erreicht und das Tief verwirft, ist ein Kauf.
+- Im Erdgas-Spotmarkt identifizierte ein falscher Abwärtsausbruch nahe 2 Dollar im Jahr 2012 eine Kaufgelegenheit.
+- Rohstoffe handeln selten unter bestimmten Preisböden. Der Boden hängt von den Produktionskosten ab.
+- Fällt der Preis einer Ware, sei es Gold oder Zucker, unter diesen Boden, hören Minen auf zu graben und Farmer auf zu pflanzen.
+- Manche Regierungen subventionieren die Produktion und werfen die Ware auf den Weltmarkt. Schließen trotzdem genug Produzenten, schrumpft das Angebot, und die Preise müssen steigen, um neue Anbieter anzuziehen.
+- Auf einem 20-Jahres-Chart der meisten Rohstoffe haben dieselben Preiszonen Jahr für Jahr als Boden gedient.
+- Weder Boden noch Decke sind in Stein gemeißelt. Märkte können sie kurz verletzen.
+- Die meisten Spekulanten haben nicht den Mut, nach einem Crash long zu gehen. Deshalb kaufen weniger Leute nahe dem Boden, obwohl das Geschäft dem Schießen von Fischen in einem Fass ähnelt.
+- Im Erdgas-Spotmarkt half ein falscher Abwärtsausbruch nahe 2 Dollar im Jahr 2012, eine Kaufgelegenheit zu erkennen. Der Bärenmarkt hatte 2008 nahe 13,50 Dollar begonnen und endete mit einem Doppeltief.
+- Charts zeigen Angebot und Nachfrage als Druck und Unterstützung, zusammen mit dem Handelsvolumen und dem Zeitfaktor.
+- Trifft eine Aktie im Abwärtsverlauf genug Kauf, der den Rückgang anhält, dreht sie nach oben.
+- Nach dem Flotieren stützen die Sponsoren den Preis, so gut sie können, ohne zu viel Aktie zurückzunehmen.
+- Aus der Preisbewegung allein beurteilt man die Punkte der Unterstützung, zusammen mit Widerstand, Angebot, Nachfrage und Trend.
+- Figure Charts schätzen die Punkte von Unterstützung und Widerstand und zeigen die Unterstützungslinien klar markiert.
+- Für den Hintergrund eines neuen Vertical Charts braucht man die Aktion um das letzte wichtige Unterstützungsniveau, über zwei oder vorzugsweise drei Monate oder einen dafür genügenden Zeitraum.
+- Am Boden eines Rückgangs zeigt schrumpfendes Volumen unter bestimmten Bedingungen nachlassenden Druck.
+- Mit Hilfe des Vertical Charts zeigt die Stauzone auf dem Figure Chart auch, wann eine Aktie auf dem Sprungbrett steht.
+- Die vorläufige Aufwärtsannahme wird bestätigt, wenn die nächste Reaktion höhere Unterstützung bringt. Im Beispiel hält die Kaufunterstützung um 135 1/2 oder höher, den Wendepunkt vom 17. Dezember.
+- Die sekundäre Reaktion verbreitert die Unterstützungszone um 136 bis 140 und trägt einen substantielleren Anstieg als die erste Erholung.
+- Die Schlüsse vom 15., 16., 17. und 19. Januar zeigen Unterstützung in einer engen Zone, meist um 147 bis 148. Am 16. liegt der Schluss nahezu am Hoch des Tages, die Umkehrung der bärischen Anzeige vom 9.
+- Nach dem Markup ist 151 die neue und kritische Unterstützungslinie, definiert durch den Anstieg vom 9. Februar über der Zone vom 23. Januar bis 7. Februar.
+- Vom 13. bis 19. Februar liegen die Unterstützungspunkte um 160 bis 162, und das Volumen nimmt auf dem Rückgang nach 160 prompt ab.
+- Halten die Preise auf der sekundären Reaktion um die Climax-Tiefs oder darüber bei spürbar schrumpfendem Volumen, kommt die Unterstützung wieder in den Markt.
+- Wochen- und Monatscharts zeigen alte Unterstützungspunkte als historischen Hintergrund. Der Vertical Chart zeigt die Punkte von Unterstützung und die Unterstützungslinien.
+- Für Käufe am 16. Januar liegt der Stop etwa einen Punkt unter den Unterstützungspunkten dieses Tages.
+- Der Wave Chart zeigt die kritischen Punkte von Unterstützung, und für einen ausreichenden Hintergrund eines Vertical Charts braucht man die Aktion um das letzte wichtige Unterstützungsniveau, zwei oder vorzugsweise drei Monate zurück.
+- Nach dem Mark-up wird das untere Niveau der verlassenen Handelszone als neue kritische Unterstützungslinie definiert. Die Long-Stops liegen etwa einen Punkt bei diesen Tiefs.
+- Liegen die Stützpunkte mehrerer Sessions um dieselbe Marke und nimmt das Volumen auf dem Dip prompt ab, kommt ein weiterer Anstieg.
+- Scharfe Abwärtsbeschleunigung erzeugt Überverkauf, während der Durchschnitt ein früheres Unterstützungsniveau berührt. Das begünstigt gewöhnlich wenigstens einen Rallyversuch, durch Kauf derer, die Aktien wieder für billig halten, und durch Eindeckung von Shorts.
+- Stetig steigendes Volumen auf dem Weg zu einer Unterstützungslinie sagt im Voraus, dass diese früheren Tiefs nicht halten.
+- Annäherung an frühere Stützpunkte ohne Selling Climax und ohne überzeugende Rallyekraft, und danach ein totes Zentrum ohne höhere Unterstützung und ohne steigendes Volumen, zeigt fehlende Kaufkraft.
+- Unterstützung etwa zwei Punkte über dem vorigen Tief bei kleinem Volumen und nachlassendem Druck ist noch offen. Eine weitere Abwärtssession auf erhöhtem Volumen unter der alten Linie spricht für einen tieferen Markt. Hält die Stützung auf so kleinem Volumen, kann mit engem Stop long gehandelt werden.
+- Nehmen große Interessen, die am Tief kauften und oben distribuierten, die Aktien nahe oder über den Niveaus zurück, an denen zuvor Unterstützung geleistet wurde, ist der Bärenmarkt vorbei. Fehlt das Zeichen, war die Erholung nur eine Unterbrechung.
+- Erscheint am früheren Tief keine echte Unterstützung, geht der Durchschnitt hindurch. Eine folgende Rallye, die an der Spitze eng wird und erstirbt, und eine schwache Erholung auf kleinem Volumen von einem kritischen Niveau bestätigen, dass die Stützung fehlt.
+- Kann der Markt von der Kante einer Stützlinie nicht prompt rallyen, liegt mehr Rückgang voraus. Ein Bruch dieses Tiefs auf steigendem Volumen ist der Anlass, weitere Aktien short zu verkaufen.
+- Die Tiefpunkte einer Folge von Sessions zeichnen die Umrisse einer Stützzone und sind ihre wahrscheinliche Basis. Hält der Markt dieses Niveau oder das vorige Tief auf der sekundären Reaktion, ist der vorige Tiefpunkt als Shake-out bestätigt.
+- Ein Rücklauf auf die Stützpunkte bei vergleichsweise leichtem Volumen und danach fehlendes Follow-through zeigen, dass die Unterstützung auf diesem Niveau wieder hereinkommt und keine weitere Liquidation drückt. Die Zone verbreitert sich dann zum Fundament einer substanzielleren Erholung.
+- Eine Serie steigender Stützpunkte und höherer Tagesspitzen auf mäßigem Volumen trägt den Trading-Long, bis klimaktisches Volumen an der Angebotslinie erscheint.
+- Vergleichende Stärke zeigt sich, wenn eine Aktie über den Tiefs hält, die sie früher verzeichnet hat, während der Durchschnitt auf diese Tiefs zurückkommt, und wenn ihre Stützpunkte danach eine aufsteigende Linie bilden.
+- Der Wechsel zu Stärke zeigt sich, wenn die Tiefpunkte abflachen, während der Durchschnitt eine Serie steil absteigender Böden verzeichnet.
+- Eine Aktie, die beharrlich an einer tiefen Stützlinie klebt und bei starkem übrigen Markt schlecht rallyt, ist shake-out-gefährdet oder schwach. Steigende Stützpunkte nach einiger Zeit in der Spanne sind das gesuchte Zeichen. Fehlen sie, lässt man die Aktie liegen.
+- Liegt die Aktie über dem Wert, stützen die Interessen den Preis auf Reaktionen und laden auf Rallyes ab, bis sie bereit sind, ihn fallen zu lassen. Diese Stützpunkte und die Widerstandspunkte sind deshalb zu beobachten.
+- Halten Gruppen um und über den Tiefpunkten eines früheren Datums, während der Composite-Durchschnitt noch gleitet und diese Stützung etwas unterschreitet, ist das vergleichende Stärke und legt Führung im nächsten Aufschwung nahe, sofern das übrige Verhalten passt.
+- Dieselbe Weigerung, einen Rücksetzer voll mitzumachen, heißt, dass die Gruppen unter der Deckung rotierender Angebote anderswo gestützt oder reakkumuliert werden.
+- Wird die Stützung unter dem Durchschnitt hohl, weil das Angebot von Gruppe zu Gruppe rotiert, während späte Stärke ihn noch hoch in der Spanne hält, folgt der Zusammenbruch.
+- Nach dem Zusammenbruch bieten die stärkeren Gruppen dem Rückgang den stärksten Widerstand und reagieren relativ weniger als die schwächeren.
+- In diesem Beispiel liegt die Unterstützungslinie bei 30 und die Angebotslinie bei 33; an der Oberkante der Angebotslinie ist noch keine Vorbereitung eines wichtigen Moves angezeigt.
+- Der Rückfall auf 30, auf dem vertikalen Chart 29 1/8, ist das frühere Stützniveau und bleibt in der Spanne 30 bis 35; dreimalige Stützung bei 30 heißt, dass die Nachfrage dort das Angebot überwindet.
+- Horizontale Formationen zeigen die Niveaus von Unterstützung und Akkumulation auf der Abwärtsseite und haben denselben Wert beim Entdecken von Distribution an den Hochs.
+- Am Scharnier bei 30 hat die Aktie zu einem toten Punkt oszilliert und die Vorbereitung eines wichtigen Anstiegs offenbar abgeschlossen; eine Position nahe diesen tiefsten gestützten Niveaus hält das Risiko minimal.
+- Die höheren Stützpunkte bei 46, 47 und 48 sind die Preise, zu denen der Manipulator auf den Reaktionen angebotenes Material aufnimmt, und er hebt sie ohne großes Zögern an.
+- Vollständiger Verkauf würde keine Stützung bei 56 wollen, weil dann keine erneute Rally erwünscht wäre; die Stützung bei 56 bedeutet, dass noch Aktien zu verkaufen sind.
+- Nach der schnellen Reaktion auf 56 wird dort Unterstützung angetroffen, sichtbar an der Verengung der Tagesbewegung und am schrumpfenden Volumen.
+- Größere Stützorders um 56 tarnen die Leerverkäufe in der Spanne 56 bis 60; sind 25.000 leerverkauft, werden die Kauforders gestrichen, und für die nächsten 8 oder 10 Punkte fehlt die Unterstützung.
+- Die Stützung bei 58 schwindet; bei 56 decken Floor-Shorts, weil das frühere Stützniveau berührt wird, und der Fall auf 55 liegt unter allen bisherigen Unterstützungen bei 56.
+- Die Rückkehr zum früheren Stützpunkt bei 61 löst eine kurze Rally in die Spanne 64 bis 66 aus, die sofort an einem tieferen Hoch gestoppt wird.
+- Unzureichende Unterstützung auf der Rückkehr zu 60 bis 59 zeigt sich am Ausbleiben jedes Rebounds an diesem kritischen Punkt.
+- Bei 50 wird der Sack den Dezember über gehalten; sieben Stützungen dort, mit einem Ausrutscher, und ein Abgeben darunter ist ein Shake-out, wenn der Verlust sofort scharf zurückgeholt wird.
+- Das Anheben der Stützpunkte auf der Erholung von 46 zeigt, dass das Angebot nach mehr als eineinhalb Monaten knapp geworden ist, und an dieser Hauptstützlinie arbeitet die Aktie erneut in einen Apex.
+- Angebote vom alten Niveau 59 bis 60, deren Halter auf der Februar-Erholung glatt herauswollen, sind nicht schwer; die Dips nach 58 werden prompt gestützt, und bei 60 liegt danach höhere Unterstützung.
+- Stetig tiefere Böden zeigen praktisch keine Unterstützung und kündigen den Bruch des Dezember-Januar-Gebiets an.
+- Die Unfähigkeit, an früheren natürlichen Stützpunkten auch nur augenblicklich zu halten, ist oft hoch bedeutsam.
+- Bei U.S. Steel liegen die ersten Stützpunkte bei 145, dann 144 und schließlich 143; nach dem langen Fall wird zweimal über 84 gestützt, bei 84 bis 85 reicht die Ursache für 8 Punkte, und ausreichende Stützung bei 66 bis 68 erzeugt eine Rally auf 72.
+- Der dritte Anlauf durchschlägt die alte 75er-Linie; eine kleine Basis auf der 65er-Linie am Ende des Oktobers zeigt eine weitere Rally auf 69.
+- Auf der letzten 75 steht der Durchschnitt auf dem Scharnier und verweigert den Bruch auf 72, die Mitte zwischen dem Hoch 80 und der letzten wichtigen Stützung bei 64.
+- Er bricht auch das Juli-Tief bei 73 nicht, das vom Rücksetzer von 80 stammt, und bekommt dadurch ein neues Leben.
+- Nach 307 reichen die Angebote für einen Rückfall auf 297, aber nicht durch die Stützung bei 296.
+- Der Fall von 311 auf 273 wird an den alten Stützniveaus von 73 und 74 im Juli und 72 im August aufgehalten, mit Hilfe von Short-Deckung und neuem Kauf, und diese Rückkehr hilft, die Erholung der sekundären Verteilung zu konstruieren.
+- 33 Einträge auf der August-Stützlinie 296 bis 297 würden einen Aufwärtsmove auf 329 bis 330 tragen, falls die Spanne nach oben verlassen wird und die 300er-Linie hält.
+- Fehlen im Abschwung normale Korrekturrallys und ausreichende Rast, wird der Preis hoch empfindlich für Short-Deckung und den Rückzug erfahrener Verkäufer.
+- Am Ende der Liquidation können die starken Käufer weitere Rückgänge tragen; das herrscht gewöhnlich am Ende eines großen Rückgangs, einer Panik oder Depression, wie im Juni 1932.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs oder einer Reaktion zeigt gewöhnlich fehlenden Druck und ein Austrocknen des Verkaufs.
+- Es ist schlechte Praxis, eine Aktie nur deshalb zu verkaufen, weil sie eine Unterstützungslinie oder den Boden einer Handelszone verletzt hat; die Qualität von Kauf oder Verkauf am Durchstoß entscheidet über weitere Bewegung oder nur vorübergehende Änderung.
+- Trendlinien helfen zu beurteilen, wo der Preis auf Reaktionen gestützt werden kann; Kauf oder Deckung liegen häufig nahe einer Support Line oder einer Oversold-Linie.
+- Manche Aktien bilden ihre Böden bei schwerem Volumen, andere bei leichtem Volumen.
+- Ein Bruch der bisherigen Unterstützung, bei dem der Tagesumsatz von etwa 2.000 auf 3.000 oder 4.000 steigt, zeigt Angebot, das die kleinere Nachfrage überwindet; der fallende Preis veranlasst dann mehr Verkauf.
+- Frühere Punkte von Unterstützung und Widerstand gehören zu den Einflüssen der Preisbewegung.
+- Volumen beurteilt die Qualität von Angebot und Nachfrage um frühere Unterstützungsniveaus und wenn der Preis sich etablierten Trendlinien nähert.
+- Um 10 lag im Oktober 1933 ein Unterstützungspunkt, das Tief des Rückgangs vom Hoch 22 7/8 im Juli 1933.
+- Der Dip am 30. und 31. Juli auf leichtem Volumen machte eine Verletzung des Tiefs unwahrscheinlich; der Rücklauf auf 10 1/2 testete das vorherige Tief und erstarb an einer höheren Unterstützung, und die fünf Tage seitwärts waren eine Basis.
+- Halten um 10 1/2, der Unterstützung vom 31. Juli, ist erwünschter als ein Rückfall auf das Tief vom 26. Juli; scheitert das, ist ein Halteversuch an diesem Tief zu erwarten.
+- Am 6. August kam ein kräftiger Rebound von einem früheren Unterstützungspunkt nach normaler Korrektur; der Test war bestanden, zwischen 10 und 11 lag gute Nachfrage, und die Zone um 11 war breit genug für einen weiteren Stoß.
+- Die Unterstützung wurde schneller gefunden als im Gesamtmarkt.
+- Der illustrative Stop lag einen halben Punkt unter dem Tief vom 26. Juli.
+- An der früheren Unterstützung um 12 und auf der Stride-Linie D-F durch die Tiefs vom 26. Juli und 6. August ist eine Rally auf 12 1/2 oder besser zu erwarten, wenn die Aktie technisch stark ist; ihr Ausbleiben ist akute Schwäche.
+- Am 17. und 18. September kommt der Preis dort zur Ruhe, wo er zuvor um 10 1/2 gestützt wurde, am 31. Juli und 6. August.
+- Kommt der Preis an den alten Unterstützungspunkten zur Ruhe, wird eine Long-Position mit Stop unter dem kritischen Juli-Tief gewagt, weil eine breite genug Basis für eine weitere wesentliche Erholung entstanden sein kann, die den ersten August-Anstieg übertreffen könnte.
+- Das wiederholte Suchen der Tiefs von Juli und September lädt zum Shake-out oder zur Liquidation ein; ohne prompte Rally weg vom alten Tief ist ein Shake-out oder neue Schwäche sehr wahrscheinlich, und eine Long-Position wird dort nicht genommen.
+- Vier Tage Halten in enger Spanne auf niedrigem Volumen um die Unterstützung bei 10 erhöhen die Chancen einer Rally.
+- Auf der Reaktion zum 22. November und wieder am 4. Dezember wird der Preis auf einem geringfügig höheren Niveau gestützt und beginnt, sich nach oben zu runden.
+- Am 12. März warnt die Unfähigkeit, Rallykraft zu entwickeln, nachdem der Preis zum früheren Unterstützungsniveau zurückgekehrt ist, vor einem weiteren Abwärtsstoß auf ein neues Tief.
+- Bei 10 1/2–10 5/8 ist ein wenig Widerstand zu erwarten, weil dort Angebote aus verfrühtem Kauf um die alte Unterstützung 10–10 1/2 liegen; es gibt nur einen kurzen dreitägigen Rücksetzer, die Sponsoren verkaufen nicht, und der Schluss nahe dem Hoch bestätigt die Stärke.
+- Nach dem schnellen Rücksetzer Ende Mai wird Unterstützung in den oberen Rändern des frühen Mai-Sockels gesucht oder um 13 und einen Bruchteil, wo die Aktie am 29. April und 8. Mai zweimal gestützt wurde.
+- Der Schluss am Hoch am 1. Juni markiert das Scheitern eines weiteren Abwärtsstoßes, nachdem der Rückgang in die frühe Mai-Stauzone zwischen 13 1/8 und 14 3/4 hinein verlängert wurde.
+- Ein zweites Mal um 14 gestützt und mit auslaufendem Volumen zum 26. Juni: es gibt nicht genug neues Angebot, die alten Unterstützungspunkte zu brechen.
+- Der enge Stop des neuen Long-Kaufs liegt unter den Tiefs vom 7. Mai, 30. Mai und 9. Juni.
+- Am 5., 6. und 8. Juli hält die Aktie leicht an einer höheren Unterstützung: sie ist knapp geworden, und die schwachen Halter sind draußen.
+- Die Reaktion zum 31. August ebnet sich dort ein, wo es zu erwarten war, in der Nähe der Mai-Hochpunkte zwischen 17 und 18.
+- Der letzte Unterstützungspunkt am 15. Mai liegt bei 15 1/8.
+- Der letzte Abschnitt des Falls kann überverkauft an einem früheren Unterstützungsniveau ankommen; im Beispiel liegt dieses Niveau um 30, wo der Titel schon zweimal gestützt wurde.
+- Kommt die Unterstützung dort erneut, ist das ein vorläufiger Hinweis auf mögliche Akkumulation. Ralliert der Titel von diesem kritischen Niveau nicht überzeugend oder fällt er bei zunehmendem Volumen weiter, bleibt die bärische Lage stehen.
+- Kauf-Test Nr. 6 sind höhere Unterstützungen. Bei Atchison zog die Unterstützung auf der Linie der 19er auf einen Count von fünf und auf der Linie der 20er auf sechs, während das Volumen auf der Reaktion prompt abnahm.
+- Der jähe Bruch der früheren Unterstützung um 24 bis 25 hat das Aussehen eines Shake-out und wird durch die schnelle Erholung bestätigt.
+- Bei Allied Chemical lagen vier Unterstützungen im Mai und Juni zwischen 50 und 47; danach lag die Unterstützung höher, 48 blieb bis zum letzten Shake-out vorherrschend.
+- Bei Telephone wird die ganze Formation vom ersten 83 hinunter auf 71 und zurück auf 83 als wahrscheinliche Unterstützungszone gelesen.
+- Tiefere Unterstützungen sind ein Verkaufs-Test und werden am Vertikal- oder Figure-Chart gelesen.
+- Wo die fünf Führer auf Rückgängen Unterstützung finden, liegt das Niveau, zu dem die beherrschenden Interessen sie kaufen wollen; das zeigt gewöhnlich ihre Haltung und die großer Operatoren zum Gesamtmarkt.
+- Unterstützung und Widerstand werden am fortlaufenden Linienchart, am 1-Punkt-Figure-Chart der fünf Führer oder an beiden zusammen gelesen.
+- Im Tagesbeispiel stirbt die Reaktion in Periode 4 an einer höheren Unterstützung, über dem Tief von 10:40 Uhr. Der Index stoppt über dem Morgentief, als das Angebot auf der langen Mittagswelle von schlechter Qualität ist.
+- Am 28. August bricht der Index bei 409 die bisherigen Tiefs bei 412. Am 29. August bricht Periode 5 die Unterstützung vom Montag um 409.
+- Näher am Tief vom 24. August werden die Bären vorsichtiger, weil der Fall vom Frühhoch sehr steil war; erwartet wird eine technische Rally aus dem Decken der am Morgen verkauften Shorts.
+- Um 401 bis 400 erscheint Unterstützung ungefähr dort, wo der 3-Punkt-Chart sie angekündigt hatte, bevor auf der Rally nach 413 neues Angebot kommt.
+- Am 3. und 4. September holen die Bären durch die kritischen Unterstützungen vom 28. und 29. August keine Liquidierung guter Qualität; die Aktivität bleibt sehr klein, die Titel sind knapp, der Rücksetzer ist technisch abgeschlossen und bereitet einen neuen Anstieg vor.
+- Die Bildunterschrift zur Unterstützungszone nennt die Fähigkeit, Angebote zu absorbieren, und die Entwicklung von Stärke, sichtbar in der Bandaktion vor der Wendung des mittleren Trends.
+- Bei Engelhard wird die horizontale Unterstützung bei 49 Dollar gezogen, nachdem der Anstieg bei 62 Dollar entschieden gestoppt wurde.
+- Der Last Point of Support ist der letzte Punkt, an dem auf einer Reaktion Unterstützung angetroffen wurde; im Merrill-Lynch-Beispiel ist das 72 Dollar nach dem Ausbruch bei 77 Dollar.
+- Von diesem Unterstützungspunkt werden die Ursache auf dem Figure-Chart gemessen und die Long-Position eröffnet.
+- Preliminary Support und der Last Point of Support liegen oft auf demselben Preisniveau.
+- Bei längerfristigen Counts liegt dieser Unterstützungspunkt oft auf dem ursprünglichen Climax-Niveau und wird zuerst geprüft, weil der Count von dort gewöhnlich gültiger ist.
+- Zur Wyckoff-Analyse werden horizontale Unterstützungs- und Widerstandslinien sowie Supply-Linien und Oversold-Linien gezeichnet und Balken- mit Figure-Charts koordiniert.
+- Weiter steigende Wochentiefs zeigen, dass der Composite Man die Angebote aufnimmt und dem Markt Unterstützung leiht.
+- Solche Unterstützung beruhigt das Publikum und bereitet die öffentliche Gefolgschaft auf dem von ihm gelegten Weg vor.
+- Entlang des steigenden Pfads bietet der Composite Operator mit Bedacht Unterstützung, um den Optimismus zu halten.
+- Bei 42 Dollar, nach einer Korrektur von 50 Prozent des Anstiegs vom Tief bei 34 Dollar auf 50 Dollar, wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung.
+- Die Stops der Käufe werden auf knapp unter den vorhergehenden Unterstützungspreis angehoben.
+- Die vorhergesagte tägliche Hoch-Tief-Spanne von VantagePoint entspricht den Unterstützungs- und Widerstandslinien der klassischen Einmarkt-Analyse. Sie beruht auf der Mustererkennung des neuronalen Netzes und der Intermarket-Analyse von 10 verwandten Märkten.
+- Das für morgen vorhergesagte Tief wirkt als Unterstützungsniveau. Ein Trailing Stop der Longposition kann ein paar Ticks darunter liegen.
+- Erwartet die Prognose einen Aufwärtstag, steigt der Daytrader long ein paar Ticks über dem vorhergesagten Tief ein.
+- Das Zusammenspiel des Preises mit Trendlinien, Kanälen und Unterstützungslinien hebt oft die Preis-Volumen-Geschichte hervor.
+- Nach dem Durchstoßen der Unterstützung ist auf Follow-through oder auf sein Ausbleiben zu achten.
+- Wiederholtes Rahmen der Unterstützungslinien zeigt, wie Trends aus einzelnen Ranges bestehen und die Wendepunkte aus der Preisbewegung hervortreten.
+- Die Grenzen werden wiederholt getestet oder durchstoßen, während Käufer und Verkäufer um die Vorherrschaft ringen.
+- Wird die Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Ein Chart ohne diese Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Die Demand Line ist die Aufwärtstrendlinie über steigenden Unterstützungen und markiert, wo der Kauf wiederholt auftaucht.
+- Sie wird normalerweise vom Tief eines Rückgangs gezogen und nicht durch die Preise hindurch zum zweiten Anker.
+- Wer die horizontalen Linien zeichnet, kann Schwünge um frühere Unterstützungen gipfeln oder böden sehen.
+- Eine Achsenlinie hat wiederholt gestützt, zeigt allein aber weder Stärke noch ein Kaufsignal.
+- Auf Stundencharts zeigen die Unterstützungslinien im Abwärtstrend die stetige Folge tieferer Tiefs und tieferer Hochs.
+- Die Demand Line eines normalen Aufwärtskanals verbindet zwei Tiefs. Die parallele Supply Line läuft durch ein zwischenliegendes Hoch und wird durch einen höheren Punkt gelegt, wenn das tatsächliche Hoch eine bedeutungslose Linie ergäbe.
+- Bei einer Konfluenz mehrerer Linien ist mit einem Wendepunkt zu rechnen.
+- Langfristige Unterstützungs- und Widerstandslinien können Jahre oder Jahrzehnte halten und gelten für den Aktieninvestor wie für den Positionshändler und den Commercial im Future.
+- Eine enge Spanne am Tieftag, während die Verkäufer scheinbar führen, kann der Umkehr vorausgehen.
+- Eine Key Reversal sagt, dass unter dem vorherigen Tief kein weiteres Verkaufsinteresse war. Zumindest vorläufige Unterstützung ist gebildet. Zwei nahezu gleiche Schlüsse nach einer nicht gehaltenen Rally sind dagegen normalerweise nur vorläufige Unterstützung im Abwärtstrend, keine starke Unterstützung.
+- Eine frühere Unterstützung wird nach dem Bruch zum Widerstand.
+- Frühere Kampfzonen können auf späteren Reaktionen wieder stützen.
+- Upthrusts und Springs entstehen um die Linien, mit denen Ranges durch Unterstützung und Widerstand gefasst werden.
+- Steigende Unterstützungen zeigen die gelungene Absorption von Overhead-Verkauf.
+- Die Unterstützung einer Korrektur kann in der Zone der vorherigen Beschleunigung entstehen und leicht über der früheren Widerstandslinie liegen.
+- Zwei bedrohliche Preisbars, die keinen Folgeverkauf auslösen, lassen die Unterstützung der Absorption intakt, bis die rechte Seite gegen den Widerstand drückt.
+- Gibt die Unterstützung nach wochenlangem Anschmiegen an das Tief nach, ist ein scharfer Abverkauf zu erwarten.
+- Die Unterstützung wird drei Tage nach der Widerstandslinie über dem Hoch gezogen, und der Rückgang dorthin testet den hochvolumigen Breakout.
+- In der senkrechten Ausbruchszone, in der die Nachfrage das Angebot überwunden hat, entsteht eine neue Unterstützung, deren Spring das bevorzugte Setup trägt.
+- Steigende Unterstützungen in einer Drei-Punkt-Range weisen auf eine bullische Auflösung.
+- Eine Crisscross-Linie, an der ein früheres Hoch wiederholt getestet wurde, wird später zur Unterstützung; ihre Penetration mit Aufwärtsumkehr bestätigt diese Linie.
+- Unterstützung an der Linie eines früheren Tiefs kann den Rückgang nur vorübergehend stoppen und trotzdem größere Schwäche ankündigen.
+- Der Schutzstop des getesteten Spring liegt knapp unter dem unterstützenden Niveau, im Beispiel knapp unter 6,75.
+- Ein kleiner Zwischenverkauf hielt deutlich über dem Oktobertief bei 4,97, nachdem die Rally 6,75 erreicht hatte.
+- Allein aus dem Point-and-Figure-Chart lassen sich Unterstützungs- und Widerstandsniveaus erkennen.
+- Zwei Tests einer Unterstützung bei leichtem Volumen zeigen schwindenden Verkaufsdruck; die Penetration verschiebt den Vorteil nur kurz zu den Verkäufern.
+- Eine kleine Unterstützung kann schnell nachgeben, wenn die Verkäufer Druck ausüben.
+- Der Rückgang stoppt an der Nachfragelinie des Aufwärtskanals.
+- Unterstützung bildet sich auf der früheren Widerstandszone und innerhalb des senkrechten Preisanstiegs.
+- Der Schutzstop liegt einen Viertelpunkt unter dem Tagestief.
+- An den Viertelpunkt-Schritten nehmen Longs typischerweise Gewinne mit und stoppen den Anstieg vorübergehend, bis diese Mitnahme absorbiert ist.
+- Der Tape-Reading-Chart zeigt die Menge der Aktie auf den einzelnen Niveaus und macht diese Unterstützungsbündel sichtbar.
+- Zwei der letzten drei Verkaufswellen hielten an der Unterstützung bei 10124, bevor der Markt sie durchbrach.
+- Der Markt hielt elf Minuten zwischen 10116 und 10115; ganze und halbe Zahlen sind bevorzugte Orderniveaus, und um 10116 nehmen Shorts Gewinne mit, während neue Longs kaufen.
+- Die Verkaufswelle testete 10108 erneut, wo sich Unterstützung bildet.
+- Nach dem Rückgang von 102 bildete 10105 vorübergehende Unterstützung, und die ersten Verkaufswellen danach hielten bei 10108.
+- Am 18. Juni fand der Markt erste Unterstützung an der Linie bei 101; am 19. Juni kämpfen die Seiten dort um die Vorherrschaft.
+- Die durchschnittliche Tagesspanne der Bonds liegt bei etwa 29/32.
+- Liegt der Wellenchart über den Preisbars, werden Trendlinien, Kanäle und Unterstützungs- und Widerstandslinien von den genauen Hochs und Tiefs gezogen; Linien funktionieren auch, wenn die Bars wie beim Australischen Dollar ausgeblendet sind.
+- Bei Boeing hielt die Linie durch das Tief der ersten Abwärtswelle nach dem Bruch zwei kleine Rallys auf, und im August fand die Aktie Unterstützung um 56.
+- Bei Tennant bildete sich im Dezember 2011 Unterstützung; die erste Rally zog nicht genug Nachfrage an, und der spätere Bruch der Linie hatte kein Abwärts-Follow-through, die Preise rallyten zügig.
+- CLF hielt am 13. Oktober 2011 um 11:00 Uhr das frühere Tief trotz 159k Volumen; das war ein kleines Doppeltief.
+- Das Stopping-Volumen der Abwärtswelle auf 1339,75 zeigte, dass das Ende des S&P-Abverkaufs nahe war.
+- Bei Hecla kann der Rutsch unter die Unterstützungslinie vor der Umkehr in der Woche zum 25. Mai als Spring gelesen werden.
+- In der Renko-Literatur heißt es, diese Charts zeigten Unterstützung und Widerstand äußerst gut.
+- Das frühe Morgentief der Fünfjahresnote bei 11715,5 wurde im Abverkauf zum endgültigen Tief durchstoßen.
+- An Punkt 4 hält Silber 25 Minuten ohne 3-Cent-Reversal; der Bruch unter dieses Tief löst einen Verkaufsschub in sehr wenig Zeit aus.
+- Bei TVIX hielten vom Vorbörsen-Tief an alle Tiefs auf einem höheren Niveau; an den Punkten 3 und 6 weigerte sich die Aktie trotz 200k in 20 Minuten und über 250k in 90 Minuten, tiefer zu laufen.
+- Sobald beim 4-Punkt-Renko ein Brick über der horizontalen Linie entstand, war die Absorption durch den Widerstand abgeschlossen und die Käufer hatten die Kontrolle.
+- Lange Brick-Zeiten können entstehen, während der Preis durch ein Unterstützungs- oder Widerstandsniveau absorbiert.
+- Union Pacific hielt nach dem S&P-Bruch unter 1455 noch 21 Minuten, bevor es folgte.
+- Eine horizontale Linie durch mindestens zwei Preistiefs kann als Unterstützung gelten, weil Käufer dort früher die Verkäufer übertrafen und den Rückgang stoppten.
+- Dieselben Käufer werden erwartet, wenn dieses Niveau künftig wieder besucht wird.
+- Die horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- Je öfter der Preis die Linie berührt, desto bedeutsamer wird das Niveau.
+- Dient die Linie zugleich als Widerstand, heißt sie Achsenlinie, und die Preise kreisen tendenziell um sie.
+- Teilnehmer sehen einen Pivot als Unterstützungsniveau, an dem der Preis früher gedreht hat, und erwarten, dass er in derselben Zone wieder dreht.
+- Diese Erwartung erzeugt dort Limit Orders unterschiedlicher Art, unter anderem Stop-Loss unter der Annahme, dass ein Bruch die Unterstützung wirksam aufhebt und die eigene Analyse widerlegt.
+- Je öfter die Zone besucht wird, desto mehr Liquidität ist verbraucht und desto wahrscheinlicher wird ein echter Bruch, nach dem der Preis in derselben Richtung weiterläuft.
+- Nach der Berührung läuft der Preis weiter, wenn die Orders absorbiert werden; sonst kommt die Umkehr.
+- Im herrschenden Aufwärtstrend zählen nur die Unterstützungs-Pivots, die in diesem Aufwärtstrend entstanden sind.
+- In der Range kaufen die Teilnehmer an den Unterstützungsniveaus und suchen die Rückkehr zum Mittel, solange die Extreme als unfair gelten.
+- Bevor diese Range gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
+- Viele steigen beim Bruch der Unterstützung auf Momentum ein; dieser Text behandelt den Bruchpunkt nicht als Gelegenheit und wartet den Test der Zone ab.
+- Die Handelszonen bleiben die früheren Pivotpunkte, vorzugsweise der weiter zurückliegende, oder die frühere Imbalance-Zone.
 
 ## Funktionsweise
 
@@ -90,6 +342,24 @@ aktualisiert: 2026-11-01
 - Die Unterstützung bleibt auf der Chart liegen, auch wenn der Preis weiterzieht, und wird bei späteren Besuchen wieder wirksam.
 - High-Frequency-Händler legen nahe genug an der Unterstützung große Sell Orders, um den nächsten Tick nach unten zu treiben und die Stops auszulösen.
 - Die Opening-Gap-Short-Bedingung nutzt das Vortagestief: Short, wenn das Open unter dem Tief mal (1 minus 0,1 mal der verschobenen 90-Tage-Standardabweichung) liegt.
+- Die Wertspanne aus einem Bewertungsmodell kann die Niveaus bestimmen: Der minimale Wert wird zur Unterstützungslinie und der maximale Wert zur Widerstandslinie.
+- Bewertung spielt im Charting kaum eine Rolle. Ein Weg, sie einzubauen, ist, Unterstützung und Widerstand auf den Preischarts aus der Bewertung zu bestimmen.
+- Gezeichnet wird horizontal durch zwei oder mehr Böden, besser über den Rand der Stauzone, an dem die Masse der Bars stoppte, als über die Extrempreise.
+- Kleine Unterstützung lässt den Trend pausieren, große lässt ihn drehen. Trader kaufen an der Unterstützung, und diese Käufe machen die Wirkung zur sich selbst erfüllenden Erwartung.
+- Unterstützung gibt es, weil Erinnerung, Schmerz und Bedauern die Menge an früheren Umkehrniveaus wieder kaufen lassen.
+- Im Aufwärtstrend wird der Ausbruchspunkt zur Unterstützung, weil Bären dort Shorts decken wollen und Bullen die verpasste Kaufchance nachholen.
+- Die Demand Line oder Grundtrendlinie verbindet die aufsteigenden Tiefs, im Beispiel C und E, und ist eine Linie aufsteigender Unterstützungspunkte.
+- Die Korrektur nach einem Throw-over trägt den Preis zurück auf das Niveau, auf dem Käufer wieder Gebote für die zum Verkauf stehende Aktie abgeben.
+- Der Last Point of Support ist der letzte Unterstützungspunkt am Ende des Rücksetzers auf den Ausbruch.
+- Test und Retest klar definierter Unterstützung lassen die großen Operatoren messen, wie viel Nachfrage dort liegt. Ein gesteuerter Abverkauf unter diese Unterstützung ist der ultimative Test.
+- Bricht der Markt unter eine klar definierte Unterstützung und läuft nicht nach, entsteht eine potenzielle Spring-Position, keine Garantie.
+- Rückgänge unter Unterstützung werden oft durch Stop-Loss-Verkauf verstärkt, aus der Glattstellung von Longs und aus neuen Shorts auf Schwäche.
+- Der Bruch kippt die Waage zugunsten der Verkäufer. Nutzen sie den Vorteil nicht, ist der Long-Kauf mit Stop unter dem Tief des Bruchs der Einstieg am Gefahrenpunkt.
+- Linien begrenzen die Ranges und definieren den Winkel, in dem sich der Trend bewegt; sie helfen, die Gesundheit der Bewegung zu beurteilen, Preiserschöpfung zu erkennen und eine mögliche Umkehr einzuschätzen.
+- Sie helfen im Allgemeinen, die künftigen Unterstützungs- und Widerstandsniveaus des Preises vorwegzunehmen.
+- Fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Besteht Nachfrage, die nicht weichen will, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
+- In der Range gilt der untere Bereich als billig, sodass dort Käufer erscheinen.
 
 ## Voraussetzungen
 
@@ -99,6 +369,25 @@ aktualisiert: 2026-11-01
 - Fehlt in einem steigenden Markt der Tail am Tagestief, ist die Unterstützung schwach. Gewinne sind früher mitzunehmen, weil eine Umkehr möglich ist.
 - Der Stop kann in den unteren Bereich dieser Unterstützungszone gelegt werden, nachdem der Bruch bestätigt ist.
 - Der Rücktest der neuen Unterstützung soll auf niedrigem Volumen kommen. Steigendes Volumen auf dem Test würde den Schutz infrage stellen.
+- Im Anpassungsbeispiel steht der Basiswert bei 50,00, die Position ist delta-neutral mit Gamma minus 200. Nach einem Fall auf 48,00 werden ungefähr 400 Deltas long geschätzt. Gilt 48,00 als starke Unterstützung und als wahrscheinlicher Rückprall, kann die Delta-Anpassung unterbleiben. Bricht der Markt durch diese Unterstützung weiter nach unten, war das Unterlassen falsch. Genutzt wird das nur, wenn das Urteil häufiger richtig als falsch ist.
+- Für Positionstrades werden Gewinnziele gewöhnlich an frühere Unterstützungen und Widerstände gelegt. Zusammen mit gleitenden Durchschnitten und Hüllen definieren diese Niveaus, was für den Trade genug ist.
+- Die Value Zone zwischen den zwei gleitenden Durchschnitten ist das Gewinnziel des Swingtrades, der nahe einer Kanallinie eröffnet wurde. Bei VRSN wurde gedeckt, als der Tageskurs schon in dieser Zone lag.
+- Der Rücksetzer in die Value Zone ist auch ein Einstieg. EGO wurde auf dem 5-Minuten-Chart gekauft, nachdem der Kurs in die Value Zone zurückgefallen war.
+- Ist der Wochenchart aufwärts, zeigt der Tageschart etwa alle paar Wochen einen Rücksetzer unter die Value Zone. Die Tiefen mehrerer jüngerer Durchstiche unter den langsamen EMA werden gemittelt. Die Kauforder für den nächsten Tag liegt in diesem Abstand unter dem EMA und wird täglich nachgezogen.
+- Im Aufwärtstrend ist das Rauschen der Teil der Tagesrange unter dem Tief des Vortags. SafeZone misst die Abwärtsdurchstiche des 22-Tage-EMA. Der Stop gehört außerhalb dieser durchschnittlichen Unterstützungstests, nicht in das offensichtliche Tief, an dem die Menge steht.
+- Bei IGOI läge der Schutzstop nahe dem letzten Boden um 2 Dollar, während der Kurs knapp über 3 Dollar handelt. Das macht das Risiko je Aktie hoch.
+- Sich bildende Unterstützungspunkte sind neben den Widerstandspunkten der Leitfaden, wo Stop-Orders gesetzt und wohin sie geändert werden.
+- Im Beispiel wird der Kurs um 30 herum bei jedem Rückgang kräftig gestützt.
+- Ein Bruch auf 29 oder 28 bei steigendem Volumen würde einen weiteren sofortigen scharfen Rückgang auslösen.
+- Nach einem Kauf per Stop bei 32 1/8 müsste der schützende Verkaufsstop unter 28 liegen.
+- Der Stop wird so nahe an den Gefahrpunkt gelegt, wie es mit vernünftiger Sicherheit geht. Bei sehr teuren Aktien sind das 3 bis 5 Punkte unter einem Unterstützungspunkt oder -niveau, unter der Marke einer 50-Prozent-Reaktion oder unter einer klaren Trendunterstützungslinie.
+- Bei mittelteuren Aktien etwa 2 bis 3 Punkte, unter 50 Dollar etwa 1 bis 2 Punkte. Ein willkürlicher Abstand von 2, 3 oder mehr Punkten nur, wenn Tape und Chart kein Unterstützungsniveau und keinen Unterstützungspunkt zeigen.
+- Solange bei 64 die Nachfrage größer ist als das Angebot, bleibt ein Long geschützt, dessen Stop bei 63 5/8 liegt. Getroffen wird er erst, wenn alle Käufer zu 64 versorgt sind und mindestens 100 Stück zu 63 5/8 umgehen.
+- Stops genau einen Punkt unter ein altes Unterstützungsniveau auf der vollen Zahl werden gejagt. Besser liegen sie 1 3/8 bis 2 5/8 Punkte entfernt auf einem ungeraden Bruch.
+- Viele legen Stops in die Nähe jüngster Unterstützung oder jüngsten Widerstands. Das Problem ist, dass jeder weiß, wo diese Stops liegen. Märkte stürmen oft gegen den Trend, füllen alle Stop-Orders und kehren danach still in Trendrichtung zurück.
+- Unterstützungs- und Widerstandsstops werden typischerweise an die Extreme dieser Zonen gelegt. Wirken sie zu offensichtlich, kann eine Konstante addiert werden, also ein Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
+- Weil O’Neil beim Ausbruch aus der Basis einsteigt, soll man wahrscheinlich aussteigen, wenn der Kurs in die Basis zurückkehrt, oder zumindest wenn er auf den Boden der Basis läuft.
+- Fällt der Preis unter eine Unterstützungslinie, weichen viele Trader aus Angst vor größerer Schwäche zurück. Der Profi achtet auf Zögern oder geringes Follow-through und nutzt die Lage schnell.
 
 ## Regeln und Kriterien
 
@@ -138,9 +427,31 @@ aktualisiert: 2026-11-01
 - Wyckoffs Ursache und Wirkung verbindet die Dauer dieser Unterstützung mit der Wucht der späteren Bewegung.
 - Liegt eine Korrektur an einem Preisziel mit Momentumumkehr, aber noch vor dem 38-Prozent-Zeitretracement, ist am ehesten nur vorübergehende Unterstützung zu erwarten, kein Abschluss der Korrektur.
 - Erreicht die Korrektur Preis- oder Momentum-Unterstützung und liegt sie in der typischen Zeitretracement-Zone, ist das Setup für ein korrektives Hoch oder Tief vollständig.
+- Jahre Intraday-Erfahrung: Bewegungen setzen sich kurzfristig kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, also Volumen und TICK, mitnehmen.
+- Konkrete Gefahrenquellen an diesem Unterstützungstest waren das etablierte Unterstützungsniveau, das Austrocknen von Volumen und TICK und die Nichtbestätigungen von Russell 2000 und NASDAQ 100.
+- Kurzfristige Bewegungen setzen sich kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, Volumen und TICK, mitnehmen.
+- Nähert sich der Preis dem Boden einer Stauzone, wird nach Käufen gesucht. Ein Schluss zurück in der Zone nach einem Fehlausbruch nach unten ist eine Kaufgelegenheit, mit Stop nahe dem Boden des Fehlausbruchs.
+- Nähert sich der gerittene Trend der Unterstützung, wird der Schutzstop enger gezogen.
+- Unterstützung auf dem Wochenchart wiegt schwerer als dieselbe Lage auf dem Tageschart.
+- Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Ein Prozent der Marktwerte ist klein, drei Prozent mittel, sieben Prozent oder mehr können einen großen Trend aufhalten. Hohes Volumen stärkt das Niveau, und jeder Abprall macht es stärker. Sehr alte Niveaus werden schwächer.
+- In einer Trading Range zeigt die Unfähigkeit zu rallyen die Wahrscheinlichkeit eines kleinen Moves abwärts durch das vorherige Unterstützungsniveau; das ist ein Weg in Position 3.
+- Eine normale Reaktion vom Hochgebiet ist der halbe Weg zurück, hier etwa auf 32 bei einem Rückweg nach 30.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
+- Das gilt für Ranges jeder Größe und für jeden Zeitrahmen, nicht nur an Böden.
+- Nähert sich der Preis diesen Linien oder berührt er sie, soll man nach zusätzlichen Signalen suchen, die eine Umkehr anzeigen können und mehrere Handelsgelegenheiten öffnen.
+- Je öfter der Preis eine Linie berührt, desto bedeutsamer wird das Niveau.
+- Linien dürfen nicht wahllos über jede kleine Bewegung gezogen werden; ohne gutes Urteil führt das zu Verwirrung in der Begründung.
+- Enge Ranges aus überlappenden Kerzen werden gemieden; der Abstand zwischen den Extremen soll groß genug sein.
+- Der Stop-Loss eines Einstiegs an der Absichtskerze kann an das der Einstiegsorder entgegengesetzte Ende gelegt werden.
+- Die Aufwand-Ergebnis-Prüfung am Niveau gilt für horizontale Unterstützungen ebenso wie für geneigte und dynamische Niveaus.
+- Ein mit Volumen angelaufenes Niveau, das echt bricht, ist Harmonie: die dortigen Orders wurden absorbiert. Ein Fehlausbruch desselben Anlaufs ist Divergenz.
+- Solange der Preis die Unterstützung nicht zurückverliert, ist der Bruch im Grundsatz als echt zu behandeln, auch wenn der nächste Impuls Zeit braucht.
+- Ein Shakeout ist in einer Range im unteren Teil, in einer Unterstützungszone, an passender Stelle, sofern er ein vorheriges Tief bricht.
+- No Supply wird in einer Range in der Unterstützungszone als Test des Shakeout gesucht.
 
 ## Risiken und Grenzen
 
+- Nähert sich der Preis der Linie oder berührt er sie, werden zusätzliche Umkehrsignale gesucht; die Linie allein trägt die Entscheidung nicht.
 
 ## Beispiele
 
@@ -159,9 +470,68 @@ aktualisiert: 2026-11-01
 - Die ES-Zone 1404,50–1405,50 vereinte je ein Ziel aus den drei Sätzen für ein mögliches Tief der Welle 5.
 - Beim XAU auf Tagesschlussdaten war die eingekreiste Zone die wahrscheinliche Stelle eines Tiefs der Welle C, falls eine ABC-Korrektur vorlag.
 - Das XAU-Tief entstand dort, wo das 50-Prozent-Preisretracement und die 62-Prozent-Alternate-Price-Projection zusammenfielen, bei oversoldem Tagesmomentum.
+- An einem früheren Unterstützungsniveau des SPY ging der NYSE TICK scharf auf minus 500, und der SPY machte ein marginales neues Tief der Bewegung. NASDAQ und Russell machten keine frischen Tiefs, und der TICK von minus 500 lag deutlich über den vorherigen Tiefs des TICK in dieser Bewegung. Das Volumen nahm ab. Die Deckung erfolgte, weil die Chancen, dass die Unterstützung hält, zu groß waren, um den Gewinn des Trades zu riskieren. In der folgenden halben Stunde lief der Markt deutlich höher.
+- Beispiele für Support Lines sind A-C, E-G und N-P; die Oversold-Linie K-M geht durch die erste Unterstützung K zwischen den Hochs J und L.
+- Bei U. S. Steel ist 34 (B) das zwischenliegende Tief, die vorläufige Unterstützung, durch das die Parallele B-D läuft.
+- An der Support Line M-Q prallte der Dip auf 35 7/8 (U) sofort zurück und schloss am Hoch; die Linie zeigte im Voraus, wo neue Nachfrage und das Ende dieser Reaktion zu suchen waren.
+- Die sekundäre Reaktion testete die vorläufige Unterstützung um 44–45 und konnte sie bestätigen oder zeigen, dass sie zurückgezogen war; niedriges Volumen am 7. und 8. Juni und zunehmendes Volumen auf Rallys von etwa 47 am 9. und 10. Juni zeigten eine breitere Basis.
+- Scharfes Volumenschrumpfen auf dem Dip zu 30 (M) und der Rebound auf 31 1/4 (N) zeigten weitgehend erschöpftes Angebot; die Aktie stand gefährlich nahe an der Linie der 30er.
+- Der Bruch der vorläufigen Linie H-J am 27. Juni wurde verworfen; der Preis hielt zwei Wochen deutlich über den Juni-Tiefs, und die Linie war nur ein vorübergehendes Tempo, bis mehr schwimmendes Angebot aufgenommen war.
+- Die Support Line F-H läuft durch die Tiefs vom 6. und 20. August.
+- Vom 14. bis 18. August fiel der Preis auf halbem Weg zu 10 5/8 zurück, dem Tief vom 6. August, bei auslaufendem sehr kleinem Volumen.
+- Der Utilities-Durchschnitt findet Unterstützung um die Absorptionszone vom Dezember 1935 bei 28-29 und rallyt im Mai nach 31.
+- Die Linie von zehn 29ern von November bis Mai gilt als Unterstützungsniveau und bestätigt das Ziel 38.
+- Die Linie von vierzehn 22ern, Mai 1934 bis August 1935, ist das Hauptunterstützungsniveau, wenn der Fall von 22 auf 15 als ausgedehnter Shake-out gilt.
+- Electric Power & Light verweigert im April-Einbruch eine Reaktion von auch nur dem halben Weg zurück zum letzten Unterstützungspunkt 8.
+- Der Kurs kommt an der alten Unterstützung von April bis Juni bei 14 zur Ruhe. An den letzten beiden Dips, 14. und 28. Oktober, hält er ein höheres Unterstützungsniveau 14 5/8 gegen 14 im August und September; das ist vorläufig bullisch.
+- Am 3. November läuft eine schnelle weitere Reaktion an die Unterstützungslinie 14 mit einem neuen Volumenschub. Das kann eine überverkaufte Lage an der unterstützenden Geldseite sein; die Abwärtsseite bekommt keinen Follow-through.
+- Die Aktie verweigert wiederholt den Bruch unter 14 in Reaktionsphasen des Marktes.
+- Die Reaktion bis zum 31. August flacht in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ab.
+- Eine normale Halbweg-Korrektur des Anstiegs von 8 auf 17 bleibt in der langen Zone aus. Die Marke der Teilreaktion ist zugleich die Grenze, über die ein gültiges Markup nicht zurückfallen soll.
+- Die flache Rezession auf 23 1/4 stirbt über der Hauptunterstützungslinie A-B, das Volumen nimmt prompt ab, und diese Entwicklung sagt, dass die Aktie gestützt wird und wahrscheinlich wieder rallyt.
+- Das Aufrunden der Unterstützungspunkte seit dem 22. Februar ist eine weitere Anzeige, dass die Aktie für einen Test des früheren Tops bei 26 hinaufgearbeitet wird.
+- Am 5. März kommt der Preis auf der Anzeige kleinen Volumens in einen toten Punkt in der Mitte der vorherigen Trading Range; der Long am 6. März um 23 1/2 stützt sich auf dieses Aufrunden.
+- Der Rückfall am 12. März auf 22 7/8 läuft auf kleinem Volumen und schließt die Erholung nahe dem Hoch; daraus wird geschlossen, dass die Aktie bereit ist, aus der überverkauften Lage zu rallyen.
+- Wiederholte Dips zurück zum Niveau 22 Anfang Februar zeigen scharf schrumpfendes Volumen.
+- Der Stop des Longs vom 6. März liegt unter dem Januartief.
+- Bei G trifft der steile letzte Abschnitt des Falls von D ein früheres Unterstützungsniveau und schafft die Möglichkeit einer überverkauften Lage. Die Position 3 wird zum Streichen vorbereitet, aber noch nicht ausgeführt; das Volumen ist auf dem Fall eher scharf gestiegen.
+- Die ersten zwei Wochen wirken wie eine kleine Trading Range zwischen 30 und 34; 30 ist der untere Bezug der Halbweg-Rechnung.
+- Im Engelhard-Beispiel wird die horizontale Unterstützung bei 49 Dollar gezogen, nachdem der Anstieg bei 62 Dollar gestoppt wurde.
+- Im Merrill-Lynch-Chart liegt der Last Point of Support bei 72 Dollar, nach dem Ausbruch bei 77 Dollar.
+- Im LVLT-Chart bis zum 26. Dezember 2003 dient das Tief vom 2. Oktober als Unterstützung; an zwei Punkten stoppten die Käufer den Verkauf, und in der zweiten Dezemberhälfte hoben sich die Unterstützungen.
+- Am 10-Jahres-Note hielten die Tiefs vom 4. November und vom 5. Dezember drei weitere Korrekturen; bei Punkt 3 folgte auf den leichten Bruch die schnelle Erholung zu einem neuen Hoch.
+- Eine zweite Parallele, verankert am Dow-Tief 2005, hält den Anstiegswinkel, nachdem die Linie über den Tiefs 2003 und 2004 gebrochen wurde.
+- Im Agnico-Eagle-Stundenchart scheitert die kleinere Range BC als Stütze; Linie D wird zur Achse, und Linie E trägt den letzten Erholungsversuch.
+- Die Linie A über dem Hoch Ende November 2005 stützte die Bonds im Januar 2006.
+- Unterstützungslinie A im Sojaöl liegt über dem Tief vom 28. Januar. Linie B über dem Hoch vom 5. Februar stützte die Korrekturen im März und Mai. Am Maitief trafen Trendlinie T, Linie B und eine kleine Abwärtstrendlinie zusammen.
+- Linie G über das Tief zwischen den beiden letzten Hochs diente als kleine Eislinie und blieb über die nächsten Wochen wichtig. Punkt 5 testete die Zone des senkrechten Anstiegs, und der Schluss zeigte Kauf.
+- Bei den Bonds stützte die zweite Parallele über das Tief von 1990 die Jahre 1994 und den Januar 2000. Die untere Parallele hat seit der ersten Zeichnung nie mit dem Preis interagiert. Der Ausverkauf 1987 fand Unterstützung auf den Hochs von 1982 und 1983.
+- Silber fand im Juni 1977 Unterstützung. Das Augusttief wusch dieses Tief aus, der Monat schloss in der Mitte, und das Volumen war das niedrigste seit über einem Jahr.
+- Bei Schlumberger liegt der Schutz eines Longs unter dem Tief von Tag 4. Höhere Unterstützungen gehören mit dem Selling Climax und der Umkehr vom Dezembertief zur bullischen Geschichte.
+- Home Depot bildete im Mai 2000 Unterstützung auf der Widerstandslinie von April bis Juli 1999.
+- Der QQQ stabilisierte sich im April um die Linie über dem Januartief, nachdem in 16 Tagen 35 Prozent des Wertes verloren waren. Sechs Wochen lang scheiterte der Versuch, von dieser Linie nachhaltig zu rallyen. Fehlende Folge unter der Linie erzeugte eine große Umkehr.
+- Das Tief der Key Reversal ist der Stop eines neuen Longs.
+- Die Linie über dem Tief von 4b wirkt auf 8b als Widerstand und wird trotz zweitschwersten Aufwärtsvolumens nicht geklärt.
+- Das Tief von Tag 27 liegt um 962 zwischen dem Hoch von Tag 4 und dem Tief von Tag 7, wo zuvor Nachfrage erschienen war.
+- Bei U.S. Steel liegt der Stop unter 20,95, dem Tief der Balken, an denen die Nachfrage das Angebot überwand. Beide engen Tage nach dem 8. Dezember halten auf dem Hoch dieses Tages.
+- Der Unterstützungbruch auf 10a hat das niedrigste Volumen seit Beginn des Abwärtsmoves, verglichen mit 3a und 8a, und der Schluss liegt über dem Tief von 8a.
+- Beide engen Tage nach dem 8. Dezember halten auf dem Hoch dieses Tages. Der NR7 am 24. Dezember hält auf dem Hoch vom 18. Dezember. Fünf Sitzungen nach dem 29. Dezember halten auf dem vorherigen Hoch.
+- Ein Verkauf unter 28,11, das Tief vom 11. Dezember, bedroht den Aufwärtstrend. Nach dem 18. Dezember liegt der nachgezogene Stop wenige Cent unter 30,51.
+- Im Zucker hält das Tief von Tag 30 auf der Parallele durch das Tief von Tag 8. Drei Sitzungen halten über der Linie durch das Tief von Tag 26. An Tag 40 rutscht der Preis unter diese Linie und schließt nur 0,08 Punkte tiefer nahe dem Hoch.
+- Unter dem Tief von Tag 3 entsteht ein Spring.
+- Bei Union Pacific diente jedes wichtige Stützniveau auf späteren Rallys als Widerstand, und die Demand-Linie des Abwärtskanals wurde wiederholt angelaufen. Der März 2000 wusch das Tief vom August 1998 aus und schuf einen Spring größeren Grades.
+- IBM fand nach dem schwachen Schluss vom 22. August erneut Unterstützung auf dem Hoch vom 11. August. Zwischen dem 26. und 29. August lagen vier Schlüsse in einer Spanne von 50 Cent, die meisten nahe dem Tageshoch.
+- Das niedrige Volumen des September-Springs bei Deere testete die senkrechte Hochvolumenzone vom 12. und 13. August, wo die Nachfrage zuvor das Angebot überwunden hatte, und zeigte dort fehlendes Angebot.
+- Die Eurodollar-Korrektur vom Oktoberhoch testete die Zone des senkrechten Anstiegs Anfang September. Am 28. Januar hielt der Rückgang auf der Widerstandslinie D. Die Unterstützung G ist fast die Verlängerung dieser Linie.
+- Der Spring vom Tief des 13. April testet nur die untere Linie der Baumwoll-Trading-Range erneut.
+- Der Abverkauf am 29. April ist zu tief, um noch als Spring unter der Unterstützung zu gelten.
+- Das erste Verkaufstief des September-2011-S&P bei 1202,75 dient später als Achsenlinie. Die hohe Wahrscheinlichkeit des Upthrusts kam vom Test des Punkts, an dem die Preise zuvor gebrochen hatten.
+- Auf dem Retest der Unterstützung werden die Preisbars enger, der Verkaufsdruck sammelt keine Fahrt. Die letzte Down-Bar um 11:25 hält über dem Tief, ohne schweren Verkauf, und schließt in der Mitte. Die Shorts sind zu schließen.
+- Die Freeport-Range lag zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April. Am 2. Mai schloss die Aktie am Tief dieser Trading Range.
 
 ## Unterschiedliche Quellenpositionen
 
+- Wyckoff kannte die Bedeutung von Trendlinien, Kanälen und Unterstützungs- sowie Widerstandslinien; im modernen Kurs bekommen sie eine größere Behandlung.
 
 ## Eigene Erkenntnisse
 
@@ -196,7 +566,69 @@ aktualisiert: 2026-11-01
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 125–144 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-010-p125-p144|S. 125–144]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 144–152 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-011-p144-p152|S. 144–152]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 166–179 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-013-p166-p179|S. 166–179]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 39–58 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-003-p039-p058|S. 39–58]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 20–39 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-002-p020-p039|S. 20–39]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 210–229 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-012-p210-p229|S. 210–229]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 39–58 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- The New Trading For a Living.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-015-p267-p286|S. 267–286]]
+- The New Trading For a Living.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-003-p039-p058|S. 39–58]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-004-p058-p077|S. 58–77]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-005-p077-p096|S. 77–96]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-007-p115-p134|S. 115–134]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-011-p191-p210|S. 191–210]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-012-p210-p229|S. 210–229]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-013-p229-p248|S. 229–248]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-016-p286-p305|S. 286–305]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-018-p324-p343|S. 324–343]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 115–134 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-007-p115-p134|S. 115–134]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 134–153 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-008-p134-p153|S. 134–153]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 1–15 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-001-p001-p015|S. 1–15]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 16–18 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-002-p016-p018|S. 16–18]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 19–33 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-003-p019-p033|S. 19–33]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen
 
 - Balance
+- Chartisten nehmen an, dass Preise in vorhersagbaren Mustern laufen, dass nicht genug marginale Investoren diese Muster beseitigen und dass der durchschnittliche Anleger eher von Emotion als von rationaler Analyse getrieben wird. Kurse, Volumen und Leerverkäufe zeigen die Anlegerpsychologie und künftige Kursbewegungen an.

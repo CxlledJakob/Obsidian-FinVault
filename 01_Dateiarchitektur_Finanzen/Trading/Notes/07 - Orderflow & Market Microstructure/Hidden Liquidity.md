@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Hidden Liquidity
@@ -18,6 +18,7 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Dark-Pool-Orders werden nicht als Bid und Ask angezeigt. Sie entstehen aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders.
 
 ## Kernaussagen
 
@@ -43,6 +44,8 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Liquidnet und Posit von ITG stellen solche nicht angezeigte Liquidität bereit. Ein Broker kann sie nutzen, nur intern kreuzen oder auf alternative Handelssysteme verzichten.
+- Sigma X leitet an das interne Crossing-Netz und an externe Liquiditätsgeber. Der Ausführungskurs verbessert sich dabei gegenüber Interactive Brokers oft um mehr als ein paar Cent je Aktie.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -53,5 +56,6 @@ aktualisiert: 2026-10-30
 ## Quellen und Fundstellen
 
 - A Complete Guide to Volume Price Analysis.pdf, S. 58–77 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-004-p058-p077|S. 58–77]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 91–100 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-007-p091-p100|S. 91–100]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Aggressive Sellers
@@ -33,6 +33,12 @@ aktualisiert: 2026-11-05
 - IBS_{i−v} = −1 markiert eine Transaktion unterhalb des Mittels aus Ask und Bid, also die verkäuferinitiierte Seite der geltenden Quote.
 - Im Zerlegungsmodell ist D_i = −1 die Richtung eines Preisrückgangs, sofern A_i = 1 eine Preisänderung anzeigt.
 - Die Wahrscheinlichkeit eines Preisanstiegs bei eingetretener Änderung fällt auf 0,085, wenn die vorherige Änderung ebenfalls ein Anstieg war, und steigt auf 0,904, wenn die vorherige Änderung ein Rückgang war.
+- Damit der Markt fällt, müssen die Verkäufer mit größerer Entschlossenheit und mehr Antrieb handeln als die Käufer.
+- An der Preisobergrenze halten die Verkäufer den Anstieg für übertrieben und sehen eine Verkaufsgelegenheit in der Erwartung, dass der Preis zu fallen beginnt.
+- Steigt der Preis, werden Verkäufer motivierter zu verkaufen, weil sie den Preis als teuer sehen; fällt er, sinkt ihr Interesse, weil sie ihn als billig sehen.
+- Halten die Teilnehmer ein Asset für teuer, verkaufen sie es, und der Preis fällt, bis er Niveaus erreicht, die sie nach ihren Bewertungen für fair halten.
+- Eine Sell-Market-Order ist eine aggressive Order zum aktuellen Preis und dient dem Einstieg zum Verkauf sowie dem Schließen einer Kaufposition, mit Gewinn oder mit Verlust.
+- Sie wird ausgeführt, sobald der beste Kauf- und Verkaufspreis, Best BID/ASK, verfügbar ist.
 
 ## Funktionsweise
 
@@ -46,12 +52,16 @@ aktualisiert: 2026-11-05
 ## Regeln und Kriterien
 
 - Die Tick Rule setzt bt auf −1, wenn die Preisänderung negativ ist, und übernimmt bei unverändertem Preis das Zeichen des vorherigen Trades.
+- Steenbarger kauft den Markt erst, wenn die Verkäufer an der Reihe waren: der NYSE TICK muss negativ gewesen sein, und die letzten X Preisbalken müssen abwärts gezeigt haben.
+- Der Einstieg nach diesem Verkäuferzug, nachdem Programmtrades den Markt nach unten gestoßen haben, senkt die Hitze.
+- Gelegentlich wird ein Trade verpasst; die zusätzlichen Ticks auf den genommenen Trades wiegen das mehr als auf.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Etwa gleich viel Volumen am Markt-Bid wie am Offer, bei leichtem Gesamtvolumen am oberen Rand einer breiten Range und ohne Ausbruch vieler Sektoren, spricht gegen ausreichende Nachfrage, die Value Area höher zu schieben.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -64,5 +74,9 @@ aktualisiert: 2026-11-05
 - Advances in Financial Machine Learning.pdf, S. 305–324 → [[Trading/Pilot/blocks/advances-in-financial-machine-learning-pdf/advances-in-financial-machine-learning-pdf-block-017-p305-p324|S. 305–324]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 248–267 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-014-p248-p267|S. 248–267]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 267–286 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-015-p267-p286|S. 267–286]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 266–280 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-018-p266-p280|S. 266–280]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 96–115 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-006-p096-p115|S. 96–115]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Scaling Out
@@ -52,6 +52,8 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Verkauft werden solche Käufe, wenn ein Preis wesentlich über dem Normalwert erreicht ist, etwa ein Drittel höher, oder auf einer Skala 20 bis 50 Prozent höher.
+- Der Volleigentümer muss erwarten, zu früh zu verkaufen und den Markt nach dem Verkauf weiter steigen zu sehen. Der Marginhändler kann diesen schrittweisen Ausstieg nicht tragen, weil er auf unmittelbare Ergebnisse angewiesen ist und den Wendepunkt auf den Augenblick treffen will.
 
 ## Risiken und Grenzen
 
@@ -83,5 +85,6 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 177–196 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-014-p177-p196|S. 177–196]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 196–214 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-015-p196-p214|S. 196–214]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 723–742 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-039-p723-p742|S. 723–742]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Liquiditätszyklus
@@ -21,6 +21,9 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- Der US-Aktienmarkt läuft tendenziell in Zyklen von ungefähr vier Jahren, weil die regierende Partei die Wirtschaft vor der alle vier Jahre stattfindenden Präsidentschaftswahl aufbläht.
+- Die Partei, die die Wahl gewinnt, drosselt die Wirtschaft danach, wenn die Wähler sich an der Urne nicht rächen können.
+- Liquidität in die Wirtschaft zu fluten hebt den Aktienmarkt, Liquidität abzuziehen drückt ihn.
 
 ## Funktionsweise
 
@@ -53,5 +56,6 @@ aktualisiert: 2026-11-05
 ## Quellen und Fundstellen
 
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 476–495 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-026-p476-p495|S. 476–495]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

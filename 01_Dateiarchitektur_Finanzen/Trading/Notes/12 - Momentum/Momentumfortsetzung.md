@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Momentumfortsetzung
@@ -18,6 +18,8 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Momentum ist die Tendenz von Anlagen, in ihrer Performance zu verharren: was gut gelaufen ist, läuft weiter gut, was schlecht gelaufen ist, weiter schlecht.
+- Momentum ist Persistenz der Performance: Assets, die in der jüngeren Vergangenheit höher oder tiefer tendiert haben, tendieren dazu, in naher Zukunft in derselben Richtung weiterzutrendieren.
 
 ## Kernaussagen
 
@@ -46,6 +48,31 @@ aktualisiert: 2026-11-05
 - Analysten bevorzugen Aktien, die in den letzten zwölf Monaten und über die vergangenen drei Jahre gut gelaufen sind, also die Fortsetzung beider Horizonte.
 - Die profitablere Kombination ist nach Chan und Kot (2002) die Umkehr des langen Horizonts: kurzfristige Gewinner, die langfristig Verlierer waren. Datenbasis ist der US-Markt von 1965 bis 2002.
 - Es gibt eine lange Forschung dazu, dass Momentum-Investing funktioniert. Ein reiner Screen dieser Fortsetzung ließe sich von einem Computer in einem Bruchteil der Zeit und der Kosten eines Analystenberichts erstellen.
+- Cowles und Jones fanden für 1920 bis 1935 mit einem Jahr als Einheit, dass Aktien über dem Median ausgeprägt dazu tendieren, auch im Folgejahr über dem Median zu liegen; dieselbe Basis trägt den heutigen Relative-Strength-Ansatz, und die Schlüsse gelten wie 1937.
+- Jegadeesh und Titman: die über 3 bis 12 Monate stärksten Aktien bleiben über vergleichbare künftige Perioden die stärksten, besonders bei 6 bis 12 Monaten Lookback, mit etwa 1 Prozent Monatsvorsprung, auch 1990 bis 1998 out of sample.
+- Fama und French 2008: niedrige Renditen des vergangenen Jahres tendieren zu niedrigen Renditen der nächsten Monate, hohe vergangene Renditen zu hohen künftigen.
+- Schwert 1993: Momentum war die einzige der geprüften Anomalien, die nach der Entdeckung anhielt.
+- Geczy und Samonov maßen 0,4 Prozent Fortsetzung pro Monat des oberen gegen das untere Drittel über 212 Jahre ab 1801, t-Statistik 5,7.
+- Absolute Momentum ist die Tendenz eines Assets, in seiner Performance auf Basis der eigenen Preishistorie zu verharren.
+- Absolute Momentum, gemessen an der eigenen Vergangenheit, ist eine direktere Art, Markttrends zu nutzen, um Preisfortsetzung zu bestimmen.
+- Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes ausnutzen.
+- Jegadeesh und Titman (1993) zeigen, dass Bewegungen einzelner Aktienkurse über sechs bis zwölf Monate künftige Bewegungen in derselben Richtung vorhersagen; anders als die langfristigen Trends von De Bondt und Thaler, die sich umkehren, setzen diese kürzeren Trends sich fort.
+- Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht, sodass auch die schwache Effizienzmarkthypothese empirisch angefochten ist.
+- Für manche Märkte setzen sehr starke Märkte ihre Stärke in der nahen Frist fort, während schwächer steigende Märkte eher drehen.
+- Die Muster der steigenden Tage unterscheiden sich oft von denen der fallenden Tage.
+- Die meisten Anlässe können eine Gegentrend-Tendenz zeigen und nur eine relative Handvoll sehr großer Trendbewegungen enthalten.
+- Der Autor hat Werkzeuge dafür entwickelt, wann trendende Märkte Kraft gewinnen oder verlieren; sie halfen, Umkehren vorwegzunehmen, statt anzunehmen, dass steigende Märkte weiter steigen und fallende weiter fallen.
+- Folgt ein Markt seiner historischen Tendenz nicht, können besondere Kräfte am Werk sein, und daraus können gute Trades entstehen.
+- Ist auf der untersuchten Frist kein Unterschied zwischen starken und schwachen Tagen sichtbar, wird nicht angenommen, dass Trends Freunde sind.
+- Ein kurzfristiger Momentum-Trader kann kaufen, sobald beide Zeitebenen grün werden, und Gewinne nehmen, sobald eine davon nach Blau verblasst.
+- An einem grünen Balken beschleunigt der Aufwärtstrend, an einem roten ist der Abwärtstrend voll in Gang.
+- Schneller EMA und MACD-Histogramm bleiben oft nur wenige Balken gleichgerichtet, und genau dann läuft der Markt schnell.
+- Im AMZN-Beispiel markiert ein 2-Bar-Force-Index unter null auf dem 5-Minuten-Chart bei steigendem 30-Minuten-Trend eine Welle gegen den Strom und eine Gelegenheit, tiefer zu kaufen.
+- Bewegt sich der Markt schnell in eine Richtung, setzt er diese schnelle Bewegung wahrscheinlicher fort, als etwas anderes zu tun. Ein schnell steigender Markt verlangsamt sich viel wahrscheinlicher zuerst, bevor sich die Richtung groß ändert.
+- Was Techniker Momentum nennen, misst nur die Kursänderung, gewöhnlich des Schlusses, von einem Zeitrahmen zum nächsten. Der Text hält den Namen für irreführend und spricht von Geschwindigkeit, weil das genauer ist.
+- Mehr professionelle Trader nutzen nach dem Text die Geschwindigkeit, die sie Momentum-Indikatoren nennen, als irgendeinen anderen Indikator.
+- Geschwindigkeit null heißt keine Bewegung. Der Geschwindigkeitsindikator läuft von schneller Aufwärts- zu schneller Abwärtsbewegung über die Nulllinie. Wechselt die Geschwindigkeit die Richtung und beginnt in der Gegenrichtung zu beschleunigen, liegt ein mögliches Einstiegssignal vor.
+- Eine starke Bewegung ist ein gutes Zeichen, auf dieser Seite im Markt sein zu wollen. Ein solider Volatility Breakout nach unten in einem starken Aufwärtstrend zeigt an, dass der Trend vorbei ist. Zumindest sollte man nicht gegen einen starken Volatility Breakout gehen.
 
 ## Funktionsweise
 
@@ -57,6 +84,7 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Unter den besten Einstiegen steht ein Indikator, der eine in Trendrichtung zunehmende Geschwindigkeit zeigt.
 
 ## Regeln und Kriterien
 
@@ -72,6 +100,9 @@ aktualisiert: 2026-11-05
 - In der bullischen Anleihe-Wochenperiode von Mai bis August folgte auf beide täglichen bullischen Umkehren unter der Overbought-Zone ein starker Anstieg.
 - In der bullischen Wochenperiode von der Woche endend 23. Dezember bis 18. Februar folgte auf jede der zwei täglichen bullischen Umkehren ein starker Anstieg.
 - Die täglichen bärischen Umkehren 2, 3, 4 und 5 der bärischen Wochenperiode lagen innerhalb von ein oder zwei Balken eines Swing-Hochs und wurden von handelbaren mehrtägigen Rückgängen gefolgt.
+- Levy: die stärksten 10 Prozent stiegen über 26 Wochen im Schnitt um 9,6 Prozent, die schwächsten 10 Prozent um 2,9 Prozent.
+- Livermore: großes Geld liegt nicht in den einzelnen Schwankungen, sondern darin, den Gesamtmarkt und seinen Trend zu erfassen; Preise sind nie zu hoch zum Kaufen und nie zu niedrig zum Verkaufen.
+- Ricardo sagte 1838: Verluste begrenzen, Gewinne laufen lassen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -89,5 +120,13 @@ aktualisiert: 2026-11-05
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 61–62 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-005-p061-p062|S. 61–62]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 163–165 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-012-p163-p165|S. 163–165]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 153–172 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-009-p153-p172|S. 153–172]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 20–39 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-002-p020-p039|S. 20–39]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen

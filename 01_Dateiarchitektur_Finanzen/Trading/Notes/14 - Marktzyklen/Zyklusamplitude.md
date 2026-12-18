@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Zyklusamplitude
@@ -26,6 +26,18 @@ aktualisiert: 2026-11-05
 - Die Amplitude des Marktdatenspektrums ist nicht flach (Spectral Dilation), und Trader müssen das beim Einsatz von Filtern berücksichtigen.
 - Jährliche Zyklusschwankungen sind größer als monatliche, monatliche größer als tägliche und tägliche größer als stündliche (Spectral Dilation). Die Schwankungsgröße ist ungefähr linear proportional zur Zyklusperiode.
 - Es ist unrealistisch zu erwarten, dass ein relativ kurzer 12-Balken-Marktzyklus über eine Stichprobe von 64 Balken in Amplitude und Frequenz konstant bleibt.
+- Abbildung 9.2 ist eine Sinuswelle mit Amplitude und Periode und dient als Archetyp des Spread-Signals.
+- Fehlende Energie im Signal wird zu einer kleineren Amplitude, der Spanne von Gipfel zu Tal.
+- Ein kürzerer Lookback projiziert eine größere Amplitude und eine längere Phase.
+- Abbildung 9.3 zeigt Spreads um eine zugrunde liegende Sinuswelle bei großem Rauschen, Abbildung 9.4 dieselben Spreads bei niedriger Volatilität.
+- Der mögliche Gewinn aus dem Rauschen ist in Abbildung 9.4 viel kleiner.
+- Abbildung 9.5 zeigt die Sinuswelle mit vorübergehender Störung: der Spread wird weit aus dem normalen Bereich gestoßen und kehrt danach in das normale Variationsmuster zurück.
+- Die Abbildung kennzeichnet zwischen t1 und t2 einen Verlustabschnitt und einen Rebound.
+- Das Variationsprinzip besagt, dass Aktien ähnliche Zyklen durchlaufen, die Preisausmaße und Dauern dieser nominalen Zyklen aber wegen fundamentaler und psychologischer Gründe verschieden sind.
+- Ein Magnitude Failure entsteht in einem Bullenmarkt, wenn ein zyklisches Hoch unter seinem Vorgänger liegt.
+- Im Bärenmarkt ist ein jedes folgende zyklische Hoch unter dem Vorgänger normal und kein Magnitude Failure.
+- Das Proportionalitätsprinzip ist die Idee einer Reaktion, die der vorangegangenen Aktion entspricht.
+- Werden mehrere Zyklen zu einem verbunden, heißt das Prinzip Summation.
 
 ## Funktionsweise
 
@@ -65,5 +77,7 @@ aktualisiert: 2026-11-05
 
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 55–70 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-006-p055-p070|S. 55–70]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 121–140 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-011-p121-p140|S. 121–140]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-011-p191-p210|S. 191–210]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

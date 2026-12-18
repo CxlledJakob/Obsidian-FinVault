@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/22 - Marktanomalien & Behavioral Finance/22 - Marktanomalien & Behavioral Finance|22 - Marktanomalien & Behavioral Finance]]"
 weitere_hauptthemen: []
 unterthema: "Verhaltensphänomene"
@@ -10,28 +10,49 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Adaptive Markets Hypothesis
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Adaptive Markets Hypothesis wurde 2004 von Andrew Lo vorgelegt und verbindet Erkenntnisse der Effizienzmarkthypothese mit Behavioral Finance und Psychologie zu einem ganzheitlicheren Bild der Märkte.
+- Die Adaptive Markets Hypothesis beschreibt die Effizienz der Finanzmärkte nicht als Eigenschaft, die entweder vorliegt oder fehlt, sondern als Qualität, die mit den Marktbedingungen variiert, also mit Umgebung und Kontext aus den Interaktionen der Akteure.
 
 ## Kernaussagen
 
+- Sie hält die Effizienzmarkthypothese und Behavioral Finance nicht für falsch, sondern für unvollständig.
+- Nach Lo sind Verhaltensanomalien und effiziente Märkte zwei Seiten derselben Medaille: Sie spiegeln die Doppelnatur menschlichen Verhaltens.
+- Manchmal ist der Mensch rational, manchmal emotional, gewöhnlich beides zugleich.
+- Der Akteur wird weder als rational noch als irrational vorausgesetzt. Wie er handelt, hängt von den Marktbedingungen ab.
+- Der Markt wird weder als effizient noch als ineffizient vorausgesetzt. Das hängt vom Zeitpunkt ab, wegen des Informationsflusses und einer sich ändernden Umgebung.
+- Wir sind nicht alle gleich und reagieren nicht alle gleich.
+- Dieselbe Person kann auf dasselbe Ereignis je nach Situation anders reagieren.
+- Jede Person verhält sich anders je nach ihrer Risikoneigung, und das Ausmaß dieser Neigung wird stark vom jeweiligen Marktumfeld geprägt.
+- Sie stützt den Schluss, dass Finanzmärkte aus einem Anteil Zufall und einem Anteil Determinismus bestehen, ohne dass sich diesen Anteilen eine Proportion zuschreiben lässt.
+- Zufälligkeit beruht auf der Prämisse der Markteffizienz, Determinismus auf ihrer Ineffizienz.
+- Wären die Effizienzmarkthypothese und die Zufälligkeit gültig, könnte niemand wiederkehrend Gewinne erzielen; die Geschichte zeige das Gegenteil bei großen Akteuren mit technischem, fundamentalem und quantitativem Ansatz.
+- Ein völlig deterministisches Modell ohne Zufall ergäbe Strategien mit 100 Prozent Erfolgswahrscheinlichkeit, was nach dem Text nicht der Fall ist.
+- Professor Andrew Lo, im Text der Autor der Adaptive Markets Hypothesis, veröffentlichte 1988 die Studie „Stock Market Prices Do Not Follow Random Walks: Evidence from a Simple Specification Test“.
+- Die Studie schloss mit einem einfachen mathematischen Modell, dass die Aktienmarktrenditen zwischen September 1962 und Dezember 1985 nicht zufällig waren.
+- Tests gegen die Zufälligkeit zeigen, dass Preise zeitweise deterministisch verlaufen können und dann eine gewisse Vorhersagekraft und damit eine Anomalie bieten.
 
 ## Funktionsweise
 
+- Die Hypothese beruht auf der Evolution und der Anpassungsfähigkeit der Akteure.
+- Verhalten entsteht und formt sich aus dem fortlaufenden Zusammenspiel der eigenen inneren Überlegung mit den äußeren Bedingungen der jeweiligen Umgebung.
+- In einem stabilen Umfeld handeln die Akteure rationaler.
+- In einem instabilen, volatilen Umfeld mit übermäßiger Unsicherheit werden Verhaltensverzerrungen aktiv und führen zu irrationalerem Handeln, damit die Akteure die Herausforderungen bewältigen.
+- Die besonderen Bedingungen des Marktes und die eigene Lage als Trader wirken zusammen, und beide verändern sich über die Zeit.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Aufgabe des Traders ist, diesen Vorteil zu identifizieren und auszunutzen.
 
 ## Regeln und Kriterien
 
@@ -44,11 +65,15 @@ aktualisiert: 2026-10-26
 
 ## Unterschiedliche Quellenpositionen
 
+- In der Finanzpraxis ist die Theorie weitgehend akzeptiert, vor allem bei Managern und Anlegern, die täglich handeln und Anpassung als Schlüssel zum Überleben ansehen.
+- In akademischen Kreisen wird sie mit Skepsis gesehen, vor allem weil sie nicht rein mathematisch und quantitativ formuliert worden ist.
 
 ## Eigene Erkenntnisse
 
 
 ## Quellen und Fundstellen
 
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

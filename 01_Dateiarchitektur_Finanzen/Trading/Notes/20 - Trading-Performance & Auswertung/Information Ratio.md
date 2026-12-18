@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Information Ratio
@@ -19,6 +19,10 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Die Information Ratio ist das Gegenstück zur Sharpe Ratio für eine Performance gegenüber einer Benchmark.
+- Die Information Ratio ist die annualisierte Überschussrendite geteilt durch den annualisierten Tracking Error, die Standardabweichung der Überschussrendite. Ein anderer Name ist modifizierte Sharpe Ratio.
+- Die Information Ratio ist das Maß für eine Long-only-Strategie: Durchschnitt der Überschussrenditen geteilt durch die Standardabweichung der Überschussrenditen.
+- Die Überschussrendite ist die Portfoliorendite minus der Benchmarkrendite.
+- Die Sharpe Ratio ist ein Sonderfall der Information Ratio für eine dollarneutrale Strategie, sodass die Benchmark immer der risikofreie Satz ist.
 
 ## Kernaussagen
 
@@ -38,6 +42,7 @@ aktualisiert: 2026-11-05
 - Die Breite einer Buch-zu-Preis-Strategie über 800 Aktien mit vierteljährlicher Neugewichtung ist nicht 800, weil die Sichten je Aktie nicht unabhängig sind. Sie ist größer als vier, die Zahl der Neugewichtungen im Jahr.
 - Dieselbe Erkenntnis in vielen Märkten erhöht die gezählte Breite und ist trotzdem keine Diversifikation, wie LTCM zeigte, das eine Konvergenzidee geografisch vervielfachte.
 - US-Aktien gegenüber Cash haben eine Information Ratio von 0,37, billige Länder eine Haltedauer von sechs Jahren und das taktische Modell von sieben Jahren, bis die Ex-ante-Information-Ratio 90 Prozent Sicherheit gegenüber der Benchmark bedeutet. Für Aktien gegen Cash sind es 14 Jahre.
+- In der Übersicht der Reward-to-Risk-Ratios steht bei der Information Ratio Überschussrendite im Zähler und Tracking Error, das relative Risiko, im Nenner. Sie wird häufig genutzt und von institutionellen Asset Managern bevorzugt.
 
 ## Funktionsweise
 
@@ -50,6 +55,9 @@ aktualisiert: 2026-11-05
 - Die Ex-post-Information-Ratio ist das Verhältnis der annualisierten Residualrendite zum annualisierten Residualrisiko, gleich dem Verhältnis von Alpha zu seinem Standardfehler, geteilt durch die Wurzel aus der Zahl der Beobachtungsperioden T.
 - Grinold (1989) nennt das Fundamentalgesetz des aktiven Managements: Die Information Ratio ist der Informationskoeffizient mal der Wurzel aus der Breite. Die Breite hat zwei Dimensionen und ist das Produkt aus der Zahl der abgedeckten Assets und der Zahl der unabhängigen Entscheidungen.
 - Die Ex-ante-Information-Ratio wird in der Länderstudie als Anteil richtiger Calls mal der Wurzel der Breite beschrieben. Sie lag dort deutlich unter den realisierten Information Ratios.
+- Auf der senkrechten Achse steht die Überschussrendite, auf der waagerechten der Tracking Error. Ein risikofreier Satz entfällt, die Geraden gehen stets vom Ursprung aus.
+- Der Tracking Error aus arithmetischen Überschussrenditen ist die Wurzel aus der Summe der quadrierten Abweichungen vom mittleren arithmetischen Überschuss, geteilt durch n. Für geometrische Überschussrenditen gilt dieselbe Form.
+- Der Tracking Error ist auch σP mal der Wurzel aus (1 minus Korrelation zum Quadrat). Steigt die Variabilität, steigt der Tracking Error.
 
 ## Voraussetzungen
 
@@ -59,14 +67,26 @@ aktualisiert: 2026-11-05
 - In der Attribution kann je Risikoklasse eine Sharpe Ratio oder eine Information Ratio berechnet werden.
 - Der passende Vergleichsmaßstab einer Long-only-Strategie ist die Rendite einer Buy-and-hold-Position, also die Information Ratio und nicht die Sharpe Ratio.
 - Die Long-only-Rohöl-Futures-Strategie von 2007 mit 20 Prozent Rendite und einer Sharpe Ratio von 1,5 war dem Halten des Front-Month-Kontrakts mit 47 Prozent und einer Sharpe Ratio von 1,7 nicht überlegen.
+- Das Sterne-Rating von Standard & Poor’s Micropal beruht auf der Information Ratio gegenüber der durchschnittlichen oder medianen Performance der Fonds derselben Peer Group über 36 Monate.
+- Die Sterne werden so vergeben: die obersten 10 Prozent fünf Sterne, 10 bis 30 Prozent vier, 30 bis 50 Prozent drei, 50 bis 75 Prozent zwei, das unterste Viertel einen Stern.
+- Weil die Benchmark der Information Ratio die Durchschnittsrendite der Peer Group ist, kann ein Fonds mit geringerer absoluter Variabilität schlechter dastehen, allein weil er gegenüber dem Wettbewerb variabler ist. Niedriges absolutes Risiko wird in diesem Rating nicht notwendig belohnt.
 
 ## Regeln und Kriterien
 
 - Kahn (2002): eine Information Ratio über 0,5 liegt im oberen Viertel aktiver Manager, eine Information Ratio über 1 im oberen Zehntel.
 - Alle ausgewiesenen Information Ratios der Länderstrategien gelten als höchst respektabel.
+- Zum Vergleich müssen Datenfrequenz, Gesamtzeitraum, arithmetische oder geometrische Überschussrendite, arithmetisches oder geometrisches Mittel, n oder n minus 1 und ex post oder ex ante offengelegt werden, weil die Rechenart die Ergebnisse verändert.
+- Goodwin (1998) zitiert Grinold und Kahn: eine Information Ratio von 0,5 ist gut, 0,75 sehr gut und 1,0 außergewöhnlich. Das deckt sich mit Bacons Erfahrung, wenn sie über 3 bis 5 Jahre gehalten wird.
+- Eine positive Information Ratio zeigt Outperformance, eine negative Underperformance. Bei Underperformance gilt konsistente Underperformance mit niedrigem Tracking Error als schlechter als inkonsistente mit hohem Tracking Error.
+- Eine gute Information Ratio in einer einzelnen Periode ist leicht zu erreichen; die Entwicklung ist über die Zeit zu betrachten. Goodwin hält es für schwieriger, eine Information Ratio über 0,5 durchzuhalten, als Grinold und Kahn darstellen.
+- Die Benchmark ist gewöhnlich der Marktindex der gehandelten Titel: bei Small Caps der Small-Cap-Index von Standard & Poor’s oder der Russell 2000, bei Gold-Futures der Gold-Spotpreis.
+- Die meisten Trader nutzen auch bei direktionalen Strategien die Sharpe Ratio, weil über den risikofreien Satz Einigkeit besteht und sich Strategien so leichter vergleichen lassen als über jeweils eigene Information Ratios.
+- Als Performancemaß einer quantitativen Strategie gelten Information Ratio oder Sharpe Ratio nach Sharpe 1994, nicht die Rendite allein.
+- Ob und wie der risikofreie Satz abzuziehen ist und wie annualisiert wird, folgt im nächsten Kapitel, dort auch die Rechnung für eine dollarneutrale und eine Long-only-Strategie.
 
 ## Risiken und Grenzen
 
+- Ein ex-ante-Tracking-Error im Nenner ist nur eine Prognose aus einem aktuellen Schnappschuss. Der Manager kann das Portfolio zum Messzeitpunkt glätten, Wetten zurücknehmen, den prognostizierten Tracking Error senken und die Information Ratio scheinbar verbessern.
 
 ## Beispiele
 
@@ -77,9 +97,15 @@ aktualisiert: 2026-11-05
 - Der Momentum-Länderkorb hat eine Information Ratio von 1,19, einen Informationskoeffizienten von 0,34 und 67 Prozent richtige Calls.
 - Der Kurs-Gewinn-Länderkorb hat eine Information Ratio von 0,46, einen Informationskoeffizienten von 0,13 und 57 Prozent richtige Calls.
 - Die erneut ausgewiesene Dividendenrendite hat eine Information Ratio von 0,60, einen Informationskoeffizienten von 0,17 und 59 Prozent richtige Calls.
+- Im Beispiel sind die annualisierte Portfoliorendite 10,37 Prozent und die Benchmarkrendite 11,80 Prozent. Der monatliche Tracking Error ist 0,95 Prozent, annualisiert 3,293 Prozent, die arithmetische Information Ratio (10,37 minus 11,80) geteilt durch 3,293 gleich minus 0,43.
+- Geometrisch ist der annualisierte Tracking Error 3,223 Prozent und die Information Ratio (1,1037 geteilt durch 1,1180 minus 1) geteilt durch 3,223 gleich minus 0,40.
+- Der annualisierte Tracking Error liegt im Beispiel nahe am spezifischen Risiko, weil die Korrelation 0,97 beträgt.
+- Zehn Prozent im Jahr sind bei einer reinen Long-Strategie wenig auffällig, weil ein Indexfonds im Schnitt ebenso viel oder mehr bringt.
+- Bei einer long-short dollarneutralen Strategie mit gleichem Kapital long und short sind 10 Prozent eine recht gute Rendite, weil die Benchmark die Rendite eines risikolosen Titels ist, etwa 4 Prozent für die dreimonatige US-Treasury Bill zum Zeitpunkt des Schreibens.
 
 ## Unterschiedliche Quellenpositionen
 
+- Institutionelle Asset Manager nutzen die Information Ratio in großem Umfang; sie wird oft als Maß für das Können des Portfolio-Managers beschrieben.
 
 ## Eigene Erkenntnisse
 
@@ -95,5 +121,9 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 343–362 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-019-p343-p362|S. 343–362]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 419–438 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-023-p419-p438|S. 419–438]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 438–457 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-024-p438-p457|S. 438–457]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-005-p077-p096|S. 77–96]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 115–134 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-007-p115-p134|S. 115–134]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 419–438 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-023-p419-p438|S. 419–438]]
 
 ## Verwandte Themen

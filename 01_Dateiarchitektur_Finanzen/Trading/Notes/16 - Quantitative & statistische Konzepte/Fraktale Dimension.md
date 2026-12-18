@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Fraktale Dimension
@@ -26,6 +26,9 @@ aktualisiert: 2026-11-05
 - Der Hurst-Koeffizient hängt mit der fraktalen Dimension über H = 2 − D zusammen.
 - Ehlers hält die Schätzung des Hurst-Koeffizienten über die fraktale Dimension für die praktikabelste Methode bei kürzerfristigen Marktdaten.
 - Natürliche Fraktale wie eine Küstenlinie haben nicht die echte Regelmäßigkeit einer algorithmischen Struktur, sind aber statistisch selbstähnlich; deshalb muss man die gemessene fraktale Dimension über verschiedene Skalen mitteln.
+- Mandelbrot begründete in den 1970er Jahren die fraktale Geometrie. Ein Fraktal ist eine Form, die in kleineren Teilen dieselbe Form wiederholt. Eine Küste sieht aus der Ferne unregelmäßig aus und aus der Nähe ähnlich. Höhere fraktale Dimensionen bedeuten gezacktere Formen: die raue Küste von Cornwall hat 1,25, die glattere südafrikanische Küste 1,02.
+- Aktienkurse sehen über längere Intervalle zufällig aus und zeigen über kürzere Intervalle sich wiederholende Muster. Volatilere Aktien liegen bei der fraktalen Dimension höher, sie dient damit als Risikomaß.
+- Mit der fraktalen Geometrie lassen sich häufigere Kurssprünge als unter der Normalverteilung, lange Phasen gleichgerichteter Bewegung und die entstehenden Preisblasen erklären.
 
 ## Funktionsweise
 
@@ -61,5 +64,6 @@ aktualisiert: 2026-11-05
 ## Quellen und Fundstellen
 
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 71–83 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-007-p071-p083|S. 71–83]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-15
 ---
 
 # Zykluslänge
@@ -55,6 +55,55 @@ aktualisiert: 2026-11-05
 - Marktzyklen sind flüchtig: Sie kommen und gehen und ändern ihre Periodizität.
 - Trader können mit einer Zyklusperiode von 20 Balken etwas anfangen, die gleichwertige Frequenz von 0,05 Zyklen pro Balken hat dagegen keine besondere Bedeutung; deshalb rechnet Ehlers die DFT in Perioden statt in Frequenzen.
 - Die kürzeste messbare Zyklusperiode ist zwei Balken, weil das Nyquist-Kriterium mindestens zwei Abtastwerte pro Zyklus verlangt.
+- Es gibt keine sichere Methode, den Zeitfaktor allein für Prognosen zu nutzen. Fibonacci-Zeitbeziehungen passen oft bemerkenswert genau zu Wellenspannen und zeigen mögliche Wendezeiten, besonders zusammen mit Kurszielen und Zählungen. Elliott sagte, der Zeitfaktor passe sich oft dem Muster an.
+- Elliott nannte diese Spannen: 1921–1929 acht Jahre; Juli 1921 bis November 1928 89 Monate; September 1929 bis Juli 1932 34 Monate; Juli 1932 bis Juli 1933 13 Monate; Juli 1933 bis Juli 1934 13 Monate; Juli 1934 bis März 1937 34 Monate; Juli 1932 bis März 1937 fünf Jahre oder 55 Monate; März 1937 bis März 1938 13 Monate; 1929–1942 13 Jahre.
+- Richard Russell nannte am 21. November 1973 zusätzlich: Paniktief 1907 bis Paniktief 1962 55 Jahre; großes Tief 1949 bis Paniktief 1962 13 Jahre; Rezessionstief 1921 bis Rezessionstief 1942 21 Jahre; Hoch Januar 1960 bis Tief Oktober 1962 34 Monate.
+- Walter E. White schloss 1968 auf ein wichtiges Tief 1970, weil 1949+21, 1957+13, 1962+8 und 1965+5 allesamt 1970 ergeben. Mai 1970 war das Tief des heftigsten Rutsches in dreißig Jahren.
+- Ab dem Hoch 1928, möglicherweise orthodox, und 1929, nominal: 1929+3 = Bärenboden 1932, +5 = Korrekturboden 1934, +8 = Bullenhoch 1937, +13 = Bärenboden 1942, 1928+21 = Bärenboden 1949, +34 = Crash-Boden 1962, +55 = großes Tief 1982, um ein Jahr daneben.
+- Ab den Hochs 1965, möglicherweise orthodox, und 1966, nominal, der dritten Cycle-Welle: 1965+1 = nominales Hoch 1966, +2 = Reaktionstief 1967, +3 = Blowoff der Nebenwerte 1968, +5 = Crash-Tief 1970, 1966+8 = Bärenboden 1974, +13 = Tief der Zyklen von 9,2 und 4,5 Jahren 1979, +21 = Hoch, Tief und Crash 1987.
+- Bolton bemerkte, dass Zeitpermutationen tendenziell unendlich werden und dass die Spannen Hoch zu Tief, Hoch zu Hoch, Tief zu Tief oder Tief zu Hoch erzeugen. Trotzdem zeigte er 1960 an, dass 1962 oder 1963 einen wichtigen Wendepunkt bringen könne. 1962 brachte das Tief der Primary-Welle [4].
+- Am 17. April 1978 hätte der A-B-C-Rückgang 1931 Marktstunden verbraucht, das 0,618-Fache der 3124 Marktstunden im Anstieg der Wellen (1), (2) und (3). Das traf nicht das Tief, sondern den Tag, an dem der Druck wich, bei 63,5 Millionen Aktien Umsatz. Der Ausbruch lag am 14. April.
+- Benner: Geschäftshochs folgen 8-9-10 Jahren. Paniken folgen 16-18-20, gezeigt an 1819, 1837, 1857 und 1873. Weniger schwere Tiefs scheinen demselben 16-18-20 zu folgen. Die Serie 8-9-10 erzeugt Fibonacci-Zahlen bis 377 mit höchstens einem Punkt Abweichung: 8, 35 gegen 34, 54 gegen 55, 89, 143 gegen 144, 233, 378 gegen 377.
+- Das 8-9-10-Muster auf Dow-Hochs ab 1902 im Rückblick trifft 24. April 1902, 2. Januar 1910, 3. November 1919, 3. September 1929, 10. März 1937, 29. Mai 1946, 6. April 1956, 4. Februar 1965 und 11. Januar 1973.
+- Benners Muster sind feste Zyklen, nicht Elliott. Ob sie künftige Hochs immer abbilden, lässt der Text offen. Dieselbe Konfiguration wie damals gab es zuletzt in den 1920ern, parallel zur letzten fünften Elliott-Welle vom Cycle-Grad.
+- Die Stöße des Fortschritts sind nicht an eine zeitliche Periodizität gebunden, sondern an wiederholte Form.
+- Rohstoffpreistrends gehen ähnliche Aktienpreistrends im Allgemeinen um etwa ein Jahrzehnt voraus.
+- Ein Grand Supercycle von etwa 200 Jahren, nahezu vollendet, würde von drei Supercycle-Wellen über ein oder zwei Jahrhunderte korrigiert.
+- Untätigkeit institutioneller Manager verlangsamt die Reversion und verlängert die Schwingungsperiode der Welle in Abbildung 9.2.
+- Zieht man die Enden der Welle auseinander, bewegen sich die Dinge langsamer.
+- Dauert eine Bewegung doppelt so lange, ist die Rendite aus dieser Bewegung halbiert.
+- Ein kürzerer Lookback projiziert eine längere Phase.
+- Ein längerer Lookback erzeugt den Gewinn über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
+- Von 2002 bis 2004 verlangsamte sich das Tempo der Reversion, es beschleunigte sich nicht.
+- Die Dynamik wurde erratisch, mit variabel längeren oder kürzeren Haltedauern.
+- Die Erkennung einer Dynamikänderung dauert, weil sich die Evidenz im Rauschen ansammeln muss, und die Verzögerung senkt die Rendite.
+- Ein Zyklus ist ein erkennbares Preismuster oder eine Bewegung, die mit einem gewissen Maß an Regelmäßigkeit in einer bestimmten Zeitspanne auftritt.
+- Zyklen können von wenigen Tagen bis zu vielen Jahrzehnten laufen.
+- Zu jedem Zeitpunkt laufen mehrere Zyklen gleichzeitig, und das Zusammenspiel ihrer wechselnden Beziehungen verzerrt oft das Timing eines bestimmten Zyklus.
+- Weil zwei Zyklen nur selten gleich lang sind, wird eine durchschnittliche oder nominale Periode berechnet; diese theoretische Zeitspanne dient als Basis der Prognose.
+- Das Variationsprinzip besagt, dass Ausmaß und Dauer nominaler Zyklen sich wegen fundamentaler und psychologischer Gründe unterscheiden, auch wenn die Aktien ähnliche Zyklen durchlaufen.
+- Für die Identifikation ist der Abstand zwischen den Tiefs wichtig, nicht das Niveau der aufeinanderfolgenden Tiefs.
+- Ein vernünftiger Bereich für die Länge des durchschnittlichen säkularen Trends bei Anleihen, Aktien oder Rohstoffen ist 15 bis 20 Jahre; die Dauer schwankt stark.
+- Die Kondratieff-Welle dauert etwa 50 bis 54 Jahre, besteht aus zwei säkularen Trends und einem Plateau von 8 bis 10 Jahren und ist damit nicht typisch für einen einzelnen säkularen Trend.
+- Der Juglar wird dem 9,2-Jahres-Zyklus zugeordnet, in der Frage zugleich dem 7- bis 11-Jahres-Zyklus, und der Kitchin ist der 41-Monats-Zyklus.
+- Relativ am zuverlässigsten ist der 4-Jahres-Zyklus, vor Kondratieff, 18-Jahres-Zyklus und 9,2-Jahres-Zyklus; alle Zyklen scheitern von Zeit zu Zeit.
+- Zeit betrifft die Anpassung: Je länger ein Trend bis zur Vollendung braucht, desto größer die psychologische Akzeptanz und desto nötiger die Preisbewegung in die Gegenrichtung.
+- Primärtrends in Richtung des säkularen Trends haben überdurchschnittliche Dauer.
+- Das Proportionalitätsprinzip meint eine Reaktion, die der vorangegangenen Aktion entspricht, und das Summationsprinzip das Zusammenfassen mehrerer Zyklen zu einem.
+- Langfristige Preiszyklen sind eine Tatsache des Wirtschaftslebens. Der US-Aktienmarkt läuft tendenziell in Zyklen von ungefähr vier Jahren.
+- Langfristige Zyklen können helfen, die Gezeiten des Marktes zu erkennen. Viele Trader bringen sich in Schwierigkeiten, wenn sie kurzfristige Zyklen nutzen, um kleine Wendepunkte vorherzusagen.
+- Was auf den Charts wie ein Zyklus aussieht, ist oft ein Hirngespinst. Zyklen bringen den Analysten, die Prognosen verkaufen, das tägliche Brot.
+- Analysiert man Preisdaten mit einem mathematisch strengen Programm wie John Ehlers' MESA, Maximum Entropy Spectral Analysis, sind ungefähr 80 Prozent dessen, was wie Zyklen aussieht, einfach Marktrauschen.
+- Typische primäre Marktzyklen dauern 50 Monate plus oder minus 6 Monate von Boden zu Boden und bestehen ideal aus drei intermediären Zyklen von 17 Monaten plus oder minus 3 Monaten.
+- Der intermediäre Zyklus besteht ideal aus sechs subintermediären Zyklen von 12 Wochen plus oder minus 3 Wochen. Derselbe Abschnitt sagt außerdem, der intermediäre Zyklus setze sich aus vier extrem volatilen Drei-Wochen-Zyklen zusammen.
+- Weitere fest herausgefilterte Perioden sind der Vierjahreszyklus, der 18-Monats-Zyklus und der quartalsweise oder 12-Wochen-Zyklus.
+- Festperiodische Zyklen sind verlässlicher von Boden zu Boden; von Top zu Top ist die Variabilität größer. Mitgemessen werden Boden-zu-Top und Top-zu-Boden, gewöhnlich als Mittel und Abweichungen; Mediane und Modi sind ebenfalls zulässig.
+- Die Prognose künftiger Wendepunktdaten aus historischen Wiederholungen ist die statische Zeit; die dynamische Dimension ist, dass ein schnell steigender Markt das prognostizierte Ziel in kürzerer Zeit erreicht als ein langsam steigender.
+- Ist der übergeordnete Trend aufwärts, kommen Zyklusgipfel spät; ist er abwärts, kommen sie früh.
+- Die Elliott-Wellen, von stündlichen Dow-Jones-Counts bis zu Wellen über Jahrzehnte, laufen alle nach demselben Prinzip und prüfen die statische Preis-Zeit-Projektion: drei Aufwärtsbeine in das erwartete Fenster eines intermediären Tops bestätigen die Prognose, und die unterteilten Wellen lokalisieren den Wendepunkt darin.
+- Die Fibonacci-Reihe trägt die drei aufsteigenden und zwei absteigenden Beine und die logarithmischen Wachstumskurven; Lebenszyklen können exponentiell, logistisch oder logarithmisch wachsen und die Stufen Geburt, Wachstum, Reife, Niedergang und Tod haben.
+- Zyklen sollen sich innerhalb der Zeitrahmen früherer Präzedenzfälle wiederholen, deshalb lassen sich künftige Tops und Böden zeitlich voraussagen.
+- Spekulation ist die Kunst, die Zukunft mit Gewinn zu diskontieren; die Kontrolle des Marktrisikos heißt Market Timing, und Zeit kann statisch oder dynamisch sein.
 
 ## Funktionsweise
 
@@ -75,6 +124,7 @@ aktualisiert: 2026-11-05
 - Bei der Phase Accumulation ist die Mittelungsperiode mit der Zyklusperiode variabel; längere Mittelung senkt das Rauschen gegenüber dem Signal. Daraus folgert der Text, dass kürzere Zyklusperioden notwendigerweise ein höheres Signal-Rausch-Verhältnis am Ausgang haben.
 - Mit der Homodyne-Methode lässt sich die momentane Zyklusperiode im Prinzip aus nur zwei aufeinanderfolgenden Samples bestimmen.
 - Im Dual-Differentiator-Code wird die gemessene Periode auf 8 bis 48 Bars begrenzt.
+- Die Jahreszeiten eines Indikators werden durch zwei Faktoren definiert: seine Neigung und seine Lage über oder unter der Mittellinie.
 
 ## Voraussetzungen
 
@@ -106,6 +156,10 @@ aktualisiert: 2026-11-05
 ## Risiken und Grenzen
 
 - Bei einer Fourier-Analyse über 64 Balken liegen die zulässigen Perioden bei 64, 32, 21,3 und 16 Balken usw.; zwischen 16 und 21,3 Balken ergibt sich nur eine Auflösung von 5 Balken, 31 Prozent relativ zum 16-Balken-Zyklus.
+- Kurzfristige Marktzyklen mit Lineal und Bleistift zu suchen ist unsolide. Gewinne aus gelegentlichem Erfolg werden von vielen Verlusten aus der untauglichen Methode ausgelöscht.
+- Trader messen die Abstände benachbarter Gipfel und projizieren sie in die Zukunft, um das nächste Top vorherzusagen, und ebenso die Abstände der Böden für das nächste Tief.
+- Techniken, die als gültig und verlässlich gelten, die Zukunft zu datieren, bleiben fragwürdig, auch wenn sie erwünscht sind.
+- Zwei große Fallen des Wall-Street-Traders, Ungeduld und fehlende Perspektive, werden gedämpft, wenn die Orientierung an den seltenen künftigen Top- und Boden-Daten liegt und das Gewicht nicht auf dem aufgeblähten Heute liegt.
 
 ## Beispiele
 
@@ -124,6 +178,8 @@ aktualisiert: 2026-11-05
 - Dieses periodische Merkmal der Zykluslänge ist bei Wachstumsraten nationaler Volkswirtschaften üblich, auch bei vielen OECD-Ländern.
 - Als Testdaten dient eine Chirp-Sinuswelle, deren Periode kontinuierlich von 10 auf 60 Bars steigt; ein auf 20 Bars abgestimmter Bandpassfilter dämpft sowohl kürzere als auch längere Perioden.
 - In Excel: Spalte A zählt von 1 bis 1.000, Zelle B1 enthält = 60 + 5 * Sin(6.28318 * (0.1 − 0.000075 * a1)) und wird bis B1000 kopiert; die Phasenänderungsrate 0,1 − 0,000075 * Counter lässt die Periode von 10 auf 60 laufen, während der Zähler von 100 auf 1.000 steigt.
+- Große Zyklen in Agrarrohstoffen kommen von Wetter, fundamentalen Produktionsfaktoren und der Massenpsychologie der Erzeuger. Steigen die Viehpreise, züchten Farmer mehr Tiere. Kommen die Tiere auf den Markt, fallen die Preise und die Erzeuger fahren zurück. Ist das Angebot absorbiert, treibt Knappheit die Preise, und der Zyklus wiederholt sich.
+- Dieser Zyklus ist bei Schweinen kürzer als bei Rindern, weil Schweine schneller züchten als Kühe.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -145,5 +201,10 @@ aktualisiert: 2026-11-05
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 178–197 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-014-p178-p197|S. 178–197]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 197–216 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-015-p197-p216|S. 197–216]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 96–115 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-006-p096-p115|S. 96–115]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-011-p191-p210|S. 191–210]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 96–115 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen

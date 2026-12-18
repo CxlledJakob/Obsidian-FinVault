@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Aufwärtstrend
@@ -21,6 +21,10 @@ aktualisiert: 2026-11-05
 - Ein Aufwärtstrend im Tages-Timeframe kann aus 30-Minuten-Perioden mit Higher High und Higher Low bestehen.
 - Im Aufwärtstrend teilt der Markt mit, dass die Preise zu niedrig und unfair für den Verkäufer sind.
 - Im frühen Aufwärtstrend besteht hohes Vertrauen, dass der aktuelle Preis für den Verkäufer unfair ist.
+- In einem vollkommenen Aufwärtstrend erreicht jede Rallye ein höheres Hoch als die vorige, und jeder Rückgang stoppt höher als der vorige. Vollkommene Muster sind an den Märkten nicht häufig.
+- Die objektivste Beschreibung eines Aufwärtstrends ist eine Serie wachsender Impulse und Korrekturen, deren Gipfel und Täler immer höher liegen.
+- Der Trend ist die Linie des geringsten Widerstands.
+- Ein Aufwärtstrend entsteht als Ergebnis zweier aufeinanderfolgender Bewegungen in derselben Richtung.
 
 ## Kernaussagen
 
@@ -103,6 +107,139 @@ aktualisiert: 2026-11-05
 - Die Analyse sah die Schlussphase des Gold-Aufwärtstrends und eine Gewinnmitnahme um das Niveau von 1000 Dollar.
 - Trägt man den Logpreis eines Random Walk mit Drift gegen die Zeit ab, entsteht ein Zeittrend mit Steigung µ; ein positives µ lässt den Logpreis gegen unendlich laufen, ein negatives µ gegen minus unendlich.
 - Die bedingte Standardabweichung Wurzel aus t mal σa wächst langsamer als der bedingte Erwartungswert, sodass sich die Steigung µ im Zeitplot durchsetzt.
+- Ist der Markt im vergangenen Jahr gestiegen, bleibt die absolute-Momentum-Regel in Aktien.
+- In Bullenmärkten bleibt absolutes Momentum gewöhnlich ruhend und steigt erst wieder ein, wenn der Trend positiv wird.
+- Liegen die Renditen von US- und Nicht-US-Aktien eine Standardabweichung über dem Schnitt, typisch für Bullenmärkte, beträgt ihre monatliche Korrelation minus 0,17.
+- Relatives Momentum stiftet Wert in Zeiten, in denen die Aktien stark sind und absolutes Momentum keinen Vorteil gegenüber dem Markt bietet, so 1986 bis 1998 und 2004 bis 2007.
+- Trendfolge hinkt der Marktaktion typischerweise hinterher, auch wenn der langfristige Nettoeffekt für GEM sehr positiv ist.
+- GEM war schwächer als der ACWI Anfang 1975, Ende 2002 und Anfang 2009, als der ACWI nach großen Bärenverlusten scharf zurücksprang.
+- Anfang der 1980er Jahre war GEM relativ zum ACWI schwach, weil die Kurzfristzinsen auf 20 Prozent stiegen und Treasury Bills vorübergehend attraktiver waren als Aktien.
+- Typischerweise wird ein Aufwärtstrend als Bewegung mit höheren Hochs und tieferen Tiefs definiert.
+- Neben dem Aufwärtstrend gibt es Abwärtstrends und seitwärts oder horizontale Trends.
+- Beim Lesen des Trends hilft der Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
+- Unterstützung und Widerstand spielen in Trends eine Schlüsselrolle.
+- Abbildung 5.14 kennzeichnet am Nikkei von Anfang 1980 bis Anfang 1997 Abschnitte als Uptrend.
+- In einem Aufwärtstrend verbindet die Trendlinie die Tiefs und kann eine Umkehr signalisieren.
+- Kreuzt in einem Aufwärtstrend der kürzere gleitende Durchschnitt über den längeren, gilt der Markt typischerweise als bullisch.
+- Sind kurzer und langer Durchschnitt beide positiv, ist der Trendtrader long.
+- Für ein Umkehrmuster muss ein ursprünglicher Trend vorliegen; je länger Trend und Bewegung, desto größer kann das Muster werden.
+- Viele Techniker nutzen Volumen und Open Interest, um Umkehrmuster zu bestimmen.
+- Fortsetzungsmuster markieren eine Seitwärtspause, deren Ausbruch mit dem ursprünglichen Trend zusammenfällt, und brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
+- Trotz gebrochener Trendlinie kann der Preis zum Trend zurückkehren; vordefinierte Regeln und passende Positionsgrößen begrenzen Verluste und das Rauschen vor der Umkehr.
+- Ein legitimes Hoch in der Peak-and-Trough-Analyse verlangt, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
+- Im Citigroup-Beispiel lagen das vorangehende Hoch bei 6 und das Tief bei 4, der Schluss der Rally bei A bei 4,25; das war kein legitimes Hoch.
+- Bei B blieb die Serie steigender Hochs intakt, umgekehrt waren nur die steigenden Tiefs, sodass die Serie steigender Hochs und Tiefs nicht umgekehrt war.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
+- Ein primärer Bullentrend wird ausgelöst, wenn beide Durchschnitte eine Serie steigender Intermediate-Hochs und -Tiefs bestätigen.
+- Eine primäre Intermediate-Preisbewegung läuft in Richtung des Haupttrends, dauert tendenziell viel länger und hat ein größeres Ausmaß als eine sekundäre Korrektur.
+- Als allgemeine Tendenz gilt: je größer die Intermediate-Rally im Bullenmarkt, desto kleiner das anschließende Retracement; je stärker die Rally, desto schwächer das Retracement, wenn auch nicht immer.
+- Erwarten gegen Ende einer sekundären Reaktion im Bullenmarkt viele Kommentare eine viel tiefere Korrektur, obwohl erst ein Bruchteil des Anstiegs zurückgegeben wurde, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Die Beziehung zwischen Preis und Ichimoku-Wolke identifiziert grundlegende Aufwärtstrends.
+- Die Qualität des Aufwärtstrends wird stärker, wenn Leading Span A, die dicke Wolkengrenze, steigt und über Leading Span B, der dünnen Wolkengrenze, liegt.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt.
+- Bei einer positiven RS-Divergenz braucht es weitere Belege, dass die relative Stärke gedreht hat, und vor allem den Beleg, dass die Aktie selbst nun in einem Aufwärtstrend ist.
+- Bleibt der Aufwärtstrend des absoluten Preises intakt, während der säkulare Trend der Relative-Stärke-Linie umkehrt, ist bei positiven Marktbedingungen der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das Halten bis zur Umkehr des absoluten Preises. Der Verkauf in Cash ist nicht die beste Strategie.
+- Ein Bruch des Preises über eine einjährige Abwärtstrendlinie zusammen mit der Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST soll einen fein ausbalancierten langfristigen KST umkehren.
+- Im Aufwärtstrend kaufen optimistische Bullen auch hohe Preise, weil sie noch höhere Kurse erwarten. Ängstliche Bären verkaufen nur zu einem höheren Preis.
+- Treffen gierige Bullen auf defensive Bären, steigt der Markt. Je stärker die Gefühle, desto schärfer die Rallye. Sie endet erst, wenn die Bullen die Begeisterung verlieren.
+- Fühlen sich Käufer nur wenig stärker als Verkäufer, steigt der Markt langsam. Fühlen sie sich viel stärker, steigt er schnell.
+- Shortseller werden in steigenden Märkten gefangen, weil Gewinne zu Verlusten werden. Decken sie in Eile, kann die Rallye parabolisch werden.
+- Angst ist eine viel stärkere Emotion als Gier. Von Short-Eindeckung getriebene Rallyes sind besonders scharf, halten aber nicht sehr lange.
+- Je länger der Aufwärtstrend dauert, desto sicherer werden die Bullen. Sie stocken Longs auf, neue Bullen steigen ein, und viele Bären decken, gehen long und schließen sich an.
+- Käufe zufriedener Bullen und Eindeckungen ängstlicher Bären treiben den Aufwärtstrend. Wenige merken, dass sie ihn selbst erzeugen und sich damit ihren Preisführer schaffen.
+- Ein Preisschock, eine große Verkaufswelle ohne genug Käufer, lässt den Aufwärtstrend einbrechen und legt den Keim der Umkehr. Selbst bei einem neuen Hoch bleiben die Bullen nervöser und die Bären mutiger.
+- Mangelnder Zusammenhalt der dominanten Gruppe und wachsender Optimismus der Gegenseite machen den Aufwärtstrend umkehrbereit. Indikatoren erkennen den Gipfel an einer bärischen Divergenz: neues Preishoch, aber tieferes Indikatorhoch als in der vorherigen Rallye.
+- Bärische Divergenzen markieren das Ende von Aufwärtstrends und einige der besten Short-Gelegenheiten.
+- Je länger eine Rallye dauert, desto mehr Analysten laufen in der bullischen Massenstimmung mit, ignorieren Gefahrenzeichen und verpassen die Umkehr.
+- Im Aufwärtstrend sind die Bullen eifriger. Drücken die Bären die Preise, kehren die Bullen zum Schnäppchenkauf zurück, stoppen den Rückgang und treiben die Preise wieder hoch.
+- Im Bullenmarkt liegt das Wochentief oft am Montag oder Dienstag, wenn Amateure Gewinne der Vorwoche mitnehmen, und ein neues Hoch am Donnerstag oder Freitag.
+- Schluss über der Eröffnung spricht dafür, dass die Profis bullischer waren als die Amateure.
+- Schließt der Preis nahe dem Hoch des Tagesbars, haben die Bullen den Tag gewonnen.
+- Das Hoch eines Bars ist die maximale Kraft der Bullen in diesem Bar.
+- Das einzelne wichtigste Kennzeichen des Aufwärtstrends ist das Muster höherer Hochs und höherer Tiefs, nicht eine Trendlinie.
+- Das wichtigste Kennzeichen ist das Muster der Hochs und Tiefs: immer höhere Hochs und immer höhere Reaktionstiefs. Eine Trendlinie durch Böden, die nicht auf einer Geraden liegen, ist subjektiv.
+- Ein stetig steigender 22-Tage-EMA bestätigt den Aufwärtstrend. Kurze Rücksetzer an diesen Durchschnitt sind Kaufgelegenheiten.
+- Steigt der EMA, wird von der Long-Seite gehandelt. Gekauft wird, wenn der Preis nahe an den Durchschnitt zurücksetzt, mit Stop unter dem letzten kleinen Tief. Sobald ein höherer Schluss kommt, wandert der Stop auf Breakeven.
+- Ein steigender gleitender Durchschnitt dient als Boden unter den Preisen, und es lohnt sich, nahe einem steigenden Durchschnitt zu kaufen.
+- Liegt die geglättete positive Directional Line +DI13 über der negativen −DI13, ist der Trend aufwärts.
+- Liegt die positive Directional Line über der negativen, dominieren bullische Trader, und gehandelt wird mit der oberen Directional Line.
+- Steigt die schnelle MACD-Linie über die langsame Signallinie, dominieren die Bullen, und es ist besser, von der Long-Seite zu handeln.
+- Ein steigendes MACD-Histogramm zeigt, dass die Bullen stärker werden als zuvor.
+- Ein neues Hoch des täglichen MACD-Histogramms über die letzten drei Monate zeigt sehr starke Bullen und wahrscheinlich weiter steigende Preise.
+- Erreicht das MACD-Histogramm in einer Rally ein neues Hoch, ist der Aufwärtstrend gesund, und die nächste Rally testet das vorherige Hoch wahrscheinlich erneut oder übertrifft es.
+- Läuft die Neigung des MACD-Histogramms in dieselbe Richtung wie die Preise, ist der Trend sicher.
+- Beide steigenden EMAs bestätigen den bullischen Trend; Rückläufe in die Value Zone zwischen den zwei EMAs sind Kaufgelegenheiten.
+- Ein Muster der MACD-Linien mit flacherem zweitem Boden ist selten und zeigt, dass der kommende Aufwärtstrend wahrscheinlich besonders stark wird; eine Divergenz heißt es nicht, weil die MACD-Linien keine Nulllinie haben.
+- Long wird nur gehandelt, wenn die positive Directional Line über der negativen liegt, am besten bei steigendem ADX.
+- Geben Shorts in einer Rally auf, kaufen sie zur Deckung und schieben den Markt höher; steigende Preise spülen weitere Shorts aus, und die Rally füttert sich selbst.
+- Steigendes Volumen in einer Rally zeigt, dass mehr Käufer und Shorts hereinkommen. Käufer zahlen auch höhere Preise, Shorts verkaufen ihnen bereitwillig. Die gehenden Verlierer werden durch neue ersetzt.
+- Schrumpfendes Volumen in einer Rally zeigt, dass Bullen weniger erpicht sind und Bären nicht mehr zur Deckung laufen. Die klugen Bären sind längst weg, danach die schwachen, die den Schmerz nicht aushielten. Fallendes Volumen entzieht dem Aufwärtstrend den Treibstoff, und er ist umkehrbereit.
+- Hohes Volumen bestätigt Trends. Steigen die Preise auf einen neuen Gipfel und das Volumen auf ein neues Hoch, werden die Preise diesen Gipfel wahrscheinlich erneut testen oder übertreffen.
+- Schrumpfendes Volumen bei laufendem Trend macht den Trend reif für eine Umkehr. Ein neues Hoch bei niedrigerem Volumen als am vorherigen Hoch ist Anlass, Long-Gewinne zu nehmen oder eine Short-Gelegenheit zu suchen.
+- Wird ein Aufwärtstrend von einem Rückgang unterbrochen, zieht das Volumen oft in einer Gewinnmitnahme an. Läuft der Dip weiter, das Volumen aber schrumpft, laufen die Bullen nicht mehr oder der Verkaufsdruck ist verbraucht. Trocknet das Volumen aus, geht die Reaktion zu Ende, und der Aufwärtstrend setzt wieder ein: eine Kaufgelegenheit.
+- Volumenspitzen im Aufwärtstrend werden von Gier getrieben, einer langsameren, heiteren Emotion. Nach der Spitze kann eine kurze Pause kommen, danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter. Das gilt als Faustregel in allen Zeitebenen.
+- Eine steigende 5-Tage-EMA des Volumens bestätigt den laufenden Preistrend, eine fallende zeigt seine Schwäche.
+- Ein neues Hoch des On-Balance Volume bestätigt die Kraft der Bullen, höhere Preise und ein Kaufsignal. Öffnet der Markt tief und schließt hoch, steigt A/D, und die Aufwärtsbewegung läuft wahrscheinlich weiter.
+- Liegt die 13-Tage-EMA des Force Index über null, kontrollieren die Bullen. Ein neuer Gipfel bestätigt den Aufwärtstrend. Altert er, steigen die Preise langsamer und das Volumen wird dünner; der Force Index zeichnet tiefere Gipfel. Fällt er unter null, ist dem Bullen das Rückgrat gebrochen.
+- Steigt das Open Interest im Aufwärtstrend, kaufen Longs, während Bären shorten, weil sie den Markt für überbewertet halten. Werden sie stärker gequetscht, laufen sie zur Deckung, und ihre Käufe treiben die Preise höher. Steigendes Open Interest in der Rally ist grünes Licht, Longs aufzustocken.
+- Bleibt das Open Interest in der Rally flach, wächst der Nachschub an Verlierern nicht mehr. Das ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich dahinter.
+- Bei Aufwärtstrend der Woche markiert eine negative 2-Tage-EMA des Force Index auf dem Tageschart die Kaufpunkte in kurzen Rückläufen, statt der Stärke hinterherzukaufen.
+- Ein Aufwärtstrend der langen Schwingung, ein Bullenmarkt, beginnt auf dem tiefsten Niveau einer Panik oder Depression.
+- Kauft man im Aufwärtstrend auf einer Ausbuchtung und der Kurs läuft danach dagegen, gibt der Aufwärtstrend bei Geduld wahrscheinlich einen Gewinn.
+- Im Bullenmarkt sollen die meisten Trades auf der Long-Seite liegen.
+- Nicht jede Aktie steigt mit dem Durchschnitt. Vor dem Hoch vom September 1929 machten manche Titel neue Hochs, während andere schon liquidiert wurden.
+- Figure Charts der gängigen Durchschnitte schätzen häufig, wie weit der ganze Markt läuft, und die Vertical-Trend-Charts beurteilen, welche Richtung er nimmt.
+- Im Aufwärtstrend sind die Kaufwellen länger und stärker als die Verkaufswellen.
+- Bullisches Potenzial liegt vor, wenn die Abwärtstrendlinie durch die fallenden Hochs vom Preisindex nach oben durchstoßen wird.
+- Ist der Gesamttrend aufwärts, lautet die Regel, Käufer zu sein und die Long-Position zu halten.
+- Langfristige Trends wiegen am schwersten: Zickzacks im kleinen Trend lösen sich tendenziell in Richtung des intermediären Trends, Zickzacks im intermediären in Richtung des Haupttrends.
+- Die Verletzung eines großen Bullen- oder Bärentrends wiegt viel schwerer als die Verletzung eines kleinen oder intermediären Trends.
+- Die Arbeitshypothese lautet, dass ein Preis, der aufwärts gelaufen ist, weiter aufwärts läuft.
+- Eine aufwärts geneigte Zickzacklinie definiert einen Bullenmarktkanal und gilt für lange wie für kurze Zeitrahmen.
+- Die Preisbewegung von A nach B nach C definiert einen Aufwärtstrend; die größere Schwingung setzt sich aus kürzerfristigen Aufwärts-, Abwärts- und Seitwärtsbewegungen zusammen.
+- Der Aufwärtstrend zwischen A und H wird durch die Trendlinie entlang der unteren Scheitel bei C und E genauer abgegrenzt.
+- Ein Figure Chart, der von etwa 50 links unten nach etwa 85 rechts oben im Zickzack steigt, kann die Punkte A und B verbinden.
+- Ein Trend bleibt in Kraft, bis definite Zeichen das Ende zeigen; häufiger als die sofortige Umkehr ist der Übergang in eine seitliche Trading Range, der später die Fortsetzung oder die Umkehr folgt.
+- Ein Aufwärtstrend hält, wenn die Käufer wiederholt jeden Verkaufsaufwand überwinden und die Verkäufer ihre Chancen auf Abwärtsfolge verlieren.
+- Eine enge Preisspanne auf dem Lauf zu neuen Hochs ist nicht zu missachten, weil sie oft zu Schwäche führt.
+- Aufwärtstrends enden nach Wyckoff, wenn die Verkaufswellen in Zeit und Strecke zunehmen oder die Kaufwellen sich verkürzen.
+- Die große Mehrheit bullischer Liftoffs tritt nach Weis' Erfahrung im Aufwärtstrend auf. Eine statistische Untersuchung dazu hat er nicht gemacht. Upthrusts scheitern im Aufwärtstrend nicht selten, so wie Abwärtstrends mit gescheiterten Springs übersät sind.
+- Eine flache Korrektur, die keinen billigeren Kauf auf Schwäche zulässt, bezeugt die Stärke des Aufwärtstrends. Flache Korrekturen sperren Kaufwillige aus.
+- Der Aufwärtstrend verlängert sich, wenn drohende Abwärtsbalken keine größere Schwäche erzeugen.
+- Die große Mehrheit bullischer Liftoffs liegt nach Weis' Erfahrung im Aufwärtstrend. Es gibt keine Garantie, aber die Verhaltensfolge begünstigt die Fortsetzung. Upthrusts scheitern dort nicht selten.
+- Springs in einem Aufwärtstrend haben eine höhere Erfolgsquote.
+- In täglichen Aufwärtstrends erscheinen Springs manchmal an der rechten Seite von Korrekturen und dienen dazu, Longs aufzustocken oder nach Trendbeginn einzusteigen.
+- Kleine Einsätze auf kleinere Springs haben in einem Aufwärtstrend eine größere Erfolgschance.
+- Ein Gap nach oben fast bis zum Hoch des Vortags bei hochschießendem Volumen verstärkt im Aufwärtstrend die bullische Geschichte: Kaufwillige müssen aufzahlen, und andere kommen nicht mehr hinein.
+- Hohes Volumen über den ganzen Aufwärtstrend zeigt anhaltenden Verkauf, der absorbiert werden muss, bevor der Trend weiterläuft. Bullischer ist ein stetiger, mahlender Aufwärtstrend, in dem die Käufer die volle Kontrolle haben.
+- Springs und Upthrusts sind statistisch weniger häufig als Doppelhochs und Doppeltiefs. Es gibt viele Aufwärtstrends über sechs oder zwölf Monate ohne jeden Spring.
+- Vermeintliche Upthrusts in einem Aufwärtstrend gehen selten auf. In einem Abwärtstrend haben Upthrusts über das Hoch einer früheren Korrektur eine größere Trefferwahrscheinlichkeit.
+- Neue Hochs zu kaufen, eine Säule der Investor’s Business Daily, funktioniert in einem Bullenmarkt äußerst gut. Livermore kauft, sobald die Aktie im Aufwärtstrend nach einer normalen Reaktion ein neues Hoch macht.
+- O’Neil: Was hoch und riskant scheint, läuft gewöhnlich höher, was niedrig und billig scheint, gewöhnlich tiefer. Contrarian gegen einen etablierten Trend kann desaströs enden.
+- Wegen der Upthrust-Gefahr kauft Weis Ausbrüche nicht bereitwillig.
+- An Rekordhochs wird die Volatilität gewöhnlich größer als in vielen Monaten. Ein Upthrust auf dem Stundenchart kann dann einen Abwärtsmove erzeugen, der größer ist als die Spanne des vorigen Jahres, wie bei Silber 2011.
+- Aufwärtstrends enthalten zahlreiche bedrohliche Preisbars, die keine größere Schwäche erzeugen.
+- Die Preise können ohne seitliche Absorption die Wall of Worry hinaufsteigen, Käufer aussperren, die auf eine Korrektur warten, und sich von Shorts nähren, während die Volatilität niedrig bleibt.
+- Eine weit gespannte Bar mit hohem Volumen stoppt diese levitierende Aufwärtsbewegung vorübergehend.
+- Die Angebotslinie eines normalen Aufwärtskanals kann zweimal als Widerstand dienen.
+- Drei aufeinanderfolgende Hochs mit sich verkürzendem Aufwärtsschub zeigen das Nachlassen des Schubs innerhalb des Anstiegs.
+- Nach der technischen Analyse entwickelt der Markt Aufwärtstrends und bleibt in der Regel darin, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Im Bullenmarkt ist nach der Trägheitsanalogie ein weiterer Preisanstieg am wahrscheinlichsten; Prognosen sollen von diesem Fortbestand ausgehen.
+- Steigt der Preis weiter, kaufen Teilnehmer mit Initiative und Aggressivität auch bei höherem Preis weiter, vor allem weil sie einen weiteren Anstieg erwarten.
+- Liegt der Preis nach den Bewertungen der Teilnehmer niedrig, kaufen sie den Abschlag und treiben den Preis bis zu einem neuen, höheren Gleichgewicht.
+- Wird ein Anstieg erwartet, wird das Asset gekauft und später zu einem höheren Preis verkauft; die Differenz ist der Gewinn.
+- Bewegungen in Trendrichtung sind impulsiv, Bewegungen gegen den Aufwärtstrend sind korrektiv.
+- Normal: die Korrekturen setzen einen neuen Pivot genau auf dem Ende des vorherigen Impulses.
+- Schnell: die Korrekturen erreichen das Ende des vorherigen Impulses nicht, drehen vorher und entwickeln eine neue Bewegung in Trendrichtung.
+- Langsam: die Korrekturen fallen unter das Ende des vorherigen Impulses und erzeugen von dort den neuen Impuls.
+- Die Einteilung dient dazu, Stärke oder Schwäche zu lesen und eine Strategie mit oder gegen den Trend zu wählen.
+- Läuft der Preis in einem steileren Winkel als zuvor, ist der Trend stark; läuft er flacher als zuvor, deutet das auf Schwäche.
+- Im Aufwärtstrend werden nur Pivots berücksichtigt, die während dieses Aufwärtstrends entstanden sind.
+- Springs werden im Aufwärtstrend und mit einer Akkumulation darunter gehandelt.
+- Upthrusts werden im Aufwärtstrend nicht gesucht.
+- Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, endet die Suche nach Upthrusts zugunsten einer Distribution, und es werden Springs gesucht.
+- In Phase A der Distribution stoppt der vorherige bullische Trend; der erste Change of Character führt den Preis aus dem Aufwärtstrendumfeld in ein Konsolidierungsumfeld.
 
 ## Funktionsweise
 
@@ -117,6 +254,11 @@ aktualisiert: 2026-11-05
 - Die Trendneigung größeren Grades beeinflusst, wie der Stochastic zykliert.
 - In einem viermonatigen starken Aufwärtstrend des S&P mit nur kleinen Korrekturen hing der Stochastic einen Großteil des Trends in der Overbought-Zone und fiel nur bei den größeren, mehrere Bars dauernden Korrekturen unter die Overbought-Linie.
 - In dieser Lage entstanden häufige Momentumoszillationen innerhalb der Overbought-Zone, ohne unter die Overbought-Linie zu fallen, und das Muster war wegen des stärkeren Aufwärtstrends ausgeprägter als in einer Phase mit größeren Korrekturen.
+- Die Profis starten die Aufwärtsbewegung erst, wenn wiederholte Testmanöver gezeigt haben, dass kein schwebendes Angebot mehr da ist und sie nicht zu viel Verkaufswiderstand antreffen, der höhere Kurse verhindert.
+- Im Aufwärtstrend sind die Käufer aggressiver als die Verkäufer; große, schlechter informierte Händler und das breite Publikum steigen ebenfalls ein, und unter ihrem Druck steigt der Preis.
+- Die Aufwärtsbewegung dauert, bis Käufer und Verkäufer den Preis als fairen Wert ansehen: die Käufer schließen ihre Kaufpositionen, die Verkäufer beginnen, Short-Positionen aufzubauen.
+- Trifft ein steigender Markt auf Widerstand in Form von Verkauf, überwindet er diesen Widerstand oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Steigt der Preis nach einer Pause weiter, heißt diese Struktur Reakkumulationsphase.
 
 ## Voraussetzungen
 
@@ -132,6 +274,16 @@ aktualisiert: 2026-11-05
 - Nach dem ersten Shooting Star wird nicht sofort gehandelt. Die folgende Kerze muss zeigen, ob die Schwäche anhält oder nur eine Pause ist.
 - In der offenen Position wird die Volume-Price-Analyse laufend wiederholt, damit der Trend gehalten und der Gewinn ausgereizt werden kann.
 - Volumen in einem steigenden Trend wird mit Spielraum gelesen. Abwärtskerzen mit sehr niedrigem Volumen und eine Stauzone plus allgemein fallendes Volumen können trotzdem der Anlass sein, wachsam zu werden oder auszusteigen.
+- Im Aufwärtstrend wird Stärke gekauft und ein weiterer Stop gesetzt.
+- Ein 22-Tage-EMA bestätigt den Aufwärtstrend durch stetigen Anstieg. Kurze Rücksetzer an diesen Durchschnitt sind Kaufgelegenheiten.
+- Wer sofort kauft, ist im Trend, aber die Stops liegen weiter weg und das Risiko steigt. Wer auf den Rücksetzer wartet, hat kleineres Risiko, trifft aber vier Gruppen: Longs, die aufstocken, Shorts, die glatt werden wollen, bisherige Nicht-Käufer und zu früh Verkaufte.
+- Ein tiefer Rücksetzer kann der Beginn einer Umkehr sein statt einer Kaufgelegenheit.
+- Ein Aufwärtstrend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt.
+- Sofortkauf bringt den Trader in den Trend, legt den Stop aber weiter weg und erhöht das Risiko. Warten auf den Dip verkleinert das Risiko, trifft aber vier Gruppen: aufstockende Longs, Shorts auf dem Weg zur Glattstellung, Nicht-Käufer und zu früh Verkaufte.
+- Die Wartezonen für Rücksetzer sind notorisch voll. Ein tiefer Rücksetzer kann der Beginn einer Umkehr sein.
+- Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. Gute Einstiege sind in der Range viel wichtiger, weil dort das Gewinnpotenzial begrenzt ist.
+- Im Trendfolgen werden kleinere Positionen mit weiteren Stops genommen.
+- Eine Strategie kauft auf dem Rücksetzer nach der Hochvolumen-Rally vom Tief. Oft sind das flache Korrekturen in die Spanne des Hochvolumen-Tages, im Eurodollar nach dem 5. Dezember, dem 2. Januar und dem 6. Februar.
 
 ## Regeln und Kriterien
 
@@ -206,6 +358,39 @@ aktualisiert: 2026-11-05
 - Ein Retracement der Welle 4 beträgt typischerweise 38,2 bis 50 Prozent der Welle 3. Der Stop bleibt von jedem solchen typischen Retracement fern.
 - Eine Trading-Range über ein Jahr ist gewöhnlich eine Konsolidierung oder eine komplexe Korrektur. Bei einer komplexen Korrektur gibt es kein Hochwahrscheinlichkeitsmuster für den letzten Rückgang. Jedes Tief kann das letzte Tief sein.
 - Vom längerfristigen Blick bricht das XAU aus einer solchen Range wahrscheinlich nach oben aus, nicht nach unten, in einen neuen Bullentrend zu einem neuen Hoch.
+- Wird der jüngste Marktgipfel von einem neuen Hoch des NH-NL bestätigt, setzt sich diese Rally wahrscheinlich fort, auch wenn ein Rückgang sie unterbricht.
+- Rallyt der Markt und steigt der NH-NL, bestätigt das den Aufwärtstrend. Ein Anstieg des NH-NL zeigt, dass es sicher ist, Longs zu halten und aufzustocken.
+- Steigt der NH-NL an einem flachen Tag, ist das eine bullische Botschaft und ein Kaufsignal: die Führung geht über die Deckung, während die Breite noch in Deckung bleibt.
+- Liegt der NH-NL über seiner Mittellinie, sind mehr Marktführer bullisch als bärisch, und es ist besser, von der Long-Seite zu handeln. In Bullenmärkten kann er monatelang darüber bleiben.
+- Bleibt der NH-NL mehrere Monate negativ und rallyt dann über die Mittellinie, beginnt wahrscheinlich eine bullische Bewegung. Kaufgelegenheiten sind mit Oszillatoren präzise zu timen.
+- Steigt der wöchentliche NH-NL über plus 2.500, bestätigt das Bullenmärkte und ruft höhere Preise, auch wenn eine Korrektur sie unterbricht. Während Bärenmarkt-Rallys steigt er nie so hoch.
+- Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten.
+- Eine Rally hält wahrscheinlicher an, wenn die Advance-Decline-Linie auf ein neues Hoch steigt. Ein neues Markthoch zusammen mit einem neuen Hoch der A/D-Linie zeigt breite Unterstützung.
+- Breit getragene Rallys haben größere Ausdauer.
+- Liegt der Wochentrend oben und fällt ein Tagesoszillator, wird eine Kauforder unter den schnellen EMA des Tagescharts auf das Niveau einer durchschnittlichen Abwärtsdurchdringung gelegt.
+- Alternativ liegt die Kauforder einen Tick über dem Hoch des Vortags. Eine Rally, die dieses Hoch ausnimmt, stoppt automatisch long ein.
+- Fallen die Preise weiter, bleibt der Buy-Stop unberührt. Die Kauforder wird am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und täglich weiter gesenkt, bis der Einstieg kommt oder der Wochenindikator umkehrt und das Kaufsignal aufhebt.
+- Ein steigender EMA zeigt bullische Trägheit. Steigen EMA und MACD-Histogramm, besonders unter null, ist der Impuls grün und bullisch: Shorten ist verboten, Kaufen oder Abseitsstehen ist erlaubt.
+- Ist auch nur der Wochen- oder der Tagesbalken grün, ist kein Shorten erlaubt.
+- An einem grünen Balken haben die Bullen das Kommando, und der Aufwärtstrend beschleunigt.
+- Die beste Kaufzeit liegt unmittelbar nach dem Verschwinden von Rot. Senkrechte grüne Pfeile markieren im SSYS-Wochenchart die Balken direkt nach roten Balken und treffen ein Zwischentief nach dem anderen, einschließlich des Kaufsignals am rechten Rand.
+- Hören beide Zeitebenen auf, rot zu sein, erlauben sie den Kauf.
+- Bei einem erwarteten Boden wird gewartet, bis der Tageschart aufhört rot zu sein und blau oder grün wird. Der noch rote Wochenchart erlaubt den Kauf, sobald er von Rot nach Blau wechselt. Das verhindert Käufe, solange der Markt noch fällt.
+- Die kürzere Zeitebene wechselt die Impulsfarbe zuerst: der Tageschart fast immer vor dem Wochenchart, im Daytrading der 5-Minuten-Chart vor dem 25-Minuten-Chart.
+- Ist man long und eine Zeitebene wird rot, ist es Zeit zu verkaufen und an die Seitenlinie zu gehen. Ein Swing-Trader darf bleiben, wenn eine Zeitebene blau wird, aber nie gegen die Farbe.
+- Schließt eine Rally über dem Kanal, ist der Aufwärtstrend außergewöhnlich stark.
+- Steigt der Kanal scharf und durchstößt der Preis die obere Linie, zeigt das sehr starkes bullisches Momentum. Danach kehrt der Markt normalerweise zum gleitenden Durchschnitt zurück, und diese Rückkehr ist eine ausgezeichnete Kaufgelegenheit. Verkauft wird, wenn der Markt wieder an die Oberseite des Kanals kommt.
+- Steigt der Kanal, wird nur von der Long-Seite gehandelt: Kauf in der Wertzone zwischen schnellem und langsamem Durchschnitt, Verkauf an der oberen Kanallinie.
+- Käufe auf dem Tageschart werden gesucht, wenn die Preise auf dem Wochenchart steigen.
+- Ein Kaufsignal entsteht, wenn die Preise die untere Kanallinie erreichen und ein Indikator eine bullische Divergenz zeichnet.
+- Eine strenge Regel verbietet, über der oberen Kanallinie zu kaufen.
+- Der Anstieg von 45 auf 80 lief grob in einem Winkel von mehr als 45 Grad; danach wurden weitere Punkte zum Kampf, weil das Angebot zunahm.
+- Steigt eine Aktie 10 Punkte, wäre eine normale Reaktion 5 Punkte; eine kleinere Reaktion als die Hälfte zeigt technische Stärke.
+- Eine starke technische Lage im kleineren Maßstab entsteht, wenn das Angebot an einem Zwischen- oder kleinen Abschwung erschöpft ist; dann erscheinen die überverkauften Lagen und Selling Climaxes.
+- In einer bullischen Phase nach der Akkumulation sollte man Shorts meiden.
+- Akkumulation oder Aufwärtstrend gelten als Kaufposition.
+- Hat der Preis einen vollen Zyklus abgeschlossen und folgt auf den Aufwärtstrend ein Abwärtstrend, ist jeder bullische Pivot im Abwärtstrend weniger bedeutsam, besonders wenn er weit zurückliegt.
+- Nach dem Bruch des Referenz-Pivots, der das letzte Hoch oder Tief erzeugt hat, wird zunächst die Fortsetzung des bisherigen Trends angenommen und nicht die Umkehr.
 
 ## Risiken und Grenzen
 
@@ -262,6 +447,28 @@ aktualisiert: 2026-11-05
 - Bei den monatlichen Logrenditen der 3M-Aktie von Februar 1946 bis Dezember 2008 ist die Konstante 0,0103 die Steigung des Aufwärtstrends des Logpreises; die Vergleichsgerade ist yt gleich 0,0103 mal t plus 1946, wenn der Logpreis im Januar 1946 auf null gesetzt wird.
 - Die Logreihe des vierteljährlichen US-Bruttoinlandsprodukts von 1947.I bis 2008.IV zeigt einen Aufwärtstrend, der das Wachstum der US-Wirtschaft abbildet.
 - Der Logarithmus des S&P 500 vom 3. Januar 1950 bis 16. April 2008 enthält eine Einheitswurzel und einen positiven Drift; einen starken Zeittrend belegt der Test nicht, denn der Trendschätzer ist auf dem 5-Prozent-Niveau nicht signifikant und auf dem 10-Prozent-Niveau signifikant.
+- Am Tageschart von Union Pacific erreichten die Hochs nach dem Ausbruch aus der Range immer höhere Stände, und die Reaktionstiefs bildeten immer höhere Böden. Eine Gerade durch die Böden wäre subjektiv gewesen, weil sie nicht auf einer Linie lagen.
+- Am rechten Rand des Union-Pacific-Charts war der Trend aufwärts, der Preis etwas unter dem jüngsten Hoch. Ein Rücksetzer an den EMA wurde als frische Kaufgelegenheit gelesen. Das MACD-Histogramm hatte den kraftvollen Trend über seinen höchsten Gipfel mehrerer Monate angezeigt.
+- Zwölf Kreuzungen des Niveaus 44 im New York Times Average, eine Leerstelle eingeschlossen, zeigten einen Anstieg auf etwa 254 bis 256; sieben Einträge auf der 45er-Linie des 3-Punkt-Charts einschließlich zwei Leerstellen zeigten 21 Punkte auf 63 bis 64, und der Durchschnitt stieg bis 80.
+- Erfüllt der Durchschnitt das Mai-Hoch bei 54, sagen die weniger als normale Reaktion auf 51 und das kurze Zögern dort im Voraus, dass er das höhere Ziel 63 bis 64 versuchen wird.
+- Wird die Anzeige durch den Anstieg auf 66 überschritten, warnen das geringe Angebot und die starke Stützung, sichtbar an kurzer Dauer und geringem Ausmaß der Reaktionen, einen weiteren Anstieg zu erwarten.
+- Über dem Niveau 90 lagen Hochs und Tiefs der Swings nacheinander höher und ermutigten zum weiteren Handel auf der Long-Seite.
+- Vom Tief am 21. November 2003 ist die steilste Phase des Dow-Anstiegs. Nach dem Außen-Abwärtsreversal am 2. Januar 2004 löschte der Folgetag die Schwäche. Über die nächsten acht Sitzungen rallyte der Dow 340 Punkte, mühsamer als im Dezember. Die Intraday-Rally am 21. Januar umspannte 153 Punkte, die größte in mehreren Monaten.
+- Am 11. Februar gewann der Dow 174 Punkte vom Tief, schloss am Hoch und machte ein neues Jahreshoch. Die Rally stockte danach fünf Sitzungen.
+- U.S. Steel machte sechs Sitzungen in Folge höhere Hochs, Tiefs und Schlüsse. Am 1. Dezember weitete sich die Spanne auf 1,64 Punkte, die größte seit dem 30. Oktober mit einer True Range von 1,97, auf dem Ausbruch über das Novemberhoch.
+- Die flache Korrektur nach diesem Ausbruch gibt niemandem einen billigeren Kauf auf Schwäche und bezeugt die Trendstärke.
+- Crabel definiert den Marktkontext als Trend, Price Action, Muster und Unterstützung oder Widerstand. Der Trend ist primär und übersteuert die übrigen Teile.
+- U.S. Steel machte sechs Sitzungen höhere Hochs, Tiefs und Schlüsse. Am 1. Dezember weitete sich die Spanne auf 1,64 Punkte auf dem Ausbruch über das Novemberhoch. Der steilere Kanal wird über die Tiefs vom 11. Dezember bei 28,11 und vom 17. Dezember gezogen.
+- Am 29. Dezember erreicht eine weitere Spanne von 1,97 Punkten die Obergrenze des Aufwärtskanals. Danach läuft der Kurs fünf Sitzungen seitwärts und hält über dem vorherigen Hoch. Die Änderungen zeigen nur eine Korrektur. Der Abverkauf bodete neun Sitzungen später bei 33,19. Der größere Anstieg gipfelte im März 2004 bei 40,15.
+- Eine große Basis von November 2000 bis März 2003 ergab über den Point-and-Figure-Count einen maximalen Anstieg auf 43.
+- Im Zucker hielten die drohenden Tage 2, 13, 17, 21, 24 und 26 den Anstieg am Leben, weil die Abwärtsfolge fehlte. Am Schluss von Tag 34 ist der Markt verwundbar.
+- Der Eurodollar-Aufwärtstrend von November 2003 bis März 2004 antwortete auf einen Spring nach dem anderen mit großer Leichtigkeit der Aufwärtsbewegung und steigendem Volumen. Wegen des hohen Volumens löste sich jeder Spring schnell auf und führte in die nächste Trading Range.
+- Der Dow-Spring im August 1982 leitete einen einmaligen Bullenmarkt ein. Das Einrollen der Preise in einen Apex half, die Rally zu entfesseln, und einige längerfristige Preiszyklen machten 1982 ein Tief.
+- Deere folgte dem wichtigen Tief vom März 2003 in einen geordneten Aufwärtstrend von etwa einem Jahr, ohne vorher klimaktisches Volumen, ein Shortening of the Thrust, eine Umkehr oder eine Oversold-Lage zu zeigen. Die Aktie erreichte im April 2004 37,47.
+- Der 60-Monats-Anstieg des Cash-S&P vom Tief im Oktober 2002 war mit Upthrusts übersät, die nur kurzlebige Rückgänge oder Seitwärtsphasen brachten. Die längerfristigen Folgen der ersten sechs waren null, obwohl sie Gewinne brachten.
+- Golds Abwärtsumkehr im Dezember 2009 von 1240 war kein Upthrust des Hochs vom März 2008 bei 1040, sondern das Top einer Rally im Aufwärtstrend.
+- Der Kupferanstieg im Februar 2011 bis an das Top des Aufwärtskanals und über das vorige Hoch beendete den Aufwärtstrend nicht.
+- Auf dem Fünf-Minuten-Chart war der zugrunde liegende Bullentrend zu stark, um aus dem falschen Upthrust einen größeren Abschwung werden zu lassen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -317,6 +524,35 @@ aktualisiert: 2026-11-05
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 196–214 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-015-p196-p214|S. 196–214]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-006-p096-p115|S. 96–115]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 96–115 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-006-p096-p115|S. 96–115]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 115–134 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-007-p115-p134|S. 115–134]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
 
 ## Verwandte Themen
 

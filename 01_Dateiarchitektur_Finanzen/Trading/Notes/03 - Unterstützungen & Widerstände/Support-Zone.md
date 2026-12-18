@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Support-Zone
@@ -21,6 +21,7 @@ aktualisiert: 2026-10-30
 - Der Boden der Unterstützung ist das unsichtbare Kissen am unteren Rand der Seitwärtszone. Er hindert den Markt am weiteren Fall und hilft ihm, nach oben abzuprallen.
 - Eine Support-Zone ist eine Preisstauung, deren Volumenkonzentration ein natürliches Fundament bildet.
 - Eine Support-Zone ist der Boden einer Stauzone, gesetzt durch ein Pivot-Tief oder allein durch die Preisaktion.
+- Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Die Linie verbindet zwei oder mehr Böden und wird besser am Rand der Stauzone gezogen als an den Extrempreisen.
 
 ## Kernaussagen
 
@@ -56,6 +57,18 @@ aktualisiert: 2026-10-30
 - Erreicht der Markt die Zone, sind die Preisbedingungen einer wahrscheinlichen Umkehr erfüllt; die Umkehr selbst ist damit nicht sicher.
 - Mehrere Preisprojektionen können eine enge Zone bilden, die als Unterstützung für ein Welle-C-Tief dient.
 - Ein vorher benannter Rücklaufbereich kann die Unterstützung sein, an der ein Aufwärtstrend vor der Fortsetzung korrigiert.
+- Unterstützung ist eine Konzentration von Nachfrage, die einen Rückgang vorübergehend aufhält; sie entsteht auf dem Weg nach unten.
+- Eine Unterstützungszone kann an runden Zahlen, emotionalen Punkten, bedeutenden Trendlinien und an proportionalen Retracement- und Projektionsniveaus liegen.
+- Mäßig overbought Niveaus haben keine große Bedeutung.
+- Die Bedeutung hängt von der Aktivität an dem Punkt, von der Menge des dort zuvor gewechselten Assets, von Tempo und Ausmaß der vorangegangenen Bewegung und von der seit dem letzten Kontakt verstrichenen Zeit ab.
+- Die Zahl der zuvor ausgestoppten Teilnehmer begründet diese Bedeutung nicht.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus; im Kupferbeispiel lag die nächste Unterstützung bei D, weil dort zwei frühere kleinere Tiefs liegen.
+- Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützung, wenn der Preis in ihre Nähe fällt.
+- Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird; ein bloßes Abprallen kehrt die Rolle nicht um.
+- Eine horizontale Linie durch mindestens zwei Preistiefs gilt als Unterstützung: eine Zone, in der Käufer früher die Verkäufer übertrafen und den Rückgang stoppten.
+- Käufer werden erwartet, wenn diese Zone künftig wieder besucht wird.
+- Dieselbe horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- Je öfter der Preis die Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
 
 ## Funktionsweise
 
@@ -63,6 +76,10 @@ aktualisiert: 2026-10-30
 - Ein Rücktest dieser neuen Unterstützung soll auf niedrigem Volumen kommen. Ihn zu durchhandeln bräuchte Aufwand.
 - Dieselbe Zone bleibt auf der Chart liegen und wird später wieder zur Unterstützung oder, nach einem Bruch nach unten, zum Widerstand.
 - Auf dem Tageschart ist eine tiefe Unterstützungszone bedeutend. Ein Bruch ihres Bodens hat mehr Gewicht als derselbe Vorgang auf einer kurzen Zeitebene.
+- Die untere Linie der Stauzone ist das Niveau, an dem Käufer die Verkäufer überwinden. Die Extreme zeigen nur die Panik der schwächsten Händler.
+- Kleine Unterstützung lässt pausieren, große lässt den Trend drehen.
+- Von oben angehandelt ist die Stauzone Unterstützung, von unten Widerstand. Dieselbe Zone kann die Rolle wechseln.
+- Im Aufwärtstrend erzeugen Schmerz der Bären und Bedauern der Bullen Unterstützung, sobald der Preis zum Ausbruchspunkt zurückkommt.
 
 ## Voraussetzungen
 
@@ -71,6 +88,9 @@ aktualisiert: 2026-10-30
 
 - Sieht man beim Ausbruch ein starkes Fundament, kann die Position mit mehr Vertrauen gehalten werden.
 - Für Stops liefern diese Zonen die Lage, im Rahmen von Risiko- und Geldmanagement.
+- Ein Doppelboden-Filter identifiziert einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
+- Hohe Priorität haben Assets, die schon in der Trading-Zone oder auf dem Niveau sind und direkt auf den Einstiegstrigger warten; mittlere Priorität heißt, der Preis läuft auf die Zone zu; niedrige Priorität heißt, der Preis ist weit vom Interessengebiet entfernt und es fehlen noch zwei Bewegungen bis zum Trading-Niveau.
+- Bei mittlerer Priorität wird ein Alarm auf die Trading-Zone gelegt; erreicht der Preis sie, steigt der Titel auf hohe Priorität, und es wird nur noch auf den Einstiegstrigger gewartet.
 
 ## Regeln und Kriterien
 
@@ -81,9 +101,14 @@ aktualisiert: 2026-10-30
 - Je länger die enge Zone gehalten wurde, desto dramatischer ist die Preisaktion, wenn der Markt sie verlässt.
 - Die längere Zeitebene gibt der Unterstützungszone mehr Bedeutung, bei sonst gleichen Bedingungen.
 - Die Linie bleibt elastisch. Ein kurzes Unterschreiten ohne klaren Schluss ist noch kein Verlust der Unterstützung.
+- Höhe von einem Prozent des Marktwerts ist kleine Unterstützung, drei Prozent sind mittel, sieben Prozent oder mehr können einen großen Trend aufhalten.
+- Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Sehr alte Zonen werden schwächer, weil Neueinsteiger das Commitment der früheren Verlierer nicht haben.
+- Jeder Abprall macht die Zone stärker. Hohes Volumen stärkt sie, niedriges schwächt sie.
+- Die Dollarschätzung ist die Zahl der Tage in der Zone mal durchschnittliches Tagesvolumen mal Preis, nur innerhalb derselben Aktie.
 
 ## Risiken und Grenzen
 
+- Je weiter man sich von der ursprünglichen Support-Zone entfernt und dem Widerstandsniveau nähert, an dem logisch eine Reaktion zu erwarten ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
 
 ## Beispiele
 
@@ -124,5 +149,10 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 97–116 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-008-p097-p116|S. 97–116]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 116–124 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-009-p116-p124|S. 116–124]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
 
 ## Verwandte Themen

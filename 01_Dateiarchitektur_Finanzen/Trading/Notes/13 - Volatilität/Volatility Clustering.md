@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Volatility Clustering
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Der Volatilitätsprozess betrifft die zeitliche Entwicklung der bedingten Varianz der Rendite.
+- Volatility Clustering ist die Tendenz, dass auf extreme Renditen weitere extreme Renditen folgen, nicht notwendig mit demselben Vorzeichen.
 
 ## Kernaussagen
 
@@ -64,6 +65,54 @@ aktualisiert: 2026-11-05
 - Die Posterior-Mittel von ht des univariaten SV-Modells und die angepassten GARCH(1,1)-Volatilitäten des S&P 500 zeigen ein ähnliches Muster.
 - Der Koeffizient α1 mit Posteriormittel 0,837 und der GARCH-Koeffizient 0,837 von ht−1 quantifizieren diese Persistenz der Monatsvolatilität.
 - Der zusätzliche Gipfel des bivariaten GARCH um 1993 beim S&P 500 erscheint im SV-Modell nicht.
+- Mandelbrot argumentierte, dass selbst ohne Autokorrelation der Preise ihre Volatilität über die Zeit korreliert: große Kursausschläge clustern, und eine überdurchschnittliche Bewegung wird wahrscheinlich, auch wenn die Richtung unbekannt bleibt.
+- Weil diese Annahme und die Normalverteilung falsch sind, unterschätzen Modelle wie das CAPM das Marktrisiko und das Kapital, das Finanzinstitute halten sollten.
+- Shiller zeigte 1981, dass Aktien historisch volatiler waren, als spätere Dividendenänderungen bei strikt rationalen Investoren rechtfertigen.
+- Volatilität kann über längere Abschnitte in eine Richtung laufen und darin kürzere Gegenläufe zeigen.
+- Volatilitätscharts zeigen darin Züge von Preischarts. Grundsätze der technischen Analyse lassen sich übertragen, müssen aber an die Volatilität angepasst werden.
+- Preisänderung und Volatilität hängen zusammen und sind doch nicht dasselbe. Dieselben technischen Regeln können gegenstandslos sein oder geändert werden müssen.
+- GARCH ergänzt eine Schätzung wie das EWMA um eine Komponente für die Korrelation der Größe aufeinanderfolgender Renditen.
+- Risikofaktoränderungen haben geringe serielle Korrelation, aber wechselnde Volatilität, die mit einem iid-Modell unvereinbar ist. Deshalb braucht es dynamische Modelle aus der GARCH-Familie, und die Wurzel-der-Zeit-Regel, die iid voraussetzt, ist empirisch nicht gedeckt.
+- Im Backtest erzeugen die unbedingten Verfahren in den volatilen Jahren 1997, 1998 und 2002 zu viele VaR-Verletzungen. 2002 senkt das bedingte HS-GARCH-t, das den Volatilitätsänderungen folgt, die Verletzungen des 95-Prozent-VaR von 26 auf 19 und die des 99-Prozent-VaR von 7 auf 4.
+- Die 2608 täglichen DAX-Logrenditen vom 2. Januar 1985 bis zum 30. Dezember 1994 zeigen solche Cluster, darunter der Börsenkrach vom Oktober 1987 und die politische Unsicherheit von Ende 1989 bis zur deutschen Wiedervereinigung 1990, jeweils mit großen Bewegungen beider Vorzeichen.
+- Iid-Simulationen aus einer per Maximum Likelihood an diese DAX-Daten angepassten Normalverteilung und aus einer t-Verteilung mit geschätzten 3,8 Freiheitsgraden zeigen dieses Clustering nicht; die t-Verteilung kann vergleichbare Extremwerte erzeugen, die Normalverteilung nicht dieselbe Spanne extremer Werte.
+- Zu den stilisierten Fakten täglicher Risikofaktoränderungen gehört, dass die Volatilität über die Zeit zu variieren scheint und dass extreme Renditen in Clustern auftreten.
+- Diese Fakten gelten für die Mehrheit täglicher Logrenditen von Aktien, Indizes, Wechselkursen und Rohstoffpreisen und oft auch für wöchentliche, monatliche und untertägige Renditen.
+- Die Korrelogramme der DAX-Logrenditen 1985 bis 1994 zeigen in den Rohdaten kaum serielle Korrelation, in den Beträgen dagegen serielle Abhängigkeit mit mehr als 5 Prozent der Schätzungen außerhalb der 95-Prozent-Bänder; dasselbe gilt für quadrierte Renditen und bestätigt die Volatilitätscluster. Die simulierten iid-Reihen zeigen das nicht.
+- Die p-Werte der Ljung-Box-Tests auf den Beträgen der Tagesrenditen sind für alle 30 Dow-Jones-Titel 1993 bis 2000 gleich 0,00; der Text wertet das, besonders bei den Beträgen, als starke Evidenz gegen die iid-Hypothese.
+- Beim Übergang zu wöchentlichen, monatlichen, vierteljährlichen und jährlichen Renditen wird das Volatility Clustering schwächer, und die Renditen wirken stärker iid.
+- Bei nicht überlappenden Monatsrenditen wird die iid-Null für 20 der 30 Dow-Jones-Titel auf 5 Prozent weder bei Rohdaten noch bei Beträgen verworfen.
+- Die 100 größten täglichen DAX-Verluste clustern zeitlich, die 100 größten Verluste der simulierten t-Reihe nicht; die Wartezeiten der DAX-Extreme haben zu viele kurze Abstände für eine Exponentialverteilung.
+- Phasen hoher oder niedriger Volatilität betreffen in der Regel mehrere Aktien zugleich, sodass große absolute Renditen eines Titels von großen absoluten Renditen dieses und anderer Titel gefolgt werden.
+- Das ARCH-Modell erzeugt Volatilitätscluster, weil ein besonders großer vergangener Betrag die bedingte Varianz hebt und der nächste Wert dann selbst groß ausfallen kann.
+- Im GARCH(1, 1) bleiben Phasen hoher Volatilität tendenziell bestehen, solange entweder der vorige Betrag oder die vorige bedingte Volatilität groß ist; niedrigere Ordnungen erreichen das sparsamer als ein ARCH hoher Ordnung.
+- Ein simuliertes GARCH(1, 1) mit α0 = 0,5, α1 = 0,1, β = 0,85 und gaußschen Innovationen hält hohe Volatilität länger, bevor sie auf niedrigere Niveaus fällt, als ein ARCH(1) mit α0 = α1 = 0,5.
+- Die absoluten Microsoft-Logrenditen 1997 bis 2000 sind seriell korreliert und scheitern am Ljung-Box-Test auf den ersten zehn Korrelationen zum 5-Prozent-Niveau, während die Rohrenditen keine serielle Korrelation zeigen.
+- Die standardisierten Residuen des angepassten GARCH(1, 1) mit Hebelterm zeigen dieses Muster der Beträge nicht mehr: Rohresiduen und Beträge bestehen die Ljung-Box-Tests.
+- Das Standard-Peaks-over-Threshold-Modell wird von finanziellen Renditereihen typischerweise verletzt, weil die serielle Abhängigkeit aus Volatilitätsclustern Extremwerte bündelt.
+- Überschreitungen einer hohen Schwelle bei täglichen Renditen folgen nicht notwendig einem homogenen Poisson-Prozess. Sie bilden Cluster in Phasen hoher Volatilität. Bei simulierten iid-t-Daten verhalten sich die Wartezeiten wie iid exponentiale Abstände.
+- Für stochastische Prozesse mit Extremalindex kleiner als 1, etwa GARCH, sollen die Extremalcluster selbst einem homogenen Poisson-Prozess in der Zeit folgen und die einzelnen Überschreitungen einem Poisson-Cluster-Prozess.
+- Declustering identifiziert Cluster von Überschreitungen und wendet das Peaks-over-Threshold-Modell nur auf die Clustermaxima an. In der Runs-Methode ist eine Run-Länge r fest: zwei aufeinanderfolgende Überschreitungen gehören zu verschiedenen Clustern, wenn mindestens r Werte unter der Schwelle dazwischen liegen.
+- Bei den täglichen negativen DAX-Renditen reduziert die Runs-Methode mit einer Run-Länge von 10 Handelstagen 100 Schwellenüberschreitungen auf 42 Clustermaxima. Deren Abstände passen besser zu einem Poisson-Modell.
+- Declustering schätzt die Rate der Extremcluster, etwas über die mittlere Clustergröße und eine verallgemeinerte Pareto-Verteilung für die Exzesse der Clustermaxima. Weil die Clusterbildung nicht modelliert wird, gibt es keine dynamische Aussage über die Intensität von Überschreitungen zu einem bestimmten Zeitpunkt.
+- Es ist meist nicht klar, wo ein Cluster endet und der nächste beginnt. Das Declustering bleibt deshalb ad hoc.
+- In einem selbstanregenden Punktprozess erhöht eine Serie jüngerer Schwellenüberschreitungen die momentane bedingte Intensität einer neuen Überschreitung. Die bedingte Intensität ist selbst stochastisch und hängt von der Geschichte der Überschreitungen bis unmittelbar vor dem Zeitpunkt ab.
+- Die bedingte Intensität ist τ plus ψ mal der Summe einer positiven Funktion der verstrichenen Zeit und der Exzesshöhe über alle früheren Überschreitungen, mit τ > 0 und ψ ≥ 0. Zwei parametrische Formen sind die Exponentialfunktion von δ mal Exzess minus γ mal Zeit und die Exponentialfunktion von δ mal Exzess mal (Zeit plus γ) hoch −(ρ + 1), mit jeweils positiven Parametern.
+- Bei den täglichen prozentualen S&P-Verlusten von 1996 bis 2003, 2078 Werte, zeigen die 200 größten Verluste über der Schwelle 1,50 % sichtbare Cluster. Die Zwischenzeiten sind nicht exponential.
+- Die Anpassung der Exponentialform an diese S&P-Überschreitungen ergibt τ̂ = 0,032 mit Standardfehler 0,011, ψ̂ = 0,016 mit Standardfehler 0,0069, γ̂ = 0,026 mit Standardfehler 0,011 und δ̂ = 0,13 mit Standardfehler 0,27. Alle Parameter außer δ wirken signifikant.
+- Die Log-Likelihood dieses selbstanregenden Modells ist −648,2, die eines homogenen Poisson-Modells −668,2. Der Poisson-Spezialfall wird verworfen. Die geschätzte Intensität bildet das Muster der Überschreitungen ab.
+- Eine Verfeinerung lässt sowohl extrem negative als auch extrem positive Renditen zur bedingten Intensität beitragen, mit einer oberen und einer unteren Schwelle.
+- Bei den wöchentlichen AT&T-Verlusten von 1991 bis 2000 sehen die Zeiten zwischen den 102 Überschreitungen von 2,75 % grob exponential aus. Die Überschreitungen werden über die Zeit häufiger, was gegen einen homogenen Poisson-Prozess und gegen eine stationäre Reihe spricht.
+- Volatilitätscluster werden hier als Schübe höher als normaler Volatilität gefasst.
+- Passt man ein GARCH-Modell an solche Daten an, erhalten die variabeleren Beobachtungen bei der Schätzung des Strukturteils weniger Gewicht als die ruhigeren, weil ein großer Prognosefehler das Modell auf hohe kommende Volatilität stellt.
+- ARCH-Modelle von Engle 1982 wurden eingeführt, um die Clusterung von Varianzen in makroökonomischen Daten zu erfassen; in Ökonometrie und Finanzwirtschaft dienen ARCH und GARCH den oft bemerkten Volatilitätsschüben.
+- Die meisten Schübe sind erhöhte Volatilität aus einem gewöhnlichen Niveau und typischerweise mit schlechten Unternehmensnachrichten verbunden; Schübe niedriger Volatilität waren historisch seltener.
+- Seit Anfang 2003 fällt die Volatilität von Aktien an den US-Börsen, und die Spread-Volatilität erreichte 2003 und 2004 zuvor ungesehene Tiefs.
+- In einem Schub werden die Varianzen nicht jeden Tag unabhängig gezogen, sondern sind seriell korreliert.
+- Die 75-Prozent-Regel gilt innerhalb eines Schubs wie bei näherungsweise konstanter Varianz und insgesamt exakt, weil die Übergangstage das Ergebnis nicht ändern.
+- Modellierer haben für diese nichtkonstante Varianz Ansätze von GARCH und seinen Varianten bis zu Mandelbrots Fraktalen verwendet.
+- Die DEO-Strategie unterstellt, dass auf einen schlechten Tag ein Bündel weiterer schlechter Tage folgt, und nutzt die eigene jüngere Performance als Signal.
+- Risikoprämie, Volatilität und Korrelation treten in Schüben hoher Turbulenz auf, wie 2008 und in früheren Episoden, statt einem stationären Prozess zu folgen.
 
 ## Funktionsweise
 
@@ -89,6 +138,8 @@ aktualisiert: 2026-11-05
 - Das an die IBM-Tageslogrenditen angepasste IGARCH(1,1) ohne Drift wird von Q(10) = 56,19 der quadrierten standardisierten Residuen verworfen.
 - Das homogene Poisson-Modell für die negativen IBM-Renditen bei Schwelle 2,5 Prozent lässt in den Prüfgrößen der Dauern und der Exzesse signifikante serielle Korrelationen zurück und besteht die Unabhängigkeitsprüfung nicht.
 - Für die negativen täglichen IBM-Logrenditen von 1962 bis 1998 wird wegen schwacher serieller Abhängigkeit die Blockgröße k gleich 10 gewählt; bei Schwelle 0,025 ist der Extremalindex-Schätzer 0,823.
+- Die Goldvolatilität fiel von Anfang 2004 bis Mitte 2005 anhaltend, stieg von Mitte 2005 bis Mitte 2006 deutlich und nahm von Anfang 2007 durch den größten Teil von 2008 stufenweise bis über 40 Prozent zu.
+- Innerhalb dieser großen Läufe stieg und fiel die Volatilität über kurze Abschnitte.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -111,5 +162,15 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 552–571 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-030-p552-p571|S. 552–571]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-035-p647-p666|S. 647–666]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-036-p666-p685|S. 666–685]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 400–419 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-022-p400-p419|S. 400–419]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 58–77 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-004-p058-p077|S. 58–77]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 115–134 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-007-p115-p134|S. 115–134]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-009-p153-p172|S. 153–172]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 305–324 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-017-p305-p324|S. 305–324]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
 
 ## Verwandte Themen

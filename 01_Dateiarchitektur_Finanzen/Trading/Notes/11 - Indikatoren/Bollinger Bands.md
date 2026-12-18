@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-14
 ---
 
 # Bollinger Bands
@@ -39,6 +39,22 @@ aktualisiert: 2026-11-01
 - Auf dem Testset vom 29. Juli 2010 bis zum 8. Mai 2012 beträgt die annualisierte Rendite 12,3 Prozent bei einer Sharpe Ratio von 1,4.
 - Besonders profitabel war die Strategie um die Herabstufung der US-Bonität durch Standard & Poor's.
 - Die kumulierten Renditen zeigt Abbildung 5.12.
+- John Bollinger entwickelte die Bollinger Bands in den 1980er Jahren: ein Band über und ein Band unter dem tatsächlichen Preis des Assets.
+- Die zwei Bänder oder Envelopes werden mit zwei Standardabweichungen des gleitenden Durchschnitts der letzten 20 Tage berechnet.
+- Zwei Standardabweichungen zielen auf ein 95-Prozent-Konfidenzintervall, dass die Daten in diese Spanne fallen.
+- Trifft der Preis das obere Band, gilt das als überkauft; trifft er das untere Band, gilt das als überverkauft.
+- Auf Bloomberg erzeugt man die Bänder mit BOLL <GO>.
+- Abbildung 5.15 zeigt ein Bollinger-Band-Chart des S&P 500.
+- Die meisten Umsetzungen setzen die Grenzen für Short und Long als Abstände von der Mitte des Spreads statt als Abstände von den Extremen. Bollinger-Bänder, Mittel plus oder minus eine Standardabweichung, sind das klassische Beispiel.
+- Wie viel Stabilität dieser Wechsel wirklich bringt, ist bestreitbar: die Standardabweichung wird aus allen Daten gerechnet, die Extreme eingeschlossen, und weil die Beobachtungen quadriert werden, erhalten die Extremwerte proportional mehr Gewicht.
+- Robuste Verfahren schließen die extremsten Werte aus oder, in anspruchsvolleren Anwendungen, gewichten sie herunter, bevor Mittel und Standardabweichung berechnet werden.
+- Zwischen der Standardabweichung einer Verteilung und der Spannweite gibt es keine eindeutige Beziehung. Viele setzen, oft ohne es zu merken, eine Normalverteilung voraus und lesen Mittel plus oder minus eine Standardabweichung als Zwei-Drittel-Wahrscheinlichkeit und plus oder minus zwei Standardabweichungen als 95 Prozent.
+- Finanzdaten sind typischerweise nicht normal, mit Asymmetrie und deutlich mehr Beobachtungen mehrere Standardabweichungen vom Mittel, den sogenannten schweren Rändern. Schwer sind diese Ränder nur im Vergleich zur Normalverteilung, nicht im Vergleich zu dem, was in Finanzdaten typisch ist.
+- Schwanzwahrscheinlichkeiten der Normalverteilung sind eine häufige Ursache von Fehlrechnung und gewöhnlich einer Unterschätzung des Risikos.
+- Credit Suisse First Boston bietet ein Werkzeug, das ein Paarhandelsmodell vom Bollinger-Typ optimal an ein vorgegebenes Aktienpaar anpasst: es sucht über Fenster fester Breite, simuliert ein Modell aus Mittel plus oder minus Standardabweichung, vergleicht die Modelle nach simuliertem Gewinn über Fensterlänge und Bandbreite und nennt das gewinnhöchste Modell.
+- Ähnliche Werkzeuge bieten Goldman Sachs, Reynders Gray und Lehman Brothers. Sich allein auf eine so flache Datenanalyse zu verlassen, ist gefährlich.
+- Als die Volatilität in manchen Branchen sank, der Versorgersektor ist das Beispiel von Gatev und anderen, wurden rohe Standardabweichungsregeln unbrauchbar, weil die erwartete Rendite eines Trades unter die Transaktionskosten fiel.
+- In den späten 1980er- und frühen 1990er-Jahren war der praktische Wert dieser Feinheiten gering, weil die Reversion so breit und über so viele Aktien sichtbar war, dass gute Renditen nur durch absichtlich schlechte Praxis zu verfehlen waren. Dieses reiche Umfeld gibt es seit mehreren Jahren nicht mehr.
 
 ## Funktionsweise
 
@@ -52,6 +68,12 @@ aktualisiert: 2026-11-01
 - Beim Bollinger Band hängt die Lage der Bänder von der jüngeren Volatilität der Zeitreihe ab; Bänder können stattdessen auch ein fester Prozentsatz über und unter dem gleitenden Durchschnitt sein.
 - In der Bandregel setzt das Aufwärtsdurchstoßen des oberen Bandes die Ausgabe auf +1, und dieser Wert bleibt, bis das untere Band nach unten durchstoßen wird und die Ausgabe auf −1 wechselt.
 - Zu einem nichtlinearen Modell liefert die Taylor-Entwicklung meist eine einfachere lineare Näherung; eine Begründung ist nötig, warum sie nicht genügt, außer in den seltenen Fällen, in denen die Terme niedriger Ordnung verschwinden und die realistische Finanzzeitreihen selten beschreiben.
+- Eine einfache Mean-Reversion auf dem ES geht short, wenn der Preis plus zwei gleitende Standardabweichungen seines gleitenden Durchschnitts überschreitet, und kauft, wenn er minus zwei unterschreitet.
+- Geschlossen wird, wenn der Preis wieder innerhalb einer gleitenden Standardabweichung um den gleitenden Durchschnitt liegt.
+- Bollinger-Bänder weiten sich, wenn die Preise volatiler werden.
+- Ein Standardabweichungskanal, manchmal Bollinger-Bänder genannt, verändert seine Breite mit der Volatilität. Ein symmetrischer Kanal um einen gleitenden Durchschnitt ist für Aktien und Futures nützlich, der Standardabweichungskanal für Optionshändler.
+- Bollingers Schritte lauten: einen 21-Tage-EMA berechnen, von jedem Schlusskurs diesen EMA abziehen, jede Abweichung quadrieren und summieren, die Summe durch die EMA-Länge teilen und aus der mittleren quadrierten Abweichung die Quadratwurzel als Standardabweichung ziehen.
+- Das Band wird breiter, wenn die Volatilität steigt, und enger, wenn sie fällt. Ein enges Band kennzeichnet einen schläfrigen, ruhigen Markt.
 
 ## Voraussetzungen
 
@@ -61,6 +83,10 @@ aktualisiert: 2026-11-01
 - Auf dem Testset vom 29. Juli 2010 bis zum 8. Mai 2012 beträgt die annualisierte Rendite dieser Strategie 12,3 Prozent bei einer Sharpe Ratio von 1,4.
 - Besonders profitabel war sie um die Herabstufung der US-Bonität durch Standard & Poor's.
 - Die Standardabweichung der Residuen aus dem Trainingsset beträgt 2.047 Dollar; das Trainingsset sind die ersten 500 Tage nach August 2008.
+- Große Marktbewegungen brechen tendenziell aus flachen Basen aus. Bollinger-Bänder helfen, den Übergang von ruhigen zu aktiven Märkten zu erkennen.
+- Enge Bollinger-Bänder helfen, Optionen zu kaufen, wenn die Volatilität niedrig und die Optionen relativ billig sind. Weite Bänder helfen, Optionen zu schreiben, wenn die Volatilität hoch und die Optionen teuer sind.
+- Der Kauf von Optionen ist ein Verliererspiel, Profis schreiben Optionen. Weite Bollinger-Bänder können anzeigen, wann das Schreiben aktiver sein soll.
+- Wer Aktien oder Futures statt Optionen handelt, nimmt besser gewöhnliche Kanäle als Gewinnziele, weil ein Bollinger-Band ein bewegliches Ziel ist.
 
 ## Regeln und Kriterien
 
@@ -80,10 +106,13 @@ aktualisiert: 2026-11-01
 - Ist die Volatilität nicht konstant, ist auch p nicht konstant, und Scaling-in liefert dann voraussichtlich eine bessere realisierte Sharpe Ratio, wenn schon nicht mehr Gewinn.
 - Scaling-in ist in der Stichprobe nie optimal, kann die All-in-Methode außer Stichprobe aber übertreffen.
 - Das Bollinger-Band als Schwellenmodell ist anfälliger für Data-Snooping-Bias als das lineare Gegenstück, weil nichtlineare Modelle komplizierter sind und gewöhnlich mehr freie Parameter haben.
+- Ein hoher Standardabweichungsfaktor lässt die Bänder übermäßig vom Preis abweichen, sodass sie praktisch wenig nützen.
 
 ## Beispiele
 
 - Auf dem Preis-Spread von GLD und USO mit entryZscore gleich 1 und exitZscore gleich 0 erreicht die Bollinger-Strategie 17,8 Prozent APR und eine Sharpe Ratio von 0,96 und verbessert damit die lineare Variante.
+- Darf alle fünf Minuten ein- und ausgestiegen werden, liegt die Sharpe Ratio ohne Transaktionskosten bei etwa 3.
+- Nach Abzug von 1 Basispunkt Transaktionskosten fällt die Sharpe Ratio auf minus 3, und die Strategie wird sehr unprofitabel.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -102,5 +131,10 @@ aktualisiert: 2026-11-01
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-006-p076-p095|S. 76–95]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 95–98 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-007-p095-p098|S. 95–98]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 138–143 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-010-p138-p143|S. 138–143]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen

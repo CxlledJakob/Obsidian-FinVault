@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Geduld
@@ -125,12 +125,152 @@ aktualisiert: 2026-11-05
 - Keynes: Zum Verhalten des konträren Anlegers gehört, in den Augen der durchschnittlichen Meinung exzentrisch, unkonventionell und unbesonnen zu wirken. Ist er erfolgreich, bestätigt das nur den allgemeinen Glauben an seine Unbesonnenheit. Scheitert er auf kurze Sicht, was sehr wahrscheinlich ist, erfährt er wenig Nachsicht.
 - Keynes: Weltliche Klugheit lehrt, dass es für den Ruf besser ist, konventionell zu scheitern, als unkonventionell zu gewinnen. Der heutige Markt ist davon geprägt, jedes Quartal nicht underperformen zu wollen und die Menge zu fürchten.
 - Selbst bei den stärkeren Strategien bleibt der Zeithorizont lang, und quartalsweise Leistungsmessung bleibt Unsinn.
+- Value Investing verlangt einen langfristigen Anlagehorizont. Wenige sind willens und fähig, genug Zeit und Mühe aufzuwenden, und nur ein Bruchteil hat die passende Geisteshaltung.
+- Die größte Herausforderung ist die Geduld und Disziplin, nur bei attraktiven Preisen zu kaufen und zu verkaufen, wenn sie es nicht mehr sind, und den kurzfristigen Performance-Rausch zu meiden, der die meisten Marktteilnehmer erfasst.
+- Anleger glauben, dass Wertpapierkurse auf lange Sicht dazu neigen, die fundamentalen Entwicklungen der zugrunde liegenden Geschäfte widerzuspiegeln.
+- Anleger haben eine vernünftige Chance auf langfristigen Anlageerfolg; Spekulanten verlieren im Zeitverlauf wahrscheinlich Geld.
+- Private wie institutionelle Anleger sind häufig unfähig, langfristige Entscheidungen auf Geschäftsgrundlagen zu stützen. Gründe sind unter anderem der Performancedruck der Institutionen, die Vergütungsstruktur der Wall Street und die hektische Atmosphäre der Finanzmärkte.
+- Buffett vergleicht den langfristig orientierten Value-Anleger mit einem Schlagmann in einem Spiel, in dem keine Balls und Strikes ausgerufen werden. Dutzende, sogar Hunderte von Würfen dürfen vorbeigehen, darunter viele, nach denen andere schlagen würden.
+- Value-Anleger haben unendliche Geduld und warten, bis ihnen ein Wurf zugespielt wird, mit dem sie umgehen können, also eine unterbewertete Gelegenheit. Sie lernen aus jedem Wurf, aus denen, nach denen sie schlagen, und aus denen, die sie passieren lassen. Sie lassen sich nicht davon beeinflussen, wie andere abschneiden.
+- Für einen Value-Anleger muss der Wurf nicht nur in der Strike Zone liegen, sondern in seinem Sweet Spot. Die Ergebnisse sind am besten, wenn er nicht gedrängt wird, verfrüht zu investieren. Es kann Zeiten geben, in denen er den Schläger nicht von der Schulter nimmt.
+- Das billigste Papier in einem überbewerteten Markt kann immer noch überbewertet sein. Man würde sich nicht mit sicheren 10 Prozent zufriedengeben, wenn ebenso sichere 15 Prozent sehr wahrscheinlich bald kommen.
+- Vor allem müssen Anleger immer vermeiden, nach schlechten Würfen zu schlagen. Manchmal kommen Dutzende guter Würfe hintereinander, etwa in panischen Märkten. Sind Gelegenheiten knapp, ist große Selbstdisziplin nötig.
+- Die Bottom-up-Strategie lässt sich als Kauf eines Schnäppchens und anschließendes Warten fassen. Geduld und Disziplin sind nötig, bis aus der Suche ein Schnäppchen auftaucht, unabhängig von der Marktrichtung und von der eigenen Sicht auf die Gesamtwirtschaft.
+- Absolut orientierte Anleger nehmen gewöhnlich eine längere Perspektive ein als relativ orientierte. Sie bevorzugen unbeliebte Bestände, die länger brauchen können, bis sie aufgehen, aber auch ein geringeres Verlustrisiko tragen.
+- Relativ orientierte Anleger sind in der Regel nicht willens oder nicht fähig, lange Phasen der Underperformance zu ertragen, und investieren deshalb in das, was gerade beliebt ist.
+- Value Investing ist einfach zu verstehen und schwer umzusetzen. Der schwierige Teil ist Disziplin, Geduld und Urteil: Disziplin, die vielen unattraktiven Würfe auszulassen, Geduld, auf den richtigen Wurf zu warten, und Urteil, zu wissen, wann man schlägt.
+- Anleger müssen nicht auf jeden Wurf schlagen, um über die Zeit gut abzuschneiden. Selektivität verbessert die Ergebnisse. Für jedes Geschäft, das sich nicht bewerten lässt, gibt es viele, die sich bewerten lassen.
+- Manche Anleger fahren willig ins Unbekannte und kaufen solche Geschäfte, ungeduldig mit der Disziplin, die Value Investing verlangt. Wer sich auf das beschränkt, was er versteht, hat einen erheblichen Vorteil.
+- Gute Anlageideen sind selten und wertvoll und müssen beharrlich aufgestöbert werden. Sie fliegen nicht über den Transom herein und entstehen nicht aus dem Nichts.
+- Kontrarier können nie sicher sein, ob oder wann sie recht bekommen. Weil sie gegen die Menge handeln, liegen sie anfangs fast immer falsch und erleiden eine Zeit lang voraussichtlich Buchverluste. Trends können lange über jede vom Wert gedeckte Grenze hinaus weiterlaufen.
+- Contrarians liegen anfangs fast immer falsch und erleiden eine Zeit lang Buchverluste, während Mitglieder der Herde eine Weile fast immer richtig liegen.
+- Contrarians können öfter und länger falschliegen als andere, weil Markttrends weit über die vom inneren Wert gerechtfertigten Grenzen hinaus weiterlaufen können.
+- Der Research-Prozess selbst erzeugt keine Gewinne; sie entstehen später, oft viel später, wenn die erkannte Unterbewertung erst in Portfolioentscheidungen übersetzt und dann vom Markt anerkannt wird.
+- Oft gibt es keine sofortige Kaufgelegenheit; die heutige Recherche ist Vorarbeit für die Gelegenheiten von morgen.
+- Die Anlage in finanziell angeschlagenen und insolventen Papieren verlangt Geduld, auf die richtige Lage und das richtige Papier zum richtigen Preis zu warten, und Disziplin, an den Kriterien des Value Investing festzuhalten.
+- Eine unterbewertete Aktie kann auf ewig billig bleiben, und eine attraktive Anleihe muss vielleicht bis zu einer fernen Fälligkeit gehalten werden; eine insolvente Firma reorganisiert sich aber typischerweise innerhalb von zwei oder drei Jahren nach dem Chapter-11-Antrag.
+- Die zweite Phase, die Verhandlung eines Reorganisationsplans, beginnt irgendwann zwischen wenigen Monaten und mehreren Jahren nach dem Antrag.
+- Die dritte Phase, zwischen der Finalisierung des Plans und dem Austritt, dauert gewöhnlich drei Monate bis ein Jahr, sofern der Plan nicht angefochten wird, von einer oder mehreren Gläubigerklassen abgelehnt wird oder an einer nicht erfüllten Schlüsselbedingung scheitert.
+- Die Rendite hängt stark vom Timing und damit von der Dauer des Verfahrens ab.
+- Portfoliomanagement geht endlos weiter, auch wenn einzelne Anlagen einen Anfang und ein Ende haben; es gibt keinen aufgestauten Vorrat kommender Renditen.
+- Value Investing verlangt nach Klarman, langfristige Anlageergebnisse zu verfolgen.
+- Eine Orientierung darauf, am Aktienmarkt schnell Geld zu verdienen, ist Spekulation statt Investition und hofft auf steigende Kurse unabhängig von der Bewertung.
+- Geduld, Disziplin und Risikoaversion sind nach Klarman die wesentlichen Eigenschaften des Value-Investors und könnten genetisch bestimmt sein.
+- Eine Value-Strategie nützt dem ungeduldigen Anleger wenig, weil sie gewöhnlich Zeit braucht, bis sie sich auszahlt.
+- Fast alle Geldmanager stehen unter Leistungsdruck mit einem Horizont, der manchmal nur ein Kalenderquartal, ein Monat oder weniger ist.
+- Das allgegenwärtige Börsenfernsehen verschärft die kurzfristige Orientierung und setzt Graham und Dodds geduldigem, hochselektivem Ansatz die Ansicht entgegen, man müsse zu allem eine Meinung haben.
+- Durch Risikokontrolle, gründliche Fundamentalanalyse, strenge Disziplin und endlose Geduld erwarten Value-Investoren gute Ergebnisse bei begrenzter Abwärtsseite: nicht schnell reich werden, das Vorhandene behalten und wahrscheinlich langsam reich werden.
+- Solange sie nicht in falsche Sicherheit geraten, den langfristigen Horizont halten und die Durchhaltekraft sichern, können Verwerfungen durch Fed-Eingriffe oder deren Vorwegnahme eine Gelegenheit sein.
+- Die besondere Gefahr ist, dass wegen dieser Verzögerung neue bestimmende Faktoren eintreten, bevor der Marktpreis sich dem gefundenen Wert anpasst. Bis der Preis den Wert endlich abbildet, kann dieser Wert sich erheblich geändert haben, und die Tatsachen und die Begründung der Entscheidung gelten nicht mehr.
+- Die Methode, unter dem Normalwert zu kaufen und darüber zu verkaufen, verlangt erheblichen menschlichen Mut: man kauft und verkauft, wenn die herrschende Psychologie das Gegenteil nahelegt, sieht die Aktien nach dem Kauf weiter fallen und nach dem Verkauf weiter steigen und bleibt oft lange außerhalb des Marktes, zum Beispiel 1927 bis 1930, während die meisten sich lebhaft für Aktien interessieren.
+- Trotz dieser Nachteile, die Graham nicht verkleinert, hat die Methode für die, die temperamentsmäßig dafür geeignet sind, viel für sich.
+- Käufe auf künftiges Wachstum verdienen den Namen Anlage nur, wenn die zukunftsbestimmenden Elemente mit wirklicher Sorgfalt und gesunder Skepsis geprüft werden, statt über eine bequeme Verallgemeinerung schnell akzeptiert zu werden.
+- Graham und Dodd: es braucht Charakterstärke, entgegengesetzt zur Menge zu denken und zu handeln, und Geduld, auf Gelegenheiten zu warten, die Jahre auseinanderliegen können.
+- Sorgfältige Recherche braucht Zeit und ergibt selten einen klaren Fall für eine große Position; es ist ermüdend, Firma um Firma zu prüfen und zu finden, dass die meisten weder wirklich besonders noch stark unterbewertet sind.
+- Ebenso ermüdend ist es, Anteile an einer guten Firma über eine lange Zeit zu halten; selbst wenn die Anlage gut läuft, fühlt es sich die meiste Zeit an, als trete die Aktie Wasser oder falle sogar.
+- Greenberg findet selten eine Aktie, die den Kriterien genügt; findet er eine, baut er eine große Position, nie unter 5 Prozent des Vermögens und oft bis zu 25 Prozent.
+- Viele, die nach einem Zusammenbruch verkaufen, sind so erschüttert, dass sie sich fürchten, wieder zu kaufen, bis eine Erholung längst da ist.
+- Der fortlaufend notierte Kurs, 6,5 Stunden am Tag an 5 Tagen die Woche über 52 Wochen, verführt zum Wechsel von einer Aktie zur anderen.
+- Der Markt kann die wenigen sorgfältig ausgewählten Aktien tage- und manchmal monatelang völlig ignorieren.
+- Die Information des Analysten kann ihre Relevanz verloren haben, bis er sie besitzt, und jedenfalls bis der Markt endlich bereit ist, auf sie zu reagieren.
+- Das Babson-Schema hätte im Zyklus 1921 bis 1933 den vollständigen Verzicht auf den Markt während des Booms 1927 bis 1929 verlangt und nach dem Rückkauf 1931 einen schweren Wertrückgang gebracht. Ein solches Programm stellt zu schwere Anforderungen an die menschliche Standhaftigkeit.
+- Der Volleigentümer kann es sich leisten, zu früh zu kaufen und zu früh zu verkaufen. Er muss sogar erwarten, beides zu tun und zu sehen, dass der Markt nach dem Kauf weiter fällt und nach dem Verkauf weiter steigt.
+- Ein wesentliches Merkmal der Wertpapieranalyse, wie Graham und Dodd sie verstehen, ist, dass der Zeitfaktor eine untergeordnete Erwägung ist. Vor dem Versuch, den richtigen Kaufzeitpunkt zu genau zu treffen, ist zu warnen. Das Wort ungefähr soll einen Spielraum von mehreren Monaten und manchmal noch länger lassen, wenn der rechte Zeitpunkt des Einstiegs beurteilt wird.
+- Der Marginhändler ist auf unmittelbare Ergebnisse angewiesen, schwimmt mit der Flut und hofft, den Wendepunkt genau zu treffen und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg. Seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
+- Steenbarger war jahrelang ungeduldig mit sich, mit anderen, mit dem Trading und mit dem Tempo der Veränderung bei Menschen, die er in der Therapie traf.
+- Die neue Rolle als Elternteil erlaubte keine Ungeduld, wenn er ein guter Elternteil sein wollte. Beide Kinder hatten Persönlichkeiten, die sich stark von seiner unterschieden, sodass er Wege finden musste, auf ihren Bedingungen zu kommunizieren.
+- Das abweichende Erfahrungsset der geduldigen Elternrolle machte ihn danach in vielen Situationen geduldiger, am Steuer eines Autos und in der Beratung eines Klienten, der feststeckte.
+- Durch jahrelanges günstiges Spiegeln in der Elternrolle erlebt er sich als relativ ruhige, geduldige Person. Das ist ein integraler Teil der Identität geworden.
+- Selektiver Handel lässt den Markt zu sich kommen und wartet auf die Gelegenheit. Pressing will, dass etwas geschieht, und will es jetzt.
+- Im Tanz mit den Märkten soll der Markt führen. Wer führt, indem er vorwegnimmt, was geschehen könnte, statt zu erkennen, was geschieht, ist beim nächsten Kursverlauf am ehesten aus dem Tritt.
+- Einen nachhaltigen Lebensunterhalt aus dem Handel innerhalb der ersten Jahre der Marktberührung zu erwarten, ist völlig unrealistisch. Kein sich entwickelnder Profi lebt in den frühen Jahren des Expertiseaufbaus von seinen Aufführungen. Golfer und Tennisspieler verbringen Jahre im College und als Amateure, Schauspieler Jahre in Unterricht und Regionaltheatern, Chirurgen vier Jahre Medizinstudium, vier Jahre Assistenzzeit und weitere Jahre in der Subspezialisierung.
+- Es gibt keinen Weg zur Expertise, der nicht zuerst Zeit verlangt, um bloße Kompetenz zu entwickeln. Erwartet man, deutlich schneller vom Handel zu leben als Menschen in anderen Feldern von ihrem Beruf, setzt man sich Frustration und Scheitern aus.
+- Ist etwas die eigene Berufung, zeigt sich in den ersten ein oder zwei Jahren eine deutliche Lernkurve. Fehlt sie, ist es wahrscheinlich nicht die Berufung.
+- Der Schlüssel zur Langlebigkeit ist, die Fehler früh in der Entwicklung zu machen, bevor zu viel auf dem Spiel steht. Fehler am Simulator können zu solider Echtzeitleistung führen. Fehler zu machen, wenn das Risiko am niedrigsten ist, ist ein großer Teil des Erfolgs.
+- Die Nische definiert die Sweet Spots. Man bleibt in ihr, schlägt die Pitches in den Sweet Spots und lässt die aus, die nur marginale Ergebnisse bringen. Dazu gehört zu wissen, wann man keine Trades platziert und an Märkten nicht teilnimmt.
+- Ted Williams teilte die Schlagfläche in viele Zonen und berechnete den Schlagdurchschnitt je Zone. Tief und außen lag am niedrigsten, hoch und direkt über der Platte waren die Sweet Spots. Seine Größe kam nach eigener Darstellung daher, die Platte gut zu sehen und auf seine Pitches zu warten.
+- Ein Thema der erfahrenen Trader in Kapitel 9 ist, dass sie wissen, welche Pitches sie treffen, und den Wert des Wartens gelernt haben.
+- Ebenso wichtig wie das Draußenbleiben ist, den Vorteil zu erkennen, wenn er da ist, und die Gelegenheit auszuschöpfen. Ein häufiges Muster aktiver Trader ist, außerhalb des Rahmens zu viel zu handeln, Geld zu verlieren und dann die Kühnheit zu vermissen, den Vorteil zu pressen, wenn echte Sweet Spots vorliegen. Weniger sichtbar als das Aufblasen sind die Fehlschläge aus der Unfähigkeit, echte Gelegenheit zu nutzen.
+- Gewöhnlich braucht es mehr Vertrauen, in einem Gewinntrade sitzen zu bleiben, als ihn einzugehen, weil mit dem Verlauf mehr Buchgewinn auf dem Spiel steht.
+- Einen Trade bis zu seinem Ziel durchzusehen verlangt ungewöhnliche Sicherheit und die Fähigkeit, Unsicherheit zu tolerieren, auch wenn das Chance-Risiko-Bild günstig bleibt.
+- Ohne vordefiniertes Ziel ist es leicht, sich in den Tick-für-Tick-Bewegungen zu verfangen und aus Angst und Gier zu handeln, die mit der ursprünglichen Trade-Idee nichts zu tun haben.
+- Nach Verlusten wartet der resiliente Weg auf eine klare Gelegenheit, statt sofort weiterzuhandeln. Der Perfektionist dagegen lässt eine große Idee aus, weil der Markt nie den gewünschten Einstieg erreicht.
+- Beim erfolgreichen Handel wird geduldiger eingestiegen, es werden weniger Trades genommen, jeder mit kleinerer Größe. Weniger erfolgreich wird häufiger und mit maximaler Größe gehandelt.
+- Beim guten Handel wird auf eine klar definierte Gelegenheit gewartet. Beim schlechten wird gehandelt, während man verwirrt oder frustriert ist.
+- Positionen zu früh am Morgen oder später am Nachmittag liefen schlechter als solche, die gelegt wurden, nachdem der Markt sich in den ersten Handelsminuten sortiert hatte.
+- Mit der Möglichkeit einverstanden zu sein, einen Trade zu verpassen, hielt den Trader flexibel.
+- Gute Ausführung ist psychologisch Geduld: um einen guten Preis zu bekommen, werden Trade-Ideen ausgelassen, die am Ende profitabel gewesen wären.
+- Wie ein Pokerspieler viele Blätter passt, wird gesetzt, wenn die Chancen klar günstig sind.
+- Ein gut geführtes Handelsgeschäft nimmt nicht jede denkbare Gelegenheit, sondern wartet auf die Gelegenheiten mit der höchsten Wahrscheinlichkeit.
+- Je klarer Chance und Risiko sind, desto leichter bleibt man bei Trades mit günstigen erwarteten Renditen.
+- Nicht gierig werden und nicht in den Handel stürzen; die Zeit zum Lernen nehmen, die Märkte bleiben und bieten in den Monaten und Jahren danach weitere gute Gelegenheiten.
+- Wer auf lange Sicht dabei sein will, entscheidet, auch in 20 Jahren noch Trader sein zu wollen.
+- Mehrere Verluste nacheinander sind für einen erfolgreichen Trader das Signal zur Pause und zu einem frischen Blick auf den Markt, nicht zum Weiterhandeln.
+- Sind Bullen und Bären etwa gleich stark, steht ein kluger Trader beiseite und steigt erst ein, wenn er einigermaßen sicher ist, welche Seite gewinnt.
+- Ein gewiefter Trader steigt in ruhigen Zeiten ein und nimmt Gewinne in wilden Zeiten mit; Amateure tun das Gegenteil und springen hinein, sobald die Preise laufen.
+- Klein handeln, solange man lernt oder unter Stress steht.
+- Der Vorteil des Privattraders gegen Institute ist, dass er handeln oder draußen bleiben darf, während Institute fast zu jedem Preis im Markt sein müssen.
+- Die meisten Privattrader verspielen diesen Vorteil durch Overtrading. Wer gegen die Großen bestehen will, entwickelt Geduld und legt die Gier ab.
+- Das Ziel ist, gut zu handeln, nicht oft.
+- Lernen zu handeln kostet Zeit, Geld und Arbeit. Wenige erreichen das Niveau von Profis, die davon leben können.
+- Die Marktzeit läuft viel langsamer als die eigene. Chartmuster können vorhersagend sein, die erwarteten Wenden kommen aber meist deutlich später als gedacht.
+- Die relative Langsamkeit der Menge trifft auch erfahrene Trader: sie erkennen Umkehren von weitem und steigen zu früh ein.
+- Erfahrene kaufen oft, bevor der Markt den Boden fertig gezeichnet hat, oder gehen short, lange bevor das Top vollendet ist, und verlieren Geld in Trends, die zu langsam drehen.
+- Anfänger kommen typischerweise zu spät. Bis sie einen Trend oder eine Umkehr erkennen, läuft die Bewegung schon so lange, dass sie das meiste oder alles verpassen, und sie jagen alten Trends hinterher.
+- Investieren verlangt feste Überzeugung und einen großen Vorrat an Geduld, um die unvermeidlichen Rücksetzer und seitlichen Phasen auszuhalten. Diese Anforderungen machen erfolgreiches Investieren extrem schwer.
+- Ein festgestellter Fehler war, häufig auf Bulges zu kaufen, statt auf Reaktionen zu warten.
+- Intuition, eine Lage ohne bewusstes Schlussfolgern zu beurteilen, ist die Belohnung für langes und geduldiges Studium, enge Anwendung und tiefe Konzentration.
+- Nach gründlicher Ausbildung im praktischen Gebrauch der Prinzipien und nach langer Übung und Erfahrung stellt sich wahrscheinlich allmählich Intuition ein.
+- Wyckoff konnte den Markt einst nicht beurteilen, weil er noch nicht wusste, was er später lernte, und das stand nicht in Büchern.
+- Wyckoff suchte, was er später über den Markt lernte, Stück für Stück selbst, und das brauchte Jahre und Jahre angesichts vieler Entmutigungen.
+- Persönliches Coaching im New Yorker Büro soll warten, bis der Kurs einige Male von Anfang bis Ende studiert ist, damit die einzelne Unterweisung eine Grundlage hat.
+- Der Zeitaufwand für den Kurs ist so klein oder so groß, wie man ihn wählt.
+- Mit dem Lernen der Unterweisung wird es lohnend, ihr immer mehr Zeit zu widmen.
+- Nötigenfalls werden hunderte Papiertrades gemacht, bis das Urteil sich verbessert und ein guter Prozentsatz Gewinne über Verluste erreicht ist.
+- Die Fähigkeit, das im Kurs genannte richtige Vorgehen zu befolgen, baut sich allmählich auf.
+- Das Geldverdienen sollte erst beginnen, wenn die Fähigkeit aufgebaut ist, das im Kurs genannte richtige Vorgehen zu befolgen.
+- Geduld gehört nach Watts und Wyckoff zur Ausstattung des Spekulanten, zusammen mit Urteil, Selbstvertrauen, Mut, Umsicht und Geschmeidigkeit, und ist zu kultivieren, wenn sie fehlt.
+- Stalking ist geduldig, wachsam, kontrolliert und vorsichtig. Gewartet wird, bis die Odds überwältigend günstig sind.
+- Das Überwachen einer laufenden Position, besonders beim Positionstrader, ist geduldig, ruhig, abgelöst, entschlossen, zäh, wachsam und geschmeidig.
+- Beim Ziel wird geduldig gewartet, bis der Markt sich dorthin bewegt. Liegen die Ziele an extremen Niveaus, gibt man durch die Mitnahme dort wenig auf.
+- In Reminiscences machte das Sitzenbleiben das Geld, das Sitting Tight. Richtigliegen und Sitzenbleiben sind ein seltenes Paar und bei einem Wall-Street-Trader selten zusammen zu finden.
+- Die visualisierte obere Zielzone um 49 Dollar ist der Anker, an dem das Sitzenbleiben hängt, und verbindet sich mit der mentalen Probe.
+- Nach dem Short um 32 Dollar tritt der Trader zurück und bleibt im geduldigen Überwachen entschlossen auf die Ziele zwischen 24 und 21 Dollar ausgerichtet.
+- Abstand nach einer erfolgreichen Kampagne ist für die langfristige Leistung wesentlich. Livingston verließ dafür die Stadt und den Markt, bis er dem Markt gegenüber gleichgültig war.
+- Von Januar bis August 2005 brauchte der Trader Geduld, während der Markt sich in einer Trading Range entweder auf ein Markup oder auf einen Abwärtstrend vorbereitete.
+- Ist die Position in der Kaufzone aufgebaut und hat der Markt die Basis verlassen, kann man die Ruder neben denen des Composite Man ruhen lassen, sich vom Fluss tragen lassen und auf der mentalen Aufgabe des Überwachens bleiben.
+- Das Überwachen ist ruhige Distanz. Die Gewinnmitnahme ist in der Aufgabentabelle dagegen wach, fokussiert, aggressiv und ungeduldig.
+- Der Folgehandel verlangt Disziplin, um den vielen Versuchungen zu widerstehen, den Trade vorzeitig abzubrechen.
+- Stillsitzen fällt schwer; die Ten Tasks of Top Trading helfen bei der Selbstkontrolle, mit der Erinnerung, den Markt nicht falsch zu lesen und auf den Test zu warten.
+- Ein weiterer Griff zu Geduld und Perspektive ist das Life Cycle Model of Crowd Behavior, das anzeigt, wann die späte Mehrheit und die Nachzügler auf den Zug aufspringen.
+- Die Fähigkeit, beiseitezutreten, wurde mit der Zeit wertvoller.
+- Die Analogie von General und Armee erinnert daran, dass vor dem nächsten Vorstoß gewartet wird, bis die Truppe geruht hat, Nachschub und Reserven eingetroffen sind und die Gewinne gefestigt sind.
+- Sagt der Markt nichts, wird kein Trade erzwungen; besser weggehen, als am Monitor zu sitzen und ängstlich darauf zu warten, dass etwas geschieht.
+- Der Hauptnachteil des langfristigen Handels ist, dass man geduldig sein muss. Gelegenheiten sind selten, also ist auf sie zu warten.
+- In der Position muss man ziemlich große Schwankungen des Eigenkapitals durchstehen und die Geduld haben, sie auszusitzen. Etwas lässt sich so bauen, dass diese Schwankungen kleiner werden.
+- Die meisten Leute geben ein System auf, das zu oft falsch liegt. Im Beispiel mit 25 Prozent Treffern geben sie typischerweise nach drei oder vier Verlusten auf.
+- Wer große R-Multiples sucht, muss bereit sein, den anfänglichen Stop stehen zu lassen, auch wenn ein Gewinn entwischt.
+- Je weniger Trades, vorausgesetzt man hat die Geduld dazu, desto weniger Transaktionskosten und desto leichter ein Gewinn.
+- Der Trendfolger muss bereit sein, in den langen nicht trendenden Phasen zu handeln, damit der große Trend nicht verpasst wird. Mehrfache Sägezähne verleiten dazu, die Strategie aufzugeben.
+- Mit dem fundamentalen Szenario ist Geduld nötig. Wochen oder Monate können vergehen, bis eine richtige Fundamentalprognose genutzt wird. Zu frühes Handeln kann sie in einen Verlusttrade drehen. Das Ziel ist nicht, als Erster die richtige Prognose zu haben.
+- Langfristiger Erfolg an den Märkten läuft über langsame und stetige Gewinne.
+- Man muss nicht jeden Tag handeln, um jeden Monat solide Renditen zu erzielen.
+- Gehandelt wird wie ein Scharfschütze: geduldig warten, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abdrücken.
+- Geduld ist ein gewohntes Element des Handels auf längeren Zeitrahmen, H4, täglich und wöchentlich, und zwingt, die Kerzen sich entwickeln zu lassen, bevor der Trade ausgeführt wird.
+- Nach einem verlorenen Trade nicht hinterherjagen; auf einen anderen warten.
+- Den Trade nicht vorwegnehmen; warten, bis das Signal voll entwickelt ist, bevor eingestiegen wird.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser.
+- Die Ausführung zweifelhafter Trades ist das Produkt der Ungeduld.
+- Geduldig zu sein ist schwerer, als es klingt; es verlangt, der natürlichen menschlichen Neigung zu widerstehen, häufiger zu handeln, und Geduld zahlt sich aus.
+- Wer nur wenig Zeit am Tagesende hat und längerfristig handelt, muss mehr an der Geduld arbeiten; langfristiges Trading braucht weniger Zeit, im Tausch gegen mehr Geduld.
 
 ## Funktionsweise
 
+- Muster werden erst nach längerer Zeit auf Charts erkannt und erst danach im Echtzeitverlauf gesehen. Erst nach einer längeren Phase der Echtzeitbeobachtung reicht das Vertrauen, auf diesen Mustern tatsächlich zu handeln.
 
 ## Voraussetzungen
 
+- Die erfolgreichsten Value-Investoren verbinden detaillierte Geschäftsrecherche und Bewertung mit endloser Disziplin und Geduld, einer durchdachten Sensitivitätsanalyse, intellektueller Ehrlichkeit und Jahren analytischer und Anlageerfahrung.
 
 ## Anwendung im Trading
 
@@ -147,6 +287,9 @@ aktualisiert: 2026-11-05
 - Das Ziel sind Bedingungen mit hoher Wahrscheinlichkeit und akzeptablem Kapitaleinsatz, nicht einen bestimmten Markt die ganze Zeit zu handeln.
 - Oft fallen APP und Retracement nicht zu einer engen Zielzone zusammen; nur wenn sie es tun, steigen die Chancen deutlich.
 - Wer sich auf nur eine oder zwei Arten von Setups sehr hoher Wahrscheinlichkeit spezialisiert, hat weniger Setups, aber wie Spezialisten in anderen Geschäften eine gute Chance auf größeren Erfolg.
+- Wer geduldiger und fokussierter werden will, nimmt ein Meditationstraining auf oder arbeitet mit jungen Kindern, die ihm etwas bedeuten.
+- Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten. Eine Rolle, die das gewünschte Verhalten routinemäßig verlangt, macht diese Person zur eigenen.
+- In der Tabelle zum langfristigen Handel steht ausdrücklich, dass man geduldig sein muss, und dass ein oder zwei Trades das ganze Jahr profitabel machen können, ein verpasster guter Trade aber ein Gewinnjahr in ein Verlustjahr drehen kann.
 
 ## Regeln und Kriterien
 
@@ -172,14 +315,103 @@ aktualisiert: 2026-11-05
 - Je näher die Eröffnung an den Extremen des Vortags liegt, desto eher kann ein früher Einstieg nützen.
 - Solange die Richtung eines einzelnen Signals unklar ist, wird nicht aus Ungeduld in den Trade gesprungen.
 - Die Swing-Einstiegsstrategie ist die zweite von zwei Einstiegsstrategien für jeden Markt, jede Zeitebene und jede Bedingung. Sie kauft oder verkauft nie zu einem Zielpreis und verlangt, dass der Markt sich erst in die erwartete Trendrichtung bewegt, bevor ein Trade ausgeführt wird.
+- Absolute-Performance-Anleger sind nur dann voll investiert, wenn die verfügbaren Gelegenheiten zugleich zahlreich genug und zwingend attraktiv sind. Sonst bleiben sie lieber weniger als voll investiert.
+- Beim Investieren gibt es Zeiten, in denen das Beste ist, gar nichts zu tun.
+- Institutionelle Geldverwalter werden diese Alternative voraussichtlich nicht wählen, solange die meisten Wettbewerber nicht ebenso geneigt sind.
+- Value Investing verbindet die konservative Analyse des zugrunde liegenden Werts mit der nötigen Disziplin und Geduld, nur zu kaufen, wenn ein ausreichender Abschlag auf diesen Wert verfügbar ist.
+- Manchmal prüft ein Value-Anleger sehr viele mögliche Anlagen eingehend, ohne eine einzige zu finden, die attraktiv genug ist. Diese Beharrlichkeit ist nötig, weil Wert oft gut versteckt ist.
+- Die größte Herausforderung für Value-Anleger ist, die nötige Disziplin zu halten. Es kann ein sehr einsames Unterfangen sein. Über lange Überbewertung kann die Performance schlecht, sogar entsetzlich sein, verglichen mit anderen Anlegern oder dem Markt. Langfristig funktioniert der Ansatz so erfolgreich, dass wenige, wenn überhaupt welche, seiner Vertreter ihn je aufgeben.
+- Anleger, die Verlust vermeiden wollen, müssen bereit sein, wenn nötig auf kurzfristige Rendite zu verzichten, als Versicherungsprämie gegen unerwartete Widrigkeit.
+- Die meisten Institutionen fühlen sich gezwungen, jederzeit voll investiert zu sein. Sie handeln, als riefe ein Schiedsrichter Balls und Strikes aus, überwiegend Strikes, und zwänge sie, nach fast jedem Wurf zu schlagen und Selektivität gegen Häufigkeit aufzugeben.
+- Wer der Spekulation widerstehen und manchmal die Hände stillhalten kann, hat nach Klarman vielleicht eine Veranlagung zum Value Investing.
+- Buffett schreibt, die Idee, Dollarscheine für 40 Cent zu kaufen, greife sofort oder gar nicht, wie eine Impfung; jahrelanges Reden und das Vorlegen von Aufzeichnungen änderten daran nichts.
+- Sind Schnäppchen knapp, müssen die Standards gehalten werden; sie zu senken ist eine schiefe Bahn ins Desaster, und neue Gelegenheiten entstehen, auch wenn Zeitpunkt und Ort unbekannt sind.
+- Value-Investoren kaufen gefundene Schnäppchen unabhängig von Niveau und jüngster Richtung von Markt oder Wirtschaft und weichen nur ohne Schnäppchen auf Cash aus.
+- Der Anleger war traditionell der Mensch mit Geduld und dem Mut seiner Überzeugung, der kaufte, wenn der gehetzte oder entmutigte Spekulant verkaufte.
+- Der verbreitetste Timinggrundsatz, erst zu kaufen, wenn ein Aufschwung sich eindeutig angekündigt hat, widerspricht dem Wesen der Anlage.
+- Hält der Anleger zurück, bis der Markt selbst ihn ermutigt, unterscheidet er sich nicht vom Spekulanten und verdient kein besseres Schicksal.
+- Repräsentative Stammaktien soll er in Zeiten gedrückter Konjunktur und gedrückter Märkte kaufen, weil er sie sonst kaum zu Preisen bekommt, die er später nicht bereut.
+- Der Analyst schützt sich, indem er vorzugsweise Lagen behandelt, die nicht plötzlichem Wandel unterliegen, indem er Papiere bevorzugt, deren öffentliches Interesse rege genug ist, um eine ziemlich rasche Antwort auf die von ihm zuerst erkannten Wertelemente zu versprechen, und indem er sein Vorgehen der Finanzlage anpasst: mehr Gewicht auf unterbewertete Papiere, wenn Geschäft und Markt ziemlich im Gleichmaß liegen, und größere Vorsicht in Zeiten abnormer Anspannung und Unsicherheit.
+- Die klassische Formel, den Aktienmarkt zu schlagen, verlangt Charakterstärke, entgegengesetzt zur Menge zu denken und zu handeln, und Geduld, auf Gelegenheiten zu warten, die Jahre auseinanderliegen können.
+- Der Kauf repräsentativer Stammaktien, wenn das Marktniveau nach objektiven langfristigen Maßstäben klar niedrig ist, verlangt Geduld und Mut und ist nicht frei von der Möglichkeit einer groben Fehlrechnung. Über eine lange Frist sollte diese Politik gute Ergebnisse zeigen.
+- Wirklich ausreichende Sicherheit zusammen mit einem aussichtsreichen Wandelrecht oder einem ähnlichen Recht ist selten, aber keineswegs unbekannt. Sorgfältige Auswahl in diesem Feld sollte gute Ergebnisse bringen, sofern der Anleger die Geduld und die Ausdauer hat, die Gelegenheiten zu finden.
+- Einem davonlaufenden Markt wird nicht sofort hinterhergestiegen.
+- Gewartet wird auf den ersten Rücksetzer Richtung null im NYSE-TICK, und der Einstieg erfolgt auf dem nächsten Bounce nur, wenn das Niveau hält.
+- Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
+- Gehandelt wird nur, wenn die Marktaktion zu den eigenen Parametern passt.
+- Ein Trader wartete mit dem Ausstieg, bis hochvolumiges Weglaufen der überdehnten Gegenseite sichtbar war.
+- Steenbargers Ausführungsregel: verkaufen erst, wenn die Käufer an der Reihe waren, und kaufen erst, wenn die Verkäufer an der Reihe waren.
+- Kauf nur, wenn der NYSE TICK negativ war und die letzten X Preisbalken abwärts zeigen; Verkauf nur, wenn der TICK positiv war und die jüngsten X Balken aufwärts zeigen.
+- Gelegentlich wird dadurch ein Trade verpasst; die zusätzlichen Ticks auf den Trades, die genommen werden, wiegen das mehr als auf.
+- Beim Aufstocken wird auf normale Rücksetzer gegen die Position gewartet, um auf günstigen Niveaus zuzukaufen, statt einem Markt hinterherzulaufen, der gerade in die eigene Richtung läuft.
+- Beim ersten frühen Umkehrsignal noch nicht einsteigen. Ein besseres Signal kommt oft später, besonders an Markttops, die länger brauchen als Böden.
+- Eine kleinere Position ist leichter zu halten, während die Umkehr sich Zeit lässt.
+- Mehrere Zeitrahmen zu nutzen ist der Kern des Triple Screen.
+- Ein häufiger Fehler ist, nicht zu warten, bis eine Aktie genau richtig läuft, bevor man hineinspringt. Dadurch kann die ganze wichtige Bewegung verpasst werden, durch sorglose Wahl oder durch Unfähigkeit zu warten.
+- Die Vorbereitung einer wichtigen Bewegung braucht beträchtliche Zeit. Tage, Wochen oder Monate.
+- Bis alle Prinzipien gelernt und koordiniert werden können, wird im Einklang mit dem herrschenden Trend operiert und nicht gleichzeitig auf beiden Seiten. Gegen den Trend zu gehen verlangt Können, Erfahrung und volle Selbstbeherrschung, um solche Trades auszuführen, zu halten und zum Schluss zu bringen.
+- Eine neutrale Aktie, die keinen konsistenten Trend vergleichender Stärke entwickelt, wird weiter gemieden, auch wenn andere Papiere gehalten werden.
+- Es braucht Geduld zu beobachten und zu warten und die Zeit abzuwarten, damit beim Engagement der Stop dort liegt, wo das Risiko im richtigen Verhältnis zum angezeigten wahrscheinlichen Gewinn steht.
+- Wird eine logische Kauf- oder Verkaufsgelegenheit verpasst, bleibt man neutral, bis die nächste Chance kommt.
+- Andere Gelegenheiten kommen täglich, wöchentlich oder monatlich. Eine neutrale Lage kann eine davon kosten.
+- Die großen Interessen erzwingen die Sache nicht, wenn die Bedingungen ihre Pläne nicht begünstigen, und lassen den Markt häufig ruhen, um zu sehen, was er allein tut.
+- Es ist ein Fehler anzunehmen, man müsse immer long oder short im Markt sein oder immer einen bullischen oder bärischen Schluss erreichen und habe nur die Wahl zwischen diesen beiden.
+- Eine neutrale Position ist wichtig, weil es ebenso entscheidend ist zu wissen, welche Aktien zu meiden und wann draußen zu bleiben ist, wie zu wissen, welche zu kaufen oder zu verkaufen und wann einzusteigen ist.
+- Nach Abschluss einer Kampagne klärt der Wechsel in die neutrale Position den Kopf.
+- Ist der Markt vorübergehend schwach oder zeigen einzelne Auswahlen, dass sie vor dem Anstieg zurückweichen, wird die Reaktion zu Ende abgewartet und dann gekauft.
+- Der durchschnittliche Trader und Investor lässt den Ticker und die Büros der Broker beiseite und entscheidet abends oder frühmorgens in der Ruhe zu Hause nach der Tagesaktion, wie sie ein Wave Chart der Tape Readings im Detail zeigt.
+- Kurzer Schwunghandel wird erst nach langer Übung und reichlich Erfahrung gewagt.
+- Eine beobachtete Aktie wird erst gekauft oder leerverkauft, wenn der Gefahrpunkt feststeht, die Gewinnmöglichkeit berechnet ist und der wahrscheinliche Gewinn das Risiko um mindestens drei zu eins überwiegt.
+- Lassen sich diese drei Bedingungen nicht herstellen, wird eine andere Gelegenheit gesucht, bei der sie bestehen. Auf diese Gelegenheiten zu warten zahlt sich aus.
+- Der Stop wird nicht übereilt nach oben oder unten geschoben. Besser einen Punkt riskieren als zwei oder drei, aber erst wenn Unterstützung und Widerstand sich als Leitfaden ausgebildet haben.
+- Ungeduld beim Beginn, also schlechtes Timing und das Nichtwarten auf hinreichend schlüssige Zeichen, ist der erste Grund, warum Stops zu oft getroffen werden.
+- Mit dem Handeln und mit Ergebnissen wird nicht geeilt. Vor dem ersten Papiergeschäft muss die Methode gründlich verstanden sein, und die Papiergeschäfte laufen so lange, bis das Urteil sicher ist, bevor ein Dollar riskiert wird.
+- Ein fertiger Operator wird man nicht in wenigen Wochen oder Monaten. Bullenmärkte dauern manchmal Jahre. Erst wird gekrochen, dann gegangen. Der Markt bleibt da.
+- Wichtige Bewegungen brauchen Zeit zur Vorbereitung und zur Durchführung. Ein Engagement im Monat mit Gewinn ist besser als tägliches Handeln mit Nettoverlust. Der Kauftag ist nicht immer der Verkaufstag.
+- Geduld ist im Büro des Brokers schwer und leichter, wenn abends oder im eigenen Raum eine Stunde dem Studium und der Planung gehört.
+- Eine Aktie wird nicht gekauft, nur weil sie bullisch steht, und nicht leerverkauft, nur weil sie bärisch steht. Gewartet wird, bis die Vorbereitung zu Ende ist und sie am äußeren Ende des Sprungbretts steht. Bis dahin überlässt man sie anderen, damit das Geld nicht in matten Aktien gebunden wird und man nicht hinausgeworfen wird, weil der Einstieg zu früh war.
+- Werden die Stops nach einiger Zeit zu häufig getroffen, wird wählerischer entschieden. Nur die besten Gelegenheiten werden genommen, und auf sie wird gewartet. Der Einstieg liegt so nahe am Gefahrpunkt, wie Chart oder Tape ihn zeigen.
+- Geduld gehört zu den nötigen Eigenschaften neben Urteil, Selbstvertrauen, Mut, Klugheit und Biegsamkeit. Starre Selbstbeherrschung ist die halbe Schlacht.
+- Geduld ist unentbehrlich: warten auf die Gelegenheiten, zusehen, wie sie sich entwickeln, und auf einen erheblichen Gewinn warten. Livermore wurde erst ein großer Händler, als er lernte, die Position durch Rallys oder Reaktionen zu halten, bis solide Gründe zum Schließen vorlagen.
+- Wer fünf Punkte mitnimmt, wo in mehreren Fällen zehn oder zwanzig möglich waren, dem fehlte wahrscheinlich die Geduld. Die Charts zeigen, dass erst bei klaren Zeichen hätte geschlossen werden dürfen, dass der Schwung vollendet und zur Umkehr bereit ist.
+- Überschüssige Kasse ist kein Grund zur Eile. 5.000 Dollar, die drei Monate ungenutzt liegen, kosten bei 6 Prozent 75 Dollar Zins. Ein gutes Engagement im Jahr bringt ein Vielfaches. Ein hastiger Trade kann zwölf Monate Zins kosten und das Vertrauen erschüttern.
+- Nach einem erheblichen Gewinn an einem auslaufenden Markt wird nicht eilig zurückgekauft. Die letzten Punkte und den letzten Achtel überlässt man anderen. Zurückgekauft wird bei richtigem Verhalten auch tiefer, selbst nach sechs Monaten oder einem Jahr.
+- Gewartet wird, bis die Lage reif für einen entschlossenen Vorstoß ist. Dann wird prompt gehandelt. Nicht debattiert wird, bis die Sicherheit 100 Prozent beträgt, denn dann hat die Bewegung begonnen. Dem entwichenen Lauf wird nicht nachgerannt.
+- Man muss nicht immer im Markt sein. In Abständen ist das Geld vollständig flüssig und die Position neutral, damit die Sicht frisch bleibt.
+- Ist der Trend zweifelhaft, lautet der beste Rat, nichts zu tun, Tage oder Wochen lang. Das Ziel ist ein großer Gewinn am Jahresende nach Verlusten, Kommissionen und Kosten. Manche verpflichten sich nur wenige Male im Jahr und räumen gewöhnlich ab.
+- In einem Jahr mit wenig Zeit für den eigenen Handel gab es drei Engagements, keines mit Verlust. Der Gewinn war das Siebenfache des ursprünglich auf Margin eingesetzten Kapitals, und zusätzliche Margin war nicht nötig.
+- Nicht mit einem einzelnen Stück des Lehrgangs handeln, bevor er einmal ganz gelesen ist. Die Folge ist lesen, studieren, lernen, auf Papier üben, bis es sitzt, und erst dann in kleinen Posten beginnen. Vor dem ersten Papiergeschäft wird gründlich verstanden, und der Papierhandel läuft, bis das Urteil sicher ist, bevor ein Dollar gewagt wird.
+- Der Übergang zu echtem Geld soll nicht zu schnell gehen; das im Tradingplan festgelegte Risikomanagement wird nicht sofort vollständig angewendet.
+- Das Risiko wird in kleinen Schritten gesteigert, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
+- Für diesen Anpassungsprozess gibt es keine feste Dauer: bei manchen dauert er Wochen, bei anderen Monate oder Jahre, abhängig von der Stärke der Strategie, der Klarheit des Tradingplans, der verfügbaren Zeit sowie von Risikoaversion und Emotionskontrolle.
 
 ## Risiken und Grenzen
 
 - Schlechte Trades kosten nicht nur Geld, sie versperren auch den Einstieg, wenn die Bedingungen endlich passen.
+- Pensions- und Stiftungsfonds, die langfristige Mittel für Ruhestand, Bildung und Stiftungszwecke sichern und mehren sollen, beschäftigen Manager, die langfristige Papiere hektisch auf sehr kurzfristiger Basis handeln, jeder bemüht, die anderen zu überbieten.
+- Anleger, besonders institutionelle, verfangen sich in einem kurzfristigen Relative-Performance-Rennen, in dem vorübergehende Kursschwankungen zum beherrschenden Fokus werden.
+- Nach Albert Wojnilower beträgt die durchschnittliche Haltedauer von US-Staatsanleihen mit Laufzeiten von zehn Jahren oder mehr nur zwanzig Tage.
+- Händler kaufen und verkaufen täglich dreißigjährige US-Treasuries im Wert von Milliarden Dollar. Selbst langfristige Anleger halten sie selten bis zur Fälligkeit. Professionelle Händler und sogenannte Anleger schätzen sie wegen der Liquidität und spekulieren damit auf kurzfristige Zinsbewegungen, ohne je daran zu denken, sie bis zur Fälligkeit zu halten.
+- Wer langfristige Papiere kauft, um sie schnell weiterzuverkaufen statt zu halten, ist ein Spekulant.
+- Kaufen und langfristig Halten, das die Papiere jahrelang in den sprichwörtlichen Tresor legt, mag früher Sinn gehabt haben, erscheint aber verfehlt, weil die Märkte fortlaufend Gelegenheiten erzeugen und wer den Kontakt zum Markt verliert, Kauf- und Verkaufsgelegenheiten verpasst.
+- Die Soundbite-Kultur verstärkt den Eindruck, Investieren sei leicht statt streng und mühsam.
+- Tägliche Kommentatoren frohlocken bei Rallyes und Rekorden und beklagen Rücksetzer, sodass aufwärts als die einzige vernünftige Richtung und Verkaufen oder Abseitsstehen als fast unpatriotisch erscheint.
+- Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil, der letzte hatte höchst beunruhigende Folgen. Der richtige Zeitpunkt bleibt auch in kleineren Zyklen zweifelhaft.
+- Ein Daytrader, der überzeugt war, mit mehrtägigem Halten deutlich Geld zu machen, wurde in Echtzeit von Gegentrendbewegungen herausgeschüttelt, weil er auf den Tag geeicht war. Schlimmer mischte er die Zeitebenen und versuchte, verlierende Daytrades in längere Holds umzuwandeln, und handelte außerhalb der Nische mit Anfängergebnissen.
+- Es liegt in der menschlichen Natur, den Einstieg aufzuschieben und auf einen Rücksetzer zu warten, der vielleicht nie kommt. Wer in einem schon laufenden Markt mit großem fundamentalem Potenzial zögert, verpasst den Trade.
 
 ## Beispiele
 
 - Im EUR/USD wurde gewartet, bis am 20. Dezember alle Faktoren für ein mögliches ABC-Korrekturtief beisammen waren, und erst danach der Plan ausgeführt.
+- Wenige Anleger hatten die Ausdauer, die Anteile des City Investing Liquidating Trust über eine voraussichtlich mehrjährige Liquidation zu halten.
+- Käufer der Trust-Anteile zum Startpreis von etwa 3 Dollar im September 1985 erhielten bis 1991 Ausschüttungen von zusammen etwa 9 Dollar je Anteil, also das Dreifache, einen Großteil davon in den frühen Jahren.
+- Die Participation Certificates der Missouri-Kansas-Texas Railroad von 1958 handelten jahrelang im illiquiden Pink-Sheet-Markt zu sehr niedrigen Preisen, teils aus Vernachlässigung; nach der Fusion in die Missouri Pacific 1985 zielte ein Übernahmeangebot auf ein Mehrfaches des zuvor in jenem Jahr geltenden Marktpreises.
+- Graham brauchte zwanzig Jahre, einen vollen Zyklus vom Bullenmarkt der 1920er durch die frühen 1930er, um seine Anlagephilosophie zu einer Disziplin von der Strenge euklidischer Sätze zu schärfen.
+- Trevor Harnett war oft zu früh in vielen Trades, weil ihm die Geduld fehlte, den Trade sich entwickeln zu lassen. Die Disziplin, sich aus dem Trade herauszuarbeiten und es erneut zu versuchen, hielt ihn im Spiel.
+- Die Fähigkeit, sich aus schwierigen Lagen herauszuarbeiten, gibt das Vertrauen, das meiste zu verkraften, was der Markt entgegenwerfen kann.
+- Henry Carstens schreibt die Sensibilität für Muster und ihre Nuancen den Schachlektionen bei Großmeister Nigel Davies zu: die Macht der Nuance, kaskadierende Einsichten aus Erfahrung und dem ununterbrochenen Verfolgen eines einzigen Ziels.
+- Er sucht fortlaufend die nächste Einsicht, die noch eine Weile ein kleines Stück Kante bedeutet.
+- Chris Czirnich: das Unterbewusstsein so zu lehren, dass es seine Arbeit tut, braucht viel Bildschirmzeit und die Exposition gegenüber möglichst vielen Situationen, bis das Vertrauen da ist, für sich das Richtige zu tun.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -219,5 +451,48 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 362–381 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-020-p362-p381|S. 362–381]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 381–400 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-021-p381-p400|S. 381–400]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 400–419 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-022-p400-p419|S. 400–419]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 1–20 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-001-p001-p020|S. 1–20]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 58–77 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-004-p058-p077|S. 58–77]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 96–115 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-006-p096-p115|S. 96–115]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 115–134 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-007-p115-p134|S. 115–134]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 153–172 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-009-p153-p172|S. 153–172]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 172–191 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-010-p172-p191|S. 172–191]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 210–229 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-012-p210-p229|S. 210–229]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 1–20 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-001-p001-p020|S. 1–20]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 20–39 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-002-p020-p039|S. 20–39]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 39–58 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-003-p039-p058|S. 39–58]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-005-p077-p096|S. 77–96]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 115–134 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-007-p115-p134|S. 115–134]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 419–438 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-023-p419-p438|S. 419–438]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 438–457 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-024-p438-p457|S. 438–457]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 457–476 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-025-p457-p476|S. 457–476]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 514–533 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-028-p514-p533|S. 514–533]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 723–742 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-039-p723-p742|S. 723–742]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 742–761 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-040-p742-p761|S. 742–761]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 42–52 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-004-p042-p052|S. 42–52]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 106–118 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-008-p106-p118|S. 106–118]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 119–138 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-009-p119-p138|S. 119–138]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 202–214 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-014-p202-p214|S. 202–214]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 266–280 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-018-p266-p280|S. 266–280]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 281–300 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-019-p281-p300|S. 281–300]]
+- The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-021-p381-p400|S. 381–400]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 229–248 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-013-p229-p248|S. 229–248]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
 
 ## Verwandte Themen

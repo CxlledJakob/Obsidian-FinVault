@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Trenddauer
@@ -39,6 +39,22 @@ aktualisiert: 2026-10-30
 - Ein Hoch im Time Band soll in Dauer und Ausmaß den Hochs der Rohdatenperiode vergleichbar sein, nicht einer beliebigen historischen Zykluslänge.
 - Bullen- und Bärenmärkte haben oft verschiedene Zeitrhythmen. Fünf oder sechs Wiederholungen reichen oft für ein verlässliches Band, selten wird weiter als zehn oder zwölf Pivots zurückgegangen.
 - Es wird angenommen, dass der jüngste Zeitrhythmus weiterläuft, nicht der Rhythmus der fernen Vergangenheit.
+- Die typischen Dauern sind: Short 2 bis 6 Wochen, Intermediate 6 Wochen bis 9 Monate, Primary 9 Monate bis 2 Jahre, säkular 10 bis 25 Jahre.
+- Längerfristige Trends sind leichter zu erkennen, weil weniger zufälliges Rauschen bleibt und sich die Erwartungen der Marktteilnehmer mit den Fundamentaldaten allmählicher entfalten.
+- Je länger die Zeitspanne, desto genauer ist der Indikator im Allgemeinen.
+- Perfektion ist an Finanzmärkten, deren Preise von der Psychologie bestimmt werden, nie erreichbar.
+- Intermediate-Preisbewegungen dauern viele Wochen oder sogar Monate.
+- Eine Intermediate-Rally im Bärenmarkt dauerte von 1932 bis 1982 im Schnitt 7 Wochen, eine Intermediate-Rally im Bullenmarkt im Schnitt 24 Wochen.
+- Primäre Intermediate-Bewegungen dauern tendenziell viel länger und haben ein größeres Ausmaß als sekundäre Korrekturen.
+- Es gibt keine bekannte Methode, Ausmaß und Dauer eines kommenden Preistrends genau und zuverlässig zu prognostizieren.
+- Die Dow-Theorie befasst sich mit der Richtung einer Bewegung, nicht mit ihrer Dauer.
+- Langfristige Trends sind unterschiedlich lang. Die Spanne von 9 Monaten bis 2 Jahren erfasst die Mehrheit dieser Bewegungen, ohne Ausreißer einzuschließen.
+- Preise werden durch das Zusammenwirken mehrerer Zeitzyklen bestimmt.
+- Der KST nutzt vier Zeitspannen, die verschiedene Zyklen abbilden, und gewichtet die längeren Zyklen stärker.
+- Ein Bullenmarkt, wie im Text beschrieben, dauert gewöhnlich zwischen 9 Monaten und 2 Jahren; in dieser ausgedehnten Periode steigen die meisten Aktien die meiste Zeit.
+- Ein säkularer Preistrend dauert über mehrere Konjunkturzyklen, nicht ein bis zwei Jahre, und ist wegen der längeren Dauer wichtiger als der Primärtrend.
+- Die Vorläufe nach drei Anhebungen des Diskontsatzes haben seit Gründung der Federal Reserve von Zyklus zu Zyklus erheblich geschwankt.
+- Der Crash 1987 erfüllte die Größenordnung eines Bärenmarkts und nicht die Dauer.
 
 ## Funktionsweise
 
@@ -64,6 +80,7 @@ aktualisiert: 2026-10-30
 
 - Fehlen die Pivots nach dem Bruch, ist das die frühe Warnung, dass die Bewegung kein anhaltendes Momentum hat und die Dauer kurz bleiben kann.
 - Durchschnittliches oder schwächeres Volumen bei steigendem Preis bedeutet, dass der Trend sich nicht entwickelt.
+- Der Special K verfehlt den Gleichlauf von Gipfel und Tief mit der Preisreihe, wenn der beobachtete Primärzyklus deutlich länger oder kürzer als normal ist, und während eines ausgedehnten linearen Aufwärts- oder Abwärtstrends.
 
 ## Beispiele
 
@@ -90,5 +107,10 @@ aktualisiert: 2026-10-30
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 77–96 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-005-p077-p096|S. 77–96]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 125–144 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-010-p125-p144|S. 125–144]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 144–152 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-011-p144-p152|S. 144–152]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 96–115 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-006-p096-p115|S. 96–115]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

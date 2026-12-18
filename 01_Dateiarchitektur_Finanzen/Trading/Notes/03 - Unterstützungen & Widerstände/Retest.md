@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Retest
@@ -20,6 +20,7 @@ aktualisiert: 2026-10-30
 
 - Ein Test läuft über einen bekannten Referenzpunkt hinaus, etwa das Hoch oder Tief des Vortags oder die Bracket-Grenze, und prüft, ob dort neues Geschäft entsteht.
 - Der Test ist eines der zentralen Werkzeuge der Insider in allen Märkten und allen Zeitebenen.
+- Der Test prüft die Absicht der großen Händler, in dieser Richtung weiterzumachen. Er gilt als erfolgreich, wenn eine Kerze fehlende Beteiligung des Smart Money zeigt. Ohne diese Beteiligung kommt der Markt nicht weit.
 
 ## Kernaussagen
 
@@ -38,6 +39,67 @@ aktualisiert: 2026-10-30
 - Ein Dreifachboden testet die Unterstützung, und der Kurs prallt jedes Mal ab.
 - Das aufsteigende Dreieck testet immer wieder dieselbe Decke, während die Tiefs steigen.
 - In der Stauung werden an Decke und Boden wiederholt Pivots gesetzt. Sie liegen nicht auf einer Linie, weil der Markt nicht linear ist.
+- Im Aufwärtstrend wollen schmerzende Bären Shorts decken und bedauernde Bullen nachkaufen, wenn der Preis zum Ausbruchspunkt zurückkommt. Diese zweite Chance erzeugt Unterstützung bei den Reaktionen.
+- Im Abwärtstrend warten schmerzende Bullen auf eine Rallye, um glatt zu werden, und Bären auf eine zweite Short-Chance. Das erzeugt Widerstand über dem Markt.
+- Ein Rücksetzer an die Unterstützung nach einem falschen Abwärtsausbruch kommt nicht immer. Wenn er kommt, ist er ein Einstieg in den neuen Trend.
+- Vier Gruppen drängen sich an den Wartezonen für Rücksetzer: aufstockende Longs, Shorts auf dem Weg zur Glattstellung, bisherige Nicht-Käufer und zu früh Verkaufte. Ein tiefer Rücksetzer kann die Umkehr einleiten statt die Fortsetzung.
+- Erreicht das MACD-Histogramm in einer Rally ein neues Hoch, wird erwartet, dass die nächste Rally das vorherige Hoch erneut testet oder übertrifft.
+- Fällt das MACD-Histogramm in einem Abwärtstrend auf ein neues Tief, testen die Preise ihr letztes Tief wahrscheinlich erneut oder unterschreiten es.
+- Ein Rekordtief des MACD-Histogramms zeigt, dass das zugehörige Kurstief wahrscheinlich erneut getestet oder unterschritten wird.
+- Ein Histogrammhoch über dem vorherigen Gipfel zeigt, dass der Kursgipfel wahrscheinlich erneut getestet oder übertroffen wird.
+- Steigen die Preise auf einen neuen Gipfel und das Volumen auf ein neues Hoch, werden die Preise diesen Gipfel wahrscheinlich erneut testen oder übertreffen.
+- Fällt der Markt auf ein neues Tief und das Volumen auf ein neues Hoch, wird dieser Boden wahrscheinlich erneut getestet oder unterschritten.
+- Ein Climax-Boden mit sehr hohem Volumen wird fast immer bei niedrigem Volumen erneut getestet und bietet eine ausgezeichnete Kaufgelegenheit.
+- Fällt die 2-Tage-EMA des Force Index auf ihr tiefstes Tief seit einem Monat, sind die Bären stark, und die Preise fallen wahrscheinlich noch tiefer. Steigt sie auf den höchsten Stand seit einem Monat, sind die Bullen stark, und die Preise steigen wahrscheinlich noch höher.
+- Ein neuer Gipfel der 13-Tage-EMA des Force Index zeigt sehr starke Bullen und eine wahrscheinlich weiterlaufende Rally. Ein neues Tief zeigt, dass der Abwärtstrend wahrscheinlich weiterläuft.
+- Die Grenzen von Trading Ranges werden wiederholt getestet oder durchstoßen, während Käufer und Verkäufer um die Vorherrschaft ringen.
+- Wird eine Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Tests von Breakouts und Breakdowns dienen neben Springs, Upthrusts und Absorption als Handlungssignale.
+- Nach Breakouts oder Breakdowns testen die Preise diese Zonen oft erneut.
+- Berührungspunkte sind Stellen im Trend, an denen Rallyes an der Trendlinie haltmachten, und sie erhöhen die Gültigkeit der Linie.
+- Nach dem Bruch unter die Demand Line eines Aufwärtskanals ist der Charakter der folgenden Rallye zu lesen: neue Hochs begünstigen die Fortsetzung, ein knapp scheiternder letzter Versuch markiert das Ende.
+- Oft liegen die letzte Rallye eines Tops oder der letzte Abschwung eines Bodens entlang einer Achsenlinie, um die der Preis wochen- oder monatelang gekreist ist.
+- Fehlausbrüche auf beiden Seiten einer Trading Range testen die Kraft der Gegenseite und liefern viele Einstiege mit geringem Risiko.
+- Dieselbe enge, schwache Form ist auf dem erneuten Test eines Hochvolumentiefs anders zu lesen als mitten im Rückgang. Dort zeigt niedriges Volumen ermüdenden Verkauf, mitten im Fall fehlende Nachfrage.
+- Ein idealer Test eines Ausbruchs zeigt verengte Spannen und schrumpfendes Volumen.
+- Frühere Kampfzonen können auf Reaktionen wieder Nachfrage zeigen.
+- Nach einem Ausbruch ist der Rücksetzer zum Test das normale Verhalten. Eine flache Korrektur, die diesen Test verweigert, bezeugt Stärke.
+- Ein Rutsch unter eine Unterstützung, der am selben Tag zurückgeholt wird und nur gering tiefer schließt, ist ein möglicher Spring und lässt einen weiteren Rallyversuch zu, bis die Aufwärtsfolge ausbleibt.
+- Ein Upthrust kann wie ein Spring später erneut getestet werden.
+- Bei einer Aktie um 60 Dollar ist ein neues Hoch von 18 Cent selten ein Upthrust, eher ein sekundärer Test oder ein Doppeltop.
+- Der Test eines Breakdowns gehört zu den besten Stellen, um Trades zu finden.
+- Auf der Reflexrally zum Test des vorherigen Breakdowns verengt sich die Spanne und das Volumen fällt scharf.
+- Ob Test oder Penetration eines Hochs zum Breakout oder zur Abwärtsumkehr führt, ist die Entscheidung zwischen Gewinnmitnahme und weiterem Long und hängt teils vom Zeithorizont ab.
+- Ein Pullback an der Spitze einer Range kann als Absorption oder als Test des Breakouts gelesen werden.
+- Die Korrektur vom Hoch testet die senkrechte Zone, in der die Preise zuvor beschleunigt haben.
+- Auf dem erneuten Test des Tagestiefs handeln nur 700 Aktien, auf dem letzten Test nur 400; der Verkaufsdruck lässt nach.
+- Preise ziehen oft zurück, um frühere Hochvolumen-Zonen zu testen, in denen die Nachfrage das Angebot überwunden hat oder die Käufer Overhead-Angebot absorbiert haben.
+- Nach dem Abverkauf von 4.200 Aktien auf 84 ist der Verkaufsdruck auf dem Retest mit 2.200 Aktien nur noch halb so groß.
+- Zwei Tests einer Linie bei leichtem Volumen legen nahe, dass der Verkaufsdruck schwindet.
+- Frische Kauforders, die das Hoch erneut testen und keinen Ertrag bringen, zeigen, dass der Markt auf Angebot getroffen ist.
+- Ein niedrigvolumiger Secondary Test auf zwei Aufwärtswellen folgt dem hochvolumigen Bruch, auf dem das Angebot die Nachfrage überwunden hat.
+- Die letzte Verkaufswelle testete das vorherige Tief bei 10108 erneut, wo sich Unterstützung bildet.
+- Die Rally von 10105 kehrte in die Zone zurück, in der der Abwärtstrend nach der Seitwärtsphase auf schwerem Volumen beschleunigte und die Preise 10/32 fielen.
+- Nach der schwachen Rally auf 10114 kann das Tief bei 10105 getestet oder ausgespült werden.
+- Der Markt lief wieder in die Stauzone 10115 bis 10116, die von 10:28 bis 10:44 seitlich gehandelt worden war, und scheiterte dort auf vier Ticks in sechs Minuten.
+- Die Kaufwelle von 7/32 in 36 Minuten auf 71 Ticks holte das 50-Prozent-Retracement des Falls von 10200 auf 10105 nicht zurück.
+- Auf dem Secondary Test des Gold-Hochs steigt das Wellenvolumen auf 4,1k; trotz dieses Aufwands entsteht kein neues Hoch, und der Markt ist auf Angebot gestoßen.
+- Bei Boeing folgt auf das Angebot der ersten Abwärtswelle ein Secondary Test des Hochs auf niedrigem Volumen.
+- Der Retest bei Tennant ließ die Preise tagelang knapp über dem Dezembertief von 2011 verharren.
+- Nach einem Ausbruch oder Bruch auf schwerem Volumen zeigt niedriges Volumen im Rücksetzer einen erfolgreichen Test, und der Trend sollte wiederaufnehmen.
+- Bei U.S. Steel gab es nach dem Oktobertief keinen Rücksetzer auf niedrigem Volumen für den Long; der Aufwärtsbar mit weiter Spanne signalisierte Nachfrage, und der Abhub auf hohem Volumen zeigte, dass die Kaufkraft das Angebot überwunden hatte.
+- Beim EURUSD erscheint auf dem Rücksetzer nach der ersten Aufwärtswelle vom Tief um 22:51 kein Angebot.
+- Die Aufwärtswelle des Silbers an Punkt 2 testet das frühere Hoch und gibt den Käufern die Chance, die Oberhand zu gewinnen; fehlendes Follow-through und die leichte Abwärtsbewegung an Punkt 3 zeigen die stärkeren Verkäufer.
+- Beim S&P am 25. September 2012 folgte auf Upthrust und großen Aufwand ohne Ertrag kein Rücksetzer auf niedrigem Volumen.
+- Der Rücksetzer von 9k vor dem Tageshoch des handgezeichneten Charts zeigte keinerlei Verkaufsdruck und war eine Kaufgelegenheit; die Congestion darüber projizierte 1223,75, einen Punkt unter dem Hoch.
+- Bei TVIX setzte der Rücksetzer auf niedrigem Volumen an Punkt 7 die Aktie auf das Sprungbrett.
+- Hält Hecla den nächsten Rücksetzer über 4,45, bleiben die größeren Counts möglich.
+- Nach der 35-Minuten-Abwärtsdrehung des S&P dauerte die nächste Aufwärtsbewegung nur vier Minuten.
+- Nicht am Ausbruch handeln, sondern einen Test der Zone abwarten, um mit größerer Sicherheit zu beurteilen, ob der Ausbruch falsch ist.
+- Al Brooks: nach dem ersten Impuls gegen den Trend kommt der Markt fast immer zurück, um das letzte Hoch oder Tief zu testen, und selbst nach einem bedeutsamen Trendlinienbruch wird weiter mit dem Trend geschaut.
+- An diesem Test folgt der Markt einem der Endmuster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
+- Fehlt dem Rücklauf zum letzten Hoch oder Tief das Momentum, sichtbar an vielen überlappenden Unentschlossenheitskerzen, ist das Vertrauen in die Umkehr größer.
+- In der Range werden die Handelszonen an beiden Extremen gesucht, und es wird gewartet, bis der Preis an einem erzeugten Pivot steht und ein Umkehrmuster den Auslöser in die Gegenrichtung gibt.
 
 ## Funktionsweise
 
@@ -48,6 +110,11 @@ aktualisiert: 2026-10-30
 - Abwärts wird die neue Decke zum Schutz gegen einen kurzen Rücksetzer und drückt zugleich die weitere Abwärtsbewegung.
 - Alte, lange ruhende Stauzonen werden bei späteren Besuchen erneut getestet. Je ausgedehnter sie sind, desto bedeutender ist dieser Test.
 - Die Insider nehmen zuerst den Verkauf auf, testen dann auf weiteren Verkauf und heben den Markt danach auf solidem Volumen an.
+- Wyckoff schrieb nicht über Springs als solche, sondern darüber, wie Märkte Unterstützungsniveaus testen und erneut testen. Diese Tests lassen die großen Operatoren messen, wie viel Nachfrage um klar definierte Unterstützung liegt. Ein gesteuerter Abverkauf unter diese Unterstützung ist der ultimative Test.
+- Viele Springs, besonders jene mit Bruch auf hohem Volumen, werden erneut getestet. Der Test bietet den Long-Einstieg, weil er höhere Unterstützung darstellt.
+- Ideal verengt sich die Tagesspanne und das Volumen läuft auf dem sekundären Test aus. Auf genaue Einhaltung des Ideals soll sich niemand verlassen.
+- Springs nach einem Bruch auf niedrigem Volumen werden seltener getestet. Über Springs und sekundäre Tests bleibt viel Mehrdeutigkeit.
+- Der sekundäre Test kann auf einem höheren Niveau halten, statt näher ans eigentliche Tief zurückzukehren.
 
 ## Voraussetzungen
 
@@ -57,6 +124,7 @@ aktualisiert: 2026-10-30
 - Wer den Verkauf am Bracket-Hoch oder den Kauf am Bracket-Tief verpasst, steigt nicht nach. Hinterherjagen ergibt nur eine schlechte Trade Location.
 - Der Test liefert das natürliche Schutzniveau der Ausbruchsposition. Der Stop kann darunter, im unteren Bereich der verlassenen Zone, liegen.
 - Volumen trennt den echten Test von der Falle: niedrig auf dem Rücktest nach gültigem Bruch, hoch und steigend auf dem Bruch selbst.
+- Eine Strategie kauft den Rücksetzer nach der Hochvolumen-Rally vom Tief, oft eine flache Korrektur in die Spanne der Hochvolumen-Tage, im Beispiel nach dem 5. Dezember, dem 2. Januar und dem 6. Februar. Weitere Trades liegen in Absorptionszonen oder auf Tests von Ausbrüchen.
 
 ## Regeln und Kriterien
 
@@ -66,9 +134,24 @@ aktualisiert: 2026-10-30
 - Nach dem Drive soll der Preis nicht an den Punkt zurückkehren, an dem der Drive begann. Eine Rückkehr durch die Opening Range macht die Referenz unzuverlässig.
 - Ein Bracket-Extrem wird in der Regel mehr als einmal und im großen Sample im Mittel drei- bis fünfmal getestet, bevor der Markt mit Überzeugung neue Niveaus aufsucht.
 - Sobald die Preise die Stauzone verlassen, gilt die nächste Phase als eröffnet, sofern der letzte Test auf niedrigem Volumen bestanden wurde.
+- Der Rückgang vom Hoch eines hochvolumigen Breakouts in die senkrechte Ausbruchszone ist der Test dieses Breakouts, und dort kann eine neue Unterstützung entstehen.
+- Weitere Tests dieser Zone können folgen; im Beispiel an den Tagen 24, 39 und 45, nachdem der erste Test von Tag 18 auf Tag 21 lief.
+- Liegt das Volumen der späteren Penetration deutlich unter den früheren, lässt der Verkaufsdruck nach.
+- Fehlt nach dem Spring die Abwärtsfortsetzung, gilt der Spring als getestet, und ein Long mit Verkaufsstop knapp unter dem gebrochenen Niveau ist gerechtfertigt; im Beispiel lag dieser Stop knapp unter 6,75.
+- Testet der Preis an mehreren Tagen das Spring-Tief, schließt jedes Mal fest und häufen sich die Schlüsse auf demselben Preis, ist das der Platz für den Long.
+- Ein Test des Breakdown-Punkts, der keine Bereitschaft zum weiteren Anstieg zeigt, während die Spannen unter 250 Pips bleiben, bereitet die nächste leichte Abwärtsbewegung vor.
+- Kaufpunkte nach dem Tief waren der Selling Climax und der Pullback der beiden folgenden Tage.
+- Eine No-Demand-Kerze ist eine bullische Kerze mit enger Spanne und niedrigerem Volumen als die zwei vorherigen Kerzen. Eine No-Supply-Kerze ist eine bärische Kerze mit enger Spanne und niedrigerem Volumen als die zwei vorherigen Kerzen.
+- Idealerweise erscheint die Testkerze unter den Kerzen unmittelbar nach dem Ereignis großer Stärke oder Schwäche. Erscheint sie statt in den nächsten 5 erst innerhalb der nächsten 10 Kerzen, gilt der Test noch als verlässlich.
+- In einer Zone früheren hohen Volumens ist der Test gültig, wenn das Volumen jetzt niedrig ist. Das zeigt fehlendes Interesse, und der Markt ist bereit für die Verschiebung zum Weg des geringsten Widerstands.
+- Der Test ist gescheitert, wenn das Volumen noch relativ hoch ist. Dann sind weiter Händler bereit, den Preis zu schieben. Zu tun ist warten, auf wiederholte Tests achten, die bestätigen, dass kein Bestand mehr verfügbar ist, oder darauf, dass der Markt in Richtung seiner letzten Bewegung weiterläuft.
+- Ist der Test gültig, kann in Richtung der Kraft gesetzt werden, die den meisten Druck ausübt und theoretisch mehr Kontrolle über den Markt hat.
+- Nach einer No Demand bestätigt ein Signal bullischer Absicht, das über dem Hoch der No Demand schließt. Nach einer No Supply bestätigt ein Signal bärischer Absicht, das unter dem Tief der No Supply schließt.
+- Nach einem Klimax ist mindestens auf eine solche Testkerze zu warten, bevor in Richtung der vermuteten Wende eröffnet wird. Der Klimax selbst ist kein Ort für eine Eröffnung, weil das Risiko zu hoch ist.
 
 ## Risiken und Grenzen
 
+- Wer auf die Testkerze wartet, bleibt manchmal außen vor, weil sie nicht immer erscheint. Ist der Markt durch Momentum wirklich bereit, startet er den Impuls ohne Test. In den zuvor gezeigten echten Charts ist eine Kerze mit diesen Merkmalen schwer zu finden.
 
 ## Beispiele
 
@@ -80,6 +163,39 @@ aktualisiert: 2026-10-30
 - EUR/CHF zeigte auf dem Stundenchart den wiederholten Test der Unterstützung im Dreifachboden.
 - Im GBP/USD auf 15 Minuten folgte auf das erste Pivot-Hoch eine ganze Serie weiterer Pivots an Decke und Boden, etwa 70 Kerzen lang.
 - Auf der Stunde setzte jede Rally in der Stauung ein weiteres Pivot-Hoch und definierte so die Decke.
+- Nach dem Bruch über 1.000 Dollar je Unze machte Gold zwei Versuche, auf das alte Widerstandsniveau zurückzufallen, und erreichte es nicht. Das zeigte schwache Bären.
+- Bei Eldorado Gold kam eine Woche nach dem falschen Abwärtsausbruch ein Rücksetzer an die Unterstützung. Beim Euro folgte auf den falschen Ausbruch über den Widerstand kein zweiter Rücksetzer.
+- Die zwei Rallyes im Februar 2006 waren Tests des Breakdowns unter der Linie A, die im Januar 2006 gestützt und im Februar zweimal widerstanden hatte.
+- Die Aufwärtstrendlinie am 10-Jahres-Note über den Tiefs vom 4. November und vom 5. Dezember stützte drei weitere Korrekturen.
+- Im LVLT-Chart liefert der zweite Anker der kurzen Aufwärtstrendlinie später bei Punkt 3 Unterstützung.
+- Im Agnico-Eagle-Chart ist der Anstieg ab der Unterstützungslinie E der letzte Versuch, sich von unterhalb der Achse D zu erholen.
+- Punkt 5 im Sojaöl testete die Zone, in der die Preise senkrecht gestiegen waren. Der Schluss zeigte Kauf.
+- Nach dem Hochvolumenbruch unter Linie G endeten die Versuche, das verlorene Gebiet zurückzuholen, mit schwachen Schlüssen, weil die Verkäufer beide Versuche vereitelten.
+- Silber testete und retestete auf dem langsamen Anstieg 1978 jedes Unterstützungs- und Widerstandsniveau, während die Käufer den anhaltenden Verkauf allmählich überwanden.
+- Nach dem fehlenden Folgeverkauf unter der Januarunterstützung testete der QQQ die ursprüngliche Eislinie und lief nach einem zweiten Rücksetzer Ende Juli erneut dagegen.
+- Kakao kehrte 1992 an die Widerstandslinie von 1947 zurück und testete die senkrechte Liftoff-Zone von 1973. Der Abwärtsstoß verkürzte sich. Der Anstieg bis 1998, der die Preise fast verdoppelte, blieb trotzdem zu mühsam.
+- Bei Schlumberger war das niedrigere Volumen auf dem Rücksetzer zum Januartief ein Secondary Test des Dezembertiefs.
+- 9a und 9b testen das Hochvolumentief mit engen Spannen und niedrigem Volumen. Weil die Schlüsse nahe den Tiefs bleiben, ist ein Washout von 8a noch möglich. Er kommt auf 10a, mit dem niedrigsten Bruchvolumen seit Beginn des Moves und einem Schluss über dem Tief von 8a.
+- Die Dow-Rückgänge am 9. und 13. Januar testeten die Spanne vom 2. Januar. Der Schluss am 13. zeigte Kauf.
+- Bei U.S. Steel werden Longs auf dem Test des Ausbruchs zur nächsten Eröffnung eröffnet, Stop knapp unter 20,95. Die flache Korrektur nach dem Ausbruch über das Novemberhoch verweigert einen billigeren Nachkauf auf Schwäche.
+- Das Tief an Tag 27 liegt im Kreuzungsbereich zwischen dem Hoch von Tag 4 und dem Tief von Tag 7 um die Linie 962, wo am Anstieg von Tag 7 Nachfrage erschien und an Tag 27 wieder erschien.
+- Der Spring an Tag 27 wurde zwei Tage später getestet. Das Volumen nahm ab, und der Preis schloss deutlich über dem Tief.
+- Nach dem Ausbruch über das Novemberhoch von U.S. Steel wäre ein Test normal. Die flache Korrektur gibt ihn nicht.
+- Unter dem Tief von Zuckertag 3 entsteht auf dem kleinen Abverkauf ein Spring.
+- Drei Sitzungen hält der Zucker über der Linie durch das Tief von Tag 26. An Tag 35 hält er in enger Spanne auf Tag 24. An Tag 40 rutscht er unter die Unterstützung und schließt nur 0,08 Punkte tiefer nahe dem Hoch.
+- Der niedrigvolumige Pullback in die Mitte der senkrechten Liftoff-Spanne markierte den sekundären Test des Union-Pacific-Springs, und auf diesem Test entstand zusätzlich ein kleiner Spring.
+- Die sechsmonatige Trading Range von April bis September 2000 war der sekundäre Test des größeren Springs, der das Tief vom August 1998 auswusch.
+- Am 6. Februar testete der Eurodollar das Tief vom 28. Januar und drehte mit großer Kraft nach oben. Wer auf einen Spring wartete, wurde ausgesperrt.
+- Das Sojabohnen-Tief von 1999 wurde mehrfach getestet und hielt bis Januar 2002. Das Auslöschen eines großen Teils der Rally vom Tief 2002 im Jahr 2004 diente als sekundärer Test des terminalen Shakeouts.
+- Beim Dow lässt sich der Rücksetzer vom Maihoch als Test des Springs vom Märztief lesen. Der Juni hielt das Tief und schloss weit darüber, der August fiel auf ein leicht neues Tief, und die Erholung über das Julihoch setzte den Spring in Gang.
+- Am 31. März lag der Eurodollar in einer Lage ähnlich dem 4. Dezember, dem 5. Januar und dem 4. März und hatte eine weitere Chance zur Erholung, nachdem die Käufer keine weitere Schwäche zuließen und stark schlossen.
+- Der Spring vom Tief des 13. April testet nur die untere Linie der Baumwoll-Trading-Range erneut. Die Springs vom 10. Februar und 9. März werfen die Preise bis zum Top der Range AB zurück.
+- Auf dem Fünf-Minuten-Chart folgt um 14:40 ein sekundärer Test, und das niedrige Volumen sagt, dass die Nachfrage erschöpft ist. Trades von der Umkehr des Hochs um 13:55 oder vom Test bei 1205,75 wurden reich belohnt.
+- Die hohe Erfolgswahrscheinlichkeit kam daher, dass der Upthrust den Punkt testete, an dem die Preise zuvor nach unten gebrochen waren.
+- Der Retest der Unterstützung zeigt engere Bars, der Verkaufsdruck sammelt keine Fahrt. Die letzte Down-Bar hält über dem Tief, zieht keinen schweren Verkauf und schließt mittig. Die Short-Position ist zu schließen.
+- Kupfer testete den Upthrust im Juli 2011 erneut, und auf dem Abverkauf August bis September erschien Rekordverkauf.
+- Die Kaufstöße bei Freeport am 29. April und am 2. Mai, der zweite ein gescheiterter Spring, sind sekundäre Tests des Upthrusts vom 28. April.
+- Am 2. Februar durchstieß U.S. Steel das Januarhoch kaum und drehte nach unten. Zwei Tage später wiederholte sich dieselbe bärische Aktion.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -96,5 +212,24 @@ aktualisiert: 2026-10-30
 - A Complete Guide to Volume Price Analysis.pdf, S. 115–134 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-007-p115-p134|S. 115–134]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 134–153 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-008-p134-p153|S. 134–153]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 39–58 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 16–18 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-002-p016-p018|S. 16–18]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 19–33 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-003-p019-p033|S. 19–33]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Out-of-Sample-Test
@@ -23,6 +23,8 @@ aktualisiert: 2026-11-05
 - Der Out-of-Sample-Test prüft, ob das Portfolio mit minimaler Varianz in der Stichprobe auch außer Stichprobe die geringste Varianz hat.
 - Out-of-Sample-Daten sind Daten, die nicht für das Backtesten der Regel verwendet wurden.
 - Out-of-Sample-Testen heißt, die Strategie auf dasselbe Symbol über einen anderen Zeitraum oder auf mehrere andere Symbole anzuwenden, ohne die Parameter zu ändern.
+- Out-of-Sample ist ein vollständig neuer Datensatz, der sich von dem unterscheidet, auf dem eine Strategie optimiert oder ein Modell gebaut wird.
+- In-Sample sind die Daten, die benutzt wurden, um ein Modell oder eine Strategie zu bauen.
 
 ## Kernaussagen
 
@@ -158,6 +160,41 @@ aktualisiert: 2026-11-05
 - Grove et al. fanden in über 130 Arbeiten nur acht Studien, in denen menschliches Urteil die quantitativen Modelle schlug. In allen acht hatten die Menschen Information, die den Modellen fehlte. Bei demselben Informationsstand waren die Modelle deutlich besser.
 - Über das ganze Spektrum der Arbeiten lag die mittlere Treffergenauigkeit der Menschen bei 66,5 Prozent und die mittlere Hit Ratio der quantitativen Modelle bei 73,2 Prozent.
 - Selbst wenn die Menschen die Modellergebnisse als frei nutzbare Eingabe bekamen, unterperformten sie die Modelle. Das Modell ist eine Decke, von der die eigene Bearbeitung Leistung abzieht, und kein Boden, auf dem man aufbaut.
+- Dickson, Padmawar und Hammer (2012) finden, dass der durchschnittliche neue Indexfonds den breiten US-Aktienmarkt in den fünf Jahren vor dem Launch um 10,3 Prozent jährlich übertraf und in den fünf Jahren nach dem Launch um 1,0 Prozent untertraf.
+- Die gebacktestete Performance besteht im Schnitt nicht über das Live-Datum des Index hinaus.
+- Ein möglicher Grund ist, dass Benchmarks neuer Produkte oft wegen ihrer attraktiven Vergangenheit ausgewählt werden.
+- Nur rund 15 Jahre Backtest-Historie lassen eine Strategie unbelegt, und das Fortschreiben solcher Ergebnisse ist sehr gefährlich.
+- Robustheit heißt hier, dass ein Ansatz über mehrere Märkte oder verschiedene Zeiträume konsistent ist.
+- Der Zwölfmonats-Lookback ist in Hunderten von In- und Out-of-Sample-Momentum-Studien über viele Märkte und über zwei Jahrhunderte Marktdaten validiert.
+- Fang, Jacobsen und Qin (2013) fanden schwache Out-of-Sample-Performance, als sie genau dieselben 26 Handelsregeln von Brock et al. auf 25 Jahre neuer Daten erneut testeten.
+- López de Prado (2013): Overfitting führt wegen des Gedächtnisses der Finanzdaten oft zu systematischen Out-of-Sample-Verlusten durch Mean Reversion. Je besser der Backtest, desto schlechter das anschließende Echtzeit-Ergebnis.
+- Die Leistung ist auf frischen Daten zu bewerten, die nicht für die Modellentwicklung verwendet wurden. Werden die Daten zuerst zum Optimieren und danach noch einmal zum Beurteilen benutzt, sind komplexe Modelle zu bestrafen.
+- Die Holdout-Methode berücksichtigt die Zahl der unternommenen Versuche nicht, und Forscher kennen oft schon die zweite Hälfte der Daten.
+- Backtests auf nur 15 Jahren Daten geben nach den auseinanderlaufenden Varianzverhältnissen der 15-Jahres-Intervalle des S&P 500 von 1954 bis 2013 kaum verlässliche vorausschauende Prognosen.
+- Seit der Veröffentlichung hat sich relatives Strength-Momentum out of sample nach vorn in der Zeit gehalten, nach Grundy und Martin (2001) und Asness et al. (2013), und zurück bis zum Jahr 1801, nach Geczy und Samonov (2012).
+- Ein Zwölfmonats-Formationszeitraum mit einem Monat Haltedauer ist in vielen Forschungsarbeiten die Benchmark-Strategie und soll neben den Transaktionskosten auch das Risiko von Data Snooping begrenzen.
+- Die besten Formationsperioden des absoluten Momentums wurden zusätzlich in Teilproben je Jahrzehnt von 1974 bis 2012 geprüft. Gezählt wird, wie oft eine Lookback-Länge je Asset die höchste Sharpe Ratio hat oder bis auf zwei Prozentpunkte heranreicht.
+- Der Cutoff, der die Summe der Ausfallprognosefehler vom Typ I und Typ II minimiert, wird aus historischen Daten ermittelt, vorzugsweise an Firmen, die nicht zur Schätzung des Kreditmodells verwendet wurden.
+- Diese historische Prüfung kann durch spätere Erfahrung aktualisiert werden.
+- Altmans ursprüngliche Analyse fand so einen Z-Score von 2,675 als Cutoff mit der geringsten Gesamtfehlerzahl. Bei Ohlsons Logit lag der entsprechende Cutoff bei einer Wahrscheinlichkeit von 0,038.
+- Dieses einfache Kriterium setzt voraus, dass Fehler vom Typ I und Typ II gleich teuer sind. Sind sie es nicht, werden die Fehler nach ihren Kosten gewichtet. Viele halten den Fehler vom Typ I für teurer.
+- Paper Trading ist ein echter Out-of-Sample-Test. Läuft es einen Monat oder länger, kann es Data-Snooping-Bias sichtbar machen.
+- Die Aufmerksamkeit für die Paper-Performance sinkt mit der Zeit, weil echte Programme Vorrang haben. Vernachlässigung und Bedienfehler verschlechtern das Ergebnis, sodass der Bias gewöhnlich erst beim Handel mit wenig echtem Kapital erkannt wird.
+- Die bisher beschriebene Analyse ist ein einmaliger statischer Test: die Regel wird auf dieselbe Preishistorie angewandt, aus der sie abgeleitet wurde. Praktischer Handel ist immer die Anwendung der Vergangenheit auf die unbekannte Zukunft.
+- Die Grenzen aus dem Drei-Monats-Rückblick sind Out-of-Sample-Projektionen. An jedem Tag geht nur öffentlich verfügbare Historie ein, deshalb sind die gerechneten Grenzen praktisch handelbar, im Gegensatz zu den früheren In-Sample-Rechnungen.
+- Die Kalibrierung des CAL-AMR-Spreads von 2000 auf 2002 bis 2003 anzuwenden, erzeugt in diesem Fall keine Trades und versäumt wertvolle Gelegenheiten. In anderen Fällen setzt eine auf veralteter Historie kalibrierte Regel sehr teure Wetten.
+- Die Frage, wie viel Preishistorie die Kalibrierung nutzen soll, ist fortlaufend entscheidend und nicht nur einmal je Paar zu beantworten.
+- Die Einstiege bei 4 und 6 Dollar, vom Auge aus einem anderen Abschnitt abgelesen, auf den Spread von 2000 übertragen, lassen den Spread bis über 20 Dollar laufen, und die Verluste stehen am Jahresende noch in den Büchern.
+- Ein Werkzeug von Credit Suisse First Boston simuliert den Handel über eine Spanne von Fenstern fester Breite und nimmt den simulierten Gewinn als Maß, um Fensterlänge und Bollinger-Bandbreite zu vergleichen. Die Gefahr, sich allein auf eine so flache Analyse zu verlassen, liegt auf der Hand. Ähnliche Werkzeuge gibt es bei Goldman Sachs, Reynders Gray und Lehman Brothers.
+- Das CSFB-Werkzeug maximiert den simulierten Handelsgewinn über Fensterlänge und Zahl der Standardabweichungen, wird aber durch den alleinigen In-Sample-Fokus entwertet.
+- Von Interesse ist die Gewinnmaximierung out of sample unter Beachtung von Drawdown-Grenzen, analog zur tatsächlichen Nutzung der Regeln; das führt das Werkzeug in Richtung eines Strategiesimulators.
+- Jeff Miller: Vertrauen entsteht erst, wenn die Methode in einer Epoche entwickelt und an Out-of-Sample-Daten über verschiedene Märkte getestet wurde; Backfitting über einen kurzen Zeitraum genügt nicht.
+- Auch nach diesem Out-of-Sample-Test sind regelmäßige Performance-Reviews nötig, um zu prüfen, ob eine Schwächephase vorhersehbar ist oder die Umstände wirklich anders geworden sind.
+- Selbst die besten Ideen haben eine begrenzte Haltbarkeit; der Review soll erkennen, ob die Edge sich über die Zeit verändert.
+- Die an Exhibition Park kalibrierte Regression wird auf Santa Anita angewendet, ohne die Koeffizienten neu zu schätzen, und hebt 2.500 Dollar auf 8.104 Dollar.
+- Die Daten von Aqueduct, Santa Anita und Exhibition Park 1978 wurden nach Saisonschluss gesammelt; Exhibition Park 1980 und die Kentucky-Derby-Tage wurden Rennen für Rennen an der Bahn erfasst.
+- Ritter prüft verwandte Schwellen an 229 Trabrennen in Chicago, außerhalb der Kalibrierungsbahnen, und findet mit 2-Dollar-Wetten Gewinne von 24 und 16 Prozent.
+- Dieselbe 15-Prozent-Kante fällt auf minus 1 Prozent, sobald zwischen Entscheidungszeitpunkt und Wettende ein Zufallsschock liegt.
 
 ## Funktionsweise
 
@@ -177,6 +214,21 @@ aktualisiert: 2026-11-05
 - Die Grenze zwischen Underfitting und Overfitting ist der Punkt, an dem die Leistung im Testsatz gipfelt und zu sinken beginnt.
 - Wird die Komplexität vor diesem Punkt angehalten, erfasst die Regel nicht alle gültigen Muster der Daten und gilt als unterangepasst.
 - Im Beispiel der Zwei-Durchschnitt-Regel ist die Testrendite von 15 Prozent eine unverzerrte Schätzung, solange der Testsatz nur einmal benutzt wird; sobald weitere Komplexitätsstufen denselben Testsatz erneut besuchen, ist die spätere Testleistung, etwa 20 Prozent der Vier-Parameter-Regel, nicht mehr unverzerrt.
+- Im Sonnenfleckenproblem werden die jüngsten 250 Monate der Aktivität zensiert, ungefähr die letzten zwei Zyklen. Die davor genutzten Daten nennt der Text In-Sample-Daten.
+- Mit diesen In-Sample-Daten sollen Zeitpunkt und Intensität der Sonnenfleckenaktivität bis zur Gegenwart prognostiziert werden. Das sind die Out-of-Sample-Daten von vor 250 Monaten bis heute.
+- Die Vorhersage ist auf den nächsten Monat einzuengen.
+- Die Historie wird in zwei Teile geteilt. Der jüngere Teil wird für den Out-of-Sample-Test zurückgehalten. Parameter und qualitative Entscheidungen werden auf dem älteren Teil, dem Trainingsset, optimiert. Das fertige Modell wird auf dem jüngeren Teil, dem Testset, geprüft.
+- Die beiden Teile sollen ungefähr gleich groß sein. Reichen die Trainingsdaten nicht, soll das Testset mindestens ein Drittel so groß sein wie das Trainingsset. Die Mindestgröße des Trainingssets folgt aus der Faustregel, 252 Datenpunkte je freiem Parameter.
+- Eine strengere und rechenintensivere Form optimiert die Parameter gleitend. Sie passen sich fortlaufend an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
+- Paper Trading, das Modell auf tatsächlich ungesehenen Daten, ist der ultimative Out-of-Sample-Test und der verlässlichste Weg außer dem echten Handel. Es deckt oft Look-ahead-Fehler und operative Fragen auf. Die Ausführung steht in Kapitel 5.
+- In den meisten Finanzanwendungen wird die Faktenmenge in einander ausschließende Trainings- und Testteilmengen getrennt.
+- Haben zwei Fakten exakt dieselben Ein- und Ausgabewerte, wird nur eines in die Faktenmenge aufgenommen.
+- Im Lernmodus ändert das Netz seine innere Darstellung anhand der Trainingsmenge über Gewichtsänderungen. Im Recall-Modus verarbeitet es Eingaben der Testmenge und erzeugt mit der zuvor gelernten Darstellung die zugehörigen Ausgaben.
+- Die relative Leistung verschiedener trainierter Netze auf der Testmenge entscheidet, welches Netz in die endgültige Anwendung kommt.
+- Um Übertraining zu vermeiden, wird das Training in festgelegten Abständen angehalten und das Netz im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien bewertet. Danach läuft das Training von der Haltestelle weiter, bis die Testleistung sich zu verschlechtern beginnt. Alle Zwischenergebnisse, die die Fehlerkriterien erfüllt haben, werden weiter bewertet.
+- Die Validierung an Out-of-Sample-Daten prüft die Performance mit unverarbeiteten Daten.
+- Sie folgt auf den Test an historischen In-Sample-Daten und auf die Optimierung, die Parameter mit besserer und mit schlechterer Performance trennt.
+- Danach wird das endgültige Modell erstellt und zunächst im Demomodus, dann live eingesetzt.
 
 ## Voraussetzungen
 
@@ -202,6 +254,17 @@ aktualisiert: 2026-11-05
 - Out-of-Sample-Tests sind der letzte allgemeine Aspekt der Strategieentwicklung, der nicht übersehen werden darf.
 - Wer für den Out-of-Sample-Test neu optimiert, betrügt nur sich selbst und wird im realen Handel enttäuscht.
 - Sind die Out-of-Sample-Ergebnisse zufriedenstellend, ist die Strategie robust und kann mit größerem Vertrauen gehandelt werden.
+- Der Vergleich der Prognose mit den tatsächlichen Daten soll MAE, RMSE und MAPE der Vorhersagen liefern.
+- Prognosen ausgewählter SCI-Kennzahlen vom 31. Dezember 2013 bis zum 31. Dezember 2018, darunter auch der Aktienkurs, dürfen an Abschlussdaten geprüft werden, die später verfügbar geworden sind.
+- Idealerweise ist der optimale Satz des ersten Abschnitts auch im zweiten optimal. Das ist selten. Die Performance auf dem zweiten Teil soll wenigstens vernünftig sein. Sonst steckt Data-Snooping-Bias im Modell, und ein Gegenmittel ist, es zu vereinfachen und Parameter zu streichen.
+- Bedingungen werden gestrichen, solange das Testset nicht wesentlich schlechter wird, auch wenn das Training leidet. Bedingungen oder Parameter dürfen nicht hinzugefügt und Werte nicht so geändert werden, dass das Testset besser wird. Dann wäre das Testset als Trainingsset benutzt, und der Bias kann zurückkehren.
+- Kleine Variationen der verbliebenen Parameter und Bedingungen dürfen die Out-of-Sample-Performance nicht drastisch ändern. Danach kann das Kapital über verschiedene Parameterwerte verteilt werden.
+- Jede Änderung, die das Training verbessert, muss auch das Testset verbessern.
+- Wird eine veröffentlichte Strategie nur nachgerechnet und werden ihre Parameter auf der Spanne zwischen Veröffentlichung und eigenem Test nicht optimiert, ist diese Spanne ein echtes Out-of-Sample und so gut wie Paper Trading.
+- Der durchschnittliche Fehler ist die Differenz zwischen der tatsächlichen Statistik, etwa einem Wert des gleitenden Durchschnitts, und der Netzausgabe, über alle Fakten der Testmenge summiert und durch die Zahl der Fakten geteilt.
+- Weitere Fehlermaße sind der durchschnittliche absolute Fehler, die Summe der Fehlerquadrate und der Root-Mean-Squared-Fehler.
+- Die Gewichte werden typischerweise mit kleinen Zufallswerten initialisiert. Stehen am Anfang alle Gewichte auf demselben Wert, lernt das Netz möglicherweise nie, weil die Fehleränderungen proportional zu den Gewichtswerten sind.
+- Nach der Modellwahl wird regelmäßig neu trainiert. Laufende Forschung ändert Eingaben, Ausgaben, Architektur und den Test- und Trainingsprozess, um Leistung und Vorhersagegenauigkeit zu verbessern.
 
 ## Risiken und Grenzen
 
@@ -220,6 +283,7 @@ aktualisiert: 2026-11-05
 - Die Aufteilung zwischen In-Sample und Out-of-Sample ist willkürlich, keine Theorie nennt den Anteil für Training und Test, die Ergebnisse können auf diese Wahl sehr empfindlich reagieren, und oft ist es ein Bauchentscheid.
 - Die Verschlechterung der künftigen Performance gegenüber dem Backtest ist im Data Mining eine Tatsache: sie liegt aller Wahrscheinlichkeit nach unter der gebacktesteten Performance.
 - Das Absinken der Leistung im Testset ist das Signal, dass die Grenze zwischen Underfitting und Overfitting überschritten wurde und zusätzliche Komplexität begonnen hat, das Rauschen der Trainingsdaten anzupassen.
+- Übertraining zeigt sich als gute Leistung auf der Trainingsmenge und schlechte Leistung auf einer Out-of-Sample-Testmenge und später im echten Handel.
 
 ## Beispiele
 
@@ -238,6 +302,8 @@ aktualisiert: 2026-11-05
 - Die 2×2-Tabelle des 8–4–1-Netzes über 24 Monate lautet 12 und 2 in der Zeile prognostiziertes Aufwärts sowie 8 und 2 in der Zeile prognostiziertes Abwärts; χ² = 0,137 mit p = 0,71.
 - Das Netz trifft Aufwärtsbewegungen gut und Abwärtsbewegungen schlecht und schlägt einen Random Walk mit gleichen Wahrscheinlichkeiten für Auf und Ab nicht signifikant.
 - Ab dem Ursprung 1968.II liegt der relative Fünf-Schritt-MSE des TAR-Modells der Arbeitslosenquote im Gesamtvergleich bei 1,03 und der des Markov-Switching-Modells bei 1,61, der MSE des linearen Benchmarks bei 1,54.
+- Im GLD-GDX-Beispiel sind die ersten 252 gemeinsamen Tage das Trainingsset, der Rest das Testset. Hedge Ratio, Mittel und Standardabweichung des Spreads kommen nur aus dem Training. Mit Einstieg bei 2 und Ausstieg bei 1 Standardabweichung liegt die Sharpe Ratio bei etwa 2,3 im Training und etwa 1,5 im Test.
+- Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen heben sie auf etwa 2,9 und etwa 2,1. Oft senkt eine Optimierung auf dem Training das Testset. Dann wird ein Satz mit guter Performance auf beiden Mengen gewählt, nicht unbedingt der beste auf dem Training.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -282,5 +348,19 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 267–286 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-015-p267-p286|S. 267–286]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 286–305 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-016-p286-p305|S. 286–305]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Financial Statement Analysis and Security Valuation 5e -- Stephen H_ Penman, Professor -- 5_ ed, New York, NY, 2012 -- McGraw-Hill School Education -- isbn13 9780071326407 -- 1bc02ca6faf08795dfa9eb150972f92a -- Anna.pdf, S. 704–723 → [[Trading/Pilot/blocks/financial-statement-analysis-and-security-valuation-5e-stephen-h/financial-statement-analysis-and-security-valuation-5e-stephen-h-block-038-p704-p723|S. 704–723]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 210–229 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-012-p210-p229|S. 210–229]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 101–116 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-008-p101-p116|S. 101–116]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

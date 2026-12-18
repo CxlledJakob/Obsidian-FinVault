@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Volatilitätsregime
@@ -50,6 +50,55 @@ aktualisiert: 2026-11-05
 - Im GE-Beispiel von 1926 bis 1999 erscheinen die Differenzen der Posterior-Mittel der Volatilitätsparameter zwischen den Zuständen unsignifikant, die Posterior-Verteilungen zeigen aber unterschiedliche Merkmale.
 - Der Persistenzparameter αi1 + αi2 von Zustand 1 erreicht häufig die Grenze 1,0, der von Zustand 2 nicht; die erwarteten Dauern der beiden Volatilitätszustände liegen bei etwa 11 und 9 Monaten.
 - Das einfache GARCH-M erzeugt eine glattere Volatilitätsreihe mit niedrigeren geschätzten Volatilitäten als das zweistufige Markov-Switching-GARCH-M; beide Reihen folgen dem Muster der quadrierten Logrenditen.
+- Die Zweipunkt-Normalmischung kann zwei Volatilitätsregime definieren: ein gewöhnliches Regime, das die meiste Zeit gilt, und ein Stressregime mit kleiner Wahrscheinlichkeit 1 − p, indem k2 groß gegen k1 und p groß gewählt wird.
+- Bedingt auf die Mischvariable W = w ist die Kovarianzmatrix wΣ. Ein großer Wert von W hebt also die Varianzen aller Komponenten gemeinsam.
+- W lässt sich als Schock aus neuer Information lesen, der die Volatilitäten aller Aktien trifft. Die Idee trägt von zwei auf k Punkte.
+- Ein häufig bemerkter Zug der Entwicklung ist der Rückgang der Marktvolatilität. Zum großen Teil haben die Algorithmen sie aufgezehrt.
+- Computerprogramme verwalten über 60 Prozent der US-Aktiengeschäfte untereinander.
+- In der Rede über niedrige Volatilität stehen zwei Themen: die Klage über fehlende animal spirits im Sinne von Keynes, während asiatische Riesen sich regen, und die Furcht, Anleger hätten die Risiken von Anlageentscheidungen vergessen und träfen unratsame Entscheidungen mit negativen Folgen in naher Zukunft.
+- Der Widerspruch der beiden Bilder lässt sich auflösen: allein an der NYSE wechseln täglich anderthalb Milliarden Aktien den Besitzer, der Geist ist also rege, nur mit weniger äußerem Lärm, weil Algorithmen keine Emotionen haben.
+- Es gibt reichlich innovatives Risiko, aber die nach historischen Maßstäben niedrige, von Handelstechnologien erzeugte Volatilität ist von vielen Marktteilnehmern noch nicht richtig verinnerlicht.
+- Wer die gegenwärtigen Volatilitätsniveaus so liest, wie die historische Erfahrung es gewohnt war, wird unausweichlich zu übermäßigem Risiko genommen.
+- Niedrige Volatilität hatte, wie Dezimalisierung und Wettbewerb, ihren Moment, hat aber weder einzeln noch in der Kombination den Schlag geführt, der die Preisdynamik grundlegend so verändert hätte, dass das Potenzial der Reversion von Intraday bis zu einem Monat und mehr drastisch schwindet.
+- Ab Anfang 2002 wurde der Rückgang der Marktvolatilität als die Erklärung für die fehlende Statistical-Arbitrage-Performance eingezogen und rasch zur einzigen großen Idee.
+- Das Kapitel stellt dieser einen großen Idee viele kleine Ideen entgegen.
+- Gefragt wurde, ob eine angezogene Marktvolatilität nicht gut für Statistical Arbitrage sein solle.
+- Entscheidend für Spread-Wetten ist die Volatilität zwischen den Aktien; sie ist durch die Marktvolatilität beschränkt, aber keine einfache Funktion von ihr und bewegt sich oft entgegengesetzt.
+- Im dritten Quartal 2003 fiel die Volatilität zwischen den Aktien auf ein Rekordtief, während die Marktvolatilität stieg; der Rückgang setzte sich durch 2004 fort.
+- Abbildung 9.1 zeigt die durchschnittliche lokale paarweise Volatilität innerhalb der Branchen des S&P 500.
+- Das Niveau hängt nicht einfach mit der Profitabilität zusammen; nur ein kleiner Teil der gesamten Volatilität wird systematisch ausgebeutet.
+- Große Niveauänderungen wirken nur klein auf die Höhe der Rendite, außer bei extrem niedrigen Niveaus wie 2004 und außer bei ausgefeilteren Modellen, die mehr der rohen Volatilität einfangen; stärker wirken sie auf die Schwankung der Rendite.
+- Beide Beziehungen zeigen die gegensätzlichen Bedingungen und die Strategieperformance im ersten und dritten Quartal 2003.
+- Manche greifen nach Volatilität als bequemem Anker für den Treiber der Statistical-Arbitrage-Gelegenheiten, und teilweise mag das zutreffen.
+- Im dritten Quartal 2003 fiel die Volatilität zwischen den Aktien auf ein Rekordtief und verhinderte zum ersten Mal in diesem Jahr eine durchgehende Profitabilität.
+- Im ersten Quartal 2003 lag diese Volatilität 20 Prozent höher, und die Performance war ganz negativ.
+- Im September 2003 lag sie auf einem Rekordtief, die Reversionsgelegenheiten waren reich, und die Strategien machten in zwei Wochen 1 Prozent ungehebelte Rendite.
+- Seit 2004 ist die Volatilität nicht gestiegen, sondern weiter auf Rekordtiefs gefallen.
+- Auf eine Rückkehr zu historischen Volatilitätsniveaus zu wetten, wäre töricht wegen VWAP, Participation und der Handelswerkzeuge aus Kapitel 10.
+- Bei sehr niedrigen Zinsen sinkt die Volatilität zwischen ähnlichen Aktien, weil die Bewertungen angeglichen und diskriminierende Faktoren entkräftet werden.
+- Der März 2003 war eine Phase, in der die meisten Aktien eng im Gleichklang liefen, ausgelöst durch globale Sicherheitsorgen.
+- Die Sommerflaute der Volatilität zwischen den Aktien 2003 war niedriger als zuvor gesehen, teils wegen des niedrigen Niveaus vor dem Sommer und teils weil die Menschen eine Pause brauchten.
+- Außerordentlich niedrige Volatilität mit hohen Korrelationen begrenzt die Reversion, und die Volatilität bleibt durch ausgefeilte Handelswerkzeuge beschränkt.
+- Nur ein kleiner Teil der gesamten Volatilität wird systematisch ausgebeutet; große Niveauänderungen wirken klein auf die Renditehöhe, außer bei Extremtiefs wie 2004, und größer auf die Schwankung der Rendite.
+- Seit Anfang 2004, als der Katastrophenprozess der bessere Beschreiber lokaler Preis- und Spreadbewegungen wurde, ist das allgemeine Niveau der Markt- und Spreadvolatilität historisch niedrig.
+- Langsame Volatilitätsanstiege werden automatisch verarbeitet und fließen in die dynamische Neukalibrierung der Modelle; das ist gewöhnliche Entwicklungsdynamik.
+- Ein Anstieg der Volatilität von ausreichender Größe in einem kurzen Intervall liegt außerhalb der Kapazität der automatischen Modellanpassung und ist ein Risikoszenario.
+- Für einen Volatilitätsspike fehlt jede empirische Führung; eine Umskalierung der lokalen Katastrophenbewegungen ist möglich, ebenso ein anderes Ergebnis.
+- Ein Argument besagt, dass erhöhte Volatilität die Katastrophen überdeckt, die Online-Identifikation und -Ausnutzung versenkt und den Popcorn-Prozess zurückbringt.
+- Wird höhere Volatilität erwartet, werden die Pops des Popcorn-Prozesses in der Größe größer erwartet.
+- Bei wahrgenommenem erhöhtem allgemeinem Risiko, gezeigt durch gestiegene tatsächliche oder erwartete Volatilität, wird die Hurdle-Mindestrendite angehoben.
+- Was einen Volatilitätsspike verursachen würde, sind am Ende Menschen; Algorithmen sind Werkzeuge, und die Überlegung liegt weitgehend im Bereich der Spekulation.
+- Die Kurzfristvolatilität kann sich innerhalb weniger Monate halbieren. Im S&P-E-Mini fiel die mediane 30-Minuten-Spanne von 0,60 Prozent im Januar 2008 bei hohem VIX auf 0,28 Prozent im Mai bei niedrigerem VIX.
+- Jede unveränderliche Regelmenge für Stops, Ziele und Positionsgröße erzeugt beim Wechsel des Volatilitätsregimes stark unterschiedliche Ergebnisse. Die Änderungen der Marktvolatilität erzeugen emotionale Volatilität, weil Risiko und Belohnung jedes Trades sich bedeutsam ändern.
+- Hohe zu niedriger Volatilität frustriert aggressive Trader. Niedrige zu hoher Volatilität bedroht risikoaverse Trader.
+- Dieselbe Verschiebung entsteht beim Wechsel des Marktes, etwa vom S&P 500 zum Öl, oder von Aktie zu Aktie mit anderem Volatilitätsmuster.
+- Reicht die Handelserfahrung nicht über eine Vielfalt von Marktzyklen und Bedingungen, ist das Handelsgeschäft schlecht vorbereitet, Verschiebungen von Volatilität und Trend zu überstehen.
+- Die Niveaus von Volatilität und Risiko in den Märkten ändern sich, und Edges verschwinden; eine dokumentierte Methode, die in allen Märkten erfolgreich ist, hat Steenbarger nicht gesehen.
+- Nach einem eigenen Schnitt war Steenbarger am profitabelsten in Märkten mittlerer Volatilität, gekennzeichnet durch den VIX zum Zeitpunkt des Einstiegs.
+- Bei relativ niedriger oder sehr hoher Volatilität waren seine Renditen deutlich reduziert.
+- Dieses Muster sagte ihm, wann und wo Risiko zu nehmen ist.
+- Trader performen häufig in manchen Marktumfeldern besser als in anderen.
+- Steenbarger taggte jeden Trade danach, ob er in einem aufwärts trendenden, einem abwärts trendenden oder einem nicht trendenden Markt platziert wurde, bei seinem kurzfristigen Handel einfach danach, wie die laufende Session relativ zur vorherigen handelte.
 
 ## Funktionsweise
 
@@ -59,20 +108,27 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Carstens' erstes Prognosetool zeigt, wie der Renditepfad mit Änderungen der Volatilität variiert und wie viel Drawdown zu einem Volatilitätsniveau gehört; die Verschiebung kann vom Markt kommen oder davon, dass in jedem Trade mehr Risiko genommen wird.
 
 ## Regeln und Kriterien
 
 - Lineare Regression und Johansen-Test dürfen nicht auf der Mischung beider Regime geschätzt werden.
 - Die Regression wird nur auf den ersten 500 Tagen nach August 2008 geschätzt.
+- Die letzten 20 Tage liefern Median und Streuung der Hoch-Tief-Spannen über die eigenen Halteperioden und damit das aktuelle Regime, gegen das der laufende Tag verglichen wird.
+- Regeln werden ausdrücklich für verschiedene Volatilitätsumgebungen aufgestellt. Wird die Stimmung dunkel und frustriert, wird geprüft, ob ein Volatilitätswechsel die emotionale Verschiebung erklärt.
+- Das durchschnittliche Volumen zu jedem Tageszeitpunkt unterscheidet langsame, niedrigvolatile Tage von geschäftigen, höhervolatilen, und ein Anstieg über den Durchschnitt markiert Ausbrüche, bei denen große Teilnehmer den Wert neu bewerten.
 
 ## Risiken und Grenzen
 
+- In langen Phasen niedriger Volatilität soll der Trader noch vorsichtiger sein. Wirken die letzten 500 Handelstage zahm, rund zwei Jahre bei etwa 252 Handelstagen im Jahr, unterschätzt der Blick auf die schlechtesten Tage den möglichen Verlust.
+- Dann werden extreme historische Tage herangezogen, etwa der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA, weil diese Verluste im gewöhnlichen VaR und im Stresstest der ruhigen Phase fehlen können.
 
 ## Beispiele
 
 - Die Posterior-Mittel lauten in Zustand 1 α10 = 2,070, α11 = 0,844 und α12 = 0,033, in Zustand 2 α20 = 2,740, α21 = 0,869 und α22 = 0,068.
 - Die Differenzen der Posterior-Mittel sind α20 − α10 = 0,670 bei Standardfehler 1,608, α21 − α11 = 0,026 bei 0,050 und α22 − α12 = −0,064 bei 0,043.
 - Für die monatlichen S&P-500-Logrenditen von 1962 bis 2004 liegen die geschätzten Volatilitätsreihen des stochastischen Volatilitätsmodells mit und ohne Leverage-Effekt sehr nah beieinander.
+- Im August 2011 fiel der Aktienmarkt stark, Risk-on-Assets liefen schlecht und der Dollar begann zu steigen. Die Volatilität war sehr hakelig und schwer zu lesen, am Aktienmarkt, im Devisenmarkt und am Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -89,5 +145,13 @@ aktualisiert: 2026-11-05
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 138–143 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-010-p138-p143|S. 138–143]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-016-p286-p305|S. 286–305]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-003-p039-p058|S. 39–58]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 77–96 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-005-p077-p096|S. 77–96]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-002-p020-p039|S. 20–39]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-011-p191-p210|S. 191–210]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
 
 ## Verwandte Themen

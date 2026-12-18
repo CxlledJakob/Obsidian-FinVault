@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Hindsight Bias
@@ -63,6 +63,8 @@ aktualisiert: 2026-11-05
 - Graham hält es für möglich, dass einzelne Aktien insgesamt mehr wert sind als früher, aber nicht dafür, dass sie so viel mehr wert sind, dass vergangene Niveaus und Verhaltensmuster verworfen werden können.
 - Graham: Kaum lässt sich sagen, dass die vergangenen sechs Jahre irgendetwas über Spekulation gelehrt haben, das nicht schon vorher bekannt war.
 - Ob ein Bullen- oder ein Bärenmarkt vorliegt, lässt sich erst im Rückblick feststellen.
+- Nach dem Zwangsverkauf dreht der Markt oft in die erwartete Richtung, und der Verlierer meint im Nachhinein, eine weitere Woche hätte ein Vermögen gebracht statt des Verlusts.
+- Dieselbe verspätete Wende gilt ihm als Bestätigung seiner Methode, und daraus entsteht die Fantasie, ein größeres Konto hätte erlaubt, länger im Markt zu bleiben und zu gewinnen, obwohl er bereits ausgestoppt war.
 
 ## Funktionsweise
 
@@ -89,6 +91,7 @@ aktualisiert: 2026-11-05
 - Die Prognose, der Markt steige vom aktuellen Niveau 20 Prozent, bevor er 20 Prozent fällt, ist falsch, sobald der Markt zuerst 20 Prozent fällt.
 - Eine falsifizierbare Form lautet, der Markt stehe in sechs Monaten höher und falle innerhalb dieser Frist nicht mehr als 20 Prozent unter das aktuelle Niveau.
 - Ein Kaufsignal, das bis zum Verkaufssignal gehalten wird, hat als Bewertung den Gewinn oder Verlust vom Datum des Kaufs bis zum Datum des Verkaufssignals.
+- Die Vorbewertung im Trading Journal hält die Gründe des Trades und die ursprüngliche Prognosebegründung fest, ausdrücklich ohne den Einfluss des Hindsight und ohne das Ergebnis des Trades.
 
 ## Risiken und Grenzen
 
@@ -151,5 +154,7 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 305–324 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-017-p305-p324|S. 305–324]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 514–533 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-028-p514-p533|S. 514–533]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 533–552 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-029-p533-p552|S. 533–552]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
 
 ## Verwandte Themen

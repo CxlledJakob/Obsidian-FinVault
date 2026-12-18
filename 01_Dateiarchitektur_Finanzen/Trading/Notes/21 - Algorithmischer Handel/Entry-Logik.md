@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Entry-Logik
@@ -22,6 +22,9 @@ aktualisiert: 2026-11-05
 - Eine Short-Position bedeutet, das Wertpapier verkauft zu haben, ohne es zu besitzen, mit der Pflicht, es später zurückzukaufen. Der Inhaber gewinnt durch einen späteren Kursrückgang, weil der Rückkauf unter dem Verkaufspreis liegt.
 - Neutral bezeichnet den Fall, dass der Anleger keine Position im Markt hält.
 - Es gibt genau zwei Einstiegsstrategien, den Trailing-One-Bar-Entry und den Swing Entry. Beide verlangen, dass der Markt sich vor dem Einstieg in die erwartete Richtung bewegt.
+- Ein Setup ist der Teil des Handelssystems, in dem bestimmte Kriterien vorliegen müssen, bevor man einen Einstieg sucht.
+- Stalking ist das Sich-bereit-Machen auf eine Position und eine der zehn Aufgaben des Tradings in Tharps Modell.
+- Trading heißt, long oder short eine Position zu eröffnen, mit der Erwartung, sie mit erheblichem Gewinn zu schließen oder die Verluste kurz abzuschneiden, wenn der Trade nicht aufgeht.
 
 ## Kernaussagen
 
@@ -54,6 +57,72 @@ aktualisiert: 2026-11-05
 - Der Ratio Trade tritt dem Bid nur bei, wenn die ursprüngliche Bid-Size viel größer ist als die Ask-Size.
 - Beim Ticking liegt die Kauforder auf dem Best Bid plus einem Tick, sofern der Spread größer als zwei Ticks ist.
 - Stop Hunting legt große Verkaufsorders, wenn der Preis nah genug an einer Unterstützung ist, um den nächsten Tick nach unten zu treiben.
+- Innerhalb des Handelstags zeigen die Kursmuster Momentum und nicht Reversion; Reversion innerhalb des Tages tritt spasmodisch auf, ist schwer vorherzusagen, und Umkehr beschreibt die Dynamik treffender.
+- Die Ausbeutung der großen Intraday-Hochfrequenz-Gelegenheit braucht andere Modelle als den traditionellen Mean-Reversion-Typ.
+- Eine Wette wird erst eingegangen, wenn die vom Manager festgelegte Mindestrendite, die Hurdle, erfüllt ist, damit keine Ansammlung von Wetten entsteht, die in der Summe probabilistisch sichere Verlierer sind.
+- Bei wahrgenommenem erhöhtem allgemeinem Risiko, typischerweise durch gestiegene tatsächliche oder erwartete Volatilität, wird die Hurdle angehoben, um Reversionswetten nicht früh einzugehen, solange die Divergenz noch stark ist, und so Anfangsverluste zu vermeiden und die Rendite zu erhöhen.
+- Das Anheben der Hurdle ist eine breite Maßnahme, wenn die Sorge einer allgemeinen Zunahme der Variation gilt, die nicht auf bestimmte Marktsektoren oder Aktien fokussiert ist; sie lässt sich auf bestimmte Sektoren oder andere Aktiengruppen richten, wenn dazu Anlass besteht.
+- Wird beim Popcorn-Prozess höhere Volatilität erwartet, werden größere Pops erwartet, und das Warten auf größere Pops ist sinnvoll.
+- Bei Katastrophenbewegungen ist längeres Warten in einem lokalen Trend ein Dauerkriterium statt eines Kriteriums der erwarteten Rendite.
+- Länger auf einen größeren Aufbau zu warten bedeutet weniger Gelegenheiten, und die katastrophische Reaktion bleibt unverändert, weil sie auf ein altes, nicht wirklich relevantes Benchmark-Niveau zielt statt auf das Mittel.
+- Online müssen Handelsentscheidungen getroffen werden, bevor spätere Daten eine Katastrophenbewegung bestätigen können; in Vergangenheitsdaten darf diese Bestätigung der Klassifikation vorausgehen.
+- Ein System, das ein Kaufsignal gibt und kein gegenläufiges Verkaufssystem hat, ist nicht präzise entworfen.
+- Gut entworfene mechanische Systeme lassen den Händler an jeder lohnenden Bewegung teilnehmen.
+- Jedes Signal eines bewährten Systems ist ohne Frage zu befolgen.
+- Ein Verlusttrade kann als bezahlte Information gelesen werden, dass der Markt bei anhaltendem Verkauf die Overnight-Tiefs testet, und diese Lesart führte im Beispiel zum nächsten Trade.
+- Bauchhinweise aus jahrelangem implizitem Lernen, etwa zu Volumen und Intraday-Stimmung, beruhen nicht auf Hoffnung oder Angst, und die Performance leidet, wenn sie übergangen werden.
+- Eine Sieg-Wette zahlt nur bei Platz 1, eine Place-Wette bei Platz 1 oder 2 und eine Show-Wette bei Platz 1, 2 oder 3; alle Wetten haben begrenzte Haftung.
+- Technische Systeme nutzen nur die aktuellen Wettbeträge und setzen auf Overlays mit positivem Erwartungswert; fundamentale Systeme nutzen Vergangenheitsdaten aus Racing Forms und setzen, wenn die Gewinnwahrscheinlichkeit die Quote weit genug übersteigt, um den Track Take zu decken.
+- Die operative Näherung setzt nur auf das Pferd i*, das (Wi/W) geteilt durch (Pi/P) maximiert, zum Place, und auf j*, das (Wj/W) geteilt durch (Sj/S) maximiert, zum Show; oft ist i* gleich j*, und beides ist an der Totalisatortafel ablesbar.
+- Die Einsätze gehen gewöhnlich auf Favoriten und fast immer auf die Pferde mit dem höchsten Verhältnis aus theoretischer Gewinnwahrscheinlichkeit und take-unbereinigter Place- oder Show-Quote.
+- Die meisten Einsätze gehen auf Show, und es wird etwa einmal am Tag gesetzt.
+- Nebenrechnungen reduzieren die möglichen Wetten eines Rennens gewöhnlich auf drei oder weniger.
+- In Exhibition Park wurden nur Pferde mit erwarteter Rendite mindestens 1,20 erwogen, in Santa Anita ab 1,16, weil die größeren Pools die Gewinnwahrscheinlichkeiten genauer schätzen.
+- Ein Pferd lässt sich shorten, indem Tickets auf alle anderen Pferde des Rennens gekauft werden; das Ergebnis ist vollkommen negativ korreliert zur normalen Wette auf dieses Pferd.
+- Das ideale Vorgehen prüft für jedes Pferd den erwarteten Place- und Show-Ertrag und setzt im nichtlinearen Programm alle unerwünschten Einsätze auf null.
+- Die Verhältnisse (Wi/W) geteilt durch (Pi/P) und (Wj/W) geteilt durch (Sj/S) messen einfach die Ineffizienz der Place- beziehungsweise Show-Wette.
+- Ritter setzt auf i*, wenn (Pi*/P) geteilt durch (Wi*/W) höchstens 0,7 ist, und auf j* bei derselben Schwelle für Show; die Gleichungen (7) und (9) entsprechen den engeren Schwellen 0,6373 und 0,5912 und liefern etwa ein Drittel so viele Wetten.
+- Eine Coupled Entry gewinnt, platziert oder zeigt, sobald eines ihrer Pferde dies tut; kommen zwei Pferde der Entry als Erste und Zweite ins Ziel, geht der gesamte Place-Pool an ihre Place-Scheine, und sind zwei der drei Geldplätze die Entry, gehen typischerweise zwei Drittel des Show-Pools an sie.
+- Die Entry wird als ein Pferd mit Gewinnwahrscheinlichkeit W1/W behandelt; die Aufteilung in zwei Pferde ändert die geschätzte Place-Wahrscheinlichkeit nicht, erhöht aber den Erwartungswert, weil ein Einlauf der beiden Entry-Pferde den gesamten Place-Pool netto an diese Scheine zahlt.
+- Für die Korrektur wird angenommen, dass die beiden Pferde ungleiche Fähigkeit haben, mit zwei Dritteln und einem Drittel der Entry-Gewinnwahrscheinlichkeit.
+- Die Kopplungskorrektur ist gegen andere Gewichte ziemlich robust; im Extrem, wenn ein Pferd fast die ganze Wahrscheinlichkeit trägt, ist die Behandlung als einzelnes Pferd besser.
+- Der zusätzliche Nutzen von drei oder mehr Pferden in einer Entry über die Zweipferdekorrektur hinaus ist klein, und die Überschätzung des Erwartungswerts eines Einzelpferdes gegen eine Entry ist meist klein; beides bleibt unkorrigiert.
+- Das System in Ziemba und Hausch verlangt keinerlei Handicapping.
+- An schnellen Bahntagen ist der Sieg-Markt effizienter als bei langsamem, schlammigem, schwerem, nassem oder rutschigem Boden.
+- In England gibt es Win- und Place-Wetten; Place bedeutet im Geld, und die Zahl der platzierten Pferde hängt von den Startern ab: bei höchstens vier Startern nur der Sieger, bei fünf bis sieben Sieger und Zweiter, bei acht bis fünfzehn die ersten drei, bei sechzehn und mehr die ersten vier.
+- Die Place-Pools stehen nicht auf der Totalisatortafel; die aktuellen Place-Auszahlungen werden auf dem Bildschirm gezeigt, während Buchmacher einen Bruchteil der Sieg-Quote zahlen.
+- Die britische Place-Auszahlung hängt davon ab, wie viel auf dieses Pferd gesetzt ist, und nicht davon, wie viel auf die anderen Geldpferde gesetzt ist.
+- Die Mindestauszahlung ist 1 Pfund je 1 Pfund Einsatz; sie ist erreicht, sobald der Anteil eines Pferdes am Place-Pool gleich Qp geteilt durch m ist, mit m als Zahl der Geldplätze.
+- Bei acht bis fünfzehn Startern, Qp etwa 0,735 und m gleich 3 liegt dieser Punkt bei 24,5 Prozent des Place-Pools, weil 0,735 geteilt durch 3 gleich 0,245 ist; danach lohnt weiteres Setzen auf dieses Pferd nicht.
+- Bei zwei, drei oder vier Startern platziert nur der Sieger; eine Systemwette entsteht dort, wenn die Place-Quote geteilt durch die Sieg-Quote mindestens 1,44 ist, bei einer Sieg-Rückzahlung von 0,794 und einer Erwartungswertschwelle von 1,14, denn 1,14 geteilt durch 0,794 ist 1,44.
+- Der optimale Kelly-Einsatz ist (Wahrscheinlichkeit zu platzieren mal Place-Quote minus 1) geteilt durch (Place-Quote minus 1), als Anteil des Wettvermögens, unter der Annahme kleiner Einsätze.
+- Die meisten setzen Einstiegssignale mit einem vollständigen Handelssystem gleich. Das Kontrollgefühl entsteht, weil der Markt am Einstieg genau das tut, was man will. Danach tut der Markt, was er will, und Kontrolle bleibt nur über die Ausstiege.
+- Die meisten glauben, ein System zu haben, sobald irgendein Einstieg Geld bringt. Ein professionelles System hat bis zu zehn Komponenten, und das Einstiegssignal ist wahrscheinlich die unwichtigste. Trotzdem wollen die meisten nur den Einstieg.
+- Ein Besucher aus Australien beschrieb von jedem System nur die Einstiegstechnik. Tharp: mindestens ebenso viel Zeit gehöre auf Ausstiege und Positionsgröße.
+- Auf einer Konferenz zur technischen Analyse 1995 in Malaysia bekamen die Redner die höchsten Bewertungen, die vor allem über Einstiege sprachen. Ein Vortrag über die Komponenten eines Systems schnitt deutlich schlechter ab.
+- Ein Trader, der 1994 etwa 76 Prozent im Konto verdiente bei nur 10 Prozent Drawdown, stellte sechs bis acht Signale für Trendwechsel vor und erwähnte Ausstiege und Money Management nur auf Fragen. Er selbst handelte sie nicht, sondern ein Trendfolgesignal, weil das Publikum Einstiege hören wolle.
+- Tom Basso: Der Einstieg ist wahrscheinlich die unwichtigste Komponente. Er steigt ein, wenn der Trend wechselt. Genau dann ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten.
+- Die Frage, die der Durchschnitt am dringendsten will, ist, was er jetzt kaufen solle, um ein Vermögen zu machen. Die meisten lassen sich lieber sagen, was zu tun ist.
+- Wer öffentlich Rat gibt, gilt als Experte, unabhängig davon, wie genau oder ungenau der Rat ist. Broker, die im Radio und Fernsehen Einstiegspunkte vorlesen, ziehen Tausende an.
+- Trendfolger warten immer, bis der Trend zuerst dreht, und folgen ihm dann. Zeigt ein Abwärtsmarkt die Drehung nach oben, kauft der Trendfolger diesen Markt sofort.
+- Ohne einen Aufwärtstrend nach dem Kauf lässt sich nicht höher verkaufen, und der Trade wird ein Verlust. Wer zuerst verkauft, braucht danach einen Abwärtstrend, um tiefer zurückzukaufen.
+- Jeder Trendfolge-Indikator muss ein Kaufsignal geben, wenn der beobachtete Markt von abwärts nach aufwärts dreht. Es ist nur die Frage, wann. Bei einem großen Move kommt das Signal.
+- Die meisten Leute suchen einen Einstieg hoher Wahrscheinlichkeit ohne Konzept für den Ausstieg und ohne angemessene Positionsgröße. Das führt gewöhnlich zu einem negativen Erwartungswert. Wer die Rolle von Ausstieg und Positionsgröße versteht, kann mit einem Einstieg zufrieden sein, der nur 40 Prozent Gewinner liefert.
+- Tharp stimmt dem Anrufer zu, wenn ein System nur als Einstiegstechnik definiert wird. Eine Methode mit positivem Erwartungswert entsteht durch Stops und Ausstiege.
+- Wendepunkte geben in den meisten Fällen Information darüber, wann in den Markt eingestiegen wird. In manchen Fällen geben sie auch Gewinnziele und einen Hinweis, wann ausgestiegen wird.
+- In Kapitel 8 wird gezeigt, dass sich mit einem System Geld verdienen lässt, dessen Einstieg völlig zufällig ist. Gibt eine Vorhersagemethode eine besser als zufällige Erwartung, kann daraus ein Handelsvorteil werden.
+- Selbst wenn solche Ordnungskonzepte die Treffgenauigkeit nur um 1 Prozent erhöhen, lassen sie sich mit guten Ausstiegen und passender Positionsgröße profitabel handeln.
+- Das erwartete Zieldatum, mit der Zeitspanne, die man ihm zugesteht, dient als Filter für den Einstieg. Der Markt muss vor dem Einstieg zeigen, dass er den Move macht. Der Move selbst ist das Handelssignal.
+- Die Einstiegstechnik steuert die Zuverlässigkeit des Systems, also wie oft es Geld verdient.
+- Für die Bewertung eines Systems wiegt die Zuverlässigkeit deutlich weniger als der Erwartungswert. Die Zuverlässigkeit kann hoch sein, während der Erwartungswert negativ ist.
+- Der Einstieg wird für den Handel umso unbedeutender, je länger der Zeitrahmen wird.
+- Die meisten Einstiegstechniken sind kaum besser als ein Zufallseinstieg. Einige wenige erzeugen eine Systemzuverlässigkeit, die über dem liegt, was man von einem reinen Zufallseinstieg erwarten würde.
+- Die meisten Trendfolgesysteme verdienen ihr Geld mit wenigen guten Trades im Jahr. Ein Grund für ihre niedrige Zuverlässigkeit kann sein, dass gute Systeme auf Trades mit hohem R-Multiple aus sind.
+- Mit einem Zufallseinstieg lässt sich Geld verdienen. Wenige Einstiegstechniken zeigen eine Zuverlässigkeit, die deutlich besser ist als der Zufall, besonders über 20 Tage oder mehr.
+- Ein Einstieg mit einer Zuverlässigkeit über 50 Prozent ist viel leichter zu finden, wenn der Zeithorizont ein Tag oder weniger ist, etwa ein geplanter Ausstieg zur Eröffnung des nächsten Tages, als ein langfristig zuverlässiger Ausstieg.
+- Der Einstieg bekommt von den meisten mehr Aufmerksamkeit als jeder andere Systemteil. Diese Aufmerksamkeit sitzt oft an der falschen Stelle und geht auf Kosten der entscheidenden Systemteile. Verdient ist sie, wenn gutes Timing die Zuverlässigkeit hebt, ohne das Verhältnis von Gewinn zu Risiko zu ändern.
+- Prognose hat nach der Überzeugung des Autors nichts mit gutem Handel zu tun. Viele gute Prognostiker haben große Mühe, an den Märkten Geld zu verdienen.
+- Ein vollständiges System hat neben dem Einstiegssignal Setup-Bedingungen, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
 
 ## Funktionsweise
 
@@ -69,6 +138,24 @@ aktualisiert: 2026-11-05
 - Die Sinuswelle kreuzt unter null, wenn die Kosinuswelle im Tal ist, und über null, wenn sie am Gipfel ist; deshalb lassen sich Kauf- und Verkaufssignale aus den Nulldurchgängen der Sinuswelle bilden.
 - Eine Triggerlinie, die der Kosinuswelle um einen oder zwei Bars nachläuft, ist etwas konservativer, gibt aber einen Teil des mühsam reduzierten Lags zurück.
 - Einige Whipsaw-Trades lassen sich vermeiden, wenn die Nulldurchgänge der Sinuswelle nur dann als Einstieg gelten, wenn die Kosinuswelle sie durch Kreuzen mit sich selbst, um einen Bar verzögert, bestätigt.
+- Anhaltende Kursrückgänge veranlassen das Spread-Modell, neue Positionen aufzunehmen, die anschließend verlieren, wenn die Spreads unter fortgesetztem Verkauf weiter auseinanderlaufen.
+- Nach Ende des Verkaufs erholen sich manche Aktien unter anhaltendem Kaufdruck; für sie werden neue Spread-Positionen eröffnet, sobald der Kurs verlorenes Terrain zurückholt, und die verlierende Spread-Wette wird in der Gegenrichtung erneut gesetzt.
+- Hochfrequente Reversionsstrategien setzen viele Wetten auf kleine relative Bewegungen.
+- Die Wyckoff-Methode koppelt visuelle Schemata für Akkumulation und Distribution mit der Checkliste von neun Kauf- und neun Verkaufstests.
+- Preis, Volumen, Sentiment und Zeit sind konzeptionell unabhängig, lassen sich quantifizieren und addieren und sollen so stärkere und verlässlichere Kauf- oder Verkaufssignale liefern.
+- Ein wissenschaftlicher Grund unter dem Trade soll nach Pruden mehr Vertrauen beim Einstieg, beim Ausstieg und beim Folgen von Trends geben.
+- Die objektive Messung der Bedingungen, unter denen der Move entsteht, liefert zwei Systemteile: die Setup-Bedingungen und das Timing- oder Einstiegssignal.
+- Der Einstieg soll unabhängig von allen anderen Systemteilen getestet werden.
+- Bei einer Theorie perfekter Marktordnung, die Wendepunkte auf den Tag und manchmal auf die Stunde festlegt, ist das Setup der erwartete Zeitpunkt, und das Einstiegssignal ist eine Preisbestätigung, dass der Markt sich tatsächlich bewegt, zum Beispiel ein Volatility Breakout.
+- Setup-Bedingungen können Preis, Volumen, das Marktumfeld, Fundamentaldaten und Zeitbeziehungen sein. Ein beobachtetes Preismuster ist ein starker Anstieg, eine Basis und der Ausbruch aus dieser Basis.
+- Ed Seykota legt einen langfristigen Chart an die Wand und betrachtet ihn vom anderen Ende des Raums. Ist der Trend von dort offensichtlich, steigt er in Trendrichtung ein.
+- Tagesmuster wie Gaps, Spikes, Key-Reversal-Days, Thrust Days, Run Days, Inside Days und Wide-Ranging Days werden typischerweise als kurzfristige Signale genutzt.
+- Fortsetzungsmuster wie Dreiecke, Flaggen und Wimpel haben wenig Bedeutung, außer man steigt nach dem Ausbruch aus ihnen in Richtung des Haupttrends ein.
+- Top- und Bodenmuster umfassen Doppeltops und -böden, Kopf-Schulter, runde Tops und Böden, Dreiecke, Keile und Island Reversals und sind Einstiegssignale für Top- und Bodenpicker.
+- Kerzenmuster wie Doji, Hammer und Hanging Man sind schwer zu computerisieren und damit zu testen. Tests dieser Muster liefern nach dem Text keinen Beleg, dass sie die Zuverlässigkeit von Einstiegssignalen über 50 Prozent heben. Schwagers Buch zu technischer Analyse beschreibt sie mit vielen Chartbeispielen.
+- Ein Volatility Breakout steigt ein, wenn der Markt vom Open um einen festgelegten Betrag läuft, abgeleitet aus den vorherigen Tagesranges.
+- Mehr als das 1,5-Fache der Average True Range der letzten X Tage vom heutigen Open, aufwärts oder abwärts, ist das Beispiel für einen Volatility Breakout.
+- Turtle Soup ist eine geschützte Einstiegstechnik auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
 
 ## Voraussetzungen
 
@@ -79,6 +166,10 @@ aktualisiert: 2026-11-05
 ## Anwendung im Trading
 
 - Die Alternativhypothese für MA50 behauptet Vorhersagekraft und deshalb eine erwartete Rendite größer als null auf trendbereinigten Daten. Null ist die Rendite, die von einer Regel ohne Vorhersagekraft erwartet wird. Die Nullhypothese behauptet eine erwartete Rendite von null oder weniger.
+- Der Zeithorizont reicht von einer Portfolioumstellung etwa einmal im Quartal über Aktien- oder langfristige Futurepositionen von 1 bis 6 Monaten und Swingtrades von 1 bis 3 Tagen bis zum Daytrader, der drei bis zehn Trades am Tag macht und zum Schluss immer draußen ist.
+- Ein Swingtrader kann mehrere Trades am Tag machen, von denen keiner länger als ein oder zwei Tage läuft.
+- William O’Neil hat die Schritte zu den besten historischen Moves und ihrem gemeinsamen Konzept bereits ausgeführt. Die meisten Leute werden nach Tharps Einschätzung mit O’Neils CANSLIM-System in Bärenmärkten Mühe haben, Geld zu verdienen. Besser ist, sowohl an guten Aufwärts- als auch an guten Abwärtsbewegungen zu verdienen.
+- Trendfolge sucht ein Kriterium dafür, wann der Markt trendet, steigt in Trendrichtung ein und steigt aus, wenn der Trend vorbei ist oder das Signal sich als falsch erweist.
 
 ## Regeln und Kriterien
 
@@ -172,11 +263,178 @@ aktualisiert: 2026-11-05
 - Ein führendes Long-Signal entsteht, wenn eine Kosinuswelle über sich selbst, um ein oder zwei Bars verzögert, kreuzt; ein führendes Short-Signal, wenn sie darunter kreuzt.
 - Weniger konservativ ist ein Long-Signal, wenn die Sinuswelle unter null kreuzt, und ein Short-Signal, wenn sie über null kreuzt.
 - Swing-Einstiegssignale zeigen bei Always-in-the-Market-Strategien Positionsumkehrungen an.
+- Man bleibt im S&P 500, wenn seine Überschussrendite über Treasury Bills in den letzten 12 Monaten positiv ist.
+- Ist diese Überschussrendite negativ, wird der S&P 500 verlassen und der Barclays US Aggregate Bond Index gehalten, bis sie wieder positiv ist.
+- Relatives Momentum wählt monatlich die stärkere der beiden ACWI-Komponenten nach der relativen Performance der vorangegangenen 12 Monate.
+- GEM wählt zuerst den besseren von S&P 500 und ACWI ex-US über das letzte Jahr und investiert nur, wenn dieser Index die Treasury Bills geschlagen hat, sonst in Aggregate Bonds.
+- Die Entscheidung wird jeden Monat wiederholt.
+- Bei breiten Marktindizes wird der jüngste Monat nicht ausgelassen.
+- Der Large-Cap-S&P 500 wird verwendet, damit die US-Seite zur Art der Aktien im Nicht-US-Teil des ACWI passt; mit Russell 3000 oder MSCI US Broad Market Index sind die Ergebnisse nahezu identisch.
+- Die Regel, zu kaufen, wenn die Aktie innerhalb von 1 Prozent des Tagestiefs liegt, enthält Look-ahead Bias, weil das Tagestief erst zum Handelsschluss dieses Tages bekannt sein kann.
+- Signale werden aus gelaggten Daten berechnet: gleitende Durchschnitte, Hoch, Tief und auch Volumen nur bis zum Schluss der vorigen Handelsperiode. Das Laggen entfällt, wenn der Einstieg nur zum Ende der Periode erfolgt.
+- Ob zum Open oder zum Close eingestiegen wird und ob über Nacht gehalten wird, sind qualitative Entscheidungen. Wiederholtes Testen auf demselben Datensatz kann sie auf die historische Performance trimmen, ohne dass sie vorwärts optimal bleiben.
+- Einstiegsschwellen zählen zu den freien Parametern. Die Faustregel erlaubt höchstens fünf Parameter insgesamt, zusammen mit Ausstiegsschwellen, Haltedauer und Lookback.
+- Die Prämisse des Paarhandels lautet: ein Aktienpaar mit ähnlichem historischem Preisverhalten finden und bei Auseinanderlaufen der Preise auf die anschließende Konvergenz setzen.
+- Am Beispiel CAL und AMR, Tageskurse 2002 bis 2004, heißt das: die billigere Aktie kaufen und die teurere leerverkaufen, wenn der Spread weit ist, und die Positionen auflösen, wenn der Spread sich schließt.
+- Für einen Spread wie CAL gegen AMR, der von minus 2 bis 6 Dollar läuft, lautet die einfache Regel: die Spread-Wette eingehen, wenn der Spread 4 Dollar beträgt, und sie auflösen, wenn er 0 Dollar beträgt.
+- Die 4-Dollar-Regel erzeugt in den Kalenderjahren 2002 und 2003 genau einen Trade; das ist die Lage, die Tartaglia 1985 über Tausende von Aktienpaaren vorfand.
+- Regel 2, eine Variante des Turtle Trade, ersetzt das Auflösen bei 0 Dollar durch die Umkehr von Long und Short. Es wird stets eine Position gehalten, die darauf wartet, dass der Spread von einem tiefen Wert steigt oder von einem hohen fällt.
+- Regel 3 setzt einen zweiten Einstieg: eine weitere Wette auf die folgende Schrumpfung, wenn der Spread auf 6 Dollar steigt. Im ersten Quartal 2002 läuft der CAL-AMR-Spread über 6 Dollar, von 7 Dollar oben bis 1 Dollar unten.
+- Verdoppelte Wetten auf die Schrumpfung in den Jahren 2002 und 2003 steigern den Gewinn um 150 Prozent. Gegenüber Regel 2 ist der Zuwachs 2002 kleiner, weil die Umkehrwette unverändert bleibt; 2003 gab es keine Umkehrwette, die Position lief ins Jahr 2004.
+- 1985 variierten Spreads routinemäßig über eine noch weitere Spanne als in diesen Beispielen.
+- Sobald die Analyse über ein einziges Paar oder eine längere Historie eines Paares hinausgeht, stellt sich das Problem der Kalibrierung der Einstiegswerte.
+- Die Kalibrierung aus dem ersten CAL-AMR-Beispiel ist am Spread des Jahres 2000 unbrauchbar. Der Spread läuft über 20 Dollar, das Dreifache der Gelegenheit von Abbildung 2.1. Regel 3 würde zweimal eingehen, sobald der Spread im Januar 4 und 6 Dollar überschreitet, und bis Juli über 20 Dollar steigen; die Verluste stünden am Jahresende noch in den Büchern. Die Grundform der Regeln 1 bis 3 funktioniert, braucht aber eine andere Kalibrierung.
+- Automatisch werden Maximum und Minimum genommen. In Abbildung 2.1 sind das minus 2 und 7 Dollar. Mit einer Marge von 20 Prozent ergeben sich für Regel 1 Ein- und Ausstieg bei 5 und 0 Dollar, nicht genau die Augenwerte, aber operativ ähnliche und reichere Trades, und das Verfahren lässt sich auf beliebig viele Spreads wiederholen.
+- Für die Spanne von 3 bis 22 Dollar im zweiten Beispiel liefert die 20-Prozent-Marge Einstieg und Ausstieg bei 18 und 7 Dollar. Regel 1 mit dieser Kalibrierung ist im Jahr 2000 profitabel. Die Kalibrierung des ersten Beispiels, Einstieg bei 4 und 6 Dollar und Auflösung bei 0, erzeugt dort einen großen Mark-to-Market-Verlust.
+- Die Kalibrierung des CAL-AMR-Spreads von 2000 auf den Handel 2002 bis 2003 anzuwenden, ergibt keine Trades und versäumt damit wertvolle Gelegenheiten. In anderen Fällen würden mit einer auf veralteter Historie kalibrierten Regel sehr teure Wetten platziert.
+- Wie viel Preishistorie eine Regel braucht, ist fortlaufend entscheidend und nicht nur eine einmalige Entscheidung je Paar. Die Beispiele nutzen zwei Jahre und ein Jahr und sind nicht unrealistisch.
+- Praktischer Handel wendet stets die Vergangenheit auf die unbekannte Zukunft an, im Gegensatz zur einmaligen statischen Analyse, die die Regel auf dieselbe Historie anwendet, aus der sie abgeleitet wurde.
+- Über das Drei-Monats-Fenster ist die obere Grenze, den Spread shorten, das Maximum minus 20 Prozent der Spanne, und die untere Grenze, den Spread kaufen, das Minimum plus 20 Prozent der Spanne, also ein Fünftel der Spanne der letzten drei Monate.
+- Am Vierjahresspread 2000 bis 2003 von CAL-AMR mit diesem Drei-Monats-Rückblick sind die Grenzen zeitweise deutlich schlechter als die Augengrenzen, behalten aber gute Eigenschaften für die Trade-Erkennung. Sie sind Out-of-Sample-Projektionen, weil an jedem Tag nur öffentlich verfügbare Historie eingeht, und damit praktisch handelbar.
+- Die meisten Umsetzungen rechnen die Long- und Short-Grenzen als Abstände von der Mitte statt von den Extremen. Bollinger-Bänder sind das klassische Beispiel, weil die Mitte sich mit deutlich größerer Sicherheit projizieren lässt als die Extreme.
+- Regel 4: steigt der Spread weit genug über das Mittel, etwa k Standardabweichungen, wird der Spread verkauft; fällt er entsprechend, wird er gekauft. Aufgelöst wird, wenn der Spread zum Mittel zurückkehrt.
+- Früh wurden Aktien nach grober Branchenklasse gruppiert, und jedes Paar innerhalb der Gruppen war ein Kandidat.
+- Die Preise von AMR sind um die Sabre-Abspaltung am 16. März 2000 bereinigt. Ohne Bereinigung fiele der Schluss von 60 auf 30 Dollar über Nacht. Pole bereinigt rückwärts in der Zeit, sodass die jüngeren Preise erhalten bleiben; im Januar 2000 hätte man am tatsächlichen Vor-Abspaltungsniveau von etwa 60 Dollar gearbeitet. Die Richtung der Bereinigung ist Geschmack, muss aber konsistent sein.
+- Prognosen, deren Betrag unter den Handelskosten liegt, werden nicht gehandelt: es werden keine Wetten eingegangen, deren erwarteter Gewinn unter den Kosten des Spiels liegt.
+- Im Durchschnitt hat die so verworfene Menge eine erwartete Rendite unter den Handelskosten und die behaltene Menge eine erwartete Rendite darüber, auch wenn einzelne verworfene Trades sehr profitabel und einzelne behaltene Trades unter den Kosten enden können.
+- Liegt der Spread heute über dem erwarteten mittleren Spread, wird prognostiziert, dass er morgen kleiner ist als heute; liegt er darunter, wird prognostiziert, dass er morgen größer ist. Gewettet wird, sobald der heutige Spread zum Handelsschluss feststeht.
+- Regel 3 verdoppelt eine Spread-Wette, wenn der Spread hinreichend groß wird; die Regel stammt aus der Fehleranalyse der schon gesetzten Regeln 1 und 2.
+- Im Zwei-Aktien-Beispiel mit r1,t = mt plus ηt und r2,t = mt minus ηt wird Aktie 1 long und Aktie 2 short gesetzt, wenn η positiv ist, und umgekehrt, wenn η negativ ist, unabhängig vom Muster der Marktrendite.
+- Wetten, die von der Größe der prognostizierten defaktorisierten Rendite abhängen, und eine Risikooptimierung der gewählten Portfolios sollen das Verhältnis von Rendite zu Risiko verbessern.
+- Bricht die gemeinsame Struktur der Aktienrenditereihen zusammen, erfüllen die Aktien die Paarauswahlkriterien nicht mehr, und der Handel endet.
+- Bleibt die gemeinsame Struktur, wobei die Spreads um ein neues Niveau schwingen oder zum jüngeren historischen Niveau zurückkehren, werden die Aktien weiter ausgewählt und nach Ende der Störung wieder profitabel gehandelt.
+- Das Paarportfolio setzt Wetten auf Aktienpaare, die nach Branchenklasse, Kapitalisierung und Kurs-Gewinn-Verhältnis gematcht sind.
+- Für den Spread aus der Reihe des logarithmischen Kursverhältnisses wird ein Prognosemodell erster Ordnung als Dynamic Linear Model mit einem näherungsweise GARCH-artigen Varianzgesetz unterstellt.
+- Wetten werden gesetzt, wenn der Spread um 15 Prozent oder mehr, annualisiert, von seiner Prognose abweicht.
+- Alle signalisierten Wetten werden genommen.
+- Das Faktormodell zielt in der Optimierung zum Vergleich mit dem Paarmodell auf annualisierte 15 Prozent.
+- Die Positionen des Faktormodells werden täglich nach Prognosen und Faktorexposures neu gewichtet.
+- Statt eine Wette zu schließen, wenn das Modell 0 prognostiziert, wird ein Intervall um die 0 bestimmt und auf ein stark günstiges Ergebnis gewartet, das gemäß der Verteilung des Rauschens eintritt; das heißt stochastische Resonanz.
+- Eingestiegen wird bei a, ausgestiegen bei b und nicht bei c.
+- Gegenüber dem Modell, das nur das Signal ausbeutet, gibt es Gewinne und Verluste aus verpassten Trades und Opportunitätskosten; im Mittel gewinnt man bei guter Kalibrierung.
+- Der Tausch von Rauschgewinn gegen die Opportunitätskosten gebundenen Kapitals ist bei niedriger Volatilität viel ungünstiger, weil viel weniger Rauschgewinn möglich ist.
+- Ein kürzerer Lookback, also schnelleres Diskontieren, projiziert einen höheren Mittelwert, eine größere Amplitude und eine längere Phase und signalisiert den Ausstieg zu früh, was den Verlust festschreibt.
+- Ein längerer Lookback, also langsameres Diskontieren, erzeugt im Beispiel den Standardgewinn, aber über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
+- Nirgendwo werden die Gewinne beschleunigt; ohne Eingriff muss die Rendite eindeutig sinken.
+- Eine Dauerregel signalisiert den Wetteinstieg k Perioden nach Beginn der Trendbildung; der Trendanfang wird erst mehrere Perioden nach dem Start der Bewegung bekannt.
+- Die statistische Analyse liefert eine Verteilung der Trenddauern vor einer katastrophischen Rücknahme, und der Einstieg wird an einem festen Punkt dieser Verteilung signalisiert.
+- Das achtzigste Perzentil ist eine gute Betriebsregel.
+- Die rechtzeitige Identifikation des Wechsels von Divergenz zu Reversion ist für die Ausbeutung entscheidend.
+- Im Timing des Einstiegs gibt es viel weniger statistische Vergebung als bei Popcorn-Bewegungen.
+- Wer vor der Klippenkante, Punkt C in Abbildung 11.5, nicht einsteigt, verpasst im Wesentlichen die ganze Gelegenheit.
+- Bei der Popcorn-Bewegung in Abbildung 11.3 senkt ein später Einstieg die Rendite der Wette nur marginal.
+- Idealerweise würde man den Beginn des Katastrophensprungs kurz vor dem Eintreten erkennen, mit genug Zeit für eine Wette ohne Market Impact, und das Ende kurz danach, um das Maximum zu erfassen.
+- Keine der beiden Identifikationsaufgaben hat sich bisher als leicht erwiesen; Näherungen auf Basis von Dauermaßen sind etabliert.
+- Langsame Volatilitätsanstiege fließen in die dynamische Neukalibrierung der Modelle; ein Anstieg von ausreichender Größe in einem kurzen Intervall außerhalb dieser automatischen Anpassung ist ein Risikoszenario.
+- Die Erwartung eines solchen Volatilitätssprungs ist dem Modell aus der Datenanalyse nicht zugänglich und kann vom Modellierer mitgeteilt werden.
+- Weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden, wird der zugrunde liegende Trend geschätzt, indem mindestens die fünf jüngsten Beobachtungen ausgeschlossen werden.
+- Einem davonlaufenden Markt wird nicht hinterhergejagt.
+- Gewartet wird auf den ersten Rücksetzer Richtung null im NYSE-TICK.
+- Eingestiegen wird auf dem nächsten Bounce nur, wenn dieses Niveau hält.
+- Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
+- Long wird nicht bei hohem NYSE-TICK eingegangen.
+- Der Markt wird nicht bei niedrigen NYSE-TICK-Werten verkauft.
+- Der Einstiegspreis wird so gelegt, dass das Chance-Risiko günstig ist, und gehandelt wird nur, wenn die Marktaktion zu den Parametern passt.
+- Nach einem Stop innerhalb weniger Minuten durch starken Verkauf und Bruch wichtiger Niveaus in allen Indizes wurde der erste Bounce verkauft, sofern der Verkaufsdruck anhielt.
+- Dieser Verkauf wurde bis zu den Overnight-Tiefs geführt.
+- Zog der Rücksetzer schärfer als erwartet und der Bounce blieb schwach, weil das Kaufen nicht anhielt, wurde dieser Bounce für einen Scalp verkauft.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eine Position eröffnet wird.
+- In einer Trading-Range liegen die Einstiege nahe den Extremen und nicht in der Mitte, und die Ziele bleiben bescheiden.
+- Erfolgreiche Trades in choppy Märkten waren selektiver, nahe den Rändern und kürzer gehalten.
+- Sie nutzten Ausbruch, Fehlausbruch oder die Rückkehr in die Range.
+- Handelsideen entstehen, indem Themen identifiziert werden, die über Sektoren oder Assetklassen hinweg gelten.
+- Das Kursziel steht zu Beginn, damit das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Die Größe riskiert einen festen, kleinen Prozentsatz des Portfoliowerts auf die Idee.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Vor der Eröffnung wird ein recherchiertes Setup und seine Ausführung visualisiert.
+- Der Privattrader darf auf die beste Gelegenheit warten. Banken müssen im Anleihemarkt und Getreideproduzenten im Getreidemarkt fast zu jedem Preis aktiv sein.
+- Ein brauchbarer Plan ist schriftlich und nennt genau, unter welchen Bedingungen eingestiegen wird. Im Augenblick wird nicht entschieden, weil man dann von der Menge eingesogen wird.
+- Die Gründe für den Einstieg werden vor dem Trade aufgeschrieben. Bei offener Position darf der Plan nicht geändert werden.
+- Bauchgefühl ist keine Methode. Die zwei Alternativen sind Fundamentalanalyse und technische Analyse.
+- Gekauft wird nicht, weil eine Prognose dramatisch klingt. Aus dem Markt ist zu lesen, ob Bullen oder Bären die Kontrolle haben und wie wahrscheinlich der Trend weiterläuft.
+- Vor dem Einstieg werden drei Zahlen aufgeschrieben: Einstieg, Ziel und Stop. Ein Trade ohne diese drei Zahlen ist Glücksspiel.
+- Bei Aufwärtstrend der Woche und fallendem Tagesoszillator liegt der Kauf unter dem schnellen Tages-EMA auf dem Niveau einer durchschnittlichen Abwärtsdurchdringung oder einen Tick über dem Hoch des Vortags.
+- Der Buy-Stop wird täglich auf einen Tick über den letzten Balken gesenkt, bis der Einstieg kommt oder der Wochenindikator umkehrt und das Kaufsignal aufhebt.
+- Bei Abwärtstrend der Woche wird eine Rally des Tagesoszillators abgewartet; der Short liegt über dem schnellen Tages-EMA auf dem Niveau einer durchschnittlichen Aufwärtsdurchdringung oder einen Tick unter dem Tief des letzten Balkens und wird bei fortgesetzter Rally täglich angehoben.
+- Das Impulse-System ist ein Zensursystem: Es sagt, was zu unterlassen ist. Ist Woche oder Tag rot, ist kein Kauf erlaubt. Ist Woche oder Tag grün, ist kein Shorten erlaubt.
+- Ein kurzfristiger Momentum-Trader darf kaufen, sobald beide Zeitebenen grün werden.
+- Beim Versuch, Wendepunkte zu fangen, kommen die besten Signale vom Verlust der Farben Grün oder Rot, nicht von Grün oder Rot selbst.
+- Die beste Kaufzeit ist unmittelbar nach dem Verschwinden von Rot.
+- Fällt die Aktie und zeigt auch nur Woche oder Tag weiter Rot, ist Kaufen nicht erlaubt.
+- Beim Daytrading wird zuerst der 25- oder 30-Minuten-Chart als langfristige Zeitebene gelesen und dort die strategische Entscheidung Bulle oder Bär getroffen; Einstieg und Stop kommen danach vom 5-Minuten-Chart.
+- Für Aktien-Daytrading teilt ein 39-Minuten-Chart den Handelstag von 9:30 bis 16:00 Uhr, 390 Minuten, in zehn Bars für die strategische Entscheidung; der fünfmal schnellere 8-Minuten-Chart dient den taktischen Ein- und Ausstiegen.
+- Beim Swing-Trading darf ein Intraday-Chart den Einstieg kurz timen, danach wird zum Tageschart zurückgekehrt. Wer den Intraday-Chart weiter beobachtet, wird voraussichtlich vorzeitig aus dem Trade geschüttelt.
+- Hören Wochen- und Tagesimpuls auf, rot zu sein, ist der Kauf erlaubt. Verschwindet Grün auf beiden Zeitebenen, darf geshortet werden.
+- Der Tagesimpuls wechselt fast immer vor dem Wochenimpuls die Farbe. Für einen Boden wird der Kauf erst erlaubt, wenn der Tag nicht mehr rot ist und der Woche von Rot nach Blau wechselt. Für ein Top wird der Short erst erlaubt, wenn der Tag Grün verloren hat und die Woche ebenfalls Grün verliert.
+- Gegen den Zensor wird nicht gehandelt. Das Impulse-System sagt, was nicht erlaubt ist.
+- Wert liegt in der Zone zwischen einem kurzen und einem langen gleitenden Durchschnitt. Gekauft wird unter dem Wert mit Gewinnmitnahme am Wert, oder über dem Wert geshortet und am Wert gedeckt.
+- Eine strenge Regel verbietet Käufe über der oberen Kanallinie und Shorts unter der unteren Kanallinie.
+- Profis faden Ausbrüche: Sie shorten, sobald ein Aufwärtsausbruch stockt, und kaufen, wenn ein Abwärtsausbruch in die Range zurückkehrt. Die meisten Ausbrüche sind Erschöpfungsbewegungen, die bald abgebrochen werden.
+- Kanallinien markieren Zonen für Einstiege gegen Ausbrüche, mit Gewinnzielen in der Wertzone.
+- Gerald Appel: Ist der Kanal relativ flach, ist der Markt fast immer ein guter Kauf nahe dem Boden seines Handelskanals und ein guter Verkauf nahe der Oberseite.
+- Steigt der Kanal scharf, ist die Rückkehr zum gleitenden Durchschnitt nach einem Stoß über die obere Linie eine ausgezeichnete Kaufgelegenheit. In einem scharfen Abwärtstrend ist der Rücklauf zum Durchschnitt nach einem Bruch unter die untere Linie eine weitere Short-Gelegenheit.
+- Steigt der Kanal, wird nur long in der Wertzone zwischen schnellem und langsamem Durchschnitt gekauft. Fällt er, wird in der Wertzone geshortet.
+- Kauf an der unteren Kanallinie plus bullische Divergenz. Verkauf an der oberen Kanallinie plus bärische Divergenz.
+- Käufe auf dem Tag, wenn die Woche steigt. Shorts auf dem Tag, wenn die Woche sinkt.
+- Bei Lovvorns ATR-Kanälen ist der Kauf der falsche Abwärtsausbruch, der minus 3 ATRs erreicht und dieses Tief verwirft.
+- Wer einen starken Trend nicht hinterherlaufen will, geht eine Zeitebene tiefer. Die Tiefen mehrerer jüngerer Durchstiche unter den langsamen EMA werden zur durchschnittlichen Penetration gemittelt. Die Kauforder für den nächsten Tag liegt in diesem Abstand unter dem EMA und wird täglich nachgezogen. Das Rauschen liefert den Einstieg in den Trendfolge-Trade.
+- Bei SLB wurde während der Signalbar gekauft, ohne den Schluss abzuwarten: 2.000 Stück zu 60,80 Dollar, Stop bei 59,12 Dollar. Die Bar hatte über das Bruchniveau zurückgeschlossen, und das Histogramm war nach oben getickt.
+- Die Kaufnote ist (Hoch minus Kaufkurs) geteilt durch (Hoch minus Tief) der Tagesbar. Über 50 Prozent ist sehr gut, also die untere Hälfte der Bar. 100 Prozent wäre der tiefste Tick, 0 Prozent der höchste Tick und die Erinnerung, ausreißende Kurse nicht zu jagen.
+- Lautet die Antwort auf die Frage, ob dies ein A-Trade ist, nein, wird weitergesucht. Lautet sie ja, beginnen Risikorechnung, Positionsgröße und Einstiegsplan.
+- Gehandelt werden nur drei Systeme: falscher Bruch mit Divergenz, Rücksetzer zur Value Zone, also Käufe von Rücksetzern im Aufwärtstrend und Shorts von Rallyes im Abwärtstrend, und selten das Extrem, also stark geschlagene Aktien oder ins Stocken geratene wilde Rallyes. Eine Idee oder ein Tipp außerhalb dieser Systeme wird nicht gehandelt.
+- Der Plan nennt die Strategie, prüft die Termine von Zahlen, Dividenden oder Kontrakt-Rolls und legt Einstieg, Ziel, Stop und Größe fest. Ein privater Trader darf auf exzellente Setups warten. Die meisten verschenken diesen Vorteil aus Handelsdrang.
+- Die Art zu handeln ist so persönlich wie eine Handschrift. Eine Strategie wird definiert, getestet, und ein Chart, der sie vollkommen zeigt, wird neben den Schreibtisch gehängt. Gesucht werden Charts, die am Einstiegstag so aussahen.
+- Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade. Zuerst wird das System gewählt, dann werden Datum und Ticker notiert und der Trade bewertet; nur bei genug hohem Score wird der Plan fertiggestellt, sonst wandert das Blatt in den Papierkorb.
+- Elder handelt nur Ideen mit einem Trade-Apgar von 7 oder höher und ohne eine einzige Zeile mit null. Erst dann legt er Einstieg, Ziel und Stop fest und entscheidet die Größe.
+- Die drei Kästen im Kern des Tradebills verlangen für jeden Trade drei Zahlen: den Einstieg, das Ziel und den Stop.
+- Beim Long-Apgar der Strategie „false breakout with a divergence“ verbietet ein roter Weekly Impulse den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren, und ist eine gute Kaufzeit. Der Daily Impulse wird mit denselben Fragen und derselben Skala von null, eins und zwei bewertet.
+- Der Tagespreis auf dem Tageschart erhält null, wenn der letzte Preis über dem Wert liegt, eins in der Value-Zone und zwei unter dem Wert. Über dem Wert kann der Kauf zu spät sein, in der Zone ist er in Ordnung, unter dem Wert kann es ein Schnäppchen sein.
+- Der False Breakout erhält null, wenn keiner vorliegt, einen Punkt, wenn er schon geschehen ist, und zwei Punkte, wenn er kurz davor ist.
+- Elder analysiert immer zwei Zeitebenen, und für den Einstieg muss mindestens eine ein perfektes Muster der Strategie zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine perfekt aus, ist es kein A-Trade, und die Aktie wird fallengelassen.
+- Wird die rote Spalte angekreuzt, kann daneben der Preis notiert werden, ab dem die Antwort auf Gelb oder Grün wechselt. Das hebt den Score und erlaubt den Einstieg auf diesem Niveau.
+- Im Einklang mit dem Primärtrend: im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im primären Bärenmarkt Verkäufe an Zwischenhochs, in einer langgezogenen Trading Range, auch Dow Theory Line genannt, long und short an den Wendepunkten.
+- Gegen den Primärtrend einzusteigen ist nur zulässig, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen eine Gegentrendkorrektur unmittelbar ankündigen. Diese Stöße können ein Drittel bis zwei Drittel einer vorigen unkorrigierten Primärbewegung zurückholen.
+- Drei Szenarien bleiben gleichzeitig frisch, und für jedes wird vorab festgehalten, welche Ereignisse es herbeiführen müssten, damit der Trader die Position ändern oder umkehren kann, sobald der Markt Optionen abschneidet.
+- Gesammelt werden mindestens 50 bis 100 Beispielbewegungen in vielen Märkten, Aufwärts- und Abwärtsbewegungen eingeschlossen.
+- Die meisten Aufwärtsbewegungen von Aktien treten nach dieser Beobachtung möglicherweise nur auf, wenn der Aktienmarkt in einem großen Bullenmarkt ist.
+- Wer einsteigt, weil er einfach einen großen Trend erwartet, gibt dem Markt mit einem sehr weiten Stop viel Raum, damit der Trend sich entwickeln kann.
+- Bei einem sehr präzisen Konzept, bei dem man oft falsch liegt, aber im richtigen Fall kein Geld verlieren will, passen sehr enge Stops, die bei Ausführung wenig verlieren.
+- Beim Weg über große R-Multiples liegt der Einstieg an Punkten, von denen aus der Markt einen großen Schub machen könnte.
+- Der Indikator kann einen großen profitablen Move nicht von einem kurzen unprofitablen Move unterscheiden.
+- Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Der Trendfolger muss bereit sein, auch in diesen ungünstigen Märkten zu handeln, um den großen Trend nicht zu verpassen.
+- Fundamental wird geduldig gewartet, bis technische Indikatoren sagen, dass der Markt in die erwartete Richtung zu trenden beginnt. Zu frühes Einsteigen kann eine richtige Prognose zum Verlust machen. Wochen oder Monate Wartezeit sind möglich.
+- Märkte mit großem fundamentalem Potenzial, die schon laufen, dürfen verfolgt werden. Die menschliche Neigung ist, auf einen Rücksetzer zu warten, der vielleicht nie kommt. Im Zweifel wird mit einer kleinen Position begonnen und später aufgestockt.
+- Der saisonale Ansatz soll wiederkehrende Trends antizipieren, einsteigen, sie einfangen, während sie entstehen, und aussteigen, wenn sie realisiert sind. Selbst sehr beständige Saisontrends handelt man am besten mit gesundem Menschenverstand, einem einfachen technischen Indikator und aktueller Fundamentalkenntnis.
+- Am Aktienmarkt gibt es Tausende Titel auf der Long- und der Shortseite. Wer beides handelt, findet immer gut trendende Märkte. Shorten verlangt, die Aktie leihen zu können, und den Verkauf auf einem Uptick.
+- Sagt die Methode eine Wendung am 23. Juli mit einer möglichen Abweichung von einem Tag vorher, wird zwischen dem 22. und dem 24. Juli nach einem Einstiegssignal gesucht.
+- Die einfachste Umsetzung ist ein Volatility-Breakout-Signal im Fenster, in dem der Move erwartet wird. Beträgt die Average True Range der letzten 10 Tage 4 Punkte, kann das Signal das 1,5-Fache sein, also 6 Punkte. Eingestiegen wird bei einem Move von 6 Punkten ab dem Schluss des Vortags.
+- Bei einem Crossover aus zwei gleitenden Durchschnitten oder aus Preis und Durchschnitt liegen Ein- und Ausstieg dort, wo ein Indikator den anderen nach oben oder nach unten kreuzt. Ein Beispiel ist Donchians 5-Tage- gegen den 20-Tage-Durchschnitt.
+- VantagePoint nutzt die vorhergesagten Hochs und Tiefs, um Ein- und Ausstiegspunkte und Stops zu setzen. Positionstrader setzen damit die Einstiege und ziehen an den Folgetagen die Stops mit der vorhergesagten Hoch-Tief-Spanne enger.
+- Erwartet die Prognose einen Aufwärtstag, wartet der Daytrader, bis der Markt zum vorhergesagten Tief handelt, steigt ein paar Ticks darüber long ein und stellt intraday knapp unter dem vorhergesagten Hoch glatt. An einem erwarteten Abwärtstag wird knapp unter dem vorhergesagten Hoch geshortet und ein paar Ticks über dem vorhergesagten Tief ausgestiegen. Das kann mehrmals täglich geschehen.
+- Die besten genannten Einstiege sind ein Channel-Breakout von über 40 Tagen, ein eintägiger Volatility Breakout von etwa dem 0,8-Fachen der Average True Range, eine große ADX-Bewegung an einem Tag oder über zwei Tage mit klarer Trendanzeige, ein Indikator steigender Geschwindigkeit in Trendrichtung, ein adaptiver gleitender Durchschnitt, der die Richtung wechselt und eine vorgegebene Filterstrecke läuft, und ein Oszillator, der ein Extrem gegen den Haupttrend und danach die klare Wiederaufnahme des Trends zeigt.
+- Der beste Einstieg ist wahrscheinlich einer, den man selbst entwirft, indem man das zugrunde liegende Konzept gründlich durchdenkt. Die vorgeschlagenen Ideen sind nicht getestet.
+- Eine prognostizierte Ober- oder Unterseite wird nicht gehandelt, bevor der Markt eine Bestätigung der Wendung zeigt. Ein Volatility Breakout ist ein Beispiel für eine solche Bestätigung.
+- Bei klarem Preistrend liegt die Chance einer Fortsetzung für einige Zeit wohl bei bis zu 60 Prozent. Die meisten Leute fahren besser damit, in Richtung eines großen Trends einzusteigen, als ein bestimmtes Muster im Trend zu suchen.
+- Die Strategie beantwortet, ob gekauft oder verkauft wird, in welchem Bereich auf den Einstiegstrigger gewartet wird, wie der Preis sich bewegen muss, bevor er die Handelszone erreicht, und was er tun muss, um das endgültige Einstiegssignal zu geben.
+- Mindestens enthalten sind Kontextanalyse der Richtung, Definition der Marktstruktur, Identifikation der Handelszonen und Niveaus, Szenarioprognose anhand der aktuellen Preislage, die gesuchten Trade-Arten und die Definition des Einstiegstriggers.
+- Entschieden wird, ob im Kontext der Range oder des Trends gehandelt wird, mit oder gegen den Trend, ob Volumenanalyse einbezogen wird und welche besonderen Aktien im Chart gesucht werden.
+- Die Strategie soll das meiste Vertrauen geben und wird anhand der eigenen Persönlichkeit definiert.
+- Drei vorgestellte Methoden auf technischer Analyse sind Price Action, Volume Spread Analysis und die Wyckoff-Methode; man kann sich auf eine oder auf alle spezialisieren.
+- Zuerst wird ein einziger Plan mit einer einzigen Strategie entwickelt; mit der Zeit und mit Erfahrung lässt sich mit mehr als einem System handeln.
+- Gehandelt wird wie ein Scharfschütze: geduldig warten, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abdrücken.
+- Den Einstieg nicht vorwegnehmen; gewartet wird, bis das Signal voll entwickelt ist, bevor eingestiegen wird.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser.
 
 ## Risiken und Grenzen
 
 - Unter der Annahme, dass die Wahrscheinlichkeit p eines weiteren Abtauchens konstant ist und erst bei einem festen Endpreis F alles geschlossen wird, ist average-in nie die profitabelste der drei Einstiegsarten.
 - Scaling-in muss im Backtest nicht optimal sein, ist im Live-Handel aber oft nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
+- Die meisten Privattrader verspielen den Vorteil des Wartens durch Overtrading.
+- Dasselbe System wäre mit diesem Kapital nach dem Verständnis der Positionsgröße ein möglicher Heiliger Gral und hätte leicht 100 Millionen Dollar im Jahr bringen können. Dieser Händler konnte die Größe nicht handeln.
+- Floortrader, die Ticks skalpen, Hedger, denen ein passiver ökonomischer Hedge weniger riskant ist, und Daytrader, die Gewinne wegen des Tagesendes nicht laufen lassen können, sind Fälle, in denen Trendfolge nicht passt.
+- Klassische Durchschnittssysteme steigen erst ein und aus, nachdem die Richtung sich geändert hat, oft um mehrere Tage. Das gibt Gewinne zurück und kann Gewinntrades in Verlierer drehen.
+- Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten falsche Signale und Sägezähne, wenn die Durchschnitte sich kreuzen und abwechselnd Kauf und Verkauf auslösen.
+- Wer große Handelsfertigkeit behauptet, ist vorsichtig zu beobachten, besonders das Position Sizing. Wer kein Position Sizing mit geringem Risiko praktiziert, ist zu meiden.
 
 ## Beispiele
 
@@ -186,6 +444,19 @@ aktualisiert: 2026-11-05
 - Im GLD-USO-Vergleich arbeitet der adaptive Preisspread deutlich besser als die Ratio, obwohl das Paar nicht wirklich kointegriert ist und die Ratio dann eine dynamische Hedge Ratio ersparen kann.
 - Bei einem Monatszyklus wird die Stochastic-Länge auf 10 gesetzt, weil er etwa 10 Tage auf und 10 Tage ab hat. Die konventionelle Regel mit dem Zwei-Pol-Stochastic ergibt auf 10 Jahren S&P-Futures-Daten eine sehr schlechte Equity-Kurve, die Antizipationsregel eine allgemein profitable.
 - Die Antizipationsregel gilt für die meisten Oszillatoren, etwa den Bandpassfilter und den Zwei-Pol-RSI. Mit dem Zwei-Pol-Stochastic ist sie kein vollständiges System: Die 10-Bar-Periode dient nur der Demonstration, kann je Symbol optimiert werden, und Stop-Loss-Werte wurden nicht verwendet.
+- Im Spread GLD minus Hedge-Ratio mal GDX wird der Spread gekauft, wenn der Z-Score auf oder unter −2 fällt, und geshortet, wenn er auf oder über 2 steigt. Mittel und Standardabweichung des Z-Scores stammen nur aus dem Trainingsset. Die P&L verwendet die Position des Vortags.
+- Die Regel von Khandani und Lo kauft die Aktien mit der schlechtesten Rendite des vorigen Tages und shortet die mit der besten. Das Gewicht ist der negative Abstand der Aktienrendite von der gleich gewichteten Indexrendite, geteilt durch die Zahl der Titel mit endlichem Schluss dieses Tages. Titel ohne gültigen Preis oder ohne gültige Tagesrendite erhalten Gewicht 0.
+- Dieselbe Auswahl, aber mit Aktualisierung zur Markteröffnung statt zum Schluss, hebt im S&P 500 im Jahr 2006 die Sharpe Ratio vor Kosten von etwa 0,25 auf 4,43 und nach 5 Basispunkten je Trade von etwa −3,19 auf 0,78.
+- Von 87 Wetttagen an Exhibition Park waren 57 schnelle Bahntage; die Regression setzt dort 32.501 Dollar und erhält 38.364 Dollar zurück, Gewinn 5.863 Dollar, an den übrigen Tagen 17.180 Dollar Einsatz und 16.515 Dollar Rückfluss, Verlust 665 Dollar.
+- Chuck Branscomb, 10. Juli 1995, Kanadischer Dollar: Das Tief des Vortags in den Portfoliodaten war ungültig, die Tickdaten bestätigten das. Der Markt stand schon über dem Einstieg und zog weiter weg. Er kaufte zum Markt, weil ein verpasster großer Gewinner für seine Art zu handeln viel schlimmer ist als ein kleiner Verlust. Zu seinen Zielen gehört, nie einen Einstieg zu verpassen.
+- Ein kurzfristiger Devisenhändler machte etwa sechs Trades am Tag, keiner länger als ein oder zwei Tage. Gewinne und Verluste waren etwa gleich groß, und er verdiente an 75 Prozent der Trades. Er hatte 500.000 Dollar und eine Kreditlinie von 10 Millionen Dollar bei einer Bank.
+- Am Euromark-Kalenderspread September 1996 gegen September 1997 lagen eine Divergenz bei Punkt A und ein Ausbruch bei Punkt B. Das war das Signal, dass die kurzfristigen Zinsen steigen würden. Long im Spread nahm an der kommenden Abwärtsbewegung teil.
+- Wer steigende kurzfristige Zinsen erwartet, kauft bei Zinsfutures den nahen Kontrakt und verkauft die fernen. Je mehr Kontraktmonate dazwischen liegen, desto stärker die Reaktion und desto höher die wahrscheinliche Volatilität des Spreads.
+- Ein selbst ernannter Marktexperte zeigte alte Konten, die in weniger als sechs Monaten von 5.000 auf 40.000 Dollar gewachsen waren. Über sechs beobachtete Monate fiel das gehandelte Konto um 97 Prozent, etwas über 22 Prozent der Trades waren Gewinntrades, und das Konto war in den gesamten sechs Monaten nie profitabel. Er nahm Wendepunkte vorweg, die ausblieben oder unbedeutend waren.
+- O’Neils Einstieg ist der Timing-Teil von CANSLIM und beruht auf Chartmustern. Der Schlüssel ist der Preisausbruch aus einer Konsolidierung von 7 Wochen bis 15 Monaten.
+- Buffetts Unternehmensbewertung hat nach der Vermutung des Autors keine Einstiegstechnik. Sobald genug Geld da ist, kauft er ein Unternehmen, sobald er eines findet, das seine Kriterien erfüllt. Der Markt ist für ihn nur der Bezugspunkt, ob jemand etwas Törichtes anbietet.
+- Der Foolish-Four-Einstieg wird typischerweise am ersten Geschäftstag des Jahres zum Markt ausgeführt, in einer Variante an dem Tag, an dem die vier Aktien feststehen. O’Higgins und Downes schlugen den Einstieg am 1. November und den Ausstieg am 1. Mai vor.
+- Ken Roberts verlangt zwei Setups, ein 9-Monats-Hoch oder -Tief und eine 1-2-3-Umkehr, und steigt ein, wenn der Markt wieder auf Punkt 2 zuläuft und ein neues Preisextrem macht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -215,5 +486,35 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 457–476 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-025-p457-p476|S. 457–476]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 476–495 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-026-p476-p495|S. 476–495]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 96–115 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-006-p096-p115|S. 96–115]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-002-p020-p039|S. 20–39]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-011-p191-p210|S. 191–210]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 202–214 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-014-p202-p214|S. 202–214]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-037-p685-p704|S. 685–704]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 723–742 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-039-p723-p742|S. 723–742]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 76–92 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-008-p076-p092|S. 76–92]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 
 ## Verwandte Themen

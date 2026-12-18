@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Trendmarkt
@@ -59,6 +59,19 @@ aktualisiert: 2026-11-05
 - Ein Markt kann nur in eine von drei Richtungen laufen: aufwärts trendend, abwärts trendend oder seitwärts in einer Konsolidierung.
 - Auf den Trend entfallen grob nur 30 Prozent der Zeit, auf den Seitwärtslauf etwa 70 Prozent.
 - Der Weg geht in Schritten nach oben und in Schritten nach unten, nie als Gerade.
+- Ohne Trend nach dem Einstieg entsteht ein Verlust. Nach dem Kauf braucht es einen Aufwärtstrend, nach dem Leerverkauf einen Abwärtstrend.
+- Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Die übrige Zeit verbringen die meisten Märkte in nicht trendenden Zuständen.
+- Die Verteilung der Preisänderungen hat einen sehr langen Schwanz abnormal großer Bewegungen. Diese kurzen, unerwartet großen Änderungen machen Trendfolge funktionsfähig und sind ständig zu sehen.
+- Wird die Wirtschaftswelt instabiler, entstehen ständig mehr neue Trends.
+- Märkte sind nur in einem von zwei Zuständen, Range oder Trend; ohne diesen Kontext lässt sich der passende Trade nicht wählen.
+- Im Trendkontext wird mit dem Trend gehandelt, also Trendfolge, oder gegen den Trend, also eine Umkehrstrategie.
+- Die Prämisse des Handels mit dem Trend ist, dass der Markt in der erkannten Richtung weiterläuft, bis der Trend erschöpft ist.
+- Den Trend zu erkennen verlangt objektive Regeln und die Wahl des Zeitrahmens, Wochen-, Tages- oder Stundenchart.
+- Gegen den Trend ist riskanter, weil die Fortsetzung wahrscheinlicher ist als die Umkehr.
+- Hat der Trend erst kürzlich begonnen, sind Gegentrades nicht das Vernünftigste; Erfolg ist möglich, langfristig aber nicht die Norm.
+- Korrekturen scheitern in diesem Kontext wahrscheinlich und sind Gelegenheiten mit dem Trend.
+- Die Handelszonen liegen um frühere Pivotpunkte, Achsenlinien, oder um neu erzeugte Pivotpunkte.
+- Ideal ist die Konfluenz mit der Trendlinie, die die Dynamik des Marktes zeigt; je mehr Elemente zusammenlaufen, desto mehr Vertrauen.
 
 ## Funktionsweise
 
@@ -82,6 +95,8 @@ aktualisiert: 2026-11-05
 - Eine längere Duration verlängert die angezeigte Long-Position im Aufwärtstrend und beseitigt einige kurzfristige Umkehrungen während des Trends; der Parameter wird an den eigenen Handelsstil angepasst.
 - Ein Ziel der technischen Analyse ist, eine große Umkehr eindeutig zu erkennen, um den Markt überwiegend in Richtung des folgenden Trends zu handeln; dafür eignet sich die Konvolution.
 - Unterbrechungen von Markttrends erscheinen in der Konvolutions-Heatmap als verkürzte, verkümmerte Plumes; bei DG signalisieren die verkürzten Plumes im Januar 2011, dass der Aufwärtstrend aus dem Herbst 2010 noch intakt ist.
+- Am Aktienmarkt gibt es bei Long und Short unter Tausenden Titeln immer gut trendende Märkte. Zeiten mit sehr wenigen aufwärts trendenden Aktien verlagern die besten Chancen auf die Shortseite.
+- Ein Trendfolge-Indikator muss beim Wechsel von abwärts nach aufwärts ein Kaufsignal geben. Bei einem großen Move kommt das Signal. Wann, ist die offene Frage. Der Indikator trennt den großen Move nicht vom kurzen unprofitablen.
 
 ## Regeln und Kriterien
 
@@ -160,6 +175,7 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Der 1982 eröffnete S&P-Futuresmarkt hatte innerhalb von fünf Jahren eine Preisbewegung, die man etwa einmal in hundert Jahren erwarten würde.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -197,6 +213,8 @@ aktualisiert: 2026-11-05
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 77–96 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-005-p077-p096|S. 77–96]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen
 

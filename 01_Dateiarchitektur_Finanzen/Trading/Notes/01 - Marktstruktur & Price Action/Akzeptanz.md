@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Akzeptanz
@@ -35,6 +35,7 @@ aktualisiert: 2026-10-30
 - Teilnehmer werden fortlaufend zu jüngeren Bereichen der Akzeptanz (Value) gezogen. Sind diese genommen, testet der Markt den nächsten Balance-Bereich.
 - Die Value Area des Vortags ist der verlässlichste jüngste Bereich, in dem der Preis über die Zeit akzeptiert wurde.
 - Wird eine Eröffnung innerhalb der Value so akzeptiert, ist der Markt in Balance, die Stimmung hat sich nicht deutlich geändert, und Chance wie Risiko sind relativ niedrig.
+- Das Volume Profile misst Interesse über das an einer Preiszone gehandelte Volumen und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses akzeptiert wird.
 
 ## Funktionsweise
 
@@ -105,6 +106,8 @@ aktualisiert: 2026-10-30
 - Eine Eröffnung unter einem Selling Spike ist für den Day-Timeframe extrem bärisch und zeigt, dass dieser Spike die Value anführt.
 - Ein weiterer Test in den Spike in einer späteren Zeitperiode erzeugt doppelte TPOs und etabliert dort Value. Damit entfällt die Verlässlichkeit des Spike-Extrems als Referenz.
 - Wird der Preis außerhalb der Balance-Area akzeptiert, werden die Trades in Richtung der neuen Aktivität gelegt.
+- Ob ein Ausbruch echt ist, entscheidet sich daran, ob der Preis auf der anderen Seite des Niveaus hält.
+- Solange der Preis das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn es dauern kann, bis ein neuer Impuls in Ausbruchsrichtung folgt.
 
 ## Risiken und Grenzen
 
@@ -147,6 +150,8 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 288–296 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-018-p288-p296|S. 288–296]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
 
 ## Verwandte Themen
 

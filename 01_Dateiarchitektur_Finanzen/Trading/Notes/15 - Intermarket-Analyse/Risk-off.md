@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/15 - Intermarket-Analyse/15 - Intermarket-Analyse|15 - Intermarket-Analyse]]"
 weitere_hauptthemen: []
 unterthema: "Relative Märkte"
@@ -10,19 +10,37 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Risk-off
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Risk-off ist typischerweise die Wahrnehmung von weniger Wachstum, als die Märkte eingepreist haben.
 
 ## Kernaussagen
 
+- Risk-on und Risk-off sind wie ein Ein- und Ausschalter zu denken.
+- Verkaufen sich Risikoassets wie Aktienindizes, Öl, Kupfer und Rohstoffwährungen in derselben Periode, heißt das Risk-off.
+- Handelt der S&P 500 tiefer, erwartet man, dass Öl, der australische Dollar und Kupfer ebenfalls tiefer handeln.
+- Die Formel hält tendenziell, ist von Tag zu Tag aber nicht zu 100 Prozent genau.
+- Risk-on/Risk-off ist ein allgemeines Verhältnis, das typischerweise gilt und nicht festgeschrieben ist: ein S&P-500-Plus von 2 Prozent an einem Tag kann mit einem schwächeren australischen Dollar zusammenfallen, wenn die RBA unerwartet um 25 Basispunkte senkt.
+- Auf Tagesbasis ist das Verhältnis das Stimmungsbarometer des Tages und der Intraday-Bewegung.
+- Stehen Aktien am frühen Morgen 1 Prozent höher und schließen 1 Prozent tiefer, hat sich die Stimmung im Tagesverlauf gedreht; das sieht man typischerweise durch alle Risikoassets.
+- Aktienindizes insgesamt sind der Standard der Risikomärkte und der Kern von Risk-on/Risk-off.
+- Die Stärke, mit der diese Assets sich gemeinsam bewegen, ist die Korrelation.
+- Viele Schwellenländer wie Brasilien und Russland sind exportgetrieben. Verkaufen sich Risikoanlagen und fallen die Rohstoffpreise, verlieren die Landeswährungen Real und Rubel an Wert.
+- Im Mai 2012 verkauften sich Aktienmärkte und Risikoanlagen. Zusammen mit der Devisenintervention der brasilianischen Zentralbank wertete der Real von 1,70 Ende Februar auf 2,10 Ende Mai ab, mehr als 20 Prozent.
+- Das Misstrauen gegen die Kreditwürdigkeit vieler europäischer Staaten führte zu Kapitalabflüssen aus Europa und einem schwächeren Euro. Peripherie-Schuld wurde verkauft, Anleihen und deutsche Schuld wurden gekauft.
+- Die deutsche Zweijährige notierte zeitweise mit negativer Rendite. Der Text liest das so, dass die Leute ihren Banken nicht mehr vertrauten, aber damit rechneten, Deutschland werde das Geld im Fall eines Euro-Zusammenbruchs decken und notfalls D-Mark ausgeben.
+- Verbessert sich die relative Stärke der Basiskonsumgüter, verlieren die Anleger Vertrauen, weil diese defensiven Aktien den Markt schlagen.
+- Besorgte Anleger gehen in Nahrungsmittel und Basiskonsumgüter, weil geringe Zyklizität, bessere Dividenden, beständiges Gewinn- und Dividendenwachstum und solide Bilanzen die Erträge verlässlicher machen als bei zyklischen Minenaktien.
+- Sehen Bond-Trader die Flucht in die Sicherheit, lässt sich daraus Verkauf von Aktien antizipieren.
+- In Phasen hoher Risikoaversion meiden Trader oft Aktien und suchen die wahrgenommene Sicherheit von Anleihen und Gold.
+- Aktien, Festzins und Gold handeln in diesen Phasen hoch korreliert miteinander.
+- Statt über drei Märkte gestreut zu sein, ist das Kapital dann faktisch in einem Markt konzentriert.
 
 ## Funktionsweise
 
@@ -32,6 +50,7 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Die verwandte Sicht prüft, ob ein breites Fixed-Income-Rally läuft oder ob sich die Zinskurve versteilt oder abflacht, damit man nicht in einer einzigen Denkweise eingeschlossen bleibt.
 
 ## Regeln und Kriterien
 
@@ -50,5 +69,11 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-007-p115-p134|S. 115–134]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 286–305 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-016-p286-p305|S. 286–305]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 23–42 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-003-p023-p042|S. 23–42]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
 
 ## Verwandte Themen

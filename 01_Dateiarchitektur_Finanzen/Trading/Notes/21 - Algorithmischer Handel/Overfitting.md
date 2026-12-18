@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Overfitting
@@ -27,6 +27,11 @@ aktualisiert: 2026-11-05
 - Eine Handelsregel ist überangepasst, wenn die erwartete Out-of-Sample-Sharpe-Ratio der in-sample besten Regel unter dem Median der alternativen Regeln liegt.
 - Überanpassung bezeichnet hier eine Regel, die nicht nur die gültigen Muster der Stichprobendaten ausdrückt, sondern auch deren zufällige Effekte oder das Rauschen.
 - Überangepasste Regeln generalisieren schlecht: ihre Leistung außerhalb der Stichprobe ist typischerweise schwach im Vergleich zu ihrer Leistung in der Stichprobe, und das ist ein Beispiel für Data-Mining-Bias.
+- Overfitting-Bias liegt vor, wenn ein statistisches Modell übermäßig komplex ist und Zufallsfehler oder Rauschen stärker beschreibt als den zugrunde liegenden Zusammenhang; kennzeichnend ist eine schwache Prognoseleistung.
+- Curve Fitting ist zufällige Musterbildung in historischen Daten, die künftig unwahrscheinlich wiederkehrt, und verweist auf den Overfitting-Bias.
+- Ein Freiheitsgrad ist ein Parameter, der für jeden zulässigen Wert ein anderes System ergibt. Die Länge eines gleitenden Durchschnitts ist ein Freiheitsgrad, weil 10 Tage andere Ergebnisse liefern als 24 Tage.
+- Übertraining ist das Analogon zum Curve Fitting regelbasierter Handelssysteme und eine der großen Fallgruben beim Entwickeln neuronaler Netze.
+- Optimierung sucht die Parameter und Indikatoren, die Preisänderungen in historischen Daten am besten vorhersagen. Ein stark optimiertes System sagt künftige Preise gewöhnlich schlecht voraus.
 
 ## Kernaussagen
 
@@ -136,9 +141,82 @@ aktualisiert: 2026-11-05
 - Geht die Bandbreite h des Nadaraya-Watson-Schätzers mit Epanechnikov-Kern gegen null, reproduziert der Glätter die beobachteten Punkte. Geht h gegen unendlich, entsteht die überglättete Kurve des Stichprobenmittels.
 - Ist h sehr klein, konzentrieren sich die Gewichte auf wenige Nachbarn jedes x_t. Ist h sehr groß, verteilen sie sich über eine weite Nachbarschaft. Die Wahl von h ist damit das zentrale Bandbreitenproblem der Kernregression.
 - Handelssysteme sollten einfach sein, um Curve Fitting an den Entwicklungsdatensatz zu vermeiden. Mit wenigen Parametern ist die Strategie weniger auf den Datensatz zugeschnitten und eher über mehrere Symbole und Zeitebenen robust.
+- Stark optimierte Methoden sind oft komplex, fragil und fehleranfällig. Zusätzliche Komplexität kann ein Modell zu starr machen, weil es perfekt auf die Vorhersage der Vergangenheit geformt wird und dann die Zukunft schlecht prognostiziert.
+- López de Prado (2013): Weil Finanzdaten Gedächtnis verschiedener Art aufweisen, führt Overfitting nicht nur zu Rauschen, sondern oft zu systematischen Out-of-Sample-Verlusten durch Mean Reversion. Je besser die Backtest-Ergebnisse, desto schlechter die folgenden Echtzeit-Ergebnisse.
+- Werden die Daten zweimal benutzt, einmal zum Optimieren der Strategie und ihrer Parameter und dann noch einmal zum Beurteilen der Prognose, sind komplexe oder stark optimierte Modelle zu bestrafen und auf frischen, nicht zur Entwicklung genutzten Daten zu bewerten.
+- Standardverfahren gegen Overfitting, etwa Development-Set und Holdout-Set, können beim Backtesting ungenau bleiben, weil die Holdout-Methode die Zahl der Versuche nicht berücksichtigt und Forscher die zweite Datenhälfte oft schon kennen.
+- Die In- und Out-of-Sample-Ergebnisse und die Einfachheit von GEM minimieren Data-Mining- und Overfitting-Bias. Beim Momentum gibt es nur einen Parameter. Die meisten Modelle tragen das Risiko von Overfitting und Überspezifikation.
+- Studien vergangener CAPE-Niveaus können die Daten überangepasst haben. Das normale Gewinnniveau kann sich über die Zeit geändert haben.
+- Wird ein Anlageschema aus Hunderten durch Sichtung der Daten einer Periode gewonnen und danach auf derselben Periode getestet, schneidet es vorhersehbar außerordentlich gut ab und erzielt immense Renditen.
+- Overfitting an das Rauschen historischer Kursdaten bleibt in der Finanzprognose verbreitet.
+- Dieselben Sicherungen gegen flüchtiges Rauschen tragen im Konsumentenmarketing und bei der Kreditkartenbetrugserkennung, weil diese Muster über die Zeit stabil sind; in Finanzmärkten wirken sie deutlich schwächer.
+- Sorgfältig gebaute Modelle auf Basis künstlicher Intelligenz, die im Backtest hervorragend aussahen, haben in der späteren Anwendung ausnahmslos schwach abgeschnitten.
+- Neuronale Netze, Entscheidungsbäume und genetische Algorithmen passen vergangene Punkte an Funktionen mit sehr vielen Parametern an und können kleine Muster treffen, die Zufallsrauschen sind und nie wiederkehren.
+- Tick-für-Tick-Daten sind seriell korreliert und weit von Unabhängigkeit entfernt, sodass viel weniger unabhängige Finanzdaten vorliegen, als die Menge vermuten lässt.
+- Ein Handelsmodell ohne freie Parameter senkt die Gefahr, das Modell an mehrere Eingabeparameter zu überanzupassen, den sogenannten Data-Snooping-Bias. Die Backtest-Performance sollte der späteren Performance dadurch viel näher kommen.
+- Die notwendige Schwäche aller mechanischen Prognosesysteme liegt im Zeitfaktor. Dass eine Phase hoher Zinsen zu einem scharfen Marktrückgang führt, ist leicht und sicher vorherzusagen. Wie bald, lässt sich wissenschaftlich nicht beantworten.
+- Die Prognose von Kursänderungen anhand mechanischer Indizes unterliegt denselben Einwänden wie das Chartlesen. Sie ist nicht wirklich wissenschaftlich, weil keine überzeugende Begründung sie trägt, und eine völlig verlässliche Prognose im wirtschaftlichen Feld ist logisch unmöglich.
+- Je mehr Modelle an denselben Daten getestet werden, desto größer ist die Wahrscheinlichkeit einer scheinbar guten Anpassung.
+- Überspezifität führt zu übergroßer Prognosevarianz, weil endliche Daten kein unendlich teilbares Informationsreservoir sind.
+- Je feiner die Daten zerschnitten werden, desto weniger Information bleibt je Gruppe; für den Zweck gleiche Gruppen werden gepoolt.
+- Ein gemeinsamer Volumenfußabdruck für alle Aktien, der Elefantenfuß aus einem generischen Säugetierfuß, leidet unter unnötig großer Fehlervarianz.
+- Die Sorge um alles kann zu fortwährendem Basteln an einem korrekt arbeitenden System führen, als Reaktion auf eingebildete Phantome in den Daten.
+- Getrennte Modelle für Auf- und Abwärtstage können Interaktionen zwischen Volumen, Tagesrichtung und Kauf oder Verkauf nicht schätzen; für das Verständnis ist das eine ernste Lücke.
+- Ein System mit perfekter historischer Passung an einem einzigen Wertpapier ist schlechter als eines mit profitabel konsistenter, aber unvollkommener Passung über viele Wertpapiere. Ein riesiger Gewinn aus einem oder zwei Signalen macht ein System ebenfalls nicht besser.
+- Backtesting simuliert nicht notwendig, was tatsächlich geschehen wäre.
+- Ein großer Gewinn am Start in Echtzeit bedeutet nicht, dass das System gesichert ist.
+- Die Behauptung, zu wenige Regeln machten die Stichprobendaten und die Echtzeitanwendung unprofitabel, trifft nicht zu.
+- Jeff Miller grenzt richtiges Testen ausdrücklich vom Backfitting über einen kurzen Zeitraum ab: die Methode wird in einer Epoche entwickelt und danach an Daten anderer Märkte außerhalb dieser Epoche geprüft.
+- Rob Hanna nutzt den Test, um zu sehen, welche Indikatoren und Setups eine quantifizierbare Edge haben und welche nur Marktweisheit oder Hype sind.
+- Wer historische Muster mechanisch als feste Systeme handelt, ist nach Beobachtung des Autors überdurchschnittlich oft hochgegangen, weil die Muster an die untersuchte Periode gebunden sind.
+- Muster aus wenigen Jahren eines Bullenmarkts können im Bärenmarkt vollständig verschwinden; ein zu langer Lookback mischt Marktregime, die sich radikal unterscheiden.
+- Genug durchsuchte Kombinationen erzeugen per Zufall verlockende Muster; ohne sachlichen Grund bleibt so ein Muster wertlos, ganz gleich was die Daten sagen.
+- Jede zusätzliche Bedingung verkleinert die Stichprobe; die einfachsten Muster sind tendenziell die robustesten, und unter 20 Vorkommen im Lookback verdient ein Muster nicht die größte Aufmerksamkeit.
+- David Aronson fand unter mehr als 6.000 Indikatoren keinen signifikanten Prädiktor künftiger Marktrenditen; gängige Trading-Weisheit ist ungewöhnlich oft falsch.
+- Algorithmische Strategien haben besonders die kurzfristigen Muster umgebaut; wer ältere Daten so behandelt, als gälten dieselben Beziehungen noch, verfehlt diesen Bruch.
+- Zu viele Kontextbedingungen erzeugen eine sehr kleine Stichprobe, und unter 20 passenden Anlässen wird die Verallgemeinerung schwer; dann sind Kriterien zu lockern oder zu streichen.
+- Ein suggestiver, aber nicht schlagender Unterschied, minus 0,04 gegen minus 0,18 Prozent nach einem Aufwärtstag über beziehungsweise unter dem 20-Tage-Durchschnitt, rechtfertigt für sich keine Handelshypothese.
+- Durchschnitte können durch wenige Ausreißer viel größer wirken, als der Unterschied ist; die Dummy-Codierung der Richtung prüft, ob nur die Größe oder auch die Häufigkeit betroffen ist.
+- Die Auswertung soll Hypothesen erzeugen und nicht beweisen und kein statistisch signifikantes mechanisches System begründen.
+- Überlappende Fenster auf einer feineren Datenfrequenz als der untersuchten Frist verletzen die Unabhängigkeit und gehören nicht in einen Signifikanztest.
+- Die Fälle, die nicht ins Muster passen, zeigen die Drawdowns eines mechanischen Handels; oft sind gerade die Ausnahmen die großen Trendbewegungen.
+- Verhalten sich die letzten etwa fünf Fälle anders als die Historie, kann das alte Muster sich verschoben haben und nicht mehr gelten.
+- Black Boxes werden mit starken historischen Track Records verkauft, weil sie an alte Daten angepasst wurden.
+- Märkte ändern sich weiter, und diese an die Vergangenheit angepassten Black Boxes fliegen auf. Neue Verlierer kaufen trotzdem die nächste Generation.
+- Was in der Black Box geschieht, bleibt geheim. Man liefert Daten und bekommt gesagt, was und wann zu kaufen und zu verkaufen ist.
+- MACD-Linien lassen sich mit anderen Durchschnitten als den Standardwerten 12, 26 und 9 persönlich einstellen; wer lange genug daran dreht, kann ihnen jedes gewünschte Signal entlocken.
+- Der MACD wird nicht zu oft optimiert.
+- Für das EMA-Paar gibt es kein magisches Zahlenpaar; die Werte dürfen eigen sein, das Verhältnis bleibt nahe 2:1.
+- Trader optimieren Systeme gern auf vergangene Daten. Der Broker lässt aber nicht in der Vergangenheit handeln. Märkte ändern sich, und Parameter, die den Trend des letzten Monats getroffen hätten, treffen ihn einen Monat später wahrscheinlich nicht.
+- Statt zu optimieren, soll das System de-optimiert werden. Ein robustes System hält Marktveränderungen aus und schlägt im echten Handel ein stark optimiertes System.
+- Die besten Systeme sind einfach und robust und haben sehr wenige Elemente. Je komplexer ein System, desto höher das Risiko, dass ein Bauteil bricht.
+- Robert Prechter: Die meisten Trader nehmen ein gutes System und zerstören es, indem sie es zu einem perfekten System machen wollen. Wer gern bastelt, baut ein anderes System, statt das funktionierende weiter zu verbiegen.
+- Sobald ein gutes System steht, wird es nicht mehr angefasst.
+- Menschen wollen so viele Freiheitsgrade wie möglich. Je mehr Indikatoren, desto besser lassen sich historische Preise beschreiben, und desto eher passt sich das System an die Entwicklungsdaten an.
+- Je besser ein System die Daten trifft, auf denen es entwickelt wurde, desto unwahrscheinlicher sind Gewinne in der Zukunft.
+- Mit genug Spielraum in der Systemsoftware entsteht ein System, das historische Bewegungen auf dem Papier perfekt trifft und mit bestimmten historischen Märkten Tausende Dollar macht, im echten Handel aber erbärmlich läuft.
+- Software für ein paar hundert Dollar erlaubt, in wenigen Minuten zahlreiche Studien über vergangene Daten zu legen. Dann entsteht der Glaube, die Märkte seien perfekt vorhersagbar. Er hält, bis der wirkliche Markt statt des historisch optimierten gehandelt wird.
+- Tharp empfiehlt, nicht mehr als vier oder fünf Freiheitsgrade zu verwenden. Zwei Indikatoren mit je einem Freiheitsgrad und zwei Filter im gesamten System sind wahrscheinlich das Äußerste.
+- Je besser das gehandelte Konzept verstanden ist, desto weniger historische Tests braucht man. Das Verständnis soll so weit gehen, dass nicht einmal der Wunsch zu optimieren bleibt.
+- Trotz der Warnung rechnet Tharp damit, dass die meisten trotzdem so stark wie möglich optimieren.
+- Statt zu optimieren, soll man durchdenken, wie das Konzept extreme Ereignisse behandeln würde, darunter den nächsten Krieg, einen nuklearen Terroranschlag, eine gemeinsame Währung in Europa, eine gemeinsame Währung in Asien, China und Japan als gemeinsame Macht und einen Arbeitslosenbericht, der um 120 Prozent springt.
+- Optimierung bedeutet, das Konzept an die Vergangenheit anzupassen. Je stärker das geschieht, desto unwahrscheinlicher arbeitet das System künftig.
+- Gearbeitet werden soll auf ein möglichst tiefes Verständnis des Konzepts. Je besser die wirkliche Natur des Konzepts verstanden ist, desto weniger historische Tests sind nötig.
+- Eine sehr hohe Falsch-positiv-Rate bedeutet, dass kein gutes Konzept vorliegt und es kaum besser als der Zufall sein kann.
+- Übertraining liegt vor, wenn das Netz Feinheiten und Eigentümlichkeiten merkt, die nur zur Trainingsmenge gehören, und dadurch neue Daten schlechter generalisiert.
+- Das übertrainierte Netz arbeitet auf der Trainingsmenge gut, auf einer Out-of-Sample-Testmenge schlecht und später im echten Handel schlecht.
+- Neuronale Netze sind komplex und grenzen ans Curve Fitting. Viel Aufwand kann darauf gehen, nur zu prognostizieren, ob ein Markt morgen höher oder tiefer liegt, mit etwa 55 Prozent Genauigkeit.
+- Die meiste Software optimiert Ergebnisse so, dass ein großartiges System erscheint, obwohl vielleicht nicht einmal ein profitables System vorliegt.
+- Diese Software testet typischerweise einen Markt über viele Jahre. Die sehr optimistischen Ergebnisse sind an diesen Markt kurvenangepasst.
+- Zu viele Filter, also Indikatoren, die nur Daten nach bestimmten Kriterien durchlassen, führen zur Überoptimierung.
+- Freiheitsgrade sind die Zahl der unabhängigen Beobachtungen minus der Zahl der zu schätzenden Parameter. Mehr Freiheitsgrade helfen allgemein, die vergangene Preisbewegung zu beschreiben, und schaden der Vorhersage der künftigen Preisbewegung.
+- Ein Post-dictive Error entsteht, wenn künftige Daten einfließen, die man nicht kennen darf. Wer jeden Tag zur Eröffnung kauft, falls der Schluss höher liegt, erhält potenziell ein großartiges System, aber nur wegen dieses Fehlers.
+- Ein Best-Case-Beispiel ist die ausgewählte Illustration, die den Markt scheinbar perfekt vorhersagt. Die meisten Beispiele desselben Punkts sind längst nicht so gut wie dieses eine.
 
 ## Funktionsweise
 
+- Parameterlos heißt nicht, dass Lookback oder Ein- und Ausstiegsschwellen fehlen. Der Autor hält das für unmöglich. Es heißt, dass diese Größen in einem gleitenden Lookback-Fenster dynamisch optimiert werden und keine festen Eingaben sind. Ein Gewinn-Cap ist dann kein Input, sondern eine Ausgabe des Modells.
+- Die Optimierung muss nicht den einen Parametersatz mit der besten Backtest-Performance wählen. Oft ist eine Handelsentscheidung aus einer Art Mittel über verschiedene Parametersätze besser.
 
 ## Voraussetzungen
 
@@ -173,6 +251,13 @@ aktualisiert: 2026-11-05
 - Wenige Parameter bei vielen komplizierten Handelsregeln bleiben anfällig; nichtlineare Modelle sind anfälliger als lineare, weil sie komplizierter sind und gewöhnlich mehr freie Parameter haben.
 - Einfache Modelle sind ein einfaches Heilmittel gegen Data-Snooping-Bias.
 - Strategien mit hoher Rendite und niedriger Sharpe Ratio, im Beispiel 30 Prozent bei 0,3 und zwei Jahren maximaler Drawdown-Dauer, lohnen den Backtest nicht, weil die hohe Rendite wahrscheinlich Data-Snooping ist.
+- Ein Anlageschema soll auf einem anderen Zeitraum getestet werden als dem, aus dem es gewonnen wurde, oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
+- Was sich bewährt hat, ruht auf ökonometrischer oder rationaler Grundlage, hat wenige an die Vergangenheit anzupassende Parameter, nutzt nur lineare Regression, ist konzeptionell einfach und optimiert nur in einem Lookback-Fenster ohne künftige ungesehene Daten.
+- Die Wirkung dieser Optimierung muss fortlaufend an den ungesehenen künftigen Daten gezeigt werden; erst dann wird das knappe historische Material zum Test freigegeben.
+- Occams Rasiermesser gilt damit auch in der Finanzwelt.
+- Vermieden wird das, indem das Training periodisch an festgelegten Intervallen stoppt, im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien geprüft wird und weiterläuft, bis die Testleistung sich verschlechtert. Das deutet an, dass das Übertraining begonnen hat.
+- Genetische Algorithmen und Simulated Annealing beschleunigen die Suche in den Parameterräumen aus Trainingsparametern, Vorverarbeitung und Architektur. Bei hoher Temperatur lernt das Netz schnell, sinkt die Temperatur, verlangsamt sich das Lernen, während das Netz sich auf eine Lösung setzt.
+- Anpassbare Trainingsparameter sind Lernrate, Temperatur, Gain und Rauschen. Die Gewichtsänderungen sind proportional zur Lernrate.
 
 ## Risiken und Grenzen
 
@@ -217,6 +302,14 @@ aktualisiert: 2026-11-05
 - Die Auswahl eines ARMA(p, q) über AIC oder BIC für alle Ordnungen von 0 bis zu vorgegebenen Obergrenzen P und Q verlangt Maximum-Likelihood-Schätzungen vieler Modelle und kann in manchen Fällen auf Overfitting in der Schätzung stoßen.
 - Setups und Muster beruhen oft auf wenigen Beobachtungen und sind daher anekdotisch oder heuristisch; dass sie für statistische Signifikanz zu wenige Fälle haben, wird meist übersehen.
 - Optimierung auf modernen Plattformen ist alles andere als optimal und kann ein falsches Vertrauen in die Strategie erzeugen.
+- Wird das Testset durch zusätzliche Bedingungen oder nachjustierte Parameter verbessert, ist es faktisch zum Trainingsset geworden, und die Überanpassung kann zurückkehren.
+- Bei dynamischen Faktormodellen ist es leicht und verlockend, so viel Flexibilität zuzulassen, dass das Modell kaum mehr tut, als den Daten zu folgen; mehr als ein Manager hat sich so in die Optimierung verloren.
+- Neuronale Netze erkennen Muster gut und passen sich bei einem Strukturbruch schnell an neu stabile Muster an; die Gefahr derselben Flexibilität ist, dass die erkannten Muster flüchtig sind und keine nutzbare Prognose tragen.
+- Deuten lässt sich ein Netz nur im kleinen Fall, höchstens eine verborgene Schicht, eine Handvoll Knoten je Schicht und gutartige Transferfunktionen, und das ist nicht der gewöhnliche Fall.
+- Mechanische Whipsaw-Filter, etwa zwei Schlüsse jenseits des Durchschnitts oder ein festes Durchstoßen, mindern Gewinne ebenso wie Verluste und nehmen dem Durchschnitt die frühe Trenderfassung.
+- Märkte ändern sich mit dem Charakter der Teilnehmer. Der Aktienmarkt wird von professionellen Fondsmanagern beherrscht, und von den mehreren tausend haben weniger als zehn die langen Bärenmärkte der 1970er erlebt.
+- Der Futuresmarkt wird von professionellen CTAs beherrscht, die meist Trendfolgestrategien mit sehr großen Geldbeträgen einsetzen. In weiteren 10 bis 20 Jahren können die Teilnehmer und damit der Charakter der Märkte ganz anders sein.
+- Tharp stimmt nicht allen Schlüssen in Chandes Buch zu, besonders dort, wo Portfolios getestet und Schlüsse über die Positionsgröße gezogen werden.
 
 ## Beispiele
 
@@ -229,6 +322,9 @@ aktualisiert: 2026-11-05
 - Die Vier-Parameter-Regel verdiente in den Trainingsdaten 50 Prozent, die Zwei-Parameter-Vorgängerregel 30 Prozent.
 - Ein neuronales Netz mit etwa 100 Knoten passt mindestens etwa 100 Parameter an die In-Sample-Daten an, kann eine Backtest-Sharpe-Ratio von 6 erzeugen und hat danach wenig oder keine Prognosekraft.
 - Wer ein System auf einem Jahr Tagesdaten als Polynom 250. Ordnung schreibt, kann es theoretisch exakt an die Daten anpassen; auf ein anderes Jahr angewendet hätte es sehr wahrscheinlich katastrophale Ergebnisse.
+- Colonel Leonard P. Ayres von der Cleveland Trust Company: die Aktienkurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent der Gesamtzahl fällt, und einen Hochpunkt, wenn er im Aufschwung die Marke von 60 Prozent durchläuft. Bulletin der Cleveland Trust Company vom 15. Juli 1924, zitiert bei David F. Jordan, Practical Business Forecasting, S. 203, Anmerkung, New York 1927.
+- Eine begleitende These von Ayres lautet, der Höchststand der Anleihekurse liege etwa 14 Monate nach dem Tief der Roheisenproduktion und der Höchststand der Aktienkurse etwa zwei Jahre nach diesem Tief. Pamphlet Business Recovery Following Depression, Cleveland Trust Company 1922, die Schlüsse sind auf S. 31 zusammengefasst.
+- Diese einfache Hochofen-Regel steht stellvertretend für alle mechanischen Prognosesysteme.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -269,5 +365,28 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-005-p077-p096|S. 77–96]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-012-p210-p229|S. 210–229]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 742–761 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-040-p742-p761|S. 742–761]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-016-p286-p305|S. 286–305]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 
 ## Verwandte Themen
+
+- Overspecification verweist im Glossar auf den Overfitting-Bias.
+- Rauschen sind unvorhersagbare und nicht wiederholbare Muster aus Willkür und Unsicherheit, im Gegensatz zu Information, und wird oft mit Information verwechselt.

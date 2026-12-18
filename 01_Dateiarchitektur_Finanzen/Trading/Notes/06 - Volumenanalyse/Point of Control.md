@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Point of Control
@@ -33,6 +33,8 @@ aktualisiert: 2026-10-30
 - Der Point of Control ist die längste Linie von links nach rechts, am nächsten zur Mitte der Range. Das ist der Preis mit der größten Zeit.
 - Weil dieser Preis über die meiste Zeit akzeptiert wurde, ist er der fairste Preis der Session. Preis wirbt Gelegenheiten, Zeit reguliert sie.
 - Der Point of Control ist der fairste Preis, zu dem im Day-Timeframe gerade Geschäft gemacht wird.
+- Der VPOC, Volume Point of Control, ist das Niveau mit dem höchsten Handelsvolumen des gesamten Profils.
+- Im Beispiel wird der zweite Take Profit am VPOC der alten Hochvolumen-Zone gesetzt, die der Distributionsstruktur entspricht.
 
 ## Funktionsweise
 
@@ -82,6 +84,7 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 250–269 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-016-p250-p269|S. 250–269]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 317–336 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-021-p317-p336|S. 317–336]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 
 ## Verwandte Themen
 

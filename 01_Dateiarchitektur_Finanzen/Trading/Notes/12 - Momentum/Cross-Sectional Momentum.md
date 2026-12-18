@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Cross-Sectional Momentum
@@ -20,6 +20,10 @@ aktualisiert: 2026-11-05
 
 - Cross-Sectional Momentum bezeichnet die relative Leistung einer Preisreihe gegenüber anderen Preisreihen: eine Reihe, die andere geschlagen hat, tut das künftig wahrscheinlich weiter, und umgekehrt, nach Moskowitz, Yao und Pedersen 2010.
 - Cross-Sectional Momentum ist die positive Korrelation der vergangenen und künftigen relativen Renditen einer Preisreihe, bezogen auf die anderen Preisreihen eines Portfolios.
+- In der akademischen Forschung ist relatives Momentum oft dasselbe wie Cross-Sectional Momentum: ein Universum wird in gleiche Segmente geteilt, und die stärksten Segmente, die Gewinner, werden mit den schwächsten, den Verlierern, verglichen.
+- Getestet wird oft marktneutral, indem Gewinner gekauft und Verlierer gleichzeitig leerverkauft werden.
+- Querschnittlich heißt, Unterschiede zwischen Gruppen zu einem Zeitpunkt zu vergleichen.
+- Relatives Momentum liegt vor, wenn die vergangene Performance eines Assets gegenüber anderen Assets benutzt wird, um seine künftige Performance vorherzusagen.
 
 ## Kernaussagen
 
@@ -70,6 +74,42 @@ aktualisiert: 2026-11-05
 - Indizes sind häufig kaum mehr als Momentum-Maße: Die besten Aktien werden aufgenommen, die schlechtesten gestrichen. Indexfonds sind deshalb ein wirksamer Weg, Momentum zu spielen.
 - Closet Indexer entpuppen sich als Momentum-Spieler, genau wie der Index, an den sie sich schmiegen. Ihre UMD-Ladung beträgt 0,07.
 - In den dismal years lieferte die reine Momentum-Strategie, Kaufbedingungen I und III, 12,2 Prozent geometrisch und 11,4 Prozent arithmetisch, bei einer Standardabweichung von 5,5, einer Sharpe Ratio von 0,69, einem Informationskoeffizienten von 0,21 und einer Information Ratio von 0,73. Buy-and-hold lag bei 7,5 Prozent geometrisch, Standardabweichung 14,7 und Sharpe Ratio −0,01.
+- Jegadeesh und Titman fanden mit Daten von 1965 bis 1989, dass Gewinneraktien an NYSE und AMEX der letzten 6 bis 12 Monate Verlierer über die nächsten 6 bis 12 Monate im Schnitt um etwa 1 Prozent pro Monat schlugen, nach Adjustierung für Renditeunterschiede aus anderen Risikofaktoren.
+- Im Out-of-Sample 1990 bis 1998 schlugen vergangene Gewinner vergangene Verlierer ebenfalls um etwa 1 Prozent pro Monat; weitere Forschung entkräftete den Verdacht, die Gewinne seien Data Mining.
+- Die über ein Lookback von 3 bis 12 Monaten stärksten Aktien sind auch über vergleichbare künftige Perioden die stärksten, besonders bei einem Fenster von 6 bis 12 Monaten.
+- Geczy und Samonov zeigten Momentum an US-Aktien bis 1801 zurück: über 212 Jahre schlug das gleichgewichtete obere Drittel nach Preismomentum das untere Drittel um 0,4 Prozent pro Monat bei einer t-Statistik von 5,7.
+- Momentum wirkt in und über US- und Auslandsaktien, Branchen, Aktienindizes, Staatsanleihen, Unternehmensanleihen, Rohstoffe, Währungen und Wohnimmobilien, über mehr als ein Dutzend Anlageklassen und mehr als 40 Länder.
+- Chabot, Ghysels und Jagannathan zeigten 2009, dass Momentum bei britischen Aktien bis ins viktorianische Zeitalter funktionierte.
+- Israel und Moskowitz (2013) untersuchen querschnittliches Aktienmomentum mit 12 Monaten Lookback unter Auslassung des letzten Monats und finden die Momentum-Prämie in allen Größengruppen vorhanden und stabil.
+- Der Momentum-Effekt ist in jedem 20-Jahres-Teilzeitraum positiv und statistisch signifikant, und er hat im jüngsten 20-Jahres-Zeitraum nicht nachgelassen.
+- Verlässliche Alphas lagen vor Transaktionskosten in den vier Teilzeiträumen zwischen 8,9 und 10,3 Prozent pro Jahr.
+- Über alle 86 Jahre betrug die kumulierte Long-only-Überschussrendite des Momentums im Schnitt 13,6 Prozent jährlich, bei 21,8 Prozent Standardabweichung und einer Sharpe Ratio von 0,62.
+- Dieselbe Rechnung ergibt für Value 12,4 Prozent Überschussrendite, 26,5 Prozent Standardabweichung und eine Sharpe Ratio von 0,47, für Small Size 11,5 Prozent, 26,3 Prozent und 0,44.
+- Momentum ist nach Fama und French (2008) die wichtigste Anomalie und nach dieser Einordnung möglicherweise die einzige echte und dauerhafte Anomalie.
+- Cowles und Jones entdeckten als Erste abnormale Gewinne aus Relative-Strength-Momentum am US-Aktienmarkt mit einem Zwölfmonats-Lookback auf Daten von 1920 bis 1935. Weitere Forschung bestätigt den Ansatz bis zur Gegenwart und zurück bis 1801 für relatives Momentum.
+- Die Mehrheit der Momentum-Studien und der praktischen Anwendungen von Relative-Strength-Momentum nutzt Einzelaktien.
+- Der AQR Momentum Index besteht aus dem oberen Drittel der 1.000 US-Aktien mit der höchsten Marktkapitalisierung, ausgewählt nach zwölfmonatigem Relative-Strength-Momentum mit einem Monat Lag, kapitalisierungsgewichtet und quartalsweise angepasst.
+- AQR schätzt die Transaktionskosten dieses Index auf 0,7 Prozent pro Jahr. Sie sind weder in den Indexrenditen noch in Tabelle 9.2 enthalten.
+- Von 1980 bis 2013 lag die Rendite des AQR Momentum Index über dem Russell 1000, die Volatilität aber ebenfalls. Sharpe Ratios und Maximum Drawdowns sind vergleichbar. Nach den zusätzlichen 0,7 Prozent Kosten pro Jahr wäre der Index risikobereinigt im Nachteil gegenüber dem Russell 1000.
+- Asness, Frazzini, Israel und Moskowitz (2014) argumentieren, Momentum auf Einzelaktien lohne sich selbst bei einer Rendite von null, wenn Momentum-Aktien mit Value-Aktien kombiniert werden, weil Value und Momentum eine ausgeprägte negative Korrelation aufweisen.
+- Die 50/50-Kombination aus Momentum und Value, wie in Asness et al. (2013), hat eine etwas höhere Sharpe Ratio als jeder Faktor allein, aber kaum oder keinen Vorteil beim Maximum Drawdown, und sie bleibt hinter absolutem Momentum plus Russell 1000 zurück.
+- George und Hwang (2004) zeigen an US-Aktien von 1963 bis 2001, dass das Verhältnis des aktuellen Kurses zum 52-Wochen-Hoch einen großen Teil der Momentum-Gewinne erklärt. Die Nähe zum Hoch plus die höchsten Renditen der letzten sechs Monate schlug die höchsten Sechsmonatsrenditen allein, und die Nähe dominierte die Prognosekraft der vergangenen Renditen.
+- Absolute Momentum fängt etwas signifikantes querschnittliches Momentum-Beta ein.
+- Relatives-Stärke-Momentum, also die Performance gegenüber Vergleichswerten, hat bei Forschern und Anlegern die meiste Aufmerksamkeit auf sich gezogen und ist dennoch eine nachgeordnete Sicht auf die Preisstärke.
+- Der größte Teil der Anomalien, die das Sentiment-Modell erklären soll, stammt aus dem Querschnitt der Aktienrenditen, vor allem aus den USA; neuere Arbeiten finden ähnliche Muster in anderen Ländern.
+- Chan, Jegadeesh und Lakonishok (1996) bilden monatlich von Januar 1977 bis Januar 1993 zehn gleichgewichtete Portfolios nach der Sechsmonatsrendite, mit Bruchpunkten nur aus NYSE-Titeln, und nehmen alle inländischen NYSE-, AMEX- und Nasdaq-Hauptlinien mit CRSP- und COMPUSTAT-Deckung auf.
+- In dieser Stichprobe liegt das Verliererdezil der vorangegangenen sechs Monate in den sechs Monaten nach der Bildung im Durchschnitt fast neun Prozent unter dem Gewinnerdezil.
+- Die durchschnittliche Rendite der sechs Monate nach der Bildung beträgt im niedrigsten Dezil 0,061 und im höchsten 0,149; im ersten Jahr danach 0,143 gegen 0,297, im zweiten Jahr 0,205 gegen 0,199 und im dritten Jahr 0,194 gegen 0,206.
+- Die vergangene Sechsmonatsrendite der Dezile reicht von −0,308 im niedrigsten bis 0,696 im höchsten.
+- Das Verliererportfolio hatte vor der Bildung im Mittel negative Gewinnüberraschungen und hat sie auch danach; Momentum und der Drift nach Gewinnmeldungen werden deshalb beide als Unterreaktion der Kurse auf neue Information gelesen.
+- Das standardisierte unerwartete Quartalsergebnis ist hier die Änderung des Quartalsgewinns je Aktie gegenüber dem Wert vor vier Quartalen, geteilt durch die Standardabweichung der unerwarteten Gewinne der letzten acht Quartale; im jüngsten Quartal liegt es bei −0,879 im Verliererdezil und bei 0,824 im Gewinnerdezil, im nächsten Quartal bei −1,052 und 0,919.
+- Die anormale Rendite um die Gewinnmeldung, gegen den gleichgewichteten Markt und von zwei Tagen vor bis einen Tag nach dem Ankündigungsbeginn, beträgt bei der jüngsten Meldung −0,027 im Verliererdezil und 0,035 im Gewinnerdezil und bei der ersten Meldung nach der Portfoliobildung −0,011 und 0,015.
+- Rouwenhorst (1997) dokumentiert Momentum auch auf internationalen Aktienmärkten.
+- Die Simulation von Barberis, Shleifer und Vishny (1998) bildet für jedes n von eins bis vier aus 2.000 Firmen Dezile nach der kumulierten Rendite über n Jahre und misst die Differenz der Renditen des besten und des schlechtesten Dezils im Folgejahr; das Zeitreihenmittel dieser Differenz fällt mit n.
+- Die vier Mittel für n = 1 bis 4 betragen 0,0280, 0,0102, −0,0094 und −0,0181: kurz positiv wie bei Jegadeesh und Titman, lang negativ wie bei De Bondt und Thaler.
+- Dieselbe Simulation sortiert jedes Jahr die 2.000 Aktien nach dem Gewinn-Preis-Verhältnis; die mittlere Renditedifferenz des höchsten gegen das niedrigste Dezil im Folgejahr beträgt 0,0435.
+- Diese Differenz kann im Modell keine Risikoprämie sein, weil der repräsentative Anleger risikoneutral ist.
+- Die Querschnittsregularitäten von Unter- und Überreaktion zusammengenommen sind mit der Effizienzmarkthypothese schwer zu vereinbaren; für die Unterreaktion ist eine Effizienzmarkterklärung nicht einmal vorgeschlagen worden.
 
 ## Funktionsweise
 
@@ -90,14 +130,20 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- DWA führte 2007 das erste öffentliche systematische Momentum-Programm ein, wählt 100 Aktien, bei Small Cap 200, nach Relative Strength und rebalanciert vierteljährlich, über US-Large/Mid, US-Small, entwickelte Märkte und Schwellenländer.
+- AQR startete 2009 drei Fonds für US-Large/Mid, US-Small und internationale Aktien, wählt das obere Drittel über 12 Monate Lookback ohne den letzten Monat und rebalanciert gewöhnlich vierteljährlich.
+- iShares legte 2013 einen ETF auf den MSCI USA Momentum Index auf, der 100 bis 150 Aktien mit einer Kombination aus 6- und 12-Monats-Lookback hält, nach Volatilität gewichtet und halbjährlich rebalanciert.
 
 ## Regeln und Kriterien
 
+- Regelbasiert kauft man die stärksten 10 bis 30 Prozent der Aktien über die letzten 6 bis 12 Monate, hält sie 1 bis 3 Monate und bewertet dann neu und rebalanciert.
 
 ## Risiken und Grenzen
 
 - Die Finanzkrise 2008 bis 2009 zerstört diese Momentum-Strategie bei Futures wie bei Aktien, ebenso wie den S&P DTI.
 - Auf demselben S&P-500-Universum hat die lineare kurzfristige Mean Reversion aus Kapitel 4 eine Haltedauer von weniger als einem Tag und eine Sharpe Ratio von 4,7, während die gegenläufige querschnittliche Momentum-Strategie 25 Tage hält, vor 2008 ähnlich gut läuft und in den Krisenjahren zusammenbricht.
+- Relative Strength nur auf Einzelaktien verpasst die risikosenkende Cross-Asset-Diversifikation und verursacht deutlich höhere Transaktionskosten als Momentum auf breite Klassen und Indizes; AQR schätzt die Kosten seines US-Momentum-Index auf 70 Basispunkte pro Jahr.
+- Relatives Momentum steigert die Rendite, senkt Volatilität und Maximum Drawdown aber kaum und kann diese Risiken gegenüber Buy-and-Hold sogar erhöhen.
 
 ## Beispiele
 
@@ -130,5 +176,14 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 248–267 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-014-p248-p267|S. 248–267]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 419–438 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-023-p419-p438|S. 419–438]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 438–457 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-024-p438-p457|S. 438–457]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 115–134 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-007-p115-p134|S. 115–134]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 134–153 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen
+
+- Relative Stärke misst, wie stark die Performance eines Assets im Verhältnis zu etwas anderem war.

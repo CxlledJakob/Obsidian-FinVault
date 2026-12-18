@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-15
 ---
 
 # Self-Attribution Bias
@@ -65,9 +65,19 @@ aktualisiert: 2026-11-05
 - Auspacken mildert das Überbeanspruchen von Verdienst und hat einen Preis: Es senkt Zufriedenheit und Interesse an künftiger Zusammenarbeit bei denen, die mehr beigetragen haben oder glauben, mehr beigetragen zu haben. Wir sind am glücklichsten, wenn wir uns täuschen.
 - Menschen glauben, andere handelten nach ihrer Disposition, und gleichzeitig, sie selbst handelten nach ihren Umständen. Schlechtes Verhalten wenigen schlechten Äpfeln zuzuschreiben liegt nahe; die Masse der Evidenz spricht für die situationale Sicht, dass gute Leute in der falschen Situation schlecht werden.
 - Den Erfolg von CEOs lesen wir als Folge ihrer Disposition, der fundamentale Attributionsfehler, und stehen solchen Personen in Ehrfurcht gegenüber.
+- Kahneman schrieb 2011, wir überschätzten, wie viel wir von der Welt verstehen, und unterschätzten die Rolle des Zufalls; Überkonfidenz gehört zu den robustesten Befunden der experimentellen Psychologie und kann zu suboptimalen Ergebnissen führen.
+- Trader in Schwierigkeiten schieben die Schuld auf andere, auf Pech oder auf sonst etwas, weil es schmerzt, die Ursache des Scheiterns in sich selbst zu suchen.
+- Verlierer schreiben das Scheitern der Kontogröße zu; sich unterkapitalisiert zu nennen, vermeidet die Anerkennung von Overtrading, schlampigem Money Management und fehlender Disziplin.
+- Nach dem Ausstoppen gilt die verspätete Marktwende als Beweis, die eigene Methode sei richtig gewesen und nur das zu kleine Konto schuld.
+- Elder verlangt, mit dem Beschuldigen aufzuhören und die Verantwortung für die eigenen Handelsergebnisse zu übernehmen.
 
 ## Funktionsweise
 
+- Daniel, Hirshleifer und Subrahmanyam schlugen 1998 ein Feedback-Modell vor, das Überkonfidenz und verzerrte Self-Attribution verbindet: Anleger kaufen überkonfident und treiben Preise hoch, anschließend überreagieren sie auf bestätigende Nachrichten, was Preistrends verstärkt und positives Momentum erhält.
+- Überkonfidenz löst auch den Hindsight Bias aus, vergangene Ereignisse für vorhersehbarer zu halten, als sie waren.
+- Die Erklärungen von Barberis und Koautoren 1998 und von Daniel und Koautoren 1998 führen Momentum-Gewinne auf Marktineffizienzen aus Anlegerverhalten zurück, im Unterschied zu Hong und Stein, die Marktunvollkommenheiten betonen.
+- Wer Verluste erleidet, schreibt sie leicht einem geheimnisvollen Sie zu, das die Preise manipuliert, dem Random Walk, dem Präsidenten oder allem anderen, nur nicht der eigenen Unwissenheit.
+- Lefèvre nennt Unwissenheit den ersten tödlichen Feind. Helle und beruflich erfolgreiche Menschen scheitern am Markt häufig, weil Ehrgeiz und Durchhaltevermögen dort zu Starrsinn werden und die eigene Rolle am Verlust verdecken.
 
 ## Voraussetzungen
 
@@ -111,6 +121,9 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 96–115 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-006-p096-p115|S. 96–115]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 134–153 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-008-p134-p153|S. 134–153]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 628–647 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-034-p628-p647|S. 628–647]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 39–58 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen
 

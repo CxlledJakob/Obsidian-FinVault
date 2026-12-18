@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Bootstrap-Verfahren
@@ -74,6 +74,15 @@ aktualisiert: 2026-11-05
 - B, als boot bezeichnet, ist eine verbesserte Fassung von White’s Reality Check und übernimmt die Erweiterung von Wolf und Romano, die die Power des Tests erhöhen und die Chance eines Fehlers zweiter Art senken soll.
 - RC ist die bei Quantmetrics verfügbare Fassung des Reality Check ohne die Erweiterung von Wolf und Romano.
 - Die Grenzen der 80-Prozent-Konfidenzintervalle wurden mit einem Algorithmus berechnet, den Wolf und Romano beschreiben; den Computercode implementierte Tim Masters.
+- Brock et al. (1992) gehörten zu den Ersten, die statistische Standardtests mit Bootstrap-Verfahren erweiterten, als sie 26 technische Handelsregeln auf den Dow Jones von 1897 bis 1986 anwandten.
+- Bootstrapping kann Konfidenzniveaus stützen, besonders bei bescheidenen Datenmengen, hängt aber von Annahmen darüber ab, wie die Märkte funktionieren, und diese Annahmen können unrealistisch sein.
+- Genaue Zeitreihen-Bootstraps und Simulationen setzen Ergodizität und Stationarität der Daten voraus.
+- Weil Finanzmärkte nichtstationär und nicht-ergodisch sind und Preissprünge sowie nicht-endliche Varianzen möglich sind, können Bootstrap-Simulationen eigene Probleme haben.
+- Der nichtparametrische Ansatz gilt als die vorherrschende Methode des Modellbaus, wenn kein parametrisches Modell unmittelbar passt, wenn Daten fehlen, oder beides.
+- Im Beispiel ist der stochastische Ansatz, das Resampling eingeschlossen, dem naiven Ansatz unter MAE, RMSE und MAPE überlegen, und die Medianprognose ist der Mittelwertprognose vorzuziehen.
+- Beim Backtesting des Expected Shortfall prüft ein Bootstrap-Test das Mittel-null-Verhalten der von null verschiedenen Verletzungsresiduen und macht dabei keine Annahme über deren Verteilung; die Beschreibung steht bei Efron und Tibshirani (1994, S. 224).
+- Die Unterperformance-Wahrscheinlichkeiten der Portfolios aus Tabelle 2 werden geschätzt, indem die Logrenditen für jede Horizontlänge T 5000-mal neu gezogen und die empirischen Häufigkeiten der Unterperformance ausgezählt werden.
+- Zum Ziel log r = 10 Prozent hat das geschätzte Decay-Rate-Portfolio aus Tabelle 2 in Abbildung 4 für jede Horizontlänge T eine niedrigere Unterperformance-Wahrscheinlichkeit als das Sharpe-Ratio-Portfolio und das erwartete-Log-Portfolio.
 
 ## Funktionsweise
 
@@ -126,6 +135,9 @@ aktualisiert: 2026-11-05
 - Dieselben Realisationen liefern eine empirische Verteilung von x_{T+ℓ}; werden die Parameter als fest behandelt, ist das eine bedingte prädiktive Verteilung.
 - Eine prädiktive Verteilung im strengen Sinn enthält zusätzlich die Parameterunsicherheit; die Bootstrap-Verteilung hier tut das nicht, sofern die geschätzten Parameter als gegeben gelten.
 - Das zur Prognose verwendete Modell umfasst die dynamische Struktur und die Verteilung der Innovationen und soll vorher streng geprüft worden sein.
+- In der nichtparametrischen Simulation lässt man die Daten für sich sprechen, indem mit Zurücklegen aus den beobachteten Umsatzwachstumsraten der Stichprobe neu gezogen wird.
+- Es werden zwei jährliche Wachstumsfaktoren gezogen und daraus die Umsatzniveaus der Prognosejahre zusammengesetzt. Das wird vielfach wiederholt, im Beispiel 500-mal, und ergibt je Jahr eine Verteilung der Umsatzniveaus, ohne eine Modellverteilung festzulegen oder Parameter zu schätzen.
+- Aus der Ergebnisverteilung wählt der Prognostiker einen repräsentativen Wert. Gewöhnlich werden Mittelwert oder Median verwendet. Weichen sie stark voneinander ab, wird der Median vorgezogen.
 
 ## Voraussetzungen
 
@@ -163,6 +175,9 @@ aktualisiert: 2026-11-05
 - Für TT-4-91 liegt das 80-Prozent-Intervall auf der bei der beobachteten Rendite von plus 4,84 Prozent positionierten Bootstrap-Verteilung zwischen plus 0,62 und plus 9,06 Prozent.
 - Würde TT-4-91 auf 100 unabhängigen Stichproben gebacktestet und um jede mittlere Rendite ein 80-Prozent-Intervall gelegt, schlösse das Intervall in ungefähr 80 Stichproben die wahre erwartete Rendite ein.
 - Die 1- bis 5-Quartals-Prognosen der nichtlinearen Modelle für die US-Arbeitslosenquote werden mit diesem parametrischen Bootstrap berechnet.
+- Das Median-Resampling für SCI liefert 2,391 Milliarden Dollar für 2011 und 2,604 Milliarden für 2012, mit MAE 132, RMSE 144 und MAPE 0,055. Das Mittelwert-Resampling liefert 2,411 und 2,651, mit MAE 168, RMSE 183 und MAPE 0,071.
+- Über 2011 bis 2014 lauten die Median-Resampling-Prognosen 2,391, 2,604, 2,896 und 3,071 Milliarden Dollar, mit MAE 173, RMSE 205 und MAPE 0,068.
+- Die tatsächlichen Umsätze betrugen 2,316, 2,410, 2,551 und 2,994 Milliarden Dollar. Der Text hält das parametrische Modell im Beispiel nur deshalb für leicht besser, weil das prozentuale Umsatzwachstum symmetrisch und unter Diagnose nicht signifikant nichtnormal ist.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -184,5 +199,11 @@ aktualisiert: 2026-11-05
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 438–457 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-024-p438-p457|S. 438–457]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-013-p229-p248|S. 229–248]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 419–438 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-023-p419-p438|S. 419–438]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-011-p191-p210|S. 191–210]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 210–229 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-012-p210-p229|S. 210–229]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Equity Curve
@@ -18,14 +18,49 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Die Equity-Kurve ist die kumulierte Gewinn- und Verlustkurve, sofern keine Entnahme und keine Kapitaleinlage erfolgt.
+- Das Eigenkapital ist das Anfangskapital mal eins plus die kumulierte Rendite. High-Watermark und Drawdown aus der Kurve der kumulierten Rendite sind deshalb gleichwertig zur Equity-Kurve.
 
 ## Kernaussagen
 
 - Abbildung 6.7 zeigt den S&P DTI Index; zum Zeitpunkt des Schreibens beträgt der Drawdown seit dem 5. Dezember 2008 minus 25,9 Prozent.
 - Die kumulierten Renditen der querschnittlichen Futures-Strategie in Abbildung 6.5 erholen sich nach dem Einbruch 2008 bis 2009; die Aktienkurve in Abbildung 6.6 stabilisiert sich nach 2009, ohne das frühere Hoch wieder zu erreichen.
+- Jeder Peak-to-Trough dieser Kurve ist ein Drawdown; ob die Kurve sehr holprig ist, lässt sich mit dem Auge prüfen.
+- Abbildung 2.1 zeigt Drawdown, Maximum Drawdown und Maximum-Drawdown-Duration, mit der Equity in Dollar und einer Zeitachse von 2000 bis 2003.
+- Unter Equity-Kurven bietet die mit einem konsistent steigenden Trend die besten Ergebnisse. Eine zu volatile Kurve ist schlechter, eine verlierende Kurve ebenfalls.
+- Die schlimmste Verlustkette von einem bestimmten Open-Equity-Hoch heißt größter Drawdown.
+- Die Equity-Kurve, die Änderungen des Portfoliowerts über die Zeit verfolgt, gehört zu den unverzichtbaren Kennzahlen des Handelsgeschäfts.
+- Interessant sind die Steigung der Renditen und Änderungen dieser Steigung.
+- Ein großer Teil der Richtungswechsel im Portfolio geht auf Zufall zurück; auf jede Zacke der Equity-Kurve zu überreagieren heißt, hart erarbeitete Erfahrung aufzugeben.
+- Der Maßstab ist die Variation, die für den eigenen vergangenen Handel typisch ist.
+- Wer das Handeln richtig gelernt hat, hat eine historische Kurve aus Simulationshandel und Handel in kleiner Größe, bevor der Handel zum Einkommensgeschäft wird.
+- Weicht die aktuelle Kurve bedeutsam in eine profitable Richtung von der historischen Performance ab, wird isoliert, was funktioniert; erzeugt die Abweichung überdimensionierte Verluste, wird die Trade-Größe reduziert und diagnostiziert.
+- Die Größe der Kante und die Variabilität der Tagesrenditen, die eine Funktion der Positionsgröße ist, bestimmen den Pfad der Gewinn- und Verlustkurve.
+- Die Aufgabe ist, den Forecaster mit der eigenen historischen Kante und der durchschnittlichen Gewinngröße zu füttern und die Gewinngröße so zu variieren, dass Risiko, Ertrag und Drawdown den Handel finanziell lohnen, ohne durch die Schwankungen des Portfolios zu überwältigen.
+- In der Ziemba-Hausch-Simulation über 700 Entscheidungspunkte liegt der größte Teil des Gewinns auf den Pfaden mit dem höchsten Endvermögen in den letzten 100 Punkten, und die Volatilität des Endvermögens ist bei höherem Kelly-Anteil in der Regel größer.
+- Selbst auf dem Pfad mit dem höchsten Endvermögen verliert 3/4-Kelly ungefähr zwischen Entscheidungspunkt 610 und 670.
+- Im Ziemba-Hausch-Lauf mit T = 40 ist das schlechteste Szenario für alle Kelly-Anteile dasselbe, sodass der Vermögensverfall bei höherem Anteil größer ist. Die Log-Vermögenspfade der Minima sind nahezu ein Spiegel der Maxima.
+- Im schlechtesten Szenario von Bicksler-Thorp Fall II wird der Pfad beim Verschwinden des Vermögens abgebrochen. Bei den aggressiven Strategien tritt der Bankrott schnell ein.
+- Beim höchsten Anteil in Bicksler-Thorp Fall I ist zugleich die Wachstumsrate und der Vermögensrückfall am größten.
+- Kelly-Wetter haben holprige Vermögenspfade und häufen am Ende meist mehr Vermögen an als andere Investoren.
+- Der Log-Wetter kann lange brauchen, bis er einem anderen Wetter voraus ist; der hohe Wachstumspfad ist zugleich der riskantere.
+- Nur eine steigende Equity-Kurve weist einen erfolgreichen Trader aus. Liegt sie im Abwärtstrend, kann das System schuld sein, das Risikomanagement oder die fehlende Disziplin; die Ursache muss gefunden und behoben werden.
+- Eine gemeinsame Equity-Kurve über alle Trades und Konten ist ein grobes Werkzeug. Das Trade Journal erlaubt getrennte Kurven für einzelne Märkte, Strategien und Ausstiegstaktiken, für Longs und Shorts und für die Quellen der Trade-Ideen.
+- Systeme mit Martingale zeigen gewöhnlich eine Kapitalkurve, deren wichtigstes Merkmal steile Täler und schnelle V-förmige Erholungen sind.
+- Nach diesen Schocks sieht die Kurve aus, als sei nichts geschehen; entfernt man die Täler, wäre der Verlauf praktisch linear, was sie zum Heiligen Gral des Tradings machen würde.
+- Ein Drawdown ist der Peak-to-Trough-Rückgang dieser Kapitalkurve in einer Verlustserie, und der größte Rückgang heißt Maximum Drawdown.
+- Der Drawdown gilt als überwunden, wenn die Kurve das Hoch vor dem Rückgang wieder erreicht.
+- Bei relativ niedrigem Kontokapital schlägt sich das proportionale Risikomanagement in einer geringeren Wirkung der Serien auf die Ertragskurve nieder.
+- Mit wachsendem Kapital gewinnen die Trades eine zunehmende Fähigkeit, die Equity Curve zu beeinflussen.
+- Das beste Performancemaß ist hier die Profitabilitätskurve selbst; sie zeigt das Eigenkapital des Kontos.
+- Die Kurve warnt vor einer deutlichen Verschlechterung der Strategieperformance und ist ein Hinweis, wann die Strategie neu zu bewerten ist.
 
 ## Funktionsweise
 
+- Die aufgezinste kumulierte Rendite ist das fortlaufende Produkt aus eins plus der täglichen Nettorendite, minus eins.
+- Werden die täglichen Gewinne und Verluste in Absolutwerte verwandelt, entsteht die Verteilung der Tagesbewegungen: wie stark die Equity-Kurve im Schnitt pro Tag schwankt und welche Spanne von Tagesschwankungen typisch ist.
+- Diese Variation der Tagesrenditen formt am Ende die Größe der Drawdowns.
+- Kapital auf verschiedene Ideen und Strategien zu verteilen glättet die Equity-Kurve, so wie viele Abteilungen den Kundenstrom eines Kaufhauses glätten.
 
 ## Voraussetzungen
 
@@ -34,9 +69,15 @@ aktualisiert: 2026-11-05
 
 - Wer per Zufallszahl und Trefferquote über Gewinn oder Verlust jedes Trades entscheidet, die Auszahlung zuweist und die Trades summiert, erhält realistische Erwartungen an das Equity-Wachstum des Systems.
 - In der Tabellenkalkulation werden Spalte C (kumulierter Gewinn) und Spalte E (kumulierter Durchschnittsgewinn) als Linien geplottet; jedes Drücken von F9 erzeugt eine neue zufällige Equity-Kurve über 500 Trades.
+- Equity-Kurve, Anteil der Gewinn- und Verlusttrades, durchschnittliche Größe der Gewinner und Verlierer, Gewinn oder Verlust je Trade und Variabilität der Renditen sollen für jeden Teil des Handelsgeschäfts getrennt geführt werden.
+- Steenbargers Handel umfasst drei Arten mit getrennten Begründungen: Intraday-Trades mit geplanter Haltedauer unter einer Stunde auf kurzfristigen Mustern von Preis, Volumen und Sentiment; Intraday-Swings über einer Stunde, trendfolgend anhand historischer Chancen, Preisniveaus aus den Pivots des Vortags zu nehmen; Overnight-Trades, trendfolgend anhand längerfristiger historischer Forschung mit einem Richtungskanten. Am selben Tag kann er intraday long und overnight short sein.
+- Eine Equity-Kurve nur für Ausstiege mit der Markierung „Couldn’t stand the pain“ soll dazu führen, nie wieder ohne Stops zu handeln.
+- Der dritte Nutzen des Journals, nachdem Dutzende Aufzeichnungen vorliegen, ist, sie auf mehreren Wegen auszuwerten und aus den Equity-Kurven zu lernen.
 
 ## Regeln und Kriterien
 
+- Ein plötzlicher Einbruch kann von geänderten Marktbedingungen oder von schlechter Umsetzung des Tradingplans kommen; ungewöhnliches Verhalten reicht, um anzuhalten und neu zu bewerten.
+- Eine selbst gesetzte Grenze ist zum Beispiel ein Fall der Kurve um einen erheblichen Prozentsatz wie 15 oder 20 Prozent.
 
 ## Risiken und Grenzen
 
@@ -62,6 +103,22 @@ aktualisiert: 2026-11-05
 - Abbildung 26.10 zeigt die globalen Portfolios, niedriges KGV neben hohem prognostiziertem Gewinnwachstum, mit 15,4 Prozent CAGR gegen 10,2 Prozent CAGR.
 - Abbildung 26.1 zeigt die Rohrenditen der globalen Value-Strategie.
 - Die konventionelle Stochastic-Regel auf S&P-Futures vom 17.09.2003 bis 25.04.2013 ergibt eine nicht profitable Equity-Kurve (Abbildung 17.1), die Antizipationsregel eine allgemein profitable (Abbildung 17.2).
+- Abbildung 3.1 zeigt die Kurve der kumulierten Renditen für long IGE und short einen gleich großen Dollarbetrag SPY. An ihr liegen ein maximaler Drawdown von 10,53 Prozent und eine maximale Drawdown-Dauer von 497 Handelstagen.
+- Steenbarger simulierte mit Henry Carstens' P/L Forecaster auf www.verticalsolutions.com/tools.html mögliche Equity-Kurven über 100 Tage, je zehn Läufe, bei 20.000 Dollar Startkapital und 100 Dollar durchschnittlicher Größe der Gewinntage.
+- Trader A, 48 Prozent Gewinntrades und Größenverhältnis der Gewinner zu den Verlierern von 0,90, endete in den zehn Läufen bei minus 904,2, minus 727,4, minus 718,5, minus 763,5, minus 786,1, minus 551,0, minus 518,9, minus 610,5, minus 760,5 und minus 812,6 Dollar.
+- Trader A verlor im Schnitt rund 3 Prozent des Portfolios über 100 Tage, und kein Lauf war profitabel.
+- Trader B, 52 Prozent und Verhältnis 1,10, endete bei 769,9, 667,5, 614,7, 783,8, 528,7, 830,4, 933,0, 500,7, 791,5 und 884,2 Dollar.
+- Trader B gewann im Schnitt rund 3 Prozent über 100 Tage, und kein Lauf verlor Geld.
+- Bei Trader B waren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar sichtbar. Mit drei Kontrakten werden daraus Drawdowns von 12 Prozent, mit zehn Kontrakten Drawdowns von mehr als 40 Prozent.
+- In der Ziemba-Hausch-Simulation mit 700 unabhängigen Wetten, je 14 Prozent Vorteil, und Startkapital 1.000 Dollar fiel ein Kelly-Pfad auf 18 Dollar, also einen Verlust von mehr als 98 Prozent; das Half-Kelly-Minimum lag bei 145 Dollar, einem Verlust von 85,5 Prozent.
+- Nach 700 Wetten lag Half-Kelly in 95,4 Prozent der 1.000 Läufe über dem Start, Full-Kelly in 87,0 Prozent; mehr als das 100-Fache erreichte Full-Kelly in 16,6 Prozent der Läufe und Half-Kelly in 0,1 Prozent.
+- Beim DrZ-System auf dem Kentucky Derby 1934 bis 1994 wuchs ein Start von 2.500 Dollar mit Full-Kelly auf 16.861 Dollar und mit Half-Kelly auf 6.945 Dollar; Wetten auf den Favoriten endeten bei 480 Dollar.
+- Keynes verlor um den Crash 1929 mehr als 50 Prozent seines Vermögens und lag danach über viele Jahre absolut und relativ vorn.
+- Princeton-Newport von November 1968 bis Dezember 1988 zeigt einen glatten kumulierten Pfad: keine Verlustquartale, nur drei Verlustmonate, jährliche Standardabweichung 4 Prozent.
+- Der Medallion Fund startet in der Vermögensgrafik mit 100 Dollar am 31. Dezember 1992; von Januar 1993 bis April 2005 gab es 17 Verlustmonate in 148 Monaten, 3 Verlustquartale in 46 und kein Verlustjahr.
+- Abbildung 6-3 zeigt die Equity-Kurven des Murmelspiels bei konstant 1,0, 1,5 und 2,0 Prozent des jeweils aktuellen Eigenkapitals je Trade, über die ganze Zeit ruhig und unbeteiligt gesetzt.
+- Über 60 Versuche bei 1,0 Prozent betrug die Rendite 40,1 Prozent und der Peak-to-Trough-Drawdown 12,3 Prozent. Es gab drei wesentliche Verlustserien von 5, 6 und 10 Trades.
+- Abbildung 6-4 zeigt die Equity-Kurve bei konstant 1,0 Prozent gegen den Erwartungswert: Man liegt in 64 Prozent der Fälle richtig, hat eine Gewinnserie von 10 Trades und verliert 37 Prozent des Startkapitals.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -81,5 +138,17 @@ aktualisiert: 2026-11-05
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-011-p144-p163|S. 144–163]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 324–343 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-018-p324-p343|S. 324–343]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 53–72 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-005-p053-p072|S. 53–72]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 266–280 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-018-p266-p280|S. 266–280]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 571–590 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-031-p571-p590|S. 571–590]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 76–92 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-008-p076-p092|S. 76–92]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
 
 ## Verwandte Themen

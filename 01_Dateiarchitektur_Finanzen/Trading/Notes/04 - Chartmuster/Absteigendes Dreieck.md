@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Absteigendes Dreieck
@@ -27,6 +27,18 @@ aktualisiert: 2026-10-30
 - Der Boden der Stauzone ist klar definiert. Ein anhaltender Bruch darunter wird vom Volumen signalisiert.
 - Das Muster erscheint auf allen Zeitebenen und Charts. Nach Wyckoffs Ursache und Wirkung ist die Wirkung so groß wie die Ursache.
 - Auf Tages- und Wochencharts ist diese Art Stau sehr kraftvoll und erzeugt am Ausbruch neue Trends oder Trendwenden.
+- Das absteigende Dreieck ist eine der 13 Variationen einfacher Muster, neben Contracting Triangle, Ascending Triangle und Expanding Triangle.
+- In einem absteigenden Dreieck sind typischerweise mindestens zwei der alternierenden Wellen durch 0,618 verbunden: Welle e = 0,618 c, Welle c = 0,618 a oder Welle d = 0,618 b.
+- In seltenen Fällen sind benachbarte Wellen durch diese Verhältnisse verbunden.
+- Im absteigenden Dreieck fällt die obere Linie, die untere ist horizontal.
+- Dreiecke sind wahrscheinlich die am leichtesten zu beobachtenden Fortsetzungsmuster.
+- Fortsetzungsmuster sollen eine Seitwärtspause erkennen, deren nächster Ausbruch mit dem ursprünglichen Trend zusammenfällt, und sie brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
+- In der Elliott-Wellen-Theorie gibt es vier Dreiecke: aufsteigend, absteigend, symmetrisch und expandierend.
+- Mehr als jedes andere Korrekturmuster treten Dreiecke fast immer in der vierten Position auf, vor der fünften Welle.
+- Sie gelten als Konsolidierung, laufen seitwärts und mit geringerer Volatilität.
+- Einfache Dreiecke bilden A-B-C-D-E in der Struktur 3-3-3-3-3.
+- Abbildung 5.26 zeigt die Varianten nach Frost und Prechter, Elliott Wave Principle, Seite 50.
+- Dreiecke sind auch für die Elliott-Wellen-Theorie wichtig, die später in dem Kapitel behandelt wird.
 
 ## Funktionsweise
 
@@ -56,5 +68,7 @@ aktualisiert: 2026-10-30
 ## Quellen und Fundstellen
 
 - A Complete Guide to Volume Price Analysis.pdf, S. 134–153 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-008-p134-p153|S. 134–153]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 77–96 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-005-p077-p096|S. 77–96]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen

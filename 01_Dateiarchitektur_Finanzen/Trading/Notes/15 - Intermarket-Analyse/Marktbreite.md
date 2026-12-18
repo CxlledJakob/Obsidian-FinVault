@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Marktbreite
@@ -20,9 +20,67 @@ aktualisiert: 2026-10-30
 
 - Marktbreite ist die Spanne oder Differenz zwischen der Zahl steigender und der Zahl fallender Aktien an einem Tag, einer Woche oder einem anderen festgelegten Intervall.
 - Breite ist auf vielerlei Weise gemessen worden; eine wissenschaftliche Übersicht gibt Harlow.
+- Der New-High-New-Low-Index verfolgt die Marktführer, indem er die Zahl der New Lows von der Zahl der New Highs abzieht: NH-NL gleich New Highs minus New Lows.
+- Aktien, die an einem Tag das höchste Niveau des Jahres erreichen, führen in der Stärke. Aktien, die am selben Tag auf den tiefsten Stand des Jahres fallen, führen in der Schwäche.
+- Nach Elders Erfahrung ist der NH-NL der beste führende Indikator des Aktienmarkts.
+- Das Position Sheet verzeichnet nach den Charts, ob jede Aktie bullisch, bärisch oder neutral ist, und in welchem Grad: Position 1 kurzer Anstieg, Position 2 langer Anstieg, Position 3 kurzer Fall, Position 4 langer Fall. Ein Leerraum in allen vier Spalten ist neutral, Position 5; für neutral ist keine eigene Spalte vorgesehen.
 
 ## Kernaussagen
 
+- Der Trading Index, meist TRIN oder ARMS Index, ist ein technischer Sentimentindikator dafür, ob der Markt überkauft oder überverkauft ist.
+- Er setzt im Zähler die Zahl der steigenden Titel ins Verhältnis zu den fallenden und im Nenner das Volumen der steigenden zum Volumen der fallenden.
+- Ein Stand über 1 gilt als bärisch, ein Stand unter 1 als bullischer. Ein gleitender Durchschnitt glättet die Volatilität. Der Zweck ist, zu messen, wie weit ein Extrem reicht, und das Timing zu unterstützen.
+- Abbildung 8.16, Bloomberg, zeigt den ARMS mit Glättung über 100 Tage, um die Volatilität zu entfernen, mit den Marken überverkauft und überkauft.
+- Rohstoffpreise sind ein Maß für die Breite eines Aktien-Bullenmarkts sowie für BIP-Wachstum und Inflationserwartungen.
+- Die zwei gebräuchlichsten Berechnungen der Advance-Decline-Linie kumulieren die tägliche Mehrheit aus steigenden und fallenden Titeln oder die Differenz aus Advances und Declines geteilt durch die unveränderten Titel. Es gibt weitere Wege.
+- Advance-Decline-Linien lassen sich für jeden Markt bauen, der einen Korb von Komponenten enthält.
+- Vor dem Vergleich einer Advance-Decline-Linie ist zu prüfen, ob sie eine historische Abwärtsneigung hat. Manche Linien haben sie, nicht alle.
+- Die gebräuchlichste Interpretation sind positive und negative Divergenzen. Weitere Wege sind Trendlinienverletzungen, vollendete Preismuster und Kreuzungen gleitender Durchschnitte.
+- Breitendaten lassen sich als Advance-Decline-Linie oder als Oszillator ausdrücken.
+- Der McClellan-Oszillator vergleicht zwei exponentielle gleitende Durchschnitte der täglichen Advance-Decline-Linie eines bestimmten Marktes.
+- Liegt der McClellan-Oszillator über null, addiert er zum Summation Index, der deshalb steigt. Der Index selbst kann über oder unter null liegen.
+- Die Advance-Decline-Linie führt den Markt an den Hochs, weil viele Titel zinssensitiv sind und die Zinsen die Aktien führen, und weil das Vertrauen in kleinere Unternehmen vor dem in größere schwindet.
+- Die Advance-Decline-Linie ist ein besserer Leitwert für den Gesamtmarkt als DJIA, S&P Composite oder NASDAQ Composite, weil sie Stärken und Schwächen der breiten gehandelten Liste spiegelt.
+- Ein Diffusionsindikator misst den Prozentsatz eines Wertpapierkorbs, der einen positiven Trend erlebt.
+- Kehrt ein Diffusionsindikator von einem Extrem um, kehrt der überwachte Index gewöhnlich mit um. Folgt er nicht, während der Diffusionsindikator weiter korrigiert, korrigieren viele der enthaltenen Titel selbst. Die Umkehr des Index ist nicht garantiert.
+- Beim saisonalen Momentum signalisiert ein hohes und dann umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
+- Große Rückgänge werden unter dem saisonalen Momentum manchmal vermieden, wenn der Herbst in den Sommer übergeht statt in den Winter.
+- Netto-Neuhochs müssen nicht immer über 52 Wochen gerechnet werden. Kurzfristige Trends können mit 30 Tagen gemessen werden. 52 Wochen passen besser zu primären oder mittelfristigen Bewegungen.
+- Ein Neuhoch-Indikator auf der kumulierten Mehrheit der täglichen Netto-Neuhochs ergänzt die Breitenindikatoren und lässt sich nach dem Text mit einem 100-Tage-Durchschnitt für bullische und bärische Umfelder nutzen.
+- Netto-Neuhoch-Oszillatoren oder eine kumulative Linie lassen sich für jede Zeitspanne, jeden repräsentativen Wertpapierkorb und jeden Markt bauen, auch aus einem Korb von Goldaktien.
+- Advance-Decline-Linien für einen Aktienkorb in jedem Land sind darauf zu prüfen, ob sie eine Abwärtsneigung haben, ob sie die Bewegungen des Länderindex spiegeln und gelegentlich Divergenzen aufsetzen, und ob sie eine breite Vielfalt von Branchen enthalten.
+- Diffusionsindikatoren aus einem Korb von Länderindizes lassen sich über Divergenzanalyse, Trendlinienanalyse und Überkauft-überverkauft-Analyse lesen. Die relative Aktion wurde im Text dafür nicht behandelt.
+- Machen weniger Länderindizes neue Hochs, während der World Index steigt, ist das ein negatives Zeichen, aber kein Verkaufssignal, bis der World Index mit einem negativen Trendwechselsignal bestätigt.
+- Diffusionsindizes lassen sich mit dem World Index verwenden. Die Behauptung, dafür gebe es nicht genug Daten, ist unzutreffend. Der MSCI World Index ist nicht der einzige brauchbare Index.
+- Nicht alle Märkte bewegen sich ständig in dieselbe Richtung.
+- Der MSCI World Stock Index, ETF-Symbol ACWI, ist nach Marktkapitalisierung gewichtet.
+- Rennie Yang: Übertreffen die Advancer die Decliner an der NYSE um mehr als 3:1 und liegt der S&P drei Tage später höher, prüft er die Entwicklung über die nächsten zwei Wochen.
+- Solche einseitigen Breitentage können Buying Climaxes sein, in denen die Kaufkraft erschöpft ist und der Markt kurzfristig tiefer handelt; bleibt der Markt danach fest, erwartet er weitere Stärke über zwei Wochen.
+- In den letzten 30 Beispielen war der S&P nach zehn Handelstagen in 25 Fällen höher, 83 Prozent, gegen 57 Prozent Anytime-Odds für einen höheren Schluss nach zehn Handelstagen.
+- Die Prüfformel zeigt die S&P-Veränderung über die nächsten zehn Handelstage, wenn das Advance/Decline-Verhältnis von vor drei Tagen über 3,0 lag und der S&P über dem Schluss von vor drei Tagen schließt.
+- Die Anytime-Odds entstehen, indem jeder Tag mit 1 gezählt wird, an dem der Schluss zehn Handelstage später höher liegt, und diese Summe durch die Zahl der Tage im Sample geteilt wird.
+- Seine Master-Tabelle enthält Tagesdaten zurück bis 1980 und Wochendaten bis 1950 für die großen Durchschnitte und die Market Internals, darunter Breite, Volumen und neue Hochs und Tiefs.
+- Statt traditioneller Indikatoren, die meist nur die Preisaktion umformen, soll unter die Oberfläche der großen Durchschnitte geschaut werden: Breite, Up/Down-Volumen, neue Hochs und Tiefs und NYSE TICK.
+- Als testbare Breitenfragen nennt er, ob eine Welle neuer 52-Wochen-Tiefs einen mittelfristigen Boden ankündigt, ob ein Tag mit 90 Prozent Up-Volumen bullisch ist und ob eine Häufung von Tagen mit 80 Prozent Up-Volumen in kurzer Zeit bullisch ist; die Antworten kommen aus dem eigenen Test, nicht aus der Konvention.
+- Der NYSE TICK zeigt auf einen Blick, wie viele Titel zuletzt auf einem Uptick gegen einen Downtick gehandelt haben; ein Stand von +500 heißt, dass in diesem Moment 500 Titel mehr zuletzt auf einem Uptick gehandelt haben.
+- Der kumulative TICK addiert den Schluss jeder Ein-Minuten-Kerze über die letzten 390 Minuten, also einen vollen Handelstag, und eine Nulllinie macht den Kauf- und Verkaufsdruck sichtbar, der im Rauschen des TICK verborgen ist.
+- In der Mehrzahl der Setups, die bei ihm dem historischen Test standhielten, steckten solche Internals und nicht die üblichen preisabgeleiteten Indikatoren.
+- Weniger Aktien und Sektoren, die an neuen Preistiefs teilnehmen, können einer Bodenhypothese zusätzliches Gewicht geben.
+- Machen danach mehr Aktien und Sektoren neue Tiefs, schwächt der Markt weiter, und das historische Muster spielt sich nicht ab.
+- Schwache gegen starke Aufwärtstage lassen sich unter anderem am täglichen Advance/Decline-Verhältnis festmachen, bevor die steigenden Tage nach Marktstärke sortiert werden.
+- Eine zweite Kontextvariable ist, ob neue 52-Wochen-Hochs die neuen 52-Wochen-Tiefs übertreffen oder umgekehrt; danach lässt sich sortieren, wie der Markt sich in den beiden Lagen verhält.
+- Zu viele solcher Breitenbedingungen zugleich erzeugen eine sehr kleine Stichprobe; unter 20 passenden Anlässen wird die Verallgemeinerung schwer.
+- Allgemeine Marktindikatoren analysieren den ganzen Markt und nicht eine einzelne Aktie. Allgemeine Markttrends sind für bis zur Hälfte der Bewegung einzelner Aktien verantwortlich.
+- Vertrauen verdienen nur Indikatoren, die man an den eigenen Marktdaten getestet hat.
+- Steigt der NH-NL über seine Mittellinie, dominiert die bullische Führung. Fällt er darunter, hat die bärische Führung das Sagen.
+- Rallyt der Markt auf ein neues Hoch und steigt der NH-NL auf einen neuen Gipfel, wächst die bullische Führung und der Aufwärtstrend setzt sich wahrscheinlich fort.
+- Bärische Verschlechterungsmuster des NH-NL warnen vor kommenden Rückgängen, weil die Führung sich nach hinten verlagert, bevor die Breite zurückweicht.
+- Rückgänge enden und Rallys beginnen, wenn der NH-NL aus dem negativen in das positive Gebiet dreht. Diese Signale arbeiten besonders gut, wenn der S&P überverkauft ist, also nahe seiner unteren Kanallinie.
+- Handelsbotschaften sind besonders stark, wenn unabhängige Signale einander bestätigen.
+- Der Trend des Gesamtmarkts wird am Position Sheet zuerst an den langen Moves gelesen, Position 2 auf der Bullenseite und Position 4 auf der Bärenseite.
+- Im Beispiel stehen 40 Aktien in Position 2 und 10 in Position 4. Die 10 verteilen sich auf 7 in der ersten Spalte, keine in der zweiten, 1 in der dritten und 2 in der vierten. Das ist 4 zu 1 für die Bullenseite, und die Summary wird mit einem Kreuz unter Position 2 als aufwärts eingetragen.
+- Zeigt der Trendchart der Durchschnitte ebenfalls aufwärts, kommt auch dort ein Kreuz unter Position 2, und die Position soll long sein; Short und Neutral werden gestrichen.
+- Widersprechen Summary und Trendchart, Position 2 gegen Position 4 oder umgekehrt, werden die Schlüsse sorgfältig neu geprüft. Ein so glatter Widerspruch ist nicht wahrscheinlich.
 
 ## Funktionsweise
 
@@ -32,6 +90,27 @@ aktualisiert: 2026-10-30
 - Eine zweite Breite ist das Net Volume Ratio aus Upside- und Downside-Volumen; die getrennte Betrachtung wird Lyman M. Lowry 1938 zugeschrieben.
 - Eine dritte, längerfristige Breite ist das Cumulative New Highs-Lows Ratio: neue 52-Wochen-Hochs minus neue 52-Wochen-Tiefs, geteilt durch die Zahl der an dem Tag gehandelten Titel, algebraisch kumuliert.
 - An einem Rückblick von 52 Wochen ist nichts besonders Bedeutsames; es ist nur die am weitesten verfügbare Statistik für neue Hochs und neue Tiefs.
+- Liegen mehr New Highs als New Lows vor, ist der NH-NL positiv und wird über der Mittellinie gezeichnet. Liegen mehr New Lows vor, ist er negativ und liegt unter der Mittellinie. Sind beide Zahlen gleich, ist er null.
+- Gezeichnet wird er gewöhnlich als Linie mit einer waagerechten Referenz bei null, unter dem Tageschart des S&P 500.
+- Der NH-NL reicht weiter als der S&P 500: er umfasst NYSE, AMEX und NASDAQ und schließt nur ETFs, Unit Investment Trusts, Closed-End-Fonds, Warrant-Aktien und Vorzugsrechte aus. Der S&P-Chart dient nur dem Vergleich.
+- Außerhalb der USA, wo diese Zahlen nicht gemeldet werden, ist täglich die Datenbank aller Aktien des Landes nach dem höchsten Hoch und dem tiefsten Tief des Jahres zu scannen und dieselbe Formel anzuwenden.
+- Elder nimmt die Daten von www.barchart.com. Manche Dienste sind zu eng und zählen nur NYSE-Aktien, andere zu weit und zählen alles einschließlich Zins-ETFs.
+- Die Advance-Decline-Linie addiert jeden Tag die Zahl der Aktien, die höher schlossen, und zieht die Zahl der Aktien ab, die tiefer schlossen. Unveränderte Aktien werden ignoriert. Jeder Tageswert wird zur bisherigen Summe addiert.
+- Beispiel: von 4.000 gehandelten Aktien steigen 2.600, fallen 900 und bleiben 500 unverändert. Advance/Decline ist plus 1.700.
+- Zu beobachten sind neue Gipfel und Täler der A/D-Linie, nicht ihre absoluten Stände, die vom Startdatum abhängen.
+- Kaum jemand nutzt heute noch den TRIN, der im ursprünglichen Trading for a Living ein eigenes Kapitel hatte, und nur sehr wenige verfolgen den TICK.
+- Der Most Active Stocks Indicator ist eine Advance-Decline-Linie der 15 aktivsten Aktien der New York Stock Exchange und war ein Big-Money-Indikator. Heute nutzt ihn kaum noch jemand.
+- Die Schlüsse können deduktiv vom Allgemeinen zum Besonderen laufen, erst Gesamtmarkt, dann Gruppendurchschnitte, dann Einzeltitel, oder induktiv vom Besonderen zum Allgemeinen, erst Einzeltitel, dann Gruppen, dann der Gesamtmarkt. Jeder Weg trägt allein; der induktive braucht mehr Geschick, Urteil und etwas mehr Zeit. Am besten prüfen beide einander.
+- Die Aktien stehen auf dem Blatt unter ihren Gruppenüberschriften, sodass die Lage der Gruppen auf einen Blick sichtbar wird.
+- Für das Studium genügen 20 Aktien. Für echte Operationen sind mindestens 50, besser hundert oder mehr, zu führen, damit die Auswahl breit ist und die Stichprobe ein repräsentativer Querschnitt des Gesamtmarkts wird.
+- Zuerst werden die Figure Charts aus den Daily Stock Chart Reports fortgeschrieben, 50 bis 100 oder 200 Aktien, beim Lernen nur 20. Sieht eine Aktie nach flüchtiger Prüfung vielversprechend aus, wird für sie ein Vertikalchart angelegt.
+- Im Beispielblatt stehen in Position 2 in der ersten Spalte 7 Aktien, in der zweiten 12, in der dritten 17 und in der vierten 4, zusammen 40. Auf der Bärenseite stehen insgesamt 10 Aktien in Position 4.
+- Der Technical Position Barometer trägt die vier Summen als Kurven auf kariertes Papier mit zehn Karos je Inch. Die obere Hälfte nimmt die Positionen 1 und 3, die untere die Positionen 2 und 4. Die Skala richtet sich nach der Zahl der Aktien: bei 100 Aktien wie im Muster, bei nur 25 Aktien von 0 bis plus 25 aufwärts und von 0 bis minus 25 abwärts. Positionen 1 und 2 werden von der Null- oder Basislinie aufwärts gezeichnet, 3 und 4 abwärts.
+- Kurve 1, die Rallys, liegt über der oberen Basislinie der kleinen Moves, Kurve 3, die Reaktionen, darunter. Kurve 2, die Advances, liegt über der unteren Basislinie der großen Schwünge, Kurve 4, die Declines, darunter.
+- Jeder Punkt sitzt dort, wo die Senkrechte des Datums die Waagerechte der Aktienzahl schneidet. Für Position 3 wird von der oberen Basislinie nach unten gemessen, für Position 4 von der unteren.
+- An den Kurven ist auf einen Blick zu sehen, ob die Zahl der Aktien für kleine Moves oder für große Schwünge von Tag zu Tag zu- oder abnimmt, und daraus, ob die Marktposition stärker oder schwächer wird. Engagements im Handel und Investment richten sich danach. Das Barometer warnt vor bevorstehenden kleinen und intermediären Moves im Markt.
+- Vor jeder Änderung der Einzelpositionen oder der Summary eines Tages wird die Summary tabelliert oder gechartet, weil diese fortlaufende Aufzeichnung ein wertvoller Trend-Vorhersager ist.
+- Wahlweise kommen Doppelspalten für die erwartete Punktzahl jedes Titels hinzu, damit auf einen Blick sichtbar wird, welche Gruppe und welche Aktien die größte wahrscheinliche Punktzahl auf jeder Marktseite bieten, für kleine oder große Schwünge. Dieselbe Punktzahl kann auch farbig an die Stelle des Kreuzes treten. Täglich wird sie auf die noch offenen Punkte des ursprünglichen Ziels gekürzt oder, wenn nötig, erhöht.
 
 ## Voraussetzungen
 
@@ -43,9 +122,29 @@ aktualisiert: 2026-10-30
 - Ein Diffusionsindikator aus Divergenzregeln wäre der Nettoanteil der Divergenzregeln, die long oder short sind.
 - In einem Voting-Schema würde eine Long-Position gehalten, wenn mehr als 50 Prozent der Divergenzindikatoren im Zustand +1 sind, andernfalls eine Short-Position.
 - Bei einem Fractional-Position-Schema würde eine anteilige Long- oder Short-Position gehalten und angepasst, sobald sich der Nettoanteil von long zu short ändert.
+- Weil einzelne Aktien weitgehend von breiten Markttrends abhängen, kann der NH-NL entscheiden, wann die eigenen Aktien zu kaufen oder zu verkaufen sind. Außerdem lassen sich damit Vehikel handeln, die den breiten Markt abbilden, etwa die S&P-E-Mini-Futures.
+- Das Position Sheet hilft, Gruppenbewegungen vorherzusehen, die besten Gelegenheiten zu wählen, Wendepunkte einzelner Aktien zu beurteilen, den Trend der Industriegruppen und den Trend des Gesamtmarkts zu beurteilen.
+- Wyckoff hat die Methode etwa fünfzehn Jahre vor diesem Text, 1916, entworfen und seitdem mit großem Erfolg benutzt.
+- Bei einer Stunde oder mehr am Tag lässt sich das Blatt neben den anderen Aufzeichnungen leicht führen und sollte geführt werden. Wer den Markt gründlich versteht und wenig Zeit hat, kann später darauf verzichten und dieselben Ergebnisse über Gruppendurchschnitte holen.
+- Die Kreuze werden täglich eingetragen, oder alle zwei bis drei Tage, mindestens einmal je Woche. Täglich ist am besten, weil eine Aktie ihre Position jederzeit wechseln kann. Ein Wechsel ist immer zu erwarten.
+- Vor einem Engagement muss die Position der einzelnen Aktie mit dem Trend des Gesamtmarkts harmonieren; sonst werden andere gesucht, die im vorherrschenden Trend liegen.
 
 ## Regeln und Kriterien
 
+- Trader müssen drei Aspekte des NH-NL beachten: seine Lage über oder unter der Mittellinie, seinen Trend und Divergenzen zwischen seinen Mustern und den Preisen.
+- Über der Mittellinie sind mehr Führer bullisch als bärisch, und es ist besser, von der Long-Seite zu handeln. Darunter ist die bärische Führung stärker, und es ist besser, von der Short-Seite zu handeln. In Bullenmärkten kann er monatelang darüber, in Bärenmärkten monatelang darunter bleiben.
+- Bleibt er mehrere Monate negativ und rallyt dann über die Mittellinie, beginnt wahrscheinlich eine bullische Bewegung. Bleibt er mehrere Monate positiv und fällt dann darunter, beginnt wahrscheinlich eine bärische Bewegung. Das genaue Timing liefern Oszillatoren.
+- Ein Anstieg des NH-NL zeigt, dass es sicher ist, Longs zu halten und aufzustocken. Fällt er, während der breite Markt flach bleibt oder rallyt, ist es Zeit, Gewinne auf Longs mitzunehmen.
+- Unter null ist die bärische Führung stark, und es ist sicher, Shorts zu halten und aufzustocken. Fällt der Markt weiter, steigt der NH-NL aber, ist der Abwärtstrend schlecht geführt, und es ist Zeit, Shorts zu decken.
+- Steigt der NH-NL an einem flachen Tag, gibt das ein Kaufsignal. Fällt er an einem flachen Tag, gibt das ein Signal, short zu gehen.
+- Rallyt der Markt auf ein neues Hoch und schrumpft der NH-NL, wird die Führung schwach und der Aufwärtstrend ist in Gefahr.
+- Der wöchentliche NH-NL ist eine Fünf-Tage-Summe der Tagesdaten von barchart.com, gezeichnet unter dem Wochenchart des S&P 500. Ein Stand von plus 1.500 heißt, dass an jedem der letzten fünf Tage im Schnitt 300 mehr New Highs als New Lows vorlagen.
+- Fällt der wöchentliche NH-NL unter minus 4.000 und rallyt dann darüber, liefert das große Kaufsignale, von Elder Spike genannt. Dafür braucht es im Schnitt 800 mehr tägliche New Lows als New Highs an fünf Tagen hintereinander. Solche Panik hält nicht an.
+- Der Spike arbeitet in Bullen- und Bärenmärkten so stark, dass die Gruppe SpikeTrade danach benannt ist. Er versagte nur einmal in mehreren Jahrzehnten, im Oktober und November 2008.
+- Steigt der wöchentliche NH-NL über plus 2.500, bestätigt das Bullenmärkte. Während Bärenmarkt-Rallys steigt er nie so hoch. Divergenzen seiner Tops oder Böden zu den Preisen signalisieren wichtige Umkehren.
+- Der 20-Tage-NH-NL vergleicht nur mit dem Vormonat, der 65-Tage-NH-NL mit dem Vorquartal. Der gewöhnliche Tages-NH-NL nutzt das 52-Wochen-Fenster. Die kürzeren Fenster sind empfindlicher und dienen dem kurzfristigen Timing.
+- Bevor eine Aktie ein Jahreshoch erreicht, muss sie zuerst ein Monatshoch und dann ein Quartalshoch machen. Nach einem Abwärtstrend kann das Jahreshoch lange dauern, Monats- und Quartalshochs kommen früher.
+- Ein sehr scharfes kurzfristiges Kaufsignal entsteht, wenn der 20-Tage-NH-NL unter minus 500 fällt und dann darüber rallyt. Der Markt hat ein kurzfristiges bärisches Extrem berührt und verworfen. Danach startet gewöhnlich eine kurzfristige Rally. Das heißt Spike Bounce.
 
 ## Risiken und Grenzen
 
@@ -57,6 +156,10 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Die Tageszusammenfassung von 1929 liest vom 1. bis 12. März, mit Auslassung des 3. und 10., für Position 1 die Zahlen 156, 125, 100, 97, 105, 101, 89, 86, 98 und 106, für Position 2 die Zahlen 149, 143, 132, 130, 132, 132, 130, 127, 120 und 111, für Position 3 die Zahlen 63, 68, 110, 110, 81, 81, 96, 106, 104 und 100, für Position 4 die Zahlen 10, 11, 12, 12, 13, 14, 15, 16, 17 und 18.
+- In dieser Tabelle nimmt die Zahl der Aktien in Position 2 allmählich ab und die Zahl in Position 4 tendenziell zu. Das warnt, gegenüber der Bullenseite des Gesamtmarkts vorsichtig zu werden, besonders bei den Einzeltiteln, die Position 4 entwickeln.
+- Position 1 nimmt vom 1. bis 12. März beharrlich ab und Position 3 tendenziell beharrlich zu; das warnt im Voraus vor einem bevorstehenden Rücksetzer im Gesamtmarkt.
+- Ein Muster des Technical Position Barometer beruht auf der täglichen Analyse von 360 einzelnen Aktien von Ende Februar bis Anfang August 1929.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -68,5 +171,14 @@ aktualisiert: 2026-10-30
 
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 400–419 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-022-p400-p419|S. 400–419]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 438–457 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-024-p438-p457|S. 438–457]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-009-p153-p172|S. 153–172]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # High Volume Node
@@ -21,6 +21,7 @@ aktualisiert: 2026-10-30
 - Ein High Volume Node entsteht, wenn der Markt relativ lange in einer engen Preisspanne handelt, Käufer und Verkäufer aktiv sind und der Preis sich für zweiseitigen Handel verlangsamt. Der Markt hält den Bereich für fair.
 - Hohes Volumen bedeutet Akzeptanz und zieht den Preis an.
 - Ein dichter Volumenbereich im Volume at Price ist eine Preiszone, in der sich über die Zeit besonders viel Volumen gesammelt hat.
+- Im Volume Profile wird höheres Volumen als längerer horizontaler Balken gezeichnet und deutet auf größeres Interesse der Akteure an diesem Niveau oder dieser Zone.
 
 ## Kernaussagen
 
@@ -32,6 +33,9 @@ aktualisiert: 2026-10-30
 - Extremes Volumen in einer engen Range, ohne dass der Kurs steigt, zeigt Schwäche und wahrscheinlich Verkauf.
 - Eine Zone mit extremem Volumen ist ein starkes Fundament und braucht extremes Volumen, um durchstoßen zu werden.
 - Je länger der Markt in einer engen Spanne pausiert, desto höher wird die Konzentration im Histogramm.
+- Im Volume Profile ist die horizontale Linie umso länger, je mehr Kontrakte an diesem Preisniveau getauscht werden.
+- Bereiche größter Aktivität, gemessen am gehandelten Volumen, sind die Bereiche größten Interesses.
+- Diese hohen Handelsbereiche werden nach den Prinzipien der Wyckoff-Strukturen genutzt, um Take-Profit-Positionen zu setzen.
 
 ## Funktionsweise
 
@@ -87,5 +91,7 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 115–134 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-007-p115-p134|S. 115–134]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
 
 ## Verwandte Themen

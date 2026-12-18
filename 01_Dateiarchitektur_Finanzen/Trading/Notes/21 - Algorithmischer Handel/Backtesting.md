@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Backtesting
@@ -28,6 +28,7 @@ aktualisiert: 2026-11-05
 - Ein anderes Backtesting erzeugt aus der Historie einen synthetischen Datensatz mit den statistischen Eigenschaften, die an den beobachteten Daten geschätzt wurden.
 - Backtest-Statistiken sind Kennzahlen, mit denen Anleger Strategien beurteilen und vergleichen.
 - Out-of-Sample-Daten sind Daten, die nicht zum Backtesten der Regel verwendet wurden.
+- Backtesting meint hier die fortlaufende Überwachung von Schätzverfahren für Risikomaße: zu jedem Zeitpunkt t werden VaR und Expected Shortfall für eine und für h Perioden geschätzt und danach mit dem eingetretenen Verlust verglichen.
 
 ## Kernaussagen
 
@@ -396,6 +397,178 @@ aktualisiert: 2026-11-05
 - Wenn eine Strategie den Backtest underperformt, soll nach einem fundamentalen Grund gesucht und dieser quantitativ geprüft werden, statt blind weitere Regeln und Indikatoren hinzuzufügen.
 - Der Backtest kommt zu dem Schluss, dass die meisten Bewertungskriterien von der Anpassung an die Sektorpeers profitieren, Preismomentum aber nicht.
 - Über die letzten zehn Jahre arbeitete der nicht adjustierte Ansatz im Allgemeinen besser, über 30 Jahre und in den zehn Jahren vor der Blase der sektorrelative; absolute und risikobereinigte Renditen waren für die meisten Bewertungskennzahlen und in den meisten Regionen höher, mit der Ausnahme Japan, und die Signifikanz verbesserte sich meist.
+- Manche Smart-Beta-Strategien haben nur rund 15 Jahre Backtest-Historie und sind noch unbelegt.
+- Ergebnisse aus nur 15 Jahren Daten fortzuschreiben kann sehr gefährlich sein.
+- Neue Smart-Beta-Indizes allein aus Vergangenheitsdaten zu bauen kann ein vergebliches Unterfangen sein.
+- Bailey et al. (2014) stellen fest, dass hohe Performance nach dem Backtest einer relativ kleinen Zahl alternativer Strategiekonfigurationen leicht erreichbar ist und Anleger leicht dazu gebracht werden, Kapital Strategien zuzuweisen, die mathematisch solide erscheinen.
+- Manche Praktiker nutzen nur rund 15 Jahre Daten, weil dann eine Reihe von ETFs zu handeln begann. Diese Ergebnisse sind verdächtig, weil Finanzdaten viel Rauschen enthalten und die Parameter der Renditeverteilung zeitvariabel und regimeabhängig sind.
+- Relativ kurze Stichproben sind meist nicht repräsentativ für das Ganze und liefern oft keine wiederholbaren Backtest-Ergebnisse. Finanzmärkte sind nicht-ergodisch: Nicht jede Stichprobe ist gleichermaßen repräsentativ.
+- Die auseinanderlaufenden Varianzverhältnis-Muster der 15-Jahres-Intervalle des S&P 500 von 1954 bis 2013 zeigen, dass Backtests auf nur 15 Jahren Daten kaum verlässliche vorausschauende Prognosen geben.
+- Kenneth French sagte laut Fama und French (2007), 78 Jahre Daten in der CRSP-Datenbank reichten womöglich nicht, um Rauschen von den Ergebnissen zu trennen.
+- Worst-Case-Szenarien hängen in besonderem Maße davon ab, wie viele Vergangenheitsdaten verfügbar sind. Viel Datenmaterial zeigt, ob Ergebnisse über eine breite Spanne von Marktbedingungen stabil sind oder nur von wenigen kurzen Outperformance-Phasen abhängen.
+- Nach Kenntnis des Autors gibt es kein anderes Backtesting an Finanzmärkten, das auf so vielen Daten beruht wie absolutes Momentum bis 1903 und relatives Momentum bis 1801.
+- Die Daten werden problematisch zweimal benutzt, einmal zum Optimieren einer Strategie und ihrer Parameter und danach noch einmal, um zu beurteilen, wie gut sie künftige Renditen vorhersagt. Komplexe oder stark optimierte Modelle sind zu bestrafen, und die Leistung ist auf frischen, nicht zur Entwicklung genutzten Daten zu bewerten.
+- Eine Query beobachtet ein bestimmtes Ereignis und misst, wie einzelne Assets bei früheren Vorfällen desselben Ereignisses gelaufen sind. Query ist dafür der meistgenutzte Begriff.
+- Vergangene Performance ist nie ein Prädiktor künftiger Performance. Die Kenntnis früherer Wirkungen gibt aber ein besseres Bild als ihr Fehlen.
+- Einfache Backtests und Queries zeigen einem Global-Macro-Trader Risiken, denen Trades ausgesetzt sein können, und helfen, kurz- bis mittelfristige Ideen zu finden.
+- False Positives kommen in allen Backtests und Handelssignalen vor, sonst wären Queries und Analoge narrensicher. Sie treten oft auf.
+- Systematisches Trading nutzt typischerweise computergestützte Modelle, deren Strategien streng gebacktestet werden, um die Performance zu optimieren, die Sharpe Ratios zu maximieren und die Drawdowns zu minimieren.
+- Die vier Stile Value, Trend, Carry und Fundamentals summieren sich auf einem Asset zu 100 Prozent; gleiche Gewichte von je 25 Prozent kann ein Backtest als nicht optimal ausweisen.
+- Beim Festlegen der Gewichte sind die maximalen Drawdowns zu beobachten, damit Drawdowns sinken und Sharpe Ratios steigen.
+- Jeder neue Faktor wird einzeln gebacktestet; ist das Renditeprofil attraktiv, wird er zusammen mit den schon im Modell liegenden Faktoren gebacktestet, um die Gewichte für die erwartete Rendite des Modells zu finden.
+- Liefert ein für nützlich gehaltener Faktor eine niedrigere Sharpe als das aktuelle Modell, ist er schwer zu rechtfertigen.
+- Die Grundkonstruktion wählt die Faktoren von Value, Trend, Carry und Fundamentals so, dass sie ex ante die höchste Sharpe und den niedrigsten Drawdown geben.
+- Händler sollen ihre eigenen Fundamentalstrategien backtesten; die Faktorenliste ist endlos.
+- Ein Backtest fängt womöglich nicht, dass bei scharfen Rückgängen die Bid-Offer-Spannen weiter werden und das Volumen fällt.
+- Seit Risikoprämien-Strategien beliebter und voller geworden sind, ist wahrscheinlich größeres Tail Risk vorhanden, das Backtests nicht erfassen.
+- Backtests haben gezeigt, dass eine Ausweitung über Aktien und Festzins hinaus, zusammen mit dynamischer Positionsverschiebung und fester Volatilität, Sharpe Ratios maximieren und Drawdowns minimieren kann.
+- Die Data-Mining-Kritik an Quants lautet, sie führen mit dem Rückspiegel.
+- Vor dem Summieren der vier Stile werden Illiquidität, Tail Risks, Wachstum und Inflation berücksichtigt.
+- Jeder Test der Markteffizienz ist zugleich ein Test des Modells der erwarteten Rendite, sei es das CAPM, das Arbitrage-Pricing-Modell oder die Rendite ähnlicher Anlagen.
+- Überschussrenditen in einem solchen Test können Marktineffizienz, ein falsches Modell der erwarteten Rendite oder beides anzeigen.
+- Bleiben die Schlüsse bei verschiedenen Modellspezifikationen bestehen, ist es viel wahrscheinlicher, dass echte Ineffizienzen und nicht nur Fehlspezifikationen die Ergebnisse treiben.
+- GIPS-konforme Firmen dürfen Modell-, hypothetische, gebacktestete oder simulierte Ergebnisse nicht mit tatsächlichen Performanceergebnissen verknüpfen, weil das irreführend und nicht repräsentativ ist; ausgenommen ist nur der Fall, dass ein aktueller oder potenzieller Kunde die Darstellung ausdrücklich in einer Eins-zu-eins-Präsentation verlangt.
+- Für die Einhaltung der GIPS-Standards dürfen Firmen verschiedene Carve-outs oder Composites nicht zu einem neuen, simulierten Strategie-Composite verbinden.
+- Ein aus einem Equity-Carve-out und einem Fixed-Income-Carve-out gebildetes simuliertes Balanced Composite gilt trotz tatsächlicher Einzelrenditen als hypothetisch, weil es keine realen Asset-Allocation-Entscheidungen abbildet, und wird unter den GIPS-Standards als Modell- oder Simulationsergebnis behandelt.
+- Diese Information darf nur als Supplemental Information gezeigt werden und darf nicht mit tatsächlichen Renditen verknüpft werden.
+- Modell-, hypothetische, gebacktestete oder simulierte Renditen sind Beispiele für Supplemental Information.
+- Die Indikatoren It+1 = I{Lt+1 > VaR^t_α} für Verletzungen der Quantile der bedingten Verlustverteilung bilden unter Annahme 4.28 einen iid-Bernoulli-Prozess mit Erfolgswahrscheinlichkeit 1−α, weil It+1 = I{Zt+1 > q_α(Z)} und die Innovationen iid sind.
+- Lemma 4.29: Ist (Yt) eine an die Filtration angepasste Folge von Bernoulli-Indikatoren mit E(Yt | Ft−1) = p > 0 für alle t, dann ist (Yt) iid Bernoulli. Der Beweis nutzt, dass (Yt−p) eine Martingaldifferenz mit Varianz p(1−p) ist und identisch verteilte unkorrelierte Bernoulli-Variablen iid sind.
+- In der Praxis setzt man Ît+1 = I{Lt+1 > geschätztes VaR^t_α}. Bei erfolgreicher Schätzung der bedingten Quantile verhalten sich diese empirischen Verletzungsindikatoren wie iid-Bernoulli-Versuche mit Erfolgswahrscheinlichkeit 1−α.
+- Die Prüfung hat zwei Teile: ob die Zahl der Verletzungen im Mittel stimmt und ob das Muster der Verletzungen mit iid-Verhalten vereinbar ist.
+- Für VaR-Schätzungen zu den Zeiten t = 1, …, m ist die Summe der Ît unter der Null binomialverteilt mit Parametern m und 1−α. Das prüft ein zweiseitiger Binomialtest; Abweichungen sprechen für systematische Unter- oder Überschätzung des VaR.
+- Die Unabhängigkeit der Bernoulli-Indikatoren lässt sich mit einem Runs-Test nach David (1947) prüfen: Läufe aufeinanderfolgender Nullen oder Einsen werden gezählt und mit der Stichprobenverteilung der Laufzahl bei iid-Bernoulli-Daten verglichen.
+- Das Backtesting bedingter VaR-Schätzungen für die Verlustverteilung über h Perioden muss auf nicht überlappenden Perioden beruhen. Bei einem Zweiwochen-VaR liefert der Vergleich nur alle zwei Wochen relativ wenige Verletzungsdaten.
+- Überlappende Perioden, etwa ein täglicher Verletzungsindikator für den Verlust der vorangegangenen zwei Wochen, erzeugen abhängige Bernoulli-Versuche, für die formale Inferenz schwierig ist.
+- Ist ES^t_α der Expected Shortfall der stetigen bedingten Verlustverteilung und St+1 = (Lt+1 − ES^t_α) It+1, dann ist (St) für einen beliebigen Verlustprozess eine Martingaldifferenz mit E(St+1 | Ft) = 0.
+- Unter Annahme 4.28 und den Formeln für VaR und Expected Shortfall gilt St+1 = σt+1 (Zt+1 − ES_α(Z)) I{Zt+1 > q_α(Z)}, also die Volatilität mal einer iid-Folge von Innovationen mit Mittel null.
+- Die Verletzungsresiduen setzt man als R̂t+1 = Ŝt+1 / σ̂t+1 mit Ŝt+1 = (Lt+1 − geschätztes ES^t_α) Ît+1. Sie sollen sich wie iid-Ziehungen aus einer Verteilung mit Mittel null und einem Wahrscheinlichkeitsatom der Größe α bei null verhalten.
+- Das Mittel-null-Verhalten der von null verschiedenen Verletzungsresiduen prüft ein Bootstrap-Test ohne Annahme über ihre Verteilung; beschrieben bei Efron und Tibshirani (1994, S. 224).
+- Für die ganze prädiktive Verteilung setzt man Ut+1 = F_{Lt+1|Ft}(Lt+1). Unter Annahme 4.28 ist Ut+1 = G_Z(Zt+1), also striktes weißes Rauschen; ist G_Z stetig, ist die unbedingte Verteilung von (Ut) standarduniform.
+- Schätzt man die prädiktive Verteilung an den Tagen t = 0, …, m−1, sollen Û1, …, Ûm wie iid-uniforme Daten aussehen. Das prüfen Chi-Quadrat- oder Kolmogorov-Smirnov-Test. Die Werte Φ^{−1}(Ût) sollen wie iid-standardnormale Daten aussehen.
+- Das Backtesting-Material stammt vor allem aus McNeil und Frey (2000), mit Beispielen zum Binomialtest der Verletzungszahlen und zum Expected-Shortfall-Test über Überschreitungsresiduen.
+- Den Runs-Test für die Zufälligkeit von VaR-Verletzungen schlagen Christoffersen, Diebold und Schuermann (1998) vor. Lehmann (1986) zeigt, dass dieser Test gleichmäßig trennscharf gegen Markov-Alternativen ist.
+- Dieselben Autoren schlagen einen weiteren Zufälligkeitstest vor, der auf dem nichttrivialen Eigenwert der Übergangsmatrix eines Markovketten-Modells für die Verletzungsindikatoren beruht.
+- Die Idee, die Schätzung der prädiktiven Verteilung zu testen, stammt von Berkowitz (2001, 2002). Berkowitz und O’Brien (2002) untersuchen allgemeiner die Genauigkeit der VaR-Modelle von Geschäftsbanken.
+- Das primäre Interesse gilt den Maßen des Randrisikos; das Backtesting der ganzen prädiktiven Verteilung gibt zusätzliche Bestätigung für das Verfahren, mit dem die Risikomaße geschätzt werden.
+- Dieselbe Methodik lässt sich auf Portfolioverluste in der historischen Simulation anwenden, indem man sie auf die konstruierte Reihe der simulierten Verluste anwendet; so wurde in Abschnitt 2.3.6 verfahren.
+- Eine Handelsidee zu finden ist nicht der schwerste Teil: Hunderte oder Tausende Ideen liegen öffentlich, oft samt vollständiger Methodik und Backtest-Ergebnissen, zu geringen Kosten oder umsonst.
+- Proprietär machen eine Strategie die eigenen Tricks und Varianten; die schlichte Grundfassung ist häufig schon vielen bekannt.
+- Viele akademische Strategien sind zu kompliziert, durch Wettbewerb veraltet oder verlangen teure Daten wie historische Fundamentaldaten.
+- Viele akademische Strategien funktionieren nur bei Small Caps, deren Illiquidität die realen Handelsgewinne weit unter die Backtests drücken kann.
+- Die meisten fertigen Strategien aus Händlerforen bestehen ein sorgfältiges Backtesting nicht: sie galten nur kurze Zeit, nur für eine Aktienklasse oder nur, wenn Transaktionskosten ausbleiben.
+- Eine Grundstrategie wird oft profitabel, wenn die Haltedauer gekürzt und zu anderen Zeiten ein- und ausgestiegen wird als vorgeschlagen.
+- Wer beharrlich mehrere Varianten einer Grundstrategie prüft, findet mit einiger Wahrscheinlichkeit eine hochprofitable.
+- Als unabhängiger Händler lassen sich Ideen leichter sammeln als in der verschlossenen Hedgefonds-Welt, weil andere nicht fürchten müssen, dass 100 Millionen Dollar auf die Strategie gelegt werden.
+- Ein zentraler Unterschied zwischen einem traditionellen und einem quantitativen Investmentprozess ist die Möglichkeit, eine quantitative Strategie daraufhin zu backtesten, wie sie in der Vergangenheit abgeschnitten hätte.
+- Liegt eine Strategie vollständig beschrieben samt allen historischen Performancedaten vor, ist sie trotzdem selbst zu backtesten.
+- Die eigene Replikation prüft, ob die Strategie vollständig verstanden und exakt als Handelssystem nachgebaut wurde, und ob die Originalforschung die üblichen Fehler dieses Prozesses vermieden hat.
+- Der eigene Backtest erlaubt, Varianten der Originalstrategie zu prüfen und sie dadurch zu verfeinern.
+- Ein fehlerhafter Backtest liefert gewöhnlich eine historische Performance, die besser ist als das Ergebnis im tatsächlichen Handel.
+- Sharpe Ratio und Drawdowns sind die zwei wichtigsten Kennzahlen, die ein Backtest liefern soll.
+- Ein Backtest erzeugt die historischen Trades aus der damals verfügbaren Information und ermittelt danach die anschließende Performance dieser Trades.
+- Weitere übliche Fallen liegen im geschriebenen Backtest-Programm oder grundsätzlicher im Bau der Strategie. Die zwei häufigsten sind Look-ahead Bias und Data-Snooping-Bias.
+- Backtesting ist eine realistische historische Simulation. Die Hoffnung ist, dass die künftige Performance der vergangenen ähnelt. Garantiert ist das nicht.
+- Keine Backtest-Performance ist realistisch, solange Transaktionskosten fehlen. Eine Strategie mit hoher Sharpe Ratio vor Kosten kann nach Kosten sehr unprofitabel werden.
+- Das Programm, das die Orders erzeugt, ist oft dasselbe wie das Backtest-Programm. Die Eingabedatei muss auf die jüngsten Daten gebracht werden.
+- Paper Trades und ihr P&L sind mit den theoretischen Trades und dem P&L des Backtests auf denselben jüngsten Daten zu vergleichen. Stammt die Differenz nicht aus Transaktionskosten einschließlich einer erwarteten Ausführungsverzögerung, hat die Software wahrscheinlich Fehler.
+- Ein Backtest zeigt die operativen Schwierigkeiten nicht, darunter wie schnell alle nötigen Daten vor Börsenöffnung geladen werden können und wie die Abläufe in der echten Ausführung zu straffen sind.
+- Weicht der Live-Handel vom Backtest ab, beginnt die Prüfung bei Softwarefehlern, bei der Übereinstimmung der ATS-Trades mit dem Backtest, bei höheren Ausführungskosten als erwartet und bei illiquiden Titeln mit starkem Market Impact.
+- Fällt die Backtest-Performance auseinander, sobald möglichst viele Regeln und Parameter gestrichen werden, liegt wahrscheinlich Data-Snooping-Bias vor und eine neue Strategie ist fällig. Bleibt sie vernünftig, kann die schwache Live-Performance Pech sein.
+- Backtests von Statistical-Arbitrage-Strategien vor 2001 sind wegen der Dezimalisierung voraussichtlich weit besser als die heutige Performance.
+- Backtests von Short-Strategien, die Tage vor Juni 2007 einschließen, können eine künstlich überhöhte Performance zeigen: ohne Plus-Tick oder Zero-Plus-Tick war ein Short verboten oder nur mit großem Slippage möglich.
+- Ein historisch sehr profitabler Short kann unausführbar gewesen sein. Besonders bei Small Caps und geringer Liquidität ist der Titel oft hard to borrow, und ohne Verleiher kommt der Short nicht zustande.
+- Schwache Live-Performance dem Pech zuzuschreiben, und nicht einem Data-Snooping-Bias oder einem Regimewechsel, bleibt eine Überzeugung. Beweisen lässt sie sich nicht.
+- Ein profitables Mean-Reversion-System zu backtesten ist heikel. Historische Kursdatenbanken enthalten fehlerhafte Quotes. Jeder solche Fehler bläht die Performance künstlich auf: die Strategie kauft ein fiktives Quote weit unter einem gleitenden Durchschnitt und verkauft das nächste korrekte Quote, das auf dem Durchschnitt liegt.
+- Vor dem Vertrauen in die Backtest-Performance einer Mean-Reversion-Strategie müssen solche fiktiven Quotes gründlich aus den Daten entfernt sein.
+- Survivorship Bias trifft Mean-Reversion-Backtests überproportional. Extreme Kursverläufe enden oft in einer Übernahme, die Kurse waren sehr hoch, oder im Konkurs, die Kurse gingen auf null. Die Strategie leerverkauft die ersten und kauft die zweiten und verliert in beiden Fällen. Fehlen diese Titel in der Datenbank, ist die ausgewiesene Performance künstlich zu hoch. Tabelle 3.1 zeigt, welche Datenbank Survivorship Bias hat.
+- Data-Snooping-Bias bleibt möglich, auch wenn die Optimierung in einem rückwärts blickenden Fenster läuft: eine ganze Modellklasse wird bei schwacher Performance verworfen und so lange eine neue probiert, bis das Ergebnis besser wird. Das ist beim Backtesting unvermeidbar.
+- Die Hauptkomponenten-Strategie auf den S&P-600-Small-Caps, Schätzfenster 252 Tage, 5 Faktoren, je 50 Titel long und short auf die erwartete Ein-Tages-Rendite, hat eine annualisierte Durchschnittsrendite von minus 1,8099.
+- Diese negative Rendite zeigt nach dem Text, dass die Annahme konstanter Faktorrenditen ziemlich ungenau sein kann oder dass die spezifischen Renditen für die Strategie zu groß sind.
+- Der Backtest der Jahr-für-Jahr-Saisonstrategie enthält Survivorship Bias, weil das Universum der S&P-500-Stand vom 23. November 2007 ist. Die ausgegebene Durchschnittsrendite ist minus 0,9167 im Jahr, die Sharpe Ratio minus 0,1055.
+- Dieselben jüngsten fünf Jahre statt der ganzen Stichprobe liefern noch schlechtere Durchschnittsrenditen.
+- Heston und Sadka 2007 berichten vor 2002 eine durchschnittliche Jahresrendite von mehr als 13 Prozent vor Transaktionskosten. Der Autor findet, dass der Effekt seither verschwunden ist.
+- Die Haltedauer aus dem Backtest einer Momentum-Strategie zu bestimmen ist anfällig für Data-Snooping-Bias, weil die Zahl historischer Trades begrenzt sein kann.
+- Bei nachrichten- oder ereignisgetriebenem Momentum gibt es dazu keine Alternative. Bei Mean Reversion lässt sich die Haltedauer aus der ganzen Reihe schätzen und hängt nicht an den wenigen Handelstagen.
+- Rohstoff-Saisontrades finden typischerweise nur einmal im Jahr statt. Deshalb ist schwer zu erkennen, ob die Backtest-Leistung Data-Snooping ist. Ein Mittel ist, Ein- und Ausstiegsdaten etwas zu variieren und zu prüfen, ob der Gewinn bleibt.
+- Ein besseres System hat eine profitabel konsistente, aber unvollkommene historische Passung über viele Wertpapiere, nicht eine perfekte Passung an einem Wertpapier und nicht einen riesigen Gewinn aus einem oder zwei Signalen.
+- Backtesting bildet nicht notwendig ab, was tatsächlich geschehen wäre.
+- Ein Kaufsignal ohne gegenläufiges Verkaufssystem bedeutet, dass das System nicht präzise entworfen wurde. Fehlendes Backtesting ist dafür nicht die genannte Ursache.
+- Wer ein bewährtes System handelt, braucht genug Kapital, um die schlimmste Verlustserie der Testperiode zu überleben.
+- Zufallsereignisse können ein schlecht konzipiertes System gefährden, und auch die besten Systeme versagen über lange Phasen.
+- Mechanische Systeme ersetzen Urteil und Denken nicht.
+- Zu wenige Regeln machen Stichprobe und Echtzeitanwendung nicht unprofitabel. Die Größe des Drawdowns bleibt wichtig, auch wenn das System profitabel ist. Ein großer Gewinn am Beginn der Echtzeit sichert das System nicht.
+- Rob Hanna hat seine Handelsideen in einer dritten Forschungsphase formal mit Excel und TradeStation gebacktestet; daraus entstanden umsetzbare Trades, bei denen Erfolgsquote und Profitabilitätserwartung schon vor dem Einstieg bekannt sind.
+- Der Test von Preis, Marktbreite, Volumen, Sentiment und weiteren Indikatoren soll trennen, welche Indikatoren und Setups eine quantifizierbare Edge liefern und was nur konventionelle Marktweisheit oder Hype ist.
+- Jeff Miller: Richtig testen heißt nicht, eine Methode über einen kurzen Zeitraum zu backfitten, sondern sie in einer Epoche zu entwickeln und an Out-of-Sample-Daten über verschiedene Märkte zu prüfen; erst dann ist Vertrauen begründet.
+- Auch nach diesem Test bleiben regelmäßige Performance-Reviews nötig, weil sich in der Welt etwas geändert haben kann; zu unterscheiden ist eine vorhersehbare Schwächephase von wirklich anderen Umständen.
+- Selbst die besten Ideen haben eine begrenzte Haltbarkeit; Analyse und Review sollen eine Edge erzeugen und zugleich überwachen, ob diese Edge sich über die Zeit verändert.
+- Ray Barros gibt den Test einer neuen Handelsidee nach außen, um festzustellen, ob sie wirklich eine Edge besitzt.
+- Viel konventionelle Handelsweisheit hält der objektiven Prüfung nicht stand.
+- Seit 1980 betrug der durchschnittliche Gewinn der nächsten 200 Tage im S&P 500 8,68 Prozent, wenn über dem 200-Tage-Durchschnitt gehandelt wurde, und 7,32 Prozent, wenn darunter gehandelt wurde.
+- David Aronson testete für Evidence-Based Technical Analysis mehr als 6.000 technische Indikatoren, und keiner erwies sich als signifikanter Prädiktor künftiger Marktrenditen.
+- Die Blog-Recherche des Autors fand nach Gewinn-Tagen, -Wochen und -Monaten konsistent schlechtere Folgerenditen als nach Verlustperioden.
+- Wer historische Muster mechanisch handelt, ist nach seiner Beobachtung überdurchschnittlich oft hochgegangen, weil die Muster an die untersuchte Periode gebunden sind.
+- Muster aus den letzten Jahren eines Bullenmarkts können im Bärenmarkt vollständig verschwinden; ein Lookback über viele Bullen- und Bärenmärkte reicht so weit zurück, dass sich radikal unterscheidet, wer und was die Märkte bewegt.
+- Algorithmische Strategien haben Marktmuster besonders auf kurzen Fristen umgebaut; ein Lookback, der die Vor-Computer-Ära einschließt, verfehlt diesen Einfluss.
+- Wie lang der Lookback sein muss, lang genug für verschiedene Märkte und nicht so lang, dass die Daten irrelevant werden, ist ebenso Kunst wie Wissenschaft.
+- Der Autor behandelt historische Muster als qualitative, hypothesenerzeugende Forschung, nicht als feste Schlüsse; die Grundhypothese ist, dass die nächste Periode sich nicht signifikant von den jüngsten unterscheidet.
+- Inferenzstatistik betont er dabei nicht; der Test ist das Handelsergebnis, also ob die Renditen den Zufall signifikant übertreffen.
+- Muster mit mindestens 20 Vorkommen im Lookback verdienen die größte Aufmerksamkeit; jede zusätzliche Bedingung verkleinert die Stichprobe, und die einfachsten Muster sind tendenziell die robustesten.
+- Gelegentlich sieht er sich Muster mit kleinem N an, nur um zu prüfen, ob der aktuelle Markt sich historisch ungewöhnlich verhält.
+- Gute Hypothesen brauchen einen sachlichen Grund; genug durchsuchte Kombinationen erzeugen allein durch Zufall verlockende Muster.
+- Mit 415 Minuten je Handelstag bei Aktienindex-Futures entstehen in 20 Tagen 8.300 Beobachtungen von Ein-Minuten-Mustern; dieselbe Zahl an Tagesbeobachtungen deckt mehr als 30 Jahre.
+- Die einfachen Untersuchungen laufen in einer flachen Excel-Datei; wer viele Variablen über viele Zeiträume testet, braucht eine relationale Datenbank oder eine Plattform wie TradeStation.
+- Das Kapitel gilt diskretionären Tradern, die bei der Musterauswahl systematischer werden wollen, nicht formalen Systementwicklern.
+- Rennie Yang: In den letzten 30 Beispielen lag der S&P zehn Handelstage später in 25 Fällen höher, also 83 Prozent, wenn er drei Tage nach einem NYSE-Breitentag über 3:1 höher schloss; die Anytime-Odds für einen höheren Schluss nach zehn Handelstagen betrugen 57 Prozent.
+- Eine Musterquote über X Tage ist erst eine Edge, wenn sie gegen die allgemeine Tendenz des Marktes über dieselben X Tage gehalten wird.
+- Anfänger sollen mit Tagesdaten beginnen; vielversprechende historische Muster liegen oft über mehrere Tage bis mehrere Wochen.
+- Die Sortierung legt die unabhängige Variable absteigend, vom größten Tagesgewinn bis zum größten Tagesverlust, und der Vergleich der mittleren Folgerendite der starken Hälfte mit der der schwachen Hälfte zeigt, ob ein Unterschied ins Auge springt.
+- Dieselben Folgerenditen lassen sich ungefähr nach Quartilen mitteln, also den stärksten 250 Tagen, den nächsten 250, den folgenden 250 und dem Rest.
+- Was die Daten zeigen: die Renditen des nächsten Tages im S&P 500 sind nach schwachen Tagen am positivsten und nach starken Tagen am gebremstesten.
+- Ein Unterschied der mittleren Folgerendite von 0,01 Prozent gegen 0,03 Prozent ist für ihn kein Anlass; negativ nach starken Tagen und positiv nach schwachen Tagen ist interessanter.
+- Er nutzt diese Sortierung nicht, um ein statistisch signifikantes mechanisches Handelssystem aufzustellen.
+- Kein sichtbarer Unterschied ist ebenfalls ein Befund: auf dieser Frist und in dieser Periode gibt es dann keine Evidenz für Trend- oder Gegentrend-Effekte.
+- Von 1.000 geladenen Tagen sind 998 verwendbar, weil der erste Tag keine Vortagsänderung und der letzte keine Folgerendite hat; für glatte 1.000 Punkte sind 1.002 Werte zu laden.
+- Überlappende Fenster, etwa eine Fünf-Tage-Änderung auf Tagesdaten, sind für Signifikanztests ungeeignet, weil die Beobachtungen nicht unabhängig sind; zur Hypothesenbildung toleriert er Überlappung bis etwa 20 Tage, besonders wenn sie klein relativ zur Stichprobe ist, nicht aber die nächsten 200 Tage auf 1.000 Handelstagen.
+- Befunde sind am robustesten, wenn der Lookback steigende, fallende, seitwärts laufende sowie hoch- und niedrigvolatile Bedingungen enthält.
+- Nach einem Aufwärtstag im Cash-S&P 500 betrug die durchschnittliche Änderung des nächsten Tages minus 0,04 Prozent, wenn der Markt über seinem 20-Tage-Durchschnitt lag, und minus 0,18 Prozent, wenn er darunter lag.
+- Die größten Richtungs-Edges findet er oft an den Extremen: sehr hohes oder sehr niedriges Volumen, starke oder schwache Put/Call-Verhältnisse, große Eröffnungslücken, ungewöhnlich starke oder schwache Sektoren, deutliche Lage zu einem gleitenden Durchschnitt.
+- Die letzten etwa fünf Fälle eines Musters werden isoliert; verhalten sie sich deutlich anders als historisch, und das über viele Variablen und Zeiträume, erwägt er eine Verschiebung der Marktmuster.
+- Die Fälle, die nicht ins Muster passen, zeigen, welche Drawdowns ein mechanischer Handel des Musters erwarten ließe; oft sind gerade die Ausnahmen die großen Bewegungen.
+- Mit Übung lassen sich etliche Muster in der ein bis zwei Stunden nach dem Close oder vor der Eröffnung untersuchen.
+- Analysen informieren nur über historische Tendenzen; folgt der Markt dem Skript nicht, sind besondere situative Kräfte am Werk, und daraus können gute Trades entstehen.
+- Die Beziehungen, die man geprüft hat, und das, was sie ergaben, werden festgehalten, damit spätere Suchen sich nicht wiederholen.
+- Das Place-und-Show-System wurde an zwei Datensätzen geprüft: Santa Anita 1973/74 mit 627 Rennen über 75 Tage und 5895 Pferden sowie Exhibition Park 1978 mit 1065 Rennen über 110 Tage und 9037 Pferden, und es erzeugte substanzielle positive Gewinne.
+- Die Auswertung setzt in jedem Rennen die optimalen Place- und Show-Einsätze beim aktuellen Vermögen, rechnet die Auszahlung aus Crowd-Einsätzen plus eigenen Einsätzen unter Track Take und Breakage und schreibt Gewinn oder Verlust fort.
+- Ein begleitendes Modell soll zeigen, dass die Gewinne aus der Identifikation von Marktineffizienzen stammen und nicht aus Zufall.
+- Die exakte Log-Rechnung an Exhibition Park mit Startvermögen 2.500 Dollar und Schwelle 1,20 endet bei 5.197 Dollar; die Regressionsnäherung endet bei 7.698 Dollar und setzt 174 statt 111 Wetten, also 63 Wetten mehr, die netto positiv sind.
+- Dieselbe Näherung, ohne neu geschätzte Koeffizienten, hebt in Santa Anita ein Startvermögen von 2.500 Dollar auf 8.104 Dollar.
+- Im Sommer 1980 wurden an Exhibition Park an 9 Tagen und 90 Rennen die Daten zwei Minuten vor Schluss erfasst; 22 berechnete Wetten heben 2.500 Dollar auf 3.716 Dollar, ein Gewinn von 1.216 Dollar.
+- Die größengewichtete Gewinnwahrscheinlichkeit dieser 22 Wetten ist 0,771; bei inhaltsleerer Theorie und etwa 83 Prozent Rückzahlung wäre (1 plus w) mal π gleich 0,83.
+- Die 22 Wetten setzen zusammen 5.304 Dollar und erzielen 1.216 Dollar Gewinn, also 22,9 Prozent; die Normalapproximation setzt die Wahrscheinlichkeit, diese Rendite durch Zufallswetten zu erreichen, auf 3 mal 10 hoch minus 5.
+- Gilt π gleich 0,771 und (1 plus w) mal π gleich 1,229 als typisch, ist die Wahrscheinlichkeit einer nicht positiven Nettorendite bei 22 Wetten 0,054, bei 50 Wetten 0,008 und bei 100 Wetten 0,0003, angenähert durch die Standardnormalverteilung an der Stelle minus 0,342 mal Wurzel aus n.
+- Grauer und Hakansson lösen in jeder Periode das Portfolio neu, setzen die Gewichte auf die dann realisierten Renditen und wiederholen den Zyklus; berichtet werden Bruttorenditen ohne Transaktionskosten und Steuern, und der Investor beeinflusst die Preise nicht.
+- Die Wahrscheinlichkeitsinputs und die realisierten Renditen stammen aus den Gesamtrenditen von Aktien, langfristigen Staatsanleihen, langfristigen Unternehmensanleihen und Small Stocks 1926 bis 1983 im Ibbotson-Sinquefield-CRSP-File, einschließlich Dividenden und Kursgewinn.
+- Ohne Hebel, bei vierteljährlicher Revision und 40-Quartals-Schätzfenster sind die höchsten geometrischen Jahresmittel ohne Small Stocks 7,75 Prozent für 1936 bis 1947, 15,69 Prozent für 1948 bis 1965, 7,38 Prozent für 1966 bis 1983 und 10,11 Prozent für 1936 bis 1983.
+- Mit Small Stocks werden diese höchsten geometrischen Mittel gleichmäßiger: 15,79, 15,27, 14,97 und 14,54 Prozent in denselben vier Zeiträumen.
+- Die Strategie für britische Place-Pools hat positive Erwartungswerte; bei dem höheren Track Take ist offen, wie oft profitable Wetten auftreten und wie die langfristige Performance ausfällt.
+- Das nordamerikanische Place-und-Show-System hatte erheblichen Erfolg; dasselbe Vorgehen mit Anpassungen wird auf britische Place-Wetten und auf Bahnen mit ähnlichen Regeln wie in Singapur übertragen.
+- Der einfache Wahrscheinlichkeitsansatz, der nur die Vergangenheit nutzt, um die Zukunft naiv zu prognostizieren, ist in Verbindung mit der Mehrperioden-Investitionstheorie offenbar nicht ohne Wert.
+- Market Research und Backtesting liegen vor, sobald Indikatoren systematisch an Fakten geprüft werden und die statistischen Tests zum zugrunde liegenden Marktverhalten passen; beides umfasst eine breite Vielfalt von Techniken.
+- Es gibt gut und schlecht entworfenes Backtesting. Forschung, die nichtlineare Dynamik und Skaleneffekte abbildet, kann den Markt treffend zeichnen; schlecht gehandhabt erzeugt sie zweifelhafte oder falsche Ergebnisse.
+- Schlüsse aus schlechter Forschung können so gefährlich und irreführend sein wie fehlende Fakten und bloßes Raten.
+- Selbst genaue Marktfakten führen bei schlechter Handhabung oder Fehldeutung zu verheerenden Timing-Entscheidungen.
+- Behavioral-Finance-Modelle sollen Systeme vermeiden helfen, die im Backtest gut aussehen und mit echtem Geld in Echtzeit explodieren, indem die Systeme auf belegten Mustern menschlichen Verhaltens aufbauen.
+- Ein Backtest eines Handelssystems ist dann eine gute Idee, wenn die Übung den Trader in die Entscheidung einbindet; zugleich baut er Urteil und Analysefertigkeit auf und lernt die Gewohnheiten einer Aktie oder eines Rohstoffs.
+- Systeme, die im Backtest gut aussehen, können in Echtzeit mit echtem Geld explodieren; Behavioral Finance hilft, verlässlichere und dauerhaftere Systeme auf bewährten Mustern menschlichen Verhaltens aufzubauen.
+- Charles LeBeau hatte beim Entwurf von Computersystemen Hunderte von Überzeugungen über den Markt, und die meisten hielten der computergestützten Prüfung nicht stand.
+- Optimierung läuft darauf hinaus, das Konzept an die Vergangenheit anzupassen. Je mehr man das tut, desto unwahrscheinlicher arbeitet das System in der Zukunft.
+- Je besser man die wirkliche Natur des Konzepts versteht, desto weniger historische Tests sind nötig.
+- Daten bilden den Markt nur ab, sie sind nicht der Markt. Bis sie den durchschnittlichen Nutzer erreichen, gibt es gewöhnlich mehrere Fehlerquellen.
+- Dieselbe Strategie, dieselben Märkte und dieselben Jahre können bei zwei Datenanbietern verschiedene Ergebnisse liefern. Das trifft historische Tests und den laufenden Handel.
+- Ein systematisches Modell gilt als quantitativ, wenn es zuvor einer statistischen Untersuchung oder einem Backtest unterzogen wurde.
+- Der Backtest prüft mit historischen Daten sowie einem Optimierungs- und Validierungsprozess, ob das Modell langfristig profitabel ist und damit einen statistischen Vorteil hat.
 
 ## Funktionsweise
 
@@ -433,6 +606,44 @@ aktualisiert: 2026-11-05
 - Bewertungsdaten sind as reported von MSCI; gemessen wird die durchschnittliche ungewichtete Monatsperformance, monatlich rebalanciert, über die letzten 30 Jahre.
 - GICS existierte über einen großen Teil des Backtestzeitraums nicht; die heutigen Sektoren ähneln den früheren Beschreibungen, und die Ergebnisse ähneln Forschung mit einem ganz anderen Klassifikationssystem.
 - Interessante annualisierte Renditen sind die mit einer t-Statistik von mindestens 2,0; je Periode wird unter dieser Schwelle die bessere Rendite je Faktor und Region hervorgehoben.
+- Welches Ereignis abgefragt wird, heißt das Problem zu erkennen, und das ist die halbe Arbeit. Ist das Ereignis bestimmt, ist der Output vergleichsweise einfach.
+- Zentralbanktermine sind ein guter Start. Erwartet der Markt bei einem EZB-Satz von 0,75 Prozent keine Änderung, werden die Sitzungen gebacktestet, an denen die EZB den Satz ebenfalls nicht änderte.
+- Historische Korrelationen und Analoge helfen daneben, längere Trendbewegungen und den künftigen Pfad eines Assets einzuschätzen. Wie Queries sind sie keine absolute Prognose.
+- Märkte und menschliches Verhalten wiederholen sich in dem Sinn, dass die Kenntnis früherer Wirtschaftsverläufe gebildetere Aussagen über die Zukunft erlaubt und enorme Verluste vermeiden helfen kann, wie Trader sie früher erlitten haben.
+- Strategien auf Informationsereignissen wie Aktiensplits, Gewinnmeldungen oder Übernahmen werden mit einer Event Study um das Ereignis geprüft.
+- Strategien auf einem beobachtbaren Firmenmerkmal wie Kurs-Gewinn-Verhältnis, Kurs-Buchwert-Verhältnis oder Dividendenrendite werden mit Portfolios geprüft, die am Periodenanfang gebildet und über die Zeit verfolgt werden.
+- Damit nicht die Eigenheiten einer Periode das Bild färben, wird die Portfolioanalyse über mehrere Perioden wiederholt.
+- Die Klassen müssen genug Firmen enthalten, um ein Maß an Diversifikation zu liefern; die Portfoliorendite kann gleich- oder wertgewichtet sein.
+- Das Beta eines Portfolios wird als Durchschnitt der Einzelbetas oder durch Regression der Portfoliorenditen auf die Marktrenditen einer Vorperiode geschätzt; Marktkapitalisierung oder Kurs-Buchwert können zusätzlich in die erwartete Rendite eingehen.
+- Ein mechanischer Trader entwickelt einen Satz Regeln, testet sie an historischen Daten und stellt das System dann auf Autopilot. Die Software blinkt Orders für Einstieg, Ziel und Stops, und er soll sie genau so platzieren.
+- Bevor mit einem System echtes Geld gehandelt wird, ist es zu testen, ob man es selbst entwickelt oder von einem Anbieter gekauft hat.
+- Ein Weg ist das Backtesting: die Regeln des Systems auf einen Abschnitt historischer Daten anwenden, gewöhnlich auf mehrere Jahre.
+- Der andere Weg ist das Forward-Testing: kleine Positionen mit echtem Geld handeln.
+- Ernsthafte Trader beginnen mit dem Backtesting. Sehen die Ergebnisse gut aus, wechseln sie zum Forward-Testing. Arbeitet auch das gut, erhöhen sie die Positionsgröße schrittweise.
+- Nur eine Art des Backtestings bereitet auf das Handeln vor: das manuelle Testen. Es ist langsam, zeitraubend und lässt sich nicht automatisieren, kommt der echten Entscheidung aber am nächsten.
+- Manuelles Testen heißt, die Historie einen Tag nach dem anderen durchzugehen, die Signale für den nächsten Tag gewissenhaft aufzuschreiben, dann einen Balken vorzuklicken und die neuen Signale und Trades festzuhalten.
+- Zuerst Tagespreise und Volumen für mindestens zwei Jahre laden. Bei Futures dürfen fortlaufende Kontrakte genutzt werden. Den Chart ohne Hinsehen an den Anfang springen, die Systemregeln oben ins Spreadsheet schreiben und Spalten für Daten, Preise und Signale anlegen.
+- Zwei Fenster öffnen, eines für den Wochenchart mit Indikatoren und eines für den Tageschart. Die zwei wichtigsten Tasten sind Alt und Tab, weil sie zwischen Fenstern und Programmen wechseln.
+- Die Action-Sequence-Methode setzt den Trader in die Geschichte zurück und prüft, als würde die Aktie in Echtzeit gehandelt: die Zukunft des Charts wird abgedeckt, und das ist ein Paper-Trading-Spiel.
+- Danach wird ein Abschnitt der Zukunft nach dem anderen aufgedeckt, mit Handlung, Rückmeldung und Anpassung.
+- Ideal werden jeweils 5 oder 10 Bars auf einmal enthüllt, auf Stunden-, Tages- oder Wochencharts.
+- Auf Tagescharts soll das über einen Zeitraum von ein bis zwei Jahren laufen.
+- Die Daten zeigen, ob man im Einklang mit der Aktie ist und ob das System richtig arbeitet; läuft es schlecht, wird die Sequenz wiederholt.
+- Über viele Trades und verschiedene Aktien werden die Prinzipien sichtbar, die für den eigenen Handel am besten arbeiten, samt inneren Stärken, Schwächen und den Abhilfeschritten.
+- Die Action-Sequence-Blätter in Kapitel 9, Anhang A, legen einen Abschnitt Aktiendaten vor, stellen die analytischen Fragen und folgen mit einem Feedback-Kommentar.
+- LeBeau und Lucas prüfen die Zuverlässigkeit eines Einstiegssignals, also den Prozentsatz der Fälle, in denen es profitabel ist, nach mehreren Zeitabständen: nach einer Stunde, zum Tagesende und nach 1, 2, 5, 10 und 20 Tagen.
+- Ein Zufallseinstieg soll eine Zuverlässigkeit von etwa 50 Prozent liefern, im Allgemeinen zwischen 45 und 55 Prozent.
+- Ist das Konzept besser als der Zufall, soll die Zuverlässigkeit 55 Prozent oder mehr betragen, besonders in den Zeiträumen von 1 bis 5 Tagen. Darunter ist es nicht besser als der Zufall, so stimmig das Konzept auch wirkt.
+- Geht es nur um die Einstiegszuverlässigkeit, zählt allein, wie oft der Handel nach den gewählten Zeitabständen profitabel ist. Stops bleiben außen vor, ebenso Slippage und Kommissionen.
+- Die Einstiegszuverlässigkeit soll deutlich besser als der Zufall sein, bevor Stops und Transaktionskosten hinzukommen.
+- Die Falsch-positiv-Rate fragt, wie oft das Konzept vorliegt, ohne dass ein guter Move folgt. Ist sie sehr hoch, ist das Konzept kaum besser als der Zufall.
+- Nach der Wahl des Stops werden Stop und Transaktionskosten, also Slippage und Kommissionen, in die vorherige Rechnung eingesetzt und die Rechnung wiederholt.
+- Getestet wird, um zu verstehen, was funktioniert und was nicht. Die Aussagen sind selbst zu beweisen. Wirkt etwas hinreichend wahr, entsteht das Vertrauen, ohne das man im Markt verloren ist.
+- Robustheit, das Wissen was man will, und Statistik liegen außerhalb dieses Buches und werden im Newsletter behandelt.
+- Athena wurde angestoßen, weil keine andere Software die Positionsgröße setzen und die Ergebnisse verschiedener Positionsalgorithmen ausreichend testen konnte. Sie arbeitet mit den Signalen von TradeStation und enthält einige eingebaute Systeme.
+- Die kodierte Idee wird an historischen In-Sample-Daten auf die vergangene Performance getestet.
+- Die Optimierung identifiziert die Parameter, die die Performance verbessern, und jene, die sie verschlechtern.
+- Die Validierung prüft die Performance an unverarbeiteten Out-of-Sample-Daten.
 
 ## Voraussetzungen
 
@@ -446,6 +657,11 @@ aktualisiert: 2026-11-05
 - Der Johansen-Test für AUD gegen CAD läuft auf AUD.USD und CAD.USD, nicht auf USD.AUD gegen USD.CAD, damit der Eigenvektor Kapitalgewichte meint.
 - Eine Order, eine Einheit CAD.USD zu kaufen, wird live zum Verkauf von 1/y Einheiten USD.CAD, wobei y der aktuelle Kurs von USD.CAD ist.
 - Der realisierte Gewinn eines synthetischen Kreuzkurses fällt in beiden Währungen an. Damit er zum Backtest in der Heimatwährung passt, müssen Basis- und Kurswährung regelmäßig umgetauscht werden, sonst verfälscht ein großer aufgelaufener Bestand das Ergebnis.
+- Eine Aufgabe des technischen Traders ist, gutes von schlechtem Market Research und Backtesting zu unterscheiden.
+- Kenntnis von zentraler Tendenz und Wahrscheinlichkeit, Potenzgesetzen, Typologien und multivariater Analyse hilft, schlecht entworfenes Faktensammeln und Testen zu erkennen; gesunder Menschenverstand, Urteil und Übung im Umgang mit den Ergebnissen bleiben nötig.
+- Gute technische Marktforschung ist kein wahlloses Ansammeln, sondern systematisches Sammeln und Darstellen von Fakten mit potenziellem Nutzen für Timing-Entscheidungen; planloses Sammeln kaum nützlicher Fakten ist teuer und verschwenderisch.
+- Statistische Verfahren auf Basis von zentraler Tendenz und Streuung wurden zum Backtesting von Marktpreisdaten eingesetzt.
+- Wer ein Decision-Support-Modell zum nondiskretionären Ende schieben will, soll Kirkpatrick und Dahlquist, Technical Analysis, Kapitel 22, System Design and Testing, konsultieren.
 
 ## Anwendung im Trading
 
@@ -456,6 +672,14 @@ aktualisiert: 2026-11-05
 - Eine Plattform, die dasselbe Programm für Backtest und Live-Ausführung nutzt, beseitigt Übertragungsfehler zwischen beiden und Look-ahead Bias, weil historische Daten Tick für Tick oder Bar für Bar eingespeist werden, so wie Live-Daten. Dieselbe Identität ermöglicht theoretisch tickbasierte Hochfrequenz-Backtests, sofern die Hardware stark genug ist.
 - Die meisten Plattformen können die Ausführung von Hochfrequenzhandel verkraften, wenn die Strategie Latenzen von 1 bis 10 Millisekunden verträgt. Der Engpass ist meist die Latenz der Live-Daten oder der Orderbestätigung, nicht die Software, außer bei Excel mit VB-Makro oder wenn ein Programm Tausende Symbole überwacht.
 - Das Backtesting von Hochfrequenzhandel ist etwas anderes. Viele Monate Tick-Daten, manchmal Level-2-Quotes, überfordern den Speicher, wenn sie nicht besonders behandelt werden. Die meisten Spezialplattformen können Bid, Ask und Last mit Größen oder Level 2 nicht backtesten. Gewöhnlich ist ein eigenes Programm nötig, und wegen der Heisenbergschen Unschärfe sagt der Backtest über die Live-Profitabilität oft wenig.
+- Excel ist das einfachste und verbreitetste Backtest-Werkzeug im Retail- wie im institutionellen Handel und lässt sich mit Visual-Basic-Makros erweitern. Daten und Programm liegen an einem Ort, und Backtest und Live-Ordererzeugung können aus demselben Blatt kommen. Es eignet sich nur für ziemlich einfache Modelle. Einfache Modelle sind oft die besten.
+- MATLAB ist in großen Häusern eine der üblichsten Plattformen und eignet sich für große Aktienportfolios, etwa 1.500 Symbole. Statistikmodule, darunter die Hauptkomponentenanalyse für Faktormodelle der Statistical Arbitrage, und freie Pakete wie ein Kointegrationspaket sind eingebaut oder nachladbar. Eine Lizenz kostet über 1.000 Dollar. Klone sind O-Matrix, Octave und Scilab, für einige hundert Dollar oder gratis. Teurere Klone sind MATLAB-kompatibler. Als Ausführungsplattform ist MATLAB unhandlich, deshalb entsteht oft ein separates Ausführungssystem in einer anderen Sprache.
+- TradeStation verbindet als Broker Backtest und Ausführung mit den eigenen Servern. Die historischen Daten liegen bereit, und nach dem Backtest kann dasselbe Programm Orders erzeugen und an den Broker senden. Die Strategie bindet an TradeStation als Broker. Die proprietäre Sprache ist weniger flexibel als MATLAB und enthält nicht alle fortgeschrittenen statistischen Funktionen.
+- Die Zusammenfassung nennt als Stellschrauben eines realistischen Backtests die Split- und Dividendenanpassung, das Rauschen in Tageshoch und -tief, Survivorship Bias, die annualisierte Sharpe Ratio, den Maximum Drawdown, Look-ahead Bias, Data-Snooping-Bias samt Stichprobengröße, Out-of-Sample-Test und Sensitivitätsanalyse, die Transaktionskosten und kleine Strategievarianten.
+- Grauer und Hakansson rechnen den Leverage-Fall mit vierteljährlicher Portfoliorevision und einem Schätzfenster von 32 Quartalen über 1934 bis 1983, jeweils mit und ohne Small Stocks.
+- Werden die Portfolios nur einmal jährlich statt vierteljährlich revidiert, mit Schätzperioden von 8 und 10 Jahren, bleiben die Unterschiede in Renditen und Portfoliozusammensetzungen gering.
+- Schätzfenster von 24 und von 40 Quartalen führen ebenfalls nur zu geringen Unterschieden gegenüber dem 32-Quartals-Fenster.
+- Bei der Entwicklung automatischer Strategien zeigt die Drawdown-Analyse im Backtest das Mindestkapital für den Handel mit dieser Strategie: es muss das Dreifache des schlimmsten Drawdowns zuzüglich der vom Broker verlangten Sicherheiten decken.
 
 ## Regeln und Kriterien
 
@@ -533,6 +757,54 @@ aktualisiert: 2026-11-05
 - Dieselbe Programmquelle für Backtest und Live speist Historie Tick für Tick oder Bar für Bar ein, beseitigt damit Look-ahead Bias und Übertragungsfehler und ermöglicht theoretisch ein tickbasiertes Hochfrequenz-Backtesting, sofern die Hardware stark genug ist.
 - Die meiste Hochfrequenz-Latenz entsteht durch Marktdaten und Orderbestätigung: 1 bis 10 Millisekunden verlangen Kolokation und einen direkten Feed statt des konsolidierten SIAC-CTS, Interactive Brokers liefert nur alle 250 Millisekunden einen Schnappschuss, und manche Retail-Broker bestätigen Ausführungen erst nach bis zu sechs Sekunden.
 - Die meisten Plattformen führen im Bereich von 1 bis 10 Millisekunden aus, backtesten Hochfrequenzdaten aber schlecht: Monate von Tick-Daten, oft Level 2 und auf vielen Symbolen, überfordern den Speicher, und die meisten Spezialplattformen können Bid, Ask, Last und Größen samt Level 2 nicht prüfen, sodass ein eigenes Programm nötig ist.
+- Ein Kriterium für eine Smart-Beta-Beimischung ist, ob der Ansatz rigoroses Backtesting besteht und Robustheit zeigt, indem er über mehrere Märkte oder verschiedene Zeiträume konsistent ist.
+- Wird ein False Positive erkannt, besonders bei einem kurzfristigen Query-Trade zu einer Zentralbank oder einem Datenrelease, wird der Verlust so schnell wie möglich geschnitten, auch wenn eine Erholung möglich bleibt.
+- Man benennt, wo man falsch lag, schließt den Trade und geht weiter. Dass der Trade kurzfristig ist, soll den Trader ehrlich halten und Bias vermeiden.
+- Queries sind sehr nützlich, um das Gesamtrisiko eines Portfolios bei Ereignissen mit großer Volatilität einzuschätzen. Sie versprechen kein profitables Ergebnis.
+- Mit größeren Stichproben lassen sich aus den Query-Renditen Sharpe Ratios je Trade rechnen. Eine kleine Stichprobe kostet Prognosegenauigkeit und kann trotzdem nützlich sein.
+- Ein Anlageschema ist immer auf einem anderen Zeitraum als dem seiner Herleitung zu testen oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
+- Ohne Kontrolle der Marktperformance wirkt eine Strategie erfolgreich, nur weil der Markt gut lief, oder erfolglos, nur weil er schlecht lief.
+- Ohne Risikokontrolle werden Strategien mit hohem Risiko zu leicht akzeptiert und solche mit niedrigem Risiko zu leicht verworfen, weil Erstere höhere und Letztere niedrigere Renditen als der Markt haben sollten, ohne dass das Überschussrenditen wären.
+- Supplemental Information muss dem Grundsatz fairer Darstellung und voller Offenlegung entsprechen.
+- Supplemental Information darf der konformen Composite-Präsentation nicht widersprechen oder mit ihr in Konflikt stehen.
+- Supplemental Information muss klar gekennzeichnet und als Ergänzung einer bestimmten Composite-Präsentation ausgewiesen sein.
+- Eine vollständig GIPS-konforme Präsentation muss vor oder zusammen mit jeder Supplemental Information bereitgestellt werden.
+- Supplemental Information unterliegt nicht der Verifikation nach den GIPS-Standards.
+- Bei stetiger Verlustverteilung gilt P(L_{t+h} > VaR^{t,h}_α) = 1 − α, die Wahrscheinlichkeit einer VaR-Verletzung ist also 1 − α.
+- Sind die Schätzungen brauchbar, verhalten sich die Verletzungsindikatoren wie Bernoulli-Zufallsvariablen mit Erfolgswahrscheinlichkeit nahe 1 − α. Über viele Vergleiche soll der Anteil der Verletzungen etwa 1 − α betragen.
+- Bei Ein-Schritt-Schätzungen eines bedingten Einperioden-VaR mit einem dynamischen Verfahren sollen die Verletzungsindikatoren iid Bernoulli mit Erwartungswert 1 − α sein. Die Zahl der Verletzungen über m Perioden ist dann binomial mit Erwartungswert m(1 − α).
+- Für den einperiodigen Expected Shortfall folgt bei stetiger Verlustverteilung E((L_{t+1} − ES^t_α) Indikator{L_{t+1} > VaR^t_α}) = 0. Die Abweichung L_{t+1} minus geschätzter Expected Shortfall an Tagen mit VaR-Verletzung soll aus einer Verteilung mit Mittel null stammen.
+- Modelle, die VaR-Zahlen erzeugen, sollen auch auf niedrigeren Konfidenzniveaus gebacktestet werden, damit mehr Beobachtungen vorliegen, in denen der realisierte Verlust den prognostizierten VaR übersteigt.
+- Vor einem gründlichen Backtest entscheiden die verfügbare Zeit, das Programmierkönnen, das Kapital und das Ziel, laufendes Einkommen oder langfristiger Vermögenszuwachs.
+- Dieselbe Vorprüfung verlangt Outperformance gegenüber der Benchmark, eine ausreichend hohe Sharpe Ratio, einen ausreichend kleinen und kurzen Drawdown, ein Backtest ohne irreführenden Survivorship Bias und eine Strategie, die in den letzten Jahren nicht gegenüber den frühen Jahren nachlässt.
+- Die meisten Strategien schneiden im Backtest vor zehn Jahren viel besser ab als heute, auch weil damals weniger Hedgefonds quantitative Strategien fuhren.
+- Werden heutige Transaktionskosten über den ganzen Backtest gelegt, obwohl die Bid-Ask-Spreads früher viel weiter waren, fällt die frühe Periode unrealistisch renditestark aus.
+- Für die Eignung zählt besonders die Performance der letzten Jahre, nicht die Gesamtzahl, die rosige alte Ergebnisse enthält.
+- Mehr Daten machen den Backtest nur dann statistisch robuster, wenn ein stationärer Prozess die Reihe erzeugt.
+- Die Kapazität ist das Kapital, das eine Strategie aufnehmen kann, ohne die Rendite zu schädigen; für ein von Grund auf gestartetes Geschäft ist die Aufnahme vieler Millionen nicht die Frage.
+- Eher noch profitabel sind Nischen unter dem Radar der Institutionen: sehr häufiges Handeln mit kleiner Kapazität, täglich nur sehr wenige Aktien oder sehr seltene Positionen wie saisonale Rohstoff-Futures in Kapitel 7.
+- Diese Nischen sind wahrscheinlich noch nicht von riesigen Hedgefonds vollständig weg-arbitrage worden.
+- Zu den schnellen Vorprüfungen gehört, ob die Strategie eine eigene Nische hat, die sie vor dem intensiven Wettbewerb großer institutioneller Vermögensverwalter schützt.
+- Nach diesen Vorprüfungen ist die Strategie selbst streng zu backtesten, um zu prüfen, ob sie leistet, was ihr nachgesagt wird.
+- Bei einem Split von N zu 1 mit Ex-Datum T sind alle Preise vor T mit 1/N zu multiplizieren. N ist gewöhnlich 2, kann aber ein Bruch wie 0,5 sein. Ist N kleiner als 1, handelt es sich um einen Reverse Split.
+- Bei einer Dividende von d Dollar je Aktie mit Ex-Datum T sind alle Preise vor T mit (Schluss(T−1) − d) / Schluss(T−1) zu multiplizieren. Der Multiplikator lässt die historischen Tagesrenditen vor und nach der Anpassung gleich. Das Abziehen von d lässt die täglichen Preisänderungen gleich, die Tagesrenditen aber nicht. So adjustiert Yahoo! Finance, und das ist die gebräuchlichste Weise.
+- Sind die Daten nicht adjustiert, fällt der Kurs zur Eröffnung des Ex-Datums gegenüber dem Schluss des Vortags, abseits normaler Schwankung, und das kann ein fehlerhaftes Handelssignal auslösen.
+- Empfohlen werden bereits split- und dividendenbereinigte Reihen. Sonst ist eine separate Historie der Splits und Dividenden nötig, etwa earnings.com, und die eigene Anpassung ist mühsam und fehleranfällig.
+- Im Beispiel IGE, 2:1-Split am 9. Juni 2005, ist der zusammengefasste Dividendenmultiplikator der Ausschüttungen vom 9. Juni 2005 bis November 2007 gleich 0,976773 und gilt für alle unangepassten Preise an oder nach diesem Ex-Datum. Mit dem Split, 0,976773 mal 0,5, ergibt sich 0,488386 für alle unangepassten Preise davor. Jede Anpassung ist ein Multiplikator, der Gesamtmultiplikator ihr Produkt. Die adjustierten Schlüsse stimmen mit Yahoo! nach Rundung auf zwei Dezimalstellen überein.
+- Bei fast allen täglichen Aktiendaten sind Hoch und Tief viel verrauschter als Eröffnung und Schluss. Eine Kauf-Limitorder unter dem verbuchten Hoch muss nicht gefüllt worden sein, eine Verkaufs-Limitorder über dem verbuchten Tief ebenso wenig. Ursachen können eine sehr kleine Ausführung am Extrem, eine Ausführung an einem Markt, an den die Order nicht geleitet wurde, oder ein nicht herausgefilterter falsch gemeldeter Tick sein.
+- Ein Backtest auf Hoch und Tief ist weniger verlässlich als einer auf Eröffnung und Schluss. Fehler in Hoch und Tief blähen die Backtest-Renditen fast immer auf. Abweichungen bei Eröffnung und Schluss wirken gewöhnlich schwächer.
+- Auch eine Market-on-Open- oder Market-on-Close-Order muss nicht zum historischen Eröffnungs- oder Schlusskurs gefüllt worden sein. Der historische Preis kann von der Primärbörse stammen, etwa der NYSE, oder ein Composite aller Regionalbörsen sein. Je nach Routing weicht die Füllung ab.
+- Nach dem Abruf werden die Tagesrenditen geprüft, auch Kombinationen wie vom Hoch des Vortags zum heutigen Schluss. Eine Rendite von etwa 4 Standardabweichungen vom Mittel soll zu einer Nachricht oder zu einem ebenfalls extremen Indextag gehören. Sonst sind die Daten verdächtig.
+- Änderungen, die das Trainingsset verbessern, müssen auch das Testset verbessern. Die Verfeinerung soll in der Fundamentalökonomie oder einem gut untersuchten Marktphänomen gründen, nicht in einer willkürlichen Probierregel. Sonst droht Data-Snooping-Bias.
+- Bekannte einfache Strategien, etwa Aktien-Pairs, bleiben teils profitabel, doch die Renditen schwinden, weil zu viele Händler die Marge weghandeln. Weniger bekannte Varianten sind weniger ausgebeutet: Pharmaaktien wegen des Nachrichteneinflusses ausnehmen, Titel mit anstehender Fusion oder Übernahme ausnehmen, Ein- und Ausstiegszeit oder -frequenz ändern, oder das Aktienuniversum wechseln.
+- Was auf Small Caps eine sehr gute Sharpe Ratio hat, kann auf Large Caps sehr unprofitabel werden.
+- Satz 5.1 ist eine Unterschranke von S_n gegen S* für jedes endliche n und jede Kursfolge mit den dortigen Schranken für Lage des Maximums und Krümmung, nicht nur eine asymptotische Aussage.
+- Weil S_n unter Vertauschung der Kursreihenfolge unverändert bleibt, hat der Crash von 1929 für dieses Vermögen keine schlimmeren Folgen, als wären die schlechten Tage unter die guten gemischt.
+- Beim Vorwärtsklicken ist zu klären, wie man mit Gap-Eröffnungen umgeht, wenn der Markt über das Kaufniveau springt oder beim Opening unter den Stop fällt, und was mit Limit Moves in Futures geschieht.
+- Zeigt das Ein-Balken-Testen positive Ergebnisse, beginnt man mit kleinen echten Positionen. Kommissionen von nur 1 Dollar für Kauf oder Verkauf von 100 Aktien erlauben, Indikatoren und Systeme mit winzigen Beträgen zu testen.
+- Gute Aufzeichnungen führen. Bleiben die Ergebnisse mit echtem Geld positiv, die Größe in Schritten bis zur normalen Trade-Größe erhöhen.
+- Ausstiege werden einzeln getestet, und zwar mit allem, was bis zu diesem Schritt schon steht, um zu sehen, was sie mit dem Erwartungswert machen.
+- Verschiedene Positionsgrößen-Modelle werden angewendet und getestet, bis eines genau zu dem passt, was man erreichen will.
 
 ## Risiken und Grenzen
 
@@ -667,6 +939,36 @@ aktualisiert: 2026-11-05
 - Trotz angenommener konstanter Rollrendite hängt die Regression vom gewählten Tag und vom verfügbaren Kontraktsatz ab, das geschätzte Gamma variiert also langsam.
 - Die Log-Preise von CL gegen die Restlaufzeit liegen für die fünf nächsten Kontrakte nahezu auf einer Geraden. Weiter entfernte Kontrakte tun das oft nicht, dort bricht die Gleichung F(t, T) = S(t) mal exp(γ(t − T)).
 - Die US-Dezile der Little-Book-Strategie steigen nicht so gleichmäßig monoton wie bei Greenblatt. Dessen Bild entsteht am Russell 3000; hier umfasst das Universum nur rund 750 Titel, sodass jeder Titel im gleich gewichteten Portfolio mehr wiegt. Die sehr starke Performance der Dezile 2 und 3 geht auf nur ein paar Titel in einem einzigen Jahr zurück.
+- López de Prado zeigt, dass die übliche Trennung in ein Development-Set und ein Holdout-Set zur Kreuzvalidierung beim Backtesting ungenau bleiben kann. Die Holdout-Methode berücksichtigt die Zahl der Versuche nicht, und Forscher kennen oft schon, was in der zweiten Hälfte der Daten geschieht.
+- Anekdoten können dieselbe Hypothese stützen oder verwerfen, weil Kurse verrauscht sind und jedes Schema manchmal gelingt und manchmal scheitert.
+- Eine verzerrte Stichprobe, etwa nur Aktien, die über den Zeitraum gut gelaufen sind, kann Ergebnisse liefern, die im größeren Universum nicht gelten.
+- Im KGV-Beispiel Ende 1987 bis 1992 wurden Firmen mit negativem Kurs-Gewinn-Verhältnis ignoriert, was die Ergebnisse verzerren kann, und pleitegegangene oder delistete Aktien erhielten eine Rendite von minus 100 Prozent.
+- Ein vollständiger Test berücksichtigt Transaktionskosten, also Ausführungsgebühren, Bid-Ask-Spreads und Preiseinfluss, bevor er über die Strategie urteilt; welche Kosten angesetzt werden, ist unklar, weil Anleger unterschiedliche Kosten haben.
+- Manche Strategien sehen auf dem Papier gut aus und scheitern an der Ausführung, weil Handelshemmnisse bestehen oder der Handel den Preis bewegt.
+- Haben die historischen Daten Survivorship Bias, kann das Backtest-Ergebnis unzuverlässig sein.
+- Datenbanken ohne Survivorship Bias sind teuer und für ein Start-up oft unerschwinglich. Ein Ausweg ist, täglich die Preise aller Aktien des Universums zu speichern und so eine Point-in-Time-Datenbank aufzubauen. Ein anderer ist, auf jüngeren Daten zu testen, damit weniger fehlende Titel das Ergebnis verzerren.
+- Im Spielbeispiel werden aus den 1.000 größten Aktien nach Marktkapitalisierung die 10 mit dem niedrigsten Schluss zum Jahresanfang ein Jahr mit gleichem Startkapital gehalten. Ohne Survivorship Bias beträgt die Rendite vom 2. Januar 2001 bis zum 2. Januar 2002 minus 42 Prozent. Lässt die Datenbank die in diesem Jahr delisteten Titel aus, beträgt sie 388 Prozent. Minus 42 Prozent hätte ein Händler erlebt. 388 Prozent sind wegen des Bias fiktiv.
+- Am Anfang dürfen einzelne Vorsichtsmaßnahmen aus Zeit- und Ressourcengründen ausfallen, um schnell zu sehen, ob die Strategie Potenzial für eine genauere Prüfung hat.
+- Selbst ein sehr sorgfältiger Backtest zeigt Probleme nicht, die nach einigen Monaten Paper Trading oder echtem Handel offensichtlich werden. Die einzelnen Punkte lassen sich nach dem Livegang erneut prüfen.
+- Sinkt die mittlere Haltedauer auf Minuten oder Sekunden, sind Transaktionskosten im Test entscheidend. Ohne sie scheinen die einfachsten Strategien bei hoher Frequenz zu funktionieren.
+- Schlusskurse allein genügen nicht. Gebraucht werden Bid, Ask und Last, um den Gewinn einer Ausführung am Bid gegen eine Ausführung am Ask zu messen. Manchmal braucht der Backtest historische Orderbuchdaten.
+- Oft ist der einzige echte Test, die Strategie in Echtzeit laufen zu lassen, sofern man keinen äußerst ausgefeilten Simulator hat.
+- Backtesting ist im Hochfrequenzhandel nur ein kleiner Teil. Die schnelle Ausführung kann einen großen Teil der tatsächlichen Gewinne oder Verluste ausmachen.
+- Die Marktbedingungen ändern sich weiter, und mechanische Systeme kommen irgendwann aus dem Tritt und fangen an, Geld zu verlieren.
+- Der Markt ist kein mechanisches Gebilde, das den Gesetzen der Physik folgt. Er ist eine große Menge von Menschen, die nach den unvollkommenen Gesetzen der Massenpsychologie handelt.
+- Mechanische Methoden können helfen, Handelsentscheidungen müssen die Psychologie aber berücksichtigen.
+- Ein Profi mit mechanischem System überwacht die Leistung wie ein Habicht und kennt den Unterschied zwischen einem normalen Drawdown und einer Phase, in der das System aus dem Tritt ist und aufs Regal muss.
+- Ausdrucke historischer Ergebnisse sind ein Anfang, gute Zahlen dürfen aber kein falsches Sicherheitsgefühl erzeugen. Profit-Loss-Ratio, längste Gewinn- und Verlustserien, Maximum Drawdown und andere Parameter wirken objektiv, garantieren aber nicht, dass das System in der realen Welt hält.
+- Ein hübsches Testergebnis bereitet nicht darauf vor, dass das System mit echtem Geld fünf Verluste in Folge liefern kann. Das passiert ständig. Danach sieht ein eindrucksvoller Ausdruck wie ein sehr dünnes Rohr aus, an das man die Zukunft des Kontos hängt.
+- Es gibt eine Heimindustrie von Programmierern, die Systeme gegen Gebühr backtesten. Manche Trader verbringen Monate damit, Testsoftware zu lernen, weil sie ihre vermeintlich sicheren Methoden nicht offenlegen wollen.
+- Ein sauberer Ausdruck eines Systemtests hält einen nie an der rohen rechten Kante des Marktes. Das manuelle Tag-für-Tag-Testen tut das.
+- In diesem Geschäft ist nichts so exakt. Man braucht verlässliche Datenanbieter und muss sicher sein, dass sie verlässlich bleiben.
+- Ein Test ist nicht exakt. Ein einfaches Programm, Einstieg beim Zwei-Tage-Ausbruch und Ausstieg nach einem Tag, lieferte in Echtzeit ein Ergebnis und im historischen Lauf auf denselben selbst gesammelten Daten ein anderes.
+- Wer Trading als Perfektionist angeht, wird immer wieder frustriert. Man kann nie wissen, wie es wirklich ausgeht.
+- Exakt ist auch die Physik nicht, weil schon das Messen die Beobachtung verändert.
+- Die meiste Software optimiert Ergebnisse so, dass ein großartiges System erscheint, obwohl vielleicht nicht einmal ein profitables vorliegt. Sie testet typischerweise einen Markt über viele Jahre, und so handeln Profis nicht.
+- Diese Ein-Markt-Tests erzeugen sehr optimistische Ergebnisse, weil die Ergebnisse an den Markt kurvenangepasst sind.
+- Vergangene Ergebnisse garantieren keine künftigen; der Einstieg mit einer Strategie, die eine gute Rendite nachgewiesen hat, ist dennoch der bessere Weg.
 
 ## Beispiele
 
@@ -712,6 +1014,44 @@ aktualisiert: 2026-11-05
 - Dieser Backtest legt nahe, dass Value und Size auf sektoradjustierter Basis am besten funktionieren, Preismomentum dagegen nicht.
 - Über die letzten etwa zehn Jahre arbeitete ein nicht adjustierter Ansatz im Allgemeinen besser, wenn auch nicht immer; die Phase großer Sektorrotationsschwünge durch die TMT-Blase gilt als nicht repräsentativ.
 - Über einen 30-Jahres-Zeitraum und in den zehn Jahren vor Beginn der Blase hat ein sektorrelativer Ansatz einen marktweiten Ansatz im Allgemeinen übertroffen.
+- Dickson, Padmawar und Hammer (2012) von Vanguard berichten, dass der durchschnittliche neue Indexfonds den breiten US-Aktienmarkt in den fünf Jahren vor dem Start um 10,3 Prozent jährlich schlug und in den fünf Jahren danach um 1,0 Prozent zurückblieb.
+- Die Autoren schließen, dass die gebacktestete Performance im Schnitt über das Live-Datum des Index hinaus nicht bestehen bleibt, möglicherweise weil Benchmarks für neue Produkte oft wegen ihrer attraktiven Vergangenheit gewählt werden.
+- Am 5. Juli 2012 um 7 Uhr beschloss die Bank of England zusätzliche 50 Milliarden Pfund Quantitative Easing. Das war bärisch für das Pfund. Die Minuten vom Juni 2012 hatten mit 5 zu 4 gegen weiteres QE gestimmt, die Wirtschaft verschlechterte sich, und Großbritannien war schon in der Rezession, sodass das Publikum mehr QE erwartete. Man hätte das Pfund direkt vor der Sitzung shorten können.
+- Tabelle 3.1, Bank of England, Beträge und Summen in Pfund: 5. März 2009 plus 75 Milliarden auf 75, 7. Mai 2009 plus 50 auf 125, 6. August 2009 plus 50 auf 175, 5. November 2009 plus 25 auf 200, 6. Oktober 2011 plus 75 auf 275, 9. Februar 2012 plus 50 auf 325.
+- Über diese Beobachtungen stieg der FTSE 100 am Tag einer BoE-QE-Ankündigung im Schnitt 30 Basispunkte und nach vier Tagen 170 Basispunkte. Am Tag war er in fünf von sechs Fällen oben, 83 Prozent, nach vier Tagen in sechs von sechs, 100 Prozent.
+- Die Standardabweichung des FTSE am Tag betrug 220 Basispunkte. Innerhalb einer Standardabweichung werden minus 190 bis plus 250 Basispunkte erwartet, 30 plus oder minus 220.
+- Gold in Pfund, XAUGBP, hatte am Tag im Schnitt 80 Basispunkte bei 140 Basispunkten Standardabweichung, eine Spanne von minus 60 bis plus 220 Basispunkten. Der Text nennt dieses Profil attraktiver.
+- Wer am 5. Juli 2012 XAUGBP oder den FTSE 100 nach dieser Query gehandelt hätte, hätte Geld verloren. Das Pfund fiel, wie die Query erwarten ließ, Abbildung 3.1. Wer statt des Pfund-Shorts den FTSE long war, verlor ebenfalls, Abbildung 3.2.
+- Die Query betrachtet unter anderem den FTSE 100, den US-Dollar-Index, das Pfund, Gold in Pfund und in Dollar, WTI Crude, den FTSE-Bankensektor und zweijährige, fünfjährige und zehnjährige Gilts. Gilts sind in Basispunkten der Änderung notiert, nicht in Prozent.
+- Ein Beispiel für die Frage an die Historie: Morgen tagt das FOMC, der Markt erwartet eine Anhebung um 25 Basispunkte. Was geschieht mit dem Portfolio und mit den Assetpreisen über die nächste Woche, den nächsten Monat oder das nächste Quartal, lässt sich nicht sicher sagen.
+- Im Beispiel eines GBP-Anlegers in FTSE 100, S&P 500 und SMI mit Gewichten 30, 40 und 30 Prozent und Wechselkursrisiken USD und CHF werden für 1996 bis 2003 VaR-Schätzungen zu 95 und 99 Prozent aus den letzten 1000 Tagen gebildet, bei rund 260 Handelstagen je Jahr und künstlichen Nullrenditen an lokalen Feiertagen.
+- Erwartet werden je Jahr etwa 13 Verletzungen des 95-Prozent-VaR und 2,6 Verletzungen des 99-Prozent-VaR. Die Fehlerspalte ist die mittlere absolute Abweichung je Jahr zwischen beobachteter und erwarteter Zahl.
+- Die drei unbedingten Verfahren VC, HS und VC-t unterliegen den bedingten Verfahren. 1997, 1998 und 2002 erzeugen zu viele Verletzungen auf beiden Niveaus.
+- Historical Simulation ist auf dem 99-Prozent-Niveau der Varianz-Kovarianz-Methode vorzuziehen, schneidet auf dem 95-Prozent-Niveau aber schlechter ab. Eine multivariate t-Verteilung verbessert die unbedingte Varianz-Kovarianz-Methode auf 99 Prozent und verschlechtert sie auf 95 Prozent.
+- Die mittleren absoluten Fehler auf 95 Prozent betragen 2,75 für HS-CONDEVT, 3,38 für HS-GARCH und VC-EWMA, 3,62 für HS-EWMA, 3,75 für HS-GARCH-t, 4,50 für VC-MGARCH, 5,50 für VC-MGARCH-t, 7,88 für VC, 8,12 für HS und 10,25 für VC-t.
+- Auf 99 Prozent betragen sie 1,35 für HS-CONDEVT, 1,93 für HS-GARCH-t, 2,10 für VC-MGARCH-t, 2,65 für VC-EWMA, 2,92 für HS-EWMA, 3,20 für HS, 3,27 für HS-GARCH, 3,40 für VC-MGARCH, 4,08 für VC-t und 5,58 für VC.
+- 2002, mit 260 Handelstagen, verletzt die gewöhnliche Historical Simulation den 95-Prozent-VaR 26-mal und den 99-Prozent-VaR 7-mal, etwa doppelt so oft wie erwartet. HS-GARCH-t, das auf die Volatilitätsänderungen reagiert, kommt auf 19 und 4 Verletzungen.
+- Die Strategie von Khandani und Lo kauft die Aktien mit der schlechtesten Rendite des Vortags und shortet die mit der besten. Die Autoren nennen ohne Kosten für 2006 eine Sharpe Ratio von 4,47. Auf dem S&P 500 ergibt derselbe Backtest nur etwa 0,25, weil der Großteil der Rendite aus Small- und Microcaps stammt.
+- Mit 5 Basispunkten Kosten je Trade, ein Trade ist ein Kauf oder ein Leerverkauf und kein Roundtrip, und nur wenn sich die Gewichte ändern, fällt diese Sharpe Ratio 2006 auf etwa −3,19.
+- Dieselben Signale, umgesetzt zur Markteröffnung statt zum Schluss, heben die Sharpe Ratio vor Kosten auf 4,43 und nach Kosten auf 0,78.
+- Weil auf teure Daten ohne Survivorship Bias verzichtet wurde, sind diese Performanceschätzungen Obergrenzen der tatsächlichen Performance.
+- Die Perceptron-Suche auf GS mit einem gleitenden Fenster von 50 Tagen erzeugte über sechs Monate 37,93 Prozent Brutto-Gesamtrendite bei 89 Roundtrips. Buy-and-hold auf GS lag bei 15,77 Prozent mit 14 Prozent Drawdown. Die beste einzelne Haltedauer, 10 Tage auf der 1-Prozent-Regel, kam auf 18,55 Prozent brutto. Der Backtest-Zeitraum ist kurz.
+- Die Januar-Strategie auf den S&P 600 kauft das unterste Dezil der Vorjahresrenditen und verkauft das oberste Dezil leer. Die Portfoliorendite ist die halbe Differenz der mittleren Januar-Renditen abzüglich zweimal 5 Basispunkten Einwegkosten.
+- Das Programm gibt als letzten Haltetag und Portfoliorendite aus: 20051230 minus 0,0244, 20061229 minus 0,0068 und 20071231 plus 0,0881.
+- Beim Benzin-Future sind die Ergebnisse 2007 und 2008 echte Trades, ausgedrückt als 2 mal QU, die früheren Jahre der Tabelle Backtests. Beim Erdgas ist 2008 ein echter Trade, ausgedrückt als 4 mal QG.
+- Cover prüft das universelle Portfolio an New-Yorker Kursen ohne statistische Annahme. Iroquois Brands und Kin Ark steigen über die 22 Jahre bis 1985, dividendenadjustiert, um die Faktoren 8,9151 und 4,1276.
+- Auf dem Gitter der Anteile i/20 ist das beste konstante Rebalancing b* = 0,55 und erzielt den Faktor 73,619. Das universelle Portfolio erzielt 38,6727 und liegt über beiden Einzelaktien.
+- Dieselbe Historie liefert für den konstanten Mix 0,80/0,20 den Faktor 37,5429, für 0,50/0,50 den Faktor 72,5766, für 100 Prozent Iroquois 8,9151 und für 100 Prozent Kin Ark 4,1276. Das quantisierte Zielvermögen ist das Maximum dieser 21 Werte.
+- Die Integrale werden durch Summen über b = i/20, i = 0, …, 20, ersetzt. Das Produkt teleskopiert weiter, und das universelle Vermögen ist das arithmetische Mittel der Vermögen dieser konstanten Rebalancing-Portfolios.
+- Bei erwartetem Log-Wetten mit Startvermögen 10.000 Dollar und erwarteter Rendite mindestens 1,16 nennt die Santa-Anita-Abbildung Vermögensstände von 17.263 und 17.242 Dollar.
+- Zufälliges Wetten desselben Einsatzes von 116.074 Dollar bei 82,5 Prozent Rückzahlung endet in Santa Anita rechnerisch bei 10.000 minus 0,175 mal 116.074, also bei minus 10.313 Dollar, ohne Breakage.
+- In Exhibition Park setzt die Log-Strategie mit Schwelle 1,20 und Startvermögen 10.000 Dollar insgesamt 38.461 Dollar; zufälliges Wetten desselben Betrags bei 81,9 Prozent Rückzahlung endet bei 3.035 Dollar, ebenfalls ohne Breakage.
+- Über Aqueduct 1981/82, Santa Anita 1973/74, Exhibition Park 1978 und 1980 sowie die Kentucky-Derby-Tage 1981 bis 1983, jeweils mit 2.500 Dollar Startvermögen, stehen 531 Systemwetten, 162.477 Dollar Einsatz, 26.035 Dollar Track Take und 18.505 Dollar Gewinn, also 11,4 Prozent auf den Einsatz.
+- Aqueduct 1981/82: 43 Tage, 380 Rennen, Take 15 Prozent, Schwelle 1,14, 124 Wetten, 68 gewonnen, 55 Prozent und größengewichtet 65 Prozent, Einsatz 42.686 Dollar, Gewinn 3.792 Dollar, 3,33 Dollar je 2-Dollar-Wette, Rendite 8,9 Prozent.
+- Santa Anita 1973/74: 75 Tage, 627 Rennen, Take 15 Prozent, Schwelle 1,14, 192 Wetten, 114 gewonnen, 59 Prozent und größengewichtet 69 Prozent, Einsatz 51.631 Dollar, Gewinn 2.837 Dollar, 3,16 Dollar je 2 Dollar, Rendite 5,5 Prozent.
+- Exhibition Park 1978: 110 Tage, 1.065 Rennen, Take 18,1 Prozent, Schwelle 1,20, 174 Wetten, 97 gewonnen, 56 Prozent und größengewichtet 72 Prozent, Einsatz 49.991 Dollar, Gewinn 5.198 Dollar, 3,08 Dollar je 2 Dollar, Rendite 10,4 Prozent.
+- In Prudens Umfrage der frühen 1980er an 82 Wendepunkten des Wyckoff Wave mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
+- Lag die anfängliche Zuverlässigkeit bei 60 Prozent, fällt sie wahrscheinlich auf 50 bis 55 Prozent, sobald Stop und Transaktionskosten zu jedem Trade addiert werden.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -786,5 +1126,37 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 362–381 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-020-p362-p381|S. 362–381]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 400–419 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-022-p400-p419|S. 400–419]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 419–438 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-023-p419-p438|S. 419–438]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-003-p039-p058|S. 39–58]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 96–115 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-006-p096-p115|S. 96–115]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 362–381 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-020-p362-p381|S. 362–381]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 58–77 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-004-p058-p077|S. 58–77]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 50–52 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-004-p050-p052|S. 50–52]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 53–72 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-005-p053-p072|S. 53–72]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 101–116 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-008-p101-p116|S. 101–116]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-012-p210-p229|S. 210–229]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-037-p685-p704|S. 685–704]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 723–742 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-039-p723-p742|S. 723–742]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 742–761 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-040-p742-p761|S. 742–761]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-17
 ---
 
 # Market Making
@@ -21,6 +21,12 @@ aktualisiert: 2026-11-01
 - Market Maker, bei Ney die Specialists oder Insider, sind lizenzierte Großhändler, die beide Seiten des Marktes sehen und in den Aktien einen Markt machen.
 - Ein langfristiges Gleichgewicht von null entspricht dem Geschäft von Market Makern, die Liquidität bereitstellen und erwarten, dass Abweichungen vom aktuellen Preisniveau sich im Zeitverlauf korrigieren.
 - Market Maker sind in diesen Modellen die Liquiditätsanbieter, die den informierten Position Takern gegenüberstehen.
+- Manche Teilnehmer handeln als Mittler. Sie kaufen und verkaufen als Entgegenkommen für andere Marktteilnehmer und wollen an der Differenz zwischen Bid-Preis und Ask-Preis verdienen.
+- Ein Market Maker ist ein unabhängiger Händler oder eine Handelsfirma, gewöhnlich von einer Börse bestellt, bereit, in einem bestimmten Markt Kontrakte zu kaufen und zu verkaufen. Er muss in seinem Kontrakt sowohl einen Bid als auch einen Offer quotieren.
+- Ein Specialist ist ein Market Maker mit ausschließlichem Recht, in einem bestimmten Kontrakt oder einer Kontraktgruppe den Markt zu stellen. Er darf für eigene Rechnung handeln oder als Broker für andere auftreten und muss einen fairen und geordneten Markt aufrechterhalten.
+- Ein Local ist ein unabhängiger Händler an einer Rohstoffbörse. Locals erfüllen Funktionen, die denen von Market Makern an Aktien- und Aktienoptionsbörsen ähnlich sind.
+- Ein Order Book Official ist ein Börsenbeamter, der Market- oder Limit-Orders für Publikumskunden ausführt.
+- Market Maker sind Finanzinstitute, die von den Aufsichtsbehörden des Marktes benannt werden, dem sie dienen.
 
 ## Kernaussagen
 
@@ -69,6 +75,42 @@ aktualisiert: 2026-11-01
 - Bei AAPL sind die NBBO-Größen oft nur wenige hundert Aktien, bei SPY an ARCA oft weniger als 10.000 Stück.
 - Erst nach Füllung dieser kleinen Orders wird zu denselben Preisen neu quotiert, um nicht von High-Frequency-Händlern ausgenutzt zu werden.
 - Große Quotes werden auch vermieden, weil ihre Füllung große Inventare erzeugt.
+- Ein erstklassiger OTC-Market-Maker konnte ein Profitcenter sein, unter anderem weil die Bid/Offer-Spreads von OTC-Papieren manchmal sehr groß waren.
+- Harris Upham hatte eine der besten OTC-Abteilungen; Smith Barney behielt sie nach der Übernahme, weil OTC-Market-Making ohne elektronischen Marktplatz ein eigenes Geschäft war.
+- In einem Wettbewerbsmarkt entsteht die Optionsprämie durch Angebot und Nachfrage. Käufer und Verkäufer stellen konkurrierende Bids und Offers; fallen sie zusammen, kommt der Handel zustande.
+- Ein Scalper liest aus der Aktivität einen Gleichgewichtspreis zwischen Käufern und Verkäufern, quotet darum einen Bid-Ask-Spread und versucht, zum Bid zu kaufen und zum Offer zu verkaufen, ohne längere Zeit long oder short zu sein. Den theoretischen Wert des Kontrakts bestimmt er nicht.
+- Ein Market Maker in einem Spread hat weniger Risiko, wenn er alle Kontrakte auf einmal ausführt, und stellt deshalb oft einen für den Händler günstigeren Preis. Im Beispiel wird aus 9 Bid und 16 Ask der Einzelmärkte ein Spreadmarkt von 11 Bid und 14 Offer.
+- Ein Market Maker bemüht sich, für einen ganzen Spread immer einen Bid und einen Ask zu nennen. Bei Straddle, Strangle, Butterfly oder Kalender geht das gewöhnlich schnell. Bei mehreren verschiedenen Optionen in ungewöhnlichen Verhältnissen kann die Berechnung mehrere Minuten dauern.
+- Im Beispiel ist der Straddle 6,25 zu 6,75. Die Aufteilung auf Call und Put ist den Parteien gleich, solange die Summe dem Spreadpreis entspricht, etwa 3,75 und 3,00 oder 2,00 und 4,75 für einen Kauf zu 6,75.
+- Spreadorders sind an fast allen Optionsmärkten üblich, elektronisch und im Präsenzhandel. Elektronische Plattformen nehmen meist die häufigsten Typen an. Komplexere Spreads gehen im Open Outcry an einen oder mehrere Market Maker.
+- Ein erfahrener Händler, besonders ein Market Maker, arbeitet oft lieber in weniger liquiden Märkten. Dort ist weniger Handelsaktivität, die Geld-Brief-Spanne aber viel weiter, und jeder Abschluss hat mehr Theoretical Edge.
+- Ein Fehler in so einem Markt bleibt lange bestehen. Von einem erfahrenen Händler wird erwartet, dass er Fehler selten hält.
+- Neuen Händlern wird geraten, in liquiden Märkten zu beginnen, damit sich ein verlustbringender Fehler relativ leicht schließen lässt und der Verlust klein bleibt.
+- Ein Market Maker garantiert fortlaufend Bid und Offer und ist Käufer oder Verkäufer letzter Instanz. Der Kunde darf zum besseren Preis anderer handeln.
+- Drei Fragen steuern Preis und Risiko: Was hält der Markt die Option wert, was hält der Market Maker sie wert, und welche Positionen trägt er.
+- Die einfachste Technik verdient nur den Spread, ohne Preistheorie, um einen Gleichgewichtspreis mit gleich vielen Käufern und Verkäufern. Solch ein Händler heißt Scalper und ist im Open Outcry üblich.
+- Der Gleichgewichtspreis ändert sich ständig. Im sehr schnellen Markt kann er falsch liegen, dann kauft oder verkauft der Market Maker mehr, als er will.
+- Die zweite Gewinnquelle ist theoretische Fehlbepreisung. Arbitrage wird geschlossen. Liegt der Markt unter oder über dem Modellwert, wird dynamisch bis zum Verfall oder bis zur Rückkehr zum theoretischen Wert gehedgt.
+- Sein wiederkehrendes Geschäft ist, einen Edge zu holen und das Risiko zu steuern, immer wieder.
+- Nach einem positiven Edge wäre das Ideal, alle Risiken auf null zu bringen, ohne Gewinn aufzugeben. Bei einem großen komplexen Buch ist das praktisch unmöglich.
+- Praktisch fragt er, welche Änderung die größte unmittelbare Gefahr ist. Die Antwort hängt von Risikobereitschaft, Kapital, Erfahrung und Marktkenntnis ab.
+- Ein Market Maker setzt die Preise nicht dauerhaft. Kurz zu Tagesbeginn bei wenig Information können Quotes den Preis bestimmen. Danach folgen sie der Aktivität, wie ein Thermometer die Temperatur anzeigt.
+- Ein Options-Market-Maker verdient typischerweise an höherem Optionshandelsvolumen, und höheres Volumen ist oft die Folge höherer Volatilität. Bei größerer Volatilität ist die Nachfrage nach Optionen größer. Er hat damit indirekt eine Long-Volatilitäts-Position, ohne sie absichtlich eingegangen zu sein.
+- Um diese indirekte Long-Position abzusichern, nehmen Market Maker manchmal eine Short-Volatilitäts-Position in Volatilitätskontrakten, am häufigsten im VIX. Abgesichert wird eigentlich das Handelsvolumen. Die VIX-Position darf nicht so groß sein, dass sie die Aufmerksamkeit von der eigentlichen Market-Making-Tätigkeit abzieht.
+- Statistical Arbitrageure handeln überwiegend als Market Maker und ziehen ihre Gewinne aus Reibungen und Ineffizienzen der Preisfindung. So Andrew Sterge, Columbia, Januar 2008, im Seminar Where Have All the Stat Arb Profits Gone?.
+- Die Dezimalisierung seit dem 9. April 2001 verringert diese Reibungen und trifft die Profitabilität der Statistical Arbitrage deshalb besonders.
+- Backtests von Statistical-Arbitrage-Strategien vor 2001 sind deshalb voraussichtlich weit besser als die heutige Performance.
+- Die meisten profitablen Strategien mit niedriger Kapazität handeln als Market Maker.
+- Sie stellen kurzfristig Liquidität bereit, wenn sie gebraucht wird, und nehmen schnelle Gewinne mit, sobald der Liquiditätsbedarf verschwindet.
+- Mit Milliarden zu verwalten kehrt die Rolle um: man wird selbst zur Partei, die Liquidität braucht, und muss dafür zahlen.
+- Viele einfache profitable Strategien dieses Typs wären für Hedgefonds völlig ungeeignet. Das ist die Nische unabhängiger Händler.
+- Die Konsolidierung der Floor-Specialists auf die nun fünf großen Häuser plus zwei kleine Unabhängige führte dazu, dass ein Großteil der Intraday- und der Tag-zu-Tag-Preisreversion von diesen Specialists internalisiert wurde.
+- Diese Specialists hatten Forschungsbudgets, Rechner und Personal, die die meisten Statistical-Arbitrage-Fondsmanager überstiegen, und den unfairen Vorteil der Sicht auf den Orderflow.
+- Die Hochfrequenz-Gelegenheit wurde rasch aus dem öffentlichen Bereich entfernt und von wenigen Bevorzugten monopolisiert.
+- Die europäischen Märkte sind voll elektronisch und darin näher an der NASDAQ als an der NYSE.
+- Der Market Maker versucht, auf jedem Trade den Bid-Ask-Spread zu bekommen. Im Beispiel sind das etwa 8 Cent Gewinn in etwa 90 Prozent der Fälle, kleine Verluste von etwa 8 Cent in 5 Prozent und große Verluste von etwa 1 Dollar in den letzten 5 Prozent, wenn der Markt ihn mitreißt.
+- Die Erwartungswertformel liefert etwa 1,8 Cent je riskiertem Dollar, nach Transaktionskosten etwa 1,2 Cent. Er lebt von der Gelegenheit: 500 Trades am Tag. Der Gesamtvorteil beim Dollarvolumen gehört ihm, und ein kluger Market Maker sollte selten einen Verlusttag haben.
+- Der Market Maker muss seinen Vorteil bekommen. Ist er nicht sicher, die Position mit Gewinn weiterzugeben, weil der Markt läuft, steigt die Ausführungskosten typischerweise, um sein Risiko zu decken.
 
 ## Funktionsweise
 
@@ -96,6 +138,15 @@ aktualisiert: 2026-11-01
 - Ist die Handelsgröße gleich der Benchmark, ist der Kalman-Gain 1 und der neue Mittelwert gleich dem beobachteten Preis.
 - Die Benchmark kann ein an Trainingsdaten optimierter Bruchteil des Handelsvolumens vom Vortag sein.
 - Neben der Größe werden jüngere Preise stärker gewichtet, analog zu einem volumen- und zeitgewichteten Durchschnitt.
+- Vor dem elektronischen Marktplatz erforderte der Handel in OTC-Papieren Anrufe bei verschiedenen Brokern, um die Bid/Offer-Spreads ihrer Market Maker zu prüfen.
+- Die besten OTC-Market-Maker verdienten an großen Lagerbeständen und konnten Bids und Offers so neigen, dass sie in bevorzugten Aktien größere Positionen und in ungeliebten Aktien kleinere oder Short-Positionen aufbauten.
+- Führende institutionelle Anleger handelten mit einem Spitzen-OTC-Market-Maker, um seine Einschätzung zu erfahren und in seinen großen, liquiden Beständen auszuführen.
+- Ihre Funktion ist, Liquidität bereitzustellen, indem sie fortlaufend Kauf- und Verkaufspreise quotieren, damit alle Teilnehmer eine Gegenpartei haben.
+- Sie bestehen für festverzinsliche Papiere, variable Einkommenstitel, Derivate und Devisen.
+- Sie verantworten einen erheblichen Teil der Liquidität und ermöglichen großen Händlern die Teilnahme, ohne dass deren Handeln den Preis wesentlich beeinflusst.
+- In extremer Volatilität, wenn typischerweise keine Gegenpartei im Markt ist, sollen sie die Preise stabilisieren.
+- Sie verdienen gewöhnlich am Spread, der Differenz zwischen Bid- und Ask-Preis.
+- Sie können als Hedger gelten, weil sie je nach Bedarf in den Markt gehen, um das Risiko aller Positionen zusammengenommen neutral zu halten.
 
 ## Voraussetzungen
 
@@ -113,6 +164,12 @@ aktualisiert: 2026-11-01
 - Anstiege müssen auf der Oberseite dramatischer werden, um das öffentliche Interesse für den Absatz der gewachsenen Lager zu wecken.
 - Die aktivsten Aktien brauchen längere Zeit für ihre Distribution.
 - Die Wirtschaft wird nach Ney zunehmend dramatischen Einbrüchen ausgesetzt, mit Inflation, Arbeitslosigkeit, hohen Zinsen und Rohstoffknappheit.
+- Bei Höchstweite 2,00 folgt aus Bid 63,00 ein Offer von höchstens 65,00 und aus Offer 47,00 ein Bid von mindestens 45,00. Enger ist erlaubt.
+- Ist das Minimum 100 Kontrakte, muss er mindestens 100 handeln. Die Größe darf größer und unbalanciert sein, etwa 500 mal 200.
+- Die Weitenregel gilt für diese Mindestgröße. Für 1.000 Kontrakte darf er etwa 62,00 bis 66,00 stellen.
+- Als Gegenleistung sind sehr niedrige Gebühren oder Vorrang möglich, etwa 50 Prozent einer Order gegen je 25 Prozent für zwei andere auf derselben Seite.
+- Er begrenzt Delta, Gamma, Theta, Vega und Rho. Nahe am Limit verschiebt er den Spread, bei zu negativem Gamma etwa von 63,00 bis 65,00 auf 63,50 bis 65,50 bei einem Wert von 64,00, damit Käufe wahrscheinlicher werden.
+- Ein Clearinghaus kann Kapital für 20 Prozent Kursbewegung in beide Richtungen oder für eine Verdopplung der impliziten Volatilität verlangen.
 
 ## Risiken und Grenzen
 
@@ -121,12 +178,25 @@ aktualisiert: 2026-11-01
 - Sie stellten weiter Liquidität zu übermäßig großzügigen Kursen, bis der Stop-out eine Liquiditätskrise auslöste.
 - Ein weiterer Bid-Ask-Spread hätte den verkaufsseitigen Orderflow stoppen können, weil die Verkäufer diese Abschläge nicht mehr akzeptiert hätten.
 - Ein weiterer Grund, große Quotes zu vermeiden, ist, dass aus ihrer Füllung große Inventare entstehen, die Market Maker nicht halten wollen.
+- Wird das Risiko zu groß, kann er nicht mehr frei handeln oder die Quotierungspflicht erfüllen und aus dem Geschäft gedrängt werden.
+- Hat er positives Speed, wird negatives Gamma bei weiter steigendem Kurs weniger negativ. Den zwischenzeitlichen Verlust kann er hinnehmen, weil das Gamma-Risiko danach sinkt.
+- Gesamtgamma 0 bei minus 2.388 allein im Strike 95 ist ein Warnzeichen. Inventar mit geballtem Risiko an einem Strike, einem Verfall oder in einer Sensitivität soll gestreut werden.
+- Drei Planungsfragen: Was tun, wenn der Markt gegen die Position läuft, was tun, wenn er für sie läuft, und was jetzt tun, damit ein späterer Gegenlauf weniger schadet.
+- Keine noch so genaue Analyse deckt jede Lage. Die implizite Volatilität kann sich anders ändern als erwartet, dann muss die Handlung unter den neuen Bedingungen Verlust begrenzen oder Gewinn sichern.
+- Monroe Trout brauchte sehr geringe Slippage, führte über viele Broker aus und ersetzte einen Broker, wenn die Slippage zu hoch wurde. Schließlich kaufte er eine eigene Brokerfirma, um die richtige Ausführung sicherzustellen.
+- Am Dealing Desk führen Market Maker die Verhandlungen selbst und sind die Gegenpartei der Kunden; die Kundenorders erreichen nicht den echten Markt.
+- Der Gewinn dieses Brokers hängt von der Performance des Traders ab: Gewinnt der Trader, verliert der Broker, und umgekehrt.
+- Das kann Interessenkonflikte erzeugen, weil der Broker bei drohenden großen Verlusten unethische Geschäfte an den Preisbewegungen ausführen könnte.
+- No-Dealing-Desk-Broker matchen die Kundenorders direkt am Markt als Intermediäre, und ihr Gewinn hängt nicht vom Handelsergebnis der Kunden ab.
+- ECN-Broker verbinden Trader mit allen Marktteilnehmern, STP-Broker verbinden sie direkt mit ihren Liquiditätsanbietern.
 
 ## Beispiele
 
 - In der Parabel von Onkel Joe streut der einzige Widget-Händler Knappheit, hebt die Preise, leert das Lager und kauft in der Panik über das Gerücht eines größeren Konkurrenten zu fallenden Preisen zurück.
 - Die SEC-Konzeptveröffentlichung von Ende 2012 nennt neben Market Making noch Arbitrage aus Fehlbewertungen, strukturelle Strategien wie Latency Arbitrage und Quote Stuffing sowie direktionale Strategien wie Order Anticipation und Momentum Ignition.
 - Für Prognose 0, Halbwertszeit 5 und Sigma 1 erreichen die Sharpe Ratios etwa 3,2.
+- Ein Floor Trader im Supertrader-Programm startet jedes Jahr mit 100.000 Dollar Handelskapital, Ziel Lebensunterhalt plus so viel wie möglich, und machte 1997 in etwas über drei Monaten 1,7 Millionen Dollar.
+- Die meisten Floor Trader schaffen es nicht. Sie gehen innerhalb eines oder zweier Jahre bankrott oder verlieren zumindest ihr Kapital, weil sie ihren Vorteil nicht verstehen oder nicht wissen, wie sie ihn kapitalisieren.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -148,5 +218,17 @@ aktualisiert: 2026-11-01
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 95–98 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-007-p095-p098|S. 95–98]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 99–118 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-008-p099-p118|S. 99–118]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 166–179 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-013-p166-p179|S. 166–179]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 1–20 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-001-p001-p020|S. 1–20]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-003-p039-p058|S. 39–58]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-010-p172-p191|S. 172–191]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 210–229 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-012-p210-p229|S. 210–229]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 267–286 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-015-p267-p286|S. 267–286]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 438–457 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-024-p438-p457|S. 438–457]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 552–571 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-030-p552-p571|S. 552–571]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 101–116 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-008-p101-p116|S. 101–116]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 179–198 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-013-p179-p198|S. 179–198]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 96–115 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen

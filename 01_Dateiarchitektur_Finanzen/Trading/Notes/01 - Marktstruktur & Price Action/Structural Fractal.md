@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Structural Fractal
@@ -19,6 +19,7 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Fraktale Skalierung nennt die Eigenschaft, dass Hochs und Tiefs auf zahlreichen Schwingungsskalen auftreten, von winzigen Wellen über Minuten bis zu sehr großen über Jahre oder Jahrzehnte.
+- Die Fraktalität des Marktes geht auf den Mathematiker Benoît Mandelbrot zurück: Ein geometrisches Objekt mit einfacher, fragmentierter oder scheinbar unregelmäßiger Struktur wiederholt sich auf verschiedenen Skalen.
 
 ## Kernaussagen
 
@@ -31,6 +32,20 @@ aktualisiert: 2026-10-30
 - Dadurch können mehrere Schulter-Kopf-Schulter-Muster unterschiedlicher Skala gleichzeitig bestehen.
 - Chang und Osler unterwerfen jedes Instrument zehn Zigzag-Filtern mit einem Bereich von Schwellen, um Muster auf verschiedenen Skalen zu erkennen.
 - Abschlussregel und ähnliche Kriterien sind über die inneren Proportionen des Musters definiert, nicht über eine feste Zahl von Zeiteinheiten, und gelten damit unabhängig von Zeitrahmen oder Skala.
+- Die Muster des Aktienmarkts sind repetitiv und, in heutiger Terminologie, fraktal: dasselbe Grundmuster der Nebenwellen auf Stundenplots erscheint in Supercycles und Grand Supercycles auf Jahresplots, bei einem Zeitunterschied von über 1500 zu 1.
+- Elliotts Theorie postuliert, dass der Grundentwurf konstant bleibt, gleich wie klein oder wie groß die Form ist.
+- Das Wellenprinzip umfasst Mikro- und Makroskalen, alle auf einem Prinzip von Dynamik und Variation innerhalb einer unveränderten Form.
+- Die logarithmische Spirale hat keine Grenze und eine konstante Form. Von jedem Punkt geht es unendlich nach außen oder innen, das Zentrum wird nie erreicht, und der Kern unter dem Mikroskop sieht aus wie die weiteste Ansicht aus Lichtjahren Entfernung.
+- Im Aktienmarkt ist die Form kein Sklave des Zeitelements. Kurze und lange Plots bleiben unter Elliotts Regeln in der 5-3-Beziehung.
+- Musterbildung ist eine grundlegende Eigenschaft komplexer Systeme, und Finanzmärkte gehören dazu.
+- Manche dieser Systeme durchlaufen punctuated growth: Wachstumsphasen wechseln mit Phasen ohne Wachstum oder mit Rückgang und bauen sich fraktal zu ähnlichen Mustern zunehmender Größe auf.
+- Genau diese Art von Muster hat R. N. Elliott vor etwa sechzig Jahren in den Marktbewegungen erkannt.
+- Fraktalität meint in der technischen Analyse, dass sich der Markt unabhängig vom Zeitrahmen gleich verhält.
+- Dieselben Werkzeuge und Prinzipien lassen sich deshalb auf kurzen, mittleren und langen Zeitrahmen anwenden, je nach Eigenschaften und Persönlichkeit des Traders.
+- Auf Finanzmärkte angewendet wiederholen sich die Preisbewegungen unabhängig vom beobachteten Zeitrahmen.
+- Die Analyse mehrerer Zeitrahmen beruht auf dieser Fraktalität.
+- Fraktalität geht mit den Tradertypen einher: kurzfristig Scalper und Daytrader, mittelfristig Swingtrader, langfristig Positionstrader oder Investor.
+- Die Hauptbewegung sucht der Positionstrader, das Fraktal unmittelbar darunter der Swingtrader, das nächste der Daytrader.
 
 ## Funktionsweise
 
@@ -63,5 +78,9 @@ aktualisiert: 2026-10-30
 - Markets in Profile_ Profiting from the Auction Process.pdf, S. 162–181 → [[Trading/Pilot/blocks/markets-in-profile/markets-in-profile-block-013-p162-p181|S. 162–181]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 134–153 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-008-p134-p153|S. 134–153]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 153–172 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-009-p153-p172|S. 153–172]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 58–77 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-004-p058-p077|S. 58–77]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

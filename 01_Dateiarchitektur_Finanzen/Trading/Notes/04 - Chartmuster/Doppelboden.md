@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Umkehrmuster"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Doppelboden
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf demselben Niveau wie das vorherige Tief und dreht dann.
 
 ## Kernaussagen
 
+- Doppelboden ist eine der vier Arten, auf die Bewegungen nach JH Grandgerard, dem Gründer der TendenciasFX-Akademie, allgemein enden; die anderen sind Klimax, Pullback und Bären- oder Bullenfalle.
+- Wegen des fraktalen Marktverhaltens ist diese Form in Bewegungen jedes Grads zu sehen, und Trends enden in vielen Fällen ebenfalls so.
+- Abzugrenzen ist der Pullback, bei dem die Bewegung das vorherige Tief nicht erreicht, und die Falle, bei der sie es um bis zu 20 Prozent überschreitet, bevor sie dreht.
+- Doppeltop oder Doppelboden ist eines der vier Endmuster einer Bewegung, neben Klimax, Pullback und Bullen- oder Bärenfalle.
+- Erscheint ein solches Endmuster zusammen mit dem Bruch der Trendlinie der Korrektur, ergibt das einen späteren Einstieg mit stärkerer Bestätigung einer Umkehr der Bewegung.
 
 ## Funktionsweise
 
@@ -32,15 +36,22 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Ein Filter auf den Doppelboden identifiziert einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage im Sinn eines Spring.
+- Zusammen mit einem Filter, der den Preis über einem gleitenden Durchschnitt von zum Beispiel 20 Perioden zeigt, bestätigt der Doppelboden ein Zeichen zugrunde liegender Stärke und dass der Markt schon mit dem Trend läuft.
+- Reicht ein Durchschnitt von 20 Perioden nicht, wird er auf 50 oder mehr Perioden erhöht; je mehr Perioden, desto weiter ist der Preis gelaufen, desto zuverlässiger das Signal und desto weniger Gewinn bleibt übrig.
+- Derselbe Filter kann eine mögliche Akkumulationsstruktur in einer möglichen Break-and-Retest-Lage, BUEC, zeigen.
 
 ## Regeln und Kriterien
 
+- Idealerweise ist das Volumen bei der Bildung des zweiten Bodens deutlich geringer als beim ersten Boden.
 
 ## Risiken und Grenzen
 
+- Nicht jede Aktie, die den Filter erfüllt, bietet eine Handelsgelegenheit; die Suche liefert aber mit hoher Wahrscheinlichkeit einige gute Ideen.
 
 ## Beispiele
 
+- Im Chart von Consol Stores CP ist ein Doppelboden markiert, zusammen mit einem Kopf-Schulter-Top und einem gescheiterten umgekehrten Kopf-Schulter.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -50,5 +61,9 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Trendwende
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Ein Trend endet auf eine von zwei Arten oder durch eine Kombination aus beiden.
+- Eine Trendwende ist hier der Zustand, in dem der kurzfristige gleitende Durchschnitt negativ wird und der langfristige noch positiv ist.
 
 ## Kernaussagen
 
@@ -142,6 +143,274 @@ aktualisiert: 2026-11-05
 - Thaler und DeBondt (1985): Frühere Gewinneraktien werden künftige Verlierer, und frühere Verlierer werden künftige Gewinner.
 - Analysten kaufen eher Aktien, die über die vergangenen drei Jahre und in den letzten zwölf Monaten gut gelaufen sind, und lassen diese Trendumkehr aus.
 - Hohe Korrelation der gefalteten Preissegmente besteht nur an großen Marktwendepunkten; deshalb eignet sich die Konvolution, um eine große Umkehr eindeutig zu erkennen.
+- Das Wellenprinzip ist nach Ansicht der Autoren das beste Werkzeug, um Marktwenden zu erkennen, während sie sich nähern, und gelegentlich die einzige Methode, eine Wende punktgenau zu bestimmen.
+- Ein als abgeschlossen erkanntes Muster ist entweder vorbei oder nicht. Dreht der Markt, ist die Wende erfasst; läuft er über das hinaus, was das Muster erlaubt, ist der Schluss falsch, und gefährdetes Kapital lässt sich sofort zurückholen.
+- Wer ein Stundenchart führt, wird durch die fünfte der fünften der fünften Welle eines Primärtrends innerhalb von Stunden vor einem großen Richtungswechsel gewarnt.
+- Klären die Folgewellen das Bild, kann die Wahrscheinlichkeit, dass ein Wendepunkt bevorsteht, plötzlich auf nahezu 100 Prozent steigen.
+- Verletzt der Markt das erwartete Szenario, wird der gepflegte Alternate Count sofort die neue bevorzugte Zählung.
+- Ein vorausgesetztes Ziel macht schnell sichtbar, wenn der Pfad vom Erwarteten abweicht und die Deutung zu wechseln ist.
+- Letztlich ist der Markt die Botschaft: eine Verhaltensänderung kann eine Änderung des Ausblicks erzwingen. Nötig ist zu wissen, ob man bullish, bearish oder neutral sein soll.
+- Entscheidungen mitten in einem Muster sind besonders schwierig; sind große Muster vollendet, steht ein Lehrbuchbild vor Augen.
+- In solchen Lagen, wie im Dezember 1974 und im August 1982, steigt die Überzeugung auf über 90 Prozent.
+- Im März 1997 ist die Evidenz zwingend, dass der Anstieg von Dow und breiten Indizes endet und mit ihm wegen des großen Grades ein soziologisches Zeitalter.
+- Welle V kulminiert, nachdem sie die obere Linie des parallelen Trendkanals erreicht und die langfristigen Trendlinien im Throw-over übertroffen hat.
+- Die anschließende Prognose ist ein rekordsetzender Bärenmarkt; die Abwärtsbewegung ist voraussichtlich wichtiger vorauszusehen als der vorangegangene Anstieg.
+- Die rechtzeitige Identifikation des Bruchs von Divergenz zu Reversion ist entscheidend für die Ausbeutung der Katastrophenbewegungen.
+- Im Einstiegstiming gibt es viel weniger statistische Vergebung als bei Popcorn-Bewegungen, weil die relative Geschwindigkeit der Katastrophen-Reversion den Verlust aus später Erkennung viel größer macht.
+- Wer vor Punkt C, der Klippenkante in Abbildung 11.5, nicht einsteigt, verpasst im Wesentlichen die ganze Gelegenheit.
+- Bei der Popcorn-Bewegung senkt ein später Einstieg die Rendite nur marginal.
+- Der Cuscore deckt eine Steigungsänderung auf, die das Auge kaum sieht: von 1,0 auf 1,3, also 30 Prozent, mit einem Knick bei Zeitpunkt 10.
+- Mit Rauschen einer Student-t-Verteilung auf fünf Freiheitsgraden signalisiert der Cuscore die Trendzunahme bis Zeitpunkt 15 mit hoher Wahrscheinlichkeit und ein oder zwei Perioden später mit praktischer Sicherheit.
+- Der Trendanfang einer Katastrophe wird erst mehrere Perioden nach Bewegungsbeginn bekannt; der Einstieg liegt am achtzigsten Perzentil der Verteilung der Trenddauern.
+- Umkehr innerhalb des Tages ist von der Reversion zu einem Gleichgewicht zu unterscheiden: sie ist eine gedächtnislose Umschaltung ohne starke Kopplung der aufeinanderfolgenden Läufe.
+- Die Konvergenz im Katastrophenprozess ist schnell bis plötzlich, meist nur teilweise, und sie geht nicht notwendig bis zum Mittel, aber in Richtung einer lokalen Sicht des Mittels.
+- Im Beispiel der verrauschten Reihe signalisiert der Cuscore bis Zeitpunkt 15 eine hohe Wahrscheinlichkeit einer Trendzunahme und eine oder zwei Perioden später praktische Sicherheit, während die bloße Betrachtung der Reihe kaum etwas zeigt.
+- Finanzreihen liefern keine fertige Quantifizierung der Änderungsrate; in den vorherigen Beispielen war der Trend konstant und β im Cuscore auf den bekannten Wert 1,0 gesetzt.
+- Die Identifikation einer Katastrophenbewegung verlangt die Festlegung des Trends vor der möglichen Katastrophe, und ein EWMA-Mittel wird kontaminiert, sobald die Bewegung beginnt.
+- Zwei einfache Strategien haben eine gewisse Wirksamkeit: eine Periode von mehreren Vielfachen der Katastrophendauer aus der empirischen Verteilung handelbarer Spreads, oder die Steigung aus dem für die Reihe üblichen EWMA.
+- Die modifizierte Cuscore-Statistik lautet Q als Summe der Terme (yt minus β̂t mal t) mal t, wobei β̂t der geschätzte aktuelle Steigungskoeffizient ist.
+- Eine verzögerte lokale Trendschätzung schließt mindestens die fünf jüngsten Beobachtungen aus, weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden.
+- Ohne Steigungsänderung ist der Cuscore identisch null; nach der Änderung machen die kumulierten Abweichungen vom Erwartungswert des Basismodells den Wechsel sichtbar.
+- Je länger die Dauer vor der Änderung, desto größer ist der Anfangsvorteil des Cuscore mit den wahren Steigungen vor und nach dem Wechsel gegenüber dem Standard-Cuscore und desto früher die wahrscheinliche Identifikation.
+- Eine Serie steigender Hochs und Tiefs ist nicht umgekehrt, solange nur die steigenden Tiefs gedreht haben und die steigenden Hochs intakt bleiben.
+- Ein Hoch ist in der Peak-and-Trough-Analyse erst legitim, wenn die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt; Schluss 4,25 nach Hoch 6 und Tief 4 genügte nicht.
+- Eine Serie fallender Tiefs liefert das Umkehrsignal erst, wenn sie nicht mehr intakt ist; bei D war sie intakt, das Signal lag bei E.
+- Ein eindeutiges Dow-Signal einer primären Trendwende ist ein sehr wichtiges Beweisstück und keine Garantie; es prognostiziert Ausmaß und Dauer des nächsten Trends nicht.
+- Es gibt keine bekannte Methode, Ausmaß und Dauer eines kommenden Preistrends genau und zuverlässig zu prognostizieren.
+- Richtig erkannte Intermediate-Trends sind Evidenz, dass der herrschende Primärtrend kurz vor der Umkehr steht oder gerade gedreht hat.
+- Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird, und Widerstand zur Unterstützung, wenn er nach oben durchstoßen wird; ein bloßes Abprallen von der Unterstützung kehrt die Rolle nicht um.
+- Ein 61,8-Prozent-Fibonacci-Retracement ist ein vernünftiger Ort, eine Umkehr zu erwarten, und keine Garantie; die übrigen Indikatoren bleiben im Weight-of-the-Evidence-Ansatz nötig.
+- Ein Verkauf der Industrials ohne Bestätigung der Transports ist noch kein Dow-Bärenmarkt; die Bestätigung kommt, wenn der Preis unter das untere Niveau der Line-Formation bricht.
+- Erwarten gegen Ende einer sekundären Bullenmarkt-Reaktion viele, dass die Korrektur viel weiter läuft, obwohl erst ein Bruchteil retraced wurde, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Wird eine Trendlinie verletzt und ungefähr gleichzeitig ein Umkehr-Preis-Muster abgeschlossen, kehrt der Trend um; der Musterabschluss zeigt, dass eine Umkehr wahrscheinlich ist.
+- Die zwei Brucharten einer Trendlinie sind Umkehr und Fortsetzung oder Konsolidierung.
+- Ein parabolischer Volumen-Blow-off am Ende einer Rally ist ein Erschöpfungszeichen, die Chancen sprechen für ein Top, ein neues Hoch unmittelbar danach ist sehr unwahrscheinlich, und sicher ist das Top nicht.
+- Selling Climaxes sind normalerweise bullisch.
+- Steigt der Preis bei fallendem Volumen, ist der Trend verdächtig und mündet gewöhnlich in einen Rückgang, ohne Garantie.
+- Ein extrem scharfer Trend ist nicht haltbar; die Erläuterung zur Verletzung einer so steilen Trendlinie erwartet eine Fortsetzung in langsamerem Tempo, der Antwortschlüssel eine Umkehr eher als eine Konsolidierung.
+- Die im S&P-Composite-Chart gezeigte Eigenschaft ist ein Exhaustion-Move.
+- Übergangsphasen zeigen sich typischerweise als Preisformationen oder Preismuster.
+- Ein- und Zwei-Balken-Muster haben nur kurzfristige Bedeutung, müssen auf einen starken Preistrend folgen und werden in Graustufen gelesen.
+- Sie treten oft an Gipfeln eines Bullenmarkts und an Tiefs eines Bärenmarkts auf.
+- Die Bedeutung eines Musters leitet sich aus der Zeit ab, die seine Vollendung braucht.
+- Divergenzen signalisieren keine vollzogene Trendumkehr. Nur der Preis tut das. Divergenzen zeigen, ob das Momentum schwächer oder stärker wird.
+- Eine positive Divergenz ist das Zeichen eines möglichen Bodens, eine negative das Zeichen eines möglichen Gipfels.
+- Ein Mega-Overbought setzt einen vorangegangenen primären Bärenmarkt und einen mehrjährigen überkauften Stand voraus. Ein Mega-Oversold ist ein mehrjähriger überverkaufter Stand nach einem primären Bullenmarkt.
+- Der Special K gibt einen Hinweis auf die Reife des laufenden Primärtrends und gipfelt und trogt in der großen Mehrheit der Fälle zusammen mit den primären Wendepunkten des beobachteten Titels.
+- Der MACD auf dem Monatschart kann den KST ersetzen und erzeugt dabei viele Whipsaws.
+- Ein Retracement von mehr als zwei Dritteln einer Rally zeigt für sich nicht, dass der Trend umgekehrt hat.
+- Ein Preis kann 100 Prozent einer Bewegung und mehr zurücklaufen, ohne dass dies allein die Trendumkehr anzeigt.
+- Das Zwei-Drittel-Retracement ist nur eine Richtlinie, nach der die meisten Retracements innerhalb dieser Spanne liegen sollten.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt.
+- Ein Umkehrmuster ist eine Preisformation aus einer beliebigen Plottechnik, und seine Vollendung signalisiert eine Trendumkehr; ein Point-and-Figure-Reversal-Chart ist davon nur die Plottechnik.
+- Fibonacci markiert nur eine vernünftige Stelle, an der eine Umkehr zu erwarten ist; andere Indikatoren müssen geprüft werden.
+- Wird eine Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, aber erst nach Prüfung der übrigen Indikatoren; der Preis kann dort oversold sein.
+- Eine negative Divergenz der Value Line Arithmetic zum S&P Composite macht die technische Lage verdächtig; der Schluss, ein Rückgang sei wahrscheinlich, braucht die Bestätigung durch ein Umkehrsignal des S&P.
+- Scheitert der Führer einer Gruppe eng verwandter Papiere an einem neuen Hoch, oder im Abwärtstrend an einem neuen Tief, ist das gewöhnlich Erschöpfung und nach Bestätigung gewöhnlich eine Trendumkehr.
+- Eine scharf fallende RS-Linie ist kein schlüssiger Beleg, dass eine Rally scheitert, wenn der absolute Preistrend nicht tatsächlich umgekehrt hat.
+- Eine nach unten drehende relative Stärke geht oft einem Hoch im absoluten Preis voraus, beweist aber nicht, dass der Preis folgt.
+- Ein Gipfel des Volumenoszillators, der zu drehen beginnt, zeigt eine wahrscheinliche Erschöpfung des Volumens, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Fallen der Preis und steigt das Volumen, ist das bärisch.
+- Ein Magnitude Failure ist ein zyklisches Hoch unter dem Vorgänger in einem Bullenmarkt; im Bärenmarkt ist das tiefere Folgehoch normal.
+- Entsteht das Zyklushoch zu der Zeit, zu der ein Tief erwartet wird, heißt der Zyklus invertiert.
+- Säkulare Umkehren nutzen dieselben Werkzeuge wie Intraday-Charts, also Peak-Trough-Analyse, Trendlinien, gleitende Durchschnitte, Preismuster und Momentum; die Parameter unterscheiden sich, die Signale sind viel bedeutender, und die Prinzipien bleiben dieselben.
+- Wenige Datenpunkte untergraben die Zuverlässigkeit säkularer Signale; die Werkzeuge funktionieren, wenn die Parameter angepasst werden, etwa ein 96-Monats-Durchschnitt statt eines 52-Wochen-Durchschnitts.
+- Zeichen, dass ein säkularer Aktien-Bullenmarkt beginnt oder bevorsteht, sind ein Gipfel im langfristigen Rohstoff-Momentum, ein Shiller-KGV von 7 bis 8 und Dividendenrenditen von 6 bis 7 Prozent.
+- Je länger ein Trend bis zur Vollendung braucht, desto größer ist seine psychologische Akzeptanz und desto nötiger wird die anschließende Preisbewegung in die Gegenrichtung.
+- Ein Gipfel im Volumenoszillator zeigt eine wahrscheinliche Erschöpfungsbewegung im Volumen an, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Kehrt ein Diffusionsindikator von einem Extrem um, kehrt der überwachte Index gewöhnlich mit um. Folgt er nicht, während der Indikator weiter korrigiert, korrigieren viele enthaltene Titel selbst, und die Indexumkehr ist nicht garantiert.
+- Ein Extrem der bullischen Market-Vane-Anleihezahlen gehört gewöhnlich zu einem kurz- oder mittelfristigen Wendepunkt, nicht zu einem Primärtrend-Wendepunkt.
+- Bestätigt ein Vertrauensverhältnis ein neues Tief eines Marktdurchschnitts nicht, folgen nach Bestätigung durch die Preisaktion gewöhnlich höhere Preise.
+- Beim saisonalen Momentum signalisiert ein hohes und umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
+- Die Größe einer Divergenz zwischen Brokerindex und Gesamtmarkt hat keinen konsistenten Zusammenhang mit dem Ausmaß der folgenden Preisbewegung.
+- Hochs von Bullenmärkten bilden sich eher über eine ernsthafte negative Sentiment-Divergenz als über extrem hohe Sentimentstände.
+- Hat die Menge ein Extrem erreicht, ist es gewöhnlich Zeit, nach einem neuen Trend zu suchen. Politiker greifen das Thema meist erst auf, wenn das Extrem schon da ist.
+- Drei Anhebungen des Diskontsatzes machen den Aktienmarkt verwundbar, ohne das Hoch sofort zu setzen. Die Vorläufe schwanken seit Gründung der Federal Reserve stark.
+- Ein kurzfristiger Oszillator, der über Monate nicht überkauft wird und dessen überverkaufte Stände keine Rally auslösen, zeigt ein primäres Bärenumfeld.
+- Eine overowned Aktie dreht nicht sofort. Sie wird erst geshortet, wenn die technische Lage es rechtfertigt.
+- Mehrere bullische Titelseiten sind kein Kaufsignal, solange kein technisches Signal bestätigt. Die Menge kann das Extrem weit übertreiben.
+- Kehrt der säkulare Relative-Stärke-Trend um und bleibt der absolute Aufwärtstrend intakt, ist der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das Warten auf die absolute Umkehr.
+- Die Rallye endet, wenn die Bullen die Begeisterung verlieren. Der Abwärtstrend endet, wenn die Bären zu tieferen Preisen nicht mehr verkaufen wollen.
+- Ein Preisschock legt den Keim der Umkehr. Im Aufwärtstrend ist es eine große Verkaufswelle ohne genug Käufer. Im Abwärtstrend saugt ein Bündel von Käufen die Verkäufe auf.
+- Selbst wenn der Preis danach ein neues Extrem setzt, bleibt die zuvor dominante Gruppe geschwächt: die Bullen nervöser nach einem Verkaufsschock, die Bären ängstlicher nach einem Kaufschock.
+- Bärische Divergenzen markieren das Ende von Aufwärtstrends. Bullische Divergenzen zeigen die Schwäche eines Abwärtstrends und gehören zu den besten Kaufgelegenheiten.
+- Gruppenmitglieder erwischen Trends und werden getroffen, wenn die Trends drehen.
+- Je länger Rallye oder Rückgang dauern, desto eher verpassen Analysten die Umkehr, weil sie in der jeweiligen Massenstimmung mitlaufen.
+- Fällt das Volumen, geht der Nachschub an Verlierern aus, und der Trend ist umkehrbereit. Fallendes Volumen zeigt, dass der Trend gleich umkehrt: alte Verlierer steigen aus, neue kommen seltener.
+- Ein Stoß extrem hohen Volumens zeigt ebenfalls, dass der Trend sich dem Ende nähert und Massen von Verlierern ungefähr gleichzeitig aussteigen. Profis schließen Verlierer schnell, drehen oder warten auf den Wiedereinstieg.
+- Volumenspitzen kehren einen Abwärtstrend eher um als einen Aufwärtstrend. Im Fall ist es Furcht, kurz und dann Umkehr. Im Anstieg ist es Gier: kurze Pause, dann läuft der Trend ziemlich wahrscheinlich weiter.
+- Nach dem Herausschütteln der schwachen Hände mit einer Volumenspitze ist der Markt umkehrbereit. Trends halten lange bei moderatem Volumen und können nach einem Volumenstoß erlöschen.
+- Schrumpfendes Volumen bei laufendem Trend macht ihn umkehrreif. Ein neues Hoch auf niedrigerem Volumen als das vorige Hoch ist Anlass, Long-Gewinne zu nehmen oder zu shorten. Im Abwärtstrend funktioniert das schlechter, weil Preise aus eigenem Gewicht fallen können.
+- Schrumpfendes Volumen in der Rally entzieht dem Aufwärtstrend den Treibstoff. Austrocknendes Volumen im Rückgang markiert die Zone, in der der Abwärtstrend wahrscheinlich umkehrt.
+- Ein Ausbruch auf niedrigem Volumen zeigt wenig Engagement, und die Preise kehren wahrscheinlich in die Trading Range zurück.
+- Bestätigt das Volumen die Preisänderung nicht, flacht der Force Index ab und warnt, dass der Trend umkehrt. Dasselbe warnt, wenn hohes Volumen nur eine kleine Preisbewegung erzeugt.
+- Divergenzen der 13-Tage-EMA des Force Index mit dem Preis markieren wichtige Wendepunkte. Ihre Spitzen, besonders nahe den Böden, kündigen Trendwenden an. Fällt sie unter null, ist dem Bullen das Rückgrat gebrochen.
+- Altert ein Aufwärtstrend, steigen die Preise langsamer und das Volumen wird dünner, und die 13-Tage-EMA des Force Index zeichnet tiefere Gipfel. Altert ein Abwärtstrend, fallen die Preise langsamer oder das Volumen trocknet aus.
+- Eine Hülle um den Force Index zeigt extreme Abweichungen von der Norm, die zu Trendwenden führen. Das funktioniert auf Wochencharts und nicht auf Tages- und Intraday-Charts; es ist ein längerfristiges Werkzeug.
+- Fällt die 2-Tage-EMA des Force Index auf das Fünffache oder mehr ihrer gewöhnlichen Tiefe und schnellt zurück, ist in den kommenden Tagen eine Rally zu erwarten. Das Signal gilt für Abwärts-Spikes der Furcht, nicht für Aufwärts-Spikes der Gier, die lange anhalten können.
+- Fallendes Open Interest zeigt, dass Verlierer aussteigen und Gewinner kassieren, der Streit von Bullen und Bären abnimmt und der Trend reif für die Umkehr und nahe am Ende ist.
+- Flaches Open Interest ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich dahinter. Steigendes Open Interest bestätigt dagegen den laufenden Trend.
+- Open Interest steigt, wenn frisches Blut in den Markt kommt, und fällt, wenn bisherige Bullen und Bären gehen. Es bleibt unverändert, wenn ein neuer Bulle von einem alten Bullen kauft oder ein neuer Bär an einen alten Bären verkauft, der deckt.
+- Markttops brauchen länger als Böden. Ein besseres Signal als das erste Umkehrsignal kommt oft später, besonders an den Tops.
+- Aktien fallen doppelt so schnell, wie sie steigen. Die Short-Signale gleichen den Long-Signalen, die Bewegung ist schneller.
+- Drawdowns von 50 Prozent und mehr markieren oft das Ende von Aufwärtstrends.
+- Die kritischen Momente aller Marktphasen sind die kleinen und die großen Wendepunkte oder die Punkte, an denen der Preis den Widerstand durchbricht und in ein neues Feld läuft.
+- Trifft eine Aktie im Anstieg auf Verkauf als Widerstand, muss sie stark genug sein, ihn zu überwinden, sonst dreht sie unweigerlich nach unten.
+- Trifft sie im Abwärtsverlauf genug Kauf, der den Rückgang anhält, dreht sie nach oben.
+- Tagescharts sind wirksamer als Wochen- und Monatscharts, um Wendepunkte zu erkennen und Verpflichtungen günstig zu timen.
+- Vertical Charts sind besonders nötig für die kleinen Wendepunkte, weil Figure Charts unverändert bleiben können, während die Vertical Charts anhaltendes Angebot oder anhaltende Nachfrage in einer kleinen Spanne zeigen.
+- Außergewöhnlich großes Volumen auf dem Vertical Chart zeigt die Vollendung einer Bewegung an.
+- Schrumpfendes Volumen zeigt unter bestimmten Bedingungen an der Spitze nachlassende Nachfrage und am Boden eines Rückgangs nachlassenden Druck.
+- Die Aktien, die Monate vor September 1929 zu fallen begannen, während die Durchschnitte noch stiegen, waren die Vorboten des großen Wendepunkts.
+- Der 3-Punkt-Figure-Chart zeigt den Wendepunkt des Marktes von 1929 an.
+- Aus Volumen und Preisbewegung erkennt man, wann eine Bewegung kulminiert und wann eine Aktie auf dem Sprungbrett steht.
+- Die zwei wichtigsten Dinge sind, das endgültige Hoch eines Bullenmarktes, dann das Hoch der Zwischenschwingungen und das Hoch der kleinen Moves zu bestimmen, und das endgültige Tief eines Bärenmarktes, den Boden der Zwischenschwingungen und das Ende der kleinen Moves.
+- Aus den Wellen erkennt man den Zeitpunkt, an dem ein steigender Markt oder eine Rally und an dem ein fallender Markt oder eine Reaktion angehalten hat und im Begriff ist umzukehren. Das sind die Wendepunkte.
+- Diese Wendepunkte zu benennen, am Boden eines Bärenmarktes, an einem wichtigen Rally-Punkt auf dem Weg nach unten, an der Spitze eines Bullenmarktes oder an einem wichtigen Reaktionspunkt auf dem Weg nach oben, ist das Zeichen von Können bei Investor und Trader.
+- Der Wave Chart, 1916 von Wyckoff entworfen, erkennt den Wechsel von technischer Schwäche zu Stärke und umgekehrt und bestimmt die Wendepunkte der kleinen und der Zwischenschwingungen häufig mehrere Tage, bevor die weniger empfindlichen gängigen Durchschnitte die Anzeige geben.
+- Den Anmarsch der Wendepunkte der großen Wellen, der Zwischenschwingungen, zeigt der Wave Chart häufig zwei bis vier Tage im Voraus.
+- Die endgültige Bestätigung einer wichtigen Umkehr ist der Anstieg über das Hoch der letzten Rally, im Beispiel über etwa 150 vom 18. Dezember, vollzogen am 3. Januar mit dem Anstieg über 152.
+- Der Trend gilt nach dem Climax nur vorläufig als aufwärts und braucht die Bestätigung durch höhere Unterstützung auf der nächsten Reaktion. Ein Bruch durch 135 1/2 vom 17. Dezember widerruft die Drehung.
+- In diesem Kurs ist der Selling Climax am Tief vorüber, sobald ein großer Teil des stark erhöhten Volumens auf das extreme Tief und die Rally davon entfällt. Danach folgt die technische Rally. Der Buying Climax ist die Umkehrung davon und kündigt die korrigierende Reaktion an.
+- Man erwartet nicht, dass ein Wendepunkt genau wie der andere aussieht. Die Grundzüge bleiben, Zeit, Ausmaß und Folge unterscheiden sich fast immer.
+- Beim Suchen einer Kaufgelegenheit achtet man auf die Abwärtswellen. Nach dem Kauf sitzt man kleine, mittlere und größere Wellen aus, bis Flut ist, und verkauft dann auf einer besonders starken Aufwärtswelle zum Markt.
+- Hochtreiben der Preise nach langem Anstieg, zusammen mit hohem und steigendem Volumen, wird von Floor-Tradern und großen Außenprofis als Wendepunkt gelesen. Sie steigen aus Longs aus und gehen short.
+- Der Aufwärtstrend ist zumindest vorerst beendet, wenn das Rückgrat des Anstiegs bei hoch bleibendem Volumen bricht. Es beginnt ein substanzieller Zwischenrücksetzer, der sich zu einem Rückgang größeren Ausmaßes entwickeln kann.
+- Scharfe Abwärtsbeschleunigung plus Berührung einer früheren Unterstützung erzeugt eine überverkaufte Lage und begünstigt wenigstens einen Rallyversuch. Die Geschwindigkeit, mit der ein Tagesverlust zurückgeholt wird, legt nahe, dass die letzte Phase ein Shake-out war und für Shorts gefährlich ist.
+- Eine plötzliche Umkehr ohne Vorbereitung auf dem Chart, mit Erholung, Schluss nahe am Hoch und Volumen wie an den vorigen Liquidationstagen, führt zum Eindecken der Shorts noch in der Session oder zur nächsten Eröffnung. Solche Wechsel innerhalb weniger Stunden sind keine dauerhafte Grundlage für Bullenoperationen.
+- Ob der Bärenmarkt vorbei ist, entscheidet der nächste Test der Niveaus, an denen zuvor Unterstützung geleistet wurde. Nehmen die großen Interessen, die am Tief kauften und oben verkauften, die Aktien dort oder darüber zurück, ist das ihr Vertrauen. Fehlt das Zeichen, war die Erholung nur eine Unterbrechung.
+- Alles kann an den nächsten ein oder zwei Tagen hängen. Eine weitere Abwärtssession auf erhöhtem Volumen, besonders unter der vorigen Unterstützung, spricht für einen tieferen Markt. Hält die Unterstützung auf so kleinem Volumen, kann das eine Long-Gelegenheit mit engem Stop sein.
+- Abrupte Ausdehnung eines Rückgangs plus ungewöhnlich hohes Volumen nach etwa drei Wochen ohne ernsthafte Rallye bedeutet überverkauft. Eine scharfe Gegenbewegung sollte nicht überraschen. Selten läuft der Markt so lange ununterbrochen ohne Umkehr.
+- Nach scheinbarer Unterstützung am toten Zentrum zeigt fehlende höhere Stützung und fehlendes Volumen, dass keine Kaufkraft da ist. Der anschließende Bruch in neues Tiefgebiet bestätigt das.
+- Die Short-Seite wird weiter gespielt, bis der Markt selbst sagt, dass man falsch liegt oder der Trend wechselt. Wann der echte Turn kommt, ist vorher nicht bekannt.
+- Bestätigt der Markt den erwarteten tieferen Schluss nicht, sondern eröffnet etwas höher und steigt den Tag über stetig, mit einer Erholung von etwa 11 Punkten und einer schweren Volumenzunahme auf 4.500.000, ist das die zusätzliche Warnung des Wechsels. Es ist die aggressivste Gegenbewegung seit Beginn des langen Falls. Die Shorts sind zu decken, spätestens nach Prüfung des Tagesergebnisses.
+- Ein Fall von etwa 312 auf 79 begründet nicht den Schluss, dass eine gewaltsame Erholung bereits ein Bullenmarkt ist. Man wartet und studiert die Durchschnitte.
+- Der Bruch des Abwärtswinkels des Rückgangs, mit dem Lineal über das Hoch am Beginn des Falls und das dazwischenliegende Rally-Hoch gelegt, zeigt den Wechsel der Neigung.
+- Hält der Markt auf der sekundären Reaktion das Niveau oder das vorige Tief, bestätigt das den vorigen Tiefpunkt als Shake-out und zeichnet die Umrisse einer Stützzone.
+- Die folgende Reaktion kann die Stützbasis bestätigen, sie widerlegen und die Wiederaufnahme des Bärenmarkts anzeigen, oder unklar bleiben. Dann neutral bleiben und einen professionellen Markt kleiner Schwünge zwischen den jüngsten Tiefs und Hochs erwarten, bis der nächste wichtige Zwischenmove vorbereitet ist.
+- Klimaktisches Volumen an der langfristigen Angebotslinie heißt aus den Longs gehen und short werden, weil das Angebot die Nachfrage überwindet. Fällt der Durchschnitt danach scharf durch das Oktobertief, ohne jede Rallyekraft und mit nur neun Tagen Zögern in einer Spanne von fünf Punkten, war die Erholung beendet.
+- Weigern sich die frühen Führer eines Rückgangs, materiell tiefer zu laufen, während das Angebot noch rotiert, überwindet die Nachfrage das Angebot. Das hilft, die Niveaus der Akkumulation und den Wendepunkt zu bestimmen.
+- Sieben Berührungen von 60 und der Beginn der Rally zeigen, dass die Kraft des 12-Punkte-Falls gebrochen ist und eine Erholung sich vorbereiten kann.
+- Drei Anzeichen stützen die Wendelesung bei 50: ein erreichtes Abwärtsziel, vorläufige Unterstützung und eine Erholung, die den Winkel des Rückgangs bricht.
+- Ein Shake-out unter die Stützlinie mit sofortiger scharfer Erholung ist keine bestätigte Wendung nach unten; erst die Rückkehr auf 50 bei unvollendeter Vorbereitung hebt die Erwartung eines frühen Anstiegs auf.
+- Überlegene Nachfrage, eine sich verlängernde Stauzone, stärkere Kaufwellen nach den Verkaufsstößen und der Shake-out auf 46 führen zum Schluss, dass bei R das Sprungbrett für das Mark-up erreicht ist.
+- Nach langem Rückgang ist die erste kräftige Erholung von U.S. Steel auf 94 Anfang Juni der Anlass, auf eine Wende zu achten; sie bricht den Winkel der letzten Fallphase von 112 auf 101 und den Winkel des ganzen Moves vom Niveau 150.
+- Zweimal über dem Juni-Tief von 84 gestützt, wird die Anzeige in der Spanne 87 bis 93 bei 92 positiv bullisch.
+- Der Halt bei 105 statt 107 und der Bruch vom Scharnier bei 103 auf 102 sagen, dass die Verteilung im Bereich 100 bis 105 die Wende zurück in die Schwäche ist.
+- Die Rally von 63 ruht auf Überverkauftheit, Short-Deckung und professionellem Trading-Kauf, nicht auf einer substantiellen Formation, und ist damit noch keine nachhaltige Wende.
+- Verengt sich die Zone weiter auf ein Scharnier etwa bei 66, sagt das Verhalten beim Erholen oder Reagieren von dort Richtung und Weite.
+- Die Bullenkampagne endete bei 311, dem Allzeithoch; nach einer kurzen Rally von 300 auf 303 wurde das Bild für die Bullen sehr unheilvoll.
+- Eine Serie tieferer Hochs zeigte den Abwärtstrend, und die Wahrscheinlichkeiten aus der Spanne 293 bis 311 waren klar bärisch.
+- Bei 292, 291 oder 290 war es gerechtfertigt, alle Longs zu verlassen und short zu gehen; die schnell verlorene Rally auf 300 und der zweite Rückfall auf das 90er-Niveau bestätigten den Abwärtstrend.
+- Die Erholung von 28 Punkten auf 301 widersprach scheinbar dem Chart und sollte die Shorts hereinerschrecken; danach vollendete die sekundäre Verteilung den letzten Rückfall.
+- Eine schwache technische Lage auf der Bullenseite liegt vor, wenn die Kaufkraft erschöpft ist; Verteilung erschöpft sie im Großen, ein Zwischenaufschwung im Kleinen.
+- Eine starke technische Lage entsteht, wenn die Liquidation gelaufen ist; überverkauft ist im Wesentlichen dasselbe, überkauft ist mit der schwachen Lage verwandt.
+- Der Handelspunkt ist das Sprungbrett nach der Vorbereitung, am Boden der Akkumulation oder in den oberen Niveaus der Verteilung, nicht erst der Bruch einer alten Linie.
+- Kleinere Reaktionen als die Hälfte und kurze Dauer des Angebots sagen, dass der Anstieg weitergeht; eine Reaktion größer als die Hälfte und das Verfehlen einer normalen Rally zeigen die Schwäche.
+- Eine Aufwärtsbewegung hält ihren Schwung, bis die ursprüngliche Nachfrage nachlässt oder eine neue Kraft den Trend wechselt; Abflachen oder Überwölben zeigt, dass die Nachfrage absterben oder auf überlegenes Angebot treffen kann.
+- Eine Abwärtsbewegung hält ihren Schwung, bis das Angebot nachlässt oder eine neue Kraft den Trend wechselt; Abebnen oder Aufrunden zeigt, dass das Angebot absterben oder auf überlegene Nachfrage treffen kann.
+- Trendlinien definieren den Schritt und lenken häufig die Aufmerksamkeit auf einen nahenden Trendwechsel oder eine tatsächliche Umkehr.
+- Ebnen in der Nähe einer etablierten Trendlinie warnt, nach weiteren Anzeichen eines Tempowechsels oder Trendwechsels zu suchen; der Schnitt der Linie durch den Preispfad kann ein Symptom einer tatsächlichen Umkehr sein.
+- Die drohende Verletzung bedeutet oft, aber keineswegs immer, Erschöpfung der bisherigen Kraft, also Tempowechsel oder Umkehrgefahr; die tatsächliche Verletzung bedeutet oft, aber nicht immer, dass eine neue Kraft einen neuen Trend erzeugt.
+- Der Bruch allein ist nicht abschließend; wie gebrochen wird und die Qualität von Kauf oder Verkauf am Durchstoß entscheiden über Fortsetzung oder nur vorübergehende Änderung.
+- Eine plötzliche Volumenspitze zeigt allgemein die Kulmination oder die nahende Kulmination einer Bewegung.
+- Bärenmärkte enden in engen Bewegungen bei niedrigem Volumen und lustlosem Handel, Bullenmärkte in weiten Schwüngen bei hohem Volumen und fieberhafter Aktivität.
+- Der Wechsel von Flaute zu Aktivität oder umgekehrt, und die Art des Wechsels, mahnt, weitere Anzeichen abzuwarten, die die Richtung bestätigen oder verneinen.
+- Bei professionellem, niedrigem Tagesvolumen markiert eine plötzliche Ausweitung auf 1.000.000 oder 1.250.000 wahrscheinlich einen vorübergehenden oder wichtigeren Wendepunkt.
+- Bei stetig aufgebautem Volumen kehrt der Markt nicht scharf um, bis der angesammelte Schwung durch Abflachen gebremst wird, bei noch relativ großem Volumen.
+- Stoppt der Preis vor einer Oversold- oder Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf Tempowechsel oder Trendwechsel.
+- Stumpfe Perioden entsprechen dem Ende eines Kapitels; ein neues beginnt früher oder später.
+- Ein Wechsel des kleinen Trends kann den Beginn eines neuen mittleren oder großen Trends anzeigen, wenn die Lage dafür steht.
+- Eine kritische Lage der größeren Schwingung zeigt sich gewöhnlich in einer kurzen Serie von wenigen Tagen kleiner Kauf- und Verkaufswellen.
+- Wer diese Stadien am Band von Anfang an erkennt, gewinnt deutlich genaueres Timing und damit geringeres Risiko. Das Wave-Chart soll dasselbe leisten, ohne den ganzen Börsentag am Band zu sitzen.
+- Es warnt vor kommenden Wechseln der mittleren und großen Schwingungen oft zwei, drei oder vier Tage und manchmal eine Woche, bevor sie in den Durchschnitten von Times, Herald Tribune oder Dow-Jones sichtbar sind.
+- Im Tagesbeispiel liegt die Wendung dort, wo die Rally nur noch etwa ein Viertel so lange läuft wie der vorherige Anstieg und der Kurs nicht mehr hebt: das Angebot überwindet die Nachfrage.
+- Dieselbe Wellenlogik gilt für die Wendepunkte der kleinen, mittleren und großen Trends.
+- Am Ende von Periode 6 steht der Markt still und auf dem Scharnier; der Stillstand warnt, dass ein Wechsel bereitsteht, sobald eine Seite eine Gefolgschaft findet.
+- Die Perioden 1 bis 3 am 29. August sind das kritische Stadium, in dem der mittlere Trend von bullisch zu bärisch wechselt. Nach den Tagen vom 24. bis 29. August warnt das Wave-Chart vor einem bevorstehenden Wechsel von erheblicher Bedeutung.
+- Dieselbe Art der Warnung erscheint im Voraus, wenn sich eine Basis für einen substantiellen Anstieg bildet und der mittlere Trend wieder dreht.
+- Nicht jeder Tageschart liefert ein positives Zeichen. Widerspruch wird ausgesessen, bis das nächste klare Zeichen kommt. Den größten Wert hat der Chart, wenn die Aktion an einem wichtigen Wendepunkt über eine oder mehrere volle Sitzungen kritisch wird.
+- Was der Markt tun wird, sagt er fast in jedem Fall. Lässt er im Zweifel, wird nichts unternommen.
+- Am 19. September beendet der an einem tieferen Top scheiternde Upthrust, sofort mit einer Flut von Angeboten beantwortet, den Anstieg und leitet eine substantielle Reaktion ein.
+- Der zusammengesetzte Durchschnitt allein zeigt die Wendung nicht so früh. Erst die Wellen machen sichtbar, ob kleines Volumen am Tief vom 31. August knappes Angebot oder schlechte Nachfrage bedeutet; am 3. und 4. September bleibt die Aktivität auf den Abwärtswellen sehr klein, also kommt kein gutes Angebot heraus.
+- Wendepunkte der Preisbewegung sind das kritischste einzelne Phänomen für den technischen Trader; mit der Wende müssen Erwartungen, Strategien und Taktiken geändert werden.
+- Die vier Dimensionen der Preisbewegung sind Richtung, Ausmaß, Momentum und Form; die Werkzeuge dafür sind Trendanalyse, Messung, Thrusts mit Trendlinien und Oszillatoren sowie das Elliott-Wave-Prinzip, anwendbar auf Aktien, Rohstoffe, Anleihen und Futures.
+- Richtung wird mit Dow-Theorie, Trendlinien, Kanälen und gleitenden Durchschnitten gelesen; das Ausmaß mit horizontalen und vertikalen Point-and-Figure-Counts, vertikalen Projektionen, Retracements, Measured Moves oder Ratios.
+- Momentum wird mit Fünf-Wochen-, 13-Wochen- und jährlichen Rate-of-Change-Zyklen gelesen und mit überkauften oder überverkauften Lesarten des Oszillators der Aktien über oder unter ihrem 10-Wochen-Durchschnitt.
+- Die Form ist die Elliott-Struktur aus drei Aufwärtsbeinen in Bullenbewegungen und zwei Abwärtsbeinen in korrektiven Bärenbewegungen.
+- Alle Parameter werden zusammen genutzt; das Gesamtgewicht der Evidenz zählt, und auf einen einzelnen Faktor darf man sich nicht zu stark stützen.
+- Eine Wende vom Bullen- zum Bärenmove ist diagnostiziert, wenn der Aufwärtstrend überrollt, Momentum in der Nähe des zuvor projizierten Preisziels verliert und die Form den letzten Schritt der Stufe III zeigt; dann ist ein wichtiger Abwärtsmove wahrscheinlich.
+- Eine Rally in einem langen Rückgang, die aus fünf Subwellen besteht, lässt weitere Rally-Versuche erwarten.
+- Kurze Gleichgewichte zwischen Angebot und Nachfrage markieren häufig den Wendepunkt zwischen Bullen- und Bärenwellen.
+- Tom Basso will einsteigen, wenn der Trend wechselt. Genau dann ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten. Der Einstieg ist für ihn der unwichtigste Teil.
+- Menschen wollen Tops und Bottoms greifen, weil sie annehmen, der Markt drehe jederzeit. Das gelingt selten und führt zu vielen Misserfolgen.
+- Top- und Bottom-Fishing ist die schwierigste Art zu handeln.
+- Der Redner stellte sechs bis acht Signale vor, die Trendwechsel anzeigen sollten, und handelte sie nicht. Er handelte ein Trendfolgesignal.
+- Der Gambler's Fallacy erwartet nach vier steigenden Tagen einen fallenden Tag, also eine baldige Wende.
+- Larry Williams wird von Tharp so gelesen, dass nach drei oder vier Verlusttrades der nächste mit hoher Wahrscheinlichkeit ein erheblicher Gewinner sei. Tharp hält das für denselben Fehlschluss.
+- Trendfolger warten, bis der Trend zuerst dreht, und folgen dann. Ein Abwärtsmarkt, der die Drehung nach oben anzeigt, wird sofort gekauft.
+- Die Indikatoren sagen, wann die Richtung von aufwärts nach abwärts oder von abwärts nach aufwärts gewechselt hat.
+- Der Trend endet gewöhnlich irgendwann. Dreht die Richtung gegen die Position, wird sofort glattgestellt.
+- Der Indikator erkennt nicht, ob die Drehung einen großen profitablen Move oder einen kurzen unprofitablen einleitet. Signale, die sich sofort umkehren, erzeugen Sägezähne.
+- Ein Volatility Breakout kann das Ende eines Trends und den Beginn eines neuen anzeigen. Mindestens ein Teil der Bewegung korreliert dann wenig mit einem Channel-Breakout. Ist der Ausstieg schnell genug, können die Gewinne der beiden Einstiege unkorreliert sein.
+- Ein solider Volatility Breakout nach unten in einem starken Aufwärtstrend ist ein gutes Zeichen, dass der Trend vorbei ist. Man soll mit der neuen Richtung gehen und zumindest nicht gegen einen starken Volatility Breakout handeln.
+- Eine schnelle Bewegung ändert die Richtung viel wahrscheinlicher erst nach einer Verlangsamung.
+- Eine prognostizierte Ober- oder Unterseite wird nicht gehandelt, bevor der Markt die Wendung bestätigt. Ein Volatility Breakout ist ein Beispiel für diese Bestätigung.
+- An den Rändern von Stauzonen sind Bullen oder Bären so erschöpft, dass wenig Druck einen Trend umkehren kann.
+- Wird ein Vormarsch von wachsendem Angebot absorbiert, geht dem eine Umkehr voraus.
+- Die Chartarbeit soll Wendepunkte verschiedenen Grades auffindbar machen.
+- An den kritischen Punkten jedes Swings würde nach Wyckoff das Gewicht einer Feder den unmittelbaren Trend bestimmen.
+- Wer diese Punkte erkennt, hat nach Wyckoff viel zu gewinnen und wenig zu verlieren.
+- Springs, Upthrusts, Absorption und Tests von Breakouts oder Breakdowns sind die Wendepunkte, die als Handlungssignale dienen.
+- Diese Wendepunkte treten hervor, wenn Unterstützung und Widerstand wiederholt gerahmt werden, denn Trends bestehen aus einzelnen Ranges.
+- Große Trades erscheinen häufiger an den Rändern von Trading Ranges.
+- Die Wendepunkte liegen in Ranges jeder Größe, nicht nur an Tops oder Böden, und auf Charts jedes Zeitrahmens.
+- Ein Move über oder unter eine Reverse-Trendlinie oder einen Reverse-Kanal führt sehr oft zu einer Trendumkehr, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Zusammenlaufende Linien sind für Weis das einzige bedeutende Chartmuster, weil es am stärksten mit einer Endbewegung verbunden ist.
+- Im Aufwärtstrend zeigen zusammenlaufende Linien oft eine ermüdende Rallye; im Fall nähern sich die Preise gewöhnlich einem Tief.
+- Nach dem Bruch der Demand Line markiert der knapp scheiternde letzte Versuch, die Kanaloberseite zu erreichen, das Ende; neue Hochs sprechen für die Fortsetzung.
+- Oft liegt die letzte Rallye einer Topformation oder der letzte Abschwung eines Bodens entlang einer Achsenlinie.
+- Eine große Zunahme der Aktien, die Reverse-Trendlinien erreichen oder überschreiten, zeigt einen Aufwärtsmarkt, der anfällig für einen Abschwung ist.
+- Eine der drei Auflösungen einer Trading Range ist der falsche Breakout oder Breakdown.
+- Läuft ein Markt über eine vorherige Widerstandslinie und setzt nicht nach, ist eine Abwärtsumkehr zu prüfen. Ein solcher gescheiterter Ausbruch heißt Upthrust.
+- Ein Upthrust ist Endaktion, aber nicht zwingend terminale Aktion und nicht zwingend ein dauerhaftes Hoch. Permanenz und Absolutheit meidet Weis als Wörter für Märkte.
+- Die kumulierte Aktion, nicht ein einzelner Bar, zeigt, ob der Upthrust sich entwickelt.
+- In der Topformation können mehrere Upthrusts dem Markdown vorausgehen. Dreht der Markt nach mehreren Drohungen nicht vom Widerstand weg, ist Absorption zu prüfen.
+- An Rekordhochs kann ein Upthrust auf dem Stundenchart einen Abwärtsmove erzeugen, der größer ist als die Jahresspanne, weil die Volatilität gewöhnlich größer wird als in vielen Monaten.
+- Die erste bärische Verhaltensänderung ist eine Eröffnung über dem Vortag mit Schluss nahe dem Tief.
+- Der Trend wechselt mit der ersten Outside-Abwärtsumkehr, die höher öffnet, das vorige Tief bricht und tiefer schließt.
+- Der Bruch unter das Tief des niedrigvolumigen Secondary Test zeigt, dass die Käufer ihre Gebote entfernt haben.
+- Steigende Unterstützungen in einer kleinen Range weisen auf die bullische Auflösung, die kommt, wenn der Preis über die Hochs der letzten fünf Tage steigt.
+- Die weiteste Aufwärts-True-Range seit dem letzten großen Aufwärtstager dreht den Abwärtstrend.
+- Eine Verhaltensänderung mit der größten True Range einer Aufwärtsbar seit Beginn des Abverkaufs ist eine Kaufgelegenheit mit geringem Risiko.
+- Eine bärische Verhaltensänderung liegt vor, wenn Spanne, Netto-Abwärtsvolumen und Gesamt-Tick-Volumen zugleich neue Hochs markieren und danach keine Rallyfähigkeit bleibt.
+- Der kurzfristige Trend dreht nach oben, wenn die Verkaufswellen in Länge und in Volumen beziehungsweise Dauer nachlassen und die Kaufwellen zunehmen.
+- Am 19. Juni ist Welle fünf die erste bullische Verhaltensänderung, Welle sechs die größte Aufwärtswelle mit dem schwersten Aufwärtsvolumen, Welle neun die kleinste Welle ohne Verkaufsdruck und das Sprungbrett, und der Markup beginnt in Welle zehn.
+- Die letzte kleine Abwärtswelle unter 101 ohne Verkauf und ohne Leichtigkeit der Abwärtsbewegung vollendet diese Aufwärtswende.
+- Ob der steile Bond-Abverkauf mit scharf steigendem Volumen der Beginn eines viel größeren Sturzes oder ein Stopppunkt unbekannten Grades ist, entscheidet nur die größere Preishistorie.
+- Die Euro-Wende vom Tief um 9:38 Uhr EDT folgt aus Abwärtswellen von 13, 19, 19 und 4 Pips bei nachlassendem Wellenvolumen; 22 Minuten nach dem letzten Tief stand der Kontrakt bei 1,3077.
+- Die Sitzung am 19. Juni begann mit einer Verkaufswelle auf einem Gap nach unten; Abbildung 9.12 zeigt 21 Wellen, und am 18. Juni eröffneten die Bonds höher und liefen den größten Teil der Sitzung tiefer.
+- Die Annäherung an eine Trendlinie kann einen Tempowechsel oder eine endgültige Trendwende nahelegen; der Bruch allein beweist die Umkehr nicht.
+- Erreicht der Preis die ursprüngliche Overbought-Linie nicht mehr, warnt das vor einer möglichen Abwärtswende.
+- Erreicht der Preis die ursprüngliche Oversold-Linie nicht mehr, warnt das vor einer möglichen Aufwärtswende.
+- Eine große bullische Kerze nach einem schon lange laufenden Aufwärtstrend kann ein Klimax sein, dem eine Umkehr folgt.
+- Eine Absichtskerze bestätigt den Kontrollwechsel nur auf sehr kurze Sicht.
+- Im Kern suchen die Kerzenmuster einen Wechsel der Marktkontrolle, also einen Sentimentwechsel zugunsten der Käufer oder der Verkäufer.
+- Nur weil der Referenz-Pivot gebrochen ist, ist nicht die Geburt eines neuen Trends in die Gegenrichtung anzunehmen.
+- Der Bruch ist für diesen Übergang essenziell, aber allein nicht genug; es braucht eine weitere Bestätigung.
+- Objektiv beginnt der neue Trend erst, wenn der Preis nach diesem Bruch ein neues Hoch oder Tief in der neuen Richtung setzt; dann hat er zwei Bewegungen in derselben Richtung gezeigt.
+- Schafft der Preis dieses neue Hoch nicht, zögert und setzt ein tieferes Hoch, ist das ein frühes Anzeichen für den Start eines neuen Abwärtstrends.
+- Das Ende des einen Trends und die Geburt des nächsten laufen über schnelle Muster, dieselben vier Endformen auf höherer Ebene, oder über langsame Muster.
+- Die langsamen Muster sind komplexere Akkumulations- und Distributionsprozesse mit mehr Vorbereitungszeit und fallen in die Wyckoff-Methode.
+- Hat der Trend gerade erst begonnen, ist der Gegentrade nicht die Norm, auch wenn er gelingen kann.
+- Al Brooks: gegen den Trend erst nach einem bedeutsamen Trendlinienbruch erwägen, und selbst dann mit dem Trend schauen, weil fast immer ein Test des letzten Hochs oder Tiefs folgt und dort Klimax, Doppeltop oder Doppelboden, Pullback oder eine Falle erscheint.
+- Je stärker der Bruch der Trendlinie, desto wahrscheinlicher gelingt die Umkehr.
+- Der frühe Einstieg auf den Klimax an der Kanallinie ist in den meisten Fällen keine volle Umkehr.
+- Divergenz zwischen Aufwand und Ergebnis ist ein Zeichen der Schwäche der Bewegung und spricht für eine Umkehr.
+- In der folgenden Verschiebung liegt Divergenz vor, wenn der Markt nach dem Volumenzuwachs dreht, statt in Richtung der ursprünglichen Kerze weiterzulaufen.
+- Ein deutlicher Volumenzuwachs zeigt professionelles Geld, das eine Bewegung erzeugen soll. Diese kann Fortsetzung oder Umkehr sein.
+- Bei einer Divergenz steht das Ergebnis in direktem Verhältnis zu ihr: kleinere Divergenz, kleineres Ergebnis, größere Divergenz, größeres Ergebnis.
+- Die vier Endmuster Klimax, Pullback, Doppeltop oder Doppelboden und Bullen- oder Bärenfalle bestätigen zusammen mit dem Bruch der Korrektur-Trendlinie eine Umkehr der Bewegung stärker, auch wenn der Einstieg später kommt.
 
 ## Funktionsweise
 
@@ -175,6 +444,16 @@ aktualisiert: 2026-11-05
 - Vor der Berechnung steht ein Roofing-Filter gegen Spectral Dilation: Zweipol-Hochpass auf die längste Periode und SuperSmoother auf die kürzeste Periode, Standardwerte 40 und 80 Balken.
 - Die 40-Balken-Periode des SuperSmoothers wurde gewählt, um alle außer den großen Wendepunkten auszublenden; weil Marktdaten fraktal sind und längere Zyklen größere Schwünge haben, sollen falsche Anzeigen kleiner Wendepunkte vermieden werden.
 - Die kürzeste Periode kann gesenkt werden, um die Rechenverzögerung zu verringern, allerdings um den Preis zusätzlicher Darstellungsartefakte am unteren Rand der Anzeige.
+- Im rauschfreien Archetyp hat das Segment AB die Steigung 0,5 und das Segment BC die Steigung 1,5; BD setzt AB fort, und AE liegt parallel zu BC.
+- Wird stattdessen die Steigung 1,0 unterstellt, zeigt der Wendepunkt im Cuscore die Änderung, und der Verlauf zeigt eine anfangs kleinere und danach größere Steigung als unterstellt.
+- Der EWMA unterschätzt eine anhaltend trendende Reihe, und die Stärke des Cuscore-Schlusses baut sich langsamer auf als bei bekannter konstanter Steigung, weil nach der Änderung das lokale Mittel mitgezogen wird.
+- Ein um fünf Perioden verzögertes lokales Mittel vergrößert die Beiträge nach der Änderung und auch die davor, sodass vorzeitige Signale häufig sein können.
+- Die Steigung β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4) ist die durchschnittliche EWMA-Änderung über vier Perioden und zeigt ohne Rauschen keine solche Trägheit.
+- Qbtrue bleibt für t gleich 1 bis 20 bei null und setzt bei t gleich 21 von β gleich 0,5 auf β gleich 1,5; danach wächst Q linear, der Standard-Cuscore schneller als linear.
+- Q̂b, das Produkt der zwei trägen Schätzer, kommt bei rauschfreien Daten den Benchmarks Qtheo und Qbtrue nahe, weil größere Abweichungen vom nachhängenden Mittel mit einer nach der Änderung größeren geschätzten Steigung multipliziert werden.
+- Bei hohem Splitting-Faktor erzeugt die Cusp-Katastrophe einen unstetigen Sprung statt einer glatten Fortsetzung; Sprünge hinauf und hinunter liegen bei unterschiedlichem Niveau des Normalfaktors, das ist Hysterese.
+- Änderungen in den Summen des Position Sheets sind wichtig, weil sie vor dem Nahen einer Trendänderung warnen.
+- Die summierten Zahlen des Position Sheets werden auf dem Technical Position Barometer Chart eingetragen. Ein Barometer Chart zeigt diese Änderungen am besten, eine Tabelle der Summen ist ebenfalls einfach und wirksam.
 
 ## Voraussetzungen
 
@@ -197,6 +476,9 @@ aktualisiert: 2026-11-05
 - Die großen Preisumkehrungen erscheinen im Convolution-Indikator als Fahnen, die zeitlich zurück auf den Zeitpunkt der Umkehr zeigen.
 - Hochs und Tiefs lassen sich farblich unterscheiden, indem die Farbwerte über die Preissteigung vergeben werden.
 - Beim Hilbert-Transformer-Indikator ist der prognostizierte Wendepunkt nach oben das Kreuzen der imaginären über die reelle Komponente, nach unten das Kreuzen darunter.
+- Der saisonale Ansatz steigt aus, wenn der wiederkehrende Trend realisiert ist. Preise laufen in der Antizipation und passen sich an, wenn die Änderung eintritt.
+- Wird die bullische Nachricht schließlich gemeldet, kann der Markt in die Gegenrichtung laufen. Die erste Reaktion auf einen Fundamentalbericht ist oft übertrieben oder falsch.
+- Künstlicher Verkaufsdruck am First Notice Day unterbricht Aufwärtstrends regelmäßig.
 
 ## Regeln und Kriterien
 
@@ -244,6 +526,55 @@ aktualisiert: 2026-11-05
 - Eine höhere Zeitebene im Oversold bereitet den Long vor. Die bullische Umkehr der kleineren Zeitebene soll bald von der höheren nachvollzogen werden.
 - Wird das Setup durch eine Momentumumkehr der kleineren Zeitebene gegen die Richtung der höheren Zeitebene aufgehoben, ist der Trade gestrichen, bis das nächste Setup entsteht.
 - Wird das Swing-Extrem, das die Umkehr begründet hat, danach genommen, ist die Umkehr ungültig und die Position wird verlassen.
+- Wer den Trend long ist und die Trendwende einsetzt, verliert wahrscheinlich. Für einen Trendtrader ist das Erkennen dieses Wechsels absolut wichtig.
+- Je früher der Wechsel erkannt wird, desto früher kann ausgestiegen werden. Wird der kürzere Durchschnitt negativ, ist ein Ausstieg oder eine kleinere Positionsgröße das genannte Mittel.
+- Richtungswechsel eines gleitenden Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
+- Unter sonst gleichen Bedingungen ist eine Kreuzung am verlässlichsten, wenn der Durchschnitt relativ flach verläuft.
+- Eine negative Divergenz wird erst verkauft, wenn ein Trendbruch im Preis sie bestätigt. Eine weitere Divergenz kann noch entstehen.
+- Steigt der Oszillator nach einer negativen Divergenz kaum über das Gleichgewicht und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
+- Ein gleichzeitiger Trendlinienbruch von Preis und Momentum ergibt gewöhnlich ein viel stärkeres Signal.
+- Laufen drei Durchschnitte deutlich verschiedener Zeitspannen zusammen, sind Käufer und Verkäufer im Gleichgewicht, und der Preis steht vor einer relativ großen Bewegung in eine der beiden Richtungen.
+- Ein bärischer Failure Swing ist mit der Umkehr von einem Aufwärtstrend in einen Abwärtstrend verbunden.
+- Die größte Trendumkehr im Vergleich der Signale folgt auf ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null. Das ist ein klassisches primäres Bullensignal.
+- Klassisch verkauft wird bei einem negativen Kreuzen des KST mit seinem gleitenden Durchschnitt, wenn der Preis das durch ein Durchschnittskreuz oder einen gültigen Trendlinienbruch bestätigt.
+- Kreuzt +DI unter −DI und vollendet der Preis ein Kopf-Schulter-Top, wird verkauft. Das DI-Kreuz ist das Momentum-Signal, das Kopf-Schulter die Preisbestätigung.
+- Der KST führt an großen Wendepunkten typischerweise den Stochastic und leidet dadurch nicht übermäßig unter Whipsaws.
+- Immer wenn das Open Interest flach wird, blinkt eine gelbe Warnung: der Trend altert, und die besten Gewinne liegen wahrscheinlich hinter ihm.
+- Geht das Open Interest in einer Rally flach, hat das Angebot an Verlierern aufgehört zu wachsen, der Aufwärtstrend wird alt, und die besten Gewinne sind gemacht. Stops auf Longs straffen und neue Käufe vermeiden.
+- Geht das Open Interest im Abverkauf flach, wächst das Angebot an Bodenfischern nicht, der Abwärtstrend ist reif, und die Stops auf Shorts sind zu straffen.
+- Fällt das Open Interest, steigen Verlierer aus und Gewinner nehmen Gewinne mit. Nimmt der Widerspruch zwischen Bullen und Bären ab, ist der Trend reif für eine Umkehr und nähert sich seinem Ende.
+- Fällt das Open Interest in einer Rally, werden Longs und Shorts vorsichtig. Märkte diskontieren die Zukunft, und ein Trend, den die Mehrheit akzeptiert, ist reif zur Umkehr. Dann ist Verkaufen und Aussteigen zu erwägen.
+- Fällt das Open Interest, während die Preise gleiten, decken Shorts und Käufer realisieren Verluste und steigen aus. Dann sind Gewinne auf Short-Positionen mitzunehmen.
+- Bärische Verschlechterungsmuster des NH-NL warnen vor kommenden Rückgängen.
+- Rückgänge enden und Rallys beginnen, wenn der NH-NL von negativ nach positiv dreht, besonders wenn der S&P überverkauft nahe der unteren Kanallinie liegt.
+- Rallyt der Markt, schrumpft der NH-NL aber, wird die Führung schwach und der Aufwärtstrend ist in Gefahr. Ein Regiment, dessen Offiziere zu desertieren beginnen, zieht sich wahrscheinlich zurück.
+- Fallen die Aktien und dreht der NH-NL nach oben, ist der Abwärtstrend schlecht geführt. Gewinnt die Führung die Moral zurück, rallyt wahrscheinlich das ganze Regiment, und Shorts sind zu decken.
+- Divergenzen zwischen NH-NL und den breiten Indizes zeigen, dass die Führer desertieren und die Trends wahrscheinlich umkehren.
+- Eine bärische NH-NL-Divergenz mit einem zweiten Gipfel nur in den niedrigen Hundertern bedeutet, dass eine große Umkehr wahrscheinlich bevorsteht und Shorts anstehen. Ein Gipfel in den hohen Hundertern ist stark genug, einen Zusammenbruch zu verhindern.
+- Eine bullische Divergenz mit einem flachen NH-NL-Tief in den niedrigen Hundertern zeigt erschöpfte bärische Führung und eine nahe große Aufwärtsumkehr. Ein tiefes Tief heißt Pause, nicht Umkehr.
+- Bullische Divergenzen an Böden entwickeln sich schneller als bärische an Tops.
+- Fällt der wöchentliche NH-NL unter minus 4.000 und steigt dann darüber, nagelt das wichtige Böden fest. Die Ausnahme ist Oktober und November 2008.
+- Fällt der 20-Tage-NH-NL unter minus 500 und rallyt darüber, ist das ein Spike Bounce, und danach startet gewöhnlich eine kurzfristige Rally.
+- Der Indikator Aktien über dem 50-Tage-MA signalisiert einen wahrscheinlichen Wendepunkt des Zwischenfristtrends, wenn er von einem Extrem über 75 oder unter 25 Prozent wegdreht. Kauf, wenn er nach oben dreht, Verkauf, wenn er nach unten dreht. Er markiert nicht jede Umkehr.
+- Ein neues Markthoch mit tieferem Gipfel der Advance-Decline-Linie heißt, die Rally kann am Ende sein. Ein neues Tief mit flacherem A/D-Boden heißt, die bärische Bewegung nähert sich dem Ende. Diese Warnungen gehen um Wochen bis Monate voraus und treten nicht an jedem Wendepunkt auf.
+- Ein hohes Maß an Konsens geht Umkehren voraus. Konsensindikatoren taugen nicht für das präzise Timing. Danach ist auf technische Indikatoren umzuschalten. Hochgradig bullische Menge: zum Verkauf bereit machen. Stark bärische Menge: zum Kauf bereit machen.
+- Briefschreiber sind an den Tops am bullischsten und an den Böden am bärischsten. Ein Bulle auf dem Cover eines führenden Wirtschaftsmagazins ist gewöhnlich Zeit, Long-Gewinne mitzunehmen. Ein Bär auf dem Cover: der Boden ist nicht weit.
+- Drei oder mehr Anzeigen derselben Gelegenheit warnen vor einem unmittelbar bevorstehenden Top. Drei oder mehr Gold- oder Silberanzeigen am selben Tag: technische Indikatoren auf Short-Signale prüfen.
+- Aktienkäufe von Insidern entstehen nach schweren Marktrückgängen, Verkäufe beschleunigen sich, wenn der Markt rallyt und überteuert wird. Aussagekräftig ist das nur, wenn mehr als drei Führungskräfte oder Großaktionäre innerhalb eines Monats kaufen oder verkaufen.
+- Eine Aktie steigt wahrscheinlich, wenn drei Insider in einem Monat kaufen, und fällt wahrscheinlich, wenn drei innerhalb eines Monats verkaufen. Kaufcluster haben einen besseren Vorhersagewert als Verkaufscluster, weil Insider aus vielen Gründen verkaufen, aber hauptsächlich aus einem Grund kaufen: sie erwarten, dass die Aktie steigt.
+- Belege der Trendwende sind geringer Fortschritt unter der zweiten Stauzone, niedrigeres Volumen auf dem letzten Test, stark gestiegenes Volumen auf dem Uptick, ein letzter Bruch ohne neuen Verkauf und eine mühelose Rally, die sagt, dass der Verkauf verbraucht ist.
+- Intraday-Charts eignen sich am besten für kurzfristige Trendwenden und sollen das genaueste Bild von Preis und Volumen liefern.
+- Wyckoff verglich Länge, Dauer, Volumen und Aktivität der Kauf- und Verkaufswellen, um den dominanten Trend und die frühen Hinweise einer Änderung zu finden.
+- Nehmen Dauer, Länge und Volumen der Kaufwellen ab, ist eine Trendänderung möglich; dasselbe gilt, wenn Dauer, Größe und Volumen der Verkaufswellen zunehmen. Das ist eine Leitlinie, keine eiserne Regel.
+- Aufwärtswellen können bei fallendem Volumen weiterkriechen, solange Verkauf fehlt, bis Angebot kommt.
+- Eine bärische Verhaltensänderung liegt vor, wenn Dauer und Volumen der Verkaufswelle größer sind als auf jeder Abwärtswelle, die in dieser Session begonnen hat.
+- Ein Upthrust mit schwacher Nachfrage am letzten Hoch, gefolgt vom hochvolumigen Bruch, auf dem das Angebot die Nachfrage überwindet, leitet den weiteren Abwärtstrend ein.
+- Wer diese Punkte erkennt, hat viel zu gewinnen und wenig zu verlieren.
+- Eine Umkehr gilt erst als eingetreten, wenn eindeutige Signale sie belegen; bis dahin wird angenommen, dass der Trend besteht.
+- Mit analytischen Werkzeugen ist zu prüfen, ob der aktuelle Trend weiterläuft oder dreht.
+- Mehr Vertrauen in die Umkehr, wenn die Bewegung aus Kerzen mit starker Absicht besteht und eine lange Distanz zurücklegt.
+- Mehr Vertrauen, wenn sie nach einem gescheiterten Ausbruch der Kanallinie entstanden ist und den Referenz-Pivot des vorherigen Trends bricht.
+- Mehr Vertrauen, wenn der Rücklauf zum letzten Hoch oder Tief kein Momentum hat, belegt durch viele überlappende Unentschlossenheitskerzen.
 
 ## Risiken und Grenzen
 
@@ -258,6 +589,16 @@ aktualisiert: 2026-11-05
 - Die Strategie kennzeichnet enge und maximale Zeitziele, an denen eine Umkehr wahrscheinlich, aber nicht sicher ist. Nicht jedes Hoch und Tief entsteht am projizierten Ziel.
 - Ein neues Hoch jenseits des 100-Prozent-Zeitretracements macht die bis hier gelernte Strategie für dieses Hoch wenig brauchbar, wie im IBM, dessen endgültiges Korrekturhoch am 26. Dezember abseits der Faktoren lag.
 - Ein vorhergesagter Wendepunkt kann statt eines Swing-Wendepunkts der Beginn eines neuen Trends sein. Man kann den Trade in prognostizierter Richtung eingehen und schnell aussteigen, wenn der Even Better Sinewave Indicator nicht bestätigt.
+- Bei verrauschten Kursdaten verschlechtert sich die Vier-Perioden-Steigung erheblich, und das Unterscheiden der Änderung wird nahezu hoffnungslos.
+- Operativ arbeitet die Statistik gut, doch es kann überlegene Verfahren zur frühen Identifikation geben.
+- Die ersten drei referenzierten Katastrophenbewegungen verstärken einen starken positiven Trend, die folgenden einen unterschiedlich abnehmenden Trend; der Detektor muss die überlagerten Katastrophen von der längerfristigen Trendänderung trennen.
+- Liegen alle Merkmale eines Ein- oder Zwei-Balken-Musters vor, ist das noch kein sicheres Signal einer starken Trendumkehr. Die technische Analyse arbeitet mit Wahrscheinlichkeiten und nie mit Sicherheiten.
+- Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise. Oszillatoren brauchen einen normalen zyklischen Rhythmus und arbeiten in linearen Trends schlecht.
+- Der Special K verfehlt den Gleichlauf mit den Wendepunkten der Preisreihe, wenn der Primärzyklus deutlich länger oder kürzer als normal ist, und in einem ausgedehnten linearen Aufwärts- oder Abwärtstrend.
+- Ein ADX, der von über 40 aus gipfelt, zeigt das Ende der zunehmenden direktionalen Bewegung. Einen bedeutsamen Trendwechsel begründet die Marke 40 allein nicht, solange die bisherige Historie des Titels fehlt.
+- Bei einem plötzlichen Spike kann der längerfristige ADX einen trendfreien Markt anzeigen und einen substanziellen Abwärtstrend vollständig übergehen.
+- Ken Roberts nimmt an, dass der Markt nach einem langfristigen Trend und einem 1-2-3-4-Muster dreht, wobei 4 ein neues Extrem in der Gegenrichtung ist. Oft dreht er nicht und geht stattdessen in eine lange Konsolidierung mit vielen Sägezähnen.
+- Top- und Bodenmuster wie Doppeltops und -böden, Kopf-Schulter, runde Formationen, Dreiecke, Keile und Island Reversals sind Signale für Top- und Bodenpicker. Tests zeigen nach dem Text keine höhere Zuverlässigkeit als 50 Prozent.
 
 ## Beispiele
 
@@ -299,9 +640,27 @@ aktualisiert: 2026-11-05
 - Nimmt IBM ein Swing-Tief, stehen die Chancen, dass das Wave-5-Hoch fertig ist und der Bärentrend Wochen oder Monate weiterläuft. Mindestens wird ein korrektiver Rückgang erwartet, der in Zeit und Preis größer ist als jeder seit dem Tief im Oktober 2006.
 - Zwei frühere bärische Umkehren auf 15 Minuten, eine knapp über Oversold und eine in Oversold, waren nicht die Stelle für den Daytrade. Erst Overbought plus bärische 5-Minuten-Umkehr setzte den Short.
 - Bei Dollar General (DG) treffen im Rest des Jahres 2011 die fünf roten und sechs grünen Plumes die großen Marktumkehrungen genau (Abbildung 13.4).
+- Im Jahresbeispiel entfielen 39 Tage, 15 Prozent der 252 Handelstage, auf die Trendwende. Tabelle 2.4 zeigt dafür minus 2,2 Prozent, der Fließtext nennt minus 2,4 Prozent.
+- Das Gesamtjahr in dem Beispiel brachte 8,9 Prozent. Der Trend selbst, beide Durchschnitte positiv, trug plus 9,8 Prozent an 64 Prozent der Tage.
+- Nach dem klimatischen Abstieg vom 1. Juni folgte die übliche technische Rally; schrumpfendes Volumen und Zögern an der Supply Line A-B-C kündigten ihr Ende an, danach testete die sekundäre Reaktion die Unterstützung um 44–45.
+- Der Bruch von H-J am 27. Juni wurde nicht als Schwäche angenommen, weil die Folgeaktion ansammelnde Stärke zeigte.
+- Am Punkt 3 können die Aufwärtsziele erschöpft sein, und das Volumen bestätigt das neue Hoch bei 35 Dollar nicht. Der Kurs fällt in die Range zurück, und um 32 Dollar wird ohne zweites Raten short gegangen, Stop bei 36 Dollar oder knapp über 35 Dollar.
+- Der Test der Zone um 20 Dollar mit relativ steigendem Volumen und Schluss am Hoch bei 22 Dollar zeigt den Selling Climax an. Die Gewinne werden nahe dem Schluss dieses Tages oder früh am Folgetag genommen.
+- Eine vermeintliche bullische Umkehr nach einem scharfen Rückgang erwies sich als Bärenmarktrally, sobald der Abwärtstrend klar wieder aufgenommen wurde.
+- Im Live-Cattle-Chart waren der falsche Breakout über das Hoch und der offene Bruch durch den Boden Hinweise, dass die Preise nach unten drehten.
+- Nachdem U.S. Steel im Juni 2008 über die Reverse-Trendlinie gestiegen war, endete der Aufwärtstrend, und die Preise brachen ein.
+- Im S&P lag das Hoch vom 27. Oktober über dem Reverse-Trendkanal und führte zu einem Ausverkauf von 142 Punkten; die Umkehr der Range AB kam nach dem Bruch der Reverse-Trendlinie im fallenden Keil, mit Overshoot am Tief vom 4. Oktober.
+- Der Aufwärts-Spike im Agnico-Eagle-Chart am 17. Januar 2012 beendete die Rallye; der schwache Schluss zeigte Verkauf.
+- Der S&P kehrte nach dem Rückgang von 921 Punkten oder 58 Prozent bis auf 120 Punkte an das Hoch von 2007 zurück. Kupfer fiel nach dem Upthrust 2008 in sieben Monaten 66 Prozent und lief im Februar 2011 wieder über das vorige Hoch.
+- Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten dieses Gipfels. Sojaöl thrustete das Hoch von 1947 in den Jahren 1974 und 1984, die Preise liefen 2008 und noch stärker 2011 und 2012 darüber hinaus.
+- Bei Silver Wheaton zeigte erst der Schluss der Woche zum 15. April den Upthrust an, nachdem der Schluss vom 8. April über dem Hoch vom 11. März gelegen hatte.
+- Die Outside-Abwärtsumkehr am 11. Oktober 2007 war zugleich ein 24-Punkte-Upthrust des Hochs von 2000 und leitete den Rückgang bis 2009 ein. Die früheren Upthrusts im Aufwärtstrend hatten längerfristig keine Umkehrbedeutung.
 
 ## Unterschiedliche Quellenpositionen
 
+- Davon verschieden ist der neue Trend. Der kurze Durchschnitt dreht positiv, während der lange noch negativ ist. Das kann ein neuer Trend oder ein False Breakout sein, und Long in Richtung des kurzen Durchschnitts verlangt Vorsicht.
+- Frühe Chartisten schrieben, Aktientops seien scharf und schnell und Böden bräuchten lange. Das galt in ihrer deflationären Zeit. Seit den 1950er-Jahren bilden sich Böden eher schnell, während Tops länger brauchen.
+- Prognosetechniken wie Elliott Wave, Gann und verschiedene Gegentrendansätze, die Tops und Böden vorhersagen, haben nach der Überzeugung des Autors nichts mit gutem Handel zu tun.
 
 ## Eigene Erkenntnisse
 
@@ -345,6 +704,54 @@ aktualisiert: 2026-11-05
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 48–54 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-005-p048-p054|S. 48–54]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 178–197 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-014-p178-p197|S. 178–197]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 58–77 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-004-p058-p077|S. 58–77]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-003-p039-p058|S. 39–58]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 39–58 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 96–115 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-006-p096-p115|S. 96–115]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-003-p039-p058|S. 39–58]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-004-p058-p077|S. 58–77]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-005-p077-p096|S. 77–96]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-018-p324-p343|S. 324–343]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 1–15 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-001-p001-p015|S. 1–15]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 16–18 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-002-p016-p018|S. 16–18]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 19–33 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-003-p019-p033|S. 19–33]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen
 

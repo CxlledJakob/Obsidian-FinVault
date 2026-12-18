@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Ablehnung
@@ -31,6 +31,16 @@ aktualisiert: 2026-10-30
 - Ein Angebotstest mit hohem Volumen nach der Akkumulation zeigt, dass Verkäufer in großer Zahl zurückkehren und der alte Verkauf nicht absorbiert ist.
 - Der Markt ist dann nicht reif für den weiteren Anstieg, und ein neuer Versuch nach oben kann stocken oder scheitern.
 - Ein Shooting Star ist die Ablehnung höherer Preise: der Kurs wird hinaufgedrückt, findet keine Nachfrage und fällt zum Schluss nahe an den Eröffnungskurs zurück.
+- Ein Kangaroo Tail, auch Finger genannt, ist ein einzelner sehr hoher Bar zwischen zwei normalen Bars, der aus einem engen Preisgeflecht herausragt. Er zeigt, dass der Markt diesen Preis abgelehnt hat.
+- Ein nach oben zeigender Tail ist ein gescheiterter Versuch der Bullen, den Markt zu heben. Ein nach unten zeigender Tail ist ein gescheiterter Bärenangriff: die tiefen Preise zogen kein Volumen an, und die Bären zogen sich in die Range zurück.
+- Märkte suchen das Niveau mit dem höchsten Handelsvolumen. Zieht eine Rallye keine Orders an, dreht der Markt und sucht Orders tiefer. Trocknet das Volumen im Rückgang aus, sucht er Orders höher und rallyt wahrscheinlich.
+- Die Ablehnung führt gewöhnlich zu einem Swing in die Gegenrichtung. Sobald der Tail erkannt ist, wird gegen ihn gehandelt.
+- Im Zweifel, ob ein Tail vorliegt, ist anzunehmen, dass keiner vorliegt. Echte Tails sind unverkennbar.
+- Bei einem Fehlausbruch hat der Preis versucht, ein vorheriges Preisniveau zu brechen, und wurde abgelehnt. Es bestand kein Interesse, in dieser Richtung weiterzulaufen.
+- Beim Upthrust macht der Preis ein neues Hoch, wird abgelehnt und schließt am unteren Ende der Kerze. Beim Shakeout macht er ein neues Tief und schließt am oberen Ende.
+- Jede Marktaktion muss von der Preisaktion selbst bestätigt oder verworfen werden. Ansätze, die Angebot und Nachfrage studieren, können in Echtzeit nicht anzeigen, was wirklich geschieht.
+- Die Marktstimmung lässt sich nur daran bestätigen, wie der Markt auf die Schlüsselaktion reagiert.
+- Das Volume Profile misst das Interesse an einer Preiszone über die dort erzeugte Aktivität, also das gehandelte Volumen, und dient dazu zu prüfen, ob der Preis an den Bereichen größten oder geringsten Interesses abgelehnt wird.
 
 ## Funktionsweise
 
@@ -110,6 +120,7 @@ aktualisiert: 2026-10-30
 - Drei aufeinanderfolgende Shooting Stars, deren Hoch am selben Preis scheitert, zeigen Ablehnung auf diesem Niveau.
 - Steigendes Volumen auf diesen gleichen Kerzen verstärkt die Ablehnung.
 - Die letzten beiden von drei solchen Kerzen können Teil des Selling Climax sein.
+- Auf Tagescharts verpuffen diese Signale nach wenigen Tagen. In einer langfristigen bullischen Kampagne legt ein Tail nach oben Gewinnmitnahme nahe, ein Tail nach unten einen Platz zum Aufstocken der Longs.
 
 ## Risiken und Grenzen
 
@@ -154,6 +165,9 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 58–77 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
 
 ## Verwandte Themen
 

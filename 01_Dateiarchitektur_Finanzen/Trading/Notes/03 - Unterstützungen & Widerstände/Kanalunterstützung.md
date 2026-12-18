@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|03 - Unterstützungen & Widerstände]]"
 weitere_hauptthemen: []
 unterthema: "Dynamische Niveaus"
@@ -10,19 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-14
 ---
 
 # Kanalunterstützung
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Unterstützung ist dort, wo Käufer mit größerer Intensität kaufen, als Verkäufer verkaufen.
 
 ## Kernaussagen
 
+- Kurse scheinen an unsichtbaren Böden zu stoppen. Kanäle helfen vorauszusehen, wo Unterstützung und Widerstand wahrscheinlich getroffen werden, und zeigen, wo sie in der Zukunft zu erwarten sind.
+- Die untere Kanallinie zeigt, wo die Bären erschöpft sind. Unter ihr ist der Markt unterbewertet.
+- Kanäle halten tendenziell, weil an der Grenze mit dem Rücken zur Wand gekämpft wird und alle dann härter kämpfen.
+- Fallen die Preise unter ihren gleitenden Durchschnitt, steigen Schnäppchenjäger ein. Deren Käufe und das Decken der Bären stoppen den Rückgang und heben die Preise.
+- Ist der Kanal relativ flach, ist der Markt nahe dem Boden seines Handelskanals fast immer ein guter Kauf.
+- Ein Rückgang, der bei minus 2 ATRs stoppt, ist ein Zeichen der Bodenbildung. Ein falscher Abwärtsausbruch bis minus 3 ATRs, der dieses Tief verwirft, ist ein Kauf.
 
 ## Funktionsweise
 
@@ -50,5 +55,6 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen

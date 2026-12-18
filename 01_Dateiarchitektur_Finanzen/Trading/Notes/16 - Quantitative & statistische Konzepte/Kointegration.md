@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Kointegration
@@ -115,6 +115,25 @@ aktualisiert: 2026-11-05
 - Die Linearkombination y2t gleich 0,5 mal x1t plus x2t hat keine Einheitswurzel. Der Kointegrationsvektor ist (0,5; 1)′.
 - Nach der Transformation mit L gleich [[1, minus 2], [0,5, 1]] sind y1t und y2t entkoppelt. y1t folgt einem ARIMA(0,1,1), y2t ist weißes Rauschen. Die gleichzeitige Korrelation von y1t und y2t ist die der transformierten Schocks.
 - Die Eigenwerte der AR-Koeffizientenmatrix in (8.31) sind 0 und 1; das Modell ist nicht schwach stationär. Die Kovarianzmatrix der Schocks ist positiv definit.
+- Eine Zeitreihe ist stationär, wenn sie sich nie immer weiter von ihrem Anfangswert entfernt. Technisch sind stationäre Reihen integriert von der Ordnung null, I(0), nach Alexander 2001.
+- Die meisten Aktienkursreihen sind nicht stationär. Sie folgen einem geometrischen Random Walk weg vom Ausgabekurs.
+- Oft gibt es ein Paar, bei dem long der eine und short der andere Titel den Marktwert des Paares stationär macht. Dann sind die beiden Reihen kointegriert, weil eine Linearkombination von ihnen die Ordnung I(0) hat.
+- Typischerweise stammen die beiden Titel eines kointegrierenden Paares aus derselben Branchengruppe. Dieselbe Branche genügt nicht.
+- Der Handel kauft das Paar, wenn der Spread der Kurse niedrig ist, und verkauft oder leerverkauft es, wenn der Spread hoch ist.
+- Korrelation der Renditen über einen Horizont, etwa einen Tag, ist etwas anderes als Kointegration. Positive Korrelation lässt die Kurse an den meisten Tagen gemeinsam laufen und lässt zu, dass sie langfristig immer weiter auseinanderlaufen. Bleiben zwei Reihen kointegriert, laufen die passend gewichteten Kurse unwahrscheinlich auseinander, und ihre Tages- oder Wochenrenditen können trotzdem nahezu unkorreliert sein.
+- Ist die Preisreihe einer Aktie, eines Paares oder eines Portfolios stationär und bleibt die Stationarität bestehen, ist eine Mean-Reversion-Strategie garantiert profitabel. Das Fortbestehen ist nicht garantiert. Umgekehrt genügt eine nichtstationäre Reihe für viele kurzfristige Umkehrgelegenheiten.
+- Stationarität kommt auch in manchen Wechselkursen vor. Der Cross CAD/AUD ist recht stationär, beide sind Rohstoffwährungen.
+- Zahlreiche Futures-Paare und Renteninstrumente kointegrieren. Die einfachsten Futures-Paare sind Kalenderspreads desselben Basiswerts mit verschiedenen Fälligkeiten. Bei Anleihen long und short desselben Emittenten mit verschiedenen Laufzeiten.
+- Kointegration und Korrelation sind verschiedene Dinge. Kointegration betrifft das langfristige Verhalten der Preise von zwei oder mehr Aktien, Korrelation das kurzfristige Verhalten ihrer Renditen.
+- Zwei oder mehr nichtstationäre Preisreihen lassen sich zu einer stationären kombinieren, wenn sie kointegrieren.
+- Kointegration gehört neben Stationarität zum Standardwerkzeug der Statistical Arbitrage, wie dieses Buch sie behandelt.
+- Kointegration heißt hier, dass zwei oder mehr Reihen einzeln nichtstationär sind, ihre Differenz, im Spread-Kontext der Spread, aber stationär ist, wobei stationär als in gutem Maß durch eine Autoregression angenähert verstanden wird.
+- Diese Differenz muss nicht die erste Differenz sein; sie wird gut durch eine Autoregression modelliert.
+- Die Struktur ist Spread-Modellierern vertraut und sitzt in multivariaten ARIMA-Formen, die auch gleichzeitige und verzögerte Rückkopplungen abbilden können.
+- Kointegrationsmodelle sollen auf defaktorisierten Renditen wenig wert sein, weil die gemeinsamen Faktoren in der Defaktorisierung entfernt worden sein sollen.
+- Aktienpreisreihen sind nicht stationär, und Spreads sind es typischerweise auch nicht; nach dynamischer Anpassung an lokale Schätzungen von Lage und Varianz lässt sich Stationarität näherungsweise herstellen.
+- Struktur ist in den einzelnen Preisreihen schwer zu finden, in der Differenz, dem Spread, leichter; die Erweiterung der Kointegration auf lokal definierte Reihen wird lokal kointegriert genannt.
+- In diesem Sinn einer informierten dynamischen Näherung hat der 75-Prozent-Satz leitende Gültigkeit für den modellbasierten Handel.
 
 ## Funktionsweise
 
@@ -241,6 +260,9 @@ aktualisiert: 2026-11-05
 - Die Maximum-Likelihood-Fehlerkorrektur hat den Kointegrationsvektor 1 und −0,7177 für VALE, Standardfehler 0,0112, t-Statistik −64,0913, sowie den Intercept −1,8144, Standardfehler 0,0169, t-Statistik −107,0430. Der Spread wt = p1t − 0,718 p2t ist stationär mit Mittel 1,81 und liegt nahe an der Kleinste-Quadrate-Schätzung. Der Pairs-Parameter ist γ̂ = 0,718.
 - Die Ladungen auf (wt−1 − 1,81) sind −0,067 für BHP und 0,026 für VALE, mit Standardfehlern 0,0145 und 0,0168 sowie t-Statistiken −4,6462 und 1,5659. α1 ist negativ und α2 positiv, wie für die Rückkehr zum Gleichgewicht erwartet. Die Standardfehler der Innovationen sind 0,019 und 0,022; die R² betragen 0,0370 und 0,0104.
 - In der urca-Normierung auf die erste Spalte lautet der Kointegrationsvektor für VALE −0,717704 und die Konstante −1,828460. Die Ladungen sind −0,06731196 für die BHP-Differenz und 0,02545606 für die VALE-Differenz.
+- Long 1 GLD und short 1,6766 GDX bilden eine stationäre Reihe. CADF-t-Statistik −3,35698533, ein Lag, AR(1)-Schätzung −0,060892, kritische Werte −3,819, −3,343 und −3,042. Der Wert liegt zwischen 1 und 5 Prozent und bedeutet über 95 Prozent Wahrscheinlichkeit der Kointegration. OLS: GLD = 1,6766 mal GDX plus z.
+- KO gegen PEP haben eine CADF-t-Statistik von −2,14, größer als der 10-Prozent-Kritikwert −3,038, also unter 90 Prozent Wahrscheinlichkeit der Kointegration. Die Korrelation der Tagesrenditen ist 0,4849 bei einem P-Wert von 0 und damit statistisch signifikant.
+- Im künstlichen Beispiel sind Aktie A und Aktie B kointegriert und nicht korreliert. An manchen Tagen laufen sie gleich, an anderen entgegengesetzt, an den meisten bewegt sich B gar nicht, und der Preisspread kehrt nach einer Weile auf etwa 1 Dollar zurück.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -283,6 +305,11 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 438–457 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-024-p438-p457|S. 438–457]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 457–476 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-025-p457-p476|S. 457–476]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 476–495 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-026-p476-p495|S. 476–495]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 175–178 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-012-p175-p178|S. 175–178]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen
 

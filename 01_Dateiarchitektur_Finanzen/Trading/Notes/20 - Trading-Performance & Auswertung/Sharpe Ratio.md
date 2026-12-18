@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Sharpe Ratio
@@ -22,6 +22,11 @@ aktualisiert: 2026-11-05
 - Sind die Überschussrenditen über den risikofreien Satz unabhängig, identisch verteilt und gaußsch, ist die Sharpe Ratio ihr Mittelwert geteilt durch ihre Standardabweichung.
 - Die Sharpe Ratio einer Handelstrajektorie ist die über die Horizonte summierte erwartete Überschussrendite nach Transaktionskosten, geteilt durch die Wurzel der summierten quadratischen Formen ω′h Vh ωh.
 - Die Sharpe Ratio ist die annualisierte durchschnittliche Rendite über dem risikofreien Satz, zum Beispiel 90-Tage-Schatzwechseln, geteilt durch die Standardabweichung der Renditen auf annualisierter Basis.
+- Die Sharpe Ratio ist die Überschussrendite geteilt durch die Standardabweichung dieser Rendite, also die Belohnung je Risikoeinheit: (Rendite minus risikofreie Rendite) geteilt durch die Standardabweichung der Rendite.
+- Den Tausch von Rendite und Volatilität drückt die Sharpe Ratio aus, die William Sharpe 1966 vorschlug: durchschnittliche Rendite geteilt durch die Standardabweichung der Renditen. Je größer die Ratio, desto günstiger der Tausch von Risiko, gemessen als Volatilität, und Ertrag.
+- Bacon nennt die Sharpe Ratio Reward to Variability, die Belohnung im Verhältnis zur Variabilität.
+- Die Sharpe Ratio ist der Sonderfall der Information Ratio für dollarneutrale Strategien, mit dem risikofreien Satz als Benchmark.
+- Die meisten Trader nutzen die Sharpe Ratio auch bei direktionalen Strategien, weil der risikofreie Satz festliegt und der Vergleich leichter fällt als bei Information Ratios mit jeweils eigenem Marktindex.
 
 ## Kernaussagen
 
@@ -102,6 +107,120 @@ aktualisiert: 2026-11-05
 - Die DRN-Strategie hat vom 12. Oktober 2011 bis 25. Oktober 2012 eine Sharpe Ratio von 1,8 bei 15 Prozent APR.
 - In den dismal years betrug die Sharpe Ratio 0,20 für Value und Momentum, 0,14 für nur Value, 0,69 für nur Momentum und −0,01 für Buy-and-hold.
 - Die zugehörigen Standardabweichungen lagen bei 12,6, 12,8, 5,5 und 14,7. Reines Momentum verband die höchste Sharpe Ratio mit der niedrigsten Streuung.
+- Eine höhere Sharpe Ratio zeigt eine bessere risikobereinigte Rendite, und ein Wert von 1,0 oder mehr ist sehr gut.
+- Ilmanen (2011) nennt eine typische Sharpe Ratio von 0 bis 0,5 für ein einzelnes Asset mit einer Trendfolgestrategie und von 0,5 bis 1,0 für ein Portfolio von Assets.
+- Die Sharpe Ratio ist eng mit der t-Statistik verwandt, mit der die statistische Signifikanz von Renditedifferenzen gemessen wird.
+- Rangfolgen nach Sharpe Ratios können irreführen, wenn sie nicht um serielle Korrelation bereinigt sind.
+- Unterschiede von Sharpe Ratios zu vergleichen ist wegen der additiven Natur des Varianzfehlers weniger genau, als die Sharpe Ratios von Differenzen zu vergleichen.
+- Die Sharpe Ratio bestraft Abwärtsrisiko und Aufwärtspotenzial gleich.
+- Die Sortino Ratio, die nur die Volatilität unter dem Mittel nutzt, verwirft die Information des rechten Tails.
+- Intern wird eine schiefeadjustierte Sharpe Ratio bevorzugt; im Buch wird die Standard-Sharpe-Ratio verwendet, weil sie vertrauter ist.
+- Über alle Märkte lag die annualisierte Sharpe Ratio des absoluten Momentums nach Moskowitz et al. über 1, rund das 2,5-Fache der Sharpe Ratio derselben Märkte ohne Momentum.
+- Nach Kosten und einer Gebühr von 2 und 20 erreichte absolutes Momentum bei Hurst, Ooi und Pedersen eine Sharpe Ratio von 1.
+- Über 86 Jahre lag die Sharpe Ratio der Long-only-Momentum-Überschussrendite bei 0,62, die von Value bei 0,47 und die von Small Size bei 0,44.
+- GEM hat über 1974 bis 2013 eine Sharpe Ratio von 0,87.
+- Gegenüber dem ACWI vervierfacht sich die Sharpe Ratio.
+- In jeder der vier Dekaden lag die Sharpe Ratio von GEM über der des ACWI.
+- Absolutes Momentum ist gegenüber relativem Momentum auf risikobereinigter Basis überlegen, unter anderem wegen der höheren Sharpe Ratio.
+- Alle GEM-Lookbacks von 3 bis 12 Monaten sind dem ACWI bei der Sharpe Ratio überlegen.
+- Im Rendite-Volatilitäts-Bild hat GEM das beste Chance-Risiko-Profil von GEM, absolutem Momentum, relativem Momentum und dem ACWI.
+- Global Balanced Momentum hat gegenüber dem traditionellen 60/40-Aktien-Anleihe-Portfolio die doppelte Sharpe Ratio, bei nur halb so großem Maximum Drawdown, Vergleich 1974 bis 2013.
+- Tabelle B.1 zeigt Sharpe Ratios für Formationsperioden von 2 bis 18 Monaten. Die besten Ergebnisse clustern bei 12 Monaten. Die Reihe läuft von Juli 1974 bis Dezember 2012, High Yield erst ab Juli 1983.
+- Zur Kontrolle werden die Daten in Teilproben zerlegt und je Asset und Jahrzehnt von 1974 bis 2012 die Formationsperiode mit der höchsten Sharpe Ratio gesucht, einschließlich der Längen, die bis auf zwei Prozentpunkte heranreichen.
+- Jedes geprüfte Asset hat von 1974 bis 2012 mit zwölfmonatigem absolutem Momentum eine höhere Sharpe Ratio als ohne dieses Overlay, zugleich einen niedrigeren Maximum Drawdown und einen höheren Anteil profitabler Monate.
+- Abbildung B.2 stellt die Sharpe Ratios und den Anteil profitabler Monate dieser Assets mit und ohne zwölfmonatiges absolutes Momentum gegenüber.
+- Die Sharpe Ratio beruht auf denselben Annahmen wie die übliche Portfoliotheorie: normalverteilte Portfoliorenditen oder eine quadratische Nutzenfunktion.
+- Quadratischer Nutzen impliziert unrealistisch steigende absolute Risikoaversion, also mehr Risikoaversion bei steigendem Vermögen.
+- Nimmt man den MSCI World ex-U.S. statt des ACWI ex-U.S., beträgt die Sharpe Ratio 0,84, bei einer durchschnittlichen Jahresrendite von 17,0, einer Standardabweichung von 12,54 und einem maximalen Drawdown von −22,72.
+- DeMiguel, Garlappi und Uppal (2009) finden bei 14 Out-of-Sample-Allokationsmodellen auf sieben Datensätzen keines mit höherer Sharpe Ratio oder höherem Certainty Equivalent als die Gleichgewichtung.
+- Der Barclays Global Macro Index erreichte von 2002 bis 2012 annualisiert 10 Prozent, der S&P 500 im selben Zeitraum 2 Prozent.
+- Der Barclays Global Macro Index hatte über 2002 bis 2012 eine niedrigere annualisierte Volatilität als der S&P 500.
+- Global Macro hat dadurch eine höhere Sharpe Ratio als andere Hedgefonds-Strategien, mit höheren Renditen und niedrigerer Volatilität.
+- Abbildung 1.1 zeigt die Outperformance des Dow Jones Credit Suisse Global Macro Hedge Fund Index gegenüber dem S&P 500.
+- Neben der absoluten Rendite ist die Sharpe Ratio das meistgenutzte Renditemaß.
+- Sie passt alle Renditen um die Volatilität von Auf- und von Abwärtstagen an. Bei gleichen Renditen ist niedrigere Volatilität und damit eine höhere Sharpe Ratio vorzuziehen.
+- Das größte Problem der Sharpe Ratio ist, dass sie eine Normalverteilung annimmt.
+- Die Backtests systematischer Modelle zielen darauf, die Sharpe Ratio zu maximieren und die Drawdowns zu minimieren.
+- Die Gewichte von Value, Trend, Carry und Fundamentals werden so gesucht, dass die maximalen Drawdowns sinken und die Sharpe Ratios steigen.
+- Die Faktoren sollen ex ante die höchste mögliche Sharpe und den niedrigsten Drawdown liefern.
+- Ein neuer Faktor, dessen Sharpe unter der des aktuellen Modells liegt, ist schwer hinzuzufügen.
+- Erb und Harvey messen von Dezember 1982 bis Mai 2004 eine Sharpe Ratio von 0,55 für Long der vier besten und Short der vier schlechtesten Rohstoffe des Vorjahres; Diversifikation der Trendfolge erhöhte die Sharpe.
+- Risikoprämien liefern zusätzliche Überschussrendite mit positiver erwarteter Sharpe, neben liquiden und skalierbaren Strategien und leicht identifizierbaren Risiken.
+- Die Diversifikation der Efficient Frontier kann das Risiko senken und die Sharpe Ratio erhöhen.
+- Risk Parity hat über die Zeit bessere Renditen gegenüber einer Assetklasse gezeigt als Standardallokationen.
+- Backtests einer Ausweitung über Aktien und Festzins hinaus, mit dynamischer Positionsverschiebung und fester Volatilität, können die Sharpe Ratios maximieren.
+- Das Ziel beim Aufbau der systematischen Strategie ist die höchste Sharpe Ratio bei kontrolliertem Drawdown.
+- Die Renditen für die Sharpe Ratio werden manchmal als Überschuss über eine Benchmark ausgedrückt, etwa ein risikofreies Treasury-Papier.
+- Portfoliomanager 1 hat die Jahresrenditen plus 19, minus 14, plus 27, minus 9 und plus 22 Prozent. Durchschnitt plus 9 Prozent, Fünfjahresergebnis plus 44,29 Prozent, Standardabweichung plus 17,01 Prozent, Sharpe Ratio 0,5291.
+- Portfoliomanager 4 erzielt in jedem der fünf Jahre genau plus 8 Prozent. Er hat den niedrigsten Durchschnitt und mit plus 46,93 Prozent das höchste Fünfjahresergebnis, bei einer Standardabweichung von 0. Die Tabelle weist für ihn keine Sharpe Ratio aus.
+- Manager 3 hat die höchste Durchschnittsrendite und das schwächste Fünfjahresergebnis. Manager 1 liegt mit plus 44,29 Prozent um 11 Prozent über den plus 33,20 Prozent von Manager 3. Die höhere Volatilität drückte die Gesamtrendite.
+- Anleger gelten als risikoavers: bei gleicher Rendite ziehen sie das Portfolio mit dem geringeren Risiko vor und übernehmen zusätzliches Risiko nur gegen höhere Rendite. Die Sharpe Ratio vergleicht Portfolios, deren Rendite und deren Risiko sich zugleich unterscheiden.
+- Hedgefonds-Stile sind überwiegend auf asymmetrische Renditen angelegt: Variabilität auf der Oberseite, nicht auf der Unterseite. Daraus entsteht eine erweiterte Familie risikobereinigter Maße für Anleger, die absolute und nicht relative Renditen suchen.
+- Die Adjusted Sharpe Ratio von Pézier und White (2006) ist die Sharpe Ratio mal [1 plus (S geteilt durch 6) mal SR minus ((K minus 3) geteilt durch 24) mal SR zum Quadrat] und bestraft negative Schiefe und Exzess-Kurtosis.
+- Die Conditional Sharpe Ratio ist (rP minus rF) geteilt durch den Conditional VaR. Ist der Expected Shortfall das Hauptanliegen, ist sie der Reward-to-VaR-Ratio vorzuziehen.
+- Die Modified Sharpe Ratio ist (rP minus rF) geteilt durch den modifizierten VaR, der für Schiefe und Kurtosis angepasst ist.
+- Die Omega-Sharpe-Ratio ist Omega minus 1 und erzeugt dieselbe Rangfolge wie die Omega Ratio.
+- Die Sharpe-Omega-Ratio ist der Spezialfall Kappa K1 nach Kaplan und Knowles (2004).
+- Die Reward-to-VaR-Ratio ist eine Sharpe-artige Kennzahl, in der die VaR-Ratio die Standardabweichung als Risikomaß im Nenner ersetzt.
+- Im Merton-Modell ist der Korrekturterm (μ − r)/σ die Sharpe Ratio des Firmenwerts V und ein gängiges Maß der Risikoprämie, die die Firma verdient.
+- Die physische Ausfallwahrscheinlichkeit über [0, T] ist Φ von (ln F − ln V0 − (μ − ½σ²)T) geteilt durch σ√T; die risikoneutrale ersetzt die Drift μ durch den ausfallfreien Kurzfristzins r.
+- Daraus folgt die Übergangsformel q̄ = Φ(Φ hoch −1 von p̄ plus (μ − r)/σ mal √T).
+- Beim Übergang vom physischen zum risikoneutralen Maß wird in Firmenwertmodellen wie dem Merton-Modell die Drift des Asset-Wert-Prozesses von einem beliebigen μ auf den ausfallfreien Kurzfristzins r geändert.
+- Eine höhere Sharpe Ratio erlaubt höheren Hebel; am Ende zählt die gehebelte Rendite, nicht die nominale Rendite.
+- Die Ansicht, eine höhere nominale Rendite sei einer hohen Sharpe Ratio vorzuziehen, ist falsch.
+- Maximales langfristiges Wachstum liefert die Strategie mit der maximalen Sharpe Ratio, sofern genug Hebel zugänglich ist.
+- Dafür ist eine sehr kurze Haltedauer mit kleiner Jahresrendite und sehr hoher Sharpe Ratio einer langen Haltedauer mit hoher Jahresrendite und niedrigerer Sharpe Ratio vorzuziehen; Schranken sind Steuern und die Margin-Aufnahme.
+- Sharpe Ratio und Drawdown sind hier die zwei wichtigsten Vergleichsmaße. Sie vermeiden die meisten Probleme der Rendite, die vom Nenner abhängen: eine oder beide Kapitalseiten, Kontokapital oder Marktwert, und bei täglich wechselndem Kapital ein gleitender Durchschnitt oder der Wert am Tages- oder Monatsende.
+- Bei optimalem Kelly-Hebel ist die maximale zusammengesetzte Wachstumsrate g = r + S hoch 2 / 2. S ist die Sharpe Ratio des Portfolios. Ein höheres S hebt das maximale Wachstum des Eigenkapitals, sofern dieser Hebel genutzt wird.
+- Für ein Portfolio aus mehreren Strategien ist S die Wurzel aus F* transponiert C F*, und g(F*) = r + F* transponiert C F* / 2.
+- Die Sharpe Ratio hängt von der Zeitskala ab. Der Kelly-Hebel f ist von der Zeitskala unabhängig, sodass Annualisieren von Rendite und Standardabweichung f nicht ändert.
+- Ist eine hohe Sharpe Ratio das Ziel, und das soll sie nach Kapitel 6 sein, dann soll man mit hoher Frequenz handeln statt Aktien über Nacht zu halten.
+- Nach dem Gesetz der großen Zahlen ist die prozentuale Abweichung von der mittleren Rendite umso kleiner, je mehr Wetten man platziert. Im Hochfrequenzhandel sind Hunderte, wenn nicht Tausende Wetten an einem Tag möglich.
+- Ist die Strategie tragfähig und hat sie eine positive mittlere Rendite, ist die Abweichung von Tag zu Tag von dieser Rendite dann minimal.
+- Mit dieser hohen Sharpe Ratio lässt sich der Hebel viel höher setzen als bei längerfristigen Strategien, und die Eigenkapitalrendite steigt oft auf extreme Niveaus.
+- Das Gesetz der großen Zahlen erklärt nicht, warum eine bestimmte Hochfrequenzstrategie überhaupt eine positive mittlere Rendite hat. So viele solcher Strategien wie Fondsmanager gibt es, mean-reverting und trendfolgend, Paarhandel und direktional.
+- Der Backtest der Jahr-für-Jahr-Saisonstrategie gibt eine Sharpe Ratio von minus 0,1055 bei einer durchschnittlichen Jahresrendite von minus 0,9167 aus.
+- Bei Kelly-Hebel ist die langfristige zusammengesetzte Wachstumsrate proportional zum Quadrat der Sharpe Ratio und nicht zur durchschnittlichen Rendite.
+- Bei gleicher Durchschnittsrendite ist das Portfolio mit kleinerem Risiko vorzuziehen. Niedrig-Beta-Portfolios haben empirisch im Allgemeinen geringeres Risiko und damit eine höhere Sharpe Ratio.
+- Hochfrequenzstrategien stützen ihre hohen Sharpe Ratios auf das Gesetz der großen Zahlen.
+- Wegen dieser hohen Sharpe Ratios erzeugen sie typischerweise das höchste langfristige zusammengesetzte Wachstum.
+- Qian will mit 23 zu 77 und einem Hebel von 1,8 eine höhere Sharpe Ratio erreichen und dabei das Risiko einer 60-zu-40-Aufteilung auf Aktien und Anleihen halten.
+- Eine hohe Sharpe Ratio mit einem Konto von 100.000 Dollar zu erzielen ist weit leichter als mit einem Konto von 100 Millionen Dollar.
+- Das ist der Schlüssel zu der Frage, wie ein unabhängiger Händler mit unbedeutendem Eigenkapital und minimaler Infrastruktur eine hohe Sharpe Ratio handelt, während Firmen mit Star-Teams spektakulär scheitern.
+- Kapazität ist der Eigenkapitalbetrag, auf dem eine Strategie noch gute Renditen erzeugt. Viele einfache profitable Strategien funktionieren nur bei niedriger Kapazität und wären für Hedgefonds ungeeignet.
+- Jeder institutionelle Zwang senkt tendenziell die Rendite einer Strategie, wenn nicht auch ihre Sharpe Ratio.
+- Strategien mit längerer Haltedauer haben typischerweise niedrigere Sharpe Ratios, vergrößern die Kapazität aber enorm.
+- Viele unabhängige Händler, die der Autor kennt, machen kleine, stetige, wachsende Gewinne und haben die Phasen, in denen große Fonds Milliarden verloren, nicht nur überlebt, sondern darin floriert.
+- Das Sharpe-Ratio-Portfolio maximiert (E[Rp] minus i) geteilt durch die Wurzel aus Var[Rp] und verwendet damit Nettorenditen und den risikolosen Satz, während die Decay-Rate-Regel Log-Bruttorenditen und die Zielwachstumsrate log r verwendet.
+- Das Tangentialportfolio wird geschätzt, indem die Inverse der Stichproben-Kovarianzmatrix mit dem Vektor der mittleren Überschussrenditen multipliziert und das Ergebnis normiert wird.
+- Für 1927 bis 2000 wird ein konstanter risikoloser Satz von null angesetzt, weil Geldspeichern ohne positiven konstanten Nominalzins unterstellt wird; Treasury Bills sind kein solcher konstanter Satz, und ein fester Vermögensanteil darin ist eine riskante Anlage wie jede andere.
+- Das Sharpe-Portfolio der zehn Branchen hat den Mittelwert 0,148, die Standardabweichung 0,153 und die Schiefe minus 0,02 und ist stark long in Nichtdauerhaften Konsumgütern, Öl und Telekommunikation sowie stark short in Other.
+- Die Decay-Rate-Portfolios haben dagegen eine Schiefe von etwa 1; die Gewichtungsunterschiede stammen aus dem Wachstumsziel, aus Log-Bruttorenditen statt arithmetischen Nettorenditen und aus höheren Momenten.
+- Bekaert und andere (1998) finden bei Risikoaversion nahe 10 nur etwa zwei Prozentpunkte Gewichtungsunterschied, wenn die Schiefe von minus 1 bis 2 läuft; Zielrate und Logrenditen erklären deshalb den größeren Teil der Abweichung vom Sharpe-Portfolio.
+- Die mittlere-Standardabweichungs-Grenze minimiert die Standardabweichung zu einer vorgegebenen mittleren Rendite; die alternative Grenze maximiert die Decay Rate der Unterperformance zu einer vorgegebenen Zielwachstumsrate und ist in dem Beispiel konvex.
+- Ein Bewertungsmodell mit Decay-Rate-Investoren könnte das CAPM übertreffen, das Sharpe-Ratio-maximierende Investoren enthält; diese Frage bleibt offen.
+- Zum Ziel von 10 Prozent hat das Decay-Rate-Portfolio der zehn Branchen für jede Horizontlänge T eine niedrigere geschätzte Unterperformance-Wahrscheinlichkeit als das Sharpe-Ratio-maximierende Portfolio.
+- Die Beziehung zwischen möglichen Zielwachstumsraten und den zugehörigen maximalen Decay Rates bildet eine Effizienzgrenze, die an die Stelle der vertrauten Mean-Variance-Grenze tritt.
+- Diese Schätzung der Unterperformance vergleicht die drei konstant rebalancierten Portfolios, indem ihre Logrenditen je Horizont 5000-mal neu gezogen werden.
+- Ziemba 2005 ersetzt in der Downside Symmetric Sharpe Ratio die Gewinne durch das Spiegelbild der Verluste, sodass nur Verluste in die Streuung eingehen und Gewinne sie nicht erhöhen.
+- Die gewöhnliche Sharpe Ratio erhöht die Portfoliostandardabweichung auch durch Gewinne und bestraft damit Anleger, die überwiegend gewinnen und selten verlieren.
+- Mit der gewöhnlichen Sharpe Ratio liegt die Ford Foundation vor Berkshire Hathaway, obwohl das geometrische Mittel der Rendite von Berkshire deutlich höher ist.
+- Nur Berkshire verbessert sich beim Wechsel auf die DSSR; Ford Foundation und die Harvard-Stiftung bleiben leicht besser, weil Berkshire die meisten großen Gewinne und zugleich mehr große monatliche und vierteljährliche Verluste hat als die anderen untersuchten Fonds.
+- Die untersuchten Fonds haben DSSRs um 1,0.
+- Princeton-Newport hat über 1969 bis 1988 eine DSSR von 13,8, einen sehr glatten Vermögenspfad, nur drei Verlustmonate und keine Verlustquartale oder Verlustjahre.
+- Renaissance Medallion hat von Januar 1993 bis April 2005 eine DSSR von 26,4, sehr wenige Verlustmonate oder Verlustquartale, keine Verlustjahre und sehr hohe Mittelrenditen.
+- Berkshire ist auf Full-Kelly-Langfristwachstum ausgerichtet; Monats-, Quartals- und Jahresrenditen sind dort nicht das Ziel.
+- Die Sharpe Ratio des kombinierten Systems verbessert sich, weil die Strategien ihre besten Renditen zu verschiedenen Zeitpunkten liefern.
+- Die Sharpe Ratio gilt im Wesentlichen nur bei quadratischer Präferenz oder Normalverteilung und kann bei schiefen Renditen irreführen, besonders wenn hohe Einzelrenditen mit Capital-Growth-Einsätzen und hoher Vermögensschwankung zusammengehen.
+- Sie wird typischerweise mit arithmetischen Renditen gerechnet, weil Mean-Variance und CAPM statische Einperiodentheorien sind; über die Zeit ist das geometrische Mittel genauer, weil das arithmetische nach oben verzerrt ist.
+- Sharpe Ratios sind mit geometrischen Mitteln fast immer niedriger als mit arithmetischen; die Differenz ist eine Funktion der Renditevolatilität, die Rangfolge der hier verglichenen Fonds bleibt dieselbe.
+- Die symmetrische Downside-Sharpe misst die Downside-Varianz der Verlustmonate von der Benchmark null, nicht vom Mittel, und setzt als Gesamtvarianz das Doppelte dieser Downside-Varianz, sodass die Aufwärtsseite symmetrisch zur Abwärtsseite eingeht und nicht mit den tatsächlichen Gewinnen.
+- Das Maß ist ad hoc, wie alle Performancemaße, und passt zu einem Investor, dessen Nutzen auf dem Negativen der Unnutzen der Verluste beruht; es vermeidet, überlegene Gewinnmonate zu bestrafen.
+- Die gewöhnliche Sharpe Ratio bestimmt die optimale Wachstumsrate im Capital-Growth-Fall.
+- Hodges’ verallgemeinerte Sharpe-Kennzahl nutzt exponentielle Nutzenfunktion mit konstanter absoluter Risikoaversion und allgemeine Renditeverteilungen und fällt bei Normalverteilung mit der gewöhnlichen Sharpe Ratio zusammen; als bessere Nutzenfunktion gilt negative Power mit konstanter relativer Risikoaversion.
+- Goetzmann und andere sowie Spurgin zeigen, dass Manager die Sharpe Ratio erhöhen können, indem sie Calls verkaufen und aus dem Erlös Puts kaufen und so die Portfoliovarianz kappen; das kann bei höherer Sharpe Ratio zu schlechterem Endvermögen führen.
+- Im CAPM liegt das Marktportfolio auf dem effizienten Rand in einem im Allgemeinen eindeutigen Punkt, und die Gerade von diesem Punkt zum Punkt Varianz null und Rendite r ist Tangente. Ihre Steigung ist die Sharpe Ratio (m_0 − r)/s_0.
+- Die maximale stetige Kelly-Wachstumsrate ist bei festem r nur eine Funktion dieser Sharpe Ratio: g∞(f*) = S²/2 + r.
 
 ## Funktionsweise
 
@@ -127,6 +246,24 @@ aktualisiert: 2026-11-05
 - Bei reinen Intraday-Positionen sind die Finanzierungskosten null. Bei einem dollarneutralen Long-Short-Aktienportfolio liegen sie nahe null, auch wenn der Habenzins meist etwas unter dem Betrag des Sollzinses liegt.
 - Bei Futures sind die Finanzierungskosten null, weil es Kontrakte und keine zu finanzierenden Assets sind. Die Margin wird nicht abgezogen, weil das Cash auf dem Konto Zinsen trägt.
 - Bei Kreuzkursen sind sie null, sobald der Rollover in die Rendite eingeht, als log(1 + Zins der Basis) minus log(1 + Zins der Kurswährung) zusätzlich zur Log-Preisänderung.
+- Das Fünfjahresergebnis ist das Produkt der Jahresfaktoren. Bei Manager 1 ist 1,19 mal 0,86 mal 1,27 mal 0,91 mal 1,22 gleich 1,4429. Bei Manager 2 ist 1,25 mal 0,80 mal 0,77 mal 1,44 mal 1,24 gleich 1,3749. Bei Manager 3 ist 1,35 mal 1,15 mal 0,65 mal 1,65 mal 0,80 gleich 1,3320.
+- In der Grafik ist die Rendite die senkrechte und das Risiko die waagerechte Achse. Eine Gerade läuft vom risikofreien Satz auf der senkrechten Achse zum Punkt aus annualisierter Rendite und annualisierter Variabilität des Portfolios. Die Steigung dieser Geraden ist die Sharpe Ratio.
+- Je steiler die Steigung, desto weiter liegt das Portfolio im linken oberen Quadranten aus hoher Rendite und niedrigem Risiko.
+- Im Rendite-Risiko-Diagramm ist die Sharpe Ratio die Steigung der Geraden vom risikofreien Satz durch das Portfolio. Je steiler die Gerade, desto weiter liegt das Portfolio im Quadranten hoher Rendite und niedrigen Risikos.
+- Für den Vergleich aller Portfolios ist derselbe risikofreie Satz zu verwenden. Diese Rendite ist ohne Variabilität erreichbar.
+- M² ist die Rendite eines Portfolios mit derselben Sharpe Ratio, aber beim Risiko der Benchmark: rP plus Sharpe Ratio mal (σM minus σP). Gleichwertig ist (rP minus rF) mal σM geteilt durch σP plus rF.
+- M² trägt den Namen, weil Leah Modigliani (1997) und ihr Großvater Franco Modigliani das Maß vorgeschlagen haben.
+- Die arithmetische M²-Überschussrendite ist M² minus Benchmarkrendite. Bacon bevorzugt die geometrische Form (1 plus M²) geteilt durch (1 plus b) minus 1.
+- Die Differential Return passt die Benchmarkrendite an das Risiko des Portfolios an: rP minus [rF plus (b minus rF) mal σP geteilt durch σM].
+- M²-Überschussrendite und Differential Return desselben Portfolios weichen voneinander ab, weil die Sharpe-Geraden von Portfolio und Benchmark auseinanderlaufen.
+- GH1 von Graham und Harvey (1997) entspricht der Differential Return auf einer Effizienzgrenze aus Benchmark und risikofreiem Satz. Die Variabilität des risikofreien Satzes ist dabei nicht notwendig null.
+- GH2 entspricht M²: steigende Gewichte der tatsächlichen Portfoliorendite werden mit sinkenden Gewichten des risikofreien Satzes kombiniert und beim Risiko der Benchmark gemessen.
+- Sharpe (1966) schlägt eine Reward-to-Variability-Ratio vor, verwandt mit der Steigung der Capital Market Line: (µi minus reiner Zins) geteilt durch σi.
+- Sharpe berechnet die Steigung der Borrowing-Lending-Linie durch das gegebene Portfolio. Eine größere Steigung ist wünschenswerter.
+- Über die Portfolios J und K lässt sich a priori nichts sagen, bevor die Borrowing-Lending-Linien ergänzt sind. Danach dominiert eine Kombination aus dem Portfolio J mit größerer Rendite je Variabilität und risikolosen Anlagen jede Kombination aus K und Anlagen.
+- Die Ratio wird regelmäßig benutzt, um Portfoliorenditen um das Risiko zu bereinigen und diese risikobereinigten Renditen mit Marktdurchschnitten wie S&P 500 und DJIA zu vergleichen.
+- Sharpe- und Treynor-Ratio messen beide die Überschussrendite je Risikoeinheit. Die Sharpe Ratio liefert sie je Einheit Gesamtrisiko, gemessen als Standardabweichung, die Treynor Ratio je Einheit systematischen Risikos.
+- Die einfache Modifikation nimmt an, dass die Upside-Abweichung identisch mit dem Downside-Risiko ist, und liefert damit realistischere Ergebnisse.
 
 ## Voraussetzungen
 
@@ -138,6 +275,19 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Nach dem Markowitz-Tobin-Separationstheorem sollen Anleger das eine Portfolio der Assets mit der höchsten Sharpe Ratio halten. Wer weniger Risiko will, kombiniert es mit einem risikofreien oder risikoarmen Asset. Aggressive Anleger leihen sich Geld und hebeln es.
+- Risikoaverse Anleger haben auf der Kapitalmarktlinie, der Tangente vom risikofreien Satz an die Effizienzgrenze, ein besseres Rendite-Risiko-Verhältnis als auf der Effizienzgrenze selbst.
+- Bei Baltas und Kosowski (2012) waren die Sharpe Ratios der Zwölfmonats-Richtung und der Trendlinien-t-Statistik vor Transaktionskosten praktisch gleich. Nach Kosten lagen Rohstoff- und Festzinskontrakte bei der alternativen Methode vorn.
+- Sharpe Ratio und Maximum Drawdown des AQR Momentum Index und des Russell 1000 sind von 1980 bis 2013 vergleichbar. Die zusätzlichen 0,7 Prozent Transaktionskosten pro Jahr stellen den AQR-Index risikobereinigt schlechter als den Russell 1000.
+- Die Sharpe Ratio des Russell 1000 mit absolutem Momentum ist deutlich höher als die des AQR Momentum Index und die des Russell 1000.
+- Value kombiniert mit Momentum ergibt eine etwas höhere Sharpe Ratio als Value oder Momentum allein.
+- Beim Bewerten von Backtests ist es meist wirksamer, die Sharpe Ratios der Strategien zu testen als die Renditen selbst.
+- Das gilt besonders im systematischen Macro, wenn zusätzliche Faktoren in ein Modell kommen. Dort werden alle Renditen risikobereinigt, weil sie durch Backtests vorhersagbarer sind als im diskretionären Macro.
+- Die Sharpe Ratios nach Strategie zeigen, wohin mehr Risiko gehört. Im Beispiel sind die Rohstoff-Sharpes die attraktivsten, obwohl die Devisenrendite hoch war.
+- Dann wird mehr Risiko in Rohstoffe gelegt und anderswo gesenkt. Halten Performance und Sharpe, ist das die bessere Strategie. Leiden sie, wird in Produkte und Haltedauern gewechselt, in denen es besser läuft.
+- Trader mit Festzins-Hintergrund meiden Festzins nicht. Sie verkleinern die Position stark, bis sie kaum noch auf den Gewinn und Verlust wirkt, und warten, bis Performance und Sharpe sich bessern.
+- Bei größeren Query-Stichproben lassen sich aus den historischen Event-Renditen Sharpe Ratios je Trade rechnen. Sechs Beobachtungen, wie bei der BoE-QE-Query, sind dafür klein.
+- Als Performancemaße eines realistischen Backtests nennt die Zusammenfassung die annualisierte Sharpe Ratio und den Maximum Drawdown.
 
 ## Regeln und Kriterien
 
@@ -155,6 +305,27 @@ aktualisiert: 2026-11-05
 - Der Vergleichsmaßstab einer Long-only-Strategie ist die Information Ratio, nicht die Sharpe Ratio.
 - Hohe Sharpe Ratios mindern Data-Snooping-Bias, sind aber weniger endgültig als ein Walk-Forward-Test.
 - Strategien mit hoher Rendite und niedriger Sharpe Ratio, im Beispiel 30 Prozent bei 0,3, lohnen den Backtest nicht; die hohe Durchschnittsrendite kann ein Zufall sein und wiederholt sich live wahrscheinlich nicht.
+- Sharpe Ratios sollte man mit durchschnittlichen Monatsrenditen und monatlichen Standardabweichungen berechnen, nicht mit annualisierten Größen.
+- Wer bei der Sharpe Ratio die zusammengesetzte Jahreswachstumsrate statt der Durchschnittsrendite verwendet, zählt den Effekt der Volatilität doppelt.
+- Für alle verglichenen Portfolios muss derselbe risikofreie Satz verwendet werden. Er ist die Rendite einer risikolosen Anlage, zum Beispiel Zinsen auf Kasse oder Treasury Bills, und ist ohne Variabilität erreichbar.
+- Zum Vergleich mehrerer Portfolios ist M² der Sharpe Ratio und der Differential Return überlegen, weil die angepasste Benchmarkrendite für alle Portfolios dieselbe bleibt. Die Differential Return verlangt je Portfolio eine eigene risikoangepasste Benchmarkrendite.
+- Anleger sollen hohe Durchschnittsrenditen, niedrigere Varianz oder Standardabweichung, positive Schiefe und niedrigere Kurtosis bevorzugen.
+- Lintner (1965) setzt die Überschussrendite Xi gleich µi minus reiner Zins. Für das Zwei-Asset-Portfolio mit risikolosem zweiten Asset folgt µ gleich reiner Zins plus θ mal σ, mit θ gleich (µ1 minus reiner Zins) geteilt durch σ1. Wer θ maximiert, maximiert µ für gegebenes σ und gegebenen reinen Zins.
+- Das optimale Portfolio nach dem Excess-Return-Kriterium ist der Tangentialpunkt eines Strahls aus dem reinen Zins mit der Effizienzgrenze. Wird Roys Katastrophenniveau D gleich dem reinen Zins gesetzt, wählen Roy und Lintner dasselbe Portfolio.
+- Das Excess-Return-Kriterium ist für Risikoaverse nur universell anwendbar, wenn das Separationstheorem gilt, das unter anderem annimmt, das Portfolio könne zum selben Satz, dem reinen Zins, Kredit aufnehmen und vergeben.
+- Als Faustregel ist eine Sharpe Ratio unter 1 als alleinstehende Strategie ungeeignet.
+- Eine Strategie, die fast jeden Monat Gewinn macht, hat typischerweise eine annualisierte Sharpe Ratio über 2.
+- Eine Strategie, die fast jeden Tag Gewinn macht, hat gewöhnlich eine Sharpe Ratio über 3.
+- Ein Drawdown von mehr als 10 Prozent oder von vier Monaten und länger macht eine hohe Sharpe Ratio unwahrscheinlich.
+- Handelt eine Strategie nur wenige Male im Jahr, wird die Sharpe Ratio kaum hoch sein; sie kann Teil eines Mehrstrategien-Geschäfts sein und scheidet als Hauptgewinnzentrum aus.
+- Die Rechnung, einschließlich Abzug des risikofreien Satzes und Annualisierung, folgt im nächsten Kapitel für eine dollarneutrale und eine Long-only-Strategie in den Beispielen 3.4, 3.6 und 3.7.
+- Bei einem dollarneutralen Portfolio wird der risikofreie Satz in der Sharpe Ratio nicht abgezogen. Das Portfolio finanziert sich selbst, weil der Leerverkaufserlös die Long-Seite bezahlt. Die Finanzierungskosten aus der Spanne zwischen Soll- und Habenzins sind klein und für viele Backtests vernachlässigbar. Der Marginsaldo verdient einen Habenzins nahe dem risikofreien Satz rF. Ist R die Strategierendite ohne den Beitrag dieses Habenzinses, ist die Überschussrendite R + rF − rF = R.
+- Bei einer reinen Long-Strategie, die nur untertägig handelt und über Nacht nichts hält, wird der risikofreie Satz ebenfalls nicht abgezogen, weil keine Finanzierungskosten anfallen.
+- Allgemein wird der risikofreie Satz von der Strategierendite nur abgezogen, wenn die Strategie Finanzierungskosten verursacht.
+- Die meisten Händler annualisieren die Sharpe Ratio, damit Strategien vergleichbar werden.
+- Sind die Monatsrenditen seriell unkorreliert, nach Sharpe 1994, ist die jährliche Standardabweichung das Wurzel-12-Fache der monatlichen. Die annualisierte Sharpe Ratio ist dann das Wurzel-12-Fache der aus Monatsrenditen berechneten Sharpe Ratio. Die durchschnittliche Jahresrendite ist daneben das Zwölffache der durchschnittlichen Monatsrendite.
+- Werden Mittel und Standardabweichung über eine Periode T berechnet und ist NT die Zahl solcher Perioden in einem Jahr, ist die annualisierte Sharpe Ratio die Wurzel aus NT mal die auf T bezogene Sharpe Ratio.
+- Hält die Strategie nur in den NYSE-Stunden von 9:30 bis 16:00 Eastern Time, ist bei Stundenrenditen NT gleich 252 Handelstage mal 6,5 Stunden, also 1.638. Die annualisierte Sharpe Ratio ist die Wurzel aus 1.638 mal die mittlere Stundenrendite geteilt durch die Standardabweichung der Stundenrenditen. Ein verbreiteter Fehler setzt NT gleich 252 mal 24, also 6.048.
 
 ## Risiken und Grenzen
 
@@ -174,6 +345,23 @@ aktualisiert: 2026-11-05
 - Der Ulcer Index ist ein alternatives und möglicherweise überlegenes Risikomaß, das die Größe der Equity-Rücksetzer betrachtet, die von der Sharpe Ratio nicht direkt berücksichtigt werden.
 - Eine Sharpe Ratio von 6 bei einem neuronalen Netz mit etwa 100 Knoten belegt keine Prognosekraft, weil die Parameterzahl proportional zur Knotenzahl ist und jede Reihe so angepasst werden kann.
 - Eine Hochfrequenzstrategie auf den E-mini S&P 500 mit 200 Prozent durchschnittlicher Jahresrendite, Sharpe Ratio 6 und 50 Sekunden mittlerer Haltedauer ist als Backtest skeptisch zu sehen, weil Ordertypen, Ausführung und Mikrostruktur die Leistung bestimmen.
+- Negative Renditen erzeugen negative Sharpe Ratios, die weiterhin Bedeutung haben. Bei negativen Renditen ist mehr Variabilität günstiger als weniger, deshalb sind negative Sharpe Ratios schwer zu lesen, wenn höhere Variabilität stets als unerwünscht gilt.
+- Die Sharpe Ratio wird manchmal als risikobereinigte Rendite bezeichnet; sie ist eine Ratio. Sie ordnet Portfolios, die Größe der relativen Performance bleibt aber schwer zu beurteilen.
+- Sharpe-, Treynor- und Jensen-Maß sind gegen Portfolios mit hohem Risiko verzerrt, weil sie die Ungleichheit von Aufnahme- und Anlagezins und die resultierende Nichtlinearität von Security Market Line und Capital Market Line nicht anerkennen.
+- Ex-post-Renditen nützen für eine heutige Anlage nur, wenn vergangene überdurchschnittliche Fähigkeit etwas über künftige Fähigkeit sagt. Die angeführte Empirie stützt das kaum.
+- Die Autoren betonen return variability statt Risiko, weil die Ergebnisse vergangener Ereignisse heute mit Sicherheit bekannt sind. Die Verwendung der Renditevariabilität als Risiko ist hier ein anderer Risikobegriff.
+- Für operative Entscheidungen muss man annehmen, dass das vergangene Risiko-Rendite-Verhalten von Managern oder Portfolios künftig erhalten bleibt. Manager sollen nicht allein nach der Rendite beurteilt werden, sondern nach der um das Risiko bereinigten Rendite.
+- Anleger schneiden im Durchschnitt gleich gut oder besser ab, wenn sie Wertpapiere zufällig wählen, als mit dem durchschnittlichen Investmentfonds. Die neuere Arbeit verlangt, dass Fonds in riskanteren Papieren höhere Renditen aufweisen.
+- Eine Strategie mit hoher Sharpe Ratio vor Transaktionskosten kann nach Kosten sehr unprofitabel werden.
+- Professionelle Hochfrequenzfirmen schreiben ihre Strategien in C statt in bequemeren Sprachen und stellen Server neben die Börse oder an ein großes Internet-Rückgrat, um Mikrosekunden zu sparen.
+- Sharpe Ratio und Renditen sind verlockend, wirklich hochfrequenter Handel ist für einen unabhängigen Händler am Anfang aber keineswegs leicht. Man kann sich dem Ziel mit wachsender Erfahrung und wachsenden Mitteln nähern.
+- Backtesting ist dabei nur ein kleiner Teil. Die schnelle Ausführung kann einen großen Teil der tatsächlichen Gewinne oder Verluste ausmachen.
+- Hochfrequenzstrategien sind sehr schwer zu backtesten und in der Ausführung stark technikabhängig.
+- Professionelle Firmen schreiben die Strategien in C und stellen die Server neben die Börse oder an ein großes Internet-Rückgrat, um Mikrosekunden Verzögerung zu vermeiden.
+- Die Sharpe Ratio ist verlockend und die Renditen extrem, wirklich hochfrequenter Handel ist für einen unabhängigen Händler am Anfang aber keineswegs leicht.
+- Die Sharpe Ratio ist ein sehr nützliches Performancemaß, hat aber den Nachteil, dass sie auf der Mean-Variance-Theorie beruht und damit im Wesentlichen nur bei quadratischen Präferenzen oder Normalverteilungen gilt.
+- Schiefe Renditen können irreführende Schlüsse erzeugen, besonders bei überlegenen Anlegern mit vielen hohen Renditen.
+- Viele dieser Anleger setzen Capital-Growth-Wetten um; das erzeugt höhere Wachstumsraten und zugleich eine höhere Schwankung des Vermögens.
 
 ## Beispiele
 
@@ -242,12 +430,45 @@ aktualisiert: 2026-11-05
 - Momentum-Länder, Rendite je Risiko: hohes Tritile 0,34, mittleres 0,27, niedriges 0,08, Markt 0,23.
 - Kurs-Gewinn-Länder, Rendite je Risiko: teures Tritile 0,19, mittleres 0,24, billiges 0,33, Markt 0,24.
 - Die Fundamentalindizes haben eine höhere Rendite je Risiko als die kapitalisierungsgewichteten MSCI-Indizes, gezeigt für Welt, Australien, Frankreich, Deutschland, Hongkong, Italien, Japan, UK und USA, 1984 bis 2004.
+- Abbildung 1.1 vergleicht den Dow Jones Credit Suisse Global Macro Hedge Fund Index mit dem S&P 500 von Januar 1995 bis September 2013. Quelle sind Dow Jones, Credit Suisse und Bloomberg.
+- Tabelle 2.2 nennt für 2013 bei Rohstoffen eine Sharpe Ratio von 1,78 kurzfristig, 2,29 mittelfristig und 1,83 langfristig, bei Devisen 1,62, 1,80 und 1,00.
+- Bei risikofreiem Satz 2 Prozent hat Portfolio A 7,9 Prozent Rendite, 5,5 Prozent Risiko und Sharpe Ratio 1,07, Portfolio B 6,9 Prozent, 3,2 Prozent und 1,53, die Benchmark 7,5 Prozent, 4,5 Prozent und 1,22. B ist risikoadjustiert besser als A und die Benchmark.
+- M² beträgt 6,83 Prozent für A und 8,74 Prozent für B. Die arithmetische M²-Überschussrendite ist 6,8 minus 7,5 gleich minus 0,7 Prozent für A und 8,7 minus 7,5 gleich 1,2 Prozent für B.
+- Die Differential Return ist für A etwa minus 0,8 Prozent, aus 7,9 minus [2 plus (7,5 minus 2) mal 5,5 geteilt durch 4,5], und für B etwa 1,0 Prozent.
+- Die Bollinger-Mean-Reversion auf dem ES im Fünf-Minuten-Takt hat ohne Transaktionskosten eine Sharpe Ratio von etwa 3 und nach Abzug von 1 Basispunkt eine von minus 3.
+- Im Buy-and-Hold von IGE vom Schluss des 26. November 2001 bis zum Schluss des 14. November 2007, bei 4 Prozent risikofreiem Satz per annum und 252 Handelstagen, ist die tägliche Überschussrendite die Tagesrendite minus 0,04/252. Die Sharpe Ratio aus Wurzel 252 mal Mittel durch Standardabweichung dieser Überschussrenditen beträgt 0,789317538.
+- Wird gleichzeitig ein gleich großer Dollarbetrag SPY leerverkauft und werden beide Positionen im November 2007 geschlossen, ist die Nettorendite die Differenz der Tagesrenditen von IGE und SPY geteilt durch 2, weil das doppelte Kapital gebunden ist. Die Sharpe Ratio dieser gehegten Strategie beträgt 0,783681.
+- Im GLD-GDX-Paar, Einstieg bei 2 und Ausstieg bei 1 Standardabweichung des Trainings-Spreads, beträgt die annualisierte Sharpe Ratio etwa 2,3 auf dem Trainingsset und etwa 1,5 auf dem Testset. Gerechnet wird die Wurzel aus 252 mal das Mittel der Tages-P&L durch deren Standardabweichung. Die P&L nutzt die Position des Vortags.
+- Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen heben diese Sharpe Ratio auf etwa 2,9 im Training und etwa 2,1 im Test.
+- Transaktionskosten fehlen in dieser Paar-Rechnung. Weil selten gehandelt wird, verändern sie die Sharpe Ratio nicht stark.
+- Die Ein-Tages-Umkehr von Khandani und Lo hat nach den Autoren 2006 ohne Kosten eine Sharpe Ratio von 4,47. Die Nachrechnung auf dem S&P 500 ergibt etwa 0,25 ohne Kosten und etwa −3,19 mit 5 Basispunkten je Einweg-Trade.
+- Dieselbe Strategie mit Positionsupdate zur Eröffnung statt zum Schluss erreicht 4,43 vor Kosten und 0,78 nach Kosten.
+- SPY hat bei 7,231 Prozent mittlerer Jahresüberschussrendite und 16,91 Prozent annualisierter Standardabweichung eine Sharpe Ratio von 0,4275. Mit Kelly-Hebel 2,528 beträgt das gehebelte zusammengesetzte Wachstum 13,14 Prozent.
+- Das Kelly-Portfolio aus OIH, RKH und RTH hat die Sharpe Ratio 0,4751 und eine maximale zusammengesetzte Wachstumsrate von 15,29 Prozent.
+- Über 14,42 Jahre Emerging Markets beträgt die Sharpe Ratio 0,10 für den kapitalisierungsgewichteten EEM, 0,31 für das gleich gewichtete rebalancierte Portfolio und 0,35 für 130/20.
+- Über 4,42 Jahre ab 2005 betragen die Sharpe Ratios 0,18, 0,27 und 0,27.
+- Juli 1999 bis Juni 2009 liegt das Verhältnis Rendite zu Volatilität bei 0,53 für DEO und bei 0,95 für PUI.
+- Für das kombinierte Portfolio 1. Juli 1999 bis 30. Juni 2009 beträgt das Verhältnis Rendite zu Volatilität 1,69, gegen −0,14 für den S&P 500, 0,10 für EAFE, 0,51 für die 30-jährige Anleihe, 0,23 für den AIG-Rohstoffindex und 0,43 für den GS-Rohstoffindex.
+- Die jährlichen Standardabweichungen desselben Vergleichs sind 14,94 Prozent für die kombinierten Strategien, 15,92 Prozent für den S&P 500, 18,08 Prozent für EAFE, 13,59 Prozent für die 30-jährige Anleihe, 17,46 Prozent für den AIG-Index und 25,05 Prozent für den GS-Index.
+- Exhibit 1 zeichnet mit Monatsdaten von Dezember 1985 bis März 2000 die Vermögensstände des Windsor Fund von George Neff, der Ford Foundation, des Tiger Fund von Julian Robertson, des Quantum Fund von George Soros, von Berkshire Hathaway unter Warren Buffett, des S&P-500-Total-Return-Index, der US-Treasuries und der T-Bills; Jahresdaten stehen in Exhibit 2.
+- Exhibit 3 zeigt Mittel, Standardabweichungen und die Sharpe-Ratios nach Sharpe (1966, 1994) dieser sechs Fonds auf Monats-, Quartals- und Jahresbasis, jeweils für arithmetische und geometrische Nettogesamtrenditen, dazu das Harvard-Endowment auf Quartalsbasis, US-Treasuries, T-Bills, die US-Inflation und die Zahl negativer Monate und Quartale.
+- Dezember 1985 bis April 2000, gewöhnliche Sharpe Ratio: Harvard und Ford vorn, dann Tiger, S&P 500 Total Return, Berkshire, Quantum, Windsor und US-Treasuries; Ford und Harvard hatten weniger Wachstum und deutlich weniger Schwankung.
+- Bei Monatsdaten und arithmetischem Mittel ändern sich die Werte von gewöhnlicher zu symmetrischer Downside-Sharpe so: Ford 0,970 auf 0,920, Tiger 0,879 auf 0,865, S&P 500 0,797 auf 0,696, Berkshire 0,773 auf 0,917, Quantum 0,622 auf 0,458, Windsor 0,543 auf 0,495; nur Berkshire steigt.
+- Berkshire verlor in Verlustmonaten im Mittel 5,36 Prozent bei einem Gesamtmittel von +2,15 Prozent; Ford verlor 2,44 Prozent bei einem Gesamtmittel von +1,19 Prozent. Annualisiert liegen Berkshires Monatsverluste über 64 Prozent, die der Ford Foundation unter 27 Prozent.
+- Die Ford Foundation hatte nur ein Verlustjahr, mit −1,96 Prozent; Berkshire hatte zwei, mit −23,1 und −19,9 Prozent. Für eine Downside-Sharpe auf Jahresbasis reichen die Daten nicht.
+- Auf Quartalsbasis schlägt Harvard die Ford Foundation in der gewöhnlichen Sharpe Ratio, Ford ist in der symmetrischen Downside-Kennzahl besser; beide Stiftungen liegen vor Berkshire.
+- Clifford, Kroner und Siegel, Juli 1977 bis März 2000: Sharpe Ratio Berkshire 0,850, Ford 0,765, S&P 500 0,676.
+- Keynes’ Sharpe-Index für den King’s College Chest Fund 1927 bis 1945 beträgt 0,385.
+- Medallion, Januar 1993 bis April 2005, arithmetische Mittel: Sharpe Ratio jährlich 1,68, vierteljährlich 1,09, monatlich 0,76; symmetrische Downside-Sharpe 26,4, 11,6 und 2,20. Die jährliche 26,4 ist die höchste gesehene und liegt über Princeton-Newports 13,8 der Jahre 1969 bis 1988.
+- Die Quartals-Standardabweichung der DSSR ist die Monats-Standardabweichung mal der Wurzel aus 3, die jährliche mal der Wurzel aus 12; geometrische Mittel ändern die Schlussfolgerungen im Wesentlichen nicht.
+- Über 1985 bis 2002 hatten die auf den S&P 500 verkauften Calls und die gekauften Puts im Durchschnitt beide negative Erwartungswerte.
 
 ## Unterschiedliche Quellenpositionen
 
 - Sorgen negative Renditen die Anleger, ist die Sharpe Ratio das falsche Performancemaß, weil sie die gewöhnliche Standardabweichung nutzt und Aufwärtsschwankung bestraft. Die Sortino Ratio teilt die Überschussrendite durch die Standardabweichung nur der negativen Überschussrenditen und bestraft Aufwärtsvolatilität nicht.
 - Für den US-Markt seit 1953 liegt die Sharpe Ratio bei etwa 0,34 und die Sortino Ratio bei 0,46. Die Chance eines absoluten Verlusts gegenüber Cash ist damit kleiner, als die Sharpe Ratio nahelegt.
 - Die rollierenden Fünfjahreswerte für den US-Aktienmarkt zeigen zu verschiedenen Zeiten eine höhere Sortino Ratio als Sharpe Ratio für alle, denen Underperformance gegenüber Cash wichtig ist.
+- Sharpe bevorzugte die Treynor Ratio, weil er den Mehrwert unvollständiger Diversifikation für vorübergehend hielt.
 
 ## Eigene Erkenntnisse
 
@@ -288,5 +509,41 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 419–438 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-023-p419-p438|S. 419–438]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 438–457 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-024-p438-p457|S. 438–457]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 457–476 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-025-p457-p476|S. 457–476]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 96–115 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-006-p096-p115|S. 96–115]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-001-p001-p020|S. 1–20]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-002-p020-p039|S. 20–39]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-003-p039-p058|S. 39–58]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 96–115 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-006-p096-p115|S. 96–115]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 343–362 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-019-p343-p362|S. 343–362]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 58–77 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-004-p058-p077|S. 58–77]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-005-p077-p096|S. 77–96]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 96–115 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-006-p096-p115|S. 96–115]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 400–419 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-022-p400-p419|S. 400–419]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 50–52 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-004-p050-p052|S. 50–52]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 53–72 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-005-p053-p072|S. 53–72]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 117–136 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-009-p117-p136|S. 117–136]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 175–178 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-012-p175-p178|S. 175–178]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 179–198 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-013-p179-p198|S. 179–198]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-037-p685-p704|S. 685–704]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 780–799 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-042-p780-p799|S. 780–799]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
 
 ## Verwandte Themen
+
+- Weitere Rendite-Risiko-Maße sind unter anderem die Omega Ratio, die Kappa-3-Ratio und die Rachev Ratio.
+- Die Reward-to-Variability Ratio verweist im Glossar auf die Sharpe Ratio.
+- Risikobereinigte Rendite ist die um das eingegangene Risiko bereinigte Profitabilität; Beispiele sind die Sharpe Ratio, die Information Ratio und Alpha.
+- Die Information Ratio ist die Differenz zwischen der Rendite eines Assets oder Portfolios und einer gewählten Benchmark, geteilt durch den Tracking Error.

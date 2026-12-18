@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Ankereffekt
@@ -19,6 +19,9 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Der Ankereffekt ist eine Heuristik zur Mengenschätzung: Aus vorläufiger Information wird eine erste Schätzung, der Anker, gebildet, danach wird sie anhand weiterer Information nach oben oder unten angepasst.
+- Anchoring ist die Tendenz, die zuerst gelernte Information überzugewichten.
+- Der Ankereffekt, im Glossar auch Adjustment Effect, bedeutet, sich zu stark auf ein Informationsstück zu stützen und die eigene Sicht bei neuer Information nur teilweise zu aktualisieren.
+- Debbie Galant nennt Anchoring 1995 in Institutional Investor als Theorie der Behavioral Finance: Hat ein Anleger einmal eine Entscheidung über die Aussichten einer Aktie getroffen, beherrscht diese Entscheidung weiter, auch wenn frische Evidenz dagegen spricht.
 
 ## Kernaussagen
 
@@ -76,9 +79,35 @@ aktualisiert: 2026-11-05
 - Anleihemanager laufen Gefahr, sich an den aktuellen niedrigen Renditen zu verankern und zu schließen, die Renditen könnten nicht weiter fallen. Der historische Befund zeigt nicht, dass die aktuelle Rendite so niedrig ist, wie sie nur sein kann.
 - In Japan Mitte der 1990er fielen die JGB-Renditen massiv von bereits niedrigen Niveaus, obwohl eine Short-Position naheliegend schien.
 - Die besten historischen Phasen der Anleihe-Outperformance gegenüber Aktien begannen bei Renditen unter der aktuellen Zehnjahresrendite. Das spricht gegen den Anker, das heutige Niveau sei eine Untergrenze.
+- Anchoring, unzureichende Anpassung und Unterreaktion stehen auf der Liste der systematischen Verhaltensverzerrungen, die Momentum erklären.
+- Anchoring und Bestätigungsfehler können Preise davon abhalten, ihre wahren Werte abzubilden, und ergänzen mit Herdenverhalten und dem Dispositionseffekt ein einheitliches verhaltensbasiertes Bild momentum-erzeugenden Verhaltens.
+- Wegen kognitiver Dissonanz und Anchoring-Bias kann es den nächsten schweren Bärenmarkt bei Anleihen brauchen, bis Anleger die Vorstellung aufgeben, eine große dauerhafte Anleihequote sei das Vorsichtige.
+- Anchoring, Herdenverhalten und der Dispositionseffekt sind die häufigsten Erklärungen für Gewinne aus Momentum und aus Trendfolge, mit den Belegen bei Tversky und Kahneman (1974), Barberis, Shleifer und Vishny (1998), Daniel, Hirshleifer und Subrahmanyam (1998), Hong und Stein (1999) und Frazzini (2006).
+- Beim Anchoring sind Anleger langsam gegenüber neuer Information, und diese Verzerrungen sitzen tief genug, dass Momentum-Gewinne überdauert haben und weiter überdauern können.
+- Anchoring und Konservatismus gegenüber Neuem gehören zu den Gründen, warum Anleger langsam lernen, das Vertraute vorziehen und Dual Momentum oft als Nische statt als Kernstrategie ansehen.
+- Die Langsamkeit, das volle Gewicht der Information anzunehmen, bremst den Preisanpassungsmechanismus und führt zur Preisfortsetzung.
+- Allzu oft treibt der Preis vergleichbarer Übernahmen den Kaufpreis, statt einer strengen Prüfung, wo, wann und wie das Management reale Leistungsgewinne erreichen kann; der gezahlte Preis kann deshalb wenig mit dem erreichbaren Wert zu tun haben.
+- Anchoring Bias heißt, zu früh einen Schätzwert für den endgültigen Wert festzulegen und diesen Schätzwert danach nicht mehr anpassen zu können.
+- Der Ankereffekt trifft alle Trader, ist aber wahrscheinlich am häufigsten bei Einzelaktien-Investoren, die aus der Fundamentalanalyse einen Fair Value ableiten und an der These hängen bleiben.
+- Ein solcher Fair Value kann zum Beispiel Buchwert und Free-Cashflow-Rendite sein. Wer zu stark daran gebunden ist, beurteilt den Trade schwer objektiv.
+- Niemand ist immun. Wer einen Preis im Kopf hat, zu dem das Asset handeln sollte, muss ihn hinterfragen, sonst handelt er mit falscher Sicherheit.
+- Die meisten Anlageformeln projizieren die jüngere Vergangenheit in die Zukunft, so wie viele Generäle den letzten Krieg weiterkämpfen.
+- Eine Formelart projiziert die jüngsten eigenen Erfahrungen in die Zukunft. Viele Anleger gingen in die 1990er Jahre mit falschen und potenziell gefährlichen Lehren aus der lebhaften Marktperformance der 1980er.
+- Zweistellige Zinsen auf US-Staatsanleihen Anfang der 1980er weckten den Appetit auf hohe Nominalrenditen. Als die Zinsen einstellig wurden, blieben viele Anleger auf höhere Renditen fixiert und opferten dafür die Kreditqualität, am Anleihemarkt oder in Aktien.
+- Die gierige Neigung, alles besitzen zu wollen, was zuletzt im Preis gestiegen ist, lockt viele in den Kauf von Spekulationen.
+- Steigt eine Aktie nach dem Kauf, verführt das positive Feedback von Mr. Market dazu, das Papier für mehr wert zu halten als zuvor gedacht, den Verkauf zu unterlassen und das Urteil des Marktes über das eigene zu setzen, manchmal sogar nachzukaufen und sich verschlechternde Geschäftsgrundlagen oder einen sinkenden inneren Wert zu ignorieren.
+- Viele Anleger nutzen routinemäßig 10 Prozent als Allzweck-Diskontsatz, unabhängig von der Art der Anlage. Zehn Prozent ist eine runde, leicht merkbare Zahl, aber nicht immer eine gute Wahl. Klarman nennt die Wahl des Diskontsatzes ein Beispiel dafür, dass Anleger zur Vereinfachung neigen.
+- Private-Market-Value stützt sich auf die Multiples zuletzt beobachteter vergleichbarer Transaktionen. Diese Multiples ändern sich über die Zeit, und die Bewertung kann seit der letzten ähnlichen Transaktion eine andere sein.
+- In der zweiten Hälfte der 1980er verließen sich Anleger auf Private-Market-Values, die nicht mehr die Preise kluger und vorsichtiger Geschäftsleute waren, sondern die Preise, die ein junkbondfinanzierter Käufer zahlen mochte.
+- Im San-Francisco-Beispiel ist die obere Zielzone um 49 Dollar der Ankerpunkt, der Maßstab und der Referenzpunkt des Traders. Die Visualisierung dieses Ziels, erleichtert durch die markierten Ziele auf dem Point-and-Figure-Chart, macht das Niveau zu einer zwingenden Zukunft und stützt das Sitzenbleiben.
+- Die im Chart aufgezeichnete Preishistorie kann zu einem lähmenden Ballast werden, der schwer zu überwinden ist.
+- Anchoring hängt mit dem Bestätigungsfehler zusammen und gibt der zuerst erhaltenen Information größeres Gewicht als späterer Information, die der ersten widerspricht.
 
 ## Funktionsweise
 
+- Tversky und Kahneman zeigten 1974, dass Menschen ihre Sicht an vergangenen Daten verankern und neue Information nur widerwillig einarbeiten.
+- Anchoring erzeugt Trägheit: Anleger unterreagieren auf Nachrichten, Preise bleiben unter dem fairen Wert, und haben sich Trends erst gebildet, bleiben sie eine Zeit stark, während die Preise zum fairen Wert aufholen.
+- Nach Meub und Proeger 2014 gibt es Anchoring auch sozial; soziales Anchoring erhöht den Druck zu Konformität und zur Hinnahme des Status quo.
 
 ## Voraussetzungen
 
@@ -89,6 +118,10 @@ aktualisiert: 2026-11-05
 ## Regeln und Kriterien
 
 - Lässt sich der Ankereffekt nicht entzerren, soll umverankert werden: Menschen verankern an Irrelevantem, deshalb wird Unwichtiges durch Relevantes ersetzt und ein sinnvoller Bewertungsrahmen aufgesetzt.
+- Das beste Gegenmittel ist, die Gegenseite zu suchen und Devil’s Advocate zu spielen. Wer den Euro bei Parität sieht, soll Analysten verstehen, die den Euro für unterbewertet halten.
+- Selbst wenn die eigene Position danach bestehen bleibt, wird das Argument dadurch stärker.
+- Ein Stop-Loss ist auf seine Weise selbst ein Anker. Passende Positionsgröße und historische Volatilität mildern diesen Bias und machen den Stop quantifizierbar.
+- Der Stop soll vor dem Trade feststehen, um Bias zu vermeiden.
 
 ## Risiken und Grenzen
 
@@ -97,6 +130,8 @@ aktualisiert: 2026-11-05
 
 - Im Mississippi-Experiment beträgt die tatsächliche Länge 2348 Meilen; die Schätzungen lagen im Schnitt höher, wenn die Vergleichszahl 5000 Meilen war, als wenn sie 800 Meilen war.
 - Beim Glücksrad zur Frage, welcher Anteil afrikanischer Staaten den Vereinten Nationen angehört, lag der Median bei 25 Prozent, wenn das Rad auf 10 stehen blieb, und bei 45 Prozent, wenn es auf 65 stehen blieb.
+- Tversky und Kahneman 1974 ließen zwei Gruppen den Anteil afrikanischer Länder in den Vereinten Nationen schätzen. Gruppe eins sollte sagen, ob er über oder unter 10 Prozent liegt, Gruppe zwei über oder unter 65 Prozent. Die erste antwortete 25 Prozent, die zweite 45 Prozent.
+- Jesse Livermore wird mit dem Satz zitiert, Verlierer mittelten Verlierer nach, „losers average losers“.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -119,5 +154,18 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 514–533 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-028-p514-p533|S. 514–533]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 533–552 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-029-p533-p552|S. 533–552]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 647–666 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-035-p647-p666|S. 647–666]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 39–58 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-003-p039-p058|S. 39–58]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 191–210 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-011-p191-p210|S. 191–210]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-002-p020-p039|S. 20–39]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 20–39 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-002-p020-p039|S. 20–39]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-008-p134-p153|S. 134–153]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 362–381 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-020-p362-p381|S. 362–381]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 476–495 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-026-p476-p495|S. 476–495]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 183–202 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-013-p183-p202|S. 183–202]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Relative Strength Index
@@ -21,6 +21,9 @@ aktualisiert: 2026-11-05
 - Welles Wilder definierte den RSI als RSI = 100 − 100 / (1 + RS) mit RS = CU / CD; CU ist die Summe der positiven Schlusskursdifferenzen über die Beobachtungsperiode, CD die Summe der negativen Schlusskursdifferenzen, ausgedrückt als positive Zahl.
 - Nach Einsetzen und Vereinfachen ist der RSI der prozentuale Anteil der Summe der Aufwärts-Schlusskursdifferenzen an der Summe aller Schlusskursdifferenzen der Beobachtungsperiode: RSI = 100 · CU / (CU + CD).
 - Wilders ursprünglicher RSI ist RSI = 100 − 100 / (1 + RS), mit RS = Durchschnitt der Closes Up über 14 Tage geteilt durch Durchschnitt der Closes Down über 14 Tage.
+- Der RSI ist nicht mit der vergleichenden Relative Strength zu verwechseln.
+- Der Relative Strength Index ist ein Oszillator von J. Welles Wilder, Jr. Er misst die Stärke eines Handelsvehikels über die Änderungen seiner Schlusskurse und ist ein führender oder gleichlaufender Indikator, nie ein nachlaufender.
+- Der RSI schwankt zwischen 0 und 100. Die Beobachtungsperiode ist die vom Trader gewählte Zahl von Tagen.
 
 ## Kernaussagen
 
@@ -34,6 +37,20 @@ aktualisiert: 2026-11-05
 - Die übliche Interpretation von Indikatoren wie RSI oder Stochastic enthält die Frequenzverzerrungen der Spectral Dilation in ihrer Ausgabe.
 - Das Einfügen des Roofing Filters verändert Nutzung und Interpretation von Standardindikatoren dramatisch und macht sie im Grunde zu neuen Indikatoren.
 - In Abbildung 7.5 verwendet Ehlers für den Standard-RSI einen SuperSmoother als Glättung.
+- Der RSI ist ein Oszillator von J. Welles Wilder aus New Concepts in Technical Trading Systems und misst Stärke oder Schwäche der Schlusskurse.
+- Für Tagescharts wird 14 Tage genutzt, für Wochencharts 14 Wochen; je kürzer die Periode, desto empfindlicher wird der RSI.
+- Der RSI läuft von 0 bis 100; über 70 gilt er als überkauft, unter 30 als überverkauft.
+- Die angegebenen Formeln sind RSI gleich 100 minus 100 geteilt durch 1 plus RS, und RS gleich dem Durchschnitt der Aufwärts-Schlusskurse über x Tage geteilt durch den Durchschnitt der Abwärts-Schlusskurse über x Tage.
+- Auf Bloomberg erzeugt man den RSI mit RSI <GO>.
+- Oszillatoren sind am nützlichsten in nicht trendenden, range-gebundenen Märkten, in denen viele Trendfolge-Strategien nicht funktionieren, und am wertvollsten an den Extremen überkauft und überverkauft.
+- Sie können helfen, das Ende eines Trends zu timen, sind für sich aber nicht so kraftvoll wie Preischart oder Trendanalyse und müssen mit anderen Indikatoren kombiniert werden.
+- Oszillatoren werden unten im Preischart gezeichnet; der Mittelpunkt heißt Nulllinie, auch wenn die Skala von 0 bis 100 läuft und 50 die Nulllinie ist.
+- Kreuzen Oszillatoren nach diesem Text den Mittelpunkt von oben, erzeugen sie ein Kaufsignal; kreuzen sie von unterhalb der Mittellinie, erzeugen sie ein Verkaufssignal.
+- Gegenüber dem Rate of Change ist der RSI glatter, zwischen 0 und 100 begrenzt und besser geeignet, das Momentum verschiedener Titel zu vergleichen.
+- Die Standardbänder für überkauft und überverkauft eines 14-Tage-RSI liegen bei 70 und 30.
+- Der RSI wird volatiler, je kürzer die Zeitspanne wird. Ein 9-Tage-RSI hat eine volatile Handelsspanne. Ein 45-Wochen-RSI ist ein relativ glattes und gleichmäßiges Band.
+- Comparative Relative Strength darf nie mit dem Relative Strength Indicator verwechselt werden.
+- Relative Stärke im vergleichenden Sinn misst die Beziehung zwischen zwei Wertpapieren und ist nicht der RSI.
 
 ## Funktionsweise
 
@@ -55,6 +72,11 @@ aktualisiert: 2026-11-05
 - Der SwamiCharts RSI berechnet mehrere RSIs über Lookbacks von 5 bis 48 und stellt sie als Heatmap dar; der Bereich schließt laut Code die Hälfte der kürzesten interessierenden Periode ein.
 - Der SwamiCharts RSI wird auf der Ausgabe des Roofing-Filters statt auf den Schlusskursen berechnet, um spektrale Dilatation zu beseitigen, und anschließend mit einem 10-Bar-SuperSmoother geglättet und auf 0 bis 1 begrenzt.
 - ClosesUp summiert über den Lookback die positiven, ClosesDn die negativen Änderungen des gefilterten Werts; das Verhältnis ist ClosesUp / (ClosesUp + ClosesDn).
+- Erreicht der RSI einen Gipfel und dreht nach unten, identifiziert er ein Hoch; fällt er und dreht dann nach oben, identifiziert er einen Boden.
+- Das Muster der RSI-Gipfel und -Täler ändert sich nicht mit der Breite des Zeitfensters. Die Signale werden bei kürzerem RSI sichtbarer, etwa 7 oder 9 Tage.
+- Der RSI nutzt ausschließlich Schlusskurse und ist weniger verrauscht als der Stochastic.
+- Der Schluss ist der wichtigste Konsens des Tages, weil die Abrechnung der Konten davon abhängt. In den Futures wird am Ende jedes Handelstags Geld von Verlierern zu Gewinnern gebucht. Der RSI zeigt, ob Bullen oder Bären zur Abrechnungszeit stärker sind.
+- Überkaufte und überverkaufte RSI-Niveaus unterscheiden sich von Markt zu Markt und sogar von Jahr zu Jahr im selben Markt. Es gibt keine magischen Stände für alle Hochs und Tiefs. Dieselben Stände bedeuten zu verschiedenen Marktzeiten Verschiedenes, wie dieselbe Temperatur im Sommer und im Winter.
 
 ## Voraussetzungen
 
@@ -72,6 +94,13 @@ aktualisiert: 2026-11-05
 - Im SwamiCharts RSI erscheinen kurzfristige Abschwünge im Kontext von Vorsicht gegenüber Aufwärtstrends; dreht der Markt nach unten, dehnen sich die kurzfristigen roten Bereiche in den längerfristigen Abwärtsmarkt aus.
 - Die Antizipationsregel, long unter der unteren und short über der oberen Schwelle, gilt auch für den Zwei-Pol-RSI.
 - Im Vergleich in Abbildung 16.4 sagen SwamiCharts RSI und SwamiCharts Stochastic im Wesentlichen dasselbe über den Markt; beim Vergleich der Standardversionen ist diese Übereinstimmung kaum zu erkennen.
+- Der RSI lässt sich über die Abfolge von Gipfeln und Tälern deuten.
+- Zur Deutung dienen Trendlinien und Preismuster, gleitende Durchschnitte, Failure Swings sowie die Overbought-Oversold-Analyse.
+- Der Chande Momentum Oscillator erreicht Überkauft- und Überverkauft-Extreme häufiger als der RSI und eignet sich deshalb besser für diese Extremzonen-Analyse.
+- Ein Overbought-Oversold-Oszillator wie Wilders RSI kann für den Handel mit engen Stops genutzt werden. Erst ein klares preisbasiertes Trendsignal, dann eine leichte Gegenbewegung, deren Oszillator ein wahrscheinliches Extrem zeigt, dann der Einstieg in Richtung des vorherigen Trends, wenn der Markt die Wiederaufnahme signalisiert, zum Beispiel die Rückkehr zum Hoch vor dem Extremsignal.
+- Dieser Ablauf kann ein hoch zuverlässiges Signal mit sehr kleinem Stop am Extrem der Gegenbewegung erzeugen. Das Risiko ist klein, das mögliche Verhältnis von Gewinn zu Risiko sehr hoch. Es ist ein Retracement-Setup und nach der Meinung des Autors der beste Gebrauch von Oszillatoren.
+- Steigt der ADX, funktionieren Overbought- und Oversold-Oszillatoren nicht. Sie funktionieren nur, wenn der ADX fällt.
+- Unter den besten Einstiegen steht ein Oszillator, der ein Extrem gegen den Haupttrend anzeigt und dem eine klare Wiederaufnahme des Trends folgt.
 
 ## Regeln und Kriterien
 
@@ -81,6 +110,15 @@ aktualisiert: 2026-11-05
 - Ist die Beobachtungsperiode der halbe dominante Zyklus, entspricht bei einer reinen Sinuswelle die Summe der Aufwärtsschlüsse vom Tal bis zum Gipfel genau der Gesamtsumme, sodass der RSI 100 beträgt; in der folgenden Halbperiode gibt es keine Aufwärtsschlüsse und der RSI ist null.
 - Der adaptive RSI hat Referenzlinien bei 30 und 70 Prozent; sie lassen sich leicht auf 20/80 Prozent oder andere passende Werte ändern.
 - Der RSI ist über die halbe Periode des gemessenen dominanten Zyklus optimiert, um volle Ausschläge ohne Übersättigung zu erreichen.
+- Referenzlinien schneiden die höchsten Gipfel und tiefsten Täler des RSI. Sie werden oft bei 30 Prozent und 70 Prozent gezogen. Manche Trader nutzen 40 Prozent und 80 Prozent in Bullenmärkten oder 20 Prozent und 60 Prozent in Bärenmärkten.
+- Nach der 5-Prozent-Regel wird jede Linie so gelegt, dass der RSI in den letzten 4 bis 6 Monaten weniger als 5 Prozent seiner Zeit jenseits der Linie verbracht hat. Die Linien werden alle drei Monate angepasst.
+- Der RSI gibt drei Signalarten, in der Rangfolge: Divergenzen, Chartmuster und das Niveau des RSI.
+- Der RSI bricht Unterstützung oder Widerstand oft einige Tage vor den Preisen und deutet damit Trendwechsel an. RSI-Trendlinien brechen gewöhnlich ein oder zwei Tage vor der Preis-Trendwende.
+- Bricht der RSI über seine Abwärtstrendlinie, liegt eine Kauforder über dem letzten Kursgipfel, um den Aufwärtsausbruch zu fangen. Bricht er unter seine Aufwärtstrendlinie, liegt eine Short-Order unter dem letzten Kurstief.
+- Steigt der RSI über die obere Referenzlinie, sind die Bullen stark, der Markt aber überkauft und in der Verkaufszone. Fällt er unter die untere Referenzlinie, sind die Bären stark, der Markt aber überverkauft und in der Kaufzone.
+- Gekauft wird, wenn der RSI unter seine untere Referenzlinie fällt und dann wieder darüber steigt. Geshortet wird, wenn er über seine obere Referenzlinie steigt und dann darunter kreuzt.
+- Signale des täglichen RSI werden mit dem Wochentrend gefiltert: gekauft wird nur bei Aufwärtstrend der Woche, geshortet nur bei Abwärtstrend der Woche.
+- RSI-Signale erscheinen früher als die des Stochastic. Beide arbeiten gut in Trading Ranges und geben verfrühte, gefährliche Signale, sobald die Preise zu trenden beginnen. Schutzstops sind nötig, weil der letzte Trade einer Range beim neuen Trend leicht einen Verlust erzeugt.
 
 ## Risiken und Grenzen
 
@@ -102,10 +140,12 @@ aktualisiert: 2026-11-05
 - Dieselbe Serie mit 8 Tagen roher Lookback-Periode machte die Momentumumkehren an Hochs und Tiefs tendenziell in den Overbought- und Oversold-Zonen und auf oder innerhalb von ein oder zwei Bars zum Preishoch oder -tief.
 - Mit 13 Tagen roher Lookback-Periode war der DTosc unter den drei geprüften Einstellungen die beste für diese Daten.
 - Auf Dollar General (DG) über etwa ein Jahr erreicht der adaptive RSI 0 oder 1 nur, wenn die Preise einen zyklischen Schwung über die halbe dominante Zyklusperiode hatten. Das geschieht relativ selten und zeigt, dass der Indikator richtig abgestimmt ist (Abbildung 11.1).
+- Von zwei RSIs im selben Chart ist der volatilere im mittleren Panel der wahrscheinlichere 6-Tage-RSI, weil die kürzere Zeitspanne den Indikator volatiler macht.
 
 ## Unterschiedliche Quellenpositionen
 
 - Im direkten Vergleich der adaptiven Indikatoren zeigen RSI, Stochastic und CCI im groben Sinn ziemlich dasselbe; ohne Indikator-Transformationen gibt es keinen zwingenden Grund, einen dem anderen vorzuziehen.
+- Oszillatoren wie RSI, Stochastik und Williams %R sind dafür gebaut, Tops und Böden zu suchen. Der Autor hält das für ein Spiel für Narren. Es gibt keinen Beleg, dass Einstiege auf Oszillatoren viel zuverlässiger sind als der Zufall, und meist keinen Beleg, dass der Markt die Annahmen der Oszillatoren erfüllt.
 
 ## Eigene Erkenntnisse
 
@@ -122,5 +162,11 @@ aktualisiert: 2026-11-05
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 197–216 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-015-p197-p216|S. 197–216]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 96–115 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-006-p096-p115|S. 96–115]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
+- The New Trading For a Living.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-008-p134-p153|S. 134–153]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 
 ## Verwandte Themen
