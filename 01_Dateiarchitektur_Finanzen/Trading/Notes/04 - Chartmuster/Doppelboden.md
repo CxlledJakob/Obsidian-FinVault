@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Doppelboden
@@ -27,6 +27,11 @@ aktualisiert: 2026-12-17
 - Abzugrenzen ist der Pullback, bei dem die Bewegung das vorherige Tief nicht erreicht, und die Falle, bei der sie es um bis zu 20 Prozent überschreitet, bevor sie dreht.
 - Doppeltop oder Doppelboden ist eines der vier Endmuster einer Bewegung, neben Klimax, Pullback und Bullen- oder Bärenfalle.
 - Erscheint ein solches Endmuster zusammen mit dem Bruch der Trendlinie der Korrektur, ergibt das einen späteren Einstieg mit stärkerer Bestätigung einer Umkehr der Bewegung.
+- Ein Doppelboden liegt vor, wenn ein Markt zwei markante Böden um dasselbe Preisniveau zeigt. Vollendet ist er, wenn die Preise den mittleren Gipfel überschreiten.
+- Der Rohstoffboden 2001 war ein erfolgreicher Retest des Bodens von 1999 und bildete ein bullisches Doppelboden-Umkehrmuster. Vollendet wurde es, als der CRB-Index gegen Ende 2002 sein Hoch von 2000 überschritt.
+- Je länger ein Chartmuster in der Bildung ist, desto bedeutsamer wird es.
+- Ein Doppelboden liegt vor, wenn nach einem ausgedehnten Kursrückgang zwei deutliche Böden sichtbar sind. Das Muster ist abgeschlossen und ein neuer Aufwärtstrend hat begonnen, wenn die Linie über das Hoch zwischen den zwei Böden steigt.
+- Das Verhältnis Basiskonsum zu S&P 500 vollendete Ende 2007 ein bullisches Doppelboden-Umkehrmuster. Es bildete 2006 und im Sommer 2007 zwei Böden und überschritt das dazwischenliegende Hoch von Mitte 2006.
 
 ## Funktionsweise
 

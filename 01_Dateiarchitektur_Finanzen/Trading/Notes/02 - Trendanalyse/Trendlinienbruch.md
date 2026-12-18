@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendlinienbruch
@@ -106,6 +106,32 @@ aktualisiert: 2026-12-17
 - An diesem Punkt folgt eines der Endmuster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
 - Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt die Umkehr.
 - Beim Handel mit dem Trend ist keine bedeutsame Trendlinie gebrochen, und gebrochene kleinere führen zu seitlichen Korrekturen.
+- Der Dollar-Index brach im April 2002 die Trendlinie unter den Tiefs von Januar und September 2001 und vollendete damit das Schulter-Kopf-Schulter-Top. Das begann den großen Dollarrückgang.
+- Im Dezember 2002 brach der Dollar eine steigende Sieben-Jahres-Trendlinie. Das war ein ernster Bruch und der Start eines großen Rückgangs der US-Währung.
+- Der S&P 500 fiel 2002 unter die steigende Unterstützungslinie seines 20-jährigen säkularen Aufwärtstrends und beendete ihn.
+- Gold brach zu Beginn 2003 eine fallende 15-Jahres-Trendlinie zurück bis 1987 nach oben, gleichzeitig mit dem Bruch der 20-jährigen Aktien-Unterstützung.
+- Das Dow-Gold-Verhältnis brach innerhalb von zwei Jahren nach 2000 eine zwei Jahrzehnte steigende Trendlinie auf logarithmischer Skala. Der Bruch signalisierte den Führungswechsel zugunsten von Gold.
+- Der S&P 500 brach im zweiten Quartal 2003 eine Trendlinie über die Hochs der vorigen neun Monate nach oben und bestätigte den neuen Bullenmarkt bis 2007.
+- Je länger eine Trendlinie in Kraft ist, desto wichtiger wird sie. Das gilt für die Sieben-Jahres-Linie des Dollars unter den Reaktionstiefs von 1995 bis 2001.
+- Eine Trendlinie wird unter Reaktionstiefs gezogen. Ein Bruch nach unten führt gewöhnlich zu tieferen Preisen.
+- Im Januar 2008 fiel der S&P 500 unter das Tief vom November 2007 und verletzte die Linie unter den Tiefs von August und November. Danach bestand wenig Zweifel, dass ein Bärenmarkt begann.
+- Auf dem Monatschart signalisierte der Bruch der Abwärtstrendlinie 2003, dass der große Trend nach oben gedreht hatte. Der Bruch der Aufwärtstrendlinie Ende 2007 signalisierte die Abwärtswende. Dass sie auf dem Niveau des Gipfels von 2000 stattfand, machte sie glaubwürdiger und gefährlicher.
+- Die Aufwärtswende des Anleihe-Aktien-Verhältnisses 2000 wurde deutlicher, als die Ratio eine Abwärtstrendlinie über den Hochs von 1995 und 1998 brach.
+- Die Abwärtswende 2003 wurde durch den Bruch der steigenden Linie unter den Tiefs von 2000 und 2002 bestätigt. Der Bruch in der zweiten Hälfte 2003 lag deutlich nach dem Frühjahrsgipfel, die Chartbelege für den Gipfel lagen früher.
+- Die Aufwärtswende der Ratio 2007 zeigte sich am Bruch der Abwärtstrendlinie zurück zum Gipfel 2004. Die meisten Wendungen von Ratio-Linien sind mit Trendlinien oder gleitenden Durchschnitten leicht zu sehen.
+- Einfache Trendlinienanalyse reicht gewöhnlich, um wichtige Wendungen von Relative-Stärke-Ratios zu erkennen. Intermarket-Arbeit und klassische Charttechnik gehören zusammen.
+- Die steigende Trendlinie unter den Housing-Tiefs von 2003, 2004 und 2005 wurde dreimal berührt, zuletzt im Oktober 2005, und brach im zweiten Quartal 2006. Einfache Trendlinienanalyse machte die große Abwärtsumkehr damals klar.
+- Je länger eine Trendlinie gilt und je öfter sie berührt wurde, desto wichtiger wird sie, und desto wichtiger wird ihr Bruch.
+- Ein zweites Signal nach dem Linienbruch war der Fall 2006 unter das vorherige Tief vom Oktober 2005. Das vollendete das Top.
+- Die wichtigsten Trendumkehren sind meist offensichtlich. Es braucht keine aufwendigen Indikatoren, aber den Blick auf den Chart. Grundlegende Charttechnik und das Zeichnen einer Trendlinie reichen gewöhnlich.
+- Im April 2009 brach das Verhältnis aus Consumer Discretionary und Consumer Staples eine Abwärtstrendlinie entlang der Hochs von 2007 bis 2008. Der Bruch ließ wenig Zweifel, dass bei den zyklischen Konsumwerten und am Aktienmarkt eine große Wende zum Besseren stattgefunden hatte.
+- Im April 2011 begann die relative Performance der Energieaktien einer fallenden Trendlinie zu folgen, während Gesundheit, Basiskonsum und Versorger relativ nach oben drehten. Diese Drehung warnte früh vor der Schwäche, in der der S&P 500 bis Oktober 19 Prozent verlor.
+- Die Nackenlinie eines Schulter-Kopf-Schulter-Tops ist eine Trendlinie unter den beiden dazwischenliegenden Tiefs. Das Muster ist vollendet, wenn die Preise unter diese Linie fallen.
+- 2002 brach das CRB/Treasury-Verhältnis eine fallende Trendlinie, die zwei Jahrzehnte in Kraft war. Der Bruch zeigte, dass sich die Beziehung der beiden Märkte änderte. Bis 2008 begünstigte das steigende Verhältnis Rohstoffe gegenüber Anleihen.
+- Das Verhältnis S&P 500 zum Treasury-Kurs müsste die obere von zwei seit 2000 fallenden parallelen Trendlinien durchbrechen, um eine große Rückverschiebung zu Aktien zu signalisieren. Anfang 2009 prallte es von der unteren Linie ab.
+- Der Dollarindex stieg 2008 über die fallende Trendlinie, die den scharfen Abwärtstrend seit dem Hoch 2002 definiert hatte, und läuft seither seitwärts zwischen dem Tief von 2008 und dem Hoch von 2009.
+- Das Verhältnis S&P 500 zum CRB-Index stieg gegen Ende des ersten Quartals 2012 über eine fallende Trendlinie, die bis 1999 zurückreicht, und erreichte den höchsten Stand seit fast fünf Jahren. Das steigende Verhältnis zeigt, dass der jahrzehntelange Trend zugunsten der Rohstoffe der Aktienführung weicht.
+- Ein Anstieg des Dollarindex über die obere Trendlinie der Hochs von 2009 und 2010 würde den Dollartrend nach oben drehen.
 
 ## Funktionsweise
 
@@ -180,6 +206,9 @@ aktualisiert: 2026-12-17
 - Vom Aprilhoch im Sojaöl war der Abschwung zu steil für Kanäle. Gezeichnet wurde eine einfache Abwärtstrendlinie.
 - Der Hochvolumenbruch unter Unterstützungslinie G zeigte, dass die Verkaufskraft die Kaufkraft überwunden hatte.
 - Im Beispiel endet die Korrektur in der Handelszone am vorherigen Pivot mit einem Fallenmuster, und eine bullische Kerze bricht die Trendlinie dieser Korrektur.
+- Das Verhältnis aus dem Preis der zehnjährigen Treasury Note und dem S&P 500 drehte Mitte 2011 scharf nach oben und brach dabei eine Zweijahrestrendlinie. Der Bruch begünstigte Anleihen gegenüber Aktien. Im Oktober 2011 gipfelte das Verhältnis und fiel danach unter sein Oktobertief.
+- Beim S&P 500 2011 war das Schulter-Kopf-Schulter-Top vollendet, als die Preise im August unter die Nackenlinie fielen.
+- Eine fallende Trendlinie der Rohstoffpreise ab Frühjahr 2011 half zu einem starken Jahr für Treasuries. Die Zehnjahresrendite fiel im zweiten Quartal 2011 entlang einer fallenden Trendlinie, sechs Monate bevor die Aktien nachgaben.
 
 ## Unterschiedliche Quellenpositionen
 

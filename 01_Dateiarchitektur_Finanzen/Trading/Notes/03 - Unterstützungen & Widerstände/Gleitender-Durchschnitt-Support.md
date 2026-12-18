@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Gleitender-Durchschnitt-Support
@@ -33,6 +33,14 @@ aktualisiert: 2026-12-14
 - Die Mitte einer hohen Wide-Range-Bar dient tendenziell als kurzfristige Unterstützung.
 - Ein Rücklauf zur Value Zone im Aufwärtstrend ist eine Gelegenheit, die Long-Position aufzustocken.
 - Der Stop liegt mindestens eine ATR vom Einstieg entfernt, außerhalb des normalen Rauschens um den Durchschnitt.
+- Der 200-Tage-Durchschnitt ist die Linie, die große Aufwärtstrends von großen Abwärtstrends trennt. Ein deutlicher Fall unter diese langfristige Unterstützung warnt, dass ein großer Rückgang begonnen hat.
+- Der S&P 500 fiel in der zweiten Jahreshälfte 2000 tief unter seinen 200-Tage-Durchschnitt. Dass der Durchschnitt selbst im vierten Quartal 2000 nach unten drehte, bestätigte, dass ein großer Bärenmarkt begonnen hatte.
+- Eine Abwärtsdrehung des 200-Tage-Durchschnitts warnt gewöhnlich vor einem ernsthafteren Marktrückgang.
+- Der CRB-Index stieg im April 2002 über seinen 200-Tage-Durchschnitt, gerade als der Dollar brach. Für Chartisten war das das Zeichen, dass der Rohstofftrend nach oben drehte.
+- Der 200-Tage-Durchschnitt ist der Durchschnitt der Schlusskurse der letzten 200 Tage und die Grenzlinie zwischen großen Aufwärts- und Abwärtstrends. Eine Aktie, die unter diese langfristige Unterstützung fällt, gilt als in einem großen Abwärtstrend.
+- Alle US-Aktienindizes fielen im vierten Quartal 2007 unter ihre 200-Tage-Linien. Die meisten Aktien an der New York Stock Exchange hatten diese Unterstützung schon deutlich früher verloren.
+- Der Anteil der NYSE-Aktien über dieser Unterstützung fiel im August 2007 unter 40 Prozent und stellte die meisten Titel in Abwärtstrends. Werte über 80 Prozent, wie in der ersten Hälfte 2007, warnen vor einer gefährlichen Überdehnung.
+- Im Oktober 2007 machte der NYSE-Index ein neues Hoch, während nur zwei Drittel der Aktien noch über der langfristigen Unterstützung und damit in Aufwärtstrends waren.
 
 ## Funktionsweise
 

@@ -219,6 +219,23 @@ aktualisiert: 2026-12-18
 - Der Unterschied liegt darin, was der Orderflow tat.
 - Kann das aktuelle Können den Unterschied nicht erklären, bleibt die Bibliothek für später, wenn das Lesen des Orderflows besser ist.
 - Jitender Yadav nimmt in die Abendszenarien die eigene Reaktion auf ein Breakout-Failure und den Plan bei einem Short Squeeze auf, unabhängig von der tatsächlichen Wahrscheinlichkeit.
+- Ein Aufwärtsausbruch liegt vor, wenn der Preis über ein vorheriges Hoch steigt. Je weiter dieses Hoch zeitlich zurückliegt, desto bedeutsamer ist der Ausbruch.
+- Ein Fünfjahreshoch gilt in jedem Markt als großes Ereignis. Gold stieg gegen Ende 2002 über sein Hoch von 1999 nahe 320 Dollar und signalisierte damit den Beginn eines großen Bullenmarkts.
+- Der Doppelboden der Rohstoffe war vollendet, als der CRB-Index gegen Ende 2002 sein Hoch aus dem Jahr 2000 überschritt.
+- Der CRB-Index stieg im April 2002 über seinen 200-Tage-Durchschnitt, während der Dollar brach. Das Zusammentreffen gab der Rohstoffwende mehr Glaubwürdigkeit.
+- Der Dollar-Index fiel im April 2002 unter die Trendlinie unter den Tiefs von Januar und September 2001 und vollendete damit das Top.
+- Gold stieg zu Beginn 2003 über eine 15-Jahres-Trendlinie zurück bis 1987. Das zeigte, dass die Rally mehr war als eine Gegenbewegung im langfristigen Abwärtstrend.
+- Der S&P 500 stieg im zweiten Quartal 2003 über eine Trendlinie über die Hochs der vorigen neun Monate und bestätigte einen neuen Bullenmarkt bis 2007.
+- 2002 brach das Verhältnis aus CRB-Index und Treasury-Kurs eine fallende Trendlinie, die zwei Jahrzehnte gehalten hatte. Zwischen 2002 und 2008 begünstigte das steigende Verhältnis Rohstoffe gegenüber Anleihen.
+- Die 30-jährige Treasury-Rendite brach 1951 nach oben aus der seit 1942 flachen Phase. Die Aktien drehten im selben Jahr, und der Dow Industrials brach aus einer 20-jährigen Bodenbildung aus.
+- Das seit 2000 fallende Verhältnis aus S&P 500 und Treasury-Kurs müsste die obere von zwei fallenden parallelen Trendlinien durchbrechen, um eine große Rückverschiebung zu Aktien zu signalisieren. Anfang 2009 prallte es von der unteren Linie ab.
+- Der Nasdaq Composite stieg im ersten Quartal 2012 über sein Hoch von 2007 auf den höchsten Stand seit zwölf Jahren. Das ist technisch ein sehr bullischer Ausbruch und legt nahe, dass der säkulare Bärenmarkt im Nasdaq beendet ist. Ein säkularer Bärenmarkt ist ein großer langfristiger Trend, der ein Jahrzehnt oder länger dauern kann.
+- Der Regional Banking SPDR KRE testete im ersten Quartal 2012 sein Hoch von 2010, eine wichtige Chartbarriere. Ein Anstieg über dieses Hoch wäre ein sehr starkes Zeichen für Bankaktien und den übrigen Aktienmarkt.
+- Die Home Construction iShares ITB mussten ihr Hoch von 2010 überschreiten, um die seit 2009 laufende Bodenbildung in einen neuen Aufwärtstrend zu drehen. Sie taten das im Juni 2012 und erreichten bis August den höchsten Stand seit 2008.
+- Der Dollarindex stieg 2008 über die fallende Trendlinie des vorherigen Abwärtstrends. Für einen höheren Dollartrend müsste der Kurs zusätzlich über die obere Trendlinie der Hochs von 2009 und 2010 steigen.
+- Das Verhältnis S&P 500 zum CRB-Index stieg gegen Ende des ersten Quartals 2012 über eine fallende Trendlinie, die bis 1999 zurückreicht.
+- Ein Überschreiten des Hochs von 2007 im Verhältnis Nasdaq zu Treasury-Kurs wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist und ein neues Jahrzehnt für Aktien begonnen haben kann.
+- Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus.
 
 ## Funktionsweise
 

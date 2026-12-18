@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Rezessionsrisiko
@@ -58,6 +58,32 @@ aktualisiert: 2026-12-13
 - Eine sehr große Zinsdeckung ist für sich keine vollständige Garantie. Ein operativer Verlust beseitigt die Sicherheitsmarge, so hoch sie gewesen sein mag. Inhärente Stabilität ist eine wesentliche Anforderung.
 - In der Rezession 1937 bis 1938 kamen praktisch alle Seniorpapiere, die Ende 1936 den strengen Anforderungen genügt hätten, ohne ernsthaften Marktschaden durch. Anleihen, die trotz unzureichender Gesamtertragsdeckung hoch notiert hatten, besonders viele Eisenbahnemissionen, erlitten einen enormen Wertschwund.
 - Die Baltimore and Ohio Railroad First 4s, fällig 1948, notierten 1936 bei 109,5, obwohl die Marge über den gesamten Zinslasten längst viel zu klein gewesen war, und 1938 bei 34,25.
+- Die Große Rezession nach dem Immobilienkollaps begann im Dezember 2007, drei Monate nach dem Aktienhoch.
+- Sie endete im Juni 2009, drei Monate nach dem Aktientief.
+- Sie war der längste und tiefste Wirtschaftsabschwung seit der Großen Depression der 1930er Jahre.
+- Der Finanzkollaps 2007 bis 2008 wurde zu einem guten Teil vom schlimmsten Immobilienkollaps seit der Großen Depression verursacht.
+- Aktien gipfeln und tiefen gewöhnlich vor der Wirtschaft.
+- Wichtige Aktienhochs führen gewöhnlich zu wirtschaftlicher Schwäche oder Rezessionen.
+- Steigende Ölpreise haben zu jeder US-Rezession der letzten 40 Jahre beigetragen.
+- Steigende Ölpreise zwingen die Fed gewöhnlich zu Zinserhöhungen, die den Aktienmarkt schwächen und die Wirtschaft bremsen.
+- Der Konjunkturzyklus nach 2000, besonders nach dem Immobilienkollaps 2007, war kein typischer Nachkriegszyklus.
+- Traditionelle fiskalische und geldpolitische Maßnahmen wirkten diesmal schlechter, weil deflationäre Drücke sie überlagerten.
+- Der Immobilienkollaps 2007 löste den schwersten Finanzkollaps seit der Großen Depression aus.
+- Die Rezessionen 1970, 1974, 1980, 1982 und 1990 waren alle von inversen Zinskurven vorausgegangen.
+- Der Gefahrenpunkt für Wirtschaft und Aktienmarkt liegt dort, wo die Kurzfristzinsen über die Langfristzinsen steigen.
+- Offiziell invers ist die Kurve, wenn der Zweijahressatz den Zehnjahressatz übersteigt.
+- In einem deflationären Abschwung wirken Zinssenkungen der Fed deutlich schwächer als in einem gewöhnlichen Abschwung.
+- Seit dem Zweiten Weltkrieg gab es elf Rezessionen von im Schnitt elf Monaten. Die Große Rezession von Dezember 2007 bis Juni 2009 dauerte 18 Monate und war die längste seit der Großen Depression.
+- Die letzten fünf Rezessionen kosteten die Aktien im Schnitt etwas mehr als ein Drittel ihres Werts. In der Großen Rezession verloren sie die Hälfte.
+- Der Aktienmarkt dreht gewöhnlich vor dem Beginn einer Rezession nach unten und vor ihrem Ende nach oben.
+- Bärenmärkte sind gewöhnlich mit der Erwartung einer Verlangsamung verbunden. Bleibt eine Rezession aus, hilft das Timing der Aktienabschwünge.
+- Die Rezessionen 1970 und 1974 lagen vier Jahre auseinander. 1978 blieb aus, 1980 kam zwei Jahre zu spät, 1982 lag acht Jahre nach 1974, und 1990 lag acht Jahre nach 1982. Nach 1990 dauerte die Expansion etwas über zehn Jahre, länger als der Rekord der 1960er.
+- Geplante Abschwünge 1986 und 1994 blieben aus, die Aktien fielen 1987 und 1994. 1998 blieb eine Rezession aus, die Aktien schwächten sich in der zweiten Jahreshälfte. Die nächsten Rezessionen begannen 2001, ein Jahr zu früh, und 2007, ein Jahr zu spät.
+- Der Gipfelprozess von Anleihen, Aktien und Rohstoffen warnt vor der Wahrscheinlichkeit einer Rezession. Das traf 2000 und 2007 zu.
+- Steigendes Öl und die folgenden Zinserhöhungen der Fed führten vor den Hochs 2000 und 2007 beide Male in eine Rezession. Die Ölverdreifachung 1999 brachte Zinserhöhungen in der zweiten Jahreshälfte, den Aktienmarkt 2000 und die Wirtschaft 2001 nach unten.
+- Weil der Wohnungsbau für die Wirtschaft so wichtig ist, dämpfte der weiter steigende Immobilienmarkt den Abschwung der Rezession 2001. Nach dem Einbruch der Housing-Aktien 2006 waren die wirtschaftlichen Folgen 2008 viel schwerer.
+- Seit 2000 sind die Abschwünge schwerer und die Aufschwünge weniger kräftig, weil längere Zyklen den deflationären Druck verstärkten.
+- In einer langen Expansion ohne Rezession kann die Wirtschaft nur eine Verlangsamung durchlaufen, bevor das Wachstum weitergeht. Der Abstand zwischen Rezessionen dehnt sich dann auf acht Jahre.
 
 ## Funktionsweise
 
@@ -83,6 +109,13 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Das Aktienhoch 2000 führte im folgenden Frühjahr in eine Rezession.
+- Das Aktienhoch vom Oktober 2007 führte noch im Dezember in eine Rezession.
+- Das Ende der Rezessionen 2003 und 2009 folgte jeweils einem Aktienanstieg einige Monate zuvor.
+- Anfang 2000 war dieser Gefahrenpunkt erreicht.
+- Die Verdreifachung des Öls 1999 und die Zinserhöhungen der Fed ab dem Sommer 1999 erzeugten diese Inverse und trugen zum Aktienhoch 2000 bei.
+- Der Wohnungskollaps 2007 machte den folgenden Abschwung viel schwerer als den ab 2000.
+- Die Rally der Wohnungsbauaktien half, in der Rezession nach 2000 schwereren wirtschaftlichen Schaden zu vermeiden.
 
 ## Unterschiedliche Quellenpositionen
 

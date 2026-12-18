@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Small-Cap-Large-Cap-Ratio
@@ -24,6 +24,16 @@ aktualisiert: 2026-12-13
 
 - Das Verhältnis zwischen Russell 2000 und Russell 1000 misst den Trend der Beziehung zwischen Small-Cap- und Large-Cap-Aktien.
 - Dieses Verhältnis misst nicht Small- gegen Mid-Cap, nicht gute gegen schlechte Aktien und nicht gute gegen schlechte Anleihen.
+- Small Caps fallen in der frühen Phase eines Marktabschwungs gewöhnlich schneller als Large Caps.
+- Es gibt mehr kleine und mittelgroße Aktien als große. Die von Large Caps beherrschten Indizes sagen deshalb mehr darüber, was die großen Titel tun, und die fallen an einem Top gewöhnlich als Letzte.
+- Der Dow Jones Industrial Average ist preisgewichtet, höhere Kurse bekommen mehr Gewicht. NYSE Composite und S&P 500 sind kapitalisierungsgewichtet, größere Aktien wiegen schwerer.
+- Die Breitenindikatoren zeigen, was die meisten übrigen Aktien tun, und fallen deshalb vor den Large-Cap-Indizes. Daraus kommt ihr Prognosewert.
+- Kleinere Aktien führen den Markt gewöhnlich an wichtigen Böden und wenn die Wirtschaft aus einer Rezession kommt. In sechs Rezessionen zwischen 1960 und 1991 schlugen Small Caps die Large Caps im ersten Jahr nach jeder Rezession, und sie taten dasselbe nach den zwei Rezessionen nach 2000.
+- Von Oktober 2002 bis zum folgenden Juni gewann der Russell 2000 Small Cap Index 24 Prozent, der Nasdaq Composite 37 Prozent und der S&P 500 19 Prozent. Die Führung der kleineren Aktien war ein weiteres positives Zeichen am Boden.
+- 2009 gewann der Russell 2000 40 Prozent. Der technologiegeprägte Nasdaq outperformte den S&P 500 mit 50 gegen 30 Prozent. Nasdaq und Small Caps führten in den frühen Stadien des neuen Bullenmarkts.
+- Die relative Schwäche der Small Caps gehörte 2007 zu den Ursachen der schwächeren Marktbreite, zusammen mit Einzelhandel und Transporten.
+- In einem defensiven Markt laufen Large Caps gewöhnlich besser als Small Caps. Die größten, am schwersten gewichteten Aktien eines Sektors sind dann besonders zu beachten.
+- ETFs decken die Größenklassen Large, Midcap und Small ab.
 
 ## Funktionsweise
 

@@ -107,6 +107,16 @@ aktualisiert: 2026-12-18
 - Misst man die Zeit über die Preisbewegung oder das gehandelte Volumen, erscheinen Zyklen mit größerer Regelmäßigkeit.
 - In dieser Messung beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
 - Der Aktienmarkt verbringt nicht dieselbe Menge an Tagen, Monaten und Jahren mit Steigen und mit Fallen; er fällt typischerweise schnell und steigt allmählicher.
+- Die Konjunkturzyklen dauern im Schnitt vier Jahre. Der Abstand zwischen tatsächlichen Rezessionen kann sich auf acht Jahre dehnen, wenn eine lange Expansion keine Rezession bringt. Nach 1990 dauerte die Expansion etwas über zehn Jahre.
+- Seit dem Zweiten Weltkrieg dauerten die Rezessionen im Schnitt elf Monate. Die Große Rezession von Dezember 2007 bis Juni 2009 dauerte 18 Monate.
+- Die Kondratjew-Welle dauert ungefähr 55 bis 60 Jahre. Gordons vier Jahreszeiten dauern je etwa 15 Jahre, der Winter im Schnitt 15 Jahre.
+- Anleihezyklen dauern selten länger als 30 Jahre. Der Renditerückgang nach 1980 dauerte dreißig Jahre und entspricht dem Rückgang von 1920 bis in die 1940er.
+- Der Immobilienzyklus dauert 18 Jahre von Hoch zu Hoch oder von Tief zu Tief. Ein idealer Zyklus hätte neun Aufwärts- und neun Abwärtsjahre. Der letzte Aufschwung dauerte 13 bis 15 Jahre und war ungewöhnlich lang.
+- Die Länge eines Zyklus lässt sich zwischen den Hochs oder zwischen den Tiefs messen. Von beiden sind die Tiefs gewöhnlich verlässlicher.
+- Gezählt vom Hoch 1927 und vom Tief 1945 waren große Immobilienaufschwünge für die 1970er und 1990er und ein großes Hoch für 1981 angesetzt. Alle drei kamen ziemlich pünktlich. Das letzte große Tief lag 1990 bis 1992.
+- Der nächste Immobilienboden, vom Tief 1990 bis 1992 gemessen, war für 2008 bis 2010 angesetzt. Die Chartmuster der Homebuilder legen den Tiefpunkt eher in den Rahmen 2008 bis 2011.
+- Nach dem Gipfel bilden Rohstoffe gewöhnlich ein Plateau von einem Jahrzehnt oder länger. Zwischen den Rohstoffgipfeln 1920 und 1980 liegen 60 Jahre.
+- Etwa drei Immobilienzyklen von 18 Jahren passen in eine Kondratjew-Welle. Jeder Immobilienzyklus umfasst vier normale Konjunkturzyklen.
 
 ## Funktionsweise
 

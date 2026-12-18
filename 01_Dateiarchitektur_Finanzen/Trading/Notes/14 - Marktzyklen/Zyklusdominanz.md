@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Zyklusdominanz
@@ -34,6 +34,11 @@ aktualisiert: 2026-12-13
 - Relativ am zuverlässigsten hat sich der 4-Jahres-Zyklus erwiesen, vor Kondratieff-Welle, 18-Jahres-Zyklus und 9,2-Jahres-Zyklus; alle Zyklen scheitern von Zeit zu Zeit.
 - Zyklische Hochs können in regelmäßigen Abständen auftreten.
 - Zyklen sind nur ein weiteres technisches Werkzeug und alles andere als vollkommen; sie sind immer zusammen mit anderen Indikatoren zu nutzen.
+- Der Vierjahres-Konjunkturzyklus ist der bekannteste Wirtschaftszyklus. Längere Zyklen des letzten Jahrzehnts haben den deflationären Druck verstärkt und die Abschwünge schwerer sowie die Aufschwünge weniger kräftig gemacht.
+- Es reicht nicht, nur den Vierjahreszyklus zu betrachten. Er muss in die längere Perspektive der 55- bis 60-jährigen Kondratjew-Welle und des 18-Jahres-Immobilienzyklus gestellt werden.
+- Etwa drei 18-Jahres-Immobilienzyklen passen in eine Kondratjew-Welle, und jeder Immobilienzyklus umfasst vier normale Konjunkturzyklen.
+- Fielen Kondratjew-Welle und Immobilienzyklus gemeinsam, wie Ende der 1920er und nach dem Wohnungsgipfel zum ersten Mal seit der Großen Depression, war der Schlag viel härter. Von 2000 bis 2002 gipfelte nur die Kondratjew-Welle, Immobilien stiegen weiter und dämpften die Rezession 2001.
+- Der Vierjahreszyklus drehte Ende 2007 ebenfalls nach unten. Die schwereren Abschwünge und schwächeren Aufschwünge seit 2000 führt der Text weitgehend auf die Abwärtswenden der beiden längeren Zyklen zurück.
 
 ## Funktionsweise
 

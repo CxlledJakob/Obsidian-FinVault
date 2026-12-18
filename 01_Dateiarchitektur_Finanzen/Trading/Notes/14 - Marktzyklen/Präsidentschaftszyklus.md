@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Präsidentschaftszyklus
@@ -25,6 +25,13 @@ aktualisiert: 2026-12-14
 - Das Beispiel steht dafür, die Vermögensschwankungen in die richtige Richtung zu legen.
 - Der US-Aktienmarkt läuft tendenziell in Zyklen von ungefähr vier Jahren, weil die regierende Partei die Wirtschaft vor der Präsidentschaftswahl alle vier Jahre aufbläht.
 - Die siegreiche Partei drosselt die Wirtschaft, wenn die Wähler sich an der Urne nicht rächen können. Das Fluten mit Liquidität hebt den Aktienmarkt, das Abziehen drückt ihn.
+- Der Zyklus heißt so, weil amerikanische Präsidenten alle vier Jahre gewählt werden. Die Neigung des Aktienmarkts, alle vier Jahre einen Boden zu bilden, liegt gewöhnlich bei der Midterm-Wahl.
+- Die letzten sechs Böden lagen 1990, 1994, 1998, 2002, 2006 und 2010. Frühere Vierjahresböden lagen 1970, 1974, 1982 und 1987. Der Zyklus übersprang 1978, der Boden 1987 kam ein Jahr zu spät.
+- Die meisten dieser Böden lagen in der zweiten Jahreshälfte und fielen mit den Midterm-Wahlen zum Kongress zusammen.
+- Nach dem Stock Trader’s Almanac läuft der Aktienmarkt in der zweiten Hälfte einer Amtszeit besser als in der ersten. Das dritte Jahr bringt die stärksten Renditen der vier Jahre, das vierte die zweitstärksten.
+- Die ersten zwei Jahre einer Amtszeit sind gewöhnlich die schlechtesten für den Aktienmarkt.
+- Weil der Aktienmarkt die Wirtschaft führt, hat das vierte Jahr historisch das beste Wirtschaftswachstum gezeigt.
+- Die Begründung des Viererjahremusters ist, dass Präsidenten in den zwei Jahren vor der nächsten Wahl alles tun, um Aktienmarkt und Wirtschaft anzuregen.
 
 ## Funktionsweise
 

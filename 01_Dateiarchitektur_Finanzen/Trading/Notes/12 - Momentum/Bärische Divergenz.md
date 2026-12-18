@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bärische Divergenz
@@ -54,6 +54,16 @@ aktualisiert: 2026-12-14
 - Das Verkaufssignal entsteht, wenn das MACD-Histogramm vom zweiten Gipfel nach unten tickt; auf ein erneutes Kreuzen unter die Mittellinie wird nicht gewartet. Das Signal liegt vor, wenn es über null aufhört zu steigen und einen kürzeren Balken zeichnet als den vorherigen.
 - Gültige Divergenzen springen aus dem Chart; braucht man ein Lineal, wird angenommen, dass keine vorliegt.
 - Ein Gipfel des MACD-Histogramms ist keine Divergenz, wenn das Tal in seiner Mitte nie unter null gesunken ist.
+- Eine negative Divergenz liegt vor, wenn zwei Linien, die gemeinsam steigen sollten, auseinanderlaufen. Der Begriff wird mit mehreren technischen Indikatoren benutzt.
+- 2007 entstand sie, als der S&P 500 im Oktober ein neues Hoch machte und die NYSE-Advance-Decline-Linie ihr Julihoch deutlich verfehlte. Eine fallende Trendlinie über den Gipfeln von Juli und Oktober zeigte die tieferen Hochs der Breite.
+- Die Dow-Theorie sieht das erste Gefahrenzeichen, wenn einer der zwei Durchschnitte ein neues Hoch macht und der andere nicht. Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch.
+- Diese Divergenz der beiden Dow-Durchschnitte im vierten Quartal 2007 warnte, dass der Aufwärtstrend in Schwierigkeiten war.
+- Von Anfang 2006 bis Mitte 2008 liefen Rohöl und das Verhältnis des Retail-Index zum S&P 500 allgemein invers. Die Verdopplung des Öls von 50 auf 100 Dollar im Jahr 2007 begleitete den Einbruch der relativen Einzelhandelsperformance.
+- Zwischen der Retail-Ratio und dem Preis der Einzelhandelsaktien entstand eine ernste negative Divergenz. Der Retail Index machte in der ersten Hälfte 2007 ein Rekordhoch, die Relative-Stärke-Ratio blieb deutlich unter dem früheren Gipfel, sichtbar an einer fallenden Trendlinie.
+- Die relative Performance ändert die Richtung gewöhnlich vor der absoluten. Die Retail-Ratio hatte schon Mitte 2005 gegipfelt, während der absolute Index bis 2007 noch neue Hochs machte.
+- Der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt fiel zur Mitte 2007 scharf. Als der NYSE Composite im Oktober ein neues Hoch machte, kam der Breitenindikator nicht annähernd mit, und nur zwei Drittel der Aktien waren noch in Aufwärtstrends.
+- Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch. Diese Divergenz war die Dow-Theorie-Warnung für den Aufwärtstrend.
+- Die Retail-Ratio und der Housing Index gipfelten gemeinsam Mitte 2005 und fielen danach zusammen. Die relative Schwäche des Konsums lief dem absoluten Hoch der Einzelhändler voraus.
 
 ## Funktionsweise
 

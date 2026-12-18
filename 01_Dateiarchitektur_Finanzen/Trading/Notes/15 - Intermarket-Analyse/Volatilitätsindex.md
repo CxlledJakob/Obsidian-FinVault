@@ -143,9 +143,14 @@ aktualisiert: 2026-12-18
 - Zum Vergleich mit dem Gesamtmarkt notierte der VIX bei 16,5.
 - Gegenüber der eigenen Volatilitätsprognose von 12,6 Prozent ergab das einen Edge von 31 Prozent.
 - Dieser Spread lag etwas höher als üblich, aber nicht dramatisch.
+- Der VIX misst die implizite Volatilität von Optionen auf den S&P 500 und wird oft als Angstmaß bezeichnet.
+- Der VIX läuft gewöhnlich entgegengesetzt zum S&P 500. Ein steigender VIX fällt gewöhnlich mit einem schwächeren Aktienmarkt zusammen.
+- Steigende Volatilität ist für die meisten Aktien negativ. Basiskonsumgüter und Versorger profitieren davon. Der VIX ist positiv mit der relativen Performance der Basiskonsumgüter korreliert.
+- Den VIX kann man über eine Exchange-Traded Note kaufen, um sich gegen einen fallenden Aktienmarkt abzusichern. Ein steigender VIX ist auch eine gute Zeit, defensive Dividendenaktien zu kaufen.
 
 ## Funktionsweise
 
+- Basiskonsumgüter werden bei steigender Volatilität aus zwei Gründen gesucht: sie sind defensiv, weil sie nicht am Auf und Ab des Konjunkturzyklus hängen, und sie zahlen Dividenden, die den Schlag eines durch steigende Volatilität fallenden Aktienmarkts dämpfen.
 
 ## Voraussetzungen
 
@@ -212,6 +217,8 @@ aktualisiert: 2026-12-18
 - Zwischen Januar und Mai 2008 war die Gesamtmarktvolatilität, gemessen am VIX, deutlich gesunken. Die Frage war, ob diese Volatilität von Tag zu Tag sich auch in niedrigere Volatilität für sehr kurze Zeitebenen übersetzt.
 - Im S&P-E-Mini betrug die mediane Hoch-Tief-Spanne der Halbstundenperioden im Januar bei hohem VIX 0,60 Prozent und im Mai bei niedrigerem VIX 0,28 Prozent. Für den aktiven Daytrader liefen die Märkte im Mai nur halb so weit.
 - Abbildung 3.5 zeigt den VIX und sein Mittel von 2000 bis 2003, Abbildung 3.6 von 2004 bis 2006; beide Fenster sind mean-reverting, aber zu einem sehr verschiedenen Mittel.
+- Die positive Korrelation von VIX und dem Verhältnis XLP zu S&P 500 galt besonders in den Bärenmarktjahren 2000 bis 2002, wieder 2008, als ein springender VIX Geld in defensive Aktien schob, und 2011, als Basiskonsum zu den stärksten Sektoren gehörte.
+- Im August 2011 fiel ein springender VIX mit einem scharfen Rückgang der US-Aktien zusammen, und das Verhältnis XLU zu S&P 500 sprang. Versorger waren der stärkste Sektor des Jahres. Im Oktober begann das Verhältnis zu fallen, als der VIX zurückging und der S&P 500 sich erholte.
 
 ## Unterschiedliche Quellenpositionen
 

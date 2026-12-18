@@ -77,6 +77,20 @@ aktualisiert: 2026-12-18
 - Zeichen von US-Wirtschaftsstärke und höherer eingepreister Fed-Hike-Wahrscheinlichkeit, mit starkem Dollar sowie Verkauf von Festzins und Aktien, waren ein Hinweis auf einen möglichen Zykluswechsel bei Aktien.
 - 2000 führte Technologieschwäche und 2007 Finanzschwäche die späteren breiten Rückgänge. 2003 und 2009 half die Fed-Lockerung, und an den Tiefs machten weniger Aktien frische 52-Wochen-Tiefs als Monate zuvor.
 - Selbst wer nur eine Assetklasse handelt, nutzt Breite und Intermarket-Korrelationen, um zyklische Verschiebungen von Richtung und Volatilität vorwegzunehmen.
+- Nahe dem Ende einer Expansion drehen Anleihen zuerst nach unten, dann Aktien, dann Rohstoffe. Die Reihenfolge der Tiefs ist weniger verlässlich.
+- Der Beginn eines Aufschwungs begünstigt Aktien, der spätere Teil einer Expansion die Rohstoffe. Steigender Inflationsdruck in dieser späten Phase begünstigt Grundstoffe, Gold und Ölaktien.
+- Der Gefahrenpunkt der langen Welle kommt, wenn die Rohstoffe ihr Plateau von einem Jahrzehnt oder länger beenden und wieder fallen. Dann beginnt der deflationäre Abschnitt, so 1929 und 1998. Das Plateau selbst ist Disinflation, in der Aktien besonders gut laufen.
+- Gordon teilt die Welle in Frühling 1949 bis 1966, Sommer 1966 bis 1980, Herbst ab 1980 und Winter ab 2000. Jede Jahreszeit dauert etwa 15 Jahre.
+- Der Winter ab 2000 ist Deflation nach dem Einbruch der Rohstoffpreise und wird durch die Rückzahlung der im Herbst aufgebauten Schulden verschärft. Aktien und Immobilien stürzen, Anleihen und Gold sind die besten Verteidigungen.
+- Nach Rückzahlung der Schulden und wiederhergestelltem Vertrauen dreht der Frühling die lange Welle nach oben. Die zwei Aufschwünge seit 2000 waren schwach, was auf der Abwärtsseite normal ist.
+- Der Text hält den Frühlingsbeginn für näher als den Winterbeginn, auch weil der Immobilieneinbruch bereits stattgefunden hat.
+- Wohnen ist gegenzyklisch und am stärksten, wenn die Zinsen fallen, gewöhnlich in einer schwächeren Wirtschaft. Es folgt den Zinsen und der Inflation nicht in jedem Jahrzehnt.
+- Das Sektorrotationsmodell ordnet die neun Sektoren den Phasen von Aktienmarkt und Wirtschaft zu. An den Böden führen Zykliker und Technologie, später in der Expansion Grundstoffe und Energie, nahe dem Ende und im frühen Abschwung Basiskonsum, Gesundheit und Versorger, bei relativer Schwäche des zyklischen Konsums.
+- Die Phasen im Modell umfassen frühe Rezession, volle Rezession, frühe Erholung und volle Erholung, zusammen mit Marktboden, Markthoch, Bullenmarkt und Bärenmarkt. Die Marktlinie dreht vor der Wirtschaftslinie.
+- 2007, im fünften Jahr von Expansion und Rally, entsprach die Führung von Energie, Grundstoffen, Versorgern und Basiskonsum den späten Expansions- und frühen Kontraktionsphasen.
+- 2003 und 2009 entsprachen Technologie und zyklischer Konsum dem Boden und dem Übergang von der Kontraktion zur Expansion. Basiskonsum, Versorger und Gesundheit waren 2009 die schwächsten Sektoren, was in einem Anstieg normal ist.
+- Die Rotation von Energie zu den defensiven Sektoren vollzieht sich allmählich. Es gibt einen Abschnitt, in dem Energie und Basiskonsum gemeinsam die stärksten Sektoren sind, so 2000 und 2007.
+- Zyklische Aktien sind eng an die Richtung des Konjunkturzyklus gebunden. Dazu gehören zyklischer Konsum und Transporte, die an den Böden führen.
 
 ## Funktionsweise
 

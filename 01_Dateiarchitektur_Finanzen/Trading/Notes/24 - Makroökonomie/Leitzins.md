@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Leitzins
@@ -83,6 +83,38 @@ aktualisiert: 2026-12-17
 - Die von den Zentralbanken gesetzten Zinssätze sind von entscheidender Bedeutung; am relevantesten sind die Sätze der Hauptwährungen, etwa US-Dollar und Euro.
 - Die Zentralbank der Vereinigten Staaten ist die Federal Reserve, eine öffentlich-private Institution, die für die Geldpolitik zuständig ist und die Banken des Landes beaufsichtigt, um finanzielle Stabilität, Wirtschaftswachstum und Vollbeschäftigung zu sichern.
 - Die Europäische Zentralbank ist die Bank der Länder der Europäischen Union, deren gemeinsame Währung der Euro ist, und hilft, die Preisstabilität zu wahren und die Inflation unter Kontrolle zu halten.
+- Steigende Ölpreise zwingen die Fed gewöhnlich, die Zinsen anzuheben.
+- Diese Zinserhöhungen schwächen den Aktienmarkt und bremsen die Wirtschaft.
+- Deflation ist viel schwerer zu bekämpfen als Inflation.
+- Nachdem die Fed die Kurzfristzinsen im letzten Jahrzehnt auf null gesenkt hatte, konnte sie sie nicht weiter senken und musste zu anderen Maßnahmen greifen.
+- Von 1971 bis 1980 stiegen die Anleiherenditen um 150 Prozent.
+- Die meisten Aktienhochs entstanden, weil die Fed die Kurzfristzinsen anhob, um den Anstieg des Ölpreises zu bremsen.
+- In einem gewöhnlichen Abschwung helfen Zinssenkungen, den Aktienmarkt zu stabilisieren.
+- In einem deflationären Abschwung ist diese Politik deutlich weniger wirksam.
+- Am 6. Mai 2003 ließ die Fed den Kurzfristzins bei 1,25 Prozent unverändert.
+- Die Fed begann die Senkungen im Januar 2001, gerade als eine neue Rezession anstand, und senkte bis Mai 2003 zwölfmal auf den tiefsten Stand seit 40 Jahren. Sie ging die Munition aus.
+- Weil der Kurzfristzins kaum noch gesenkt werden konnte, kam die Rede auf Anleihekäufe, um die Langfristzinsen zu drücken. Die Fed kaufte 2011 und 2012 im Rahmen der Operation Twist tatsächlich länger laufende Anleihen.
+- Zwölf Lockerungen seit Anfang 2001 drückten die US-Kurzfristzinsen auf den tiefsten Stand unter den großen Industrieländern, ausgenommen Japan mit Zinsen bei null. Geldmarktfonds zahlten wenig mehr als 1 Prozent.
+- Steigende Rohstoffpreise und steigende Zinsen in der zweiten Hälfte 1999 waren Intermarket-Warnzeichen. Die folgende Straffung erzeugte im ersten Quartal 2000 eine invertierte Zinskurve, die seit 1970 jeder Rezession und jedem Markttop vorausgegangen war.
+- Eine mit Deflation beschäftigte Fed zögert, die Zinsen anzuheben. Das war 2002 bullisch für die Rohstoffpreise.
+- Die Deflationswarnung drückte die Zehnjahresrendite auf den tiefsten Stand seit 45 Jahren. Der Einbruch war kurz. Ab Juni 2003 stiegen die Renditen scharf, mitgetragen von der Rotation aus Anleihen in den neuen Aktien-Bullenmarkt.
+- Ein Grund für steigende Anleihepreise und fallende Renditen im Sommer 2007 war, dass die Fed die Kurzfristzinsen senkte, um eine schwächer werdende Wirtschaft und einen fallenden Aktienmarkt zu stützen.
+- Die Fed begann die Senkungen in der zweiten Hälfte 2007, als Subprime-Probleme und der Einbruch des Wohnungsbaus den vierjährigen Bullenmarkt bedrohten.
+- Senkt die Fed die Kurzfristzinsen aggressiv und ausländische Notenbanken nicht, ist die übliche Nebenwirkung ein schwächerer Dollar. Die Fed beeinflusst den Dollar über die Zinsrichtung.
+- In einer Verlangsamung oder Rezession wie 2000 bis 2002 schlagen Anleihepreise gewöhnlich die Aktien, weil die Fed die Kurzfristzinsen senkt, um die Wirtschaft zu stabilisieren. Die Renditen fallen, während die Anleihepreise steigen.
+- Die Zinssenkungen ab Juli 2007 drückten die Zweijahresrendite und den Dollar gemeinsam bis ins erste Quartal 2008 und trieben Gold auf ein Rekordhoch.
+- Steigender Inflationsdruck, gewöhnlich durch steigendes Öl, veranlasst die Fed, die Kurzfristzinsen anzuheben. Das schadet Aktien und Wirtschaft schließlich und geschah vor den Hochs 2000 und 2007.
+- Die Verdreifachung des Ölpreises 1999 veranlasste die Fed in der zweiten Jahreshälfte jenes Jahres zu einer Serie von Zinserhöhungen, die den Aktienmarkt 2000 und die Wirtschaft 2001 nach unten brachten.
+- 2004 stieg Öl erstmals über 40 Dollar. Die Fed hob die Kurzfristzinsen von 2004 bis 2006 an. Das traf zuerst die Homebuilder und die Aktien ein paar Jahre später.
+- Die Kombination aus steigendem Öl und höheren Kurzfristzinsen ließ die Anleiherenditen 2005 und 2006 nach oben schnellen und beendete den Bullenmarkt zinssensitiver Housing-Aktien.
+- Nach dem Platzen der Dotcom-Blase senkte die Fed die Sätze zwölfmal. Die sonst vorteilhafte Wirkung fallender Zinsen half den Aktien weniger als früher, weil Anleihen und Aktien entkoppelt waren und globale Deflation drohte.
+- Strenge Geldpolitik in einer sich erholenden Wirtschaft hat historisch dämpfend auf Immobilien gewirkt. Die Anhebung der Kurzfristzinsen 2005 und 2006 half, den Wohnungsboom des vorigen Jahrzehnts zu beenden.
+- Hypothekenzinsen werden von der Rendite der Treasury-Anleihen bestimmt.
+- Im Sektorrotationsmodell ist die späte Energieführung die Folge des steigenden Ölpreises. Steigende Energiepreise veranlassen die Fed, die Kurzfristzinsen anzuheben, um den Inflationsdruck zu dämpfen. Das schadet Aktienmarkt und Wirtschaft und führte zu den Hochs 2000 und 2007 sowie kurz danach zu Rezessionen.
+- Ein Sprung des Ölpreises 1999 führte zu einer Serie von Zinserhöhungen der Fed, die zum Markthoch 2000 beitrugen.
+- Das normale Hauptwerkzeug der Fed gegen Deflation ist, die Kurzfristzinsen zu senken. Fallen sie auf null, kann die Fed sie nicht weiter senken und kauft dann länger laufende Aktiva, um die Sätze weiter außen auf der Zinskurve zu drücken.
+- Die Steigung der Zinskurve kommt gewöhnlich vor allem von der Bewegung der Kurzfristzinsen, die die Federal Reserve steuert. Langfristige Sätze werden stärker von Inflations- oder Deflationserwartungen beeinflusst.
+- In einer Rezession wird die Zinskurve gewöhnlich steiler, weil die Fed die Kurzfristzinsen senkt, um die Wirtschaft anzuregen. In einer Erholung flacht sie normalerweise ab, weil die Kurzfristzinsen schneller steigen als die langfristigen oder die langfristigen schneller fallen als die kurzfristigen.
 
 ## Funktionsweise
 
@@ -113,6 +145,16 @@ aktualisiert: 2026-12-17
 - Beides ist im Rückblick leichter zu sehen. Zur jeweiligen Zeit konnten die Schritte völlig rational und sogar anerkennenswert wirken.
 - Abbildung 39.3 stellt den Fed-Funds-Satz der Taylor-Regel gegenüber und zeigt den aktuellen Satz sowie Phasen finanziellen Stresses.
 - Graham und Dodd nannten 1940 das Anhalten niedriger Zinsen als Grund, das Thema neu zu behandeln.
+- Die Fed begann im Sommer 1999 die Kurzfristzinsen anzuheben, als die Rohstoffpreise zu scharf stiegen.
+- Bis zum ersten Quartal 2000 führte diese Straffung zu einer inversen Zinskurve.
+- Die Verdreifachung des Rohöls 1999 veranlasste die Fed zu Zinserhöhungen, die Anfang 2000 eine gefährliche inverse Zinskurve erzeugten.
+- Nach dem Platzen der Blase 2000 senkte die Fed die Zinsen in 18 Monaten zwölfmal, und der Plan, Bärenmarkt und Wirtschaft zu stabilisieren, wirkte nicht.
+- Die asiatischen Zentralbanken hoben 1997 und 1998 die Zinsen, um fallende Währungen zu stützen, und stießen die regionalen Aktien in einen steilen Rückgang von mindestens einem Jahr.
+- Die Anleiherenditen fielen 1993 auf 6 Prozent.
+- 1994 stiegen sie scharf und liefen danach drei Jahre seitwärts zwischen dem Hoch von 1994 und dem Tief von 1993.
+- Im Januar 2012 kündigte die Fed an, die Kurzfristzinsen bis Ende 2014 nahe null zu halten. Mit QE3 am 13. September 2012 verlängerte sie das Versprechen nahezu null liegender Kurzfristzinsen bis Mitte 2015.
+- Aggressive Lockerung der Fed, um den Aktiensturz infolge der Immobilienkrise zu stoppen, drückte die Zinsen in der zweiten Hälfte 2007 und schob die Anleihepreise nach oben.
+- In den zwei Runden Quantitative Easing erwarb die Fed 1,65 Billionen Dollar Bundesanleihen, die meisten mit Fälligkeit in zwei Jahren oder weniger. Das senkte die Kurzfristzinsen und wirkte weniger auf die langfristigen Renditen. Operation Twist verkaufte deshalb kürzer laufende Bestände und kaufte länger laufende Anleihen.
 
 ## Unterschiedliche Quellenpositionen
 

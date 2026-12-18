@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Kondratjew-Zyklus
@@ -38,6 +38,24 @@ aktualisiert: 2026-12-13
 - Eine gute Kreuzung gleitender Durchschnitte für säkulare Schwünge der Renditen ist der 9-Monats-EMA gegen den 96-Monats-EMA.
 - Säkulare Aktientrends werden am besten an inflationsbereinigten Preisen beobachtet, weil Inflation über diese langen Zeiträume die realen Renditen verheerend treffen kann.
 - Überraschungen kommen in Richtung des dominanten Trends: Primärtrends in Richtung des säkularen Trends dauern überdurchschnittlich, und ein Bärenmarkt im säkularen Aufwärtstrend kann auf der Unterseite überraschend begrenzt sein.
+- Die Kondratjew-Welle dauert ungefähr 55 bis 60 Jahre und wurde in den 1920er Jahren von Nikolai Kondratieff entdeckt. Sie übt großen Einfluss auf Aktien- und Rohstoffpreise sowie auf die Richtung der Zinsen aus.
+- Kondratieff verfolgte die Welle ab 1789 und fand drei große Gipfel, den dritten 1920. Dieser Gipfel war von einem großen Rohstoffpreishoch geprägt und führte in die deflationäre Ära der 1930er.
+- Über die letzten zwei Jahrhunderte gab es vier Wellen. Die Gipfel lagen 1816, 1864, 1920 und 1980. Jede Expansion mündete in einen Inflationsschub mit steigenden Rohstoffpreisen und Zinsen, und alle vier Inflationen fielen mit dem Krieg von 1812, dem Bürgerkrieg, dem Ersten Weltkrieg und dem Vietnamkrieg zusammen.
+- Nach dem Gipfel bilden die Rohstoffe gewöhnlich ein Plateau von einem Jahrzehnt oder länger. In dieser Disinflation laufen die Aktien besonders gut, so in den 1920ern und von 1980 bis 2000. Die 60 Jahre zwischen den Rohstoffgipfeln 1920 und 1980 passen sehr eng ins Modell.
+- Der Gefahrenpunkt kommt, wenn die Rohstoffpreise das Plateau beenden und wieder fallen. Dann wirken deflationäre Kräfte auf Aktienmarkt und Wirtschaft, so 1929 und 1998.
+- Im deflationären Teil fallen die Zinsen. Der dreißigjährige Renditerückgang nach 1980 entspricht dem Rückgang von 1920 bis in die 1940er Jahre.
+- Ian Gordon teilt die Welle in vier Jahreszeiten von je etwa einem Viertel der Länge, rund 15 Jahre.
+- Den Frühling legt Gordon auf 1949 bis 1966: stärker werdende Wirtschaft, gutartige Inflation, Aktien laufen gut.
+- Den Sommer misst er von 1966 bis 1980: Inflation, steigende Rohstoff- und Immobilienwerte.
+- Den Herbst sieht er ab 1980: größte Spekulation in Anleihen, Aktien und Immobilien und massiver Schuldenaufbau.
+- Den Winter identifiziert er ab 2000: Einbruch der Rohstoffpreise, Deflation, verschärft durch die Rückzahlung der im Herbst aufgebauten Schulden. Aktien und Immobilien stürzen. Die besten Verteidigungen sind Anleihen und Gold.
+- Weil die Welle ungefähr 60 Jahre dauert, heißt sie oft Lebenszyklus. Die meisten Menschen durchleben sie nur einmal und sind auf ihren Beginn unvorbereitet.
+- Der Winter kann lange dauern, im Schnitt 15 Jahre. Nach Rückzahlung der Schulden und langsam wiederhergestelltem Vertrauen dreht der Frühling die Welle wieder nach oben.
+- Gordons Warnungen zum Winter haben sich als sehr treffend erwiesen und erklären, warum die zwei Aufschwünge seit 2000 so schwach waren. Das ist auf der Abwärtsseite der langen Welle normal.
+- Die Prognosen liegen fast ein Jahrzehnt zurück, sodass der Frühlingsbeginn wahrscheinlich näher ist als der Winterbeginn. Der Einbruch der Immobilien ist ein deflationäres Ereignis weniger.
+- Die Welle drehte 2000 nach unten und leitete den laufenden deflationären Zyklus ein. Zusammen mit dem 18-Jahres-Immobilienzyklus fiel sie Ende der 1920er gemeinsam. Von 2000 bis 2002 gipfelte nur sie, während Immobilien weiter stiegen.
+- Zum ersten Mal seit der Großen Depression fielen nach dem Wohnungsgipfel die 60-Jahres-Welle und der 18-Jahres-Immobilienzyklus gemeinsam.
+- Etwa drei Immobilienzyklen von 18 Jahren passen in eine Kondratjew-Welle.
 
 ## Funktionsweise
 

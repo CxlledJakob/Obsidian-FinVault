@@ -440,6 +440,10 @@ aktualisiert: 2026-12-18
 - Leveraged ETFs verhalten sich wie unbefristete Power-Optionen.
 - Leverage verschärft den Volatility Drag, den Compounding für alle Instrumente erzeugt.
 - Leveraged ETFs sind Produkte, die nicht verfallen.
+- Ultra-Fonds bieten mehr Hebel, indem sie sich zwei- oder dreimal so schnell bewegen wie ihr Benchmark-Index. Deshalb heißen sie auch gehebelte Fonds. Die größten Verwalter gehebelter ETFs sind Direxion, Rydex und ProShares.
+- Gehebelte Fonds sind darauf ausgelegt, zwei- oder dreimal so schnell wie ihr Benchmark zu laufen. Sie bleiben besser erfahrenen Händlern mit kurzem Zeithorizont überlassen und sind für den durchschnittlichen Anleger wahrscheinlich zu riskant.
+- ProShares ist der weltweit größte Anbieter gehebelter und inverser Fonds, mit Exposure zu US- und ausländischen Aktien, Marktsektoren, Festzins, Rohstoffen und Währungen.
+- Der ProShares Ultra Short QQQ, QID, läuft invers zum Nasdaq 100 und doppelt so schnell. Der ProShares Short S&P 500, SH, läuft in die entgegengesetzte Richtung des S&P 500.
 
 ## Funktionsweise
 

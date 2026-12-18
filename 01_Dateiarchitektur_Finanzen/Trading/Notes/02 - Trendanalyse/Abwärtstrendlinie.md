@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Abwärtstrendlinie
@@ -84,6 +84,15 @@ aktualisiert: 2026-12-17
 - In schnellen Lagen, in denen ein klarer Trend noch fehlt, wird im Abwärtstrend zuerst die Demand Line gezeichnet und daraus die Supply Line erzeugt.
 - Diese umgekehrte Linienkonstruktion gilt nur für Trends, die gerade entstanden sind und deren Dynamik noch nicht definiert ist.
 - Damit wird hypothetisch geschätzt, wo der Preis reagieren könnte, falls das die strukturelle Dynamik des Marktes wird.
+- Gold stieg zu Beginn 2003 über eine fallende 15-Jahres-Trendlinie, die bis 1987 zurückreichte. Das Überschreiten dieser langfristigen Abwärtstrendlinie war das Zeichen, dass Gold einen neuen säkularen Bullenmarkt begonnen hatte.
+- Der S&P 500 stieg im zweiten Quartal 2003 über eine Trendlinie, die über die Hochs der vorangegangenen neun Monate gezogen war, und bestätigte damit einen neuen Bullenmarkt, der bis 2007 dauerte.
+- Auf dem Monatschart des S&P 500 definierte eine Abwärtstrendlinie den Bärenmarkt von 2000 bis 2003. Ihr Bruch 2003 signalisierte, dass der große Trend nach oben gedreht hatte.
+- Die Anleihe-Aktien-Ratio machte die Aufwärtswende 2000 deutlicher, als sie eine Abwärtstrendlinie über den Hochs von 1995 und 1998 brach.
+- Im April 2009 brach das Verhältnis aus Consumer Discretionary SPDR und Consumer Staples SPDR eine Abwärtstrendlinie, die entlang der Hochs von 2007 bis 2008 gezogen war. Das ließ wenig Zweifel, dass bei den zyklischen Konsumwerten und am Aktienmarkt eine große Wende zum Besseren stattgefunden hatte.
+- Im April 2011 begann die relative Performance der Energieaktien einer fallenden Trendlinie zu folgen, während Gesundheit, Basiskonsum und Versorger relativ nach oben drehten.
+- Nach dem Hoch 2002 fiel der Dollarindex sechs Jahre scharf und stieg 2008 über die fallende Trendlinie, die den vorherigen Abwärtstrend definiert hatte.
+- Das Verhältnis S&P 500 zum CRB-Index stieg gegen Ende des ersten Quartals 2012 über eine fallende Trendlinie, die bis 1999 zurückreicht, und erreichte den höchsten Stand seit fast fünf Jahren.
+- Das fallende Verhältnis aus S&P 500 und Treasury-Kurs war ab 2000 von zwei abwärts geneigten parallelen Trendlinien eingefasst.
 
 ## Funktionsweise
 

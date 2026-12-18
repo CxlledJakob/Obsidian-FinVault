@@ -34,6 +34,18 @@ aktualisiert: 2026-12-18
 - Gewinngetrieben sind Mines, Oils und Chemicals.
 - Gipfelt der Markt, haben Electric Utilities und Versicherungen ihren primären Bärenmarkt wahrscheinlich schon begonnen.
 - Dass Consumer Staples und Utilities beginnen, Consumer Discretionary und Tech zu schlagen, ist normalerweise Teil eines defensiven Marktmusters: Sektoren, die Abschwüngen der Wirtschaft relativ standhalten, schlagen wachstumsorientierte Sektoren spät im Zyklus.
+- Basiskonsumgüter umfassen Nahrung, Getränke und Haushaltsprodukte, die Verbraucher in guten und schlechten Zeiten brauchen. Zyklischer Konsum umfasst Güter, die man wollen, aber aufschieben kann, etwa ein neues Auto oder ein Haus.
+- Das Verhältnis aus Consumer Staples SPDR und S&P 500 ist ein ausgezeichneter konträrer Indikator. Basiskonsum underperformt den S&P in Bullenmärkten und outperformt ihn in Bärenmärkten. Führung durch Basiskonsum ist fast immer ein negatives Warnzeichen und gewöhnlich mit einem Markthoch verbunden.
+- Das Staples-zu-S&P-Verhältnis gipfelte Ende 2002 mit dem Marktboden, underperformte im folgenden Bullenmarkt, bildete 2006 den Boden und im Sommer 2007 einen zweiten, drehte in der zweiten Jahreshälfte scharf nach oben und überschritt Ende 2007 das Hoch von Mitte 2006. Damit vollendete es ein bullisches Doppelboden-Umkehrmuster. Es gipfelte im Frühjahr 2009 mit dem Marktboden.
+- 2007 liefen Consumer Discretionary SPDR und Consumer Staples SPDR dramatisch gegenläufig. Zur Jahresmitte gipfelte der zyklische Konsum und fiel den Rest des Jahres, während Basiskonsum drehte und durch den Rest des Jahres stieg.
+- Das Verhältnis Discretionary geteilt durch Staples gipfelte Mitte 2007, bildete im vierten Quartal 2008 den Boden, machte im März 2009 ein höheres Tief und brach im April eine Abwärtstrendlinie der Hochs 2007 bis 2008.
+- Die Aufwärtswende im Frühjahr 2009 sagte dreierlei: Rotation in zyklischen Konsum und konjunktursensitive Aktien, einen abgeschlossenen Marktboden mit Rotation aus Anleihen in Aktien, und eine sich dem Ende nähernde Rezession. Die Rezession 2007 bis 2009 endete drei Monate später.
+- Wird Basiskonsum der schwächste Sektor und zyklischer Konsum einer der stärksten, ist das gewöhnlich ein Zeichen wachsenden Vertrauens. So im Frühjahr 2003.
+- 2009 waren Technologie mit plus 58 Prozent und zyklischer Konsum mit plus 49 Prozent die stärksten Sektoren, Basiskonsum, Versorger und Gesundheit die drei schwächsten. Im Anstieg kaufen Anleger Offensive und verkaufen Defensive.
+- Ein Zeichen, dass steigende Energiepreise der Wirtschaft schaden und der Markt zu gipfeln beginnt, ist die allmähliche Führungsverschiebung von Energie zu Basiskonsum, Gesundheit und Versorgern. Energie und Basiskonsum sind dann zeitweise gemeinsam die stärksten Sektoren, so 2000 und 2007.
+- Im Frühjahr 2011 begann Energie relativ zu underperformen, während Gesundheit, Basiskonsum und Versorger nach oben drehten und in den folgenden sechs Monaten die drei stärksten Sektoren wurden. Energie fiel von der stärksten zu einer der schwächsten Gruppen.
+- Wenn die Wirtschaft zu bremsen beginnt, fließt Geld in Basiskonsum, Gesundheit und Versorger. Diese Rotation ist gewöhnlich mit einem Markthoch verbunden und wird durch relative Schwäche des zyklischen Konsums verstärkt.
+- Zyklischer Konsum schließt Einzelhändler und Homebuilder ein. Homebuilder handeln vor allem Wohnimmobilien, REITs vor allem Gewerbeimmobilien.
 
 ## Funktionsweise
 

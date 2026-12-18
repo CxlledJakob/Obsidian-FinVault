@@ -144,6 +144,20 @@ aktualisiert: 2026-12-18
 - $PCTABOVEVWAP.NY-ST, der Anteil der Aktien über ihrem volumengewichteten Durchschnittspreis des Tages, bleibt an Aufwärts-Trendtagen anhaltend über 50 Prozent, an Abwärts-Trendtagen anhaltend darunter und hovert an Range-Tagen nahe 50 Prozent.
 - $ATHI.NY-ST zählt frische Tageshochs und $ATLO.NY-ST frische Tagestiefs. Trendtage zeigen Extreme, Range- und Rotationstage ausgeglichene Zahlen.
 - Moderation zuvor starker oder schwacher Werte auf diesen Maßen zeigt oft, dass ein Trend Stärke verliert und in Konsolidierung geht. Extremere Werte nach der Moderation zeigen oft den Ausbruch aus der Konsolidierung.
+- Ein Tag mit mehr steigenden als fallenden Titeln ist ein positiver Breitetag, ein Tag mit mehr fallenden Titeln ein negativer.
+- Das gebräuchlichste Werkzeug an der New York Stock Exchange ist die Advance-Decline-Linie. Sie ist die laufende kumulierte Summe aus steigenden minus fallenden Titeln. Steigt sie, gibt es mehr Advances als Declines, und der Markt gilt als im Aufwärtstrend.
+- Analysten vergleichen die Advance-Decline-Linie mit einem Index wie dem S&P 500, um zu prüfen, ob beide in dieselbe Richtung laufen. Solange beide steigen, gilt der Aufwärtstrend als gesund. Das war von 2003 bis zum Auseinanderlaufen 2007 der Fall.
+- An Markttops dreht die Advance-Decline-Linie gewöhnlich vor dem Index. 2007 blieb sie im Oktober deutlich unter dem Julihoch, während der S&P 500 ein neues Hoch machte.
+- Die fehlende Breite im vierten Quartal 2007 kam daher, dass Small Caps, Finanztitel, Einzelhändler und Transports keine neuen Hochs erreichten. Wohnungsbauaktien gehörten dazu, aber aus einem anderen Grund.
+- Die schwächere Oktober-Linie ist an der fallenden Trendlinie über den Gipfeln von Juli und Oktober zu sehen. Danach führte die Breite den Index vom Hoch nach unten.
+- Ein weiteres Breitenmaß ist der Anteil der NYSE-Aktien, die über ihrem 200-Tage-Durchschnitt handeln.
+- In einem gesunden Aufwärtstrend steigen dieser Anteil und der Index gemeinsam. Der bullische Prozentsatz fiel zur Mitte 2007 scharf. Beim neuen Hoch des NYSE Composite im Oktober waren nur noch zwei Drittel der Aktien in Aufwärtstrends.
+- Werte über 80 Prozent warnen vor gefährlicher Überdehnung, so in der ersten Hälfte 2007. Unter 40 Prozent, erreicht im August 2007, stellt die meisten NYSE-Aktien in Abwärtstrends. Ein Bärenmarkt ist signalisiert, wenn der Anteil unter 40 Prozent fällt.
+- NYSE Composite und S&P 500 sind kapitalisierungsgewichtet, größere Aktien bekommen mehr Gewicht. Der Dow Jones Industrial Average ist preisgewichtet, höhere Kurse wiegen schwerer.
+- Es gibt mehr kleine und mittelgroße Aktien als große. Die von Large Caps beherrschten Indizes sagen mehr darüber, was die großen Titel tun, und die fallen an einem Top gewöhnlich zuletzt. Die Breite zeigt, was die meisten übrigen Aktien tun, und fällt deshalb zuerst. Daraus kommt ihr Prognosewert.
+- Konjunktursensitive Gruppen, die vor dem übrigen Markt gipfeln, erzeugen zusätzlich die negativen Divergenzen der Breite.
+- Die NYSE-Advance-Decline-Linie gipfelt gewöhnlich vor dem Aktienmarkt.
+- Die Verschlechterung der Marktbreite-Indikatoren 2007 kam von der relativen Schwäche konjunktursensitiver Gruppen wie Small Caps, Einzelhandelsaktien im zyklischen Konsum und Transportaktien. Finanztitel und Homebuilder fielen zusätzlich hart wegen der Subprime-Wohnungskrise.
 
 ## Funktionsweise
 

@@ -676,6 +676,9 @@ aktualisiert: 2026-12-18
 - Trading ist kein Sport. Im Golf lohnt es, die schwachen Teile zu üben. Im Handel muss man nicht jede Art von Trade machen. Erlaubt ist, nur die Arten zu machen, die für einen selbst funktionieren.
 - Überkonfidenz führt direkt zu schlecht diversifizierten Portfolios, sowohl bei den Ideen als auch bei den Positionen.
 - Beim Erforschen der Fundamentaldaten eines Unternehmens wird man leicht immer sicherer, mit der eigenen Position recht zu haben. Das kann ein klumpiges, undiversifiziertes Portfolio erzeugen.
+- REITs haben eine niedrige Korrelation zum Aktienmarkt und liefern dadurch Diversifikationswert, wenn der Aktienmarkt fällt.
+- REITs waren historisch negativ mit Technologietiteln korreliert.
+- REITs stiegen gewöhnlich, wenn Technologietitel fielen.
 
 ## Funktionsweise
 
@@ -868,6 +871,8 @@ aktualisiert: 2026-12-18
 - Versteckte Faktorwette: Die Midcap-Longs wogen einmal schwerer als die Shorts, das Team war implizit long Midcaps und short Large Caps, und das war keine gewünschte Wette.
 - Wenige andere Positionen im Buch erzeugten ein Problem mangelnder Diversifikation.
 - Wegen dieser mangelnden Diversifikation mussten sie risikoaverser sein, besonders mit Blick auf den bevorstehenden Feiertag am 4. Juli.
+- In globalen Marktabschwüngen werden die Aktienmärkte hoch korreliert, sodass der Nutzen globaler Diversifikation stark abnimmt.
+- Das zeigte der Crash 1987, und dieselbe Lage wiederholte sich 2000 und 2008.
 
 ## Beispiele
 
@@ -924,6 +929,8 @@ aktualisiert: 2026-12-18
 - Mulvey (1993) nimmt Transaktionskosten einschließlich Preiseinfluss in ein Mehrperiodenmodell auf. Gegenüber myopischen Modellen entstehen mit den Daten von 1979 bis 1988 Effizienzgewinne, wenn Transaktionskosten vorliegen und die Netz- oder Linearstruktur genutzt wird.
 - Im gepaarten Test über 200 Quartale 1934 bis 1983 mit Leverage erreicht Power −50 gegen den risikofreien Titel t = 4,94, Power −15 gegen Government Bonds t = 3,08 und gegen Corporate Bonds t = 2,67, Power −20 gegen Portfolio A t = 2,82, jeweils signifikant auf 1 Prozent.
 - Ende 2008 verloren auch viele Alternative-Investoren 20 bis 30 bis 40 Prozent, bei gleichzeitig stark gestiegener Risikoprämie, Volatilität und Korrelation.
+- Im April 2000 waren REITs die stärkste Aktiengruppe, während der Nasdaq einbrach.
+- REITs begannen im April 2000 absolut zu steigen, gerade als der Nasdaq gipfelte, und schnitten nicht nur relativ besser ab.
 
 ## Unterschiedliche Quellenpositionen
 

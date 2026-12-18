@@ -78,6 +78,12 @@ aktualisiert: 2026-12-18
 - Der Count über 1455,25 projizierte 1436,50, 1,5 Punkte über dem Schlusstief.
 - Die größte Abwärtsbewegung der Tagessitzung der Fünfjahresnote dauerte nur 6 Minuten und antwortete auf eine bärische Treasury-Auktion.
 - 19 Boxen über der Linie projizieren 11713,25; erfüllt wurde das konservative, vom Tageshoch gerechnete Ziel 11715,25.
+- Die steigende Unterstützungslinie des PHLX Housing Index unter den Tiefs von 2003, 2004 und 2005, dreimal berührt und zuletzt im Oktober 2005, brach im zweiten Quartal 2006.
+- Ein zweites Signal des neuen Abwärtstrends war der Fall 2006 unter das vorherige Oktobertief. Das vollendete das Top.
+- Eine Market Message vom 5. Juni 2006 zeigte den Housing Index unter dem Tief vom Oktober 2005. Die Bildunterschrift lautete, die Wohnungsbauaktien bröckelten.
+- Eine Aktie, die unter den 200-Tage-Durchschnitt fällt, gilt als in einem großen Abwärtstrend. Alle US-Aktienindizes fielen im vierten Quartal 2007 unter diese Linien, die meisten NYSE-Aktien schon deutlich früher. Bis dahin war bereits viel Geld verloren.
+- Ein Bärenmarkt ist signalisiert, wenn der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt unter 40 Prozent fällt. Im August 2007 war diese Schwelle unterschritten.
+- Der Bruch des französischen CAC-Index unter das frühere Stützniveau war ein negatives Zeichen für den französischen Markt. Die France iShares blieben über ihren Tiefs vom Frühjahr 2011 und gaben damit ein ermutigenderes Signal. Die beiden Charts widersprachen sich.
 
 ## Funktionsweise
 
@@ -134,6 +140,7 @@ aktualisiert: 2026-12-18
 ## Risiken und Grenzen
 
 - Ein Abwärtsausbruch an der Untergrenze eines Aufwärtskanals gibt den Gewinn ab, der auf dem Weg dorthin nicht abgesichert wurde.
+- EAFE iShares und Emerging Markets iShares müssen über ihren Tiefs von 2011 bleiben. Ein Scheitern daran hätte sehr negative Folgen für Aktien überall auf der Welt, einschließlich der USA.
 
 ## Beispiele
 

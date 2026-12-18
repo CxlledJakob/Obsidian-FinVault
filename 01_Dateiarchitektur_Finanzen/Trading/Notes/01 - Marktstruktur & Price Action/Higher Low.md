@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Higher Low
@@ -74,6 +74,8 @@ aktualisiert: 2026-12-17
 - Seit dem Tief bei 10105 hielten alle Reaktionen auf sukzessiv höheren Niveaus, bis die erste Verkaufswelle ein tieferes Tief machte.
 - Nach diesem Tief hielten die ersten beiden Verkaufswellen bei 10108.
 - Welle fünf am 19. Juni macht kein neues Tief und ist die erste bullische Verhaltensänderung, nachdem Welle drei den Boden von Welle eins unterschritten hatte.
+- Die steigende Trendlinie des PHLX Housing Index lag unter den Tiefs von 2003, 2004 und 2005 und wurde dreimal berührt, zuletzt im Oktober 2005. Diese Folge höherer Reaktionstiefs definierte den Aufwärtstrend, bis die Linie im zweiten Quartal 2006 brach.
+- Je öfter eine steigende Linie unter den Reaktionstiefs berührt wird und je länger sie gilt, desto wichtiger ist sie und desto wichtiger ist ihr Bruch.
 
 ## Funktionsweise
 

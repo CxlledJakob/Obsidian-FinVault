@@ -22,6 +22,10 @@ aktualisiert: 2026-12-18
 - Die Zinskurve ist ein Graph verschiedener Rückzahlungsrenditen von Anleihen gegen die Restlaufzeit, eine Momentaufnahme der aktuellen Marktrenditen.
 - Die stetig verzinste Rendite einer Nullkuponanleihe ist y(s, T) gleich minus 1 geteilt durch (T minus s) mal dem Logarithmus des Preises p(s, T); der Preis ist damit die Exponentialfunktion von minus (T minus s) mal y(s, T).
 - Die Abbildung der Fälligkeit T auf y(s, T) heißt die stetig verzinste Zinskurve zur Zeit s.
+- Eine inverse Zinskurve liegt vor, wenn die kurzfristigen Zinsen über die langfristigen steigen.
+- In einer normalen Zinskurve liegen die langfristigen Sätze über den kurzfristigen.
+- Offiziell invers ist die Kurve, wenn der Zweijahressatz über den Zehnjahressatz steigt.
+- Die Zinskurve misst den Unterschied zwischen kurz- und langfristigen Zinsen. Die übliche Messung ist die Differenz der Sätze zehnjähriger und zweijähriger Treasuries.
 
 ## Kernaussagen
 
@@ -174,6 +178,12 @@ aktualisiert: 2026-12-18
 - Kurzfristige Notes werden gewöhnlich begeben, wenn die Zinsen allgemein oder für die einzelne Firma als ungewöhnlich hoch gelten und die Firma einen so steilen Satz nicht langfristig binden will. Kehren normale Verhältnisse zurück, sollen langfristige Anleihen zu einem viel niedrigeren Satz platzierbar sein. Das Recht, die Note auch bei etwas geringerem Einkommen in eine langfristige Anleihe zu tauschen, kann dann wertvoll sein.
 - Beim Tausch einer kurzfristigen Note in eine langfristige Anleihe sinkt der Kupon gewöhnlich. Beim Tausch einer Anleihe in eine Vorzugsaktie wird dagegen oft etwas mehr Einkommen geboten, damit die Klausel attraktiv wirkt.
 - Praktisch ist die Wahl zwischen früher Rückzahlung und langfristigem Engagement nur die Chance auf einen mäßigen Gewinn bis zur Fälligkeit, wenn die Firma prosperiert, die Zinsen fallen oder beides eintritt.
+- Eine Inverse entsteht gewöhnlich, nachdem die Fed wegen stark steigender Öl- und Rohstoffpreise die Kurzfristzinsen angehoben hat.
+- Der Gefahrenpunkt für Wirtschaft und Aktienmarkt liegt dort, wo die Fed die Kurzfristzinsen über die Langfristzinsen schiebt.
+- Bei einer normalen Zinskurve sind die langfristigen Sätze höher als die kurzfristigen. Eine inverse Kurve liegt vor, wenn die Kurzfristzinsen die langfristigen übersteigen, und ist ein Warnsignal für Aktienmarkt und Wirtschaft.
+- Die Steigung kommt gewöhnlich vor allem von den Kurzfristzinsen, die die Fed steuert. Langfristige Sätze werden stärker von Inflations- oder Deflationserwartungen beeinflusst.
+- Die Kurve wird in einer Rezession gewöhnlich steiler, weil die Fed die kurzen Sätze senkt, um die Wirtschaft anzuregen. In einer Erholung flacht sie normalerweise ab, weil die kurzen Sätze schneller steigen als die langen oder die langen schneller fallen als die kurzen.
+- Operation Twist sollte das lange Ende senken, indem die Fed kurze Bestände verkaufte und langfristige Anleihen kaufte. Das flachte die Kurve ab.
 
 ## Funktionsweise
 
@@ -232,6 +242,12 @@ aktualisiert: 2026-12-18
 - Die Stärke der Lohndaten blieb hinter dem zurück, was die jüngste BIP-Stärke erwarten ließ; das Fragezeichen führte dazu, andere Daten darauf zu prüfen, ob das Bild der Wirtschaftsstärke konsistent oder gemischt ist.
 - Beim automatischen Schreiben entstand die Frage, ob die Fed die Zinsen anheben will, wenn die Zinsdifferenzen bereits eine ungewöhnliche Dollarstärke tragen, und ob US-Aktien wirklich auf Verkauf treffen, wenn die Fed relativ akkommodierend bleibt; das lief dem Konsens entgegen, Zinserhöhungen könnten die Aktienrally ersticken.
 - Stark rallyendes Festverzinsliches, solides Kaufinteresse an High-Yield-Anleihen und taubenhafte Kommentare globaler Notenbanken sprachen für eine Jagd nach Rendite und nicht bloß für eine defensive Neupositionierung bei den Aktien.
+- Inverse Zinskurven gingen den Rezessionen 1970, 1974, 1980, 1982 und 1990 voraus.
+- Anfang 2000 war die offizielle Inverse erreicht.
+- Die Fed hob die Kurzfristzinsen ab Sommer 1999 an, und bis zum ersten Quartal 2000 entstand die Inverse, nachdem sich der Ölpreis 1999 verdreifacht hatte.
+- Die Kurve wurde nach QE1 und QE2 steiler, weil die Zehnjahresrendite stieg. Im dritten Quartal 2011 fiel sie scharf, weil Treasury-Renditen einbrachen, als Geld zur Abfederung des schwächeren Aktienmarkts in Treasuries floss. Dieses Muster, langfristige Sätze fallen schneller als kurzfristige, erklärt den Rückgang der Kurve in der zweiten Hälfte 2011.
+- Der Spread zwischen kurzen und langen Sätzen blieb bis Anfang 2012 relativ flach. Das sprach dafür, dass Operation Twist das Ziel erreicht hatte, das lange Ende zu senken.
+- Schuldenprobleme in der Eurozone trieben Festzinsgelder in US-Treasuries, während in schwächeren europäischen Ländern die Anleihepreise abstürzten und die Renditen nach oben sprangen.
 
 ## Unterschiedliche Quellenpositionen
 

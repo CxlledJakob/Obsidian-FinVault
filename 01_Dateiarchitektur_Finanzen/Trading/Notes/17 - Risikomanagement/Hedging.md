@@ -571,6 +571,9 @@ aktualisiert: 2026-12-18
 - Es ist durchaus möglich, die Volatilität richtig zu prognostizieren und trotzdem Geld zu verlieren.
 - Dass die Volatilität richtig prognostiziert werden und der Trade trotzdem Geld verlieren kann, macht den Volatilitätshandel zu einem von Natur aus statistischen Geschäft.
 - Wegen der Nullsummeneigenschaft des Derivatehandels sind die Ergebnisse einer Short-Position das genaue Gegenteil der Ergebnisse einer Long-Position.
+- Den VIX kann man über eine Exchange-Traded Note kaufen, um sich gegen einen fallenden Aktienmarkt abzusichern.
+- TIPS bieten Anleihehaltern zusätzlichen Schutz, indem die Kapitalzahlungen an die Inflation angepasst werden.
+- Gold und TIPS liefen von Anfang 2010 bis Anfang 2012 eng zusammen und dienten als Inflationsschutz gegen die Möglichkeit, dass die ungewöhnlich lockere Haltung der Fed und anderer Zentralbanken am Ende zu höherer Inflation führt.
 
 ## Funktionsweise
 
@@ -888,6 +891,7 @@ aktualisiert: 2026-12-18
 - Der Verlust beim Hedgen des Short Gamma an der Rally wäre bei jeder konkreten Hedging-Politik eingetreten, weil eine Tagesspanne dieser Größe eine Volatilität von etwa 110 Prozent impliziert.
 - Um 9:00 Uhr EST begann eine starke Rally, die Aktie schloss bei 127, und die implizite Volatilität stieg auf 43; das Weiterhalten wäre ungünstig ausgegangen.
 - Eine Short-Position ab einem Volatilitätsniveau von 30 wäre an diesem Tag ein Verlierer gewesen.
+- Der Goldmarkt dürfte verlieren, wenn die Fed aufhört Anleihen zu kaufen und die Anleiherenditen steigen lässt. Das würde den Dollar stützen.
 
 ## Beispiele
 

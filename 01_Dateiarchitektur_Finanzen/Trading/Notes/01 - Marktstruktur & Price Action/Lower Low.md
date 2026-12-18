@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Lower Low
@@ -66,6 +66,8 @@ aktualisiert: 2026-12-17
 - Um 13:53 fällt der Markt auf ein neues Tief im Chart; beobachtet wird, wie viel zusätzlicher Verkauf noch kommt.
 - Trotz schwerem Volumen und der größten Abwärtswelle seit 10105 liegt dieses Tief nur 3/32 darunter.
 - Am 19. Juni unterschreitet Welle drei den Boden von Welle eins, Welle fünf macht dagegen kein neues Tief.
+- Ein zweites Signal, dass im Wohnungsbau ein neuer Abwärtstrend begonnen hatte, war der Fall 2006 unter das Tief vom Oktober 2005.
+- Eine Market Message vom 5. Juni 2006 zeigte den PHLX Housing Index unter diesem Oktobertief und damit ein vollendetes Top.
 
 ## Funktionsweise
 

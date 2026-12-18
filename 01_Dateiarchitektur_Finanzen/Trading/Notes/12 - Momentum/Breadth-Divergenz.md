@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Breadth-Divergenz
@@ -34,6 +34,19 @@ aktualisiert: 2026-12-13
 - Die von ihm am engsten verfolgten Sektoren sind XLB für Materialien, XLI für Industrie, XLY für zyklischen Konsum, XLP für Basiskonsum, XLE für Energie, XLF für Finanzen, XLV für Gesundheit und XLK für Technologie.
 - Mehr Gewicht bekommt eine Bodenhypothese, wenn tiefere Preistiefs mit weniger beteiligten Aktien und Sektoren einhergehen.
 - Machen die frischen Daten danach mehr Aktien und Sektoren neue Tiefs statt weniger, spielt sich das historische Muster nicht ab, und das ist ebenfalls eine nutzbare Information.
+- An Markttops dreht die NYSE-Advance-Decline-Linie gewöhnlich vor dem Aktienindex nach unten. Eine Warnung entsteht, wenn die Linie fällt, während der Index noch steigt.
+- Eine negative Divergenz liegt vor, wenn zwei Linien, die in dieselbe Richtung steigen sollten, auseinanderlaufen.
+- 2007 gipfelten der S&P 500 und die NYSE-Advance-Decline-Linie gemeinsam im Juni und Juli und fielen bis August. Der S&P rallyte danach auf ein neues Hoch im Oktober, die Advance-Decline-Linie blieb deutlich unter ihrem Julihoch.
+- Die fehlende Bestätigung warnte, dass das neue Indexhoch von weniger Titeln getragen wurde. Eine fallende Trendlinie über den Gipfeln von Juli und Oktober zeigte das Muster tieferer Hochs, und die Linie führte den Index danach vom Oktoberhoch nach unten.
+- Vier Gruppen erreichten im vierten Quartal 2007 keine neuen Hochs und halfen so, die negative Divergenz zu erzeugen: Small Caps, Finanztitel, Einzelhändler und Transports. Wohnungsbauaktien gehörten dazu, aber aus einem anderen Grund.
+- Solange Index und Advance-Decline-Linie gemeinsam steigen, gilt der Aufwärtstrend als gesund. Das war seit 2003 der Fall, bis die Linie 2007 voraus fiel.
+- Der Begriff negative Divergenz ist in der Chartanalyse geläufig und wird mit mehreren technischen Indikatoren benutzt, nicht nur mit der Marktbreite.
+- Der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt fiel zur Mitte 2007 scharf. Die negative Divergenz wurde besonders sichtbar, als der NYSE Composite im Oktober ein neues Hoch machte und der Breitenindikator nicht annähernd mitzog.
+- Während der Index ein neues Hoch markierte, waren nur noch zwei Drittel seiner Aktien in Aufwärtstrends.
+- Werte über 80 Prozent warnen vor einem gefährlich überdehnten Markt, so in der ersten Hälfte 2007. Im August lag der Indikator unter 40 Prozent, und die meisten NYSE-Aktien waren in Abwärtstrends. Damals ließ sich fragen, wie ein Bullenmarkt im NYSE Composite bestehen soll, wenn fast zwei Drittel der Titel in Bärenmärkten sind.
+- Breitenmaße fallen vor den großen Indizes, weil konjunktursensitive Gruppen zuerst gipfeln. Das erzeugt die negativen Divergenzen auf den Breitencharts.
+- Ein zweiter Grund ist die Indexkonstruktion. NYSE Composite und S&P 500 sind kapitalisierungsgewichtet, größere Aktien wiegen schwerer. Der Dow ist preisgewichtet, höhere Kurse wiegen schwerer. Es gibt mehr kleine und mittelgroße Titel als große, und die Large Caps fallen an einem Top gewöhnlich zuletzt. Die Breite zeigt, was die meisten übrigen Aktien tun, und daraus kommt ihr Prognosewert.
+- Die NYSE-Advance-Decline-Linie gipfelt gewöhnlich vor dem Aktienmarkt.
 
 ## Funktionsweise
 

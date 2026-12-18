@@ -235,6 +235,10 @@ aktualisiert: 2026-12-18
 - $ATLO.NY-ST, die Zahl der Aktien mit frischen Tagestiefs, zeigt an Abwärts-Trendtagen Extreme.
 - Werden zuvor schwache Werte auf diesen Maßen moderat, verliert ein Abwärtstrend oft Stärke und geht in Konsolidierung.
 - An einem Trendtag will man früh in der Session auf der Trendseite sein und die Richtungsbewegung reiten. Frühe Schwäche zu verkaufen ist nicht notwendig eine schlechte Strategie.
+- Der Kursrutsch der Wohnungsbauaktien 2006 unter das Tief vom Oktober 2005 bildete ein bärisches Muster aus tieferen Hochs und tieferen Tiefs und markierte die Umkehr des Wohnungsbaus.
+- Ein Bärenmarkt ist signalisiert, wenn der Anteil der NYSE-Aktien über ihrem 200-Tage-Durchschnitt unter 40 Prozent fällt. Im August 2007 war das der Fall und stellte die meisten NYSE-Titel in Abwärtstrends.
+- Alle US-Aktienindizes fielen im vierten Quartal 2007 unter ihre 200-Tage-Linien. Die meisten NYSE-Aktien hatten diese Linien schon früher verloren, und bis dahin war bereits viel Geld verloren.
+- Die steigende Linie unter den Tiefs des PHLX Housing Index von 2003, 2004 und 2005 brach im zweiten Quartal 2006. Einfache Trendlinienanalyse machte die große Abwärtsumkehr damals sichtbar.
 
 ## Funktionsweise
 
@@ -443,6 +447,7 @@ aktualisiert: 2026-12-18
 - Im 60-Monats-Anstieg des S&P vom Tief im Oktober 2002 erzeugten die Upthrusts nur kurzlebige Rückgänge oder Seitwärtsbewegung. Der durchschnittliche Abverkauf der ersten sechs betrug 88 Punkte, und außer der Korrektur vom Hoch der Nummer 2 dauerte keiner mehr als drei Tage. Die längerfristigen Folgen waren null.
 - Der siebte Upthrust im Juli 2007 löste 155 Punkte Rückgang und massiven Verkauf aus. Im Oktober machte der S&P ein letztes neues Hoch, nur 21 Punkte höher, zugleich ein 24-Punkte-Upthrust des Hochs von 2000, und dieser führte zum Rückgang bis 2009.
 - Zum Zeitpunkt des Schreibens war der Markt wieder bis auf 120 Punkte an das Hoch von 2007 heran. Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten des Gipfels von 1995.
+- Der Nasdaq Composite fiel später im Jahr 2000 unter sein Tief vom späten Frühjahr, und dieser Bruch setzte ihn in einen großen Abwärtstrend.
 
 ## Unterschiedliche Quellenpositionen
 

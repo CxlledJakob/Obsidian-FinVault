@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Aktien-Kredit-Korrelation
@@ -38,6 +38,9 @@ aktualisiert: 2026-12-13
 - Ein Portfolio ohne Beachtung dieses Faktors war direkt dem Bewertungsverlust ausgesetzt, weil niedriger geratete Aktien überproportional fielen.
 - Ob das Portfolio aus gematchten Paaren einer einfachen Pair-Strategie oder aus einem faktorbasierten Renditeprognosemodell bestand, machte zu Beginn keinen Unterschied: Verluste waren unvermeidlich.
 - Das Vertrauen am Anleihemarkt, gemessen am Verhältnis der Rendite der 20-jährigen konstanten Staatsanleihe zu Moodys BAA-Rendite, hilft, mögliche Trendwechsel im Aktienmarkt zu erkennen.
+- Hochzinsanleihen laufen gewöhnlich in dieselbe Richtung wie Aktien.
+- Unternehmensanleihen schlagen Treasuries gewöhnlich, wenn die Aktienkurse steigen.
+- Ein steigendes CRB/Treasury-Verhältnis begünstigt Hochzinsanleihen zusammen mit Rohstoffen, Rohstoffwährungen, Schwellenmärkten, konjunktursensiblen Aktien und Aktien insgesamt. Ein fallendes Verhältnis begünstigt Treasuries.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Higher High
@@ -59,6 +59,9 @@ aktualisiert: 2026-12-17
 - Um 11:39 überschritt der Markt das vorherige Hoch der Aufwärtswelle und lief anschließend in die kleine Stauzone zwischen 10115 und 10116.
 - Innerhalb der Rally von 10105 markierte die letzte Kaufwelle das erste Ausbleiben eines höheren Hochs.
 - Die Verkürzung des Aufwärtsschubs auf der Euro-Welle mit 5400 Volumen, dem schwersten Aufwärtsvolumen in etwa vier Stunden, sagt, dass der Trend ermüdet.
+- Ein neues Indexhoch ist kein Beleg, dass die meisten Aktien neue Hochs machen. Im Oktober 2007 machte der NYSE Composite ein neues Hoch, während nur zwei Drittel der Aktien noch in Aufwärtstrends waren und der Anteil über dem 200-Tage-Durchschnitt nicht mitzog.
+- Der S&P Retail Index erreichte in der ersten Hälfte 2007 ein neues Hoch und zeigte damit weiter steigende absolute Performance. Die Relative-Stärke-Ratio verfehlte das frühere Hoch deutlich.
+- Im Oktober 2007 machten die Dow Industrials ein neues Hoch. Die Transports blieben fast 10 Prozent unter ihrem Sommerhoch und bestätigten das Hoch nicht.
 
 ## Funktionsweise
 

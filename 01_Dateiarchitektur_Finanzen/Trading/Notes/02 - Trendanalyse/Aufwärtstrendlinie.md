@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aufwärtstrendlinie
@@ -59,6 +59,17 @@ aktualisiert: 2026-12-17
 - In schnellen Lagen ohne klar etablierten Trend wird im Aufwärtstrend zuerst die Supply Line gezeichnet und daraus die Demand Line erzeugt.
 - Am Start eines bullischen Vorstoßes mit zwei größeren Aufwärtsimpulsen ohne nennenswerte bärische Korrektur wird der erwartete Korrekturpunkt geschätzt, indem zuerst die Supply Line gelegt und nach unten zur Aufwärtstrendlinie gezogen wird.
 - Diese umgekehrte Nutzung gilt nur für Trends, die gerade entstanden sind und deren Dynamik noch nicht definiert ist.
+- Aufwärtstrendlinien werden nach oben und nach rechts unter frühere Reaktionstiefs gezogen. Je länger eine solche Linie in Kraft ist, desto wichtiger wird sie.
+- Eine steigende Unterstützungslinie unter den Reaktionstiefs definierte den 20-jährigen säkularen Bullenmarkt der Aktien. Der S&P 500 fiel 2002 unter diese Linie und beendete damit den säkularen Aufwärtstrend.
+- Der Dollar brach im Dezember 2002 eine steigende Sieben-Jahres-Trendlinie, die von 1995 bis Ende 2001 unter den Reaktionstiefs gelegen hatte.
+- Das Dow-Gold-Verhältnis brach innerhalb von zwei Jahren nach dem Gipfel 2000 eine steigende Trendlinie, die zwei Jahrzehnte gehalten hatte. Für diese langfristige Linie wurde eine logarithmische Preisskala benutzt.
+- Eine Trendlinie wird unter Reaktionstiefs gezogen. Ihr Bruch nach unten führt gewöhnlich zu tieferen Preisen.
+- Der S&P 500 fiel im Januar 2008 unter das Tief vom November 2007 und verletzte die Aufwärtstrendlinie unter den Tiefs von August und November.
+- Auf dem Monatschart brach der S&P 500 Ende 2007 die Aufwärtstrendlinie des Bullenmarkts von 2003 bis 2007. Dass die Wende auf dem Niveau des Gipfels von 2000 stattfand, machte sie glaubwürdiger.
+- Die Abwärtswende des Anleihe-Aktien-Verhältnisses 2003 wurde durch den Bruch der steigenden Trendlinie unter den Tiefs von 2000 und 2002 bestätigt.
+- Eine steigende Trendlinie wird unter frühere Reaktionstiefs gezogen. Je länger sie gilt und je öfter sie berührt wurde, desto wichtiger wird sie, und desto wichtiger wird ihr Bruch.
+- Die steigende Linie unter den Tiefs des PHLX Housing Index von 2003, 2004 und 2005 wurde dreimal berührt, zuletzt im Oktober 2005, und brach im zweiten Quartal 2006.
+- Dieser Bruch machte klar, dass im Wohnungsbau eine große Trendwende nach unten stattgefunden hatte. Ein zweites Signal war der Fall unter das Tief vom Oktober 2005.
 
 ## Funktionsweise
 

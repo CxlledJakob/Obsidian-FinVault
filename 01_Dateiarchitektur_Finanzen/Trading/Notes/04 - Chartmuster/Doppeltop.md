@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Doppeltop
@@ -31,6 +31,10 @@ aktualisiert: 2026-12-17
 - Der Pullback erreicht das vorherige Hoch nicht; die Falle überschreitet es nur leicht, um bis zu 20 Prozent, und dreht dann.
 - Doppeltop oder Doppelboden gehört zu den vier Endmustern einer Bewegung, neben Klimax, Pullback und Bullen- oder Bärenfalle.
 - Zusammen mit dem Bruch der Korrektur-Trendlinie liefert dieses Endmuster einen späteren Einstieg und eine stärkere Bestätigung, dass die Bewegung umkehrt.
+- Ein Doppeltop liegt vor, wenn ein Markt oder ein Indikator nach zwei ausgeprägten Gipfeln zu fallen beginnt.
+- Doppeltops erscheinen auf Charts sehr häufig und gehören zu den am leichtesten zu erkennenden Mustern.
+- Die Anleihe-Aktien-Ratio gipfelte in zwei Stufen: im Oktober 2002 zum Beginn der Bodenbildung der Aktien und im März 2003 zum Beginn des neuen Bullenmarkts. Ein aufmerksamer Chartist konnte das Doppeltop erkennen.
+- Die Bestätigung des vollendeten Tops war im Juni deutlicher, als die Ratio unter das Tief des vierten Quartals fiel. Wer erst dann aus Anleihen in Aktien wechselte, lag mit dieser Allokation die nächsten vier Jahre richtig.
 
 ## Funktionsweise
 

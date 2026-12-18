@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Lower High
@@ -82,6 +82,10 @@ aktualisiert: 2026-12-17
 - Objektiv gilt der Start eines neuen Trends erst, wenn der Preis nach dem Bruch des vorherigen Referenz-Pivots ein neues Hoch oder Tief in der neuen Richtung setzt; dann liegen zwei Bewegungen in derselben Richtung vor.
 - Fehlt dem Rücklauf zum Test des letzten Hochs das Momentum, belegt durch viele überlappende Unentschlossenheitskerzen, steigt das Vertrauen in die Umkehr.
 - Bei langsamen Trends fallen die Korrekturen unter die Hochs der vorherigen Impulse; das wird als Zeichen möglicher Erschöpfung gelesen.
+- Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch. Dieses tiefere Hoch der Transports war die Dow-Theorie-Warnung.
+- Der Fall der Wohnungsbauaktien 2006 unter das Tief vom Oktober 2005 vollendete ein bärisches Muster aus tieferen Hochs und tieferen Tiefs.
+- Die Retail-Ratio verfehlte nach dem Gipfel Mitte 2005 das frühere Hoch deutlich, sichtbar an einer fallenden Trendlinie, während der absolute Retail Index in der ersten Hälfte 2007 noch ein Rekordhoch machte.
+- Der Breitenindikator der NYSE kam im Oktober 2007 nicht annähernd an sein vorheriges Hoch heran, als der Index ein neues Hoch markierte.
 
 ## Funktionsweise
 

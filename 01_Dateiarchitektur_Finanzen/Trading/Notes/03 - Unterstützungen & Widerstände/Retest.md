@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Retest
@@ -100,6 +100,11 @@ aktualisiert: 2026-12-17
 - An diesem Test folgt der Markt einem der Endmuster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
 - Fehlt dem Rücklauf zum letzten Hoch oder Tief das Momentum, sichtbar an vielen überlappenden Unentschlossenheitskerzen, ist das Vertrauen in die Umkehr größer.
 - In der Range werden die Handelszonen an beiden Extremen gesucht, und es wird gewartet, bis der Preis an einem erzeugten Pivot steht und ein Umkehrmuster den Auslöser in die Gegenrichtung gibt.
+- Der Rohstoffboden 2001 war ein erfolgreicher Retest des Bodens von 1999. Die beiden Böden bildeten ein bullisches Doppelboden-Umkehrmuster, vollendet durch das Überschreiten des Hochs von 2000 gegen Ende 2002.
+- Der Retest eines markanten früheren Preishochs ist in der Chartarbeit immer gefährlich, weil genau dort neue Marktgipfel entstehen.
+- Der S&P 500 testete 2007 das Niveau seines Gipfels von 2000, sieben Jahre zuvor, und bestand den Test nicht.
+- Technische Händler beginnen oft, Gewinne mitzunehmen, wenn ein Markt ein prominentes früheres Hoch erreicht.
+- Zusätzlich zum Retest des alten Hochs hatte sich der S&P 500 vom Boden 2003 bis 2007 im Preis verdoppelt, ein Zeichen eines gefährlich überdehnten Marktes.
 
 ## Funktionsweise
 

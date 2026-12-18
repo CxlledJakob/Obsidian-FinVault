@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Inflation
@@ -22,6 +22,10 @@ aktualisiert: 2026-12-17
 - Die meisten Zentralbanken haben ein explizites Inflationsziel und nennen stabile Preise als primäres Ziel. Sie messen Inflation typischerweise am Verbraucherpreisindex, den Preisen eines repräsentativen Waren- und Dienstleistungskorbs nach dem Bureau of Labor Statistics.
 - Inflation ist ein allgemeiner Anstieg der Preise von Waren und Dienstleistungen und bleibt nicht auf einzelne Güter beschränkt.
 - Der Verbraucherpreisindex ist ein statistisches Maß der Preisänderungen eines Warenkorbs grundlegender Konsumgüter und Dienstleistungen in einem Zeitraum und bewertet diese Änderungen gegenüber den vorherigen Kosten in relativen Größen.
+- Disinflation bedeutet, dass die Güterpreise langsamer steigen.
+- Deflation bedeutet, dass die Preise tatsächlich fallen.
+- Stagflation liegt vor, wenn hohe Inflation mit wirtschaftlicher Stagnation zusammentrifft.
+- Disinflation bezeichnet eine Lage, in der die Verbraucherpreise langsamer steigen.
 
 ## Kernaussagen
 
@@ -234,6 +238,87 @@ aktualisiert: 2026-12-17
 - Im Warenkorb liegen Basisprodukte, die der durchschnittliche Verbraucher regelmäßig kauft.
 - Wegen dieser Eigenschaften gilt der Index als Werkzeug, um die Inflation eines Landes zu messen.
 - Die Europäische Zentralbank hilft neben der Sicherheit des Systems, die Preisstabilität zu wahren und die Inflation unter Kontrolle zu halten.
+- Die hyperinflationären 1970er endeten 1980 mit dem Platzen der Rohstoffblase.
+- Darauf folgten zwei Jahrzehnte Disinflation.
+- Der Kollaps des japanischen Aktienmarkts 1990 und die asiatische Währungskrise 1997 bis 1998 brachten Deflationssorgen zum ersten Mal seit den 1930ern in den Finanzkommentar.
+- Das Hoch der japanischen Aktien ab 1990 wurde zur Deflationsspirale der damals zweitgrößten Volkswirtschaft.
+- Drei große deflationäre Ereignisse der letzten 20 Jahre sind dieses japanische Hoch, die Asienkrise 1997 bis 1998 und der Immobilienkollaps 2007.
+- Diese drei Ereignisse führten zu einem neuen Normal der Intermarket-Beziehungen.
+- Der Rohstoffboom ab 2002 war die direkte Folge der Dollar-Abwertung durch die Fed, mit der sie deflationären Druck eindämmen wollte.
+- Dieselbe Technik einer Dollar-Abwertung gegen Deflation wurde bereits in den 1930ern versucht.
+- Die Deflationsdrohung des vergangenen Jahrzehnts dominierte die meisten Intermarket-Beziehungen und die Politik der Federal Reserve.
+- Die Deflationsdrohung zum Ende der 1990er änderte wichtige Intermarket-Beziehungen und trug zum Platzen der Nasdaq-Blase bei.
+- Das Rohstoffhoch 1980 beendete die Hyperinflation der 1970er.
+- Deflation ist viel schwerer zu bekämpfen als Inflation.
+- Nachdem die Fed die Kurzfristzinsen im letzten Jahrzehnt auf null gesenkt hatte, konnte sie sie nicht weiter senken und musste zu anderen Maßnahmen greifen.
+- Nach 2000 und besonders nach 2007 überlagerten deflationäre Drücke die traditionellen fiskalischen und geldpolitischen Maßnahmen.
+- Die Asienkrise 1997 bis 1998 und der japanische Aktienkollaps 1990 brachten die Deflationsdrohung zum ersten Mal seit den 1930ern zurück.
+- Der Einbruch der Rohstoffpreise auf den tiefsten Stand seit 20 Jahren weckte die Sorge, eine vorteilhafte Disinflation könne in eine schädliche Deflation umschlagen.
+- Die 1970er werden mit dem Begriff Stagflation beschrieben.
+- Disinflation kann Aktienwerte stützen, Deflation schadet ihnen gewöhnlich.
+- Zwischen Disinflation und Deflation liegt ein schmaler Grat.
+- Die Disinflation ab dem Rohstoffhoch 1980 dauerte fast zwei Jahrzehnte, schadete Rohstoffen und nützte Anleihen wie Aktien.
+- Deflation schadet Rohstoffen und Aktien und nützt Anleihen.
+- Fallende Zinsen in der Deflation schaden den Aktien.
+- Goldanlagen laufen in einem deflationären Klima sehr gut, wie in den 1930ern und im Jahrzehnt nach 2000.
+- Der CRB-Index ist ein Korb aus 19 aktiv gehandelten Rohstoffmärkten und das älteste Maß für Rohstoffpreistrends.
+- Die zwei deflationären Ereignisse der 1990er waren der japanische Aktienkollaps 1990 und die Asien-Währungskrise 1997 bis 1998.
+- Ein fallender Dollar gilt normalerweise als inflationär. Weil Rohstoffe in Dollar bepreist werden, hebt ein fallender Dollar ihre Preise, und er ist eines der besten Mittel gegen fallende Preise.
+- Bis Ende 2002 war der CRB-Index auf den höchsten Stand seit fünf Jahren gestiegen. Das war der Beleg, dass der fallende Dollar Rohstoffinflation erzeugte.
+- Am 6. Mai 2003 ließ die Fed die Kurzfristzinsen bei 1,25 Prozent unverändert und erklärte, die Wahrscheinlichkeit eines unerwünschten deutlichen Inflationsrückgangs sei zwar gering, übersteige aber die eines Anstiegs von dem schon niedrigen Niveau. Seit dem Zweiten Weltkrieg war das das erste Mal, dass die Fed die Deflation als größere Gefahr als die Inflation nannte.
+- Wirtschaft und Fed hatten fallende Inflation und fallende Zinsen mehr als fünf Jahre nach der Asienkrise 1997 als etwas Gutes bezeichnet. Die Märkte hatten die Deflationsgefahr bereits eingepreist.
+- Goldassets haben historisch in inflationären und in deflationären Phasen gut abgeschnitten. In den 1970ern stiegen Gold und Minenaktien stark. Von 1929 bis 1932 war der Goldpreis fixiert, Homestake Mining gewann aber 300 Prozent, während der Aktienmarkt 90 Prozent verlor.
+- Der große Rohstoff-Bullenmarkt ab 2002 war eine direkte Folge davon, dass die Fed den Dollar senkte, um die Deflation zu bekämpfen. Eine mit Deflation beschäftigte Fed zögert außerdem, die Zinsen anzuheben, was ebenfalls bullisch für Rohstoffe war.
+- 1933 wurde der Dollar im Kern abgewertet, als die Vereinigten Staaten den Goldstandard verließen und Gold im Wert steigen durfte.
+- Steigender Inflationsdruck spät in einer Expansion kommt gewöhnlich von steigenden Ölpreisen und veranlasst die Fed, die Kurzfristzinsen anzuheben. Das schadet Aktien und Wirtschaft schließlich. So vor den Hochs 2000 und 2007, und beide Male folgte eine Rezession.
+- Ein wenig Inflation ist gut für Aktien. Schießen die Rohstoffpreise wie in den 1970ern nach oben, wird aus wenig Inflation große Inflation, und die ist schlecht für Aktien.
+- Steigende Rohstoffpreise können gut für Aktien sein, davonjagende sind schlecht. Fallende Rohstoffpreise können ebenfalls gut sein, einbrechende sind schlecht.
+- Der Einbruch der Rohstoffpreise ab Ende 1929 und erneut 1998 verwandelte eine gutartige Disinflation in schädliche Deflation. Ist Deflation die Hauptgefahr, werden Aktien und Rohstoffe eng korreliert. In einem deflationären Klima wie Anfang der 1930er gelten steigende Rohstoffpreise als Plus für Aktien und Wirtschaft.
+- Jede der vier Kondratjew-Expansionen mit Gipfeln 1816, 1864, 1920 und 1980 mündete in einen Inflationsschub mit steigenden Rohstoffpreisen und steigenden Zinsen. Alle vier Inflationen fielen mit großen amerikanischen Kriegen zusammen: Krieg von 1812, Bürgerkrieg, Erster Weltkrieg und Vietnamkrieg.
+- Nach dem Gipfel bilden die Rohstoffe gewöhnlich ein Plateau von einem Jahrzehnt oder länger. Diese Phase heißt Disinflation, und darin laufen die Aktien besonders gut.
+- Gordons Sommer, von ihm 1966 bis 1980 gemessen, ist inflationär und von steigenden Rohstoff- und Immobilienwerten geprägt. Der Winter ab 2000 ist durch den Einbruch der Rohstoffpreise gekennzeichnet und ist Deflation, verschärft durch die Rückzahlung der im Herbst aufgebauten Schulden.
+- Immobilien gelten oft als Inflationsschutz. Die Hauspreise fielen zwischen 1925 und 1935 und stiegen erst Ende der 1940er wieder. Sie schossen in den inflationären 1970ern nach oben und gipfelten mit der Inflation Anfang der 1980er. Der Boom zwischen 1998 und 2005 ließ sich nicht an die Inflation binden.
+- In den 1930ern, 1970ern und 1980ern war die Bindung der Immobilien an die Inflation größer als die an die Zinsen. Die Richtung der Agrarrohstoffe beeinflusst den Preis von Farmland stark: Die Landwerte im Mittleren Westen stürzten in den 1930ern mit den Agrarpreisen, und Farmland stürzte nach 1981, als die Agrarrohstoffe gipfelten.
+- Längere Zyklen des letzten Jahrzehnts haben den deflationären Druck verstärkt und Konjunkturabschwünge schwerer sowie Aufschwünge weniger kräftig gemacht. Die Drohung globaler Deflation, die es seit den 1930ern nicht gegeben hatte, war der ungewöhnliche Bestandteil. Kaum ein Anleger oder Ökonom dieser Generation hatte jenen früheren Zyklus erlebt.
+- Der Sturz der Rohstoffpreise 1998 verwandelte eine vorteilhafte Disinflation in schädliche Deflation und veränderte mehrere Intermarket-Beziehungen.
+- Steigende Energiepreise veranlassen die Fed, die Kurzfristzinsen anzuheben, um den Inflationsdruck zu dämpfen. Das schadet Aktienmarkt und Wirtschaft. Dieses Szenario führte zu den Hochs 2000 und 2007 und kurz danach zu Rezessionen.
+- Die Energieführung im späten Zyklus ist die Folge des steigenden Ölpreises, der die wirtschaftliche Erholung bedroht.
+- Ein Zeichen, dass der steigende Energiepreis der Wirtschaft zu schaden beginnt, ist die allmähliche Verschiebung der Sektorführung von Energie zu Basiskonsum, Gesundheit und Versorgern.
+- Im inflationären Jahrzehnt der 1970er trug ein fallender Dollar zu davonjagenden Rohstoffpreisen bei. Ein Dollarboden 1980 trug zu einem großen Rohstoffgipfel bei, der zwei Jahrzehnte fallender Preise und Disinflation einleitete.
+- Der Einbruch der asiatischen Währungen ab Sommer 1997 drückte die Rohstoffpreise auf den tiefsten Stand seit 20 Jahren und schürte die Furcht vor globaler Deflation. Der Dollar-Spike 1997 bis 1998 war ein wesentlicher Faktor dieses Sturzes.
+- Die Ereignisse 1997 bis 1998 legten den Grund für die deflationären Trends des ersten Jahrzehnts des 21. Jahrhunderts.
+- Von Mitte 2008 bis Anfang 2009 verlor der CRB mehr als 50 Prozent, weit mehr als die 30 Prozent von 1997 bis 1998. Die deflationären Folgen luden zum Vergleich mit den 1930ern und zur Furcht vor einer weiteren Depression.
+- Um die Deflationsdrohung nach der Asienkrise zu mildern, mussten der Dollar fallen und die Rohstoffe steigen. Das geschah ab 2002. Die Fed nutzte denselben Plan wie in den 1930ern und hob die Rohstoffpreise, besonders Gold, durch einen schwächeren Dollar an.
+- Der iShares Treasury Inflation Protected Securities Fund, TIP, bietet Anleiheanlegern einen gewissen Schutz gegen steigende Inflation.
+- Die deflationären Folgen des Rohstoffpreissturzes 2008 zogen die Korrelation zwischen Aktien und Rohstoffen enger.
+- Zwei Ereignisse der 1990er Jahre trugen zum deflationären Klima des ersten Jahrzehnts des 21. Jahrhunderts bei: der Einbruch des japanischen Aktienmarkts 1990, der eine deflationäre Spirale auslöste, und die asiatische Währungskrise ab 1997.
+- Der Einbruch der Rohstoffpreise in der zweiten Hälfte 2008 war eine direkte Folge der Finanzschmelze ab 2007, ausgelöst durch den Zusammenbruch des Wohnungssektors nach der Subprime-Krise. Die deflationäre Angst zog die Korrelation von Aktien und Rohstoffen noch enger zusammen.
+- Nach dem Aktiencrash 1929 und im deflationären Jahrzehnt der 1930er Jahre wurden Aktien und Rohstoffe hoch korreliert. Die Regierung wertete den Dollar in den 1930ern faktisch ab, um die Rohstoffpreise zu heben und das deflationäre Klima zu mildern, das die Aktienwerte schädigte; Aktien- und Rohstoffpreise stiegen und fielen in den 1930ern allgemein gemeinsam.
+- Ein fallender Dollar in den 1970ern war für Aktien bärisch, weil steigende Rohstoffpreise eine inflationäre Spirale auslösten, die Anleihe- und Aktienkurse schädigte.
+- Ein steigender Dollar kann mit steigenden Aktien einhergehen, solange die Rohstoffpreise nicht in eine Deflationsfalle fallen, wie 1998 und 2008.
+- Globale Deflationssorgen im letzten Jahrzehnt haben Aktien und Rohstoffpreise enger korreliert, besonders nach 2008.
+- Stürzende Anleiherenditen sind gewöhnlich ein Symptom eines deflationären Umfelds. Die Anleiherenditen fielen auch durch die Große Depression. Aktien laufen in einem deflationären Umfeld gewöhnlich nicht gut.
+- Versuche der Fed, die Deflation zu bekämpfen, sind mitverantwortlich für die historisch niedrigen Zinsen des letzten Jahrzehnts.
+- Ein fallender Dollar ist kein Problem, bis seine inflationäre Wirkung beginnt, die Zinsen nach oben zu ziehen, oft infolge steigender Rohstoffpreise.
+- Steigende Rohstoffpreise gelten als Frühindikator der Inflation. Treasury-Preise sind sehr empfindlich gegenüber der Inflationsgefahr. Deshalb laufen Anleihe- und Rohstoffpreise gewöhnlich entgegengesetzt, Rohstoffpreise und Anleiherenditen gewöhnlich in dieselbe Richtung.
+- Seit 2002 besteht Rohstoffinflation gleichzeitig mit Zinsdeflation, was ungewöhnlich ist. Steigende Rohstoffpreise haben in diesem Jahrzehnt nicht den normalen Effekt gehabt, die Anleiherenditen nach oben zu ziehen.
+- Ein Ziel des Quantitative Easing war sicherzustellen, dass die Inflation nicht unter das Ziel fällt, also die Deflation fernzuhalten. Das Risiko ist, dass der Kampf gegen die Deflation zu weit geht oder zu lange dauert und am Ende zu höherer Inflation führt.
+- Langfristige Zinsen werden stärker von Inflations- oder Deflationserwartungen beeinflusst. Die Steigung der Zinskurve kommt gewöhnlich vor allem von den Kurzfristzinsen, die die Fed steuert.
+- Die große Rohstoffwende nach oben ab 2002 war eine direkte Folge des Kampfs der Fed gegen die Deflation, indem sie den Dollar schwächte, um die Wirtschaft zu reinflationieren.
+- Über das letzte Jahrzehnt blieben Anleihe- und Rohstoffkurse meist invers, sodass Rohstoffpreise und Anleiherenditen meist gleichgerichtet liefen. Die Renditen hielten mit den steigenden Rohstoffen nicht Schritt. Anfang 2012 klaffte zwischen CRB-Index und zehnjähriger Treasury-Rendite eine ungewöhnlich weite Lücke.
+- Vor 2002 liefen CRB-Index und Zehnjahresrendite gleichgerichtet. Seit 2002 divergierten die Rohstoffpreise von der Anleiherendite, besonders von 2002 bis 2008. Von 2003 bis 2007 stiegen die Renditen mit den Rohstoffen, aber bei weitem nicht so stark. 2010 divergierten sie erneut deutlicher; 2011 fielen beide gemeinsam.
+- Im zweiten Quartal 2012 begleitete ein Fall der Zehnjahresrendite auf Rekordtiefs einen Rückgang der Rohstoffpreise um 20 Prozent. Im dritten Quartal stiegen beide wieder gemeinsam.
+- Die Fed-Intervention ist ein Grund, warum die Anleiherenditen nicht mit den Rohstoffpreisen gestiegen sind. Ein schwaches Aktienjahrzehnt drückte die Anleihekurse nach oben und die Renditen nach unten. Die ungewöhnlich lockere Geldpolitik gegen die Deflation hielt die Renditen tief und trug über den schwächeren Dollar zum Rohstoffboom ab 2002 bei.
+- Der deflationäre Wohnungstrend nach 2007 drückte die Anleiherenditen und veranlasste die Fed, sie noch tiefer zu schieben. Die kurzfristigen Sätze liegen seit Dezember 2008 nahe null.
+- Die ersten beiden Runden Quantitative Easing und der Start von Operation Twist in der zweiten Hälfte 2011 trugen zum scharfen Renditerückgang bei, weil die Fed massive Mengen Treasuries kaufte. Der dadurch erzeugte Sprung der Geldmenge schürte Inflationsängste, hob die Rohstoffpreise und schwächte den Dollar.
+- Japans BIP-Preisdeflator wurde 1998 negativ und blieb es bis 2012, also 15 Jahre japanische Deflation. Der fallende japanische Aktienmarkt zeigt seit 2000 eine starke Korrelation zur zehnjährigen Treasury-Rendite. Es lässt sich argumentieren, dass die japanische Deflation ein Grund für die Deflation der Treasury-Renditen ist.
+- Der Hongkonger Aktienmarkt zeigte über das letzte Jahrzehnt eine starke Korrelation zum CRB-Index. China war in diesem Jahrzehnt der größte Rohstoffimporteur der Welt. Es lässt sich argumentieren, dass die Rohstoffinflation weitgehend an einem aufstrebenden China hängt, das gegen Ende des Jahrzehnts die Geldpolitik straffen musste, um diese Inflation zu bekämpfen.
+- China und Japan sind die weltweit zweit- und drittgrößte Volkswirtschaft. Eine kämpft gegen Inflation, die andere gegen Deflation. Diese gegenläufigen Trends helfen zu erklären, warum in den USA Rohstoffinflation und Deflation der Treasury-Renditen zugleich bestehen.
+- Die Zehnjahresrendite fiel 2012 erstmals unter 1,5 Prozent und damit unter die Inflationsrate.
+- Energie und Metalle, industrielle wie Edelmetalle, sind die beiden am stärksten beachteten Gruppen im CRB-Index, weil sie auf Inflation, Zinsen und die globale Konjunktur wirken. Energie stellt immer mindestens 33 Prozent des Gewichts; Rohöl allein hat mit 23 Prozent das größte Einzelgewicht. Industriemetalle und Getreide wiegen derzeit je 13 Prozent, die beiden Edelmetalle zusammen 7 Prozent, Gold 6 und Silber 1.
+- Der Thomson Reuters/Jefferies CRB Index ist der am weitesten anerkannte Barometer der Rohstofftrends und hat die längste Historie. Er erschien 1958 beim Commodity Research Bureau mit 28 Rohstoffen, wurde seither zehnmal revidiert, zuletzt 2005, und umfasst 19 an Börsen in den USA und London gehandelte Rohstoffe. Die Formel nimmt Kontrakte innerhalb von sechs Monaten.
+- Die Deflationsdrohung nach 1998 ist der Hauptgrund für die neueren Intermarket-Beziehungen. Die hohe Überschussliquidität der Notenbanken kann am Ende höhere Inflation erzeugen und einige dieser Beziehungen erneut verschieben.
+- Der Wohnungszusammenbruch 2007 und 2008 verstärkte die deflationäre Bedrohung, die seit der asiatischen Währungskrise von 1997 einige zentrale Intermarket-Beziehungen verändert hat.
 
 ## Funktionsweise
 
@@ -301,6 +386,29 @@ aktualisiert: 2026-12-17
 - Healthy Foods in der Aufgabe: Buchwert der Assets 100 Millionen, fünf Jahre alt, über die Zeit 50 Millionen abgeschrieben, durchschnittliche Inflation 2 Prozent je Jahr. Nominale Kapitalkosten 10 Prozent, erwartete Inflation 2 Prozent. Der Vergleich der realen Rendite mit den realen Kapitalkosten entscheidet, ob die bestehenden Investitionen Wert schaffen.
 - Die Renditen von zehn hochwertigen Eisenbahnanleihen lagen im Schnitt 1911–1913 bei 4,09 Prozent, 1923–1925 bei 4,68 Prozent und 1936–1938 bei 3,65 Prozent.
 - 1940 rentierten hochwertige Unternehmensanleihen 2,75 Prozent und Blue-Chip-Aktien 5,1 Prozent.
+- Von 1971 bis 1980 stieg der CRB-Index um 250 Prozent.
+- Die Anleiherenditen stiegen im selben Zeitraum um 150 Prozent.
+- Von 1929 bis 1932 fielen Aktien und Rohstoffe gemeinsam.
+- Nur Treasury-Anleihepreise und Goldminenaktien trotzten diesem deflationären Rückgang.
+- Die Dollarschwächung der Fed gegen die Deflation und das Verlassen des Goldstandards in den 1930ern führten beide zu höheren Goldpreisen.
+- Der CRB-Index fiel 1998 unter die Tiefs von 1986 und 1992 auf den tiefsten Stand seit 20 Jahren.
+- Dieser Fall beendete eine Plateauphase von mehr als zehn Jahren, die eine gutartige Disinflation getragen hatte.
+- Der Kollaps asiatischer Währungen und Aktien ab Mitte 1997 drückte die globalen Rohstoffpreise und weckte zum ersten Mal seit einer Generation Deflationssorgen.
+- Asiatische Zentralbanken hoben zur Stützung ihrer Währungen die Zinsen und stießen die Aktien der Region in einen steilen Rückgang von mindestens einem Jahr.
+- Die Deflationstendenz aus Asien erreichte bis Mitte 1998 Russland und Lateinamerika und schadete allen globalen Aktienmärkten.
+- Rohstoffexporteure wie Australien, Kanada, Mexiko und Russland wurden von den fallenden Rohstoffpreisen besonders geschädigt.
+- Die japanische Aktienblase platzte 1990, der Markt fiel 13 Jahre, und die damals zweitgrößte Volkswirtschaft geriet in eine Deflation von mehr als zwei Jahrzehnten.
+- Die Fed sprach 2002 von Deflation nur, um zu bestreiten, dass sie eine echte Drohung sei.
+- Die Fed erkannte die Deflationsdrohung erst im Frühjahr 2003 an.
+- Der CRB-Index gipfelte 1980 und blieb zwei Jahrzehnte im Abwärtstrend. Vom Hoch 1980 bis zum Tief 2000 verlor er 46 Prozent; der Verlust von fast der Hälfte brauchte 20 Jahre.
+- Im Rohstoffsturz 1997 und 1998 infolge der asiatischen Währungskrise verlor der CRB-Index 30 Prozent, ein Drittel seines Werts, und das über zwei Jahre.
+- Nach dem Hoch im Juli 2008 stürzten die Rohstoffpreise in sechs Monaten um 57 Prozent. Dieser kurze, tiefe Fall schürte die Angst vor einer weiteren deflationären Spirale und Vergleiche mit der Großen Depression der 1930er Jahre.
+- Die chinesische Zentralbank begann die Geldpolitik zu straffen, um ein Inflationsproblem zu bekämpfen. Das schwächte die chinesischen Aktien. Die folgende Verlangsamung der chinesischen Wirtschaft senkte die Nachfrage nach globalen Rohstoffen, einschließlich Kupfer.
+- Der Rohstoffgipfel 1980 leitete zwei Jahrzehnte Disinflation ein. In den letzten zwei Jahrzehnten des 20. Jahrhunderts führten fallende Rohstoffpreise zu steigenden Anleihepreisen.
+- Unmittelbar nach dem Start von QE1 und QE2 fiel der Dollar scharf, und die Rohstoffe stiegen, aus Angst, zu viel Geld im System könne Inflationsdruck entzünden. Zur Jahresmitte 2011 fielen die Renditen wieder scharf und schürten erneut Angst vor einer schwächeren Wirtschaft und mehr Deflationsdruck.
+- Nach der Ankündigung der Fed im Januar 2012, die Nullzinspolitik drei weitere Jahre zu verlängern, stiegen TIPS iShares auf den höchsten Stand seit einem Jahrzehnt, und Gold hatte den stärksten Januar seit 32 Jahren.
+- Fallende Anleiherenditen in der ersten Hälfte 2012 hielten die TIPS-Preise steigend, während der steigende Dollar Gold im zweiten Quartal um 15 Prozent drückte. Nach dem Start von QE3 im September 2012 stiegen beide Märkte wieder gemeinsam.
+- Im zweiten Quartal 2012 fiel die Rendite der zehnjährigen Treasury erstmals in der Geschichte unter 1,5 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

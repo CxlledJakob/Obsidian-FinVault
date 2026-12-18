@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Logarithmische Trendlinie
@@ -37,6 +37,10 @@ aktualisiert: 2026-12-13
 - Die Prinzipien der Proportion gelten für Ratio-Charts, Projektionen danach sind immer mit anderen Indikatoren zu verbinden, und proportionale Bewegungen beruhen immer auf Ratio-Charts.
 - Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt; die Trendlinienprojektion gehört dazu.
 - Misst der Chart Preis und Zeit gleich, ist der wahre Anstieg einer 45-Grad-Linie von einem Pivot 1 mal 1.
+- Die logarithmische Skala misst prozentuale Preisänderungen statt absoluter Änderungen. Die langfristige Trendlinienanalyse ist auf einer Log-Skala gültiger.
+- Logarithmische Skalierung arbeitet besser auf langfristigen Charts, die mehrere Jahre zurückreichen.
+- Eine logarithmische Preisskala erzeugt eine zuverlässigere langfristige Trendlinie. Das Dow-Gold-Verhältnis brach auf dieser Skala innerhalb von zwei Jahren nach 2000 eine zwei Jahrzehnte steigende Unterstützungslinie.
+- Die rechte Skala des Vergleichs von S&P 500 und Gold über 20 Jahre ist logarithmisch, damit die Trendlinie unter den Reaktionstiefs des säkularen Aktien-Bullenmarkts prozentual gelesen wird.
 
 ## Funktionsweise
 

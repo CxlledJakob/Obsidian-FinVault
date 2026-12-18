@@ -131,6 +131,9 @@ aktualisiert: 2026-12-18
 - Derman (1999) prüfte Sticky Strike und Sticky Delta an S&P-500-Optionen. Der Markt verwendete Sticky Strike, wenn der Basiswert in einer Handelsspanne lag, und Sticky Delta, wenn der Markt trendete. Jede Faustregel funktioniert manchmal.
 - Sticky Strike heißt, die Volatilität eines gegebenen Strikes bleibt unverändert, wenn der Basiswert sich bewegt. Die Regel heißt auch Fixed Skew. Mathematisch ist die partielle Ableitung von σ(X) nach S gleich null. Gleichung 5.5.
 - Keine der beiden Regeln beschreibt die wirkliche Marktdynamik besonders gut. Sie fassen nur die Meinung des Optionsmarkts zu einem gegebenen Zeitpunkt zusammen.
+- Das Verhältnis Nasdaq zum Treasury-Kurs läuft seitwärts zwischen dem Tief von 2002 und dem Hoch von 2007. 2009 prallte es vom Niveau des Tiefs von 2002 ab. Ein Überschreiten des Hochs von 2007 würde das Ende dieser Spanne und das Ende des Anleihenjahrzehnts anzeigen.
+- Der Dollarindex läuft seit 2008 seitwärts zwischen seinem Tief von 2008 und seinem Hoch von 2009, nachdem er die fallende Trendlinie des vorherigen Abwärtstrends überschritten hatte. Ein Anstieg über die obere Trendlinie der Hochs von 2009 und 2010 wäre nötig, um den Trend nach oben zu drehen.
+- Der Homebuilder-Korb ITB handelte seit 2009 seitwärts und testete im ersten Quartal 2012 das Hoch von 2010. Ein Anstieg über dieses Hoch war nötig, um die Bodenbildung in einen neuen Aufwärtstrend zu drehen. Das geschah im Juni 2012.
 
 ## Funktionsweise
 

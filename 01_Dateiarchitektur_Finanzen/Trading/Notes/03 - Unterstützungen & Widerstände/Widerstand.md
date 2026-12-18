@@ -324,6 +324,19 @@ aktualisiert: 2026-12-18
 - Vor dem Markt markiert er Widerstand aus dem Value Area High, dem Value Area Low und dem VPOC des Vortags.
 - Am Chart und in der Markttiefe sucht er entstehende Widerstandsniveaus.
 - Das Video zeigt, warum an diesen Niveaus ein- oder nicht eingestiegen und warum ausgestiegen wurde.
+- Widerstand ist die Stelle über einem Markt, an der Verkauf auftreten kann. Unterstützung ist die Stelle darunter, an der Kauf wahrscheinlich ist.
+- Gold stieg zu Beginn 2003 über eine 15-jährige Widerstandslinie zurück bis 1987, zur selben Zeit, als der S&P 500 eine 20-jährige Unterstützungslinie brach.
+- Der Dollar vollendete sein Top, als er im April 2002 die Linie unter den Reaktionstiefs von Januar und September 2001 brach. Diese Linie war die Grenze, deren Bruch den großen Rückgang freigab.
+- Eine Trendlinie über den Hochs der vorigen neun Monate hielt den S&P 500 bis zum zweiten Quartal 2003. Der Anstieg darüber bestätigte den neuen Bullenmarkt bis 2007.
+- Widerstand ist ein Bereich oder Niveau über einem Markt, an dem er gewöhnlich auf Verkauf trifft. Die wichtigsten Widerstandsniveaus liegen an wichtigen früheren Gipfeln.
+- Der S&P 500 testete 2007 den Widerstand seines Gipfels von 2000 und bestand den Test nicht. Der gleichzeitige Bruch der Aufwärtstrendlinie Ende 2007 auf diesem alten Gipfelniveau machte die Wende glaubwürdiger und gefährlicher.
+- Technische Händler nehmen oft Gewinne mit, wenn ein Markt ein prominentes früheres Hoch erreicht. Der Retest eines solchen Hochs ist gefährlich, weil dort neue Gipfel wahrscheinlich sind.
+- Der S&P 500 hatte sich vom Boden 2003 bis zum Widerstandstest 2007 im Preis verdoppelt, ein zusätzliches Zeichen der Überdehnung.
+- Die Anleihe-Aktien-Ratio scheiterte 2003 an einem Doppeltop aus den Gipfeln vom Oktober 2002 und März 2003. Der Abschluss wurde im Juni deutlicher, als sie unter das Zwischentief des vierten Quartals fiel.
+- Das Hoch von 2010 im Regional Banking SPDR KRE war im ersten Quartal 2012 eine wichtige Chartbarriere. Ein Anstieg darüber wäre ein sehr starkes Zeichen für Bankaktien und den übrigen Aktienmarkt.
+- Das Hoch von 2010 der Home Construction iShares ITB begrenzte die seit 2009 laufende Seitwärtsphase. Erst der Anstieg darüber drehte die Bodenbildung in einen neuen Aufwärtstrend; das geschah im Juni 2012. Bis August erreichte der Index den höchsten Stand seit 2008.
+- Die obere Trendlinie über den Hochs des Dollarindex von 2009 und 2010 ist die Marke, über die der Kurs steigen muss, um den Dollartrend nach oben zu drehen. Darunter läuft der Index seit 2008 zwischen dem Tief von 2008 und dem Hoch von 2009 seitwärts.
+- Das Hoch von 2007 begrenzt das Nasdaq/Treasury-Verhältnis nach oben, das seitwärts zwischen diesem Hoch und dem Tief von 2002 läuft. Ein Überschreiten des Hochs von 2007 wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist.
 
 ## Funktionsweise
 

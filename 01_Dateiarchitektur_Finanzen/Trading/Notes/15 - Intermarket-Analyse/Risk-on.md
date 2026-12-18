@@ -48,6 +48,35 @@ aktualisiert: 2026-12-18
 - Der Orderflow wurde von ETF-getriebener Nachfrage überrollt, weil die Aktie ein wichtiger Bestandteil mehrerer ETFs und Sektorfonds war.
 - Märkte können thematisch laufen, etwa wenn Aktien zusammen mit anderen Assets auf Zentralbankhandeln steigen. Dieses thematische Verhalten führt zu einigen der besten Trendtrades.
 - Märkte können auch idiosynkratisch laufen, etwa wenn Aktien auf gute Gewinnnachrichten steigen.
+- An Marktböden rotiert Geld aus Anleihen zurück in Aktien.
+- Scharfe Einbrüche des Rohölpreises wirkten gewöhnlich bullisch auf Aktien.
+- Perioden wirtschaftlicher Stärke begünstigen Aktien. Der Beginn eines Aufschwungs begünstigt gewöhnlich Aktien, der spätere Teil einer Expansion die Rohstoffe.
+- In den späten Stadien eines Aktien-Bullenmarkts rotieren Händler gewöhnlich in Rohstoffe und die zugehörigen Aktien.
+- Steigender Inflationsdruck spät in der Expansion begünstigt inflationssensitive Gruppen wie Grundstoffe, Gold und Ölaktien.
+- In den frühen Stadien einer langfristigen Expansion sind steigende Rohstoffpreise positiv für Aktien. Ein wenig Inflation ist gut.
+- In einem deflationären Klima wie Anfang der 1930er gelten steigende Rohstoffpreise als Plus für Aktien und Wirtschaft.
+- Gordons Frühling, 1949 bis 1966, ist von stärker werdender Wirtschaft und gutartiger Inflation geprägt, in der Aktien gut laufen. Der Herbst ab 1980 sieht die größte Spekulation in Anleihen, Aktien und Immobilien.
+- Beim Übergang von Kontraktion zu Expansion und an Marktböden führen gewöhnlich zyklischer Konsum und Technologie. Technologie-Führung ist ein Symptom eines stärkeren Marktes.
+- Wird Basiskonsum der schwächste Sektor und zyklischer Konsum einer der stärksten, wächst das Anlegervertrauen. Das war im Frühjahr 2003 der Fall, als diese beiden offensiven Sektoren zu den stärksten der ersten sechs Monate gehörten.
+- Steigt der Markt und werden Anleger optimistischer, kaufen sie offensive Titel wie zyklischen Konsum und verkaufen defensive wie Basiskonsum. 2009 gewannen Technologie 58 Prozent und zyklischer Konsum 49 Prozent, während Basiskonsum, Versorger und Gesundheit die schwächsten Sektoren waren.
+- Nasdaq und Small Caps führen in den frühen Stadien eines neuen Bullenmarkts. Von Oktober 2002 bis zum folgenden Juni gewann der Nasdaq 37 Prozent, der Russell 2000 24 Prozent und der S&P 500 19 Prozent. 2009 outperformte der Nasdaq den S&P mit 50 gegen 30 Prozent, der Russell 2000 gewann 40 Prozent.
+- Transportaktien werden in den frühen Stadien einer Aufwärtswende zu Führern. Schwächere Energie zusammen mit stärkeren Transporten zeigte 2003 die Besserung, nachdem die Ölpreise in der Rezession gefallen waren.
+- Expansion begünstigt Aktien.
+- Wer die Wirtschaft optimistisch sieht, wählt eher Unternehmensanleihe-ETFs als Treasuries. High Yield bietet in guten Zeiten das meiste Gewinnpotenzial, ist aber das riskanteste, wenn es schlecht wird, und verhält sich oft eher wie Aktien.
+- Die Schwäche des Dollars über das letzte Jahrzehnt machte Rohstoffmärkte zu einer attraktiveren Alternative zu Anleihen und Aktien, weil die Rohstoffpreise gewöhnlich steigen, wenn der Dollar fällt.
+- Währungen rohstoffproduzierender Länder laufen besser, wenn die Rohstoffe stark sind, und leiden stärker, wenn sie fallen. Der australische Dollar verlor in der zweiten Hälfte 2008 30 Prozent, als die Rohstoffpreise stürzten.
+- Von Anfang 2009 bis Frühjahr 2011 fiel ein Dollarverlust von 10 Prozent mit Rohstoffgewinnen von über 60 Prozent zusammen. Verkaufssignale im Dollar 2009 und 2010 entsprachen Kaufsignalen bei den Rohstoffen.
+- Kupfer und Öl im CRB hängen eng an der Stärke der Wirtschaft. Ihr gemeinsamer Gipfel mit den meisten Auslandswährungen im Frühjahr 2011 galt als Zeichen einer schwächer werdenden Weltwirtschaft.
+- Sind Anleger optimistisch über die Wirtschaft, bevorzugen sie Aktien. High-Yield-Unternehmensanleihen laufen besser, wenn der Aktienmarkt steigt und die Wirtschaft stärker aussieht.
+- Schwellenländer steigen in einem Aufwärtstrend allgemein schneller als andere globale Märkte.
+- Im letzten Jahrzehnt hat ein fallender Dollar steigende Aktienkurse gestützt und ausländische Aktien gegenüber den USA begünstigt.
+- High-Yield- oder Junk-Anleihen gelten als Risk-on-Anlagen. Anleger kaufen sie eher, wenn sie optimistisch genug sind, mehr Risiko zu übernehmen. Ein steigender Aktienmarkt erhöht den Appetit auf riskantere Anleihekategorien wie High Yield.
+- In einem steigenden Aktienmarkt schlagen High Yield und Investment Grade gewöhnlich die Treasuries, High Yield am stärksten. Anleiheanleger übernehmen mehr High-Yield-Risiko, wenn ein steigender Aktienmarkt höhere Unternehmensgewinne nahelegt.
+- Steigende Anleiherenditen und fallende Anleihepreise ermuntern zur Rotation aus Anleihen in Aktien.
+- Ein steigendes CRB/Treasury-Verhältnis ist ein Risk-on-Signal und begünstigt Rohstoffe, Rohstoffwährungen, Hochzinsanleihen, Schwellenmärkte, konjunktursensible Aktien und Aktien insgesamt.
+- Ein fallendes CRB/Treasury-Verhältnis begünstigt Risk-off-Anlagen: Treasury-Anleihen, den US-Dollar und defensive Aktiengruppen wie Basiskonsumgüter und Versorger.
+- Steigen die Rohstoffe schneller als die Anleihen, bevorzugen Anleger konjunktursensible Gruppen, die von einer stärkeren Wirtschaft profitieren: Nebenwerte, zyklischer Konsum, Industrie, Transport und Technologie. Grundstoffaktien schlagen den Gesamtmarkt dann gewöhnlich.
+- Sind globale Anleger optimistisch, investieren sie eher in riskantere Schwellenmärkte. Ein steigendes CRB/Treasury-Verhältnis signalisiert, dass sich die Aussichten der Schwellenmärkte verbessern, weil diese enger am Rohstofftrend hängen.
 
 ## Funktionsweise
 
@@ -72,6 +101,18 @@ aktualisiert: 2026-12-18
 
 - Im August 2011 fiel der Aktienmarkt stark. Risk-on-Assets schnitten schlecht ab, der Dollar begann zu steigen, und die Volatilität war hakelig und schwer zu lesen, auch im Devisenmarkt.
 - Abbildung 4.1 zeigt den Umsatzanteil der Währungspaare nach der Triennial Central Bank Survey 2013 der Bank für Internationalen Zahlungsausgleich, Stand April 2013.
+- In der Woche ab dem 17. März 2003 stieg der US-Aktienmarkt um 8 Prozent, der größte Wochengewinn in 20 Jahren.
+- Dieser Anstieg startete einen Bullenlauf von vier Jahren.
+- In derselben Woche fiel Gold um 15 Prozent.
+- Rohöl fiel um 33 Prozent.
+- Der US-Dollar sprang um 4 Prozent und trug zum Rückgang der Rohstoffpreise bei.
+- Im Jahrzehnt ab 2002 gewannen Rohstoffe 64 Prozent, Anleihen 23 Prozent und US-Aktien 9 Prozent.
+- Der Hauptkatalysator des Rohstoffanstiegs war ein Rückgang des US-Dollars um 32 Prozent.
+- Der australische Dollar gewann in diesen zehn Jahren 101 Prozent, der Euro 50 Prozent.
+- Der australische Dollar wurde dabei von den steigenden Rohstoffpreisen gestützt.
+- High Yield fiel 2008 und 2011 stärker als Investment Grade und stieg 2009 und 2010 schneller. Das Verhältnis HYG zu LQD läuft mit dem S&P 500.
+- Anfang 2012 zeigte sich wachsender Risikoappetit in einem Sprung der Schwellenländerwährungen und -aktien um 7 Prozent. Operation Twist schien Geld in höher rentierliche, riskantere Anlagen zu lenken: Aktien, High-Yield-Anleihen und Rohstoffwährungen. Das erste Quartal 2012 war die stärkste Phase für US-Aktien seit 1998.
+- Mit QE3 stiegen High-Yield-Unternehmensanleihen mit den Aktien auf neue Hochs. Aktien und Rohstoffe stiegen im September gemeinsam. Die riskanteren Anlagen, die im zweiten Quartal 2012 gefallen waren, erholten sich im dritten Quartal wieder.
 
 ## Unterschiedliche Quellenpositionen
 

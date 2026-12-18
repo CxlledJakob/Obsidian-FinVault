@@ -107,6 +107,96 @@ aktualisiert: 2026-12-18
 - Laufen Sektor-ETFs einer Bewegung der breiten Indizes entgegen, ist diese Divergenz oft beachtenswert.
 - Umkehren von Trend zu Range sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
 - Die Zahl der Sektoren, die an einer Bewegung teilnehmen, ist ein schneller Maßstab der Marktstärke.
+- Der US-Aktienmarkt ist in 10 Sektoren und etwa 90 Branchengruppen gegliedert.
+- Nahe dem Start eines neuen Bullenmarkts laufen zyklischer Konsum einschließlich Einzelhandel, Technologie und Transport besser.
+- Small Caps führen an Marktböden.
+- Nahe den Hochs drehen dieselben Gruppen gewöhnlich zuerst nach unten.
+- Energietitel, gebunden an den Ölpreis, werden gegen Ende eines Aktien-Bullenmarkts oft zu Marktführern.
+- Energieführung ist fast immer ein gefährliches Warnsignal für den Aktienmarkt.
+- Ein Hoch kündigt sich an, wenn Geld aus Energie in Basiskonsum, Gesundheit und Versorger fließt.
+- Zyklischer Konsum führt früh in einer Expansion.
+- Energieführung liegt nahe dem Ende einer Expansion.
+- Basiskonsum ist im wirtschaftlichen Abschwung am stärksten.
+- Die Sektorrotation zeigt an, ob die Wirtschaft schrumpft oder expandiert.
+- ETFs decken alle Marktsektoren und die meisten Branchengruppen ab und erleichtern den Wechsel zwischen Sektoren je nach Konjunkturphase.
+- Transporttitel sind wegen ihrer starken Treibstoffabhängigkeit besonders anfällig für steigende Ölpreise.
+- Der Wechsel der Führung von Energietiteln zu Basiskonsum zeigt den Übergang von später Expansion zu früher Kontraktion.
+- In der Frühphase eines Abschwungs gehören Basiskonsum, Gesundheit und Versorger zu den stärkeren Sektoren.
+- Basiskonsum gilt als defensiv, weil Getränke, Nahrung, Tabak und Haushaltsprodukte in guten und schlechten Zeiten gebraucht werden.
+- Energieführung warnt fast immer, dass Bullenmarkt und wirtschaftliche Erholung sich dem Ende nähern.
+- REITs zahlen hohe Dividenden, die in einem fallenden Aktienmarkt und bei einbrechenden Anleiherenditen großen Reiz haben.
+- REITs haben eine niedrige Korrelation zum Aktienmarkt und dadurch Diversifikationswert im Rückgang.
+- REITs haben historisch eine negative Korrelation zu Technologietiteln und stiegen gewöhnlich, wenn Technologie fiel.
+- Sektorrotation ist die Bewegung von Mitteln in Aktiensektoren hinein und aus ihnen heraus, abhängig vom Stand des Konjunkturzyklus und des Aktienmarkts.
+- In der frühen Phase eines Abschwungs und eines Markttops laufen defensive Gruppen besser. Basiskonsum mit Getränken, Nahrung, Tabak und Haushaltsprodukten ist relativ konjunkturresistent, und relative Stärke dort deutet oft auf eine Verlangsamung.
+- Gesundheit und Versorger ziehen in dieser frühen Phase ebenfalls Geld an, besonders bei fallenden Zinsen wie 2000. Scharf fallende Anleiherenditen machen dividendenstarke defensive Aktien attraktiver.
+- Ein Korb von Basiskonsumtiteln drehte im Frühjahr 2000 nach oben, gerade als der Nasdaq gipfelte. Dieselbe defensive Rotation lief im Bärenmarkt ab 2007.
+- Das Warnzeichen, dass steigende Energiepreise die Wirtschaft bremsen, ist der Führungswechsel von Energie zu Basiskonsum. Gefährlich wird es, wenn beide zugleich die stärksten Sektoren sind, so in der ersten Hälfte 2000.
+- Die Sektorrotation 2000 folgte der üblichen Abfolge am Ende einer wirtschaftlichen Expansion.
+- Für die Rotation wird die Relative-Stärke-Ratio des Sektors benutzt. Eine steigende Ratio heißt Outperformance, und das Kapital gehört in die steigenden Ratios.
+- An Markttops rotiert Geld tendenziell zuerst aus konjunktursensitiven Aktiengruppen.
+- 2007 führten vier Gruppen den Markt nach unten, und sie hatten das schon früher getan: Small Caps, Finanztitel, Einzelhändler und Transports. Wohnungsbauaktien gehörten dazu, aber aus einem anderen Grund. Keine dieser Gruppen machte im vierten Quartal ein neues Hoch.
+- In der Endphase eines Bullenmarkts rotieren Anleger aus riskanteren Small Caps in stabilere Large Caps, auch auf der Suche nach Dividenden. Große Blue Chips fallen oft als Letzte. Small Caps drehen an Böden zuerst, wie 2003, und an Gipfeln zuerst, wie 2007.
+- Finanztitel sind traditionelle Frühindikatoren und drehten 2007 scharf nach unten, weil große Finanzwerte besonders verwundbar gegenüber dem Wohnungsmarkt waren.
+- Einzelhandelsaktien messen die Konsumkraft und gehören oft zu den Ersten, die an Tops fallen. Ihr Rückgang 2007 hing am steigenden Öl und an der Schwäche der Wohnungsbauaktien.
+- Transports fallen an Tops oft zuerst, gewöhnlich wegen steigender Energiekosten. Von 2003 bis 2007 liefen sie mit den Industrials im Gleichschritt, 2007 underperformten sie stark, als sich Rohöl verdoppelte.
+- Rohöl schwächt sich in einem Abschwung gewöhnlich ab. Deshalb drehen die Transports an Marktböden gewöhnlich als Erste nach oben.
+- Die richtige Rotation im Sommer und Herbst 2007 war aus den fallenden Aktien in die steigenden Treasuries. Subprime-Probleme und der Wohnungseinbruch trieben diese Bewegung.
+- Steigende Benzinpreise verringern das Geld für diskretionäre Ausgaben und belasten damit die relative Stärke des Einzelhandels.
+- In einem Aktienmarktrückgang drehen gewöhnlich Basiskonsumtitel nach oben, nicht Technologie, Transports oder Finanztitel.
+- Der Gipfel der Wohnungsbauaktien 2005 und die Abwärtswende 2006 waren das Signal, eine Gruppe zu verlassen, die seit 2000 zu den Marktführern gehört hatte.
+- Relative Führung des Einzelhandels in der frühen Bullenphase ist gewöhnlich gut für Markt und Wirtschaft. Die Rotation aus dieser relativen Stärke begann Mitte 2005, zwei Jahre vor 2007, zusammen mit dem Housing-Gipfel.
+- Bis zum dritten Quartal 2007 war die Retail-Ratio auf einem Vierjahrestief. Relative Schwäche dieser Gruppe, die 70 Prozent der Wirtschaft über den Konsum spiegelt, war eine Warnung für den Gesamtmarkt.
+- Der Konjunkturzyklus erklärt die Rotation zwischen den Assetklassen. Wirtschaftliche Stärke begünstigt Aktien, Schwäche Anleihen. Der Beginn eines Aufschwungs begünstigt Aktien, der spätere Teil einer Expansion die Rohstoffe.
+- Steigender Inflationsdruck spät in der Expansion begünstigt inflationssensitive Gruppen wie Grundstoffe, Gold und Ölaktien.
+- Über lange Zeiträume wechselte die Führung. Im inflationären Jahrzehnt mit dem Ersten Weltkrieg waren die Rohstoffe am stärksten, in den disinflationären 1920ern die Aktien, in den deflationären 1930ern die Anleihen.
+- Nach dem Zweiten Weltkrieg führten die Aktien bis Ende der 1960er, in der Inflationsspirale der 1970er wieder die Rohstoffe. Nach dem Rohstoffgipfel 1980 kamen Aktien und Anleihen in Gunst. Der deflationäre Zyklus Ende der 1990er schob die Führung für das folgende Jahrzehnt zurück zu den Anleihen.
+- Der Gipfel der Anleiherenditen 2000 und 2007 sprach dafür, aus Aktien in Anleihen zu rotieren. Dass Rohstoffe gewöhnlich nach den Aktien gipfeln, bietet eine weitere Klasse für die anschließende Rotation.
+- Die Führung durch Energieaktien ist fast immer ein schlechtes Zeichen für den Rest des Marktes.
+- Immobilien sind gegenzyklisch und am stärksten, wenn die Zinsen fallen. Housing-Aktien stiegen 2000 durch den Bärenmarkt, weil sie stärker auf fallende Zinsen reagierten als auf fallende Aktien.
+- Das Sektorrotationsmodell zeigt, was die neun Marktsektoren tun, während Aktienmarkt und Wirtschaft expandieren und kontrahieren. Die Wendungen des Marktes gehen denen der Wirtschaft voraus.
+- An Marktböden führen konjunktursensitive Zykliker und Technologie. Zykliker umfassen zyklischen Konsum und Transporte. Später in der Expansion, bei steigenden Rohstoffpreisen, wechselt die Führung allmählich zu Grundstoffen und Energie.
+- Energieführung ist gewöhnlich ein Zeichen, dass Expansion und Aktien-Bullenmarkt sich dem Ende nähern, weil der steigende Ölpreis die Erholung bedroht und die Fed oft zu Zinserhöhungen veranlasst.
+- Wenn steigende Energiepreise zu schaden beginnen, verschiebt sich die Führung allmählich von Energie zu Basiskonsum, Gesundheit und Versorgern. Die Rotation ist graduell, sodass Energie und Basiskonsum zeitweise gemeinsam führen, so im ersten Halbjahr 2000 und erneut 2007.
+- Wenn die Wirtschaft bremst, fließt Geld in Basiskonsum, Gesundheit und Versorger. Das ist gewöhnlich mit einem Markthoch verbunden und wird durch relative Schwäche des zyklischen Konsums gekennzeichnet. 2007 waren Energie, Grundstoffe, Versorger und Basiskonsum die vier stärksten Sektoren.
+- Beim Übergang von Kontraktion zu Expansion führen zyklischer Konsum und Technologie. Im Frühjahr 2003 war Basiskonsum der schwächste Sektor. Zusammen mit der Stärke der zwei offensiven Sektoren zeigt das wachsendes Vertrauen.
+- Führung durch Basiskonsum ist fast immer ein Warnzeichen für den Gesamtmarkt. Basiskonsum underperformt den S&P in Bullenmärkten und outperformt ihn in Bärenmärkten.
+- Sektorrotation hat zwei Seiten: Geld verlässt einen Sektor und fließt in einen anderen. 2007 gipfelte zyklischer Konsum zur Jahresmitte und fiel, Basiskonsum drehte gleichzeitig und stieg.
+- Die Aufwärtswende von zyklischem Konsum gegen Basiskonsum im Frühjahr 2009 sagte Rotation in konjunktursensitive Aktien, einen abgeschlossenen Boden und eine auslaufende Rezession, die drei Monate später endete. 2009 führten Technologie mit plus 58 Prozent und zyklischer Konsum mit plus 49 Prozent.
+- Die meisten Sektortrends dauern drei bis sechs Monate und müssen regelmäßig überwacht werden, mindestens wöchentlich. Was in einem Halbjahr oder im vorigen Quartal funktionierte, muss im nächsten nicht funktionieren.
+- Im Frühjahr 2011 folgte die Rotation dem Modell und warnte früh vor einem Hoch. Energie, seit dem vorigen August führend, begann im April zu underperformen. Gesundheit, Basiskonsum und Versorger drehten nach oben und wurden in den folgenden sechs Monaten die drei stärksten Sektoren. Der Markt verlor fast 20 Prozent, die Treasuries stiegen 7 Prozent.
+- Welche Sektoren führen, sagt viel über Aktienmarkt und Konjunkturzyklus. Kennt man die Lage des Zyklus, passt man die Rotation an. Meist bestimmt die rotierende Führung erst die Lage des Zyklus und damit auch die des Marktes.
+- Sektorrotation beeinflusst die Asset Allocation, weil sie die Stärke des Aktienmarkts misst. Expansion begünstigt Aktien, Kontraktion Anleihen.
+- Der Begriff Sektorrotation beschreibt auch Rotationen zwischen Branchengruppen. Gruppenrotation bezeichnet Rotationen zwischen Industrien. In der zweiten Hälfte 2007 führten Gold und Ölservice. Die schwächsten Branchen waren Homebuilder, Banken, Einzelhändler, Halbleiter, Broker und REITs, in dieser Reihenfolge.
+- Bis zur Hälfte der Performance einer Aktie hängt an ihrer Gruppe. Die Regel ist, die stärksten Aktien in den stärksten Sektoren oder Gruppen zu kaufen.
+- Small Caps führen an wichtigen Böden und beim Herauskommen aus der Rezession. Transporte führen früh in einer Aufwärtswende und drehen bei steigendem Öl, so 1999 und 2007, vor dem Rest des Marktes nach unten.
+- ETFs machen Sektorrotation leichter als Sektor-Publikumsfonds. Sektortrends dauern nur wenige Monate, Fonds erschweren und bestrafen häufiges Handeln, und Kauf oder Verkauf eines ETF ist so einfach wie bei einer Aktie.
+- Die Dollarrichtung beeinflusst die Sektorrotation innerhalb des Aktienmarkts. Der größte Effekt liegt bei Aktien, die an Rohstoffen hängen.
+- Der Anstieg des Dollars im Frühjahr 2011 trug zu der defensiven Rotation bei: Geld verließ konjunktursensitive Rohstoffgruppen wie Grundstoffe und Energie und ging in Basiskonsum, Gesundheit und Versorger, weil der stärkere Dollar die Rohstoffpreise nach unten zog.
+- Die Korrektur der rohstoffgebundenen Aktien, die wirtschaftliche Schwäche anzeigte, trug zu der Aktienkorrektur bei, die im Frühjahr 2011 gleichzeitig begann.
+- In vielen Fällen ändern rohstoffgebundene Aktien aus Grundstoffen, Energie und Edelmetallen vor dem jeweiligen Rohstoff die Richtung. Im Frühjahr 2011 half dieser Vorsprung, die Trendwechsel in den meisten anderen Märkten zu signalisieren. Die Charts dieser Gruppen sollten mit den Charts ihrer Rohstoffe verglichen werden.
+- Sektortrends dauern gewöhnlich nur wenige Monate. ETFs machen den Wechsel aus einem fallenden in einen steigenden Sektor leichter als Sektor-Publikumsfonds, die häufiges Handeln erschweren und bestrafen. Geschwindigkeit ist bei der Sektorrotation wichtig.
+- Ein steigender Dollar schadet ausländischen Aktien mehr als US-Aktien und Schwellenländeraktien mehr als denen entwickelter Märkte, weil Schwellenländer enger mit den Rohstoffen korreliert sind. 2011 fielen ausländische Aktien und besonders Schwellenländer deshalb deutlich stärker.
+- Bei der Sektorrotation geht es gewöhnlich um die relative Performance der Aktiensektoren, gemessen über Preisverhältnisse.
+- Die Richtung der Rohstoffpreise beeinflusst die Performance der an diese Rohstoffe gebundenen Aktien, absolut und relativ, und auch Sektoren, die nicht an Rohstoffe gebunden sind.
+- Eine Rotation aus Energieaktien in Basiskonsumgüter wird gewöhnlich mit einem Aktienmarkttop verbunden.
+- Im Frühjahr 2011 begann eine defensive Rotation: Geld ging aus konjunktursensiblen Rohstoffgruppen wie Grundstoffen und Energie in Basiskonsum, Gesundheit und Versorger. Der steigende Dollar trug dazu bei, indem er die Rohstoffpreise nach unten zog.
+- Der Rohstoffgipfel 2011 spielte eine Rolle in dieser Sektorrotation. Die schwächere relative Performance rohstoffgebundener Aktien warnte nicht nur für Rohstoffe und den Aktienmarkt, sondern auch vor einem Wechsel der Marktführung.
+- Im Frühjahr 2011 rotierte Geld aus konjunktursensiblen Sektoren wie Grundstoffen und Energie in defensive Sektoren wie Basiskonsum, Gesundheit und Versorger.
+- Ein Teil dieser Rotation war defensiver Schutz gegen einen möglichen Marktrückgang. Ein weiterer Treiber war, dass diese drei Sektoren zu den höchsten Dividendenzahlern gehören und noch attraktiver werden, wenn die Anleiherenditen auf nahezu historische Tiefs stürzen.
+- Der Renditerückgang in der ersten Hälfte 2011 trug zur Rotation in defensive Sektoren und in dividendenstarke Aktien bei. Fallende Renditen und ein schwacher Aktienmarkt treiben Geld gewöhnlich dorthin.
+- Steigende Volatilität trifft die meisten Aktien negativ. Basiskonsumgüter profitieren davon, weil sie nicht am Konjunkturzyklus hängen und Dividenden zahlen, die den Schlag eines fallenden Marktes dämpfen. Ein steigender VIX ist eine gute Zeit für defensive Dividendenaktien.
+- Die drei defensiven Sektoren Basiskonsum, Gesundheit und Versorger halten sich in einer Abwärtskorrektur allgemein besser als andere Aktien.
+- Das Verhältnis CRB zu Treasury-Anleihen beeinflusst auch die Sektorrotation.
+- Das CRB/Treasury-Verhältnis ist ein nützlicher Indikator für die Sektorrotation. Steigt es, bevorzugen Anleger konjunktursensible Gruppen, die von einer stärkeren Wirtschaft profitieren. Fällt es, bevorzugen sie defensivere Gruppen wie Basiskonsumgüter und Versorger.
+- Ein steigendes Verhältnis begünstigt Grundstoffe sowie Nebenwerte, zyklischen Konsum, Industrie, Transport und Technologie. Ein fallendes Verhältnis belastet zinssensible Versorger und machte sie 2011 zum stärksten Sektor.
+- Die Intermarket-Analyse trägt zu Asset-Allocation- und Sektorrotationsstrategien bei; beide hängen am Konjunkturzyklus. ETFs haben die Anwendung von Intermarket-Strategien stark erleichtert.
+- Es gibt ETFs, mit denen sich ein Korb von Rohstoffen sowie Rohstoffgruppen kaufen und verkaufen lassen.
+- Ein steigendes CRB/Treasury-Verhältnis geht mit stärkerer relativer Performance der Schwellenmärkte zum S&P 500 einher, weil diese enger an den Rohstoffen hängen und optimistische Anleger eher dorthin gehen.
+- Technologieführung ist gewöhnlich ein positives Zeichen für den übrigen Markt. Das stellte ein früheres Kapitel zur Sektorrotation fest, und das Nasdaq/S&P-Verhältnis stieg seit 2009 auf ein Zwölfjahreshoch.
+- Führung bei Finanzaktien tritt gewöhnlich am Ende einer wirtschaftlichen Kontraktion und am Anfang einer Expansion auf. Bank- und Homebuilder-Aktien erstarkten gleichzeitig ab dem vierten Quartal 2011.
+- Banken und Homebuilder bewegen sich gemeinsam, weil Banken die Hypotheken für die neuen Häuser vergeben. Regionalbanken gewannen vom Oktober 2011 bis zum folgenden August 46 Prozent gegen 25 Prozent im S&P 500. Der ITB gewann in den ersten acht Monaten 2012 52 Prozent gegen 12 Prozent im S&P 500 und war der stärkste ETF.
+- Finanzaktien insgesamt gewannen von Oktober 2011 bis August 2012 30 Prozent. In den ersten acht Monaten 2012 liefen Financials mit 17 Prozent vor dem S&P 500 mit 12 Prozent. Der Regionalbanken-ETF markierte direkt nach dem Start von QE3 im September 2012 ein neues Vierjahreshoch.
 
 ## Funktionsweise
 
@@ -132,6 +222,7 @@ aktualisiert: 2026-12-18
 - Allen wollte prüfen, ob Zu- und Abflüsse in den Sektoren wechselnde Sektorallokationen nachzeichnen, und ob ein sentimentgetriebenes Long/Short-Sektorbuch neben dem Einzeltitelbuch Alpha liefert.
 - Die tägliche Zahl ausstehender Anteile großer ETFs erfasst die tatsächlichen Angebots- und Nachfragekräfte für Indizes und Sektoren und damit die relative Sektorstimmung.
 - Der fluente Händler beschränkte sich auf keine Anlageklasse und war so bereit, einen Relative-Value-Trade zu erwägen wie einen direktionalen, Rohstoffe so wie Aktien oder High-Yield-Anleihen.
+- Eine nahe liegende Strategie nach den Trendwechseln im Frühjahr 2011 war, aus Rohstoffen und zugehörigen Aktien in defensive, dividendenstarke Aktiengruppen zu rotieren. Weitere Möglichkeiten waren, Mittel aus Aktien in Anleihen, besonders Treasuries, zu schieben oder Gold zu kaufen.
 
 ## Regeln und Kriterien
 
@@ -152,6 +243,25 @@ aktualisiert: 2026-12-18
 - Nach stärkerer Notenbankabdeckung setzte er mehrere Longs in Aktien im Ausland gegen Shorts derselben Branchen in den USA auf; diese QE-Trades sollten dem Buch eine eigene Performance geben.
 - Über die Assets hinweg rallyte Festverzinsliches stark, High-Yield-Anleihen sahen solides Kaufinteresse, und globale Notenbanken kommentierten taubenhaft; das überzeugte davon, dass eine Jagd nach Rendite vorlag und nicht bloß eine defensive Neupositionierung.
 - Defensiv bei den Aktien zu werden war der falsche Spielzug; es war Zeit für die Offensive bei Aktien mit sicheren, wachsenden Dividenden.
+- 1994 fielen Transporttitel um 26 Prozent.
+- Versorger verloren 1994 vom Hoch zum Tief 34 Prozent.
+- Steigendes Öl traf 1994 die kraftstoffsensitiven Transporte.
+- Steigende Zinsen und fallende Anleihen trafen 1994 die zinssensitiven Versorger.
+- Im Frühjahr 2000 wechselte die Führung von Energie zu Basiskonsum.
+- 1999 wurde Energie, getragen vom verdreifachten Ölpreis, der stärkste Sektor.
+- Am stärksten litten unter dem teuren Öl die kraftstoffintensiven Transporte und die zinssensitiven Finanzwerte.
+- Im Frühjahr 2000 floss Geld in Basiskonsum und REITs, während der Nasdaq einbrach.
+- REITs waren im April 2000 die stärkste Aktiengruppe.
+- Wohnungsbauaktien, die von fallenden Zinsen profitieren, drehten 2000 ebenfalls nach oben.
+- Dieselbe defensive Rotation fand im Bärenmarkt ab 2007 statt.
+- Während der Asienkrise rotierte Anlegergeld aus konjunktursensitiven Aktien in defensivere Titel wie Basiskonsum.
+- Das Verhältnis Energy SPDR (XLE) zu S&P 500 gipfelte im April 2011, just als das Verhältnis Consumer Staples SPDR (XLP) zu S&P 500 nach oben drehte. Die beiden Verhältnisse liefen 2011 entgegengesetzt.
+- Grundstoffe und Energie waren Anfang April 2011 die beiden stärksten Sektoren und innerhalb einer Woche die beiden schwächsten. Basiskonsum und Gesundheit wurden gleichzeitig die beiden stärksten. Defensivere Stimmung spricht gewöhnlich für eine Marktkorrektur oder eine Konsolidierung.
+- In den sechs Monaten nach dem April-Hoch 2011 ließ der fallende Ölpreis die Energieaktien den S&P 500 underperformen. Der Rückgang der Energieaktien 2011 hing direkt am Rückgang des Rohöls.
+- Das Verhältnis DVY zu S&P 500 drehte bei jedem Rückgang der Zehnjahresrendite von 2009 bis 2011 nach oben, am schärfsten nach dem Hoch im Februar 2011. Dividendenaktien waren die größten Gewinner dieses volatilen Jahres.
+- Das Verhältnis XLP zu S&P 500 lief positiv mit dem VIX, besonders 2000 bis 2002, 2008 und 2011, als ein springender VIX Geld in defensive Aktien schob. Basiskonsum gehörte 2011 zu den stärksten Sektoren, ebenso die Versorger.
+- Im August 2011 fiel der VIX-Spike mit einem scharfen Aktienrückgang zusammen, und das Verhältnis XLU zu S&P 500 sprang. Versorger waren der stärkste Sektor des Jahres. Im Oktober begann das Verhältnis zu fallen, als der VIX zurückging, der S&P 500 sich erholte und Geld aus Versorgern und anderen defensiven Sektoren floss.
+- Der Erfolg von Operation Twist, die Renditen zu drücken, hat möglicherweise zur starken Rally der Hausbauaktien ab dem vierten Quartal 2011 beigetragen.
 
 ## Unterschiedliche Quellenpositionen
 

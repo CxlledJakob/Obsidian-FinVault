@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Schulter-Kopf-Schulter
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Ein Schulter-Kopf-Schulter-Top soll nach seiner Vollendung einen Abwärtstrend vorhersagen.
 - Ein Kopf-Schulter-Top besteht aus einer finalen Rally, die von zwei kleineren Rallys getrennt ist.
+- Ein Schulter-Kopf-Schulter-Top wird an drei markanten Hochs erkannt, bei denen das mittlere Hoch, der Kopf, etwas höher liegt als die beiden umgebenden Hochs, die Schultern.
 
 ## Kernaussagen
 
@@ -69,12 +70,15 @@ aktualisiert: 2026-12-17
 - Ein vollendetes Head-and-Shoulders-Top im NASDAQ/S&P-Verhältnis zusammen mit dem Bruch der starken Aufwärtstrendlinie ist das Signal, den NASDAQ zu shorten und den S&P zu kaufen.
 - Dieser Bruch zeigt, dass der S&P den NASDAQ nun übertrifft, und nicht, dass eine der beiden Komponenten den eigenen Trend umgekehrt hat.
 - Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
+- Ein Schulter-Kopf-Schulter-Top zeigt drei Gipfel, wobei der mittlere Gipfel etwas höher liegt als die beiden seitlichen. Das bärische Muster ist vollendet, wenn die Trendlinie unter den zwei Reaktionstiefs bricht.
+- Der Dollar-Index bildete von Oktober 2000 bis zum Frühjahr 2002 ein solches Top. Im April 2002 fiel er unter die Trendlinie unter den Tiefs von Januar und September 2001 und begann den großen Rückgang.
 
 ## Funktionsweise
 
 - Echte Preisbewegungen zeichnen keine klar erkennbaren Hochs und Tiefs; Hochs und Tiefs treten auf zahlreichen Skalen auf, von Minutenwellen bis zu Wellen über Jahre oder Jahrzehnte, und diese Eigenschaft heißt fraktale Skalierung.
 - Der Analyst muss das Preisverhalten visuell auf eine interessierende Skala filtern; im Rückblick ist das verhältnismäßig leicht, während das Muster in Echtzeit entsteht, ist es ziemlich schwer.
 - Chang und Osler verwenden dafür einen prozentualen Filter, auch Alexander-Filter oder Zigzag-Indikator genannt, den Merrill in Filtered Waves behandelt.
+- Unter die beiden dazwischenliegenden Tiefs wird eine Trendlinie gezogen, die Nackenlinie. Das Muster ist vollendet, wenn die Preise unter die Nackenlinie fallen.
 
 ## Voraussetzungen
 
@@ -114,6 +118,8 @@ aktualisiert: 2026-12-17
 - Liegt der Kurs von A nach B im Abwärtstrend, lässt der Hindsight Bias einen Betrachter an B das Schulter-Kopf-Schulter-Top bemerken, das richtig lag, und die bullische Flagge übersehen, deren Prognose falsch war.
 - Wer das Muster erstmals lernt und in historischen Charts nach Beispielen sucht, kommt leicht zu dem Eindruck, es funktioniere, und kann dabei dem Hindsight Bias erliegen.
 - Im Chart von Consol Stores CP ist ein Kopf-Schulter-Top markiert, zusammen mit einem Doppelboden und einem gescheiterten umgekehrten Kopf-Schulter.
+- 2011 bildete der S&P 500 drei Hochs im Februar, Mai und Juli. Die Zehnjahresrendite gipfelte im Februar und fiel den Sommer über. Der S&P trat erst im August in die Abwärtskorrektur ein, als die Preise unter die Nackenlinie fielen, sechs Monate nach dem Renditehoch.
+- Die bärische Warnung dieses Schulter-Kopf-Schulter-Tops wurde dadurch verstärkt, dass die Anleiherendite ebenfalls brach. Intermarket-Prinzipien ergänzten hier die klassische Chartanalyse.
 
 ## Unterschiedliche Quellenpositionen
 

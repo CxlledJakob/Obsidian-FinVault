@@ -41,6 +41,16 @@ aktualisiert: 2026-12-18
 - Bei der Bären- oder Bullenfalle überschreitet die Bewegung das vorherige Hoch nur leicht, um bis zu 20 Prozent, und dreht dann.
 - Der Klimax kehrt den vorherigen Impuls vollständig und kraftvoll um.
 - Der Referenz-Pivot ist der Pivot, der das letzte Hoch erzeugt hat; sein Bruch ändert die gelesene Natur des Trends.
+- Ein Aufwärtsausbruch liegt vor, wenn der Preis über ein vorheriges Hoch steigt. Je weiter dieses Hoch zurückliegt, desto bedeutsamer ist der Ausbruch.
+- Gold stieg gegen Ende 2002 über sein Hoch von 1999 nahe 320 Dollar, ein Fünfjahreshoch. Ein Fünfjahreshoch gilt in jedem Markt als großes Ereignis und signalisierte den großen Gold-Bullenmarkt.
+- Der Doppelboden der Rohstoffe war vollendet, als der CRB-Index gegen Ende 2002 das mittlere Hoch, den Gipfel von 2000, überschritt.
+- Der S&P 500 stieg im zweiten Quartal 2003 über die Hochs der vorangegangenen neun Monate und bestätigte den neuen Bullenmarkt.
+- Die wichtigsten Widerstandsniveaus liegen an wichtigen früheren Gipfeln. Der S&P 500 erreichte 2007 dasselbe Niveau, auf dem er sieben Jahre zuvor, im Jahr 2000, gegipfelt hatte, und bestand den Test nicht.
+- Der Retest eines markanten früheren Hochs ist gefährlich, weil genau dort neue Gipfel entstehen. Technische Händler nehmen an einem prominenten früheren Hoch oft Gewinne mit.
+- Der S&P 500 hatte sich vom Boden 2003 bis zu diesem Test im Preis verdoppelt.
+- Im Januar 2008 fiel der S&P 500 unter sein vorheriges Tief vom November 2007. Das war der eigentliche Chartbruch des Bärenmarkts.
+- Die Bestätigung des Doppeltops der Anleihe-Aktien-Ratio war im Juni deutlicher, als die Ratio unter das Tief des vierten Quartals fiel, also unter das vorherige Reaktionstief zwischen den beiden Gipfeln.
+- Im Oktober 2007 machten die Dow Industrials ein neues Hoch, die Transports blieben fast 10 Prozent unter ihrem Sommerhoch. Ein neues Hoch des einen Durchschnitts ohne das Hoch des anderen ist das Dow-Theorie-Warnzeichen.
 
 ## Funktionsweise
 

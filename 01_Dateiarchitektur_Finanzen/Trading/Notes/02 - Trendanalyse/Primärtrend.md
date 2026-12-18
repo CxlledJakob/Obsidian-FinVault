@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Primärtrend
@@ -115,6 +115,9 @@ aktualisiert: 2026-12-17
 - Die Haupttrends haben drei Phasen: Akkumulation, Public Participation und Distribution.
 - Das folgt dem Gesetz von Ursache und Wirkung: für eine Wirkung, den Trend, muss zuerst eine Ursache, die Range, vorgelegen haben.
 - Neben dem primären Trend nennt Dow den sekundären und den minor Trend; kleinere Wellen sind Teil größerer.
+- Ein säkularer Bärenmarkt ist ein großer langfristiger Trend, der ein Jahrzehnt oder länger dauern kann.
+- Der Einbruch des Nasdaq im Frühjahr 2000 eröffnete ein schlechtes Jahrzehnt für Aktien; der Index verlor 78 Prozent seines Wertes. Der Ausbruch über das Hoch von 2007 im ersten Quartal 2012 auf ein Zwölfjahreshoch legt nahe, dass dieser säkulare Bärenmarkt beendet ist.
+- Das Nasdaq/Treasury-Verhältnis gipfelte 2000 und läuft seither zwischen dem Tief von 2002 und dem Hoch von 2007. Ein Anstieg über das Hoch von 2007 wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist und ein neues Jahrzehnt für Aktien begonnen haben kann.
 
 ## Funktionsweise
 

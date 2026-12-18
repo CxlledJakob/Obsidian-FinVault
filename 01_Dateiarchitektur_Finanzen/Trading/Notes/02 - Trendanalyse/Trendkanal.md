@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendkanal
@@ -50,6 +50,8 @@ aktualisiert: 2026-12-17
 - Der ideale Kanal hat mehrere Berührungspunkte und soll den Großteil des Preises innerhalb seiner Grenzen einfangen.
 - Die Overbought-Linie, parallel am Hoch zwischen den zwei Tiefs der Demand Line verankert, bildet mit der Demand Line einen aufsteigenden Kanal, der steigende Preise anzeigt.
 - Die Oversold-Linie, parallel am Tief zwischen den zwei Hochs der Supply Line verankert, bildet mit der Supply Line einen absteigenden Kanal, der einen fallenden Markt anzeigt.
+- Trendlinien funktionieren auf Verhältnis-Charts sehr gut.
+- Das fallende Verhältnis aus S&P 500 und Treasury-Kurs war ab 2000 von zwei abwärts geneigten parallelen Trendlinien eingefasst. Es prallte Anfang 2009 von der unteren Linie ab und müsste die obere durchbrechen, um eine große Verschiebung zurück zu Aktien zu signalisieren.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Simple Moving Average
@@ -108,6 +108,13 @@ aktualisiert: 2026-12-17
 - Von allen Abwandlungen kommt der verschobene Durchschnitt dem Gewünschten am nächsten, weil er versucht, den Durchschnitt in einen vorauseilenden Indikator zu verwandeln. Seine Schwäche ist die Annahme, der künftige Wert sei identisch mit dem heute berechneten Wert.
 - Durchschnitte tatsächlich vorherzusagen behält die Glättung und beseitigt den Lag vollständig.
 - VantagePoint prognostiziert Trends, indem es Durchschnitte bis zu 4 Tage im Voraus vorhersagt. Ein Netz sagt den 5-Tage-Durchschnitt der Schlüsse 2 Tage im Voraus, ein anderes den 10-Tage-Durchschnitt der Schlüsse 4 Tage im Voraus. Diese Prognosen bestimmen die Trendrichtung.
+- Der 200-Tage-Durchschnitt trennt große Aufwärtstrends von großen Abwärtstrends. Ein deutlicher Fall darunter warnt, dass ein großer Rückgang begonnen hat.
+- Dreht der 200-Tage-Durchschnitt selbst nach unten, warnt das gewöhnlich vor einem ernsthafteren Rückgang. Beim S&P 500 geschah das im vierten Quartal 2000, nachdem der Index in der zweiten Jahreshälfte tief darunter gefallen war.
+- Der CRB-Index stieg im April 2002 über seinen 200-Tage-Durchschnitt und zeigte damit, dass der Rohstofftrend nach oben drehte. Der gleichzeitige Dollarabbruch gab dem Signal mehr Gewicht.
+- Der 200-Tage-Durchschnitt ist der Durchschnitt der Schlusskurse der letzten 200 Tage und die Grenzlinie zwischen großen Aufwärts- und Abwärtstrends.
+- Eine Aktie unter dieser Linie gilt als in einem großen Abwärtstrend. Alle US-Aktienindizes fielen im vierten Quartal 2007 darunter, die meisten NYSE-Aktien schon früher.
+- Der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt warnt über 80 Prozent vor einem gefährlich überdehnten Markt. Unter 40 Prozent ist ein Bärenmarktsignal. Die erste Hälfte 2007 lag über 80 Prozent, der August 2007 unter 40 Prozent.
+- Im Oktober 2007 machte der NYSE-Index ein neues Hoch, während nur zwei Drittel der Aktien noch über dem 200-Tage-Durchschnitt und damit in Aufwärtstrends waren.
 
 ## Funktionsweise
 

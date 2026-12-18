@@ -31,6 +31,10 @@ aktualisiert: 2026-12-18
 - Die Korrelation zweier Reihen wird konsistent durch die Stichprobenkorrelation geschätzt: Zähler ist die Summe der Produkte der Abweichungen vom jeweiligen Stichprobenmittel, Nenner die Wurzel aus dem Produkt der beiden Summen quadrierter Abweichungen.
 - Die gleichzeitige Kreuzkorrelation ist ρij(0) gleich Cov(rit, rjt) geteilt durch das Produkt der Standardabweichungen; es gilt ρij(0) gleich ρji(0), minus 1 ≤ ρij(0) ≤ 1 und ρii(0) gleich 1, sodass ρ0 symmetrisch mit Einsen auf der Diagonale ist.
 - Die Lag-ℓ-Kreuzkorrelation ist ρij(ℓ) gleich Cov(rit, rj,t minus ℓ) geteilt durch das Produkt der Standardabweichungen von rit und rjt.
+- Korrelation bezeichnet den Grad der Kopplung zweier Märkte.
+- Je höher der Wert über 0,50 liegt, desto stärker ist die Kopplung.
+- Positive Korrelation bedeutet, dass zwei Märkte in dieselbe Richtung laufen.
+- Negative Korrelation bedeutet, dass sie gegenläufig laufen.
 
 ## Kernaussagen
 
@@ -702,6 +706,80 @@ aktualisiert: 2026-12-18
 - VXZ ist stärker gedämpft: die Volatilität des VIX ist drei- bis viermal so groß wie die von VXZ.
 - Das Beta von VXZ auf die Renditen von VXX liegt um 0,45, das ist das Verhältnis von VXX zu VXZ im neutralen Ausblick bei einem IVTS zwischen 0,91 und 0,97, und es hängt zusätzlich vom Niveau des VIX ab.
 - Die Hedge-Ratio gegen den S&P 500 schätzen Simon und Campasano (2012) durch eine Regression der VIX-Renditen auf die Indexrenditen und auf die mit der Restlaufzeit skalierten Indexrenditen.
+- Seit 1998 sind Anleihe- und Aktienpreise invers korreliert.
+- Seit 2008 sind Aktien und Rohstoffe eng korreliert.
+- Der Dollar und die Rohstoffe laufen gegenläufig.
+- Anleihepreise und Rohstoffe laufen gegenläufig.
+- Alle globalen Aktienmärkte sind eng korreliert.
+- In Marktabschwüngen wird diese globale Aktienkorrelation besonders hoch.
+- Die meisten genannten Intermarket-Beziehungen blieben über die Jahrzehnte sehr konstant, einige änderten sich von Zeit zu Zeit.
+- Manche Intermarket-Korrelationen schwächen sich für kurze Zeit ab.
+- In solchen Phasen ist es besser, diese Beziehungen zurückzustellen, bis sie sich wieder festigen.
+- Es gibt Werkzeuge, die anzeigen, wann diese Korrelationen stark sind und wann sie nachlassen.
+- Nach 2008 waren Aktien und Rohstoffe eng korreliert, ähnlich wie in den deflationären 1930ern.
+- Beide Anlageklassen hingen dann eng am globalen Konjunkturzyklus.
+- REITs haben eine niedrige Korrelation zum Aktienmarkt.
+- REITs haben historisch eine negative Korrelation zu Technologietiteln.
+- 1997 und 1998 hielten alle traditionellen Intermarket-Beziehungen außer der zwischen Anleihen und Aktien.
+- Über das letzte Jahrzehnt bestand eine inverse Korrelation zwischen Anleihe- und Aktienpreisen. Steigt der eine, fällt der andere.
+- 2007 liefen die Zweijahresrendite und der Dollar-Index eng korreliert. Beide fielen ab Juli gemeinsam.
+- Gold und der Dollar waren 2007 bis Anfang 2008 nahezu ein perfektes Spiegelbild.
+- Globale Aktienmärkte sind eng korreliert. Große Bullen- und Bärenmärkte sind gewöhnlich global, und in Bärenmärkten wird die Korrelation noch enger.
+- Von Ende 2007 bis Frühjahr 2009 fielen der S&P 500 und der MSCI World ex USA so eng zusammen, dass die Linien kaum zu unterscheiden sind, auch wenn ausländische Aktien etwas stärker fielen.
+- Von Anfang 2006 bis Mitte 2008 zeigten Rohöl und das Verhältnis des S&P-500-Retail-Index zum S&P 500 eine allgemein inverse Korrelation.
+- 2007 war die Beziehung zwischen Rohöl und dem Verhältnis Dow Transports zu Dow Industrials invers. Steigendes Öl drückte die relative Performance der Transports, besonders in der zweiten Jahreshälfte.
+- Ist Deflation die Hauptgefahr, werden Aktien und Rohstoffe eng korreliert. In einem deflationären Klima steigen die Anleihepreise, während Aktien und Rohstoffe gemeinsam fallen.
+- Aktien und Rohstoffe gipfelten 1929 gemeinsam, bildeten 1932 gemeinsam den Boden und blieben durch den Rest der 1930er eng verbunden.
+- Der deflationäre Wohnungseinbruch 2008 zog die Korrelation zwischen Aktien und Rohstoffen enger.
+- Der deflationäre Trend nach 1998 entkoppelte Anleihen und Aktien. Nach dem Platzen der Dotcom-Blase waren Anleihen und Aktien vollständig entkoppelt, und zwölf Zinssenkungen der Fed halfen den Aktien weniger als früher.
+- In den 1930ern, 1970ern und 1980ern war die Bindung der Immobilien an die Inflation größer als die an die Zinsen.
+- 2007 liefen die Linien von Consumer Discretionary SPDR und Consumer Staples SPDR dramatisch gegenläufig. Zur Jahresmitte gipfelte der zyklische Konsum und fiel, während Basiskonsum drehte und stieg.
+- Von 2007 bis 2011 trendeten der Health-Care-SPDR und der S&P 500 im absoluten Vergleich im Allgemeinen in dieselbe Richtung. Der Gesundheitssektor war dabei stärker, und die relative Darstellung zeigte die Führungswechsel deutlicher als der absolute Chart.
+- Der Korrelationskoeffizient misst die Stärke einer Beziehung zwischen zwei Märkten. Die Beziehung kann positiv oder negativ sein. Plus 1,00 bedeutet vollständig gleichläufig, minus 1,00 vollständig gegenläufig. Beides ist sehr selten. Die Werte schwanken zwischen diesen Extremen.
+- Eine positive Zahl zeigt dieselbe Richtung, eine negative die entgegengesetzte. Je höher die Zahl in ihrer Richtung, desto stärker die Korrelation.
+- Eine negative Korrelation liegt vor, wenn der Koeffizient unter der Nulllinie liegt. Die wichtigsten Signale entstehen, wenn die Korrelationslinie über oder unter die Nulllinie wechselt.
+- Werte unter 0,50 bedeuten eine schwächere Korrelation, Werte nahe 0,75 eine starke, gleich ob positiv oder negativ.
+- Über weite Teile 2011 lag die negative Korrelation von Dollar und Rohstoffen nahe minus 0,75 und blieb unter der Nulllinie. Im Februar und September 2011 verstärkte sie sich. Das war ein Zeichen, dass der Dollar die Rohstoffpreise stärker beeinflussen würde.
+- Der Koeffizient gibt der Beziehungsstärke eine objektive Zahl und zeigt, ob sie sich verstärkt oder abschwächt. Das ist aus den zwei Preis-Charts allein nicht immer abzulesen. Er bestätigt den visuellen Intermarket-Vergleich statistisch.
+- Die inverse Beziehung zwischen US-Dollar und Rohstoffpreisen ist eine der beständigsten und verlässlichsten Intermarket-Beziehungen und ist seit 1997 bis 1998 sehr konstant geblieben.
+- Ausländische Währungen laufen gegen den Dollar und damit gewöhnlich in dieselbe Richtung wie die Rohstoffe. Der UUP hat wegen des Euro-Gewichts von 57 Prozent eine hohe inverse Korrelation zum Trend des Euro.
+- Gold korrelierte mit dem Euro von 2007 bis 2011 schwächer als der CRB. Die deutlichsten Abweichungen lagen 2008 und 2011. Gold läuft gewöhnlich gegen den Dollar und damit gleichläufig zu ausländischen Währungen, steigt aber nicht mit derselben Rate.
+- Rohstoffe und Aktien waren 2011 positiv korreliert. Seit dem deflationären Kollaps 2008 sind sie viel enger ausgerichtet, und Dollar und Aktien haben eine direktere inverse Beziehung entwickelt.
+- Schwellenländer sind enger mit dem Rohstofftrend korreliert als entwickelte Märkte. Hochzinsanleihen verhalten sich oft eher wie Aktien als wie Anleihen. Treasury-ETFs laufen gewöhnlich gegen den Aktienmarkt.
+- Euro und CRB laufen gewöhnlich in dieselbe Richtung. Sie gipfelten Mitte 2008 gemeinsam, bildeten Anfang 2009 gemeinsam den Boden und gipfelten im Frühjahr 2011 wieder gemeinsam.
+- Aktien und Rohstoffe wurden nach 2008 eng korreliert. Chartsignale im Rohstoffmarkt können dadurch die Aktienrichtung vorhersagen helfen und umgekehrt.
+- Vor 2008 schwankte die Korrelation von CRB-Index und S&P 500 zwischen positiv und negativ. In der zweiten Hälfte 2008 wurde sie positiv und blieb drei Jahre positiv, mit einer durchschnittlichen positiven Korrelation um 0,75.
+- Nicht alle Rohstoffe sind gleich wichtig. Kupfer gehört zu den konjunktursensibelsten Rohstoffen.
+- Kupfer und der S&P 500 liefen seit 2000 meist in dieselbe Richtung. Der Korrelationskoeffizient lag in 10 der 12 Jahre über null. Die Ausnahmen waren 2002 und Anfang 2003, als Kupfer und die meisten Rohstoffe vor den Aktien drehten, weil der Dollar einbrach, und die erste Hälfte 2008, als die Rohstoffpreise weiter stiegen, während die Aktien abstürzten. Seit Mitte 2008 ist die Korrelation viel enger.
+- Gold läuft nicht immer mit den anderen Rohstoffen. Das liegt teils an seiner Doppelrolle als Währung und als Rohstoff und teils daran, dass Anleger Barren als sicheren Hafen kaufen, wenn Aktien schwach sind. Wer Kupfer verkauft, kauft oft Gold.
+- Weil die Dollarrichtung die Rohstoffrichtung mitbestimmt, beeinflusste der Dollar nach der engeren Aktien-Rohstoff-Korrelation auch die Aktienrichtung.
+- Nach 1929 und in den deflationären 1930ern stiegen und fielen Aktien- und Rohstoffpreise allgemein gemeinsam.
+- Globale Aktienmärkte sind hoch korreliert: sie steigen und fallen gemeinsam, aber nicht unbedingt im selben Tempo.
+- Dollar und S&P 500 waren vom Frühjahr 2003 bis Ende 2011 negativ korreliert, auch durch das ganze Jahr 2011. Anfang 2012 drehte die Korrelation positiv, als beide gemeinsam stiegen.
+- Rohstoffe und der Dollar blieben über das Jahrzehnt invers korreliert, Rohstoffe und Aktien positiv korreliert. Daraus folgt, dass Aktien invers zum Dollar laufen, solange die positive Aktien-Rohstoff-Korrelation nicht nachlässt.
+- Seit 2000 besteht eine positive Verbindung zwischen der Rendite der zehnjährigen Treasury Note und dem S&P 500. Von 2009 bis 2011 ist dieselbe positive Korrelation sichtbar.
+- Brasilien und China sind eng miteinander und mit den Rohstoffpreisen verbunden. Brasilien ist einer der größten Rohstoffexporteure, China der größte Importeur derselben Rohstoffe; ein großer Teil der brasilianischen Exporte geht nach China. China ist der größte Treiber der globalen Rohstoffnachfrage.
+- Chinesische Aktien und Kupfer steigen und fallen gemeinsam. Weil Kupfer eng mit dem US-Aktienmarkt korreliert ist und China den Kupferpreis beeinflusst, beeinflusst China auch den US-Aktienmarkt.
+- Kanadische Aktien sind hoch mit dem US-Aktienmarkt korreliert, und es besteht eine enge historische Korrelation zwischen kanadischem Dollar und kanadischen Aktien. Beide hängen an den Rohstoffmärkten. Kanadische Unternehmen für Energie und Grundstoffe machen die Hälfte des Toronto Stock Index aus. Kanadischer Dollar, Canada iShares und CRB sind deshalb hoch korreliert.
+- Der australische Dollar ist eine weitere eng an Rohstoffe gebundene Währung. Die Lage am Pazifikrand verbindet ihn mit China, einem großen Käufer australischer Rohstoffe. Händler lesen den australischen Dollar als Barometer der Trends in dieser Region.
+- Anleihepreise und Anleiherenditen sind invers korreliert. Rohstoffpreise und Anleiherenditen laufen normalerweise in dieselbe Richtung, Anleihepreise und Rohstoffpreise normalerweise entgegengesetzt.
+- Änderungen der normalen Beziehung von Anleihen und Rohstoffen werden gewöhnlich durch Aktien oder den Dollar verursacht.
+- Der VIX läuft gewöhnlich entgegengesetzt zum S&P 500. Ein steigender VIX fällt gewöhnlich mit einem schwächeren Aktienmarkt zusammen. Mit der relativen Performance von Basiskonsumgütern ist er dagegen positiv korreliert.
+- High-Yield-Unternehmensanleihen sind eng positiv mit Aktien korreliert. Investment-Grade-Unternehmensanleihen liegen zwischen Aktien und Anleihen. Treasuries langer Laufzeit laufen entgegengesetzt zu Anleiherenditen und zum Aktienmarkt.
+- Seit 2002 hat Rohstoffinflation gleichzeitig mit Zinsdeflation bestanden, was die normale inverse Beziehung von Anleihe- und Rohstoffpreisen etwas gedämpft hat.
+- Kupfer ist positiv mit dem Trend der Aktienkurse und negativ mit den Anleihekursen korreliert. Von den 19 Rohstoffen im CRB-Index hängt Kupfer am engsten an der Konjunktur und damit am Trend des Anleihemarkts.
+- Zwischen 2000 und 2008 liefen Kupfer und Treasury-Kurse im Allgemeinen invers. Beide stiegen von Mitte 2007 bis Anfang 2008 gemeinsam, weil Aktien und Dollar fielen. Von Mitte 2008 bis ins erste Quartal 2012 liefen sie wieder gegenläufig, und der Korrelationskoeffizient war die meiste Zeit negativ.
+- Aktien sind positiv mit Rohstoffen und invers mit Anleihen korreliert. Seit 1998 laufen Anleihe- und Aktienkurse invers. Seit 2008 sind Aktien und Rohstoffe enger korreliert. Aktien und der US-Dollar sind negativ korreliert.
+- Die Korrelation zwischen dem CRB/Treasury-Verhältnis und dem S&P 500 war vor 2000 negativ und nach 2000 positiv. Von 1990 bis 1999 war ein fallendes Verhältnis gut für Aktien, nach 1999 schlecht.
+- Das CRB/Treasury-Verhältnis gipfelte 1981 und fiel die folgenden 20 Jahre. Von 1980 bis 2000 zeigte der fallende Verlauf, dass Treasuries der bessere Ort waren. 1997 und 1998 stürzte es in der asiatischen Währungskrise ab, was Anleihen begünstigte. 2002 brach es eine zwei Jahrzehnte fallende Trendlinie; bis 2008 begünstigte das steigende Verhältnis Rohstoffe. 2008 brach es ein, als die Rohstoffe abstürzten und die Treasuries hochschnellten.
+- Das CRB/Treasury-Verhältnis bildete im ersten Quartal 2009 einen Boden und stieg bis zum Frühjahr 2011; das steigende Verhältnis zeigte, dass Rohstoffe in diesen zwei Jahren der bessere Markt waren. Im Frühjahr 2011 schwang es zurück zu den Anleihen.
+- Das CRB/Treasury-Verhältnis und das Verhältnis Emerging Markets iShares EEM zum S&P 500 liefen von 2008 bis 2012 positiv korreliert. Der Hongkonger Aktienmarkt korrelierte über das letzte Jahrzehnt stark mit dem CRB-Index. Der fallende japanische Aktienmarkt korreliert seit 2000 stark mit der zehnjährigen Treasury-Rendite.
+- Die relative Performance der Grundstoffe, XLB geteilt durch den S&P 500, folgte von 2008 bis 2012 dem CRB/Treasury-Verhältnis. Das Verhältnis der Versorger, XLU zum S&P 500, lief in derselben Spanne gegenläufig.
+- Dollar und Rohstoffe laufen gegenläufig. Anleihekurse und Rohstoffpreise laufen gegenläufig. Steigende Rohstoffpreise lassen die Treasury-Kurse gewöhnlich fallen.
+- Alle globalen Märkte sind miteinander verknüpft, und die Analyse eines Marktes sollte die anderen einbeziehen. Die vier Anlageklassen sind Aktien, Anleihen, Rohstoffe und Währungen. Die Korrelationen der letzten Jahre sind so stark, dass ein einzelner Markt kaum noch ohne die übrigen zu verstehen ist.
+- Alle globalen Aktienmärkte sind eng miteinander korreliert.
+- Anleihe- und Rohstoffkurse wichen 2002 und von Mitte 2007 bis 2008 von ihrer normalen inversen Beziehung ab. Ab Mitte 2008 galt die inverse Beziehung wieder und blieb bis 2012 intakt.
+- Die direkteste Verwendung des CRB/Treasury-Verhältnisses ist zu bestimmen, welche der beiden Anlageklassen zu einem Zeitpunkt die stärkere ist.
 
 ## Funktionsweise
 
@@ -943,6 +1021,24 @@ aktualisiert: 2026-12-18
 - Die Bewegung des Spreads zwischen September 1996 und September 1997 Euromark war ein guter führender Indikator dafür, was in den einzelnen Monaten bevorstand.
 - Beispiele für gehandelte Beziehungen sind der Cross aus D-Mark und Yen, Kassaanleihen gegen Anleihefutures, der Basis-Trade, S&P gegen T-Bonds, Eurodollar gegen Euromark und Gold gegen Silber.
 - Die meisten Trades in Eileens Firma waren hoch mit dem Gesamtaktienmarkt korreliert, besonders mit den Small-Cap- und NASDAQ-Indizes, die beide in soliden Aufwärtstrends lagen und beträchtliches Kaufinteresse sahen.
+- Abbildung 2.3 zeigt die damals positive Korrelation von Treasury-Anleihepreisen und dem S&P 500 um 1981 und 1982.
+- Abbildung 2.6 zeigt 1994 und 1995 eine enge Korrelation von Treasury-Anleihepreisen und Versorgeraktien.
+- Zwischen dem japanischen Aktienmarkt und der Rendite der US-Treasury-Anleihe lag über die 20 Jahre seit 1990 eine Korrelation von 0,75.
+- CRB-Index und S&P 500 begannen unmittelbar nach dem Rohstoffhoch 2008 gemeinsam zu trendeln, bildeten im Frühjahr 2009 gemeinsam den Boden und korrigierten 2011 gemeinsam.
+- Kupfer und S&P 500 fielen 2001 gemeinsam, drehten 2003 gemeinsam nach oben, fielen 2008 gemeinsam und bildeten 2009 gemeinsam den Boden. Ab Mitte 2008 sind die beiden Reihen kaum zu unterscheiden; beide bildeten im Frühjahr 2009 den Boden und begannen im Frühjahr 2011 gemeinsam zu korrigieren.
+- Rohöl und der Energy SPDR (XLE) stiegen von Mitte 2010 bis Frühjahr 2011 gemeinsam, fielen bis Oktober gemeinsam und stiegen im vierten Quartal wieder gemeinsam.
+- Gold und Goldminen bildeten 2011 Hochs und Tiefs im Allgemeinen gleichzeitig und liefen weiter in dieselbe Richtung, auch wenn der Rohstoff in diesem Jahr deutlich besser abschnitt als die Aktien.
+- China iShares und Kupfer bildeten Anfang 2009 gemeinsam den Boden und stiegen bis Ende 2010 gemeinsam. China iShares und S&P 500 gipfelten 2007 gemeinsam, stiegen 2009 gemeinsam und fielen 2011 gemeinsam.
+- Der Euro und das Verhältnis EAFE iShares zu S&P 500 liefen eng zusammen. Der Euro und das Verhältnis France iShares zum CAC liefen ebenfalls zusammen. EMU iShares und Euro stiegen und fielen von 2009 bis 2012 gemeinsam.
+- Entwickelte und Schwellenländer-Aktien-ETFs trendeten seit 2009 allgemein in dieselbe Richtung und hielten sich über den Tiefs vom Frühjahr 2010.
+- Kanadischer Dollar, Canada iShares und CRB fielen 2008 gemeinsam, bildeten gegen Anfang 2009 gemeinsam den Boden, stiegen bis Frühjahr 2011 gemeinsam, korrigierten gemeinsam und bildeten im vierten Quartal 2011 gemeinsam den Boden.
+- Brasilien- und China-iShares gipfelten im Frühjahr 2011 gemeinsam, als der Dollar den Boden bildete, und verloren bis Oktober jeweils mehr als 30 Prozent. Der CRB-Index verlor 20 Prozent.
+- Von 2009 bis 2011 ist eine positive Korrelation zwischen S&P 500 und der Rendite der zehnjährigen Treasury sichtbar.
+- Der Korrelationskoeffizient unter dem Vergleich von HYG und S&P 500 zeigt von 2008 bis 2011 eine starke positive Korrelation. Das Verhältnis HYG zu LQD und das Verhältnis LQD zu IEF laufen ebenfalls mit dem S&P 500.
+- HYG und der 20+Year Treasury ETF TLT können in entgegengesetzte Richtungen laufen: 2008 verlor High Yield 30 Prozent, während Treasury-Preise 35 Prozent stiegen; 2009 gewann High Yield 30 Prozent, die lange Treasury verlor 20 Prozent.
+- Treasury- und Rohstoffpreise liefen von 1981 bis 2001 entgegengesetzt. Von 2003 bis 2006 kehrten sie zur normalen inversen Beziehung zurück. Die Ausnahme 2002: beide stiegen. In der zweiten Hälfte 2007 und im ersten Quartal 2008 stiegen sie wieder gemeinsam, danach liefen sie wieder entgegengesetzt.
+- TIPS und Gold liefen von Anfang 2010 bis Anfang 2012 eng zusammen, divergierten in der ersten Hälfte 2012 und stiegen nach QE3 im September 2012 wieder gemeinsam.
+- 2011 war der VIX positiv mit dem Verhältnis XLU zu S&P 500 korreliert. Das Verhältnis XLP zu S&P 500 war besonders 2000 bis 2002, 2008 und 2011 positiv mit dem VIX korreliert.
 
 ## Unterschiedliche Quellenpositionen
 

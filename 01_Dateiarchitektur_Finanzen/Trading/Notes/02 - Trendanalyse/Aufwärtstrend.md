@@ -254,6 +254,19 @@ aktualisiert: 2026-12-18
 - Ein solider Aufwärtstrend bewegt die große Mehrheit der Aktiensektoren. Laufen Sektor-ETFs der Indexbewegung entgegen, ist die Divergenz oft beachtenswert.
 - An einem Aufwärts-Trendtag früh Stärke zu kaufen ist nicht notwendig eine schlechte Strategie.
 - Einer der häufigsten Fehler kurzfristiger Trader ist, sich auf kurzfristige Setups zu fokussieren und dann von einem größeren Aufwärtstrend überrollt zu werden.
+- In einem gesunden Aufwärtstrend sollen der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt und der Index gemeinsam steigen.
+- Werte über 80 Prozent NYSE-Aktien über dem 200-Tage-Durchschnitt warnen gewöhnlich vor einem gefährlich überdehnten Markt. Das war in der ersten Hälfte 2007 der Fall.
+- Relative Stärke der Einzelhändler in der frühen Phase eines Bullenmarkts, wie ab der Wende 2003 und zwei Jahre danach, zeigt, dass die Verbraucher optimistischer werden und freier ausgeben. Das ist gewöhnlich ein gutes Zeichen für Aktienmarkt und Wirtschaft.
+- Die steigende Linie unter den Housing-Tiefs von 2003, 2004 und 2005 wurde dreimal berührt, zuletzt im Oktober 2005, und trug den Aufwärtstrend des Wohnungsbaus bis zum Bruch im zweiten Quartal 2006.
+- Ein Doppelboden ist abgeschlossen und ein neuer Aufwärtstrend hat begonnen, wenn die Linie über das Hoch zwischen den zwei Böden steigt.
+- Technologie-Führung ist ein Symptom eines stärkeren Aktienmarkts. Dass der technologiegeprägte Nasdaq nach dem Boden im Oktober 2002 den Markt nach oben führte, bestätigte, dass ein neuer Bullenmarkt begonnen hatte.
+- Im April 2009 brach das Verhältnis aus zyklischem Konsum und Basiskonsum eine Abwärtstrendlinie entlang der Hochs 2007 bis 2008. Das ließ wenig Zweifel an einer großen Wende zum Besseren bei diesen Aktien und am Gesamtmarkt.
+- Während eines Marktanstiegs und bei wachsendem Optimismus kaufen Anleger offensive Titel wie zyklischen Konsum und verkaufen defensive wie Basiskonsum. Das geschah 2009.
+- Technologieführung ist gewöhnlich ein positives Zeichen für den übrigen Markt. Das Verhältnis Nasdaq zum S&P 500 steigt seit 2009 und erreichte ein Zwölfjahreshoch.
+- Der Nasdaq Composite stieg im ersten Quartal 2012 über sein Hoch von 2007 auf den höchsten Stand seit zwölf Jahren. Technisch ist das ein sehr bullischer Ausbruch und legt nahe, dass der säkulare Bärenmarkt im Nasdaq beendet ist.
+- Ein Anstieg über das Hoch einer Bodenbildung dreht diese in einen neuen Aufwärtstrend. Die Home Construction iShares ITB handelten seit 2009 seitwärts; der Anstieg über das Hoch von 2010 im Juni 2012 vollzog diese Drehung. Bis August 2012 stand der Index so hoch wie seit 2008 nicht und hatte sich innerhalb von zehn Monaten nach dem Tief vom Oktober 2011 verdoppelt.
+- Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus.
+- Das Verhältnis S&P 500 zum CRB-Index steigt seit Mitte 2008. Gegen Ende des ersten Quartals 2012 lag es so hoch wie seit fast fünf Jahren nicht und über einer bis 1999 zurückreichenden fallenden Trendlinie. Das legt nahe, dass Aktien gegenüber Rohstoffen die Führung zurückgewinnen können.
 
 ## Funktionsweise
 

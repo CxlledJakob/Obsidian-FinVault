@@ -24,6 +24,7 @@ aktualisiert: 2026-12-18
 - Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen.
 - Eine Oversold-Position-Line läuft parallel zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs.
 - Unterstützung ist das Preisniveau, auf dem die Käufer eintreten, die Angebote absorbieren, die Verkäufer überwältigen und die Preise nach oben schieben; das gilt auch für die seitliche Preisaktion.
+- Ein Unterstützungsniveau ist ein früheres Korrekturtief.
 
 ## Kernaussagen
 
@@ -338,6 +339,17 @@ aktualisiert: 2026-12-18
 - Chris Britton identifiziert vor dem Markt wichtige Unterstützung und Widerstand, darunter Value Area High, Value Area Low und VPOC des Vortags.
 - Zum Gefühl für die Marktaktion liest er die Markttiefe und einen Chart auf entstehende Unterstützungs- und Widerstandsniveaus.
 - Das Video hält fest, was der Orderflow an diesen Niveaus bei erfolgreichen Ausbrüchen und bei Failed Breakouts tat.
+- Unterstützung und Widerstand markieren in der Chartanalyse eine Stelle über dem Markt, an der Verkauf auftreten kann, und eine Stelle unter dem Markt, an der Kauf wahrscheinlich ist.
+- Der 200-Tage-Durchschnitt dient als langfristige Unterstützungslinie. Ein deutlicher Fall des S&P 500 darunter in der zweiten Hälfte 2000 warnte, dass ein großer Rückgang begonnen hatte.
+- Eine steigende Unterstützungslinie unter den Reaktionstiefs trug den 20-jährigen säkularen Aktien-Bullenmarkt. Der S&P 500 fiel 2002 darunter.
+- Der Dollar brach 2002 eine siebenjährige Unterstützungslinie, während Gold einen großen Aufwärtsausbruch vollzog.
+- Gold brach eine 15-jährige Widerstandslinie zur selben Zeit, in der die Aktien eine 20-jährige Unterstützungslinie brachen. Zusammengenommen verstärkten die beiden Brüche die jeweilige Trendwende.
+- Beim Schulter-Kopf-Schulter-Top des Dollars lag die entscheidende Linie unter den zwei Reaktionstiefs. Ihr Bruch im April 2002, unter den Tiefs von Januar und September 2001, vollendete das bärische Muster.
+- Der Bruch der Unterstützungslinie des Wohnungsbaus 2006 markierte den Gipfel des Sektors. Die Linie lag unter den Tiefs von 2003, 2004 und 2005, wurde dreimal berührt, zuletzt im Oktober 2005, und brach im zweiten Quartal 2006.
+- Ein zweites Signal war der Fall unter das vorherige Oktobertief. Am 5. Juni 2006 lag der Housing Index unter dieser Chart-Unterstützung und vollendete das Top.
+- Der 200-Tage-Durchschnitt ist eine langfristige Unterstützungslinie. Eine Aktie darunter gilt als in einem großen Abwärtstrend. Alle US-Indizes fielen im vierten Quartal 2007 unter diese Linie, die meisten NYSE-Aktien früher.
+- Fällt der Anteil der NYSE-Aktien über dieser Unterstützung unter 40 Prozent, ist ein Bärenmarkt signalisiert. Im August 2007 war diese Schwelle unterschritten.
+- Währungseffekte laufen direkter durch ausländische Aktien-ETFs als durch den lokalen Kassaindex. Erfolgreiche Tests der Unterstützung bei den iShares können deshalb ein ermutigenderes Bild geben als ein Bruch im Kassaindex.
 
 ## Funktionsweise
 
@@ -547,6 +559,10 @@ aktualisiert: 2026-12-18
 - Das erste Verkaufstief des September-2011-S&P bei 1202,75 dient später als Achsenlinie. Die hohe Wahrscheinlichkeit des Upthrusts kam vom Test des Punkts, an dem die Preise zuvor gebrochen hatten.
 - Auf dem Retest der Unterstützung werden die Preisbars enger, der Verkaufsdruck sammelt keine Fahrt. Die letzte Down-Bar um 11:25 hält über dem Tief, ohne schweren Verkauf, und schließt in der Mitte. Die Shorts sind zu schließen.
 - Die Freeport-Range lag zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April. Am 2. Mai schloss die Aktie am Tief dieser Trading Range.
+- Der Bruch der Unterstützung am Frühjahrstief signalisierte 2000 einen großen Abwärtstrend im Nasdaq Composite, wie Abbildung 4.1 zeigt.
+- Die France iShares blieben über ihren Tiefs vom Frühjahr 2011, während der CAC-Kassaindex unter dieses frühere Stützniveau fiel. Das Abprallen der iShares von der Unterstützung war das ermutigendere Zeichen für den französischen Markt. Deutsche und spanische iShares blieben ebenfalls über ihren Tiefs vom Frühjahr 2010.
+- Die EMU iShares prallten von der Chartunterstützung aus dem Sommer 2010 ab. Die EWU war 2011 der Ausgangspunkt der globalen Schuldenprobleme. Das Halten über dieser Unterstützung nährte die Hoffnung, die Eurokrise lasse sich eindämmen.
+- EAFE iShares und Emerging Markets iShares hielten sich über ihren Tiefs vom Frühjahr 2010. Beide mussten diese Gewinne 2012 ausbauen, um einen Boden Ende 2011 zu bestätigen, und mindestens über ihren Tiefs von 2011 bleiben.
 
 ## Unterschiedliche Quellenpositionen
 

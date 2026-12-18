@@ -34,6 +34,9 @@ aktualisiert: 2026-12-18
 - Bei der Falle überschreitet sie das vorherige Tief um bis zu 20 Prozent und dreht dann.
 - Ein früheres Tief wird als Stelle gelesen, an der der Preis schon einmal gedreht hat und künftig wieder drehen soll.
 - Die zweite Tiefenmessung vergleicht die Distanz vom vorherigen Tief zum neuen Tief.
+- Der Fall der Wohnungsbauaktien 2006 unter das vorherige Tief vom Oktober 2005 war das zweite Signal, dass ein neuer Abwärtstrend begonnen hatte, und vollendete das Top.
+- Eine Market Message vom 5. Juni 2006 zeigte den PHLX Housing Index unter genau diesem Oktobertief.
+- Die davor intakte Unterstützung war eine steigende Linie unter den Tiefs von 2003, 2004 und 2005, zuletzt berührt im Oktober 2005 und gebrochen im zweiten Quartal 2006.
 
 ## Funktionsweise
 
