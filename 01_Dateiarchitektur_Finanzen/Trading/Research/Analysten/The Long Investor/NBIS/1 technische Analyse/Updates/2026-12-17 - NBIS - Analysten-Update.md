@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nbis-watchlist-178538322"
 vorgänger: "[[2026-11-06 - NBIS - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-18 - NBIS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"
