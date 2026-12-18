@@ -120,5 +120,7 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
 
 ## Verwandte Themen
