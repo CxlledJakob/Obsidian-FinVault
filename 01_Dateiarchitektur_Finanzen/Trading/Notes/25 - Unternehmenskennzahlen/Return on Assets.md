@@ -116,5 +116,6 @@ aktualisiert: 2026-12-11
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 324–343 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-018-p324-p343|S. 324–343]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 343–362 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-019-p343-p362|S. 343–362]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 362–381 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-020-p362-p381|S. 362–381]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
 
 ## Verwandte Themen
