@@ -50,5 +50,6 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
