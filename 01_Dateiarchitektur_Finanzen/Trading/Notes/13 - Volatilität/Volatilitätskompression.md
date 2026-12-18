@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätskompression
@@ -35,9 +35,18 @@ aktualisiert: 2026-12-17
 - Penny-Bewegungen beseitigen die Preisfriktion und den Widerstand gegen wiederholte kleine Bewegungen; die Geduld der Algorithmen hat die Wechselwirkung so geändert, dass die beschriebenen Katastrophenbewegungen entstehen.
 - Ein Maß dafür, dass der Markt in einer sehr engen Spanne liegt, kann eine Bewegung von einiger Kraft ankündigen. Zusammen mit einem guten Einstieg ist die Chance auf einen Trade mit hohem Verhältnis von Gewinn zu Risiko groß.
 - Ein solches Engpass-Setup kann den Erwartungswert eines langfristigen Trendfolgesystems leicht um 10 bis 15 Cent je riskiertem Dollar erhöhen.
+- In dem beschriebenen Indexregime gingen Anstiege der sektorübergreifenden Volatilität und der Korrelationen zusammen mit hohen Put/Call-Ratios tendenziell mit Erholungen der S&P-500-Futures einher. Niedrige Put/Call-Ratios und bescheidene Volatilität und Korrelationen gingen mit unterlegenen Indexrenditen einher.
+- Auf Breakouts zu spielen, während Volatilität niedrig und der Markt seitlich ist, ist ein Beispiel für Fehlanpassung.
+- Fallende Volatilität und fallende Korrelation sind ein Vorwarnsignal für Topping-Märkte.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend.
+- In Märkten mit schrumpfender Volatilität bleibt man leicht zu lange in der Position.
+- Renditen bei niedrigen Niveaus von Korrelation und Volatilität waren in den Backtests signifikant weniger positiv als bei hohen Niveaus.
+- Range-Märkte treten häufig bei zurückhaltenderen Korrelationen auf, während die Topping-Phase zugleich zurückhaltendere Volatilität zeigt.
 
 ## Funktionsweise
 
+- Liegen Market Maker long Gamma und der Kurs nahe am Strike, kaufen sie den Basiswert unter dem Strike und verkaufen ihn darüber. Das komprimiert die realisierte Volatilität.
+- Für die Optionsinhaber ist die niedrige Volatilität das Problem, nicht das Liegen am Strike als solches. Das Liegen am Strike kann die niedrige Volatilität verursachen.
 
 ## Voraussetzungen
 
@@ -64,6 +73,8 @@ aktualisiert: 2026-12-17
 - Im Beispiel hielt diese Phase etwa vier Monate in einer Spanne von ungefähr fünf Dollar.
 - Im Mai 2008, bei deutlich niedrigerem VIX als im Januar, schrumpfte die mediane 30-Minuten-Hoch-Tief-Spanne im S&P-E-Mini von 0,60 Prozent auf 0,28 Prozent. Die Märkte liefen für den aktiven Daytrader nur halb so weit.
 - Liegt die durchschnittliche Tagesvolatilität bei etwa 3 Punkten, ist eine Bewegung von 4 Punkten wenig bedeutsam und kann ins Rauschen zurücklaufen. Eine Bewegung von 30 Punkten über etwa einen Monat ist vor diesem Hintergrund handelbar, und ein Tageslauf von 20 Punkten macht das Rauschen von 3 Punkten wenig bedeutsam.
+- Während der Bullenmarkt weiterlief, fiel der VIX stetig und die durchschnittlichen Tagesspannen schrumpften. Maxwell fand weniger Gelegenheiten.
+- Verschärft wurde das, weil Einzeltrader weniger dominant wurden: Daytrading verlor nach 2000 an Reiz für das Publikum, und der Eigenhandel sank im Gefolge des automatisierten Market Making. Mit weniger fehlgeleiteten Gegenspielern begann seine Profitabilität einen langsamen, stetigen Rückgang.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -79,5 +90,8 @@ aktualisiert: 2026-12-17
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
 
 ## Verwandte Themen

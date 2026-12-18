@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Scaling In
@@ -50,6 +50,21 @@ aktualisiert: 2026-12-17
 - Aufstocken war neben dem vorzeitigen Schließen von Gewinnern eine seiner zwei größten Schwächen, bis die Tapes ihm die Regeln und das Vertrauen dafür gaben.
 - Bei mittelfristigen Swing-Positionen ist der Autor eher geneigt, eine Long-Position nach einem täglichen Marktrückgang aufzustocken als nach einem starken Tagesanstieg.
 - Das folgt aus dem Befund, dass die Folgerenditen nach schwachen Tagen im S&P 500 positiver und nach starken Tagen gebremster waren.
+- Steenbarger steigt in längerfristige Trades mit einem Bruchteil seiner maximalen Positionsgröße ein.
+- Wenn er falsch liegt, liegt er gewöhnlich früh im Trade falsch. Das kleinere Anfangsrisiko verliert dann weniger, falls er schnell ausgestoppt wird.
+- Läuft das Szenario wie geplant, kauft er zur Position dazu.
+- Ist die Position von Anfang an maximal bemessen, wird eine Bewegung dagegen zur Bedrohung.
+- Ist sie maßvoller bemessen, kann dieselbe Bewegung gegen die Position weitere Gelegenheit bieten.
+- In einem Positionstrade will er nie so groß sein, dass er die normale und erwartbare Hitze gegen die Position nicht aushält.
+- Gus Joury startet mit ein bis zwei Kontrakten und erhöht die Größe erst im folgenden Trade, nachdem ein Gewinntrade gezeigt hat, dass er im Einklang mit dem Markt ist.
+- Läuft der Markt in seine Richtung, kauft oder verkauft er mit Buy- oder Sell-Stops zur Position nach.
+- Je größer die Abweichung vom fairen Wert, desto mehr wird von dem Trade getan. Die Faustregel lautet: in der Klemme verdoppeln. Das gilt nur bis zu einem Punkt.
+- Im stetigen Handel verliert man auf der schon aufgebauten Position Geld, während die Preise besser werden. Irgendwann hat dieser Verlust das Kapital so weit verringert, dass eine kleinere Position gewollt ist.
+- Für den Log-Vermögens-Fall eines Ornstein-Uhlenbeck-Prozesses wird unterhalb der Wurzel aus 2 zugekauft, wenn der Trade gegen einen läuft. Die maximale Position liegt bei dieser Abweichung. Darüber dominiert der Vermögensverlust.
+- Die Theorie zeigt, dass die optimale Handelsregel hier lautet, zu Verlierern zuzukaufen. Die Gefahr liegt nicht in dem Satz, nur Verlierer kauften zu Verlierern zu, sondern darin, dass sich das Mittel fundamental verschiebt.
+- Ist etwas fehlbewertet, kann es noch stärker fehlbewertet werden, und man will mehr tun, wenn der Trade Geld verliert.
+- In einem mean-revertierenden Umfeld wird die Begründung für den Trade stärker, wenn kleine Beträge verloren werden. In einem Trendumfeld wachsen die Verluste, und Verluste zu schneiden passt dazu, falsch zu liegen.
+- Einen Trade erst klein aufzusetzen, um zu sehen, ob er funktioniert, bevor mehr Kapital eingesetzt wird, ist gefährlich ohne vollständiges Verständnis der erwarteten Verteilung von Gewinn- und Verlusttagen.
 
 ## Funktionsweise
 
@@ -82,6 +97,7 @@ aktualisiert: 2026-12-17
 - Die Fähigkeit lässt sich in der Simulation und mit kleinen Zusätzen zu Trades üben.
 - Während des Trades wird die Zeit so strukturiert, dass die für die jeweilige Idee relevante Information hervorgehoben bleibt.
 - Eine Übung ist, nach dem Echtgeld-Einstieg jede Position mindestens einmal auf dem Papier aufzustocken und Ausführung, Profitabilität und Hitze dieses Stücks zu verfolgen.
+- Das schrittweise Einsteigen in Trades wird im Positions- und Risikomanagement geführt, zusammen mit Stops, Gewinnzielen, der Positionsgröße und dem schrittweisen Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -103,6 +119,11 @@ aktualisiert: 2026-12-17
 - Das Aufstocken erfolgt, weil der Trade bereits profitabel in die richtige Richtung gelaufen ist, und nicht, um einen Verlust zu verbilligen.
 - Ist unklar, ob ein Ausbruch im Vorgriff, im Ausbruch selbst oder auf dem Rücksetzer nach einem gültigen Ausbruch gekauft wird, wird die geplante Position gedrittelt: ein Drittel vorher, ein Drittel beim Ausbruch, ein Drittel auf dem Rücksetzer.
 - In einer langfristig bullischen Kampagne ist ein nach unten zeigender Kangaroo Tail eine Stelle, an der Longs aufgestockt werden. Ein nach oben zeigender Tail legt eher Gewinnmitnahme nahe als einen Nachkauf.
+- Calvin und sein Assistent durften Positionen nur auf Rücksetzern aufstocken. Die Ersteinstiege mussten eine Schwellengröße haben, damit Gewinner sich wirklich wie Gewinner anfühlten.
+- Im Paarhandel stockte der Händler Positionen oft auf, die gegen ihn liefen, weil sie besseren Wert boten.
+- Die alte Market-Maker-Leiter verkauft 100 auf der ersten Stufe, dann 200 und dann 300. Wird der Markt noch weiter vom fairen Wert weggedrückt, kauft er die Short-Position von 600 zurück, weil sie im Verhältnis zur neuen Kontogröße zu groß ist, nicht notwendig weil sich die Fair-Value-Schätzung geändert hat.
+- Einen steigenden Markt zu verkaufen und einen fallenden zu kaufen repliziert eine Short-Option. In jeden mean-reverting Wert hineinzuskalieren verkauft dieselbe Versicherung gegen noch nie eingetretene Ereignisse. Das Aufstocken muss gestoppt werden können, auch wenn es besser aussieht als je zuvor.
+- Illiquidität, Transaktionskosten, nicht kontinuierlicher Handel, Positionslimits und Orderbeschränkungen verhindern die exakte Position. Gleichung 8.44 ist ein Leitfaden.
 
 ## Risiken und Grenzen
 
@@ -116,12 +137,22 @@ aktualisiert: 2026-12-17
 - Das Modell wird oft ohne Methode genutzt: ohne Stop-Loss in der Position gefangen, aus Hoffnung auf Erholung erneut einsteigen, um den Durchschnitt zu verbessern.
 - Unklar bleibt, warum der Markt sich erholen sollte, was bei weiterem Gegenlauf geschieht und wann das Averaging endet; es ergibt wenig Sinn, solange die Arbeitshypothese nicht bestehen bleibt.
 - Averaging um des Averaging willen ist wenig sinnvoll; folgt es einer Methode und ist es Teil des Tradingplans, ist es etwas anderes.
+- Das Zerdrücken der Volatilität durch aktivistische Zentralbanken war besonders bedrohlich für Trader, die in Positionen hineinzuskalieren neigten.
+- Gerade wenn sie Gewinntrades aufstockten, drehten die Märkte und machten die Gewinn- und Verlustrechnung negativ.
+- Über mehrere Jahre fehlte dabei die Fortsetzung, auf die sich Momentum- und Preisausweitungs-Trader verließen.
+- Im direktionalen Handel desselben Händlers führte ein Lauf gegen die Position nicht zum Aufstocken, sondern zum hastigen Ausstieg.
+- Noch nie gesehene große Abweichungen sind kein Beleg, dass dies der beste Trade ist. Die alte Erfahrung kann irrelevant sein. Defensiv genutzt sucht Erfahrung nach dem, was nicht zum früheren Bild passt, und wird dann vorsichtiger.
 
 ## Beispiele
 
 - LabCorp fiel nach dem Kauf zu 34 Dollar im Oktober 2002 bis auf 18 Dollar; Chieftain verdreifachte die Position zu diesen Preisen, nachdem die Research die günstigen Eigenschaften des Geschäfts bestätigt hatte.
 - Vor der Regel wartete der Trader, bis der Markt sich in die erwartete Richtung bewegte, und stieg dann mit voller Größe ein. Bis er ein Angebot hob oder ein Bid traf, war die Kurzfristbewegung schon gelaufen und reif für Gewinnmitnahmen der Scalper. Die volle Größe machte die Gegentrendbewegung unerträglich und nahm der Idee die Ausdauer.
 - Die Marktbewegung ließ sich nicht kontrollieren, die Positionsgröße schon. Der Prozessfokus stellte das Gefühl der Selbstwirksamkeit wieder her.
+- Joes Hochskalieren der Positionen trug einen großen Teil seiner Verluste; Scalps in moderater Größe waren viel wahrscheinlicher profitabel.
+- Kevin stockte in der Euphorie auf übergroße Größe auf und hielt dann weit über die gewöhnlichen Stop-Niveaus hinaus.
+- Die Gespräche zum Emerging-Market-Thema zeigten, wann diese Märkte mehr Beachtung fanden, und erlaubten, auf guten Niveaus zu den Positionen zuzukaufen.
+- Steigt die implizite Volatilität von 20 auf 22 Prozent, weil an einem ruhigen Tag wenige große Orders kommen, und liegt der faire Wert bei 13 Prozent, ist weiteres Verkaufen nach Sinclair wahrscheinlich gerechtfertigt.
+- Bei InterOil am 26. Juni 2007, Sturz von 40,2 auf 26,5 Dollar ohne Nachrichten und Sprung der Juli-Implizitvolatilität von etwa 94 auf 120 Prozent bei 6 Millionen Aktien in einer Stunde gegen 600.000 im Tagesdurchschnitt, wäre weiteres Verkaufen von Volatilität leichtsinnig. Jeder Fall ist im Kontext zu prüfen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -152,5 +183,13 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
 
 ## Verwandte Themen

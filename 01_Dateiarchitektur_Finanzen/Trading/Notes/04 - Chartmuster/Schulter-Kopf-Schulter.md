@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Schulter-Kopf-Schulter
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Ein Schulter-Kopf-Schulter-Top soll nach seiner Vollendung einen Abwärtstrend vorhersagen.
 - Ein Kopf-Schulter-Top besteht aus einer finalen Rally, die von zwei kleineren Rallys getrennt ist.
+- Ein Schulter-Kopf-Schulter-Top wird an drei markanten Hochs erkannt, bei denen das mittlere Hoch, der Kopf, etwas höher liegt als die beiden umgebenden Hochs, die Schultern.
 
 ## Kernaussagen
 
@@ -69,12 +70,15 @@ aktualisiert: 2026-12-17
 - Ein vollendetes Head-and-Shoulders-Top im NASDAQ/S&P-Verhältnis zusammen mit dem Bruch der starken Aufwärtstrendlinie ist das Signal, den NASDAQ zu shorten und den S&P zu kaufen.
 - Dieser Bruch zeigt, dass der S&P den NASDAQ nun übertrifft, und nicht, dass eine der beiden Komponenten den eigenen Trend umgekehrt hat.
 - Das Kopf-Schulter-Muster ist, je nachdem ob es normal oder invers ist, im Kern eine Akkumulations- oder eine Distributionsstruktur.
+- Ein Schulter-Kopf-Schulter-Top zeigt drei Gipfel, wobei der mittlere Gipfel etwas höher liegt als die beiden seitlichen. Das bärische Muster ist vollendet, wenn die Trendlinie unter den zwei Reaktionstiefs bricht.
+- Der Dollar-Index bildete von Oktober 2000 bis zum Frühjahr 2002 ein solches Top. Im April 2002 fiel er unter die Trendlinie unter den Tiefs von Januar und September 2001 und begann den großen Rückgang.
 
 ## Funktionsweise
 
 - Echte Preisbewegungen zeichnen keine klar erkennbaren Hochs und Tiefs; Hochs und Tiefs treten auf zahlreichen Skalen auf, von Minutenwellen bis zu Wellen über Jahre oder Jahrzehnte, und diese Eigenschaft heißt fraktale Skalierung.
 - Der Analyst muss das Preisverhalten visuell auf eine interessierende Skala filtern; im Rückblick ist das verhältnismäßig leicht, während das Muster in Echtzeit entsteht, ist es ziemlich schwer.
 - Chang und Osler verwenden dafür einen prozentualen Filter, auch Alexander-Filter oder Zigzag-Indikator genannt, den Merrill in Filtered Waves behandelt.
+- Unter die beiden dazwischenliegenden Tiefs wird eine Trendlinie gezogen, die Nackenlinie. Das Muster ist vollendet, wenn die Preise unter die Nackenlinie fallen.
 
 ## Voraussetzungen
 
@@ -103,9 +107,16 @@ aktualisiert: 2026-12-17
 - Die Regeln stufen einen Kandidaten eindeutig als Schulter-Kopf-Schulter oder als Nicht-Schulter-Kopf-Schulter ein.
 - Kennzeichnend sind schweres Volumen auf der linken Schulter und/oder dem Kopf und leichtes Volumen auf der rechten Schulter. Das Volumen des Abwärtsausbruchs ist dafür nicht maßgebend.
 - Ein Kopf-Schulter ist gewöhnlich verlässlicher als Dreiecke. Die Verlässlichkeit von Dreiecken steigt, je öfter die Begrenzungslinien berührt oder angenähert wurden.
+- Bestätigt ist das Kopf-Schulter-Muster, wenn der Kurs nach der rechten Schulter unter die Nackenlinie bricht, also unter die Unterstützung, die die Tiefs zwischen den Schultern und dem Kopf verbindet.
+- Die meisten Kopf-Schulter-Muster lassen sich auch diagonal erkennen; sie liegen nicht immer gerade.
 
 ## Risiken und Grenzen
 
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
 
 ## Beispiele
 
@@ -114,6 +125,9 @@ aktualisiert: 2026-12-17
 - Liegt der Kurs von A nach B im Abwärtstrend, lässt der Hindsight Bias einen Betrachter an B das Schulter-Kopf-Schulter-Top bemerken, das richtig lag, und die bullische Flagge übersehen, deren Prognose falsch war.
 - Wer das Muster erstmals lernt und in historischen Charts nach Beispielen sucht, kommt leicht zu dem Eindruck, es funktioniere, und kann dabei dem Hindsight Bias erliegen.
 - Im Chart von Consol Stores CP ist ein Kopf-Schulter-Top markiert, zusammen mit einem Doppelboden und einem gescheiterten umgekehrten Kopf-Schulter.
+- 2011 bildete der S&P 500 drei Hochs im Februar, Mai und Juli. Die Zehnjahresrendite gipfelte im Februar und fiel den Sommer über. Der S&P trat erst im August in die Abwärtskorrektur ein, als die Preise unter die Nackenlinie fielen, sechs Monate nach dem Renditehoch.
+- Die bärische Warnung dieses Schulter-Kopf-Schulter-Tops wurde dadurch verstärkt, dass die Anleiherendite ebenfalls brach. Intermarket-Prinzipien ergänzten hier die klassische Chartanalyse.
+- Dieselbe Abbildung wird zuerst als Bullenflagge mit weiterem Anstieg nach kurzem Rücksetzer gelesen; der Autor widerruft das und nennt sie ein Kopf-Schulter-Muster.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -137,7 +151,12 @@ aktualisiert: 2026-12-17
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 197–216 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-012-p197-p216|S. 197–216]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
 
 - Osler wird mit Identifying Noise Traders: The Head-and-Shoulders Pattern in U.S. Equities, Veröffentlichung der Federal Reserve Bank of New York, 1998, zum Schulter-Kopf-Schulter-Muster bei US-Aktien angeführt.
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

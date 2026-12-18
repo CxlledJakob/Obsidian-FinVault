@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Survivorship Bias
@@ -111,6 +111,11 @@ aktualisiert: 2026-12-13
 - Eine Mean-Reversion-Strategie leerverkauft die übernommenen Titel und kauft die konkursreifen und verliert in beiden Fällen.
 - Diese Aktien fehlen in einer historischen Datenbank mit Survivorship Bias vollständig. Die Backtest-Performance wird dadurch künstlich aufgebläht.
 - Tabelle 3.1 weist aus, welche Datenbank Survivorship Bias hat.
+- Der Fokus auf Überzeugung als Erfolgstreiber spiegelt zum Teil die kognitiven Folgen von Survivorship Bias.
+- In jeder Tradergruppe sind die Spitzenreiter der absoluten Rendite fast sicher hohe Risikonehmer. Die Kohorte der schlechtesten Trader enthält die hohen Risikonehmer ebenfalls, denn wenige sprengen ihre Bücher mit kleinen Einsätzen und Trades niedriger Überzeugung.
+- Sucht man die erfolgreichen Market Wizards, identifiziert man gewöhnlich die, die das meiste Geld gemacht haben, und im Gespräch stellt sich im Allgemeinen heraus, dass sie bei mindestens einigen Trades alles gesetzt haben.
+- Diese Rückschau führt leicht zu der Annahme, ein definierendes Element des Handelserfolgs seien höchste Zuversicht und Risikobereitschaft.
+- Höchste Zuversicht erlaubt selten höchste Flexibilität.
 
 ## Funktionsweise
 
@@ -142,6 +147,10 @@ aktualisiert: 2026-12-13
 - Bei einer günstig kaufenden Strategie mit starker veröffentlichter Performance ist zu fragen, ob sie auf biasfreien Daten getestet wurde; sonst sind die Ergebnisse skeptisch zu sehen. Eine Spielzeugstrategie steht in Beispiel 3.3.
 - Bei niedrigem Kapital bleiben oft tägliche Daten mit Survivorship Bias, eine Nachrichtenquelle mit geringer Abdeckung oder Verzögerung und keine historische Nachrichten- oder Fundamentaldatenbank.
 - Bei hohem Kapital werden hochfrequente historische Daten ohne Survivorship Bias, eine Echtzeit-Nachrichtenquelle mit hoher Abdeckung sowie biasfreie historische Nachrichten- und Fundamentaldaten erschwinglich.
+- Ein Rücktest muss Token berücksichtigen, die von der Börse genommen wurden, und Token, die abverkauft wurden.
+- Bei Copy-Tradern ist zu fragen, ob sie die letzten zwei Bärenmärkte durchlaufen haben oder das Konto erst kürzlich eröffnet haben und die größeren kurzfristigen Gewinne daher kommen, dass sie mehr riskieren.
+- Beim Test in verschiedenen Märkten ist einzurechnen, dass Tokens delisted oder abverkauft werden können.
+- Ein Filter kann das berücksichtigen, indem zum Beispiel nur Large Caps gehandelt werden.
 
 ## Risiken und Grenzen
 
@@ -187,6 +196,7 @@ aktualisiert: 2026-12-13
 - Dieselbe Regel auf einer Datenbank, die alle in dem Jahr delisteten Titel auslässt, wählt MDM von 0,3125 auf 0,49, ENGA von 0,8438 auf 0,44, NEOF von 0,875 auf 27,9, ENP von 0,875 auf 0,05, MVL von 0,9583 auf 2,5, URBN von 1,0156 auf 3,0688, FNV von 1,0625 auf 0,81, APT von 1,125 auf 0,88, FLIR von 1,2813 auf 9,475 und RAZF von 1,3438 auf 0,25. Die Portfoliorendite beträgt 388 Prozent.
 - Minus 42 Prozent ist die Rendite, die ein Händler mit dieser Strategie erlebt hätte. 388 Prozent sind eine wegen des Survivorship Bias fiktive Rendite.
 - Die Mitgliederliste des S&P 500 wechselt ständig. Die im Beispiel gespeicherte Liste ist die vom 21. November 2007. Eine später geladene Liste unterscheidet sich davon.
+- Dieselben Copy-Trader, die vor dem Terra-Crash an der Spitze der Plattform gestanden hätten, zeigen danach schlechte Gesamtergebnisse.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -229,5 +239,8 @@ aktualisiert: 2026-12-13
 - Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 53–72 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-005-p053-p072|S. 53–72]]
 - Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 72–90 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-006-p072-p090|S. 72–90]]
 - Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

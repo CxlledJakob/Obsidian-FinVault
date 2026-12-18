@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Implizite Volatilität
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Die implizite Varianz einer Option ist diejenige Varianz, bei der der aus dem Modell geschätzte Wert gleich dem Marktpreis ist.
 - Der VIX misst die implizite Volatilität des US-Aktienmarkts, abgeleitet aus den quotierten Preisen der S&P-500-Call- und Put-Optionen.
+- Die modellfreie implizite Volatilität ist eine aus den Optionen berechnete Volatilität ohne die Annahmen der Black-Scholes-Merton-Herleitung über das Underlying; sie trägt die Bewertung von Varianzswaps und die Berechnung des VIX.
 
 ## Kernaussagen
 
@@ -204,6 +205,107 @@ aktualisiert: 2026-12-17
 - Gute Schreiber verfolgen die Volatilität, um zu sehen, wie weit eine Aktie wahrscheinlich läuft, und verkaufen Optionen außerhalb dieser Spanne.
 - Beginnt ein langfristiger Aufwärtstrend zu drehen, entsteht nahe dem Top massive Turbulenz, ähnlich einem Ozeandampfer, der den Kurs ändert. Geht die Volatilität durch die Decke, haben selbst gut ausgestattete Trader Mühe, Stops auf Shorts zu setzen. Der Kauf von Puts umgeht dieses Problem.
 - Je weiter der Ausübungspreis aus dem Geld liegt, desto billiger die Option, weil der Basiswert eine längere Strecke zurücklegen muss, bevor sie verfällt. Je näher der Verfall, desto billiger die Option.
+- Die implizite Volatilität ist die Volatilität, die in der Preisbildung der Optionen antizipiert wird.
+- Unsicherheit im Markt lässt sich an der impliziten Volatilität ablesen, also daran, wie viel Volatilität über Optionen eingepreist ist, neben der realisierten Volatilität, also wie stark sich die Märkte bewegen.
+- Die größte Edge-Quelle im Optionshandel ist, die eigene Schätzung der künftigen Volatilität gegen die Schätzung des Optionsmarkts zu handeln. Dafür übersetzt ein Modell zwischen Preisraum und Volatilitätsraum. Verwendet wird Black-Scholes-Merton, weil Händler in diesen Begriffen denken.
+- Gesucht werden Lagen, in denen die implizite Volatilität von der Prognose der realisierten Volatilität abweicht. Die Dynamik der impliziten Volatilitätsfläche bleibt für Ausführung und Timing wichtig.
+- Die üblichen Formen der Volatilitätsfläche werden über die Zeit und nach Strike betrachtet. Quellen der impliziten Schiefe sind Kredit, die tatsächliche Schiefe der Renditen, Put-Käufe als statische Hedges, Call-Käufe als Absicherung von Übernahmen und die Indexschiefe aus impliziter Korrelation.
+- Das Black-Scholes-Paradigma wird um Schiefe und Kurtosis erweitert. Faustregeln vergleichen Volatilitäten über die Zeit und über verschiedene Basiswerte.
+- Die meisten Aktien- und Rohstoffoptionen sind amerikanischen Stils und werden technisch nicht mit der geschlossenen Formel bewertet. Die BSM-Differenzialgleichung gilt für US-Optionen, die geschlossenen Lösungen, die ebenfalls BSM-Gleichungen heißen, gelten nicht.
+- Ein Modell übersetzt zwischen Volatilitätsprognose und Optionspreis. Die Herleitung startet bei einem richtungsmäßig neutralen Portfolio und zeigt, wie die dynamische Anpassung zur BSM-Gleichung führt. Die Gleichung hängt direkt an der Spanne des Basiswerts, vertreten durch die Volatilität der Renditen.
+- VIX-Futures sind ein klarer Weg, auf implizite Volatilität zu wetten, und bringen eigene Probleme. VXX und VXZ sind die iPath-ETNs auf die kurzfristige und die mittelfristige implizite Volatilität des S&P 500.
+- Aus einer Schätzung der Volatilität über die Laufzeit folgt ein theoretischer Optionspreis, aus dem quotierten Preis die implizite Standardabweichung. Weicht die eigene Schätzung deutlich von der impliziten ab, wird die Option entsprechend gehandelt.
+- Liegt die Prognose über der impliziten Volatilität, wird die Option gekauft und im Basiswert gehedgt. Der erwartete Gewinn hängt von der Differenz zwischen impliziter und realisierter Volatilität ab und ist sofort proportional zu ein halb S² Gamma mal (σ² minus σ² implizit).
+- Vega ist die partielle Ableitung des Optionspreises nach der impliziten Volatilität, üblicherweise die Wertänderung um einen Volatilitätspunkt, etwa von 19 auf 18 Prozent. Ein Kauf bei σ implizit und ein sofortiger Anstieg auf σ bringen Vega mal (σ minus σ implizit).
+- Es gilt Vega gleich σ mal T mal S² mal Gamma. In erster Ordnung in der Varianz ist der Gewinn ungefähr Vega mal (σ minus σ implizit), weil die beiden Volatilitäten ähnlich groß sind. Diese lineare Form meint den Gesamtgewinn und ist für Händler nützlicher als der sofortige Gamma-Gewinn.
+- Bis zum Verfall entsteht derselbe Betrag nur im Durchschnitt, wenn die realisierte Volatilität sich auf σ mittelt, und zwar als Summe der Delta-Hedges. Weil das Gamma stark vom Moneyness abhängt, ist der Gewinn pfadabhängig.
+- BSM wird als Preismethode genutzt, nicht als Risikokontrolle. Es übersetzt schnell bewegte Optionspreise in die langsamere implizite Volatilität, die mit der geschätzten realisierten Volatilität und mit anderen Optionen verglichen wird.
+- Die Herleitung nimmt konstante Volatilität an, weder als Funktion der Zeit noch des Basispreises. Vega, also die Wirkung einer Änderung der impliziten Volatilität, zeigt die Inkonsistenz dieser Annahme. Die Änderungen werden aktiv gehandelt.
+- Implizite Volatilität ist die falsche Zahl, die in die falsche Formel gesetzt wird, um den richtigen Optionspreis zu erhalten. Sie ist eine Funktion des Strikes, das Volatility Smile, weil die Annahme normalverteilter Renditen falsch ist.
+- Eine Edge im Optionshandel braucht eine Schätzung der künftigen realisierten Volatilität, gegen die von den Optionen implizierte gehandelt. Vor der Prognose muss gemessen werden, was die Volatilität in der Vergangenheit war.
+- Volatilität zu kaufen, weil sie billig erscheint, oder zu verkaufen, weil sie teuer erscheint, ist selten eine gute Idee. Billig ist oft aus einem Grund billig. Die Prognose muss durch Fundamentalanalyse ergänzt werden, etwa welcher Katalysator die Volatilität hebt oder was bei einer Short-Position ausbleiben soll.
+- Die aus dem Black-Scholes-Merton-Modell gewonnene implizite Volatilität ist im Allgemeinen nach oben verzerrt; Prognosen liegen nicht selten 30 Prozent unter der aktuellen Impliziten, der umgekehrte Fall kommt praktisch nicht vor.
+- Drei Gründe tragen die Verzerrung: der Verkauf von Impliziter ist Versicherungsverkauf und enthält eine Risikoprämie; vernünftige, noch nie beobachtete Ereignisse fehlen in einer rein historischen Prognose; Market Maker setzen Quotierungen etwas zu hoch und kaufen damit Versicherung, besonders ein leichtes Long-Volatilitäts-Exposure auf der Unterseite.
+- Optionspreise reagieren nicht augenblicklich auf öffentliche Nachrichten; die Anpassung kann mehrere Wochen dauern, was Uneinigkeit über die Preiswirkung der Nachricht anzeigt.
+- Bei Aktienoptionen gibt es weiterhin erheblichen Handel auf Insiderinformation (Bradley, Cline und Lian 2009; Arnold et al. 2000); diese Information ist definitionsgemäß nicht für alle verfügbar, kann sehr profitabel sein, und es gibt Strategien, solche Händler zu erkennen und ihre Positionen mitzunehmen.
+- Famas drei hinreichende Effizienzbedingungen von 1970, keine Transaktionskosten, perfekter Informationsfluss und Einigkeit über die Preisimplikationen von Information, sind an den Optionsmärkten nicht erfüllt; das beweist keine Ineffizienz, Sinclair schließt aus ihnen und aus dauerhaft profitablen Optionshändlern aber, dass Volatilitätsmärkte ineffizient genug zum profitablen Handel sind und das wahrscheinlich bleiben.
+- Gehandelt wird nicht die realisierte oder die implizite Volatilität selbst, sondern die Spanne zwischen beiden. Vorteil kann auf beiden Seiten liegen.
+- Über die implizite Volatilität lässt sich schwer allgemein sprechen, weil es viele implizite Volatilitäten gibt. In der Regel hat jedes eigene Put-Call-Paar seine eigene Volatilität. Das bildet die Volatilitätsfläche. Abbildung 5.1 zeigt eine typische Fläche des NASDAQ-100 Trust Series 1 ETF QQQQ am 1. August 2007, mit deutlicher Struktur über Strikes und Laufzeiten. Strike- und Laufzeitstruktur stehen getrennt in den Abbildungen 5.2 und 5.3.
+- Beim Handel von Vanilla-Optionen interessieren vor allem Dinge, die sich bewegen. Formen sind weniger wichtig, Änderungen der Form können wichtig sein. Bei strukturierten Produkten ist das Volatilitäts-Smile Input eines weiteren Modells, und die Form kann nötig sein, um Arbitrage zu vermeiden. Ein solches Beispiel sind Optionen auf gehebelte ETFs in Kapitel 13.
+- Nach Alexander (2001b) erklärt eine Parallelverschiebung des impliziten Volatilitäts-Smiles 65 bis 80 Prozent der gesamten Variation der Volatilität, eine Kippung der Kurve weitere 5 bis 15 Prozent und die Krümmung etwa weitere 5 Prozent. Am wichtigsten ist die Dynamik des Gesamtniveaus, danach die Steigung. Das Niveau ist vielfach veränderlicher und damit wirtschaftlich bedeutsamer. Die Dynamik des Smiles kann verführen.
+- Technisch ist die am Geld liegende implizite Volatilität nicht der richtige Vergleich zur Prognose der realisierten Volatilität. Verglichen werden sollte mit dem Implied-Volatility-Swap, dem gewichteten Mittel eines Kontinuums von Optionspreisen. Praktisch ist das kein guter Weg, die Spanne zu handeln: Die Zahl der verfügbaren Strikes ist meist sehr klein, der gebaute Swap liegt daher nicht nah an seinem Ideal. Die zu kreuzende Geld-Brief-Spanne macht den Bau sehr teuer. Die Bewegung der am Geld liegenden Volatilität dominiert die Bewegung der Fläche.
+- Die Payoff-Struktur eines kurzen Straddles, Abbildung 5.4, hängt von der absoluten Bewegung des Basiswerts ab. Die Position ist profitabel, wenn der Basiswert sich nicht zu stark bewegt oder nicht volatil ist. Das ist die Arbeitsdefinition von Volatilität der Optionshändler. Volatilität ist nur ein grober Stellvertreter dieser Bewegung. Jede endliche Stichprobe hat eine Volatilität, eine einfache Messung eines viel komplexeren Phänomens.
+- Eine genau am Geld liegende Option gibt es in der Regel nicht. Ein Strike liegt knapp darunter, einer darüber, jeder hat Put und Call, jeder Geld- und Briefkurs. Die am Geld liegende Volatilität ist ein geeignet gewichtetes Mittel dieser acht impliziten Volatilitäten und wird danach mit einer anderen Laufzeit zu einer Volatilität konstanter Laufzeit gemittelt. Die Details können die Endzahl deutlich verändern.
+- Alternativ dient eine modellfreie implizite Volatilität wie der VIX der CBOE, bezogen auf den S&P 500. Indizes nach ähnlichen Verfahren bieten kommerzielle Anbieter wie ivolatility.com. Der VIX wurde früher aus gemittelten impliziten Optionsvolatilitäten gebaut und beruht jetzt auf modellfreier Volatilität. Abbildung 5.5 zeigt ihn vom Beginn 1990 bis Ende Juli 2007.
+- Die grobe Analyse der impliziten Volatilität läuft über Volatilitätsindizes, gehandelt wird das Niveau der am Geld liegenden Option. Das ist ein weiteres Beispiel für die Unsauberkeit des Handels.
+- Der VIX hat zwei Regime: ein hohes, volatiles, in dem er zwischen 20 und 40 schwankt, und ein ruhigeres zwischen 10 und 20. Die Volatilität des Index hängt positiv mit seinem Niveau zusammen. Große Bewegungen nach oben sind häufiger als nach unten. Zumindest lokal scheint er mean-reverting.
+- Formalere Zeitreihenmodelle liefern gemischte Ergebnisse. Manche Forscher beanspruchen Erfolg bei der Prognose der impliziten Volatilität (Ahoniemi 2006; Brooks und Oozeer 2002), als Handelswerkzeuge sind die Modelle aber nur begrenzt brauchbar.
+- Es gibt klare Regelmäßigkeiten der am Geld liegenden impliziten Volatilitäten, die Geschäfte tragen können. Die Frontmonatsvolatilität steigt in den Wochen vor einer Gewinnveröffentlichung fast immer deutlich und fällt nach der Nachricht. Das Muster ist allgegenwärtig, Beispiel Apple um den 25. April 2007 in Abbildung 5.8.
+- Implizite Schiefe und implizite Kurtosis lassen sich analog zur impliziten Volatilität denken. Man kann ihre normalen Spannen und Werte je Produkt führen und Termstrukturen von Schiefe und Kurtosis bauen. Man kann sie direkt mit den realisierten Momenten vergleichen und Schiefe- sowie Kurtosis-Kegel bauen.
+- Optionshandel braucht zwei Volatilitäten: die realisierte als Maß der Schwankung des Basiswerts und die implizite als Marktpreis der Optionen. Interessant ist die Spanne. Die Dynamik der impliziten Volatilität ist schwer zu quantifizieren und zu prognostizieren. Implizite Volatilitäten bewegen sich langsamer als realisierte, haben aber eine Laufzeit- und eine Strike-Struktur, die mitgerechnet werden muss.
+- Die wichtigste implizite Volatilität für einen Händler ist das am Geld liegende Niveau. Der größte Teil der Bewegung ist eine Verschiebung des Niveaus. Steigung und Krümmung der impliziten Kurve haben abnehmende Variabilität und damit abnehmende Bedeutung.
+- Die implizite Volatilität ist mean-reverting. Die Form der impliziten Kurve ist in einem gegebenen Produkt relativ stabil, der tatsächliche Grund des Smiles kann sich zwischen Produkten dramatisch unterscheiden.
+- Das Corrado-Su-Modell stellt implizite Schiefe und implizite Kurtosis auf denselben Fuß wie die implizite Volatilität.
+- Im Durchschnitt verdient ein Optionsgeschäft nur, wenn die implizite Volatilität über der realisierten verkauft oder unter der realisierten gekauft wird. Hedging dient dazu, das Risiko zu mildern, damit die Volatilitätsprognose verdienen kann, und ist nicht selbst die Gewinnquelle.
+- Bei stetigem, kostenlosem Hedge in jeder Größe wäre der Gewinn eine Funktion der Differenz von impliziter und realisierter Volatilität. Kosten und diskrete Größe machen das unpraktisch, und die Hedge-Kosten können den erwarteten Vorteil auffressen.
+- Beispiel: verkauft zu 50 Prozent implizit bei 40 Prozent tatsächlicher Volatilität, short 1.000 Vega, ein Jahr, Aktie 100 Dollar, erwarteter Gewinn vor Kosten 10.000 Dollar. Mit 0,1 Dollar Spanne im Basiswert sinkt der durchschnittliche Gewinn je nach Hedge-Frequenz auf 9.791 bis 7.952 Dollar.
+- Leland bepreist die Option mit einer um die Hedge-Kosten geänderten Volatilität, verlangt aber weiter stetiges Nachführen. Die angepasste Volatilität liegt bei einer kurzen Position über der tatsächlichen und bei einer langen darunter: Faktor Wurzel aus 1 plus oder minus (λ/σ) mal Wurzel aus 8/(π Δt).
+- Bei 10 Prozent fairer Volatilität und 1 Prozent Spanne muss eine täglich gehedgte Short-Option zu mehr als 15,9 Prozent implizit verkauft werden, damit nach kumuliertem Delta-Hedging noch Edge bleibt.
+- Volatilität ist eine gehandelte Größe und enthält Risiko und Ertrag. In Hodges-Neuberger und Whalley-Wilmott senkt eine höhere Volatilität bei einer am Geld liegenden Option das Gamma und verengt das Hedge-Band. Eine weitere Geld-Brief-Spanne verbreitert es. Beides erschwert das Hedging, ist aber nicht dasselbe.
+- Short-Gamma-Hedger kaufen am neuen Hoch den Offer und machen das Hoch höher, Verkäufer treffen den Bid. Long und Short sehen deshalb unterschiedliche Volatilitäten. Das Band des optimalen Hedges sitzt nicht auf dem BSM-Delta, sondern um ein S-förmig geändertes Delta, weil ein aus dem Geld liegender Call bei höherer Volatilität ein höheres Delta hat.
+- Das Volatilitäts-Beta ließe sich schätzen, indem Änderungen der impliziten Aktienvolatilität auf Änderungen der Indexvolatilität regressiert werden. Das Ergebnis ist voraussichtlich sehr verrauscht und wahrscheinlich unsinnig.
+- Als Ersatz werden Änderungen der impliziten und der realisierten Volatilität als perfekt korreliert angenommen. Die Annahme ist nicht stark, aber kein schlechter Start. Dann ist das Volatilitäts-Beta gleich dem Beta.
+- Wird zur impliziten Volatilität gehedgt, ist der Ein-Schritt-Gewinn ein halb mal (implizite Varianz minus realisierte Varianz) mal S quadrat mal Gamma mal dt, Gleichung 7.15. Er ist deterministisch. Wer Optionen nur verkauft, weil die implizite Volatilität zu hoch ist, kann so auch ohne gute Prognose Geld verdienen.
+- Der auf heute abgezinste Gesamtgewinn dieses Hedges ist Gleichung 7.16, das Integral von exp(minus r t) mal S quadrat mal Gamma der impliziten Volatilität. Drift, die den Kurs vom Strike wegführt, verkleinert das Gamma und damit den möglichen Gewinn.
+- Der Hedge zur impliziten Volatilität glättet den Gewinnverlauf und macht den Endbetrag unsicherer als der Hedge zur realisierten Volatilität.
+- Die faire implizite Volatilität, also die, die den Gewinn auf null setzt, hängt vom Gamma ab, Gleichung 7.14. Deshalb sollen verschiedene Strikes zu verschiedenen impliziten Volatilitäten handeln: der Pfad trifft Optionen verschiedener Strikes verschieden, weil ihre Gammaprofile verschieden sind. Dupire (2006) untersucht das als Break-even-Volatilitätsskews. Das gilt für Long- und für Short-Gamma.
+- Beim einmaligen Hedge eines Straddles zählt nach dem Abschluss nur noch die realisierte Volatilität und der Schlusskurs, nicht das, was der Optionsmarkt danach impliziert.
+- Sinclair verweist auf Kapitel 5: die implizite Volatilität ist ein mean-reverting Prozess.
+- Glaser et al. (2007) zeigen, dass Menschen die Volatilität von Aktienindexrenditen unterschätzen. Wird nach Renditeschätzungen gefragt statt nach Prognosen von Preisniveaus, fallen die Volatilitätsschätzungen niedriger aus und die Überkonfidenz ist höher.
+- Verlustaversion ist wahrscheinlich der wichtigste psychologische Grund für das Fortbestehen der Prämie der impliziten Volatilität, die in Kapitel 5 festgestellt und in Kapitel 11 vertieft wird. Stützende Evidenz gibt Low (2004).
+- Manche vorhersagbaren Volatilitätsmuster haben möglicherweise fortbestanden, weil Daten zur impliziten Volatilität bis vor Kurzem nicht weit genug verfügbar waren, um verbreitete, aber falsche Händlerweisheiten zu widerlegen.
+- Vor der ersten Gewinnmeldung 2007 implizierten die Februar- und März-Straddles von Google einen Sprung von etwa 16 Prozent. Die durchschnittliche Größe der vorangegangenen neun gewinnbezogenen Bewegungen, vom Schluss vor der Meldung bis zum Schluss danach, betrug 7,7 Prozent, das Maximum 15,4 Prozent. Die tatsächliche Bewegung über die Meldung war 1,4 Prozent.
+- Driessen, Lin und Van Hemert (2011): Nähert sich eine Aktie einem 52-Wochen-Hoch, sinkt die implizite Volatilität im Schnitt um 0,9 Volatilitätspunkte (t-Statistik 12,9), bei Annäherung an ein 52-Wochen-Tief um 0,4 Punkte (t-Statistik 3,8). Wird die Jahresspanne nach oben durchbrochen, steigt die Volatilität um 1,12 Punkte (t-Statistik 5,6), beim Bruch eines Tiefs um 1,16 Punkte (t-Statistik 3,9).
+- Kauf- und Verkaufsniveaus sollen feststehen, bevor man die implizite Volatilität des Marktes ansieht. Die Frage, ob man implizite Volatilität bei 40 Prozent in AAPL verkaufen würde, verankert auf diesem Niveau und verändert die Antwort aktiv. Das ist eine andere Frage als die nach dem Niveau, auf dem man in AAPL verkaufen würde.
+- Die Zusammenfassung des Kapitels rät, Kauf- und Verkaufsniveaus zu formulieren, bevor man die Niveaus der impliziten Volatilität ansieht.
+- Abbildung 11.1, der VIX gegen die 30-Tage-realisierte Volatilität des S&P 500, soll betonen, dass die implizite Volatilität im Allgemeinen höher ist als die realisierte.
+- Dass die implizite Volatilität im Allgemeinen über der realisierten liegt, bedeutet nicht, dass Short-Volatilität immer eine gute Idee ist.
+- Indexvolatilität ist ein Fall, in dem man fast immer short sein will.
+- Die Volatilitätsprämie ist proportional größer, wenn die implizite Volatilität niedrig ist.
+- Das Ergebnis, den 20-Delta-Strangle nur bei einem VIX unter 35 zu verkaufen, ist gegenüber dem konkret gewählten VIX-Niveau ziemlich robust.
+- Dasselbe Ergebnis ist auch gegenüber dem Instrument ziemlich robust, das als Maß der impliziten Volatilität verwendet wird.
+- Die implizite Volatilität breiter Indizes ist im Allgemeinen zu hoch; das verlangt nicht, immer short Indexoptionen zu sein, der Effekt ist aber real.
+- Die implizite Indexvolatilität liegt im Allgemeinen über der realisierten Volatilität, und diese Prämie fehlt bei Einzelaktien.
+- Der Großteil des Buches prognostiziert und handelt die Volatilität eines Produkts nur aus der Historie dieses Underlyings; die zu hohe implizite Volatilität breiter Indizes ist ein zusätzlicher, übergeordneter Effekt.
+- Anleger, die lotterieartige Renditen suchen, kaufen Calls, und das hebt die Preise dieser Optionen.
+- Gleichungen 12.1 und 12.2 geben eine modellfreie implizite Varianz; die Quadratwurzel zur Volatilität erzeugt nach der Jensenschen Ungleichung einen Aufwärts-Bias.
+- Der VIX wurde 1993 von der CBOE als Benchmark der Aktienmarktvolatilität eingeführt; 2003 wurde die Methode auf einen modellunabhängigen, vorausschauenden Index umgestellt, den vom S&P-500-Optionsmarkt über die nächsten 30 Tage erwarteten Volatilitätswert, eine diskrete Fassung von Gleichung 12.2.
+- Nach Gleichung 12.3 ist σ²_VIX gleich (2/T) mal der Summe von i gleich 1 bis N von (ΔX_i durch X_i²) mal exp(rT) mal V(X_i), minus (1/T) mal (F durch X_0 minus 1) zum Quadrat.
+- Dabei ist F gleich X_0 plus exp(rT) mal (C_0 minus P_0), und ΔX_i gleich (X_{i+1} plus X_{i−1}) durch 2; r ist der risikofreie Zins, T die minutengenau gerechnete Restlaufzeit, F der Forward des Index, X_0 der Strike unmittelbar unter dem Forward, X_i der Strike der i-ten aus dem Geld liegenden Option und V deren Mittelkurs.
+- Die Indexwerte wurden bis zum 2. Januar 1990 zurückgerechnet.
+- Soweit der Autor weiß, untersuchten zuerst Demeterfi et al. (1999) die diskrete Fassung und die Wirkung einer endlichen Zahl von Strikes; Carr und Wu (2006) vergleichen die beiden Berechnungsmethoden.
+- Die implizite Volatilität des VIX liegt durchgehend über der anschließenden realisierten Volatilität; Barnea und Hogan (2012) messen an synthetischen Varianzswaps von Oktober 2006 bis November 2010 eine durchschnittliche Prämie von 3,26 Prozent.
+- Der VXV ist ein Drei-Monats-Index der impliziten Volatilität der CBOE und wird abgesehen von der Laufzeit wie der VIX berechnet.
+- Zum Vergleich der Volatilitäten von Leveraged-ETF L und Referenzprodukt soll L das λ-Fache der Volatilität der Option auf S mit Strike S0 k* haben.
+- Die Optionsmärkte liegen im Allgemeinen ziemlich nahe an diesem Wert.
+- Die wichtigste Größe ist k*; S0 k* ist der „most likely strike“.
+- Wenn L = L0 ist, ist nach Gleichung Z der wahrscheinlichste Ort für S gleich S = S0 [exp(((λ² − λ)/2) σ²t)]^(1/λ) (Gleichung 13.20).
+- Um Optionen auf Leveraged ETFs mit denen auf das Referenzprodukt zu vergleichen, muss man den wahrscheinlichsten Endpreis des ETF berechnen.
+- Die implizite Juli-Volatilität von Apple war mit 41 geboten.
+- Sie war über mehrere Wochen zunehmend fester geboten und von den mittleren Zwanzigern in die hohen Dreißiger gestiegen.
+- Erwarten viele einen starken Anstieg und Contrarians einen großen Fehlschlag, bieten Directional Trader bei Wetten auf große Bewegungen Puts und Calls hoch.
+- Es wurde entschieden, die implizite Volatilität von Apple short zu gehen.
+- Man war hinreichend zuversichtlich, einen Edge im Spread zwischen impliziter und realisierter Volatilität zu haben, sowohl auf absolutem als auch auf relativem Niveau.
+- Diese Geschäfte beruhen darauf, dass die implizite Volatilität über die Laufzeit der Option falsch ist.
+- Zeitlich bestimmte Katalysatoren, die die implizite Volatilität in die gewünschte Richtung bewegen können, sind ein zwingender Grund, nach solchen Trades zu suchen.
+- Optionen sind das Werkzeug, mit dem Volatilität gehandelt wird.
+- Wer Volatilität mit Optionen handelt, muss die Optionsbewertung verstehen.
+- Gehandelt wird, wenn die prognostizierte Volatilität deutlich von der im Optionsmarkt implizierten abweicht.
+- Weicht die prognostizierte Volatilität deutlich von der im Optionsmarkt implizierten ab, muss verstanden werden, warum die Optionen so bepreist sind und warum der Markt die Lage fehlbewertet.
+- Historisch beispiellose Niveaus sollten nur vorkommen, wenn auch die aktuelle fundamentale Lage dieses Basiswerts historisch beispiellos ist.
+- Neben der numerischen Bewertung eines möglichen Trades muss erkennbar und bewertbar sein, warum die implizite Volatilität dort steht, wo sie steht.
+- Um zu erkennen, warum die implizite Volatilität dort steht, wo sie steht, sind aktuelle Nachrichten, Sektortrends und die Verhaltenspsychologie nötig.
+- Das Blatt Corrado-Su Skew Curve gewinnt mit kleinsten Quadraten und Solver aus den quotierten Call-Preisen die implizite Volatilität, die Schiefe und die Kurtosis, die zum Corrado-Su-Modell passen.
 
 ## Funktionsweise
 
@@ -221,6 +323,24 @@ aktualisiert: 2026-12-17
 - Die ersetzende Methode stammt aus einem Research-Papier von Goldman Sachs von 1999, Kresimir Demeterfi, Emmanuel Derman, Michael Kamal und Joseph Zou, „More than You Ever Wanted to Know about Volatility Swaps“, Goldman Sachs Quantitative Strategies Research Notes, New York, März 1999. Die Frage war, ob eine Optionsposition die wahre Volatilität unter allen Volatilitätsszenarien einfangen kann.
 - Der Anteil je Strike für eine konstante Volatilitätsexposition ist umgekehrt proportional zum Quadrat des Ausübungspreises, 1/X². Eine Option je Strike genügt nicht, weil am Geld liegende Optionen höherer Strikes ein größeres Vega haben.
 - Der VIX ist die Kosten einer Strip aus Optionen an jedem verfügbaren Ausübungspreis. Weil er eine 30-Tage-Implizite ist, werden die zwei Monatsverfälle verwendet, die 30 Tage einklammern, gewichtet nach ihrer Nähe zu 30 Tagen. Die ausführliche Herleitung steht in „The CBOE Volatility Index“, https://www.cboe.com/micro/vix/vixwhite.pdf.
+- Bakshi und Madan (2006) verknüpfen die Differenz zwischen risikoneutraler und physischer Volatilität mit den höheren Renditemomenten und erwarten positive Volatilitätsspannen, wenn Händler risikoavers sind und die physische Verteilung negativ schief und fettsschwänzig ist.
+- Sie setzen eine als Power Utility bezeichnete Nutzenfunktion U(W) proportional zu exp(−γ W) an.
+- Die Näherung lautet (σ²_rn − σ²) / σ² ≈ −γ σ × Schiefe + (γ² / 2) σ² × (Kurtosis − 3), Gleichung 4.18.
+- Für den S&P 500 werden die prozentualen Volatilitätsspannen mit steigendem VIX enger; von Januar 1990 bis Mai 2012 beträgt die durchschnittliche Spanne 27,75 Prozent bei VIX unter 20 (3.102 Tage), 19,78 Prozent bei 20 < VIX < 30 (1.925 Tage), 13,73 Prozent bei 30 < VIX < 40 (407 Tage), 9,26 Prozent bei 40 < VIX < 50 (111 Tage) und minus 11,52 Prozent bei VIX über 50 (56 Tage).
+- Corrado und Su (1996) entwickeln die Renditeverteilung als Gram-Charlier-Entwicklung. Die Parameter sind zeitlich invariant, außer die Verteilung ändert wirklich ihre Form. Der europäische Call ist C = C_BSM + µ_3 Q_3 + (µ_4 − 3) Q_4. µ_3 ist die Schiefe der Renditen, µ_4 die Kurtosis, C_BSM der gewöhnliche BSM-Callwert.
+- Aus den quotierten Optionspreisen werden die Parameter zurückgerechnet, aber nicht mehr eine implizite Volatilität je Strike. Alle Optionen eines Verfalls liefern eine implizite Volatilität, eine Schiefe und eine Kurtosis, drei Parameter statt einem je Strike.
+- Gesucht werden die Parameter, die die quadrierte Differenz zwischen quotierten Marktpreisen und den Preisen der neuen Formel minimieren. Der Text verweist dafür auf Gleichung 5.4.
+- Für die Oktober-Optionen von GameStop am 5. September 2007, am Geld liegender Strike 49,67, Abbildung 5.13, lieferte die Minimierung σ = 0,508, µ_3 = −0,701 und µ_4 = 4,42.
+- Die Volatilität in der Corrado-Su-Formel ist nicht die am Geld liegende implizite Volatilität. Das kann anfangs verwirren.
+- Die Parameter gelten zunächst als rein implizit. Sie haben nur im Optionsmarkt Bedeutung und keinen direkten Bezug zur Renditeverteilung des Basiswerts.
+- IVTS ist VIX geteilt durch VXV; ein Wert über eins zeigt eine fallende Termstruktur der impliziten Volatilität an, und die Futures wären dann in Backwardation.
+- k* ist gegeben durch k* = [(k/L0) exp((λ − λ²/2) σ²t)]^(1/λ) (Gleichung 13.16).
+- Für λ < 0 gilt für den Call CL = (L0/S0) |λ| exp((λ − λ²/2) σ²t) mal [k*^(λ−1) PS(S0 k*, t) + (1 − λ) mal dem Integral von 0 bis k* von X^(λ−2) PS(S0 X, t) dX] (Gleichung 13.17).
+- Für λ > 0 gilt für den Put PL = (L0/S0) λ exp((λ − λ²/2) σ²t) mal [k*^(λ−1) PS(S0 k*, t) + (λ − 1) mal dem Integral von 0 bis k* von X^(λ−2) PS(S0 X, t) dX] (Gleichung 13.18).
+- Für λ < 0 gilt für den Put PL = (L0/S0) |λ| exp((λ − λ²/2) σ²t) mal [k*^(λ−1) CS(S0 k*, t) + (1 − λ) mal dem Integral von k* bis 0 von X^(λ−2) CS(S0 X, t) dX] (Gleichung 13.19).
+- Solver minimiert Zelle J2, die Summe der Quadrate der Differenzen zwischen den Marktpreisen und den Corrado-Su-Preisen, indem die Zellen C5 bis C7 verändert werden.
+- Die implizite Volatilitätskurve als Funktion des Strikes entsteht entweder durch direkte Eingabe der impliziten Volatilitäten in die Zellen F3 bis F9 oder durch Solver.
+- Die implizite Volatilität des Strikes 35 entsteht, indem Solver die Differenz zwischen den Zellen G3 und H3 durch Ändern der Zelle F3 minimiert.
 
 ## Voraussetzungen
 
@@ -231,6 +351,19 @@ aktualisiert: 2026-12-17
 - Hielten Fondsmanager die Preise schützender Puts für aufgebläht, konnten sie die Puts per dynamischem Hedging zum geschätzten theoretischen Wert selbst erzeugen, statt sie zu kaufen.
 - Kennt der Hedger einen Kurs, ab dem sein Geschäft bedroht ist, kann der Kauf der schützenden Option zu diesem Ausübungspreis sinnvoll sein, auch wenn die implizite Volatilität die Option theoretisch teuer macht.
 - Mit diesem Index lassen sich Stimmung oder Erwartungen des Marktes analysieren, der Grad der kurzfristigen Unsicherheit messen, die Volatilität der Assetrenditen vorhersagen und Teilnehmern sowie Aufsehern Information geben.
+- Das Testen der Beziehung zwischen realisierter und impliziter Volatilität bei Aktien identifizierte Momentum-Gelegenheiten, wenn die implizite Volatilität hoch ist relativ zu der Volatilität, die tatsächlich realisiert wurde.
+- Ein Trader nutzte den VIX als Maß und zog den Aktienindexhandel zurück, sobald der VIX unter ein bestimmtes Niveau fiel, und suchte dann Setups in Einzelaktien mit überdurchschnittlichem Volumen.
+- Optionen lassen sich auf Arten handeln, für die sie nicht entworfen wurden; Volatilitätshandel ist selbst ein solches Beispiel, ebenso Kapitalstruktur-Arbitrage aus Optionen und Kreditprodukten und der Handel von Aktienoptionen gegen Indexoptionen als Position in der impliziten Korrelation.
+- Sie erwarteten, dass die Volatilität vor dem Feiertag nachgibt und die Liquidation dadurch leicht wird, selbst wenn sie zum Brief kaufen müssten.
+- Die Shorts wurden zu einer durchschnittlichen impliziten Volatilität von 29 zurückgekauft.
+- Verkauft worden war auf einem durchschnittlichen Niveau von etwa 41,6 Prozent.
+- Am zweiten Verlusttag wurde die implizite Volatilität etwas stärker geboten, und sie verkauften gern mehr auf der Briefseite.
+- Die naheliegende Erweiterung ist Relative-Value-Handel mit Volatilität: billige Optionen kaufen und teure verkaufen.
+- Dieser Handel kann über verschiedene Ausübungspreise geschehen, wird aber wahrscheinlicher über verschiedene Laufzeiten oder verschiedene Basiswerte umgesetzt.
+- In der Simulation Daily Option Hedging wird die implizite Volatilität, zu der die Option gekauft wurde, in Zelle O13 eingetragen, auf dem Reiter Normal Returns in Zelle N13.
+- Die Hedge-Volatilität ist daneben ein eigener Eingabewert und lässt sich in Zelle O7 anpassen, auf dem Reiter Normal Returns in Zelle N7.
+- Die Parameter stehen in den Zellen C2 bis C4, der niedrigste Strike in Zelle E3 und die Midmarket-Preise der Calls in den Zellen H3 bis H9.
+- Das Blatt verwendet das Solver-Add-in und ist deshalb nicht geschützt.
 
 ## Regeln und Kriterien
 
@@ -247,12 +380,25 @@ aktualisiert: 2026-12-17
 - Weil nur endlich viele Strikes existieren, wird der Beitrag jeder Option nach dem Abstand aufeinanderfolgender Strikes angepasst. Je größer der Abstand, desto größer das Gewicht dieser Option im Index.
 - Die VIX-Rechnung hängt nur von Optionspreisen ab. Ein theoretisches Bewertungsmodell ist nicht erforderlich. Außer den Optionspreisen wird ein Zinssatz gebraucht, für den Forward-Preis unter Put-Call-Parität und für die Zinskosten des Optionskaufs. Die CBOE nimmt den risikofreien Satz, den US-Treasury-Bill-Satz mit der Laufzeit, die dem Optionsverfall am nächsten liegt.
 - Am Verfall, bei genau 30 Tagen Restlaufzeit der SPX-Optionen, wird der VIX aus den Eröffnungshandelspreisen der SPX-Optionen am Verfalls-Mittwoch gerechnet, nicht aus dem Mittel von Bid und Ask. Fehlt ein Handel, gilt wieder das Mittel. Ein Buy-Print aller Optionen am Ask hebt den Verfallswert tendenziell, ein Sell-Print am Bid senkt ihn. Danach gilt wieder das Mittel des Spreads.
+- Jede Prognose wird um die übliche Spanne zwischen Impliziter und Prognose vermindert, damit sichtbar wird, ob eine Option wirklich zu teuer ist; für den S&P 500 ist 3,09 der maßgebliche Durchschnitt dieser Prämie.
+- Der Volatility Cone setzt realisierte Volatilität, implizite Volatilität und ihre Spanne in die Historie; zusätzlich ist zu prüfen, ob das Niveau zum aktuellen Gesamtmarkt passt.
+- Jeder Fall ist im Kontext zu prüfen. Die Erfahrung mit einem Markt ist dann ein Vorteil, wenn sie defensiv genutzt wird: aktiv nach Dingen suchen, die nicht zu dem passen, was man früher gesehen hat, und dann besonders vorsichtig sein.
+- Gesucht werden Lagen, in denen die implizite Volatilität deutlich von den eigenen Prognosen abweicht, für die einzelne Aktie und im Marktkontext.
+- Die fundamentale Ursache der Abweichung zwischen impliziter Volatilität und der eigenen Prognose ist zu bewerten.
+- Ob noch Edge übrig ist, wird fortlaufend für alle Trades neu geprüft, anhand der neuen Prognosevolatilität, der neuen impliziten Volatilität und des noch verbleibenden Vegas.
 
 ## Risiken und Grenzen
 
 - Die implizite Volatilität kann sich gegen die Position bewegen, auch wenn die tatsächliche Volatilität des Basiswerts sich zu ihren Gunsten bewegt. Ein sofortiger Rückgang von 32,40 auf 30,35 Prozent senkt den Call von 5,00 auf 4,65 und erzeugt bei 100 Calls einen Verlust von 35,00. Stimmt die Prognose, bleibt der erwartete Gewinn bei Halten und Anpassen 89,00. Ein Händler trifft selten das genaue Tief oder Hoch der impliziten Volatilität.
 - Steigt die Volatilität, fallen die Lambda-Werte von Calls und Puts. Sinkt die Volatilität oder vergeht Zeit, steigen die Lambda-Werte beider. Theoretisch liegt das größte prozentuale Lambda gegenüber einer gleich großen Anlage im Basiswert bei aus dem Geld liegenden Optionen nahe am Verfall in niedriger Volatilität.
 - Wirken die Optionen extrem überteuert, zögert ein Hedger möglicherweise, eine schützende Option zu kaufen. Der Text hält diesen Fall für unwahrscheinlich, weil hohe Optionspreise gewöhnlich einen gültigen Grund haben.
+- Schätzungen von Schiefe und Kurtosis sind recht verrauscht, Kapitel 5, und reichen nicht, um mit Gleichung 4.18 subtil zu entscheiden, welcher Index reicher ist.
+- Bei hoher Volatilität kann die Erwartung der Mean Reversion die Spannen drücken; dieser Effekt fehlt im Modell von Bakshi und Madan, und das Volatilitätsniveau kann zudem mit den höheren Momenten korrelieren.
+- Sinclair hält das Modell für interessant und wahrscheinlich unvollständig; die historischen Spannen der Tabelle 4.3 bleiben davon unberührt.
+- Die Prämie allein ist kein hinreichender Grund, Optionen zu verkaufen: Versicherer verdienen großteils an der Wiederanlage der Prämie, und diese Wiederanlage steht Optionshändlern mit geliehenen Mitteln nicht offen.
+- Die höheren Momente wirken nicht so auf das Smile, wie es intuitiv wäre, und ihre Wirkungen sind verflochten. Eine Verschiebung der Kurvenform lässt sich nicht direkt nur der Schiefe oder nur der Kurtosis zuschreiben.
+- Negative Optionspreise sind möglich, nicht nur in unplausiblen Fällen. Bei Basis 50, 50 Tagen Restlaufzeit, 5 Prozent Zins, 50 Prozent Volatilität, Schiefe −0,7 und Kurtosis 0 kostet der 65-Call −0,21. Nur relativ milde Abweichungen von der Normalverteilung halten die Gram-Charlier-Entwicklung positiv, Abbildung 5.16.
+- Das Modell gilt direkt nur für europäische Optionen. In einem Baum mit amerikanischen oder allgemeineren Randbedingungen ist die Idee umsetzbar, zuerst von Rubinstein (1998) mit der Edgeworth-Entwicklung. Haug (2007b) gibt Code für Edgeworth- und Gram-Charlier-Bäume.
 
 ## Beispiele
 
@@ -301,6 +447,32 @@ aktualisiert: 2026-12-17
 - Fast jeder Rückgang der impliziten Volatilität hilft dieser Aktienposition. Fällt die Aktie gegen 62, wird das Vega zunehmend negativ, ein mäßiger Fall plus steigende Implizite ist dann ein Risiko.
 - Beim FTSE 100 am 16. März 2012, Index 5.965,58, impliziert die aus dem Skew erzeugte Dreimonatsverteilung gegenüber einer Verteilung mit konstanter Volatilität eine größere Wahrscheinlichkeit einer kleinen bis mittleren Aufwärtsbewegung, eine größere Wahrscheinlichkeit einer großen Abwärtsbewegung, eine kleinere Wahrscheinlichkeit einer kleinen bis mittleren Abwärtsbewegung und eine kleinere Wahrscheinlichkeit einer großen Aufwärtsbewegung. Das ist typisch für die meisten Aktienindexmärkte und passt teils zum S&P-500-Histogramm, das allerdings auch mehr große Aufwärtsbewegungen zeigt.
 - Die Dreimonatsverteilung aus Weizenoptionen am 27. Januar 2012, bei einem Dreimonats-Future von 661,75, liegt näher an der theoretischen Lognormalverteilung als das FTSE-Beispiel. Der Markt impliziert trotzdem mehr kleine Bewegungen, etwas weniger mittlere Aufwärtsbewegungen und etwas mehr große Aufwärtsbewegungen als eine echte Lognormalverteilung.
+- Am 3. August 2012 lagen die geschätzten physischen Momente von SPY bei Volatilität 0,136, Schiefe −0,1 und Kurtosis 3,6, die von EEM bei 0,186, −0,05 und 3,5.
+- Die September-ATM-Implizite war an dem Tag 0,156 für SPY und 0,225 für EEM; die SPY-Spanne impliziert eine Risikoaversion von etwa 6,4, und bei derselben Risikoaversion für alle Indizes sollte die EEM-Implizite 0,221 betragen, die relative Fehlbewertung ist also sehr ähnlich.
+- Die Spanne zwischen VIX und rollierender 30-Tage-Schluss-zu-Schluss-Volatilität des S&P 500 hat in Abbildung 4.5 den Durchschnitt 3,09; der VIX liegt fast immer über dieser 30-Tage-Volatilität.
+- Im April 2007 wurde diese Spanne negativ, zeitgleich mit einem Spike der 30-Tage-Schluss-zu-Schluss-Volatilität, weil historische Volatilität rückwärts schaut.
+- Kauf eines Frontmonats-Straddles etwa 10 Tage vor der Gewinnmeldung und Verkauf am Schluss des Vortags, normalisiert durch den Aktienkurs, an 73 großen Aktien vom ersten Quartal 2005 bis zum dritten Quartal 2010, angenommene Spanne zwei Cent: 43 Prozent profitabel, Gewinn zu Verlust 1,70, Schiefe 5,4, Exzess-Kurtosis 76,6. Einsatz 10.000 Dollar Nominal je Trade.
+- Verkauf eines Frontmonats-Straddles am Tag vor der Meldung und Rückkauf am Schluss des Folgetags, dieselbe Stichprobe: 64 Prozent profitabel, Gewinn zu Verlust 0,69, Schiefe −2,1, Exzess-Kurtosis 12,2. Hohe Analystendispersion erhöht den Gewinn beider Varianten. Beim Verkauf schneiden Aktien mit hohem KGV eher schwach ab, der Effekt ist schwach.
+- Zinsprodukte zeigen vor großen Konjunkturterminen ein ähnliches Muster, Rohstoff-Implizite steigen allgemein vor Lager- oder Ernteberichten. Carr Futures, Panos (1997), Januar 1994 bis Dezember 1996: delta-neutrale Straddles am Montagsschluss der Woche eines freitags vor Börsenöffnung erscheinenden Arbeitsmarktberichts kaufen und am Donnerstagsschluss verkaufen, Gewinn etwa neun Optionsticks oder 6,53 Prozent.
+- Tabelle 7.2, Hedge zur impliziten Volatilität von 18,44 Prozent bei realisierter Jahresvolatilität 23,44 Prozent: driftender Pfad 9.821 Dollar, Pfad ohne Drift 6.765 Dollar.
+- Abbildung 7.9: Short 1.000 Vega einjähriger am Geld liegender Calls, verkauft zu 40 Prozent und zur impliziten Volatilität bis zum Verfall gehedgt, Drift, Zinsen und Dividenden null. Der Pfad ist glatter, das Endergebnis variabler als beim Hedge zur realisierten Volatilität von 30 Prozent.
+- Wer Volatilität bei 20 Prozent verkauft, weil der faire Wert bei 13 Prozent liegt, und die implizite Volatilität an einem sonst ruhigen Tag durch wenige große Orders auf 22 Prozent steigt, darf nach Sinclair wahrscheinlich mehr verkaufen.
+- Am 26. Juni 2007 um 14 Uhr EST trieben große Verkaufsorders InterOil (IOC) von 40,2 auf 26,5 Dollar, ohne Meldung auf den großen Nachrichtendiensten. Die Juli-Implizitvolatilität sprang von etwa 94 auf 120 Prozent. In einer Stunde wurden 6 Millionen Aktien gehandelt, bei einem durchschnittlichen Tagesvolumen von 600.000. Hier hatte eine fundamentale Neubewertung stattgefunden; mehr Volatilität zu verkaufen wäre leichtsinnig und unverantwortlich.
+- Coval und Shumway (2001) zeigten, dass der Verkauf von Straddles auf Aktienindizes eine Wochenrendite von 3 Prozent lieferte.
+- In derselben Studie von Coval und Shumway (2001) hatte dieser Straddle-Verkauf eine Sharpe Ratio von 1,2.
+- Hodges et al. (2003) zeigten, dass der Kauf von Calls auf den S&P 500 und den FTSE 100 von 1985 bis 2002 unprofitabel war.
+- Broadie, Chernov und Johannes (2009) zeigten, dass selbst die Einbeziehung des Crashs von 1987 den Kauf von Puts nicht profitabel machte.
+- Abbildung 13.1 zeigt die Front-Month-impliziten Volatilitäten für SSO vom 23. Juli 2012 zusammen mit dem theoretischen Wert aus diesem Modell.
+- Abbildung 13.1 heißt Market-Implied Volatilities and Theoretical-Implied Volatilities for SSO und zeigt die Reihen Theoretical SSO vol und Market SSO vol.
+- Die Achse Implied Volatility in Abbildung 13.1 ist mit 0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7 und 0.8 beschriftet, die Achse SSO Strike mit 30, 50, 70 und 90.
+- Der 29. Juni wurde als Katalysator für einen weiteren explosiven Schub erwartet.
+- Der Verkauf eines 12er-Loses July-125-Calls zu 5,1 bei Kauf von 500 Aktien zu 124,08 am 25. Juni 2007 ergab eine implizite Volatilität von 41,2.
+- Der Verkauf von 50 July-125-Straddles zu 10,7 bei Verkauf von 300 Aktien zu 122,27 ergab eine implizite Volatilität von 40,85.
+- Am 26. Juni 2007 wurden weitere 50 der 125-Calls bei einer impliziten Volatilität von 42 verkauft.
+- Am 2. Juli 2007 gab die Volatilität deutlich auf 34 nach; der Versuch, auf der Geldseite zurückzukaufen, blieb ohne Ausführung.
+- Am Morgen des 3. Juli 2007 hatte die implizite Volatilität nachgegeben.
+- Nach dem Ausstieg stieg die implizite Volatilität auf 43, während die Aktie bis 127 rallte.
+- Eine Short-Position ab einem Volatilitätsniveau von 30 wäre an diesem Rallytag ein Verlierer gewesen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -349,5 +521,34 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-017-p305-p324|S. 305–324]]
 - The New Trading For a Living.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 1–19 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-001-p001-p019|S. 1–19]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 102–107 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-008-p102-p107|S. 102–107]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 218–224 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-017-p218-p224|S. 218–224]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 226 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-019-p226-p226|S. 226]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 229 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-022-p229-p229|S. 229]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 248 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-033-p248-p248|S. 248]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 249 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-034-p249-p249|S. 249]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 251 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-036-p251-p251|S. 251]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 253 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-038-p253-p253|S. 253]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 254 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-039-p254-p254|S. 254]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 255 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-040-p255-p255|S. 255]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 256–257 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-041-p256-p257|S. 256–257]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 284 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-048-p284-p284|S. 284]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
 
 ## Verwandte Themen

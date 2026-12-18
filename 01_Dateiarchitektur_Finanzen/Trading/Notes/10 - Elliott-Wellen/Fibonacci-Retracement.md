@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Fibonacci-Retracement
@@ -167,6 +167,11 @@ aktualisiert: 2026-12-17
 - Nicht jedes korrektive Tief liegt in der Zone von 38 bis 62 Prozent, aber die meisten einfachen Korrekturen tun es. Diese Zone ist zugleich das typische zeitliche Minimum: Ein neues Tief davor schließt eine Korrektur wahrscheinlich nicht ab.
 - Die Zone von 38 bis 62 Prozent kann zeitlich ziemlich breit sein. Ein neues Hoch jenseits des 100-Prozent-Zeitretracements macht die bis hier gelernte Dynamic Time Strategy für dieses Hoch wenig brauchbar.
 - Mit genug magischen Zahlen lassen sich viele Projektionen im Nachhinein belegen. Dass zwei von mindestens 33 Personen denselben Geburtstag haben, macht das Datum nicht magisch.
+- Stops werden überraschend oft an feste Preisniveaus gelegt, die aus Retracement-Prozenten einer Bewegung oder aus Fibonacci-Niveaus berechnet werden.
+- Diese festen Methoden, zusammen mit Stops an offensichtlichen Unterstützungs- oder Widerstandsniveaus, sind ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Echtzeit-Verschiebungen in der Aktivität der Marktspekulanten nicht an.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass solche Stops vom zufälligen Rauschen getroffen werden.
+- Jede einheitliche Methode der Ziel- und Stop-Berechnung neigt dazu, schlechter abzuschneiden, sobald sich die Marktbedingungen ändern.
 
 ## Beispiele
 
@@ -240,5 +245,6 @@ aktualisiert: 2026-12-17
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
 
 ## Verwandte Themen

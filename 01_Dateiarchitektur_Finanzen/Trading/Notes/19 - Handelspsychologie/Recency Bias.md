@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Recency Bias
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Recency Bias ist die Neigung, in einem Strom widersprüchlicher Information das jüngste Stück überzugewichten.
+- Recency Bias heißt bei Steenbarger, sich bei der Antizipation künftiger Ereignisse zu stark auf jüngste Ereignisse zu stützen.
 
 ## Kernaussagen
 
@@ -136,6 +137,20 @@ aktualisiert: 2026-12-17
 - Ein einzelner jüngster Verlust kann dabei überbewertet werden; die Statistik kann zeigen, dass dieselbe Aktie außer diesem einen Tag gut gehandelt wurde.
 - Umgekehrt kann die Statistik zeigen, dass Aktien, die man zu dominieren glaubt, es nicht tun.
 - Der Text nennt dies Experience Bias: Die jüngsten Erfahrungen beeinflussen die künftigen Entscheidungen enorm.
+- Viele bekannte kognitive Verzerrungen, darunter der Recency Bias und die Verfügbarkeitsheuristik, entstehen nach Kahneman, weil schnelle Verarbeitung Entscheidungen und Handlungen übernimmt.
+- Schnelles Denken ist Oberflächendenken: etwas wahrnehmen, die Relevanz für einen selbst rasch einschätzen und schnell reagieren.
+- Mauboussin schreibt in The Success Equation (2012), dass eine Überbetonung der jüngsten Performance Trader dazu bringt, jüngsten Gewinn- und Verlustläufen zu viel Bedeutung zu geben und die Rolle des Glücks in diesen Läufen nicht zu erkennen.
+- Antworten darauf, wie sich die Märkte entwickeln und wo die größten künftigen Chancen liegen, sind bei vielen Tradern allgemein und extrapolieren die klarsten, jüngsten Trends in die Zukunft.
+- Diese Trends können weiter gelten und sind trotzdem keine neue Information; die Erfolgsgeschichten von heute erkannten die Entwicklungen vor einem Jahrzehnt oder früher, als sie Zugkraft gewannen, und nicht erst, als sie fest etabliert waren.
+- Ohne genaue und umfassende Aufzeichnungen fällt man leicht selektiven Erinnerungsverzerrungen zum Opfer. Hängen bleiben die wenigen großen Gewinne und großen Verluste, und die sind unwahrscheinlich typisch für den Handel.
+- Entscheidungen nur danach zu treffen, wie diese einzelnen Trades ausgingen, wäre unklug. Der Handel besteht großteils aus soliden, unspektakulären Trades, gerade denen, die vergessen werden.
+- Die unmittelbare Vergangenheit ist schwächere Evidenz als Tests und frühere Handelsergebnisse. Jedem Ergebnis lässt sich eine Erzählung anheften. Die Frage lautet, wie oft ähnliche Ergebnisse früher vorkamen und ob sie im Backtest erschienen.
+- Die Availability-Heuristik ist ein kognitiver Mangel: Entscheidungen stützen sich auf das erste Beweisstück, das in den Sinn kommt, und das ist unweigerlich ein dramatisches, untypisches Ereignis. Die Häufigkeit eines Ereignistyps wird nach der Leichtigkeit beurteilt, mit der sich Beispiele erinnern lassen.
+- Erinnert werden Ereignisse, die jüngst und dramatisch sind, auch wenn sie weit vom Typischen entfernt sind. Was ein Ereignis mental verfügbar macht, ist für seine künftige Eintrittswahrscheinlichkeit oft irrelevant.
+- Beim Entscheiden, ob ein Straddle über eine Gewinnmeldung oder eine große Wirtschaftsveröffentlichung verkauft wird, erinnert der Geist die große Bewegung auf Kosten der repräsentativeren Bewegungen.
+- Vor der ersten Gewinnmeldung 2007 implizierten die Februar- und März-Straddles von Google einen Sprung von etwa 16 Prozent. Die neun vorangegangenen Bewegungen vom Schluss vor der Meldung bis zum Schluss danach waren 15,40 Prozent am 21.10.2004, 7,40 am 1.2.2005, 5,70 am 21.4.2005, minus 3,70 am 21.7.2005, 12,10 am 20.10.2005, minus 7,10 am 31.1.2006, 6,50 am 20.4.2006, minus 2,20 am 20.7.2006 und 9,60 am 19.10.2006. Die durchschnittliche Größe betrug 7,7 Prozent, das Maximum 15,4 Prozent. Der Straddle-Preis war stark von der jüngsten Bewegung von 9,6 Prozent verzerrt, der drittgrößten, und diese wurde zur größten Bewegung überhaupt hochgerechnet. Die tatsächliche Bewegung war 1,4 Prozent.
+- Erfolgreiche Trader sind meist von anderen erfolgreichen Tradern umgeben und überschätzen dadurch massiv, wie leicht Erfolg ist. Die große Mehrheit, die das Kapital verliert oder sich durchschlägt, bis sie aufhört, bleibt unsichtbar. Daraus kann Frustration über den eigenen vermeintlichen Mangel an Erfolg entstehen.
+- Ohne gültige Daumenregeln und historische Trends schätzen Trader die Wahrscheinlichkeit von Ereignissen wie Übernahme oder Insolvenz danach, wie leicht sich diese Ereignisse vorstellen lassen.
 
 ## Funktionsweise
 
@@ -146,6 +161,8 @@ aktualisiert: 2026-12-17
 - Wer Denken und Gefühl auf die heutigen Nachrichten stützt, ist aus dem Tritt, weil erfahrene Teilnehmer ständig Künftiges vorwegnehmen und die ersten groben Bilder der Zukunft schnell in die aktuellen Kurse übersetzt werden.
 - Es stellt sich ein Lern- oder Anpassungsprozess ein, der die Fortsetzung des laufenden Trends nach oben oder unten erwarten lässt. Dieselbe Konditionierung zeigt sich über den Zyklus: nach monatelangem Anstieg kühn, am Beginn des Anstiegs vorsichtig.
 - In der Guyon-Studie änderte sich die Handelsmethode mit dem Fortschreiten des Bullenmarkts von Stufe zu Stufe unbeabsichtigt: Der als vernünftig geltende Gewinn wurde angehoben, und das Vertrauen wuchs mit dem schon erreichten Niveau.
+- DeVries und Kollegen fanden, dass die Entscheidung in einer regelbasierten Aufgabe in fröhlicher Stimmung schlechter war als in traurigerer. Je positiver der Stimmungszustand, desto früher wechselten die Personen vom dominanten, besten Gamble zum dominierten, schlechtesten (2012, S. 3).
+- Der Grund war, dass die fröhlichen Probanden sich eher von den jüngsten Ergebnissen beeinflussen ließen als von irgendeiner logischen Analyse der Regeln, die die Ergebnisse letztlich bestimmten.
 
 ## Voraussetzungen
 
@@ -168,6 +185,14 @@ aktualisiert: 2026-12-17
 - Graham und Dodd hielten die Überbetonung des Oberflächlichen und Vorübergehenden für die Täuschung und den Nemesis der Finanzwelt.
 - 25 Jahre historisch starker Aktienperformance hatten den Markt weit von Schnäppchenpreisen entfernt.
 - Sorgen um die Profitabilität und Aufregung über erwartete Gewinne sind Trigger. Alles, was einen während des Tuns darüber nachdenken lässt, wie gut oder schlecht man gerade abschneidet, kann aus der Zone drängen.
+- Über etwa 10 oder 20 Trades sind Gewinn- und Verlustserien zufällig und können die Psyche zerrütten. Trader erhöhen nach Gewinnserien das Risiko und senken es nach Verlustserien. Diese Anpassungen kosten Geld.
+- Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar. Überdeutet wird der kurze Pfad, nicht die lange Serie.
+- Bei nur einigen Trades je Woche oder Monat kann ein ganzes Jahr schwächerer Performance nichts weiter als zufälliges Pech sein. Kapital an den Manager mit dem guten Jahr zu geben und nicht an den Underperformer ist die institutionelle Form derselben Anpassung.
+- Den Geistesrahmen zu verbessern, verbessert das Trading nicht notwendig. Stimmungen beeinflussen die Anfälligkeit für Verzerrungen stark, und nach Verlusten und Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Ohne echtes Eintauchen in Preis- und Volumendaten und ohne Inkubation der Beobachtungen kann das Gefühl, ein Chartmuster habe eine sichere Richtung, kaum mehr sein als ein Recency Bias, der die künftige Preisaktion aus der letzten Marktbewegung fortschreibt.
+- Der Verifikationsprozess soll sicherstellen, dass die neue Idee wirklich tragfähig ist und nicht nur die jüngste Bewegung extrapoliert.
+- Die Größe nach den jüngsten Ergebnissen stark zu ändern ist suboptimal, solange nicht offensichtlich ist, dass sich materiell etwas geändert hat.
 
 ## Beispiele
 
@@ -185,6 +210,15 @@ aktualisiert: 2026-12-17
 - Im ES-Beispiel hielten die Futures in den ersten Handelsminuten die Overnight-Hochs trotz kurzer Kaufschübe nicht. Große Händler trafen Bids. Die Hypothese war, die Stärke halte nicht, der Markt kehre in die Preisspanne des Vortags zurück und treffe dort den durchschnittlichen Handelspreis. Der Einstieg war ein Verkauf, als ein Aufwärtsprall im NYSE TICK kein frisches Preishoch machte.
 - Während der Position in die gewünschte Richtung lief, drang der Gedanke ein, schnelle Gewinne mitzunehmen, weil die Woche bisher verloren war. Ein Buy-Programm hob den Markt, ein Teil des Buchgewinns schmolz, und es wurde ein kleiner Gewinn realisiert. Danach schwächte sich der Markt deutlich und erreichte das ursprüngliche Kursziel.
 - Der kurze Anstieg durch das Buy-Programm hatte die Idee nicht widerlegt. Er war die Gelegenheit, eine zweite Einheit hinzuzufügen.
+- Jedes Mal, wenn Maxwell sinnvolle Änderungen ansetzen wollte, traf er eine Gewinnserie und überzeugte sich, der Markt komme zurück. Erst nach vielen Malen gehobener und enttäuschter Hoffnung suchte er Hilfe.
+- Joe war am überzeugtesten, wenn er in einer Serie war, und vergrößerte dann die Positionen.
+- Eine der häufigsten Annahmen zum Zeitpunkt des Schreibens war, die finanzielle Repression der Zentralbanken, das Niederhalten der Zinsen und der fortgesetzte Kauf von Staatsschulden, werde sich abwickeln und Bärenmärkte in Anleihen und Aktien bringen.
+- Das mag schließlich eintreten, und das Operieren aus diesem Rahmen blendete Anleger über viele Jahre gegen bedeutsame Renditen in Segmenten der Aktien- und Anleihenmärkte.
+- Oskar ließ eine wiederkehrende Aktienidee aus, weil sie früher im Jahr Verluste gebracht hatte. Wäre er eingestiegen, wären die jüngsten Gewinne größer gewesen. Ihm missfiel, gute Ideen nur deshalb zu meiden, weil sie zuvor nicht aufgegangen waren.
+- Junge Trader nach einer schwierigen Phase wollten auf der emotionalen Ebene als Letztes ihre Schwierigkeiten wieder aufsuchen. Indem sie weiterzogen, verstärkten sie einen verletzlichen Status quo und vermieden systematisches Lernen aus den Drawdowns.
+- Wer den Verfallshandel liebt, kann daraus glauben, in dieser Phase einen bedeutenden Vorteil zu haben. Die Zahlen entscheiden, die Freude am geschäftigen Handel färbt das Urteil. Besser kann es sein, die Frontmonatsposition vor dem Verfall aggressiv flachzustellen und neue länger laufende Trades aufzusetzen.
+- Urteilssprüche, etwa Volatilität eines Hypothekenfinanzierers nicht zu verkaufen, werden nicht über die vage Erinnerung an die großen Gewinner und Verlierer bewertet, sondern über die vollständigen Ergebnisse aller gemachten und aller abgelehnten Trades.
+- Auch eine erwartete Rendite von 100 Prozent auf den Haircut und eine Sharpe Ratio von 4 können über ein Quartal Geld verlieren. Manager fragen dann, was schiefläuft oder ob es nicht mehr funktioniert. Möglich ist, dass der Trader nur Pech hat und Varianz plus kleine Stichprobe sichtbar werden.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -232,5 +266,12 @@ aktualisiert: 2026-12-17
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
 
 ## Verwandte Themen

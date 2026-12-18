@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-18
 ---
 
 # Momentum-Anomalie
@@ -178,6 +178,11 @@ aktualisiert: 2026-11-29
 - Der Momentum-Effekt ist an den europäischen Märkten ebenso stark und an den Emerging Markets schwächer.
 - Eine mögliche Ursache ist, dass Publikumsfonds eher vergangene Gewinner kaufen und vergangene Verlierer abstoßen und so Preiskontinuität erzeugen.
 - Über sehr kurze Fristen, Minuten oder Stunden, ist Preisabhängigkeit eher Marktstruktur als Ineffizienz, und Chartisten, die diese kurzen Bewegungen verfolgen, werden selten zu beständigen Gewinnern.
+- Konservatismus, das zu langsame Aktualisieren von Überzeugungen auf neue Information, führt zu einer Unterreaktion der Wertpapierpreise, weil die Information nur langsam eingepreist wird. Dieses langsame Aktualisieren erzeugt Momentum in den Renditen.
+- Derselbe Effekt steht wahrscheinlich hinter der Renditepersistenz in Branchensektoren (Chan, Jegadeesh und Lakonishok 1996).
+- Überreaktion führt zu Umkehrungen und Unterreaktion zu Trends. Menschen können beide Biases zeigen (Poteshman 2001).
+- Wu und Massey (2004) deuten Unter- und Überreaktion als Extremfälle eines einzigen Fehlers, der Fehlreaktion. Passt neue Information zu einem zugrunde liegenden Modell, wird sie übergewichtet und es kommt zur Überreaktion. Bestätigt sie kein zuvor gehaltenes Modell, wird sie untergewichtet und es kommt zur Unterreaktion.
+- Menschen haben keinen systematischen Hang entweder zur Unterreaktion oder zur Überreaktion.
 
 ## Funktionsweise
 
@@ -263,6 +268,7 @@ aktualisiert: 2026-11-29
 - Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 153–172 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-009-p153-p172|S. 153–172]]
 - Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 172–191 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-010-p172-p191|S. 172–191]]
 - INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
 
 ## Verwandte Themen
 

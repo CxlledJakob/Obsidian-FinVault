@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Stop-Distance-Sizing
@@ -61,6 +61,9 @@ aktualisiert: 2026-12-17
 - Wird zuerst das Stop-Loss-Niveau bestimmt, variiert die Positionsgröße: je näher am Einstieg, desto größer die Position, je weiter weg, desto kleiner.
 - Wird zuerst die Positionsgröße bestimmt, variiert der Stop-Abstand mit dem vorher festgelegten Verlust: je größer die Position, desto enger der Stop, je kleiner die Position, desto weiter.
 - In die Rechnung gehen der Wert der Schwankungseinheiten, der Abstand von Einstieg und Stop und der riskierte Kontoprozentsatz ein.
+- Bei Fixed Fractional ist die Stückzahl der Risikobetrag geteilt durch den Verlust je Token bis zum Stop.
+- Die Prozent-vom-Equity-Methode dieses Textes richtet die Größe nicht am Abstand zum Stop plus Gebühren aus, sondern an der Anfangssumme der Position.
+- Ein genannter Rechner nimmt Kontowert, den riskierbaren Prozentsatz, den Einstiegspreis und den anfänglichen Schutzstop und gibt die zulässige Positionsgröße aus.
 
 ## Voraussetzungen
 
@@ -102,6 +105,9 @@ aktualisiert: 2026-12-17
 
 - Ein Abstand von 6,5 Punkten im ES ist bei 50 Dollar je Punkt 325 Dollar. 600 Dollar Maximalrisiko ergeben aufgerundet zwei Kontrakte.
 - Ein Abstand von 21,05 Dollar je Google-Aktie, 526,83 minus 505,78, ergibt bei 1.500 Dollar Maximalrisiko nach dem Text 72 Aktien.
+- CAS bei 10 Dollar, Stop bei 9 Dollar, 1 Dollar Verlust je Token und 750 Dollar Risiko ergeben 750 Tokens; der Maximalverlust bleibt 750 Dollar oder 1,5 Prozent eines Portfolios von 50.000 Dollar.
+- DAB bei 230 Dollar im Short, Stop bei 240 Dollar, 10 Dollar je Token und 150 Dollar Risiko ergeben 15 Tokens und einen Einsatz von 3.450 Dollar, Steuern ignoriert.
+- CAF bei 15 Dollar im Long, Stop bei 13 Dollar, 2 Dollar je Stück und 98,25 Dollar festes Risiko ergeben 49,13 Stück für 736,95 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -124,5 +130,6 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

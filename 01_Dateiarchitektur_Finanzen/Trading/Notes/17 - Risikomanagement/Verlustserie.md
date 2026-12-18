@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verlustserie
@@ -100,6 +100,26 @@ aktualisiert: 2026-12-17
 - In Wahrheit ist jeder Trade unabhängig, und das Ergebnis des letzten hat keinerlei Bedeutung.
 - Nach einer Verlustserie wird das Risiko nicht erhöht, weil nichts garantiert, dass der nächste Trade ein Gewinner ist.
 - Die Verzerrungen in Schach zu halten und eine statistische Denkweise sichern, dass man vom korrekten Anwenden des Plans nicht abweicht.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen zwei aufeinanderfolgender Verlusttrades 25 Prozent, drei 12,5 Prozent, vier 6,25 Prozent und fünf etwas über 3 Prozent.
+- Bei 50 Trades im Jahr trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
+- Diese Serie muss das Konto überleben können.
+- Verliert man je Trade 10 Prozent des Anfangskapitals, muss man das verbleibende Geld wahrscheinlich verdoppeln, nur um breakeven zu sein.
+- Höchstens 1 Prozent des Kapitals je Trade lässt eine erwartbare Serie Konto und Psyche wahrscheinlich unversehrt.
+- Vlads Grenzen von 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat sollen sicherstellen, dass keine Serie ihn zu Fall bringt.
+- Verliert man auf der ersten von drei guten Ideen viel Geld, stehen die Chancen gut, die nächsten zwei kleiner und nervöser zu handeln.
+- Zwei oder mehr Methoden mit positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die Verlustserie einer Methode durch die Renditen der anderen.
+- Verluste, die das Portfolio zurückwerfen, werfen auch den Trader zurück und beeinträchtigen tendenziell den folgenden Handel.
+- Wer den Einsatz nach jedem Verlust verdoppelt, bis ein Gewinn kommt, beendet viele Läufe mit einer Einheit Gewinn und verliert in einer genug langen Verlustserie die ganze Bankroll.
+- Eine negative Progression erhöht nach Verlusten, um schneller zurückzukommen. Eine schlechte Serie kann schnell auslöschen. Sie kann trotzdem eine Sitzung gewinnen, in der mehr Wetten verloren als gewonnen wurden.
+- Oscar lässt die nächste Wette nach einem Verlust gleich groß. Der Prozentsatz der Bankroll steigt damit in der Verlustserie und ist riskanter als Kelly. Nach einem Gewinn ist die nächste Wette eine Einheit höher. Angehalten wird bei plus einer Einheit, und keine Wette darf dieses Ziel überschreiten.
+- Bei einem festen Bruch des Vermögens lässt ein Verlust, auf den ein Gewinn folgt, das Kapital hinter dem Stand vor den beiden Trades zurück.
+- Bei vollem Kelly ist die Chance ein Drittel, dass eine Verlustphase das Kapital halbiert, bevor es sich verdoppelt.
+- Schlechte Serien sind möglich, obwohl die langfristige Erwartung hoch ist. Die Zeit, bis der lange Lauf dominiert, kann sehr lang sein.
+- In Brauns 280.000 Versuchen sind die 66 Katastrophen die Läufe, die das Hauslimit von 500 Einheiten erreichen, bei einem mittleren Verlust von 13.000 Einheiten.
+- Der Autor hat eine Serie aufeinanderfolgender Verluste, und davon recht viele.
+- Ein Teil hängt mit Emotionen zusammen: Er will für das Buch etwas beweisen, geht riskante Trades ein und übergeht den gesunden Menschenverstand.
+- In der Monatsauswertung stehen 15 verlorene Trades gegen 10 gewonnene.
+- Er legt eine Handelspause ein, um den Kopf freizubekommen. Der Abstand gibt Perspektive und bei der Rückkehr eine frische Einstellung.
 
 ## Funktionsweise
 
@@ -162,5 +182,8 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen

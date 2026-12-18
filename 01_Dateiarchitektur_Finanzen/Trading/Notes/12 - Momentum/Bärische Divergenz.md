@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bärische Divergenz
@@ -27,6 +27,8 @@ aktualisiert: 2026-12-14
 - Eine Preis-Momentum-Divergenz nach unten liegt vor, wenn der Preis ein neues Hoch macht, der Momentum-Indikator aber ein tieferes Hoch.
 - Eine negative Divergenz ist das Zeichen eines möglichen Gipfels.
 - Zeichnet der NH-NL einen tieferen Gipfel, während der Markt auf ein neues Hoch rallyt, entsteht eine bärische Divergenz. Die bullische Führung schwächt sich ab, obwohl der breite Markt höher steht.
+- Die reguläre bärische Divergenz der Klasse A liegt vor, wenn der Kurs höhere Hochs und der Oszillator tiefere Hochs hat.
+- Eine Divergenz ist das Ungleichgewicht zwischen dem, was der Kurs zeigt, und dem, was ein Indikator zeigt, mit der Annahme einer Trendumkehr; neben Oszillatoren kann das auch On-Balance Volume sein.
 
 ## Kernaussagen
 
@@ -54,6 +56,18 @@ aktualisiert: 2026-12-14
 - Das Verkaufssignal entsteht, wenn das MACD-Histogramm vom zweiten Gipfel nach unten tickt; auf ein erneutes Kreuzen unter die Mittellinie wird nicht gewartet. Das Signal liegt vor, wenn es über null aufhört zu steigen und einen kürzeren Balken zeichnet als den vorherigen.
 - Gültige Divergenzen springen aus dem Chart; braucht man ein Lineal, wird angenommen, dass keine vorliegt.
 - Ein Gipfel des MACD-Histogramms ist keine Divergenz, wenn das Tal in seiner Mitte nie unter null gesunken ist.
+- Eine negative Divergenz liegt vor, wenn zwei Linien, die gemeinsam steigen sollten, auseinanderlaufen. Der Begriff wird mit mehreren technischen Indikatoren benutzt.
+- 2007 entstand sie, als der S&P 500 im Oktober ein neues Hoch machte und die NYSE-Advance-Decline-Linie ihr Julihoch deutlich verfehlte. Eine fallende Trendlinie über den Gipfeln von Juli und Oktober zeigte die tieferen Hochs der Breite.
+- Die Dow-Theorie sieht das erste Gefahrenzeichen, wenn einer der zwei Durchschnitte ein neues Hoch macht und der andere nicht. Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch.
+- Diese Divergenz der beiden Dow-Durchschnitte im vierten Quartal 2007 warnte, dass der Aufwärtstrend in Schwierigkeiten war.
+- Von Anfang 2006 bis Mitte 2008 liefen Rohöl und das Verhältnis des Retail-Index zum S&P 500 allgemein invers. Die Verdopplung des Öls von 50 auf 100 Dollar im Jahr 2007 begleitete den Einbruch der relativen Einzelhandelsperformance.
+- Zwischen der Retail-Ratio und dem Preis der Einzelhandelsaktien entstand eine ernste negative Divergenz. Der Retail Index machte in der ersten Hälfte 2007 ein Rekordhoch, die Relative-Stärke-Ratio blieb deutlich unter dem früheren Gipfel, sichtbar an einer fallenden Trendlinie.
+- Die relative Performance ändert die Richtung gewöhnlich vor der absoluten. Die Retail-Ratio hatte schon Mitte 2005 gegipfelt, während der absolute Index bis 2007 noch neue Hochs machte.
+- Der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt fiel zur Mitte 2007 scharf. Als der NYSE Composite im Oktober ein neues Hoch machte, kam der Breitenindikator nicht annähernd mit, und nur zwei Drittel der Aktien waren noch in Aufwärtstrends.
+- Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch. Diese Divergenz war die Dow-Theorie-Warnung für den Aufwärtstrend.
+- Die Retail-Ratio und der Housing Index gipfelten gemeinsam Mitte 2005 und fielen danach zusammen. Die relative Schwäche des Konsums lief dem absoluten Hoch der Einzelhändler voraus.
+- Divergenzen sind vorhersagend und damit führend; wie lange die Kursreaktion braucht, ist unbekannt.
+- Sie gehören zu den mächtigsten Werkzeugen, werden oft missverstanden, und ihre Automatisierung bleibt schwer fassbar.
 
 ## Funktionsweise
 
@@ -72,6 +86,11 @@ aktualisiert: 2026-12-14
 - Mehrere Wochen lang kamen aus den 500 S&P-Werten auf Wochen- und Tagescharts 70 bis 80 bärische Kandidaten und nur vier bis fünf bullische. Dieses Ungleichgewicht las Elder als einen Markt an der Klippe und suchte Shorts.
 - Neben dem Hauptsystem werden gelegentlich Rallyes in Abwärtstrends geshortet. Selten wird gegen das Extrem gehandelt: Aktien, deren wilde Rallye ins Stocken gerät.
 - Die Wochenliste wird auf fünf oder sechs Werte mit den attraktivsten Mustern und den besten Chance-Risiko-Verhältnissen gekürzt.
+- Klasse A sind die starken Divergenzen.
+- Klasse B, mittel, hat den Kurs an einer Unterstützungslinie und gilt im Text als bärisch, wie in einem Doppelboden; Klasse C hat den Oszillator an einer Unterstützungslinie und gilt als bärisch.
+- Klasse B und C sind schwächer, der Autor handelt sie gewöhnlich nicht und will sie trotzdem bemerken.
+- Die reguläre bärische Divergenz ist ein Umkehrsignal und zeigt auf ein lokales Top.
+- Bärische Divergenzen liest man an den Hochs.
 
 ## Voraussetzungen
 
@@ -80,6 +99,10 @@ aktualisiert: 2026-12-14
 
 - Eine negative Divergenz wird nicht sofort verkauft. Verkauft wird, wenn ein Trendbruch im Preis die Divergenz bestätigt, weil sich noch eine weitere Divergenz entwickeln kann.
 - Das Trade Apgar zum Shorten nutzt die Strategie „divergence with a false breakout“ und ist das Spiegelbild des Trade Apgar für Käufe derselben Strategie.
+- Ohne Oszillator sucht man im Aufwärtstrend gutes Aufwärtsmomentum, danach einen Gipfel und dann schwaches Aufwärtsmomentum; das schwache Momentum nach dem starken erzeugt die Divergenz, weil der RSI fällt, wenn der Kurs Kraft verliert.
+- Eine bärische Divergenz der Klasse B auf dem RSI wird als Grund im Trade-Entscheid genannt, zusammen mit Vierfach-Top, einem Bear-Flag-ähnlichen Muster und nachlassendem Momentum.
+- Eine kleine Divergenz neben einem überkauften RSI und bei hohem Volumen abgelehnten oberen Dochten stützt den Einstieg.
+- Eine RSI-Divergenz am oberen Band des Keltner Channels wird zusammen mit dem überkauften RSI-Signal für einen Short genutzt.
 
 ## Regeln und Kriterien
 
@@ -174,5 +197,9 @@ aktualisiert: 2026-12-14
 - The New Trading For a Living.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-017-p305-p324|S. 305–324]]
 - The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
 - The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen

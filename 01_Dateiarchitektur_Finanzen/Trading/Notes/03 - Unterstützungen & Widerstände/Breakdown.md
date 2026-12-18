@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Breakdown
@@ -18,6 +18,8 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Ein Breakdown ist der Kampf nahe der Unterstützung: die Richtung geht dann wahrscheinlich nach unten.
+- Short Buildup heißt die Formation, wenn der Kurs sich nahe einer Unterstützung sammelt.
 
 ## Kernaussagen
 
@@ -78,9 +80,22 @@ aktualisiert: 2026-12-17
 - Der Count über 1455,25 projizierte 1436,50, 1,5 Punkte über dem Schlusstief.
 - Die größte Abwärtsbewegung der Tagessitzung der Fünfjahresnote dauerte nur 6 Minuten und antwortete auf eine bärische Treasury-Auktion.
 - 19 Boxen über der Linie projizieren 11713,25; erfüllt wurde das konservative, vom Tageshoch gerechnete Ziel 11715,25.
+- Die steigende Unterstützungslinie des PHLX Housing Index unter den Tiefs von 2003, 2004 und 2005, dreimal berührt und zuletzt im Oktober 2005, brach im zweiten Quartal 2006.
+- Ein zweites Signal des neuen Abwärtstrends war der Fall 2006 unter das vorherige Oktobertief. Das vollendete das Top.
+- Eine Market Message vom 5. Juni 2006 zeigte den Housing Index unter dem Tief vom Oktober 2005. Die Bildunterschrift lautete, die Wohnungsbauaktien bröckelten.
+- Eine Aktie, die unter den 200-Tage-Durchschnitt fällt, gilt als in einem großen Abwärtstrend. Alle US-Aktienindizes fielen im vierten Quartal 2007 unter diese Linien, die meisten NYSE-Aktien schon deutlich früher. Bis dahin war bereits viel Geld verloren.
+- Ein Bärenmarkt ist signalisiert, wenn der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt unter 40 Prozent fällt. Im August 2007 war diese Schwelle unterschritten.
+- Der Bruch des französischen CAC-Index unter das frühere Stützniveau war ein negatives Zeichen für den französischen Markt. Die France iShares blieben über ihren Tiefs vom Frühjahr 2011 und gaben damit ein ermutigenderes Signal. Die beiden Charts widersprachen sich.
 
 ## Funktionsweise
 
+- Testet ein Markt ein Abwärtsniveau dreimal und prallt jedes Mal ab, das Volumen am dritten Prall lässt nach und der Anteil der Käufer an den Verkäufern, gemessen am Verhältnis von Upticks zu Downticks, bleibt recht bescheiden, dann ziehen die tiefen Preise das Kaufinteresse längerer Zeitebenen nicht an.
+- Bricht dann die Unterstützung, die dreimal gehalten hat, kommen frische Verkäufer herein, die zuvor die Dips gekauft haben.
+- Ein Abwärtsbruch der Unterstützung beschleunigt das Verkaufen derer, die überhebelt sind und Longs per Stop verlassen müssen, und er zieht das frische Verkaufen derer an, die den Breakout-Trade spielen.
+- Der Buildup frisst die Orders an Unterstützung oder Widerstand, bis keine Order mehr liegt, und setzt danach Fall oder Anstieg fort.
+- Anders als das absteigende Rechteck prallt dieser Buildup nicht von der Unterstützung ab, sondern bleibt dicht an ihr.
+- Anders als das aufsteigende Dreieck nähert sich der Buildup der Linie nicht erst an; er liegt schon dicht daran.
+- Breakdown und Breakout sehen aus wie ein bärisches oder bullisches Rechteck, sind aber kleiner im Verhältnis zur vorherigen Kursbewegung: der Kurs sammelt sich ganz unten oder ganz oben und bildet kein großes Muster.
 
 ## Voraussetzungen
 
@@ -92,6 +107,8 @@ aktualisiert: 2026-12-17
 - War der Tag vor dem Bruch sehr eng, legt ein Stop direkt über seinem Hoch den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
 - Die Breakout-Technik bleibt gültig, Elder nutzt sie aber selten.
 - Shorts auf einem Stop unter Tag 18 werden mit einem Stop über dem Hoch von Tag 17 geschützt. Der Stop wird danach auf das Hoch von Tag 19 gesenkt.
+- Bei nachlassendem Kauf auf dem Prall und der Aussicht auf eine Preisausdehnung nach dem Abwärtsbruch sieht das Faden des Pralls, angelehnt an die jüngsten Hochs, nach Chance zu Risiko gut aus.
+- Die Hypothese ist situativ und nicht allgemein und prognostisch: Sie synthetisiert die Lage mit dem Wissen, wie Händler denken.
 
 ## Regeln und Kriterien
 
@@ -125,10 +142,13 @@ aktualisiert: 2026-12-17
 - Schweres Volumen und eine weite Spanne machen es nahezu sicher, dass ein früheres Tief durchschlagen wird.
 - Halten die Preise danach elf Sitzungen innerhalb der Spanne dieser Abwärtsbar, ohne weiteren Abwärtsfortschritt, ist der Bruch noch nicht vollzogen.
 - Auf der Reflexrally zum Test des vorherigen Breakdowns verengt sich die Spanne und das Volumen fällt scharf.
+- Ein Breakdown ist das Entkommen aus zuvor aufgebautem Momentum.
 
 ## Risiken und Grenzen
 
 - Ein Abwärtsausbruch an der Untergrenze eines Aufwärtskanals gibt den Gewinn ab, der auf dem Weg dorthin nicht abgesichert wurde.
+- EAFE iShares und Emerging Markets iShares müssen über ihren Tiefs von 2011 bleiben. Ein Scheitern daran hätte sehr negative Folgen für Aktien überall auf der Welt, einschließlich der USA.
+- Reicht das Momentum nicht, täuscht der Kurs den Austritt vor, fällt zurück oder kehrt den Trend um; das kann in der Kerze des Kreuzens, in späteren Kerzen oder beim Retest geschehen und heißt Fakeout.
 
 ## Beispiele
 
@@ -193,5 +213,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 178–197 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-011-p178-p197|S. 178–197]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen

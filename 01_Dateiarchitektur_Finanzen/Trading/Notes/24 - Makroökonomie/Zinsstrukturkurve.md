@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Zinsstrukturkurve
@@ -22,6 +22,10 @@ aktualisiert: 2026-12-13
 - Die Zinskurve ist ein Graph verschiedener Rückzahlungsrenditen von Anleihen gegen die Restlaufzeit, eine Momentaufnahme der aktuellen Marktrenditen.
 - Die stetig verzinste Rendite einer Nullkuponanleihe ist y(s, T) gleich minus 1 geteilt durch (T minus s) mal dem Logarithmus des Preises p(s, T); der Preis ist damit die Exponentialfunktion von minus (T minus s) mal y(s, T).
 - Die Abbildung der Fälligkeit T auf y(s, T) heißt die stetig verzinste Zinskurve zur Zeit s.
+- Eine inverse Zinskurve liegt vor, wenn die kurzfristigen Zinsen über die langfristigen steigen.
+- In einer normalen Zinskurve liegen die langfristigen Sätze über den kurzfristigen.
+- Offiziell invers ist die Kurve, wenn der Zweijahressatz über den Zehnjahressatz steigt.
+- Die Zinskurve misst den Unterschied zwischen kurz- und langfristigen Zinsen. Die übliche Messung ist die Differenz der Sätze zehnjähriger und zweijähriger Treasuries.
 
 ## Kernaussagen
 
@@ -174,6 +178,12 @@ aktualisiert: 2026-12-13
 - Kurzfristige Notes werden gewöhnlich begeben, wenn die Zinsen allgemein oder für die einzelne Firma als ungewöhnlich hoch gelten und die Firma einen so steilen Satz nicht langfristig binden will. Kehren normale Verhältnisse zurück, sollen langfristige Anleihen zu einem viel niedrigeren Satz platzierbar sein. Das Recht, die Note auch bei etwas geringerem Einkommen in eine langfristige Anleihe zu tauschen, kann dann wertvoll sein.
 - Beim Tausch einer kurzfristigen Note in eine langfristige Anleihe sinkt der Kupon gewöhnlich. Beim Tausch einer Anleihe in eine Vorzugsaktie wird dagegen oft etwas mehr Einkommen geboten, damit die Klausel attraktiv wirkt.
 - Praktisch ist die Wahl zwischen früher Rückzahlung und langfristigem Engagement nur die Chance auf einen mäßigen Gewinn bis zur Fälligkeit, wenn die Firma prosperiert, die Zinsen fallen oder beides eintritt.
+- Eine Inverse entsteht gewöhnlich, nachdem die Fed wegen stark steigender Öl- und Rohstoffpreise die Kurzfristzinsen angehoben hat.
+- Der Gefahrenpunkt für Wirtschaft und Aktienmarkt liegt dort, wo die Fed die Kurzfristzinsen über die Langfristzinsen schiebt.
+- Bei einer normalen Zinskurve sind die langfristigen Sätze höher als die kurzfristigen. Eine inverse Kurve liegt vor, wenn die Kurzfristzinsen die langfristigen übersteigen, und ist ein Warnsignal für Aktienmarkt und Wirtschaft.
+- Die Steigung kommt gewöhnlich vor allem von den Kurzfristzinsen, die die Fed steuert. Langfristige Sätze werden stärker von Inflations- oder Deflationserwartungen beeinflusst.
+- Die Kurve wird in einer Rezession gewöhnlich steiler, weil die Fed die kurzen Sätze senkt, um die Wirtschaft anzuregen. In einer Erholung flacht sie normalerweise ab, weil die kurzen Sätze schneller steigen als die langen oder die langen schneller fallen als die kurzen.
+- Operation Twist sollte das lange Ende senken, indem die Fed kurze Bestände verkaufte und langfristige Anleihen kaufte. Das flachte die Kurve ab.
 
 ## Funktionsweise
 
@@ -206,6 +216,8 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Fallen die Zinsen und steigen die Festzinspreise, wird als Erstes das Verhalten der Zinsen am kurzen und am langen Ende der Kurve angesehen, dazu Währungen und Aktien, um zu unterscheiden, ob ein Makro-Trade vorliegt, Märkte thematisch nach makroökonomischen Fundamentaldaten, oder ein idiosynkratischer.
+- Die Teilnehmer an Makrobewegungen sind andere als die an idiosynkratischen, und die Folgen für das kurzfristige Follow-through können sich deutlich unterscheiden.
 
 ## Risiken und Grenzen
 
@@ -225,6 +237,17 @@ aktualisiert: 2026-12-13
 - Die Interborough Rapid Transit 7s fällig 1932 waren durch Hinterlegung von 1.736 Dollar First and Refunding 5s fällig 1966 derselben Firma je 1.000-Dollar-Note besichert und in dieses Pfand wandelbar, zuletzt 1.000 Dollar der 5s für 900 Dollar der 7-Prozent-Notes.
 - Shawinigan Water and Power 7,5-Prozent-Gold-Notes, 1920 begeben und 1926 fällig, waren in First and Refunding 6s Series B fällig 1950 wandelbar, die als Sicherheit hinterlegt waren. San Joaquin Light and Power Convertible Collateral Trust 8s, 1920 begeben und 1935 fällig, waren in die verpfändeten Series C First and Refunding 6s fällig 1950 wandelbar. Great Western Power of California Convertible Gold 8s, 1920 begeben und 1930 fällig, waren in verpfändete First and Refunding 7s Series B fällig 1950 wandelbar.
 - Die Dawson Railway and Coal 5s fällig 1951 sind in El Paso and Southwestern First 5s fällig 1965 wandelbar. Solche Fälle sind selten und laden nicht zur Verallgemeinerung ein.
+- Sehr unterschiedliche Geldpolitik der Notenbanken führte in vielen Regionen zu Negativzinsen; Firmen-Geldmanager und Pensionsfonds mussten aus diesen Regionen weichen und Kapital dort anlegen, wo die Zinsen positiv waren, was einen historischen Anstieg des US-Dollars begleitete.
+- Eine Mindmap zum erwarteten Anstieg der US-Zinsen verknüpft Notenbankpolitik, Wirtschaftsstärke, Inflationserwartungen, das Preisverhalten über die Festzinsmärkte und die Währungsbewegungen gegen den Dollar.
+- Die Stärke der Lohndaten blieb hinter dem zurück, was die jüngste BIP-Stärke erwarten ließ; das Fragezeichen führte dazu, andere Daten darauf zu prüfen, ob das Bild der Wirtschaftsstärke konsistent oder gemischt ist.
+- Beim automatischen Schreiben entstand die Frage, ob die Fed die Zinsen anheben will, wenn die Zinsdifferenzen bereits eine ungewöhnliche Dollarstärke tragen, und ob US-Aktien wirklich auf Verkauf treffen, wenn die Fed relativ akkommodierend bleibt; das lief dem Konsens entgegen, Zinserhöhungen könnten die Aktienrally ersticken.
+- Stark rallyendes Festverzinsliches, solides Kaufinteresse an High-Yield-Anleihen und taubenhafte Kommentare globaler Notenbanken sprachen für eine Jagd nach Rendite und nicht bloß für eine defensive Neupositionierung bei den Aktien.
+- Inverse Zinskurven gingen den Rezessionen 1970, 1974, 1980, 1982 und 1990 voraus.
+- Anfang 2000 war die offizielle Inverse erreicht.
+- Die Fed hob die Kurzfristzinsen ab Sommer 1999 an, und bis zum ersten Quartal 2000 entstand die Inverse, nachdem sich der Ölpreis 1999 verdreifacht hatte.
+- Die Kurve wurde nach QE1 und QE2 steiler, weil die Zehnjahresrendite stieg. Im dritten Quartal 2011 fiel sie scharf, weil Treasury-Renditen einbrachen, als Geld zur Abfederung des schwächeren Aktienmarkts in Treasuries floss. Dieses Muster, langfristige Sätze fallen schneller als kurzfristige, erklärt den Rückgang der Kurve in der zweiten Hälfte 2011.
+- Der Spread zwischen kurzen und langen Sätzen blieb bis Anfang 2012 relativ flach. Das sprach dafür, dass Operation Twist das Ziel erreicht hatte, das lange Ende zu senken.
+- Schuldenprobleme in der Eurozone trieben Festzinsgelder in US-Treasuries, während in schwächeren europäischen Ländern die Anleihepreise abstürzten und die Renditen nach oben sprangen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -261,5 +284,8 @@ aktualisiert: 2026-12-13
 - Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 419–438 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-023-p419-p438|S. 419–438]]
 - Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 438–457 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-024-p438-p457|S. 438–457]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 362–381 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 197–216 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-012-p197-p216|S. 197–216]]
 
 ## Verwandte Themen

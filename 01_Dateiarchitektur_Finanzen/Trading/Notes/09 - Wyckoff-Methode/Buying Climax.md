@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Buying Climax
@@ -107,6 +107,9 @@ aktualisiert: 2026-12-17
 - Wegen der Fraktalität bezeichnen diese Darstellungen dasselbe, nämlich extrem aktive große Händler. Der Unterschied ist der verwendete Zeitrahmen.
 - Bestätigt ist ein Buying Climax erst, wenn der Markt aufhört zu steigen und nach unten dreht. Im Moment des möglichen Klimax ist das in Echtzeit nicht sicher. Erst die Reaktion des Preises auf das Volumen macht die Lesart möglich.
 - Der Schlüssel der Lesart ist, dass der Preis nach dem Ereignis keine Fortsetzung hat und stattdessen eine Umkehr auslöst. Das ist eine klare Divergenz nach Aufwand gegen Ergebnis.
+- Kleine Strukturen im laufenden Trend können der Ursprung dieses größeren Ereignisses auf der höheren Zeitebene sein.
+- Es ist nicht nötig, die Zeitebene zu senken, um das Ereignis zu identifizieren; das hängt vom Handelstyp ab.
+- Wer solche kleinen Gegentrendstrukturen handelt, behandelt sie als kurze Bewegungen, passend zur entwickelten Struktur.
 
 ## Funktionsweise
 
@@ -204,6 +207,7 @@ aktualisiert: 2026-12-17
 - In der Basisstruktur der Distribution ist der Buying Climax die Klimaxaktion, die die Aufwärtsbewegung stoppt.
 - Er liegt in Phase A, die den vorherigen bullischen Trend anhält.
 - Der Upthrust in Phase B testet das vom Buying Climax erzeugte Hoch.
+- In diesem Text wirkt ein distributives Muster während des Anstiegs in Phase E nach einer Akkumulation als Buying-Climax-Ereignis, und die Wirkung dieser Distribution als Automatic Reaction einer höheren Zeitebene.
 
 ## Eigene Erkenntnisse
 
@@ -240,5 +244,6 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen

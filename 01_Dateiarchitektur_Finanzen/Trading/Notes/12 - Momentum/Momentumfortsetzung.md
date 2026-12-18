@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Momentumfortsetzung
@@ -73,11 +73,31 @@ aktualisiert: 2026-12-17
 - Mehr professionelle Trader nutzen nach dem Text die Geschwindigkeit, die sie Momentum-Indikatoren nennen, als irgendeinen anderen Indikator.
 - Geschwindigkeit null heißt keine Bewegung. Der Geschwindigkeitsindikator läuft von schneller Aufwärts- zu schneller Abwärtsbewegung über die Nulllinie. Wechselt die Geschwindigkeit die Richtung und beginnt in der Gegenrichtung zu beschleunigen, liegt ein mögliches Einstiegssignal vor.
 - Eine starke Bewegung ist ein gutes Zeichen, auf dieser Seite im Markt sein zu wollen. Ein solider Volatility Breakout nach unten in einem starken Aufwärtstrend zeigt an, dass der Trend vorbei ist. Zumindest sollte man nicht gegen einen starken Volatility Breakout gehen.
+- Ab 2013 neigte Fünf-Tage-Stärke, nachdem ein großer Anteil der S&P-500-Aktien auf Fünf-Tage-Hochs geschlossen hatte, dazu, weitere Stärke zu bringen.
+- Kurzfristige Trader sind oft Momentum-Trader: Sie brauchen, dass Märkte Bewegungen fortsetzen, um Geld zu verdienen.
+- Ein häufiges Muster unter ihnen ist, dass sie verdienen, wenn die Volatilität anzieht, und Gewinne in langsamen, nichtvolatilen Phasen zurückgeben.
+- Über mehrere Jahre fehlte die Fortsetzung für Trader, die sich auf Momentum und Preisausweitung verließen, nachdem aktivistische Zentralbankpolitik die Volatilität über die Assets zerdrückt hatte.
+- Das war besonders bedrohlich für Trader, die in Positionen hineinzuskalieren neigten: Gerade wenn sie Gewinntrades aufstockten, drehten die Märkte und machten die Gewinn- und Verlustrechnung negativ.
+- Deutlich erhöhtes Upticking führte zu weiterer Stärke der Aktien statt zu einem überverkauften Rücksetzer; die isolierten früheren Fälle ungewöhnlich hohen Uptickings zeigten im Schnitt positives Aufwärtsmomentum.
+- Die Kombinationen von Kauf- und Verkaufsaktivität sind entscheidend, um vorauszusehen, wann Stärke und Schwäche zur Fortsetzung oder zur Umkehr bereit sind.
+- In der kräftigen Aufwärtsphase eines Zyklus nehmen die meisten Aktien an der Stärke teil, und es entstehen Momentum-Effekte: Stärke führt zu weiterer Stärke.
+- Ein Momentum-Hoch ist erreicht, wenn ein großer Anteil der Aktien auf solidem Kaufvolumen frische neue Preishochs macht.
+- Nach dem Momentum-Hoch beginnt die Distribution schwächerer Aktien und Sektoren, auch wenn die Gesamtdurchschnitte noch höher driften können.
+- Eine Bewegung mit hoher Korrelation und hoher Volatilität hat mehr Schub und eine höhere Fortsetzungswahrscheinlichkeit als eine mit niedrigeren Werten beider Größen.
+- Steenbarger arbeitete an einem Momentummaß, das auf mehrere Zeitebenen empfindlich ist.
+- In der Phase nach wichtigen Tiefs bleiben Volatilität und Korrelation hoch, sehr hohe Uptick-Werte entstehen, und Stärke wird von weiterer Stärke gefolgt.
+- Der Anstieg von wichtigen Tiefs setzt sich tendenziell fort.
+- Auf den nächsten Rücksetzer zu warten bedeutet oft, einen guten Teil der Aufwärtsbewegung zu verpassen.
+- Das Nicht-Hinterherjagen ist in dieser Phase ein Fehler, auch wenn es sich falsch anfühlt, weil man den Boden verpasst hat.
+- Steigt der Kauf- oder Verkaufsdruck, die rollierende Summe der Upticks beziehungsweise Downticks, setzen sich Bewegungen in diese Richtung tendenziell fort.
+- Abnehmender Kauf- oder Verkaufsdruck geht Umkehren generell voraus.
+- Verdeckte Divergenzen sind Fortsetzungssignale und treten während eines bestehenden Trends auf, gewöhnlich wenn ein Pullback in diesem Trend beendet ist.
 
 ## Funktionsweise
 
 - Auslöser sind Unternehmensnachrichten, Makronachrichten, das tägliche Rebalancing gehebelter ETFs sowie auf kürzester Skala Bid-Ask-Ungleichgewicht, Orderflow-Änderungen und ungleich verteilte Stops.
 - Die Bewegung nach einer Gewinnmeldung hält einige Zeit in derselben Richtung an, über Nacht im untersuchten Setup aber nicht: Die Overnight-Renditen sind im Mittel negativ.
+- Über die Indikatoren laufen unterschiedliche Momentumverläufe, und das erlaubt eine abgestufte Lesart der Verschiebungen in der Auf- und Abwärtsbeteiligung.
 
 ## Voraussetzungen
 
@@ -85,13 +105,38 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Unter den besten Einstiegen steht ein Indikator, der eine in Trendrichtung zunehmende Geschwindigkeit zeigt.
+- Anpassungen für die ruhigeren Zeiten sind längere Haltedauern, die Beschränkung auf Aktien und Assetklassen, die relativ volatil bleiben, oder das Faden relativer Bewegungen, die in nichtvolatilen Umgebungen aus dem Lot geraten.
+- Trendfolger und Ausbruchstrader kämpften in unfreundlichen Marktperioden, während Jeff die Strategie den Bedingungen anpasste.
+- Lag Jeff richtig, machte das Short Covering der Gegenseite seine Position schnell zum Gewinner.
+- Von denen, die sich erfolgreich anpassten, stiegen manche groß ein und stiegen fortschreitend aus, wenn die Trades in ihre Richtung liefen; andere gingen zu volatileren Assets, in denen Momentum-Muster wahrscheinlich ausspielten.
+- Ein Trader zog den Aktienindexhandel zurück, sobald der VIX unter ein bestimmtes Niveau fiel, und suchte Setups in Einzelaktien, die überdurchschnittliches Volumen handelten.
+- Eine auf SSRN gefundene Übersicht von Momentum-Strategien legte eine eigene Sicht auf Momentum nahe; das anschließende Testen identifizierte Momentum-Gelegenheiten, wenn die implizite Volatilität hoch ist relativ zur realisierten.
+- Unter den neuen Strategien steht mehr Gewicht auf Momentum-, Trend- und Fortsetzungsmustern gegenüber Mean-Reversion-, Spannen- und Umkehrmustern, oder das Umgekehrte, je nach Bedrohung.
 
 ## Regeln und Kriterien
 
+- Nach einem Ausbruch aus enger Spanne bei erhöhtem Volumen wird der erste Pullback für die Fortsetzung gekauft, weil aus dem Range-Trade ein Trend wird.
+- Momentum heißt hier zu erkennen, wann starke und schwache Marktaktion voraussichtlich zu weiterer Stärke und Schwäche führt.
+- Signale, die Breite und Volatilität kombinieren, lieferten Momentum-Trades mit einer Kante; sie feuerten nur wenige Male im Monat und waren dann recht verlässlich.
+- Bei einem Anstieg mit sich ausweitender Breite, mehr neuen Hochs, weniger neuen Tiefs und Kaufdruck stetig vor dem Verkaufsdruck, sind Aufwärts-Momentum-Renditen viel wahrscheinlicher als bei einem Anstieg auf schwächerer Breite und steigendem Verkaufsdruck.
+- Bewegungen mit gutem Volumen und guter Volatilität zeigen am ehesten Fortsetzung, und dort verdient der Momentum-Trader in der Regel sein Geld.
+- In ruhigen Märkten mit niedrigem VIX wird er häufig hin- und hergeworfen und aus Trades genommen.
+- Kandidaten sind Aktien in Ranges mit anziehendem Volumen.
+- Ausbrüche, die zur allgemeinen Marktrichtung passen, werden geritten, indem Angebote gehoben oder Bids getroffen werden.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, nimmt er schnell Gewinne mit.
+- Weitet sich das Volumen am Ausbruch aus, hält er den Trade eher als Swing-Position, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- Der Junior-Trader des Teams handelt die Momentum-Muster, die aus seinen quantitativen Studien stammen.
+- Ein Kursanstieg, den ein Anstieg des Volumens trägt, ist bullisch; fällt das Volumen während des Anstiegs, ist der Anstieg ungetragen.
+- Pullbacks sind bei niedrigerem Volumen als Fortsetzung bestätigt; bei höherem Volumen können sie zur Trendumkehr werden.
+- Bei niedrigem Volumen ist das Signal schwach.
 
 ## Risiken und Grenzen
 
 - Nicht jedes Dual-Time-Frame-Setup wird profitabel; ein vollständiger Plan braucht zusätzlich Einstieg, Stop-Loss, Ausstieg, mehrere Einheiten und akzeptable Kapitalbindung pro Trade.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays, sobald sie stockten, sehr gut.
+- Sobald die Volumen anzogen und die Indizes trendeten, waren dieselben Setups Desaster; was wie ein Stocken aussah, war eine Pause in einer impulsiven Bewegung nach oben.
+- Weil nur hohe Volumen- und Volatilitätsniveaus gescreent wurden und nicht deren Trends, wurde nicht erkannt, dass ungewöhnlich kräftige Trends bekämpft wurden.
+- Deutlich erhöhtes Upticking nach überverkauften Marktbedingungen hatte andere Vorwärtsergebnisse als Upticking in einem Markt, der schon anhaltende Stärke gezeigt hatte.
 
 ## Beispiele
 
@@ -103,6 +148,8 @@ aktualisiert: 2026-12-17
 - Levy: die stärksten 10 Prozent stiegen über 26 Wochen im Schnitt um 9,6 Prozent, die schwächsten 10 Prozent um 2,9 Prozent.
 - Livermore: großes Geld liegt nicht in den einzelnen Schwankungen, sondern darin, den Gesamtmarkt und seinen Trend zu erfassen; Preise sind nie zu hoch zum Kaufen und nie zu niedrig zum Verkaufen.
 - Ricardo sagte 1838: Verluste begrenzen, Gewinne laufen lassen.
+- Lief eine Dollar-Bewegung über die meisten oder alle Crosses, trendete der Dollar, und die Chancen der Fortsetzung stiegen.
+- Zeigten ein oder zwei Trades im Buch ungewöhnlich günstige Preisaktion, wurde der fluente Händler in diesen Positionen aggressiver, während andere sich scheuten, die schon gelaufenen Trades zu jagen, und nie teilnahmen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -128,5 +175,14 @@ aktualisiert: 2026-12-17
 - The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

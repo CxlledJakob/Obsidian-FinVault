@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volumenspitze
@@ -124,9 +124,18 @@ aktualisiert: 2026-12-17
 - Der Klimax ist erst bestätigt, wenn nach dem Volumeneinsatz keine Fortsetzung kommt, sondern eine Umkehr.
 - Eine Volumenspitze kann einen Klimax nahelegen, dessen zugrunde liegende Stimmung der bisherigen Trendrichtung entgegensteht, auch wenn die Price Action noch einen frühen Trendabschnitt vermuten lässt. In derselben Richtung wird dann nicht einfach weitergehandelt.
 - Sehr hohes Volumen im Fehlausbruch zeigt viel Interesse in der Zone und macht eine spätere Rückkehr wahrscheinlich. Hohes Volumen heißt dort, dass große Händler stoppen und umkehren. Niedriges Volumen heißt, dass sie an einer Fortsetzung kein Interesse hatten.
+- Sehr hohes Volumen in einem scharfen Fall mit folgender Aufwärtsreaktion legt nahe, dass in diesem Volumen aggressiv Käufer eingestiegen sind, weil der Preis sonst nicht hätte steigen können.
+- Ein finaler Stopp ohne klimaktisches Volumen ist Selling Exhaustion und kann eine Folge steigender Hochs und Tiefs eröffnen.
+- Großes Volumen während der ganzen Phase A und ungewöhnliche Volumenspitzen in Phase B sind ein charakteristischer Fußabdruck distributiver Schemata, zusammen mit überwiegenden bärischen Weis-Wellen.
+- Klimatisches Volumen mitten in der Range ist ein Warnzeichen, weil es in kumulativen Schemata in der Regel nicht erscheinen soll, und kann eine Spur zugunsten bärischer Kontrolle sein.
+- Volumenspitzen während der Phase C können eine zunächst große bullische Hintergrundstärke einer aufwärts geneigten Distribution auflösen und blockieren.
+- Abnehmendes Volumen während der Phasen A und B legt Absorption nahe und steht den Volumenspitzen der Distribution gegenüber.
 
 ## Funktionsweise
 
+- Ein plötzlicher scharfer Anstieg von Volumen und Preis zugleich kann das Ende des Anstiegs sein: alle sind aus Angst, etwas zu verpassen, eingestiegen, und es bleiben nicht mehr viele Käufer.
+- Dieselbe Volumenspitze gilt für einen scharfen Fall des Marktes.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze zeigt einen heftigen Kampf, den die Bullen klar gewonnen haben.
 
 ## Voraussetzungen
 
@@ -213,5 +222,7 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

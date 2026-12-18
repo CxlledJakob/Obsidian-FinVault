@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-18
 ---
 
 # Absteigendes Dreieck
@@ -42,6 +42,8 @@ aktualisiert: 2026-11-29
 
 ## Funktionsweise
 
+- Der Kurs fällt, trifft eine starke Unterstützung, prallt ab und kommt ihr von Mal zu Mal näher; nach dem gewonnenen Kampf setzt er seinen Trend fort.
+- Ein Dreieck kann deutlich mehr Kerzen enthalten als das Schema; es zählt, dass das Muster da ist, nicht wie viele Kerzen es bilden.
 
 ## Voraussetzungen
 
@@ -54,6 +56,11 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
 
 ## Beispiele
 
@@ -70,5 +77,9 @@ aktualisiert: 2026-11-29
 - A Complete Guide to Volume Price Analysis.pdf, S. 134–153 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-008-p134-p153|S. 134–153]]
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 77–96 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-005-p077-p096|S. 77–96]]
 - Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

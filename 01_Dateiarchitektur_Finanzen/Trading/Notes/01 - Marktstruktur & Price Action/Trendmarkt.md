@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendmarkt
@@ -72,6 +72,42 @@ aktualisiert: 2026-12-17
 - Korrekturen scheitern in diesem Kontext wahrscheinlich und sind Gelegenheiten mit dem Trend.
 - Die Handelszonen liegen um frühere Pivotpunkte, Achsenlinien, oder um neu erzeugte Pivotpunkte.
 - Ideal ist die Konfluenz mit der Trendlinie, die die Dynamik des Marktes zeigt; je mehr Elemente zusammenlaufen, desto mehr Vertrauen.
+- Ein schneller Hinweis auf einen Trendtag ist, dass die große Mehrheit der Titel über oder unter ihrer Markteröffnung handelt.
+- Starke Trends weisen typischerweise starke Korrelationen auf.
+- Trendbewegungen setzen oft mit sehr hohen oder sehr niedrigen NYSE-TICK-Werten ein.
+- Eine Bewegung mit hoher Korrelation und hoher Volatilität hat mehr Schub und eine höhere Fortsetzungswahrscheinlichkeit als eine mit niedrigeren Werten.
+- Eine Marktbewegung zu halten braucht ein gesundes Maß an Beteiligung großer, gerichteter Akteure.
+- Das thematische Verhalten der Märkte, etwa wenn Aktien zusammen mit anderen Assets auf Zentralbankhandeln steigen, führt zu einigen der besten Trendtrades.
+- Eine Datenveröffentlichung mit unerwarteter Schwäche der US-Wirtschaft, auf die Aktien fielen, der Dollar schwächte und Anleihen sowie Gold stiegen, war ein Hinweis auf einen trendenden Daytrade, weil Makro-Trader die Märkte neu bepreisten.
+- In der kräftigen Aufwärtsphase nehmen die meisten Aktien teil, und Stärke führt zu weiterer Stärke.
+- Sehr viele sehr hohe TICK-Werte und nicht viele niedrige machen einen Aufwärts-Trendtag wahrscheinlich, und umgekehrt für den Abwärts-Trendtag.
+- An einem Trendtag verbringt der TICK die meiste Zeit über oder unter null, und der kumulative TICK bewegt sich stetig in diese Richtung.
+- Bleiben NYSE-TICK, der US-weite TICK und der NASDAQ-100-TICK konsistent über oder unter null, ist das ein starkes Zeichen eines trendenden Marktes.
+- Der Anstieg von wichtigen Tiefs setzt sich fort. Darauf zu warten, den nächsten Rücksetzer zu kaufen, verpasst oft einen guten Teil der Aufwärtsbewegung.
+- Steigt der Kauf- oder Verkaufsdruck, setzen sich Bewegungen in diese Richtung tendenziell fort.
+- Manche Trader schneiden in Trendbedingungen bewundernswert ab und werden in Ranges zerhackt.
+- Ob der kumulative Dow TICK über mehrere Tage steigt und ob der Dow TICK im Tagesverlauf mehr positive als negative Werte druckt, hilft, Trendbewegungen der Large Caps zu erkennen.
+- Ein steigender Markt sollte die New Highs ausweiten, ein fallender die New Lows. Scheitert die Breite, ist eine Umkehr möglich, aber sie folgt der Divergenz nicht notwendig sofort.
+- Ein Rückgang der New Highs ist nicht dasselbe wie eine Ausweitung der New Lows.
+- Der Wechsel vom Trend in die Range ist am häufigsten, wenn signifikant viele Aktien entgegen den Durchschnitten laufen, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Ein Ausbruch neuer Hochs oder Tiefs nach einer Konsolidierung kann den Übergang von der Range in den Trend anzeigen.
+- Ein Aufwärts-Trendtag startet mit viel mehr steigenden als fallenden Titeln relativ zum Vortagsschluss, die Watchlist ist ganz grün, der NYSE TICK zeigt früh viele Werte von +800 und mehr und wenige oder keine von -800, und der Anteil über VWAP bleibt über 50 Prozent.
+- Ein Abwärts-Trendtag ist das Spiegelbild: Watchlist rot, TICK-Werte von -800 und darunter, Anteil über VWAP anhaltend unter 50 Prozent und Extreme bei den frischen Tagestiefs.
+- Ausgeglichene Advancer und Decliner, eine gemischte Watchlist, wenige TICK-Extreme, ein VWAP-Anteil nahe 50 Prozent und ausgeglichene Tageshochs und -tiefs kennzeichnen die Range statt den Trend.
+- Werden diese zuvor extremen Maße moderat, verliert der Trend oft Stärke und geht in Konsolidierung. Werden sie danach wieder extremer, bricht die Konsolidierung oft in eine Richtungsbewegung aus.
+- An einem Trendtag steigt man früh in Trendrichtung ein und reitet die Bewegung. An einem Range-Tag fadet man Stärke und Schwäche.
+- Ein solider Trend bewegt die große Mehrheit der Sektoren.
+- Die Steigung des kumulativen TICK, also Abflachen oder Versteilen, zeigt Verschiebungen im Sentiment der institutionellen Teilnehmer.
+- Derman (1999) fand an S&P-500-Optionen, dass der Markt die Sticky-Delta-Regel verwendete, wenn der Markt trendete, und Sticky Strike, wenn der Basiswert in einer Handelsspanne lag.
+- Sticky Delta heißt, das Smile wandert mit dem Basiswert, sodass Optionen mit einem gegebenen Delta dieselbe Volatilität behalten. Der Strike eines 10-Delta-Calls ändert sich, die Volatilität des 10-Delta-Calls bleibt konstant. Die Regel heißt auch Floating Skew oder Swimming Skew.
+- Jede der beiden Heuristiken funktioniert nur manchmal. Sie sind die zu einem Zeitpunkt zusammengefasste Meinung des Optionsmarkts. Händler sollen mit beiden Lagen umgehen können und die Folgen ihrer Wahl verstehen.
+- Zwei Pfade mit identischer Jahresvolatilität von 23,44 Prozent, einer mit Drift und einer ohne, erzeugen sehr verschiedene Gewinne. Auf dem driftenden Pfad bringt der Hedge zur impliziten Volatilität 9.821 Dollar und der zur realisierten 10.516 Dollar.
+- Wie der Gewinn ankommt, hängt vom Driftterm μ ab, Gleichung 7.14.
+- Aktienhändler handeln die Drift und sind zugleich Volatilitätsrisiko und Pfadabhängigkeit ausgesetzt. Ein glatter Anstieg von 100 auf 110 in Ein-Dollar-Schritten ist etwas anderes als ein Anstieg von 100 auf 110, der zwischendurch auf 50 fällt. Der Schlusskurs erzählt das Risiko nicht vollständig.
+- Ineffizienz oder Imbalance zeigt sich in den Trendbewegungen: Neue Information kann die Bewertungen von Käufern und Verkäufern ändern, eine Seite übernimmt die Kontrolle und entfernt den Preis vom vorherigen Gleichgewicht.
+- In diesem Zustand erleichtert der Markt die Verhandlung nicht, und die Entfernung vom Gleichgewicht bietet eine profitable Handelsgelegenheit.
+- Der Markt wandert von einer Gleichgewichtszone zur nächsten durch Trendbewegungen, die starten, wenn Käufer und Verkäufer über die aktuelle Value uneins sind.
+- Eine Imbalance-Zone verbraucht wenig Zeit; der Preis hält sich nur sehr kurz in Zonen, die nur einer Seite nützen.
 
 ## Funktionsweise
 
@@ -162,6 +198,36 @@ aktualisiert: 2026-12-17
 - Welches Timeframe kontrolliert, ist vorrangig.
 - Ob ein Hammer oder ein Shooting Star nur eine Pause im längerfristigen Trend oder die echte Umkehr ist, bleibt die wiederkehrende Frage.
 - Die Antwort kommt aus der folgenden Preisaktion, aus Volumen, aus den zugehörigen Zeitebenen und aus nahem Preisstau.
+- Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der betrachtete Tag ein Trendtag sei; daraus folgte ein wahrscheinlicher Handel in einer Range um einen zentralen Durchschnittspreis.
+- Lief eine Auf- oder Abwärtsbewegung des Dollars über die meisten oder alle Crosses, trendete der Dollar, und die Chancen der Fortsetzung stiegen; lag sie vor allem in einem oder zwei hoch gewichteten Crosses, war das Verhalten idiosynkratisch und der weitere Pfad gemischter.
+- Die jüngsten Marktreaktionen auf Datenveröffentlichungen sind danach zu trennen, wann sie zu Trendbewegungen führten und wann sie am Ende zurückgenommen wurden.
+- Im Trend wird die Hedge-Volatilität bei Short Gamma nach unten und bei Long Gamma nach oben verzerrt, Tabelle 7.3.
+- Driftet der Basiswert und ist die Position long Gamma, verlieren die Hedges, weil in einen steigenden Markt verkauft wird. Deshalb wird seltener gehedgt. Eine höhere Volatilität senkt das Gamma und führt zu selteneren Hedges. Bei Short-Optionen gilt das Umgekehrte.
+- Das laufende Delta im Trend heißt bei Händlern Deltas laufen lassen, wenn sie long sind, und defensives Hedgen, wenn sie short Gamma sind.
+- Ist ein Trend erkannt, handelt der Trader nur in seine Richtung und wartet auf Rücksetzer, um dem Markt beizutreten.
+- Zwei Lagen werden unterschieden: der Trend interagiert mit der Value-Zone, oder er liegt fern von ihr.
+- Interagiert er mit der Value-Zone, hat eine Ineffizienz den Preis nach einer Seitwärtsphase aus dem Gleichgewicht geworfen. Zu prüfen ist, ob der Bruch wirksam ist oder ein Shock. Bei wirksamem Bruch wird der Bestätigungstest gesucht.
+- Fern der Value-Zone ist der wirksame Bruch der vorherigen Gleichgewichtszone bestätigt. Die Akzeptanz auf den neuen Niveaus trägt den Handel in diese Richtung.
+- Die ständige Frage ist, in welchem Kontext der Markt steht. Die Antwort bestimmt die Strategie. Die einzigen zwei Zustände sind Balance und Imbalance, also Range- und Trendhandel.
+- Aufwärts- und Abwärtstrendbewegungen stellen im Wesen Ineffizienz und Imbalance dar.
+- Mitten in der Trendbewegung, fern der Value Area, wird auf einen Rücksetzer gewartet, um der laufenden Bewegung beizutreten.
+- Neue Information erzeugt das Ungleichgewicht. Zuerst wird geprüft, dass es kein gescheiterter Ausbruch mit Shakeout und Wiedereintritt ist. Legen die Spuren einen wirksamen Ausbruch nahe, wird eine Handelsidee in diese Richtung gesucht.
+- Ist der Preis schon aus einer Value Area heraus und sucht eine neue Balancezone, wird im Trend ein Test an einem identifizierten Handelsniveau abgewartet.
+- Weiter gehandelt wird zugunsten der letzten Akkumulation oder Distribution, bis eine Struktur in die Gegenrichtung entsteht oder die letzte identifizierte Value Zone verloren geht.
+- Im Trend markiert der letzte relevante High Volume Node den Kontrollwechsel: unter dem Preis im Aufwärtstrend, direkt darüber im Abwärtstrend. Ein Gegentrend wird nur gestellt, wenn diese Zone bricht.
+- Volumenbasierte Niveaus geben klarere Orte für den Preis und einen weiteren Fußabdruck für die Gesundheit des Trends. Die Suche nach SOS- oder SOW-Bar, kleineren Strukturen und gewöhnlichem Shakeout oder Upthrust nennt den Ort dieser Verhaltensweisen nicht.
+- Das Idealszenario ist eine kleinere Struktur über der Zone eines Handelsniveaus wie dem Wochen-VWAP.
+- Nach Beginn des Ungleichgewichts wird der Pullback an der gebrochenen Struktur, an den Extremen der Value Area und am VPOC der Range bewertet.
+- Abseits der Value Area wird ein Pullback an einem Handelsniveau erwartet. Liegt das erste zu nah, sucht der Preis wahrscheinlich das nächste, damit der Rücksetzer zum vorherigen Momentum proportioniert ist.
+- Die zuerst getroffenen Niveaus entsprechen in der Regel denen der vorherigen Session: Extreme der Value Area, VWAP und VPOC. Im Tagesverlauf können Niveaus der laufenden Session hinzukommen.
+- Der Wochen-VWAP sucht in diesen Trendkontexten das Ende des Pullbacks und den Start des neuen Impulses.
+- Zusätzlich lässt sich ein festes Profil des letzten Impulses ziehen und dessen VPOC als Wartezone markieren.
+- Low Volume Nodes im gehandelten Kontext lassen sich über ein Composite-Profil, das Profil des vorherigen Momentums und die Profile vorheriger Sessions identifizieren.
+- Je mehr Handelsniveaus zugunsten des Trades liegen, desto besser. Konfluenz, besonders von VPOC und VWAP, ist für Einstiege besonders empfohlen.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam.
+- Gewinnmitnahme ist in einem Trendmarkt oder bei langfristigem Vorgehen weniger wirksam als bei Mean-Reversion oder einer Kurzfriststrategie.
+- Bei einem schnell steigenden Token ist die Frage, ob die Gesamtmarktrichtung oder ein eigener Katalysator den Preis treibt.
+- Was als Trendwechsel gelesen wird, kann ein längerer Pullback sein, nach dem der Aufwärtstrend weiterläuft.
 
 ## Risiken und Grenzen
 
@@ -172,6 +238,8 @@ aktualisiert: 2026-12-17
 - Der ursprüngliche Sinewave Indicator schwingt immer zwischen −1 und +1 und gibt daher keinen direkten Hinweis, wann der Markt im Trendmodus ist.
 - Eine längere Duration-Einstellung beim Even Better Sinewave bedeutet, dass man während des Trades zusätzliche Drawdowns durchsteht, dafür aber nicht aus einem profitablen Trendtrade geworfen wird.
 - Bei kürzerer Duration sind die kürzeren Trades empfindlicher für Ein- und Ausstiegstiming und für die Rechenverzögerung des Indikators.
+- Schwache Schlagzeilendaten und ein sofortiger Aktienrückgang wurden als großer Preisbruch gelesen; Festverzinsliches Richtung unverändert, NASDAQ deutlich über den Overnight-Tiefs und eine nicht besonders schwache Schlüsselzahl machten daraus einen Fakeout, und der Händler wurde binnen Minuten ausgestoppt.
+- Ein Anstieg mit sich ausweitender Breite macht Aufwärts-Momentum-Renditen viel wahrscheinlicher als ein Anstieg auf schwächerer Breite und steigendem Verkaufsdruck.
 
 ## Beispiele
 
@@ -215,6 +283,16 @@ aktualisiert: 2026-12-17
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen
 

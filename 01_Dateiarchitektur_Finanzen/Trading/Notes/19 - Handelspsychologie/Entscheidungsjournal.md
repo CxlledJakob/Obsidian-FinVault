@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Entscheidungsjournal
@@ -71,6 +71,17 @@ aktualisiert: 2026-12-17
 - Die Entwicklung der Low-Risk-Ideen ist schriftlich festzuhalten. Diese Aufzeichnung wird für die tägliche Nachbesprechung und die periodische Überprüfung gebraucht.
 - Ein Handelsfehler hat nichts mit Verlusten zu tun. Ein Fehler heißt, die eigenen Handelsregeln und den Handlungsplan nicht zu befolgen.
 - Fehler, die beim Geldverdienen passieren, verdienen besondere Aufmerksamkeit. Einmal ungestraft gegen die Regeln zu handeln macht dasselbe Verhalten nicht beim nächsten Mal sicher.
+- Seine größten Fehler fallen in zwei Klassen: zu konservativ zu sein, wenn Unternehmen in den Bullpen und dann ins Buch kommen, und Themen zu verpassen, die Sektor- und Unternehmensperformance treiben.
+- Als Regel übertradet er nicht und setzt keine Randtrades auf; seine Sorge gilt den Gelegenheiten, die er nicht sieht.
+- Self-Talk lässt sich nicht ändern, solange man ihn nicht bemerkt. Ein kognitives Journal während des Handelstags macht negativen und überkonfidenten Self-Talk sichtbar.
+- Im kognitiven Journal werden die Auslösesituationen festgehalten und geprüft, ob der Self-Talk konstruktiv oder destruktiv ist.
+- Das Journal unterbricht Gewohnheitsmuster destruktiven Self-Talks. Die meisten störenden Muster sind nicht die Einschätzung, die man bei Fokus und Reflexion abgäbe.
+- Bewusstwerden und Unterbrechen ersetzt automatisches Denken durch fokussierte Reflexion und hilft, reaktive Handelsmuster zu vermeiden.
+- Die Kombination aus körperlicher Selbstkontrolle und kognitivem Journal kann während des Handels emotionale Meisterschaft stützen.
+- Brainwriting schreibt nach Review, Gesprächen und Lektüre die Gedanken stromartig nieder, damit implizites Wissen explizit wird.
+- Braintalking spricht dieselben Ideen stromartig in ein Aufnahmegerät. Nach einer Pause hört oder liest man das Verarbeitete oft mit anderem Blick.
+- Jede Stelle, an der ein Handelssignal von einem Trader oder einem Manager übersteuert wird, wird festgehalten, damit sich zeigt, wie erfolgreich solche Eingriffe sind.
+- Ist eine Änderung der Leistung erkannt, wird die aktuelle Methode mit dem Verhalten in der Zeit verglichen, in der gewonnen wurde. Was hat sich geändert? Manchmal sind es Abkürzungen aus Langeweile oder Übervertrautheit. Findet sich kein Unterschied, holt man eine zweite Meinung ein.
 
 ## Funktionsweise
 
@@ -96,6 +107,13 @@ aktualisiert: 2026-12-17
 - War der Trade ein Gewinner, der Tradingplan aber nicht strikt befolgt, gilt er als schlechter Trade, weil der Markt eine schlechte Ausführung belohnt hat.
 - Ein Trade kann gut ausgeführt sein und trotzdem verlieren, wenn alles Nötige getan wurde und das Ergebnis dennoch negativ ist.
 - Eine eigene Spalte hält fest, was nach der Auswertung gelernt wurde, was hätte getan werden sollen und was künftig in einer ähnlichen Lage zu tun ist.
+- Allen führt ein fortlaufendes Ideenjournal und schreibt seine Gedanken im Bewusstseinsstrom; dieses Nachdenken außerhalb des Büros formt immer wieder das Portfolio.
+- Ein zweites Journal verfolgt die Entscheidungen, besonders die, die sich als nicht gut erwiesen.
+- Er zeichnet nicht nur Käufe und Verkäufe auf, sondern auch die Entscheidungen, Gelegenheiten zu nehmen oder auszulassen, und prüft das Ideenjournal darauf, wo er Themen besser hätte erkennen können.
+- Automatisches Schreiben nach Artikeln, vielen Charts oder Gesprächen mit kundigen Händlern läuft im Bewusstseinsstrom, ohne Zensur, bis nichts Neues mehr kommt, und synthetisiert das Analysierte zu neuen Gedanken.
+- Lautes Kommentieren vor einem Dashboard aus Marktbreite, Schlüsselsektoren, Indizes und Anlageklassen setzt Beobachtungen ebenso zu einer frischen Synthese zusammen.
+- Den Handelsplan in ein Aufnahmegerät sprechen und ihn vor der Eröffnung anhören bereitet auf eine Vielfalt von Was-wäre-wenn-Szenarien vor.
+- Eine Mindmap der Trade-Idee, vom zentralen Kreis zu den Assoziationen, macht die Annahmen sichtbar und zeigt eingehende Evidenz, die sie stützt oder untergräbt.
 
 ## Voraussetzungen
 
@@ -109,6 +127,16 @@ aktualisiert: 2026-12-17
 - Intuition hat im Trading einen Platz. Wishin dagegen ist gewöhnlich ein ausgezeichneter Punkt, glatt zu werden und die Perspektive zurückzugewinnen. Als eigener Beobachter können die negativen Gedanken selbst zu verlässlichen Trading-Indikatoren werden.
 - Die ausführlichen Einträge machen sichtbar, wie ein Selbstwertschema erst überkonfidente, dann frustrierte, dann niederlagehafte Gedanken auslöst und wie das Bedürfnis, sich vor dem Partner zu beweisen, die Handelsentscheidungen mitprägt.
 - Reicht die Kapazität, ist ein Abschnitt zum emotionalen Zustand vor, während und nach dem Trade nützlich; Gefühle, Intuitionen und Bauchgefühle können ein wiederkehrendes Muster zeigen.
+- Kognitive Therapeuten lassen das Denken aufschreiben, damit man objektiver wird über das, was man sich sagt.
+- Trader sprachen ihr Denken auf ein Aufnahmegerät und hörten sich die Tirade danach an; als Zuhörer erkannten sie, dass das Gesagte nicht hilfreich war, und der Prozess stoppte.
+- Das Anhalten des negativen Denkens genügt nicht; gebraucht werden Gewohnheiten, die es in konstruktive Handlungen verschieben.
+- Larry sollte im Voraus aufschreiben, warum er auf seine Recherche handeln oder sie verraten würde, und nicht, warum er den Trade nehmen oder lassen sollte.
+- Mehrere Tage lang schrieb er täglich die Vor- und Nachteile dieses Verrats auf und probte mental, wie es sich anfühlen würde, sich selbst im Stich zu lassen; so verinnerlichte er die Änderung.
+- Eine Übung der Erweiterung des Penn Resilience Program außerhalb Philadelphias war, eine Woche lang täglich drei gute Dinge aufzuschreiben, warum das Gute geschah und wie man es künftig häufiger herbeiführen kann.
+- Eine weitere Übung war, die größte Stärke im Values-in-Action-Test zu finden und sie über eine Woche auf eine neue Weise einzusetzen. Der Kern der Übungen ist, mehr über das nachzudenken, was Wohlbefinden bringt, und dann tatsächlich mehr davon zu tun.
+- In einer lösungsfokussierten Variante des Wohlbefindenstrainings führt man täglich ein Log der Aktivitäten, die Glück, Zufriedenheit, Energie und Zuneigung bringen. Daraus wird ein Katalog positiver Verhaltensweisen, die speziell für einen selbst funktionieren.
+- Schriftlich festzuhalten sind die Begründung der Position, was zusätzliches Vertrauen in den Trade gäbe und was zum Ausstieg führte.
+- Eine Tagesquote kann verlangen, eine unterscheidende Idee aus Gesprächen mit anderen Händlern aufzuschreiben; eine Meeting-Quote, dass jedes Meeting eine Niederschrift einer neuen, vielversprechenden Idee ergibt.
 
 ## Regeln und Kriterien
 
@@ -127,6 +155,10 @@ aktualisiert: 2026-12-17
 - Vor dem Einstieg werden die Gründe für den Trade und die Ausstiegsregeln einschließlich der Geldmanagementregeln aufgeschrieben.
 - Ein schriftlicher Analyseplan legt im Voraus fest, welche Indikatoren beobachtet werden, wie sie interpretiert werden und welche Handlung folgt.
 - Bei offener Position darf dieser Plan nicht geändert werden.
+- Die meisten Journaleinträge von Händlern kreisen um Fehler und schlechte Praxis und fragen, was heute falsch gelaufen sei; das bleibt unproduktiv, wenn keine konkreten Lösungsanstrengungen folgen.
+- Ergiebiger ist die Frage, welche drei Regeln heute gelten sollen, damit die Fehler von gestern nicht wiederkehren; wie bei den Toyota-Mitarbeitern kommen die Ideen, weil die neue Frage das Wissen über gute Handelspraxis aufruft.
+- Änderungen an einem selbst oder an den Märkten können so langsam eintreten, dass sie unbemerkt bleiben. Die Prüffrage lautet, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum.
+- Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie dann durchzusehen. Das zu tun erzwingt, Erfolge und Misserfolge als die eigenen anzunehmen, und zeigt, was man kann und was nicht.
 
 ## Risiken und Grenzen
 
@@ -143,6 +175,9 @@ aktualisiert: 2026-12-17
 - Charles Kirks BOO-Buch, Book of Observations, enthält die detaillierte Bilanz jedes Trades, Marktbeobachtungen und Gelerntes sowie jede Strategie und jeden Screen mit der Performance über verschiedene Zeiträume, abgelegt in der Datenbank do-Organizer unter www.gemx.com.
 - Eine Datenbank macht aus dem Journal ein aktives Forschungswerkzeug. Kirks größter Fehler war, das Buch nicht früher begonnen zu haben.
 - Corey Rosenbloom führt neben der Performance-Tabelle ein idealized trade notebook: er druckt den Intraday-Chart, am häufigsten den Fünf-Minuten-Chart, zeichnet die idealen Trades von Hand ein, legt die Fills darüber und sieht, wie nah er der gesamten möglichen Bewegung kam.
+- Er ergänzte die Notizen um einen Abschnitt zur Notenbankentwicklung, weil diese die Nachfrage nach bestimmten Aktien ungewöhnlich stark beeinflusste und er das verpasste.
+- Ohne die Aufzeichnung der verpassten Gelegenheiten hätte er die QE-Trades nicht aufgesetzt: mehrere Longs in Aktien im Ausland gegen Shorts derselben Branchen in den USA.
+- Über die Journale hat er detaillierte Prozesse geschliffen, mit denen er seine Leistung als Forscher und Ideengeber und als Händler dieser Ideen verfolgt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -165,5 +200,11 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
 
 ## Verwandte Themen

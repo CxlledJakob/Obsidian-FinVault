@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verlustangst
@@ -202,6 +202,33 @@ aktualisiert: 2026-12-17
 - Nur mit Geld zu handeln, dessen Verlust man sich leisten kann, ist der Weg zu einem ruhigen Geist ohne negative Emotionen.
 - Der erste Schritt ist, die Ängste wahrzunehmen; fürchtet man, das System versage, geht man aufs Demo zurück, und Angst darf die Entscheidungen nicht leiten.
 - Bei einer langfristig profitablen Methode sind gelegentliche Verluste Teil des Wegs zum Gesamtgewinn; man kann nicht gewinnen, wenn man nicht bereit ist zu verlieren.
+- Sorge ist vorwärtsgewandt und antizipiert, dass Schlechtes geschieht; der Besorgte sagt, er habe Angst, es zu versuchen, der Depressive sagt, er könne nicht.
+- Sorge führt zu Problemen mit dem Abdrücken bei soliden Trade-Ideen, weil der besorgte Trader dem möglichen Verlust näher ist als der Belohnung und den sicheren Weg des Nicht-Handelns nimmt.
+- Es gibt keine Garantie, dass Wandel gelingt; vertraute Schwierigkeiten fühlen sich sicherer an als unbekanntes Gebiet, und deshalb sind kleine Siege wichtig, damit die Änderung evolutionär bleibt.
+- Bei einem belastenden Ereignis antwortet man mit Angst oder Frustration, der Körper geht in Kampf oder Flucht, und der Blutfluss geht zu den motorischen Zentren und weg von den exekutiven Zentren für Planen und Schließen.
+- Aufgebrachte Trader analysieren und planen mit aktiviertem Frontalkortex und handeln in der Hitze aus den Kampf-oder-Flucht-Antworten der motorischen Zentren.
+- Emotionen von Gier, Angst und Frustration entziehen Energie und senken die Fähigkeit, Absicht aufrechtzuerhalten.
+- Belastete Trader beschrieben die Angst, den Abzug zu ziehen; die meisten hatten keine bedeutsame Vorgeschichte psychischer Erkrankung, und die Probleme waren auf das Trading beschränkt.
+- Die größte einzelne Hürde der Kreativität ist die Angst vor dem Scheitern.
+- Wer fürchtet, auf die Nase zu fallen, wirft keine eigenen Ideen aus und verfolgt keine eigenen Richtungen.
+- Trader bleiben bei konventionellen Ideen und hergebrachten Arbeitsweisen, weil es auf diese Angst vor dem Scheitern hinausläuft.
+- Kreativität verlangt viele Ideen, und die Mehrheit davon ist dazu bestimmt, zu kurz zu kommen; Brainstorming geht nicht, ohne dass die Mehrheit der Ideen ins Leere läuft.
+- Trader kopieren die Trades der anderen aus Angst, Gelegenheiten zu verpassen, die ihre Peers nutzen könnten.
+- Man wird erst zum Gewinner, wenn man sich mit dem Verlieren abfindet und das Verlieren nutzt, um kreative Anpassung anzutreiben.
+- Verlieren kann Kreativität anstoßen, wenn es neue Denkweisen anregt.
+- Ein Verlust kann Anlass sein, die Annahmen über den Markt zu prüfen, oder Anlass, die eigenen Handelspraktiken neu zu bewerten.
+- Emotionen im Moment können Verlustangst und vorzeitiges Schließen von Positionen erzeugen.
+- Vier Ängste behindern gutes Trading: eine Bewegung zu verpassen, Geld zu verlieren, falsch zu liegen und untätig zu bleiben.
+- Nach Verlusten fehlt leicht das Vertrauen, nach Gewinnen entsteht leicht Überkonfidenz. Sobald Geist und Körper kippen, geht der Zugang zu Denken und Planung der besten Trades verloren.
+- Meditation kann persönliche Zufriedenheit und subjektives Wohlbefinden steigern, sodass aus emotionaler Stärke gehandelt wird statt aus Angst.
+- David Spengler visualisiert vor dem Einstieg den Sprung ins kalte Wasser an einem heißen Tag und rahmt das Risiko dadurch als erfrischend um, was Angst und Aufschieben mindert.
+- Als Gewohnheit wirkt diese Visualisierung wie eine selbsthypnotische Suggestion und hat seine Ausführungsprobleme deutlich vermindert.
+- Wer den Worst Case definiert und plant, was zu sehen wäre, wenn man völlig falsch liegt, nimmt der Unsicherheit die Angst.
+- Bei maximaler Positionsgröße wird Bewegung gegen die Position zur Bedrohung. Moderate Größe macht sie zur weiteren Gelegenheit und hält den Kopf im Spiel.
+- Norbert fragt, ob er Trades mit hoher Wahrscheinlichkeit gelegt hat, aus denen er sich nicht leicht herausschrecken lässt, und ob er auf Gewinn oder auf Nicht-Verlieren gehandelt hat.
+- Risikomanagement ist das beste psychologische Management, weil adverse Bewegungen es schwer machen, den Kopf im Spiel zu behalten.
+- Der Gambler fürchtet jedes Tief des Trades, und jeder Verlust schmerzt, besonders wenn er bereits nachgelegt hat.
+- Der vorsichtige Trader hat Angst, das ersparte Geld zu verlieren, besonders in Kryptowährungen, von denen er große Schwankungen gehört hat, und ihm ist wichtig, kein Geld zu verlieren.
 
 ## Funktionsweise
 
@@ -216,6 +243,9 @@ aktualisiert: 2026-12-17
 - Angst und Gier heben sich nicht auf. Sinkt die Angst, während die Gier an den Böden steigt, folgen explosive Aufwärtsbewegungen. Überwindet die Angst die Gier an den Tops, folgen katastrophale Rückgänge.
 - Die viszerale Reaktion auf schlechte Nachrichten ist oft der Verkauf am Boden, wenn das schlimmste Szenario schon eingepreist ist. Nur nicht vorhersagbare Akte Gottes sind von dieser Vorwegnahme ausgenommen.
 - Ohne Kenntnis, wie der Markt arbeitet, gibt man Ängsten und Hoffnungen genau zur falschen Zeit nach und verkauft mit dem Publikum zu früh.
+- Nimmt ein Tier eine Bedrohung wahr, mobilisiert es Kampf oder Flucht; fühlt es sich sicher, verschwendet es keine Energie, und Nichthandeln ist der Default, der Ressourcen spart, bis das Überleben zwingend wird.
+- Prokrastination ist das natürliche Ergebnis wahrgenommener Sicherheit.
+- Naomi, das traumatisierte Kätzchen, zitterte vor Menschen; der Jagdinstinkt auf die sich bewegende Hand unter der Decke verdrängte die Angst, weil die stärkere Motivation die passive ersetzte.
 
 ## Voraussetzungen
 
@@ -238,6 +268,8 @@ aktualisiert: 2026-12-17
 - Ist die Position aufgebaut, soll die Monitoring-Phase verhindern, dass Angst den Trader aus dem Trade redet, solange der größere Trend aufwärts zeigt und eine substantielle Reakkumulationsbasis dahinter liegt.
 - In der Akkumulation kauft der Composite Operator vom müden und ängstlichen Publikum und hält dabei die Kurse niedrig.
 - An Punkt 4 brauchte es die Ten Tasks, um zwischen 42 und 45 Dollar zu kaufen und den Schutzstop um 40 Dollar zu setzen, statt sich von der Lage abhalten zu lassen.
+- Expositionsmethoden mit Biofeedback sind äußerst nützlich gegen Leistungsangst und zur Vorbereitung auf erwartete Marktherausforderungen. Stresslagen werden lebhaft neu erlebt, in möglichst viel Detail wird erzeugt, wie man denken und sich verhalten will, der Körper bleibt still, die Atmung tief und langsam. So trainiert man, auch in den stressigsten Szenarien entspannt und fokussiert zu bleiben.
+- Biofeedback gibt Echtzeit-Rückmeldung über den Erregungszustand, sodass aus erster Hand sichtbar wird, dass man sich in den schwierigsten Situationen unter Kontrolle halten kann.
 
 ## Regeln und Kriterien
 
@@ -267,6 +299,11 @@ aktualisiert: 2026-12-17
 
 - Am SPY war die Furcht adaptiv, weil konkrete Gefahren benennbar waren: Unterstützung, austrocknendes Volumen und TICK, fehlende Bestätigung von Russell 2000 und NASDAQ 100. Die Deckung kam, bevor der Markt in der nächsten halben Stunde deutlich höher lief. Dieselbe Furcht als negative Emotion wegzudrücken hätte den diskretionären Hinweis gekostet.
 - Nach einer Erhöhung der durchschnittlichen Positionsgröße war die Nervosität Angst vor dem höheren Risiko je Trade, nicht ein Fehler im Trade. Stop-Niveaus und Plan erlaubten, sie auszuhalten und vom höheren Risiko zu profitieren.
+- Larry war so besorgt, Geld zu verlieren, dass er sehr klein oder gar nicht handelte, selbst bei Ideen, die er als solide erkannt hatte; solange die Verlustdrohung größer schien als die Drohung des Nicht-Handelns, blieb er gelähmt.
+- Seine gut recherchierte Idee, Währungen starker Schwellenländer mit positivem Carry zu kaufen, setzte er nicht um: Er wollte den Rücksetzer kaufen, dann nicht hinterherjagen, und am starken Schluss fühlte er sich vollständig dumm.
+- Die Umdeutung, das Zurückhalten als Verrat an der eigenen Recherche zu sehen, machte die Untätigkeit zum größeren Risiko als das Geldverlieren, und er konnte handeln.
+- Angst ist ein starker Motivator, und den Boden im Handel zu erreichen kann bedeuten, pleite zu gehen, bevor Wandel eintreten kann.
+- Kotters Angstansatz schiebt zur Handlung, indem er die Folgen des Nicht-Handelns eindrücklich macht; ein Arzt, der beschreibt, was mit dem Herzen geschieht, wenn das ungesunde Essen weitergeht, nutzt diesen Motivator.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -314,5 +351,10 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-001-p001-p020|S. 1–20]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen

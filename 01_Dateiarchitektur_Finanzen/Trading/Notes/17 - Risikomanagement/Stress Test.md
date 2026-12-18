@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Stress Test
@@ -55,6 +55,11 @@ aktualisiert: 2026-12-13
 - Die Jahre 1931 bis 1933 lassen sich als Labortest der Anlagestandards betrachten, mit Belastungen, die in den gewöhnlichen Wechselfällen der Zukunft nicht zu erwarten sind. Selbst wenn jene Bedingungen sich nicht wiederholen, wirft das damalige Verhalten der verschiedenen Papiere Licht auf Anlagefragen.
 - Nahezu alle Eisenbahn- und Versorgeranleihen, die Anfang 1937 einigermaßen strenge quantitative Tests erfüllten, kamen durch den Einbruch 1937 bis 1938 mit vergleichsweise kleinem Kursrückgang und ohne Beeinträchtigung der inneren Stellung. Papiere beider Gruppen mit unterdurchschnittlicher Gewinnabdeckung für 1936 erlitten meist einen wirklich schweren Kursverlust, der in manchen Fällen der Vorbote finanzieller Schwierigkeiten war.
 - Bei Industrieanleihen unterscheiden sich 1937 bis 1938 und 1931 bis 1933 so deutlich, dass die Haltung davon abhängen kann, ob der Anleger sich gegen den schwereren oder den leichteren Depressionsgrad schützen will. Der schwerere Test zeigt, dass eine hohe Marge in guten Zeiten gegen lange Betriebsverluste wirkungslos sein kann. Der leichtere weist eher darauf, dass durch vergangene Gewinne stark abgestützte Papiere Depressionen überstehen.
+- Eine Best Practice sind historisch fundierte Stresstests, damit man weiß, wie weit der Markt in der gewählten Haltedauer und bei absehbaren Volatilitätsniveaus gegen einen laufen kann.
+- Für eine über Nacht gehaltene S&P-Futures-Position sind Worst-Case-Szenarien von Overnight-Bewegungen im aktuellen Volatilitätsregime zu prüfen.
+- Diese Szenarien können eine adverse Excursion von 1 Prozent sein.
+- Eine einfache historische Prüfung der Trefferwahrscheinlichkeit eines gegebenen Abwärtsniveaus zeigt, dass ein Verhältnis von 5:1 nicht attraktiv ist, wenn die Chance des vorherigen Ausstoppens 8:1 beträgt.
+- Der Leitsatz, vor allem anderen keinen Schaden anzurichten, gilt für Trader wie für Ärzte.
 
 ## Funktionsweise
 
@@ -77,6 +82,9 @@ aktualisiert: 2026-12-13
 - Umsichtige Anleger haben stets die Verpflichtungen alteingeführter Unternehmen bevorzugt, die gezeigt haben, dass sie schlechte Zeiten ebenso wie gute überstehen.
 - Vertrauen in das Durchstehen einer Depression kann entweder darauf ruhen, dass das Geschäft gegen eine drastische Schrumpfung der Ertragskraft immun ist, oder darauf, dass die Sicherheitsmarge eine solche Schrumpfung ohne Gefahr trägt.
 - Anleihen auf der Grundlage ihrer Fähigkeit auszuwählen, eine Depression zu überstehen, verlangt bei Eisenbahnen in normalen Zeiten eine größere Sicherheitsmarge, als früher für nötig gehalten wurde.
+- Bei jeder Änderung des Buchs wird das Portfolio durch Stresstests geschickt.
+- Die Stresstests schätzen, wie viel das Portfolio in vergangenen Marktszenarien verloren hätte.
+- Allen dimensioniert die einzelnen Positionen und das Gesamtportfolio so, dass sie die vom Stresstest ausgewiesenen Marktbedingungen und Risiken überstehen.
 
 ## Risiken und Grenzen
 
@@ -127,5 +135,7 @@ aktualisiert: 2026-12-13
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-005-p077-p096|S. 77–96]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 191–210 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-011-p191-p210|S. 191–210]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 210–229 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-012-p210-p229|S. 210–229]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
 
 ## Verwandte Themen

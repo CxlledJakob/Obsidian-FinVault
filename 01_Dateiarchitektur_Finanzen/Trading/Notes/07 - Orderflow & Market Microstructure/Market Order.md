@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Market Order
@@ -44,6 +44,22 @@ aktualisiert: 2026-12-17
 - Die Slippage von Market Orders steigt mit der Volatilität und schießt in die Höhe, wenn der Markt zu laufen beginnt.
 - Eine Market Order kauft zum Ask und verkauft zum Bid, also auf der schlechten Seite des Spreads.
 - Viele professionelle Trader leben gut davon, Market Orders zu füllen.
+- Eine Market-Order ist aggressiv und wird zum besten verfügbaren Kauf- und Verkaufspreis, Best BID/ASK, ausgeführt; die sofortige Ausführung garantiert den Einstieg, aber nicht den konkreten Preis, weil die Notierung ständig wechselt und der Spread angewendet wird.
+- Nur Market-Orders und Orders, deren Kreuzung zur Market-Order wird, können den Preis bewegen; sie initiieren die Transaktionen und sind der Motor des Marktes.
+- Nach oben wirken Buy-to-Market-Orders und Stop-Losses auf Shorts, die zu Buy-to-Market werden; nach unten wirken Market-Sells und Stop-Losses von Longs.
+- Eine Buy-Market-Order liegt zum aktuellen Preis und dient dem Kauf-Einstieg oder dem Schließen einer Verkaufsposition, mit Gewinn oder mit Verlust.
+- Eine Sell-Market-Order ist aggressiv zum aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen einer Kaufposition, mit Gewinn oder mit Verlust.
+- Eine Buy-Market-Order sucht im Buch die erste Sell-Limit in der ASK; eine Sell-Market-Order sucht im BID die wartenden Buy-Limits.
+- Unabhängig vom Ordertyp, mit dem jemand einsteigt, kreuzt am Ende immer eine aggressive Order eine passive, und die Spalte richtet sich nach der initiierenden Order.
+- Buy-Market mit Sell-Limit erscheint in der ASK, Sell-Market mit Buy-Limit im BID, aber die Absicht bleibt unbekannt.
+- Das manuelle Schließen eines Shorts per Buy-Market erscheint in der ASK, das manuelle Schließen eines Longs per Sell-Market im BID.
+- Market-To-Limit führt eine Market-Order aus und legt für den nicht vollständig ausgeführten Rest eine Limit-Order zum selben Preis.
+- Diese Quelle beschreibt Market-If-Touched mit derselben Anweisung: eine Market-Order, die bei unvollständiger Ausführung den Rest als Limit-Order zum selben Preis legt.
+- Bei Immediate-Or-Cancel bleibt ein Teilfüll bestehen, und nur der ungefüllt gebliebene Rest wird gestrichen.
+- Fill-Or-Kill erlaubt keine Teilausführung: Wird der Preis erreicht, geht die Order mit vollem Volumen in den Markt oder sie wird gestrichen.
+- Market-Orders sind im Orderbuch nirgends sichtbar, weil sie aus einer Initiative entstehen und sofort ausgeführt werden.
+- Stop-Orders werden zu Market-Orders, wenn sie gefüllt werden.
+- Eine Market Order, um einen Preis noch zu fangen, ist gewöhnlich Fear of Missing Out. Dem Trade wird nicht hinterhergerannt.
 
 ## Funktionsweise
 
@@ -60,6 +76,15 @@ aktualisiert: 2026-12-17
 - Sie heißt Sweep, weil sie die verfügbare Liquidität verbraucht und nötigenfalls in Blöcken auf verschiedenen Preisniveaus gefüllt wird, bis sie vollständig ist; das kann höhere Transaktionskosten erzeugen.
 - Buy Market dient dem Einstieg zum Kauf und dem Schließen einer Verkaufsposition, mit Gewinn oder Verlust.
 - Sell Market dient dem Einstieg zum Verkauf und dem Schließen einer Kaufposition, mit Gewinn oder Verlust.
+- Verkäufer können das BID mit Market-Orders angreifen, statt nur Gebote auf dem ASK zu platzieren.
+- Initiative besteht aus großen Trades, die mit Market-Orders in der Spalte der gewünschten Einstiegsrichtung ausgeführt werden.
+- Die BID-Spur großer Trades ist objektiv die Ausführung aggressiver Sell-Market-Orders. Im Kontext wird gelesen, dass Herkunft und Absicht der direktionale Markteinstieg mit Verkaufsdruck sind.
+- Kaufinitiative ist die Aggression mit Market-Orders in der ASK-Spalte.
+- Eine Market Order kauft zum gerade geltenden Tokenpreis, egal welcher es ist, und garantiert die Ausführung, weil sie den Preis in diesem Moment akzeptiert.
+- Im Spot-Handel wird zum aktuellen Marktkurs, dem Spotpreis, gekauft und verkauft; die Order wird gewöhnlich sofort erfüllt.
+- Eine Long-Market-Order lässt die zentrale Börse den Token für das Konto kaufen; nach Ausführung einer Order über ein BTC besitzt das Konto ein BTC.
+- Beim Short zum Marktpreis kauft die Börse den Token und verkauft ihn sofort zum Kaufpreis; beim Schließen kauft sie zum neuen Preis zurück, und der Händler erhält die Differenz.
+- Eine Stop-Market-Order gibt es nur im Futures-Markt: erreicht der Kurs den Stop, wird statt einer Limit-Order eine Market Order gelegt, und der Verkauf läuft ab dem Stop zum Marktpreis, bis die ganze Position verkauft ist.
 
 ## Voraussetzungen
 
@@ -77,6 +102,8 @@ aktualisiert: 2026-12-17
 - Wird am Abend eine bärische Lage oder der Rand eines scharfen Rückgangs gesehen, geht der Leerverkauf bei der Eröffnung zum Markt hinaus. Eine limitierte Order wird in diesem Fall nicht verwendet.
 - Wenn Hoffnung oder Furcht das Urteil verziehen, werden alle Positionen zum Marktpreis geschlossen, unabhängig davon, ob Gewinn oder Verlust darin steht.
 - In fast allen Fällen, die Stop-Orders ausgenommen, ist die Order zum Markt der limitierten Order vorzuziehen, weil der Versuch, einen Bruchteil zu sparen, die ganze Bewegung verpassen kann.
+- Market Orders des Autors gelten einem laufenden Trend, den er fangen will. Handeln aus dem Augenblick wird nicht empfohlen.
+- Auszurechnen ist, wie viel Market Orders statt Limit Orders verloren oder gewonnen haben. Alternativ werden nur Limit Orders genutzt.
 
 ## Risiken und Grenzen
 
@@ -86,9 +113,12 @@ aktualisiert: 2026-12-17
 - Der historische Preis kann der Kurs der Primärbörse sein, zum Beispiel der New York Stock Exchange, oder ein Composite einschließlich aller Regionalbörsen. Je nach Routing weicht die Füllung von dem gezeigten Eröffnungs- oder Schlusskurs ab.
 - Diese Abweichungen bei Eröffnung und Schluss wirken gewöhnlich schwächer auf die Backtest-Performance als Fehler in Hoch und Tief, weil Letztere die Backtest-Renditen fast immer aufblähen.
 - Slippage entsteht vor allem bei großer Volatilität und bei großen Market Orders, wenn der Preis mehrere Niveaus durchlaufen muss, um Liquidität zu finden.
+- Shorten ist riskanter, weil ein gegenläufiger Trade das Collateral kosten kann.
+- Eine Market Order kann zu einem anderen Preis gefüllt werden als dem angefragten, wenn am Preis zu wenig Limit-Orders liegen, der Spread dazwischensteht, der Preis schnell wegläuft oder zwischen Absenden und Ausführung Zeit vergeht.
 
 ## Beispiele
 
+- Short von 1 BTC bei 42.000 Dollar und Schluss bei 40.000 Dollar: ein BTC wird bei 42.000 gekauft und sofort verkauft, bei 40.000 wird ein BTC zurückgekauft und die Schuld von einem BTC getilgt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -111,5 +141,10 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

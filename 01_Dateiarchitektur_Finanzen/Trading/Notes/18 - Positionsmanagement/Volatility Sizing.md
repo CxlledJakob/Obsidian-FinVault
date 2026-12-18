@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatility Sizing
@@ -84,6 +84,10 @@ aktualisiert: 2026-12-17
 - Silber und Weizen können technisch gleich aussehen und beide 2:1 bieten. Silber setzt 4.075 Dollar je Kontrakt aufs Spiel, Weizen 500 Dollar. Die Dollarvolatilität, nicht das Chartbild, entscheidet über die Zulässigkeit.
 - Passt der große Kontrakt nicht, kann ein Mini die Dollarschwankung senken. Der Silber-Mini über 1.000 Unzen riskiert 815 Dollar statt 4.075 Dollar. Gold-Minis decken 20 Unzen statt 100.
 - Für Anfänger ohne besonderen Markt eignen sich Mais, Zucker und in einem ruhigen Jahr Kupfer, weil sie liquide, volatil und nicht zu teuer sind. Wer die Fundamentaldaten kennt, startet in dem zugehörigen Markt, etwa Vieh, Holz oder Zinsen.
+- Bei mehr Varianz oder Unsicherheit wird kleiner gehandelt. Bei mehr Vorteil wird größer gehandelt.
+- Beim Volatilitätshandel muss man bereit sein, anfangs mehr zu tun, wenn der Trade gegen einen läuft. Läuft die Volatilität gegen die Position, ist das allein noch kein Zeichen, dass man falsch liegt.
+- Dicke Ränder legen nahe, beim Einstieg aggressiver auf die vielen kleinen Bewegungen zu gehen und bei Gegenlauf schneller auszusteigen. Numerische Versuche stützen das.
+- Die Größe, bei der die Gewinne etwas bedeuten und die Verluste nicht katastrophal sind, muss sich finden lassen. Sonst hat der Trade wahrscheinlich zu wenig Vorteil.
 
 ## Risiken und Grenzen
 
@@ -130,5 +134,6 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
 
 ## Verwandte Themen

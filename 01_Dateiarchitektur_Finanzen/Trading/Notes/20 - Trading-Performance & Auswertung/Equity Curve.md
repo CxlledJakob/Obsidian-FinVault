@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Equity Curve
@@ -54,6 +54,13 @@ aktualisiert: 2026-12-17
 - Mit wachsendem Kapital gewinnen die Trades eine zunehmende Fähigkeit, die Equity Curve zu beeinflussen.
 - Das beste Performancemaß ist hier die Profitabilitätskurve selbst; sie zeigt das Eigenkapital des Kontos.
 - Die Kurve warnt vor einer deutlichen Verschlechterung der Strategieperformance und ist ein Hinweis, wann die Strategie neu zu bewerten ist.
+- Selbst bei einem deutlichen und konsistenten Edge können die Pfade der Profitabilität hoch variabel sein.
+- Über die lange Strecke, 100 oder mehr Trades, wird ein Edge tendenziell sichtbar, besonders wenn keine Strategie mit hoher Trefferquote und hohem Blowup gefahren wird, etwa das nackte Verkaufen von Optionen.
+- Über jede Serie von etwa 10 oder 20 Trades liegen zufällige Gewinn- und Verlustfolgen, die der Psyche zusetzen können.
+- Drei Kurven am P/L Forecaster von Henry Carstens, alle mit 50 Prozent Gewinnquote: kein Edge bei gleicher durchschnittlicher Gewinn- und Verlustgröße, negativer Edge bei einem durchschnittlichen Gewinn von 90 Prozent der durchschnittlichen Verlustgröße, positiver Edge bei 110 Prozent. Über 100 Trades zeigt sich der Edge, der Pfad dazwischen ist zufällig verschieden.
+- Zwei Jahresströme haben jeweils 63 Prozent Gesamtrendite, 11,93 Prozent annualisierte Volatilität und bei Zinssatz null eine Sharpe Ratio von 5,28. Jeder Strom besteht aus genau 126 Tagen mit plus 1 Prozent und 126 Tagen mit minus 0,5 Prozent. Die Reihenfolge unterscheidet sie, und die meisten ziehen die lineare Equity-Kurve von Abbildung 9.6 der nichtlinearen von Abbildung 9.7 vor.
+- In Abbildung 9.4 hat die obere Equity-Kurve eine Sharpe Ratio von 4,7 und die untere von 7,4. In einem qualitativen Sinn ist die obere Kurve die bessere.
+- Man ist selten am Hoch der eigenen Equity-Kurve.
 
 ## Funktionsweise
 
@@ -61,6 +68,9 @@ aktualisiert: 2026-12-17
 - Werden die täglichen Gewinne und Verluste in Absolutwerte verwandelt, entsteht die Verteilung der Tagesbewegungen: wie stark die Equity-Kurve im Schnitt pro Tag schwankt und welche Spanne von Tagesschwankungen typisch ist.
 - Diese Variation der Tagesrenditen formt am Ende die Größe der Drawdowns.
 - Kapital auf verschiedene Ideen und Strategien zu verteilen glättet die Equity-Kurve, so wie viele Abteilungen den Kundenstrom eines Kaufhauses glätten.
+- Die K-Ratio von Lars Kestner (1996), in der ursprünglichen Fassung, die er seither leicht geändert hat, setzt die Steigung der Regression auf die kumulierten logarithmischen Renditen ins Verhältnis zum Standardfehler dieser Steigung.
+- Dieser Standardfehler ist zugleich der t-Wert für die Ablehnung der Hypothese, die wahre Steigung sei kleiner oder gleich null. Die K-Ratio ist damit ein Konfidenzmaß dafür, dass die wahren kumulierten Renditen des Traders positiv sind.
+- Weil sie ein t-Wert ist, lassen sich Ergebnisse auch bei unterschiedlich langen Historien direkt vergleichen, sofern dieselbe Abtastfrequenz vorliegt, zum Beispiel Tagesdaten.
 
 ## Voraussetzungen
 
@@ -83,6 +93,11 @@ aktualisiert: 2026-12-17
 
 - Die gezeigte Kurve enthält keine Transaktionskosten, benutzt den In-Sample-Lookback aus der Halbwertszeit und begrenzt den Portfoliomarktwert nicht.
 - Eine Strategie an ihrer historischen Equity-Kurve zu beurteilen, kann zu unberechtigter Begeisterung oder, seltener, zum Verwerfen einer guten Strategie führen, weil die Equity-Kurven bei gegebenem Profit Factor und gegebener Trefferquote stark streuen.
+- Trader überdeuten diese zufälligen Auf und Abs. Nach Gewinnserien überzeugen sie sich, sie läsen die Märkte gut, und erhöhen das Risiko. Nach Verlustserien sorgen sie sich um Einbrüche und senken das Risiko. Diese Anpassungen kosten am Ende Geld.
+- Jemand wie Maxwell tut gut daran, tägliches, wöchentliches oder monatliches P/L nicht zu überdeuten, sondern die Elemente des Prozesses von der Ideenerzeugung bis zur Ausführung zu prüfen und inkrementell zu verbessern. Solange das Paradigma arbeitet, ist stetiges Verfeinern der konstruktive Weg.
+- Gelegentlich werden aus 20 Trades 40, 60, 80 und 100, und die Evidenz häuft sich, dass das Handelsparadigma nicht mehr tragfähig ist. Überwältigt der Zufall den Edge nicht nur über ein Dutzend Trades, sondern über eine große Zahl, hat sich etwas geändert.
+- Bei niedriger Handelsfrequenz, einigen Trades je Woche oder Monat, kann ein ganzes Jahr schwacher Performance nichts weiter als zufälliges Pech sein. Eine Firma, die dem Manager mit dem guten Jahr mehr Kapital gibt und dem Underperformer nicht, kann die Performance über die Zeit ebenso ausbluten wie die Hot-Hand-Anpassung des einzelnen Traders.
+- Michael Mauboussin zeigt in The Success Equation (2012), dass das Nichterkennen von Glück die objektive Leistungsbewertung erschwert. Eine Überbetonung der jüngsten Performance lässt Trader den jüngsten Gewinn- und Verlustläufen zu viel Bedeutung geben.
 
 ## Beispiele
 
@@ -119,6 +134,13 @@ aktualisiert: 2026-12-17
 - Abbildung 6-3 zeigt die Equity-Kurven des Murmelspiels bei konstant 1,0, 1,5 und 2,0 Prozent des jeweils aktuellen Eigenkapitals je Trade, über die ganze Zeit ruhig und unbeteiligt gesetzt.
 - Über 60 Versuche bei 1,0 Prozent betrug die Rendite 40,1 Prozent und der Peak-to-Trough-Drawdown 12,3 Prozent. Es gab drei wesentliche Verlustserien von 5, 6 und 10 Trades.
 - Abbildung 6-4 zeigt die Equity-Kurve bei konstant 1,0 Prozent gegen den Erwartungswert: Man liegt in 64 Prozent der Fälle richtig, hat eine Gewinnserie von 10 Trades und verliert 37 Prozent des Startkapitals.
+- Dieselben Münzwürfe, ein Dollar Gewinn oder Verlust, 550 Treffer von 1.000: wer jedes Mal 5 Prozent der Bankroll setzt, endet bei 5.207 Dollar, Abbildung 8.1. Wer jedes Mal 5 Dollar setzt, sammelt 620 Dollar, Abbildung 8.2. Der ganze Unterschied der Equity-Kurve ist die Einsatzregel.
+- Abbildung 8.3 zeigt drei weitere Vergleiche desselben Prozesses. Bei derselben Edge von 55 Prozent auf eine ausgeglichene Wette streuen die Endvermögen wild. Proportionales Setzen kann viel größeres Endvermögen erzeugen und erreicht bei unendlich teilbarer Währung nie null, ist aber deutlich volatiler als der feste Einsatz.
+- Abbildung 8.4 zeigt das erwartete Kapital nach 10 Wetten gegen die Einsatzgröße. Gewinne zahlen doppelt so viel wie Verluste, die Trefferquote ist 45 Prozent, der Gipfel liegt bei der Kelly-Quote 0,175.
+- Abbildung 8.5 zeigt einen Gewinnpfad für halbes Kelly, volles Kelly und doppeltes Kelly. Die Schwankungen werden mit dem Vielfachen größer.
+- Chapman (2007) gibt die ganze Verteilung des künftigen Kapitals, Startkapital eins, Gleichung 8.19. Abbildung 8.6, volles Kelly: die Dichte diffundiert vom Start weg, ist stark schief, und ihr Gipfel liegt unter eins. Abbildung 8.7, halbes Kelly: der Gipfel rückt nach rechts, die Schiefe bleibt. Abbildung 8.8, doppeltes Kelly: die Dichte wird mit der Zeit gegen null gezogen.
+- Kelly dominiert andere Strategien auf lange Sicht. Eine einzelne Serie kann vorher schlecht laufen, weil die Wachstumsrate die Volatilität noch nicht überwogen hat.
+- Abbildung 9.2 zeigt den kumulierten Gewinn und Verlust des IBM-Trades, Abbildung 9.1 den täglichen und Abbildung 9.3 die Drawdowns. Der gesamte Gewinn in Tabelle 9.1 ist 7.852 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -150,5 +172,8 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
 
 ## Verwandte Themen

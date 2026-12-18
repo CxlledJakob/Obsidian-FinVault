@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Lower Low
@@ -66,6 +66,16 @@ aktualisiert: 2026-12-17
 - Um 13:53 fällt der Markt auf ein neues Tief im Chart; beobachtet wird, wie viel zusätzlicher Verkauf noch kommt.
 - Trotz schwerem Volumen und der größten Abwärtswelle seit 10105 liegt dieses Tief nur 3/32 darunter.
 - Am 19. Juni unterschreitet Welle drei den Boden von Welle eins, Welle fünf macht dagegen kein neues Tief.
+- Ein zweites Signal, dass im Wohnungsbau ein neuer Abwärtstrend begonnen hatte, war der Fall 2006 unter das Tief vom Oktober 2005.
+- Eine Market Message vom 5. Juni 2006 zeigte den PHLX Housing Index unter diesem Oktobertief und damit ein vollendetes Top.
+- Im Abwärtstrend des Shortening of the Thrust legt das neue Tief eine kürzere Distanz zurück als das vorige Tief und zeigt eine Verschlechterung des Angebots mit möglicher Aufwärtsdrehung.
+- Hat der Preis eine Serie tieferer Hochs und tieferer Tiefs innerhalb der Strukturgrenzen gebildet, wird ein erneuter Test der Unterseite erwartet.
+- Dreht der Preis auf diesem Weg, bevor er den Boden erreicht, liegt ein struktureller Fehlschlag und ein Zeichen von Stärke vor, weil die Käufer den weiteren Fall blockiert haben.
+- Nach den ersten Trendstopp-Events der schwächsten Akkumulationsvariante entstehen immer tiefere Tiefs, weil die Schwäche zu hoch für eine horizontale Struktur ist.
+- Diese neuen Tiefs legen eine abnehmende Distanz zurück und zeigen das Shortening of the Thrust.
+- Die Tiefs der Phasen A, B und C können nur eine sehr geringe Strecke nach unten zurücklegen und damit dieselbe Verkürzung mit bullischer Implikation anzeigen.
+- In der abwärts geneigten Distribution fehlen dieser Momentumverlust und der strukturelle Fehlschlag; die tieferen Tiefs laufen im bärischen Kanal weiter.
+- Findet der Preis in der bärisch geneigten Akkumulation Unterstützung, bevor er den Boden besucht, hat er die Folge tieferer Tiefs abgebrochen.
 
 ## Funktionsweise
 
@@ -120,5 +130,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
 
 ## Verwandte Themen

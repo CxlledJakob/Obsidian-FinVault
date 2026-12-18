@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Dow-Theorie
@@ -101,6 +101,17 @@ aktualisiert: 2026-12-17
 - Fünftes Prinzip: Das Volumen muss den Trend bestätigen. Nach Aufwand gegen Ergebnis begleitet Volumen die Trendbewegung und zeigt Interesse, während niedriges Volumen bei korrektiven Bewegungen mangelnde Beteiligung anzeigt; beides bestätigt die Gesundheit des Trends.
 - Sechstes Prinzip: Ein Trend gilt als bestehend, bis eindeutige Signale eine Umkehr belegen; mit analytischen Werkzeugen ist zu prüfen, ob der aktuelle Trend weiterläuft oder dreht.
 - Diese Prinzipien legten das Fundament für später entwickelte Methoden.
+- Charles Dow schuf die ersten zwei Aktienindizes, den Dow Industrial Average und den Transportation Average. Zuerst umfassten die Transports nur Eisenbahnen, später kamen Fluggesellschaften und Fuhrunternehmen dazu.
+- Dow argumentierte, in einer gesunden Wirtschaft müssten Industrie- und Transportaktien gemeinsam steigen, weil die Industrie die Güter herstellt und die Transports sie zum Markt bringen. Eines funktioniert ohne das andere nicht.
+- Gedacht war die Idee vor allem als Indikator wirtschaftlicher Trends. Später wurde sie ein Indikator für den Aktienmarkt selbst.
+- Im laufenden Bullenmarkt müssen Dow Industrials und Dow Transports gemeinsam steigen. Bleibt einer zu weit zurück oder bildet eine ernste negative Divergenz, kann ein Aktiengipfel bevorstehen. Das erste Gefahrenzeichen ist ein neues Hoch des einen ohne neues Hoch des anderen.
+- Bis Mitte 2007 stiegen beide gemeinsam. Im Juli und August fielen die Transports weiter als die Industrials. Im Oktober machten die Industrials ein neues Hoch, die Transports nicht. Sie handelten fast 10 Prozent unter ihrem Sommerhoch.
+- Diese Divergenz im vierten Quartal 2007 war die Dow-Theorie-Warnung, dass der Aufwärtstrend in Schwierigkeiten war.
+- Dow warnte, eine Wende in einem der beiden Durchschnitte sei ein schlechtes Zeichen für Wirtschaft und Aktienmarkt. Er sah den Aktienmarkt als Frühindikator der Wirtschaft. Historisch gipfelt der Aktienmarkt grob sechs Monate vor der Wirtschaft.
+- Die Dow Transports gipfelten im Juli 2007. Die US-Rezession begann im Dezember, fünf Monate später.
+- Eisenbahnaktien profitieren von der Nachfrage nach Rohstoffen wie Getreide und Kohle und leiden, wenn diese Nachfrage nachlässt.
+- Von 2003 bis 2007 stiegen Industrie- und Transportaktien weitgehend im Gleichschritt. 2007 begannen die Transports stark underzuperformen, weil sich Rohöl verdoppelte. Fluggesellschaften und Fuhrunternehmen verbrauchen enorme Mengen Treibstoff. Auch die Bahnen, die Treibstoffkosten meist weitergeben können, hielten diesem Anstieg nicht stand.
+- Rohöl schwächt sich in einem Marktabschwung gewöhnlich ab. Deshalb drehen die Transports an Marktböden gewöhnlich als Erste nach oben.
 
 ## Funktionsweise
 
@@ -166,5 +177,7 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
 
 ## Verwandte Themen

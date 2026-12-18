@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Stationarität
@@ -374,6 +374,14 @@ aktualisiert: 2026-12-14
 - Gesetze der großen Zahlen für den Binomialprozess und für realistischere Prozesse liefern die Konvergenz des mittleren Logarithmus gegen seinen Erwartungswert; nicht-IID-ergodische Prozesse haben ebenfalls solche Zeitmittel.
 - Das Prognosemodell unterstellt keinen stationären Prozess; Risikoprämie sowie Volatilität und Korrelation durchlaufen Schübe hoher Turbulenz, wie 2008 und in früheren Episoden.
 - Viele Portfoliomodelle halten die Korrelation von Aktien und langlaufenden Staatsanleihen konstant, obwohl sie in scharfen Abschwüngen das Vorzeichen wechselt.
+- Regime heißen hier die Tatsache, dass das, was den Preis in einer Periode treibt, die Märkte zu anderen Zeiten nicht bewegt.
+- Ein Trade wettet nicht nur darauf, dass der Markt steigt oder fällt. Er nimmt zusätzlich an, dass das stabile, stationäre Regime der jüngsten Vergangenheit in die unmittelbare Zukunft fortbesteht.
+- In dem beschriebenen Aktienindex-Regime waren Sentiment und Positionierung statistisch signifikante Treiber. In anderen Perioden waren Momentum und Marktbreite weit wertvoller.
+- Jeder Markt lässt sich als Summe einer Trendkomponente und einer oder mehrerer zyklischer Komponenten modellieren.
+- Eine stabile, stationäre Periode ist eine, die konsistentes Verhalten zeigt.
+- Nach dem Entfernen des Trends einer Marktzeitreihe lassen sich dominante Zyklen in jeder stabilen Rückblickperiode identifizieren.
+- Ist der Volatilitätsprozess unverändert, bringen mehr Daten die Schätzung näher an den wahren Wert. In Finanzmärkten sind zu viele Daten nicht mehr der aktuelle Marktzustand. Zu wenige Daten sind wegen des Stichprobenfehlers verrauscht.
+- 250 Halbstundenperioden umfassen 20 Handelstage. Die Stationarität der Volatilität über diesen kurzen Zeitraum anzunehmen ist weit weniger optimistisch, als die aktuelle Volatilität aus den letzten 250 Handelstagen zu schätzen.
 
 ## Funktionsweise
 
@@ -397,6 +405,8 @@ aktualisiert: 2026-12-14
 - Ein AR(1) yt = β mal yt−1 plus εt wird dynamisch zu yt = βt mal yt−1 plus εt und βt = βt−1 plus ωt; die Varianz von ωt steuert, wie schnell sich der Koeffizient ändern darf.
 - Ist ωt identisch null, fällt das dynamische Modell auf das statische zurück; bei großer Varianz von ωt wird die Historie sofort diskontiert, sodass βt = yt geteilt durch yt−1.
 - Das Dynamic Linear Model enthält ARIMA, EWMA und Regression als Sonderfälle; Monitoring und Intervention lassen sich je Komponente getrennt und kombiniert definieren.
+- Innerhalb eines stationären Regimes lässt sich trennen, wie viel der Preisaktion einem Trend, wie viel zyklischem Verhalten und wie viel unerklärtem Rauschen zuzuschreiben ist.
+- Trader, die handelbare Systeme suchen, überanpassen oft nichtstationäre Märkte, indem sie universelle Muster über sehr verschiedene Märkte hinweg suchen.
 
 ## Voraussetzungen
 
@@ -422,6 +432,8 @@ aktualisiert: 2026-12-14
 - Die Informationsfelder müssen monoton wachsen. Information über die Vergangenheit darf nicht gelöscht werden, und nach Verschiebung auf eine gemeinsame Referenzperiode müssen spätere Anleger einen Informationsvorteil haben. Die Geschichte der skalierten Renditen muss in dem jeweiligen Informationsfeld enthalten sein.
 - Die empirische Verteilung der letzten n Perioden erzeugt nichtstationäre Szenarien der möglichen Ausgänge und kann mit Stein-Schätzern oder einem Inflationsadapter verändert werden.
 - Im Konsummodell mit geschlossener Lösung werden Zinsen und Arbeitseinkommen als deterministisch angenommen. Sind Einkommensströme, Zahlungsverpflichtungen und Zinsen stochastisch, gibt es in der Regel keine geschlossene Lösung.
+- Bevor sich Muster oder Regeln identifizieren lassen, braucht es eine stabile Analyseperiode.
+- Enthält die untersuchte Periode wild verschiedene Bedingungen, zum Beispiel 2008 und 2014 bei Aktien, werden Äpfel mit Birnen verglichen.
 
 ## Anwendung im Trading
 
@@ -594,5 +606,9 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 51–52 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-004-p051-p052|S. 51–52]]
 
 ## Verwandte Themen

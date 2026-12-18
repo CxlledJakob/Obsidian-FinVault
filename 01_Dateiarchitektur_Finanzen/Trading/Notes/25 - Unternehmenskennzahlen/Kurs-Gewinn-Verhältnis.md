@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Kurs-Gewinn-Verhältnis
@@ -458,6 +458,8 @@ aktualisiert: 2026-12-17
 - Sie werden in der Hoffnung gekauft, dass der Markt ihren Wert schließlich erkennt und der Kurs wieder anzieht.
 - Ein Kurs-Gewinn-Verhältnis von 15 bedeutet, dass es 15 Jahre dauert, die Anfangsinvestition zurückzugewinnen, sofern der Gewinn stabil bleibt.
 - Das Verhältnis, Aktienkurs geteilt durch den Gewinn je Aktie, hilft zu erkennen, ob eine Firma unter- oder überbewertet ist.
+- Bei einer inversen Zinskurve werden die Aktien mit den höchsten Kurs-Gewinn-Verhältnissen am verwundbarsten.
+- Diese Titel gelten allgemein als die teuersten des Marktes.
 
 ## Funktionsweise
 
@@ -662,6 +664,8 @@ aktualisiert: 2026-12-17
 - Firestone notierte im November 1925 bei 120 und hatte im Jahr bis Oktober 1925 32,57 Dollar je Aktie verdient, vor Eventualrückstellungen 40,95 Dollar, bei 6 Dollar Dividende. Florence Stove notierte im Januar 1935 bei 35 und hatte 1934 7,93 Dollar verdient, bei 2 Dollar Dividende. In beiden Fällen hatte der Kurs die angezeigte Ertragskraft nicht angemessen gespiegelt.
 - Butte and Superior verdiente 1915 33,47 Dollar und zahlte 18 Dollar, Spanne 80 bis 36. 1916 waren es 30,58 Dollar Gewinn und 34 Dollar Dividende, Spanne 105 bis 42. Boeing hatte im Dezember 1938 bei einem Marktwert von 25.270.000 Dollar im Gesamtjahr 1938 einen Verlust von 555.000 Dollar. Der Markt kapitalisierte noch nicht realisierte Kriegsgewinne, als wären sie dauerhaft. Der Gegensatz der Kurs-Gewinn-Verhältnisse ist sehr scharf.
 - Die Weetabix-Anteile notierten zu einem Kurs-Gewinn-Verhältnis von 7, das Russo zusammen mit einer Free-Cashflow-Rendite von 14 Prozent für einen vernünftigen Preis hielt.
+- Zu Beginn des neuen Jahrtausends lagen diese überbewerteten Titel in der Dotcom-Welt aus Internet und Technologie im Nasdaq.
+- Im Frühjahr 2000 platzte die Blase im Nasdaq und beendete den längsten Bullenmarkt der Geschichte.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -793,5 +797,6 @@ aktualisiert: 2026-12-17
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verschuldungsgrad
@@ -405,6 +405,10 @@ aktualisiert: 2026-12-17
 - Sie zeigt, in welchem Grad die Geschäftstätigkeit mit Schulden finanziert ist und ob das Eigenkapital die gesamten Verbindlichkeiten decken kann.
 - Ein Verhältnis von 2 bedeutet doppelt so viel Schulden wie Eigenkapital der Aktionäre, sodass das Eigenkapital die Schulden nicht decken könnte.
 - Value Investing sucht Firmen mit niedrigem Schuldenstand.
+- Sridharan (2012) zeigt, dass der Markt die Volatilität von Firmen mit hohem Leverage überschätzt.
+- Naiv läge bei hohem Leverage eine Long-Volatilitäts-Position nahe, weil Leverage und Ausfall zusammenhängen; eine hoch gehebelte Firma braucht aber guten Zugang zum Schuldenmarkt, und der Anleihemarkt versteht dieses Risiko besser als der Volatilitätsmarkt.
+- Dieselbe Untersuchung findet eine Überschätzung auch bei großer Firma und hohem Return on Assets und eine Unterschätzung bei hohen Forschungs- und Entwicklungskosten, hoher Cashflow-Volatilität und Earnings Management.
+- Bilanzgrößen, die größere künftige Unsicherheit anzeigen, sollen die Prognose der künftigen realisierten Volatilität stützen; der Befund zum Leverage ist dabei der überraschende Fall.
 
 ## Funktionsweise
 
@@ -747,5 +751,6 @@ aktualisiert: 2026-12-17
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 590–609 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-032-p590-p609|S. 590–609]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 704–723 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-038-p704-p723|S. 704–723]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
 
 ## Verwandte Themen

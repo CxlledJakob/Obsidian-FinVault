@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Limit Order
@@ -53,6 +53,25 @@ aktualisiert: 2026-12-17
 - Liegen mehrere Pivots beisammen, platzieren Trader ihre Orders gewöhnlich im zeitlich am weitesten zurückliegenden Pivot; der ist vorrangig für die Handelszone und die Positionsführung.
 - Fehlausbrüche funktionieren in Liquiditätszonen so gut, weil dort immer eine große Zahl von Limit Orders auf Ausführung wartet.
 - Die übliche Trailing-Stop-Platzierung am nächsten Pivot speist genau die Liquidität, die an diesen Pivotpunkten erwartet wird.
+- Eine Limit-Order ist passiv und wird zu einem bestimmten Preis ausgeführt: Der Einstieg zu diesem Preis ist garantiert, die Ausführung nicht, weil der Preis das Niveau nie besuchen muss.
+- Solange sie nicht ausgeführt ist, kann sie jederzeit entfernt werden.
+- Angebot und Nachfrage sind genau diese noch nicht ausgeführten Limit-Orders in BID und ASK, also die Liquidität.
+- Verkäufer erzeugen Angebot, indem sie Verkaufsorders in der ASK liegen lassen; Käufer erzeugen Nachfrage im BID.
+- Passive Limit-Orders sind zunächst Absicht; ausgeführt können sie eine Bewegung stoppen, den Preis aber nicht selbst bewegen.
+- Eine Buy-Limit-Order liegt unter dem aktuellen Preis und dient dem Kauf-Einstieg oder dem Schließen einer Verkaufsposition per Take-Profit.
+- Eine Stop-Limit-Order verbindet Stop und Limit: Wird das Stop-Niveau erreicht, entsteht eine Order auf einem bestimmten Limit-Niveau, und operativ funktioniert sie genau wie eine Limit-Order.
+- Limit-Orders bleiben in einer der beiden Spalten liegen, bis ein aggressiver Händler kommt und sie matcht; bis dahin können sie jederzeit entfernt werden.
+- Von sich aus und ihrer Natur nach können Limit-Orders den Markt nicht bewegen, aber beim Spoofing beeinflussen sie den Preis indirekt, nicht durch Ausführung, sondern durch ihre Wirkung.
+- Spoofing platziert riesige Kontraktmengen als Limit-Orders in BID und ASK ohne Ausführungsabsicht, um eine unüberwindliche Barriere vorzutäuschen, und löscht sie, kurz bevor der Preis das Niveau erreicht.
+- Sieht man statt der üblichen etwa 50 Kontrakte je Preisniveau plötzlich 500, halten die meisten das für einen zu hohen Preis, um dieses Niveau zu kreuzen, das Interesse gegen diese Orders lässt nach, und der Preis läuft in die Gegenrichtung der großen Order.
+- Eine Iceberg-Order teilt eine große Limit-Order in kleinere Teile, verbirgt die wirkliche Größe und wird von institutionellen Algorithmen passiv eingesetzt, ohne den Preis gegen den einen großen Händler zu drehen.
+- Buy-Market kreuzt Sell-Limit und steht in der ASK; Sell-Market kreuzt Buy-Limit und steht im BID.
+- Eine Buy-Stop-Limit-Order ist eine schwebende Order unter dem Preis, nachdem ein Niveau erreicht wurde, und dient dem Kauf-Einstieg oder dem Schließen eines Verkaufs per Take-Profit.
+- Eine Sell-Limit-Order liegt über dem aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen eines Kaufs per Take-Profit.
+- Limit-If-Touched ist eine bedingte Order, die mit einer schwebenden Limit-Order handelt, sobald ein bestimmtes Niveau erreicht ist, und dient dem Kauf über dem aktuellen Preis und dem Verkauf unter dem aktuellen Preis.
+- Good-Til-Cancelled enthält eine zeitliche Ausführungsfrist, die gewöhnlich die Dauer der Sitzung ist; ist die Order dann nicht ausgeführt, wird sie gestrichen.
+- Good-Til-Date bleibt bis zu einem bestimmten Datum aktiv.
+- All-Or-None ähnelt Fill-Or-Kill, bleibt aber aktiv, wenn der Preis sie erreicht und das ganze Volumen keine Gegenpartei findet, bis entweder die volle Gegenseite da ist oder der Händler sie streicht.
 
 ## Funktionsweise
 
@@ -66,6 +85,16 @@ aktualisiert: 2026-12-17
 - Ein Buy Limit ist eine schwebende Order unter dem aktuellen Preis, zum Kauf-Einstieg und zum Schließen einer Short-Position als Take Profit.
 - Ein Sell Limit ist eine schwebende Order über dem aktuellen Preis, zum Verkaufs-Einstieg und zum Schließen einer Long-Position als Take Profit.
 - Ein Buy Stop Limit ist eine schwebende Order unter dem Preis nach Erreichen eines bestimmten Limits, zum Kauf-Einstieg und zum Take-Profit-Schließen einer Short-Position.
+- Absorption ist eine Blockade durch Limit-Orders. Große Händler, die den Preis nicht weiter in diese Richtung laufen lassen wollen, treten zunächst mit passiven Orders ein, damit die Bewegung stoppt.
+- Passive Orders allein können den Preis nicht bewegen. Dafür ist Aggressivität nötig.
+- Aggressive Käufe kreuzen mit Limit-Verkäufen, und diese Interaktion erscheint in der ASK-Spalte. Begrenzte Verkäufe großer Händler liegen auf hohem Preisniveau, nach dem Grundsatz, tief zu kaufen und hoch zu verkaufen.
+- Alle Verkaufsorders, die das BID angreifen, werden bei der Verkaufs-Übernahme mit Kauf-Limit-Orders gematcht und machen eine Abwärtsbewegung unmöglich.
+- Eine Limit-Order liegt im Orderbuch und wird nur ausgeführt, wenn der Marktpreis das gesetzte Limit erreicht oder überschreitet; damit lässt sich tiefer kaufen oder höher verkaufen, sobald der Preis dort ankommt.
+- Beim Kauf legt die Limit-Order den Höchstbetrag fest, den man zu zahlen bereit ist, beim Verkauf den Mindestbetrag, den man zu akzeptieren bereit ist.
+- Limit-Orders haben keinen Slippage, können aber aus denselben Gründen nur teilweise gefüllt werden: zu wenig Liquidität am Preis, der Spread, eine schnelle Wegbewegung des Preises oder die Verzögerung bis zur Ausführung.
+- Fällt der Preis sehr schnell, werden große Verkaufs-Limits oft nicht vollständig gefüllt, weil der Kurs das Limit überrennt und eine Limit-Order nur zum Limit oder besser verkauft.
+- Post-only-Orders werden ins Buch gestellt, ohne sie zuerst mit einer bestehenden Order zu matchen, und senken die Gebühr, weil der Absender Market Maker ist und nicht Market Taker.
+- Im Convert-Fenster von Binance kann eine Umwandlung als Limit-Order auf einen bestimmten Preis beschränkt werden.
 
 ## Voraussetzungen
 
@@ -88,6 +117,16 @@ aktualisiert: 2026-12-17
 - Steht eine Aktie am Abend bärisch oder am Rand eines scharfen Rückgangs, wird sie bei der Eröffnung zum Markt leerverkauft. In solchen Fällen wird nicht limitiert.
 - Besser heißt beim Kauf einen niedrigeren Preis als den genannten und beim Verkauf einen höheren Preis, wenn er möglich ist.
 - Die Zusatzlots einer Pyramide werden auf Stop gelegt, damit sie ausgeführt werden, sobald der Kurs den vorgesehenen Preis berührt.
+- Die nötige Änderung war bessere Ausführung im neuen Market-Making-Regime: die Orders über die Zeit verteilen und so wenig sichtbar wie möglich lassen.
+- Größere Size in den Ideen mit hoher Überzeugung erhöhte Sichtbarkeit und Verwundbarkeit im Buch. Trefferquote und Gesamtprofitabilität lagen bei den als hochüberzeugt markierten Ideen niedriger als bei den randständigeren Trades.
+- Mit einer Limit-Order auf die erwartete Bewegung einzusteigen setzt in einer völlig unsicheren Umgebung darauf, dass diese Bewegung eintritt.
+- Eine Buy-Limit-Order in einer potenziellen Spring-Lage, die den Spring-Test abwartet, führt zu einem Verlust, wenn der Test ausbleibt und der Preis weiter fällt.
+- Der Verlust selbst gehört zum Geschäft. Der schwächere Punkt ist, dass der Grundansatz nicht der solideste war.
+- Wer beim Erkennen des Spring-Potenzials eine Buy-Limit legt, wettet auf zwei Bewegungen: die bärische zum Test und die bullische bis zur Oberseite der Range. Vorgeschlagen werden darf nur die Entwicklung einer Bewegung.
+- Eine Limit-Order auf einen möglichen Pullback kann ebenso gültig sein wie eine Market-Order nach dem Schluss der Trigger-Kerze oder ein Einstieg nach einer Aggression im Tape, ohne den Kerzenschluss abzuwarten.
+- Das Kauf-Limit für BTC lag bei 25.643, während BTC bei 25.656 handelte. Gewartet wurde, bis der Preis das Limit erreicht.
+- Limit Orders werden gesetzt, und es wird akzeptiert, wenn sie nicht auslösen. Es gibt immer einen weiteren Trade.
+- Der Vergleich von Market Order und Limit Order soll ausrechnen, wie viel durch Market Orders statt Limit Orders verloren oder gewonnen wurde.
 
 ## Risiken und Grenzen
 
@@ -97,6 +136,10 @@ aktualisiert: 2026-12-17
 - Eine Kauf-Limitorder, die unter dem in den Tagesdaten verbuchten Hoch lag, muss historisch nicht gefüllt worden sein. Für eine Verkaufs-Limitorder über dem verbuchten Tief gilt dasselbe.
 - Gründe für eine ausgebliebene Füllung sind eine sehr kleine Ausführung genau am Hoch oder Tief, eine Ausführung an einem Markt, an den die eigene Order nicht geleitet wurde, oder ein falsch gemeldeter Tick, der nicht herausgefiltert wurde.
 - Ein Backtest auf Hoch und Tief ist deshalb weniger verlässlich als einer auf Eröffnung und Schluss. Fehler in Hoch und Tief blähen die Backtest-Renditen fast immer auf.
+- Joe ließ relativ große ruhende Orders im Buch. Sie wurden ausnahmslos getroffen, und der Markt handelte danach schnell gegen ihn. Seine Klage: Wird man nicht gefüllt, verpasst man die Bewegung. Wird man gefüllt, will man die Stücke nicht.
+- Eine ruhende Order von vielen hundert ES-Kontrakten oder mehr war für Market-Making-Algorithmen, die das Buch laufend modellieren, eine leichte Beute.
+- Erreichte die Order oder Position einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, stiegen die Chancen dramatisch, dass der Trade gegen ihn lief. Bei hohem Volumen und hoher Liquidität im Buch waren auch größere Trades eher profitabel.
+- Eine Market Order, um einen noch nicht erreichten Preis zu fangen, ist gewöhnlich Fear of Missing Out. Dem Trade wird nicht hinterhergerannt.
 
 ## Beispiele
 
@@ -124,5 +167,12 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

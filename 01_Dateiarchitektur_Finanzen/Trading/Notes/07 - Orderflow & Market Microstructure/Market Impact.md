@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Market Impact
@@ -169,6 +169,29 @@ aktualisiert: 2026-12-17
 - Verkaufsorders über eine große Zahl von Brokern erzeugen den Anschein schwerer Liquidation und lassen die Aktie sehr schwach aussehen, während er akkumuliert.
 - In einem Asset mit sehr geringem Volumen kann eine große Institution den Preis mit relativer Leichtigkeit bewegen; liquide Assets machen einen solchen Einzeleinfluss unwahrscheinlicher und dienen als Schutz vor Manipulation.
 - Große Market Orders bewegen den Preis durch mehrere Niveaus nach oben oder unten, wenn auf einem einzelnen Niveau nicht genug Volumen liegt, um die nötige Liquidität zu finden; das tritt vor allem in Phasen höherer Volatilität auf und erzeugt Slippage.
+- Ab einer bestimmten Größe verändert der Market Impact den Preis deutlich gegenüber dem Quote, der beim Beginn des Hedges sichtbar war. Der Blick auf den aktuellen Markt genügt nicht. Ähnlich der Heisenbergschen Unschärfe verändert die eigene Order den Markt.
+- Die Tiefe sieht meist etwa V-förmig aus: die kumulierte Größe von Bids und Offers gegen den Abstand vom aktuellen Preis, Tabelle 6.2 und Abbildung 6.9. Merrill Lynch am 24. August 2007, 9:13 CST: 1.000 Stück kaufen erschiene zu einem Schnitt von 75,475, 200 zu 75,44, 500 zu 75,45 und 300 zu 75,54. Oft wird besser gefüllt, weil nur ruhende Limits sichtbar sind, weil kleinere Blöcke neue Verkaufsorders anziehen und weil Dark Liquidity und Icebergs Größe verbergen.
+- Diese Form der Impact-Analyse wurde zuerst bei Merrill Lynch vorgeschlagen (Gatheral 2001).
+- Der Market Impact F(n) ist die Änderung des logarithmischen Mid-Preises durch einen Trade von n Aktien. Δ ln S ist die Summe von Vorzeichen von n_i mal F vom Betrag von n_i. Gleichung 6.16.
+- Trades liegen nicht in festen Abständen. In einer konzeptionellen Handelszeit, die in der Wirklichkeit nie bekannt ist, ist die Zahl der Trades je Intervall Poisson-verteilt mit konstantem λ. Belebte Aktien haben schnelle Handelszeit, ruhige langsame. E[N_Δt] = Var[N_Δt] = λ Δt.
+- Mehrere Forscher finden, dass der Impact mit der Wurzel der Trade-Größe skaliert (Hasbrouck 1991; Madhavan und Smidt 1991; BARRA 1997): F(n) = α mal Wurzel aus n.
+- Damit ist Var[Δ ln S] = α² µ Δt, µ die je Einheit Handelszeit gehandelten Aktien. Hebt man den Zeitwechsel auf, gilt σ²_t = α² µ_t. Der Impact-Parameter ist α = σ_t / Wurzel aus µ_t. Zu schätzen bleibt das Volumen je Zeiteinheit, die Volatilität ist bekannt.
+- Der Zusammenhang von Volumen und Volatilität ist vielfach bestätigt (Clark 1973; Tauchen und Pitts 1983; Karpoff 1987). Offen ist, ob Volumen die Volatilität verursacht oder umgekehrt, und ob Handelszeit in Trade-Zahl oder in Stückvolumen gemessen wird. Hier sind diese Wahlen äquivalent.
+- Stärken: einfach zu verstehen und zu schätzen, mehr Aktivität heißt weniger Impact, keine Daten auf Einzelticket-Ebene nötig. Wie BSM lässt sich das Modell je Markt mit einem Vorfaktor tunen. DAX-Aktien können glatter sein als FTSE-Aktien. Merrill Lynch hatte solche Vorfaktoren, geschätzt durch Befragung der eigenen Händler. Sie werden nicht angegeben, weil sie vermutlich veraltet sind. Der Autor meint, kann aber nicht beweisen, dass sie eher die Haltung einzelner Händler spiegeln als eine fundamentale Eigenschaft des jeweiligen Markts.
+- Short-Gamma-Hedger, die am neuen Hoch den Offer zahlen, schieben das Hoch durch ihren eigenen Impact weiter nach oben. Verkäufer treffen den Bid, etwas tiefer. Der kumulierte Impact des Kreuzens der Spanne gibt langen und kurzen Positionen verschiedene Volatilitäten.
+- Gleichung 6.22 schätzt den Market Impact als Alpha gleich Volatilität geteilt durch die Wurzel aus der je Zeiteinheit gehandelten Aktienzahl. Gebraucht werden eine Volatilitätsschätzung und dieses Volumen.
+- Gleichung 6.21 schreibt die Renditevarianz als Alpha quadrat mal die Aktienzahl je Einheit tatsächlicher Zeit.
+- Das Modell ist einfach zu verstehen und zu schätzen. Es passt zur Intuition, dass mehr Aktivität in einer Aktie den eigenen Impact senkt. Einzeltransaktionen werden nicht gebraucht.
+- Es dient als Rahmen wie Black-Scholes-Merton und die Hedging-Modelle aus Kapitel 1 und wird je Markt mit einem Vorfaktor skaliert. DAX-Aktien können glatter sein als FTSE-Aktien.
+- Große Institute meiden den öffentlichen Markt, weil sie dort schwer eine Gegenpartei finden, möglicherweise einen schlechteren Preis erhalten und Front Running durch Hochfrequenzalgorithmen ausgesetzt sind; der Dark Pool vermeidet diesen negativen Einfluss.
+- Dark-Pool-Transaktionen haben keinen unmittelbaren Einfluss auf die Preisbildung, weil sie nicht durch Angebot und Nachfrage des öffentlichen Marktes bestimmt werden.
+- Studien zufolge reagieren die Akteure der öffentlichen Märkte auf den Bericht ausgeführter Dark-Pool-Orders, sobald er erscheint, und können die Analyse der Interaktion bis zu diesem Zeitpunkt erheblich verändern.
+- Bietet der Eigentümer des Marktes den endgültigen Preis und ist er zugleich die Gegenpartei, ist der Retail-Trader der Gefahr ausgesetzt, dass die Preisbewegungen manipuliert werden.
+- Bei einem Market Maker mit Dealing Desk öffnet die Möglichkeit, die Gegenseite der Kundengeschäfte zu übernehmen, einen Interessenkonflikt: Gewinnt der Kunde, verliert der Broker, und umgekehrt.
+- Die Markttiefe, das Gesamtvolumen der Limit-Orders im Buch, misst, ob der Markt große Market Orders aufnehmen kann, ohne den Tokenpreis wesentlich zu bewegen.
+- Eine Iceberg-Order zerlegt eine sehr große Summe in wiederholte kleinere Limits desselben Werts, damit der Markt nicht beeinflusst wird.
+- TWAP verteilt die Order über die Zeit, damit eine große Summe die Liquidität nicht zerstört und ein schlechter Kauf durch die Mittelung der Einstiege vermieden wird.
+- Eine Wallet-to-Wallet-Transaktion außerhalb des Buchs, etwa der Verkauf eines NFT-Marktplatzes samt Tokens, bewegt den Buchpreis nicht; die öffentliche Ankündigung des Verkaufs würde ihn belasten, die Ankündigung einer Übernahme kann den Impact mindern oder bullisch drehen.
 
 ## Funktionsweise
 
@@ -217,6 +240,9 @@ aktualisiert: 2026-12-17
 - Wird eine einzigartige, hochprofitable Strategie über ein Proprietary-Konto gehandelt, kann die Firma sie erkennen und mit viel eigenem Kapital nachhandeln. Die Strategie erleidet dann mit der Zeit höhere Market-Impact-Kosten.
 - Im Retail-Konto ist das Risiko, dass die Strategie bekannt wird, klein oder null, besonders wenn der Broker keine eigene Proprietary-Einheit hat. Bei der Proprietary-Firma können Manager profitable Strategien leicht nachhandeln.
 - Wer eine solche Strategie gefunden hat, bevorzugt deshalb oft ein Retail-Konto.
+- Merrill Lynch hatte eine Liste solcher Vorfaktoren. Sie wird nicht angegeben, weil sie wahrscheinlich veraltet ist und durch Befragen von Händlern geschätzt wurde. Sie spiegelt vermutlich die Haltung einzelner Händler ebenso wie eine fundamentale Markteigenschaft. An dieser Stelle kann ein aufmerksamer Händler die Gesamtperformance spürbar ändern.
+- Das Modell lässt nicht zu, dass Verkäufe einen anderen Market Impact haben als Käufe.
+- Das Modell berücksichtigt das Inventar des Market Makers nicht. In der Praxis hat dieses Inventar einen großen Einfluss auf den Impact einer bestimmten Order.
 
 ## Beispiele
 
@@ -288,5 +314,9 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Positionskorrelation
@@ -86,6 +86,11 @@ aktualisiert: 2026-12-17
 - Die ideale Korrelation der Anlagen ist null; je näher an 0, desto unabhängiger bewegt sich das Portfolio vom Marktgeschehen.
 - Historisch steigen und fallen die Märkte nicht alle gleichzeitig, sodass ein schlecht laufender Markt neben einem unkorrelierten stehen kann, der sich verbessert.
 - Diese Streuung garantiert keine Verlustvermeidung, kann die Verluste auf Portfolioebene aber erheblich senken.
+- Weil niemand das Gesamtportfolio streng beaufsichtigte, gingen die großen Trader zeitweise überlappende oder identische Positionen ein.
+- Durch diese überlappenden Positionen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Die verdeckte Häufung derselben Risiken endete in einem steilen Verlust und der Entlassung vieler Trader.
+- Die meisten Tokens an zentralen Börsen folgen BTC. Wer identische Muster handelt, die den BTC-Move auf demselben Timeframe und zur selben Zeit spiegeln, setzt das Geld doppelt auf die Strategie.
+- Altcoins korrelieren nicht immer wie erwartet. Fällt BTC, fallen sie oft weiter. Erholt sich BTC, erholen sie sich oft stärker.
 
 ## Funktionsweise
 
@@ -99,15 +104,30 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Emotional ausgeglichene Trader konstruieren relativ ausgeglichene Positionen und Portfolios, indem sie Hedges, unkorrelierte Positionen und Optionen nutzen, um das Risiko zu begrenzen und das Drama hoher Risikobereitschaft und volatiler Märkte zu meiden.
+- Das Portfolio mit unabhängigen Wetten auszubalancieren gilt Allen als Schlüsselbestandteil; dafür kommen Themen in Bullpen und Buch.
+- Das Portfolio- und Risikomanagement, eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes, kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
 
 ## Regeln und Kriterien
 
 - Long Gold und gleichzeitig ein Short in einer anderen Aktie oder einem anderen Sektor nach schlechten Nachrichten zählen als verschiedene Ideen.
 - Ohne vier unkorrelierte Ideen wird nicht die ganze Kaufkraft eingesetzt.
 - Liegen vier unkorrelierte Ideen vor, wird das Kapital gleichmäßig über die Setups verteilt, darunter kurze Scalps und längere Zeitebenen sowie Long und Short.
+- Jede Woche prüfen Allen und Misha das Portfolio und besonders die Korrelationen unter den Positionen.
+- Auch wenn Trades im Buch bleiben, wird das Buch fortlaufend angepasst, um verschobene Korrelationen und Faktorexposures auszugleichen.
 
 ## Risiken und Grenzen
 
+- Als die Märkte korrelierter wurden und alles Risk-off oder Risk-on schien, verdiente Nolan entweder an allen seinen Trades oder verlor an allen. Die Streuung über mehrere Märkte, die ihm lange genutzt hatte, half nicht mehr, und die risikoadjustierten Renditen erodierten.
+- Steigende Korrelationen in Risk-off-Phasen können die Diversifikation im Buch stark senken.
+- Die meisten Trades in Eileens Firma waren hoch mit dem Gesamtaktienmarkt korreliert, besonders mit den Small-Cap- und NASDAQ-Indizes, die in soliden Aufwärtstrends lagen.
+- Korrelationen innerhalb von Handelsfirmen und zwischen ihnen sind nach Steenbargers Erfahrung erschreckend hoch, wenn alle aus derselben Echtzeit-Informationsbasis schöpfen.
+- Fehlende Aufsicht über das Gesamtportfolio erlaubte, dass große Trader zeitweise überlappende oder identische Positionen eingingen.
+- Jeder einzelne hatte Grenzen der Positionsgröße, damit Verluste nicht außer Kontrolle geraten.
+- In den Phasen überlappender Positionen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Das endete in einem steilen Verlust und der Entlassung vieler Trader.
+- Ohne strenge Aufsicht über das Risiko und ohne Best Practices wurde die Verwundbarkeit zu spät erkannt.
+- Token, die BTC spiegeln, auf demselben Muster zu handeln, multipliziert das Investment und das Risiko.
 
 ## Beispiele
 
@@ -124,6 +144,9 @@ aktualisiert: 2026-12-17
 - Ein Händler mit vielen Titeln und Optionen für Hedging und Richtung war oberflächlich breit aufgestellt, aber alle Positionen hingen vom Aufwärtstrend ab; in der Range und im Bärenmarkt endeten die Gewinne.
 - Hochfrequente Daytrader senken die Gleichläufigkeit durch eine relativ ausgeglichene Mischung aus Long- und Short-Positionen, durch verschiedene Zeitrahmen oder durch verschiedene Aktien.
 - Im Paarbeispiel stehen der Russell 2000 und der Dow Jones Industrial in gleichen Dollarbeträgen gegeneinander, ausgelöst durch relative Stärke des NYSE TICK gegenüber dem Dow TICK, sodass die beiden Seiten nicht dieselbe Wette auf die Richtung des S&P 500 sind.
+- Der ETH-Trade war ein Hedge gegen den Trend, weil bereits eine Long-Position in BTC lief.
+- DATA/BUSD und GRT/BUSD spiegelten einander. Zwei solche Trades sind keine zwei unabhängigen Ergebnisse, sondern eine Verdopplung auf demselben Ereignis, und hätten beide Verluste sein können.
+- In der Zwischenbilanz der ersten Trades waren es zwei riskante Gewinne und ein Teilgewinn. Der verpasste zweite Trade zählt neutral. Vier Gewinne waren es nicht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -152,5 +175,13 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 818–837 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-044-p818-p837|S. 818–837]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen

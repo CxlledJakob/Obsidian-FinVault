@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Hoffnung
@@ -100,6 +100,18 @@ aktualisiert: 2026-12-17
 - Die Hoffnung, ein Trade werde ein Gewinner, kann sehr schädlich sein; tritt das nicht ein, kann der negative emotionale Schlag zu allerlei Fehlern führen.
 - Im Markt ist Hoffnung etwas für die Verzweifelten; niemanden kümmert, was die eigenen Erwartungen sind.
 - Gehandelt wird nach dem, was man sieht, nicht nach dem, was man hofft: eine Strategie entwickeln und sie buchstabengetreu befolgen.
+- Die Heaths: Wer frühe Erfolge konstruiert, konstruiert Hoffnung.
+- Nur das Sehen, dass Erfolg aus erster Hand möglich ist, liefert den emotionalen Treibstoff für Wandel; das Beklagen der Probleme im Modus Analysieren-Denken-Ändern baut weder Hoffnung noch Optimismus auf.
+- Howard und Kollegen: Vor der Rehabilitation steht die Remoralisierung, eine emotionale Verschiebung zu Hoffnung und Optimismus.
+- Kleine Siege sind Schüsse von Hoffnung und Optimismus; sobald sie Handlung auslösen, kann Handlung zur Gewohnheit werden, und das erhält den Wandel.
+- Ein gemeinsamer Faktor der großen Therapieformen ist, dem hoffnungslos Fühlenden durch eine neue Übersetzung der Probleme die Idee zu geben, dass Lösungen möglich sind, und damit Optimismus und Kontrolle zu stärken.
+- Junge Menschen gehen oft mit Träumen und Ansprüchen an den Beruf und sind in ihre Arbeit verliebt. Mit der Zeit verblasst das und wird durch Meetings, Projektfristen und Büropolitik ersetzt. Im Alter werden Menschen weniger enthusiastisch und weniger kühn in den Zielen, weniger verliebt in ihr Leben, ohne notwendig deprimiert oder unglücklich zu sein.
+- Dankbarkeit ist eng mit Optimismus verbunden, und Optimismus ist eine Schlüsselkomponente emotionalen Wohlbefindens. Dankbarkeit lenkt den Blick natürlich auf den halbvollen Teil des Bechers, nicht auf den halbleeren.
+- Dankbarkeit macht besser darin, positive Information abzurufen. Depression führt typischerweise dazu, negative Aspekte des Lebens zu fokussieren und negative Information selektiv abzurufen.
+- Manche Muster erzählen eine Geschichte der Hoffnung, andere eine von Euphorie, von Angst, von Verrat oder von Panik.
+- Es geht nicht um die einzelne Kerze, deren High mit dem Close identisch ist, sondern um den Optimismus, den sie hervorruft.
+- Wenn drei solche Kerzen nacheinander das tun, entsteht das Muster Three White Soldiers, und die Emotion hinter dem Chart wechselt von Depression zu Hoffnung oder bis zum Glauben an gute Zeiten voraus.
+- Optimismus und der Glaube an bessere Zeiten können in schwierigen Phasen in Angst, Verleugnung und Panik umschlagen.
 
 ## Funktionsweise
 
@@ -123,6 +135,7 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Verdoppeln Trader bei Performanceproblemen die Marktfokussierung, entsteht eine Abwärtsspirale der Energie und ein Verlust an Optimismus, und Rückschläge werden eher zu ausgewachsenen Slumps.
 
 ## Beispiele
 
@@ -130,6 +143,11 @@ aktualisiert: 2026-12-17
 - Internet Capital Group wurde Ende 1999 mit 46 Milliarden Dollar bewertet, als lieferten 47 Setzlinge bei etwa 350 Millionen Dollar Einsatz im Schnitt mehr als das Hundertfache; die meisten Anleger erzielen eine Hundertfach-Rendite nicht einmal im Leben, und die Aktie stand wenige Jahre später bei 25 Cent.
 - Wright Aeronautical stand 1928 bei 280 Dollar, und der Kurs war großteils die Kapitalisierung völlig vermuteter Aussichten; der innere Wert lag weit unter der Notierung.
 - Ein demoralisierter Trader kauft für 3.000 Dollar ein als unfehlbar beworbenes, backgetestetes System und danach ein weiteres Handbuch, das Gewinnen durch Betrachten von Mond, Sternen oder Uranus verspricht.
+- Maxwell änderte sich, weil die Auswertung ihm zeigte, dass er auch in der Durststrecke zeitweise sehr gut handelte; dieses Erkennen trieb ihn, mehr von dem zu tun, was schon funktionierte.
+- Endloses problemfokussiertes Reden über einen Drawdown hat wenig Inspirationswert; die Ausnahmen vom Drawdown zu zeigen, lässt erkennen, dass die Lage vielleicht nicht hoffnungslos ist.
+- Seligmans hilflose Ratten sprangen wieder, nachdem sie körperlich auf die schockfreie Seite gesetzt worden waren und in der eigenen Erfahrung sahen, dass ihr Handeln einen Unterschied macht.
+- Wird Negativität zur Gewohnheit, wird ein Gefühl des Scheiterns verinnerlicht, und man bleibt wie diese Ratten in der Kontemplation eingefroren.
+- In Emmons’ Experiment über zehn Wochen stieg das Glück der Gruppe, die Segnungen zählte, um 25 Prozent über die Gruppe, die Lasten schilderte. Negative Emotion unterschied sich zwischen den Gruppen nicht signifikant.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -160,5 +178,9 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen

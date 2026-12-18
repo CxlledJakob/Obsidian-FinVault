@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Fixed Fractional
@@ -23,6 +23,7 @@ aktualisiert: 2026-12-17
 - Eine Constant-Proportions-Strategie ist ein Vektor λ mit strikt positiven Komponenten, die sich zu eins summieren. In jeder Periode wird der konstante Anteil λk des aktuellen Vermögens in das k-te Asset investiert.
 - Fixed Fraction heißt, in jedem Versuch den festen Bruch f des dann aktuellen Kapitals zu setzen: B_i = f X_{i−1} mit 0 ≤ f ≤ 1.
 - Im Exponentialmodell bleibt der riskierte Betrag proportional zur Equity, im Anstieg wie im Fall.
+- Fixed Fractional Position Sizing, hier auch Fixed-Risk-Position-Sizing genannt, rechnet nur den Verlust, der entstünde, wenn der Trade am Stop-Loss schließt, und eignet sich damit für Futures; es misst das Risiko des einzelnen Trades und ist auch außerhalb von Krypto nutzbar.
 
 ## Kernaussagen
 
@@ -168,6 +169,20 @@ aktualisiert: 2026-12-17
 - Das Konto soll trotzdem aktiv geführt und geschlossen werden, bevor diese Lage eintritt.
 - Das Exponentialmodell gehört zu den am weitesten verbreiteten, wegen seiner Einfachheit und weil es das Risiko relativ optimal zuteilt.
 - Bei niedrigem Kapital ist die Wirkung der Serien auf die Ertragskurve geringer; mit wachsendem Kapital beeinflussen die Trades die Equity Curve stärker.
+- Vlad, ein diskretionärer Trader von Devisen, Gold und DAX, setzt das maximale Verlustlimit auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat.
+- Diese Grenzen haben nach seiner Erklärung einen großen Teil des Stresses genommen, weil kein einzelner Trade und keine Serie von Trades ihn zu Fall bringen können.
+- Wer für Hedgefonds mit gehebeltem Kapital handelt, setzt fast sicher andere Prozentsätze. Ein Monatsverlust von 10 Prozent wäre an den meisten Orten, an denen Steenbarger gearbeitet hat, völlig unakzeptabel.
+- Drei Monate am unteren Verlustlimit würden verlangen, auf dem verbleibenden Kapital über 40 Prozent zu machen, nur um breakeven zu sein. Das will Steenbarger persönlich nicht.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen auf zwei aufeinanderfolgende Verlusttrades 25 Prozent, auf drei 12,5 Prozent, auf vier 6,25 Prozent und auf fünf etwas über 3 Prozent.
+- Setzt man 50 Trades im Jahr, trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
+- Erlaubt man sich, je Trade 10 Prozent des Anfangskapitals zu verlieren, kommt man wahrscheinlich an den Punkt, das verbleibende Geld verdoppeln zu müssen, nur um breakeven zu sein.
+- Erlaubt man sich, je Trade nicht mehr als 1 Prozent des Kapitals zu verlieren, beeinträchtigt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich nicht.
+- Im Münzbeispiel mit 550 Treffern von 1.000 endet der feste Bruch von 5 Prozent der Bankroll je Wette bei 5.207 Dollar, der feste Satz von 5 Dollar bei 620 Dollar.
+- Proportionales Setzen kann ein weit größeres Endvermögen erzeugen. Bei unendlich teilbarer Währung fällt das Vermögen nie auf null. Die Ergebnisse sind deutlich volatiler als beim festen Einsatz.
+- Nach einem Gewinn ist das Kapital das Startkapital mal (1 plus f mal w), nach einem Verlust mal (1 minus f mal l), Gleichungen 8.1 und 8.2. Über n Gewinne und m Verluste ist der Gewinnfaktor (1 plus f w) hoch n mal (1 minus f l) hoch m.
+- Im stetigen Fall wird je Periode der Bruch f des dann aktuellen Vermögens gesetzt: das neue Kapital ist das alte plus f mal altes Kapital mal dem Erlös g(x), Gleichung 8.7. Nach n Trades ist es das Startkapital mal dem Produkt von (1 plus f mal g), Gleichung 8.8. Die Trades werden dabei als unabhängig und identisch verteilt vorausgesetzt.
+- Bei einem festen Vermögensbruch lässt ein Verlust, auf den ein Gewinn folgt, das Kapital hinter dem Ausgang zurück.
+- Abbildung 8.3: dieselbe Edge von 55 Prozent, drei weitere Versuche, die Endvermögen streuen wild, und die Wahl des Bruchs macht einen großen Unterschied.
 
 ## Funktionsweise
 
@@ -229,6 +244,12 @@ aktualisiert: 2026-12-17
 - Wer fremdes Geld handelt, sollte je Position weniger als 1 Prozent riskieren. Mit eigenem Geld ist alles unter 3 Prozent wahrscheinlich in Ordnung. Wer über 3 Prozent riskiert, ist ein Gunslinger und muss das gesuchte Verhältnis von Risiko zu Gewinn verstehen.
 - Stops, die kleiner sind als die Tagesspanne, brauchen Richtwerte von etwa der Hälfte der genannten Prozentsätze oder weniger. Liegen Zuverlässigkeit über 50 Prozent und das Verhältnis von Gewinn zu Risiko bei 3 oder besser, kann ein höherer Prozentsatz ziemlich sicher riskiert werden.
 - Mit einer Million Dollar und 1 Prozent Risiko entsprechen die Einsatzgrößen dem Handel eines Kontos von 100.000 Dollar mit 10 Prozent Risiko. Der Text folgert, dass man dieses System wohl nicht handeln sollte, ohne mindestens 100.000 Dollar zu haben.
+- Bei 10.000 Dollar und den genannten klassischen 2 Prozent stehen im ersten Trade 200 Dollar im Risiko; begonnen werden soll konservativ bei 1 Prozent und erst bei Vertrauen in die eigenen Trades erhöht werden.
+- Zusätzlich wird das Risiko je Monat auf etwa 6 Prozent des Portfolios begrenzt, im Beispiel höchstens drei gleichzeitige Trades zu je 200 Dollar Risiko.
+- Die Max Heat dieser Methode ist ein Prozentsatz des aktuellen Saldos, nicht der Ersteinlage; die verbleibende Heat ist diese Max Heat abzüglich des Risikos aller offenen Trades, das feste Risiko ist ein Prozentsatz des aktuellen Saldos, und die Zahl der noch möglichen Positionen ist die verbleibende Heat geteilt durch das feste Risiko.
+- Bei 10.000 Dollar, 6 Prozent Max Heat gleich 600 Dollar und 1,5 Prozent festem Risiko gleich 150 Dollar sind höchstens vier Positionen offen.
+- Die Profit-Risk-Methode ist eine genannte Alternative: sie startet wie Fixed Fractional und riskiert mehr, sobald mehr gewonnen wurde.
+- Der Autor nutzt diese Methode, weil sie statistisch zu seiner Performance passt; ihr Problem ist, dass dabei viel Geld zugleich in Trades und auf zentralen Börsen liegen kann.
 
 ## Risiken und Grenzen
 
@@ -246,6 +267,7 @@ aktualisiert: 2026-12-17
 - Auf einem Konto von 30.000 Dollar, das vielleicht drei Maiskontrakte, einen S&P und einen Bond handeln könnte, können das Prozent-Risiko-Modell und das Prozent-Volatilitätsmodell S&P und Bond ablehnen.
 - Das Modell eine Einheit je festem Geldbetrag lehnt S&P und Bond auf diesem Konto nicht ab.
 - Das am Stop riskierte Geld ist nicht das tatsächliche Risiko. Gallacher hält die Exposure für ungleich: 3 Prozent Risiko können je nach Lage des Stops eine oder 30 Einheiten sein.
+- Den Einsatz nach jedem Verlust zu verdoppeln, bis ein Gewinn kommt, beendet viele Läufe mit einer Einheit Gewinn und verliert irgendwann die ganze Bankroll. Die Erwartung bleibt, es entsteht eine große Schiefe: Häufigkeit der Gewinne gegen Größe der Verluste. Der Einsatz in Prozent der Bankroll wächst im Verlust und ist damit riskanter als Kelly.
 
 ## Beispiele
 
@@ -265,6 +287,10 @@ aktualisiert: 2026-12-17
 - Tabelle 12-5 setzt 10.000 Dollar Risiko so um: ATT bei 61,625 Dollar, Stop 2 Punkte, 5.000 Aktien, Positionswert 308.125 Dollar.
 - Lucent steht in Tabelle 12-5 bei 106,250 Dollar, Stop 3 Punkte, 3.300 Aktien, Positionswert 350.625 Dollar.
 - Merck steht in Tabelle 12-5 mit einem Stop von 2,5 Punkten, 4.000 Aktien und einem Positionswert von 499.500 Dollar.
+- Long auf CAS bei 10 Dollar mit Stop bei 9 Dollar, also 1 Dollar Verlust je Token: bei 50.000 Dollar Portfolio und 1,5 Prozent festem Risiko, 750 Dollar, dürfen 750 CAS gekauft werden, der Maximalverlust ist 750 Dollar oder 1,5 Prozent.
+- Short auf DAB bei 230 Dollar mit Stop bei 240 Dollar, 10 Dollar Risiko je Token und 150 Dollar festem Risiko: 15 Tokens, Einsatz 3.450 Dollar, Steuern ignoriert. Danach Saldo 6.550 Dollar, Max Heat 393 Dollar, verbleibende Heat 243 Dollar, festes Risiko 98,25 Dollar, noch zwei Positionen.
+- Long auf CAF bei 15 Dollar mit Stop bei 13 Dollar, 2 Dollar Risiko je Stück und festem Risiko 98,25 Dollar: 49,13 Stück für 736,95 Dollar. Danach Saldo 5.813,05 Dollar, Max Heat 348,78 Dollar, verbleibende Heat 100,53 Dollar nach Abzug von 150 und 98,25 Dollar, festes Risiko 87,20 Dollar, noch eine Position.
+- Schließt die erste Position mit 600,95 Dollar Gewinn und fließen 4.050,95 Dollar zurück, steht der Saldo bei 9.864 Dollar, die Max Heat bei 591,84 Dollar, die verbleibende Heat bei 493,59 Dollar nach Abzug der noch offenen 98,25 Dollar, das feste Risiko bei 147,96 Dollar und es bleiben drei Positionen; gerundet wird auf zwei Dezimalstellen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -321,5 +347,8 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

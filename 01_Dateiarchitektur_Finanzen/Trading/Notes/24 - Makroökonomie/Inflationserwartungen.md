@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Inflationserwartungen
@@ -48,6 +48,10 @@ aktualisiert: 2026-12-13
 - Falsch geschätzte künftige Inflation verändert die Erwartungen im Zeitablauf und lässt die aus Gleichung (3.22) abgeleiteten Prognosen scheitern.
 - Ständige Ausweitungen der Geldmenge können Inflationserwartungen anheizen und die Zinssätze nach oben treiben, obwohl die reichlichere Geldmenge die Wertpapierkurse zunächst nach oben und die Sätze nach unten drückt.
 - Das Verhältnis inflationsgeschützter Anleihen (TIP) zu Staatsanleihen (TLT) prognostiziert Trends der Rohstoffpreise besser als die Preise inflationsgeschützter Anleihen allein oder die Preise von Treasury-Anleihen.
+- Langfristige Zinsen werden stärker von Inflations- oder Deflationserwartungen beeinflusst, Kurzfristzinsen steuert die Federal Reserve.
+- Ein Ziel des Quantitative Easing war, die Inflation nicht unter das Ziel fallen zu lassen und die Deflation fernzuhalten. Das Risiko war, dass dieser Kampf zu weit geht und am Ende höhere Inflation erzeugt.
+- TIPS passen die Kapitalzahlungen an die Inflation an und geben den Haltern damit zusätzlichen Schutz.
+- Die starke Entwicklung von TIPS und Gold nach der Ankündigung vom Januar 2012 legte nahe, dass ein Teil der Anleger sich gegen die Möglichkeit absicherte, die ungewöhnlich lockere Haltung der Fed und anderer Zentralbanken führe am Ende zu höherer Inflation.
 
 ## Funktionsweise
 
@@ -67,6 +71,8 @@ aktualisiert: 2026-12-13
 ## Beispiele
 
 - Für eine US-Firma im Jahr 2011 nennt der Text als Obergrenze der stabilen Rate 2,0 Prozent in nominalen US-Dollar und 1 Prozent in realer Rechnung.
+- Unmittelbar nach der Ankündigung der Fed im Januar 2012 gehörten Treasury Inflation Protected Securities zu den stärksten Anleihegewinnern. TIPS iShares stiegen auf den höchsten Stand seit einem Jahrzehnt, Gold hatte den stärksten Januar seit 32 Jahren.
+- TIPS iShares und Gold liefen von Anfang 2010 bis Anfang 2012 eng zusammen. In der ersten Hälfte 2012 divergierten sie: fallende Renditen hielten die TIPS steigend, der steigende Dollar drückte Gold um 15 Prozent. Nach QE3 im September 2012 stiegen beide wieder gemeinsam, TIPS als Schutz gegen höhere Inflation.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -85,5 +91,6 @@ aktualisiert: 2026-12-13
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 96–115 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-006-p096-p115|S. 96–115]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 115–134 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-007-p115-p134|S. 115–134]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 197–216 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-012-p197-p216|S. 197–216]]
 
 ## Verwandte Themen

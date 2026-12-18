@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Primärtrend
@@ -115,6 +115,9 @@ aktualisiert: 2026-12-17
 - Die Haupttrends haben drei Phasen: Akkumulation, Public Participation und Distribution.
 - Das folgt dem Gesetz von Ursache und Wirkung: für eine Wirkung, den Trend, muss zuerst eine Ursache, die Range, vorgelegen haben.
 - Neben dem primären Trend nennt Dow den sekundären und den minor Trend; kleinere Wellen sind Teil größerer.
+- Ein säkularer Bärenmarkt ist ein großer langfristiger Trend, der ein Jahrzehnt oder länger dauern kann.
+- Der Einbruch des Nasdaq im Frühjahr 2000 eröffnete ein schlechtes Jahrzehnt für Aktien; der Index verlor 78 Prozent seines Wertes. Der Ausbruch über das Hoch von 2007 im ersten Quartal 2012 auf ein Zwölfjahreshoch legt nahe, dass dieser säkulare Bärenmarkt beendet ist.
+- Das Nasdaq/Treasury-Verhältnis gipfelte 2000 und läuft seither zwischen dem Tief von 2002 und dem Hoch von 2007. Ein Anstieg über das Hoch von 2007 wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist und ein neues Jahrzehnt für Aktien begonnen haben kann.
 
 ## Funktionsweise
 
@@ -187,5 +190,6 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
 
 ## Verwandte Themen

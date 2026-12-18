@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Notional Exposure
@@ -61,6 +61,9 @@ aktualisiert: 2026-12-17
 - Ein Kontrakt ist eine Einheit eines Rohstoffs oder Futures. Ein Maiskontrakt umfasst 5.000 Bushel.
 - Eine Tagesbewegung von 4 Cent im Mais entspricht bei 5.000 Bushel einer Preisvariation von 200 Dollar.
 - Ein Goldkontrakt umfasst 100 Unzen, und ein Punkt ist 100 Dollar wert. Bei einer Tagesrange von 3 Dollar hat ein Kontrakt 300 Dollar Tagesvolatilität.
+- Im Krypto-Futures-Handel ist die gesteuerte Positionsgröße der gehebelte Nominalwert: an Binance können 100 Dollar bei bis zu 125x eine Position um 11.660 Dollar kontrollieren, etwas weniger wegen der Gebühren.
+- 300 Dollar bei 10x und 3.000 Dollar bei 1x sind im Ergebnis dieselbe Position; der Hebel ändert hier den Kapitaleinsatz, nicht den Nominalwert.
+- Für eine Position von 1.000 Dollar bei 10x beträgt der eigene Einsatz 100 Dollar und der geliehene Teil 900 Dollar; bei 5x sind mindestens 200 Dollar eigener Einsatz nötig.
 
 ## Funktionsweise
 
@@ -122,5 +125,6 @@ aktualisiert: 2026-12-17
 - Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

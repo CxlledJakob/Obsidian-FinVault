@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Konzentrationsrisiko
@@ -129,6 +129,15 @@ aktualisiert: 2026-12-17
 - Ein Grund für eine Positionsgrößenstrategie ist gleiche Gelegenheit und gleiches Exposure über alle Elemente des Portfolios. Sonst ist unklar, warum Elemente gehandelt werden, die wahrscheinlich wenig Gewinn bringen.
 - Das Modell ein Kontrakt je festem Dollarbetrag gibt diese gleiche Gelegenheit und dieses gleiche Exposure nach der Meinung des Autors nicht. Gleicher Wert, gleiches Risiko und gleiche Volatilität können die Elemente ausgleichen.
 - Für den Rest des Kapitels wird angenommen, dass alle Trades eines Portfolios beim Einstieg dieselbe Erfolgschance haben. Kann man erkennen, dass manche profitabler werden, will man auf diesen mehr Einheiten, vielleicht diskretionär.
+- In einer Proprietary-Firma fehlte die Aufsicht über das Gesamtportfolio der Trader, sodass die großen Trader zeitweise überlappende oder identische Positionen eingingen.
+- In diesen Phasen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Es war nur eine Frage der Zeit, bis daraus ein steiler Verlust und die Entlassung vieler Trader wurden.
+- Ohne jemanden, der das Risiko streng beaufsichtigte und Best Practices anwandte, erkannte die Firma ihre Verwundbarkeit zu spät.
+- Die großen Trader hatten zwar Positionsgrößenlimits, damit einzelne Verluste nicht aus dem Ruder liefen. Diese Limits erfassten die gleichzeitige Häufung derselben Risiken nicht.
+- Zu dünne Streuung über zu viele Anlagen erhöht das Risiko bei kleinerem Ertrag; der Mittelweg zwischen Konzentration und Zersplitterung ist der Punkt, den es zu treffen gilt.
+- Liegt der Großteil des Portfolios in Trades oder auf einer einzigen zentralen Börse, trifft ein Hack, eine Insolvenz oder fehlende Ausstiegsliquidität diesen einen Bestand.
+- Fixed Fractional kann dazu führen, dass viel Geld zugleich in Trades und auf zentralen Börsen liegt; das muss bei der Größe mitgerechnet werden.
+- Die Heat des Gesamtportfolios zwischen 15 und 30 Prozent begrenzt, wie viel bei einem Crash ohne Liquidität für den Stop-Loss verloren gehen darf.
 
 ## Funktionsweise
 
@@ -163,6 +172,13 @@ aktualisiert: 2026-12-17
 - Für mittlere und große Schwünge darf das Kapital so geteilt werden, dass in jedem Wert ungefähr gleich viele Dollar stecken, sofern es die bessere Klasse bleibt und kein übermäßig großer Anteil in billigen Aktien liegt.
 - Das andere Extrem, zu viele Positionen zugleich, verzieht das Urteil durch Sorge oder fehlende Zeit.
 - Der Rest des Kapitals wird nicht in die ersten ein oder zwei Werte nachgelegt. Er bleibt in Reserve, bis der Zeitpunkt für die weiteren Auswahlen da ist. Missfällt der fünfte, bleibt dieser Teil des Betriebskapitals unangetastet.
+- Bei einer Proprietary-Firma beherrschten wenige große Trader die P/L.
+- Jeder hatte Grenzen der Positionsgröße, damit Verluste nicht außer Kontrolle geraten, aber das Gesamtportfolio der Trader wurde kaum beaufsichtigt.
+- Zeitweise gingen die großen Trader überlappende oder identische Positionen ein.
+- In diesen Phasen trug die Firma weit mehr Risiko, als die Manager erkannten.
+- Es kam zu einem steilen Verlust und der Entlassung vieler Trader.
+- Ohne jemanden, der das Risiko streng beaufsichtigt und Best Practices anwendet, wurde die Verwundbarkeit zu spät erkannt.
+- Fehlen Risikomanagement-Software oder Sachkenntnis, bleibt das Risiko bei informellen Größenrichtlinien und Verlustgrenzen.
 
 ## Beispiele
 
@@ -219,6 +235,9 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 590–609 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-032-p590-p609|S. 590–609]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen
 

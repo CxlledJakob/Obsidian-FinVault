@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Durchschnittsgewinn
@@ -41,6 +41,11 @@ aktualisiert: 2026-12-17
 - In Formel 6-1 ist AW der durchschnittliche Gewinn.
 - Im Beispielsystem über zwei Jahre beträgt der durchschnittliche Gewinn 1.353,68 Dollar.
 - Der Vergleich der durchschnittlichen Größe der Gewinntrades mit der der Verlusttrades bleibt grob, sobald ein einzelner sehr großer Gewinn neben vielen kleinen Verlusten steht.
+- Ryan Worch erhebt am Monatsende in der Post-Analyse aller Trades unter anderem Average Win versus Loss.
+- Daneben stehen der Prozentsatz der Gewinner gegen die Verlierer, der prozentuale Equity-Einsatz, der prozentuale Equity-Gewinn oder -Verlust und der prozentuale Gewinn oder Verlust je Trade.
+- Er fragt, welche Merkmale die Gewinner hatten, zeichnet das auf und leitet daraus ab, was in der jeweiligen Umgebung belohnt wird, etwa Breakouts, Mean Reversion oder Pullback-Trades.
+- Je Underlying wird die Größe der durchschnittlichen Gewinntage festgehalten, zusammen mit dem durchschnittlichen täglichen Gewinn und Verlust, brutto und netto nach Gebühren, Kommissionen und Courtage.
+- Erfolgreiche Trades ähneln einander. Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben.
 
 ## Funktionsweise
 
@@ -67,6 +72,8 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Ein niedriger Erwartungswert von 15 Cent je riskiertem Dollar oder weniger, gemessen an echten Handelsergebnissen, kann daher kommen, dass Gewinne in Panik zu früh mitgenommen werden.
+- Ein Short-Straddle gewinnt an mehr Tagen, als er verliert, seine Verluste sind aber tendenziell größer als seine Gewinne. Viele dieser Kennzahlen hängen zusammen.
+- Zu wissen, dass 55 Prozent der Tage Gewinner sind, macht die Verbesserung nicht so einfach, wie diese Quote auf 65 Prozent zu heben.
 
 ## Beispiele
 
@@ -77,6 +84,11 @@ aktualisiert: 2026-12-17
 - Freds Optionssystem vom 1. Mai bis 31. August hat neun Gewinne mit zusammen 10.129,04 Dollar; der Durchschnitt dieser Gewinne ist 1.125,45 Dollar.
 - Ethels Aktientrades über ein Jahr haben zehn Gewinne mit zusammen 19.396 Dollar; der Durchschnitt dieser Gewinne ist 1.939,60 Dollar.
 - Ethels einzelner Gewinn von 7.358 Dollar war größer als ihr gesamter Jahresnettogewinn von 7.175 Dollar. Der gesamte Überschuss des Beispielsystems von etwa 10.000 Dollar geht auf den einen Trade mit 14.256 Dollar Gewinn zurück.
+- Am P/L Forecaster von Henry Carstens auf Vertical Solutions verglich Steenbarger drei Kurven über 100 Trades, alle mit 50 Prozent Gewinnquote: ohne Edge, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist; mit negativem Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt; mit positivem Edge, wenn der durchschnittliche Gewinn 110 Prozent des durchschnittlichen Verlusts beträgt.
+- Über die 100 Trades wurde der Edge oder sein Fehlen sichtbar. Unterwegs lagen überraschend Auf- und Abwärtsläufe, die rein zufällig waren.
+- Viele Läufe des Forecasters zeigen, wie viele Wege bei konstantem Edge zu einem relativ konstanten Endpunkt führen und dabei äußerst verschiedene Pfade haben.
+- Im IBM-Beispiel der Tabelle 9.1 beträgt der gesamte Gewinn 7.852 Dollar, der durchschnittliche Tagesgewinn oder -verlust 356,90 Dollar, der größte Tagesgewinn 1.063 Dollar und der durchschnittliche Gewinn 620 Dollar.
+- Im Beispiel mit 75 Prozent Trefferquote beträgt der Gewinn je Gewinntrade 1 Dollar, bei 10 Dollar Verlust je Verlusttrade, und über 1.000 Trades entsteht ein Verlust von 1.750 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -95,5 +107,9 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 76–92 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-008-p076-p092|S. 76–92]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen

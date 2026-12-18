@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aufwärtstrendlinie
@@ -59,6 +59,19 @@ aktualisiert: 2026-12-17
 - In schnellen Lagen ohne klar etablierten Trend wird im Aufwärtstrend zuerst die Supply Line gezeichnet und daraus die Demand Line erzeugt.
 - Am Start eines bullischen Vorstoßes mit zwei größeren Aufwärtsimpulsen ohne nennenswerte bärische Korrektur wird der erwartete Korrekturpunkt geschätzt, indem zuerst die Supply Line gelegt und nach unten zur Aufwärtstrendlinie gezogen wird.
 - Diese umgekehrte Nutzung gilt nur für Trends, die gerade entstanden sind und deren Dynamik noch nicht definiert ist.
+- Aufwärtstrendlinien werden nach oben und nach rechts unter frühere Reaktionstiefs gezogen. Je länger eine solche Linie in Kraft ist, desto wichtiger wird sie.
+- Eine steigende Unterstützungslinie unter den Reaktionstiefs definierte den 20-jährigen säkularen Bullenmarkt der Aktien. Der S&P 500 fiel 2002 unter diese Linie und beendete damit den säkularen Aufwärtstrend.
+- Der Dollar brach im Dezember 2002 eine steigende Sieben-Jahres-Trendlinie, die von 1995 bis Ende 2001 unter den Reaktionstiefs gelegen hatte.
+- Das Dow-Gold-Verhältnis brach innerhalb von zwei Jahren nach dem Gipfel 2000 eine steigende Trendlinie, die zwei Jahrzehnte gehalten hatte. Für diese langfristige Linie wurde eine logarithmische Preisskala benutzt.
+- Eine Trendlinie wird unter Reaktionstiefs gezogen. Ihr Bruch nach unten führt gewöhnlich zu tieferen Preisen.
+- Der S&P 500 fiel im Januar 2008 unter das Tief vom November 2007 und verletzte die Aufwärtstrendlinie unter den Tiefs von August und November.
+- Auf dem Monatschart brach der S&P 500 Ende 2007 die Aufwärtstrendlinie des Bullenmarkts von 2003 bis 2007. Dass die Wende auf dem Niveau des Gipfels von 2000 stattfand, machte sie glaubwürdiger.
+- Die Abwärtswende des Anleihe-Aktien-Verhältnisses 2003 wurde durch den Bruch der steigenden Trendlinie unter den Tiefs von 2000 und 2002 bestätigt.
+- Eine steigende Trendlinie wird unter frühere Reaktionstiefs gezogen. Je länger sie gilt und je öfter sie berührt wurde, desto wichtiger wird sie, und desto wichtiger wird ihr Bruch.
+- Die steigende Linie unter den Tiefs des PHLX Housing Index von 2003, 2004 und 2005 wurde dreimal berührt, zuletzt im Oktober 2005, und brach im zweiten Quartal 2006.
+- Dieser Bruch machte klar, dass im Wohnungsbau eine große Trendwende nach unten stattgefunden hatte. Ein zweites Signal war der Fall unter das Tief vom Oktober 2005.
+- Auf die aufsteigende Trendlinie, die zu Jahresbeginn begann, wurde ein paralleler Kanal gelegt.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise diese Trendlinie.
 
 ## Funktionsweise
 
@@ -94,6 +107,16 @@ aktualisiert: 2026-12-17
 - Trendlinien werden fortlaufend neu justiert auf die Linie, die die Preisaktion am besten trifft und am häufigsten berührt wurde.
 - Je öfter der Linie gefolgt wurde, desto stärker die Deutung bei der nächsten Berührung.
 - Die Verankerung muss nicht punktgenau sein; einige Punkte höher oder tiefer ändern die Grundlesart nicht.
+- Der Markt kümmert sich nicht darum, wie viele Linien auf dem Chart liegen und welche Dicke oder Farbe sie haben.
+- Ohne eine statistische Studie, die es belegt, werden Linien nicht isoliert gehandelt, und es wird nicht allein gekauft oder verkauft, weil der Preis eine Linie berührt hat.
+- Eine Aufwärtstrendlinie oder ein Aufwärtskanal belegt einen käuferkontrollierten Markt: Käufe werden begünstigt, Verkäufe erst nach dem Bruch dieser bullischen Dynamik.
+- Die sinnvollsten Handelsorte liegen an den Extremen des Kanals.
+- Eine Trendwende vorwegzunehmen wird nicht empfohlen; wenigstens ist der Bruch der Trendlinie abzuwarten, die die letzte Preisdynamik bestimmt. Das kann ein Fußabdruck nachlassenden Momentums sein, ohne weiteres bleibt der Trade zu riskant.
+- Am Boden des Kanals oder der Trendlinie zu stehen, ist allein kein ausreichender Kaufgrund, außer in der genannten Ausnahme einer statistisch belegten Linie.
+- Die Kraft der Linien endet bei einem Fingerabdruck der Marktstimmung und einer Richtungsvoreingenommenheit; ein interessantes Kaufgebiet heißt nicht, dass gekauft werden muss.
+- Zusammen mit der Wyckoff-Methode wird an dieser Lage auf ein Akkumulationsmuster gewartet, statt direkt zu kaufen.
+- Der Ablauf ist: Preisdynamik erkennen, ein Extrem abwarten, um die Richtung zu setzen, dann nach einer Akkumulations- oder Distributionsstruktur suchen.
+- Die Vorhersagekraft der Linien für sich überzeugt wenig; zusammen mit anderen Werkzeugen werden sie operativ brauchbar.
 
 ## Risiken und Grenzen
 
@@ -143,5 +166,10 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 19–33 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-003-p019-p033|S. 19–33]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen

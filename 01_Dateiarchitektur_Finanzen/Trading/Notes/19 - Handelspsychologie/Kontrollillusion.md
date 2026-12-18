@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Kontrollillusion
@@ -98,6 +98,18 @@ aktualisiert: 2026-12-17
 - Menschen wollen den Markt kontrollieren und konzentrieren sich auf den Einstieg, wo sie den Markt zu vielem zwingen können, bevor sie eintreten.
 - Tops und Bottoms zu suchen kommt aus dem Wunsch, recht zu haben und den Markt zu kontrollieren, und aus der Projektion der eigenen Ideen auf den Markt. Das gelingt selten. Wer es versucht, erlebt viele Misserfolge.
 - Die Datenmanipulation selbst erzeugt oft das erhöhte Vertrauen, nicht ein besserer Inhalt der Daten.
+- Kontrolle ist eines der schädlichsten Wörter im Trading, weil sich absolut nichts kontrollieren lässt.
+- Der Fokus liegt darauf, nur die klarsten Setups mit dem bestmöglichen Chance-Risiko-Verhältnis zu handeln.
+- Nur ein Asset zu handeln, führt dazu, jede einzelne Preisbewegung kontrollieren zu wollen, und das kann für das Konto desaströs sein.
+- Wer nur ein Asset handelt, handelt oft auf kleinen Zeitebenen; diese Kombination führt in den Ruin.
+- Wer jede Bewegung mit Labels kontrollieren will, sitzt auf einem Chart von 1 oder 2 Minuten voller Labels und sieht praktisch nicht, was der Preis tut.
+- Der Energieaufwand ist brutal, und die Konzentration, um ein optimales Urteilsniveau zu halten, ist extrem hoch. Sehr wenige halten diese Art Handel aus; die große Mehrheit endet in schwerem Distress.
+- Der Timeframe wird angehoben und mehr Assets werden abgedeckt. In einem Markt zu spezialisieren ist sinnvoll, weil jeder eigene Zeiten und eine eigene Volatilität hat, aber nicht ausschließlich in einem. Verfolgt wird eine Liste von wenigen, auch drei oder vier.
+- Ist der Kontext unklar, gibt es zwei Wege: die Zeitebene erhöhen oder das Asset wechseln.
+- Je kleiner die Zeitebene, desto mehr Rauschen. Was auf Intraday-Charts chaotisch aussieht, kann auf höheren Zeitebenen Sinn ergeben.
+- Gehandelt wird auf der Zeitebene, auf der die Preisaktion am klarsten ist. Ist der Kontext in H1 klar und M15 unwohl, wird auf H1 zurückgegangen und die tiefere Analyse verworfen.
+- Ist auf keiner Zeitebene eine solide Lage zu erkennen, wird das nächste Asset genommen. Bei Aktien, Indizes, Währungen, Rohstoffen oder Kryptowährungen ist die Zahl groß genug, dass eine unklare Analyse nicht erzwungen werden muss.
+- Ein großer Teil der Bewegungen ist zufällig und hat keine direktionale Absicht; in solchen Ranges fehlt jeder klare Fußabdruck, und es lässt sich nicht urteilsfähig sagen, wer die Kontrolle hat.
 
 ## Funktionsweise
 
@@ -119,9 +131,14 @@ aktualisiert: 2026-12-17
 
 - Viele glauben, das Risiko komme davon, keine Aktien zu besitzen, und Aktien würden wie in der Vergangenheit die besten langfristigen Renditen liefern. Glauben das genug Anleger, können sie die Kurse auf Niveaus bieten, auf denen diese überlegene Rendite nicht mehr besteht.
 - Ein Versprechen ist nur so gut wie die Einheit, die es gibt. Das gilt für Zusicherungen, die Kapitalschutz vortäuschen.
+- Gerade wenn man sich beim Trading am besten fühlt, fällt man Überkonfidenz, Bestätigungsfehlern und Kontrollillusionen zum Opfer.
+- Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen. Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Stimmungszustände beeinflussen die Anfälligkeit stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Steenbarger nennt die Kontrollillusion unter den anspruchsvolleren Verzerrungen: den Glauben, Ergebnisse beeinflussen zu können, die nicht in der eigenen Kontrolle liegen. Wohlbefinden allein schützt davor nicht.
 
 ## Beispiele
 
+- Im Beispiel wird einer kleinen eigenen Änderung an einem Indikator zugeschrieben, dass die Strategie funktioniert, und nicht der kleinen Stichprobe, in der überangepasst wurde.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -147,5 +164,8 @@ aktualisiert: 2026-12-17
 - The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-001-p001-p020|S. 1–20]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen

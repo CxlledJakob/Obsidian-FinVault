@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Parameterstabilität
@@ -88,6 +88,11 @@ aktualisiert: 2026-12-14
 - Die Kopplungskorrektur ist gegen andere Gewichte als ein Drittel und zwei Drittel ziemlich robust; jedes Rennen genau zu gewichten, verlangte Handicapping, das das System nicht verwendet.
 - Die Ableitungen des optimalen Einsatzes nach Q sind im Intervall 0,809 bis 0,859 vom Niveau von Q unabhängig.
 - An schnellen Bahnen ist der Sieg-Markt effizienter als an langsamen, schlammigen, schweren, nassen oder rutschigen Bahnen, und das Weglassen der letzteren hebt die Nettorendite.
+- Werden die GARCH-Parameter per Maximum Likelihood geschätzt und das Modell später neu geschätzt, zeigen die Parameterwerte wenig Persistenz.
+- Diese geringe Persistenz spricht dagegen, dass das Modell die Wirklichkeit besonders gut beschreibt.
+- Die Log-Likelihood eines GARCH(1,1) ist sehr flach: über einen weiten Parameterbereich ändert sich die Likelihood nur sehr wenig, und die Anpassung wird schwierig.
+- Variance Targeting setzt ω gleich der unbedingten Stichprobenvarianz mal (1 − α − β) und variiert nur α und β.
+- Schlechte Startwerte der Parameter sind ein eigener Grund, warum die Anpassung misslingen kann.
 
 ## Funktionsweise
 
@@ -108,6 +113,8 @@ aktualisiert: 2026-12-14
 - Das Handelskapital über verschiedene Parameterwerte und Bedingungssets zu teilen mittelt über die Parameter und hält die echte Performance näher am Backtestergebnis.
 - Oft ist eine Entscheidung aus einem Mittel über verschiedene Parametersätze besser als die Wahl des einen Satzes mit der besten Backtest-Performance.
 - Eine Optimierung auf dem Trainingsset senkt oft die Performance auf dem Testset. Gewählt wird dann ein Satz mit guter, nicht unbedingt bester Performance auf beiden Mengen.
+- Bei weniger als etwa 1.000 Datenpunkten werden die Parameter oft so gewählt, dass sie richtig aussehen; dasselbe gilt für die willkürliche Wahl von λ im EWMA und für die willkürliche Fensterlänge der Schluss-zu-Schluss-Volatilität.
+- Die retrospektive Kurvenanpassung ist ein Einwand gegen die übliche Implementierung von GARCH, nicht notwendig gegen das Modell selbst.
 
 ## Risiken und Grenzen
 
@@ -123,6 +130,7 @@ aktualisiert: 2026-12-14
 
 - Im März 2000 wurde ein seit 1996 angedeuteter Trend zu niedrigerer Frequenz als Signal gewertet: 1996 lag er in der lokalen Variation, 1997 war die Bewegung gering, 1998 machten internationale Kreditausfälle und LTCM die Beobachtung unzuverlässig, im vierten Jahr überwog das Signal das erwartete Rauschen.
 - Die Strukturparameter des gehandelten Modells wurden damit zum ersten Mal in fünf Jahren neu gesetzt, mit erwarteten zwei bis drei zusätzlichen Renditepunkten über die folgenden Jahre; die Simulation 2000 bis 2002 übertraf das, weil höherfrequente Strategien gegenüber niederfrequenten nachließen.
+- Für die MSFT-Tagesrenditen vom 21. Mai 2003 bis zum 21. Mai 2007 ergab die Schätzung ω = 0,00000505, α = 0,053 und β = 0,884.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -147,5 +155,6 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-007-p115-p134|S. 115–134]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-015-p267-p286|S. 267–286]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Varianz
@@ -620,6 +620,61 @@ aktualisiert: 2026-12-14
 - Die erwartete Anzahl der Versuche ist n(A, f) = E∞/s² = (ln A) / g(f).
 - A = C/X₀ ist in dieser Zeitformel das normalisierte Ziel.
 - Für m > 0 gilt E∞ = (ln A) · s² / g(f).
+- Im Mittel ist (S_{t+1} minus S_t) zum Quadrat ungefähr σ² S². Der sofortige Gewinn der delta-gehedgten Position ist proportional zu ein halb S² Gamma mal (σ² minus σ² implizit).
+- Dieses Ergebnis gilt, solange die Varianz der Renditen endlich ist, auch ohne Normalverteilung. Höhere Preisglieder in der Taylor-Entwicklung würden den Optionspreis zusätzlich von höheren Preisdifferenzen abhängig machen.
+- Mit δ gleich σ² minus σ² implizit ist in erster Ordnung die Ableitung des Callpreises nach der Varianz gleich Vega geteilt durch 2σ. Der Gewinn ist δ mal Vega mal 1/(2σ), und bei ähnlich großen Volatilitäten ungefähr Vega mal (σ minus σ implizit).
+- Die Varianz der logarithmischen Renditen ist s² gleich 1 durch N mal der Summe von (xi minus x) zum Quadrat. Annualisiert wird diese rohe Varianz mit der Zahl der Handelsperioden im Jahr multipliziert, bei US-Tagesdaten mit 252.
+- Der Mittelwert der Renditen wird meist auf null gesetzt, sodass s² gleich 1 durch N mal der Summe der quadrierten Renditen ist. Die Mittelwertschätzung ist besonders in kleinen Stichproben eine Rauschquelle, und Drift und Varianz sind schwer zu trennen.
+- Die Populationsvarianz ist N durch (N minus 1) mal die Stichprobenvarianz mit Nenner N (Kenney und Keeping 1951). Mit Nenner N minus 1 ist die Stichprobenvarianz bereits ein unverzerrter Schätzer der Populationsvarianz. Die Excel-Funktion, die der Text VaR nennt, verwendet N minus 1.
+- Eine unverzerrte Varianz wird durch die Wurzel nicht zu einer unverzerrten Volatilität. Nach der Jensen-Ungleichung liegt der Mittelwert der Wurzel unter der Wurzel des Mittelwerts.
+- Unter der Normalannahme von BSM beschreibt die Varianz die Form der Renditeverteilung vollständig. Das ist falsch. Die Varianz, und damit die Volatilität, bleibt trotzdem der dominante Parameter für die Breite dieser Verteilung.
+- Das Verhältnis der Parkinson-Varianz zur wahren Varianz in der Simulation von Garman und Klass (1980) beträgt 0,55 bei Stichprobengröße 5, 0,65 bei 10, 0,74 bei 20, 0,82 bei 50, 0,86 bei 100 und 0,92 bei 200. Für Garman-Klass lauten die Verhältnisse 0,38, 0,51, 0,64, 0,73, 0,80 und 0,85.
+- Die Varianzprämie in der Näherung von Bakshi und Madan ist (σ²_rn − σ²) / σ² ≈ −γ σ × Schiefe + (γ² / 2) σ² × (Kurtosis − 3), mit der Nutzenfunktion U(W) proportional zu exp(−γ W).
+- Beim Vergleich der Hedge-Strategien ist der Ertrag der Replikationsfehler, also die gesamte Wirkung aller Transaktionskosten, und das Risiko die Varianz dieses Replikationsfehlers. Das ist der vertraute Mean-Variance-Rahmen. Andere Risikomaße sind zulässig, ihre Stärken und Schwächen stehen in Kapitel 9.
+- Bei gegebenen Transaktionskosten hat ein Portfolio, das mit Whalley und Wilmott gehedgt wird, mehr Varianz als eines, das nach dem vollen Hodges-Neuberger-Modell gehedgt wird. Eine Näherung bleibt hinter dem vollen Modell zurück. Das ist keine eigentliche Kritik.
+- Für die exponentielle Nutzenfunktion und normalverteiltes künftiges Vermögen ist das Sicherheitsäquivalent µ minus σ² geteilt durch 2γ. Die Varianz des Vermögens senkt den sicheren Betrag, den ein risikoaverser Händler akzeptiert.
+- In der Handelszeit ist die Zahl der Trades Poisson-verteilt, und Erwartungswert und Varianz dieser Zahl sind gleich: beide λ Δt.
+- Mit Market Impact proportional zur Wurzel der Stückzahl folgt Var[Δ ln S] = α² µ Δt. Je Einheit Handelszeit ist die Varianz der Renditen damit konstant. In Kalenderzeit gilt σ²_t = α² µ_t.
+- Die Effizienzgrenze jeder Hedge-Regel entsteht, indem der freie Parameter, etwa das Zeitintervall von 1,25 bis 50 Handelstagen, variiert und Risiko gegen Ertrag aufgetragen wird. Gesucht wird die Strategie mit dem höchsten Ertrag bei gegebenem Varianzniveau.
+- Gleichung 6.20 setzt die Varianz der Änderung von ln S gleich Alpha quadrat mal λ mal Δt mal dem Erwartungswert der Handelszahl, und das gleich Alpha quadrat mal μ mal Δt.
+- Je Einheit Handelszeit ist diese Varianz konstruktionsbedingt konstant, weil der Zeitwechsel μ konstant machen soll.
+- Nach Aufheben der Zeitverschiebung und Kürzen von Δt, mit Verweis auf Gleichung 4.18, ist die Varianz zum Zeitpunkt t gleich Alpha quadrat mal der Aktienzahl je Einheit tatsächlicher Zeit, Gleichung 6.21.
+- Gleichung 6.27: die Varianz der Aktie ist ungefähr Beta quadrat mal der Varianz des Index. Exakt gilt das, wenn Beta die Steigung der Regression logarithmischer Renditen ist. Die Herleitung startet bei der Varianzdefinition aus Gleichung 2.1b.
+- Ein Teil der Varianz des Gewinns lässt sich durch häufigeres Hedgen beseitigen, solange der Basiswert einer Diffusion folgt.
+- Positionen aus dem Geld haben weit mehr Varianz als am Geld liegende Optionen.
+- Die Varianz ist kleiner, wenn die Hedge-Volatilität eher zu hoch als zu niedrig gewählt wird.
+- Beim täglichen Hedge ist die Standardabweichung 2.615,2, beim wöchentlichen 5.714,6. Das passt dazu, dass die Streuung ungefähr mit eins durch die Wurzel der Hedgezahl fällt und die Varianz damit ungefähr mit eins durch die Hedgezahl.
+- Die Verteilung ist nur grob normal: die Kurtosis ist 4,05 bei täglichem und 3,66 bei wöchentlichem Hedge.
+- Die Entwicklung von Gleichung 8.12 bei kleiner Edge setzt null ungefähr gleich dem erwarteten Erlös minus f mal der Varianz des Erlöses g(x). Der zweite Term ist die Varianz der Auszahlung. Daraus folgt der Einsatz gleich erwartete Überschussrendite durch diese Varianz.
+- Die Wachstumsrate ist proportional zu r quadrat durch die Varianz. Wegen der Symmetrie um die volle Kelly-Quote liefert eine überschätzte Varianz dasselbe Wachstum wie eine im selben Maß unterschätzte Edge. Die Varianz zu überschätzen ist der bessere Fehler.
+- Gleichung 8.25 gibt die Varianz der Posterior-Gewinnwahrscheinlichkeit. Die Varianz der Kelly-Quote ist nach der Delta-Methode das Vierfache davon, Gleichung 8.32.
+- Der proportionale Einsatz von 5 Prozent zeigt mehr Varianz und endet reicher, 5.207 gegen 620 Dollar beim festen Einsatz.
+- Bei sehr vielen Trades in kurzer Zeit kann die Varianz eher von der Wachstumsrate überwogen werden, deshalb ist Kelly dort eher vertretbar.
+- Nach Chapman diffundiert die Verteilung des Kapitals mit der Zeit vom Startwert weg. Die Streuung des Vermögens nimmt zu, Abbildung 8.6.
+- Die Wahl der Positionsgröße wirkt erheblich auf die Profitabilität, die Varianz und die Drawdowns, auch wenn sie aus einem Verlusttrade keinen Gewinntrade macht.
+- Bei mehr Varianz oder Unsicherheit wird kleiner gehandelt.
+- Die Positionsregel für den Ornstein-Uhlenbeck-Prozess nimmt normale Innovationen an. Dickere Ränder, im Beispiel eine logistische Verteilung mit Exzess-Kurtosis 9, verschlechtern die Ergebnisse deutlich.
+- Für die genaueren Gründe der Varianzprämie sind drei Fälle zu trennen: die Varianzprämie am Geld, die Varianzprämie aus dem Geld liegender Puts und die Varianzprämie aus dem Geld liegender Calls.
+- Die Varianzprämie am Geld ist eine Entschädigung für systematisches Risiko.
+- Carr und Wu (2009) zeigten, dass Aktien mit höheren Varianz-Betas höhere Varianzprämien hatten.
+- Der Effekt ließ sich nicht über das Beta zur Bewegung des Basiswerts erklären, Varianz scheint daher ein eigener Risikofaktor zu sein, wobei es sich tatsächlich um eine Korrelationsprämie handeln kann.
+- Bei der Varianzprämie aus dem Geld liegender Puts begünstigt die für den Abwärtsschutz verlangte Versicherungsprämie die Volatilitätsverkäufer.
+- Das Peso-Problem ist die Idee, dass die Renditen künftig schlecht ausfallen, weil seltene, schlimme Ereignisse in der Stichprobe nicht vorkamen.
+- Die diskrete Varianz des VIX ist nach Gleichung 12.3 (2/T) mal der Summe (ΔX_i durch X_i²) mal exp(rT) mal V(X_i), minus (1/T) mal (F durch X_0 minus 1) zum Quadrat, mit F gleich X_0 plus exp(rT) mal (C_0 minus P_0) und ΔX_i gleich (X_{i+1} plus X_{i−1}) durch 2.
+- Barnea und Hogan (2012) messen die Varianzprämie des VIX mit synthetischen Varianzswaps von Oktober 2006 bis November 2010 im Mittel bei 3,26 Prozent.
+- Ein Kauf von One-by-Two-Put-Spreads auf den VIX ist short Varianz und direktional short, außer bei einem Abwärts-Spike des VIX, der zu jeder Zeit unwahrscheinlich ist und besonders dann, wenn die Futures niedrig und in Contango sind.
+- Mit Varianzterm lautet die Wertentwicklung L = L_0 (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) (Gleichung 13.6).
+- Direktes Anwenden von Itôs Lemma zeigt, dass diese Fondsentwicklung die von Gleichung 13.1 verlangte Handelsstrategie nachbildet.
+- Ohne Varianzterm ergibt Itôs Lemma auf L = L_0 (S/S_0)^λ die Dynamik dL = L [λ dS/S + 1/2 λ(λ−1) σ² dt] und damit nicht die gewünschte Lösung.
+- Die Fondsentwicklung hat zwei getrennte Teile: die naive gehebelte Rendite und den Drag durch die realisierte Varianz.
+- Der Mythos ist eine Übervereinfachung, weil die naive gehebelte Rendite den Drag der realisierten Varianz dominieren und eine Überperformance des gehebelten ETF bewirken kann.
+- Das aus gehebeltem ETF und Referenzfonds gebildete Portfolio ist short realisierte Varianz.
+- Das Kontokapital erfüllt E = (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) − λ S/S_0 − (1 − λ) (Gleichung 13.8).
+- Für λ = 2 gilt E = (S/S_0)^2 exp(−σ² t) − 2 S/S_0 + 1 (Gleichung 13.9).
+- Gleichung 13.9 ist eine parabolische Funktion des skalierten Werts des Referenzfonds.
+- Die Breakeven-Niveaus sind S/S_0 = exp(σ² t) (1 ± √(1 − exp(−σ² t))) (Gleichung 13.10).
+- Das Portfolio verhält sich wie ein Long-Straddle: große Bewegungen bringen Geld, zugleich entsteht Zeitverfall.
+- Um Geld zu verdienen, braucht man stetige, anhaltende Bewegungen.
 
 ## Funktionsweise
 
@@ -696,6 +751,17 @@ aktualisiert: 2026-12-14
 - Zustandsvariable, Assets und Liabilities folgen geometrischen Brownschen Bewegungen; μ_Y und σ_Y sind konstante Drift und Volatilität der Zustandsvariable, Drift und Volatilität von Assets und Liabilities dürfen von der Zeit und von der Zustandsvariable abhängen.
 - Die Varianz der Assets ist σ_A² gleich w′ V w, mit V der Kovarianzmatrix der riskanten Assets.
 - Das Maximum des Zustandshidge verlangt, dass V positiv definit ist.
+- Das EWMA schreibt die Varianz als σ²_t = λ σ²_{t−1} + (1 − λ) r², Gleichung 4.1; λ liegt zwischen null und eins, und verwendet werden gewöhnlich Werte von 0,9 bis 0,99.
+- Das GARCH(1,1) lautet σ²_t = γ V + α r²_{t−1} + β σ²_{t−1} mit γ + α + β = 1; in der Form mit ω ist die langfristige Varianz V = ω / (1 − α − β).
+- Die prognostizierte Varianz in τ Schritten ist E[σ²_{t+τ}] = V + (α + β)^τ (σ²_t − V), unter der Annahme E[r²_t] = σ²_t.
+- Die EWMA-Prognosevarianz ist für alle künftigen Tage dieselbe.
+- Variance Targeting setzt ω auf die unbedingte Stichprobenvarianz mal (1 − α − β).
+- IGARCH verlangt, dass α und β sich zu eins summieren; AGARCH modelliert die Volatilität direkt statt der Varianz (Taylor 1986; Schwert 1989); CGARCH setzt die Varianz als Summe mehrerer Komponenten an.
+- Varianzswaps gehen auf eine Idee von Carr und Madan (1998) zurück: der gesamte Strike-Querschnitt einer Fälligkeit, nicht nur die am Geld liegenden Optionen, erzeugt ein Portfolio, dessen Varianzexposure vom Basispreis unabhängig ist.
+- Britten-Jones und Neuberger (2000) formalisieren das; Jiang und Tian (2005) erweitern es auf Dividenden und einen risikofreien Zins ungleich null.
+- Die risikoneutrale Varianz zwischen T1 und T2 ist Gleichung 12.1, (2/T) mal dem Integral von 0 bis unendlich der Differenz C(T2, X exp(r T2)) minus C(T1, X exp(r T1)), geteilt durch X².
+- Ab der Gegenwart und nur mit aus dem Geld liegenden Optionen ist die erwartete Varianz nach Gleichung 12.2 (2/T) mal exp(rT) mal dem Integral der Puts von 0 bis zum Forward plus dem Integral der Calls vom Forward bis unendlich, jeweils durch X² geteilt.
+- Gleichungen 12.1 und 12.2 liefern die modellfreie implizite Varianz; erst die Quadratwurzel zur Volatilität erzeugt nach der Jensenschen Ungleichung einen Aufwärts-Bias.
 
 ## Voraussetzungen
 
@@ -823,11 +889,14 @@ aktualisiert: 2026-12-14
 - Alle Fremdwährungen außer CAD, also GBP, JPY, EUR und CHF, haben eine Volatilität von etwa 12 Prozent im Jahr; CAD hat 4,73 Prozent, GBP 11,13, JPY 12,54, EUR 10,08 und CHF 11,57 Prozent, EUR vor Januar 1999 als ECU.
 - Die Aktienvolatilitäten in US-Dollar betragen 14,74 Prozent für die USA, 17,96 für Großbritannien, 25,99 für Japan, 15,80 für die EMU-Länder, 18,07 für Kanada und 18,17 für die Schweiz; die mittleren Renditen sind 13,47, 9,97, 3,42, 10,48, 5,52 und 11,56 Prozent im Jahr.
 - Capital-Growth-Wetten erzeugen höhere Wachstumsraten und zugleich eine höhere Variabilität des Vermögens, weshalb die gewöhnliche Sharpe Ratio bei diesen Anlegern in die Irre führen kann.
+- Die MSFT-Schätzung vom 21. Mai 2003 bis zum 21. Mai 2007 ergab ω = 0,00000505, α = 0,053 und β = 0,884.
+- Hodges und Tompkins (2002) korrigieren die Varianz überlappender Renditefenster mit m = 1 / (1 − h/n + (h² − 1)/(3n²)); für 60-Tage-Fenster aus 1.006 Beobachtungen ist m = 1,06, auf die Volatilität angewendet etwa 1,03.
 
 ## Unterschiedliche Quellenpositionen
 
 - Hakansson argumentiert, das Mean-Variance-Modell, als Sonderfall der Zwei-Parameter-Modelle von Markowitz, Tobin, Sharpe und Lintner, sei durch das Kapitalwachstumsmodell in mehreren gewichtigen Hinsichten stark beschädigt. Bei zeitlich unabhängigen Renditen können mean-variance-effiziente Portfolios nach unendlicher Wiederanlage vollständig ruinieren.
 - Roll prüft das Growth-Optimum-Modell empirisch an Aktienrenditen, weil die Zwei-Parameter-Modelle in vielen empirischen Zusammenhängen erfolgreich waren. Das Growth-Optimum-Modell erhält gemischte Stützung und schneidet gegen das Mean-Variance-Modell gut ab, die Tests sind aber durch die enge operative Ähnlichkeit beider Modelle getrübt.
+- Der Text nennt die untersuchte Stichprobe unrepräsentativ und die Ergebnisse bloßes Glück und wertet diese Lesart nicht als echte Erklärung, sondern nur als Rechtfertigung der Options-Käufer für ihre Strategie.
 
 ## Eigene Erkenntnisse
 
@@ -977,6 +1046,18 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 818–837 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-044-p818-p837|S. 818–837]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 856–875 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-046-p856-p875|S. 856–875]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 233 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-025-p233-p233|S. 233]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 245 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-030-p245-p245|S. 245]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 246 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-031-p246-p246|S. 246]]
 
 ## Verwandte Themen
 

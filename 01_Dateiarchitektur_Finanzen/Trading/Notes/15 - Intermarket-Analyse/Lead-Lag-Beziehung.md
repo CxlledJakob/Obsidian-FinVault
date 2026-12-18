@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Lead-Lag-Beziehung
@@ -94,6 +94,109 @@ aktualisiert: 2026-12-17
 - Am 25. September 2012 mussten Hunderte Aktien auf Wellen- oder Renko-Charts dieselbe bärische Botschaft zeigen wie der S&P.
 - Der Abverkauf von Union Pacific zum Tief um 11:54 Uhr EDT begann etwa acht Minuten nach dem Fall des S&P unter 1455; UNP hielt weitere 21 Minuten, bevor es dem S&P folgte, und diese Verzögerung hätte dem UNP-Handel genutzt.
 - Das Volumen eines einzelnen 10-Cent-Abwärts-Bricks von UNP, 128k um 11:54 Uhr, übertraf die 60-Cent-Aufwärtswelle mit 104k; das Wellenvolumen des Rückgangs übertraf die beiden vorherigen Aufwärtswellen zusammen.
+- Was der breite Markt künftig vorbereitet, wird oft von dem telegrafiert, was führende Aktien jetzt tun.
+- 2007 führten Finanzaktien die Marktschwäche an, die sich 2008 voll zeigte.
+- Die Wirkung aktivistischer Zentralbanken, die Anleihen kaufen und Liquidität zuführen, zeigte sich zuerst im Devisenhandel und erst mit der Zeit in den Aktien.
+- Globale wirtschaftliche Schwäche kann zuerst in den Emerging Markets oder in einer bestimmten Region Europas erscheinen und sich erst später auf andere Volkswirtschaften ausbreiten.
+- Schwäche im Ausland ist oft ein Vorbote heimischer Schwäche.
+- Ein Makrothema ist häufig in einem oder zwei Märkten am deutlichsten und noch nicht in dem Markt, auf den man selbst schaut.
+- Steigen Aktien in Europa und Asien, prüft Steenbarger, wie diese Hausse auf die US-Eröffnung übergreift.
+- Sehr oft führt ein Sektor oder eine Assetklasse die breite Änderung an und liefert Hinweise auf die spätere Marktänderung.
+- 2000 führte die relative Schwäche der Technologieaktien den späteren breiten Rückgang an, 2007 die relative Schwäche der Finanzaktien.
+- 2003 und 2009 half die Lockerung der monetären Bedingungen durch die Fed, die Aktien höher zu treiben.
+- An diesen Markttiefs machten weniger Aktien frische 52-Wochen-Tiefs als Monate zuvor. Die Aufwärtsverschiebung der Breite nahm die späteren Rallyes vorweg.
+- Der kumulative TICK gipfelt nicht selten vor dem Preis, und einzelne TICK-Werte bilden vor dem Preis einen Boden.
+- Das Momentum des kumulativen TICK, gemessen als Änderung über x Tage, neigt dazu, in mittleren Zyklen vor dem Preis zu gipfeln und zu boden.
+- Ist der US-Dollar gegenüber dem Euro oben, prüft Steenbarger andere Dollar-Kreuzungen, um allgemeine Dollarstärke von Euroschwäche zu unterscheiden.
+- US-Wirtschaftsstärke ließ Trader eine höhere Wahrscheinlichkeit von Fed-Zinserhöhungen einpreisen: Der Dollar blieb wegen erwarteter Zinsdifferenzen stark, Festzins wurde im Hinblick auf höhere Zinsen verkauft, und Aktien im Hinblick auf den Entzug der monetären Stimuli.
+- Finanzmärkte können oft als Frühindikatoren für Trends in verwandten Märkten dienen oder andere bestehende Trends zumindest bestätigen oder nicht bestätigen.
+- Die Analyse des Aktienmarkts allein bleibt unvollständig ohne die laufenden Trends bei Dollar, Anleihen und Rohstoffen.
+- Aktien gipfeln und tiefen gewöhnlich vor der Wirtschaft.
+- Die Große Rezession begann im Dezember 2007, drei Monate nach dem Aktienhoch, und endete im Juni 2009, drei Monate nach dem Aktientief.
+- Anleihen wechseln die Richtung gewöhnlich vor den Aktien.
+- Aktien wechseln die Richtung gewöhnlich vor den Rohstoffen.
+- Anleiherenditen gipfeln an Tops zuerst, Aktien als Zweites und Rohstoffe zuletzt.
+- Diese Rotation ist an Böden weniger verlässlich als an Tops.
+- Rohöl gipfelt gewöhnlich nach den Aktien.
+- Aktien nehmen Wirtschaftstrends sechs bis neun Monate vorweg.
+- Anleihen drehen gewöhnlich noch vor den Aktien und sind damit ein früherer Konjunkturindikator als Aktien.
+- Die Märkte sind vorausschauende Diskontierungsmechanismen, Wirtschaftsstatistiken dagegen rückwärtsgewandt.
+- Die Anleiherenditen drehten 2000 und erneut 2007 vor den Aktien nach unten und gaben eine frühe Warnung vor dem Aktieneinbruch.
+- Um das Hoch des Jahres 2000 gipfelten Anleiherenditen, Aktien und Rohstoffe in dieser Reihenfolge.
+- Der fallende Dollar im Jahr 2002 ließ die Rohstoffe ein Jahr vor den Aktien einen Boden bilden.
+- Anleihen, Aktien und Rohstoffe gipfeln und bilden Böden gewöhnlich in fester Reihenfolge. Anleihen führen die Aktien, die Aktien führen die Rohstoffe.
+- Vor 1998 führten die Anleihepreise die Aktien. Nach 1998 führen die Anleiherenditen die Aktien, und fallende Renditen nach 1998 waren schlecht für Aktien.
+- 2000 führte die Zehnjahresrendite mit dem Januar-Gipfel, der Nasdaq folgte im März, der S&P 500 Ende August. Die Rohstoffe gipfelten erst im Januar 2001, fünf Monate nach dem S&P.
+- 2007 führte die Anleiherendite mit dem Juni-Gipfel die Aktien um vier Monate. Die Rohstoffe gipfelten erst im Juli 2008, ein Jahr nach den Renditen und mehr als ein halbes Jahr nach den Aktien.
+- Die Böden 2002 und 2003 kehrten die Führung um: Rohstoffe Anfang 2002, Aktien im Oktober 2002, Anleiherenditen im Juni 2003. Der fallende Dollar erklärt, warum die Rohstoffe diesmal vor Aktien und Renditen drehten.
+- Am Boden ist die normale Folge, dass zuerst die Anleiherenditen drehen, dann die Aktien und zuletzt die Rohstoffe.
+- Gold ändert die Richtung oft vor den anderen Rohstoffen, wahrscheinlich wegen der engeren Bindung an den Dollar. Große Goldtrends haben die Rohstoffgruppe entweder angeführt oder sind mit ihr zusammengefallen.
+- Aktienkurse führen den Rezessionsbeginn gewöhnlich um sechs bis neun Monate. Die offizielle Rezession folgte im März 2001 auf den S&P-Gipfel vom Spätsommer 2000.
+- Ein Rückgang der Anleiherenditen führte 2007 den späteren Aktienrückgang. Die Zehnjahresrendite gipfelte im Juni, die Aktien vier Monate später im Oktober, die Rohstoffe erst Mitte 2008, ein Jahr nach den Renditen und mehr als ein halbes Jahr nach den Aktien.
+- Die US-Wirtschaft rutschte im Dezember 2007 in die Rezession, zwei Monate nach dem Aktiengipfel. Anleiherenditen und Aktien hatten sich erneut als verlässliche Frühindikatoren der Wirtschaft erwiesen.
+- Der Anstieg der Anleihepreise und der Einbruch der Renditen warnten deutlich früher als der Chartbruch des S&P 500 im Januar 2008. Dieselbe frühe Anleihewarnung hatte es 2000 gegeben.
+- An Markttops dreht die Advance-Decline-Linie gewöhnlich vor dem Aktienindex.
+- Small Caps, Finanztitel, Einzelhändler und Transports haben die Geschichte, an Tops zuerst zu gipfeln. Dieselben Gruppen drehen an Böden gewöhnlich zuerst nach oben. 2007 führten sie den Markt nach unten.
+- Small Caps drehen an Böden zuerst nach oben, wie 2003, und an Gipfeln zuerst nach unten, wie 2007. Finanztitel sind traditionelle Frühindikatoren für den übrigen Markt.
+- Einzelhandelsaktien gehören oft zu den Ersten, die an Markttops nach unten drehen. Transports haben dieselbe Geschichte, gewöhnlich wegen steigender Energiekosten.
+- Rohöl schwächt sich in einem Abschwung gewöhnlich ab. Deshalb drehen die Transports an Marktböden gewöhnlich als Erste nach oben.
+- Der Aktienmarkt gipfelt historisch grob sechs Monate vor der Wirtschaft. Die Dow Transports gipfelten im Juli 2007, die Rezession begann im Dezember, fünf Monate später.
+- Wendungen des Anleihe-Aktien-Verhältnisses sagen etwas über den Zustand der US-Wirtschaft.
+- Finanzmärkte diskontieren die Fundamentaldaten, bevor diese allgemein bekannt werden. Charts sind eine Abkürzung der Fundamentalanalyse.
+- Wohnungsbauaktien gipfelten Mitte 2005 und fielen in der ersten Hälfte 2006 scharf. Die Warnung lag ein bis zwei Jahre vor den Subprime-Problemen im Sommer 2007 und wurde weitgehend ignoriert.
+- Der Housing Index gipfelte zwei Jahre vor dem S&P 500, der erst 2007 seinen Gipfel machte.
+- Die relative Performance ändert die Richtung gewöhnlich vor der absoluten. Die Underperformance der Einzelhändler begann zwei Jahre vor 2007 und warnte früh, dass der Einzelhandel und damit die Wirtschaft in Schwierigkeiten war.
+- Einzelhandelsaktien führen gewöhnlich die Einzelhandelsbranche selbst. Der Konsum macht 70 Prozent der US-Wirtschaft aus, deshalb sagt ihr Trend viel über die Konjunktur.
+- Breitenmaße drehen vor den großen Indizes, weil konjunktursensitive Gruppen zuerst gipfeln und weil kapitalisierungsgewichtete Indizes von Large Caps beherrscht werden, die zuletzt fallen.
+- Die NYSE-Advance-Decline-Linie gipfelt gewöhnlich vor dem Aktienmarkt.
+- Steigende Anleihepreise und fallende Renditen hatten die zinssensitiven Wohnungsbauaktien seit 2000 getragen. Der Rückgang der Anleihepreise 2005 bedrohte eine Gruppe, die bereits gegipfelt hatte. Wohnungsbauaktien sind besonders sensibel für den Anleihemarkt, weil er die Hypothekenkosten bestimmt.
+- Eine Market Message vom 8. November 2005 hielt fest, dass der Housing Index im Juli gegipfelt hatte und ein Doppeltop der Anleihepreise das Ende des fünfjährigen Housing-Booms signalisierte.
+- Die Dow Transports gipfelten im Juli 2007. Die US-Rezession begann im Dezember, fünf Monate später, nahe der historischen Führung des Aktienmarkts von grob sechs Monaten vor der Wirtschaft.
+- Nahe dem Ende einer Expansion drehen Anleihen gewöhnlich zuerst nach unten, Aktien als Zweite und Rohstoffe als Dritte. Die Reihenfolge der Tiefs ist weniger verlässlich.
+- Vor 1998 drehten die Anleihepreise vor Aktien und Rohstoffen nach unten. Seit 1998 gipfeln zuerst die Anleiherenditen.
+- 2007 gipfelten die Anleiherenditen vor den Aktien, die Rohstoffe zuletzt Mitte 2008. Die Rohstoffe gipfelten erst Anfang 2001, fünf Monate nach den Aktien.
+- Die Anleihepreise gipfelten 1928, ein Jahr vor den Aktien. Anleihen bildeten 1920 den Boden, als die Rohstoffe gipfelten, die Aktien ein Jahr später 1921. Anleihen bildeten 1981 den Boden, ein Jahr nach dem Rohstoffgipfel 1980, die Aktien 1982.
+- Der Aktienmarkt führt die Wendungen der Wirtschaft. Er dreht gewöhnlich vor Rezessionsbeginn nach unten und vor dem Ende nach oben. Das vierte Amtsjahr hat historisch das beste Wirtschaftswachstum gezeigt, weil der Markt führt.
+- Der fallende Dollar 2002 ließ die Rohstoffe ein Jahr vor den Aktien den Boden bilden. Ein Deflationsschrecken im Frühjahr 2003 ließ die Anleiherenditen drei Monate nach den Aktien nach oben drehen.
+- Die Verdreifachung des Ölpreises 1999 veranlasste die Fed in der zweiten Jahreshälfte zu Zinserhöhungen. Der Aktienmarkt fiel 2000, die Wirtschaft 2001.
+- Die Zinserhöhungen von 2004 bis 2006 trafen zuerst die Homebuilder und die Aktien ein paar Jahre später. Housing-Aktien gipfelten 2005 und stürzten 2006.
+- Der beste Weg, die Gesundheit der Wohnungswirtschaft zu messen, ist der Trend der Homebuilder-Aktien. Ihr Abschwung 2006 warnte vor Problemen, die Aufwärtswende 2012 sendet die gegenteilige Botschaft.
+- Wendungen des Aktienmarkts gehen den Wendungen der Wirtschaft voraus. Die Wirtschaftsanalyse sagt Marktwendungen nicht voraus, Marktwendungen lassen sich aber nutzen, um Wirtschaftswendungen vorwegzunehmen.
+- Steigende Ölpreise 1999 und 2007 ließen kraftstoffsensitive Transportaktien vor dem Rest des Marktes nach unten drehen. Dieselben konjunktursensitiven Transporte neigen dazu, auch an Marktböden zu führen.
+- Kleinere Aktien führen gewöhnlich an wichtigen Böden und beim Herauskommen aus einer Rezession.
+- An Marktböden führen zuerst zyklische Gruppen und Technologie. Später, bei steigenden Rohstoffpreisen, wechselt die Führung zu Grundstoffen und Energie. Energieführung zeigt, dass Expansion und Bullenmarkt sich dem Ende nähern. Danach verschiebt sich die Führung allmählich von Energie zu Basiskonsum, Gesundheit und Versorgern.
+- Das Verhältnis Basiskonsum zu S&P 500 bildete im Sommer 2007 einen zweiten Boden, gerade als der Aktienmarkt zu gipfeln begann, und gipfelte im Frühjahr 2009, als der Markt den Boden bildete.
+- Die defensive Rotation im April 2011 warnte früh vor der folgenden Marktschwäche. Innerhalb von sechs Monaten verlor der Markt fast 20 Prozent.
+- Die Aufwärtswende des Verhältnisses aus zyklischem Konsum und Basiskonsum im Frühjahr 2009 implizierte eine auslaufende Rezession. Die Rezession 2007 bis 2009 endete drei Monate später.
+- Transportaktien werden gewöhnlich in den frühen Stadien einer Aufwärtswende zu Marktführern.
+- Der Dollar ändert oft vor den Rohstoffen die Richtung und wird dann zu einem führenden Indikator der kommenden Rohstoffwende. Er drehte 1995 nach oben, ein Jahr bevor die Rohstoffe gipfelten.
+- In den 20 Jahren von 1970 bis 1990 ging jede wichtige Rohstoffwende einer gegenläufigen Dollarwende voraus oder fiel mit ihr zusammen.
+- Die Aktien gipfelten im Oktober 2007, die Rohstoffe stiegen bis Mitte 2008 weiter. Der Abstand der beiden Gipfel war ungewöhnlich lang. Der fallende Dollar hielt die Rohstoffrally, bis ein Dollarboden Mitte 2008 den Einbruch einleitete. Rohstoffe haben eine Geschichte, später als der Aktienmarkt zu gipfeln.
+- Der Dollarboden im Mai 2011 fiel zeitlich genau mit dem Mai-Gipfel des CRB zusammen. Die Dollargipfel im ersten Quartal 2009 und im zweiten Quartal 2010 fielen mit Böden des CRB zusammen.
+- Im Frühjahr 2011 gipfelten die meisten ausländischen Währungen zusammen mit den meisten Rohstoffen, darunter Kupfer und Öl. Dieser gleichzeitige Rückgang galt als Zeichen einer schwächer werdenden Weltwirtschaft. Die Aktien begannen zu korrigieren und verloren innerhalb von sechs Monaten fast 20 Prozent.
+- Der scharfe Rückgang des Euro in der ersten Hälfte 2010 war viel größer als der Rückgang der Rohstoffpreise, wegen der Krise in Europa. Rohstoffgebundene ausländische Währungen hielten sich in dieser Zeit viel besser.
+- In vielen Fällen ändern rohstoffgebundene Aktien vor dem jeweiligen Rohstoff die Richtung. Im Frühjahr 2011 half das, wichtige Trendwechsel zu signalisieren. Grundstoffe, Energie und Edelmetalle sollten mit ihren Rohstoffen verglichen werden.
+- 2011 gipfelten die meisten Rohstoffe im Mai mit dem Dollarboden, Gold stieg bis September weiter. Ein starker Dollar-Schub im September 2011 drückte Gold schließlich in eine Abwärtskorrektur.
+- Ein steigender Dollar schadet ausländischen Aktien gewöhnlich mehr als US-Aktien und Schwellenländer mehr als entwickelte Märkte, weil Schwellenländer enger am Rohstofftrend hängen.
+- Rohstoffgebundene Aktien wechseln in vielen Fällen die Richtung vor dem Rohstoff. Das zeigte sich im Frühjahr 2011.
+- Aktien, die an einen Rohstoff gebunden sind, laufen gewöhnlich mit dem Rohstoff. Hört einer von beiden auf zu steigen, ist das oft ein Warnsignal für den anderen. Eine Divergenz zwischen Rohstoff und zugehörigen Aktien signalisiert gewöhnlich einen Trendwechsel.
+- Wendepunkte der Silber/Gold-Ratio gehen Wendepunkten des Aktienmarkts oft voraus.
+- Seit 2008, als Aktien und Rohstoffe enger korreliert wurden, müssen Aktienhändler die Rohstofftrends im Blick behalten, weil Rückgänge bei Kupfer, Öl und Silber den Aktienmarkt mit Verzögerung treffen.
+- Wenn zwei Märkte hoch korreliert sind und einer nach unten dreht, ist das gewöhnlich eine frühe Warnung, dass der andere nachzieht.
+- Dass chinesische Aktien vor Kupfer drehen, ist auch ökonomisch plausibel: die Straffung der chinesischen Zentralbank gegen die Inflation schwächte zuerst die Aktien, die folgende Wachstumsverlangsamung senkte danach die Nachfrage nach Kupfer.
+- Steigende Rohstoffpreise sind ein Frühindikator der Inflation und lassen Treasury-Preise gewöhnlich fallen.
+- Von 1981 bis 2001 fielen Wendepunkte von Rohstoffen und Anleihen gewöhnlich zusammen und liefen in entgegengesetzte Richtung.
+- Beim Studium der Beziehung zweier Märkte muss man wissen, was in den anderen Märkten geschieht. Die ungewöhnliche gemeinsame Aufwärtsbewegung von Anleihen und Rohstoffen ab Mitte 2007 kam von Aktien und Dollar.
+- Anleihen drehen gewöhnlich vor den Aktien, und Aktien gewöhnlich vor den Rohstoffen. Die Anleiherenditen gipfeln zuerst, die Aktien als Zweites und die Rohstoffe zuletzt. Diese Rotationen sind an Hochs zuverlässiger als an Tiefs.
+- Finanzmärkte nehmen Wendungen der Wirtschaft vorweg. Die Aktien drehten im Frühjahr 2009 nach oben und der Anleihemarkt fiel; die Rezession endete erst Mitte 2009, mehrere Monate nachdem Kupfer, Aktien und Anleiherenditen ihren Boden gebildet hatten.
+- Kupfer ist ein besserer Konjunkturindikator als Mais und ein besserer Vorläufer von Anleihetrends. Es ist ein ausgezeichneter Indikator für Stärke oder Schwäche der Weltwirtschaft, positiv mit Aktienkursen und negativ mit Anleihekursen korreliert.
+- Von den 19 CRB-Rohstoffen hängt Kupfer am engsten an der Konjunktur und damit sehr eng am Trend des Anleihemarkts.
+- Kupfer bildete im Oktober 2002 zusammen mit den Aktien den Boden; danach begannen die Anleihekurse zu schwächeln. Die Kupferwende nach oben im Frühjahr 2003 fiel mit einem großen Hoch der Treasury-Kurse zusammen, die Aktien drehten mit dem Kupfer, und Geld rotierte aus Anleihen in Aktien.
+- Im zweiten Halbjahr 2002 stiegen Mais und anderes Getreide von Juni bis September wegen Dürre im Mittleren Westen der USA scharf und hoben den CRB-Index, während Kupfer im dritten Quartal fiel. Die Anleihehändler hielten die Anleihen trotz steigendem CRB, weil die konjunkturelle Botschaft des fallenden Kupfers schwerer wog als die wettergetriebene Getreiderally.
+- Eine Kupferabschwächung im zweiten Halbjahr 2006 fiel mit einer Aufwärtswende der Treasury-Kurse zusammen. Der Sturz der Treasury-Kurse im ersten Halbjahr 2009 fiel mit einer Kupferwende nach oben zusammen. Die Abwärtskorrektur des Kupfers im Frühjahr 2011 trug zu einer großen Aufwärtswende der Treasuries bei.
+- Der Rückgang der Rohstoffpreise im Frühjahr 2011 warnte, dass die globalen Aktienmärkte anfällig für eine Abwärtskorrektur waren, die kurz darauf folgte.
+- Beim Lesen der Beziehung zweier Märkte muss man wissen, was in den anderen Märkten geschieht. 2002 und von Mitte 2007 bis 2008 liefen Anleihen und Rohstoffe entgegen ihrer normalen inversen Beziehung; ab Mitte 2008 galt sie wieder und hielt bis 2012.
+- In einer Rezession fallen Kupfer- und Aktienkurse gewöhnlich zusammen mit den Zinsen, während die Treasury-Kurse steigen. Steigende Treasury-Kurse 2008 und stürzende Kupferpreise zeigten die rezessiven Bedingungen, die das ganze Jahr anhielten, ebenso wie der Einbruch der Aktien.
 
 ## Funktionsweise
 
@@ -103,6 +206,7 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Beim Chart eines Rohstoffs sollten auch die an ihn gebundenen Aktien gechartet werden. Energieaktien zu handeln, ohne den Rohölkurs mitzucharten, ist gefährlich. Wer Kupfer handelt, sollte den chinesischen Aktienmarkt verfolgen.
 
 ## Regeln und Kriterien
 
@@ -124,6 +228,33 @@ aktualisiert: 2026-12-17
 - Anders lassen sich kaum die letzten 10 Jahre Kursdaten von 5, 10 oder 15 verwandten Märkten gleichzeitig daraufhin prüfen, welche Wirkung sie auf einen bestimmten Markt haben.
 - Die Eingaben der VantagePoint-T-Bond-Prognose umfassen Eröffnung, Hoch, Tief, Schluss, Volumen und Open Interest der letzten 10 Jahre aus den tatsächlichen T-Bond-Kontrakten in ihren aktivsten Handelsphasen, plus neun verwandte Märkte: T-Bond-Kassa, NY Light Crude Oil, CRB-Index, D-Mark, US-Dollar-Index, Eurodollar, Comex-Gold, japanischer Yen und S&P 500. Diese neun wurden als signifikant für Treasury Bonds bestimmt.
 - Zur Auswahl der Eingaben gehört die Hauptkomponentenanalyse, um Korrelationen zwischen verwandten Märkten zu finden. Garbage-in, garbage-out gilt auch für neuronale Netze.
+- Die Rendite der Treasury-Anleihe gipfelte 2000 acht Monate vor dem S&P 500.
+- Das Rohölhoch im Juli 2008 lag neun Monate nach dem Aktienhoch vom Oktober 2007.
+- Der schärfere Ölpreisanstieg im September 2007 ging dem Aktienhoch im Oktober um einen Monat voraus.
+- Die Anleihepreise gipfelten im April 1987, vier Monate vor dem Aktienhoch im August.
+- Der Oktobercrash 1987 folgte laut Abbildung 2.4 einem Anleihehoch sechs Monate zuvor.
+- Die Anleihen gipfelten im September 1993, die Aktien fünf Monate später im Februar 1994.
+- Nach dem Anleiheboden im November 1994 drehten die Aktien einen Monat später nach oben.
+- Auf das Rohstoffhoch 1980 folgte 1981 die Wende der Anleihepreise und 1982 die Wende der Aktien.
+- Abbildung 3.3 zeigt, dass die Anleiherenditen 2000 vor den Aktien nach unten drehten.
+- Silver Wheaton drehte Anfang April 2011 nach unten, während Silber noch stieg. SIL und Silver Wheaton gipfelten am 8. April, Silber am 28. April und fiel in zwei Wochen um fast 20 Dollar. Mitte Juni drehte die Aktie nach oben, der Rohstoff erst einen Monat später.
+- Rohöl gipfelte Anfang Mai 2011 und fiel den Monat über scharf. Der Energy SPDR begann erst im August zu kippen, fast drei Monate später. Hier führte der Rohstoff die Aktiengruppe nach unten.
+- Der CRB-Index drehte Anfang Mai 2011 scharf nach unten, der S&P 500 hielt sich die folgenden drei Monate besser. In den sechs Monaten nach dem Mai-Hoch verloren Aktien und Rohstoffe jeweils fast 20 Prozent. Rohstoffe führten die Aktien nach unten. Im vierten Quartal 2011 bildeten beide gemeinsam den Boden.
+- Die Silber/Gold-Ratio gipfelte Anfang 2007, die Aktien erst in der zweiten Jahreshälfte. Die Ratio bildete Ende 2008 den Boden, einige Monate vor den Aktien. Der Gipfel im Frühjahr 2011 kündigte die Aktienkorrektur an.
+- 2002 und Anfang 2003 drehten Kupfer und die meisten Rohstoffe vor den Aktien nach oben, weil der Dollar einbrach. In der ersten Hälfte 2008 stiegen die Rohstoffe weiter, während die Aktien abstürzten.
+- Die China iShares drehten im vierten Quartal 2010 nach unten, Kupfer gipfelte einige Monate später. China war ein Frühindikator für Kupfer.
+- Chinesische Aktien drehten Ende 2008 mehrere Monate vor dem S&P 500 nach oben und gipfelten 2011 mehrere Monate vor dem S&P 500.
+- Die Anleiherendite gipfelte im Januar 2000, acht Monate vor dem Aktienhoch im September, und im Juni 2007, vier Monate vor dem Aktienhoch im Oktober. Gegen Ende 2008 drehte die Rendite zuerst nach oben. Der Renditeeinbruch im Frühjahr 2010 führte die Aktienkorrektur. Die Rendite gipfelte im ersten Quartal 2011, die Aktien fielen sechs Monate später.
+- Der fallende Dollar 2002 löste eine große Wende der Rohstoffpreise nach oben aus. Die Aktien bildeten im vierten Quartal 2002 den Boden und drehten im folgenden Frühjahr. Die inverse Aktien-Dollar-Verbindung begann im vierten Quartal 2002 und wurde erst im Frühjahr 2003 zu einem wichtigen Faktor.
+- Das Dollarhoch im Sommer 2010 führte kurz danach zum Aktienaufschwung. Der Dollarboden ab Frühjahr 2011 fiel mit dem Hoch des S&P 500 zusammen. Die Rohstoffe gipfelten infolge der Dollarwende knapp vor den Aktien. Dem Aktiensturz im August folgte einen Monat später der Dollarausbruch nach oben.
+- Aufwärtswenden von kanadischem Dollar und Euro finden gewöhnlich um dieselbe Zeit statt. Die Euro-Wende im Sommer 2010 beendete eine kleine Korrektur in Kanada. Beide stiegen dann gemeinsam bis 2011 und gipfelten im Frühjahr gemeinsam. Hält der Aufprall des kanadischen Dollars Anfang 2012 an, ist der Euro für eine Rally fällig.
+- Die Zehnjahresrendite führte die Aktien 2010 und 2011 nach unten. Sie drehte gegen Ende 2008 zuerst nach oben. Der scharfe Rückgang im Frühjahr 2010 führte zur Aktienkorrektur. Sie gipfelte im ersten Quartal 2011 und fiel im zweiten Quartal; die Aktien begannen sechs Monate später zu fallen. Das Hoch im Februar 2011 lag sechs Monate vor dem Bruch des S&P 500 im August.
+- Nach dem Start von QE1 im vierten Quartal 2008 stiegen die Anleiherenditen fast sofort, die Aktien einige Monate später.
+- Der CRB-Index gipfelte 1980, ein Jahr später begann die große Aufwärtswende der Treasury-Preise. Ein CRB-Rückgang 1984 fiel mit einer Aufwärtswende der Anleihen zusammen. Eine Rohstoffwende 1993 zog die Anleihepreise nach unten. 1997 und 1998 stürzten die Rohstoffe auf ein 20-Jahrestief und schoben die Anleihepreise scharf nach oben.
+- Der CRB gipfelte im Juli 2008. Der Sturz von Rohstoffen und Aktien in der zweiten Hälfte schob die Treasury-Preise scharf nach oben. 2009 führte ein Boden bei Rohstoffen und Aktien zu fallenden Treasury-Preisen. Ein Rohstoffaufprall in der zweiten Hälfte 2010 sah einen Anleiherücksetzer. Die Rohstoffkorrektur ab Frühjahr 2011 half zu einem starken Jahr für Treasuries.
+- Aktien begannen in der zweiten Hälfte 2007 scharf zu fallen und lösten eine große Umschichtung in Treasuries aus. Aggressive Fed-Lockerung drückte die Zinsen, der Dollar fiel scharf und schob die Rohstoffpreise nach oben. Anleihe- und Rohstoffpreise stiegen dadurch drei Quartale ab Juli 2007 gemeinsam, bis ein Dollarboden im folgenden Juli die Rohstoffe schwächte.
+- 2002 fielen die Aktien scharf und halfen, die Anleihepreise nach oben zu schieben. Ein stürzender Dollar ließ die Rohstoffpreise vor den Aktien nach oben drehen, was ebenfalls ungewöhnlich war.
+- Im zweiten Quartal 2012 bildeten die Aktien im Juni den Boden, die Anleiherenditen einen Monat später.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -147,5 +278,20 @@ aktualisiert: 2026-12-17
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 1–18 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-001-p001-p018|S. 1–18]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 19–38 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-002-p019-p038|S. 19–38]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 140–159 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-009-p140-p159|S. 140–159]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-010-p159-p178|S. 159–178]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 178–197 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-011-p178-p197|S. 178–197]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 197–216 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-012-p197-p216|S. 197–216]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
 
 ## Verwandte Themen

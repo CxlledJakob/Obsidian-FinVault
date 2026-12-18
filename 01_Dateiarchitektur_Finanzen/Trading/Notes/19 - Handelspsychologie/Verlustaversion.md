@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Verlustaversion
@@ -202,6 +202,27 @@ aktualisiert: 2026-12-17
 - Verlustaversion heißt hier, eine schlechte Anlage zu halten, um einen Verlust nicht akzeptieren zu müssen.
 - Sie geht Hand in Hand mit der Sunk-Cost-Fallacy, an einer verlierenden Idee oder Position festzuhalten, nur mit minimaler Erwartung künftiger Verbesserung.
 - Sie geht mit dem Status-Quo-Bias einher, bei dem jede Änderung gegenüber der Basislinie als Verlust wahrgenommen wird.
+- Der besorgte Trader ist dem möglichen Verlust psychologisch näher als der Belohnung und nimmt den sicheren Weg des Nicht-Handelns.
+- Solange die Drohung des Verlierens größer erscheint als die Drohung des Nicht-Handelns, bleibt die Lähmung bestehen, auch bei als solide erkannten Ideen.
+- McGonigal: Was sich sofort belohnend anfühlt, liefert nicht das Glück und kann die längerfristige Zufriedenheit sabotieren; das Gehirn verwechselt das Belohnungsversprechen mit einer Glücksgarantie.
+- Die schnelle Belohnung eines kurzfristigen Trades überwältigt vorübergehend das längerfristige Glück, einen soliden Geschäftsplan zu befolgen.
+- Verlustaversion ist ein emotionaler Bias. Kahneman und Tversky (1991) stellten sie als systematischen Bias fest: Verluste missfallen stärker, als Gewinne gefallen. Das erzeugt Getevenitis, das zu lange Halten verlierender Positionen in der Hoffnung auf einen Ausstieg ohne Gewinn und Verlust.
+- Gilt der ursprüngliche Grund für den Trade nicht mehr, gibt es keinen Grund zu bleiben. Selbst nach einem rationalen Schluss, falsch zu liegen, wird gegen die Wahrscheinlichkeit erwartet, die Position laufe gerade lange genug in die eigene Richtung, um besser auszusteigen.
+- Die Abhilfe ist Kurzsichtigkeit im Risikomanagement. Immer fragen, ob man die Position jetzt mag und ob man zum aktuellen Niveau einsteigen würde. Der bisherige Gewinn oder Verlust ist für diese Bewertung irrelevant. Viele Positionen beginnen mit Verlust, weil sie vom fairen Wert abgewichen sind und oft weiter abweichen.
+- Ace Greenberg definiert einen guten Trader als jemanden, der Verluste nimmt. Das ist mit der hier vertretenen Sicht vereinbar. Im Trend wachsen Verluste, und sie zu schneiden passt dazu, falsch zu liegen. Im Mean-Reversion wird die Begründung stärker, wenn kleine Beträge verloren werden. In beiden Fällen zählt die Wünschbarkeit zum aktuellen Niveau, nicht der realisierte Gewinn oder Verlust.
+- Der Bias hängt mit kognitiver Dissonanz zusammen, der unangenehmen Spannung aus zwei widersprüchlichen Gedanken zugleich (Festinger 1957). Schlechte Trades werden als gute rationalisiert, obwohl die vorhandene Evidenz dagegen spricht. Im Extrem fällt noch der Satz, diesmal sei es anders.
+- Dass Anleger verlustavers sind, ist ein Grund, warum Optionen überhaupt gehandelt werden: sie bieten potenziell unbegrenzte Gewinne und begrenzte Verluste. Diese Auszahlung ist so verlockend, dass Optionen nicht aus rein psychologischen Gründen gekauft werden sollten.
+- Verlustaversion ist wahrscheinlich der wichtigste psychologische Grund für das Fortbestehen der Prämie der impliziten Volatilität aus Kapitel 5, vertieft in Kapitel 11. Stützende Evidenz gibt Low (2004).
+- Verlustaversion trifft nicht nur schwache oder mittelmäßige Akteure. NFL-Trainer (Romer 2006) und PGA-Golfer einschließlich Tiger Woods (Pope und Schweitzer 2011) zeigen sie.
+- Die irrationale Bevorzugung kurzfristiger Gewinne auf Kosten der langfristigen Performance ist ein kognitiver Bias. Bei Optionen ist er folgenreich, weil der Zeitwertverfall genau das Verhalten erzeugt, das in diese Falle führt.
+- Kahneman und Tversky (1979): Mit 1.000 Dollar wählen 84 Prozent den sicheren Gewinn von 500 Dollar statt einer 50-Prozent-Chance auf 1.000 Dollar und einer 50-Prozent-Chance auf null. Mit 2.000 Dollar wählen 69 Prozent die 50-Prozent-Chance, 1.000 Dollar zu verlieren, statt des sicheren Verlusts von 500 Dollar. Rationale Personen würden beide Fragen gleich beantworten, die risikoaverseren jeweils die sichere Variante.
+- Die Mehrheit nimmt kleine Gewinne gern an und akzeptiert große Verluste. Das ist das Gegenteil der Regel, Verluste kurz zu schneiden und Gewinne laufen zu lassen, und dieses gegenteilige Verhalten kommt natürlich.
+- Die Wertfunktion ist für Gewinne konvex und für Verluste konkav. Die genaue Form unterscheidet sich je Person, die allgemeine Form ist universell. Das Glück aus einem Gewinn bestimmter Größe ist kleiner als die Trauer über einen gleich großen Verlust.
+- Jede Vorlage wird einzeln bewertet und dann verbunden. 1.000 Dollar finden und danach verlieren erzeugt netto Unglück, etwa plus 100 und danach minus 150 Nutzenpunkte. Die klassische Nutzentheorie unterscheidet das nicht davon, das Geld nie gefunden zu haben.
+- Manche investieren weniger, wenn die Kapitalertragsteuer steigt, obwohl sie die Anlage für den besten Kapitaleinsatz halten, und manche lehnen Überstunden ab, um nicht mehr Steuern zu zahlen. Der Schmerz der Steuer wiegt schwerer als der Gesamtgewinn.
+- Die Prospect Theory ist beschreibend und gibt keine optimalen Lösungen. Gute Trader haben das Reiten von Verlusten in der Regel überwunden, Gewinne laufen zu lassen scheint schwerer, und die asymmetrische Bewertung kann im Money Management trotzdem zu suboptimalen Entscheidungen führen.
+- Long-Volatilitäts-Positionen verlieren an den meisten Tagen Geld, auch wenn sie sich am Ende als profitabel erweisen.
+- Zugeben, wenn man falsch liegt, und jeden Trade fortlaufend nach seinen aktuellen Meriten bewerten.
 
 ## Funktionsweise
 
@@ -234,6 +255,8 @@ aktualisiert: 2026-12-17
 - Normale und Patientenkontrollen wichen nach einem Verlust und auch nach einem Gewinn eher vom Risiko zurück. Die Reaktion hängt mit dem X-System zusammen, dem schnellen und groben Entscheidungswerkzeug des Gehirns. Verlustaversion scheint damit fest verdrahtet.
 - Von 1900 bis 2013 betrug die Risikoprämie von US-Aktien über den risikofreien Satz im Schnitt 6,5 Prozent annualisiert, von Nicht-US-Aktien 4,5 Prozent.
 - Wer stärker auf das große Bild und weniger auf kurzfristige Volatilität schaut, kann länger im Markt bleiben und diese hohe Aktienrisikoprämie erfassen; absolutes und Dual Momentum können das unterstützen.
+- Larry hielt eine Idee mit positivem Carry in Währungen starker Schwellenländer zurück, weil er den Verlust höher gewichtete als das Verpassen; nach der Umrahmung war der Verrat an der Recherche das größere Risiko als das Geldverlieren.
+- Der Perfektionist gewichtet den liegengelassenen Mehrgewinn und den einen Verlusttag schwerer als die Gewinntage; gemacht zu haben genügt nicht, weil mehr möglich gewesen wäre.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -290,5 +313,8 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 218–224 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-017-p218-p224|S. 218–224]]
 
 ## Verwandte Themen

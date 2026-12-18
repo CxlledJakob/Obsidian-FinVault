@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bärenmarkt
@@ -18,6 +18,9 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Ein Bärenmarkt liegt vor, wenn ein Markt 20 Prozent unter ein vorheriges Hoch fällt.
+- Ein Bärenmarkt ist gewöhnlich ein Zeitraum von Jahren, in dem der Preis eines Assets gegenüber seinem historischen Wert fällt.
+- Ist der Zeitraum kürzer, heißt er bärischer Trend.
 
 ## Kernaussagen
 
@@ -199,6 +202,70 @@ aktualisiert: 2026-12-17
 - Ein Bärenmarkt bleibt nach dem Trendprinzip in der Regel im Rückgang, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
 - Nach der Trägheitsanalogie ist im Bärenmarkt ein weiterer Preisrückgang wahrscheinlicher als ein Richtungswechsel.
 - Prognosen sollen von diesem Fortbestand ausgehen.
+- Von 1990 bis 2011 lag der Median der 30-Tage-Volatilität des S&P 500 bei 21,6 Prozent, wenn der Index unter seinem 200-Tage-Durchschnitt lag, und bei 12,1 Prozent, wenn er darüber lag.
+- Die Verteilungen der Volatilität in Bären- und Bullenmärkten zeigen die Abbildungen 3.11 und 3.12; der Unterschied ist robust gegenüber Volatilitätsmaß und Länge des gleitenden Durchschnitts, der die Phase definiert.
+- Clustering ist in Bärenmärkten ausgeprägter als in Rallyes, der Abfall der Autokorrelationen ist in Bärenmärkten aber schneller.
+- Während Crashs oder anderer großer Paniken fällt die Autokorrelation am schnellsten ab.
+- 1994 gab es einen heimlichen Bärenmarkt, zu dessen Verlusten bei Anleihen und Aktien ein starker Ölpreisanstieg wesentlich beitrug.
+- Von 2000 bis 2002 kam es zum schlimmsten Aktieneinbruch seit der Großen Depression.
+- Der schlimmste Immobilienkollaps seit der Großen Depression trug zu einem guten Teil zum Finanzkollaps 2007 bis 2008 bei.
+- Steigende Ölpreise haben zu Aktienhochs und den anschließenden Bärenmärkten beigetragen.
+- Globale Aktienmärkte werden in Abschwüngen hoch korreliert.
+- In solchen Abschwüngen nimmt der Nutzen globaler Diversifikation stark ab.
+- Schwächt sich der Aktienmarkt, rotiert Geld tendenziell aus Aktien in Anleihen.
+- Anleger greifen zu Immobilienaktien oft als Versicherung für einen Bärenmarkt.
+- Der Einbruch der Wohnungswirtschaft 2007 machte jenen Abschwung viel schwerer als den ab 2000.
+- Der Bärenmarkt ab 2000 war der schlimmste Aktienbärenmarkt seit den deflationären 1930er Jahren. Mehr als fünf Jahre nach der Asienkrise 1997 sprach die Fed im Frühjahr 2003 erstmals die Deflationsgefahr aus.
+- Der S&P 500 gipfelte Ende August 2000. Goldaktien bildeten im November 2000 einen Boden, Gold drehte im April 2001 nach oben. Der Aktienbärenmarkt half, den neuen Bullenmarkt der Goldassets einzuleiten.
+- Gold beendete einen 20-jährigen säkularen Bärenmarkt, gerade als die Aktien ihren säkularen Bullenmarkt beendeten. Der Goldpreis hatte 1980 über 700 Dollar gegipfelt und war 20 Jahre gefallen.
+- Der Aktienbärenmarkt 2007 bis 2008 war global. Globale Aktien werden in Abwärtstrends noch enger korreliert.
+- Die offizielle Rezession begann im März 2001, zwei Monate nach dem CRB-Gipfel im Januar 2001 und rund ein halbes Jahr nach dem S&P-Gipfel um den Labor Day 2000.
+- Globale Aktienmärkte sind eng verbunden, besonders in Bärenmärkten. Die These Ende 2007, ausländische Aktien seien gegen einen US-Rückgang und eine mögliche US-Rezession immun, weil die Subprime-Probleme heimisch seien, wurde 2008 widerlegt.
+- Von Ende 2007 bis Frühjahr 2009 fielen der S&P 500 und der MSCI World ex USA gemeinsam. Ausländische Aktien fielen etwas mehr.
+- Bis Ende 2008 war der S&P 500 von seinem Oktoberhoch 2007 um 45 Prozent gefallen. Die EAFE-iShares verloren 50 Prozent, die Emerging-Market-iShares 55 Prozent. Bis zum zweiten Quartal 2008 lagen viele ausländische Märkte schon weiter unten als die USA.
+- Dieselbe globale Reichweite hatten der Crash 1987 und der Bärenmarkt 2000 bis 2002. Kein ausländischer Aktienmarkt entkam diesen Abschwüngen.
+- In solchen globalen Zusammenbrüchen sind die sicheren Häfen gewöhnlich Treasury-Anleihen und Gold.
+- Im Januar 2008 fiel der S&P 500 unter das Novembertief 2007 und unter die Trendlinie der Tiefs von August und November. An diesem Punkt bestand wenig Zweifel, dass ein Bärenmarkt begann.
+- Die US-Wirtschaft rutschte im Dezember 2007 in die Rezession, zwei Monate nach dem Aktiengipfel. Die Dow Transports hatten schon im Juli 2007 gegipfelt, fünf Monate vor der Rezession.
+- Weil die Weltwirtschaften eng verbunden sind, entkommt kaum eine Region Problemen an anderer Stelle.
+- Ein Bärenmarkt ist signalisiert, wenn der Anteil der NYSE-Aktien über ihren 200-Tage-Durchschnitten unter 40 Prozent fällt.
+- Im August 2007 war der Indikator unter 40 Prozent gefallen und hatte die meisten NYSE-Aktien in Abwärtstrends gestellt. Im Oktober machte der Index trotzdem ein neues Hoch, getragen von nur noch zwei Dritteln der Titel.
+- Alle US-Indizes fielen im vierten Quartal 2007 unter die 200-Tage-Linien. Die meisten NYSE-Aktien hatten das früher getan, und bis dahin war bereits viel Geld verloren.
+- Das Platzen der Wohnungsblase war ein weiteres großes deflationäres Ereignis und prägte mit, wie die Finanzmärkte nach 2008 zueinander standen.
+- Der PHLX Housing Index gipfelte 2005, zwei Jahre vor dem S&P-Gipfel 2007. Der Bruch der Unterstützung 2006 und der Fall unter das Oktobertief 2005 machten das Ende des Booms auf dem Chart sichtbar.
+- Die letzten fünf Rezessionen kosteten die Aktien im Schnitt etwas mehr als ein Drittel ihres Werts. In der Großen Rezession von Dezember 2007 bis Juni 2009 verloren sie die Hälfte.
+- Bärenmärkte sind gewöhnlich mit der Erwartung einer wirtschaftlichen Verlangsamung verbunden.
+- Der Aktienmarkt dreht gewöhnlich vor Beginn einer Rezession nach unten und vor ihrem Ende nach oben.
+- Nach dem Aktienhoch der zweiten Hälfte 1929 stürzten die Aktien, während die Anleihepreise stiegen. Aktien und Rohstoffe gipfelten 1929 gemeinsam, bildeten 1932 gemeinsam den Boden und blieben durch die 1930er eng verbunden.
+- Im Kondratjew-Winter stürzen die Aktienkurse zusammen mit den Immobilien.
+- Die Homebuilder stiegen im ersten Aktienbärenmarkt von 2000 bis Ende 2002 wegen fallender Zinsen und dämpften den Abschwung 2001. Nach ihrem Einbruch 2006 war der Aktiensturz 2008 deutlich schwerer, ebenso die wirtschaftlichen Folgen.
+- Seit 2000 wurden die Abschwünge schwerer, besonders nach dem Wohnungseinbruch, und die Aufschwünge weniger kräftig. Das führt der Text weitgehend auf die Abwärtswenden der Kondratjew-Welle und des 18-Jahres-Immobilienzyklus zurück.
+- Auch wenn geplante Rezessionen ausblieben, hielten die Aktienabschwünge 1987 und 1994 eng am Vierjahresmodell. Die Rekord-Expansion der 1990er übersprang 1998 eine geplante Rezession, die Aktien schwächten sich aber in der zweiten Jahreshälfte.
+- Basiskonsumgüter outperformen den S&P 500 in Bärenmärkten und underperformen ihn in Bullenmärkten. Führung durch Basiskonsum ist fast immer ein Warnzeichen und gewöhnlich mit einem Markthoch verbunden.
+- Im ersten Halbjahr 2000 waren Energie und Basiskonsum die zwei stärksten Sektoren. Diese allmähliche defensive Drehung von Energie zu Basiskonsum ist ein weiteres bärisches Zeichen und folgt der normalen Rotation von Expansion zu Kontraktion.
+- 2007, im fünften Jahr von Expansion und Rally, waren Energie und Basiskonsum die zwei stärksten Sektoren. Die vier stärksten waren Energie, Grundstoffe, Versorger und Basiskonsum. Einer der schwächsten war zyklischer Konsum.
+- Die Verschlechterung der Marktbreite 2007 kam von relativer Schwäche konjunktursensitiver Gruppen: Small Caps, Einzelhandel im zyklischen Konsum und Transporte. Finanztitel und Homebuilder fielen hart wegen der Subprime-Krise. Defensive Titel wie Basiskonsum übernahmen die Führung, zusammen mit Energie und anderen rohstoffgebundenen Aktien.
+- Als im Juli 2007 die Subprime-Probleme auftauchten, fiel die Furcht vor Ansteckung durch den kollabierenden Wohnungssektor mit einem Rückgang der Aktienkurse um 10 Prozent in jenem Sommer zusammen. Geld rotierte aus zyklischem Konsum in Basiskonsum. Das war die erste defensive Drehung seit Beginn des Bullenmarkts im Frühjahr 2003.
+- In den zwei bärischen Jahren bis zum vierten Quartal 2008 bevorzugten die Anleger defensive Aktien. Basiskonsum war in diesem Abschwung der bessere Sektor.
+- Der S&P 500 verlor zwischen April und Oktober 2011 19 Prozent und verfehlte damit knapp die Bärenmarkt-Schwelle von 20 Prozent. Innerhalb von sechs Monaten nach den April-Rotationen verlor der US-Markt fast 20 Prozent, während die Treasury-Preise um 7 Prozent stiegen.
+- Ein Bärenmarkt verlangt einen Kursrückgang von 20 Prozent. 2011 entgingen die US-Aktien diesem Rückgang knapp; die meisten ausländischen Aktien fielen deutlich darunter, besonders rohstoffgebundene Schwellenmärkte wie Brasilien und China.
+- Treasuries waren im letzten Jahrzehnt ein verlässlicher sicherer Hafen. Dieses Jahrzehnt enthielt zwei große Einbrüche des Aktienmarkts.
+- Aktien stecken seit 2000 in einer großen Trading Range. Sie können darin bleiben, bis die Fed aufhört, in den Anleihemarkt einzugreifen, und die Marktkräfte ihren Lauf nehmen.
+- Ein säkularer Bärenmarkt ist ein großer langfristiger Trend, der ein Jahrzehnt oder länger dauern kann.
+- Der Einbruch des Nasdaq im Frühjahr 2000 eröffnete den ersten Bärenmarkt des neuen Jahrhunderts und ein schlechtes Jahrzehnt für Aktien. Der Nasdaq verlor 78 Prozent seines Wertes.
+- Der Anstieg des Nasdaq Composite im ersten Quartal 2012 über das Hoch von 2007 auf ein Zwölfjahreshoch legt nahe, dass dieser säkulare Bärenmarkt beendet ist.
+- Banken waren seit 2007 eine schwere Last für den Aktienmarkt. Der Sturz der Bankaktien 2008 schadete dem übrigen Aktienmarkt besonders.
+- Kennzeichen sind negative Nachrichten, bärische News genannt, wenige Investments und kein Geld im Markt oder lange Zeiten ohne große Aktivität.
+- Neueinsteiger treffen nach dem Start gewöhnlich auf einen Bärenmarkt, in dem die Techniken, mit denen sie Geld verdient haben, plötzlich nicht mehr funktionieren; dort verlieren sie meist Geld und verlassen den Markt nach einer Weile.
+- Der Name kommt vom Bären, der mit den Pranken nach unten schlägt und den Gegner zu Boden drückt.
+- In langen Bärenmärkten, in denen viele Teilnehmer das Feld verlassen haben, sind auch Seitwärtstrends zu sehen.
+- Es dauert, bis ein Filter erkennt, dass der Markt bärisch geworden ist. Bis dahin läuft die Strategie weiter.
+- Ein Teil der Strategien zeigt seine Profitabilität im Bärenmarkt, mit moderaten Monatsrenditen oder mit hoher Profitabilität bei erheblichem anfänglichem Drawdown.
+- Eine Strategie, die besser abschneidet als BTC, während BTC im Abwärtstrend ist, ist damit noch nicht als gute Strategie entschieden.
+- Zum Schreibzeitpunkt ist der Kryptomarkt ein Bärenmarkt. Projekte bauen, Anleger schützen ihr Geld, und Trader verlieren einen Teil davon.
+- Der Bärenmarkt hat hohe Volatilitätsspitzen, in denen der Handel gegen gut definierte Strategien läuft, und Geld zu verdienen ist deutlich schwerer als im Bullenmarkt.
+- Die meisten Strategien, die im Bullenmarkt funktionieren, funktionieren im Bärenmarkt nicht und umgekehrt.
+- Der dokumentierte Monat liegt in dieser schlechten Phase zum Vorzeigen. Erwartet werden konservativ etwa 1 bis 3 Prozent auf 10.000 Dollar. Eine Verdopplung des Kontos würde der Autor eher nicht veröffentlichen, weil sie unglaubwürdig wäre und kein normaler Monat.
 
 ## Funktionsweise
 
@@ -259,6 +326,30 @@ aktualisiert: 2026-12-17
 - Fisk Rubber First 8s und Debenture 5 1/2s, fällig 1941 und 1931: die Zwangsverwaltung wurde im Januar 1931 bekannt. 1932 fielen die 8er bis 16 und die 5 1/2er bis 10 1/2. 1933 verteilte eine Reorganisation 40 Prozent bar auf die 8er und 37 Prozent auf die 5 1/2er, dazu Papiere zweier Nachfolgegesellschaften. Ende 1933 lag der Gesamtwert aus Bar und neuen Papieren nahe 100 Prozent für die 8-Prozent-Anleihen und bei 70 Prozent für die 5 1/2er.
 - Ontario Power Service Corporation First 5 1/2s, fällig 1950, fielen mit dem Zinsausfall am 1. Juli 1932 bis auf 21. Die Hydro-Electric Commission of Ontario kaufte das Werk bald darauf auf einer Basis, die je 1.000 Dollar alter Anleihe 900 Dollar neue, von der Provinz Ontario voll garantierte Debentures gab. Die neuen Debentures notierten im Dezember 1933 bei 90, entsprechend 81 für die alten Anleihen. Die wenigen Obligationäre, die nicht tauschten, erhielten 70 Prozent in bar.
 - Amalgamated Laundries, Inc., 6 1/2s, fällig 1936: Receiver im Februar 1932, Notierung 4 im April 1932. Im Juni 1932 wurden die Werke an Außenstehende verkauft, liquidierende Dividenden von 12 1/2 Prozent und 2 Prozent folgten im August 1932 und im März 1933. Im Dezember 1933 notierten die Anleihen noch bei 4, was die Erwartung zumindest dieses weiteren Betrags an Ausschüttungen anzeigte.
+- Die Verdreifachung des Rohöls 1973 im arabischen Ölembargo führte 1974 zu einem Aktienmarktverlust von 50 Prozent.
+- Ölpreisspitzen gingen Aktieneinbrüchen 1987, 1990, 1994 und 2000 voraus oder begleiteten sie.
+- Der S&P 500 geriet im vierten Quartal 2000 in einen großen Bärenmarkt, der mehr als zwei Jahre dauerte.
+- Der Crash 1987 war global, und dieselbe hohe Korrelation im Abschwung zeigte sich 2000 und 2008 erneut.
+- Im heimlichen Bärenmarkt 1994 verloren die großen Aktienindizes wenig mehr als 10 Prozent.
+- Small Caps verloren 1994 15 Prozent.
+- Transporttitel fielen 1994 um 26 Prozent.
+- Versorger verloren 1994 vom Hoch zum Tief 34 Prozent.
+- Anleihen erlitten 1994 den schlimmsten Einbruch seit Jahrzehnten.
+- Steigendes Öl trug 1994 zu den übermäßigen Verlusten der kraftstoffsensitiven Transporte bei.
+- Der Zinsanstieg und fallende Anleihepreise trugen 1994 zu den schweren Verlusten der zinssensitiven Versorger bei.
+- Der Dow Jones Industrial Average begann und beendete die 1970er nahe 1000.
+- Mitten in diesem Jahrzehnt der Stagflation verlor der US-Aktienmarkt 1974 die Hälfte seines Wertes.
+- Der Nasdaq verlor bis Mai 2000 40 Prozent seines Wertes und galt damit als offizieller Bärenmarkt.
+- Der Nasdaq gipfelte im ersten Quartal 2000 als erster großer US-Index.
+- Er erholte sich bis Ende August 2000 und drehte dann wieder nach unten.
+- In den drei schlimmsten Aktienjahren seit der Großen Depression stiegen die Anleihepreise ununterbrochen, während die Aktien fielen.
+- Die Fed senkte die Zinsen in 18 Monaten zwölfmal, ohne erkennbare Wirkung auf die Aktien.
+- Von Juli bis Oktober 1998 verlor der Dow Industrials 20 Prozent.
+- Der Kollaps der Wohnungsaktien half, den Bärenmarkt 2007 und 2008 zu erzeugen.
+- Wohnungsaktien profitierten von diesem Bärenmarkt nicht.
+- Der Bärenmarkt ab 2000 und die aggressive Lockerung der Fed halfen, den Wohnungsboom zu erzeugen, der mehrere Jahre hielt und später im Jahrzehnt platzte.
+- In den Bärenmärkten ab 2000 und 2007 fielen die Anleiherenditen zusammen mit den Aktien.
+- PrivateMACross verlor im Bärenmarkt vom 11. August 2021 bis 12. August 2022 auf BTC/BUSD im Tageschart: 8 Einstiege, 25 Prozent Trefferquote, minus 1,49 Prozent Gewinn und minus 14,93 Prozent kumuliert.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -311,6 +402,20 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 229–248 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 1–18 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-001-p001-p018|S. 1–18]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 19–38 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-002-p019-p038|S. 19–38]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
 

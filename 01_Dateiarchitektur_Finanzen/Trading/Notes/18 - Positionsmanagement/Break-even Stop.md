@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Break-even Stop
@@ -51,6 +51,8 @@ aktualisiert: 2026-12-17
 - Der Autor setzt Breakeven diskretionär, wenn der Preis in eine Liquiditätszone läuft, in der nicht erkennbar ist, wie er dort reagiert.
 - Die andere Situation ist ein Ungleichgewicht oder Ereignis, das eine Stimmungsänderung gegen die eigene Position nahelegt.
 - Ein unerwartetes Ereignis oder eine neue Information kann die Bewertungen der Akteure ändern und ein Ungleichgewicht gegen die Position erzeugen; dann ist schnelles Handeln nötig.
+- Im BTC/BUSD-Long ist die Option Move to Breakeven gesetzt. Sie zieht den Stop-Loss auf den Einstiegspreis, sobald 3Commas das erste Take-Profit erreicht.
+- Der Einstieg lag bei 25.643, der Stop bei 25.012, das Teilziel bei 26.277 und das Take-Profit bei 27.271.
 
 ## Regeln und Kriterien
 
@@ -82,11 +84,17 @@ aktualisiert: 2026-12-17
 - Viele Trader nennen das Breakeven +1: der Stop wird leicht in die eigene Richtung gelegt, um die negative Wirkung der Gebühren auszugleichen.
 - Der richtige Zeitpunkt hängt vom Trader und von der Strategie ab.
 - In einer automatischen Strategie kann der Stop auf Breakeven gehen, wenn der Preis ein Verhältnis von 1:1 erreicht, also dieselbe Distanz zugunsten wie zwischen Einstiegspreis und Stop-Lage.
+- Erreicht der Preis im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 das Value Area High, ist das die erste Managementzone. Die gesamte Position kann geschlossen oder ein Kontrakt gelassen werden; mindestens wird der Stop-Loss auf das Einstiegsniveau gezogen, bekannt als Breakeven.
+- Kommt man aus einem potenziellen Spring, der die Kontrolle der Aufwärtsstruktur aus dem Gleichgewicht bringt, müsste bei richtiger Analyse noch mindestens eine weitere Aufwärtsbewegung folgen. Der Test des Value Area High bleibt trotzdem die erste Managementzone.
+- Beim gescheiterten Reversal kann eine Short-Position geschlossen werden, bevor der Stop-Loss berührt wird, auch wenn er schon auf Breakeven steht. Dieses aktive Management nimmt noch einige Punkte aus dem Markt und senkt das Risiko weiter.
+- Move to Breakeven im SmartTrade von 3Commas verschiebt den Stop-Loss auf den Einstand, sobald das erste Gewinnziel erreicht ist.
+- Die risikofreie Bedingung verschiebt den Stop-Loss auf den Einstieg, wenn der Preis über die lokale Unterstützung steigt, das erste Take-Profit auslöst oder ein vorher bestimmter prozentualer Preisanstieg erreicht ist.
 
 ## Risiken und Grenzen
 
 - Wäre die erste Unit wie die zweite geführt worden, wäre der Nettogewinn deutlich größer gewesen. Was der Markt tun wird, ist vorher nicht bekannt. Oft entsteht nur eine kleinere Korrektur, obwohl alle Faktoren auf einen Trend der größeren Zeitebene zeigen.
 - Der Breakeven-Stop greift für den Fall, dass der S&P keinen Fünf-Wellen-Bärentrend vollendet und die Rally nur eine kleinere Korrektur ist.
+- Ein Timeout auf dem Stop-Loss hätte den kurzen Rutsch unter den Kanal verhindert, der in der Vergangenheit gut sichtbar war. Das wurde als Lernpunkt notiert.
 
 ## Beispiele
 
@@ -95,6 +103,7 @@ aktualisiert: 2026-12-17
 - Michael Seneadza entdeckte im detaillierten Handelsjournal die Angewohnheit, die anfänglichen Stop-Losses zu früh nachzuziehen.
 - Das stoppte ihn oft aus Gewinntrades auf Breakeven aus.
 - Genau diese eine Korrektur hat nach seiner Aussage erheblich zu seinem Ergebnis beigetragen.
+- Trade 1 in BTC/BUSD endete im Stop-Loss und trotzdem im Gewinn, weil zwei Take-Profits und ein Move to Breakeven gesetzt waren. Zuerst wurde das erste Take-Profit genommen, danach kehrte der Preis zum Einstieg zurück.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -120,5 +129,10 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

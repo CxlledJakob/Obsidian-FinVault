@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trailing Stop
@@ -47,6 +47,11 @@ aktualisiert: 2026-12-17
 - Im Zweifel wird nicht ausgestiegen, sondern der Stop angepasst, um Risiko zu senken und den Komfort zu erhöhen.
 - Für das größere Potenzial wird knapp über dem 50-Prozent-Niveau geschützt, etwa 10118 aus 10200 bis 10105 oder präzise 10119 aus 10201 und 10105, ersatzweise über dem Regal 10116 bis 10115.
 - Bei der klimaktischen Euro-Abwärtswelle von 19 Pips in 4 Minuten zieht der Short die Buy-Stops auf wenige Ticks an den letzten Print heran und nimmt Gewinne mit.
+- Gus Joury zieht die letzte Position einen Tick unter das Tief oder über das Hoch des vorigen Bars nach, nachdem er am ersten und zweiten Ziel ausgestiegen ist.
+- Der nachgezogene Stop macht ihn weniger ängstlich, Gewinne mitzunehmen, und hilft, die Position länger zu halten.
+- Der nachgezogene Rest soll den Gewinn im Trade maximieren, nachdem frühere Gewinne bereits realisiert sind.
+- Pier Luigi Pellegrino nutzt als Ordermanagement eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
+- Dieses Element steht unter der fehlerfreien Ausführung, neben der klaren Umsetzung des Trades und dem Fokus auf die eigene Strategie unter Verwerfen anderer Methoden.
 
 ## Funktionsweise
 
@@ -82,6 +87,10 @@ aktualisiert: 2026-12-17
 - Am wirksamsten ist eine bedingte Order, die dem Preis progressiv folgt: der Anfangsabstand wird in Geldeinheiten oder als Prozentsatz festgelegt und hält ständig denselben Abstand zum aktuellen Preis.
 - Der Trailing Stop bewegt sich nur in die eigene Richtung; in einem Long kann er, einmal höher gelegt, nicht wieder sinken.
 - Es gibt zwei Arten: Aktivierung direkt beim Einstieg, und Aktivierung erst nach einem bestimmten Gewinnniveau; im zweiten Fall gibt es bis zu diesem Gewinn keinen Trailing Stop.
+- Ein Trailing Stop ähnelt einer Stop-Limit-Order, hält aber einen festen prozentualen Abstand zum aktuellen Marktpreis und zieht dem Preis nur in der gewünschten Richtung nach.
+- Bewegt sich der Preis günstig, bleibt der Abstand gleich; läuft der Preis gegen die gewünschte Richtung, bleibt der Stop stehen und kann ausgeführt werden, sobald der Kurs ihn erreicht.
+- Im SmartTrade von 3Commas heißt die Nachzieh-Funktion beim Kauf Trailing Buy und ist der Trailing Stop aus dem Ordnungskapitel; dieselbe Oberfläche hat zusätzlich einen Trailing Take Profit und einen Trailing Stop Loss.
+- Die Benennung wechselt von Börse zu Börse: aus der Stop-Limit-Order wird bei 3Commas eine Conditional Limit Order und aus dem Trailing Stop ein Trailing Buy.
 
 ## Voraussetzungen
 
@@ -225,6 +234,7 @@ aktualisiert: 2026-12-17
 - Beim ES lag der nachgezogene Stop zuerst 10 Punkte unter dem jüngsten Hoch und danach bei 1356,25.
 - Bei den Bohnen wanderte er von Break-even auf 823 und dann auf 875.
 - Im USD/CAD wurde eine Einheit 10 Pips über dem Markt nachgezogen; die Restposition endete wenige Pips über 0,9972.
+- Ein Trailing Stop von 2 Prozent unter dem Preis folgt einem Anstieg von 5 Prozent und hält den Ausstieg 2 Prozent unter dem neuen Preis, bis der Fall einsetzt und er 2 Prozent unter dem erreichten Hoch greift.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -269,5 +279,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

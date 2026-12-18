@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Teilgewinnmitnahme
@@ -68,6 +68,8 @@ aktualisiert: 2026-12-17
 - Nach der ersten Realisierung ist der Trade unabhängig vom weiteren Verlauf mit einem kleinen Gewinn abgesichert, wenn der Stop der zweiten Einheit ebenfalls Gewinn sichert.
 - Selbst ein Fehlschlag der größeren These lässt einen kleinen Nettogewinn, wenn die erste Einheit schon realisiert ist und die zweite nur wenig zurückgibt.
 - Die zweite Einheit wird auch vor dem ursprünglichen Ziel geschlossen, wenn die neue Marktinformation eine Korrektur statt der erwarteten Trendfortsetzung anzeigt.
+- SmartTrade erlaubt geteilte Ziele, also mehrfache Gewinnmitnahme in einer Position, einschließlich eines Trailing Take Profit.
+- Move to Breakeven verschiebt den Stop-Loss auf den Einstand, nachdem das erste Gewinnziel getroffen wurde.
 
 ## Voraussetzungen
 
@@ -93,6 +95,21 @@ aktualisiert: 2026-12-17
 - Sobald der ADX nach unten dreht, werden Gewinne mitgenommen und Positionen verkleinert.
 - Gewinnpositionen lassen sich in Schritten schließen: ein Drittel bei 1 ATR, ein weiteres Drittel bei 2 ATR und der Rest bei 3 ATR über dem EMA.
 - Dreht der wöchentliche Stochastic, warnt das, dass das MACD-Histogramm in der nächsten Woche wahrscheinlich dreht: Stops enger ziehen oder mit der Gewinnmitnahme beginnen.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, werden die Gewinne schnell mitgenommen.
+- Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing-Position gehalten, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- Ein Stück der Position kann zu einem möglichen, relativ fernen Ziel laufen gelassen werden, damit man sich eine Chance lässt, zu gewinnen.
+- Zu enges Risikomanagement schneidet die Oberseite der Idee ab, auch wenn dabei kein Geld verloren wird.
+- Geteilte Gewinnziele auf dem 4-Stunden-Chart: zuerst die lokale 4-Stunden-Widerstandslinie, dann vor dem Wochenwiderstand, zuletzt vor einem sehr starken Monatswiderstand.
+- Fast immer bleiben 10 Prozent des ursprünglichen Einstiegs bis zu einer höheren Widerstandslinie oder als Tokens liegen, um exponentielle Anstiege mitzunehmen; das schmälert den Gewinn wie eine Steuer auf 10 Prozent und ist erst für den gedacht, der schon profitabel ist und diese Läufe vermisst.
+- Ein Take-Profit bei 0 Prozent holt nur den Einsatz heraus und ist die Alternative dazu, den Rest als Investment liegen zu lassen.
+- Die optionale Größenteilung beim Einstieg ist etwas anderes als die Teilmitnahme: drei erfüllte Trigger bedeuten einen Einstieg mit X Dollar, zwei weitere Trigger addieren 0,5 mal X.
+- Nach dem ersten Take-Profit zieht Move to Breakeven den Stop-Loss auf den Einstieg.
+- Gewinn wird immer auf dem Anstieg mitgenommen. Beim Pseudo-Grid wird der mitgenommene Gewinn auf andere gute Coins umgeschichtet.
+- Es werden zwei Gewinne genommen, weil nahe dem ersten Take-Profit eine Widerstandslinie liegt.
+- Dieselbe Linie, nachdem sie zur Unterstützung geworden ist, ist der Grund für den ersten Teilgewinn.
+- Weil die Kraft der Bewegung unsicher ist, werden Teilgewinne vor jedem lokalen Widerstand genommen.
+- Bei KEY/BUSD lagen diese Linien bei 0,0095 und 0,008.
+- Gewinnmitnahme nützt einer Mean-Reversion- oder Kurzfriststrategie und ist in einem Trendmarkt oder bei langfristigem Ansatz weniger wirksam.
 
 ## Risiken und Grenzen
 
@@ -116,6 +133,10 @@ aktualisiert: 2026-12-17
 - Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants, die 1929 bis 69,50 Dollar je Vorzugsaktie notierten. Der Verkauf dieser spekulativen Komponente ließ die Vorzugsaktie zurück, die bis zur Kündigung zu 110 am 1. April 1933 Anlagecharakter behielt. Die Stammaktie stand damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wandlung und Behalten der Stammaktie hätten statt eines großen Gewinns einen erheblichen Verlust bedeutet.
 - Bei SLB begann die Gewinnmitnahme, als der Kurs sich der oberen Kanallinie und dem vorherigen Top näherte. Von 2.000 Stück wurden 1.000 zu 66,55 Dollar verkauft und der Rest am folgenden Tag zu 67 Dollar. Der Einstieg lag bei 60,80 Dollar. Das waren nahezu 6 Dollar je Aktie und 11.950 Dollar vor Kommissionen in fünf Handelstagen.
 - Der erste Teilverkauf und der Rest am nächsten Tag sind zwei getrennte Ausführungspunkte, nicht ein einziger Schluss der ganzen Position.
+- Neben dem Take-Profit bei 27.271 liegt ein Teilziel bei 26.277, falls der Preis die Kanalmitte abweist und zur unteren Kanallinie zurückkehrt.
+- Trade 1, BTC/BUSD, hatte ein Teil-Take-Profit. Das erste Ziel wurde getroffen, danach lief der Preis zum Einstieg zurück, und der Stop schloss mit Gewinn.
+- In der Zwischenbilanz waren es zwei riskante Gewinne und ein Teilgewinn. Der verpasste zweite Trade zählt als neutrales Ergebnis, nicht als vier Gewinne.
+- Die zwei spiegelnden Trades in DATA und GRT hätten beide Verluste sein können.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -144,5 +165,12 @@ aktualisiert: 2026-12-17
 - The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

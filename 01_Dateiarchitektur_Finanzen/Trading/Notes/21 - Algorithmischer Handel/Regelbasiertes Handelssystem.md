@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Regelbasiertes Handelssystem
@@ -32,6 +32,8 @@ aktualisiert: 2026-12-17
 - Ein System ist ein Satz Regeln für das Trading.
 - Ein vollständiges System hat typischerweise Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
 - Systematisches Trading, im Text auch algorithmisches Trading, ist Handel oder Investieren auf Basis wohldefinierter Regeln.
+- Algorithmischer Handel führt Orders auf Basis klar definierter und kodierter Regeln automatisch durch einen Computer aus und vermeidet damit menschliche Beteiligung.
+- Eine Handelsstrategie sind die konkreten Filter und die Ein- und Ausstiegskriterien. Eine TradingView-Strategie ist ein Skript, das die Ergebnisse anzeigt, wenn bei den vom Skript genannten Ein- und Ausstiegen gehandelt worden wäre.
 
 ## Kernaussagen
 
@@ -385,6 +387,43 @@ aktualisiert: 2026-12-17
 - Drei Methoden sind Price Action, Volume Spread Analysis und die Wyckoff-Methode; zuerst ein Plan und eine Strategie, später mehr als ein System.
 - Was in den Werkzeugkasten kommt und was verworfen wird, wird ohne Shortcut durch Analysieren und Ausprobieren jeder Option bestimmt, bis die passendste feststeht.
 - Der Plan ist lebend und wird mit Erfahrung und erlebten Situationen aktualisiert.
+- Regeln verwandeln Best Practices in Gewohnheiten, und Gewohnheiten geben Konsistenz in sich ändernden Märkten.
+- Ein System besteht aus spezifischen Regeln für Einstieg, Ausstieg mit Verlust, Ausstieg mit Gewinn und Positionsgröße.
+- Die Regeln können zu Persönlichkeit und Temperament passen und sollen testbar sein.
+- Backtests haben Grenzen, einige Backtests helfen aber zu wissen, was zu erwarten ist, damit normale Drawdowns nicht überraschen.
+- Den Markt täglich oder wöchentlich ohne Regeln anzugehen wäre ein Fehler.
+- Der Trader kontrolliert nur die eigenen Reaktionen, deshalb sollen Systeme angewendet werden, und die besten Systeme sind oft einfach.
+- Tabellenkalkulationen können als Umsetzungswerkzeug dienen, und leichte Programmierkenntnisse tragen weit.
+- Viele der besten Trader entscheiden diskretionär, geleitet von expliziten und getesteten Regeln.
+- Aus Volumen, Lage zur längeren Zeitebene und Tageszeit wurde eine Checkliste, die nur hoch bewertete Breakout-Trades zuließ. Durch tägliche Wiederholung wurden die Kriterien zu Handelsgewohnheiten.
+- Regeln zu Volumen und direktionaler Schiefe in den Eröffnungsminuten steuern, ob der Tag selektiv, opportunistisch oder gar nicht gehandelt wird.
+- David Blairs Prozess sucht Ausbrüche aus Preisboxen zur Fortsetzung oder Umkehr, ausgelöst auf Wochen- und Tageszeitebene, mit Watchlist und eigens gebauten Indikator-Alerts.
+- Er nutzt komplexe statistische und ökonometrische Modelle auf fortgeschrittenen Plattformen, um Entscheidungen elektronisch und unabhängig zu treffen.
+- Als Variablen dienen vor allem Preis, Zeit und Volumen; entwickelt wurde er, um Geschwindigkeit und Datenverarbeitung der Computer gegenüber menschlichen Händlern zu nutzen.
+- Die Strategien interpretieren Marktsignale und setzen Handelsstrategien automatisch darauf um, mit Trades unterschiedlicher Länge.
+- Der Marktanteil ist in den letzten Jahren in allen Assetklassen spektakulär gestiegen, und die Prognosen folgen derselben Dynamik; ein Grund ist die künstliche Intelligenz im Finanzsektor.
+- High Frequency Trading ist algorithmischer Handel auf der Skala von Mikrosekunden und will aus sehr kleinen Preisänderungen Gewinn ziehen.
+- Mathematische Algorithmen analysieren und führen Orders nach den Marktbedingungen aus, Tausende Trades in kurzer Zeit, systematisch und mit hoher Wahrscheinlichkeit.
+- Der Hauptvorteil ist die Geschwindigkeit von Verarbeitung und Ausführung durch leistungsfähige Computer. Das Publikum von zu Hause hat die Mittel dafür nicht; der Stil ist fast ausschließlich institutionellen Händlern mit großem Kapital vorbehalten.
+- Hochfrequenzhandel ist von den automatischen Systemen zu unterscheiden, die ein Retail-Trader bauen kann und die ebenfalls unter algorithmischen Handel fallen können. Diese Werkzeuge, EAs, Roboter oder Bots, sind gewöhnlich wenig wirksam.
+- Hochfrequenzhandel kostet Millionen Dollar, wurde von großen Finanzfirmen entwickelt und handelt täglich signifikante Beträge.
+- Am amerikanischen Aktienmarkt liegt sein Anteil noch über 50 Prozent des gesamten Volumens, in Europa etwas niedriger. Die Krise 2009 senkte die Beteiligung vor allem durch mehr Wettbewerb, hohe Kosten und niedrige Volatilität.
+- Dass der größte Teil des Volumens von Hochfrequenzalgorithmen kommt, beeinflusst die strukturbasierte Analyse nicht stark, weil nicht dieselben Anomalien ausgebeutet werden.
+- Seit 2007 sind die Börsen von Menschen kontrolliert zu einer vollautomatischen elektronischen Umgebung geworden, in der Computer die Orders verarbeiten und matchen.
+- Die Elektronifizierung beträgt bei Futures 90 Prozent, bei Aktien 80 Prozent und bei Index-CDS 80 Prozent, bei Unternehmensanleihen 40 Prozent und 25 Prozent.
+- Freqtrade ist ein quelloffener Python-Bot für Kryptowährungen und kein Abo-Dienst, der einen profitablen Bot verkauft. Solche Bots waren in den Tests des Autors überhypt oder kontextabhängig. Freqtrade ist der Werkzeugkasten zum Prüfen, Backtesten und automatischen Ausführen.
+- Die Strategie erbt von IStrategy, die Interface-Version ist 3, und der Klassenname, hier PrivateMACross, ruft sie von der Kommandozeile.
+- Pine Script in Version 5 läuft auf den Servern von TradingView, belastet den eigenen Rechner nur mit der Anzeige, speichert die Skripte dort und bleibt über neue Versionen rückwärtskompatibel. Zugang besteht zu über 100.000 Community-Skripten.
+- Viele Strategien von Kunden, die über ein oder zwei Monate manuell und im Backtest profitabel schienen, verloren über längere Zeiträume und größere Stichproben. Der Verlust kam aus der Statistik.
+- vFMSS, die vaidab Faster Momentum Scalping Strategy, geht auf den Hinweis von @EmperorBTC zurück, Tom DeMark und die Theorie um dessen Sequential-Indikator zu studieren.
+- Die Werte werden verändert, um den Indikator an den schnelleren Kryptomarkt anzupassen.
+- Die modifizierte Fassung wurde monatelang gehandelt und Schritt für Schritt an den Kryptomarkt angepasst.
+- Als die Theorie tragfähig war, entstand ein privates TradingView-Skript, das die private Gruppe nutzte.
+- Der Code wurde mit Schutzmechanismen und Filtern ergänzt und filtert den Markt durch eine eigene Perspektive.
+- Mit dem Wechsel zu Freqtrade wurde der Code nach Python migriert.
+- Der Indikatorcode ist privat; er wird nicht verkauft, und es werden keine Signale geliefert.
+- Im ersten vFMSS-Trade gelten keine anderen Regeln als das, was der Indikator sagt.
+- Fast alle übrigen Trades dieses Kapitels sind rein diskretionär, lassen sich nicht backtesten, und die eigenen Regeln zu Confluence und Backtest werden dort bewusst ignoriert.
 
 ## Funktionsweise
 
@@ -452,6 +491,12 @@ aktualisiert: 2026-12-17
 - Man handelt nicht die Märkte, sondern die eigenen Überzeugungen über die Märkte.
 - Ein gutes System arbeitet in vielen verschiedenen Märkten. Marktforschung läuft fort, weil sich die Märkte mit den Teilnehmern ändern.
 - Das System ist vollständig, wenn für jede durchdachte Katastrophe die Handlungen festgelegt und geprobt sind.
+- Eine Strategie muss so klar definiert sein, dass ihr Setup um drei Uhr nachts aus einem Albtraum aufgesagt werden kann; sie wird gebacktestet, forward-getestet, auf Papier gehandelt und live beobachtet, wenn das Geld hochskaliert wird. Von null entwickelt werden muss sie dafür nicht.
+- Die Vorlage enthält Filter, Setup, Entry-Trigger mit Bestätigung und Re-Entry, den Stop mit Bestätigung, risikofreier Bedingung und früher Invalidierung, den Take-Profit einschließlich geteilter Ziele, optional weitere Indikatoren oder eine Größenteilung, die Kennzeichnung als diskretionär oder automatisierbar, den Status von Backtest bis Ausführung und ein Review.
+- Filter, Setup, Trigger, Stop und Take-Profit müssen festliegen, bevor getestet wird.
+- Drei Indikatoren aus drei verschiedenen Kategorien, zum Beispiel Unterstützung und Widerstand, RSI und Keltner Channels, werden kombiniert; nach 20 Trades wird entschieden, ob ab 100 Trades je Richtung aufsteigend, absteigend und seitwärts richtig getestet oder weiter geändert wird.
+- Die Kategorien sind Trendanalyse, Trendindikatoren, Momentum, Volatilität und Volumen. Drei Trendindikatoren in einer Strategie sollen nicht zusammen verwendet werden, weil sie dieselben Daten dasselbe sagen lassen.
+- Ein paralleler Kanal ist nie perfekt, seine Linien müssen laufend nachgezogen werden, und diese diskretionäre Form lässt sich nicht automatisieren.
 
 ## Voraussetzungen
 
@@ -477,6 +522,7 @@ aktualisiert: 2026-12-17
 - Mit mehr Ertrag lässt sich der Betrieb so weit automatisieren, dass Programme sich selbst starten, Daten laden, Nachrichten deuten, handeln und nach Börsenschluss enden.
 - Der Tagesbetrieb kann dann auch im Urlaub weiterlaufen, solange bei Störungen das Handy oder ein technischer Support alarmiert wird.
 - Vieles in diesem Buch behandelt diskretionäres Trading, die Werkzeuge lassen sich aber auch mechanisch nutzen. Elder hat das Buch für beide Typen geschrieben.
+- Der übliche Anfang sind Indikatoren aus dem Preis. Danach kommen Daten, die nicht direkt aus Open, High, Low und Close stammen, darunter News, Marktsentiment, Social Media, Wirtschaftskalender und Ankündigungen der Federal Reserve. Viele Trader bleiben bei den OHLC-Daten.
 
 ## Regeln und Kriterien
 
@@ -538,6 +584,10 @@ aktualisiert: 2026-12-17
 - Bei Vollzeitjob passt ein langfristiges System mit etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
 - Bei Verlusttrades ist zu prüfen, ob das System nachlässig ausgeführt oder die Risikoparametrierung falsch war, oder ob das Handeln korrekt war und der Verlust vom Zufall des Marktes kam.
 - Der endgültige Stopp des Systems wird vorher festgelegt und kann beispielsweise bei einem Drawdown von 30 Prozent liegen.
+- Das System soll so festliegen, dass ein handelnder Freund die Ergebnisse mit denselben Bedingungen reproduzieren kann und dass es automatisch testbar ist, zum Beispiel als TradingView-Skript.
+- Ist ein profitabler Indikator gefunden, lassen sich in Pine Script Alarme setzen, die 3Commas-Signale auslösen, und daraus wird ein automatisierter Bot.
+- Die zehn Schritte bis zur laufenden Freqtrade-Instanz umfassen Server, Docker, Installation, Konfiguration, Start, Oberfläche, Daten der gehandelten Paare und Timeframes, die Strategie, die Schleife aus Backtest, Plot und Optimierung und eine Live-Instanz mit Telegram-Benachrichtigungen.
+- Hyperopt braucht viel Rechenleistung. Ist die Strategie profitabel, kann eine eigene virtuelle Maschine mit mehreren Kernen Hyperopt dauerhaft laufen lassen.
 
 ## Risiken und Grenzen
 
@@ -573,6 +623,9 @@ aktualisiert: 2026-12-17
 - Behavioral-Finance-Modelle sollen die Vielzahl der Indikatoren auf eine handhabbare Zahl eindampfen und Systeme meiden, die im Backtest glänzen und live explodieren.
 - Zu den offenen Spannungen gehören mechanisch gegen urteilend, Setup gegen Trigger gegen Follow-through, rechtes Großbild gegen linke Analyse und das Lebenszyklusmodell gegen Data-Mining.
 - Viele käufliche Systeme haben nicht alle diese fünf Bestandteile.
+- Eine TradingView-Strategie, die nicht profitabel ist, wird durch bloßes Umkehren nicht sicher profitabel; die angezeigten Ergebnisse sind nicht die korrekte Profitabilität der Methode und garantieren keine künftige.
+- Die Performance darf nicht wahlweise gegen Bitcoin oder gegen den Dollar gezeigt werden, je nach dem schmeichelhafteren Maß: verliert die Strategie 1 Prozent im Monat und steigt BTC um 4 Prozent, sind das 3 Prozent Gewinn in Dollar.
+- Eine winzige Stichprobe wie 15 Minuten Live-Handel oder eine Aufnahme im Bärenmarkt, die im aktuellen Bullenmarkt nicht mehr gilt, taugt nicht als Beleg des Systems.
 
 ## Beispiele
 
@@ -696,6 +749,11 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen
 

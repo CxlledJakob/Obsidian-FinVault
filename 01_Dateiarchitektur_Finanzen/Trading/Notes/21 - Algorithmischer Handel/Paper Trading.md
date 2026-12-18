@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Paper Trading
@@ -65,17 +65,47 @@ aktualisiert: 2026-12-17
 - Die Action Sequence ist ein Paper-Trading-Spiel, bei dem die Zukunft des Charts abgedeckt wird und gehandelt wird, ohne zu wissen, was voraus liegt; danach wird ein Zukunftsabschnitt nach dem anderen aufgedeckt, mit Handlung, Rückmeldung und Anpassung.
 - Mit Erfahrung wird Paper Trading zum Gefühlholen wertvoller, zusammen mit Analyse, Szenarienbau und Rollenspiel, statt sofort Positionen zu eröffnen.
 - Canada verbringt dafür mehr Zeit in den ersten beiden Quadranten des 3-in-1-Trader-Modells.
+- Für die Entwicklung als Trader hält Steenbarger nichts für wichtiger, als mehrere Märkte und Handelsstile zu studieren, sie auf dem Papier zu testen und dabei Talenten, Fähigkeiten und Interessen zu folgen.
+- Steenbarger befürwortet Simulationstrading als Lernwerkzeug, mit echten Preisen und ohne riskiertes Kapital, damit sich entwickelnde Trader Strategien testen und aus Fehlern lernen.
+- Paper Trading simuliert den emotionalen Druck des Handels mit echtem Kapital nicht. Genau deshalb ist es ein nützlicher Schritt im Lernen.
+- Kann man einer Strategie im Simulationsmodus nicht folgen und damit kein Geld verdienen, folgen Gewinne unter den Anforderungen des echten Handels nicht.
+- Hat man die Anfängerfehler im Paper Trading gemacht und kann die Profitabilität halten, ist der Übergang zu kleinen Positionen im echten Handel der natürliche Schritt.
+- Der Sprung von der Simulation zu bedeutsamem Risiko ist für sich entwickelnde Trader oft eine Brücke zu weit.
+- Bewusst zu kleine Positionen sind in dieser Phase sinnvoll, um sich beim echten Kapital allmählich die Füße nass zu machen.
+- Nachdem Steenbarger seine Strategien simuliert ausgearbeitet hatte, handelte er eine ganze Weile sehr kleine Positionen in SPY, nur um sich an Gewinnen und Verlieren zu gewöhnen.
+- Die Positionen wuchsen, als er in den Tritt kam, und schließlich wechselte er zu den ES-Futures und größerem Hebel.
+- In der Entwicklungsphase suchte er nicht die maximale Rendite, sondern minimale Schocks und Zeit, um Konsistenz und Vertrauen zu entwickeln.
+- Wer feste Arbeitszeiten halten muss, kann nach der Arbeit den Handelstag auf der Plattform nachspielen und mit echten Preisen üben.
+- Dieses Nachspielen gibt ein Gefühl für die Märkte, ohne die Arbeit des Tages zu gefährden.
+- Market Replay zum simulierten Handel übt neue Muster und lernt aus Fehlern, ohne das Kapital oder den Arbeitsplatz zu riskieren.
+- Der Zeitrahmen lässt sich verlängern, sodass Entscheidungen am Marktschluss fallen, oder kürzerfristiges Trading wird per Replay geprobt, damit das Lernen in den bestehenden Job passt.
+- Im Trading Panel von TradingView lässt sich Paper Trading wählen und damit Trades simulieren; dasselbe Panel verbindet TradingView mit Brokern, sodass direkt auf TradingView gehandelt werden kann.
+- Paper Trading simuliert den Echtzeithandel, bevor die getestete Strategie in den Live-Markt geht.
+- Der Live-Handel bringt Emotionen, die beim Testen fehlten: Thrill, Euphorie, Panik und Sucht. Sie sind zu steuern, während der Handelsplan eingehalten wird.
 
 ## Funktionsweise
 
 - Das endgültige Modell wird zunächst im Demomodus und erst danach live eingesetzt.
 - Dieser Einsatz folgt auf die Arbeitshypothese, die vollständig objektive Kodierung, den In-Sample-Test, die Parameteroptimierung und die Out-of-Sample-Validierung.
+- Diese Phase testet die Strategien und schafft Vertrauen in die eigenen Fähigkeiten, ohne tatsächliches Kapital zu riskieren.
+- Wer Paper Trading zuerst beherrscht, kann die Verluste klein halten und die Erfolgschancen vergrößern, wenn der Handel mit echtem Geld beginnt.
+- Nach dem Anlegen des 3Commas-Kontos steht oben die Paper-Trading-Balance; ein Klick schaltet in eine Umgebung, in der ohne echtes Geld gehandelt und geübt wird, bis die Trades profitabel sind.
+- Die Übungen, welche Order 3Commas beim Kauf oder Verkauf an die Börse schickt, sollen immer im Paper Trading laufen.
+- Das Journal erlaubt Paper-Trading über ein bis zwei Monate ohne Geld: der Trade wird nur eingetragen und auf dem Chart verfolgt, als wäre er echt.
+- Paper Trading, der Trockenlauf, folgt auf das Forward-Testing; 3Commas erlaubt dafür Handel mit Papiergeld, bis das Kapital durch die eigene Fähigkeit steigt.
+- Neue Strategien werden auf Papier gehandelt, bis sie mindestens einen Monat profitabel sind; andere Trader nennen einen bis drei Monate.
+- Forward-Testing berechnet nicht das R, sondern schärft die Strategie am echten Ablauf nach; das Paper-Trading ist die Stelle, an der das Ergebnis so nah wie möglich an das echte R kommt.
+- Dieselbe Probe lässt das Journal über ein bis zwei Monate ohne Geld zu, indem der Trade nur eingetragen und auf dem Chart verfolgt wird.
+- Der vorgeschriebene Ablauf ist mindestens 100 Backtest-Trades je Markt, 100 Forward-Trades und danach mindestens ein Monat Paper-Trading, bevor echtes Geld eingesetzt wird.
+- Eine Strategie kann als noch im Paper-Trading markiert werden, neben den Ständen Backtesting, Forward-Testing und Ausführung.
 
 ## Voraussetzungen
 
 - Die Beförderung aus dem Embargo setzt voraus, dass die Performance auf Daten nach dem Backtest-Ende mit den Backtest-Ergebnissen konsistent ist.
 - Ohne Paper-Trading-Konto des Brokers lässt sich eine API kaum testen, ohne echte Verluste zu riskieren.
 - Ohne API ist hochfrequenter quantitativer Handel unmöglich. Die API soll Live-Daten empfangen, Orders erzeugen und sie automatisch zur Ausführung ins Konto schicken.
+- In den meisten Berufen sind Lernende von den Zwängen der Praxis abgeschirmt, bis ein anerkanntes Kompetenzniveau erreicht ist, etwa durch Darlehen im Medizinstudium, ein Gehalt in der Facharztausbildung oder einen Grundlohn in der Lehre; diese Abschirmung ist nötig, damit Expertise und Kreativität wachsen können.
+- Der lernende Händler hat diese Abschirmung typischerweise nicht: Sehr wenige Proprietary-Firmen zahlen neuen Händlern Gehälter, und wer auf dem eigenen Konto lernt, steht von Anfang an unter realen Zwängen.
 
 ## Anwendung im Trading
 
@@ -85,6 +115,9 @@ aktualisiert: 2026-12-17
 - Fürchtet man, das System werde nicht funktionieren, geht man zurück aufs Demo und baut dort das Vertrauen auf, das nötig ist, um damit zu handeln.
 - Wer der eigenen Handelsmethode nicht vertraut, kehrt in die Simulationsstufe zurück und baut das Vertrauen dort auf.
 - Ein sicheres Zeichen mangelnden Vertrauens ist, den Rat anderer zu suchen; fehlt das Vertrauen in die Methode, ist die Simulation der Ort, es aufzubauen.
+- Mehrere Händler nahmen den Handel neben einer Vollzeitstelle auf, indem sie die meiste Entwicklungszeit auf die Recherche von Marktmustern verwendeten und diese auf einer Plattform für simulierten Handel testeten.
+- Verschiedene Stile und Märkte auszuprobieren und aus Fehlern ohne finanziellen Druck zu lernen gab ihnen Zeit, ihre Stärken zu finden und daraus brauchbare Trade-Ideen zu erzeugen.
+- Einer fand so Signale aus Breite und Volatilität für Momentum-Trades mit Kante, die nur wenige Male im Monat feuerten und dann recht verlässlich waren, und sucht weitere Signale, um sehr selektiv zu handeln und zugleich das Einkommen der Stelle zu halten.
 
 ## Regeln und Kriterien
 
@@ -116,6 +149,14 @@ aktualisiert: 2026-12-17
 - Zusätzlich wird in dieser Stufe das Marktverhalten gesucht und erkannt, auf dem der Tradingplan beruht, durch stundenlanges Studium historischer Preise und dessen, was man zum Ein- oder Ausstieg getan hätte.
 - Dieses Studium historischer Chancen am angehaltenen Chart heißt Analyse im Hindsight und ist nach dem Autor kein Trading.
 - Ziel der Stufe ist ein tieferes Verständnis der Plattform und mehr Erfahrung mit der Methode.
+- Zum korrekten Test einer Strategie gehört die Frage, ob sie vorwärts getestet, per Paper Trading geprüft und live getestet wurde und wie lange.
+- Mit echtem Geld soll erst gehandelt werden, wenn eine Paper-Trading-Phase von mindestens drei aufeinanderfolgenden Monaten erfolgreich abgeschlossen ist.
+- Nach mindestens 100 Backtest-Trades je Markt und 100 Forward-Test-Trades wird mindestens einen Monat paper-getradet, bevor echtes Geld eingesetzt wird.
+- Paper Trading und Forward-Test gleichzeitig erst, nachdem drei Strategien funktionieren und die Emotionen sowie die meisten Forward-Trading-Probleme schon durchgearbeitet sind.
+- Für die ersten drei Strategien wird dieses Überspringen nicht empfohlen. Der volle Ablauf baut mentale Standfestigkeit und eine Gewinnhistorie auf.
+- Nach dem Backtest eines einfachen profitablen Systems wird seine Leistung in einer Paper-Trading-Umgebung beobachtet, bevor weitere Regeln dauerhaft eingebaut werden.
+- Der Arbeitsablauf ist theoretisches Handelssystem, Backtest, Änderung, erneuter Backtest, In-Sample und Out-of-Sample, dann Dry-Run.
+- Eine Nachrichtenregel wird erst in die Praxis genommen, wenn vorher gezeigt ist, dass sie funktioniert.
 
 ## Risiken und Grenzen
 
@@ -131,6 +172,7 @@ aktualisiert: 2026-12-17
 - Viele Trader wechseln erst nach einem bestimmten Demogewinn zu echtem Geld; wer danach glaubt, alles unter Kontrolle zu haben, kann mit echtem Geld jeden Fehler machen und das Konto verlieren.
 - Die Emotionen in der echten und in der simulierten Umgebung sind nicht vergleichbar; sobald echtes Geld riskiert wird, ändert sich die Lage deutlich.
 - Ein schwebender Demoverlust von 10.000 Euro ist nicht dasselbe wie ein realer Verlust von 2 Euro.
+- Unter dem Druck eines schnellen Gehaltsschecks lässt der Händler Lernen, Inkubation und den Aufbau eigener Expertise aus und richtet die Aufmerksamkeit auf die nächste Idee und den nächsten Trade.
 
 ## Beispiele
 
@@ -138,6 +180,8 @@ aktualisiert: 2026-12-17
 - Ein Simulator-Konto, Beispiel das Demo-Konto von Interactive Brokers, spielt vergangene Quotierungen so ab, als wären sie Echtzeit. Ein automatisches Programm kann zu jeder Tageszeit gegen diese Quotierungen handeln, um das Programm zu prüfen.
 - Ein separates kleines Handelskonto für längerfristige Ideen testet Research und mögliche Edges mit sehr kleinen Beträgen im Risiko. Die Mehrheit der Ideen in diesem Skizzenkonto kann ohne Frucht bleiben; eine vielversprechende öffnet neue Türen. Es hält den Kontakt zum größeren Bild, während die kürzeren Brot-und-Butter-Trades laufen, und zeigt, welche Ideen Interesse und Vorstellungskraft wirklich fangen.
 - Bei SpikeTrade.com werden die Gebühren für Mitglieder gesenkt, die Picks beisteuern, als Anreiz für die Hausaufgaben. Der wöchentliche Trade-Plan mit Einstieg, Ziel und Stop gewöhnt an Ordnung und Fokus. Wer in der Competition gut ist und im privaten Handel hinterherhinkt, sieht die Fähigkeiten einige Monate später in den echten Handel wandern, und der private Handel wird dann oft besser, weil echtes Geld mehr Aufmerksamkeit bekommt.
+- Tina zeigte im simulierten Handel eine positive Lernkurve und begann daraufhin live zu handeln. Die Live-Renditen waren gemischt: Sie verlor nicht viel und verdiente nicht viel.
+- Der erste Demo-Trade ist ein Short auf BTC/USDT im Abwärtstrend bei etwa 26.766,66 Dollar, über Smart Cover mit 2.482 Dollar zum damaligen Marktpreis von 26.759 Dollar, mit eingeschaltetem Take Profit und Stop Loss.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -163,5 +207,16 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-007-p115-p134|S. 115–134]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Korrekturbewegung
@@ -294,6 +294,12 @@ aktualisiert: 2026-12-17
 - Bewegungen korrektiver Natur werden von geringerem Volumen begleitet. Harmonie liegt vor, wenn die Korrektur von fallendem Volumen begleitet wird.
 - Relativ höheres Volumen bei einer vermeintlichen Korrektur ist eine Divergenz. Dann ist zu prüfen, ob es wirklich eine Korrektur ist.
 - Harmonie im Anstieg verlangt, dass die bärischen Korrekturen von Wellen mit geringerem Volumen begleitet werden als die bullischen Impulse.
+- Korrektive Bewegungen sollen im Weis Wave mit kleinen und abnehmenden Wellen erscheinen, was mangelndes Interesse in diese Richtung nahelegt.
+- In einem potenziellen BUEC werden bärische Wellen mit mangelndem Interesse gesucht, um das bullische Szenario sicherer vorzuschlagen.
+- Nach einem potenziell echten Ausbruch wird ein Test der gebrochenen Struktur erwartet, bevor der Trend aus der Range weitergeht.
+- Beim Spike suchte der Autor für ein mögliches Retracement keine Bestätigung außer dem Widerstand. Die erwartete Reaktion blieb aus.
+- Der stetige Anstieg von 13 Kerzen im Tages-Timeframe und der überdehnte RSI gaben einen ausreichend starken Grund für ein Retracement, als der Preis den Widerstand traf.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
@@ -332,6 +338,10 @@ aktualisiert: 2026-12-17
 - Im Aufwärtstrend wird in den Handelsniveaus auf Klimax, Pullback, Doppelboden oder Bärenfalle als Ende der Korrektur gewartet und danach auf die Absichtskerze oder das Umkehrmuster als endgültiges Einstiegssignal.
 - Ein weit verbreiteter Einstieg wartet auf den Bruch der Trendlinie der Korrektur; dazu wird die Dynamik der Bewegung bestimmt, die in diese Richtung läuft.
 - In den Zonen des vorherigen Hoch-Pivots und des neuen, kürzeren Pivots wird das Ende der Bewegung mit einem der vier Muster oder mit dem Einstiegsauslöser gesucht.
+- Vorsichtige Trader warten die Erholung ab, statt ein fallendes Messer zu fangen. Der Autor stimmt zu und sieht trotzdem einen möglichen Pullback, auch wenn der Preis weiter fällt.
+- Bei GRT/BUSD formte sich eine weiße, also grüne Kerze, und der Preis versuchte den Pullback.
+- Bei DATA/BUSD wurde eine Umkehr erwartet, weil BTC auf der Unterseite des Kanals lag.
+- Gewöhnlich handelt der Autor mit eigenen Indikatoren, die Trends und Pullback-Bereiche erkennen oder ein gut getestetes Signal für Ein- und Ausstieg geben.
 
 ## Regeln und Kriterien
 
@@ -412,6 +422,20 @@ aktualisiert: 2026-12-17
 - Ist die Korrekturdistanz zwischen 5 und 6 größer als zwischen 3 und 4, ist der Trend schwach.
 - Ist die Distanz zwischen den Tiefs 2 und 3 kleiner als zwischen den Tiefs 1 und 2, ist der Trend schwach.
 - Ist die Distanz zwischen den Tiefs 3 und 4 größer als zwischen den Tiefs 2 und 3, ist der Trend stark.
+- Pullbacks, kurzfristige Kursrückgänge, sind bestätigt, wenn sie niedrigeres Volumen haben.
+- Ohne dieses niedrigere Volumen können sie zu Trendumkehren werden, also zu dauerhafteren Änderungen des Trends.
+- Verdeckte Divergenzen erscheinen gewöhnlich, wenn ein Pullback innerhalb eines bestehenden Trends beendet ist.
+- Ein Pullback-Kauf setzt überverkauften RSI, den Preis exakt an historischer Unterstützung und Kampf am unteren Keltner-Band voraus.
+- vFMSS setzt spezifische Kerzenbedingungen für starke Pullbacks oder eine Trendwende.
+- Das vFMSS-Signal meldet einen einfachen Einstieg, wenn es Zeit für einen Pullback oder eine Preisumkehr ist.
+- SL-Hunting an den Shortern, die dem Trend folgen, ist ein zusätzliches Argument, dass es sich um einen Pullback handelt.
+- Der saubere Einstieg wartet auf den Pullback in eine Zone, in der der Preis zurücksetzt, bevor er den Trend wieder schiebt.
+- Was als Trendwechsel erwartet wird, kann nur ein längerer Pullback sein, nach dem der bisherige Trend weiterläuft.
+- Wird ein Pullback gesucht, obwohl der Preis nicht trendet und nirgendwo hingeht, wäre der Trade bei klarem Kopf und genommener Zeit nicht genommen worden.
+- Eine starke Überdehnung ist der Grund, einen Rücksetzer zu erwarten.
+- Ein paralleler Kanal, der mit überkauften und überverkauften RSI-Signalen läuft, wird nach einem Spike nach oben für einen Short vorbereitet.
+- Fehlt jede Bestätigung eines möglichen Rücksetzers außer dem lokalen Widerstand, läuft ein Spike durch diese Linie, ohne zu reagieren.
+- Was als Trendwechsel erwartet wurde, war nur ein längerer Pullback; der Aufwärtstrend läuft weiter.
 
 ## Risiken und Grenzen
 
@@ -476,6 +500,7 @@ aktualisiert: 2026-12-17
 - Der Schluss am 29. April lässt im Baumwollchart eine Erholung zu, sie kann die Abwärtstrendlinie aber nicht durchstoßen.
 - Die Springs vom 10. Februar und 9. März werfen die Preise zurück an das Top der Trading Range AB. Der Spring vom Tief des 13. April testet nur die untere Linie der Range.
 - Im Chartbeispiel entwickelt sich in der Handelszone am vorherigen Pivot eine Korrektur, die mit einem Fallenmuster endet, bevor eine bullische Kerze die Trendlinie dieser Korrektur bricht.
+- Ein kurzer Rutsch unter den Kanal bei Trade 1 war in der Vergangenheit gut sichtbar. Ein Timeout auf dem Stop-Loss hätte ihn ausgespart.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -546,6 +571,13 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Adaptive Markets Hypothesis
@@ -38,6 +38,23 @@ aktualisiert: 2026-12-17
 - Professor Andrew Lo, im Text der Autor der Adaptive Markets Hypothesis, veröffentlichte 1988 die Studie „Stock Market Prices Do Not Follow Random Walks: Evidence from a Simple Specification Test“.
 - Die Studie schloss mit einem einfachen mathematischen Modell, dass die Aktienmarktrenditen zwischen September 1962 und Dezember 1985 nicht zufällig waren.
 - Tests gegen die Zufälligkeit zeigen, dass Preise zeitweise deterministisch verlaufen können und dann eine gewisse Vorhersagekraft und damit eine Anomalie bieten.
+- Andrew W. Lo, amerikanischer Finanzökonom, stellt die Adaptive Markets Hypothesis in seinem 2017 erschienenen Buch Adaptive Markets dar.
+- Die wechselnde Effizienz ist das Ergebnis der Interaktionen der Teilnehmer, und diese Interaktionen hängen ihrerseits von den Marktbedingungen ab.
+- Der Akteur ist nicht völlig rational und unterliegt kognitiven Verzerrungen; ein rein rationales Modell lässt sich nicht anwenden, weil die Teilnehmer ihre Erwartungen aus unterschiedlichen Faktoren bilden.
+- Dieselbe Information kann unterschiedliche Erwartungen erzeugen.
+- Die Hypothese gilt ebenso für ein Ökosystem, in dem praktisch alle Handlungen elektronisch von Algorithmen ausgeführt werden: Entschieden wird nach Bewertung, Motiv oder Bedarf im jeweiligen Moment, und die Faktoren dieses Moments ändern sich über die Zeit.
+- Sie legt mehr Gewicht auf wechselnde Marktbedingungen durch neu eintreffende Information und darauf, wie die Teilnehmer darauf reagieren können.
+- Rationalität und Irrationalität, also Effizienz und Ineffizienz, können je nach den Bedingungen zur selben Zeit im Markt bestehen.
+- Der Zufallsansatz besagt, der aktuelle Preis enthalte bereits alle Information über vergangene Ereignisse und über Ereignisse, die der Markt für die Zukunft erwartet; die Information sei vollständig eingepreist, und die künftige Preisaktion lasse sich nicht prognostizieren.
+- Versuchen die Teilnehmer, neue Information auszunutzen, neutralisieren sie diesen Vorteil gemeinsam; ohne privilegierten Informationszugang bleibt die eigene Interpretation des Marktes nicht ausnutzbar.
+- Der deterministische Ansatz besagt, Preisbewegungen würden von externen Faktoren beeinflusst, und wer diese Faktoren kenne, könne die künftige Preisaktion prognostizieren und aus der Interpretation des Marktes Gewinn ziehen.
+- Zufälligkeit meint eine Preisfluktuation ohne logische Absicht; sie entsteht aus den unzähligen Variablen, weil niemand weiß, wie die anderen Teilnehmer handeln werden.
+- Wüsste jemand das Handeln der anderen, läge ein deterministisches System vor, dessen Prognosen jedes Mal richtig wären.
+- Wären Effizienzmarkthypothese und Marktzufälligkeit gültig, könnte niemand wiederkehrend Gewinne erzielen; historisch haben Händler mit technischen, fundamentalen und quantitativen Ansätzen dennoch gewonnen.
+- Die Effizienzmarkthypothese wird vor allem kritisiert, weil sie rationales Entscheiden der Akteure voraussetzt.
+- Märkte lassen sich nicht als völlig deterministischer Prozess ohne Zufall modellieren, weil das Strategien mit 100 Prozent Erfolgswahrscheinlichkeit bedeuten würde, und das ist nicht der Fall.
+- Die meisten, die die Zufälligkeit des Marktes vertreten, tun das, um den Nutzen der technischen Analyse zu diskreditieren; jeder Preisbewegung eine Absicht zu geben, ist ebenfalls ein Fehler.
+- Hochfrequenzalgorithmen sind ein Beispiel zufälligen Verhaltens: Sie können den Markt bewegen, ohne notwendig eine direktionale Logik zu haben.
 
 ## Funktionsweise
 
@@ -67,6 +84,8 @@ aktualisiert: 2026-12-17
 
 - In der Finanzpraxis ist die Theorie weitgehend akzeptiert, vor allem bei Managern und Anlegern, die täglich handeln und Anpassung als Schlüssel zum Überleben ansehen.
 - In akademischen Kreisen wird sie mit Skepsis gesehen, vor allem weil sie nicht rein mathematisch und quantitativ formuliert worden ist.
+- Die meisten Studien für die Marktzufälligkeit nutzen klassische Chartmuster wie Dreiecke, Schulter-Kopf-Schulter und Flaggen oder Preismuster ohne zugrunde liegende Logik, um die fehlende Prognostizierbarkeit der technischen Analyse insgesamt zu belegen.
+- Studien mit Trendlinien als einfachem Analysewerkzeug haben nicht-zufälliges Verhalten der Finanzmärkte gezeigt und eine Anomalie so weit ausnutzen, dass sich bestimmte Renditen erzielen ließen.
 
 ## Eigene Erkenntnisse
 
@@ -75,5 +94,7 @@ aktualisiert: 2026-12-17
 
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

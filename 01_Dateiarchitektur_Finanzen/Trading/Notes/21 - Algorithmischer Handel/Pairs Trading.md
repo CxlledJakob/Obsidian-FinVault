@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Pairs Trading
@@ -198,6 +198,9 @@ aktualisiert: 2026-12-14
 - Der Turn-of-the-Year-Trade ist ein Spread: long der Value-Line-Index, der kleine Aktien betont, und short der S&P 500 aus großen Aktien. Jeder Punkt Änderung des Index-Spreads ist 500 Dollar wert.
 - Gehalten wird über den Jahreswechsel. Bis zum 15. Januar sind die größten Gewinne vorbei, danach steigen die Risiken. Im Mittel fällt der Spread in diesem späteren Abschnitt um 0,92 Punkte.
 - Der projizierte Gewinn eines erfolgreichen Trades beträgt 0 bis 5 Punkte und im Mittel 2,85 Punkte, entsprechend 1.342,50 Dollar je Spread nach Kommission von 1,5 mal 55 Dollar. Die mittlere Standardabweichung des Spreads liegt bei etwa 3,0.
+- Ein Händler war deutlich erfolgreicher, wenn er Paare handelte, eine Aktie oder einen ETF long und einen anderen short, als wenn er die Instrumente outright handelte.
+- Sein Paarhandel war quantitativer als sein direktionaler Handel und stark durch Regeln strukturiert.
+- Das Gesamtrisiko war im Paarhandel geringer, und das erlaubte ihm, bei den Sichten länger zu bleiben.
 
 ## Funktionsweise
 
@@ -249,6 +252,10 @@ aktualisiert: 2026-12-14
 
 - Die Quantifizierung der Reversion lässt sich auf Spreads und Spread-Renditen übertragen, manchmal mit notwendiger Revision der Schlussfolgerung.
 - Ohne aktienspezifische Ereignisse sollte höhere Spread-Volatilität aus einem gut kalibrierten Paarmodell höhere Renditen erzeugen.
+- Er kam auf Paare von Paaren: Paartrades, die von steigenden Märkten profitierten, kombiniert mit solchen, die von fallenden profitierten.
+- Das war Portfoliokonstruktion, das Gesamtrisiko zu begrenzen durch gegenläufige Trades, jeder mit eigener Kante.
+- Danach suchte er Trends bei Zinsen und Rohstoffen und ging Paare ein, die von einem fallenden Zinsumfeld oder von Abwärtstrends der Rohstoffpreise profitierten.
+- Er hatte viele Trades in vielen Räumen an, und jeder lieferte Information, die half, das Buch zu führen.
 
 ## Regeln und Kriterien
 
@@ -285,6 +292,7 @@ aktualisiert: 2026-12-14
 - Die P&L eines Tages ist die Summe aus der Position des Vortags mal der Tagesrendite der beiden Beine.
 - Wenn die gemeinsame Struktur der Renditereihen zerbricht, erfüllen die Aktien die Auswahlkriterien nicht mehr und der Handel endet. Schwingt der Spread um ein neues oder das bisherige Niveau, wird nach der Störung wieder profitabel gehandelt.
 - Eine anhaltend verlierende Position kann nach Ermessen glattgestellt werden. Sie muss nicht gehalten werden.
+- Im Paarhandel stockte er Positionen oft auf, die gegen ihn liefen, weil sie besseren Wert boten; direktional stieg er hastig aus Positionen aus, die gegen ihn liefen.
 
 ## Risiken und Grenzen
 
@@ -473,5 +481,6 @@ aktualisiert: 2026-12-14
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 266–280 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-018-p266-p280|S. 266–280]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
 
 ## Verwandte Themen

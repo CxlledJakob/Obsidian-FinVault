@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Adverse Selection
@@ -49,17 +49,25 @@ aktualisiert: 2026-12-13
 - Jedes Geschäft hat zwei Seiten. Es hilft, den Gedankengang der Person auf der Gegenseite zu verstehen. Warren Buffett schrieb: Wer seit 30 Minuten am Pokertisch sitzt und nicht weiß, wer der Patsy ist, ist selbst der Patsy.
 - Wer die Mathematik der Instrumente nicht versteht und nicht sieht, wie das Geschäft für die Gegenseite aussieht, kann selbst die uninformierte Seite sein. Abrams hielt es für wahrscheinlich, dass die Gegenseite klüger war als er.
 - Nur weil ein Vermögenswert über- oder unterbewertet ist, ist es nicht notwendig klug, die Fehlbewertung auszunutzen. Versteht der Derivatemarkt die Fehlbewertung des Basiswerts vollständig, hat das Derivat keinen besonderen Vorteil.
+- Die Hodges-Neuberger-Regel, das Delta nur bis an den Rand des Bands zurückzuführen, gilt nur unter der Annahme, dass die Gegenpartei eines Optionsgeschäfts die Richtung des Basiswerts nicht vorhersagen kann.
+- Es gibt Hinweise, dass Optionskunden teilweise informiert sind. Dann wird das Delta jedes neuen Optionsgeschäfts sofort auf das BSM-Delta gehedgt. Spätere Nachhedges folgen dem Hodges-Neuberger-Schema und erfolgen nur, wenn das Delta das Band verlässt.
+- Das Eröffnungsgeschäft nicht so überhedgen, dass dasselbe Richtungsrisiko entsteht wie bei der Gegenpartei, außer Größe und Dauer der direktionalen Handelsfähigkeit des Kunden sind klar. Das verlangt eine umfangreiche Analyse.
 
 ## Funktionsweise
 
 - In Volumenbars wird der Kaufanteil bestimmt, über q-Quantile in disjunkte Teilmengen quantisiert und die so entstandene Nachricht mit Kontoyiannis' Lempel-Ziv-Algorithmus auf ihre Entropie geschätzt.
 - Die Zeitreihe der kumulativen Verteilungsfunktion dieser Entropie ist das Merkmal zur Prognose von Adverse Selection.
+- Market-Making-Algorithmen, die das Orderbuch laufend überwachen und modellieren, erkennen Ungleichgewichte von Angebot und Nachfrage schnell und nutzen sie auf sehr kurzen Zeitebenen aus.
+- Eine große ruhende Order, bei Joe viele hundert ES-Kontrakte oder mehr, war für ausgefeilte Market Maker eine leichte Beute.
+- Erreichten seine Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens zu dieser Zeit, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen.
+- In Phasen hohen Volumens und hoher Liquidität im Buch waren seine Trades, auch die größeren, eher profitabel.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Abhilfe hatte mit Überzeugung und Psychologie nichts zu tun. Joe musste sich dem neuen Market-Making-Regime anpassen und besser ausführen, indem er die Orders über die Zeit verteilte und so wenig sichtbar wie möglich machte.
 
 ## Regeln und Kriterien
 
@@ -94,5 +102,7 @@ aktualisiert: 2026-12-13
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 666–685 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-036-p666-p685|S. 666–685]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
 
 ## Verwandte Themen

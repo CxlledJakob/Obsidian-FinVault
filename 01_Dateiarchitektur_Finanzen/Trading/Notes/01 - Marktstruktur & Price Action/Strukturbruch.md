@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Strukturbruch
@@ -38,6 +38,11 @@ aktualisiert: 2026-12-17
 - Das Ende eines Trends und die Geburt des nächsten laufen über schnelle Muster, dieselben vier Endformen der Bewegungen auf höherer Ebene, oder über langsame Muster.
 - Die langsamen Muster sind komplexere Akkumulations- und Distributionsprozesse mit mehr Vorbereitungszeit und fallen in die Wyckoff-Methode.
 - Dass die Bewegung den Referenz-Pivot des vorherigen Trends bricht, ist ein zusätzliches Vertrauenszeichen der Umkehr.
+- Die Unfähigkeit, das gegenüberliegende Extrem zu besuchen, warnt vor einem strukturellen Scheitern und fügt Stärke in der Gegenrichtung hinzu; war es der Schock in Phase C, sollte der Preis dieses Extrem fast sofort erreichen.
+- Test an einem Ende und danach strukturelles Scheitern am anderen kennzeichnet Schemata, die den Trend aus der Range ohne vorherigen Shakeout an den vollen Enden starten.
+- Entwickelt sich der Ausbruch nach einem als Shakeout behandelten Move nicht, ändert sich das Sentiment.
+- Beim bullischen Ausbruchsversuch scheitert der Bruch, wenn die Käufer das Angebot nicht absorbieren können und der Preis wieder in die Range eintritt.
+- Eine sehr kleine Weis-Welle bei einem Bruch durch früheren Widerstand zeigt, dass der Bruch ohne Stützung des großen Professionellen erfolgt.
 
 ## Funktionsweise
 
@@ -72,6 +77,7 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Feedback Trading
@@ -134,6 +134,8 @@ aktualisiert: 2026-12-15
 - Der Bandwagon hängt nach Ridley mit der Heterogenität der Trader zusammen: Menschen schlussfolgern verschieden über dieselbe Information, haben verschiedene Zeithorizonte und verschiedene Einstellungen zum Risiko.
 - Das kumulative Herdenverhalten zeigt sich in der S-Kurve des Lebenszyklus, als Bandwagon von Käufern einer gewünschten Aktie, und ist auch in kürzeren und kleineren Marktzyklen beobachtbar.
 - Im Pruden-Modell stehen Momentum und Feedback neben den monetären Bedingungen im Hintergrund der vier Phasen.
+- Ein Verfall nahe am Strike verstärkt die Rückkopplung aus dem dynamischen Hedging der Market Maker. Sind sie long Gamma, kaufen sie den Basiswert unter dem Strike und verkaufen ihn darüber und drücken so die realisierte Volatilität.
+- Schlecht für die Inhaber der Optionen ist diese niedrige Volatilität, nicht das Liegen am Strike selbst. Das Liegen am Strike kann die Ursache der niedrigen Volatilität sein.
 
 ## Voraussetzungen
 
@@ -184,5 +186,6 @@ aktualisiert: 2026-12-15
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 58–77 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-004-p058-p077|S. 58–77]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 20–39 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-002-p020-p039|S. 20–39]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Maximalverlust
@@ -70,6 +70,22 @@ aktualisiert: 2026-12-17
 - Bei 1 Prozent Risiko je Trade sind 23 Verlusttrades möglich, bevor der Drawdown 20,6 Prozent erreicht; bei 2 Prozent sind es 12 Trades, bei 5 Prozent überschreiten schon 5 Verlusttrades das Limit.
 - Ein Limit, die Strategie zu stoppen und das ganze System neu zu bewerten, kann bei 30 Prozent Drawdown liegen; lässt sich kein Fehler beheben, wird die Strategie voraussichtlich verworfen.
 - Handelskosten und Gebühren verschlechtern die Aufholrechnung zusätzlich.
+- Vlad setzt den maximalen Verlust auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat.
+- Bei einer Trefferquote von 50 Prozent betragen die Chancen auf zwei, drei, vier und fünf aufeinanderfolgende Verlusttrades 25 Prozent, 12,5 Prozent, 6,25 Prozent und etwas über 3 Prozent.
+- Bei 50 Trades im Jahr trifft man fast sicher Serien von vier und fünf aufeinanderfolgenden Verlierern.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss, nur um breakeven zu sein.
+- Höchstens 1 Prozent des Kapitals je Trade lässt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich unversehrt.
+- Ein Monatsverlust von 10 Prozent wäre an den meisten Orten, an denen Steenbarger gearbeitet hat, völlig unakzeptabel.
+- Drei solche Monate am unteren Limit verlangten über 40 Prozent auf dem verbleibenden Kapital, nur um breakeven zu sein.
+- Verliert man auf der ersten von drei guten Ideen viel, handelt man die nächsten zwei wahrscheinlich kleiner und nervöser.
+- Gus Joury hört auf zu handeln, sobald der tägliche Stop-Loss erreicht ist.
+- Er hört auch auf, wenn 50 bis 75 Prozent der Intraday-Gewinne verloren sind.
+- Der Autor will an einem Tag nie so viel verlieren, dass die Woche nicht profitabel werden kann.
+- Er will in einer Woche nie so viel verlieren, dass der Monat nicht aufholbar ist, und keinen Verlustmonat, der ein Verlustjahr erzwingt.
+- Trockenes Pulver nach einer Verlustphase zu behalten stützt Optimismus, weil ein Comeback möglich bleibt.
+- Die Liquidation im Krypto-Futures-Markt setzt das betroffene Guthaben auf null, sobald die Verluste die Maintenance Margin übersteigen.
+- Nur das Geld auf dem meist vom Spot getrennten Futures-Konto kann bei diesem Handel verloren gehen.
+- Missbrauch des Hebels kann das gesamte Guthaben in zehn Sekunden vernichten.
 
 ## Funktionsweise
 
@@ -109,6 +125,9 @@ aktualisiert: 2026-12-17
 - Eine Strategie mit 7000 Dollar Gewinn in der Hälfte der Fälle und 5000 Dollar Verlust in der anderen Hälfte endet, wenn der erste Ausgang der Verlust ist und nur 3000 Dollar Kapital da sind.
 - Wird ein anfangs 20-mal verkaufter Strangle durch weiteres Verkaufen überteuerter Optionen auf 48 mal 31 vergrößert, sind die Folgen einer heftigen Bewegung stark vergrößert. Eine sehr schnelle Bewegung kann dann das Ende sein.
 - Ohne Zinsen addieren sich die Werte eines Call- und eines Put-Verticals mit demselben Strike-Paar bei Verfall auf den Strike-Abstand. Bei einem Höchstwert von 5,00 muss der Put-Spread 2,00 kosten, wenn der Call-Spread 3,00 kostet. Der Call-Spread wird als Debit gehandelt, der Put-Spread als Kredit. Bei Zins ungleich null und Stock-Type-Settlement addieren sich die heutigen Werte auf den Barwert von 5,00.
+- Eine Position um 11.000 Dollar mit 100 Dollar Einsatz und noch 1 Dollar Collateral wird bei einem Kursrückgang von 0,86 Prozent liquidiert.
+- 1.000 Dollar BTC bei 5x und nur 200 Dollar Collateral werden laut Binance-Rechner bei einem Fall auf 803,21 Dollar liquidiert; 3,21 Dollar davon sind Gebühren inklusive Liquidationsgebühr.
+- Liegen 1.000 Dollar auf dem Konto einschließlich der offenen Position von 1.000 Dollar, gibt es keine Liquidation, weil selbst ein voller Kursverlust nur dieses Guthaben trifft.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -129,5 +148,8 @@ aktualisiert: 2026-12-17
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 267–286 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-015-p267-p286|S. 267–286]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 514–533 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-028-p514-p533|S. 514–533]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

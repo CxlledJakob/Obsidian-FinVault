@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Maximum Drawdown
@@ -181,6 +181,22 @@ aktualisiert: 2026-12-17
 - Ein Drawdown von 50 Prozent verlangt eine Verdopplung des Kontos und gilt als nahezu sicher unmöglich, weil er auf eine langfristig verlierende Strategie ohne Vorteil hindeutet.
 - Bei 1 Prozent Risiko je Trade führt eine Serie von 23 Verlusttrades zu einem Drawdown von 20,6 Prozent; bei 2 Prozent ist diese Prozentmarke nach 12 Trades erreicht, bei 5 Prozent überschreiten 5 Verlusttrades das Limit.
 - Bei ordentlichem Risikomanagement ist ein Drawdown von 30 Prozent groß genug, die Strategie zu stoppen und das gesamte System neu zu bewerten.
+- Ein Drawdown von 10 Prozent verlangt eine Rendite von 11 Prozent auf das verbleibende Kapital, um zum Breakeven zurückzukehren.
+- Verliert man die Hälfte des Geldes, muss man das verbleibende Kapital verdoppeln, nur um zum Ausgangspunkt zurückzukommen.
+- Geplante und bekannte Verluste stellen sicher, dass man mit dem Drawdown leben kann und genug trockene Munition für das Zurückkommen behält.
+- Ein großer, ungeplanter Verlust führt leicht zu anschließendem schlechtem Handel.
+- Nach einem steifen Verlust verkleinern viele Trader die nächste gute Gelegenheit oder verpassen sie ganz.
+- Andere versuchen aus Frustration, das Geld zurückzuholen, überhandeln und verlängern die Verluste.
+- Große Verluste lenken die Aufmerksamkeit auf den P&L und weg von den Märkten.
+- Im Drawdown soll man klüger arbeiten, nicht härter, damit ein Kapital-Drawdown nicht zum psychologischen Drawdown wird.
+- Die Vermeidung tiefer Drawdowns ist viele Pfund Comeback-Heilung wert, weil Portfolioverluste auch den folgenden Handel beeinträchtigen.
+- Drei Monate bei einem Monatsverlust von 10 Prozent würden verlangen, auf dem verbleibenden Kapital über 40 Prozent zu machen, nur um breakeven zu sein.
+- Erlaubt man 10 Prozent Verlust des Anfangskapitals je Trade, muss man das verbleibende Geld wahrscheinlich verdoppeln, nur um breakeven zu sein.
+- Verliert man auf der ersten von drei guten Ideen viel Geld, werden die nächsten beiden wahrscheinlich kleiner und nervöser gehandelt, und der Drawdown verlängert sich über den ersten Verlust hinaus.
+- Je Underlying werden Betrag und Dauer des maximalen Drawdowns festgehalten. Das erfasst eine Pfadabhängigkeit des Ergebnisses, die im Histogramm der Tagesrenditen nicht sichtbar ist.
+- Als grobe Faustregel, abhängig von vielen Variablen, wirft ein Drawdown von 10 Prozent Vermarktungsprobleme und unangenehme Fragen auf, und ein Drawdown von 30 Prozent stellt die Frage des Überlebens.
+- Trader und Kapitalgeber sollten Drawdowns mehr beachten als jedes andere Performancemaß. Für die Erholung von Drawdowns wird man nicht bezahlt; es zählt nur die zusätzliche Leistung.
+- Der größte bisher gesehene Verlust ist nicht notwendig so schlimm, wie es werden kann.
 
 ## Funktionsweise
 
@@ -197,6 +213,8 @@ aktualisiert: 2026-12-17
 - Der Drawdown zum Tagesende ist (1 + High-Watermark) / (1 + aufgezinste kumulierte Rendite) − 1. Der Maximum Drawdown ist das Maximum dieser Reihe.
 - Die aufgezinste kumulierte Rendite bis zum Tag ist (1 + kumulierte Rendite des Vortags) mal (1 + Tagesrendite) − 1.
 - Dieselbe Rechnung über die Equity-Kurve ist gleichwertig, weil das Eigenkapital das Anfangskapital mal eins plus die kumulierte Rendite ist.
+- Die Calmar Ratio teilt die Überschussrendite durch den Maximum Drawdown. Eine Calmar Ratio von eins gilt als gut, und wer x Prozent Rendite sucht, muss nach dieser Faustregel auf einen Drawdown von x Prozent vorbereitet sein.
+- Es muss bekannt sein, wie viele Verlusttage in Folge typisch sind. Ähnliche frühere Drawdown-Phasen anzusehen zeigt, dass das aktuelle Elend nicht das Ende bedeuten muss.
 
 ## Voraussetzungen
 
@@ -224,6 +242,10 @@ aktualisiert: 2026-12-17
 - Ein bereits realisierter Verlust verbraucht einen Teil der 6 Prozent, auch wenn jeder einzelne offene Trade noch innerhalb der 2 Prozent liegt. Nach 2 Prozent realisiertem Verlust und 4 Prozent offenem Risiko ist ein weiterer Trade verboten.
 - Institutionelle Manager setzen je Trader einen maximal zulässigen monatlichen Drawdown. Wird er erreicht, ruht die Handelserlaubnis für den Rest des Monats.
 - Ein Beispiel für den vorher festgelegten endgültigen Stopp des Systems ist ein Drawdown von 30 Prozent.
+- Der Autor begrenzt den Backtest-Drawdown auf unter 20 Prozent und rechnet live mit unter 30 Prozent. Das ist keine Regel, und High-Risk-High-Reward-Strategien haben größere Drawdowns.
+- Hohe Profitabilität mit erheblichem anfänglichem Drawdown kam bei einem Teil der Strategien vor, die nur in Bullen- oder Bärenmärkten ihre Nische hatten.
+- Das Kernziel der eigenen Strategie ist ein Satz einfacher Regeln mit soliden Ergebnissen, ohne massive Drawdowns auszulösen.
+- Sauberes Testen rechnet den Drawdown neben Alpha, Beta, Sharpe Ratio, Transaktionskosten, Volatilität und annualisierten Renditen ein.
 
 ## Risiken und Grenzen
 
@@ -245,6 +267,12 @@ aktualisiert: 2026-12-17
 - Channel-Breakout-Systeme erzeugen tendenziell große Drawdowns. Das ist eine Funktion der verwendeten Stopgröße.
 - Dient ein weiterer Channel-Breakout, auch ein kleinerer, als Ausstieg, kann trotzdem viel Gewinn zurückgegeben werden. Das ist eher ein Problem des Ausstiegs als des Einstiegs.
 - Die meisten Drawdown-Probleme und der große Kapitalbedarf von Breakout-Systemen lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
+- Die Drawdowns einer reinen Varianz-Verkaufsstrategie wären so groß, dass die Strategie für eine Trading-Firma wegen der dort üblichen hohen Hebel wahrscheinlich kein gutes Verfahren wäre.
+- Für einen Hedgefonds wäre dieselbe reine Varianz-Verkaufsstrategie wahrscheinlich ungeeignet, weil große Drawdowns zu Anteilrückgaben und Rechtsstreitigkeiten führen.
+- Im Beispiel mit 374.353,5 Prozent Nettogewinn wurde der Maximum Drawdown ignoriert. Das gilt als amateurschaffenes Denken.
+- Ein profitabler Backtest kann einen riesigen Drawdown haben. Live in einer Verlustserie braucht es 100 Prozent Gewinn, um 50 Prozent Verlust aufzuholen, und 400 Prozent, um 80 Prozent aufzuholen.
+- Ein Drawdown ist ein Rückgang des Kapitals. Am Anfang des Tests senkt er das Startguthaben und erschwert die Aufholung.
+- 25 Prozent Verlust im ersten Monat senken 10.000 Dollar auf 7.500 Dollar und verlangen 34 Prozent Rendite für den Breakeven.
 
 ## Beispiele
 
@@ -303,6 +331,9 @@ aktualisiert: 2026-12-17
 - Bei 2,5 Prozent Volatilitätsallokation, wo das beste Chance-Risiko-Verhältnis liegt, beträgt der Drawdown 86 Prozent.
 - Kaufman: bei 40 Prozent Rendite und einer Standardabweichung der Drawdowns von 10 Prozent besteht je Jahr eine Chance von 16 Prozent auf einen Drawdown von 10 Prozent, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent, sofern die Renditen normalverteilt sind.
 - Gallacher setzt den erträglichen LEED vielleicht auf 25 oder auf 50 Prozent und verlangt, ihn als morgen eintretend anzunehmen. Die Mindesthandelsbeträge je Rohstoff sollen einen Drawdown von 50 Prozent vermeiden.
+- Die Beispielstrategie hat 13 Prozent Jahresgewinn, eine Gewinnquote von 53 Prozent und einen maximalen Drawdown von minus 50 Prozent.
+- Startet dieser Drawdown mit dem Lauf, fallen 10.000 Dollar auf 5.000 Dollar; 13 Prozent auf dem reduzierten Kapital sind etwa 650 Dollar im Jahr statt 1.300, und das Startkapital ist erst nach rund fünfeinhalb Jahren zurück.
+- Im Bullenmarkt-Backtest von PrivateMACross auf BTC/BUSD vom 27. März 2020 bis 28. März 2021 betrug der Drawdown 0,39 Prozent bei 25,36 Prozent Gesamtgewinn, weil der gesamte Bullenlauf im Zeitraum lag.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -367,8 +398,16 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 226 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-019-p226-p226|S. 226]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
 
 - Die Burke Ratio von Burke (1994) teilt (rP minus rF) durch die Wurzel aus der Summe der quadrierten Drawdowns und bestraft große Drawdowns stärker als viele milde. Die Zahl der Drawdowns kann auf eine feste Zahl der größten beschränkt werden.
 - Die modifizierte Burke Ratio setzt die Drawdown-Abweichung in den Nenner. Ohne Beschränkung auf die größten Drawdowns erzeugen gewöhnliche und modifizierte Burke Ratio dieselbe Rangfolge.
+- Unter den genannten Verfahren der Positionsgröße steht eine Max-Drawdown-Methode neben festem Stück, festem Dollarwert, Equity-Prozent, Prozent-Volatilität, Kelly, Fixed Fractional, Profit-Risk, Margin-Ziel, Leverage-Ziel und Optimal f.

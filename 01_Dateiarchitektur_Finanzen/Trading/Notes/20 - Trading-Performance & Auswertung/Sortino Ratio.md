@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Sortino Ratio
@@ -36,6 +36,8 @@ aktualisiert: 2026-12-14
 - Das hier verwendete Abwärtsrisiko ist die Varianz der Verluste, gemessen von null und nicht vom Mittel.
 - Die Benchmark null ist bequem; andere Bezugspunkte sind möglich.
 - Ziemba nutzte das Maß zuerst mit Schwartz 1991 für überlegene Anlagen in japanischen Small Caps der späten 1980er-Jahre und schon in den 1970er-Jahren in Asset-Liability-Modellen als Verfehlen von Renditezielen.
+- Die Sortino Ratio ersetzt im Nenner der Sharpe Ratio die Standardabweichung durch die Downside-Abweichung, weil die Sharpe Ratio Aufwärts- und Abwärtsvolatilität gleich behandelt. Sinclair zitiert Sortino und Price 1994.
+- Die Formel ist (μ minus r) geteilt durch σ tief d, Gleichung 9.3. σ tief d ist die Downside-Abweichung, die Standardabweichung aller Verluste.
 
 ## Funktionsweise
 
@@ -75,6 +77,7 @@ aktualisiert: 2026-12-14
 
 - Wie die Sharpe Ratio unterstellt die Sortino Ratio eine Normalverteilung, obwohl nicht alle Renditen normalverteilt sind.
 - Die Sortino Ratio ist über längere Renditezeiträume wirksamer.
+- Sortino, Calmar und Sterling sind noch anfälliger für Fehler kleiner Stichproben und das Peso-Problem, weil sie weniger Daten nutzen als die Sharpe Ratio.
 
 ## Beispiele
 
@@ -84,6 +87,7 @@ aktualisiert: 2026-12-14
 - Bei Monatsziel 0,5 Prozent, Jahresziel 6,17 Prozent und Portfoliorendite 10,37 Prozent betragen das monatliche Downside-Risiko 2,55 Prozent, das annualisierte 8,85 Prozent und die Sortino Ratio (10,37 minus 6,17) geteilt durch 8,85 gleich 0,48.
 - Im selben Beispiel sind Upside Potential 1,77 Prozent, Downside Potential 1,37 Prozent und die Upside-Potential-Ratio 0,20.
 - M² für Sortino beträgt im Benchmarkvergleich 10,42 Prozent plus 0,48 mal (8,72 Prozent minus 8,84 Prozent) gleich 10,36 Prozent. Das annualisierte Downside-Risiko der Benchmark ist 8,72 Prozent.
+- Der Anlass ist unter anderem Abbildung 9.4: die obere Equity-Kurve hat die Sharpe Ratio 4,7, die untere 7,4, und in einem qualitativen Sinn ist die obere besser.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -100,6 +104,7 @@ aktualisiert: 2026-12-14
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 115–134 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-007-p115-p134|S. 115–134]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
 
 ## Verwandte Themen
 

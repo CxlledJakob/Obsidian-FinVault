@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Unterstützung
@@ -24,6 +24,8 @@ aktualisiert: 2026-12-17
 - Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen.
 - Eine Oversold-Position-Line läuft parallel zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs.
 - Unterstützung ist das Preisniveau, auf dem die Käufer eintreten, die Angebote absorbieren, die Verkäufer überwältigen und die Preise nach oben schieben; das gilt auch für die seitliche Preisaktion.
+- Ein Unterstützungsniveau ist ein früheres Korrekturtief.
+- Unterstützung ist die Zone, in der Käufer kaufen wollen und die Nachfrage das Angebot überwältigt.
 
 ## Kernaussagen
 
@@ -330,6 +332,48 @@ aktualisiert: 2026-12-17
 - Bevor diese Range gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
 - Viele steigen beim Bruch der Unterstützung auf Momentum ein; dieser Text behandelt den Bruchpunkt nicht als Gelegenheit und wartet den Test der Zone ab.
 - Die Handelszonen bleiben die früheren Pivotpunkte, vorzugsweise der weiter zurückliegende, oder die frühere Imbalance-Zone.
+- Gute Trade Location heißt bei Awais Bokhari, an einer vorher festgelegten Unterstützungs- oder Widerstandszone einzusteigen.
+- Die Antwort darauf ist ein objektives Ja oder Nein, und die Location allein kann in vielen Situationen den Einstieg begründen.
+- Gegen die Intraday-Kontrolle, gegen das Momentum oder gegen die größere Zeitebene ist die Location konservativer zu wählen.
+- Die Intraday-Kontrolle wird am Hoch und Tief der ersten Stunde, am Mittelpunkt, an VWAP, am VPOC, am Overnight-Hoch und -Tief und am Hoch und Tief des Vortags gelesen.
+- Trades in Richtung dieser Kontrolle haben eine höhere Wahrscheinlichkeit, ihre Gewinnziele zu erreichen.
+- Chris Britton identifiziert vor dem Markt wichtige Unterstützung und Widerstand, darunter Value Area High, Value Area Low und VPOC des Vortags.
+- Zum Gefühl für die Marktaktion liest er die Markttiefe und einen Chart auf entstehende Unterstützungs- und Widerstandsniveaus.
+- Das Video hält fest, was der Orderflow an diesen Niveaus bei erfolgreichen Ausbrüchen und bei Failed Breakouts tat.
+- Unterstützung und Widerstand markieren in der Chartanalyse eine Stelle über dem Markt, an der Verkauf auftreten kann, und eine Stelle unter dem Markt, an der Kauf wahrscheinlich ist.
+- Der 200-Tage-Durchschnitt dient als langfristige Unterstützungslinie. Ein deutlicher Fall des S&P 500 darunter in der zweiten Hälfte 2000 warnte, dass ein großer Rückgang begonnen hatte.
+- Eine steigende Unterstützungslinie unter den Reaktionstiefs trug den 20-jährigen säkularen Aktien-Bullenmarkt. Der S&P 500 fiel 2002 darunter.
+- Der Dollar brach 2002 eine siebenjährige Unterstützungslinie, während Gold einen großen Aufwärtsausbruch vollzog.
+- Gold brach eine 15-jährige Widerstandslinie zur selben Zeit, in der die Aktien eine 20-jährige Unterstützungslinie brachen. Zusammengenommen verstärkten die beiden Brüche die jeweilige Trendwende.
+- Beim Schulter-Kopf-Schulter-Top des Dollars lag die entscheidende Linie unter den zwei Reaktionstiefs. Ihr Bruch im April 2002, unter den Tiefs von Januar und September 2001, vollendete das bärische Muster.
+- Der Bruch der Unterstützungslinie des Wohnungsbaus 2006 markierte den Gipfel des Sektors. Die Linie lag unter den Tiefs von 2003, 2004 und 2005, wurde dreimal berührt, zuletzt im Oktober 2005, und brach im zweiten Quartal 2006.
+- Ein zweites Signal war der Fall unter das vorherige Oktobertief. Am 5. Juni 2006 lag der Housing Index unter dieser Chart-Unterstützung und vollendete das Top.
+- Der 200-Tage-Durchschnitt ist eine langfristige Unterstützungslinie. Eine Aktie darunter gilt als in einem großen Abwärtstrend. Alle US-Indizes fielen im vierten Quartal 2007 unter diese Linie, die meisten NYSE-Aktien früher.
+- Fällt der Anteil der NYSE-Aktien über dieser Unterstützung unter 40 Prozent, ist ein Bärenmarkt signalisiert. Im August 2007 war diese Schwelle unterschritten.
+- Währungseffekte laufen direkter durch ausländische Aktien-ETFs als durch den lokalen Kassaindex. Erfolgreiche Tests der Unterstützung bei den iShares können deshalb ein ermutigenderes Bild geben als ein Bruch im Kassaindex.
+- Value Area High und Value Area Low wirken als Unterstützungs- und Widerstandsbereiche, weil an ihnen eine Interaktion erwartet wird.
+- Eine vollendete Auktion am unteren Ende einer Gleichgewichtszone zeigt fehlendes Interesse, dort zu handeln, und stützt die Annahme, dass der Preis die Zone nach oben verlassen kann.
+- Eine mögliche unvollendete Auktion an diesem unteren Ende, oft an einer Value-Area-Grenze und als abnormaler Schnitt sichtbar, legt nahe, das Aufwärtsszenario zurückzustellen, weil vor dem Anstieg ein Test dieser Zone wahrscheinlich ist.
+- Im Zweifel wird die Auktion als vollendet behandelt. Die vollendete Auktion ist ein Low Volume Node mit abnehmendem Handel zum Extrem.
+- Low Volume Nodes sind Zonen für Unterstützung und Widerstand, an denen Einstiege gesucht werden, weil fehlender früher Konsens auch künftig Ablehnung erwarten lässt.
+- Beim V-Turn liegen passive Orders über der Zone und blockieren die Bewegung. Anschließende Aggression bestätigt die Drehung und die Rückkehr in die vorherige Value Area. Prominente Dochte zeigen die Ablehnung.
+- In einer Wyckoff-Struktur sind Value Area High und Value Area Low die Niveaus, an denen der Test nach dem Ausbruch gesucht wird.
+- Liegt der Preis über der Value Area der vorherigen Session, ist das Value Area High dieses Profils das erste Niveau, an dem ein Test für die bullische Fortsetzung erwartet wird.
+- Frühere Balancezonen, die High Volume Nodes, ziehen den Preis an und halten ihn, weil der Konsens sich wiederholen soll.
+- Starke Unterstützung liegt um 23.000, gute Unterstützung um 24.000.
+- Eingezeichnet werden die Hauptunterstützungen vor und nach großen Swings und nur die zwei nächsten Linien um den aktuellen Preis. Eine Spanne, die BTC im nächsten Jahr nicht erreicht, wird nicht analysiert.
+- Gesucht wird die Reaktionszone, nicht der exakte Preis. Die Linien werden auf dem 4-Stunden-Chart und darunter nachgezogen.
+- Die monatliche Linie wird behalten, wenn sie stärker und näher ist als die wöchentliche, um den frühesten Reaktionsmoment zu erkennen.
+- Die Fläche des Fibonacci Golden Channel ist eine mögliche Abprallzone nach schnellem Rückgang und verliert an Relevanz, wenn der Preis lange darin bleibt.
+- Am 20. Juni rallierte BTC durch seine monatliche Unterstützung, wahrscheinlich weil die Deutsche Bank, Deutschlands größte Bank, eine Krypto-Lizenz beantragte.
+- Der Schub folgt auf größere Aufmerksamkeit institutioneller Anleger. Nach BlackRock haben Invesco und WisdomTree Anträge für Spot-Bitcoin-ETFs gestellt, und die Deutsche Bank hat in Deutschland eine Lizenz zur Verwahrung digitaler Assets beantragt.
+- Wöchentliche Unterstützung liegt im Bereich 30.000.
+- 30.000 ist eine runde Zahl, deshalb wird in diesem Bereich standardmäßig gekämpft.
+- Die Bullen gewinnen die 30.000, weil die Bären eine Pause gemacht haben.
+- Eine schwächere wöchentliche Unterstützung bei 25.900 wurde nicht bestätigt.
+- Jede SR-Linie unter 25.000 wird vorerst ignoriert, versteckt oder gelöscht.
+- An der Unterstützung des zuvor bestimmten Kanals reagierte der Preis wie erwartet.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
@@ -360,6 +404,10 @@ aktualisiert: 2026-12-17
 - Fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
 - Besteht Nachfrage, die nicht weichen will, lässt der Widerstand gegen tiefere Preise nur den Weg nach oben.
 - In der Range gilt der untere Bereich als billig, sodass dort Käufer erscheinen.
+- Ein Markt testete ein Abwärtsniveau dreimal und prallte jedes Mal ab; am dritten Prall ließ das Volumen nach, und das Verhältnis von Upticks zu Downticks unter den Aktien, der Anteil der Käufer zu den Verkäufern, war recht bescheiden.
+- Daraus folgen zwei Feststellungen: Die tiefen Preise ziehen das Kaufinteresse längerer Zeitebenen nicht an, und ein Bruch der Unterstützung, die dreimal gehalten hat, bringt frische Verkäufer herein, die diese Dips zuvor gekauft haben.
+- Zu viel Nachfrage bei zu wenig Angebot heißt überverkauft oder Unterstützung gegen einen möglichen Kursfall und hilft dem Kurs zu steigen, weil der Preis attraktiv wird und die Orders gefüllt werden.
+- Wird diese Linie gebrochen, wandern die Kräfte auf das tiefere Niveau, und die bisherige Unterstützung wird die neue Widerstandslinie.
 
 ## Voraussetzungen
 
@@ -388,6 +436,22 @@ aktualisiert: 2026-12-17
 - Unterstützungs- und Widerstandsstops werden typischerweise an die Extreme dieser Zonen gelegt. Wirken sie zu offensichtlich, kann eine Konstante addiert werden, also ein Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
 - Weil O’Neil beim Ausbruch aus der Basis einsteigt, soll man wahrscheinlich aussteigen, wenn der Kurs in die Basis zurückkehrt, oder zumindest wenn er auf den Boden der Basis läuft.
 - Fällt der Preis unter eine Unterstützungslinie, weichen viele Trader aus Angst vor größerer Schwäche zurück. Der Profi achtet auf Zögern oder geringes Follow-through und nutzt die Lage schnell.
+- Maxwell fadete Pukes: Brachen die Kurse eine wichtige Unterstützung und stiegen Trader aus, las er Angst als Treiber und erwartete bald die Gelegenheit, die Gegenseite zu nehmen.
+- Konnten Käufer ein vorheriges Hoch nicht nehmen oder Verkäufer ein vorheriges Tief, nahm er schnell die Gegenseite.
+- Sein Handel beruhte zu einem guten Teil darauf, zu erkennen, wann Trader falsch lagen, bevor sie es selbst merkten.
+- Bei reduziertem Kauf auf dem Prall und der Aussicht auf Preisausdehnung nach dem Bruch sieht das Faden des Pralls, angelehnt gegen die jüngsten Hochs, nach Chance zu Risiko gut aus.
+- Gekauft wird, wenn der Kurs eine Unterstützungszone betritt.
+- Ein Chart-Setup-Filter kann verlangen, dass eine bestimmte Unterstützungslinie berührt wird, bevor überhaupt nach einem Einstieg gesucht wird.
+- Beim parallelen Kanal findet der Filter den Kanal, und das Setup wartet auf die Nähe zur Unterstützung oder zum Widerstand.
+- Die Bestätigung kann die Einstiegsgröße erhöhen, wenn der Preis an einer Pivot-Unterstützung liegt.
+- Der anfängliche Stop kann auf einer Unterstützungs- oder Widerstandslinie liegen; zusammen mit der ATR hält der Autor das für die beste Grundlage gewöhnlicher Stops.
+- Der Stop wird auf den Einstieg gezogen, wenn der Preis über die lokale Unterstützung steigt, neben den Auslösern erstes Take-Profit und ein bestimmter prozentualer Anstieg.
+- Monats- und Wochenlinien von Unterstützung und Widerstand werden auf den BTC-Chart gelegt, um zu sehen, wie der Preis sich an ihnen verhält, bevor RSI oder Keltner Channels dazukommen.
+- Die Linien, die den aktuellen Kanal als Unterstützung und Widerstand fassen, müssen laufend nachgezogen werden.
+- Ein Pullback wird gekauft, wenn der Preis exakt an einer historischen Unterstützung steht, der RSI überverkauft ist und der Preis am unteren Keltner-Band kämpft.
+- Die zur Unterstützung gewordene Widerstandslinie ist der Ort des ersten Take-Profits.
+- Für Longs wird der Stop gewöhnlich unter eine lokale Unterstützungslinie gelegt.
+- Das gilt als ausreichend sicher, außer bei SL-Hunting.
 
 ## Regeln und Kriterien
 
@@ -448,10 +512,28 @@ aktualisiert: 2026-12-17
 - Solange der Preis die Unterstützung nicht zurückverliert, ist der Bruch im Grundsatz als echt zu behandeln, auch wenn der nächste Impuls Zeit braucht.
 - Ein Shakeout ist in einer Range im unteren Teil, in einer Unterstützungszone, an passender Stelle, sofern er ein vorheriges Tief bricht.
 - No Supply wird in einer Range in der Unterstützungszone als Test des Shakeout gesucht.
+- Eine berührte Unterstützungslinie ist ohne statistische Studie kein Kaufsignal für sich.
+- Am Boden eines Aufwärtskanals oder einer Aufwärtstrendlinie ist die Lage allein kein ausreichender Kaufgrund.
+- Dort wird zuerst die Preisdynamik bestimmt, das Extrem abgewartet und dann eine Akkumulationsstruktur gesucht.
+- Nach einem Test der Hochs wird die Aufnahme der Short-Stops bestätigt, wenn der Preis Unterstützung findet und nicht weiter fallen kann.
+- Auf dem übergeordneten Chart an einem solchen Extrem kann die Zeitebene gesenkt werden, um die kleinere Akkumulation zu handeln, die die Wendung zum anderen Extrem erzeugt.
+- Unterstützungsbereiche erkennt man an horizontalen Linien, den häufigsten und stärksten, an runden Zahlen, an Trendlinien, an gleitenden Durchschnitten, an Fibonacci-Retracements und an anderen Indikatoren.
+- Sie liegen auf allen Zeitebenen; je höher die Zeitebene, desto stärker sind sie.
+- Halten sie, werden sie stärker, weil mehr Teilnehmer sie kennen, danach handeln und sie durchsetzen.
+- Hat der Kurs früher auf sie reagiert, werden sie stärker: je öfter er ein Niveau im selben Muster berührt, desto stärker wird es.
+- Eine Trendlinie zeigt ein beständiges Muster, in dem eine Seite fortlaufend um ungefähr dasselbe Maß verliert.
 
 ## Risiken und Grenzen
 
 - Nähert sich der Preis der Linie oder berührt er sie, werden zusätzliche Umkehrsignale gesucht; die Linie allein trägt die Entscheidung nicht.
+- Stops werden überraschend oft an offensichtliche Unterstützungsniveaus im Chart gelegt.
+- Zusammen mit Stops an Widerstand und an festen Preisen aus Retracement-Prozenten oder Fibonacci-Niveaus sind diese Methoden ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Verschiebungen der Spekulantenaktivität nicht an.
+- Steigt das Volumen, werden solche Stops vom zufälligen Rauschen getroffen; trocknet es aus, werden die Gewinnziele nie erreicht.
+- Der Abwärtsbruch beschleunigt das Verkaufen der Überhebelten, die Longs per Stop verlassen müssen, und zieht das frische Verkaufen der Breakout-Spieler an.
+- Die Linie bei 23.000 im Beispiel wird nicht respektiert; Linien werden ignoriert, und Zufall sowie fehlende Information mischen sich ein.
+- Man findet immer eine zufällige Linie, an der der Kurs zu reagieren scheint; echt ist sie, wenn die Theorie sie trägt, etwa als besonders runde Zahl mit emotionaler Wirkung auf Käufer und Verkäufer.
+- Im Forward-Test kann die Unterstützung weiter vom Preis entfernt sein als beim ursprünglichen Plan; ob der Stop trotzdem dort bleibt, entscheidet, ob es noch dieselbe Strategie ist oder eine getrennt zu kennzeichnende Abwandlung.
 
 ## Beispiele
 
@@ -528,6 +610,17 @@ aktualisiert: 2026-12-17
 - Das erste Verkaufstief des September-2011-S&P bei 1202,75 dient später als Achsenlinie. Die hohe Wahrscheinlichkeit des Upthrusts kam vom Test des Punkts, an dem die Preise zuvor gebrochen hatten.
 - Auf dem Retest der Unterstützung werden die Preisbars enger, der Verkaufsdruck sammelt keine Fahrt. Die letzte Down-Bar um 11:25 hält über dem Tief, ohne schweren Verkauf, und schließt in der Mitte. Die Shorts sind zu schließen.
 - Die Freeport-Range lag zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April. Am 2. Mai schloss die Aktie am Tief dieser Trading Range.
+- Der Bruch der Unterstützung am Frühjahrstief signalisierte 2000 einen großen Abwärtstrend im Nasdaq Composite, wie Abbildung 4.1 zeigt.
+- Die France iShares blieben über ihren Tiefs vom Frühjahr 2011, während der CAC-Kassaindex unter dieses frühere Stützniveau fiel. Das Abprallen der iShares von der Unterstützung war das ermutigendere Zeichen für den französischen Markt. Deutsche und spanische iShares blieben ebenfalls über ihren Tiefs vom Frühjahr 2010.
+- Die EMU iShares prallten von der Chartunterstützung aus dem Sommer 2010 ab. Die EWU war 2011 der Ausgangspunkt der globalen Schuldenprobleme. Das Halten über dieser Unterstützung nährte die Hoffnung, die Eurokrise lasse sich eindämmen.
+- EAFE iShares und Emerging Markets iShares hielten sich über ihren Tiefs vom Frühjahr 2010. Beide mussten diese Gewinne 2012 ausbauen, um einen Boden Ende 2011 zu bestätigen, und mindestens über ihren Tiefs von 2011 bleiben.
+- Die Unterstützungslinie wurde von 19.960 auf 20.000 Dollar verschoben, damit die runde Zahl auf dem niedrigeren Timeframe hervortritt.
+- Der Long bei 25.643 nutzte die untere Kanalunterstützung nach dem Fall des Preises dorthin.
+- BTC auf der Unterstützungslinie des parallelen Kanals, mit guter Wahrscheinlichkeit zu steigen, war ein Pro-Argument für DATA/BUSD. BTC lag auf der Unterseite des Kanals.
+- POLS ist ein Launchpad, das im letzten Bullenmarkt sehr erfolgreich war. Ein Long gilt auch fundamental als sicher, weil viele Käufer zu tieferen Preisen kaufen wollen.
+- Der kurze Rutsch unter die Kanalunterstützung bei Trade 1 war historisch sichtbar. Ein Timeout auf dem Stop hätte ihn ausgespart.
+- Eine mögliche Rückkehr zur Unterstützungslinie bei 0,1734 gehört zu den Einstiegsgründen.
+- Das Take-Profit lag bei 0,1743 und das Tief der Kerze bei 0,1748; das Ziel nahe dieser Unterstützung wurde knapp verfehlt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -627,6 +720,26 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 178–197 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-011-p178-p197|S. 178–197]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-18
 ---
 
 # Quantitative Easing
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Quantitative Easing ist der Prozess, in dem Zentralbanken Finanzaktiva wie heimische Staatsschulden kaufen und elektronische Reserven schaffen, um die Geldmenge zu erhöhen. Es wirkt wie ein Offenmarktgeschäft: die Zentralbank kauft die Papiere und hält sie.
+- Quantitative Easing ist eine unkonventionelle Geldpolitik, mit der Zentralbanken die Wirtschaft anregen, wenn die konventionelle Politik nicht gewirkt hat. An der Nullgrenze kauft die Fed länger laufende Aktiva, um die Sätze weiter außen auf der Zinskurve zu senken.
 
 ## Kernaussagen
 
@@ -57,6 +58,18 @@ aktualisiert: 2026-11-29
 - Am 25. November 2008 kündigte die Fed Käufe von MBS an, die von Fannie Mae, Freddie Mac und Ginnie Mae gedeckt sind. Geplant waren 100 Mrd. $ direkte GSE-Verbindlichkeiten und bis zu 500 Mrd. $ MBS. Mit der Ausweitung von QE wurden von Januar 2009 bis März 2010 insgesamt 1,25 Billionen $ Agency-MBS gekauft.
 - Am 5. März 2009 kündigte die Bank of England die erste Runde quantitativer Lockerung über 75 Mrd. £ an.
 - Die Outright Monetary Transactions wurden am 6. September 2012 bei gleichzeitiger Beendigung des Securities Market Programme angekündigt. Die Käufe des Eurosystems werden pari passu mit privaten oder anderen Gläubigern behandelt, bezogen auf Anleihen von Staaten des Euroraums.
+- Ein Ziel des Quantitative Easing war, die Inflation nicht unter das Ziel fallen zu lassen und die Deflation fernzuhalten.
+- Steigen nach einer QE-Runde die Anleiherenditen, fallen die Anleihepreise, und Geld wird aus Anleihen in Aktien getrieben. Rohstoffpreise stiegen ebenfalls.
+- Operation Twist bestand darin, kürzer laufende Bestände zu verkaufen und mehr langfristige Anleihen zu kaufen, um die Renditen langer Laufzeiten zu senken und damit die Kreditzinsen für Unternehmen und Private, einschließlich Auto- und Hypothekenkredite.
+- QE3 stärkte die Intermarket-Beziehungen: Aktien und Rohstoffe stiegen gemeinsam, während der Dollar fiel. Steigende Aktien- und Rohstoffpreise drückten die Treasury-Preise und hoben die Renditen. Aktien und Treasury-Renditen stiegen wieder gemeinsam.
+- Drei Runden Quantitative Easing plus Operation Twist seit 2008 sollten die Treasury-Renditen auf historisch tiefe Niveaus drücken und dort halten, um Unternehmens- und Verbraucherkredite zu verbilligen und den Wohnungsbau zu beleben.
+- Ein Ziel war, Anleger aus Geldmarktfonds, die fast nichts zahlen, und aus Treasury-Anleihen mit Renditen unter 2 Prozent in höher rentierende Anlagen wie Aktien zu bewegen. Das gelang nur teilweise; dieselbe Politik kann Anleger zu lange in Treasuries halten und die Rotation in Aktien verhindern.
+- Die ersten beiden QE-Runden und der Beginn von Operation Twist in der zweiten Hälfte 2011 trugen zum scharfen Rückgang der Anleiherenditen bei, weil die Fed massive Mengen Treasury-Papiere kaufte. Operation Twist kaufte länger laufende Anleihen, um die Renditen zu drücken.
+- Der Kauf länger laufender Treasuries hielt die Anleiherenditen im ersten Quartal 2012 trotz steigender Aktien- und Rohstoffkurse gedrückt.
+- Der von der Fed erzeugte Sprung der Geldmenge schürte Inflationsängste, stützte die Rohstoffpreise und schwächte den Dollar.
+- Im zweiten Quartal 2012 kehrten sich diese Trends um: ein erneuter Euro-Rückgang und ein steigender Dollar lösten Abwärtskorrekturen bei Aktien und Rohstoffen einschließlich Kupfer aus, während die Treasury-Kurse stiegen. Im dritten Quartal drehten sie wieder. Die Treasuries schwächten sich, als Aktien und Rohstoffe im Sommer 2012 stiegen.
+- Der Start von QE3 im September verstärkte die Trends von Aktien und Rohstoffen, während Dollar und Treasuries schwächer wurden.
+- Aggressive Fed-Lockerung gegen den Aktienrückgang aus der Immobilienkrise drückte die Zinsen und hob die Anleihekurse. Der Dollar fiel scharf, die Rohstoffe stiegen, und Anleihe- sowie Rohstoffkurse liefen ab Juli 2007 drei Quartale gemeinsam, bis ein Dollarboden im folgenden Juli die Rohstoffe schwächte.
 
 ## Funktionsweise
 
@@ -76,6 +89,13 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Bei der Bank of England verschob sich das Votum zu den Wertpapierkäufen von 8 zu 1 für das Halten bei 325 Mrd. £ im Mai 2012 auf 5 zu 4 im Juni. Im Juli 2012 stimmten 7 zu 2 für zusätzliche 50 Mrd. £, der Bestand stieg auf 375 Mrd. £.
+- Ende November 2008 begann QE1 mit Käufen von 600 Milliarden Dollar hypothekenbesicherter Wertpapiere. Im März 2009 weitete die Fed das Hypothekenkaufprogramm aus und gab dem Aktienmarkt zusätzlichen Schub. Als die Käufe im Juni 2010 stoppten, hielt die Fed 2,1 Billionen Dollar an Bankschulden, hypothekenbesicherten Papieren und Treasury Notes.
+- Im November 2010 kündigte die Fed QE2 an: Kauf von 600 Milliarden Dollar Treasuries bis Juni 2011. In den zwei Runden erwarb die Fed 1,65 Billionen Dollar Bundesanleihen, überwiegend mit Restlaufzeit von zwei Jahren oder weniger.
+- Nach QE1 im vierten Quartal 2008 stiegen die Renditen fast sofort, die Aktien einige Monate später. Nach QE2 im November 2010 stiegen Renditen und Aktien ebenfalls. Dollar fiel scharf, Rohstoffe stiegen, aus Angst vor Inflationsdruck durch zu viel Geld. Zur Jahresmitte 2011 fielen die Renditen wieder scharf und nahmen die Aktien mit. Im September 2011 reagierte die Fed mit Operation Twist.
+- Die Zinskurve wurde nach QE1 und QE2 steiler, weil die Zehnjahresrendite stieg. Im dritten Quartal 2011 fiel sie scharf, weil Treasury-Renditen einbrachen, als Geld zur Abfederung des schwächeren Aktienmarkts in Treasuries floss.
+- Operation Twist startete im September 2011. Aktien stiegen unmittelbar nach der Ankündigung, die Renditen gingen relativ flach ins Jahr 2012, und die Kurve flachte ab. Der Erfolg, die langfristigen Renditen zu drücken, hat möglicherweise zur starken Rally der Hausbauaktien ab dem vierten Quartal 2011 beigetragen und Anlegergeld in höher rentierliche, riskantere Anlagen wie Aktien, High-Yield-Anleihen und Rohstoffwährungen gelenkt.
+- Am Donnerstag, dem 13. September 2012, startete QE3 mit monatlichen Käufen von 40 Milliarden Dollar hypothekenbesicherter Papiere von Fannie Mae, Freddie Mac und Ginnie Mae, zusätzlich zu 45 Milliarden Dollar Anleihen im Monat unter Operation Twist, verlängert bis Jahresende. Die Zusage nahezu null liegender Kurzfristzinsen wurde bis Mitte 2015 verlängert. Eine Woche zuvor hatte die EZB ein Programm unbegrenzter Käufe von Staatsanleihen angekündigt.
+- Auf QE3 fiel der Dollar auf ein Vier-Monats-Tief, Auslandswährungen stiegen. Gold führte die Rohstoffe auf ein Sechs-Monats-Hoch. Der Dow stieg auf den höchsten Stand seit Dezember 2007, der Nasdaq auf ein neues Zwölfjahreshoch. High-Yield-Unternehmensanleihen stiegen mit den Aktien auf neue Hochs, TIPS als Schutz gegen höhere Inflation. Die 30-jährige Treasury erlitt den stärksten Rückgang seit drei Jahren, ihre Rendite sprang auf ein Vier-Monats-Hoch.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -90,5 +110,7 @@ aktualisiert: 2026-11-29
 - Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 267–286 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-015-p267-p286|S. 267–286]]
 - Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 286–305 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-016-p286-p305|S. 286–305]]
 - Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 305–324 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-017-p305-p324|S. 305–324]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 197–216 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-012-p197-p216|S. 197–216]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
 
 ## Verwandte Themen

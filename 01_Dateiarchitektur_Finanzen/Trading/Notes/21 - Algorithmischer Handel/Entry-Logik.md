@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Entry-Logik
@@ -123,6 +123,25 @@ aktualisiert: 2026-12-17
 - Der Einstieg bekommt von den meisten mehr Aufmerksamkeit als jeder andere Systemteil. Diese Aufmerksamkeit sitzt oft an der falschen Stelle und geht auf Kosten der entscheidenden Systemteile. Verdient ist sie, wenn gutes Timing die Zuverlässigkeit hebt, ohne das Verhältnis von Gewinn zu Risiko zu ändern.
 - Prognose hat nach der Überzeugung des Autors nichts mit gutem Handel zu tun. Viele gute Prognostiker haben große Mühe, an den Märkten Geld zu verdienen.
 - Ein vollständiges System hat neben dem Einstiegssignal Setup-Bedingungen, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
+- Die Zeit, die auf das Formulieren der Trade-Idee verwendet wurde, hing stark mit der Profitabilität des Tradings dieser Idee zusammen.
+- Informell und schnell formulierte Trades waren deutlich seltener erfolgreich.
+- Die profitablen Trades kamen aus mehr Analyse und aus anderen Formen der Analyse.
+- Bei den Gewinnideen wurden Intermarket-Sichten und Makroperspektiven mit technischen Überlegungen verbunden.
+- Die besten Trades fassten Analysen, die Wochen und sogar Monate der Marktaktion umspannten.
+- Die unprofitablen Trades betonten das große Bild nicht.
+- Zeit für eine saubere Einstiegsausführung hing mit profitablem Trading zusammen.
+- Auf Schwäche zu warten, um zu kaufen, und auf Erholungen, um zu verkaufen, verbesserte das Chance-Risiko.
+- Die Kriterien der Einstiegsausführung lassen sich als Checkliste festhalten, sodass der Einstieg den Best Practices folgt, indem die Liste abgearbeitet wird.
+- Durch Wiederholung werden die Kriterien so vertraut, dass gute Ausführung eher eine automatische Gewohnheit wird als ein aktiver Entscheidungsprozess.
+- In der quantitativen Finanzwirtschaft sind große Teile der Handelsprozesse von der Signalerzeugung bis zur Trade-Ausführung automatisiert.
+- Ein eigenes Ausführungsteam beobachtete Märkte und Aktien, lieferte Farbe zu Angebot und Nachfrage der Longs und Shorts und teilte die Zuständigkeit nach Sektoren, damit Orders bei Bedarf schnell gefüllt werden.
+- Dieses Ausführungsteam aktualisierte nicht regelmäßig Leistungskennzahlen, die gute und schlechte Fills und den Wert diskretionärer gegenüber systematischer Ausführung zeigen.
+- Systeme sollen aus spezifischen, testbaren Regeln bestehen, wann eingestiegen wird, wann mit Verlust ausgestiegen wird, wann mit Gewinn ausgestiegen wird und wie groß die Positionen sind.
+- Die Regeln können zu Persönlichkeit und Temperament des Traders passen.
+- Den Markt täglich oder wöchentlich ohne Regeln anzugehen wäre ein Fehler.
+- Ein Breakout-Trader nahm nur Ausbrüche, die auf einer Checkliste aus Volumen der Bewegung, Lage zur längeren Zeitebene und Tageszeit hoch abschnitten.
+- David Blair sucht Ausbrüche aus Preisboxen zur Fortsetzung oder Umkehr des vorherigen Trends, ausgelöst auf Wochen- und Tageszeitebene, mit Watchlist und Indikatoren, die eine mögliche Gelegenheit melden.
+- Rahul Rijhwani setzt nach Marktschluss Alerts an wichtigen Preisniveaus gemäß der Strategie und gibt die Order erst, wenn der Preis nahe dem Alert ist und das Chance-Risiko-Verhältnis günstig ist.
 
 ## Funktionsweise
 
@@ -156,6 +175,12 @@ aktualisiert: 2026-12-17
 - Ein Volatility Breakout steigt ein, wenn der Markt vom Open um einen festgelegten Betrag läuft, abgeleitet aus den vorherigen Tagesranges.
 - Mehr als das 1,5-Fache der Average True Range der letzten X Tage vom heutigen Open, aufwärts oder abwärts, ist das Beispiel für einen Volatility Breakout.
 - Turtle Soup ist eine geschützte Einstiegstechnik auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
+- Ein Filter ist die Vorbedingung, überhaupt nach einem Setup zu suchen, und legt fest, was nicht gehandelt wird.
+- Filter gibt es nach Markt, etwa nur Bitcoin, bis die Strategie woanders getestet ist, nach Marktkapitalisierung wie nur Large Caps wegen des Volumens, nach Zeitrahmen, etwa Pivot Points auf 5 bis 30 Minuten oder eine Swing-Strategie nur auf 4 Stunden, nach Trend aufsteigend, absteigend, seitwärts oder nur trendend, nach Chart-Setup wie Dreiecksausbruch oder berührter Unterstützung, nach Volumen, etwa steigendes Volumen bei steigendem Preis, und nach Preis, etwa nur nach drei Dojis.
+- Das Setup ist die Vorbereitung und nennt die konkreten Bedingungen, bevor Einstiegspunkte gesucht werden: ein Long auf 5 Minuten braucht einen bullischen Trend auf der höheren Zeitebene, im Beispiel auf 1 Stunde, ein Short den bärischen Trend. Beim Dreieck wartet das Setup auf die Nähe zum Apex, beim Kanal auf die Nähe zu Unterstützung oder Widerstand, während der Filter den Kanal nur findet.
+- Der Entry-Trigger enthält die ersten Einstiegsbedingungen, zum Beispiel ein Crossover des RSI und ein Preis über dem VWAP. Die Bestätigung ist ein zusätzliches Argument und kann die Einstiegsgröße erhöhen, wenn der RSI nicht überkauft ist oder der Preis an einer Pivot-Unterstützung liegt. Der Re-Entry legt fest, wann nach einem ausgelösten Stop neu eingestiegen wird, obwohl die Bedingungen noch gelten. Long und Short brauchen jeweils eigene Bedingungen.
+- Optional kann die Größe gestaffelt werden: sind drei Trigger erfüllt, wird mit X Dollar eingestiegen, kommen zwei weitere hinzu, wird 0,5 mal X addiert.
+- Der Autor hält eine Liste von etwa 10 bis 20 Tokens und überfliegt sie auf mehreren Zeitrahmen für die drei wichtigsten Strategien; schließt der Filter alles aus, wird nicht gehandelt.
 
 ## Voraussetzungen
 
@@ -170,6 +195,8 @@ aktualisiert: 2026-12-17
 - Ein Swingtrader kann mehrere Trades am Tag machen, von denen keiner länger als ein oder zwei Tage läuft.
 - William O’Neil hat die Schritte zu den besten historischen Moves und ihrem gemeinsamen Konzept bereits ausgeführt. Die meisten Leute werden nach Tharps Einschätzung mit O’Neils CANSLIM-System in Bärenmärkten Mühe haben, Geld zu verdienen. Besser ist, sowohl an guten Aufwärts- als auch an guten Abwärtsbewegungen zu verdienen.
 - Trendfolge sucht ein Kriterium dafür, wann der Markt trendet, steigt in Trendrichtung ein und steigt aus, wenn der Trend vorbei ist oder das Signal sich als falsch erweist.
+- Beim Live-Einstieg liegen Hintergrundinformationen vor, darunter der S&P, das Volume Profile, der globale Trend und die BTC-Korrelation, auch wenn nicht alle in jedem Trade neu studiert werden. Der Autor ist bei der Richtung des Trades immer voreingenommen.
+- Nachrichtenideen sind der sofortige Kauf bei einem positiven Kommentar der Fed mit Verkauf nach x Prozent und der sofortige Kauf, wenn ein YouTuber ein Video zu einem Low-Cap-Coin veröffentlicht. Vor der Praxis muss gezeigt sein, dass es funktioniert.
 
 ## Regeln und Kriterien
 
@@ -424,6 +451,42 @@ aktualisiert: 2026-12-17
 - Gehandelt wird wie ein Scharfschütze: geduldig warten, bis der Markt das Signal gibt, das das System sucht, und dann ohne Emotion abdrücken.
 - Den Einstieg nicht vorwegnehmen; gewartet wird, bis das Signal voll entwickelt ist, bevor eingestiegen wird.
 - Stimmen die Bedingungen nicht, ist Nichtstun besser.
+- Der Tab „Normal Noise simple“ nutzt eine abgeänderte Regel, um einen Trade zu eröffnen, dessen Basiswert einem Ornstein-Uhlenbeck-Prozess mit normalverteilten Innovationen der Standardabweichung eins folgt.
+- Das Einstiegsniveau wird durch Ändern der Zelle J3 gesetzt.
+- Der Wert 2 bedeutet, dass der Trade eröffnet wird, sobald die Abweichung vom fairen Wert zwei Standardabweichungen beträgt.
+- Zu diesem Zeitpunkt wird die Hälfte des verfügbaren Vermögens eingesetzt.
+- Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
+- Für t-verteiltes Rauschen lassen sich im Tab „fat-tailed noise simple“ durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
+- Sind die Einstiegsbedingungen ausgelöst, ist es ein Einstieg, und die Größe folgt aus Risikomanagement und Strategie. Auch wenn der Preis schon 10 Prozent in Handelsrichtung gelaufen ist, steigt der Autor noch ein und markiert den Trade im Journal als nicht perfektes Timing.
+- Ein Bot nähme den Einstieg in dem Moment, in dem die Bedingungen erfüllt sind, und stünde nicht in der verspäteten Lage; das muss in die gerechnete Profitabilität der Strategie eingehen.
+- Den Markt zu timen gelingt nicht: die Kosten des Wartens auf den perfekten Moment übersteigen meist den Gewinn, den der Trade bringen würde.
+- Spielraum lässt sich nicht automatisieren, und sein Erfolg lässt sich nicht berechnen. Diskretion und Gefühl kommen erst nach mindestens einem Jahr technischen Handelns dazu.
+- Nach dem Trade und nach dem Abkühlen der Emotionen wird geprüft, ob mit dem damaligen Wissen ein anderer Einstieg richtiger gewesen wäre; zeigt sich ein Muster, kommt eine weitere Vorbedingung in die Strategie.
+- Ein Einstieg bei 17 Dollar, obwohl die Bedingungen nur zwischen 10 und 16 Dollar gelten und der mittlere Einstieg bei 13 Dollar liegt, ist kein Strategieeinstieg, sondern die emotionale Strategie, und wird getrennt ausgewertet.
+- Long, wenn der kurze gleitende Durchschnitt den langen nach oben kreuzt, und Short, wenn er nach unten kreuzt. Die Längen sind 9 und 21, die Quelle ist der Close, und der Einstieg gilt nur im gesetzten Datumsbereich.
+- Solange immer long oder short gehalten wird, gibt es keine eigene Schlusslogik, nur den Richtungswechsel.
+- In der Nur-Long-Fassung wird ausgestiegen, wenn die Positionsgröße größer als null ist und der kurze Durchschnitt den langen nach unten kreuzt, über strategy.exit mit Stop gleich Close.
+- In Freqtrade setzt populate_entry_trend den Long, wenn der um eine Kerze verschobene SMA 9 den verschobenen SMA 21 nach oben kreuzt.
+- Vor der ersten Aktion müssen mindestens 21 Kerzen geladen sein, und can_short ist False.
+- Einstiege sind Market Orders mit Time in Force GTC.
+- Der Long wird ausgelöst, wenn SMA 9 den SMA 21 nach oben kreuzt. Die Kaufbedingung vergleicht die um eine Kerze verschobenen Reihen.
+- Es müssen mindestens 21 Kerzen geladen sein, bevor eine Aktion erfolgt, und die Strategie kann nicht shorten.
+- Einstieg, Ausstieg und Stop-Loss sind Market Orders mit Time in Force GTC, und stoploss_on_exchange ist False.
+- Statt zuerst eine Ausstiegsbedingung zu suchen, kann der beste Einstieg gesucht und dann ausgestiegen werden, sobald die Volatilität genug Gewinn gebracht hat: ist das System X Prozent volatil, Ausstieg nach Y Kerzen, wenn mindestens Z Prozent Gewinn da sind.
+- Gründe für und gegen den Einstieg werden getrennt notiert.
+- Für einen Long werden ein Vierfach-Top, ein einem Bear-Flag ähnliches Muster, nachlassendes Momentum und eine bärische RSI-Divergenz der Klasse B genannt; dagegen stehen fehlendes Volumen und fehlender Hinweis, dass die Lage nicht weiterlaufen kann.
+- Einstiegsgründe sind bei hohem Volumen abgelehnte obere Dochte, ein überkaufter RSI, eine kleine Divergenz und ein Preis, der im oberen Keltner-Band mit Multiplikator 2,25 hart auf dem Niveau bleibt und nach unten will.
+- Ein Pullback-Long setzt überverkauften RSI, den Preis exakt an einer historischen Unterstützung und Kampf am unteren Keltner-Band voraus.
+- In einem kanalartigen Aufwärtstrend wird der obere Kanalteil geshortet und der untere long gegangen, wenn die Historie die RSI-Signale für überkauft und überverkauft sehr gut befolgt.
+- Fehlt ein tatsächlich gefangenes Oversold-Signal, ist der Einstieg ein Hinterherlaufen, und der Preis kann noch tiefer gehen.
+- Ein Short 13 Minuten vor Schluss der Stundenkerze stützt sich auf die RSI-Divergenz am oberen Keltner-Band, das überkaufte RSI und eine letzte Kerze, die den Anstieg mit langem oberem Docht ablehnt.
+- Steigendes Volumen im Anstieg und großes Volumen auf den bärischen Kerzen, die den Preis nicht senken, sind ein Grund, den Trade nicht zu nehmen, weil die Bären kämpfen und nicht gewinnen.
+- Eine später als Dreieck und als Rechteck um 3,27 markierte Struktur wurde beim Einstieg nicht bemerkt.
+- Unter vFMSS gelten keine anderen Regeln als das, was der Indikator sagt; RSI, Volumen und alle übrigen Informationen werden ignoriert.
+- vFMSS zählt Kerzen und setzt spezifische Kerzenbedingungen für starke Pullbacks oder eine Trendwende.
+- Die Kauforder der vFMSS ist eine Buy-Limit-Order und brauchte einige Sekunden, bis sie gefüllt wurde.
+- Es werden zwei Gewinne genommen, wenn nahe dem ersten Take-Profit eine Widerstandslinie liegt.
+- Beim diskretionären Handel dieses Kapitels werden die eigenen Regeln zu Confluence und Backtest ignoriert, riskantere Einstiege genommen und nicht immer dieselben Muster unter denselben Marktbedingungen gehandelt.
 
 ## Risiken und Grenzen
 
@@ -457,6 +520,9 @@ aktualisiert: 2026-12-17
 - Buffetts Unternehmensbewertung hat nach der Vermutung des Autors keine Einstiegstechnik. Sobald genug Geld da ist, kauft er ein Unternehmen, sobald er eines findet, das seine Kriterien erfüllt. Der Markt ist für ihn nur der Bezugspunkt, ob jemand etwas Törichtes anbietet.
 - Der Foolish-Four-Einstieg wird typischerweise am ersten Geschäftstag des Jahres zum Markt ausgeführt, in einer Variante an dem Tag, an dem die vier Aktien feststehen. O’Higgins und Downes schlugen den Einstieg am 1. November und den Ausstieg am 1. Mai vor.
 - Ken Roberts verlangt zwei Setups, ein 9-Monats-Hoch oder -Tief und eine 1-2-3-Umkehr, und steigt ein, wenn der Markt wieder auf Punkt 2 zuläuft und ein neues Preisextrem macht.
+- BTC wurde bei 25.643 long angesetzt, weil der Preis auf die untere Kanalunterstützung gefallen war, mit Stop 25.012, Take-Profit 27.271 und Teilziel 26.277.
+- Die aus TradingView übernommenen Preise können in 3Commas leicht abweichen durch Slippage beim Market-Einstieg, durch die Preisdifferenz beim Wechsel der Tabs und durch Gebühren.
+- Beim Listing einer neuen Münze auf Binance kaufte der Autor, als der Preis aus dem ersten Dump-Loch kam.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -516,5 +582,13 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 286 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-050-p286-p286|S. 286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen

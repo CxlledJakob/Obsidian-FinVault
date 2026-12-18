@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-18
 ---
 
 # Garman-Klass-Volatilität
@@ -34,6 +34,14 @@ aktualisiert: 2026-12-01
 - Weil viele Märkte länger geschlossen als offen sind, erhält Schluss-zu-Schluss dabei meist das größere Gewicht.
 - Bei stetigem Handel gelten Parkinson und Garman-Klass als genauer, deshalb kann ihr Gewicht gegenüber Schluss-zu-Schluss erhöht werden.
 - Garman und Klass geben eine genaue Gewichtungsformel an; eine praktische Lösung ist, die Schätzer gleich zu gewichten.
+- Der Garman-Klass-Schätzer ist die Wurzel aus dem Mittel von ein halb mal (ln von hi durch li) zum Quadrat, abzüglich (2 ln 2 minus 1) mal (ln von ci durch ci minus 1) zum Quadrat.
+- Er ist bis zu achtmal so effizient wie der Schluss-zu-Schluss-Schätzer. Die genaue Verbesserung hängt von der Stichprobengröße ab. Die Verzerrung durch diskrete Abtastung ist stärker als bei Parkinson.
+- Das Verhältnis der Garman-Klass-Varianz zur wahren Varianz beträgt nach Garman und Klass (1980) 0,38 bei Stichprobengröße 5, 0,51 bei 10, 0,64 bei 20, 0,73 bei 50, 0,80 bei 100 und 0,85 bei 200.
+- Die Studien zur höheren Effizienz unterstellen eine driftlose geometrische Brownsche Bewegung und stetigen Handel. Beides gilt in realen Märkten nicht.
+- Brandt und Kinlay (2005) finden auf realistischeren simulierten Daten, diskret abgetastet und mit Drift und Sprüngen, Garman-Klass zusammen mit Yang-Zhang leicht nach oben verzerrt. Alle nichtklassischen Schätzer haben dann ähnliche Effizienzen.
+- In dieser Simulation, Fünf-Minuten-Takt über 25 Tage, stochastische Volatilität mit Mittel 14 Prozent und Drift 8 Prozent, korreliert Garman-Klass mit Schluss-zu-Schluss zu 0,689, mit Parkinson zu 0,768, mit Rogers-Satchell zu 0,804 und mit Yang-Zhang zu 0,995.
+- An S&P-500-Daten im Fünf-Minuten-Takt vom 4. Januar 1988 bis 31. Dezember 2003 liegen die Korrelationen höher: Garman-Klass mit Schluss-zu-Schluss 0,944, mit Parkinson 0,991, mit Rogers-Satchell 0,994 und mit Yang-Zhang 0,999.
+- Unter den üblichen Preisfeldern nutzt dieser Schätzer die verfügbare Information am besten.
 
 ## Funktionsweise
 
@@ -68,5 +76,6 @@ aktualisiert: 2026-12-01
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-010-p172-p191|S. 172–191]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-011-p191-p210|S. 191–210]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 400–419 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-022-p400-p419|S. 400–419]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
 
 ## Verwandte Themen

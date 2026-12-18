@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Tilt
@@ -49,6 +49,7 @@ aktualisiert: 2026-12-14
 - Ist der Drang so stark, dass man einen Monat nicht vom Handel wegbleiben kann, ist das ein Fall für Gamblers Anonymous oder für die Prinzipien der Anonymen Alkoholiker.
 - Wer des Nervenkitzels wegen handelt, nimmt schlechte Odds und unnötige Risiken; emotionaler Handel führt immer zu Verlusten.
 - Viele lernen etwas, gewinnen, dann setzen die Emotionen ein, und sie zerstören sich selbst; die Märkte sind voll von Verläufen von Lumpen zu Reichtum und zurück zu Lumpen.
+- Der Spieler auf Tilt macht überdimensionierte Wetten bei unterdimensionierten Odds. Der erfolgreiche Spieler weiß, wann er eine Hand faltet oder keine große Wette macht. Die Gewissenhaftigkeit des professionellen Spielers steuert, wann gespielt wird und wie viel gesetzt wird.
 
 ## Funktionsweise
 
@@ -64,9 +65,13 @@ aktualisiert: 2026-12-14
 
 ## Risiken und Grenzen
 
+- Diese Daytrader trainierten Erregbarkeit und Ablenkbarkeit. Sie bauten Stärken im Lesen sehr kurzer Marktmuster, aber nicht die Stärken fokussierter Ruhe und Gewissenhaftigkeit. Wenn sie sich nicht auf die Entwicklung des Oberkörpers verlassen konnten, verrieten sie die dünnen Beine.
 
 ## Beispiele
 
+- Langsame Märkte brachten viele der sehr aktiven Daytrader auf Tilt. Bekamen sie keinen Action-Fix, versuchten sie verzweifelt, einen herzustellen, und bekamen Action und Drama, aber negativer Art.
+- Mehrere beschrieben sich offen als Trading-Junkies und wurden high von hochriskanter Action. Ihr Wohlbefinden aus der Marktteilnahme bestand aus Aktivität und Aufregung.
+- Sie hatten sich an ein Tempo von durchschnittlich 100 Trades pro Tag oder mehr angepasst und konnten in Phasen niedriger Volatilität schwer zurückschalten. Viele scheiterten nicht an geschäftigen, sondern an langweiligen Märkten.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -80,5 +85,6 @@ aktualisiert: 2026-12-14
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 183–202 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-013-p183-p202|S. 183–202]]
 - The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

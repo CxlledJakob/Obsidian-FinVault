@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trade Journal
@@ -136,6 +136,60 @@ aktualisiert: 2026-12-17
 - Die Analyse der Trades in Chartlog zeigt, was funktioniert und was nicht, und ermöglicht dadurch bessere Trades in der Zukunft.
 - Chartlog stellt die Werkzeuge bereit, um aus den eigenen Daten das Maximum herauszuholen.
 - Chartlog ist das leistungsstärkste und am einfachsten zu nutzende Trading Journal.
+- Viele Trading-Journale sind voll mit Beschreibungen von Problemen und Frustrationen. Wenige verfolgen Stärken und deren Anwendung auf das Trading.
+- Läuft das Trading gut, besteht oft kein starkes Bedürfnis, die eigene Leistung zu analysieren. Erst wenn es aus dem Ruder läuft, wird reflektiert, was schiefging. Das hält den Blick auf Probleme statt auf Lösungen und vom Kontakt mit den Treibern des Erfolgs fern.
+- Der gewissenhafte Trader führt eher ein Journal, setzt Ziele und lernt systematisch aus Erfahrung als der faule oder abgelenkte Mensch. Er sucht eher detailliertes Feedback zur Leistung und nutzt es für nachfolgende Verbesserungen.
+- Beim Prüfen eines Trader-Journals achtet Steenbarger zuerst auf das Verhältnis positiver Einträge zu negativen.
+- Viele Trader schreiben nur, wenn sie schlecht handeln. Sie lassen Frustration mit sich und mit den Märkten ab, schreiben nicht über positive Performance und würdigen nicht die Pässe, die zu ihren Punkten führten. Solche Journale sind voll Attitude, nicht Gratitude.
+- Die meisten Trader halten ein Handelsjournal am Ende des Tages oder der Woche, in dem Fehler und gesetzte Ziele stehen, für einen Akt höchster Disziplin.
+- Ein solches Abschlussjournal ist für die Prozesskontrolle unzureichend, weil es die Einzelheiten verliert, die an jeder Stelle des Ablaufs zu ändern wären.
+- Ein Tages- oder Wochenjournal erfasst kaum alle Best und Worst Practices der Recherche von Ideen, der Formulierung, des Ausdrucks als Trades, des Risikomanagements der Positionen und der Selbstführung.
+- Wirksamer ist, während jedes Abschnitts des Handelsprozesses festzuhalten, was man tut und wie, damit die Variabilität des Prozesses und ihre Wirkung auf die Ergebnisse verständlich werden.
+- Jeder Handelsprozess braucht sein eigenes Journal.
+- Manche Muster von Best Practices wären aus einem informellen Journal nicht hervorgegangen.
+- Ohne Rückmeldung über Erfolg und Misserfolg bleibt das Lernen bei der lückenhaften Sammlung von Eindrücken in Journalen.
+- Trader sammeln selten Ergebnisdaten, aus denen sich Best Practices bestimmen ließen; die meisten haben Gewinn und Verlust und kennen nicht die Profitabilität bestimmter Trade-Arten, bestimmter Recherchepraktiken und bestimmter Praktiken des Positionsmanagements.
+- Eine Checkliste oder ein Journal zu füllen hilft, Zustände und Handlungen bewusster zu halten, ist für sich aber keine Prozessorientierung.
+- Echte Prozess- und Qualitätskontrolle entsteht erst, wenn die Bewertung der Ergebnisse zu systematischen Anstrengungen führt, das eigene Vorgehen zu ändern.
+- Danny Shcharinsky unterscheidet das Journal von der Statistikausgabe der Plattform. Statistische Analyse verbessert Edge und Intuition, das Journal schreibt die Gefühle.
+- Aufgeschrieben werden Gefühle zu einem Trade, einem Muster und dem Gesamtmarkt, bis hin zum Frühstück.
+- Es gibt dafür keinen richtigen oder falschen Weg. Verluste, Wut, Freude und Inspiration kommen aufs Papier, damit man daran vorbeikommt und wächst.
+- Der Eintrag der Nacht wird als Erstes am Morgen vor dem Handel gelesen und setzt den Rahmen.
+- Er kristallisiert Begriffe, Ideen und beste Handlungen der vergangenen Woche, des Monats und des Jahres.
+- Das Journal wird jeden Tag geführt oder so beständig, dass es einen Unterschied macht, und macht Denken und Fühlen klarer.
+- Der Autor will Journale mit Beobachtungen, was richtig und falsch lief, mit Zielen der Verbesserung und mit konkreten Plänen, diese Verbesserung umzusetzen.
+- Journaling ist im besten Fall Echtzeit-Geschäftsplanung und trägt ein Gespräch zwischen dem Trader und dem eigenen Trading-Coach.
+- Steve Spencer trägt die Top-Handelsideen morgens ins Journal ein, jeweils mit Entry, Stop, Ziel und Risikobetrag, weil sie für den späteren Review wichtig sind.
+- Erinnerungen sind durch Emotionen, Hindsight und die Salienz einzelner Ereignisse verzerrt. Ohne genaue Erinnerung lässt sich nicht wirksam reviewen.
+- Chris Britton zeichnet die Sitzung auf und schneidet sie auf gemachte und verpasste Trades auf 10 bis 30 Minuten, mit Notizen an Hinweisen, die er erkannt oder verpasst hat.
+- Das Video zeigt den Kontext der Preisaktion, den Orderflow in der Markttiefe, warum ein- oder nicht eingestiegen wurde und in manchen Fällen, warum ausgestiegen wurde.
+- Daraus entsteht eine Bibliothek eigener Best Setups und vermeidbarer Fallen, etwa der Orderflow-Unterschied zwischen erfolgreichem Ausbruch an einem Widerstand und Failed Breakout.
+- Vor den Aufzeichnungen fürchtete er Verlust-Reviews, und Bias kam in die Erinnerung. Mit der Aufnahme bleibt die Verantwortung für Fehler unausweichlich.
+- Playback in ruhigen Zeiten oder am Wochenende hält den Kopf scharf. Der innere Dialog wird zum Instruktor, der die Aktion Zug um Zug erklärt.
+- Elite-Leistung umfasst Übung und Vorbereitung, Echtzeit-Leistung und Reviews, die die künftige Übung leiten. Wer danach die Muster fokussiert reviewed, hat mehr Lernexposition je Zeit.
+- Die praktischen Schwierigkeiten der Umsetzung werden erst sichtbar und damit lösbar, wenn genaue Aufzeichnungen geführt werden. Besonders gilt das, wenn mit Optionen Volatilität gehandelt wird, weil die richtig prognostizierte realisierte Volatilität wegen der Pfadabhängigkeit trotzdem verlieren kann.
+- Bei Aktien oder Futures bringt die richtige Richtung fast sicher Gewinn. Ohne sorgfältige Aufzeichnungen lässt sich Glück nicht von einer gefundenen Vorteilquelle trennen. Man muss genau wissen, wie gut man war, um es besser zu machen.
+- Ohne genaue und umfassende Aufzeichnungen bleiben die wenigen großen Gewinne und Verluste hängen. Der Handel besteht großteils aus soliden, unspektakulären Trades, gerade denen, die vergessen werden. Für jede Idee oder Strategie wird eine Ergebnisliste geführt, auch für eine kleine Hedge-Anpassung wegen einer Übernahmeangst.
+- Sinclair sieht eine hohe Korrelation zwischen der Profitabilität eines Traders und der Zeit für Planung, Erklärung und Berichterstattung. Ergebnisse zu verfolgen ist weniger glamourös als neue Trades zu finden und genauso wesentlich.
+- Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie dann durchzusehen. Das ist nicht nur nötig, um sich zu verbessern; es allein zu tun garantiert die Verbesserung fast.
+- Die Aufzeichnungen zwingen dazu, Erfolge und Misserfolge als die eigenen anzunehmen, und helfen zu sehen, was man genau kann und was nicht. Bill Parcells sagte, man sei, was die eigene Bilanz sagt.
+- Die täglichen Ergebnisse aller Trades werden festgehalten.
+- Jede Übersteuerung eines Handelssignals, durch einen Trader oder einen Manager, wird notiert, damit sich zeigt, wie erfolgreich solche Eingriffe sind.
+- Gute Aufzeichnungen helfen gegen den Hindsight Bias, weil sich dann nüchtern feststellen lässt, was in jedem Zeitraum bekannt war.
+- Möglichst objektiv zu bleiben und so viel Analyse nach dem Trade wie möglich zu betreiben, ist zusammen mit solider statistischer Analyse die beste Verteidigung gegen den Self-Attribution Bias.
+- Ein Trading-Journal, dem alle Lippenbekenntnisse zollen und das wenige Menschen wirklich führen, hilft gegen den Hindsight Bias. Zusammen mit guten Aufzeichnungen lässt sich nüchtern sagen, was in jedem Zeitraum bekannt war.
+- Damit ein durchdachtes Sizing aus hoch unsicheren Einzeltrades ein beständig profitables Geschäft machen kann, sind umfassende und genaue Aufzeichnungen nötig.
+- Das Gewinn-und-Verlust-Profil aller Trades muss unbedingt bekannt sein.
+- Ohne das Gewinn-und-Verlust-Profil aller Trades gibt es keinen Weg, sich zu verbessern, weil nicht bekannt ist, wie gut man handelt.
+- Aufzeichnungen zu führen macht wenig Spaß, Geld zu haben macht Spaß, und Aufzeichnungen sind unerlässlich, um es zu bekommen.
+- Ein Trading-Journal ist hier für jeden Pflicht, der sich Trader nennt: es braucht die historische Sicht auf jede genutzte Methode, wie gut sie war, wie sie sich in vergangenen Märkten verhielt, und die Gesamtleistung.
+- Eine Technik, die im Bärenmarkt funktioniert, muss im Bullenmarkt nicht funktionieren; das wird an den vergangenen Trades notiert. Der Autor hat eigene Strategien für Bullen-, Bären- und Seitwärtsmärkte, im Seitwärtsmarkt zum Beispiel Long unten und Short oben in einem parallelen Kanal.
+- Manche Strategien laufen ab, wenn der Markt sich an sie anpasst; die nachlassende Leistung wird notiert, die Strategie an den Markt angepasst oder als veraltet markiert, sobald etwas Neues besser arbeitet.
+- Verschiedene Zeitrahmen bieten verschiedene Gelegenheiten, Volatilität wirkt auf die Stop-Loss-Orders, und die Handelsdauer kann zeigen, dass vor dem geplanten Ausstieg geschlossen werden sollte.
+- Das Journal zeigt, wenn der Strategieeinstieg dauernd zu früh, zu spät oder mit größerem Betrag als vorgesehen genommen wird, und hilft, Gedanken und Emotionen zu ordnen.
+- Vor dem Einstieg wird die ganze Lage dokumentiert, einschließlich eines Chartbildes, damit am Ende der gesehene Anfang mit dem Ergebnis verglichen werden kann; daraus entsteht mit der Zeit ein Gefühl dafür, wie der Markt sich verhält.
+- Das Journal erlaubt Paper-Trading über ein bis zwei Monate ohne Geld, indem der Trade nur eingetragen und auf dem Chart wie ein echter Trade verfolgt wird.
+- Mit der Aufzeichnung fühlt sich Gewinn verdient an und nicht wie ein Zufallsabschnitt, Verluste bekommen einen Grund im größeren Bild, und der eigene Erfolg lässt sich an den Zahlen belegen.
 
 ## Funktionsweise
 
@@ -175,6 +229,9 @@ aktualisiert: 2026-12-17
 - Mindestens festzuhalten sind Ordernummer, Datum und Uhrzeit, Asset, Richtung long oder short, Strategietyp oder Einstiegstyp, Einstiegs-Trigger, übernommenes Risiko in Prozent, Chance-Risiko-Verhältnis, Größe, das Ergebnis wie Stop-Loss, Take-Profit, TP1 plus Breakeven oder TP1 plus TP2, Bruttoergebnis, Gebühren und Nettoergebnis sowie der Kontostand nach dem Trade.
 - Das Journal aktuell zu halten ist nur der erste Schritt; nützlich wird es erst durch die anschließende Auswertung.
 - Eine Spalte hält fest, was gelernt wurde, was hätte getan werden sollen und was in einer ähnlichen künftigen Lage zu tun ist.
+- Trader A führt täglich ein Journal, notiert einige Probleme des Tages und benotet die Leistung. Das geschieht routinemäßig und mit wenig grenzverschiebender Anstrengung: Emotionen und Beobachtungen werden nicht in konkrete Ziele und Pläne übersetzt.
+- Trader B verfolgt jeden Trade, wie er entstand und geführt wurde, Stimmung und Energiezustand während des Handels und den gewonnenen oder verlorenen Geldbetrag. Jede Woche untersucht sie die Faktoren ihrer schlechtesten Trades und setzt konkrete Ziele für die folgende Woche.
+- Fragen beide, ob sie ein Journal führen, sagen beide ja und halten sich für motiviert und fleißig. Nur Trader B ist auf einer echten Lernkurve und verringert Schwachstellen, indem sie Stärken stärkt.
 
 ## Voraussetzungen
 
@@ -199,6 +256,11 @@ aktualisiert: 2026-12-17
 - Ob Heft, Texteditor, Tabelle oder Spezialsoftware, ist nebensächlich; alle Trades werden festgehalten und mit Fotos ergänzt.
 - Häufig genutzt werden Chartlog, Edgewonk, TraderSync und Tradervue für Plan, Journal und die eingehende Datenprüfung.
 - Chartlog ist mit einer Vielzahl von Brokern integriert, sodass sich Trades manuell und automatisch importieren lassen.
+- Eine sorgfältige Bestandsaufnahme, wo und wie Geld verloren und verdient wird, zeigt die Bedrohungen und die Chancen im eigenen Handel.
+- Joe sah erst durch diese Aufschlüsselung, dass das Hochskalieren einen großen Teil der Verluste trug und Scalps in moderater Größe viel wahrscheinlicher profitabel waren; das Muster war ihm vorher nicht aufgefallen.
+- Die eigene Inventur zeigte, dass die Verlustwahrscheinlichkeit direkt proportional zur Häufigkeit des Handelns war, und dass die Synthese zu übergreifenden Szenarien die Teilnahme an bedeutsamen Bewegungen viel wahrscheinlicher machte.
+- Was wie zufällige Performance aussah, wurde bedeutsam, sobald die erfolgreichen und die erfolglosen Trades herausgezogen waren.
+- Mit Evernote wurden die Marktideen bewusstseinsstromartig und für kein Publikum aufgeschrieben; im Schreibmodus kamen Verbindungen ans Licht, die abstraktes Denken nicht gezeigt hatte, und kein Trade ging ins Buch ohne diese Synthese.
 
 ## Regeln und Kriterien
 
@@ -244,9 +306,35 @@ aktualisiert: 2026-12-17
 - Bei Verlusttrades wird geprüft, ob ein Fehler, nachlässige Systemausführung oder falsche Risikoparameter vorlagen oder ob das Handeln korrekt war und der Verlust Zufall war.
 - Ein Gewinner, der den Plan nicht strikt befolgt hat, ist ein schlechter Trade, weil der Markt eine schlechte Ausführung belohnt hat; ein gut ausgeführter Trade kann trotzdem verlieren.
 - Die periodische Prüfung nimmt zuerst das Journal und danach den Tradingplan; aus Performance, Stärken, Schwächen und gemeinsamen Mustern folgen nötige Planänderungen.
+- Emmons’ erste Übung ist ein Dankbarkeitstagebuch: täglich die Positiva benennen und sich ihnen mit Wertschätzung verbinden. Das fördert Glück und Zufriedenheit.
+- Im Peak-Performance-Programm bewertet man regelmäßig die positive Performance ebenso wie die Fehler, baut auf das, was man gut macht, und korrigiert die Fehler.
+- Dankbarkeit lässt sich auch in negativen Ereignissen finden, etwa in dem, was man aus schlechten Trades lernt.
+- Je Underlying werden mindestens festgehalten: durchschnittlicher Tagesgewinn oder -verlust, brutto und netto nach Gebühren, Kommissionen und Courtage; genutzter Haircut; Anteil der Gewinn- und der Verlusttage; Größe der durchschnittlichen Gewinntage; Größe der durchschnittlichen Verlusttage; größter Gewinn und größter Verlust; kumulierter Gewinn und Verlust bis heute; maximaler Drawdown nach Betrag und Dauer.
+- Der größte Teil des Nutzens kommt aus Tageskennzahlen. Transaktionsdaten sind oft mehr Mühe als sie wert sind, weil die meisten Tagestrades Delta-Hedges sind und zum Gesamttrade gehören.
+- Für die Kundendarstellung eines Fonds gehen alle Kosten ein. Für die Frage, ob eine neue Idee verfolgt wird, werden Bürokosten weggelassen und zuerst die treibende Strategie gemessen. Ein Nachrichtenfeed gehört hinein, wenn die Strategie ohne ihn nicht liefe.
+- Nach jedem Verfallszyklus wird jeder Trade als ein abgeschlossenes Ereignis gesehen und in Long-Volatilität, Short-Volatilität und Sektoren zerlegt.
+- Urteilssprüche und abgelehnte Trades werden vollständig erfasst, nicht nur die ausgeführten. Ob Verkauf der Offerte und Kauf des Bids hilft oder in die Jagd auf tiefere Bids umschlägt, wird gezählt.
+- Für Aktienoptionen ist der Montag nach dem Verfall ein guter Prüftermin. Einmal im Monat wird jeder Teil des Betriebs aufgeschrieben und auf Verbesserung geprüft: Clearing, Courtage, Software, Hardware, Datenfeeds.
+- Vor dem Einstieg wird die ganze Lage dokumentiert, einschließlich eines Chartbildes, damit am Schluss der gesehene Anfang mit dem Ergebnis verglichen werden kann.
+- Eine Technik, die im Bärenmarkt trägt und im Bullenmarkt nicht, wird an den vergangenen Trades notiert; manche Strategien laufen ab, wenn der Markt sich anpasst, und werden angepasst oder als veraltet markiert.
+- Das Journal zeigt dauernd zu frühe, zu späte oder zu große Einstiege und gibt Verlusten einen Grund im größeren Bild.
+- Ein verspäteter Einstieg, obwohl die Bedingungen schon früher erfüllt waren, wird als nicht perfektes Timing markiert, damit die Automatisierung später nicht dieselben verspäteten Preise unterstellt.
+- Trades, die nur deshalb genommen werden, weil ein knapp verpasstes Signal noch ähnlich aussieht, werden als emotionale Strategie markiert und am Ende getrennt ausgewertet.
+- Liegt der erlaubte Einstieg zwischen 10 und 16 Dollar, Mittel 13 Dollar, wird ein Einstieg bei 17 Dollar als 4 Dollar über dem mittleren Einstieg festgehalten und nicht als 1 Dollar über der Obergrenze.
+- Abwandlungen im Forward-Test, etwa ein verschobener Stop oder ein höheres Take-Profit, werden anders gekennzeichnet, damit ihre Ergebnisse nicht in die Statistik der Originalstrategie eingehen.
+- SHIELD-Trades, bei denen der Stop nur auf dem Chart markiert und nicht ausgeführt wird, werden im Journal trotzdem als Verlust gebucht.
+- Das Journal erlaubt, eine Strategie ein bis zwei Monate ohne Geld zu prüfen, indem der Trade nur eingetragen und auf dem Chart verfolgt wird.
+- Im Review gibt es neben dem emotionalen Teil eine Spalte für technische Nebenbedingungen, etwa ob ein EMA-Schnitt eine RSI-Strategie mit Pivot-Points verbessert hätte, ohne danach zu handeln, eine Spalte für Verbesserungsideen und einen Verweis auf die Backtest-Ergebnisse und ihre Testbedingungen.
 
 ## Risiken und Grenzen
 
+- Trader A, der sich sicher ist, ein Journal zu führen und bei der Disziplin zu bleiben, baut keine zusätzlichen Trading-Fähigkeiten auf. Weil der Status quo sich selbst weiterentwickelt, findet er sich mit einem schrumpfenden Arsenal wirksamer Methoden wieder.
+- Um die nächste Stufe der Verbesserung zu erreichen, hätten die jungen Trader nach den Drawdowns die schwierigen Trades wieder aufsuchen, mögliche Fehler benennen und korrigierende Schritte für das künftige Trading einsetzen müssen. Emotional wollten sie genau das als Letztes.
+- Bei geleckter Energie fehlt die Durchführung von Journalen und Plänen. Sich gewissenhafter machen zu wollen, indem man mehr Journale ausfüllt und mehr Trades analysiert, zehrt die Energie weiter auf.
+- Calvins Wendung begann nicht damit, an Journalen und am Trading zu arbeiten, sondern mit einer Pause von den Märkten. Erst das größere Wohlbefinden speiste die größere Disziplin.
+- Das liegen gelassene Journal gehörte zu dem Muster, die Schritte zu meiden, die nötig waren, als korreliertere Märkte eine Änderung des Tradings verlangten. Abends, besonders nach einem aktiven Tag, fehlte ihm die Energie für neue Anstrengung.
+- Der größte bisher gesehene Verlust ist nicht notwendig das Schlimmste. Ein Drawdown von etwa 10 Prozent wirft Vermarktungsfragen auf, einer von etwa 30 Prozent die Überlebensfrage; die Faustregel hängt von vielen Variablen ab.
+- Wie viele Verlusttage in Folge typisch sind, muss in den Aufzeichnungen nachschlagbar sein. In einem Drawdown wird man nicht bezahlt; nur die zusätzliche Leistung über die Erholung hinaus zählt.
 
 ## Beispiele
 
@@ -268,6 +356,13 @@ aktualisiert: 2026-12-17
 - Die Nachschau des DISCA-Shorts, Strategie „fading an extreme“, Ausstieg „started turning“, bestätigte beide Entscheidungen. Die Lehre: beim nächsten gleichen Muster einsteigen.
 - Die Nachschau des MCP-Kaufs, Strategie „pullback to value“, der am Folgetag mit kleinem Gewinn geschlossen wurde, zeigte einen verpassten großen Trade. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
 - Dieselbe Nachschau machte zwei Methodenfehler sichtbar: etwas zu enge Stops, die sich durch einen leicht höheren Risikobetrag und deutlich weniger Whipsaws bessern ließen, und gute kurzfristige Swings, aus denen oft der größere Trend verpasst wurde.
+- Nolan wusste, dass er sein Trading prüfen und nachverfolgen sollte, aber andere Prioritäten kamen dazwischen. Er begann mehrere Male ein Journal und ließ es nach wenigen Tagen wieder liegen.
+- Emmons ließ eine Gruppe zehn Wochen lang tägliche Lasten aufschreiben und eine andere tägliche Segnungen. Die Gruppe der Segnungen hob ihr Glück um 25 Prozent über die Gruppe der Lasten, bewegte sich mehr und berichtete bessere Gesundheit. Glück und Zufriedenheit waren signifikant höher, die negative Emotion unterschied sich nicht signifikant.
+- Ein Trader schrieb routinemäßig alles auf, was nicht perfekt gelaufen war, und bestand darauf, Zufriedenheit mache ihn faul. Er fühlte nie Dankbarkeit und nie Erfolg. Der Fokus ließ nach, Trades wurden verpasst, die Selbstkritik stieg, und das Wohlbefinden sank weiter.
+- Tabelle 9.1, IBM: gesamter Gewinn 7.852 Dollar, durchschnittlicher Tageswert 356,90 Dollar, größter Tagesgewinn 1.063 Dollar, größter Tagesverlust 896 Dollar, 16 Gewinntage, 6 Verlusttage, durchschnittlicher Gewinn 620 Dollar, durchschnittlicher Verlust 344 Dollar, verfügbarer Haircut 80.000 Dollar, durchschnittlicher Haircut 51.747 Dollar, durchschnittliche Rendite auf den Haircut 0,007, Sharpe Ratio auf genutztes Kapital 9,45 und auf erlaubtes Kapital 10,13.
+- Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben. Diese Zahl hilft auch, sich nicht aus verlierenden Long-Volatilitäts-Positionen zu stoppen; gefragt wird, wie lange die prognostizierte Explosion gewöhnlich braucht.
+- Sinclair hatte mit Einzelhandelsaktien nie viel Erfolg; die Ergebnisse weichen signifikant von anderen Sektoren ab und Zufall ist unwahrscheinlich. Bei kleinen Biotechnologiewerten hängt die Vergangenheit nur am Rande mit der Zukunft zusammen. Ohne Sektoraufteilung bliebe das unsichtbar.
+- Die Freude am Verfallshandel kann einen Vorteil vortäuschen. Die Zahlen können zeigen, dass es besser ist, die Frontmonatsposition vor dem Verfall aggressiv flachzustellen und länger laufende Trades neu aufzusetzen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -303,5 +398,21 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 495–514 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-027-p495-p514|S. 495–514]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-007-p115-p134|S. 115–134]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 218–224 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-017-p218-p224|S. 218–224]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

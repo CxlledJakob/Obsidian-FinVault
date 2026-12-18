@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Lottery Preference
@@ -43,6 +43,10 @@ aktualisiert: 2026-12-14
 - Eine zweite Erklärung lautet, dass Spieler Kombinationen aus niedriger Wahrscheinlichkeit und hohem Preis den Kombinationen aus hoher Wahrscheinlichkeit und niedrigem Preis vorziehen; Glück und Unterhaltung fehlen beim Setzen auf Favoriten weitgehend.
 - Rosett baut über Parlays und andere Kombinationen Wetten mit niedriger Wahrscheinlichkeit und hohem Preis, um die Longshot-Schwanzverzerrung zu umgehen und die Favoritenverzerrung zu nutzen; Daily Double, Exacta und Quinella liefern danach dennoch keine positiven Nettorenditen.
 - Das Publikum nutzt Daily Double, Quinella und Exacta, um Einsätze mit niedriger Wahrscheinlichkeit und hoher Auszahlung zu konstruieren.
+- Anleger, die lotterieartige Renditen suchen, kaufen Calls.
+- Ni (2009) sowie Hodges, Tompkins und Ziemba (2003) zeigen, dass die Renditen long Calls umso schlechter werden, je weiter aus dem Geld der Strike liegt.
+- Entgegen Talebs Argumenten scheinen die Käufer dieser Optionen Schiefe zu suchen.
+- Diese Nachfrage hebt die Preise der Calls.
 
 ## Funktionsweise
 
@@ -75,5 +79,6 @@ aktualisiert: 2026-12-14
 - INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-005-p077-p096|S. 77–96]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-020-p362-p381|S. 362–381]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-037-p685-p704|S. 685–704]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
 
 ## Verwandte Themen

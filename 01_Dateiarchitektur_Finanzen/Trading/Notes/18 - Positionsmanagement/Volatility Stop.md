@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volatility Stop
@@ -29,6 +29,7 @@ aktualisiert: 2026-12-17
 - Das Prozent-Volatilitätsmodell ist für Trader mit engen Stops gedacht und kann solche Trades angleichen, ohne große Positionen aufzubauen.
 - Die Tagesvolatilität ist dabei nicht das tatsächliche Risiko.
 - Der Dev-Stop von Cynthia Kase hängt von der Standardabweichung der Preisbewegung ab.
+- Die Korrelation zwischen SPY-Volumen und der Average True Range für SPY betrug 0,82; steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden.
 
 ## Funktionsweise
 
@@ -45,6 +46,11 @@ aktualisiert: 2026-12-17
 - Manche Trader setzen den Trailing Stop mit fortgeschritteneren Volatilitätswerkzeugen wie dem ATR oder mit gleitenden Durchschnitten.
 - Einen idealen Abstand automatisch festzulegen ist nicht leicht, weil Märkte und Aktienbewegungen sich ständig ändern und es keinen idealen Abstand gibt; der ATR ist in dieser Anwendung besonders nützlich.
 - Der automatische Trailing Stop hält einen anfangs festgelegten Abstand in Geldeinheiten oder als Prozentsatz zum aktuellen Preis und bewegt sich nur in die eigene Richtung.
+- Eine Weise, anpassungsfähig zu bleiben, ist, die jüngste mediane Marktvolatilität zu verfolgen und die Chancen zu berechnen, bestimmte Aufwärts- und Abwärtsziele zu treffen, falls diese mediane Volatilität für den laufenden Tag hält.
+- Ist die Session belebter als in der jüngeren Vergangenheit, sollten die Stops weiter sein, und das geht in die Positionsgröße ein.
+- Läuft der Handel langsamer als jüngst, werden die Stops zu den konservativeren Zielen passend gesetzt.
+- Die volatilitätsbasierte Setzung der Stops macht Flexibilität zur Routine.
+- Wer Ziele und Stops an aktualisierte Volatilitätsschätzungen anpasst, ist zugleich diszipliniert und flexibel.
 
 ## Regeln und Kriterien
 
@@ -55,9 +61,12 @@ aktualisiert: 2026-12-17
 - Ein Ausstieg bei einem ungewöhnlich großen Move gegen die Position, im Beispiel dem Zweifachen der durchschnittlichen Tagesvolatilität an einem Tag, ist einer der besten Ausstiege und zugleich ein bekannter Einstieg, der Volatility Breakout. Als einziger Ausstieg taugt er nicht, weil er mit dem Schluss nachzieht.
 - Das skizzierte Trendfolgesystem nutzt das Dreifache der Volatilität als Worst-Case-Stop und als täglich vom Schluss nachgezogenen Stop, dazu den Ausstieg, wenn der Markt an einem Tag um das Zweifache der Tagesvolatilität vom Schluss des Vortags gegen die Position läuft. Nach 4 R wird der Trailing Stop auf das 1,6-Fache der Average True Range verengt.
 - Für Kaufmans adaptiven Durchschnitt, Gallachers Fundamentalhandel und Ken Roberts’ 1-2-3-Methode empfiehlt der Text unter anderem einen Volatilitätsstop, einen MAE-Stop oder einen Dev-Stop statt des einfachen ursprünglichen Stops.
+- Ein Stop bei 2 ATRs ist der Ausstieg mit Verlust, wenn der Kurs um das Zweifache der Average True Range unter den Einstieg fällt.
+- ATR Trailing Stops von HPotter färben die Stop-Orte nach ATR-Vielfachen auf dem Hauptchart ein, zusätzlich zur roten Standard-ATR im unteren Fenster.
 
 ## Risiken und Grenzen
 
+- Der Autor lässt prüfen, wie oft eine Linie bei 2,5 ATRs unter dem Kurs berührt würde und ob die ATR den Trade so vor normalen Schwankungen schützt.
 
 ## Beispiele
 
@@ -76,5 +85,7 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

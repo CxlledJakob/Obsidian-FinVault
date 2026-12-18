@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendstärke
@@ -94,6 +94,13 @@ aktualisiert: 2026-12-17
 - Langsame Trends, deren Korrekturen unter die Hochs der vorherigen Impulse fallen, gehören zu dieser Schwäche.
 - Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt die Umkehr.
 - Je mehr Elemente mit der Trendlinie zusammenlaufen, desto größer das Vertrauen in die gelesene Stärke.
+- Neben der Frage, ob ein Trend oder eine Spanne vorliegt, ist die grundlegendste Bestimmung, ob der Markt Stärke gewinnt oder verliert.
+- Ein steigender Markt sollte die New Highs ausweiten, ein fallender die New Lows. Scheitert das, nimmt die breite Liste an der Bewegung nicht teil.
+- Die Steigung der kumulativen TICK-Linie, Abflachen oder Versteilen, zeigt Verschiebungen im Sentiment institutioneller Teilnehmer.
+- Die Zahl der teilnehmenden Sektoren misst die Stärke. Ein solider Trend bewegt die große Mehrheit der Sektoren.
+- Sektoren, die dem Index entgegenlaufen, sind ein beachtenswertes Zeichen nachlassender Breite.
+- Werden die Maße eines Trendtages moderat, verliert der Trend oft Stärke und geht in Konsolidierung.
+- An Aufwärts-Trendtagen bleiben die extremen Zahlen steigender Titel, TICK-Werte von +800 und mehr und ein Anteil über VWAP von über 50 Prozent durch den Tag bestehen.
 
 ## Funktionsweise
 
@@ -175,5 +182,6 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
 
 ## Verwandte Themen

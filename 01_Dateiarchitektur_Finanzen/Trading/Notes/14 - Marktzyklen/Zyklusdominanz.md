@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Zyklusdominanz
@@ -34,6 +34,11 @@ aktualisiert: 2026-12-13
 - Relativ am zuverlässigsten hat sich der 4-Jahres-Zyklus erwiesen, vor Kondratieff-Welle, 18-Jahres-Zyklus und 9,2-Jahres-Zyklus; alle Zyklen scheitern von Zeit zu Zeit.
 - Zyklische Hochs können in regelmäßigen Abständen auftreten.
 - Zyklen sind nur ein weiteres technisches Werkzeug und alles andere als vollkommen; sie sind immer zusammen mit anderen Indikatoren zu nutzen.
+- Der Vierjahres-Konjunkturzyklus ist der bekannteste Wirtschaftszyklus. Längere Zyklen des letzten Jahrzehnts haben den deflationären Druck verstärkt und die Abschwünge schwerer sowie die Aufschwünge weniger kräftig gemacht.
+- Es reicht nicht, nur den Vierjahreszyklus zu betrachten. Er muss in die längere Perspektive der 55- bis 60-jährigen Kondratjew-Welle und des 18-Jahres-Immobilienzyklus gestellt werden.
+- Etwa drei 18-Jahres-Immobilienzyklen passen in eine Kondratjew-Welle, und jeder Immobilienzyklus umfasst vier normale Konjunkturzyklen.
+- Fielen Kondratjew-Welle und Immobilienzyklus gemeinsam, wie Ende der 1920er und nach dem Wohnungsgipfel zum ersten Mal seit der Großen Depression, war der Schlag viel härter. Von 2000 bis 2002 gipfelte nur die Kondratjew-Welle, Immobilien stiegen weiter und dämpften die Rezession 2001.
+- Der Vierjahreszyklus drehte Ende 2007 ebenfalls nach unten. Die schwereren Abschwünge und schwächeren Aufschwünge seit 2000 führt der Text weitgehend auf die Abwärtswenden der beiden längeren Zyklen zurück.
 
 ## Funktionsweise
 
@@ -102,5 +107,6 @@ aktualisiert: 2026-12-13
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 159–178 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-013-p159-p178|S. 159–178]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 178–197 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-014-p178-p197|S. 178–197]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
 
 ## Verwandte Themen

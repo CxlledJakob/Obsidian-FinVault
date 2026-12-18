@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Konsistenz
@@ -82,9 +82,73 @@ aktualisiert: 2026-12-17
 - Erfolgreiche Trader folgen einer Methodik, die zu ihrer Persönlichkeit passt, und haben einen Stil entwickelt, der mit Persönlichkeit und Überzeugungen übereinstimmt.
 - Eine solide Methodik, die für einen sehr erfolgreich ist, kann für einen anderen schlecht passen und schlecht ausgehen.
 - Das Trading verbessert sich mit Zeit und Beharrlichkeit; mit Bildschirmstunden entwickeln sich Fähigkeiten, Wissen, Haltungen und Verhalten.
+- Was Trader gut macht, sind Best Practices, also tragfähige Methoden für Kapitaleinsatz und Risikosteuerung. Was sie groß macht, sind Best Processes, also ausgearbeitete Routinen, die diese Praktiken zu konsistenten Gewohnheiten machen.
+- Anpassungsfähigkeit, Kreativität, Produktivität und Selbststeuerung sind nicht nur Eigenschaften der besten Trader, sondern das, was sie routinemäßig tun.
+- Das Ziel ist nicht, die Person zu verändern, sondern ihr zu helfen, die Treiber des eigenen Erfolgs konsistenter abzurufen.
+- The Psychology of Trading führt einen lösungsfokussierten Rahmen ein: die Muster hinter dem eigenen Erfolg erkennen und sie konsistenter ausführen.
+- Maxwells Konsistenz kam daher, dass er auf das Setup wartete, den Volumenfluss auf den Preisniveaus beobachtete und ohne wahrgenommenen Vorteil nicht handelte.
+- Die Disziplin, beim Bewährten zu bleiben, ist zum Scheitern bestimmt, wenn sie nicht von ebenso strengen Prozessen begleitet wird, die Anpassung sichern.
+- Wer sich als eine bestimmte Art Trader definiert, sät den Keim des eigenen Scheiterns.
+- Die kurzen Lebenszyklen der Marktregime machen die schnellsten Anpasser zu den erfolgreichen Tradern.
+- Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar, besonders außerhalb von Strategien mit hoher Trefferquote und hohem Blowup wie dem nackten Optionsverkauf. Über etwa 10 oder 20 Trades können zufällige Serien die Psyche zerrütten.
+- Kurzfristige Ergebnisse zu ignorieren und auf die Konsistenz des Schwungs zu achten, ist der aussichtsreichere Weg. Solange das Paradigma arbeitet, wird es stetig verfeinert, statt tägliches, wöchentliches oder monatliches P/L zu überdeuten.
+- Routine ist für Effizienz nötig. Routine zu brechen ist für Anpassung nötig. Die Routinen anzupassen ist für Wirksamkeit nötig.
+- Sind die richtigen Gewohnheiten gebaut, gibt es keine Selbstspaltung und keinen Bedarf, sich zum Richtigen zu disziplinieren.
+- Exzellenz entsteht nur, wenn sie in die täglichen Routinen eingebaut ist. Tag für Tag bloß okaye bis gute Leistung summiert sich nie zu Exzellenz.
+- Duhigg (2012): Die richtigen Gewohnheiten geben eine Beständigkeit, die sich mit fragiler Willenskraft nie erreichen lässt. Verhaltensänderung ist das Ergebnis kultivierter Gewohnheiten, nicht bewusster Motivationsschübe.
+- Bei Spitzenleistern wird die anstrengende Deliberate Practice selbst zur Gewohnheit. Fortschritt heißt, eine neue Entwicklungsstufe zur Gewohnheit und zum Status quo zu machen und darauf aufzubauen, sobald sie verinnerlicht ist.
+- Ericsson: Ist eine Leistung automatisch geworden, verbessert sie sich nicht mehr von selbst. Deliberate Practice heißt, das Automatische wieder aufzubrechen und systematisch weiter zu verbessern. Wird Exzellenz zur Gewohnheit, verläuft die Entwicklung treppenartig.
+- Duckworth und andere (2007): Self-Control, einen Kurs zu entwerfen und gewissenhaft dabeizubleiben, ist neben Grit nötig. Grit allein reichte in der Forschung nicht.
+- Eine Stärke, die aufgebaut werden soll, muss Teil der täglichen und wöchentlichen Routinen werden. Steht sie nicht im Terminkalender, ist sie keine harte Verpflichtung und wird nicht Teil der Person.
+- Wohlbefinden bleibt über die Zeit tendenziell stabil, weil ein Set-Point besteht. Ereignisse verschieben das Empfinden im Moment, danach folgt die Rückkehr zum eigenen durchschnittlichen Gleichgewicht. Von Woche zu Woche und von Monat zu Monat ändert sich dieser Set-Point kaum radikal.
+- Der gewissenhafte Trader arbeitet mit klaren, expliziten Regeln und Prozessen, methodisch, manchmal über Handelssysteme oder indem er diskretionäre Entscheidungen mit rückgetesteten Signalen verbindet. Die Verankerung in Regeln und Routinen hält ihn fokussiert und relativ frei von emotionalen Impulsen und Verzerrungen.
+- Ziele werden eher konsistent verfolgt, wenn man Wohlbefinden aus dem Prozess zieht.
+- Glück ist eine Gewohnheit, kein zufälliges emotionales Ereignis, das einem widerfährt.
+- Man wird zu dem, was man konsistent tut. Das kultiviert positive Gewohnheiten oder schädliche.
+- Fokussierte, konsistente Verbesserungen im Denken und Handeln können die Positivität sinnvoll verändern. Die meisten Teilnehmer des Fordyce-Programms nutzten nicht jede Komponente, sondern die für sie relevanten.
+- Gewohnheiten werden Teil der Person und ziehen zu den richtigen Verhaltensweisen. Das ist wirksamer und effizienter, als darauf zu hoffen, dass knappe Willenskraftressourcen ständig das Richtige erzwingen.
+- Mit wechselnden Märkten hält man am besten Schritt, wenn man die eigenen Stärken spielt und so konsistent wie möglich in einem Zustand körperlichen, emotionalen und kognitiven Wohlbefindens arbeitet.
+- Das ist die Aufwärtsspirale nach Fredrickson (2009): In dem Maß, wie man die Stärken übt, entsteht Wohlbefinden; in dem Maß, wie man positiv fokussiert ist, nutzt man die Stärken maximal.
+- Glück, Lebenszufriedenheit, Energie und Zuneigung sind Ergebnisse von Gewohnheiten, die sich kultivieren lassen. Man kann sich trainieren, positiver zu leben, und dieses Training hilft, Stärken zu erweitern und aufzubauen.
+- Bewusstes Üben ist auf psychologischer Ebene Lernen, das vom Zusammenspiel von Stärken und Positivität aufgeladen ist.
+- Alles, was man tut, wissentlich oder nicht, trainiert einen und beeinflusst die Performance. Was man tut, um sich als Trader zu entwickeln, ist dasselbe, womit man sich insgesamt entwickelt.
+- Disziplin und Selbstkontrolle sind für den Handelserfolg nötig, aber nicht hinreichend.
+- Prozess ist mehr, als jeden Tag dasselbe konsistent zu tun.
+- Prozess heißt, jeden Tag die richtigen Dinge, die besten Dinge, zu tun.
+- In vollen, effizienten Märkten ist Kreativität die neue Disziplin.
+- Erfolgreiche Trader passen sich wie erfolgreiche Unternehmer dynamischen Märkten an.
+- Es genügt nicht, Best Practices zu besitzen; sie müssen in Best Processes überführt werden.
+- Um vor dem Feld zu bleiben, sind die Stärken zu maximieren und nicht nur die Schwachstellen zu verringern.
+- In vielen Feldern ist Variabilität der Feind der Qualität.
+- Qualitätskontrolle heißt, unerwünschte Variabilität zu minimieren und hohe Leistung zu standardisieren.
+- Qualitätskontrolle und Spitzenleistung verlangen, dass jeder Prozess regelmäßig effizient, also zeitgerecht, und wirksam, also seinem Zweck gemäß, ausgeführt wird.
+- Bridgewater, AQR, Millennium Partners und QuantEdge gewinnen, weil sie konsistenter darin sind, Handels-Edges zu erkennen und auszunutzen.
+- Einer Routine zu folgen macht nicht prozessgetrieben.
+- Die beschriebene Firma hielt sich für prozessorientiert, weil sie nach Routinen arbeitete; ohne klares Bestimmen der Best Practices und ohne fortlaufende Leistungsprüfung fehlte die stetige Qualitätsverbesserung.
+- Gescheiterte Einstellungen wurden nicht systematisch nachbereitet, deshalb entstand über die Zeit kein Lernen, und die Einstellungsroutinen blieben statisch und fehlerhaft.
+- Voll die Hälfte der Neueinstellungen hielt nicht über die ersten zwei Jahre hinaus.
+- Ein kleiner Teil der Neueinstellungen verlief so schlecht, dass es vor dem Ende des Zweijahresvertrags Disziplinarmaßnahmen und Entlassung gab.
+- Im Trading ist Konsistenz weit besser als die Rendite. Ein konsistentes Ergebnis lässt sich sicherer hebeln. Sind die kumulierten Gewinne glatt genug, lässt sich mit Hebel jede gewünschte Rendite erreichen.
+- Können heißt hier wiederholbares und aktives Management. Golf ist eine Fertigkeit, aber ein Fairway auf 100 Drives ist kein gutes Beispiel für Können. Eine gewisse Konsistenz der Ergebnisse ist verlangt.
+- Die Leistungsmessung über eine gegebene Periode ist eine statische Sicht. Aufschlussreicher ist ihre Persistenz. Gesucht wird anhaltend gute Leistung.
+- Einen einfachen Weg zur Konsistenz außer dem Bemühen, bei jedem Trade das Beste zu tun, gibt es nicht. Messen lässt sich die Konsistenz immerhin, für den eigenen Fortschritt oder für die Entscheidung, sich mit anderen Tradern oder einem aktiv verwalteten Konto einzulassen.
+- Die Konsistenz der Leistung ist wichtiger als das tatsächliche Leistungsniveau.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
 
 ## Funktionsweise
 
+- Nach Charles Duhigg in The Power of Habit steuern nicht die exekutiven Zentren für Schlussfolgern und Planen die Gewohnheiten. Handeln nach Plan gegenüber Handeln nach Gewohnheit ist das verhaltensmäßige Gegenstück zu langsamem und schnellem Denken.
+- Gewohnheiten erlauben relativ komplexes Verhalten, während man neuen Lagen folgt. Ohne Gewohnheit ließe sich kein ausführliches Gespräch beim Autofahren führen. Gewohnheit macht den Kopf frei für Planen, Schließen und Analysieren.
+- Jede Gewohnheit hat einen Auslöser und eine Auszahlung. Verknüpft eine frische Routine Auslöser und Auszahlung, kann ein neues Muster entstehen. Das Kaugummi, das der Raucher an die Stelle der Zigarette setzt, kann mit Wiederholung die Rauchgewohnheit ersetzen und danach einem nikotinfreien Kaugummi und einem Gemüseessen weichen.
+- Viel mehr des Lebens wird von Gewohnheit bestimmt, als man merkt. Das ist evolutionär sinnvoll, weil automatisiertes Verhalten knappe Mittel für die anstehenden Herausforderungen freihält.
+- Der übliche Versuch, Verhalten zu motivieren, ruft das exekutive Gehirn auf, das Gewohnheitsgehirn zu ändern. Aussichtsreicher ist, Gewohnheiten zu ändern, indem man neue schafft. Eine Aufschiebegewohnheit weicht der Vernunft nicht, wird aber von einem neuen Muster überwunden, das die tiefsten Verpflichtungen anzapft.
+- Es gibt relative Persistenz, das Fortbestehen einer Rangfolge zwischen Gewinnern und Verlierern, und absolute Persistenz eines Traders oder einer Strategie ohne Blick auf andere. Das eine folgt aus dem anderen nicht zwingend.
+- Der bloße Vergleich der Leistung in aufeinanderfolgenden Perioden liefert kaum statistisch signifikante Ergebnisse.
+- Relative Persistenz ist am leichtesten zu quantifizieren. Dem einzelnen Trader nützt sie praktisch nichts; einem Manager, der Kapital und Risiko auf mehrere Trader verteilt, kann sie nützen. Geschätzt wird sie mit dem Cross-Product-Ratio-Test.
+- Die Zeit wird in zwei Teile geteilt. Wer über dem Median liegt, ist gut, G, wer darunter liegt, schlecht, B. Wer in der ersten Teilperiode gut und in der zweiten schlecht ist, heißt GB. Die Cross Product Ratio ist CPR gleich (GG mal BB) geteilt durch (GB mal BG), Gleichung 9.7.
+- Ohne Persistenz enthält jede Bezeichnung 25 Prozent der Trader und die Ratio ist eins. Ein Wert über eins zeigt Persistenz.
+- Die Signifikanz prüft z gleich ln(CPR) geteilt durch die Wurzel aus (1/GG plus 1/BB plus 1/GB plus 1/BG), Gleichung 9.8.
+- Absolute Persistenz der Renditen eines Traders misst der Hurst-Exponent.
 
 ## Voraussetzungen
 
@@ -110,12 +174,32 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Besonders im Drawdown ist schwer zu sehen, dass man in manchen Zeiten und auf manche Weise schon der Trader ist, der man werden will. Die Aufgabe ist, die Praktiken und Prozesse freizulegen, die den Zugriff auf das Beste konsistenter machen.
+- Nach Dean Keith Simonton erzeugen Spitzenleister bessere Ideen, weil sie so viele Ideen erzeugen. Ihre Trefferquote muss nicht ungewöhnlich hoch sein; sie gehen so oft an den Schlag, dass sie ihren Anteil guter Würfe und Home Runs bekommen.
+- Wer seine Stärke im Verarbeiten von Information und im Erzeugen von Ideen sieht und nicht im Festhalten an einer einzelnen Idee, wirft weniger versprechende Trades beiseite und wartet auf wirklich exemplarische.
+- Je verpflichteter man dem ist, was man tut, desto schwerer wird die Änderung, die nötig ist, um vorn zu bleiben. Erfolg kann den Keim des eigenen Unglücks tragen, sobald Innovation zum Status quo wird.
+- Unternehmer brauchen tiefen, dauerhaften Glauben, um die Gründung durchzustehen. Derselbe Glaube kann einsperren, weil Herz und Seele mit dem verbunden sind, was man gerade tut.
 
 ## Beispiele
 
+- Maxwells Scalps, kurz gehalten, verdienten überraschend konsistent. Reflexe und die Fähigkeit, Märkte schnell zu lesen, waren geblieben. Geld verlor er, wenn er längerfristig bedeutsame Niveaus suchte und Positionen über Stunden oder Tage hielt.
+- Steenbarger hatte zum Zeitpunkt des Schreibens über 4000 Einträge auf dem TraderFeed-Blog. Bei einem Eintrag am Tag ist das Schreiben an jedem einzelnen Tag über mehr als zehn Jahre, getragen von einer Morgenroutine und dem Wunsch, möglichst viele Menschen zu erreichen, und nicht von Disziplin.
+- Adam Grant zeigt in Give and Take (2013), dass ein Anliegen größer als man selbst die Produktivität hebt. Im Callcenter unterbrach eine zehnminütige Vorstellung einer Person, der die gesammelten Mittel stark geholfen hatten, die Routine. In den folgenden Monaten schoss die Produktivität hoch. Boni für überlegene Leistung waren nicht besonders wirksam gewesen.
+- Japanische Hersteller beschleunigten die Fertigung, um zu sehen, welcher Teil zuerst brach, und besserten mit den Arbeitern nach. US-Firmen fuhren die Bänder so, dass Fehler minimiert wurden, und entwickelten den Prozess nicht weiter.
+- Trader A führt täglich ein Journal, notiert Probleme und benotet die Leistung, bleibt aber ohne konkrete Ziele. Er glaubt, bei der Disziplin zu bleiben, und baut keine zusätzlichen Fähigkeiten auf. Weil sich der Status quo selbst verändert, schrumpft sein Arsenal wirksamer Methoden.
+- Oskar suchte auch dann weiter nach Verbesserungen, als er Geld zu verdienen begann. Nach einer starken Phase wurde er unruhig, forschte in anderen Märkten und bohrte in der eigenen Leistung nach Arbeitspunkten. Mit Komfort war er nicht einverstanden.
+- Rekruten der Army Rangers, der Navy SEALs und anderer Eliteeinheiten durchlaufen eine Ausbildung mit wenig Schlaf, vielen schwierigen Aufgaben und ruppigen Ausbildern. Wer die Anstrengung über die Zeit nicht durchhält, fällt heraus. Wer bleibt, macht das Überschreiten der Komfortzone zum normalen Tagesmodus.
+- Steady Eddy ändert die Positionsgröße kaum, setzt moderat und mit möglichst viel Beständigkeit und zielt auf eine positiv geneigte Gewinn-Verlust-Kurve. Er weicht wenig von wenigen Mustern ab und handelt nicht, wenn sie fehlen. Damit hält er das emotionale Gleichgewicht und erreicht eine hohe Sharpe Ratio.
+- Calvin wurde gewissenhafter, nachdem er glücklicher wurde, nicht umgekehrt. Kein Aufwand, die Disziplin direkt anzustoßen, hätte dieses Wohlbefinden und diese Energie erzeugt.
+- Die hyperaktiven Daytrader trainierten sich so, dass Erregbarkeit und Ablenkbarkeit verstärkt wurden. Sie bauten erhebliche Stärken im Lesen von Marktmustern auf sehr kurzen Zeitebenen, aber nicht die Stärken fokussierter Ruhe und Gewissenhaftigkeit.
+- Bei 40 Gelegenheiten, Tradern, Strategien oder Fonds, stehen in Tabelle 9.2 die Zellen GG 12, GB 8, BG 11 und BB 9. CPR ist (12 mal 9) geteilt durch (11 mal 8) gleich 1,23. Der z-Wert ist 0,32. Der Text verweist auf Gleichung 7.8; die angegebene Formel ist 9.8. Für Signifikanz auf dem 5-Prozent-Niveau braucht es über 1,96. Das Ergebnis ist nicht annähernd signifikant.
+- Weitere Tests relativer Persistenz sind Chi-Quadrat, Spearman-Korrelation und Kolmogorov-Smirnov. Für die meisten Trader ist das nicht die dominante Frage; sie wollen absolute Persistenz sehen.
 
 ## Unterschiedliche Quellenpositionen
 
+- Die herkömmliche Handelspsychologie setzt voraus, dass nach dem Finden der Edge nur noch die Konsistenz des Tradings aufrechtzuerhalten ist.
+- In dieser Sicht sind Disziplin und Selbstkontrolle die wesentlichen Bausteine des Handelserfolgs.
+- Trading Psychology 2.0 setzt voraus, dass man nie eine einzelne, unveränderliche Edge besitzt und die Gelegenheiten sich immer ändern.
 
 ## Eigene Erkenntnisse
 
@@ -133,5 +217,16 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-001-p001-p020|S. 1–20]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 295–296 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-017-p295-p296|S. 295–296]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
 
 ## Verwandte Themen

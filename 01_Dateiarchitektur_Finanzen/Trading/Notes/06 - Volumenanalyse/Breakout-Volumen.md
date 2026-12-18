@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Breakout-Volumen
@@ -52,6 +52,14 @@ aktualisiert: 2026-12-17
 - Ein Bruch aus der Handelszone nach unten auf entschieden steigendem Volumen, im Beispiel 7 1/2 Punkte bei 3.000.000 Aktien, zeigt, dass die Liquidation wieder aufgenommen wird.
 - Stark erhöhtes Volumen beim Sprung in neues Hochgebiet über der vorigen Zone betont die Bedeutung dieses Ausbruchs.
 - Volumen wird mit der Masse eines Fahrzeugs verglichen: Ein schwerer Lastwagen, der schnell in Fahrt kommt, bleibt wahrscheinlicher in Bewegung als ein kleines Auto, das auf der Stelle wenden oder stehen bleiben kann.
+- Das Volumen der Bewegung gehörte zu den Faktoren, die fortlaufende Ausbrüche von solchen unterschieden, die in die vorherige Range zurückkehrten, neben der Lage zur Aktivität der längeren Zeitebene und der Tageszeit des Ausbruchs.
+- Diese Faktoren wurden zur täglichen Checkliste, und nur Ausbrüche mit hohem Score wurden gehandelt.
+- Unter normalen Bedingungen stellt fehlendes Volumen auf dem Ausbruch die Aktion zunächst als potenziellen Shakeout ein.
+- Ein echter Ausbruch auf niedrigem Volumen bleibt möglich, wenn die Gegenseite kein Interesse hat; die folgende Preisreaktion wird abgewartet.
+- Das sichtbarste Merkmal des echten Ausbruchs ist eine weite Kerze mit Schluss nahe dem Extrem und hohem Volumen.
+- Dieses hohe Volumen soll die Intentionalität und die Absorption aller passiven Orders in der Liquiditätszone anzeigen.
+- Eine große bullische Weis-Welle, die einen vorherigen Widerstand bricht, ist der harmonische wirksame Bruch; eine sehr kleine Welle beim selben Bruch zeigt sehr wenig gehandeltes Volumen und fehlende Stützung durch den großen Professionellen.
+- Die Ausbruchsspur aus Preis und Volumen in Phase D ist nach dem Shakeout die zweitwichtigste.
 
 ## Funktionsweise
 
@@ -119,6 +127,9 @@ aktualisiert: 2026-12-17
 - Im Louisiana-Pacific-Beispiel war das Volumen an Tag 45 viel niedriger als an den Penetrationen der Tage 24 und 39.
 - Schießt das Volumen an, während die Käufer nach dem Gap und zwei Inside Days anziehen, bestätigt das die Nachfrage; hier geschah das an Tag 53.
 - Ein großer Breakdown muss von schwerem Volumen begleitet sein, auch wenn das Volumen im Forex nur über die True Range erschlossen wird.
+- Chartmuster lassen ihre Struktur durch das Volumen bestätigen.
+- Ein Ausbruch aus einem Dreieck auf hohem Volumen bedeutet mehr Handel an dieser Stelle und damit mehr Potenzial für die Bewegung.
+- Derselbe Ausbruch auf niedrigem Volumen heißt, dass niemand hinschaut; schauen die Teilnehmer hin, kann eine Umkehr kommen.
 
 ## Risiken und Grenzen
 
@@ -144,6 +155,8 @@ aktualisiert: 2026-12-17
 - Das schwerste Stundenvolumen erscheint normalerweise in der ersten Stunde. Späteres schwerstes Stundenvolumen markiert Weis mit einem Doppelpfeil.
 - Am 26. April warnen bei Freeport enge Stundenspannen und relativ niedriges Volumen am leichten neuen Hoch. Das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai ist ein gescheiterter Spring, großer Aufwand ohne Ertrag. Am 3. Mai übersteigt das Volumen der zweiten Stunde das der ersten und setzt den Abwärtsmove in Gang.
 - Auf dem Kupfer-Abverkauf von August bis September erschien Rekordverkauf.
+- ETH handelte in einem parallelen Kanal. Steigendes Volumen im Bruch aus diesem Kanal war der Grund, den Bruch zu handeln, und der Trade war zugleich ein Hedge, weil BTC schon long war.
+- Der ETH-Trade wurde storniert, weil der Zug verpasst wurde.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -175,5 +188,9 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

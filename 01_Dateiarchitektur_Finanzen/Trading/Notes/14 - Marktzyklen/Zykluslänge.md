@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Zykluslänge
@@ -104,6 +104,19 @@ aktualisiert: 2026-12-15
 - Die Fibonacci-Reihe trägt die drei aufsteigenden und zwei absteigenden Beine und die logarithmischen Wachstumskurven; Lebenszyklen können exponentiell, logistisch oder logarithmisch wachsen und die Stufen Geburt, Wachstum, Reife, Niedergang und Tod haben.
 - Zyklen sollen sich innerhalb der Zeitrahmen früherer Präzedenzfälle wiederholen, deshalb lassen sich künftige Tops und Böden zeitlich voraussagen.
 - Spekulation ist die Kunst, die Zukunft mit Gewinn zu diskontieren; die Kontrolle des Marktrisikos heißt Market Timing, und Zeit kann statisch oder dynamisch sein.
+- Misst man die Zeit über die Preisbewegung oder das gehandelte Volumen, erscheinen Zyklen mit größerer Regelmäßigkeit.
+- In dieser Messung beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
+- Der Aktienmarkt verbringt nicht dieselbe Menge an Tagen, Monaten und Jahren mit Steigen und mit Fallen; er fällt typischerweise schnell und steigt allmählicher.
+- Die Konjunkturzyklen dauern im Schnitt vier Jahre. Der Abstand zwischen tatsächlichen Rezessionen kann sich auf acht Jahre dehnen, wenn eine lange Expansion keine Rezession bringt. Nach 1990 dauerte die Expansion etwas über zehn Jahre.
+- Seit dem Zweiten Weltkrieg dauerten die Rezessionen im Schnitt elf Monate. Die Große Rezession von Dezember 2007 bis Juni 2009 dauerte 18 Monate.
+- Die Kondratjew-Welle dauert ungefähr 55 bis 60 Jahre. Gordons vier Jahreszeiten dauern je etwa 15 Jahre, der Winter im Schnitt 15 Jahre.
+- Anleihezyklen dauern selten länger als 30 Jahre. Der Renditerückgang nach 1980 dauerte dreißig Jahre und entspricht dem Rückgang von 1920 bis in die 1940er.
+- Der Immobilienzyklus dauert 18 Jahre von Hoch zu Hoch oder von Tief zu Tief. Ein idealer Zyklus hätte neun Aufwärts- und neun Abwärtsjahre. Der letzte Aufschwung dauerte 13 bis 15 Jahre und war ungewöhnlich lang.
+- Die Länge eines Zyklus lässt sich zwischen den Hochs oder zwischen den Tiefs messen. Von beiden sind die Tiefs gewöhnlich verlässlicher.
+- Gezählt vom Hoch 1927 und vom Tief 1945 waren große Immobilienaufschwünge für die 1970er und 1990er und ein großes Hoch für 1981 angesetzt. Alle drei kamen ziemlich pünktlich. Das letzte große Tief lag 1990 bis 1992.
+- Der nächste Immobilienboden, vom Tief 1990 bis 1992 gemessen, war für 2008 bis 2010 angesetzt. Die Chartmuster der Homebuilder legen den Tiefpunkt eher in den Rahmen 2008 bis 2011.
+- Nach dem Gipfel bilden Rohstoffe gewöhnlich ein Plateau von einem Jahrzehnt oder länger. Zwischen den Rohstoffgipfeln 1920 und 1980 liegen 60 Jahre.
+- Etwa drei Immobilienzyklen von 18 Jahren passen in eine Kondratjew-Welle. Jeder Immobilienzyklus umfasst vier normale Konjunkturzyklen.
 
 ## Funktionsweise
 
@@ -206,5 +219,7 @@ aktualisiert: 2026-12-15
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
 - The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 96–115 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-006-p096-p115|S. 96–115]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Higher High
@@ -59,6 +59,14 @@ aktualisiert: 2026-12-17
 - Um 11:39 überschritt der Markt das vorherige Hoch der Aufwärtswelle und lief anschließend in die kleine Stauzone zwischen 10115 und 10116.
 - Innerhalb der Rally von 10105 markierte die letzte Kaufwelle das erste Ausbleiben eines höheren Hochs.
 - Die Verkürzung des Aufwärtsschubs auf der Euro-Welle mit 5400 Volumen, dem schwersten Aufwärtsvolumen in etwa vier Stunden, sagt, dass der Trend ermüdet.
+- Ein neues Indexhoch ist kein Beleg, dass die meisten Aktien neue Hochs machen. Im Oktober 2007 machte der NYSE Composite ein neues Hoch, während nur zwei Drittel der Aktien noch in Aufwärtstrends waren und der Anteil über dem 200-Tage-Durchschnitt nicht mitzog.
+- Der S&P Retail Index erreichte in der ersten Hälfte 2007 ein neues Hoch und zeigte damit weiter steigende absolute Performance. Die Relative-Stärke-Ratio verfehlte das frühere Hoch deutlich.
+- Im Oktober 2007 machten die Dow Industrials ein neues Hoch. Die Transports blieben fast 10 Prozent unter ihrem Sommerhoch und bestätigten das Hoch nicht.
+- Die aufwärts geneigte Akkumulation zeigt nach dem Stopp der Phase A eine Serie steigender Hochs und steigender Tiefs.
+- Jedes Überwinden eines früheren Hochs wirkt dort wie ein Shock nach unten, ist aber die Natur der Bewegung aus Impulsen und Umkehrungen.
+- In der aufwärts geneigten Distribution können neue Hochs entstehen, die nur wenig Distanz zu den vorigen Hochs zurücklegen und damit fehlendes Momentum anzeigen.
+- Ein finaler Stopp ohne klimaktisches Volumen, Selling Exhaustion, kann den Start einer klaren Folge steigender Hochs und steigender Tiefs sein.
+- Die Hochs von Automatic Rally in Phase A, Upthrust in Phase B und Upthrust After Distribution in Phase C können neue Hochs mit nur wenig Bewegung dazwischen bilden.
 
 ## Funktionsweise
 
@@ -132,6 +140,8 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
 
 ## Verwandte Themen
 

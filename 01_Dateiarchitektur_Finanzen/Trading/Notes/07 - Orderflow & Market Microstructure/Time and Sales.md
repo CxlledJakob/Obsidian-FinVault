@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Time and Sales
@@ -78,18 +78,32 @@ aktualisiert: 2026-12-17
 - Mit Aktienindex-Futures ist ein Wave Chart der Marktführer weniger zwingend; für einzelne Aktien oder Futures bleibt er nützlich. Wyckoff empfahl Wave Charts einzelner Aktien, ein veröffentlichtes Beispiel findet Weis nicht.
 - Die Auslegung ist vor allem einfache Logik aus Studium und Beobachtung und ergibt ein Gefühl dafür, was als Nächstes geschieht.
 - In den frühen Jahren der Wall Street lief die gesamte Intraday-Information über das Tickerband.
+- Time and Sales zeigt in Echtzeit alle Kreuzungen bereits ausgeführter Orders; die Analyse wird sehr komplex, weil die heutigen Märkte, vor allem die Futures, sehr schnell laufen.
+- Je nach Software unterscheiden sich die Angaben; üblich sind mindestens die Spalten Ausführungszeit, Preisniveau und Kontraktzahl.
+- Nützlich ist das Tape für große Volumen, die in einer einzigen Order ausgeführt werden, genannt Big Trade.
+- Modernere Fassungen können in Blöcken ausgeführte Orders gruppieren und denselben Händler als Ursprung zeitlich versetzter Transaktionen ausweisen.
+- Gegenüber dem Orderbuch stellt das Tape die Vergangenheit dar, die schon ausgeführten Orders, und ist deshalb nicht manipulierbar.
+- Nur nach dem Tape zu handeln liegt nicht in jedermanns Reichweite, weil es enorme Erfahrung und hohe Konzentration wegen der Geschwindigkeit verlangt.
+- Der Footprint zeichnet genau diese Tape-Daten der bereits ausgeführten Orders und stellt sie visueller dar.
+- Die Werkzeuge der Volumenanalyse trennen die Analyse wartender Orders, das Orderbuch oder Depth of Market, von der Analyse ausgeführter Orders, Time and Sales und Footprint.
 
 ## Funktionsweise
 
 - Das Tickerband von 1974 wird auf der kurzen elektronischen Zeitskala durch das Chart ersetzt. Konzept und Prinzip bleiben dieselben.
 - Die schnelle Zeitebene ist der mikroskopische Blick, die längere der breitere Blick auf das Verhältnis von Volumen und Preis.
 - Die gemeinsame bedingte Dichte von (Δti, Ni, Di, Si) zerlegt sich in f(Si | Di, Ni, Δti, Fi−1) mal f(Di | Ni, Δti, Fi−1) mal f(Ni | Δti, Fi−1) mal f(Δti | Fi−1).
+- Das Studium der Abfolge der Transaktionen in einer Trade-für-Trade-Zeitreihe erlaubte, mit einem bedeutsamen Grad an Genauigkeit zu erkennen, ob Käufer oder Verkäufer zu einem Zeitpunkt mit besonderer Dringlichkeit ausführten.
+- Das Aggregieren dieser Information ergab Maße von Kaufdruck und Verkaufsdruck, die aus traditionellen Preis- und Volumencharts nicht möglich waren.
+- Alles Interessante geschah innerhalb der Ein-Minuten-Bar.
+- Die Fußabdrücke stammten von den Ausführungsalgorithmen, über die ein wachsender Anteil der Geschäfte großer diskretionärer Trader lief.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Wer Aufwärts- und Abwärtsticks über alle den Tag handelnden Aktien aggregieren kann, hat einen möglichen Informationsvorsprung gegenüber Tradern, die nur Balkencharts ansehen.
+- Kevin identifizierte die meiste Zeit handwerklich Käufer und Verkäufer in der Tiefe der Marktbildschirme.
 
 ## Regeln und Kriterien
 
@@ -117,5 +131,7 @@ aktualisiert: 2026-12-17
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-016-p286-p305|S. 286–305]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

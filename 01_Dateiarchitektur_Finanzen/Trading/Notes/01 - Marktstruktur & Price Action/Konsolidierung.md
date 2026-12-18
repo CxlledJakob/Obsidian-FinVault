@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Konsolidierung
@@ -87,6 +87,14 @@ aktualisiert: 2026-12-17
 - Die Korrekturbewegung wird hier als Zustand der Pause oder Konsolidierung gelesen, der Impuls als Zustand der Trendkontinuität.
 - Der Einstieg kann den zusätzlichen Filter haben, dass die sich bildende Trendlinie oder das Konsolidierungsmuster bricht.
 - Der neue Impuls nach diesem Bruch soll den Übergang von der Pause oder Konsolidierung in die Trendkontinuität erzeugen.
+- Werden starke oder schwache Tage auf Advancing und Declining, auf dem TICK, auf dem Anteil über VWAP und auf Tageshochs und Tagestiefs moderat, verliert ein Trendmarkt oft Stärke und geht in Konsolidierung.
+- Wird diese Moderation der Indikatoren wieder extremer, bricht die Konsolidierung oft in eine Richtungsbewegung aus.
+- Ein Ausbruch in der Zahl der Aktien mit neuen Hochs oder Tiefs nach einer Konsolidierungsphase kann den Übergang vom Range-Modus in einen Trendmodus anzeigen.
+- Umkehren vom Trendmodus in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Aktien in einer Preisbox haben konsolidiert. Direktionalität und Volatilität sind beide auf reduziertem Niveau.
+- Ausbrüche aus dieser Box stellen den Trader auf die richtige Seite von Richtung und Volatilität, sodass der Markt nicht nur in seine Richtung läuft, sondern mit einem Maß an Impulsivität.
+- Eine gründliche Durchsicht einzelner Aktien zeigt Stärke, Schwäche und Konsolidierung, statt nur die vermutete Marktstärke oder Marktschwäche.
+- Kann der Preis die Oberseite einer mehrfach validierten Struktur nicht mehr erreichen, muss das keine sofortige Abwärtsumkehr sein; es kann ein vorübergehender Halt des vorherigen Trends sein, aus dem eine Konsolidierung zur Reakkumulation und zum weiteren Anstieg entsteht.
 
 ## Funktionsweise
 
@@ -190,6 +198,9 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen
 

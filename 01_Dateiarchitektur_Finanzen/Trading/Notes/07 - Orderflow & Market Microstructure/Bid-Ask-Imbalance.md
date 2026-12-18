@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bid-Ask-Imbalance
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Das Ungleichgewicht besteht darin, dass die Bid-Size viel größer ist als die Ask-Size oder umgekehrt.
+- Ein Ungleichgewicht im Footprint ist hoher Handel, also eine hohe Kontraktzahl, in einer Spalte und zugleich niedriger Handel in der diagonal gegenüberliegenden Spalte.
 
 ## Kernaussagen
 
@@ -46,11 +47,21 @@ aktualisiert: 2026-12-17
 - Order Flow wird nur empfohlen, wenn der Preis die Handelszonen erreicht, in denen diese Ungleichgewichte den Einstieg auslösen sollen.
 - Nach gründlichem Studium des Order Matching bleibt die Auswertung stark subjektiv.
 - Order Flow ist eines der fortgeschrittensten Analysewerkzeuge, die dem breiten Publikum zugänglich sind, und liest wie eine Lupe, wie die Orders innerhalb der Kerze gegeneinander ausgeführt werden; die Zahlen sind die je Preisniveau getauschten Kontrakte.
+- Ein verbreiteter Irrtum nennt alles auf der ASK gehandelte Volumen Käufe und alles auf dem BID Verkäufe mit direktionaler Absicht, auf eine Seite Druck zu legen.
+- Dagegen sprechen Abwärtsbewegungen mit positivem Delta und Aufwärtsbewegungen mit negativem Delta; wäre die einfache Lesart richtig, wäre das der Heilige Gral.
+- Der Grund liegt im Kreuzungsmechanismus: In den Spalten steht nur die Aggressivität, nicht die Absicht hinter der Order.
+- Dieselbe Handlung, das Schließen einer Position, kann je nach Ordertyp im BID oder in der ASK erscheinen.
+- Der Footprint macht das Ungleichgewicht zwischen den Teilnehmern und die Spalte mit mehr gehandeltem Volumen sichtbar, bleibt aber sehr subjektiv, wenn sonst nichts berücksichtigt wird.
+- Viel Limit-Verkauf mit großem rotem Hintergrund im Buch markiert lokalen Widerstand; eine eigene Verkaufsorder knapp darunter hat eine höhere Chance, gefüllt zu werden.
+- Hat die Verkaufsseite im Depth of Market die größere Welle, fängt sie die Orders ab, und der Preis kommt an diesen Limit-Verkäufen schwer vorbei.
+- Starke Kauf-Limits im Buch machen es schwer, den Preis nach unten zu treiben; dazu braucht es extrem starke Market Orders.
+- Eine Limit-Order bestimmter Größe, die gefüllt wird und sofort am selben Preis von einer Order exakt derselben Größe abgelöst wird, ist ein Ungleichgewicht, das eine Iceberg-Order und damit eine versteckte Unterstützungs- oder Widerstandslinie anzeigen kann.
 
 ## Funktionsweise
 
 - Auch ohne vorhandenes Ungleichgewicht lässt sich die Illusion von Kaufdruck herstellen; das heißt Momentum Ignition.
 - Der Ratio Trade tritt dem Bid nur bei, wenn die ursprüngliche Bid-Size viel größer ist als die Ask-Size.
+- Die Prüfung ist vergleichend und nachbarschaftlich. Sie nutzt das Niveau der Gegenspalte, und sie hängt vom Volumen genau dieser Kerze ab. Dieselbe Aktion zu einer Zeit allgemein höheren Volumens wäre vielleicht kein solches Ungleichgewicht.
 
 ## Voraussetzungen
 
@@ -60,12 +71,22 @@ aktualisiert: 2026-12-17
 
 ## Regeln und Kriterien
 
+- Ein bloß höheres Volumen als in der Gegenspalte genügt nicht. Es braucht einen unverhältnismäßigen Volumenunterschied.
+- Die Plattform kann solche Ungleichgewichte bei 200, 300 oder 400 Prozent Unterschied anzeigen. Das heißt, auf einer Spalte wurde zwei-, drei- oder viermal so viel Volumen gehandelt wie auf der Gegenspalte.
+- Viele Händler ergänzen eine Mindestzahl von Kontrakten. Wer den gehandelten Markt genau kennt, verfeinert damit die Erkennung weiter.
+- Prozentwerte passen die Analyse besser an die Marktbedingungen an, weil es objektive Werte sind.
+- Verglichen wird diagonal nach oben, ein BID-Niveau mit einem höheren Niveau in der ASK-Spalte, weil es keinen einzelnen Preis gibt, an dem alle Teilnehmer gleichzeitig handeln.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Im Beispiel liegen Imbalances zugunsten des BID bei 400 Prozent: viermal so viele Kontrakte im BID wie im diagonal gegenüberliegenden ASK.
+- Im Pfund/Dollar der Woche vom 29. Juni bis 3. Juli 2020 hinterlassen zwei Kerzen mit positivem Delta von 685 und 793 Ungleichgewichte in der ASK-Spalte.
+- Im S&P 500 vom 17. Juli 2020 wiegt das Ungleichgewicht der bullischen Kerze, mit relativ höherem Volumen als dem Durchschnitt und vergleichsweise sehr positivem Delta, schwerer als die bloß visuelle Übernahme.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 erscheint am Ort des potenziellen Spring das Ungleichgewicht in der ASK-Spalte und kann einen spekulativen Kauf nahelegen.
+- Im Pfund/Dollar vom 3. August 2020 zeigen hohes Volumen und viele Ausführungen in der ASK-Spalte der letzten bullischen Kerze, ohne bullische Fortsetzung am oberen Docht, eine Übernahme der Käufe.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -78,5 +99,10 @@ aktualisiert: 2026-12-17
 - Algorithmic Trading_ Winning Strategies and Their Rationale.pdf, S. 173–186 → [[Trading/Pilot/blocks/algorithmic-trading/algorithmic-trading-block-013-p173-p186|S. 173–186]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 166–179 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-013-p166-p179|S. 166–179]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 305–324 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

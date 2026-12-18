@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bid-Ask-Spread
@@ -195,6 +195,41 @@ aktualisiert: 2026-12-17
 - Der Spread, die Differenz zwischen dem besten verfügbaren Kauf- und Verkaufspreis, ist einer der Vorteile, die der Broker als Gegenleistung für seine Dienste erhält.
 - Spreads können je nach Broker fest oder variabel sein: feste bleiben konstant, variable schwanken mit den Marktbedingungen.
 - Variable Spreads sind in Schlüsselphasen hoher Volatilität gefährlich, etwa vor und nach relevanten Nachrichten oder Wirtschaftsdaten; deshalb ist der Nachrichtenstand nötig, um nicht in diese Momente zu geraten.
+- Zinssätze haben einen Bid-Ask-Spread. Die Erlöse eines Verkaufs lassen sich nicht zu dem Satz anlegen, zu dem geliehen wird. Der BSM-Formalismus lässt sich darauf erweitern (Bergman 1995), die Gleichungen werden unhandlich.
+- Der Handel des Basiswerts verursacht immer Kosten, Brokerage, Clearing oder Bid-Ask-Spreads. Diese Kosten dämpfen den Wunsch, stetig zu hedgen, weil die Risikosenkung gegen die Kosten abgewogen werden muss.
+- Sieht man vom Bid-Ask-Spread ab, ist der Aktienkurs eine exakte Zahl und die historische Volatilität ebenfalls. Messunsicherheit gibt es dann nicht. Unsicher ist nur, ob die Zahl die unbeobachtbare wahre Volatilität trifft.
+- Bei einer wahren Volatilität von 30 Prozent kann ein Bid-Ask-Spread von 0,1 Prozent auf 15-Minuten-Kursen die Volatilitätsmessung um etwa 2 Prozent verändern, weil der wahre Preis bis zu 0,1 Prozent neben der Beobachtung liegen kann. Das wird mit höherer Abtastfrequenz schärfer.
+- Der Schätzer aus der ersten Austrittszeit lässt sich an den Bid-Ask-Spread der Aktie und an diskreten Handel anpassen.
+- Wer auf sehr hohen Frequenzen abtastet, muss die Mikrostruktur ernsthaft behandeln. Der Bid-Ask-Bounce ist ein wichtiges Merkmal, das die Preise beeinflusst.
+- Der Bid-Ask-Bounce ist ein wichtiges Mikrostrukturmerkmal, das die Preise beeinflusst, aber nicht zur langfristigen Volatilität beitragen sollte.
+- Händler, die bei sehr hohen Frequenzen sampeln, müssen die Mikrostruktur ernsthaft behandeln; der Bid-Ask-Bounce ist das genannte Beispiel.
+- Diese Mikrostruktureffekte liegen außerhalb des Rahmens von Sinclairs Buch; als Einstieg nennt er Gencay et al. (2001) und Lequex (1999).
+- Transaktionskosten des Volatilitätshandels umfassen Courtage, Bid-Ask-Spreads, Steuern, Börsengebühren und Clearingkosten und sind weit größer als die Kosten des Handels von Aktien oder Futures.
+- Wer Volatilität über Optionen handelt, muss dynamisch hedgen; das kostet Transaktionskosten und erzeugt erheblichen Overhead bei der Risikoüberwachung.
+- Market Maker verdienen den Großteil ihres Geldes mit dem Bid-Ask-Spread der Optionen und setzen ihre Quotierungen bereitwillig etwas zu hoch, also mit einem leichten Long-Volatilitäts-Exposure besonders auf der Unterseite.
+- Diese Mikrostruktur drängt die implizite Volatilität nach oben.
+- Varianzswaps handeln nur bilateral im OTC-Markt; diese Märkte sind tendenziell weiter als börsennotierte Märkte, und die Händler sind auf wenige Gegenparteien beschränkt.
+- Jeder Hedge-Trade kostet Kommissionen und die Geld-Brief-Spanne. Deshalb ist stetiges Nachführen des Deltas unpraktisch, selbst wenn der Gewinn dann nur noch von der Differenz zwischen impliziter und realisierter Volatilität abhinge.
+- Bei einer diskreten Geld-Brief-Spanne gibt es keine flache Deltaposition. Das Gamma erzeugt unterschiedliche Deltas, je nachdem ob gegen den Bid oder gegen den Offer bewertet wird. Das Delta ändert sich also, auch wenn der Basiswert sich nicht bewegt. Diesen Bid-Ask-Bounce zu hedgen, kostet und beseitigt kein Risiko.
+- Beweise über Eigenschaften der geometrischen Brownschen Bewegung zeigen, dass die vom BSM-Modell verlangte stetige Replikation über jeden Zeitraum, wie klein auch immer, unendliche Transaktionskosten erzeugt.
+- Beispiel: short 1.000 Vega am Geld liegender Optionen, Aktie anfangs 100 Dollar, ein Jahr Restlaufzeit, tatsächliche Volatilität 40 Prozent, verkauft zu 50 Prozent implizit. Vor Kosten wird ein Gewinn von 10.000 Dollar erwartet, wenn bis zum Verfall gehalten wird. Die Geld-Brief-Spanne des Basiswerts ist 0,1 Dollar.
+- Eine Monte-Carlo-Simulation mit 10.000 Pfaden liefert den durchschnittlichen realisierten Gewinn je Hedge-Frequenz: wöchentlich 9.791 Dollar, täglich 9.220, zweimal täglich 8.830, fünfmal täglich 7.952. In einer perfekten BSM-Welt wären es 10.000 Dollar. Tabelle 6.1.
+- Leland passt die Volatilität um die proportionalen Transaktionskosten an. Für eine lange Option ist die angepasste Volatilität σ mal der Wurzel aus 1 minus (λ/σ) mal der Wurzel aus 8 geteilt durch (π Δt), für eine kurze Option steht ein Plus statt des Minus. λ ist die proportionale Transaktionskost, Δt die Zeit zwischen den Rebalances.
+- Ist die faire Volatilität 10 Prozent und die Geld-Brief-Spanne 1 Prozent, müsste eine täglich nachgehedgte Option zu mehr als 15,9 Prozent impliziter Volatilität verkauft werden, um diese Kosten zu decken. Der Effekt ist beträchtlich, besonders bei niedrigvolatilen, illiquiden Aktien.
+- Wird der Basiswert unruhig, ist nicht offensichtlich, ob die Geld-Brief-Spanne oder die Volatilität anzuheben ist. Beides erschwert das Hedging, in Hodges-Neuberger und Whalley-Wilmott aber gegensätzlich. Höhere Volatilität senkt bei einer am Geld liegenden Option das Gamma und verengt das Hedge-Band. Eine weitere proportionale Geld-Brief-Spanne verbreitert das Band.
+- Volatilität ist nicht dasselbe wie Transaktionskosten. Auch ein reibungsfreier Markt hat Volatilität. Die Spanne ist reine Kosten ohne Ertrag, hohe Volatilität enthält Risiko und Ertrag. Bei weiter Spanne sagen die Modelle, mit dem Hedge zu warten, um mehrfache Whipsaw-Verluste zu vermeiden. Bei hoher Volatilität sagen sie, oft zu hedgen.
+- Handelt man klein genug, entsprechen die proportionalen Kosten der halben quotierten Geld-Brief-Spanne. Das dürfte für einzelne Händler in Zinsprodukten oder Indizes gelten. Ab einer bestimmten Größe verändert der Market Impact den erzielten Preis deutlich gegenüber dem Quote beim Beginn des Hedges.
+- Transaktionskosten lassen sich schätzen als Differenz zwischen eigenem Ausführungskurs und dem vorangegangenen Trade. Das ist eine Frage der Mikrostruktur. Was Mikrostruktur ist, unterscheidet sich: Fidelity sieht Transaktionskosten anders als ein Market Maker in der Rohöl-Pit an der NYMEX.
+- Ob die Geld-Brief-Spanne, der dominante Kostenblock, proportional zur Aktienzahl oder zum Aktienwert modelliert werden soll, ist umstritten. Whalley und Wilmott können beide Strukturen, dazu die meist unrealistische einzelne Fixgebühr, die einen Retail-Kunden treffen kann, einen Halbprofi aber nicht.
+- Jedes Hedge verursacht Ticketgebühren und den Bid-Ask-Spread. Jede einzelne Belastung ist klein, über die Laufzeit eines Trades summieren sie sich aber so weit, dass eine kostenminimierende Hedging-Strategie der wichtigste Teil des erfolgreichen Volatilitätshandels über Optionen sein kann.
+- Der Spread ist die Differenz zwischen BID und ASK und ein Indikator, an dem die Liquidität des Assets beurteilt wird: Je niedriger der Spread, desto liquider ist das Asset.
+- Es gibt nicht einen einzigen Marktpreis; wer in den Markt geht, findet einen Kaufpreis und einen Verkaufspreis, und der Ausführungsmechanismus bestimmt den Preis.
+- Eine Market-Order wird zum besten verfügbaren Kauf- und Verkaufspreis, Best BID/ASK, ausgeführt, garantiert den Einstieg, aber nicht den konkreten Preis, weil die Notierung ständig wechselt und der Spread angewendet wird.
+- Der Spread ist die Differenz zwischen dem höchsten Bid, der letzten grünen Kauforder, und dem niedrigsten Ask, der ersten roten Verkaufsorder.
+- Viele klassische Broker verdienen am Bid-Ask-Spread, indem Market Maker die Liquidität stellen; im Krypto-Handel haben die Kunden meist direkten Zugang zum Orderbuch, die Börsen verdienen den Spread gewöhnlich nicht und nehmen stattdessen Handelsgebühren.
+- Bei sehr großen Kauforders kann der Spread so groß werden, dass ein Spike viele Limit-Sell-Orders mitnimmt und den eigenen Stop trotzdem verfehlt.
+- Das ist selten, kommt aber vor.
+- Der Spike, der viele Limit-Sell-Orders traf und den Stop verfehlte, dauerte weniger als eine Minute.
 
 ## Funktionsweise
 
@@ -317,5 +352,14 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 96–115 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-006-p096-p115|S. 96–115]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 51–52 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-004-p051-p052|S. 51–52]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen

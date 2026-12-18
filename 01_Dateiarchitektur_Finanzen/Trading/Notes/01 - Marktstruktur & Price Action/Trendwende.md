@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendwende
@@ -411,6 +411,47 @@ aktualisiert: 2026-12-17
 - Ein deutlicher Volumenzuwachs zeigt professionelles Geld, das eine Bewegung erzeugen soll. Diese kann Fortsetzung oder Umkehr sein.
 - Bei einer Divergenz steht das Ergebnis in direktem Verhältnis zu ihr: kleinere Divergenz, kleineres Ergebnis, größere Divergenz, größeres Ergebnis.
 - Die vier Endmuster Klimax, Pullback, Doppeltop oder Doppelboden und Bullen- oder Bärenfalle bestätigen zusammen mit dem Bruch der Korrektur-Trendlinie eine Umkehr der Bewegung stärker, auch wenn der Einstieg später kommt.
+- Ein sehr prozessgetriebener und disziplinierter Trader nahm an, Trends würden sich fortsetzen.
+- Diese Annahme trug in manchen Zeiträumen und in anderen nicht.
+- Daraus wurden Best Practices der Trendbewertung gewonnen.
+- Seine Review-Prozesse wurden so geändert, dass er die Möglichkeit einer Trendwende bewusster im Blick behält.
+- Das fortlaufende Verfolgen von Praktiken, Prozessen und Ergebnissen diente dazu, sich wechselnden Märkten anzupassen, in den eigenen Stärken zu bleiben und die Kreativität im Betrachten und Handeln der Märkte zu erhalten.
+- Shortening of the Thrust ist ein Muster der Richtungsänderung; fehlende Kontinuität und die Erschöpfung der bisher kontrollierenden Kräfte kündigen einen größeren Rücksetzer und manchmal eine Trendumkehr an.
+- Bestätigt wird der Wechsel durch einen starken Impuls in die Gegenrichtung mit hohem Volumen; danach kann ein Pullback zum Einstieg in den neuen Impuls gesucht werden.
+- Ein struktureller Fehlschlag, bei dem der Preis die Gegenseite nicht mehr testet und vorher dreht, stärkt das Szenario zugunsten dieser letzten Drehung.
+- Schwäche- und Stärkesignale aus diesem Fehlschlag legen keine sofortige Umkehr nahe; die Schwäche kann nur eine Pause sein, in der reakkumuliert und danach weiter gestiegen wird.
+- Im Aufwärtstrend signalisiert die kürzere Distanz jedes neuen Hochs eine mögliche bärische Drehung, im Abwärtstrend die kürzere Distanz jedes neuen Tiefs eine mögliche Aufwärtsdrehung.
+- Eine Marktwende hat normalerweise drei Schritte: Exhaustion, Absorption und Initiative.
+- Die Aufwärtsumkehr verbindet fehlendes weiteres Kaufinteresse, den ersten passiven Verkauf der großen Akteure und die Aggressivität der Verkäufer.
+- Die Abwärtsumkehr, als bullisches Beispiel, verbindet die Erschöpfung der Verkäufer, die passive Absorption der Verkäufe und die Kaufinitiative mit Aggression im ASK.
+- Der Markt steigt auf der Suche nach Verkäufern und fällt auf der Suche nach Käufern, hin zum Punkt, an dem Angebot und Nachfrage gleich sind.
+- Mit steigendem Preis sinkt das Käuferinteresse und steigt das Verkäuferinteresse; mit fallendem Preis sinkt das Verkäuferinteresse und steigt das Käuferinteresse.
+- Jede horizontale Entwicklung endet, wenn die Einigkeit über den Wert aufhört; jede vertikale endet, wenn wieder eine Zone der Einigkeit erreicht ist.
+- In der Stopping-Phase erscheinen Händler der Gegenrichtung, der vorherige Trend stoppt, und die Range-Grenzen werden festgelegt.
+- Die Transitionsphase kann eine Umkehr oder eine Fortsetzung des vorherigen Trends sein.
+- Ein theoretisches P nach einem anhaltenden Abwärtstrend kann zumindest vorübergehend das bevorstehende Ende dieses Trends anzeigen. Ein Spiegel-P wäre eine Distribution, und der Abwärtstrend würde Stärke zeigen.
+- Ein b-Profil nach einer langen bullischen Bewegung kann deren Ende und manchmal den Beginn einer neuen Bewegung zur Bärenseite anzeigen.
+- Die VPOC-Wanderung wird von vielen als möglicher Ursprung einer Drehung gelesen, von vielen anderen als Fortsetzung. Die folgende Preisaktion bestätigt oder verwirft die vorherige Bewegung.
+- Fehlt nach der Wanderung die Fortsetzung in der bisherigen Richtung, ohne viel Zeit zu verbrauchen, wird die Gesundheit infrage gestellt. Je länger diese Pause dauert, desto wahrscheinlicher ist die Drehung gegenüber der Fortsetzung.
+- Für die Drehung wird beobachtet, dass der Preis seitwärts vergleichsweise viel Zeit verbraucht, gemessen an den vorherigen Fortsetzungen.
+- Zum Change of Character nach der Wanderung gehören eine übermäßige Seitwärtsphase ohne Fortsetzungsfähigkeit und eine impulsive Bewegung in die Gegenrichtung.
+- Ein bP in einem Abwärtstrend mit zuvor immer tieferen Value-Zonen kann das Ende oder zumindest eine Pause sein, weil die Value-Wahrnehmung sich geändert hat und ein Aufwärtstrend beginnen kann. Value über der vorherigen Zone genügt als Warnung und als Hinweis auf mögliche Akkumulation.
+- Ein Pb stärkt die gesuchte bärische Drehung: es ist eine Distribution, bestätigt durch die Value-Bildung im b, und tiefere Preise können folgen.
+- Schafft ein möglicher Spring den Wiedereintritt nicht über den VWAP oder nicht über Strukturende, Value Area Low und Wochen-VWAP, wird das Muster als distributiv behandelt und kann ein echter bärischer Ausbruch sein.
+- Überlappende und gegen den Trend wandernde Value Areas kündigen den Change of Character und die Konsolidierung an, in der die Richtung der nächsten Imbalance gesucht wird.
+- Ein Hammer im Abwärtstrend ist ein bullisches Umkehrmuster; ein Shooting Star nach einem Aufwärtstrend ist ein Zeichen von Schwäche und einer Trendumkehr.
+- Ein Inverted Hammer im Abwärtstrend ist ein bullisches Umkehrmuster, weil die Bullen den Kampf aufnehmen und das Kräfteverhältnis sich zu verschieben beginnt.
+- Der Hanging Man nach einem klaren Aufwärtstrend legt durch eine plötzliche bärische Aktion eine bärische Umkehr nahe.
+- Mehrere Dojis nach einem starken Trend können eine Trendwende anzeigen.
+- Der Morning (Doji) Star nach einem Abwärtstrend signalisiert das mögliche Ende des bärischen Trends und den Beginn eines bullischen Trends; der Evening (Doji) Star arbeitet umgekehrt nach einem Anstieg.
+- Beide Sternmuster legen die Umkehr nur nahe und versprechen sie nicht.
+- Dragonfly Doji und Gravestone Doji gelten als etwas kraftvoller als Hammer und Shooting Star.
+- Der Preis folgt dem Trend, bis der Trend aufhört zu existieren; danach kann er seitwärts laufen oder einem anderen Trend folgen.
+- Die Kerzenbedingungen der vFMSS zielen auf starke Pullbacks oder eine Trendwende.
+- Das vFMSS-Signal meldet die Zeit für einen Pullback oder eine Preisumkehr.
+- Läuft der Kurs danach doch in die zuerst erwartete Richtung, muss der Indikator nicht falsch sein: die Lage kann Verlustszenarien ähnlich genug sein, dass schnelles Schließen besser ist.
+- Ein als Trendwechsel gelesener Move kann nur ein längerer Pullback sein; der Aufwärtstrend läuft dann weiter.
+- Der Trend kann die Richtung wechseln und den Trade in den Verlust führen.
 
 ## Funktionsweise
 
@@ -454,6 +495,11 @@ aktualisiert: 2026-12-17
 - Bei hohem Splitting-Faktor erzeugt die Cusp-Katastrophe einen unstetigen Sprung statt einer glatten Fortsetzung; Sprünge hinauf und hinunter liegen bei unterschiedlichem Niveau des Normalfaktors, das ist Hysterese.
 - Änderungen in den Summen des Position Sheets sind wichtig, weil sie vor dem Nahen einer Trendänderung warnen.
 - Die summierten Zahlen des Position Sheets werden auf dem Technical Position Barometer Chart eingetragen. Ein Barometer Chart zeigt diese Änderungen am besten, eine Tabelle der Summen ist ebenfalls einfach und wirksam.
+- Ein Anstieg mit fallendem Volumen ist ungetragen und deutet auf eine Trendumkehr; dasselbe gilt umgekehrt für den Fall.
+- Ein neues lokales Hoch oder Tief auf fallendem Volumen lässt eine Umkehr erwarten.
+- Ein plötzlicher scharfer Anstieg von Volumen und Preis kann das Ende des Trends bedeuten, weil alle aus Angst, etwas zu verpassen, dabei sind und danach wenige Käufer übrig bleiben; dasselbe gilt für den Fall des Marktes.
+- Reguläre Divergenzen sind Umkehrsignale: die bärische zeigt ein lokales Top, die bullische ein lokales Tief.
+- Die Annahme einer Divergenz ist, dass das Ungleichgewicht zwischen Kurs und Indikator in eine Trendumkehr führt; wie lange das dauert, weiß man nicht.
 
 ## Voraussetzungen
 
@@ -575,6 +621,19 @@ aktualisiert: 2026-12-17
 - Mehr Vertrauen in die Umkehr, wenn die Bewegung aus Kerzen mit starker Absicht besteht und eine lange Distanz zurücklegt.
 - Mehr Vertrauen, wenn sie nach einem gescheiterten Ausbruch der Kanallinie entstanden ist und den Referenz-Pivot des vorherigen Trends bricht.
 - Mehr Vertrauen, wenn der Rücklauf zum letzten Hoch oder Tief kein Momentum hat, belegt durch viele überlappende Unentschlossenheitskerzen.
+- Nach einer gesunden Trendbewegung soll nach der VPOC-Wanderung neues Momentum ohne zu viel Zeitverbrauch entstehen. Fehlt diese Fähigkeit, wird die Kontinuität infrage gestellt.
+- Je länger der Preis nach der Wanderung ohne Fortsetzung in der alten Richtung bleibt und seitwärts vergleichsweise viel Zeit gegenüber früheren Fortsetzungen verbraucht, desto wahrscheinlicher ist die Wende.
+- Kommen übermäßige Lateralisierung und eine impulsive Gegenbewegung hinzu, wird eine operative Umkehridee aufgestellt. Das erste Niveau ist das Ende der gebrochenen Value-Zone, VAL oder VAH, das zweite der VPOC.
+- Nicht jede Wanderung mit Umkehrrichtung folgt dem Protokoll. V-Turns mit Dringlichkeit und wenig Vorbereitung sind praktisch nicht handelbar.
+- Das Protokoll objektiviert die Wende über das Gesetz von Ursache und Wirkung und bleibt ein kumulativer oder distributiver Prozess.
+- Gelingt der Eintritt in die Value Area und wird der Preis am VPOC stark abgelehnt, ist der Reversal-Trade aufgehoben, bis weitere Preisaktion vorliegt.
+- Bricht der Preis den VPOC danach wirksam, bleibt das Umkehrszenario mit dem Ziel des gegenüberliegenden Endes aktiv. Erholt er das Ende der Value Area, wird stattdessen die Fortsetzung aktiviert.
+- In potenziellen Handelssituationen werden die Ereignisse gesucht, die eine wirksame Marktdrehung nahelegen: mögliche Übernahme und danach Initiative.
+- Die Übernahme stoppt die Bewegung durch passive Limit-Orders auf relativ hohem Volumen, mit Schluss gegen die Imbalance. Die Initiative bestätigt die Drehung durch große Market-Orders in der Einstiegsrichtung, mit Schluss zugunsten der Imbalance, relativ hohem Volumen, weiter Spanne und Schluss am Extrem.
+- Die Drehung kann als V-Turn in ein oder zwei Kerzen erscheinen oder nach der Übernahme mehr Zeit verbrauchen. Seitwärtsbewegung und eine beendete Auktion am Ende stärken dann das Muster.
+- Für den bärischen Trigger werden große Trades in der ASK-Spalte oben, auf oder nahe der Handelszone, als Kauf-Übernahme gesucht, danach große Trades in der BID-Spalte oben als Verkaufsinitiative.
+- Für den bullischen Trigger werden starke BID-Aktivität unten als Verkaufs-Übernahme gesucht, danach Kaufinitiative in der ASK-Spalte mit Imbalances unter dem Schlusskurs.
+- Jede dieser Aktionen wird durch die folgende Marktreaktion bestätigt oder verworfen.
 
 ## Risiken und Grenzen
 
@@ -599,6 +658,10 @@ aktualisiert: 2026-12-17
 - Bei einem plötzlichen Spike kann der längerfristige ADX einen trendfreien Markt anzeigen und einen substanziellen Abwärtstrend vollständig übergehen.
 - Ken Roberts nimmt an, dass der Markt nach einem langfristigen Trend und einem 1-2-3-4-Muster dreht, wobei 4 ein neues Extrem in der Gegenrichtung ist. Oft dreht er nicht und geht stattdessen in eine lange Konsolidierung mit vielen Sägezähnen.
 - Top- und Bodenmuster wie Doppeltops und -böden, Kopf-Schulter, runde Formationen, Dreiecke, Keile und Island Reversals sind Signale für Top- und Bodenpicker. Tests zeigen nach dem Text keine höhere Zuverlässigkeit als 50 Prozent.
+- Auch ein im Abwärtstrend erkannter Hammer kann von weiter fallenden Preisen gefolgt werden, und dasselbe gilt für die anderen Muster: sie zeigen nur einen Aspekt, der Kampf geht weiter, und andere Faktoren können das Gebiet kurz danach erobern.
+- Zur höheren Verlässlichkeit werden die Muster mit mindestens drei weiteren Konfluenzpunkten eines anderen Typs kombiniert.
+- Die Geschichte ändert sich mit dem Muster; Optimismus kann in Angst, Verleugnung und Panik umschlagen, und der Preis kann in die Gegenrichtung laufen.
+- Die Muster sind extrem schwer zu testen, und ein vor mehr als fünf Jahren für Aktien beschriebenes Umkehrmuster gilt im Kryptomarkt erst nach eigenem Test.
 
 ## Beispiele
 
@@ -655,6 +718,12 @@ aktualisiert: 2026-12-17
 - Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten dieses Gipfels. Sojaöl thrustete das Hoch von 1947 in den Jahren 1974 und 1984, die Preise liefen 2008 und noch stärker 2011 und 2012 darüber hinaus.
 - Bei Silver Wheaton zeigte erst der Schluss der Woche zum 15. April den Upthrust an, nachdem der Schluss vom 8. April über dem Hoch vom 11. März gelegen hatte.
 - Die Outside-Abwärtsumkehr am 11. Oktober 2007 war zugleich ein 24-Punkte-Upthrust des Hochs von 2000 und leitete den Rückgang bis 2009 ein. Die früheren Upthrusts im Aufwärtstrend hatten längerfristig keine Umkehrbedeutung.
+- Im Beispiel mit Muster b folgt auf Fall, VPOC-Wanderung, Rotation und Zeitverbrauch die Aufwärts-Imbalance und der Test der alten VPOC-Zone für den Long.
+- Eine Wanderung kann durch die folgende Reaktion verworfen werden, wenn die Session fern dieser Niveaus schließt, weil der bestätigende Zeitverbrauch fehlt.
+- Im bärischen Beispiel erscheinen Kauf-Übernahme und Verkäuferinitiative auf zwei benachbarten Kerzen, mit einer Delta-Rotation von plus 197 auf minus 171 und Schluss der zweiten Kerze am Tief.
+- Im theoretischen bullischen Chart reicht Delta minus 536 mit folgendem Anstieg als erster Übernahmehinweis nicht, weil die nächste Kerze wenig Commitment zeigt. Die wirksame Drehung ist das Zwei-Kerzen-Muster mit Delta minus 312 und danach plus 607.
+- Das Tief der Abbildung wurde um 13:00 und erneut um 15:00 auf fallendem Volumen berührt und drehte danach auf steigendem Volumen.
+- Die bullische RSI-Divergenz verlängert sich über weitere neue Tiefs, bevor der Kurs in der letzten Abbildung endlich nach oben dreht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -752,6 +821,16 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Abwärtstrend
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - In einem vollkommenen Abwärtstrend fällt jeder Rückgang auf ein tieferes Tief als der vorige, und jede Rallye endet tiefer als die vorige. Vollkommene Muster sind selten, und die Abweichungen erschweren die Arbeit.
 - Ein Abwärtstrend liegt vor, wenn die Gipfel und Täler immer tiefer liegen und eine Serie abnehmender Impulse und Korrekturen hinterlassen.
 - Ein Trend, und damit ein Abwärtstrend, entsteht aus zwei aufeinanderfolgenden Bewegungen in derselben Richtung.
+- Ein bärischer Trend ist ein Zeitraum, in dem der Preis eines Assets gegenüber seinem historischen Wert fällt und der kürzer ist als ein Bärenmarkt, der gewöhnlich Jahre dauert.
 
 ## Kernaussagen
 
@@ -224,6 +225,26 @@ aktualisiert: 2026-12-17
 - Springs werden im Abwärtstrend nicht gesucht.
 - Long-Trades zugunsten einer identifizierten Akkumulation enden, sobald ein Distributionsprozess dagegen oder ein bestätigter Abwärtstrend erscheint; dann werden Short-Trades gesucht.
 - Liegt der Preis schon in Phase E in der Trendbewegung, wird nur noch in dieser einen Richtung gehandelt.
+- Ein fallender Markt sollte die New Lows ausweiten. Nimmt die breite Liste an der Indexbewegung nicht teil, ist auf eine mögliche Umkehr zu achten.
+- Divergenzen bereiten eine Umkehr vor, führen aber nicht notwendig sofort dazu.
+- Für einen fallenden Markt ist ein Rückgang der New Lows nicht dasselbe wie eine Ausweitung der New Highs.
+- Umkehren vom Trendmodus in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Marktdurchschnitten läuft, oft geführt von ungewöhnlich schwachen oder starken Sektoren.
+- Ein Abwärts-Trendtag zeigt früh viele mehr fallende als steigende Aktien relativ zu den Vortagsschlusskursen, und diese extremen Zahlen halten durch den Tag. $ADD bei e-Signal zählt Advancing versus Declining der Tagessession.
+- An Abwärts-Trendtagen steht die Watchlist rot, also Preise unter der Eröffnung.
+- An Abwärts-Trendtagen zeigt der NYSE TICK früh in der Session viele Werte von -800 und darunter und wenige oder keine Werte von +800 und darüber.
+- Der Anteil der Aktien über ihrem volumengewichteten Durchschnittspreis des Tages, $PCTABOVEVWAP.NY-ST, liegt an Abwärts-Trendtagen anhaltend unter 50 Prozent.
+- $ATLO.NY-ST, die Zahl der Aktien mit frischen Tagestiefs, zeigt an Abwärts-Trendtagen Extreme.
+- Werden zuvor schwache Werte auf diesen Maßen moderat, verliert ein Abwärtstrend oft Stärke und geht in Konsolidierung.
+- An einem Trendtag will man früh in der Session auf der Trendseite sein und die Richtungsbewegung reiten. Frühe Schwäche zu verkaufen ist nicht notwendig eine schlechte Strategie.
+- Der Kursrutsch der Wohnungsbauaktien 2006 unter das Tief vom Oktober 2005 bildete ein bärisches Muster aus tieferen Hochs und tieferen Tiefs und markierte die Umkehr des Wohnungsbaus.
+- Ein Bärenmarkt ist signalisiert, wenn der Anteil der NYSE-Aktien über ihrem 200-Tage-Durchschnitt unter 40 Prozent fällt. Im August 2007 war das der Fall und stellte die meisten NYSE-Titel in Abwärtstrends.
+- Alle US-Aktienindizes fielen im vierten Quartal 2007 unter ihre 200-Tage-Linien. Die meisten NYSE-Aktien hatten diese Linien schon früher verloren, und bis dahin war bereits viel Geld verloren.
+- Die steigende Linie unter den Tiefs des PHLX Housing Index von 2003, 2004 und 2005 brach im zweiten Quartal 2006. Einfache Trendlinienanalyse machte die große Abwärtsumkehr damals sichtbar.
+- Bei fallenden Preisen, also in einem Abwärtstrend, haben die Bären die Kontrolle übernommen.
+- Große langfristige Investoren nutzen Fundamentalanalyse, brauchen oft Tage, um ihre Orders zu füllen, beeinflussen den Markt mit ihren Bewegungen und starten und stoppen Trends mit ihren Ein- und Ausstiegen; sie bleiben Jahre in den Trades.
+- Schneidet eine Strategie besser ab als BTC, während BTC im Abwärtstrend ist, bleibt offen, ob sie deshalb eine gute Strategie ist.
+- Die meisten Strategien, die in Bullenmärkten funktionieren, funktionieren in Bärenmärkten nicht und umgekehrt.
+- Im Bärenmarkt laufen hohe Volatilitätsspitzen gegen gut definierte Strategien, und Geld zu verdienen ist deutlich schwerer als im Bullenmarkt.
 
 ## Funktionsweise
 
@@ -260,6 +281,11 @@ aktualisiert: 2026-12-17
 - Im Trend werden kleinere Positionen mit weiteren Stops gehalten, damit Gegenschwünge nicht herausschütteln und das Risiko begrenzt bleibt.
 - Ein Abwärtstrend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. In der Range muss der Einstieg präzise sein, weil das Gewinnpotenzial begrenzt ist.
 - Ein nach unten zeigender Kangaroo Tail beendet den Abwärtslauf: der hohe Bar wird abgelehnt, der folgende Bar hat normale Höhe, und der Trend dreht nach oben.
+- Kurzfristig sieht der Autor BTC in einem Abwärtskanal. Setzt sich der Abwärtstrend fort, wird der parallele Kanal gehandelt, mit stärkerem Gewicht auf Short-Trades.
+- Ein Pseudo-Grid-Bot mit martingaleartigem DCA während der Volatilität von BTC leidet unter schweren Einbrüchen, weil das Stake ausgeht, und funktioniert in Aufwärtstrends, in Seitwärtsmärkten und sogar in langsamen Abwärtstrends.
+- Für BTC wären Käufe von 500 Dollar in Stufen von 18.000 bis 25.000 denkbar. Läuft das, kommen andere große Tokens mit guten Fundamentaldaten dazu.
+- Nach einem Crash wird gekauft, wenn der Token um x Prozent gefallen ist, und verkauft, wenn er wieder bei x Prozent ist. Das setzt solide Fundamentaldaten voraus und funktioniert nur wegen der hohen Volatilität in Krypto.
+- Diese Mean Reversion hat begrenztes Aufwärtspotenzial und unbegrenztes Abwärtspotenzial. Fällt der Markt weiter, kann das Kapital ausgehen, und sie scheitert, wenn die Richtung stärker abwärts als aufwärts ist.
 
 ## Regeln und Kriterien
 
@@ -345,6 +371,12 @@ aktualisiert: 2026-12-17
 - Ist man bärisch gewesen und die Bewegung ist entwischt, gilt: Je tiefer sie läuft, desto weniger will man sie leerverkaufen. Gesucht wird die nächste Gelegenheit, dem Lauf wird nicht nachgerannt.
 - In einer bärischen Phase nach der Distribution sollte man Longs meiden.
 - Distribution oder Abwärtstrend gelten als Verkaufsposition.
+- Ein absteigender Trend, manchmal am Anfang oder während eines Bärenmarktes, ist einer der Filter, bevor ein Setup gesucht wird, neben aufsteigend, seitwärts und einem Trend, der nur auf- oder abwärts läuft und nicht seitwärts.
+- Für einen Short muss die höhere Zeitebene bärisch sein: wer auf 5 Minuten handelt, prüft im Beispiel den 1-Stunden-Chart und kehrt die Long-Bedingungen um.
+- Der Backtest braucht eine eigene Abwärtsphase derselben Länge und desselben Zeitrahmens wie die Strategie; der Autor hält eigene Strategien für Bärenmärkte, in denen Aufwärtstrends selten sind.
+- Eine Technik, die im Bärenmarkt funktioniert, muss im Bullenmarkt nicht funktionieren.
+- Eine Strategie ist durch absteigende Trends zu testen, zusammen mit aufsteigenden und seitwärts laufenden Trends und mit einer Phase, in der der Markt die Richtung wechselt.
+- Liegen die 60 Prozent Trainingsdaten in einem Abwärtstrend und die letzten 40 Prozent aus Validation und Test in einem Aufwärtstrend, kann eine long-lastige Strategie besser aussehen, als sie ist.
 
 ## Risiken und Grenzen
 
@@ -432,6 +464,9 @@ aktualisiert: 2026-12-17
 - Im 60-Monats-Anstieg des S&P vom Tief im Oktober 2002 erzeugten die Upthrusts nur kurzlebige Rückgänge oder Seitwärtsbewegung. Der durchschnittliche Abverkauf der ersten sechs betrug 88 Punkte, und außer der Korrektur vom Hoch der Nummer 2 dauerte keiner mehr als drei Tage. Die längerfristigen Folgen waren null.
 - Der siebte Upthrust im Juli 2007 löste 155 Punkte Rückgang und massiven Verkauf aus. Im Oktober machte der S&P ein letztes neues Hoch, nur 21 Punkte höher, zugleich ein 24-Punkte-Upthrust des Hochs von 2000, und dieser führte zum Rückgang bis 2009.
 - Zum Zeitpunkt des Schreibens war der Markt wieder bis auf 120 Punkte an das Hoch von 2007 heran. Baumwolle thrustete das Hoch von 1980 im Jahr 1995 und stand 2011 auf dem Doppelten des Gipfels von 1995.
+- Der Nasdaq Composite fiel später im Jahr 2000 unter sein Tief vom späten Frühjahr, und dieser Bruch setzte ihn in einen großen Abwärtstrend.
+- Fällt BTC im Bärenmarkt in einem Monat um 5 Prozent und ist das Handelssystem 1 Prozent im Plus, wächst das Konto in Dollar um minus 4 Prozent und in BTC um 1 Prozent.
+- PrivateMACross auf BTC/BUSD im Tageschart vom 11. August 2021 bis 12. August 2022 hatte 8 Einstiege, eine Trefferquote von 25 Prozent, minus 1,49 Prozent Gewinn und minus 14,93 Prozent kumulierten Gewinn.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -508,5 +543,12 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen

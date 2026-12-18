@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Aktien-Kredit-Korrelation
@@ -38,6 +38,9 @@ aktualisiert: 2026-12-13
 - Ein Portfolio ohne Beachtung dieses Faktors war direkt dem Bewertungsverlust ausgesetzt, weil niedriger geratete Aktien überproportional fielen.
 - Ob das Portfolio aus gematchten Paaren einer einfachen Pair-Strategie oder aus einem faktorbasierten Renditeprognosemodell bestand, machte zu Beginn keinen Unterschied: Verluste waren unvermeidlich.
 - Das Vertrauen am Anleihemarkt, gemessen am Verhältnis der Rendite der 20-jährigen konstanten Staatsanleihe zu Moodys BAA-Rendite, hilft, mögliche Trendwechsel im Aktienmarkt zu erkennen.
+- Hochzinsanleihen laufen gewöhnlich in dieselbe Richtung wie Aktien.
+- Unternehmensanleihen schlagen Treasuries gewöhnlich, wenn die Aktienkurse steigen.
+- Ein steigendes CRB/Treasury-Verhältnis begünstigt Hochzinsanleihen zusammen mit Rohstoffen, Rohstoffwährungen, Schwellenmärkten, konjunktursensiblen Aktien und Aktien insgesamt. Ein fallendes Verhältnis begünstigt Treasuries.
 
 ## Funktionsweise
 
@@ -81,5 +84,6 @@ aktualisiert: 2026-12-13
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-009-p153-p172|S. 153–172]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bullenmarkt
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Ein langfristiger Bullenmarkt ist ein Relative-Return-Markt, in dem man voll investiert den stetigen Anstieg mitgeht.
+- Ein Bullenmarkt ist ein Zeitraum von Monaten oder Jahren, in dem der Preis eines Assets über seinen historischen Wert steigt.
+- Ist der Zeitraum kleiner als einige Monate, heißt er bullischer Trend.
 
 ## Kernaussagen
 
@@ -196,6 +198,82 @@ aktualisiert: 2026-12-17
 - Ein Bullenmarkt bleibt nach dem Trendprinzip der technischen Analyse in der Regel im Anstieg, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
 - Die Analogie zur physikalischen Trägheit besagt, dass der Zustand bleibt, solange keine äußere Kraft ihn ändert: Im Bullenmarkt ist ein weiterer Preisanstieg am wahrscheinlichsten.
 - Prognosen sollen von diesem Fortbestand des Bullenmarkts ausgehen.
+- Von 1990 bis 2011 lag der Median der 30-Tage-Volatilität des S&P 500 bei 12,1 Prozent, wenn der Index über seinem 200-Tage-Durchschnitt lag, und bei 21,6 Prozent, wenn er darunter lag.
+- Die Volatilitätsverteilung unterscheidet sich signifikant zwischen Bullen- und Bärenmarkt; die Verteilungen stehen in den Abbildungen 3.11 und 3.12.
+- Der Befund ist robust gegenüber der Art, wie die Volatilität gemessen wird, und gegenüber der Länge des gleitenden Durchschnitts, mit dem die Bullen- oder Bärenphase definiert wird.
+- Volatility Clustering ist in Rallyes weniger ausgeprägt als in Bärenmärkten, und der Abfall der Autokorrelationen ist in Rallyes langsamer.
+- Das Platzen der Rohstoffblase 1980 führte Anfang der 1980er zu starken Anstiegen bei Anleihen und Aktien.
+- Darauf folgten zwei Jahrzehnte Disinflation und Bullenmärkte bei Anleihen und Aktien.
+- Der Beginn beider Irakkriege half, 1991 und 2003 neue Bullenmärkte bei Aktien zu starten.
+- Der neue Bullenmarkt im Frühjahr 2003 entstand teilweise durch den Einbruch der Ölpreise zu Beginn des zweiten Irakkriegs.
+- Nahe dem Beginn eines neuen Bullenmarkts laufen zyklischer Konsum einschließlich Einzelhandel, Technologie und Transport gewöhnlich besser als die meisten anderen Aktien.
+- Small-Cap-Aktien führen an Marktböden.
+- Nahe Markthochs drehen dieselben konjunktursensitiven Gruppen gewöhnlich zuerst nach unten.
+- Energietitel werden gegen Ende eines Aktien-Bullenmarkts oft zu Marktführern.
+- Energieführung ist fast immer ein gefährliches Warnsignal für den Aktienmarkt.
+- Ein Zeichen für ein Aktienhoch ist, wenn Geld aus Energietiteln in Basiskonsum, Gesundheit und Versorger fließt.
+- Scharfe Rückgänge des Rohölpreises wirkten gewöhnlich bullisch auf Aktien.
+- Das Platzen der Nasdaq-Blase im Frühjahr 2000 beendete den längsten Bullenmarkt der Geschichte.
+- Ein säkularer Trend ist ein sehr langfristiger Trend, der Jahrzehnte dauern kann. Bei Aktien und Gold hatten die säkularen Trends je etwa zwei Jahrzehnte gedauert.
+- Der S&P 500 fiel 2002 unter die steigende Unterstützungslinie seines 20-jährigen säkularen Aufwärtstrends und trat in einen säkularen Bärenmarkt ein.
+- Aktien sind ein besserer Indikator für die Wirtschaft als die Wirtschaft für die Aktien. Aktienkurse gipfeln gewöhnlich sechs bis neun Monate vor einer Rezession.
+- Der neue Bullenmarkt ab dem zweiten Quartal 2003, bestätigt durch den Bruch einer Trendlinie über die Hochs der vorigen neun Monate, dauerte bis 2007.
+- Der S&P 500 gipfelte Ende August 2000 und drehte im September. Der Nasdaq hatte schon im März 2000 gegipfelt, der übrige Markt hielt sich noch mehrere Monate.
+- Von Anfang 2000 bis Ende 2011 verlor der S&P 500 15 Prozent, während Rohstoffe als Gruppe über 50 Prozent zulegten.
+- Seit 2002 waren Rohstoffe die stärkste Anlageklasse. Börsengehandelte Fonds haben den Zugang so einfach gemacht wie einen Aktienkauf.
+- Der S&P 500 hatte sich vom Boden 2003 bis 2007 im Preis verdoppelt. Das war ein Warnzeichen eines gefährlich überdehnten Marktes, zusätzlich zum Test des Gipfels von 2000.
+- In den Endphasen eines Bullenmarkts rotieren Anleger aus riskanteren Small Caps in stabilere Large Caps, auch auf der Suche nach Dividenden als Polster. Große Blue Chips fallen oft als Letzte.
+- Die vier Jahre nach der Wende des Anleihe-Aktien-Verhältnisses 2003 war eine höhere Aktienquote die richtige Allokation, bis der Bärenmarkt 2007 die Mischung zurück zu den Anleihen drehte.
+- Große Bullenmärkte sind gewöhnlich global. Von 2003 bis 2007 stiegen Dow Industrials und Dow Transports weitgehend im Gleichschritt, bis die Transports 2007 wegen des Öls underperformten.
+- Der Bruch der Abwärtstrendlinie auf dem Monatschart 2003 signalisierte, dass der große Trend nach oben gedreht hatte. Diese Linie hatte den Bärenmarkt von 2000 bis 2003 begrenzt.
+- In einem gesunden Aufwärtstrend steigen der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt und der Index gemeinsam.
+- Werte über 80 Prozent über dem 200-Tage-Durchschnitt warnen vor einem gefährlich überdehnten Markt. Das galt in der ersten Hälfte 2007.
+- Im August 2007 lag dieser Anteil unter 40 Prozent. Ein Marktbericht fragte damals, wie ein Bullenmarkt im NYSE Composite bestehen soll, wenn fast zwei Drittel der enthaltenen Aktien in Bärenmärkten sind.
+- Relative Führung der Einzelhändler in der frühen Bullenphase, ab 2003 und zwei weitere Jahre, ist gewöhnlich ein gutes Zeichen, weil sie einen optimistischeren Konsumenten anzeigt.
+- Im Oktober 2007 machte der NYSE-Index ein neues Hoch, während nur zwei Drittel der Aktien noch in Aufwärtstrends waren. Dieses Hoch war nicht zu trauen.
+- Händler rotieren in den späten Stadien eines Aktien-Bullenmarkts gewöhnlich in Rohstoffe und die zugehörigen Aktien.
+- Die Führung durch Energieaktien ist fast immer ein schlechtes Zeichen für den Rest des Marktes.
+- Der Beginn eines wirtschaftlichen Aufschwungs begünstigt gewöhnlich Aktien, der spätere Teil einer Expansion die Rohstoffe.
+- Steigender Inflationsdruck spät in einer Expansion begünstigt inflationssensitive Aktiengruppen wie Grundstoffe, Gold und Ölaktien.
+- In den frühen Stadien einer langfristigen Expansion, wie in den 1940ern, sind steigende Rohstoffpreise positiv für Aktien. Ein wenig Inflation ist gut.
+- Schießen die Rohstoffpreise wie in den 1970ern nach oben, wird aus wenig Inflation große Inflation, und die ist schlecht für Aktien.
+- Steigende Rohstoffpreise können gut für Aktien sein, davonjagende sind schlecht. Fallende oder flache können gut sein, einbrechende sind schlecht.
+- Nach einem Rohstoffgipfel bilden die Rohstoffe gewöhnlich ein Plateau von einem Jahrzehnt oder länger. In dieser Disinflation laufen die Aktien besonders gut, so in den 1920ern und von 1980 bis 2000.
+- In den disinflationären 1920ern ging die Führung an die Aktien. Nach dem Zweiten Weltkrieg führten Aktien bis Ende der 1960er. Nach dem Rohstoffgipfel 1980 kamen Aktien und Anleihen wieder in Gunst.
+- Ian Gordon legt den Frühling der langen Welle auf 1949 bis 1966: stärker werdende Wirtschaft, gutartige Inflation, Aktien laufen gut. Den Herbst ab 1980 kennzeichnet die größte Spekulation in Anleihen, Aktien und Immobilien und ein massiver Schuldenaufbau.
+- An Marktböden, die eine nicht ferne wirtschaftliche Erholung signalisieren, führen konjunktursensitive zyklische Gruppen und Technologie. Zykliker umfassen zyklischen Konsum und Transporte.
+- Später in einer Expansion, wenn die Rohstoffpreise steigen, wechselt die Führung allmählich zu Grundstoffen und Energie. Energieführung ist gewöhnlich ein Zeichen, dass der Bullenmarkt und die Expansion sich dem Ende nähern.
+- Technologie-Führung ist ein Symptom eines stärkeren Aktienmarkts. Von Oktober 2002 bis zum folgenden Juni gewann der Nasdaq Composite 37 Prozent, der Russell 2000 24 Prozent und der S&P 500 19 Prozent. Die Nasdaq-Führung bestätigte den neuen Bullenmarkt.
+- Kleinere Aktien führen gewöhnlich an wichtigen Böden und beim Herauskommen aus einer Rezession. In sechs Rezessionen zwischen 1960 und 1991 schlugen Small Caps die Large Caps im ersten Jahr nach jeder davon, und sie taten dasselbe nach den zwei Rezessionen nach 2000.
+- Transportaktien werden gewöhnlich in den frühen Stadien einer Marktwende nach oben zu Führern. Schwächere Energieaktien zusammen mit stärkeren Transporten sind ein Zeichen der Besserung, so 2003.
+- Defensive Aktien hinken, wenn der Markt stark ist. Basiskonsum underperformt den S&P 500 in Bullenmärkten. Wird Basiskonsum der schwächste Sektor und zyklischer Konsum einer der stärksten, wächst gewöhnlich das Anlegervertrauen, so im Frühjahr 2003.
+- 2009 outperformte der technologiegeprägte Nasdaq den S&P 500 mit 50 gegen 30 Prozent, der Russell 2000 gewann 40 Prozent. Die zwei stärksten Sektoren waren Technologie mit plus 58 Prozent und zyklischer Konsum mit plus 49 Prozent. Die drei schwächsten waren Basiskonsum, Versorger und Gesundheit.
+- Steigt der Aktienmarkt und werden die Anleger optimistischer, kaufen sie offensive Titel wie zyklischen Konsum und verkaufen defensive wie Basiskonsum.
+- Ein Zeichen eines Bullenmarkts in Gold ist, wenn es schneller steigt als die ausländischen Währungen. Von 2007 bis 2011 stieg Gold 150 Prozent, der Yen 55 Prozent, der australische Dollar 31 Prozent und der Schweizer Franken 29 Prozent.
+- Von seinem Hoch 2008 bis Ende 2011 gewann Gold mehr als 70 Prozent, während der Euro fast 20 Prozent verlor. Der CRB verlor zwischen dem Hoch Mitte 2008 und Ende 2011 30 Prozent.
+- Von 2006 bis Ende 2011 gewann Gold mehr als 200 Prozent, während der CRB im Wesentlichen flach blieb.
+- Gold war in diesen Jahren nicht nur der stärkste Rohstoffmarkt, sondern profitierte auch von seiner Rolle als stärkste Währung der Welt.
+- Inverse oder Bear-Fonds steigen, wenn ein Markt fällt, und verlieren an Wert, wenn ein Markt steigt. Sie eignen sich nicht als langfristige Haltung, sondern als kurz- bis mittelfristiges Handelswerkzeug.
+- Goldminenaktien steigen in den frühen Stadien eines neuen Bullenmarkts im Metall oft schneller als der Barren.
+- Vor 2008 stiegen Goldaktien während eines Bullenmarkts im Metall gewöhnlich schneller als der Barrenpreis. Seit 2008 ist das nicht mehr der Fall.
+- Seit dem Renditehoch 1981 hatten Treasury-Anleihen einen 30-jährigen Bullenmarkt, weil fallende Renditen steigende Anleihekurse bedeuten. Die 30-Jahres-Rendite fiel von über 15 Prozent 1981 auf unter 3 Prozent 2012.
+- Deflationäre Trends seit 2000 halfen Anleihen, Aktien über dieses Jahrzehnt zu schlagen. Das Verhältnis S&P 500 zum Treasury-Kurs begünstigte von 1980 bis 2000 Aktien, von 2000 bis 2008 Anleihen und seit 2009 wieder Aktien.
+- Aktien stiegen in den meisten 1940er Jahren und nahmen erst richtig Fahrt auf, als die Fed 1951 die Anleiherenditen steigen und die Anleihekurse fallen ließ. Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus und blieb bis in die späten 1960er im Aufwärtstrend.
+- Kennzeichen sind positive Nachrichten, bullische News genannt, viele große Investments und Geld, das auch in mittelmäßige Geschäfte geworfen wird.
+- Der Beginn eines Bullenmarktes lässt sich gewöhnlich erst erkennen, wenn man schon darin ist.
+- Die meisten Menschen fangen in Bullenmärkten mit dem Handel an, weil optimistische Nachrichten allgegenwärtig sind und die Wirtschaft stark genug ist, dass Geld zum Investieren übrig bleibt.
+- Nachzügler steigen genau am Hoch oder am Ende des Bullenmarktes ein.
+- Der Name kommt vom Bullen, der die Hörner nach oben stößt und den Gegner in die Luft wirft.
+- Wer im Bärenmarkt ausgestiegen ist, sagt beim neuen Bullenmarkt, alles sei eine Lüge und man werde Geld verlieren.
+- Ein Filter kann einen Bullenmarkt noch anzeigen, während der Markt schon bärisch geworden ist und die Strategie weiterläuft, weil die Erkennung des Richtungswechsels Zeit braucht.
+- Die Mehrheit der Strategien war nur in bestimmten Marktbedingungen profitabel, entweder in Bullenmärkten oder in Bärenmärkten, mit moderaten monatlichen Renditen oder mit hoher Profitabilität bei erheblichem anfänglichem Drawdown.
+- Gewinne über ein oder zwei Monate waren zeitweise dem allgemeinen bullischen Trend von Bitcoin zuzuschreiben und nicht der Strategie.
+- Im Bullenmarkt ist derselbe Regelsatz ein klarer Gewinn, im Bärenmarkt ein klarer Verlust.
+- Die meisten Strategien, die in Bullenmärkten funktionieren, funktionieren in Bärenmärkten nicht. Statt einer neuen Strategie kann die Zeit in die richtige Bestimmung des Trends gehen, bullisch oder bärisch, mit Alarm beim Wechsel, und danach werden die zum aktuellen Markt passenden Strategien gehandelt.
+- Für diese Trendbestimmung werden ADX, Kreuze und Lücken gleitender Durchschnitte, Hidden Markov Models und der Hurst-Exponent genannt.
+- Die meisten Tokens haben beim Listing eine Liquiditätseinlage. Danach fällt der Preis, weil Investoren der Public Round verkaufen, und er fällt weiter, wenn Public-, Private- und Seed-Runde verkaufen. Sind die Kassen leer, steigt der Token oder bleibt unten.
+- Eine der besten manuellen Strategien des Autors ist zu erkennen, wann ein Token weit genug geleert ist und zu steigen beginnt. Getrennt zu prüfen ist, wie der Token in Bullenmärkten und in Bärenmärkten reagiert.
+- Im Bullenmarkt fehlt dem Autor die Zeit zum Schreiben, die er im Bärenmarkt hat, und Geld zu verdienen ist im Bullenmarkt leichter.
 
 ## Funktionsweise
 
@@ -254,6 +332,18 @@ aktualisiert: 2026-12-17
 - Das Spike-Signal des wöchentlichen NH-NL arbeitet in Bullen- und in Bärenmärkten. Der gezeigte Chart umfasst 11 Jahre.
 - Anfang Juni 2006 wies der Primary Trend Projector die großen Durchschnitte noch aufwärts.
 - Ende 2002 lief ein Vierjahreszyklus auf ein Tief zu; der Geschäftszyklus von vier bis viereinhalb Jahren und der Presidential Cycle zeigen die Nähe von Top oder Boden. Trotz der Nachrichten über Irak und eine fallende Wirtschaft und trotz bärischer Marktbriefe bildeten Preis, Volumen, Zeit und Sentiment Anfang 2003 ein bullisches Quartett.
+- Der Beginn der Irakkriege Anfang 1991 und 2003 half, neue Bullenmärkte bei Aktien zu starten.
+- In der Woche des Kriegsbeginns am 17. März 2003 stieg der US-Aktienmarkt um 8 Prozent, der größte Wochengewinn in 20 Jahren.
+- Dieser Anstieg startete einen Bullenlauf, der vier Jahre dauerte.
+- Während die globalen Aktien in jener Woche stiegen, fiel Gold um 15 Prozent und Rohöl um 33 Prozent.
+- Das Rohstoffhoch 1980 leitete große Bullenmärkte bei Anleihen und Aktien ein.
+- Der Aktienmarkt begann 1982 einen großen Bullenmarkt, der bis zum Ende des 20. Jahrhunderts lief.
+- Vom Tief im vierten Quartal 1994 begann ein starker Bullenlauf, der bis zum Ende des Jahrzehnts dauerte.
+- 1999 stiegen die Aktien auf Rekordhochs, während die Anleihen das ganze Jahr fielen.
+- Die Rally der Wohnungsbauaktien half der Wirtschaft, in der folgenden Rezession schwereren Schaden zu vermeiden.
+- Das Dollartief 1980 platzte die Rohstoffblase und leitete große Bullenmärkte bei Anleihen ab 1981 und bei Aktien ab 1982 ein.
+- Im Rohstoffbullenmarkt ab 2002 stieg das Verhältnis der Goldminen zum Barren zunächst, wie in den ersten Jahren eines neuen Bullenmarkts üblich, und die Minen schlugen den Barren in den ersten Jahren des Jahrzehnts.
+- PrivateMACross lieferte im Bullenmarkt auf BTC/BUSD vom 27. März 2020 bis 28. März 2021 einen klaren Gewinn: 8 Einstiege, 62,5 Prozent Trefferquote, 25,36 Prozent Gesamtgewinn, 253,35 Prozent kumuliert und 0,39 Prozent Drawdown, weil der gesamte Bullenlauf im Zeitraum lag.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -309,6 +399,21 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 229–248 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 1–18 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-001-p001-p018|S. 1–18]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 19–38 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-002-p019-p038|S. 19–38]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 140–159 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-009-p140-p159|S. 140–159]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-010-p159-p178|S. 159–178]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
 

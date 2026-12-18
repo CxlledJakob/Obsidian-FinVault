@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Breakout
@@ -22,6 +22,8 @@ aktualisiert: 2026-12-17
 - Die Swing-Breakout-Einstiegsstrategie eröffnet long oder short einen Tick über dem jüngsten Swing-Hoch oder unter dem jüngsten Swing-Tief, sobald die Trade-Bedingungen erfüllt sind.
 - Die zwei in diesem Buch empfohlenen Einstiegsstrategien sind der Momentum-Reversal-Trailing-One-Bar-High/Low und der Swing-Breakout.
 - Der Channel-Breakout steigt long ein beim höchsten Hoch der letzten X Tage und short beim tiefsten Tief der letzten X Tage.
+- Ein Breakout ist der Kampf nahe dem Widerstand: die Richtung geht dann wahrscheinlich nach oben.
+- Long Buildup heißt die Formation, wenn der Kurs sich nahe einem Widerstand sammelt.
 
 ## Kernaussagen
 
@@ -209,6 +211,80 @@ aktualisiert: 2026-12-17
 - Phase D beginnt nach dem Ende des Ausbruchstests und läuft, bis die Bestätigung voll entwickelt ist. Ohne sichtbaren Widerstand ist der Weg des geringsten Widerstands klar, der Markt ist im Ungleichgewicht, und das zeigt sich am Ausbruch.
 - Phase E beginnt nach der Bestätigung. Ein erfolgreicher Bruchtest, bei dem keine Händler in der Gegenrichtung erscheinen, bestätigt endgültig, dass eine Seite die absolute Kontrolle hat. Gehandelt wird nur in dieser Richtung.
 - Phase E besteht aus einer Folge von Impulsbewegungen und Reaktionen außerhalb der Range.
+- David Blair handelt Aktien, die aus Preisboxen ausbrechen, entweder um den vorherigen Trend fortzusetzen oder um ihn umzukehren, und lokalisiert die Trades, wenn sie auf der Wochen- und der Tageszeitebene auslösen.
+- Aktien in einer Preisbox haben konsolidiert, Direktionalität und Volatilität sind reduziert, und der Ausbruch stellt den Trader auf die richtige Seite von Richtung und Volatilität, sodass der Markt mit einem Maß an Impulsivität in seine Richtung läuft.
+- Ein Trader unterschied Ausbrüche, die in Ausbruchsrichtung weiterliefen, von solchen, die in die vorherige Range zurückkehrten. Differenzierend waren das Volumen der Bewegung, die Lage zur Aktivität der längeren Zeitebene und die Tageszeit des Ausbruchs.
+- Diese Faktoren wurden zur Checkliste, sodass nur hoch bewertete Ausbruchstrades genommen wurden und viele Verlierer ausblieben.
+- Ivaylo Ivanov sucht beim Durchgehen der Charts der besten Aktien Anticipation-Swing-Setups, die sich für einen möglichen Ausbruch aufbauen, und Branchenmomentum, das nicht nur die Ausbruchswahrscheinlichkeit, sondern auch größere Gewinne hebt.
+- Eine spezifische Methodik dieser Art senkt die Ablenkung, macht den Trader zum Spezialisten und lässt ihn schneller erkennen, wenn Setups nicht arbeiten, sodass Verluste begrenzt werden.
+- Chris Britton vergleicht im Video den Orderflow erfolgreicher Ausbrüche an einem Widerstandsniveau mit dem Orderflow gescheiterter Ausbrüche.
+- Der Unterschied liegt darin, was der Orderflow tat.
+- Kann das aktuelle Können den Unterschied nicht erklären, bleibt die Bibliothek für später, wenn das Lesen des Orderflows besser ist.
+- Jitender Yadav nimmt in die Abendszenarien die eigene Reaktion auf ein Breakout-Failure und den Plan bei einem Short Squeeze auf, unabhängig von der tatsächlichen Wahrscheinlichkeit.
+- Ein Aufwärtsausbruch liegt vor, wenn der Preis über ein vorheriges Hoch steigt. Je weiter dieses Hoch zeitlich zurückliegt, desto bedeutsamer ist der Ausbruch.
+- Ein Fünfjahreshoch gilt in jedem Markt als großes Ereignis. Gold stieg gegen Ende 2002 über sein Hoch von 1999 nahe 320 Dollar und signalisierte damit den Beginn eines großen Bullenmarkts.
+- Der Doppelboden der Rohstoffe war vollendet, als der CRB-Index gegen Ende 2002 sein Hoch aus dem Jahr 2000 überschritt.
+- Der CRB-Index stieg im April 2002 über seinen 200-Tage-Durchschnitt, während der Dollar brach. Das Zusammentreffen gab der Rohstoffwende mehr Glaubwürdigkeit.
+- Der Dollar-Index fiel im April 2002 unter die Trendlinie unter den Tiefs von Januar und September 2001 und vollendete damit das Top.
+- Gold stieg zu Beginn 2003 über eine 15-Jahres-Trendlinie zurück bis 1987. Das zeigte, dass die Rally mehr war als eine Gegenbewegung im langfristigen Abwärtstrend.
+- Der S&P 500 stieg im zweiten Quartal 2003 über eine Trendlinie über die Hochs der vorigen neun Monate und bestätigte einen neuen Bullenmarkt bis 2007.
+- 2002 brach das Verhältnis aus CRB-Index und Treasury-Kurs eine fallende Trendlinie, die zwei Jahrzehnte gehalten hatte. Zwischen 2002 und 2008 begünstigte das steigende Verhältnis Rohstoffe gegenüber Anleihen.
+- Die 30-jährige Treasury-Rendite brach 1951 nach oben aus der seit 1942 flachen Phase. Die Aktien drehten im selben Jahr, und der Dow Industrials brach aus einer 20-jährigen Bodenbildung aus.
+- Das seit 2000 fallende Verhältnis aus S&P 500 und Treasury-Kurs müsste die obere von zwei fallenden parallelen Trendlinien durchbrechen, um eine große Rückverschiebung zu Aktien zu signalisieren. Anfang 2009 prallte es von der unteren Linie ab.
+- Der Nasdaq Composite stieg im ersten Quartal 2012 über sein Hoch von 2007 auf den höchsten Stand seit zwölf Jahren. Das ist technisch ein sehr bullischer Ausbruch und legt nahe, dass der säkulare Bärenmarkt im Nasdaq beendet ist. Ein säkularer Bärenmarkt ist ein großer langfristiger Trend, der ein Jahrzehnt oder länger dauern kann.
+- Der Regional Banking SPDR KRE testete im ersten Quartal 2012 sein Hoch von 2010, eine wichtige Chartbarriere. Ein Anstieg über dieses Hoch wäre ein sehr starkes Zeichen für Bankaktien und den übrigen Aktienmarkt.
+- Die Home Construction iShares ITB mussten ihr Hoch von 2010 überschreiten, um die seit 2009 laufende Bodenbildung in einen neuen Aufwärtstrend zu drehen. Sie taten das im Juni 2012 und erreichten bis August den höchsten Stand seit 2008.
+- Der Dollarindex stieg 2008 über die fallende Trendlinie des vorherigen Abwärtstrends. Für einen höheren Dollartrend müsste der Kurs zusätzlich über die obere Trendlinie der Hochs von 2009 und 2010 steigen.
+- Das Verhältnis S&P 500 zum CRB-Index stieg gegen Ende des ersten Quartals 2012 über eine fallende Trendlinie, die bis 1999 zurückreicht.
+- Ein Überschreiten des Hochs von 2007 im Verhältnis Nasdaq zu Treasury-Kurs wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist und ein neues Jahrzehnt für Aktien begonnen haben kann.
+- Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus.
+- Der entscheidende Moment einer Struktur ist der Test nach dem Bruch; scheitert er, entsteht ein Ungleichgewicht zugunsten der Gegenseite.
+- Ein Aufwärtsausbruch gilt als echt, wenn Preisaktion und Volumen ihn stützen; scheitert der Preis danach in der potenziellen BUEC-Position, wird die vermeintliche Akkumulation distributiv.
+- Ein bärischer Ausbruch gilt als echt, wenn die Spuren für die Verkäufer sprechen und ein potenzieller Upthrust vorausgeht; tritt im Test nach dem Bruch aggressiver Kauf auf, rotiert die Struktur zur Akkumulation.
+- Die Richtungsänderung nach einem Shortening of the Thrust bestätigt ein starker Impuls in die Gegenrichtung mit hohem Volumen, das Absicht anzeigt; danach kann ein Pullback gesucht werden, um sich dem neuen Impuls anzuschließen.
+- Bricht der Preis die Oberseite einer Range und kehrt um, ist das ein potenzieller Upthrust; ein danach erscheinendes Shortening of the Thrust, das einen Kauf nahelegt, ist zu meiden, weil der Preis wahrscheinlich weiter fällt.
+- In der aufwärts geneigten Akkumulation startet die Trendbewegung aus der Range von der BUEC-Zone zu höheren Liquiditätsniveaus, wenn es wirklich Akkumulation ist.
+- In der bärisch geneigten Akkumulation bestätigt starkes Aufwärtsmomentum das Shortening of the Thrust und den strukturellen Fehlschlag, vorzugsweise indem es die bärische Struktur bricht; danach wird der bärische Pullback zum Einstieg gesucht.
+- Der Schlüssel der abwärts geneigten Distribution ist das Test-Event der Phase C, das die bärische Ausbruchsbewegung auslöst; gesucht wird es als Upthrust After Distribution, und in den meisten Fällen wird auf sein Erscheinen gewartet.
+- Je auffälliger und übertriebener dieser Shakeout ist, desto mehr Liquidität wurde aufgenommen und desto mehr Momentum hat die folgende Bewegung.
+- Der Ausbruch kann ein Overshoot an der Oberseite sein, der Überkauftheit nahelegt, oder ein lokaler Shakeout an einem relevanten früheren Hoch.
+- Nach dem Last Point of Supply unter dem High Volume Node entsteht der effektive bärische Ausbruch als Sign of Weakness; unter der Struktur folgt ein neuer Test des unteren Teils und die Fortsetzung des Falls.
+- Wegen der fast totalen Verkäuferkontrolle läuft der Preis mit großer Geschwindigkeit; ein verpasster Einstieg lässt wenigstens den Kauf auf der falschen Seite vermeiden.
+- Ist die Schwäche groß genug, kann ein Test nach dem Bruch an der Unterseite der Struktur ganz ausbleiben.
+- Gute bullische Kerzen beim Aufwärtsbruch, nachdem der High Volume Node nach dem Shakeout überwunden wurde, werden als SOSbar gelesen.
+- Der Test nach dem Aufwärtsbruch sucht die Konfluenz aus Creek der gebrochenen Struktur, wöchentlichem VWAP und Value Area High.
+- Nach einem bestätigten Spring wird der folgende bullische Ausbruch erwartet; entwickelt er sich mit steigendem Preis und Volumen, wird der Pullback auf das Niveau der gebrochenen Struktur angesetzt, und in der BUEC-Position wird der anschließende Trend aus der Range bewertet.
+- Solide Szenarien gelten nur für den nächsten Move und nie darüber hinaus.
+- Test an einem Ende und danach strukturelles Scheitern am gegenüberliegenden Ende kennzeichnet Schemata, die den Trend aus der Range starten, ohne vorherigen Shakeout an den vollen Enden der Range.
+- Im kumulativen Fall mit Test oben (UA) und ohne Erreichen des Bodens entsteht der bullische Ausbruch am wahrscheinlichsten aus der Mitte der Struktur (LPS), ohne den Spring am Boden.
+- War der Move wirklich der Schock in Phase C, sollte der Preis das gegenüberliegende Extrem wenigstens fast sofort erreichen; bleibt das aus, warnt das vor strukturellem Scheitern und fügt Stärke in der Gegenrichtung hinzu.
+- Beim Test nach dem Ausbruch, der die Richtung bestätigen würde, können aggressivere Händler mit größerer Fähigkeit in die Gegenrichtung drücken, weil sie längerfristig eine andere Sicht haben können.
+- Unbekannt bleibt, ob die Händler, die den aktuellen Move stützen, kurzfristig an der nächsten Liquiditätszone schließen oder die Struktur bis zur vollen Entwicklung tragen.
+- Als Testevent der Phase C leitet der Shakeout den wirksamen Ausbruch und die Trendbewegung aus der Range ein; sein Mindestziel vorher ist der Besuch des gegenüberliegenden Endes.
+- Das sichtbarste Merkmal eines echten Ausbruchs ist eine weite Kerze, die nahe dem Extrem schließt und von hohem Volumen begleitet wird; diese Spur ist nach dem Shakeout die zweitwichtigste.
+- Hohes Volumen beim Ausbruch soll Intentionalität und die Absorption aller passiven Orders in der Liquiditätszone anzeigen.
+- Ein echter Ausbruch auf niedrigem Volumen ist möglich, wenn die Gegenseite kein Interesse hat; normalerweise wird fehlendes Volumen zunächst als potenzieller Shakeout behandelt, bis die folgende Reaktion da ist.
+- Eine weite Kerze mit oberem Docht beim bullischen Ausbruchsversuch kann zunächst einen Shakeout nahelegen, weil der Docht objektiv einen Verkaufseinstieg möglich macht; in der Liquiditätszone ist das erwartbar. Entscheidend ist, ob die Käufer das Angebot absorbieren und den Wiedereintritt verhindern.
+- Entwickelt sich der Ausbruch nach einem als Shakeout behandelten Move nicht, ändert sich das Sentiment.
+- In der Lage eines potenziell echten Ausbruchs wird ein Test der gebrochenen Struktur erwartet, bevor die Entwicklung aus der Range weitergeht.
+- Die Lage eines potenziellen bullischen Ausbruchs ist zugleich die eines potenziellen Upthrust.
+- Eine große bullische Weis-Welle durch eine Widerstandszone liest sich als wirksamer Bruch; dieselbe Bewegung mit sehr kleiner Weis-Welle zeigt, dass der große Professionelle den Move nicht stützt.
+- In einer Seitwärtsstruktur nach Wyckoff zeigt das Fixed-Range-Profil vor allem den VPOC, der die Marktkontrolle bestimmt, und die Value-Zone mit Value Area High und Value Area Low. Diese Extreme sind der Bezug für den Test nach dem Ausbruch der Struktur.
+- Überlappen die Value Areas mehrerer Sessions auf einer Preisspanne, wird ein Profil über die gesamte Preisaktion gelegt, weil die daraus abgeleiteten Handelsniveaus von Natur aus größere Relevanz haben.
+- Liegt der Preis über der Value Area der vorherigen Session, ist deren Value Area High das erste operative Niveau, an dem nach einem Ausbruch ein Test für die bullische Fortsetzung erwartet wird.
+- Ein Profil über ein ganzes bärisches Momentum markiert die Zonen, an denen ein bullischer Rücklauf wahrscheinlich ist und ein Einstieg in Trendrichtung geprüft wird. Im Beispiel testet der Preis den VPOC dieses Momentums und dreht in eine neue Abwärtsbewegung.
+- Gehandelt wird in Richtung des zuletzt entstandenen High Volume Node. Ein Szenario dagegen entsteht erst, wenn der Preis die Zone gebrochen hat, die die letzte Bewegung getragen hat.
+- Liegt der Preis über einem High Volume Node, haben die Käufer die Kontrolle. Ein Short-Szenario wird erst aufgesetzt, wenn diese Zone nach unten gekreuzt wird und die Kontrolle an die Verkäufer geht. Danach kann zum Beispiel der Test dieses Node das Ziel sein.
+- Im Abwärtstrend werden Shorts begünstigt, bis der zuletzt entstandene High Volume Node nach oben bricht. Das Profil wird fortgeschrieben, weil bei weiter fallendem Trend ein neuer letzter Node entsteht. Erst dessen Bruch nach oben lässt einen Long-Einstieg zu.
+- Der Node, der die Kontrolle bestimmt, muss nicht der VPOC sein. Es zählt der zuletzt entstandene, ob er der VPOC ist oder nicht.
+- Am Node selbst ist der Preis im Gleichgewicht, und die Richtung steht erst nach bestätigtem effektivem Ausbruch fest.
+- Nach dem letzten Shock von oben kreuzt der Preis im Distributionsbeispiel die ganze Value-Zone einschließlich VPOC und VWAP. Das erste Short-Szenario ist der Test nach dem Ausbruch, zuerst am Value Area Low, danach am VPOC.
+- Im anderen Beispiel liegt der Test nach dem Ausbruch knapp über dem Value Area High; dort wird der Long-Auslöser gesucht.
+- Das Profil umfasst die Rotation bis unmittelbar vor der Imbalance. Den Ausbruch einzubeziehen ist nicht falsch; der Test sucht ein Niveau der vorherigen Akkumulation oder Distribution.
+- Kontrolle der Käufer liegt vor, wenn der Preis über VWAP und VPOC steht, Kontrolle der Verkäufer, wenn er unter beiden steht.
+- Als Faustregel werden möglichst viele operative Niveaus in Handelsrichtung mitgenommen. Für einen Long liegen sie unter dem Preis, für einen Short darüber. Das legt eine Unbalance in diese Richtung und den Weg des geringsten Widerstands nahe.
+- Der Fortsetzungshandel ist der Test-Trade nach einem Ausbruch. Der Preis verlässt eine Value-Zone und erzeugt Akzeptanz, wodurch die Richtung des vorherigen Ausbruchs die wahrscheinlichste wird.
+- Der Preis kann von außerhalb oder von innerhalb dieser Value Area kommen. Die operative Logik bleibt dieselbe.
 
 ## Funktionsweise
 
@@ -241,6 +317,9 @@ aktualisiert: 2026-12-17
 - Vor dem Breakout-Signal empfiehlt der Text eine sequenzielle Preisbedingung, zum Beispiel ein enges Volatilitätsband, einen effizienten Markt oder einen klaren Trend über hohe Relative Strength. Hilfreiche Setups sind eine Folge von Preisänderungen vor dem Einstieg oder ein Element außer dem Preis.
 - Ein Volatility Breakout steigt ein, wenn der Markt sich vom Eröffnungskurs um einen bestimmten Betrag bewegt, bemessen an den vorherigen Tagesranges.
 - Beim 1,5-ATR-Volatility-Breakout ist dieser Betrag mehr als das 1,5-Fache der Average True Range der letzten X Tage vom heutigen Open, aufwärts oder abwärts.
+- Der Buildup frisst die Orders an der Linie, bis keine mehr liegt, und setzt danach die Bewegung fort.
+- Er nähert sich dem Widerstand nicht erst wie ein aufsteigendes Dreieck; er ist bereits dicht daran.
+- Er sieht aus wie ein bullisches Rechteck, ist aber kleiner gegenüber der vorherigen Kursbewegung, und der Kurs sammelt sich ganz oben.
 
 ## Voraussetzungen
 
@@ -250,6 +329,7 @@ aktualisiert: 2026-12-17
 - Dann muss der Markt unter der Kontrolle gut informierter Profis stehen, die geprüft haben, dass die Richtung der Weg des geringsten Widerstands ist.
 - Haben die Profis akkumuliert, um die Preise höher zu schieben, prüfen sie zuerst, dass kein Verkauf den Anstieg stoppt, und starten die Bewegung erst, wenn der Weg frei ist.
 - Haben sie verteilt, um die Preise zu senken, müssen sie sicherstellen, dass die schwebende Nachfrage relativ gering ist.
+- Der Mentor erklärte, Aktien kleiner Unternehmen würden weit seltener vom Market-Making und vom kurzfristigen Handel der Algorithmen beeinflusst und bewegten sich deshalb glatter und trendstärker.
 
 ## Anwendung im Trading
 
@@ -301,6 +381,15 @@ aktualisiert: 2026-12-17
 - Manchmal bricht die Absichtskerze die Trendlinie zugleich, manchmal nicht. Für den Handelsansatz kann das ein nützlicher Faktor sein.
 - Ein Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Position, BUEC, identifizieren.
 - Steht die Trigger-Kerze bei einem hochprioren Asset endlich über einem vorherigen Pivot und hat sie die laufende Abwärtsdynamik gebrochen, können die Einstiegsorders in den Markt gelegt werden.
+- Jose handelt Ausbruchsmuster in Aktien und ETFs.
+- Ein Ruf des Senior-Traders, der über die Rohstoffe hinweg geht, kann für Jose ein Auslöser für Trades in ETFs auf energie- und rohstoffnahe Werte sein.
+- Ein einzelner Trader kann solche Querbeziehungen würdigen und kann doch nicht die ganze Information in Echtzeit so verarbeiten, dass die Improvisation eines verbundenen Teams entsteht.
+- Öffnet die Session über dem Value Area High, liegt zuerst ein Ungleichgewicht zur bullischen Seite vor. Das erste Szenario wartet auf einen Test, bevor die Entwicklung zugunsten des Ungleichgewichts weiterläuft.
+- Nach dem Ausbruch eines laufenden Session-Profils kann sich das Niveau der Value Area verschieben, weil das Profil im Tagesverlauf weiterläuft. Dieselbe Handelszone kann bleiben, weil sie weiter ein Low-Volume-Node ist.
+- Im bullischen Akkumulationsbeispiel wird das Fortsetzungsszenario am Ende der Value Area aktiviert, am Value Area High.
+- Ist der Preis schon mitten in der Trendbewegung, wird im Kontext fern der Value Area auf einen Rücksetzer für den Einstieg in die laufende Bewegung gewartet.
+- Bricht BTC aus dem Kanal aus, wird starkes Momentum bis etwa 29.000 erwartet, und das gilt als guter Long-Trade.
+- Zu testen sind Momentum-Strategien und die Bull Flag auf kleinen Tokens, also Small Caps oder solchen mit niedrigem Volumen.
 
 ## Regeln und Kriterien
 
@@ -455,6 +544,33 @@ aktualisiert: 2026-12-17
 - Solange der Preis das Niveau nicht verliert, ist der Ausbruch im Grundsatz als echt zu behandeln, auch wenn die Fortsetzung mit einem neuen Impuls Zeit braucht.
 - Die Regel gilt für horizontale, geneigte und dynamische Niveaus, darunter Trendlinien, Kanallinien, invertierte, konvergierende oder divergierende Linien, gleitende Durchschnitte, VWAP und Bänder.
 - Der Alarm auf das Niveau der Trigger-Kerze ersetzt nicht den Schluss: der Markt kann die Bewegung noch ändern, und die Entscheidung vor dem Kerzenschluss birgt dieses Problem.
+- Hatte eine Aktie kleiner Unternehmen in einer engen Spanne gehandelt und brach dann bei erhöhtem Volumen aus, lautete das Setup, den ersten Pullback für eine Fortsetzungsbewegung zu kaufen, weil aus dem Range-Trade ein Trend wurde.
+- Mel sucht als Momentum-Trader Aktien, die in Ranges handeln und ein anziehendes Volumen zeigen; das sind Kandidaten für Breakout-Trades.
+- Sieht er Ausbrüche, die zur allgemeinen Marktrichtung passen, hebt er Angebote oder trifft Bids und will das Momentum mitreiten.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, nimmt er schnell Gewinne mit.
+- Weitet sich das Volumen am Ausbruch aus, reitet er den Trade eher als Swing-Position, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- In der Regel verdient er in Märkten mit gutem Volumen und guter Volatilität, weil diese Bewegungen am ehesten Fortsetzung zeigen.
+- In ruhigen Märkten mit niedrigem VIX wird er häufig hin- und hergeworfen und aus Trades genommen.
+- Nach einer Seitwärtsphase wirft eine Ineffizienz den Preis aus der Gleichgewichtszone. Zu prüfen ist, ob ein wirksamer Bruch oder ein Shock vorliegt.
+- Legen die zuvor analysierten Spuren einen wirksamen Ausbruch nahe, wird der Bestätigungstest an der gebrochenen Struktur oder an einem näheren Handelsniveau gesucht.
+- Nach Wyckoff wird bei einer impulsiven Bewegung, die die Struktur absichtlich bricht, der Einstieg am Ausbruchstest der Phase D gesucht.
+- Dieselbe Logik gilt ohne Strukturen. Der Preis verlässt eine Value Area, und der Einstieg liegt im Test derselben. Das ist der Continuation-Trade nach den Volume-Profile-Prinzipien.
+- Drei Hauptspuren klären, ob der Ausbruch echt ist. Erstens der Shakeout als Suche nach Liquidität: je tiefer, desto stärker. Zuerst wird der totale Shakeout abgewartet. Lokale Shakeouts an einem Hoch oder Tief innerhalb der Range kommen vor.
+- Zweitens Preisaktion und Volumen nach dem Shakeout und am Ausbruch: Kerzen mit gutem Displacement und hohem Volumen zeigen Kontrolle einer Seite.
+- Am Ausbruch, vor einer Liquiditätszone, erscheint wahrscheinlich relativ hohes Volumen und sogar Dochtverhalten. Das ist zunächst kein Grund, einen Shakeout anzunehmen, weil Übernahmeverhalten genau hohes Volumen und mögliche Dochte hat. Entscheidend ist, was danach geschieht.
+- Drittens die Reaktion nach dem Ausbruch auf den Nicht-Wiedereintritt in die Range. Akzeptanz zeigt sich zunächst seitwärts außerhalb der Range, zusätzliche Stärke durch die Wanderung des VPOC in dieses neue Gebiet.
+- Als Hauptspuren eines echten Ausbruchs gelten der Shakeout, Preisaktion und Volumen nach dem Shakeout und am Ausbruch sowie die Reaktion danach mit dem Ausbleiben des Wiedereintritts in die Range.
+- Je tiefer der Shakeout, desto stärker das Szenario. Lokale Shakeouts an einem Hoch oder Tief innerhalb der Range kommen vor; zunächst wird der totale Shakeout abgewartet, weil er mehr Vertrauen gibt.
+- Kerzen mit gutem Displacement und hohem Volumen nach dem Shakeout und am Ausbruch zeigen die Kontrolle einer Seite, der Käufer oder der Verkäufer.
+- Am Ausbruch einer Liquiditätszone erscheinen wahrscheinlich relativ hohes Volumen und sichtbare Dochte. Das gehört zum Übernahmeverhalten; entscheidend ist, was danach geschieht.
+- Der Einstieg in den Test nach einem Ausbruch ist für den Strukturtrader einer der klassischen Wyckoff-Einstiege; zunächst wird der Preis im Bereich des gebrochenen Creek oder Ice erwartet.
+- Bricht der Preis den Creek, wird der Test für Käufe abgewartet. Bei einem gescheiterten Ausbruch wird ein Test in die Gegenrichtung für den Short abgewartet.
+- Steht der Markt an der Oberseite einer Struktur und der Kontext bevorzugt den bullischen Ausbruch, werden Käufe im Test gesucht. Tritt der Preis wieder in die Range ein, verweigert den Anstieg stark und hinterlässt einen Upthrust, wird das Szenario auf den Short umgestellt.
+- Manchmal bleibt nach dem Bruch von VWAP oder VPOC kein Test, und das Momentum verschiebt den Preis schnell. Der aggressivere Einstieg liegt dann nach der Intentionalitätsbewegung, die diese Niveaus bricht.
+- Der VPOC der Range ist das letzte Handelsniveau, an dem nach dem Ausbruch der Pullback abgewartet wird. Liegt er weit vom gebrochenen Ende, wird das Szenario zurückgestellt, weil der Preis wieder in die Value Area eingetreten ist und schon Tiefe hat.
+- In diesem zurückgestellten Fall wird der Handel der gescheiterten Umkehr aktiviert, die das Ende der Value Area zurückerobert.
+- Ein Breakout ist das Entkommen aus zuvor aufgebautem Momentum.
+- Riskante Trader handeln den Austritt aus dem Muster, Trader mit mittlerem Risiko den Bounce, und die vorsichtigsten den Bounce über das lokale Hoch, von dem der Kurs in den Bounce gefallen ist.
 
 ## Risiken und Grenzen
 
@@ -478,6 +594,11 @@ aktualisiert: 2026-12-17
 - Erfolgreiches Handeln verlangt gewöhnlich viel Kapital. Tests mit Einstieg auf einem 55-Tage-Breakout und Ausstieg auf einem 13-Tage-Breakout, verschiedenen Position-Sizing-Algorithmen und einem Startportfolio von einer Million Dollar legten nahe, dass eine Million Dollar für diese Art System wohl eine optimale Kontogröße ist.
 - Ein Konto von 100.000 Dollar konnte nur wenige Märkte handeln, gegenüber den 15 bis 20 Märkten, die mit einem solchen System normalerweise gehandelt werden. Optimal braucht der Channel-Breakout mindestens 15 Märkte gleichzeitig.
 - Die meisten Probleme mit Drawdowns und großem Kapitalbedarf lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
+- Momentum-Trader, die in Märkten mit niedriger Volatilität und seitlicher Spanne auf Breakouts spielen, sind bei Steenbarger ein Beispiel für das Scheitern, sich an veränderte Märkte anzupassen.
+- Nähert sich ein Markt der Ober- oder Unterseite einer Range, kann die Strategie, die in der zyklischen Umgebung Geld verdient hat, im Breakout-Modus in den Ruin führen.
+- Dauerhaft nur Momentum oder nur Mean Reversion zu sein, ist nicht der Ort des Erfolgs. Ausdauernde Bullen und Bären treffen am Ende auf Kummer. Der Schlüssel ist die Flexibilität, den Handel an wechselnde Umgebungen anzupassen.
+- Reicht das Momentum nicht, täuscht der Kurs den Austritt vor; die meisten Trader warten deshalb auf einen Retest der Linie.
+- Chartanalyse kann sich selbst erfüllen, weil Trader die Ausbrüche kaufen und den Preis zwingen, so zu reagieren, wie es das Muster sagt.
 
 ## Beispiele
 
@@ -562,6 +683,9 @@ aktualisiert: 2026-12-17
 - Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 ohne Follow-through und ohne schweren Volumenstoß. Zuerst kam nur eine kleine Reaktion.
 - Bei Freeport warnt am 26. April ein leicht neues Hoch bei engen Stundenspannen und relativ niedrigem Volumen. Am 28. April schloss die Aktie auf dem höchsten Preis, die Gewinne waren bis Tagesende weggefegt.
 - Im Beispiel entwickelt sich in der Handelszone am vorherigen Pivot eine Korrektur, die mit einem Fallenmuster endet. Eine bullische Kerze zeigt danach Stärke und bricht die Trendlinie dieser Korrektur.
+- Zwei Jahre lang lud Steenbarger täglich Charts großer Märkte und Indikatoren auf Fünf-Minuten-Basis herunter und sammelte sie. Er verfolgte, wie sich Märkte und Indikatoren an großen Wendepunkten, in Trends und in Ranges verhielten, und wie Breakouts abliefen.
+- In einem Trade hatte er einen Bruch nach oben erwartet, der nicht eintrat. Der Markt fiel, er spannte sich an, und der Geist begann zu rasen.
+- Der Breakout-Trade war das zweite Setup, das Eileen von ihrem Mentor lernte, neben dem Shorten von Pump-and-Dump-Kandidaten nach erschöpftem Kauf auf abnormal hohem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -668,6 +792,26 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
 

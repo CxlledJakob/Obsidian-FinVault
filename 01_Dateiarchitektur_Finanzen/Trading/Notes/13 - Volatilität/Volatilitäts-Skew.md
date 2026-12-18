@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitäts-Skew
@@ -59,9 +59,44 @@ aktualisiert: 2026-12-01
 - Am 19. März 2012 fällt die implizite Volatilität der VIX-Optionen an den niedrigen Strikes sehr schnell ab. Höhere Strikes tragen höhere implizite Volatilitäten, die ab einem Punkt nicht weiter steigen und abflachen. Die Form ist eher ein halbes Stirnrunzeln als das Smile eines typischen Aktien- oder Rohstoffmarkts, in dem entferntere Strikes zunehmend höhere implizite Volatilitäten tragen.
 - Abgebildet sind die Skews für April, Mai, Juni, Juli und August, also ein bis fünf Monate, bei einem VIX von 15,04.
 - Die aus den Optionspreisen mit der Butterfly-Methode abgeleitete Verteilung der Juni-Optionen, Future bei 23,95, beschränkt den linken Schwanz stark: fast keine Chance, dass der VIX am Juni-Verfall unter 10,00 liegt. Der rechte Schwanz ist ebenfalls beschränkter als lognormal, am äußersten Ende aber mit einer etwas höheren Chance einer sehr großen Aufwärtsbewegung.
+- Sticky Strike, auch Fixed Skew, hält die Volatilität eines gegebenen Strikes fest, wenn der Basiswert sich bewegt. Die partielle Ableitung von σ(X) nach S ist null. Sticky Delta, auch Floating oder Swimming Skew, lässt das Smile mit dem Basiswert wandern, sodass ein gegebenes Delta dieselbe Volatilität behält.
+- Derman (1999) fand an S&P-500-Optionen Fixed Skew, wenn der Basiswert in einer Spanne lag, und Floating Skew, wenn der Markt trendete. Keine Regel beschreibt die reale Dynamik besonders gut. Jede funktioniert manchmal.
+- Bei fallendem Skew, σ des höheren Strikes kleiner als σ des niedrigeren, ist ein nach dem Gammaverhältnis gewichteter delta-neutraler Call-Spread unter Sticky Strike immer positiv im Gewinn. Unter Sticky Delta verdient ein delta-neutraler Risk Reversal aus kurzem aus dem Geld liegendem Put und langem aus dem Geld liegendem Call in beide Richtungen.
+- In Aktienindizes ist der Skew ausgeprägter als in den einzelnen Aktien des Index. Die Indexvarianz enthält die gewichteten Bestandteilvarianzen und die Korrelationen, Gleichung 5.9. Selbst flache Bestandteilflächen erzeugen ein Index-Smile, wenn die Korrelation bei der Bewegung steigen soll. Verbreitet steigt die Korrelation in Crashes oder scharfen Abwärtsbewegungen.
+- Gründe der Form, nicht vollständig: Endnutzer kaufen Absicherung nach unten. Aktien-Longs verkaufen Calls gegen ihre Bestände. Nach oben liegende Strikes handeln in Aktien oft mit Aufschlag gegen am Geld, wegen der Übernahmechance. Welche Wirkung stärker ist, hängt stark von Produkt und Zeitraum ab. Der Hedging-Impact der Market Maker, kurz Puts und lang Calls, erhöht die Volatilität bei fallendem Markt. Das ist eine sich selbst erfüllende Vorhersage.
+- Der Skew eines Produkts nimmt eine bestimmte Form an und behält sie im Wesentlichen, Hafner und Wallmeier (2000) sowie Cont und da Fonseca (2002). Überwacht wird die Abweichung von diesem Gleichgewicht, nicht ein Soll-Skew.
+- Parametrisierung über das Delta und Division durch die am Geld liegende Volatilität desselben Monats macht die Kurve über Laufzeiten vergleichbar und über die Zeit bemerkenswert konstant. QQQQ, Morgen des 13. September 2007, Tabelle 5.3: skalierte 10-Delta-Volatilitäten Oktober bis März 1,47, 1,47, 1,46 und 1,44, 50-Delta überall 1,00. Bei Interpolation und Spannenbreite ließe sich sagen, alle Monate hätten dasselbe Smile gehabt.
+- Smile-Effekte sind profitabel handelbar, wenn die Transaktionskosten klein genug sind (Goncalves und Guidolin 2005; Jha und Kalimipalli 2006). Geschäfte, die die Schiefe isolieren, sind Ratio-Spreads und Risk Reversals, Geschäfte auf die Kurtosis sind Butterflies und Condors. Am ehesten für Market Maker, die die ganze Spanne nicht kreuzen müssen.
+- Händler möchten Schiefe als lineare Steigung der impliziten Volatilitätskurve lesen. Hält man in Corrado und Su die Volatilität fest und die Kurtosis bei null, σ = 0,50 und µ_3 = −0,70, entsteht nicht diese intuitive Steigung. Abbildung 5.14.
+- Kurtosis wird als Konvexität gelesen. Bei σ = 0,50, Schiefe null und µ_4 = 10 ist die Kurve nicht symmetrisch um die am Geld liegende Volatilität, und das Minimum liegt unter dem am Geld liegenden Strike. Abbildung 5.15.
+- Steigung und Krümmung lassen sich deshalb nicht sauber trennen. Die höheren Momente sind verflochten, eine Formänderung ist nicht direkt nur der Schiefe oder nur der Kurtosis zuzurechnen.
+- Die angepasste Schiefe der Oktober-GameStop-Optionen am 5. September 2007 beträgt −0,701, bei σ = 0,508 und Kurtosis 4,42. Am Geld lag der Strike bei 49,67.
+- Nur relativ milde Schiefe-Kurtosis-Abweichungen von der Normalverteilung halten die Gram-Charlier-Entwicklung positiv. Abbildung 5.16.
+- Pfadabhängigkeit ist ein Grund, warum verschiedene Strikes zu verschiedenen impliziten Volatilitäten handeln sollen. Der Pfad des Basiswerts trifft Optionen verschiedener Strikes verschieden, weil ihre Gammaprofile sehr verschieden sind.
+- Die faire implizite Volatilität, die den Gewinn auf null setzt, hängt vom Gamma ab. Das folgt aus Gleichung 7.14.
+- Dupire (2006) untersucht diesen Zusammenhang als Break-even-Volatilitätsskews.
+- Das gilt für Long-Gamma- und für Short-Gamma-Positionen.
+- Strangles oder Strips statt Straddles halten die Volatilitätsposition über eine breitere Spanne des Basiswerts.
+- Simulationen der Hedge-Gewinne lassen sich um einen impliziten Volatilitäts-Smile erweitern.
+- Indizes haben typischerweise einen deutlich steileren impliziten Volatilitätsskew als Einzelaktien, teilweise ebenfalls infolge eines Korrelationseffekts.
+- Ein Großteil der Varianzprämie stammt aus dem Verkauf aus dem Geld liegender Puts, die zu Volatilitäten handeln, die deutlich über dem Niveau am Geld liegen.
+- Der Skew Swap ist ein modellfreier Schiefe-Kontrakt, dessen Auszahlung der Differenz zwischen realisierter Schiefe und impliziter Schiefe entspricht.
+- Kozhan, Neuberger und Schneider (2011) untersuchten die Profitabilität des Verkaufs von Skew Swaps.
+- Bei S&P-500-Optionen von 1996 bis 2009 geht etwa die Hälfte der Überschussrendite aus dem Verkauf aus dem Geld liegender Puts auf die Korrelation zwischen Renditen und Volatilität zurück, also auf die realisierte Schiefe.
+- Ein Kontrakt, der sich ähnlich wie Variance Swaps aus einem Portfolio von Vanilla-Optionen replizieren lässt, ermöglicht es, die in der impliziten Schiefe enthaltene Risikoprämie zu untersuchen, ohne die Fehlspezifikation eines bestimmten Optionspreismodells berücksichtigen zu müssen.
+- Für die genaueren Gründe der Varianzprämie sind drei Fälle zu trennen: die Varianzprämie am Geld, die Varianzprämie aus dem Geld liegender Puts und die Varianzprämie aus dem Geld liegender Calls.
+- Bei der Varianzprämie aus dem Geld liegender Puts begünstigt die für den Abwärtsschutz verlangte Versicherungsprämie die Volatilitätsverkäufer.
+- Aktionäre verkaufen Calls, um Ertrag zu erzeugen, und sind dabei preisunempfindlich; das drückt den Preis dieser Optionen.
+- Anleger können wegen Agency-Effekten eine Präferenz für negative Schiefe entwickelt haben (Taleb 2004).
+- Das Verlangen nach regelmäßigen Gewinnen und damit regelmäßigen Boni kann Fondsmanager und Hedgefonds-Händler dazu bringen, die normale Präferenz für Long Skewness umzukehren.
+- Ni (2009) sowie Hodges, Tompkins und Ziemba (2003) zeigen, dass die Renditen long Calls umso schlechter werden, je weiter aus dem Geld der Strike liegt.
+- Die Käufer scheinen, entgegen Taleb, Schiefe zu suchen, und das hebt die Preise dieser aus dem Geld liegenden Calls.
+- Das Blatt Corrado-Su Skew Curve bestimmt mit kleinsten Quadraten und Solver die implizite Volatilität, die Schiefe und die Kurtosis, die mit den quotierten Call-Preisen und dem Corrado-Su-Modell vereinbar sind.
 
 ## Funktionsweise
 
+- Minimiert wird Zelle J2, die Summe der Quadrate der Differenzen zwischen Marktpreisen und Corrado-Su-Preisen, durch Verändern der Zellen C5 bis C7.
+- Vorgegeben werden die Parameter in den Zellen C2 bis C4, der niedrigste Strike in Zelle E3 und die Midmarket-Preise der Calls in den Zellen H3 bis H9.
 
 ## Voraussetzungen
 
@@ -71,6 +106,8 @@ aktualisiert: 2026-12-01
 - Sind die Skews zweier Verfälle nur relativ zueinander fehlbewertet, kauft der Händler aus dem Geld liegende Juni-Puts und verkauft die entsprechenden März-Puts und verkauft zugleich aus dem Geld liegende Juni-Calls und kauft die März-Calls. Das sind gekaufte Put-Kalender und verkaufte Call-Kalender. Geht es nur um den Skew, werden Kalender mit ungefähr gleichem Vega gewählt, Restdeltas sichert der Basiswert.
 - Ist die implizite Volatilität im Juni niedrig gegen März und sind die Skews zugleich wie in der Abbildung relativ fehlbewertet, werden Put-Kalender gekauft, also aus dem Geld liegende Juni-Puts gekauft und März-Puts verkauft. Call-Kalender werden gemieden, weil Volatilität und Skew sich ausgleichen: die Juni-Calls sind im Skew zu teuer, die März-Calls in der impliziten Volatilität zu teuer.
 - Ist die implizite Volatilität im Juni hoch gegen März, werden Call-Kalender verkauft, weil die Juni-Calls sowohl in der impliziten Volatilität als auch im Skew zu teuer sind.
+- Der Beitrag der aus dem Geld liegenden Puts wird über den Verkauf des 30-Delta-Risk-Reversal auf QQQ gezeigt, also Put verkaufen, Call kaufen und delta-hedgen; die Ergebnisse stehen in Abbildung 11.8.
+- Der Verkauf des 30-Delta-Risk-Reversal im zweiten Verfall der QQQ-Optionen erbrachte eine annualisierte durchschnittliche Wochenrendite von 13,5 Prozent, eine annualisierte Gesamtrendite von 22,2 Prozent, eine Sharpe Ratio von 0,69 und einen größten prozentualen Drawdown von 26,9 Prozent.
 
 ## Regeln und Kriterien
 
@@ -97,5 +134,13 @@ aktualisiert: 2026-12-01
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 514–533 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-028-p514-p533|S. 514–533]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 533–552 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-029-p533-p552|S. 533–552]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 552–571 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-030-p552-p571|S. 552–571]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 102–107 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-008-p102-p107|S. 102–107]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 230–231 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-023-p230-p231|S. 230–231]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 232 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-024-p232-p232|S. 232]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 233 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-025-p233-p233|S. 233]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
 
 ## Verwandte Themen

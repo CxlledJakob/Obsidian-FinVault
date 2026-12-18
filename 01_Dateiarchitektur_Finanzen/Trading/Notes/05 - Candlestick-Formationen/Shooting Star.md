@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Shooting Star
@@ -20,6 +20,7 @@ aktualisiert: 2026-10-30
 
 - Der Shooting Star ist eine der drei führenden Kerzen der Volumen-Preis-Analyse und zeigt Schwäche: der Kurs steigt und schließt wieder nahe der Eröffnung, weil die Verkäufer die Käufer überwältigen.
 - Eine Shooting Star mit hohem Volumen und tiefem oberem Docht zeigt Schwäche, auch wenn sie nicht am Hoch eines Trends steht.
+- Der Shooting Star ist dasselbe Muster wie der Hammer, umgekehrt, und findet sich in einem Aufwärtstrend.
 
 ## Kernaussagen
 
@@ -46,6 +47,8 @@ aktualisiert: 2026-10-30
 - Im Abwärtstrend bestätigt er die Schwäche, besonders kurz nach Beginn. Nach einem Selling Climax kann er der Nachfragetest sein.
 - Auf niedrigem Volumen nach Seitwärtslauf im Anschluss an den Selling Climax bestätigt er das Verlassen der Distribution.
 - An kleineren Rückläufern tiefer im Trend mit überdurchschnittlichem Volumen sagt er, dass der Markt schwach bleibt und der Buying Climax am Boden noch nicht erreicht ist.
+- Der Docht schießt nach oben, die Verkäufer treiben den Preis nach unten, idealerweise bei hohem Volumen und auf langem Weg, also mit langem Docht.
+- Nach einem Aufwärtstrend ist das ein Zeichen von Schwäche und von einer Trendumkehr.
 
 ## Voraussetzungen
 
@@ -68,11 +71,14 @@ aktualisiert: 2026-10-30
 - Kurz nach einem Ausbruch aus der Akkumulation mit erfolgreichem Test ist eine sofortige Abwärtsumkehr unwahrscheinlich.
 - Zwei Shooting Stars mit überdurchschnittlichem Volumen auf der schnelleren Zeitebene machen das Signal der langsameren Zeitebene gewichtiger.
 - Die fünf Prinzipien gelten für alle Kerzen. Beim Shooting Star und seinem Gegenstück, dem Hammer, werden sie deshalb vor den weiteren Mustern eingeführt.
+- Zur höheren Verlässlichkeit gehören mindestens drei weitere Konfluenzpunkte eines anderen Typs.
 
 ## Risiken und Grenzen
 
 - Ist der Ausbruch aus der Akkumulation frisch und folgte ein erfolgreicher Test, ist dieser Shooting Star kaum der Start einer Abwärtsumkehr.
 - Eine vorangehende enge Aufwärtskerze auf hohem Volumen ist klassische Schwäche, sagt aber allein nicht, ob nur ein Rücksetzer oder eine große Wende folgt.
+- Auch ein erkannter Shooting Star im Aufwärtstrend kann von weiter steigenden Preisen gefolgt werden; das Muster zeigt nur einen Aspekt, und der Kampf geht weiter.
+- Extrem schwer zu testen; ein vor mehr als fünf Jahren in einem Aktienbuch gezeigtes Muster gilt im Kryptomarkt erst nach eigenem Test.
 
 ## Beispiele
 
@@ -96,5 +102,6 @@ aktualisiert: 2026-10-30
 - A Complete Guide to Volume Price Analysis.pdf, S. 77–96 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-005-p077-p096|S. 77–96]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 115–134 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-007-p115-p134|S. 115–134]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 134–153 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen

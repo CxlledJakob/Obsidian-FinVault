@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Narrative Bias
@@ -157,6 +157,12 @@ aktualisiert: 2026-12-13
 - Mehrere bullische Titelseiten nach einem über zwei Jahre deutlichen Preisanstieg sind kein sicheres Kaufsignal. Die Menge kann das Extrem weit über jede Erwartung treiben. Ein technisches Signal soll bestätigen.
 - Titelseiten, Bestseller, die Reaktion von Politikern, Extreme von Sentimentindikatoren und grobe Über- oder Unterbewertung sind Zeichen, dass die Menge ein Extrem erreicht hat.
 - Ist eine Aktie scharf gestiegen, sind bullische Nachrichten verbreitet und haben die Medien sich in sie verliebt, gilt die Aktie als overowned.
+- Die Narrative Fallacy ist die Abneigung, ein Ergebnis Zufall, Glück oder Zufälligkeit zuzuschreiben, sobald eine plausible Geschichte über etwas anderes vorstellbar ist.
+- Käufer weit aus dem Geld liegender Optionen verlieren im Allgemeinen Geld (Bakshi und Kapadia 2003; Coval und Shumway 2001; Bondarenko 2003; Hodges, Tompkins und Ziemba 2003). Im Einzelfall finden sie eine zwingende Geschichte, den Börsenkrach von 1987, eine Theorie finanzieller Black Swans oder den Hindenburg Omen, und diese Geschichte übertrumpft jede statistische Analyse.
+- Der Hindenburg Omen ist eine stark überangepasste Kombination technischer Indikatoren zur Vorhersage von Marktcrashs, 1995 entwickelt und im August 2010 kurz ein Internet-Meme.
+- Falsche Erklärungsgeschichten bleiben, weil sie interessant, verständlich und lebendig sind und die Ereignisse personalisieren. Die Wahrheit ist im Vergleich oft fad. Margaret Thatcher sagte, es sei natürlich dieselbe alte Geschichte, die Wahrheit sei gewöhnlich dieselbe alte Geschichte.
+- Der Wunsch, dass Wissen in Form einer interessanten Geschichte ankommt, ist stärker als der Wunsch nach Wissen.
+- Nachrichtenquellen darauf prüfen, ob sie wirklich helfen oder nur dazu bringen, wie alle anderen im Markt zu denken.
 
 ## Funktionsweise
 
@@ -240,5 +246,6 @@ aktualisiert: 2026-12-13
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 324–343 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-018-p324-p343|S. 324–343]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 666–685 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-036-p666-p685|S. 666–685]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 218–224 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-017-p218-p224|S. 218–224]]
 
 ## Verwandte Themen

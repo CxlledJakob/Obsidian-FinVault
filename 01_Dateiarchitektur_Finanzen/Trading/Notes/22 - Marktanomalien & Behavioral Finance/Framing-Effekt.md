@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Framing-Effekt
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Der Framing-Effekt bedeutet, dass Entscheidungen stark davon abhängen, wie die Wahlmöglichkeiten beschrieben werden, sodass Anleger den wahren Erwartungswert einer Wahl falsch wahrnehmen.
+- Framing-Bias heißt bei Steenbarger, sich davon beeinflussen zu lassen, wie Information präsentiert wird.
 
 ## Kernaussagen
 
@@ -72,6 +73,12 @@ aktualisiert: 2026-12-17
 - Die verbale Marke überkauft oder überverkauft filtert aus dem Blickfeld jede Grafik, die ihr widerspricht.
 - Den Chart umzudrehen, sodass ein Bärenmarkt wie ein Bullenmarkt aussieht, bricht die Vorverurteilung. Das Ergebnis kann die ursprüngliche Meinung stützen oder sie revidieren.
 - Dieselbe rechnerische Struktur führt im Verlustrahmen zum riskanteren, im Erwartungswert schlechteren Spiel und im Gewinnrahmen zur sicheren, kleineren Auszahlung.
+- Die inneren Dialoge rahmen die Erfahrung, und wiederholte Erfahrung wird verinnerlicht.
+- Negative Rahmungen erzeugen Energieabflüsse, die Anpassung und Wachstum hindern; konstruktive Rahmungen lassen einen sich so erleben, dass Energie entsteht.
+- Um anders zu fühlen, muss man anders sehen.
+- Seelig (2012) behandelt das Umrahmen von Problemen als übbare Fähigkeit der Imagination: Wer in Definition und Wahrnehmung des Problems feststeckt, findet schlechter Antworten, und ein verschobener Rahmen öffnet neue Perspektiven.
+- Michalko (2001, S. 23): Je öfter man ein Problem anders formuliert, desto wahrscheinlicher ändern und vertiefen sich die Perspektive; Einstein formulierte Probleme auf so viele Weisen wie möglich.
+- Die richtige Umrahmung, in der Therapie wie im Handel, kann selbst zum Aha-Moment werden; lösungsorientiert wird nach früheren Gelegenheiten gesucht, in denen man die Antwort schon hatte.
 
 ## Funktionsweise
 
@@ -88,6 +95,9 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Die Selbstbeschreibung, der beste Trader zu sein und sicher viel Geld zu machen, ist kein konstruktives Umrahmen; sie verstärkt unrealistische Erwartungen und legt Enttäuschung an.
+- Die Informationsverarbeitung wird dabei verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Stimmungszustände beeinflussen die Anfälligkeit stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Den Geistesrahmen zu verbessern, verbessert das Trading nicht notwendig. Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen.
 
 ## Beispiele
 
@@ -102,6 +112,17 @@ aktualisiert: 2026-12-17
 - Die Atchison Convertible 4,5s fällig 1948 handelten bei Einführung im November 1928 an der New York Curb auf When-issued-Basis um 125. Die AT&T Convertible 4,5s fällig 1939 handelten am 1. Mai 1929 an der New York Stock Exchange auf When-issued-Basis bei 142. Zu diesen Kursen war die Anlage vor allem ein Engagement in der Stammaktie, sofort einem erheblichen Kapitalverlust ausgesetzt, wenn die Aktie fiel, und die Rendite lag unter dem Anlagebegriff.
 - Bei der Wahl zwischen einem sicheren Verlust von 9.000 Dollar und einer 5-prozentigen Chance auf keinen Verlust plus einer 95-prozentigen Chance auf 10.000 Dollar Verlust wählen etwa 80 Prozent das riskante Spiel. Dessen erwarteter Verlust ist 9.500 Dollar.
 - Bei der Wahl zwischen einem sicheren Gewinn von 9.000 Dollar und einer 95-prozentigen Chance auf 10.000 Dollar plus einer 5-prozentigen Chance auf keinen Gewinn wählen etwa 80 Prozent den sicheren Gewinn. Der Erwartungswert des Spiels ist 9.500 Dollar.
+- Larrys Sorge, Geld zu verlieren, wurde umgerahmt als Verrat an seiner Recherche und seiner Lebensarbeit; die Reaktion war viszeral, und Untätigkeit wurde dadurch zum größeren Risiko als ein Verlust.
+- Im Elternbeispiel wird die Aufgabe so umdefiniert, dass sie eine Kernstärke und eine Beziehungsmotivation anspricht, und diese emotionale Verschiebung trägt das Kind von der Kontemplation zur Handlung.
+- Als Verbesserung gerahmte Ziele, die herausfordernd und doch machbar sind, inspirieren nach Locke und Latham eher als perfektionistische Ziele, die die Drohung des Verfehlens stellen.
+- Viele Händler waren von Negativzinsen irritiert und langsam; wer die Lage aus der Sicht von Firmen-Geldmanagern und Pensionsfonds sah, erkannte, dass diese aus Negativzinsregionen weichen und Kapital in Regionen mit positiven Zinsen legen mussten, und nutzte so einen historischen Anstieg des US-Dollars.
+- Toyota erhielt kaum Ideen, als es um höhere Produktivität bat, und viele produktivitätssteigernde Ideen, als es darum bat, die Arbeit der Beschäftigten leichter zu machen.
+- Die Frage, wo die Order im S&P-E-Mini ausgeführt werden solle, führte zu keiner Lösung; die Frage, ob es ein Trendtag sei, wurde von der Checkliste einhellig verneint, der Markt sollte um einen zentralen Durchschnittspreis oszillieren, und der Long unter diesem Punkt, passend zu einem Range-Trade, sparte mehrere Punkte.
+- Ob ein Markt überkauft oder überverkauft ist, ist eine wenig ergiebige Frage, weil der Weg zum Niveau so wichtig ist wie das Niveau; ergiebiger ist, ob der Markt über die Zeit stärker oder schwächer wird.
+- Steigt der Markt und weitet sich die Breite, mehr Aktien auf neuen Hochs, weniger auf neuen Tiefs, Kaufdruck stetig vor dem Verkaufsdruck, sind Aufwärts-Momentum-Renditen viel wahrscheinlicher als bei einem Anstieg auf schwächerer Breite und steigendem Verkaufsdruck.
+- Die Journalfrage, was heute falsch gelaufen sei, bleibt unproduktiv; die Frage nach drei Regeln für heute, die die Fehler von gestern verhindern, ruft das Wissen über gute Praxis auf.
+- Was nötig ist, um Weltklasse zu werden, führte bei Verlusten in die Frustration; was diese Woche nötig ist, um besser zu sein als letzte Woche, hielt den Fokus auf erreichbaren Zielen, und der Fortschritt kam, als die Sorge um Weltklasse aufhörte.
+- Der Händler, der an überkauften Märkten scheitert, findet Lösungen eher bei der Frage, wann er überkaufte Märkte zuletzt gut gehandelt hat.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -129,5 +150,8 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
 
 ## Verwandte Themen

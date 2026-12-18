@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Reakkumulation
@@ -61,6 +61,18 @@ aktualisiert: 2026-12-17
 - Eine Trading Range der Reakkumulation nach Wyckoff war abgeschlossen, mit einer Basis, die von Oktober zurück bis Februar–März reichte.
 - Hinter dem Trade lag eine substantielle Reakkumulationsbasis, und der größere Trend war weiter aufwärts.
 - Nach Abschluss dieser Range und dem Eintritt in die Markup-Phase werden die Stop-Loss-Orders des ersten und des zweiten Kaufs auf knapp unter den vorhergehenden Unterstützungspunkt angehoben.
+- Kann der Preis die Oberseite einer mehrfach validierten Struktur nicht mehr erreichen, kann das ein vorübergehender Halt sein, in dem Bestand reakkumuliert wird, um danach weiter zu steigen, und keine sofortige Abwärtsumkehr.
+- In einem potenziellen BUEC der Phase D nach bullischem Ausbruch wird eine kleine Reakkumulation als Test der gebrochenen Struktur gesucht, um danach die Trendbewegung aus der Range fortzusetzen.
+- Während Phase E eines Aufwärtstrends werden kleinere Akkumulationsstrukturen gesucht, um den Longs in Richtung der Bewegung beizutreten.
+- Die Dringlichkeit des Ungleichgewichts kann diese Strukturen schnell entstehen lassen; deshalb wird die Zeitebene gesenkt.
+- Entsteht an dieser Stelle statt der kleinen Akkumulation eine kleine Distribution, aktiviert das das Short-Szenario, und die kleine Struktur fungiert als Upthrust der großen Struktur.
+- Ein P-förmiges Profil ist kennzeichnend für bullische Bewegungen und steht für künftige distributive und reakkumulative Schemata.
+- Es zeigt Käuferstärke: der Preis wurde mit relativer Leichtigkeit nach oben geschoben, bis Verkäufer erscheinen und eine Rotation beginnt.
+- Die Muster b und P entsprechen den Phasen A und B der Strukturbildung nach Wyckoff und zeigen das Anhalten des vorherigen Trends samt neuem Seitwärtskontext.
+- Ein längerfristiger Aufwärtstrend setzt sich intern aus mehreren P-Profilen zusammen. Sie sind reakkumulative Muster und tragen die fortlaufende Aufwärtsentwicklung.
+- Das P-Profil ist kennzeichnend für bullische Bewegungen und steht für künftige distributive und reakkumulative Schemata. Es zeigt Käufer, die den Preis leicht nach oben schieben, bis Verkäufer erscheinen.
+- Operativ ist das Muster nur interessant, wenn die letzte Preisaktion die Bildung neuen Values ist, weil von dort die nächste Imbalance entsteht.
+- Ein theoretisches P, Imbalance links, erlaubt, die folgende Trendbewegung zu nutzen. Ein Spiegelbild mit der Imbalance rechts kommt für den Handel dieser Imbalance leicht zu spät.
 
 ## Funktionsweise
 
@@ -117,5 +129,9 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 172–191 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-010-p172-p191|S. 172–191]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen

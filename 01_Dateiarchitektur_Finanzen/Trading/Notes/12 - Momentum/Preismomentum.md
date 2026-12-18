@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Preismomentum
@@ -40,6 +40,7 @@ aktualisiert: 2026-12-17
 - Der Schritt, also der Schwung, einer Aufwärtsbewegung ist der aufwärts gerichtete Winkel der täglichen Vertikalbalken; das Tempo einer Abwärtsbewegung ist ihr abwärts gerichteter Winkel.
 - Der technische Momentum-Indikator misst die Änderung des Kurses, gewöhnlich des Schlusskurses, von einem Zeitrahmen zum nächsten. Der Text nennt das Geschwindigkeit, nicht Momentum.
 - Geschwindigkeit ist Weg je Zeiteinheit. Wird eine feste Distanz wie 10 Tage in die Rechnung genommen, ist die Geschwindigkeit der in der gewählten X-Tage-Periode zurückgelegte Weg.
+- Der Trend ist die allgemeine Richtung über einen hinreichend langen Zeitraum, und Momentum ist ein kurzfristiger Schub, der gegen den aktuellen Trend laufen kann.
 
 ## Kernaussagen
 
@@ -315,6 +316,15 @@ aktualisiert: 2026-12-17
 - Diese Stückzahlen sind kein dauerhafter Maßstab; entscheidend ist die relative Änderung.
 - Trendlinien definieren den Schritt und lenken die Aufmerksamkeit auf einen nahenden Tempowechsel oder eine tatsächliche Umkehr.
 - Wird der Schwung von Angebot und Nachfrage so deutlich, dass sich eine klar begrenzte Aktivitätszone bildet, entsteht ein Kanal aus nahezu parallelen Linien.
+- Die vier Kombinationen aus hohem oder niedrigem Kauf und Verkauf führten zu quantitativen Modellen, die Momentum gegen Mean Reversion prognostizieren.
+- Deutlich erhöhtes Upticking führte im Schnitt zu positivem Aufwärtsmomentum und nicht zu einem überverkauften Rücksetzer.
+- Steve Ryan handelt vor allem Nachrichtenaktien und Momentumaktien, weil sie sich auch an einem choppy Tag am stärksten bewegen sollen.
+- Momentum aufwärts im Scan heißt: Kurs über der SMA 50 und SMA 20 über der SMA 50.
+- Momentum abwärts heißt: Kurs unter der SMA 50 und SMA 20 unter der SMA 50.
+- Awais Bokhari misst Momentum über den NYSE TICK zusammen mit der Preisaktion.
+- Trades in Momentumrichtung erreichen ihre Gewinnziele mit höherer Wahrscheinlichkeit. Gegen das Momentum ist die Trade Location konservativer zu wählen.
+- Der Relative Strength Index zeigt bullisches und bärisches Preismomentum.
+- Zu den Momentum-Indikatoren zählt der Autor Relative Strength Index, Stochastic, Stochastic RSI, Average Directional Index, Chande Momentum Oscillator, Commodity Channel Index, den Momentum-Indikator, den Awesome Oscillator und Williams %R.
 
 ## Funktionsweise
 
@@ -362,6 +372,12 @@ aktualisiert: 2026-12-17
 - Elder nutzt es für alle seine Trades. Öffentlich vorgestellt wurde es 2002 in Come into My Trading Room.
 - Es schärft jede Methode der Tradesuche, ob technisch oder fundamental, und zwingt zu warten, bis es den geplanten Einstieg nicht mehr verbietet.
 - In der Physik ist Momentum Masse mal Beschleunigung. Das Marktäquivalent könnte Beschleunigung auf einem großen Aktienvolumen sein.
+- Indikatoren wie Bollinger-Bänder fasste Steenbarger als Wege, Momentum und Beschleunigung zu erfassen; Verschiebungen in der Breite ihrer Kauf- und Verkaufssignale sollten Wendepunkten vorausgehen.
+- Die Verläufe des Momentums unterscheiden sich über die Indikatoren und erlauben eine abgestufte Lesart der Auf- und Abwärtsbeteiligung.
+- Die Anteile über den Durchschnitten von 3 bis 200 Tagen lassen sich als Momentumkurve lesen, analog zur Zinskurve; Form und tägliche Bewegung der Kurve zeigen Stärke und Schwäche über mehrere Zeitrahmen.
+- Der RSI ist ein Momentum-Oszillator und beruht standardmäßig auf den letzten 14 Kerzen, sodass sein Gedächtnis kurz ist.
+- Für diesen Oszillator erwartet der Autor eine Wirkung im Bereich von 15 bis 30 Kerzen.
+- Eine RSI-Divergenz, die vor 50 Kerzen auf einem 14-Kerzen-RSI begann, lässt sich so nicht nennen; man kann den Indikator auf mehr historische Kerzen umstellen und nachsehen, was dann sichtbar ist.
 
 ## Voraussetzungen
 
@@ -401,6 +417,10 @@ aktualisiert: 2026-12-17
 - Positive serielle Korrelation wird durch Kauf nach positiven Renditeperioden und Verkauf nach negativen genutzt, sofern die Korrelation die Transaktionskosten deckt.
 - Die Filterregel kauft bei einem Anstieg von X Prozent über ein früheres Tief und verkauft bei einem Rückgang von X Prozent unter ein früheres Hoch; sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus.
 - Relative Stärke setzt den jüngeren Preis ins Verhältnis zum Durchschnitt über eine Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
+- Zwei Indikatoren mit verschiedenen Namen, die denselben Teil der Tickerdaten lesen, liefern fast dasselbe wie einer allein und können eine Widerstandslinie direkt über dem Kurs oder einen Abwärtstrend übersehen.
+- Eine Prognose bestätigt der Autor gewöhnlich aus mindestens drei Kategorien, die einander wenig beeinflussen.
+- Professionelle Trader nutzen den Rate of Change, um zu bestimmen, wann das Momentum die Richtung wechselt.
+- Indikatoren so zu verändern, dass sie besser zur eigenen Hand passen, hält der Autor für richtig, weil man damit vielen Bots und Neulingen zuvorkommt.
 
 ## Regeln und Kriterien
 
@@ -416,6 +436,9 @@ aktualisiert: 2026-12-17
 - Eine komplexe Divergenz wird erkannt, wenn zwei Indikatoren mit weit auseinanderliegenden Zeitspannen übereinandergelegt sind.
 - Ein gleichzeitiger Bruch der Trendlinien von Preis und Momentum ergibt gewöhnlich ein viel stärkeres Signal.
 - Nulllinien-Kreuze werfen meist zu viele Whipsaws ab, um praktisch nützlich zu sein. Ausnahmen liegen vor allem bei langfristigen Zeitrahmen und werden an der langfristigen Historie des Titels und des Zeitrahmens geprüft.
+- Signale aus der Kombination von Breite und Volatilität lieferten Momentum-Trades mit einer Kante, feuerten nur wenige Male im Monat und waren dann recht verlässlich.
+- Ob der Markt über die Zeit stärker oder schwächer wird, ist ergiebiger als die Frage, ob er überkauft oder überverkauft ist, weil der Weg zum Niveau so wichtig ist wie das Niveau.
+- Ein Anstieg bei sich ausweitender Breite, mehr neuen Hochs, weniger neuen Tiefs und Kaufdruck vor dem Verkaufsdruck macht Aufwärts-Momentum-Renditen viel wahrscheinlicher als ein Anstieg auf schwächerer Breite und steigendem Verkaufsdruck.
 
 ## Risiken und Grenzen
 
@@ -481,6 +504,8 @@ aktualisiert: 2026-12-17
 - Auf dem Figure Chart kamen E-F und G-H als steilere Winkel späterer Phasen des Bärenzyklus nach der anfänglichen Linie D-E, und B-C nach A-B wegen des zunehmenden Bullenschwungs.
 - Dieselben Mais-Schlusskurse 1995 bis 1996 zeigen die durchschnittliche Änderungsrate der Kurse, also die Geschwindigkeit, über 20 Tage. Eine positive 20-Tage-Geschwindigkeit beginnt am 24. Februar, sieben Handelstage vor dem Channel-Breakout am 6. März.
 - Geschwindigkeit und Beschleunigung setzen auf der Zeitgrafik viel früher ein als der Channel-Breakout, der am Tag 46 beginnt. Kurz vor dem Ausbruch fallen beide, bleiben aber positiv, bis auf ein kurzes Abtauchen der Zehn-Tage-Beschleunigung ins Negative.
+- Eine sehr steile Momentumkurve, sehr überverkauft kurz und stark lang, hat in der Vergangenheit im Allgemeinen eine Rally gebracht, als Dip in einem Aufwärtstrend; überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent bei 100 und 200 Tagen ist die gegenläufige Kurve.
+- Zeigten ein oder zwei Trades ungewöhnlich günstige Preisaktion, wurde der Händler in diesen Positionen aggressiver.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -559,6 +584,11 @@ aktualisiert: 2026-12-17
 - The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen
 

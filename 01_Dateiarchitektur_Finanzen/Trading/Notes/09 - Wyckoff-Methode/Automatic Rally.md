@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Automatic Rally
@@ -48,6 +48,11 @@ aktualisiert: 2026-12-17
 - Der Creek wird durch das Hoch dieser Rally und durch Hochs gesetzt, die sich in Phase B entwickeln können.
 - Die Upthrust Action in Phase B testet das von der Automatic Rally erzeugte Hoch, als vorübergehender Bruch des Widerstands mit Rückkehr in die Range.
 - Phase A besteht aus Preliminary Stop, Klimax, dieser Reaktion und dem Test.
+- Die Wirkung einer schnellen kleinen Akkumulation im fallenden Markt kann das Automatic-Rally-Ereignis auf der höheren Zeitebene erzeugen.
+- Rotiert eine gescheiterte kleine Akkumulation in eine größere, wird die Automatic Rally der längeren Frist vom Tief des SC bis zum Hoch des UA der kleineren Struktur bestimmt.
+- Der Jump Across the Creek der kleinen Struktur wird dann als einfacher Stärke-Test (UA) der größeren gelesen.
+- Kleine Strukturen auf der unteren Zeitebene können der Ursprung größerer Ereignisse sein, die auf der höheren Zeitebene sichtbar werden.
+- Für die Identifikation muss die Zeitebene nicht gesenkt werden; das hängt vom Handelstyp ab.
 
 ## Funktionsweise
 
@@ -85,5 +90,6 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 153–172 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-009-p153-p172|S. 153–172]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen

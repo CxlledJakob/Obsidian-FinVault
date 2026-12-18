@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Monte-Carlo-Simulation
@@ -330,6 +330,10 @@ aktualisiert: 2026-12-14
 - Jede der fünf unabhängigen Wetten setzt 1 Dollar und verliert ihn mit Wahrscheinlichkeit 1 minus p oder gewinnt das Quote-plus-eins-Fache mit Wahrscheinlichkeit p. Alle haben den Erwartungswert 1,14. Die Auswahlwahrscheinlichkeiten in der Simulation sind 0,1, 0,3, 0,3, 0,2 und 0,1.
 - Die inverse Verteilungsfunktion des Log-Vermögens ist die Vergleichsgrundlage am Horizont. Schneiden sich die Kurven, existiert keine stochastische Dominanz erster Ordnung (Hanoch und Levy 1969). Der Wert ln(1000) = 6,91 markiert die Verlustchance.
 - Ein Normalplot ist linear, wenn das Endvermögen lognormal ist. Die Steigung beschreibt die Form der Log-Vermögensverteilung. In Fall II werden negative Vermögen als Wachstum gleich Vorzeichen von W_T mal dem Logarithmus des Betrags von W_T dargestellt.
+- Die Pfade werden als geometrische Brownsche Bewegung gezogen: S(t plus Δt) gleich S(t) mal exp von minus σ quadrat durch 2 mal Δt plus σ mal der Wurzel aus Δt mal ε. ε stammt aus der Standardnormalverteilung mit Mittel null und Standardabweichung eins, Gleichung 7.4.
+- Hundert solcher Pfade, Start bei 100, Zinsen, Dividenden und Drift null, einjährige Calls mit 1.000 Dollar Vega, implizit gleich realisiert 30 Prozent, werden einmal wöchentlich und einmal täglich gehedgt.
+- Ahmad und Wilmott geben Erwartungswert und Standardabweichung als Integrale. Praktischer sind Simulationen. Sie lassen sich auf andere stochastische Prozesse, einen impliziten Smile und Positionen aus mehr als einem Optionstyp erweitern.
+- Den allgemeinen Fall beliebiger Hedge-Volatilität untersuchen Carr und Henrotte. Auch dort sind Simulationen der leichtere Weg zu einem Bild.
 
 ## Voraussetzungen
 
@@ -449,6 +453,10 @@ aktualisiert: 2026-12-14
 - Abbildung 10.8 zeigt zehn Pfade eines homogenen Poisson-Prozesses mit λ = 100 auf [0, 1] in einem engen Band. Abbildung 10.9 zeigt zehn Pfade eines gemischten Poisson-Prozesses mit gammaverteilter Intensität Ga(100, 1), also demselben Erwartungswert 100, und deutlich größerer Streuung.
 - Abbildung 10.10 ist ein simulierter Zählprozess, der zufällig zwischen den Intensitäten λ = 10 und λ = 100 wechselt.
 - Für die zusammengesetzte Poisson-Verteilung mit λ = 100 und Lognormal(1, 1) wurden n = 100 000 Summen simuliert. Die Panjer-Rekursion nach einer äquidistanten Diskretisierung von etwa 0,5 schätzt das 99,9-Prozent-Quantil mit 735, sehr nahe an der GPD-Schätzung, und ist um das Quantil 0,999 sehr gut. Jenseits von 0,999 werden Rundungsfehler wichtig und der Rand driftet ab.
+- Abbildung 7.1 zeigt hundert Realisationen der Hedge-Strategie für die einjährige Option. Das Replikationsportfolio soll wie ein kurzer Call mit Strike 100 aussehen und streut darum.
+- Tabelle 7.1: täglicher Hedge, Gewinn minus 107,19, Standardabweichung 2.615,2, Kurtosis 4,05, Schiefe 0,25. Wöchentlicher Hedge, Gewinn minus 140,36, Standardabweichung 5.714,6, Kurtosis 3,66, Schiefe 0,16.
+- Abbildungen 7.8 und 7.9 zeigen je fünf Gewinnpfade einer kurzen Position von 1.000 Vega, verkauft zu 40 Prozent, einmal zur realisierten Volatilität von 30 Prozent und einmal zur impliziten Volatilität gehedgt.
+- Abbildung 7.10 zeigt die Standardabweichung eines kurzen am Geld liegenden Calls gegen die Hedge-Volatilität, Abbildung 7.11 dieselbe Größe für einen kurzen Call mit Delta 20. Die Hedge-Volatilität läuft dabei von 0 bis 0,8.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -515,6 +523,7 @@ aktualisiert: 2026-12-14
 - Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-027-p495-p514|S. 495–514]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 571–590 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-031-p571-p590|S. 571–590]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Chance-Risiko-Verhältnis
@@ -26,6 +26,8 @@ aktualisiert: 2026-12-17
 - Das Chance-Risiko-Verhältnis ist die durchschnittliche Kontorendite auf Jahresbasis geteilt durch den maximalen Peak-to-Trough-Drawdown. Jedes so bestimmte Verhältnis über drei ist ausgezeichnet.
 - Es kann auch die Größe des durchschnittlichen Gewinntrades geteilt durch die Größe des durchschnittlichen Verlusttrades meinen.
 - Das Chance-Risiko-Verhältnis ist das Verhältnis des geschätzten Gewinns zum möglichen Verlust.
+- Ein Chance-Risiko-Verhältnis von 4:1 heißt hier, dass je Trade 1 Dollar riskiert wird, um 4 Dollar zu gewinnen.
+- Das Chance-Risiko-Verhältnis ist hier der Abstand vom Take-Profit zum Einstiegspreis geteilt durch den Abstand vom Einstiegspreis zum Stop-Loss.
 
 ## Kernaussagen
 
@@ -391,6 +393,49 @@ aktualisiert: 2026-12-17
 - Eine Möglichkeit, das Chance-Risiko-Verhältnis zu verbessern, ist, je nach Vertrauen in den einzelnen Trade eine größere oder kleinere Positionsgröße zuzuweisen.
 - Ein Signal unterliegender Stärke, das nicht substantiell genug ist oder substantieller sein könnte, ist ein Grund, die Positionsgröße zu reduzieren.
 - Eine Stärkeanzeige in der passenden Handelszone, im richtigen Kontext und im Einklang mit dem langfristigen Richtungsbias erlaubt, das Risiko nur für diesen Trade zu erhöhen.
+- Der Spieler auf Tilt macht überdimensionierte Wetten bei unterdimensionierten Odds; der erfolgreiche Spieler weiß, wann er eine Hand faltet oder keine große Wette macht.
+- Eine der fünf Tätigkeiten ist, Ideen als Trades mit überlegenem Chance-Risiko auszudrücken und sie zu Portfolios zusammenzufügen, die überlegenes Chance-Risiko bieten.
+- Die Zeit für eine saubere Einstiegsausführung hing mit profitablem Trading zusammen.
+- Auf Schwäche zu warten, um zu kaufen, und auf Erholungen, um zu verkaufen, verbesserte das Chance-Risiko.
+- Gute Handelsverhalten können zu niedrigerer absoluter Profitabilität bei höherer risikoadjustierter Rendite führen, weil je Einheit übernommenen Risikos mehr Geld aus den Märkten geholt wird.
+- Manche Verhaltensweisen erscheinen nicht direkt in der Profitabilität und erhöhen sie doch, indem sie aus schlechten Trades heraushalten oder Überhandeln verhindern.
+- Wer ein extremes Verhältnis von Belohnung zu Risiko sucht, gleicht große Positionen oft mit zu engen Stops aus und wird häufig auf bloßem Rauschen ausgestoppt.
+- Ein Verhältnis von 5:1 ist nicht attraktiv, wenn die Chance, vor dem Ziel ausgestoppt zu werden, 8:1 beträgt.
+- Diese Rechnung unterstellt eine Timing-Expertise, die selbst die größten Profis nicht haben.
+- Eine einfache historische Prüfung zeigt die Wahrscheinlichkeit, von einem gegebenen Einstieg ein gegebenes Abwärtsniveau zu treffen.
+- Ziele und Stops sehr weit vom Einstieg zu legen, um die Haltedauer zu strecken, überschätzt die Marktvolatilität auf der gewählten Haltedauer. Die Position läuft dann oft zunächst in die richtige Richtung und kehrt danach um.
+- Weitere Stops und Ziele erlauben, im Trade zu bleiben, müssen aber die Chancen widerspiegeln, die gewünschte Richtungsbewegung durchzuhalten.
+- Awais Bokhari nutzt Reward-to-Risk als Filter und als Voraussetzung für jeden Einstieg. Das Verhältnis ist subjektiv.
+- Gus Joury startet klein, kauft in die eigene Richtung nach, steigt am ersten und zweiten Ziel aus und zieht den Rest nach. Das gibt ihm gutes Risikomanagement und lässt Gewinner viel größer werden als Verlierer.
+- Risiko zu kontrollieren und das Chance-Risiko zu eigenen Gunsten zu legen ist eine der stärksten psychologischen Interventionen für Trader.
+- Trades in Richtung der Intraday-Kontrolle, des Momentums und der größeren Zeitebene haben eine höhere Wahrscheinlichkeit, ihre Gewinnziele zu erreichen.
+- Gegentrades zur Intraday-Kontrolle, zum Momentum oder zur größeren Zeitebene brauchen eine konservativere Trade Location.
+- Der PlayBook-Checkup von SMB hilft Tradern, gute Chance-Risiko-Trades von Kollegen zu lernen.
+- Ryan Worch erfasst im Monatsreview unter anderem den Prozentsatz des riskierten Eigenkapitals und den prozentualen Equity-Gewinn oder -Verlust je Trade.
+- Jeder einzelne Trade muss das Mindest-Chance-Risiko von 2:1 erfüllen.
+- Weil das Verhältnis subjektiv ist, darf es nie der einzige Grund für den Einstieg sein.
+- Es ist notwendig, aber allein nicht hinreichend.
+- Steve Spencer verlangt, dass jede Handelsidee Entry, Stop, Ziel und Risikobetrag enthält.
+- Pier Luigi Pellegrino bestimmt in der Kapitalallokation die dem Trade zugeteilte Stückzahl und das Stop-Niveau und handelt nur die besten Setups mit der größten Gelegenheit.
+- Auf jeder endlichen Zahl von Wetten maximiert der Einsatz des ganzen Kapitals die erwartete Rendite und führt mit Sicherheit in den Bankrott. Diese Wahl berücksichtigt kein Risiko. Gesucht ist die risikobereinigte Rendite über eine Nutzenfunktion.
+- Die Log-Nutzenfunktion maximiert typisches Vermögen, nicht das erwartete Vermögen. Der Durchschnitt wird vom unwahrscheinlichen Fall verzerrt, in dem jeder Trade gewonnen wird. Die Maximierung des Logarithmus schließt den Bankrott aus.
+- Wer mit dem Bruch f der Kelly-Quote handelt, hat die Wachstumsrate (f minus f quadrat durch 2) mal r quadrat durch σ quadrat, Gleichung 8.15. Sie ist maximal bei vollem Kelly und null bei f gleich 0 und f gleich 2. Wegen der Symmetrie um 1 ist das Wachstum bei 1 minus x und bei 1 plus x gleich, Unterschätzen der Edge ist deshalb besser als Überschätzen.
+- Die Wahrscheinlichkeit, das B-fache des Kapitals zu erreichen, bevor es auf das A-fache fällt, ist (1 minus A hoch (1 minus 2 durch f)) geteilt durch (B hoch (1 minus 2 durch f) minus A hoch (1 minus 2 durch f)), Gleichung 8.17. Edge und Varianz kommen darin nicht vor. Ein besserer Trade beschleunigt nur den Vorgang.
+- Bei A gleich 0,5, B gleich 2 und vollem Kelly ist diese Wahrscheinlichkeit 2/3. Mit Chance ein Drittel halbiert sich das Kapital, bevor es sich verdoppelt.
+- Tabelle 8.1, Wahrscheinlichkeit des Verdoppelns vor dem Halbieren: volle Kelly-Quote 0,667, Bruch 0,8 ergibt 0,739, Bruch 0,6 ergibt 0,834, Bruch 0,4 ergibt 0,941, Bruch 0,2 ergibt 0,998.
+- Die erwartete Zeit bis zum Ziel B mal Startkapital oder bis zum Stopp bei A mal Startkapital ist 1 durch die Wachstumsrate mal dem Logarithmus von B hoch P(A,B) durch A hoch (P(A,B) minus 1), Gleichung 8.18. Kleinere Einsätze verlängern die Zeit bis zum Oberziel stark.
+- Institutionell oder mit fremdem Geld wird das maximale langfristige Wachstum gegen eine bessere Chance auf kurzfristigen Gewinn getauscht. Theoretisch ist ein Totalverlust unter proportionalen Schemata unmöglich, praktisch kostet ein Drawdown von 90 Prozent die Stelle so schnell wie einer von 100 Prozent.
+- Oscars System tauscht eine hohe Chance auf eine kleine Zieleinheit gegen seltene sehr große Verluste. In Brauns Simulation, Hauslimit 500 Einheiten, Trefferwahrscheinlichkeit 244/495, 280.000 Versuche, gab es 66 Katastrophen mit einem mittleren Verlust von 13.000 Einheiten.
+- R ist hier die Standardeinheit für mögliche Belohnung und Risiko einer Strategie und eines einzelnen Trades und wird als der optimale Risikobetrag, die Standardpositionsgröße im Tradingplan, definiert.
+- Das R-Multiple ist Gewinn oder Verlust eines Trades geteilt durch den geplanten Risikobetrag: 500 Dollar Risiko und 2.000 Dollar Gewinn sind 4R, ein Verlust von 750 Dollar bei geplanten 500 Dollar ohne Stop ist minus 1,5R.
+- Vorgeschlagen wird ein R von 1,5 bis 2, also bei 200 Dollar Risiko eine Gewinnchance von 300 bis 400 Dollar; dieses Verhältnis verändert den Gewinn nicht, weil auch ein R von 0,2 profitabel sein kann, wenn auf 200 Dollar Risiko nur 40 Dollar Gewinn stehen und die Trefferquote sehr hoch ist.
+- Das 1,5- bis 2-fache Chance-Risiko dient den Emotionen: selbst bei einer Trefferquote unter 50 Prozent bleibt eine Gewinnchance, während eine von Hand gehandelte Strategie mit R 0,2 in einer Verlustserie abgelehnt werden kann.
+- Die Berechnung des Chance-Risiko-Verhältnisses eines Trades hängt in diesem Text unmittelbar mit den Emotionen zusammen.
+- Das Take-Profit kann auf R beruhen, im Beispiel 2:1 vom Stop-Loss, oder auf einer Widerstandslinie, einer Fibonacci-Folge oder anderen Bedingungen.
+- R ist der riskierte Betrag. Bei 2:1 wird 1R für mögliche 2R riskiert, zum Beispiel 50 Dollar für 100 Dollar Gewinn.
+- Wird 1R für einen 4R-Gewinn riskiert und der Gewinn realisiert, wurde 1R riskiert; geht der Trade verloren, bleibt der Strategie ein Netto von 3R aus 4 minus 1. Das R der Strategie zeigt, wie gut sie in der Praxis arbeitet.
+- Im Backtest werden das R, die Zahl der Treffer, die Zahl der Fehlschläge und die Erfolgsquote zusammen gerechnet.
+- Forward-Testing dient nicht dazu, das R und die Profitabilität zu berechnen, sondern die Strategie an einem echten Ablauf nachzuschärfen; das anschließende Paper-Trading bringt das Ergebnis so nah wie möglich an das echte R.
 
 ## Funktionsweise
 
@@ -429,6 +474,7 @@ aktualisiert: 2026-12-17
 - Regionen guter Location aus Excess, Balance-Bereichen und Brackets werden in der Vorbereitung bestimmt, und die Orders werden vorab gelegt.
 - Je mehr Elemente zusammenlaufen, etwa das Verhalten zusammen mit der Trendlinie der Marktdynamik, desto größer das Vertrauen in den Trade.
 - In einer automatischen Strategie wird der Stop Loss auf Breakeven gelegt, wenn der Preis ein Verhältnis von 1:1 erreicht, dieselbe Distanz zugunsten wie der Abstand zwischen Einstiegspreis und Stop.
+- Die Trade-Strukturierung sucht tragfähige Chance-Risiko-Ausdrücke der Trade-Ideen und ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -625,6 +671,18 @@ aktualisiert: 2026-12-17
 - Rücksetzer-Setups erlauben enge Stops und damit Trades mit hohem Verhältnis von Gewinn zu Risiko. Sie eignen sich für kurzfristiges Swing-Trading und für langfristiges Positionstrading, für einen verpassten Markt und für den Wiedereinstieg nach einem Stop.
 - Ein Engpass-Setup zusammen mit einem guten Einstieg kann in einem langfristigen Trendfolgesystem leicht 10 bis 15 Cent je riskiertem Dollar zum Erwartungswert beitragen.
 - Stalking verkürzt den Zeitrahmen, um Einstiegsbedingungen mit noch niedrigerem Risiko zu finden. Kurze Setups sind dafür das beste Werkzeug.
+- Eine neue Idee kann zu einem schlechten Trade werden, wenn sie nicht so ausgedrückt und ausgeführt wird, dass ein günstiges Verhältnis von Belohnung zu Risiko entsteht.
+- Sawyer nennt das Externalisieren, die Umsetzung der Idee in ein fertiges Produkt, als achten Schritt des kreativen Prozesses; im Handel ist das die Ausführung mit günstigem Reward-to-Risk.
+- Der Fragebogen fragt nach der Trefferquote für Breakeven, also 0 Dollar Gewinn, bei Trades mit Chance-Risiko 4:1 und stellt die Antworten 20 Prozent, 25 Prozent und 33 Prozent zur Wahl.
+- Die Präferenz sehr enger Stops und großer Take-Profits ist der Grund, dass das Chance-Risiko-Verhältnis R gewöhnlich größer als 1,5 bis 2 ist.
+- Der enge Stop ist die riskantere Wette gegenüber einem weiteren Stop und wird gewöhnlich genommen, weil ein Verlierer schnell verlassen und zu einem besseren Preis neu eröffnet werden kann, ohne im Fall viel verloren zu haben.
+- Dafür entgehen mehr Gelegenheiten.
+- Das Chance-Risiko-Verhältnis des KEY/BUSD-Trades betrug 2,79: riskiert wurden 10,74 Prozent Verlust für 30 Prozent Gewinn.
+- Die meisten Trader nehmen 1,5 bis 2 R; das ist nur ein psychologischer Faktor.
+- Strategie und Markt bestimmen, wo Stop und Take-Profit liegen, nicht ein vordefiniertes Chance-Risiko-Verhältnis.
+- Zehnmal 1 Dollar zu verlieren und beim elften Mal 30 Dollar zu gewinnen wird als zulässiges Bild genannt.
+- Ein Einstieg auf 1R riskiert denselben Betrag wie die mögliche Belohnung.
+- Der Trade mit R 2,79 war hochriskant, lief in die andere Richtung und wird auf Statistik und wahrscheinlich fehlende gründliche Planung zurückgeführt.
 
 ## Risiken und Grenzen
 
@@ -672,6 +730,9 @@ aktualisiert: 2026-12-17
 - Climax-Setups versuchen, einen sehr schnellen Trend für einen kurzen Gegenlauf zu nutzen, wohl wissend, dass er mit derselben Geschwindigkeit weiterlaufen kann. Sie sind gefährlich und vor allem etwas für mutige Kurzfristhändler. Langfristhändler lernen sie, um in der Nähe solcher Bewegungen nicht einzusteigen, weil die Wahrscheinlichkeit einer kurzfristigen Umkehr hoch ist.
 - Der zweite Weg, Einstiege zu suchen, zielt auf Signale mit hohem R-Multiple und nicht auf die Trefferquote. Dieser Weg kann die Vorstellung davon ändern, was für große Gewinne wichtig ist; beide Wege sind gültig.
 - Bei der weicheren Martingale-Variante kompensiert das Erscheinen eines Gewinntrades die vorherigen Verluste nicht.
+- Identische Muster, die den Move von BTC spiegeln, auf denselben Timeframes und um dieselbe Zeit, verdoppeln das Geld auf demselben Ereignis. Ohne sauberen Test kann das Kapital kosten.
+- Altcoins bieten größere Belohnungen, sind volatiler und riskanter. Fällt BTC, fallen sie weiter. Erholt sich BTC, erholen sie sich stärker. Manchmal korrelieren sie nicht wie erwartet.
+- Sind die Gründe für den Trade nicht deutlich größer als die dagegen, ist es sicherer, zum Schutz des Kapitals draußen zu bleiben.
 
 ## Beispiele
 
@@ -775,6 +836,14 @@ aktualisiert: 2026-12-17
 - Trader 3 will in mindestens 60 Prozent der Fälle recht haben und opfert dafür die Gewinngröße. Stop beim 0,4-Fachen der Average True Range, Ziel beim 0,6-Fachen, erreicht in mindestens 60 Prozent der Fälle. Erwartungswert 50 Cent, nach Kosten 30 Cent je riskiertem Dollar.
 - Der Market Maker gewinnt etwa 8 Cent in 90 Prozent der Fälle, verliert etwa 8 Cent in 5 Prozent und etwa 1 Dollar in den letzten 5 Prozent. Erwartungswert etwa 1,8 Cent, nach Kosten etwa 1,2 Cent je riskiertem Dollar.
 - Im 55/21-System mit volatilitätsbasierter Positionsgröße liegt das beste Chance-Risiko-Verhältnis bei einer Allokation von 2,5 Prozent. Den zugehörigen Drawdown von 86 Prozent ertragen wenige.
+- Dale drückte eine Short-Sicht auf US-Festverzinsliche so aus, dass sie gut trug und ein weit besseres Chance-Risiko-Profil hatte als eine schlichte Short-Position im Futures-Markt. Als Shorts gequetscht wurden, verloren viele Manager Geld; Dales Team verlor keines, weil die Sicht relativ und an falsch bepreisten Punkten der Kurven ausgedrückt war.
+- Für eine Long-Sicht auf US-Aktien nutzte Dale die Optionspreise, auch wegen bevorstehender geldpolitischer Sitzungen und Datenveröffentlichungen. Er wollte vom Anstieg der Volatilität und von der Aufwärtsbewegung der Aktien profitieren. Die Verbindung beider Edges war dem Trade überlegen, den über 90 Prozent der Trader genommen hätten.
+- Oskar verkaufte einen Teil seiner Kassapositionen und rollte die Optionen in neue Strikes mit solidem Chance-Risiko.
+- Nach dreimal gehaltenem Tief, nachlassendem Volumen und bescheidenem Uptick-zu-Downtick-Verhältnis auf dem dritten Prall sieht das Faden des Pralls, angelehnt gegen die jüngsten Hochs, wegen der Aussicht auf Preisausdehnung nach einem Abwärtsbruch nach Chance zu Risiko gut aus.
+- Eine Strategie mit 75 Prozent Trefferquote, die in 75 Prozent der Fälle 1 Dollar gewinnt und in 25 Prozent der Fälle 10 Dollar verliert, macht über 1.000 Trades einen Verlust von 1.750 Dollar.
+- Über lange Zeit ist die 20-Prozent-Strategie die profitablere Wahl; in den ersten Trades kann sie hinter der 75-Prozent-Strategie zurückbleiben, so wie ein Münzwurf bei 50 zu 50 vier-, fünf- oder sechsmal hintereinander Kopf liefern kann.
+- Im DATA/BUSD-Trade wurde 1,6 angestrebt, und der Stop-Loss lag mindestens beim Doppelten des ATR-Volatilitätsbands.
+- Wegen des höheren Risikos wurden nur 440 Dollar eingesetzt, die Hälfte der üblichen 880 Dollar. Der Rest kann später nachgelegt werden, wenn BTC einen unteren Docht bildet, den DATA spiegelt, und die Preisaktion das Vertrauen erhöht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -893,5 +962,21 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Erwartungswert
@@ -1028,6 +1028,37 @@ aktualisiert: 2026-12-17
 - Bei 80 Prozent Verlusten und einem Verhältnis über 4 ist die Erwartung positiv und liefert langfristige Gewinne: jeder Verlust zieht 1 ab, jeder Gewinn addiert 4.
 - Eine Strategie, die in 70 Prozent der Fälle gewinnt, aber jedes Mal sehr wenig, ist bei einem Verhältnis von 0,4 eine Verluststrategie: jeder Gewinn addiert 0,4, jeder Verlust zieht 1 ab.
 - Das Chance-Risiko-Verhältnis liefert die objektive Langfristperspektive, die als mathematische Erwartung bekannt ist.
+- Eine Wette mit 50 Prozent Chance auf 100 Dollar und 50 Prozent Chance auf null hat den Erwartungswert 50 Dollar. Wer lieber einen sicheren Betrag unter 50 Dollar nimmt, ist risikoavers. Wer 50 Dollar nimmt, ist risikoneutral. Wer nur mehr als 50 Dollar akzeptiert, ist risikosuchend.
+- Der sichere Betrag, bei dem man indifferent ist, heißt Sicherheitsäquivalent. Trägt man es gegen die Wettgröße auf, entsteht die Nutzenfunktion.
+- Bei einem risikoaversen Händler ist die Nutzenkurve nach unten gebogen, Abbildung 6.1. Bei einem risikosuchenden Händler biegt sie nach oben, Abbildung 6.2.
+- Die zwei wichtigsten Eigenschaften einer vernünftigen Nutzenfunktion für einen Händler: Sie steigt, weil mehr Geld weniger vorgezogen wird, und sie biegt nach unten, weil die Risikoaversion zunimmt, wenn größere Beträge im Spiel sind.
+- Die Arrow-Pratt-absolute Risikoaversion quantifiziert die Risikoaversion. Die exponentielle Nutzenfunktion U(W) = −exp(−γ W) ist dadurch ausgezeichnet, dass ihre absolute Risikoaversion konstant ist: r = γ, unabhängig vom Vermögen W.
+- Ist das künftige Vermögen normalverteilt mit Mittel µ und Standardabweichung σ, gilt für diese Nutzenfunktion näherungsweise E[U] = −exp(−γ (µ − σ²/(2γ))). Das Sicherheitsäquivalent ist W_0 = µ − σ²/(2γ). Daraus folgt γ = 2 (µ − W_0) / σ².
+- Beispiel: µ = 10.000 Dollar, σ = 2.000 Dollar, Indifferenz zu sicheren 8.000 Dollar. Dann ist γ = 2 (10.000 − 8.000) / (2.000 · 2.000) = 0,001.
+- Wiederholt man das für verschiedene Vermögensniveaus und Verteilungen, findet sich ziemlich viel Streuung. Reale Händler sind in ihrer Risikoneigung wenig konsistent, weder über die Zeit noch in Abhängigkeit vom eingesetzten Geldbetrag (Kahneman und Tversky 1979; Barberis, Huang und Santos 2001).
+- Die Verwendung von Nutzenfunktionen in der Ökonomik ist kritisiert worden (Mirowski 1989; McCauley 2004). Das muss hier nicht schwer wiegen. Wie das BSM-Modell ist der Nutzen nur ein Rahmen. Händler kennen ihre Nutzenfunktion nie genau, und ihre Risikoaversion kann sich ändern. Es genügt, dass sie mehr weniger vorziehen und risikoavers sind.
+- Hodges und Neuberger maximieren die exponentielle Nutzenfunktion. Davis, Panas und Zariphopoulou (1993) sowie Andersen und Damgaard (1999) zeigten, dass die Hedge-Ergebnisse im Wesentlichen nicht von der genauen Form der Nutzenfunktion abhängen. Ein Ergebnis ohne diese Eigenschaft wäre verdächtig.
+- Der Satz, der Gewinn sei Vega mal implizite minus realisierte Volatilität, gilt nur im Mittel. Um diesen Betrag gibt es breite Schwankungen, Gleichung 7.1.
+- Im Beispiel mit zehn Pfaden, Vega 1.000 Dollar, implizit und realisiert je 30 Prozent, täglicher Schluss-Hedge, ist der mittlere Gewinn ein Verlust von 10,2 Dollar, nahe am Erwartungswert null.
+- In dem Experiment mit 100 Pfaden und Hedge auf der wahren Volatilität liegt der mittlere Gewinn grob bei null, täglich minus 107,19 und wöchentlich minus 140,36.
+- Ahmad und Wilmott (2005) geben den erwarteten Gewinn einer zur impliziten Volatilität gehedgten Option als Integral und die Standardabweichung als Doppelintegral.
+- Wird zur realisierten Volatilität gehedgt, entsteht der Vorteil, wenn die implizite Volatilität über der realisierten liegt, abgesehen vom diskreten Rebalancing. Der Ein-Schritt-Gewinn enthält zusätzlich einen Zufallsterm, Gleichung 7.14.
+- Der Einsatz des ganzen Kapitals maximiert auf endlicher Stichprobe die erwartete Rendite und führt mit Sicherheit in den Bankrott. Die Log-Nutzenfunktion maximiert typisches Vermögen, nicht das erwartete. Der Durchschnitt wird vom Fall verzerrt, alle Trades zu gewinnen.
+- Der Gewinnfaktor je Trade ist (1 plus f mal w) hoch p mal (1 minus f mal l) hoch q, Gleichung 8.4. p ist die Gewinnwahrscheinlichkeit, q die Verlustwahrscheinlichkeit, w und l die Gewinn- und Verlustfaktoren des Einsatzes.
+- Nach n Gewinnen und m Verlusten ist der Gewinnfaktor (1 plus f w) hoch n mal (1 minus f l) hoch m, Gleichung 8.3.
+- Das optimale f maximiert den Erwartungswert des Logarithmus des Kapitals. Für eine allgemeine Ergebnisverteilung erfüllt es, dass der Erwartungswert von g(x) durch (1 plus f mal g(x)) null ist, Gleichung 8.12.
+- Bei kleiner Edge ist der erste Term der Entwicklung der erwartete Erlös eines Einheits-Einsatzes und der zweite Term die Varianz des Erlöses. Daraus folgt f gleich Überschussrendite durch Varianz.
+- Die Kelly-Fraktion endet im Allgemeinen mit mehr Vermögen als jedes andere gewählte proportionale Schema.
+- In Abbildung 8.4 ist das erwartete Kapital nach 10 Wetten bei der Kelly-Quote 0,175 am höchsten. Gewinne zahlen dort doppelt so viel wie Verluste, gewonnen wird in 45 Prozent der Fälle.
+- Ist die Gewinnwahrscheinlichkeit selbst unsicher und nimmt nur zwei Werte an, geht in die Wachstumsrate deren Erwartungswert ein, Gleichung 8.26.
+- Diese Geschäfte beruhen darauf, dass die implizite Volatilität über die Laufzeit der Option falsch ist; entscheidend ist die durchschnittliche Volatilität, und einige schlechte Tage sind verkraftbar.
+- Verkauf auf einem durchschnittlichen Niveau von etwa 41,6 Prozent, realisierte Close-to-Close-Volatilität von 30,1 Prozent und anfängliches Vega von etwa 1.900 Dollar ergeben eine erwartete Einnahme von 1.900 × (41,6 − 30,1) = 21.850 Dollar.
+- Obwohl diese Rechnung 21.850 Dollar erwarten ließ, nennt der Text das Ergebnis tatsächlich unglücklich.
+- Jede erfolgreiche Handelsmethodik muss einen klaren statistischen Edge haben.
+- Ist nicht genau bekannt, worin der Edge besteht, sollte nicht gehandelt werden.
+- Wie jeder einzelne Trade ausgeht, ist unbekannt; mit Erfahrung wächst die Sicherheit über die statistische Wahrscheinlichkeit, dass ein Trade gewinnt.
+- Die Volatilität richtig zu prognostizieren und trotzdem Geld zu verlieren, ist durchaus möglich.
+- Dass die Volatilität richtig prognostiziert werden und der Trade trotzdem Geld verlieren kann, macht den Volatilitätshandel zu einem von Natur aus statistischen Geschäft.
 
 ## Funktionsweise
 
@@ -1390,6 +1421,9 @@ aktualisiert: 2026-12-17
 - Über eine Stunde ist Spiel 1 mit 20 Cent mal 60 Gelegenheiten gleich 12,00 Dollar besser als Spiel 2 mit 78 Cent mal 12 Gelegenheiten gleich 9,36 Dollar, wenn je Zug nur 1 Dollar riskiert wird.
 - Ein System mit 90 Prozent Gewinnern, durchschnittlichem Gewinn 275 Dollar, 10 Prozent Verlierern und durchschnittlichem Verlust 2.700 Dollar hat die Erwartung (0,9 mal 275) minus (0,1 mal 2.700) gleich minus 22,5 und verliert schließlich das ganze Geld.
 - Beispielsystem, zwei Jahre, 103 Trades, 60 Gewinner (58,3 Prozent), 43 Verlierer (41,7 Prozent): Gesamtgewinn 54.147 Dollar, Gesamtverlust 43.304 Dollar, Nettogewinn 10.843 Dollar. Die Matrix mit etwa 500 Dollar Mindestverlust als Einheit ergibt 21,7 Cent je riskiertem Dollar, positive Seite 1,127 und negative Seite 0,91. Die ausgeschriebene Zwischenrechnung (0,417 mal 1.353,68) minus (0,583 mal 721,73) ergibt 143,71 Dollar.
+- Der Trade war über die Maßen erfolgreich und brachte fast genau das erhoffte Ergebnis.
+- Das erhoffte Ergebnis stand nach sieben Tagen fest, statt die Position wie geplant bis zum Verfall zu halten; sieben Tage sind weit vorzuziehen.
+- Die Vorabanalyse ließ genug Fehlerspielraum, dass die große Bewegung am 5. Juli den bis zum Verfall gehaltenen Trade im Ergebnis profitabel ließ.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -1618,6 +1652,12 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 76–92 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-008-p076-p092|S. 76–92]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 256–257 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-041-p256-p257|S. 256–257]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
 
 ## Verwandte Themen
 

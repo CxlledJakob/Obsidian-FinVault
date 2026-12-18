@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Panik
@@ -85,6 +85,14 @@ aktualisiert: 2026-12-17
 - Die Teilnehmer erreichen ein Angstniveau, das sie nicht mehr aushalten, und verkaufen ihre Positionen.
 - Dieses Panikverkaufen erzeugt die Oversold-Bedingung.
 - Phasen übermäßigen Kaufens oder Verkaufens, die die Preisbewegung anhalten, können in jedem Zeitrahmen auftreten.
+- Katastrophisieren mit einem Gefühl von Drohung und Panik erzeugt einen großen Teil des Fight-or-Flight-Stresses.
+- Die Frage, was passiert, wenn der Markt dreht und den Gewinn auslöscht, kann eine vernünftige Erwägung sein. Mit Drohung und Panik erwogen, ist sie Katastrophisieren.
+- Wie oft gibt man die Position in Panik genau zum schlechtesten Zeitpunkt auf. Solche Verlustausstiege sind nicht selten profitable Einstiege.
+- Man gerät kaum in Panik und trifft kaum überstürzte Entscheidungen, wenn man körperlich ruhig und kognitiv fokussiert ist.
+- Sobald Herzfrequenz, Muskelspannung und Schwitzen Fight-or-Flight anzeigen, senken langsameres Atmen und der Abruf vorher geprobter entspannender Bilder die Erregung.
+- Die Geschichte eines Musters kann Panik sein, neben Hoffnung, Euphorie, Angst oder Verrat.
+- Optimismus und der Glaube an bessere Zeiten schlagen in schwierigen Phasen in Angst, Verleugnung und Panik um.
+- Dieselben Wechsel können im Handel geschehen: die Emotionen ändern sich zusammen mit den Preisbewegungen oder vielleicht schon in Erwartung davon.
 
 ## Funktionsweise
 
@@ -129,6 +137,7 @@ aktualisiert: 2026-12-17
 - 2002 war keine Kapitulation zu sehen. Die meisten Strategen waren noch erstaunlich bullisch, und die Umsätze blieben sehr hoch. Die falschen Akteure des Bullenmarkthochs wurden gerade bloßgestellt, und eine starke Liquiditätspräferenz bestand bereits.
 - Unmittelbar nach der Chapter-11-Anmeldung von Texaco 1987 stürzten Aktien und Anleihen, obwohl die Assets selbst im Worst Case alle Verbindlichkeiten zu decken schienen. Die 11,875-prozentigen Anleihen handelten nach dem Börsencrash vom Oktober 1987 bei 90.
 - Bei Harcourt Brace Jovanovich setzte breiter Verkauf ein, sobald die ernste Überverschuldung klar war; die gesamte Marktkapitalisierung aus Schuld und Eigenkapital fiel bis zum 31. Januar 1990 auf 1 Milliarde Dollar, mehr als zwei Drittel unter der nur vier Monate zuvor implizierten Kapitalisierung von 3,6 Milliarden, erklärbar nur durch das Zerbrechen der Wahrnehmung als gutes Junk.
+- Die Titanic galt 1912 bei Bau und Jungfernfahrt als unsinkbar, und der Optimismus schlug nach dem Eisberg rasch in Panik um, als die Menschen die Schwere der Lage erkannten und um die wenigen Rettungsboote kämpften; das Beispiel erinnert an die Folgen von Überkonfidenz.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -158,5 +167,7 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Seitwärtsmarkt
@@ -22,6 +22,9 @@ aktualisiert: 2026-12-17
 - Ein Bracket-Markt ist ein Markt in Balance: die aktuelle Information ist aufgenommen, langfristige Käufer und Verkäufer teilen ein Wertempfinden, und der Markt wartet auf neue Information.
 - In einer Trading Range stoppen die meisten Rallyes ungefähr am selben Hoch, und die Rückgänge laufen ungefähr am selben Tief aus.
 - Neben Bullenmarkt und Bärenmarkt wird ein Trading-Range-Markt als dritter Primärtrend angenommen.
+- Ein Seitwärtsmarkt, auch lateraler Markt oder Ranging-Markt genannt, ist ein Zeitraum, in dem der Preis innerhalb einer bestimmten Spanne bleibt.
+- Ist der Zeitraum kürzer als einige Monate, heißt er Seitwärtstrend.
+- Märkte können steigen, fallen oder in einer Spanne bleiben; diese drei heißen Bullenmarkt, Bärenmarkt und Seitwärts- oder Ranging-Markt.
 
 ## Kernaussagen
 
@@ -113,6 +116,41 @@ aktualisiert: 2026-12-17
 - In der Range erzeugen ähnliche Bewertungen Effizienz oder Gleichgewicht, gezeigt durch fortlaufende Schwankungen, und die Extreme gelten als unfair.
 - Zwei Strategien gelten dort: Handel an den Extremen und Bruch mit anschließendem Retest.
 - Erscheint neue Information, ändern sich die Bewertungen, eine Seite hört auf zu handeln, weil sie Wert und Preis in dieser Zone zusammenlaufen sieht, und diese Ineffizienz zeigt sich als Ausbruch aus der Trading Range.
+- Range-Märkte treten häufig bei zurückhaltenderen Korrelationen auf.
+- Ein gemischtes Bild aus Titeln über und unter der Markteröffnung kennzeichnet eher einen gemischten, range-gebundenen Markt.
+- Fast alle Titel über oder alle unter der Eröffnung sind dagegen ein schneller Hinweis auf einen Trendtag.
+- Sieht man nicht viele hohe oder niedrige NYSE-TICK-Werte, ist es wahrscheinlicher, dass ein volatilitätsarmer, range-gebundener Markt vorliegt.
+- Range-Märkte zeigen zurückhaltende TICK-Aktion, ziemlich gleichmäßig um null verteilt, und erzeugen eine relativ flache kumulative TICK-Linie.
+- Manche Trader schneiden in Trendbedingungen bewundernswert ab und werden in Ranges zerhackt.
+- Die grundlegendste Bestimmung ist, ob der Markt trendet oder sich in einer Spanne bewegt und ob er Stärke gewinnt oder verliert.
+- Relativ ausgeglichene steigende und fallende Titel am Tag machen ein Range- und Rotationsumfeld viel wahrscheinlicher als einen Trendtag.
+- Eine gemischte Watchlist, teils über und teils unter der Eröffnung, kennzeichnet Range- und Rotationstage.
+- Der Anteil der Aktien über dem volumengewichteten Durchschnittspreis des Tages hovert an Range-Tagen nahe 50 Prozent.
+- Die Zahlen frischer Tageshochs und Tagestiefs sind an Range- und Rotationstagen ausgeglichen und an Trendtagen extrem.
+- Range-Märkte zeichnen sich durch Sektorrotation aus. Manche Sektoren stark und manche schwach heißt, dass Kapital umgeschichtet wird und nicht frisch in Trends fließt.
+- Erkennt man einen Range-Tag, will man Stärke und Schwäche faden und keiner Seite hinterherjagen.
+- Umkehren vom Trend- in den Range-Modus sind am häufigsten, wenn eine signifikante Zahl von Aktien entgegen den Durchschnitten läuft, oft angeführt von ungewöhnlich schwachen oder starken Sektoren.
+- Dasselbe Setup kann je nach Tagesstruktur sehr verschiedene Ausgänge haben.
+- Derman (1999) prüfte Sticky Strike und Sticky Delta an S&P-500-Optionen. Der Markt verwendete Sticky Strike, wenn der Basiswert in einer Handelsspanne lag, und Sticky Delta, wenn der Markt trendete. Jede Faustregel funktioniert manchmal.
+- Sticky Strike heißt, die Volatilität eines gegebenen Strikes bleibt unverändert, wenn der Basiswert sich bewegt. Die Regel heißt auch Fixed Skew. Mathematisch ist die partielle Ableitung von σ(X) nach S gleich null. Gleichung 5.5.
+- Keine der beiden Regeln beschreibt die wirkliche Marktdynamik besonders gut. Sie fassen nur die Meinung des Optionsmarkts zu einem gegebenen Zeitpunkt zusammen.
+- Das Verhältnis Nasdaq zum Treasury-Kurs läuft seitwärts zwischen dem Tief von 2002 und dem Hoch von 2007. 2009 prallte es vom Niveau des Tiefs von 2002 ab. Ein Überschreiten des Hochs von 2007 würde das Ende dieser Spanne und das Ende des Anleihenjahrzehnts anzeigen.
+- Der Dollarindex läuft seit 2008 seitwärts zwischen seinem Tief von 2008 und seinem Hoch von 2009, nachdem er die fallende Trendlinie des vorherigen Abwärtstrends überschritten hatte. Ein Anstieg über die obere Trendlinie der Hochs von 2009 und 2010 wäre nötig, um den Trend nach oben zu drehen.
+- Der Homebuilder-Korb ITB handelte seit 2009 seitwärts und testete im ersten Quartal 2012 das Hoch von 2010. Ein Anstieg über dieses Hoch war nötig, um die Bodenbildung in einen neuen Aufwärtstrend zu drehen. Das geschah im Juni 2012.
+- Stoppt eine Trendbewegung und beginnt eine Lateralisierung, liegt objektiv eine Seitwärtsphase vor, auch wenn die ersten vier Stop-Events nicht einzeln benennbar sind.
+- Einen Wert nur deshalb zu verwerfen, weil Climax, Reaction und Test nicht echt erkennbar sind, verpasst die Handelsgelegenheit in dieser Seitwärtsphase.
+- Der Übergang vom Trend in diese Seitwärtsphase ist der Change of Character.
+- Der maßgebliche Wechsel ist der vom Trendzustand in den seitlichen Zustand, in dem eine Ursache aufgebaut wird, die eine Wirkung haben wird.
+- Eine horizontale Seitwärtslage mit wiederholten Wendungen an zwei Extremen belegt das Gleichgewicht der beiden Teilnehmer.
+- Eine Struktur, die an den Tiefs verriegelt ist und steigende Hochs ausbildet, ist in Echtzeit praktisch nicht handelbar.
+- Sollen drei Bewegungen als SC, AR und ST gelten und ist der Shakeout der Phase C das einzige objektive Ereignis, wird Phase B sehr kurz, obwohl die Theorie Phase B länger als Phase A und Phase C erwartet.
+- Die seitliche Preisentwicklung, die fortlaufende Rotation in Preisspannen, ist die visuelle Form des Gleichgewichts und der Beleg, dass die Verhandlung erleichtert wird.
+- Der Markt sucht diesen Zustand stets und verbringt dort den größten Teil seiner Zeit; dort finden Akkumulation und Distribution statt.
+- Eine Effizienz- oder Gleichgewichtszone verbraucht mehr Zeit als eine Zone der Imbalance.
+- Über Seitwärtsmärkte wird gewöhnlich nicht gesprochen, weil dort entweder keine besondere Aktivität ist oder die Nachrichten polarisiert sind und Unsicherheit erzeugen.
+- Seitwärtstrends erscheinen auch in langen Bärenmärkten, in denen viele Marktteilnehmer das Feld verlassen haben.
+- Handelt eine Kryptowährung fortlaufend in einer Preisspanne, nach oben und wieder zurück, können automatische Algorithmen sich in einer Schleife selbst füttern.
+- Der Preis trendete beim Einsatz des Indikators nicht und ging nirgendwohin; trotzdem wurde ein Pullback gesucht.
 
 ## Funktionsweise
 
@@ -141,6 +179,14 @@ aktualisiert: 2026-12-17
 - Am Aktienmarkt ist das meist kein Problem, wenn long und short gehandelt wird. Es gibt Tausende Aktien, und es gibt immer gut trendende Märkte. Schwierig wird es, wenn sehr wenige Aktien aufwärts trenden und die besten Chancen nur auf der Shortseite liegen.
 - Der Trendfolge-Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne und kleine Verluste sind die Folge.
 - Idealerweise wird eine Strategie vollständig beherrscht, bevor die andere hinzukommt; mit Erfahrung lassen sich alle Strategietypen in jedem Marktumfeld nutzen.
+- Hatte eine Aktie in einer engen Spanne gehandelt und brach bei erhöhtem Volumen aus, sollte der erste Pullback gekauft werden, weil aus dem Range-Trade ein Trend wurde.
+- Ein Momentum-Trader sucht Aktien, die in Ranges handeln und ein anziehendes Volumen zeigen, als Kandidaten für Ausbruchstrades.
+- Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing gehalten, besonders wenn der Ausbruch aus einer lang gezogenen Range kommt.
+- In nicht trendenden Märkten lassen sich Spread-Ideen und volatilitätsbasierte Trades erzeugen, die mit den Positionen der anderen Teammitglieder nicht korreliert sind.
+- Für den Intraday-Ansatz wird das Profil der vorherigen Session als Referenz empfohlen.
+- Nach dem vollständigen Durchlauf zeigt sich totale Balance als fortlaufender Abprall zwischen den Extremen der Value Area.
+- Wer diese Schleife rechtzeitig erkennt, kann long gehen, wenn der Preis niedrig ist, an der Obergrenze der Spanne verkaufen und shorten, bis der Preis wieder unten ist.
+- Der Autor hält eigene Strategien für Bullen-, Bären- und Seitwärtsmärkte; im Seitwärtsmarkt ist ein paralleler Kanal leichter zu handeln, mit Long an der Unterseite und Short an der Oberseite.
 
 ## Regeln und Kriterien
 
@@ -203,12 +249,27 @@ aktualisiert: 2026-12-17
 - Mindestens zwei Rückprallpunkte von der Unterstützung werden abgewartet, bevor gehandelt wird.
 - Gehandelt werden Ranges mit genug Abstand zwischen den Extremen; enge Ranges aus überlappenden Kerzen und gestauten Bewegungen werden gemieden.
 - Die Handelszonen liegen an beiden Extremen, und der Einstieg wartet auf ein Umkehrmuster an einem erzeugten Pivot.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays, sobald sie stockten, sehr gut.
+- In einem seitwärts laufenden, range-gebundenen Markt wird die Hedge-Volatilität bei Short Gamma nach oben und bei Long Gamma nach unten verzerrt, Tabelle 7.3.
+- In einem choppigen Markt ohne Trend gewinnen die Hedges einer Long-Gamma-Position tendenziell. Deshalb wird öfter gehedgt. Eine niedrigere Hedge-Volatilität liefert mehr Gamma.
+- Liegt der Preis innerhalb einer Value Area und ändert sich die Marktbedingung nicht, erzeugt der Markt weiter Value um den Mittelpunkt, und an den Extremen ist die Ablehnung am wahrscheinlichsten.
+- Die operative Idee lautet dann, tief zu kaufen und hoch zu verkaufen.
+- Solange sich die Stimmung nicht ändert, wird die Umkehr an den Extremen der Value Area des Vortags gesucht.
+- Das Mindestziel dieser Umkehr ist der Test des VPOC, das ehrgeizigste Ziel der vollständige Durchlauf bis zum gegenüberliegenden Extrem.
+- Die Beispielstrategie wird nicht nur über ein Jahr gebacktestet, sondern zusätzlich über einen Bärenmarkt, einen Seitwärtsmarkt und einen Bullenmarkt.
 
 ## Risiken und Grenzen
 
 - Eine einzelne Auktion genügt nicht, um ein neues Bracket festzustellen.
 - Ein Short am Bracket-Tief vor Akzeptanz und Folgeaktivität unter dem Bracket hat die schlechteste Location. Der Preis läuft dann höchstwahrscheinlich zum oberen Extrem zurück.
 - Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten falsche Signale. Abwechselnde Kauf- und Verkaufssignale entstehen, wenn die gleitenden Durchschnitte sich kreuzen, und das führt zu Sägezähnen.
+- Momentum-Trader, die in Märkten mit niedriger Volatilität und seitlicher Spanne auf Breakouts spielen, verfehlen nach Steenbarger die Lage.
+- Wer sich als Trendfolger definiert, bleibt in solchen niedrigvolatilen, seitigen Märkten für Frustration anfällig.
+- An der Ober- oder Unterkante einer Range kann die Strategie, die im zyklischen Umfeld verdient hat, im Ausbruchsmodus in den Ruin führen.
+- Sobald die Volumen anzogen und die Indizes trendeten, war dasselbe Stocken keine Range mehr, sondern eine Pause in einer impulsiven Bewegung nach oben, und die alten Setups wurden zu Desastern.
+- Zu den Marktlagen, die mit dem Nichtumsetzen von Handelsplänen einhergingen, gehören ein langsamer, stiller Markt, ein choppyer Markt und ein Range-Trade.
+- Langeweile, ein choppyer Markt, gehetzte Vorbereitung und der Zwang, Geld machen zu müssen, ergeben den Versuch, zu hart etwas zu erzwingen, in einem Markt, der wenig Richtungsbewegung bietet und für den man schlecht vorbereitet ist.
+- Für einen nicht trendenden Markt kann ein Stop-Loss ungeeignet sein, während er für ein Trendsystem in einem Trendmarkt wirksam ist.
 
 ## Beispiele
 
@@ -228,6 +289,11 @@ aktualisiert: 2026-12-17
 - November-Sojabohnen arbeiten im February Break seitwärts bis tiefer, während die US-Produzenten die letzte Ernte vermarkten und Brasiliens Ernte rasch wächst.
 - Ed Seykota hängte den Chart an die Wand und ging auf die andere Seite des Raums. War der Trend von dort offensichtlich, kam der Markt in Betracht. Das hatte in den 1960er- und 1970er-Jahren viel für sich, als es viele lange Trends gab. Das Prinzip gilt weiter, kürzere Kriterien können heute passender sein, weil Trends tendenziell kürzer sind.
 - Die vorherrschende Richtung der letzten 6 Monate ist der langfristige Trend und sagt, mit was für einem Markt man es heute zu tun hat.
+- Der Bullenmarkt lief weiter, der VIX fiel stetig, und die durchschnittlichen Tagesspannen schrumpften. Maxwell fand dadurch weniger Gelegenheiten.
+- Die Checkliste der Kriterien für Trendtage verneinte einhellig, dass der Tag ein Trendtag sei; damit war wahrscheinlich, in einer Range zu handeln, oszillierend um einen zentralen Durchschnittspreis.
+- Der Long im S&P-E-Mini wurde gesetzt, als die Preisaktion unter diesen Kandidatenpreis lief, in einer Weise, die zu einem Range-Trade passte, und sparte mehrere Punkte.
+- Der Pfad ohne Drift in Tabelle 7.2 hat dieselbe Jahresvolatilität von 23,44 Prozent wie der driftende Pfad. Hedge zur impliziten Volatilität: 6.765 Dollar. Hedge zur realisierten Volatilität: 3.078 Dollar.
+- Das Beispiel einer solchen Spanne hat niedriges Volumen, ein Steigen und Fallen um 8 Prozent, und jede Kerze steht für 1 Stunde.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -285,6 +351,24 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 1–20 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-001-p001-p020|S. 1–20]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen
 

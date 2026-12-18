@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Outcome Bias
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-15
 
 ## Kurzdefinition
 
+- Random Reinforcement liegt vor, wenn ein Trader ein zufälliges Ergebnis der eigenen Fähigkeit oder dem Mangel an Fähigkeit zuschreibt.
 
 ## Kernaussagen
 
@@ -79,6 +80,23 @@ aktualisiert: 2026-12-15
 - Besonderes Augenmerk gilt Fehlern, die beim Geldverdienen gemacht werden. Dass ein Verstoß einmal ohne Schaden geblieben ist, macht ihn nicht sicher.
 - Wurden die Regeln befolgt und dabei Geld verloren, gibt es am Ende der Nachbesprechung doppelte Anerkennung. Dieses Mal ist Geld verloren, langfristig macht die Regelbefolgung Geld.
 - Fehler erzeugen keine langfristig konsistenten Gewinne. Besonderes Augenmerk gilt Fehlern, die beim Geldverdienen gemacht werden, weil ein einmal ungestrafter Verstoß das Verhalten nicht sicher macht.
+- Der kurzfristige Zwang, Leistungskriterien zu erfüllen, geht vor die längerfristige fachliche Entwicklung, untergräbt die innere Motivation, wendet die Aufmerksamkeit vom Prozess ab und richtet sie ganz auf das Ergebnis.
+- Das Ergebnis-Pferd vor den Prozess-Karren zu spannen untergräbt die Performance.
+- Wie der Professor, der publizieren statt Probleme lösen wollte, fokussieren Händler auf das, was den nächsten Gehaltsscheck bringen soll, und nicht auf Meisterschaft oder das nächste eigene Marktthema.
+- Ein verlierender Trade ist ein guter Trade, wenn die Chancen zugunsten standen und die Chance-Risiko-Gleichung gut gemanagt wurde.
+- Ein gewinnender Trade kann ein schlechter Trade sein, wenn er impulsiv und mit übertriebenem Risiko gesetzt wurde. Er kann bei dieser Gelegenheit funktionieren und aus Prozesssicht trotzdem scheitern.
+- Nach Gewinnern und nach Verlierern ist zu fragen, ob es gute oder schlechte Trades waren, also ob man die eigenen Best Practices befolgt hat.
+- Verliert man Geld, aber handelt gut, hilft die Zerlegung der positiven Praktiken, auf das verlorene Kapital nicht überzureagieren.
+- Verdient man Geld, aber handelt schlecht, fängt das Review die Fehler, bevor sie ein Stück Kapital kosten.
+- Steenbargers Ausgangsannahme ist, dass er einen Fehler gemacht hat, wenn er in einem Trade Geld verliert. Er prüft dann jeden Aspekt von der Idee bis zum Management der Position.
+- Verluste sind im probabilistischen Spiel unvermeidlich und nicht notwendig ein Zeichen des Scheiterns.
+- Ein Verlust kann rein zufällig entstehen, etwa wenn eine Nachricht kurz nach dem Einstieg trifft und man auf dem resultierenden Rauschen ausgestoppt wird.
+- Das Gedächtnis kann täuschen, weil wenige herausragende Fälle die Erinnerung verzerren. Metriken geben eine objektive Sicht darauf, wo die eigenen stärksten Zonen liegen.
+- Ein guter Trade ist einer, der aus einem guten Grund gemacht wurde, gleich welches Ergebnis er hat. Selbst ein verlierender Short-Volatilitäts-Trade bleibt ein guter Trade, wenn er auf einem vernünftigen Gedankengang beruht.
+- Gewinnende Trades hängen typischerweise von vielen Faktoren ab, und Glück ist die größte Komponente jedes einzelnen Trades. Selbst nach Abzug des Glücks bleiben viele Faktoren, die in der Analyse vor dem Trade nie bedacht wurden.
+- Der Markt belohnt manchmal auch schlechte Spieler, und statistisch werden manche schlechten Trader stärker belohnt als andere; das erzeugt die Illusion, sie seien fähig.
+- Das zugehörige Beispiel lautet: Ich bin ein erfolgreicher Trader wegen guter Handelsfähigkeiten, und nicht, weil ich Glück hatte.
+- Fünf aufeinanderfolgende erfolgreiche Anwendungen, die ein Influencer zeigt, sind statistisch irrelevant.
 
 ## Funktionsweise
 
@@ -88,6 +106,7 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Die Kombination aus zuversichtlicher Stimmung, großem Breakout zu den eigenen Gunsten, fehlenden Gesprächen und dem Verriegeln auf den einen Trade heißt hier, mit Hausgeld zu spielen, weil die Wachsamkeit im Gewinn nachlässt; eine prozessbasierte Scorecard soll die breite Sicht auch dann halten.
 
 ## Regeln und Kriterien
 
@@ -102,6 +121,8 @@ aktualisiert: 2026-12-15
 ## Risiken und Grenzen
 
 - Der Satz, man repariere nicht, was nicht kaputt ist, ist die Haltung derer, die am Trading erst arbeiten, wenn sie pleite sind.
+- Inneres Interesse ist für den Handelserfolg nötig, bezahlt aber selbst die Rechnungen nicht; Geldverdienen wird zur verständlichen Priorität, und die Freude am Verlieren und am ausbleibenden Gehalt fehlt schnell.
+- Die übliche Weisheit schreibt das Scheitern mangelnder Disziplin oder zu wenig Einsatz zu und sieht damit am Ergebnis vorbei.
 
 ## Beispiele
 
@@ -130,5 +151,9 @@ aktualisiert: 2026-12-15
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen

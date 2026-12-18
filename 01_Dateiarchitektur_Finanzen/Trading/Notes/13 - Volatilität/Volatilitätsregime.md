@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätsregime
@@ -99,6 +99,35 @@ aktualisiert: 2026-12-13
 - Dieses Muster sagte ihm, wann und wo Risiko zu nehmen ist.
 - Trader performen häufig in manchen Marktumfeldern besser als in anderen.
 - Steenbarger taggte jeden Trade danach, ob er in einem aufwärts trendenden, einem abwärts trendenden oder einem nicht trendenden Markt platziert wurde, bei seinem kurzfristigen Handel einfach danach, wie die laufende Session relativ zur vorherigen handelte.
+- Bis 2013 folgte auf einen großen Anteil von S&P-500-Aktien an Fünf-Tage-Hochs eine Mean Reversion mit klar unternormalen folgenden Fünf-Tage-Renditen; ab 2013 brachte dieselbe Stärke weitere Stärke, während die Nullzinspolitik anhielt.
+- Märkte verschieben sich von volatiler zu weniger volatil, von stärker korreliert zu weniger korreliert und von direktionaler zu weniger direktional.
+- Oren verlor Geld, als die Volatilität niedriger wurde, in den Daytrades und in den Swingtrades zugleich; Setups, die früher gut funktioniert hatten, ließen ihn um die Null kämpfen.
+- In seinem Kernmarkt lag ein deutlicher Aufwärtstrend mit einem dominanten Zyklus von 20 bis 30 Handelstagen; passend war eine Kern-Long-Position, Erleichtern um die Monatshochs und Aufstocken um die Monatstiefs.
+- Kurzfristige Trader verdienen oft, wenn die Volatilität anzieht, und geben Gewinne in langsamen, nichtvolatilen Phasen zurück, weil sie Momentum-Trader sind.
+- Eine Marktbedrohung der jüngeren Zeit war das Zerdrücken der Volatilität über die Assets im Gefolge aktivistischer Zentralbankpolitik.
+- Über mehrere Jahre fehlte dadurch die Fortsetzung für Trader, die auf Momentum und Preisausweitung setzten.
+- Die schmerzhaften Drawdowns eines sonst in den meisten Monaten profitablen Managers fielen in Phasen hoher Marktvolatilität, in denen die Korrelationen zwischen den Positionen deutlich stiegen.
+- Die gefundenen Zyklen hingen stärker mit Volatilität, Korrelation und Sentiment zusammen als mit festen Dauern und waren aperiodisch: Sie traten über variierende Zeitrahmen auf.
+- Phasen nachlassender Breite, bullischen Sentiments und niedriger Volatilität bei Aktien führen typischerweise zu unternormalen Renditen.
+- Es wird immer Niedrigvolatilitätsmärkte geben, die nicht aufregend sind, und immer Phasen des Drawdowns.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays nach dem Stocken sehr gut.
+- Sobald die Volumen anzogen und die Indizes trendeten, wurden dieselben Setups zu Desastern; was wie ein Auslaufen aussah, war eine Pause in einer impulsiven Bewegung nach oben.
+- Dieselben Momentum-Fades, die bei niedriger Volatilität außerhalb des Trendmodus nach dem Stocken sehr gut gelangen, wurden zu Desastern, sobald die Volumen anzogen und die Indizes trendeten.
+- Für eine über Nacht gehaltene S&P-Futures-Position sind Worst-Case-Bewegungen für das aktuelle Volatilitätsregime anzusehen. Sie können eine adverse Excursion von 1 Prozent sein.
+- Zu enge Stops bei großen Positionen ignorieren die herrschende Volatilität und stoppen häufig auf bloßem Rauschen aus.
+- Ziele und Stops, die relativ zur erwarteten Haltedauer zu weit liegen, überschätzen die Marktvolatilität auf dieser Haltedauer.
+- Stresstests sollen zeigen, wie weit der Markt bei absehbaren Volatilitätsniveaus in der gewählten Haltedauer gegen einen laufen kann.
+- Volatilität ist oft ein wichtiger Vermittler der Performance. Manche Trader handeln in volatileren Umgebungen besser als in weniger volatilen.
+- Der typische Zyklus startet an einem Preistief nach einer Phase hohen Volumens, hoher Volatilität und hoher Korrelation. In der nächsten Phase bleiben Volatilität und Korrelation hoch.
+- Wenige hohe oder niedrige TICK-Werte machen einen volatilitätsarmen, range-gebundenen Markt wahrscheinlicher.
+- Das Niveau des VIX von Anfang 1990 bis Ende Juli 2007 hat zwei Regime: ein hohes und volatiles, in dem er zwischen 20 und 40 schwankt, und ein ruhigeres, in dem er zwischen 10 und 20 bleibt. Abbildung 5.5.
+- Die Volatilität des VIX hängt positiv mit seinem Niveau zusammen. Im hohen Regime ist der Index also zugleich volatiler.
+- Es gibt mehr große Bewegungen nach oben als nach unten.
+- Der Verkauf von Optionen läuft in stabilen oder fallenden VIX-Umgebungen besser.
+- Die Volatilitätsprämie ist proportional größer, wenn die implizite Volatilität niedrig ist.
+- Die besondere Wahl des gleitenden Durchschnitts des VIX funktionierte gut im oszillierenden VIX-Regime, und zwar beim Verkauf des 20-Delta-Strangle im zweiten Verfall der QQQ-Optionen, solange der VIX unter diesem Durchschnitt lag; ob das allgemein gilt, ist nicht sicher.
+- Bei hohem VIX fällt die Futures-Kurve meist und bei niedrigem steigt sie, aber mit großen Ausnahmen: unter 20 war die Kurve in 22 Prozent der Zeit fallend, zwischen 40 und 50 in 46 Prozent der Zeit steigend.
+- Donninger trennt die Ausblicke nach dem IVTS: über 0,97 wird ein steigender VIX erwartet, zwischen 0,91 und 0,97 ist der Ausblick neutral, und bis 0,91 sind die Gewichte von VXX und VXZ −0,60 und 0,40.
 
 ## Funktionsweise
 
@@ -109,6 +138,17 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Carstens' erstes Prognosetool zeigt, wie der Renditepfad mit Änderungen der Volatilität variiert und wie viel Drawdown zu einem Volatilitätsniveau gehört; die Verschiebung kann vom Markt kommen oder davon, dass in jedem Trade mehr Risiko genommen wird.
+- Bei guter Volatilität oder in der Berichtssaison war Jeff aktiver; an langsamen Sommersessions handelte er die Eröffnungen und beendete den Tag früh.
+- Werden Märkte überfüllt und die Preisaktion hackig, kann der Stil kurzfristiger und opportunistisch werden; ist die Positionierung geräumt, kann der Handel längerfristig und thematischer werden.
+- Innerhalb eines stationären Regimes lässt sich der Anteil von Trend, Zyklus und unerklärtem Rauschen trennen; 2008 und 2014 sind bei Aktien verschiedene Marktbedingungen.
+- Das sorgfältigere Überwachen der Volatilitätstrends und das Anpassen des Buchs an Verschiebungen der Volatilitätsregime schwächten die Verluste dieses Managers deutlich ab.
+- Manche gingen zu volatileren Assets, in denen Momentum-Muster wahrscheinlich ausspielten.
+- Fiel der VIX unter ein bestimmtes Niveau, wurde der Aktienindexhandel zurückgenommen und nach Setups in Einzelaktien mit überdurchschnittlichem Volumen gesucht.
+- Steenbarger aktualisiert jeden Tag Tabellen, die Volatilität zusammen mit Korrelation und Breite über mehrere Indizes und Aktienmarktsektoren verfolgen.
+- Der Verkauf des 20-Delta-Strangle nur bei einem VIX unter 35 vermeidet die furchtbare Volatilität von 2008.
+- Derselbe Filter bei einem VIX unter 35 macht den Gewinn-Verlust-Verlauf deutlich glatter.
+- Die Turbulenz von 2008 lässt sich mit fast jeder Wahl eines gleitenden Durchschnitts vergleichsweise einfach vermeiden.
+- Die Index-Varianzprämie lässt sich durch den Verkauf von Straddles oder Strangles vereinnahmen, und diese Strategie funktioniert am besten, wenn die Gesamtvolatilität niedrig ist.
 
 ## Regeln und Kriterien
 
@@ -122,6 +162,9 @@ aktualisiert: 2026-12-13
 
 - In langen Phasen niedriger Volatilität soll der Trader noch vorsichtiger sein. Wirken die letzten 500 Handelstage zahm, rund zwei Jahre bei etwa 252 Handelstagen im Jahr, unterschätzt der Blick auf die schlechtesten Tage den möglichen Verlust.
 - Dann werden extreme historische Tage herangezogen, etwa der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA, weil diese Verluste im gewöhnlichen VaR und im Stresstest der ruhigen Phase fehlen können.
+- Die Ideen waren ultra-populär, die Volumen weiteten sich deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität; das schiere Volumen und die Volatilität arbeiteten gegen sie, sie fadeten eine steigende Rakete.
+- Weil sie Trends von Volumen oder Volatilität nicht ansahen und nur auf hohe Niveaus screenten, erkannten sie nicht, dass sie ungewöhnlich kräftige Trends bekämpften.
+- Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind nicht einfach zu handhaben.
 
 ## Beispiele
 
@@ -153,5 +196,15 @@ aktualisiert: 2026-12-13
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 229 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-022-p229-p229|S. 229]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 230–231 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-023-p230-p231|S. 230–231]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
 
 ## Verwandte Themen

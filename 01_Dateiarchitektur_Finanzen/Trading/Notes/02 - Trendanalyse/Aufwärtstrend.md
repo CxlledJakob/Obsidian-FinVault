@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Aufwärtstrend
@@ -25,6 +25,7 @@ aktualisiert: 2026-12-17
 - Die objektivste Beschreibung eines Aufwärtstrends ist eine Serie wachsender Impulse und Korrekturen, deren Gipfel und Täler immer höher liegen.
 - Der Trend ist die Linie des geringsten Widerstands.
 - Ein Aufwärtstrend entsteht als Ergebnis zweier aufeinanderfolgender Bewegungen in derselben Richtung.
+- Ein bullischer Trend ist ein Zeitraum, der kleiner ist als einige Monate und in dem der Preis eines Assets gegenüber seinem historischen Wert steigt; dauert derselbe Anstieg Monate oder Jahre, heißt er Bullenmarkt.
 
 ## Kernaussagen
 
@@ -240,6 +241,43 @@ aktualisiert: 2026-12-17
 - Upthrusts werden im Aufwärtstrend nicht gesucht.
 - Sobald eine Akkumulationsstruktur oder ein bestätigter Aufwärtstrend erkannt ist, endet die Suche nach Upthrusts zugunsten einer Distribution, und es werden Springs gesucht.
 - In Phase A der Distribution stoppt der vorherige bullische Trend; der erste Change of Character führt den Preis aus dem Aufwärtstrendumfeld in ein Konsolidierungsumfeld.
+- Small-Cap- und NASDAQ-Indizes standen beide in soliden Aufwärtstrends und sahen beträchtliches Kaufinteresse; die steigende Flut hob auch Aktien geringerer Qualität.
+- Was wie ein Auslaufen aussah, war in diesem Umfeld eine Pause in einer impulsiven Bewegung nach oben.
+- Ein steigender Markt sollte die New Highs ausweiten. Scheitern sie daran, sich an einem Tag mit höheren Indexpreisen auszuweiten, nimmt die breite Liste nicht teil.
+- Ein Rückgang der New Highs in einem steigenden Markt ist nicht dasselbe wie eine Ausweitung der New Lows.
+- Divergenzen bereiten die Umkehr vor, führen aber nicht notwendig sofort zur Umkehr.
+- Ein Ausbruch in der Zahl der Aktien mit neuen Hochs nach einer Konsolidierung kann den Übergang vom Range-Modus in einen Aufwärtstrend anzeigen.
+- Ein Aufwärts-Trendtag startet mit viel mehr steigenden als fallenden Aktien relativ zu den Vortagsschlüssen, und die extremen Zahlen halten durch den Tag.
+- An Aufwärts-Trendtagen ist die Watchlist ganz grün, also Preise über der Eröffnung.
+- An Aufwärts-Trendtagen zeigt der NYSE TICK früh viele Werte von +800 und mehr und wenige oder keine Werte von -800 und darunter.
+- $PCTABOVEVWAP.NY-ST bleibt an Aufwärts-Trendtagen anhaltend über 50 Prozent.
+- $ATHI.NY-ST, die Zahl frischer Tageshochs, zeigt an Aufwärts-Trendtagen Extreme.
+- Ein solider Aufwärtstrend bewegt die große Mehrheit der Aktiensektoren. Laufen Sektor-ETFs der Indexbewegung entgegen, ist die Divergenz oft beachtenswert.
+- An einem Aufwärts-Trendtag früh Stärke zu kaufen ist nicht notwendig eine schlechte Strategie.
+- Einer der häufigsten Fehler kurzfristiger Trader ist, sich auf kurzfristige Setups zu fokussieren und dann von einem größeren Aufwärtstrend überrollt zu werden.
+- In einem gesunden Aufwärtstrend sollen der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt und der Index gemeinsam steigen.
+- Werte über 80 Prozent NYSE-Aktien über dem 200-Tage-Durchschnitt warnen gewöhnlich vor einem gefährlich überdehnten Markt. Das war in der ersten Hälfte 2007 der Fall.
+- Relative Stärke der Einzelhändler in der frühen Phase eines Bullenmarkts, wie ab der Wende 2003 und zwei Jahre danach, zeigt, dass die Verbraucher optimistischer werden und freier ausgeben. Das ist gewöhnlich ein gutes Zeichen für Aktienmarkt und Wirtschaft.
+- Die steigende Linie unter den Housing-Tiefs von 2003, 2004 und 2005 wurde dreimal berührt, zuletzt im Oktober 2005, und trug den Aufwärtstrend des Wohnungsbaus bis zum Bruch im zweiten Quartal 2006.
+- Ein Doppelboden ist abgeschlossen und ein neuer Aufwärtstrend hat begonnen, wenn die Linie über das Hoch zwischen den zwei Böden steigt.
+- Technologie-Führung ist ein Symptom eines stärkeren Aktienmarkts. Dass der technologiegeprägte Nasdaq nach dem Boden im Oktober 2002 den Markt nach oben führte, bestätigte, dass ein neuer Bullenmarkt begonnen hatte.
+- Im April 2009 brach das Verhältnis aus zyklischem Konsum und Basiskonsum eine Abwärtstrendlinie entlang der Hochs 2007 bis 2008. Das ließ wenig Zweifel an einer großen Wende zum Besseren bei diesen Aktien und am Gesamtmarkt.
+- Während eines Marktanstiegs und bei wachsendem Optimismus kaufen Anleger offensive Titel wie zyklischen Konsum und verkaufen defensive wie Basiskonsum. Das geschah 2009.
+- Technologieführung ist gewöhnlich ein positives Zeichen für den übrigen Markt. Das Verhältnis Nasdaq zum S&P 500 steigt seit 2009 und erreichte ein Zwölfjahreshoch.
+- Der Nasdaq Composite stieg im ersten Quartal 2012 über sein Hoch von 2007 auf den höchsten Stand seit zwölf Jahren. Technisch ist das ein sehr bullischer Ausbruch und legt nahe, dass der säkulare Bärenmarkt im Nasdaq beendet ist.
+- Ein Anstieg über das Hoch einer Bodenbildung dreht diese in einen neuen Aufwärtstrend. Die Home Construction iShares ITB handelten seit 2009 seitwärts; der Anstieg über das Hoch von 2010 im Juni 2012 vollzog diese Drehung. Bis August 2012 stand der Index so hoch wie seit 2008 nicht und hatte sich innerhalb von zehn Monaten nach dem Tief vom Oktober 2011 verdoppelt.
+- Der Dow Industrials brach 1951 aus einer 20-jährigen Bodenbildung aus.
+- Das Verhältnis S&P 500 zum CRB-Index steigt seit Mitte 2008. Gegen Ende des ersten Quartals 2012 lag es so hoch wie seit fast fünf Jahren nicht und über einer bis 1999 zurückreichenden fallenden Trendlinie. Das legt nahe, dass Aktien gegenüber Rohstoffen die Führung zurückgewinnen können.
+- In einem Aufwärtstrend haben die Bullen die Kontrolle.
+- Große langfristige Investoren starten und stoppen Trends mit ihren Ein- und Ausstiegen, beeinflussen den Markt, füllen Orders oft über Tage und bleiben Jahre in den Trades; sie arbeiten mit Fundamentalanalyse.
+- Gewinne einer Strategie können dem allgemeinen bullischen Trend von Bitcoin zuzuschreiben sein und nicht der Wirksamkeit der Strategie.
+- Liegen Validation und Test in einem Aufwärtstrend, während die 60 Prozent Training in einem Abwärtstrend lagen, kann eine long-lastige Strategie besser wirken, als sie ist.
+- BTC befindet sich seit Jahresbeginn in einem aufsteigenden Trend.
+- Der Trend hat sein Volumen verloren, deshalb ist der Anstieg sehr riskant.
+- Die Bullen gewinnen die Marke 30.000, weil die Bären eine Pause gemacht haben.
+- Gegenüber dem Jahresanfang ist das Volumen sehr niedrig, die Bären haben die Bewegung nicht bekämpft, und sie gilt als leichter Gewinn mit großem Risiko, bald zu fallen.
+- Es besteht ein hohes Fallrisiko. Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
+- Für die letzte Juniwoche und den Beginn des Juli ist der Autor short-biased.
 
 ## Funktionsweise
 
@@ -284,6 +322,7 @@ aktualisiert: 2026-12-17
 - Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. Gute Einstiege sind in der Range viel wichtiger, weil dort das Gewinnpotenzial begrenzt ist.
 - Im Trendfolgen werden kleinere Positionen mit weiteren Stops genommen.
 - Eine Strategie kauft auf dem Rücksetzer nach der Hochvolumen-Rally vom Tief. Oft sind das flache Korrekturen in die Spanne des Hochvolumen-Tages, im Eurodollar nach dem 5. Dezember, dem 2. Januar und dem 6. Februar.
+- Ein einfacher Indikator, der bullische, bärische und seitwärts laufende Trends unterscheidet, kann für die Strategie wertvoll sein.
 
 ## Regeln und Kriterien
 
@@ -391,11 +430,20 @@ aktualisiert: 2026-12-17
 - Akkumulation oder Aufwärtstrend gelten als Kaufposition.
 - Hat der Preis einen vollen Zyklus abgeschlossen und folgt auf den Aufwärtstrend ein Abwärtstrend, ist jeder bullische Pivot im Abwärtstrend weniger bedeutsam, besonders wenn er weit zurückliegt.
 - Nach dem Bruch des Referenz-Pivots, der das letzte Hoch oder Tief erzeugt hat, wird zunächst die Fortsetzung des bisherigen Trends angenommen und nicht die Umkehr.
+- Ein aufsteigender Trend, gewöhnlich in einem Bullenmarkt, ist ein möglicher Filter, bevor nach einem Setup gesucht wird.
+- Für einen Long auf 5 Minuten wird ein bullischer Trend auf der höheren Zeitebene verlangt, im Beispiel auf 1 Stunde.
+- Als Aufwärtsfenster für einen Backtest nennt der Text BTC/USDT vom 4. Oktober 2020 bis zum 9. Januar 2021, rund drei Monate, auf dem Tageschart.
+- Der saubere Einstieg in einen laufenden Aufwärtstrend wartet auf den Pullback in eine Zone, in der der Preis zurücksetzt, bevor er den Trend wieder schiebt.
+- Daneben gibt es den schnellen Einstieg, ohne diesen Pullback abzuwarten.
+- Höhere Zeitrahmen sind für den Autor leichter, weil sie viel Rauschen beseitigen und der Trend klarer ist.
+- Niedrigere Zeitrahmen werden gewöhnlich nicht gehandelt; die Trades werden höchstens zweimal am Tag geprüft, um nicht den ganzen Tag am Bildschirm zu hängen.
+- Was als Trendwechsel erwartet wird, kann nur ein längerer Pullback sein, nach dem der Aufwärtstrend weiterläuft.
 
 ## Risiken und Grenzen
 
 - Die Composite-Analyse sagt nicht, wie gut der Versuch gelingt. Ein Markt kann höher gappen, den ganzen Tag abwärts auktionieren und trotzdem höhere Value bilden.
 - Das erste Pivot-Hoch nach dem Bruch könnte eine große Umkehr sein. Das ist angesichts des Volumenprofils und der gerade verlassenen Stauzone unwahrscheinlich, aber an dieser Stelle ist man nie sicher und bleibt geduldig.
+- Bei niedriger Volatilität und besonders wenn Aktien nicht im Trendmodus waren, gelang das Faden von Momentum-Plays nach dem Stocken sehr gut; sobald die Volumen anzogen und die Indizes trendeten, wurden dieselben Setups zu Desastern.
 
 ## Beispiele
 
@@ -469,6 +517,10 @@ aktualisiert: 2026-12-17
 - Golds Abwärtsumkehr im Dezember 2009 von 1240 war kein Upthrust des Hochs vom März 2008 bei 1040, sondern das Top einer Rally im Aufwärtstrend.
 - Der Kupferanstieg im Februar 2011 bis an das Top des Aufwärtskanals und über das vorige Hoch beendete den Aufwärtstrend nicht.
 - Auf dem Fünf-Minuten-Chart war der zugrunde liegende Bullentrend zu stark, um aus dem falschen Upthrust einen größeren Abschwung werden zu lassen.
+- Die Händler in Eileens Firma shorteten gegen diesen Aufwärtstrend und kämpften damit gegen die Strömung.
+- Im Bullenmarkt, bei 13 Prozent BTC-Anstieg im Monat und minus 2 Prozent Gewinn des Handelssystems, wächst das Dollarkonto um 11 Prozent, während in BTC jeden Monat 2 Prozent verloren werden.
+- Steigt BTC in einem Monat um 4 Prozent und verliert die Strategie insgesamt 1 Prozent, bleibt in Dollar ein Gewinn von 3 Prozent.
+- Videos von sichtbar wachsenden Konten gibt es in diesem Text fast nur im Bullenmarkt und selten im Bärenmarkt, weil in BTC gehaltene Bestände den Dollar-Stand auch bei schwachem System heben.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -553,6 +605,16 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

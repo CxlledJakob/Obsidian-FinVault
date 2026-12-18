@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bollinger Bands
@@ -87,6 +87,15 @@ aktualisiert: 2026-12-14
 - Enge Bollinger-Bänder helfen, Optionen zu kaufen, wenn die Volatilität niedrig und die Optionen relativ billig sind. Weite Bänder helfen, Optionen zu schreiben, wenn die Volatilität hoch und die Optionen teuer sind.
 - Der Kauf von Optionen ist ein Verliererspiel, Profis schreiben Optionen. Weite Bollinger-Bänder können anzeigen, wann das Schreiben aktiver sein soll.
 - Wer Aktien oder Futures statt Optionen handelt, nimmt besser gewöhnliche Kanäle als Gewinnziele, weil ein Bollinger-Band ein bewegliches Ziel ist.
+- Eine einfache Bollinger-Band-Strategie auf dem VIX verkauft zwei Standardabweichungen über einem EWMA und kauft zwei Standardabweichungen unter einem EWMA und steigt am Schluss des nächsten Tages aus.
+- Seit Januar 1990 waren 62,2 Prozent der Geschäfte Gewinntrades. Der durchschnittliche Gewinner betrug 1,05 Punkte, der durchschnittliche Verlierer 0,93 Punkte.
+- Die Strategie ließe sich verbessern, indem die Parameter angepasst und Kauf- und Verkaufsniveau getrennt gesetzt werden, um die Asymmetrie der Bewegungen zu berücksichtigen.
+- In der Praxis ist das System unbrauchbar, weil der Kassa-VIX nicht gehandelt wird. Was sich leicht bepreisen lässt, ist gewöhnlich schwer zu handeln.
+- Der wesentliche Gedanke bleibt: Große Bewegungen der impliziten Volatilität kehren sich oft um. Das ist beim Eingehen von Optionspositionen zu beachten.
+- Sinclair kauft oder verkauft den VIX nach einer einfachen Bollinger-Band-Regel, sobald der VIX um einen bestimmten Betrag von seinem gleitenden Durchschnitt abgewichen ist.
+- Die Abweichung des VIX vom einfachen gleitenden Durchschnitt sieht annähernd normal aus, ist aber deutlich fat-tailed und schief.
+- Die Schiefe ließe sich durch getrennte Bänder für Kauf und Verkauf ansprechen; das Beispiel tut das nicht.
+- Das VIX-Bollinger-Beispiel ist keine realistische Handelsidee. Es soll zeigen, dass Gleichung 8.46 auch dann etwas trägt, wenn die vereinfachenden Annahmen nicht gelten.
 
 ## Regeln und Kriterien
 
@@ -96,6 +105,8 @@ aktualisiert: 2026-12-14
 - Zu jedem Zeitpunkt ist entweder null oder eine Einheit long oder short investiert, deshalb sind Kapitalzuteilung und Risikosteuerung einfach.
 - Ein kurzer Lookback und kleine Beträge von entryZscore und exitZscore geben eine kürzere Haltedauer, mehr Round-Trips und in der Regel höhere Gewinne.
 - Scaling-in mit mehreren Bändern benutzt entryZscore gleich 1, 2, 3 bis N und exitZscore gleich 0, 1, 2 bis N minus 1; N wird auf Trainingsdaten optimiert.
+- Der Gipfel der Gewinn- und Verlustfunktion des VIX-Trades liegt nahe dem theoretischen Punkt von 0,75 Standardabweichungen.
+- Aggressives Scalping kann mehr Gewinn erzeugen. Das linke Ende der Kurve fällt viel schneller ab, deshalb ist es wahrscheinlich sicherer, etwas seltener als optimal zu handeln.
 
 ## Risiken und Grenzen
 
@@ -136,5 +147,7 @@ aktualisiert: 2026-12-14
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
 - The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
 
 ## Verwandte Themen

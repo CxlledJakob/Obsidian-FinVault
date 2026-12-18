@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Risiko pro Trade
@@ -134,6 +134,22 @@ aktualisiert: 2026-12-17
 - Dem vorab festgelegten Betrag, den man zu riskieren bereit ist, wird gefolgt, und er wird nicht willkürlich erhöht.
 - Rache nach einem Verlust führt dazu, mehr Risiko zu nehmen als anfangs geplant, und führt gewöhnlich zu größeren Verlusten.
 - Angst vor Geldverlust kann einen engen Stop-Loss veranlassen oder den Trade schließen, bevor er eine Chance hatte.
+- Vlad begrenzt den Verlust auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat, damit kein einzelner Trade und keine Serie ihn zu Fall bringen können.
+- Nicht mehr als 1 Prozent des Kapitals je Trade lässt eine erwartbare Serie von Verlierern Konto und Psyche wahrscheinlich unversehrt.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss, nur um breakeven zu sein.
+- Bei 50 Trades im Jahr und 50 Prozent Trefferquote sind vier und fünf aufeinanderfolgende Verlierer fast sicher. Die Chancen betragen etwas über 3 Prozent für fünf, 6,25 Prozent für vier, 12,5 Prozent für drei und 25 Prozent für zwei.
+- Harte Regeln sollen das Risiko je Trade, je Trade-Idee, je Zeitraum und je Portfolio regeln.
+- Keine Trade-Idee ist so gut, dass sie die Zukunft zu verspielen wert ist.
+- Verliert man auf der ersten von drei guten Ideen viel, handelt man die nächsten zwei wahrscheinlich kleiner und nervöser.
+- Der Einstieg in längerfristige Trades mit einem Bruchteil der maximalen Größe hält das anfängliche Risiko bescheiden, weil ein Irrtum gewöhnlich früh im Trade sichtbar wird.
+- Jede Wette setzt den Bruch f des dann aktuellen Kapitals. Nach einem Gewinn multipliziert sich das Kapital mit (1 plus f mal w), nach einem Verlust mit (1 minus f mal l).
+- Das optimale f ist (p mal w minus q mal l) durch (w mal l). Im Münzbeispiel mit 55 Prozent Trefferquote und gleichem Gewinn- und Verlustfaktor sind das 0,1, also 10 Prozent des Kapitals je Wette.
+- Bei kleiner Edge ist der je Trade gesetzte Bruch die Überschussrendite über den risikofreien Satz, geteilt durch die Varianz des Ergebnisses. Dafür genügen diese beiden Größen, auch wenn der Trade kompliziert ist.
+- Bei großer Edge, hoher Gewinnwahrscheinlichkeit oder sehr kleinem Risiko wird der Kelly-Einsatz extrem groß.
+- Die feste Handelsgröße riskiert nicht einen festen Kapitalbruch, sondern eine feste Stückzahl, im Beispiel stets 100 Optionen oder 1.000 Vega, oder im Münzspiel stets 5 Dollar.
+- Oscar lässt nach Verlusten den Stückeinsatz gleich und damit den Prozentsatz der Bankroll steigen, mehr Risiko als Kelly, und deckelt jede Wette so, dass das Ziel von einer Einheit nicht überschritten wird.
+- Jeder Trade wird nach seiner projizierten Rendite und seinem Risiko bewertet, im Gesamtzusammenhang der eigenen Ziele.
+- Dieselbe Transaktion wird unterschiedlich groß gesetzt, je nachdem ob das Ziel Gewinnmaximierung, ein bestimmtes Gewinnziel in einer gegebenen Frist oder die Absicherung eines anderen Portfolioteils ist.
 
 ## Funktionsweise
 
@@ -248,6 +264,14 @@ aktualisiert: 2026-12-17
 - Der Stop-Loss soll in dieser Stufe nur Cents oder höchstens wenige Euro oder Dollar kosten.
 - Danach steigt das Risiko auf mehrere Zehner oder Hunderte Euro, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
 - Manchen Tradern sind 40 oder 50 Euro Verlust je Trade erträglich, risikoscheueren schon 15 oder 20 Euro nicht.
+- In der Prozent-vom-Equity-Methode des Textes sind die festen Risiken je Trade 2,5 Prozent konservativ, 5 Prozent moderat und 10 Prozent aggressiv, Letzteres selten; dieses Risiko trifft die Anfangssumme, nicht den Abstand zum Stop-Loss plus Gebühren.
+- Bei 10.000 Dollar und 2,5 Prozent sind das 250 Dollar je Trade; zusammen mit 15 Prozent Max Heat, 1.500 Dollar, ergeben sich höchstens sechs solche Positionen.
+- Fixed Fractional riskiert je Trade nur den Betrag bis zum Stop. Begonnen werden soll bei 1 Prozent, die klassischen 2 Prozent erst später; im Beispiel sind 1,5 Prozent von 50.000 Dollar ein Maximalverlust von 750 Dollar.
+- Wächst das Portfolio noch im selben Monat, darf der Dollar-Risikobetrag anteilig zum Zuwachs steigen.
+- Zusätzlich bleibt das Risiko eines Monats bei etwa 6 Prozent des Portfolios, im klassischen Beispiel bei 10.000 Dollar also 600 Dollar und höchstens drei Trades zu je 200 Dollar.
+- Das feste Risiko je Einstieg wird bis auf 1,5 bis 2 Prozent des Kapitals erhöht.
+- Begonnen wird mit einem kleineren Betrag, zum Beispiel 15 Dollar, der fortlaufend bis zu diesem Prozentsatz steigt.
+- Im Live-Handel steht echtes Geld auf dem Spiel.
 
 ## Risiken und Grenzen
 
@@ -359,5 +383,10 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

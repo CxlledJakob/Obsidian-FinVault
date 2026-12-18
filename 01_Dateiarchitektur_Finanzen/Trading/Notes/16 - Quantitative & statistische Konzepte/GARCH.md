@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # GARCH
@@ -219,6 +219,10 @@ aktualisiert: 2026-12-14
 - Deutliche GARCH-Effekte in Logrenditen, möglicherweise mit mehreren Komponenten, wie bei Bollerslev (1986) und beschrieben bei Tauchen (2001, S. 58), begründen weiteren Forschungsbedarf für eine effiziente Schätzung der normierten logarithmierten Momentenerzeugenden und der Decay Rate unter konkreten Prozessannahmen.
 - Ein genanntes Folgeproblem ist, die theoretische Decay-Rate-Funktion mit einem multivariaten GARCH-Modell der Anlagenrenditen zu berechnen und die entstehende Funktion dann zu schätzen.
 - Alternativ könnte ein effizienter nichtparametrischer Schätzer die Glättung aus Kitamura und Stutzer (1997, 2002) nutzen, um den Erwartungswert in der logarithmierten Momentenerzeugenden zu schätzen.
+- GARCH-Termstrukturen streben nur exponentiell zum langfristigen Mittel; eine gehöckerte Struktur, in der etwa die Zweimonatsvolatilität über der Einmonats- und der Dreimonatsvolatilität liegt, kann das Modell nicht erzeugen, und der Optionsmarkt glaubt insofern nicht an GARCH.
+- Eine Punktprognose der Volatilität ist für den Optionshändler wenig nützlich; gebraucht wird eine Prognose der Volatilitätsverteilung.
+- Für MSFT am 21. Mai 2007, geschätzt auf Tagesrenditen vom 21. Mai 2003 bis zum 21. Mai 2007, lauten die Parameter ω = 0,00000505, α = 0,053 und β = 0,884; Abbildung 4.2 zeigt die daraus erzeugte Termstruktur.
+- Die übliche Log-Likelihood eines GARCH(1,1) ist die Summe von i = 1 bis t von (−ln(σ²_i) − r²_i / σ²_i), Gleichung 4.15, und diese Fläche ist sehr flach.
 
 ## Funktionsweise
 
@@ -259,11 +263,23 @@ aktualisiert: 2026-12-14
 - Höhere Lag-Strukturen mit weiteren vergangenen Fehlerquadraten sind möglich, schwer zu deuten, und erfolgreiche Anwendungen bleiben weitgehend bei niedrigen Lags.
 - Die Literatur beginnt mit Engles Aufsatz von 1982 und hat Anwendungen in Makroökonomie und Finanzwirtschaft.
 - GARCH und stochastische Volatilität können das Wenig kalibrieren, um das der Reversionsausstieg über die Nullprognose hinaus auf die andere Seite verschoben wird.
+- Das GARCH(1,1) ergänzt eine langfristige Varianz V, zu der die Varianz zurückkehrt: σ²_t = γ V + α r²_{t−1} + β σ²_{t−1}, Gleichung 4.2, mit der Nebenbedingung γ + α + β = 1.
+- In der Schätzform σ²_t = ω + α r²_{t−1} + β σ²_{t−1}, Gleichung 4.4, ist die langfristige Varianz V = ω / (1 − α − β), Gleichung 4.5.
+- Die Mehrschrittprognose lautet E[σ²_{t+τ}] = V + (α + β)^τ (σ²_t − V), Gleichung 4.9, hergeleitet mit E[r²_t] = σ²_t.
+- Das GARCH(p,q) nimmt die letzten p quadrierten Renditen und die letzten q bedingten Varianzen auf, Gleichung 4.6.
+- Bei γ = 0, α = 1 − λ und β = λ fällt das GARCH(1,1) auf das EWMA zurück.
+- ARCH stammt von Engle (1982), GARCH von Bollerslev (1986), und ARCH ist GARCH(0,1).
+- Die Tabelle Garch.xls schätzt ein GARCH(1,1)-Modell mit Maximum Likelihood und dem Solver-Add-in.
+- Dieselbe Tabelle zeigt die Volatilitäts-Termstruktur, die zu diesem Modell passt.
+- Die GARCH-Tabelle verwendet das Solver-Add-in und ist ungeschützt.
+- Der Solver maximiert Zelle G2, indem er die Zellen C3 bis C5 variiert, unter den Nebenbedingungen C3 ≥ 0, C4 ≥ 0 und C6 ≤ 0.
+- Auf dem Reiter Calendar Curve zeigt die Tabelle die vom angepassten GARCH-Modell implizierte Kalenderkurve, sobald in Zelle C7 die beste Schätzung der aktuellen Volatilität steht.
 
 ## Voraussetzungen
 
 - Die Anfangsvolatilität h1 wird gleich der Stichprobenvarianz von rt gesetzt; der Effekt dieser Festlegung wird in den meisten Anwendungen, besonders bei großer Stichprobe, als vernachlässigbar erwartet.
 - Beim Ziehen der αij per Griddy Gibbs mit 400 gleichabständigen Gitterpunkten gelten αi0 in [0, 6,0], αi1 in [0, 1] und αi2 in [0, 0,5] sowie die Nebenbedingung αi1 + αi2 < 1.
+- Variance Targeting setzt ω gleich der unbedingten Stichprobenvarianz mal (1 − α − β) und variiert nur α und β, um die flache Likelihood etwas zu entschärfen.
 
 ## Anwendung im Trading
 
@@ -278,11 +294,17 @@ aktualisiert: 2026-12-14
 - Asymmetrische Innovationen und Leverage-Effekte waren im Beispiel nicht enthalten und können die Güte solcher Verfahren oft weiter verbessern.
 - Eine andere bedingte Historical Simulation nach Hull und White (1998) sowie Barone-Adesi, Bourgoin und Giannopoulos (1998) schreibt Xt = Σt Zt mit diagonaler Volatilitätsmatrix und iid Innovationen, schätzt jede Risikofaktorreihe univariat per GARCH, bildet Residuen und wendet den Verlustoperator auf die prognostizierte Volatilitätsmatrix mal diese Residuen an.
 - McNeil und Frey (2000) legen Evidenz gegen die Wurzel-der-Zeit-Skalierung für bedingtes VaR über kurze Horizonte vor.
+- Die Trading-Werkzeuge Garch.xls, Volatility Cones.xls, Skew and Kurtosis Cones.xls und Corrado Su.xls sollen helfen, Volatilität zu prognostizieren und zu bewerten und sie mit dem aktuellen Optionsmarkt zu vergleichen.
 
 ## Regeln und Kriterien
 
 - Sind alle Eigenwerte von alpha1 plus beta1 positiv und kleiner als 1, ist das ARMA(1,1) der quadrierten Schocks schwach stationär, der Erwartungswert der quadrierten Schocks existiert, und die unbedingte Kovarianz der Renditeschocks ist positiv definit.
 - Die Ein-Schritt-Prognose der beiden bedingten Varianzen am Ursprung h ist alpha0 plus alpha1 mal den quadrierten Schocks in h plus beta1 mal dem Varianzvektor in h. Ab Schritt zwei ersetzt der vorherige Prognosevektor die quadrierten Schocks und den Varianzvektor. Die Prognose der Kovarianz ist die geschätzte konstante Korrelation mal der Wurzel aus dem Produkt der beiden Varianzprognosen.
+- Das Startdatum der historischen Yahoo-Finance-Kurse für Garch.xls liegt vier Jahre vor dem Enddatum.
+- Vier Kalenderjahre können leicht unterschiedlich viele Handelstage enthalten, sodass die Stichproben unterschiedlich lang sind.
+- Auf dem Reiter GARCH(1,1) muss der Datenbereich am unteren Rand korrekt sein.
+- Vor der Wiederverwendung der Tabelle an einem anderen Tag sind die Yahoo-Daten zu löschen.
+- Die Kurse werden in den Reiter Yahoo! Finance von Garch.xls eingefügt und nach Datum aufsteigend sortiert.
 
 ## Risiken und Grenzen
 
@@ -293,6 +315,13 @@ aktualisiert: 2026-12-14
 - Bei Tse-Tsui und bei Engle sind θ1 und θ2 Skalare, deshalb teilen alle bedingten Korrelationen dieselbe Dynamik. Das ist schwer zu rechtfertigen, wenn die Dimension k groß ist.
 - Die Cholesky-Parametrierung braucht keine Nebenbedingung für die positive Definitheit, und mit einer Log-Transformation der gii,t entfällt jede Schranke im Volatilitätsmodell. Die Likelihood ist einfach, und die Parameter sind Regressionskoeffizienten und Residuenvarianzen. Das angepasste Modell kann aber von der Reihenfolge der Komponenten in at abhängen, weil die erste Komponente nicht transformiert wird. Theoretisch sollte die Reihenfolge die Volatilität nicht beeinflussen.
 - Ein wesentlicher Nachteil konstanter Korrelation ist, dass der Koeffizient in Anwendungen über die Zeit wechselt. Für IBM und den S&P 500 über etwa 70 Jahre ist eine konstante Korrelation schwer zu rechtfertigen, weil der Index ein gewichtetes Mittel ist.
+- Die retrospektive Kurvenanpassung der Parameter ist ein oft genannter Einwand; Sinclair sieht darin ein Problem der üblichen Implementierung, nicht des Modells selbst.
+- Werden die Maximum-Likelihood-Parameter später neu geschätzt, bleiben sie wenig persistent; das spricht gegen eine besonders gute Beschreibung der Wirklichkeit, obwohl das Modell prognostizieren und nicht nur beschreiben soll.
+- Gründe für schlechte Passung sind zu wenig Daten, schlechte Startwerte, persistente Saisonalität und ein falsches Modell, insbesondere wenn die fetten Ränder nicht aus GARCH-Effekten stammen und normale Innovationen das Problem nicht vollständig lösen.
+- Im Allgemeinen werden mindestens 1.000 Datenpunkte benötigt; bei weniger Daten dürfen die Parameter so gewählt werden, dass sie richtig aussehen.
+- Tagesdaten sind die natürliche Zeitskala für GARCH, weil Intraday-Daten eine persistente Volatilitäts-Saisonalität tragen.
+- Dass sehr viele Varianten existieren und keine eindeutig überlegen ist, ist ein Negativpunkt; Hansen und Lunde (2005) vergleichen 330 Modelle.
+- Anders als das Black-Scholes-Merton-Modell, das nur ein konzeptioneller Rahmen ist, muss eine Volatilitätsprognose zur Zukunft passen.
 
 ## Beispiele
 
@@ -395,5 +424,11 @@ aktualisiert: 2026-12-14
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 282 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-046-p282-p282|S. 282]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 283 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-047-p283-p283|S. 283]]
 
 ## Verwandte Themen
+
+- IGARCH zwingt α und β, sich zu eins zu summieren; AGARCH modelliert die Volatilität direkt statt der Varianz (Taylor 1986; Schwert 1989); CGARCH zerlegt die Varianz in Komponenten für die kurz- und die langfristige Schockreaktion und kann langes Gedächtnis erfassen (Engle und Lee 1999; Ding und Granger 1996).
+- GARCH erfasst einige Züge der Varianzdynamik und lässt sich mit einem einfachen Mikrostrukturargument motivieren (Sato und Takayasu 2002).

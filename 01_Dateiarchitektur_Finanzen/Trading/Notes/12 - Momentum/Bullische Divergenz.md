@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bullische Divergenz
@@ -23,6 +23,9 @@ aktualisiert: 2026-12-14
 - Eine Preis-Momentum-Divergenz nach oben liegt vor, wenn der Preis ein neues Tief macht, der Momentum-Indikator aber ein höheres Tief.
 - Eine positive Divergenz ist das Zeichen eines möglichen Bodens.
 - Fällt der Markt auf ein neues Tief, zeichnet der NH-NL aber einen flacheren Boden als in seinem vorherigen Rückgang, entsteht eine bullische Divergenz. Sie zeigt, dass die bärische Führung schrumpft.
+- Eine Divergenz ist ein Ungleichgewicht zwischen Kurschart und Indikator, mit der Annahme, dass daraus eine Trendumkehr wird.
+- Der Indikator ist gewöhnlich ein Oszillator, weil der überkaufte und überverkaufte Lagen zeigt; es kann auch ein anderer Typ sein, etwa On-Balance Volume.
+- Die reguläre bullische Divergenz der Klasse A liegt vor, wenn der Kurs tiefere Tiefs und der Oszillator höhere Tiefs hat.
 
 ## Kernaussagen
 
@@ -42,6 +45,9 @@ aktualisiert: 2026-12-14
 - Der Bruch der Mittellinie zwischen den zwei Indikatorböden ist für eine echte Divergenz zwingend: das MACD-Histogramm muss über diese Linie steigen, bevor es zum zweiten Boden abrutscht; ohne dieses Kreuzen gibt es keine Divergenz.
 - Das Kaufsignal entsteht, wenn das MACD-Histogramm vom zweiten Boden nach oben tickt; es muss dafür nicht ein zweites Mal über die Mittellinie kreuzen. Das Signal liegt vor, wenn es unter null aufhört zu fallen und einen Balken zeichnet, der weniger negativ ist als der vorherige.
 - Gültige Divergenzen sind klar sichtbar; braucht man ein Lineal, um sie zu erkennen, wird angenommen, dass keine vorliegt.
+- Divergenzen gehören zu den mächtigsten Werkzeugen und werden oft missverstanden; sobald man sie automatisieren will, wird der Vorgang schwer fassbar.
+- Ihr Vorteil ist, dass sie vorhersagend und damit führende Indikatoren sind, im Gegensatz zu den üblichen nachlaufenden.
+- Ihr Nachteil ist, dass man nicht weiß, wie lange der Kurs braucht, das Angezeigte zu tun.
 
 ## Funktionsweise
 
@@ -62,6 +68,11 @@ aktualisiert: 2026-12-14
 - Gesucht werden Werte, die Boden A und Top B bereits abgeschlossen haben und in einen möglichen Boden C fallen.
 - Der halbautomatische Scanner sucht nicht die fertige Divergenz, sondern Muster, bei denen die Teile A und B schon da sind. Beginnt Teil C, setzt er grüne Punkte unter die Bar als Hinweis auf eine mögliche oder tatsächliche bullische Divergenz.
 - In den Wochen vor dem Schreiben dieses Kapitels lieferte der Scan der S&P-500-Werte nur vier bis fünf bullische Kandidaten, gegen 70 bis 80 bärische.
+- Klasse A sind die starken Divergenzen.
+- Klasse B, mittel, hat den Kurs an einer Widerstandslinie und gilt im Text als bullisch, gedacht wie ein Doppeltop; Klasse C hat den Oszillator an einer Widerstandslinie und gilt als bullisch.
+- Klasse B und Klasse C sind schwächer; der Autor handelt sie gewöhnlich nicht, will sie auf dem Chart aber bemerken.
+- Reguläre Divergenzen sind Umkehrsignale, und die bullische zeigt auf ein lokales Tief.
+- Bullische Divergenzen liest man an den Tiefs.
 
 ## Voraussetzungen
 
@@ -70,6 +81,7 @@ aktualisiert: 2026-12-14
 
 - Die abgebildete Long-Strategie heißt „false breakout with a divergence“; das Tradebill erinnert mit einem Miniaturbild an eine bullische Divergenz mit False Breakout.
 - Als Beispiel für eine eigene Apgar-Frage darf der Stochastic die überkaufte Zone mit null, die überverkaufte Zone mit einem Punkt und überverkauft mit bullischer Divergenz mit zwei Punkten bewerten.
+- RSI-Divergenzen oder Oversold-Signale dienen als Filter, welche Coins für Einstiege infrage kommen.
 
 ## Regeln und Kriterien
 
@@ -113,6 +125,8 @@ aktualisiert: 2026-12-14
 - Ein Kaufsignal entsteht, wenn die Preise die untere Kanallinie erreichen und ein Indikator eine bullische Divergenz zeichnet. Die Bären werden schwach, während die Preise schon tief sind.
 - Indikatoren geben einige ihrer stärksten Signale, wenn sie von den Preisen divergieren. Die Verbindung von Kanälen und Divergenzen beschrieb Manning Stoller.
 - Märkte werden in mehreren Zeitebenen gelesen: Käufe auf dem Tageschart, wenn die Wochenkurse steigen.
+- Der RSI beruht standardmäßig auf den letzten 14 Kerzen und hat ein kurzes Gedächtnis; seine Divergenz wird im Bereich von 15 bis 30 Kerzen erwartet.
+- Begann die Formation vor 50 Kerzen auf einem 14-Kerzen-RSI, nennt der Autor das keine RSI-Divergenz; der Indikator lässt sich auf mehr historische Kerzen umstellen.
 
 ## Risiken und Grenzen
 
@@ -121,6 +135,7 @@ aktualisiert: 2026-12-14
 - In einem linearen Aufwärtstrend arbeiten Momentum-Indikatoren normalerweise nicht. Deshalb braucht es eine Bestätigung durch den Preis. Oszillatoren setzen einen normalen zyklischen Rhythmus voraus und arbeiten schlecht, wo dieser Rhythmus fehlt.
 - Bricht eine bullische Divergenz ab und laufen die Preise weiter in die nicht erwartete Richtung, liegt das Hound-of-the-Baskervilles-Signal vor: das Ausbleiben der erwarteten Reaktion zeigt, dass sich unter der Oberfläche etwas Grundlegendes ändert, und es ist Zeit, sich dem neuen starken Trend anzuschließen.
 - Elder ist kein Anhänger von Stop-and-Reverse-Orders, macht aber eine Ausnahme für das Hound-of-the-Baskervilles-Signal: bricht eine bullische Divergenz ab, sucht er den Short.
+- Unbegrenzt auf die angezeigte Umkehr zu warten, geht nicht.
 
 ## Beispiele
 
@@ -135,6 +150,11 @@ aktualisiert: 2026-12-14
 - KO zeigt einen falschen Abwärtsbruch zusammen mit einer bullischen Divergenz. Das Impulse-System wechselt von Rot auf Blau und erlaubt den Kauf.
 - Der falsche Bruch bei KO: Tief A 37,10 Dollar, Tief B 37,05 Dollar, Tief C 36,89 Dollar, also 21 Cent unter Tief A, Tief D 37,14 Dollar.
 - SLB im Abwärtstrend: neues Tief A, Histogramm in B über die Nulllinie, in C neues Kurstief bei deutlich flacherem MACD-Tief. Kauf während der Signalbar, ohne den Schluss abzuwarten, 2.000 Stück zu 60,80 Dollar, Stop 59,12 Dollar. Verkauf von 1.000 Stück zu 66,55 Dollar und des Rests am nächsten Tag zu 67 Dollar, nahezu 6 Dollar je Aktie, 11.950 Dollar vor Kommissionen in fünf Handelstagen.
+- Am RSI ist Abbildung 4.15 eine reguläre bullische Divergenz und legt eine Umkehr nahe; in 4.16 fällt der Kurs weiter als verlängerte Divergenz, in 4.17 noch einmal, und in 4.18 steigt er endlich.
+- Bei DATA/BUSD lag eine RSI-Divergenz zum letzten Oversold-Abschnitt vor. Sie lag weit auseinander und zeigte eher ein längerfristiges Umkehrpotenzial.
+- Für DATA sprachen überverkaufter RSI, BTC auf der Unterstützung des parallelen Kanals mit guter Wahrscheinlichkeit zu steigen, die RSI-Divergenz und ein schwächer werdender Trend durch kleinere Kerzen bei höherem Volumen mit abgewiesenen unteren Dochten.
+- Gegen DATA sprachen steigendes Volumen bei fallendem Preis und ein fallendes Messer ohne Bestätigung der Umkehr.
+- Bei POLS/BUSD lagen eine bullische Divergenz, eine Widerstandslinie und ein Abwärtstrend bei niedrigerem Volumen zusammen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -160,5 +180,7 @@ aktualisiert: 2026-12-14
 - The New Trading For a Living.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-017-p305-p324|S. 305–324]]
 - The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
 - The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

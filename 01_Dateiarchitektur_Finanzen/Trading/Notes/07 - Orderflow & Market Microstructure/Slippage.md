@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Slippage
@@ -25,6 +25,7 @@ aktualisiert: 2026-12-17
 - Die Verzögerung liegt zwischen dem Senden der Order an den Broker und der Ausführung an der Börse und kommt von Internet- oder Softwareproblemen.
 - Slippage ist die Differenz zwischen dem Preis, der das Handelssignal auslöst, und dem durchschnittlichen Ausführungspreis der gesamten Order.
 - Slippage ist die Preisdifferenz zwischen dem, was man beim Markteintritt zu zahlen erwartet, und dem, was man tatsächlich zahlt. Wer bei 15 kaufen will und bei 15,5 kauft, hat einen halben Punkt Slippage.
+- Slippage liegt vor, wenn eine Market Order zu einem anderen Preis ausgeführt wird als dem angefragten, weil der Markt schwankt.
 
 ## Kernaussagen
 
@@ -102,6 +103,13 @@ aktualisiert: 2026-12-17
 - Slippage wird gewöhnlich als negatives Ereignis aus der Dynamik des Orderflusses gesehen, kann aber auch zu den eigenen Gunsten eintreten und indirekt nützen.
 - Steigen große Trader in einer Zone niedriger Liquidität ein, verursachen sie Slippage, die den erzielten Durchschnittspreis negativ beeinflusst.
 - Deshalb brauchen sie Liquiditätszonen an den Pivots, weil nur dort alle Orders liegen, die sie zum Aufbau der Position brauchen.
+- Slippage und ein großer Spread sind zwei stille Killer für Kurzfristtrader, weil Market Maker die Gewinne aufzehren.
+- Deshalb verlangt Steve Ryans Scan ein durchschnittliches Tagesvolumen von 1 Million oder mehr.
+- Gebühren und Slippage können sich beim Handel schnell summieren.
+- Die Kreuzung exponentieller gleitender Durchschnitte lässt Gebühren und Slippage aus; die eingezeichneten Ein- und Ausstiege sehen dann funktionierend aus, die Durchrechnung nicht.
+- Ursachen sind zu wenig Liquidität am gewünschten Preis, also zu wenig Limit-Orders, um die Order zu decken, der Bid-Ask-Spread, eine schnelle Wegbewegung des Preises oder die Verzögerung zwischen Absenden und Ausführung.
+- Limit-Orders haben keinen Slippage, können aber aus denselben Gründen nur teilweise gefüllt werden.
+- Slippage kann positiv sein, wenn der erhaltene Preis besser ist als der ursprünglich angeforderte.
 
 ## Funktionsweise
 
@@ -128,6 +136,7 @@ aktualisiert: 2026-12-17
 - Geht es nur darum, Signale mit Prognoseinformation zu finden, können Handelskosten den Wert einer häufig umkehrenden Regel verdecken.
 - Die Regelstudien dieses Buches setzten keine Handelskosten an, weil sie Prognosekraft suchten und nicht eigenständige Handelsstrategien.
 - Nähert sich der First Notice Day und beginnt das Open Interest des Frontmonats zu fallen, während das des nächsten Monats steigt, ist das das Signal, die Position in den nächsten Monat zu rollen.
+- Ein korrekter Strategietest muss Slippage einbeziehen, zusammen mit Gebühren, niedrigeren Timeframes, der Bewegung innerhalb der Kerze, Repainting und Drawdown.
 
 ## Risiken und Grenzen
 
@@ -197,6 +206,9 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen
 

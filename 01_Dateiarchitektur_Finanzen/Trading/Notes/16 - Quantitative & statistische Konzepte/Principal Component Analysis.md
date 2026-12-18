@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Principal Component Analysis
@@ -79,6 +79,11 @@ aktualisiert: 2026-12-13
 - Die Faktorenanalyse ist modellbasiert und schätzt Gewichte von Linearkombinationen so, dass die Abweichung zwischen Beobachtungen und angepassten Werten minimal wird; die Unterscheidung zur PCA bleibt bewusst unscharf.
 - Die Wahl der Faktorzahl m ist hoch subjektiv und ähnelt der Wahl der Komponentenzahl; die PCA liefert oft die erste Schätzung von m, die danach durch Likelihood-Ratio-Tests und Residuenanalyse des m-Faktor-Modells verfeinert wird.
 - Varimax-Rotation und Principal Factors, verwandt mit der Hauptkomponentenanalyse, wählen aus den unendlich vielen äquivalenten Faktormengen ein eindeutiges Mitglied.
+- Eine Parallelverschiebung des impliziten Volatilitäts-Smiles erklärt zwischen 65 und 80 Prozent der gesamten Variation der Volatilität. Eine Kippung der Kurve erklärt weitere 5 bis 15 Prozent, die Krümmungskomponente etwa weitere 5 Prozent. Am wichtigsten ist daher die Dynamik des Gesamtniveaus, danach die Steigung der Kurve. Das Niveau ist vielfach veränderlicher und wirtschaftlich bedeutsamer. Die Dynamik des Smiles kann verführen.
+- Die Hauptkomponentenanalyse ist hier das Werkzeug, um die relative Bedeutung verschiedener Bewegungsarten der Volatilitätsfläche zu bestimmen. Sie reduziert die Dimension von Datensätzen. Eine Einführung gibt Alexander (2001a).
+- Derman und Kamal (1997) wandten die Hauptkomponentenanalyse auf S&P-500- und Nikkei-Optionen an. Sie untersuchten die tägliche Änderung der Volatilitätsfläche, parametrisiert durch Delta und Restlaufzeit.
+- Skiadopoulos, Hodges und Clelow (2000) wandten sie auf Änderungen der impliziten Volatilitäten des S&P 500 in gegebenen Laufzeitgruppen an, mit Strike und mit Moneyness.
+- Alexander (2001b) wandte sie auf die täglichen Änderungen der Abweichungen der Strike-Volatilitäten von den am Geld liegenden Volatilitäten an. Ihre Arbeit ist hier am direktesten nützlich. Von ihr stammen die Anteile 65 bis 80 Prozent, 5 bis 15 Prozent und etwa 5 Prozent.
 
 ## Funktionsweise
 
@@ -187,5 +192,6 @@ aktualisiert: 2026-12-13
 - Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-011-p191-p210|S. 191–210]]
 - Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
 
 ## Verwandte Themen

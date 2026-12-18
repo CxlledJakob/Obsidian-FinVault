@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Dispersion
@@ -47,6 +47,10 @@ aktualisiert: 2026-12-13
 - Fehlende Energie im Signal übersetzt sich in eine kleinere Amplitude, die Spanne von Gipfel zu Tal.
 - Die Bewegungen sind in der Größe gedämpft, weil die Aufregung durch die vorherrschende Vorsicht und teils durch Lethargie gebremst ist.
 - Außerordentlich niedrige Volatilität zusammen mit hohen Korrelationen ist eine große Schranke dafür, was sich aus Reversionsspielen machen lässt.
+- Durch den Verkauf von Indexvolatilität und den Kauf von Komponentenvolatilität lässt sich effektiv eine Short-Korrelationsposition aufbauen; diese Strategie heißt Dispersion Trading.
+- Viele Studien zeigen, dass Dispersion Trading profitabel ist, mit Sharpe Ratios vergleichbar denen, die hier für den Verkauf von Strangles ausgewiesen werden (Driessen, Maenhout und Vilkov 2009).
+- Die Varianzprämie breiter Indizes ist bei Einzelaktien nicht vorhanden.
+- Diese Prämie beruht wahrscheinlich auf einer Kombination aus Schiefe- und Korrelationsprämien.
 
 ## Funktionsweise
 
@@ -62,6 +66,7 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Dispersion Trading leidet in Marktturbulenzen, wenn die Korrelationen steigen, also in denselben Perioden, in denen der Verkauf von Indexvarianz leidet.
 
 ## Beispiele
 
@@ -76,5 +81,7 @@ aktualisiert: 2026-12-13
 
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-011-p191-p210|S. 191–210]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 230–231 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-023-p230-p231|S. 230–231]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
 
 ## Verwandte Themen

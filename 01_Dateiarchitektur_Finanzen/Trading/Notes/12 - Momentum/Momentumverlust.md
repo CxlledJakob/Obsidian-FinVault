@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Momentumverlust
@@ -110,6 +110,25 @@ aktualisiert: 2026-12-17
 - Beim Silber beträgt die Aufwärtszeit an Punkt 5 nur vier Minuten, nachdem der Markt nach der Halteaktion an Punkt 4 nicht steigen konnte.
 - Auf dem 0,75-Punkt-Wellenchart zeigen die Verkürzung des Aufwärtsschubs und 59k auf der letzten Aufwärtswelle, dass die Kaufkraft auf größeres Angebot traf; der Preis übertraf das vorherige Hoch nur um einen halben Punkt.
 - Auf dem 5-Minuten-Chart stehen Upthrust und Schubverkürzung klar, und der Schluss des letzten Bars zum Hoch zeigt Verkauf; ein Volumenzuwachs, der die Verkäufer als führend ausweist, fehlt dort.
+- Shortening of the Thrust ist Wyckoffs Werkzeug, um den Momentumverlust oder die Erschöpfung einer impulsiven Bewegung zu messen: jedes neue Extrem legt eine kürzere Strecke zurück als das vorige.
+- Im Aufwärtstrend zeigt die kürzere Distanz jedes neuen Hochs eine Verschlechterung der Nachfrage und eine mögliche bärische Drehung.
+- Im Abwärtstrend zeigt die kürzere Distanz jedes neuen Tiefs eine Verschlechterung des Angebots und eine mögliche Aufwärtsdrehung.
+- Die Hauptidee ist fehlende Kontinuität und die Erschöpfung der Kräfte, die bisher die Kontrolle hatten; der Verlust kündigt einen größeren Rücksetzer und manchmal eine Trendumkehr an.
+- Gültig wird das Muster erst ab mindestens drei Thrusts in Trendrichtung; ab drei oder vier Momentum-Moves wird die Verkürzung im letzten Stoß gesucht.
+- Verkürzt sich der Vorstoß bei starkem Volumen, hat großer Aufwand wenig Ertrag gebracht; im bärischen Beispiel erscheint Nachfrage, im bullischen Angebot.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, liegt Erschöpfung vor: im bärischen Fall zieht sich das Angebot zurück, im bullischen die Käufer.
+- Halten mehr als vier Stöße an und bleibt die Verkürzung bestehen, kann der Trend zu stark sein, um dagegen zu handeln.
+- Bestätigt wird der Richtungswechsel durch einen starken Impuls in die Gegenrichtung mit hohem Volumen, das Absicht anzeigt; danach kann ein Pullback zum Einstieg in den neuen Impuls gesucht werden.
+- Nach einem Upthrust, bei dem der Preis die Oberseite einer Range bricht und umkehrt, ist ein kaufendes Shortening of the Thrust zu meiden oder bei schwacher Antwort schnell zu schließen, weil der weitere Fall wahrscheinlich ist.
+- Nach einem potenziellen Spring ist ein bärisches Short aus diesem Muster infrage zu stellen, weil der Shakeout die Richtung vorgibt.
+- Das Muster erscheint auch in einzelnen Balken, wenn aufeinanderfolgende Balken immer weniger Fortschritt machen, und ist ideal, wenn diese Zone nach dem Kontext einen Gegentrade erlaubt.
+- In der bärisch geneigten Akkumulation legen die neuen Tiefs eine abnehmende Distanz zurück; dieses Shortening of the Thrust ist ein häufiges Muster der Trenderschöpfung, und der Preis findet oft Unterstützung, bevor er den Boden besucht.
+- Bestätigt wird diese Verkürzung zusammen mit dem strukturellen Fehlschlag durch starkes Aufwärtsmomentum, das vorzugsweise die bärische Struktur bricht.
+- In der abwärts geneigten Distribution werden weder dieser Momentumverlust noch ein struktureller Fehlschlag beobachtet; das unterscheidet sie von der ebenfalls fallenden Akkumulation.
+- In der aufwärts geneigten Distribution machen neue Hochs nur wenig Distanz zu den vorigen Hochs und zeigen damit fehlendes Momentum.
+- Die Hochs der Automatic Rally in Phase A, des Upthrust in Phase B und des Upthrust After Distribution in Phase C können dieses Muster bilden: neue Hochs mit wenig Bewegung dazwischen.
+- Die Tiefs der Phasen A, B und C einer bärisch geneigten Akkumulation können nur eine sehr geringe Strecke nach unten zurücklegen und damit die bullische Implikation der Verkürzung anzeigen.
+- Der Trend schwächt sich, wenn das Volumen auf immer kleineren Kerzen steigt und untere Dochte abgewiesen werden.
 
 ## Funktionsweise
 
@@ -145,6 +164,7 @@ aktualisiert: 2026-12-17
 - Eine dritte Kaufwelle von nur fünf Minuten, 3/32 Gewinn, tieferem Hoch und vermindertem Volumen zeigt müde Kaufkraft, gegen frühere Rallys von 28 und 14 Minuten.
 - Fällt das Aufwärtsvolumen auf den niedrigsten Stand seit Beginn des Markups, steht ein Abschwung bevor.
 - Schwächere Nachfrage auf den Upticks nach dem Hoch zeigt, dass der Abverkauf nicht beendet ist.
+- Ein Anstieg auf schwächer werdender Breite und bei zunehmendem Verkaufsdruck macht Aufwärts-Momentum-Renditen viel unwahrscheinlicher als ein Anstieg, bei dem mehr Aktien neue Hochs machen, weniger neue Tiefs und der Kaufdruck den Verkaufsdruck stetig schlägt.
 
 ## Risiken und Grenzen
 
@@ -176,6 +196,11 @@ aktualisiert: 2026-12-17
 - Am Top-Tag, dem 24. März, lag der Schluss schwach, und zwei Tage später war ein großer Teil des Springs ausgelöscht.
 - Am 1. April fehlte das Follow-through-Kaufen, die Preise drehten und schlossen am Tief der drei vorigen Sitzungen.
 - Auf der Rally nach dem 2. April verengten sich die Tagesspannen, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
+- Nach starker Eröffnung ließ der Kaufdruck relativ früh nach; die Zahl der steigenden Aktien und der Aktien auf neuen Tageshochs fiel, während der S&P 500 nahe dem Tageshoch blieb, und der Kommentar lautete, die Käufer verlassen diesen Markt.
+- Ein solcher lauter Kommentar ist das Signal, auf eine mögliche Änderung der eigenen Handelsweise zu achten.
+- Eine Dollarbewegung, die vor allem in einem oder zwei hoch gewichteten Crosses liegt, spricht für idiosynkratisches Verhalten und einen gemischteren weiteren Pfad statt für Fortsetzung.
+- Bei DATA/BUSD war diese Abschwächung ein Pro-Argument, neben überverkauftem RSI, der Kanalunterstützung von BTC und der RSI-Divergenz.
+- Bei POLS/BUSD lag der Abwärtstrend bei niedrigerem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -208,5 +233,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

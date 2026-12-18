@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Exit-Logik
@@ -128,6 +128,10 @@ aktualisiert: 2026-12-17
 - Neben dem anfänglichen Stop-Loss gibt es Ausstiege, die einen Verlust erzeugen, aber das anfängliche Risiko verkleinern, Ausstiege, die Gewinne maximieren, Ausstiege, die zu viel Rückgabe verhindern, und psychologische Ausstiege. Die Kategorien überlappen.
 - Um Gewinne zu maximieren, muss man bereit sein, einen großen Teil der schon aufgelaufenen Gewinne zurückzugeben.
 - Im Systemdesign funktionieren einfache Konzepte am besten, weil sie auf Verstehen statt auf Optimierung beruhen und sich über viele Märkte verallgemeinern lassen. Mehrere Ausstiege können trotzdem einfach sein. Im Markt liegt jeweils nur der Ausstieg, der dem aktuellen Kurs am nächsten ist.
+- Systeme brauchen spezifische Regeln für den Ausstieg mit Verlust und den Ausstieg mit Gewinn.
+- Sieht der Autor in den Eröffnungsminuten deutlich unterdurchschnittliches Volumen und sehr wenig Kauf- oder Verkaufsdruck, wird die Gewinnmitnahme opportunistischer und oft wird an dem Tag nicht gehandelt.
+- Norbert Beckstrom fragt im Tagesreview, wie viele Trades vor dem Stop oder dem Gewinnziel verlassen wurden und wie das ausgegangen ist.
+- Yvan Byeajee ist um 8:00 Uhr Pazifikzeit aus den Daytrades des Tages draußen und hat die Orders gelegt, um neue Swing-Ideen zu öffnen und bestehende zu schließen.
 
 ## Funktionsweise
 
@@ -170,6 +174,9 @@ aktualisiert: 2026-12-17
 - Richtig gedeutete technische Indikatoren geben Richtung und Timing. LeBeau hat nach 30 Jahren Handel noch keine technische Methode gefunden, die Kursziele gültig vorhersagt. Gute Fundamentalanalyse kann ungefähre Gewinnziele bestimmen. Selbst eine grobe Idee der Größenordnung ist ein großer Vorteil, auch wenn die Treffgenauigkeit begrenzt bleibt.
 - Der saisonale Ansatz steigt aus, wenn die wiederkehrenden Trends realisiert sind. Verkaufsdruck am First Notice Day kann Gewinnmitnahme und danach einen neuen oder erneuten Einstieg bieten.
 - Gewinne zu früh in Panik mitzunehmen, kann einen Erwartungswert von 15 Cent je riskiertem Dollar oder weniger erzeugen, wenn man die echten Handelsergebnisse ansieht.
+- Am Morgen des 3. Juli 2007 beschlossen sie, die Position wenn irgend möglich zu liquidieren.
+- Die implizite Volatilität hatte nachgegeben, und ein guter Teil des Erwarteten war bereits realisiert.
+- Am 2. Juli 2007 gab die Volatilität deutlich auf 34 nach; der Versuch, auf der Geldseite zurückzukaufen, blieb ohne Ausführung.
 
 ## Regeln und Kriterien
 
@@ -300,6 +307,31 @@ aktualisiert: 2026-12-17
 - Bewegt sich der Markt gegen die Erwartungen, ist der einzige Instinkt, die Position zu verlassen.
 - Gute Trader schließen die Position, wenn sie glauben, unrecht zu haben; große Trader drehen sie um.
 - Nach einem verlorenen Trade wird nicht hinterhergejagt, und ein Trade wird nicht vorweggenommen.
+- Im Tab „Normal Noise simple“ wird die Position gehalten, bis der Basiswert zum fairen Wert zurückkehrt.
+- Einen perfekten Ausstieg gibt es ebenso wenig wie einen perfekten Einstieg; ausgestiegen wird nach den Bedingungen der Strategie.
+- Der Take-Profit kann auf R im Verhältnis 2:1 zum Stop, auf einer Widerstandslinie, einer Fibonacci-Folge oder auf anderen Bedingungen beruhen.
+- Geteilte Ziele auf dem 4-Stunden-Chart: der erste Gewinn an einer lokalen 4-Stunden-Widerstandslinie, der nächste vor einer Wochenlinie, der letzte vor einer sehr starken Monatslinie.
+- Wegen exponentieller Anstiege von Krypto-Tokens, die es so im klassischen Aktienhandel nicht gibt, lässt der Autor fast immer 10 Prozent des ursprünglichen Einstiegs bis zu einer höheren Widerstandslinie laufen oder behält sie als Tokens; das schmälert den Gewinn wie eine Steuer. Gedacht ist das erst, wenn man bereits profitabel ist und diese Läufe vermisst.
+- Eine frühe Exit-Bedingung oder Trade-Invalidierung liegt vor, wenn im Long ein Doppeltop oder eine starke Widerstandslinie erscheint oder der Trade zu lange läuft, ohne dass der Preis sich in eine Richtung bewegt.
+- Im Forward-Test kann der Preis schon gelaufen sein, die Unterstützung weiter weg liegen und das Take-Profit dadurch höher ausfallen als im Plan; ist das eine Abwandlung, wird sie anders gekennzeichnet, damit ihre Ergebnisse nicht zur Originalstrategie zählen.
+- Im Nur-Long-Beispiel von TradingView wird über strategy.exit geschlossen, wenn die Positionsgröße größer als null ist und der kurze Durchschnitt den langen nach unten kreuzt, mit Stop gleich Close.
+- In Freqtrade hängt die Ausstiegsbedingung daran, dass der lange SMA den kurzen nach oben kreuzt, ohne die Verschiebung um eine Kerze, die der Einstieg verwendet.
+- Im Code stehen minimal_roi von 0 auf 10,5, stoploss auf minus 1,0, trailing_stop auf False, process_only_new_candles auf False, use_exit_signal auf True, exit_profit_only auf False und ignore_roi_if_entry_signal auf False. Der Text sagt, minimal_roi, stoploss und trailing_stop würden nicht genutzt.
+- Ausstiege sind Market Orders mit Time in Force GTC.
+- Ausgestiegen wird, wenn MA 9 unter MA 21 kreuzt. Im Code kreuzt SMA 21 über SMA 9, und exit_long wird auf 1 gesetzt.
+- Ein Volatilitätsausstieg ersetzt die Ausstiegsbedingung: nach Y Kerzen, sobald mindestens Z Prozent Gewinn erreicht sind, wenn das System X Prozent volatil ist.
+- Am Anfang sind Indikatoren vorzuziehen, die Information über die Preisbewegung liefern, und keine Indikatoren, die Ein- und Ausstiegsorte vorgeben, bis ein Gefühl für die Bewegung da ist.
+- Verschwindet das Einstiegssignal, der graue oder orange Pfeil und die graue oder grüne Fläche, gilt der Trade als gegen die Position gelaufen und wird geschlossen.
+- Bei diesem Ausstieg war ein SL-Timeout von 300 Sekunden gesetzt.
+- Läuft der Kurs danach doch in die erwartete Richtung, muss der Indikator nicht falsch sein: die Bedingungen können Verlustlagen ähnlich genug sein, dass schnelles Schließen besser ist.
+- Sieht man SL-Hunting, lässt sich der Ausstieg mit einem SL-Timeout oder einem höher gezogenen Stop anpassen, oder das Ereignis bleibt Teil der Statistik, einschließlich der Fälle, in denen man davon profitiert.
+- Viele abgelehnte Kerzen sind ein Grund zu schließen, und der Schluss kann auf dem Docht liegen.
+- Ein verlierender Trade wird bevorzugt schnell verlassen, auch wenn dadurch mehr Gelegenheiten entgehen, und später zu einem besseren Preis wieder eröffnet.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam und kann für einen nicht trendenden Markt oder ein Mean-Reversion-System ungeeignet sein.
+- Gewinnmitnahme nützt einer Mean-Reversion- oder Kurzfriststrategie und ist in einem Trendmarkt oder bei langfristigem Vorgehen weniger wirksam.
+- Zu Lernzwecken stehen in allen Trades dieses Buchs Stops; im eigenen Handel setzt der Autor sie nicht immer, und die Praxis gilt nicht in jeder Lage.
+- Wird das Stop-Signal des Indikators verpasst, hier um 8 Uhr UTC, läuft der Trade weiter, bis der eigene Stop-Loss greift.
+- Ohne weitere Bestätigung eines möglichen Rücksetzers außer dem Widerstand läuft ein Spike durch diese Linie, ohne dort zu reagieren.
 
 ## Risiken und Grenzen
 
@@ -314,6 +346,9 @@ aktualisiert: 2026-12-17
 - Die Frage, wann eine Katastrophenbewegung vorbei ist, ist nicht mit dem Erfolg beantwortet, den der Autor in anderen Bereichen der Statistical-Arbitrage-Modellierung erreicht hat.
 - Für Modellierung und Vorschrift der Handelsregel bleibt an dieser Stelle viel Raum zur Verbesserung.
 - Traditionelle Durchschnittssysteme steigen oft mehrere Tage nach der Richtungsänderung aus, geben Gewinne zurück und können Gewinner in Verlierer drehen.
+- SHIELD markiert den Stop nur auf dem Chart und verkauft bei Treffer nicht von Hand, sondern behandelt die Position als Investment; alternativ holt ein Take-Profit bei 0 Prozent den Einsatz heraus. In beiden Fällen wird der Trade im Journal als Verlust gebucht. Die Investment-Variante bindet Kapital und kann am Beginn eines Bärenmarktes über Jahre entwertete Coins hinterlassen.
+- Bedingungen werden am Kerzenschluss berechnet, sodass Ausstiege, die live auslösen würden, im Skript fehlen können.
+- Trades auf höheren Timeframes dauern länger, binden Kapital und können bei plötzlichen Marktereignissen ausgestoppt werden, auch mit guter Strategie.
 
 ## Beispiele
 
@@ -324,6 +359,7 @@ aktualisiert: 2026-12-17
 - Beim Kauf von Molycorp (MCP) hieß die Strategie „pullback to value“. Am Folgetag wurde mit kleinem Gewinn verkauft. Die Nachschau zeigte, dass die Wiederaufnahme des Bärentrends verpasst wurde; der kleine Gewinn war richtig, ein großer Trade wurde übersehen. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
 - O’Neils grundlegende Gewinnregel nimmt 20 Prozent Gewinn mit, sobald er erreicht ist. Bei einem Stop von etwa 8 Prozent ist das ein 2,5-R-Gewinn und damit ein Ziel. Er mildert die Regel mit 36 weiteren Verkaufsregeln und acht weiteren Regeln, wann eine Aktie zu halten ist.
 - Der Besucher aus Australien hatte nur Einstiege erforscht. Der Autor verlangte mindestens ebenso viel Zeit für Gewinnausstiege wie für den Einstieg und mindestens ebenso viel, eher mehr, für das Position Sizing.
+- Beim Listing einer neuen Münze auf Binance kaufte der Autor nach dem ersten Dump-Loch und verkaufte bei 20 Prozent und mehr.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -374,5 +410,13 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 76–92 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-008-p076-p092|S. 76–92]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 255 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-040-p255-p255|S. 255]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

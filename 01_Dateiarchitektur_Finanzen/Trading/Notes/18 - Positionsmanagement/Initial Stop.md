@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Initial Stop
@@ -192,6 +192,13 @@ aktualisiert: 2026-12-17
 - Aus Sicht der technischen Analyse ist das der empfohlene Weg, weil sie die Zonen liefert, in die die Orders gelegt werden.
 - Als Faustregel liegt der anfängliche Stop am entgegengesetzten Ende der Kerze oder des Kerzenmusters, das den Einstiegstrigger geliefert hat.
 - Der genaue Punkt hängt von der eingesetzten Strategie ab.
+- Ein Stop bei 2 ATRs schließt den Trade mit Verlust, sobald der Kurs um das Zweifache der Average True Range unter den Einstieg fällt.
+- Das ist eine Technik, die Trader beim Ausstieg nutzen, und sie wird vom Einstiegspunkt aus gemessen.
+- Der anfängliche Stop kann auf der Average True Range, auf Unterstützung oder Widerstand, einem Fibonacci-Niveau, einer ganzen Zahl, einer Orderbuch-Bedingung oder anderen konkreten Auslösern liegen.
+- Im Beispiel steht der Stop 2,5 ATR vom Einstieg; ATR sowie Unterstützung und Widerstand hält der Autor für die besten Grundlagen gewöhnlicher Stops.
+- Auch der Stop hat eine Bestätigung, analog zur Bestätigung des Einstiegs.
+- Die risikofreie Bedingung schiebt diesen Stop auf den Einstieg, wenn der Preis über die lokale Unterstützung steigt, das erste Take-Profit auslöst oder ein bestimmter prozentualer Anstieg erreicht ist.
+- Im Forward-Test bleibt die Frage, ob der Stop weiter unter der jetzt entfernteren Unterstützung liegt, so wie die Strategie ihn vorgeschrieben hat, oder ob das Verschieben schon eine andere Strategie ist.
 
 ## Risiken und Grenzen
 
@@ -267,5 +274,7 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

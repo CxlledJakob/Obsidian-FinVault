@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ungeduld
@@ -113,9 +113,14 @@ aktualisiert: 2026-12-17
 - Nach einem verlorenen Trade wird nicht hinterhergejagt, und der Einstieg wird nicht vorweggenommen; gewartet wird, bis das Signal voll entwickelt ist.
 - Stimmen die Bedingungen nicht, ist Nichtstun besser.
 - Geduld zahlt sich aus.
+- Viele Trader sind nicht geduldig genug zu warten. Die Angst, nichts zu tun, ist so groß, dass gehandelt wird, nur um die Angst zu stoppen und sofortige Erleichterung zu bekommen.
+- Das ist der Kernfehler, denn ein System mit kleinem Vorteil genügt, wenn die Regeln befolgt werden.
+- Emotionen im Moment führen zu FOMO und zum Hinterherlaufen schlechter Gelegenheiten sowie zum vorzeitigen Ausstieg aus Angst vor Verlust.
+- David Blair erzeugte durch mangelnden Fokus Angst, Verwirrung, Furcht und Ungeduld. Je mehr Information, Monitore und Material hinzukamen, desto schlechter wurde die Performance, und schlechtere Performance führte zu noch mehr Zugaben.
 
 ## Funktionsweise
 
+- Verlangsamung von Geist und Körper ist unvereinbar mit der Impulsivität, die typischerweise aus negativer emotionaler Erregung folgt.
 
 ## Voraussetzungen
 
@@ -149,6 +154,8 @@ aktualisiert: 2026-12-17
 
 ## Beispiele
 
+- Daytrader, die im Schnitt 100 Trades pro Tag oder mehr machten, fanden es schwer, in Phasen niedriger Volatilität zurückzuschalten. Das Warten auf mehr Liquidität, besonders in den Mittagsstunden, war quälend.
+- Langsame Märkte brachten viele von ihnen auf Tilt. Ohne Action-Fix versuchten sie verzweifelt, Action herzustellen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -184,5 +191,7 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Price Action
@@ -22,6 +22,10 @@ aktualisiert: 2026-12-17
 - Die Methode beurteilt den Aktienmarkt nach seiner eigenen Aktion und ist für Investoren ebenso gedacht wie für Trader.
 - Charts sind das grundlegende Werkzeug der technischen Analyse und stellen vor allem Preisdaten dar: die Zeit liegt auf der waagerechten Achse, der Preis auf der senkrechten.
 - Price Action ist die reine Analyse der Information aus Preisdaten auf Balken- oder Kerzencharts, verwendet keine Indikatoren, und ihre Prinzipien gelten für jedes Asset und jeden Zeitrahmen.
+- Price Action ist die Geschichte, die der Preis im Chart erzählt: eine Geschichte der Begeisterung, der Enttäuschung oder der Unentschlossenheit.
+- Price Action ist schlicht, wie sich Preise ändern, die Aktion des Preises.
+- In der einfachsten Beschreibung versucht sie, die menschlichen Denkprozesse zu fassen, die erfahrene, nicht-disziplinäre Trader auslösen, wenn sie ihre Märkte beobachten und handeln.
+- Am deutlichsten ist sie in Märkten mit hoher Liquidität und hoher Preisvolatilität; alles, was in einem Markt frei im Preis gehandelt wird, zeigt von sich aus Price Action.
 
 ## Kernaussagen
 
@@ -156,6 +160,26 @@ aktualisiert: 2026-12-17
 - Price Action ist eine von drei Methoden der technischen Analyse auf hohem Niveau, neben der Volume Spread Analysis und der Wyckoff-Methode.
 - Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
 - Wyckoff 2.0 führt zwei der stärksten Konzepte der technischen Analyse zusammen: die beste Preisanalyse und die beste Volumenanalyse.
+- Zwei Strukturen sind praktisch nie völlig gleich; Lehrbuchschemata erscheinen, meist entwickelt der Markt aber weniger konventionelle Strukturen, in denen die Events schwerer zu erkennen sind.
+- Nicht die exakte Suche nach den Events, vor allem nicht nach den Stop-Events der Phase A, ist entscheidend, sondern die Aktion als Ganzes.
+- Der Preis ist die grafische Darstellung aller bereits ausgeführten Orders und lässt sich ohne Vergleich der Sessionzeiten ablesen.
+- Preisdaten gelten als relevanter als Volumendaten, weil der Preis die Sessionzeit nicht kennen muss; ohne Volumen fehlt dennoch ein großer Teil der Information, und ohne Volumenanalyse soll nicht gehandelt werden.
+- Angebot und Nachfrage hinterlassen im Preis wiederkehrende Muster in der Substanz, nicht in der Form.
+- Tick-, Volumen- und Range-Charts nehmen die Zeitvariable heraus und reduzieren damit das Rauschen von Zeitcharts.
+- Die Lesart zielt darauf, anhand der Spuren zu erkennen, wer wahrscheinlich die Marktkontrolle gewinnt, statt jede Preisbewegung zu beschriften.
+- In liquiden Märkten entsteht nach Al Brooks jede kleinste Preisbewegung, weil ein großer Händler kauft und ein anderer verkauft; ein Teil dieser Kapitale erzeugt Verluste.
+- Die Methodik soll möglichst objektiv zeigen, wie der Markt sich bewegt, damit jeder Händler aus den Prinzipien eigene Strategien bauen kann.
+- Nur an den Extremen auf potenzielle Upthrusts und Springs zu warten vereinfacht die Analyse, lässt aber die Spuren vom Beginn der Struktur aus, die Szenarien höherer Wahrscheinlichkeit tragen.
+- Range-Charts stellen die Aktivität aus der Preisbewegung dar: alle Balken haben dieselbe Größe, unabhängig von der Entstehungszeit, und bei hoher Volatilität erscheinen mehr Balken als bei niedriger.
+- Ist der Range-Chart auf 15 gesetzt, erscheint ein neuer Balken, wenn der Preis 15 Ticks in eine Richtung läuft.
+- Strukturen sollen auch erkannt werden, wenn sie nicht ideal aussehen; dass sie oft nicht den klassischen Schemata entsprechen, ist kein Grund, den Ansatz zu verwerfen.
+- Der Rahmen sind die Art, wie Märkte sich bewegen, die Prozesse von Akkumulation und Distribution und die drei Grundgesetze.
+- Ab einem gewissen Verständnis der Methodik wird der Markt in Preisdynamik gelesen und nicht in Labels.
+- Preisaktion und Volumen werden fortlaufend neu bewertet, weil sich die Marktkontrolle während der Struktur ändern kann; der jüngsten Information wird das größte Gewicht gegeben, der unmittelbar vorhergehenden das zweitgrößte.
+- Jede Bewegung muss von der folgenden Preisaktion bestätigt oder verworfen werden; was sie nahelegt, bestimmt diese folgende Aktion.
+- Theorie und Praxis in Echtzeit gehen oft nicht zusammen; die theoretische Proportionalität der Phasen erschwert es, Entwicklungen zu erkennen, die davon abweichen.
+- Eine Struktur, die an den Tiefs verriegelt ist und zugleich steigende Hochs ausbildet, lässt sich in Echtzeit praktisch nicht handeln; beschriften lässt sich jede Bewegung erst nach Abschluss.
+- Es wird nur der nächste wahrscheinliche Move angesetzt, indem Preisaktion und Volumen in Echtzeit verfolgt werden, nichts darüber hinaus.
 
 ## Funktionsweise
 
@@ -171,6 +195,13 @@ aktualisiert: 2026-12-17
 - Der Körper, die Differenz von Open und Close, zeigt das Ausmaß der Dominanz: mindestens zwei Drittel der Gesamtspanne bedeuten Absicht und Aggressivität und werden oft hochwertige Käufer oder Verkäufer genannt; ein Drittel der Spanne bedeutet mangelndes Interesse und Überzeugung und wird minderwertige Käufer oder Verkäufer genannt.
 - Der Spread ist die Distanz von Hoch zu Tief und steht für Volatilität oder Teilnahme: weit bedeutet unter normalen Bedingungen Interesse in diese Richtung, sofern der Körper groß ist; eine weite Spanne zur Zeit bedeutender Nachrichten gilt gewöhnlich als Rauschen, und hinter der Bewegung soll keine Absicht angenommen werden.
 - Ein enger Spread unter normalen Bedingungen, in regulären Stunden, wenn alle Trader anwesend sind, wird als niedrige Teilnahme aus mangelndem Interesse gelesen.
+- Dieser Chart heißt auch Open-High-Low-Close-Chart, weil Open, High, Low und Close jeder Kerze sichtbar sind.
+- Weiße oder grüne Kerzen zeigen steigende Preise, Close größer als Open; schwarze oder rote Kerzen zeigen fallende Preise, Open größer als Close.
+- In Aktien kann es Gaps zwischen Kerzen geben, weil Märkte zu anderen Preisen öffnen können, als sie geschlossen haben; in Krypto geschieht das normalerweise nicht, weil 24/7 gehandelt wird und der Schluss einer Kerze der Preis ist, mit dem die nächste öffnet.
+- Der Abstand von einer Eröffnung zur nächsten ist die Zeitlänge der Kerze; je nach Einstellung reichen die Kerzen von 1 Sekunde bis 1 Monat und darüber hinaus.
+- Eine 1-Stunden-Kerze beginnt bei Minute 0 und endet bei Minute 59 und liegt auf dem 1-Stunden-Timeframe; eine 1-Tages-Kerze beginnt um 00:00 und endet um 23:59 und liegt auf dem 1D-Timeframe.
+- Eine Kerze auf 1D entspricht 24 Kerzen auf 1H, weil ein Tag 24 Stunden hat.
+- Der Open der höheren Zeitebene ist der Open der ersten niedrigeren Kerze, das Low ist der tiefste Punkt der Gruppe, und High sowie Close können beide in der letzten Kerze der Gruppe liegen.
 
 ## Voraussetzungen
 
@@ -260,6 +291,9 @@ aktualisiert: 2026-12-17
 - Bei U.S. Steel hielten der feste Schluss und die Outside-Aufwärtsumkehr die bullische Geschichte offen, bis die Outside-Abwärtsumkehr am 18. Februar sie brach.
 - Ein bullisches Engulfing auf dem 4-Stunden-Chart an einer Support-Zone sähe auf dem 8-Stunden-Chart wie ein Hammer mit bullischem Sentiment aus.
 - Der untere Docht, gleich dem Engulfing, zeigt im Beispiel, wie ein Abwärtstrend in einen Aufwärtstrend gedreht wurde.
+- Die Tageskerze von BTC am 7. Juli 2022 im Markt BTCUSD auf Bitstamp hat die Werte O 20546, H 21847, L 20238 und C 21644.
+- Derselbe Tag besteht aus sechs 4-Stunden-Kerzen; die letzte, schwarze, steht bei 20:00 und umfasst die Spanne 20:00 bis 23:59.
+- Der Tages-Open 20546 ist der Open der ersten 4-Stunden-Kerze, das Tages-Low 20238 ist das Low der zweiten schwarzen 4-Stunden-Kerze, und Tages-High 21847 sowie Tages-Close 21644 liegen beide in der letzten 4-Stunden-Kerze.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -293,6 +327,10 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 514–533 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-028-p514-p533|S. 514–533]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 1–20 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-001-p001-p020|S. 1–20]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
 
 ## Verwandte Themen
 

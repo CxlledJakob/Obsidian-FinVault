@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Regelkonformität
@@ -138,6 +138,25 @@ aktualisiert: 2026-12-17
 - Jeder Trade ist unabhängig, und das Ergebnis des letzten hat keinerlei Bedeutung für den nächsten.
 - Ein Martingale-Ansatz wird nicht angewendet.
 - Absolut alles muss im Plan stehen; er sagt jederzeit, was zu tun ist und wie, möglichst so, als führte ihn ein Roboter aus, ohne Improvisation.
+- Disziplin ist nötig und nie hinreichend. Strikte Befolgung mittelmäßiger Pläne kann nur mittelmäßige Ergebnisse festschreiben.
+- Gäbe es diesen Zusammenhang nicht, gäbe es keine verlierenden automatisierten Handelssysteme.
+- Steenbarger verschiebt den Schwerpunkt der Handelspsychologie über Disziplin, Emotionskontrolle und das Handeln des eigenen Plans hinaus auf das Halten von Höchstleistung.
+- Der gewissenhafte Trader hält sich an klare, explizite Regeln und Prozesse. Die Verankerung in Regeln und Routinen hält ihn fokussiert und relativ frei von emotionalen Impulsen und Verzerrungen.
+- Selbsthilfetechniken bleiben nutzlos, wenn sie nicht aktiv befolgt werden, so wie Pillen in der Flasche nicht wirken. Menschen verfolgen eine Disziplin in der Regel nicht, auch wenn sie Nutzen verspricht, sofern sie keinen Bereich ihrer Stärken ausdrückt.
+- Gewissenhafte Trader befolgen eher Risikomanagementregeln und meiden impulsive Verhaltensweisen, die das Trading oft untergraben.
+- Der Verlust an Wohlbefinden traf speziell Calvins Regelbefolgung. Verminderte Energie führte zu größerer Impulsivität und schlechteren Entscheidungen.
+- DeVries und Kollegen fanden, dass die Entscheidung in einer regelbasierten Aufgabe in fröhlicher Stimmung schlechter war als in traurigerer Stimmung.
+- Je positiver die Stimmung, desto früher wechselten die Personen vom dominanten, besten Gamble zum dominierten, schlechtesten (2012, S. 3), weil sie sich eher von den jüngsten Ergebnissen leiten ließen als von der logischen Analyse der Regeln, die die Ergebnisse bestimmten.
+- Ein skrupelloser Coach hätte den Händlern zugestimmt, an der Disziplin zu arbeiten, und Honorare kassiert; in Wirklichkeit war ihr Geschäftsmodell kaputt, weil der kreative Prozess fehlte, den disziplinierten Stil an andere Marktbedingungen anzupassen.
+- Hohe Produktivität muss man sich nach Simonton nicht abdisziplinieren; sie folgt aus der Leidenschaft für das Feld.
+- Ein System mit kleinem Gewinnvorteil genügt, solange seine Regeln befolgt werden. Der Fehler ist, nicht geduldig genug zu warten.
+- Norbert Beckstrom fragt im Tagesreview, ob er Regeln gebrochen hat und warum.
+- Entsteht der Verlust daraus, die eigenen Regeln nicht befolgt zu haben, führt das zur Selbstanalyse.
+- Entsteht der Verlust trotz gebacktesteter Regeln, lautet die erste Hypothese, dass etwas Wichtiges und Eigenartiges im Markt übersehen wurde.
+- Ohne die nötige Arbeitsethik ist selbst das robusteste System zum Scheitern verurteilt.
+- Eine als Routine gesetzte Aufgabe soll im gesetzten Zeitrahmen erledigt und daran festgehalten werden.
+- Jede Stelle, an der ein Handelssignal übersteuert wird, sei es von einem Trader oder von einem Manager, wird festgehalten, damit bekannt ist, wie erfolgreich solche Eingriffe sind.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
 
 ## Funktionsweise
 
@@ -198,6 +217,34 @@ aktualisiert: 2026-12-17
 - Bei Verlusttrades wird getrennt, ob ein Fehler, eine nachlässige Systemausführung oder eine falsche Risikoparametrierung vorlag oder ob das Handeln korrekt war und der Verlust Zufall war.
 - In einer Gewinnserie ist bewusst zu bleiben, damit man nicht nachlässt und das richtige Risikomanagement weiter umsetzt.
 - Weil Märkte sich ständig ändern, ist periodisch zu prüfen, ob die Regeln des Tradingplans noch angemessen sind.
+- Die neu gesetzten Regeln erlaubten das Aufstocken nur auf Rücksetzern. Ersteinstiege mussten eine Schwellengröße haben. Jeder Trade hatte ein konkretes Ziel, einen Stop und eine Größe, und das durfte nur geändert werden, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Allens Erfolg hängt an der Treue zu seiner Grundvision der Marktgelegenheit: Passt eine Idee nicht in diesen Rahmen, kommt sie nicht ins Buch.
+- Hält die fundamentale Kernthese nicht mehr, jagt er die Aktie nicht mit Käufern oder Verkäufern hinterher.
+- Ist ein Long nicht unter Akkumulation und ein Short nicht unter Distribution, ist er aus dem Trade.
+- Die ergiebigere Journalfrage lautet, welche drei Regeln heute gelten sollen, damit die Fehler von gestern nicht wiederkehren.
+- Beim Spielen mit Hausgeld, zuversichtlich in einem großen Breakout, ohne Gespräche und auf den einen Trade verriegelt, soll eine prozessbasierte Scorecard sichern, dass die breite Sicht auch im Gewinn bleibt.
+- Die Eintrittsregel des fluenten Händlers: Gab es eine fundamentale Geschichte und günstige Preisaktion, kam der Trade ins Buch.
+- Kreativität wird vom Befolgen von Regeln ebenso gefördert wie von Offenheit des Denkens.
+- Improvisation hält Disziplin in Rhythmus, Melodie und Harmonie und experimentiert innerhalb dieser Disziplin.
+- Kritik und Zensur zu früh in der Ideenfindung bremsen die Kreativität.
+- Gruppen, die Ideen filtern und sich auf die aussichtsreichsten konzentrieren, erzeugen mehr hochwertige Ideen als Gruppen, die Ideen ungezügelt auswerfen.
+- Klassisches Brainstorming kann mehr Ideen erzeugen und erzeugt nicht notwendig bessere; oft ist es überlegen, wenn jeder zuerst allein Ideen bildet und die Gruppe sich danach trifft.
+- Beim Verarbeiten der Ideen anderer blockieren Teilnehmer eigene Ideen, und Gruppen ballen ihre Ideen in einem engen Themenfeld.
+- Fehler sind nach Catmull das unvermeidliche Ergebnis davon, etwas Neues zu tun.
+- Bei Pixar lautete ein Leitsatz, früh und schnell zu scheitern: Fehler bereitwillig machen und schnell daraus lernen.
+- Wertschätzt eine Kultur das Scheitern nicht und werden Menschen für Fehler kritisiert oder bestraft, schaltet die Innovation ab, und man bleibt beim Bekannten, weil die Vertrautheit sicherer scheint als die Folgen des Scheiterns.
+- Werden Teams zu groß, arbeiten sie eher im Konsens als aus eigener kreativer Initiative; kleinere Teams fördern Austausch und Kreuzbefruchtung der Ideen.
+- Teams finden eher frische Kombinationen, wenn die Mitglieder verschiedene Hintergründe und Erfahrungen haben und die Märkte auf jeweils eigene Weise ansehen.
+- Produktive Teams haben nach Linkner Spaß und halten einen gemeinsamen Zweck.
+- Erfolgreiche Teams belohnen eigene Initiative und Freiheit der Nachfrage.
+- Gut arbeitende Teams ermutigen intellektuelles Risiko und das offene Mitteilen von Sichtweisen.
+- Kreative Teams ermutigen das Erzeugen von Ideen auch dann, wenn die Ideen nicht aufgehen.
+- Erfolgreiche Brainstormings haben einen klar gefassten Fokus und ein Zeitlimit und arbeiten innerhalb dieser Grenzen frei.
+- Brainstorming wirkt am besten, wenn Problem oder Thema konkret formuliert ist.
+- Ein Zahlziel für die Ideen, etwa 100 in einer Stunde, gibt der Gruppe ein Ziel, das fruchtbares Denken fördert.
+- Die Ideen sind sichtbar festzuhalten, etwa auf Papier an den Wänden, damit sie gruppiert werden und das räumliche Gedächtnis der Teilnehmer genutzt wird.
+- Ist eine Leistungsänderung erkannt, wird die aktuelle Methode mit dem Verhalten in der Gewinnphase verglichen. Manchmal werden aus Langeweile oder Übervertrautheit Abkürzungen genommen. Findet sich kein Unterschied, holt man eine zweite Meinung ein.
+- Alle Trades haben vorher festgelegte Ziele, sodass die Wörter Erfolg und Scheitern im Voraus definiert sind.
 
 ## Risiken und Grenzen
 
@@ -206,15 +253,27 @@ aktualisiert: 2026-12-17
 - Gewöhnlich werden die schlechtesten Episoden mit der bloßen Versicherung hinter sich gelassen, das nächste Mal werde mit besserer Disziplin und Vorbereitung gehandelt. Die psychologische Autopsie gräbt stattdessen den fehlerhaften Entscheidungsprozess im Detail wieder aus.
 - Ehrgeiz und Durchhaltevermögen, die im Unternehmen helfen, werden im Markt zur Weigerung, die Position zu ändern, obwohl der Trend sich geändert hat. Überleben verlangt eine biegsamere Haltung, und die ist schwer, sobald Geld gebunden ist.
 - Carter gab gute Geldmanagement-Prinzipien auf, als er das ganze Konto von etwas über 150.000 Dollar in einen einzigen Optionstrade legte, und behielt am Ende 15.000 Dollar.
+- Wohlbefinden genügt nicht für erfolgreiches Trading. Gerade wenn man sich beim Trading am besten fühlt, fällt man Überkonfidenz, Bestätigungsfehlern und Kontrollillusionen zum Opfer. Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen.
+- Eileens Händler waren in ihrem Stil hoch diszipliniert und handelten, als gälten ihre Setups immer und in allen Märkten; sie wiederholten eine frühere Erfolgsformel, statt den Stil an die neuen Bedingungen anzupassen.
+- Der Sachbearbeiter-Handel, der eine einmal gefundene Kante in allen Märkten und Zeiten treu ausführt, hat wegen der sich ändernden Märkte eine begrenzte Haltbarkeit.
+- Pläne zu erzeugen, sie aber nicht verlässlich umzusetzen, ist der Ausgangspunkt der Faktorenmatrix zu Disziplinlücken.
+- Die übliche Weisheit erklärt Versagen mit mangelnder Disziplin; der Text führt es darauf zurück, dass der Ergebniszwang den Prozess verdrängt.
 
 ## Beispiele
 
 - Ein Trader brach die Risikomanagementregeln seiner Firma und die Beziehungsregel der Monogamie und erlebte einen Fehlschlag nach dem anderen. Das Skript stammte aus der Rebellion gegen ein überbehütendes, kontrollierendes Elternhaus, in der jeder Zwang als lästig empfunden wurde.
 - Ein Trader handelte drei hoch korrelierte Positionen gleichzeitig in voller Größe und verlor mehr, als der Plan vorsah. Er war aufgebracht, weil die Idee falsch war, nicht weil er die Risikomanagement-Disziplin verletzt hatte. Die Aufgabe war, ihn bereiter für die nötige Änderung zu machen.
 - Ein Trader brach einige seiner Regeln und verlor die Gewinne der Vorwoche. Er schrieb sich ein Memo, damit er aus der Erfahrung lerne, schickte es und bestand darauf, in ein paar Tagen nachzufassen, damit das Thema nicht losgelassen wird, bevor die Fehler berichtigt sind.
+- Steady Eddy weicht wenig von seinen wenigen Mustern ab. Sind die Muster nicht da, handelt er nicht.
+- Der Assistent sagte, sie planten die Trades, und am nächsten Tag nahm Calvin sie ab, wenn sie 25 Basispunkte tiefer standen. Calvin stimmte zu, dem Prozess zu folgen, und dieselben Fehler wiederholten sich. Normalerweise gewissenhaft fiel er in reaktive Muster, die er Rookie-Trading nannte.
+- Nolan arbeitete mit strengen Risikogrenzen und blies nie auf. Die Kollegen hielten ihn beim Trading für ein Muster an Disziplin, während er außerhalb der Märkte alles aufschob.
+- Er wusste, dass er sein Trading prüfen und nachverfolgen sollte, ließ angefangene Journale nach wenigen Tagen liegen und mied die Schritte, die nötig waren, als korreliertere Märkte eine Anpassung verlangten.
+- Der Paarhandel eines Händlers war stark durch Regeln strukturiert und quantitativer als sein direktionaler Handel, in dem er gegenläufige Positionen hastig verließ.
 
 ## Unterschiedliche Quellenpositionen
 
+- Der ideale Trader der alten Handelspsychologie ist ein disziplinierter Regelbefolger; der ideale Trader der Version 2.0 ist ein kreativer Unternehmer, der frische Muster und Regeln aufdeckt und ausnutzt.
+- Wenn sich Märkte ändern, hält starre Disziplin einen dabei fest, die falschen Dinge zu tun.
 
 ## Eigene Erkenntnisse
 
@@ -253,5 +312,16 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-001-p001-p020|S. 1–20]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
 
 ## Verwandte Themen

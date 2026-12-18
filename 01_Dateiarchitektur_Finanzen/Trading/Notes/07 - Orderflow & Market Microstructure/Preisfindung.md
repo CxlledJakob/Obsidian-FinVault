@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Preisfindung
@@ -117,6 +117,24 @@ aktualisiert: 2026-12-17
 - Unbekannt bleiben die Zahl der Teilnehmer, ihre Bewertungswerkzeuge, ihre spekulativen Strategien und ob institutionelle Optionshändler eingegriffen haben, um ihr Risiko zu mindern; all diese Interaktion steht letztlich im Preis-Chart.
 - Der Preis-Chart ist die Informationsquelle, auf der alle Ansätze der technischen Analyse beruhen.
 - Die Signale der Eingreifenden schlagen sich in Preis und Volumen nieder.
+- Im Auktionsmechanismus dient der Preis als Entdeckungswerkzeug: Die Bewegung erkundet Niveaus auf und ab, um die Reaktion der Teilnehmer zu sehen.
+- Wirken die neuen Niveaus auf beide Teilnehmer nicht attraktiv, folgt Ablehnung; sehen sie den Preis als fair, folgt die Verhandlung.
+- Die Zeit reguliert, wie lange eine beworbene Gelegenheit verfügbar bleibt: sehr wenig Zeit in Zonen, die nur einer Seite nützen, mehr Zeitverbrauch in der Effizienz und kurzer Zeitverbrauch in der Imbalance.
+- Je mehr Volumenaktivität eine Zone sieht, desto höher ist der Value, den die Teilnehmer ihr zuweisen; Preis, Zeit und Volumen zusammen ergeben Value.
+- Dark-Pool-Geschäfte, die nicht durch Angebot und Nachfrage des öffentlichen Marktes bestimmt sind, haben keinen unmittelbaren Einfluss auf die Preisbildung.
+- Der spätere Bericht dieser Orders kann die bis dahin gelesene Interaktion verändern, weil die öffentlichen Märkte darauf reagieren.
+- In nicht zentralisierten Märkten kann jeder Market Maker für dasselbe Asset, etwa EUR/USD, einen anderen Preis und ein anderes Volumen stellen.
+- Daten aus einem solchen Markt können eine sinnvolle Darstellung sein und repräsentieren dennoch nicht wirklich alle Preis- und Volumendaten; zuverlässig wird das Asset im zentralisierten Markt gelesen.
+- Über den Preis entdeckt der Markt neue Niveaus, die Zeit deutet Akzeptanz an, und das Volumen bestätigt die neue Value-Zone, in der bequem gehandelt wird.
+- Weil die Bedingungen sich ändern, müssen diese drei Elemente fortlaufend neu bewertet werden; die Lage der Value definiert die Marktbedingung und die Handelsideen.
+- Der Preis läuft voraus, die Zeit bestätigt Akzeptanz oder Ablehnung als Erstes und das Volumen als Letztes.
+- Es gibt nicht einen einzigen Preis; der Ausführungsmechanismus setzt ihn aus Kauf- und Verkaufspreis, und der Spread zeigt die Liquidität.
+- Den Preis bewegen nur aggressive Market-Orders oder Kreuzungen, die dazu werden; passive Orders können eine Bewegung nur stoppen.
+- Wie der Grundsatz, dass der Preis alles diskontiert, erspart die Auktion die Frage, welches fundamentale Ereignis die Wahrnehmung der Teilnehmer geändert hat.
+- Die Theorie gilt für jeden Finanzmarkt und jeden Zeitrahmen.
+- Ein Wechsel in der Wertwahrnehmung entsteht nur, wenn die Variablen Preis, Zeit und Volumen zusammenstimmen.
+- Liegen die Preisfindungsbewegung und die Volumenerzeugung vor, fehlt aber der Zeitverbrauch, der den Value bestätigen würde, hält die neue Wahrnehmung nicht.
+- Wird die bullische Preisfindung über dem Value Area High nicht akzeptiert und der Preis tritt wieder in die vorherige Value Area ein, liegt die Wahrscheinlichkeit beim Besuch des gegenüberliegenden Endes.
 
 ## Funktionsweise
 
@@ -174,6 +192,7 @@ aktualisiert: 2026-12-17
 - Ein 400-Call zu 50 bei einem Basiswert von 435 hat 35 inneren Wert und 15 Zeitwert. Ein 70-Put zu 11 bei einem Basiswert von 62 hat 8 inneren Wert und 3 Zeitwert.
 - Bei einer Aktie von 74 und Ausübungspreisen im Abstand von 5 Dollar, also 65, 70, 75, 80, sind der 75-Call und der 75-Put die Am-Geld-Optionen.
 - Schluss vor dem Ex-Tag 67,50 und Dividende 0,40 ergäben bei unveränderter Eröffnung 67,10. Die Eröffnung bei 68,25 ist ein Anstieg von 1,15; die Notierung lautet 68,25 plus 1,15 ex-div 0,40.
+- Für EUR/USD ist der zentralisierte Future der Ticker 6E, der Micro-Future M6E; die Charts von 6E und dem CFD EURUSD bewegen sich praktisch gleich, weil Hochfrequenzalgorithmen systematisch zwischen beiden Märkten arbitragieren.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -213,6 +232,9 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 96–115 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-006-p096-p115|S. 96–115]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen
 

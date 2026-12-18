@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Mean Reversion
@@ -515,6 +515,23 @@ aktualisiert: 2026-12-17
 - Gelegentlich ist dieser Trade der Start einer vollen Umkehr, in den meisten Fällen aber nicht.
 - Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Chance-Risiko-Verhältnis.
 - Trendfolge-Strategien haben im Vergleich dazu tendenziell niedrigere Trefferquoten und ein höheres Verhältnis.
+- John Ehlers, bekannt für seine MESA-Arbeit zu Marktzyklen, definiert die Zeitreihe eines Assets als Ergebnis einer linearen Trendkomponente und einer zyklischen Mean-Reversion-Komponente.
+- Dominiert die zyklische Komponente, soll man Stärke und Schwäche faden. Dominiert die lineare Komponente, soll man als Trendfolger handeln.
+- Erfolg liegt weder im dauerhaften Momentum-Trader noch im dauerhaften Mean-Reversion-Trader. Ausdauernde Bullen und Bären treffen am Ende auf Kummer. Der Schlüssel ist Flexibilität gegenüber wechselnden Umgebungen.
+- Bis 2013 waren die folgenden Fünf-Tage-Renditen klar unternormal, nachdem ein großer Anteil der S&P-500-Aktien auf Fünf-Tage-Hochs geschlossen hatte; das war eine deutliche Tendenz zur Mean Reversion.
+- Ab 2013 brachte solche Fünf-Tage-Stärke weitere Stärke, also Momentum, während die Zentralbanken die Nullzinspolitik fortsetzten und Geld in Aktien suchte.
+- Nach der Rückkehr zum Handel waren viele kurzfristige Muster, die zuverlässig gewesen waren, nicht mehr profitabel, besonders die kurzfristigen Mean-Reversion-Muster in Aktien.
+- Phasen nachlassender Breite, bullischen Sentiments und niedriger Volatilität bei Aktien führen typischerweise zu unternormalen Renditen.
+- Anhaltende Marktanstiege folgen häufig auf heftige Ausverkäufe, wenn die Mehrheit des Publikums bärisch und defensiv ist.
+- Im Beispiel des quantitativen Aktienhändlers zeigen historische Analysen, dass Preise über die Zeit zu einem bestimmten Vielfachen der realisierten Gewinne zurückkehren; nach einem geopolitischen Abverkauf, der die Firma mitzog, war sie aus Sicht des Modells fundamental unterbewertet, und der Trade war long.
+- Die Kombinationen von Kauf und Verkauf führten zu quantitativen Modellen, die Momentum gegen Mean Reversion prognostizieren.
+- Das einfachste Mean-Reversion-Modell ist der Ornstein-Uhlenbeck-Prozess mit einem Parameter, dS gleich minus μ S dt plus Wurzel aus 2μ dZ. S ist auf Mittel null und Standardabweichung eins normiert, μ ist die Rückkehrgeschwindigkeit.
+- Die Allokation, die den Erwartungswert des Logarithmus des Vermögens maximiert, ist minus W mal σ durch 2 und hängt nicht von der Rückkehrgeschwindigkeit ab. Hohe Rückkehrraten sind nur deshalb gut, weil in derselben Zeit mehr Trades möglich sind.
+- Die eigentliche Gefahr ist, dass sich das System so ändert, dass das Mittel, zu dem zurückgekehrt wird, ein völlig anderes ist als das zu Beginn.
+- In einem mean-revertierenden Umfeld wird die Begründung für einen Trade stärker, wenn kleine Beträge verloren werden. In einem Trendumfeld wachsen diese Verluste.
+- Ist etwas fehlbewertet, gibt es keinen Grund, warum es nicht noch stärker fehlbewertet werden kann. In diesem Fall will man mehr tun, wenn der Trade Geld verliert.
+- Überreaktion führt zu Umkehrungen, Unterreaktion führt zu Trends.
+- Der Mean-Reversion-Simulator bildet den Handel eines mean-revertierenden Prozesses nach den Regeln aus Kapitel 6 ab.
 
 ## Funktionsweise
 
@@ -590,6 +607,15 @@ aktualisiert: 2026-12-17
 - Die Habgierachse misst den maximalen Habgierzustand von Händlern und Specialists, und wer im Moment die gierigste Stimmung hat, dominiert Interaktion und Preis; die Furchtachse misst den maximalen Furchtzustand.
 - Lässt der Kaufdruck nach, schlägt die Habgier der Specialists in Furcht um, und der Preis fällt im Vergleich zum Anstieg steil, um Käuferinteresse neu zu wecken.
 - Ohne Zwischenaktivität beschleunigt das Abwärts-Pennying und wird in vielen Fällen als Mehr-Penny-Katastrophenfall beobachtet, weil die Reaktion auf Furcht sich vom Befriedigen der Habgier unterscheidet und die von Menschen kodierten Algorithmen auf einen deutlichen Rückgang warten.
+- Unterhalb einer Abweichung von der Wurzel aus 2 wird zur Position hinzugekauft, wenn sie gegen einen läuft. Darüber dominiert der Vermögensverlust. Die maximale Position liegt bei σ gleich der Wurzel aus 2.
+- Die Pfade sehen sehr verrauscht aus. Der bloße Blick darauf wäre ein sehr schlechter Schätzer der wahren Rückkehrgeschwindigkeit und zeigte nicht einmal, dass die Reihen mean-reverting sind. Die drei Pfade in Abbildung 8.13 simulieren jeweils fünf Jahre Tagespreise bei einer Rückkehrgeschwindigkeit von 100 Prozent.
+- Ein realer Prozess weicht in drei Punkten vom Ideal ab: die Verteilung hat dicke Ränder, Anstiege und Rückgänge verhalten sich verschieden, und die Standardabweichung ist nicht konstant.
+- Regeln für die Wahl des Einstiegspunkts bei Mean Reversion behandelt auch Vidyamurthy (2004).
+- Im Tab „Normal Noise simple“ folgt der Basiswert einem Ornstein-Uhlenbeck-Prozess mit normalverteilten Innovationen der Standardabweichung eins.
+- Die Position wird gehalten, bis der Basiswert zum fairen Wert zurückkehrt.
+- Die Fat-tailed-Tabs simulieren denselben Trade für den Fall, dass das Rauschen t-verteilt ist.
+- Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass das Skalierungsgesetz aus Gleichung 6.28 für diese Situation zu aggressiv ist.
+- Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
 
 ## Voraussetzungen
 
@@ -635,6 +661,8 @@ aktualisiert: 2026-12-17
 - Für einen Trade gegen den Trend ist der naheliegendste Filter ein Preis, der weit von einem gleitenden Durchschnitt entfernt ist.
 - Für eine mögliche überkaufte Lage und eine Verkaufsgelegenheit werden Titel gesucht, die 40 oder 50 Prozent über dem gleitenden Durchschnitt von 50 Perioden liegen.
 - Der Markt muss dann noch nicht zur Rückkehr zum Mittel bereit sein; wenn die Rückkehr eintritt, ist ein erheblicher Abstand zu einem solchen Durchschnitt aber eine notwendige Bedingung, und der Filter ist dafür eine gute Prämisse.
+- Für kurzfristige Trader, die in ruhigen, nichtvolatilen Phasen Gewinne zurückgeben, ist eine Anpassung, die relativen Bewegungen der Instrumente zu folgen und Gelegenheiten zu faden, wenn diese in nichtvolatilen Umgebungen aus dem Lot geraten.
+- Unter den Anpassungen, die ein bedrohtes Geschäft erwägen kann, steht der Handel von Mean-Reversion-, Spannen- und Umkehrmustern gegenüber Momentum-, Trend- und Fortsetzungsmustern.
 
 ## Regeln und Kriterien
 
@@ -681,6 +709,10 @@ aktualisiert: 2026-12-17
 - Ungewöhnlich große Änderungen der Core-RNOA halten oft nicht an.
 - Liegt die operative Profitabilität vom Branchendurchschnitt entfernt, kehrt sie typischerweise zum Branchenmittel zurück. Dasselbe gilt für die Komponenten der RNOA und für deren Veränderungen.
 - Niedrige effektive Steuersätze auf den operativen Gewinn kehren gewöhnlich auf ein gemeinsames Niveau nahe dem gesetzlichen Satz zurück, weil die zugrunde liegenden Steuervergünstigungen befristet sind.
+- Ein in Zelle J3 gesetzter Wert von 2 bedeutet den Einstieg bei einer Abweichung von zwei Standardabweichungen vom fairen Wert.
+- Im Gleichgewicht, ohne neue Information, die die Bewertungen ändert, wird die Reversion an den Extremen gesucht: Käufe am Value Area Low und Verkäufe am Value Area High.
+- Das 80-Prozent-Prinzip besagt, dass der Preis nach einem gescheiterten Versuch, eine Value Area zu brechen, und dem Wiedereintritt eine Chance von 80 Prozent hat, das gegenüberliegende Ende der Value Area zu erreichen.
+- Das Prinzip stammt aus dem Market Profile und lässt sich wegen der ähnlichen Theorien mit dem Volume Profile nutzen.
 
 ## Risiken und Grenzen
 
@@ -747,6 +779,12 @@ aktualisiert: 2026-12-17
 - Die lehrbuchmäßige Reversion des Paares FRE und SAI endet mit der Übernahmeankündigung vom 20. August 1998. Bis zum 6. August hatte sich der Spread auf mehr als das Doppelte des jüngeren historischen Maximums geweitet.
 - Das neue Paradigma ist noch unausgeformt und mischt bei steigender Interstock-Volatilität eine fortgesetzte Variante des alten Reversionsparadigmas mit dem neuen Trend- und Umkehrparadigma.
 - Eine Kontertrend-Strategie läuft Gefahr, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
+- Wer sich als Fader von Marktextremen definiert, öffnet sich dem Überrolltwerden durch starke Momentum-Bewegungen.
+- Nähert sich der Markt der Ober- oder Unterseite einer Range, kann die Strategie, die im zyklischen Umfeld Geld verdient hat, im Breakout-Modus in den Ruin führen.
+- Deutlich erhöhtes Upticking führte zu weiterer Stärke der Aktien und nicht zu einem überverkauften Rücksetzer; im Schnitt folgte positives Aufwärtsmomentum.
+- Deutlich erhöhtes Upticking nach überverkauften Bedingungen hatte andere Vorwärtsergebnisse als Upticking in einem Markt, der schon anhaltende Stärke gezeigt hatte.
+- Die Theorie sagt, bei einem mean-reverting Prozess anfangs zur verlierenden Position zuzukaufen. Die Gefahr hat nichts mit der unbelegten Regel zu tun, nur Verlierer kauften zu Verlierern zu. Die optimale Regel lautet hier, zu Verlierern zuzukaufen, und sie lässt sich aussprechen, testen und ändern.
+- Warum der erste Trade gegen einen gelaufen ist, muss grundsätzlich geprüft werden. Ein Mean, das sich fundamental verschiebt, macht das weitere Aufstocken falsch.
 
 ## Beispiele
 
@@ -804,6 +842,11 @@ aktualisiert: 2026-12-17
 - An der stationären Normalstichprobe verschiebt die Medianbereinigung über die vorangehenden 10 Punkte den Anteil von 74 auf 77 Prozent, die reine Reversion von 952 auf 900 und die offenbarte von 794 auf 753. Mit Rohpreisbeträgen steigt die reine Reversion auf 906, bleibt unter 952, und die offenbarte fällt auf 733.
 - Im AR(1) mit r gleich 0,71 sind 62 Prozent der Bewegungen reversionär, die offenbarte Reversion ist 315 gegen theoretisch 592 aus der Randverteilung, die reine 601. Nach Medianbereinigung, Fenster 10: 65 Prozent, offenbarte Reversion 342, reine 605.
 - Die Beispielpfade nutzen a = 0,5, b = 0,2, Sigma = 0,1, Zins 0,03, Startpreis 10 und Startvermögen 10.
+- Maxwell fadete angstgetriebene Verkäufe, wenn der Markt eine wichtige Unterstützung brach und Trader ausstiegen, weil er bald die Gegenseite erwartete.
+- Eine sehr steile Momentumkurve, sehr überverkauft auf kurzen Zeitrahmen und stark auf langen, hat in der Vergangenheit im Allgemeinen eine Rally gebracht, weil sie einen Dip in einem Aufwärtstrend fasst.
+- In 20 von 27 Fällen der letzten acht Jahre, in denen weniger als die Hälfte der S&P-500-Aktien an fünf Sitzungen in Folge über dem Dreitage-Durchschnitt schloss, lag der Schluss zwei Tage später höher; dem Abwärtsmarkt nach einer vollen Woche breiter Schwäche hinterherzujagen hatte keine signifikante Kante.
+- Im Spielzeugmodell sind die Abweichungen vom Mittel normalverteilt und unabhängig. Die Wahrscheinlichkeit einer Abweichung von mehr als S ist 1 minus N(S). In T Zeitschritten wird 2 T mal (1 minus N(S)) mal gehandelt, jeder Trade bringt den Gewinn S, der Gesamtgewinn ist 2 T S mal (1 minus N(S)), Gleichung 8.45. Das Maximum liegt bei Smax gleich 0,75 σ, Gleichung 8.46.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 testet der Preis den Boden der Value Zone sehr präzise und startet zum gegenüberliegenden Extrem. Die Gewinnmitnahme ist der Test des Value Area High.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -947,6 +990,15 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 286 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-050-p286-p286|S. 286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
 
 ## Verwandte Themen
 

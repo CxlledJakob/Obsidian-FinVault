@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Holding Period
@@ -189,6 +189,20 @@ aktualisiert: 2026-12-17
 - Die Vorteile des Swing-Tradings sind ein Reichtum an Gelegenheiten und eine ziemlich enge Risikokontrolle. Der Nachteil ist, dass große Trends verpasst werden.
 - Daytrading misst die erwartete Dauer in Minuten, selten in Stunden.
 - Die Vorteile des Daytradings sind sehr viele Gelegenheiten und kein Übernachtrisiko. Die Nachteile sind, dass es sofortige Reflexe verlangt und Transaktionskosten ein Faktor werden.
+- Die Haltedauer zu wechseln ist ein häufiges Problem, sei es weil das Leben ein so enges Verfolgen der Märkte nicht mehr erlaubt oder weil Renditen aus längeren Bewegungen geerntet werden sollen. Der Wechsel der Zeitebene kostet sehr oft einen furchtbaren Preis.
+- Was für den Scalper Signal ist, ist für den Investor Rauschen. Mit der längeren Zeitebene verschiebt sich die kognitive Arbeit weg von der Mustererkennung hin zu einer Informationsverarbeitung, die oft nicht die kennzeichnende Stärke ist.
+- Verkürzen Investoren die Zeitebene, beschleunigen sie das Denken und können das explizite Schlussfolgern kurzschließen, das ihre Stärke ist.
+- Klassische Scalper handeln sehr kurze Zeitebenen von Sekunden bis Minuten. Der kurzfristige Positionstrader, der Positionen Stunden bis wenige Tage hält, muss die kurzfristigen Muster übersehen, die das tägliche Brot des Scalpers sind.
+- Die Mustererkennung des Scalpers ist implizit und wahrnehmungsbasiert. Die Arbeit des Investors, makroökonomische Trends oder überzeugende Bewertungen durch gründliche Recherche zu finden, ist explizit und in ausgiebiger Analyse begründet.
+- Lässt man einen kurzfristigen Trade zu einer längerfristigen Position werden, statt auf einem vorher gewählten Niveau auszusteigen, steigt mit der Haltedauer auch die Variabilität der Renditen.
+- Der Trader wird dadurch für einen ungeplanten großen Verlust verwundbar.
+- Die Zeitebene zu strecken ist gleichbedeutend mit dem Ausweiten der Positionsgröße.
+- Eine langfristige Position mit X Kontrakten kann viel riskanter sein als eine kürzere Position mit einem Vielfachen von X Kontrakten.
+- Liegen Ziele und Stops relativ zur erwarteten Haltedauer zu weit weg, überschätzt man die Volatilität dieser Haltedauer. Die Position läuft oft zunächst richtig und kehrt danach um.
+- Verkleinert man die Position und verlängert die Haltedauer, um einen Trend zu reiten, kann die Position ohne klar definierte Haltedauer und ohne Stop über den verlängerten Zeitraum trotzdem bedeutsame Verluste erleiden.
+- Historisch fundierte Stresstests sollen zeigen, wie weit der Markt in der gewählten Haltedauer und bei absehbaren Volatilitätsniveaus gegen einen laufen kann.
+- Es ist nicht ungewöhnlich, dass ein Trader Einstiegspunkte gut trifft und an kurzfristigen Bewegungen verdient, den Edge aber verliert, wenn er Positionen länger hält.
+- Die Tage im Trade gehören zu den Kennzahlen des fortgeschrittenen Testens, neben Expectancy, Drawdown und Overfitting.
 
 ## Funktionsweise
 
@@ -243,6 +257,9 @@ aktualisiert: 2026-12-17
 - Bei kurzfristigen Strategien wie dem AUD-CAD-Beispiel mit ungleichem Hedge ist die Wirkung der Rollover-Zinsen meist nicht groß; Overnight-Strategien müssen sie in den Backtest nehmen.
 - Lange Lookbacks und Haltedauern ergeben wenige unabhängige Signale und damit eine niedrigere Sharpe Ratio.
 - Wer eine gute langfristige Gelegenheit verpasst, kann aus einem Gewinnjahr ein Verlustjahr machen. Langfristige Trades sind selten.
+- Bleibt eine Strategie zu viele Tage im Trade, kann sie Marktspikes, News, Volatility Grabs und Stop-Loss-Hunting einfangen und sich zu zufällig verhalten.
+- Dieselbe Zufälligkeit kann im Backtest gut aussehen und im Live-Lauf schlecht sein.
+- Wochen ohne Trades können die Psyche im Live-Handel belasten.
 
 ## Beispiele
 
@@ -269,6 +286,9 @@ aktualisiert: 2026-12-17
 - Bei SpikeTrade.com dauern die meisten Trades wenige Tage. Manche Mitglieder halten Wochen und sogar Monate, andere springen innerhalb von Stunden hinein und heraus.
 - Daytrading heißt, Trades innerhalb einer einzigen Marktsession zu eröffnen und zu schließen.
 - Der kurzfristige Devisenhändler hielt keinen Trade länger als ein oder zwei Tage und machte etwa sechs Trades täglich.
+- Eine Makro-Traderin mit überlegener Bilanz musste in der neuen Firma große Ideen auf kürzeren Zeitebenen führen, weil die Risikobereitschaft nach Verlusten von nur einigen Prozent des Kapitals gekürzt werden konnte. Die Zerhacktheit nahm sie zu schlechten Preisen aus den besten Ideen. Sie überwand das, indem sie die Positionen verkleinerte, die Stops weiterte und Optionen nutzte, um in den längerfristigen Sichten durchzuhalten.
+- Tina stieg vom Daytrading auf längerfristige Optionsstrukturen um. Die relativ risikoarmen Strategien ließen sie Positionen über Wochen halten, mit minimalem Zeitaufwand für Hedge oder Anpassung; Recherche und Vorbereitung lagen am Wochenende.
+- Ein deliberativer Trader fühlte sich bei schnellen chartbasierten Setups gehetzt, und die Entscheidungen wurden schlecht. Nach dem Wechsel auf eine längere Haltedauer und selektivere Kriterien für Ein- und Ausstieg war die Disziplin in Ordnung.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -316,5 +336,9 @@ aktualisiert: 2026-12-17
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
 - The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-007-p115-p134|S. 115–134]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

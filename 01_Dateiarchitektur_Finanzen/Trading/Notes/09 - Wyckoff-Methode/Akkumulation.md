@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Akkumulation
@@ -217,6 +217,104 @@ aktualisiert: 2026-12-17
 - Zonen hohen Handelsvolumens im Volume Profile sind im Wesentlichen alte Akkumulations- oder Distributionsstrukturen und dienen als Gewinnzonen.
 - Der erste Take Profit kann in der unmittelbarsten Liquiditätszone liegen, die mit dem oberen Teil der Akkumulationsstruktur zusammenfällt.
 - Ein Pivot nach einer Akkumulationsstruktur kann den Einstieg in eine Long-Position bieten und den Aufwärtstrend fortsetzen; derselbe Preis kann aber auch noch die zweite Handelszone besuchen.
+- Allen sucht die frühesten Phasen, in denen unterbewertete Unternehmen akkumuliert werden, statt Namen nur deshalb ins Buch zu nehmen, weil sie unterbewertet sind.
+- Ist ein Long nicht unter Akkumulation, ist er aus dem Trade.
+- Sobald seine Kennzahlen für die Longs keine deutliche Akkumulation mehr anzeigen, fährt er die Wetten zurück.
+- Damit der Preis steigt, muss zuerst eine Akkumulation stattgefunden haben; die Form, in der dieser Prozess abläuft, ist nicht das Entscheidende.
+- Durch das fortlaufende Wechselspiel von Angebot und Nachfrage können sich Akkumulationen auf unendlich viele Arten entwickeln und müssen den klassischen Schemata nicht gleichen.
+- Fehlen Climax, Reaction und Test als eindeutig erkennbare Stop-Events, wird der Wert nicht verworfen; entscheidend ist, dass der Trend objektiv angehalten wurde.
+- Ein mehrfach abgelehntes Niveau, der Creek, das der Preis schließlich bricht und über dem er sich hält, macht eine darunter gelaufene Akkumulation objektiv denkbar, auch wenn die Events schwer zu beschriften sind.
+- Wichtig ist nicht die Beschriftung jeder einzelnen Bewegung, sondern welche Seite nach den beobachteten Spuren wahrscheinlich die Kontrolle gewinnt.
+- Solange die Wirkung einer Ursache nicht sichtbar ist, lässt sich nicht festlegen, ob die Struktur eine Akkumulation oder eine Distribution ist.
+- Eine gescheiterte Akkumulation ist stets eine Distributionsstruktur; der Begriff bleibt nützlich, weil er zeigt, wie Händler unterschiedlicher Zeitebenen eingreifen.
+- Sie scheitert, wenn alle Spuren Käuferkontrolle nahelegen, ein potenzieller Spring und ein nach Preisaktion und Volumen echter Aufwärtsausbruch vorliegen, der Preis in der potenziellen BUEC-Position aber nicht weitersteigt und ein Ungleichgewicht zugunsten der Verkäufer die Struktur distributiv macht.
+- Käufer am Spring können sehr kurzfristig an der nächsten Liquiditätszone, an den Hochs oder in einer Zwischenzone, die Gegenpartei suchen und schließen; dieses Schließen nimmt das Aufwärtsmomentum und kann eine neue Abwärtsdrehung auslösen.
+- Dieselben Käufer können eine längere Perspektive haben und die Position verteidigen, bis die Akkumulation vollständig entwickelt ist.
+- Längerfristige Händler mit größerer Marktmacht können den Aufwärtslauf nutzen, um aggressiv short zu gehen.
+- Gehandelt wird in Richtung des letzten Ungleichgewichts, also long nach einem potenziellen Spring.
+- Liegen von Anfang an distributionelle Spuren vor und steht der Preis zugleich an potenziellem bärischem Ausbruch und potenziellem Spring, bevorzugt die Kontextanalyse den bärischen Ausbruch.
+- Akkumulation und Distribution können je nachdem anders ablaufen, wie ausgeglichen oder unausgeglichen der Markt zugunsten der Käufer oder Verkäufer ist; dieser Zustand bestimmt den Strukturtyp.
+- Für Einsteiger werden fast ausschließlich horizontale Grundschemata empfohlen, weil sie am leichtesten zu erkennen sind.
+- Dieselben Teilnehmer mit identischem Verhalten an zwei Zeitpunkten sind praktisch unmöglich, deshalb entwickelt sich keine Struktur zweimal auf dieselbe Weise.
+- Wyckoff hob als Rahmen hervor, wie Märkte sich bewegen, die Prozesse von Akkumulation und Distribution und die drei Grundgesetze; damit wird beurteilt, wer die Kontrolle hat.
+- Geneigte Strukturen entwickeln Ereignisse und Phasen genauso wie horizontale; es ändert sich nur die Marktbedingung, weil Käufer oder Verkäufer anfangs mehr Kontrolle haben.
+- Eine aufwärts geneigte Struktur legt größere Käuferkontrolle nahe, eine abwärts geneigte größere Verkäuferkontrolle.
+- Die Grenzen der Phase A werden zunächst horizontal gezogen; respektiert der Preis sie in Phase B nicht und läuft aus der Struktur, werden die Extreme zur Prüfung einer geneigten Struktur verbunden.
+- Es gibt vier geneigte Strukturen: Akkumulation mit Aufwärtsneigung, Akkumulation mit Abwärtsneigung, Distribution mit Abwärtsneigung und Distribution mit Aufwärtsneigung.
+- Die aufwärts geneigte Akkumulation zeigt die größte zugrunde liegende Stärke: nach Phase A eine Serie steigender Hochs und steigender Tiefs, weil die Käufer den Preis höher bewerten und ihn nicht in überverkaufte Zonen fallen lassen.
+- Sie ist schwer zu handeln, weil jedes neue Hoch wie ein Shock nach unten wirkt, obwohl Impulse und Umkehrungen die Natur der Bewegung sind; die potenzielle BUEC-Zone ist der konservativste Einstieg, auch wenn der Preis subjektiv schon sehr hoch wirkt.
+- Ist es wirklich Akkumulation, startet von dieser Zone die Trendbewegung aus der Range zu höheren Liquiditätsniveaus.
+- Die abwärts geneigte Akkumulation ist die schwächste kumulative Variante: fallende Hochs und Tiefs zeigen Kontrolle bärischer Händler, am Ende erscheinen dennoch Käufer und erzwingen die kumulative Auflösung.
+- Nach den ersten Stopp-Events ist die Schwäche dort so hoch, dass keine horizontale Struktur hält; neue Tiefs legen eine abnehmende Distanz zurück, und oft findet der Preis Unterstützung, bevor er den Boden des Kanals besucht.
+- Bestätigt wird das durch starkes Aufwärtsmomentum, das vorzugsweise die bärische Struktur bricht; danach wird ein bärischer Pullback gesucht, um sich den Käufern anzuschließen.
+- Eine schnelle Akkumulation wenige Niveaus über einem abrupten Fall ist selbst ein Zeichen zugrunde liegender Stärke.
+- Abnehmendes Volumen in der Struktur und das Überwiegen bullischer Weis-Wellen sind weitere Akkumulationsspuren; ein Stopp ohne klimaktisches Volumen ist Selling Exhaustion und kann die Serie steigender Hochs und Tiefs eröffnen.
+- Ein kleines Distributionsschema an der Oberseite kann wie ein Upthrust After Distribution aussehen; bleibt der Fall danach aus und erreicht der Preis nicht den Boden der aufwärts geneigten Struktur, ist das ein struktureller Fehlschlag der Stärke.
+- Ein interner Shakeout kann als Test der Phase C das endgültige Ungleichgewicht und die Fortsetzung nach oben auslösen.
+- Shakeout, Stärkemuster und struktureller Fehlschlag zusammen sind ein potenzielles Ungleichgewicht zugunsten der Käufer.
+- Der Kanal soll praktisch die gesamte Preisaktion enthalten; perfekte Berührungen sind nicht nötig, eine Zone bestimmter Breite genügt, und je mehr Berührungen, desto stärker wird die Struktur respektiert.
+- Horizontale Niveaus werden neben der Neigung nicht verworfen, weil der Preis in die ursprüngliche Struktur zurückkehren kann.
+- Ungewöhnliche Formen, darunter Kopf-Schulter, Keile und Dreiecke, lassen sich im Nachhinein als Akkumulationsranges beschriften; operativ wird auf klassische Strukturen gewartet, weil erzwungene Schemata in Echtzeit nicht handelbar sind.
+- Klassische Strukturen behalten eine strikte Entwicklung von Events und Phasen und lassen zugleich Spielraum für die besondere Marktbedingung; die geneigte Struktur ist dafür das Beispiel.
+- Eine am Tief verriegelte Struktur, die zugleich steigende Hochs entwickelt, ist in Echtzeit praktisch nicht handelbar.
+- In Echtzeit lässt sich nicht erkennen, ob eine Range Akkumulation oder Distribution ist; bestätigt wird das erst, wenn die Struktur voll entwickelt ist und Ursache und Wirkung vollständig vorliegen.
+- Der Einstieg muss erfolgen, bevor die Wirkung der Ursache voll entwickelt ist; ist die Struktur abgeschlossen, ist es zu spät, den Markt zu nutzen.
+- Ein Szenario wird immer bedingt mit dem Wort potenziell formuliert, weil der Markt ein Umfeld totaler Unsicherheit ist.
+- Der Secondary Test am oberen Ende der Struktur oder darüber zeigt zugrunde liegende Stärke; am Boden oder unter dem unteren Ende zeigt er zugrunde liegende Schwäche.
+- Test oben (UA) plus die Unfähigkeit, den Boden zu erreichen, zeigt viel zugrunde liegende Stärke; der bullische Ausbruch entsteht dann am wahrscheinlichsten irgendwo in der Mitte der Struktur (LPS), ohne den Spring am Boden.
+- Ein potenzieller Spring, der nicht einmal eine bullische Bewegung mit etwas Stärke entwickelt, mindestens ein kleineres Sign of Strength, wechselt die Lesart von einem bärischen Ruck mit Aufwärts-Bias zu einem Schwächetest.
+- Im Beispiel ist bei Punkt 1 ein potenzieller Spring; fehlen Stärkezeichen und entsteht bei Punkt 2 ein neues Tief, wird das Label ein einfacher Test.
+- Solide Szenarien gelten nur für den nächsten Move; in Phase B schon ein kumulatives oder distributives Schema vorzuschlagen, ist fehl am Platz.
+- Die Theorie erwartet, dass Phase B länger dauert als Phase A und Phase C; ist der Shakeout der Phase C das einzige objektive Ereignis, kann Phase B sehr kurz sein, und die Echtzeit verlangt einen offeneren Geist als diese Verallgemeinerung.
+- Der Shakeout in Phase C ist der dritte und der wichtigste Fußabdruck und das dominante Ereignis der Analyse.
+- Was zunächst wie ein Shakeout mit Testfunktion in Phase C aussieht, kann die folgende Preisaktion als bloßen Test mit Intentionalität in diese Richtung ausweisen.
+- Akkumulationsprozesse gehen in der Regel mit abnehmendem Volumen während der Struktur einher; das Muster gilt nicht immer.
+- Das abnehmende Volumen zeigt die Absorption der verfügbaren Ware: anfangs viele Verkaufswillige und höheres Volumen, später sinkende Intensität, und beim Testevent der Phase C ist praktisch das ganze Floating Supply beseitigt.
+- Akkumulationskampagnen verbrauchen Zeit, bis die Bestände erschöpft sind; Distribution entwickelt sich tendenziell viel schneller, mit großen Schwankungen und hohem, konstantem Volumen.
+- Fehlt der Spring zu den Tiefs, liegt aber ein Test oben und danach ein strukturelles Scheitern unten vor, ist das charakteristisch für kumulative Schemata, deren Phase-C-Test ein einfaches LPS ist; BUEC und bullische Fortsetzung werden dann ebenso begünstigt.
+- Ein Shakeout in eine Liquiditätszone plus Wiedereintritt in die Range gibt beim Handel das meiste Vertrauen: der Preis weigert sich, in diese Richtung weiterzulaufen, und der Weg des geringsten Widerstands liegt zur Gegenseite.
+- Das Mindestziel eines Shakeouts ist der Besuch des gegenüberliegenden Endes; als Testevent der Phase C folgen der wirksame Ausbruch und der Trend aus der Range.
+- Der Schock wiegt mehr als jede frühere Aktion in der Range und sollte für sich genügen, die Richtung zu setzen; er erscheint nicht immer an den Extremen, und die früheren Spuren werden als kleine Indizien weiter addiert.
+- Die allgemeine Entwicklung ist: Stopp des vorherigen Trends, Aufbau der Ursache, Bewertung des Widerstands, Trendbewegung innerhalb der Range, Trendbewegung aus der Range.
+- In einem potenziellen Spring der höheren Zeitebene ist die ideale Lage, in der kleineren Struktur Spuren eines Käufereinstiegs zu sehen; die bestätigte kleine Akkumulation wirkt dann als Funktion dieses Springs.
+- In Phase E eines Aufwärtstrends werden kleinere Akkumulationsstrukturen gesucht, um den Longs beizutreten; die Dringlichkeit des Ungleichgewichts kann schnelle Strukturen erzeugen.
+- Dieselbe Spring-Lage ist zugleich ein potenzieller wirksamer bärischer Ausbruch. Fehlen in der kleinen Struktur die Kaufspuren und erscheint starker Verkauf, wird das bärische Szenario geprüft.
+- Liegt noch kein klares Bild vor oder läuft noch ein Trend nach einer Gleichgewichtsrange, wird auf den Change of Character gewartet, der Phase A anzeigt.
+- Bei der ersten Identifikation einer Struktur werden die Strukturen niedrigerer Zeitebenen priorisiert und erst danach höhere, wenn der Preis das sagt. Bei der Kontextanalyse ist es umgekehrt: große Strukturen zuerst, kleine werden eingepasst.
+- Fällt der Markt und entwickelt sich auf kleiner Zeitebene ein schnelles Akkumulationsmuster, kann dessen Wirkung das Automatic-Rally-Ereignis auf einer höheren Zeitebene sein.
+- Während der Trendbewegung nach einer Ursache werden niedrigere Zeitebenen aus zwei Gründen betrachtet: kleine Strukturen, um der Bewegung beizutreten, und das Erkennen des Stopps dieses Trends.
+- Im Beispiel rotiert eine gescheiterte Akkumulationsstruktur in eine größere. Alle Ereignisse der kleinen Struktur entfalten sich, und in der Lage eines potenziellen BUEC hinterlässt der Markt ein Fortsetzungsscheitern nach oben; dann wird die ganze Preisaktion als Teil der größeren Struktur gelesen.
+- Die Automatic Rally der längeren Frist wird dann vom Tief des SC bis zum Hoch des UA der kleineren Struktur bestimmt. Der Jump Across the Creek wird als einfacher Test gelesen, der Stärke anzeigt (UA), und von dort erscheinen die übrigen kumulativen Ereignisse.
+- Die Stärke im Hintergrund zeigt sich von Anfang an an der Unfähigkeit des Preises, den Boden beider Strukturen zu besuchen.
+- Der große BUEC entwickelt sich knapp über dem High Volume Node, der zugleich mit dem VPOC der gesamten Struktur zusammenfällt.
+- Es ist nicht nötig, für solche Ereignisse die Zeitebene zu senken; das hängt vom Handelstyp ab. Erfahrene Händler handeln kleine Gegentrendstrukturen, wissen aber, dass es kurze Bewegungen sein müssen, passend zur entwickelten Struktur.
+- Erscheint in der kleinen Struktur starker Verkauf, wird das kumulative Schema nicht weiter begünstigt, sondern das bärische Szenario geprüft.
+- Größere Strukturen werden gegenüber kleineren bevorzugt; je tiefer die Zeitebene, desto mehr Rauschen.
+- Der Markt verbringt den größten Teil seiner Zeit in Gleichgewichtsperioden, weil seine Natur die Verhandlung unter den Teilnehmern begünstigt; dort laufen die Akkumulations- und Distributionsprozesse, auf die die Wyckoff-Methode ihren Fokus legt.
+- Die Marktlesung nach Wyckoff beruht auf einem deterministischen Ereignis: Damit eine Wirkung, der Trend, entsteht, muss zuerst eine Ursache in Form von Akkumulation oder Distribution vorliegen.
+- Das Dreischritt-Protokoll aus Exhaustion, Absorption und Initiative ist Akkumulation und Distribution, unabhängig vom Zeitmaßstab, auf dem es abläuft.
+- Steidlmayers Lateralsphase handelt um den Stop-Preis innerhalb der Grenzen der neuen Gleichgewichtsrange; in der Wyckoff-Abfolge entspricht das dem Aufbau der Ursache.
+- Die bullische Wende besteht aus Verkäufererschöpfung, passiver Absorption der Verkäufe und Kaufinitiative mit Aggression im ASK.
+- Ein b-förmiges Profil ist kennzeichnend für bärische Bewegungen und steht für künftige kumulative und redistributive Schemata.
+- Eine bullische Drehung im Muster bP ist eine Akkumulation, deren Änderung der Value-Wahrnehmung möglicherweise höhere Preise hervorbringt.
+- Erscheint nach einem anhaltenden Abwärtstrend ein theoretisches P-Profil, kann das zumindest vorübergehend das Ende des Abwärtstrends anzeigen. Value über der vorherigen Zone ist bereits ein Hinweis auf mögliche Akkumulation, auch ohne das ideale Muster.
+- Ein Spiegel-P nach dem Abwärtstrend wäre eine Distribution, und der Abwärtstrend würde Stärke zeigen.
+- Die natürlichen Enden der Wyckoff-Strukturen sind stets Zonen geringen Handels, also Low Volume Nodes. Creek und Ice fallen manchmal mit Value Area High und Value Area Low zusammen; die gesamte Preisaktion innerhalb der Range gehört dann zur Value Area.
+- Das Profil einer Struktur umfasst die Preisaktion vom Beginn der Rotation bis unmittelbar vor der Imbalance. Den Ausbruch mit aufzunehmen ist nicht falsch; der Test nach dem Ausbruch sucht aber ein Handelsniveau der vorherigen Akkumulation oder Distribution.
+- Schafft es ein möglicher Spring über den VWAP, wird ein Long-Einstieg gesucht. Liegt der VPOC noch gegen den markierten VWAP, hat der Kontext Vorrang: der Shakeout von unten legt den Beginn der Imbalance nach oben nahe, und der Strukturentwicklung über dem VPOC wird mehr Gewicht gegeben.
+- Kommt der Preis nach einem möglichen Spring nicht über den VWAP, fehlt die Stärke und das deutet auf bärische Kontrolle. Die als Spring beschriftete Bewegung kann ein echter bärischer Ausbruch sein. Jede Aktion wird durch die folgende Preisaktion bestätigt oder verworfen.
+- Scheitert der Wiedereintritt über dem Extrem der Struktur, dem Value Area Low und dem Wochen-VWAP, wird das Muster als distributiv behandelt.
+- Strukturen in Echtzeit sind seltener so sauber wie die idealen Buchbeispiele und unterscheiden sich voneinander; über die Niveaus des Volume Profile bleiben sie handelbar.
+- Das Umkehrprotokoll nach der VPOC-Wanderung beruht auf dem Gesetz von Ursache und Wirkung und ist selbst ein kumulativer beziehungsweise distributiver Prozess.
+- Nicht jede Wanderung mit Umkehrrichtung folgt diesem Protokoll. V-Turns mit Dringlichkeit und wenig Vorbereitung sind praktisch nicht handelbar.
+- Unter den Konzepten, die Wyckoff verbreiten wollte, sind die drei Grundgesetze und die Prozesse von Akkumulation und Distribution die relevantesten.
+- Ein Effekt in Form eines Aufwärtstrends setzt zuerst eine kumulative Ursache voraus. Wie sich solche Prozesse entwickeln, ist eine andere Frage.
+- Eine Akkumulationsrange ist eine Balancezone, in der Käufer und Verkäufer Kontrakte tauschen, als Zeichen der Markteffizienz im Sinn der Auktionstheorie.
+- Auf größerer Skala ist der Übernahmeprozess die Akkumulations- oder Distributionsrange, und die Initiative ist die Trendbewegung.
+- In einem potenziellen Aufwärtsausbruch lassen sich das darunter gesehene Volumen und die vorherige Balancezone als mögliche Akkumulation identifizieren.
+- Gehandelt wird weiter zugunsten der letzten Akkumulation, bis der Markt eine Struktur in die Gegenrichtung entwickelt oder die zuletzt identifizierte Value Zone verliert.
+- Liegt der Preis im Ungleichgewicht weg von der Value Zone, steht bereits ein High Volume Node zugunsten der Akkumulation.
+- Kommt der Preis in einer Range aus einem potenziellen Spring, besteht die ernsthafte Möglichkeit, dass es eine kumulative Range ist.
 
 ## Funktionsweise
 
@@ -278,6 +376,12 @@ aktualisiert: 2026-12-17
 - Phase D ist der bullische Trend innerhalb der Range. Das Sign of Strength, auch Jump Across the Creek, erreicht nach dem Test der Phase C die Oberseite der Range. Die Last Points of Support sind die steigenden Tiefs auf dem Weg zum Widerstand. Das Back Up, auch Back Up to the Edge of the Creek, ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
 - Phase E ist der bullische Trend außerhalb der Range, eine Folge von Signs of Strength und Last Points of Support mit steigenden Hochs und Tiefs.
 - Das erste Change of Character in Phase A wechselt vom Abwärtstrendumfeld in die Konsolidierung. Das zweite läuft vom Tief der Phase C zum Hoch des Sign of Strength und wechselt in das Aufwärtstrendumfeld.
+- Volumen ist wichtig, aber entscheidend ist, wie das Volumen auf dem Tape erscheint.
+- Die großen Akteure, die Bewertungen letztlich steuern, bauen Positionen auf charakteristische Weise auf und ab, besonders vor Gewinnveröffentlichungen.
+- Allen führt eine eigene Datenbank zur Akkumulation und Distribution und verfolgt Preis- und Volumenmuster intraday und zum Tagesende, um zu sehen, ob Aktien gute Nachfrage finden oder unter überhängendem Angebot stehen.
+- Täglich fassen Allen und Misha abseits des Tisches die Akkumulations- und Distributionsinformation aus den Datenbanken zusammen und setzen Prioritäten für bestehende und erwogene Positionen.
+- Die Blockade fallender Preise, bei der Verkaufsorders am BID mit Kauf-Limit-Orders gematcht werden und der Preis nicht fallen kann, ist ein wichtiges Fußabdruckmuster professioneller Akkumulation.
+- Diese großen Trades der Verkaufs-Übernahme sollen unten im Footprint liegen, als Abbild der Blockade.
 
 ## Voraussetzungen
 
@@ -293,6 +397,16 @@ aktualisiert: 2026-12-17
 - Derselbe Filter kann eine mögliche Akkumulationsstruktur zusätzlich in einer möglichen Break-and-Retest-Lage, BUEC, anzeigen.
 - Ein großer Kauf eines wichtigen Firmeninsiders zusammen mit einem Preis, der eine mögliche Akkumulationsstruktur ausbildet, ist eine praktische Anwendung der Insider-Meldungen.
 - Liegt eine mögliche Akkumulation oder ein Zeichen zugrunde liegender Stärke vor und stehen in der Optionskette viele offene CALL-Kontrakte über dem aktuellen Preis, verstärkt das das Szenario; diese CALLs werden dann als Käufe gelesen, der Strike ist aus dem Geld, und die Erwartung ist bullisch, besonders wenn der Chart dieselbe Idee stützt.
+- Die Berechnungen laufen für die Firmen im Buch und für die im Bullpen; oft kommen Titel wegen wesentlicher Updates aus dem Bullpen ins Portfolio oder aus dem Portfolio an die Seitenlinie.
+- Ein Muster unter den Aktien, die akkumuliert oder distribuiert werden, führt zu weiterer Recherche und kann mehrere frische Portfolioideen erzeugen.
+- Was der Preis nach dem Ausbruch testet, ist die vorherige Akkumulations- oder Distributionszone. Das Profil der Range stehen zu lassen ist deshalb ratsam.
+- In Kaufzonen soll ein kumulatives Muster sichtbar sein. Im Fortsetzungsbeispiel wirkt das Muster vom Sitzungsbeginn als potenzieller Spring dieser Struktur.
+- Im idealen Akkumulationsschema treffen der operative Wyckoff-Kontext und die Volume-Profile-Prinzipien zusammen. Die ersten drei Handelsgelegenheiten an den Extremen des Range-Kontexts passen zum Prinzip des Handelns in der Range.
+- Nach dem Spring erholt der Preis die Value Area. Nach Wyckoff wird ein Test der Oberseite der Struktur gesucht, nach dem Volume Profile der Besuch des gegenüberliegenden Endes. Der Lauf lässt sich zuerst am Spring und danach innen nutzen, am möglichen Test des Spring oder an einem höheren LPS.
+- Die Rotationsphase baut die Ursache der folgenden Trendbewegung auf, aufwärts oder abwärts. Sie kann in einer oder mehreren Sessions, sogar über Wochen, erscheinen. Enthält sie mehrere Sessions, wird ein gemeinsames Volumenprofil gezogen.
+- Am unteren Teil der Struktur wird der Spring gesucht. Seine echte Entwicklung legt den Besuch des gegenüberliegenden Endes nahe.
+- Ein High Volume Node unter dem Preis lässt sich als Akkumulation lesen. Für Käufe soll diese Akkumulation darunter als Schutz liegen. Solange der Preis über dem zuletzt erzeugten High Volume Node bleibt, werden nur bullische Szenarien erwogen.
+- Je tiefer der Shakeout, desto stärker das Szenario. Zuerst wird der totale Shakeout abgewartet, weil er mehr Vertrauen gibt. Lokale Shakeouts auf einem Hoch oder Tief innerhalb der Range kommen ebenfalls vor.
 
 ## Regeln und Kriterien
 
@@ -392,5 +506,19 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 1–20 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-001-p001-p020|S. 1–20]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

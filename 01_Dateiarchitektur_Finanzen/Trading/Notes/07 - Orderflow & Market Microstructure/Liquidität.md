@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Liquidität
@@ -25,6 +25,8 @@ aktualisiert: 2026-12-17
 - Ein Markt für ein Wertpapier heißt liquide, wenn Anleger große Beträge in kurzer Zeit kaufen oder verkaufen können, ohne den Preis stark zu beeinflussen.
 - Ein Markt heißt illiquide, wenn ein Handelsversuch den Preis stark bewegt oder Handel unmöglich ist, weil keine Gegenpartei die andere Seite des Geschäfts übernehmen will.
 - Dark-Pool-Liquidität entsteht aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders und wird nicht als Bid und Ask angezeigt.
+- Liquidität ist hier die Menge Volumen, die ein Asset handelt, und sie besteht aus den Limit-Orders, die in BID und ASK auf Ausführung warten.
+- Liquidität meint hier, wie leicht eine Order gefüllt wird beziehungsweise wie aktiv das Orderbuch ist.
 
 ## Kernaussagen
 
@@ -328,6 +330,57 @@ aktualisiert: 2026-12-17
 - Fehlausbrüche funktionieren in Liquiditätszonen gut, weil dort viele Limit Orders auf Ausführung warten.
 - Als Abhilfe liegt der Trailing Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
 - Breakeven wird diskretionär gesetzt, wenn der Preis in eine Liquiditätszone läuft, deren Reaktion nicht erkennbar ist.
+- In Phasen hohen Volumens und hoher Liquidität im Buch waren Joes Trades, auch die größeren, eher profitabel. Erreichten Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, liefen die Chancen dramatisch gegen ihn.
+- Market-Making-Algorithmen nutzen Angebots- und Nachfrageungleichgewichte auf sehr kurzen Zeitebenen aus. Die Sichtbarkeit großer ruhender Orders ist dabei die Verwundbarkeit.
+- Für einen Daytrader und Swingtrader zehren Market Maker die Gewinne auf, wenn die Liquidität fehlt.
+- Slippage und ein großer Spread sind zwei stille Killer für Kurzfristtrader.
+- Steve Ryans Scan verlangt deshalb Liquidität über ein durchschnittliches gehandeltes Tagesvolumen von 1 Million oder mehr.
+- Der Scan stellt Volatilität, Liquidität und Trend zugleich auf seine Seite, damit Größe und Richtung der Tagesbewegungen wahrscheinlicher erfasst werden.
+- Bei vielen optionierbaren Basiswerten ist Liquidität ein Problem, sodass handelbar nicht immer klar definiert ist. Lässt sich der Basiswert nicht in der benötigten Größe handeln, gerät die Position in Schwierigkeiten.
+- Der Verlust an Edge durch kumuliertes Delta-Hedging kann beträchtlich sein, besonders bei Aktien mit niedriger Volatilität und geringer Liquidität. Bei 10 Prozent fairer Volatilität und 1 Prozent Geld-Brief-Spanne muss eine täglich gehedgte Option zu mehr als 15,9 Prozent implizit verkauft werden.
+- Ist die Größe klein genug, entsprechen die proportionalen Kosten der halben quotierten Geld-Brief-Spanne. Das gilt voraussichtlich für einzelne Händler in Zinsprodukten oder Indizes. Es gibt immer eine Größe, ab der der Market Impact den erzielten Preis deutlich vom anfangs gesehenen Quote entfernt.
+- Je mehr Aktivität in einer Aktie, desto kleiner der eigene Market Impact. Der Impact-Parameter ist die Volatilität geteilt durch die Wurzel aus den je Zeiteinheit gehandelten Aktien.
+- Das sichtbare Buch untertreibt die handelbare Größe. Ruhende Limits sind nicht die ganze Liquidität. Geteilte Orders können neue Gegenseite anziehen, und Dark Liquidity sowie Iceberg-Orders verbergen Größe. Merrill Lynch, 1.000 Stück, erschien im Buch zu 75,475 und wurde oft besser gefüllt.
+- Was als Mikrostruktur und damit als Liquiditätskosten gilt, hängt vom Händler ab. Fidelity sieht Transaktionskosten anders als ein Market Maker in der Rohöl-Pit der NYMEX.
+- Unbekannt ist, ob die Händler des aktuellen Moves kurzfristig an der nächsten Liquiditätszone schließen oder eine längere Sicht haben und die Bewegung bis zur vollen Entwicklung der Struktur tragen.
+- Ein Test, der die Hochs wenigstens leicht bricht und diese Liquiditätszone erreicht, kann die Stop-Loss-Orders der dort positionierten Shorts aufnehmen.
+- Beim bestätigenden Test nach dem Ausbruch können Händler mit größerer Fähigkeit und längerfristig anderer Sicht in die Gegenrichtung drücken.
+- Der elektronische Handel hat Liquidität hinzugefügt, Kosten gesenkt, die Ausführungsgeschwindigkeit erhöht, das Risikomanagement verbessert und den Zugang zu bestimmten Märkten ermöglicht.
+- Assets mit niedriger Liquidität werden im Allgemeinen nicht gehandelt, um mögliche Manipulationen zu vermeiden, weil sie von weniger fähigen Händlern beeinflusst werden können.
+- Die Teilnahme der Retail-Trader dient in diesem Aufbau als weitere, sehr kleine Quelle, dem Markt Liquidität bereitzustellen.
+- Die meisten Retail-Operatoren verlieren. Für einen Retail-Trader zu Hause mit Internet und Computer ist das Feld zu komplex, um eine Rendite auf sein Kapital zu erzielen, gegenüber großen Institutionen, die hohe Summen in Werkzeuge und die fähigsten Leute stecken.
+- Spekulative Händler sind die aktivsten und suchen Liquiditätszonen, weil sie wegen ihres Volumens eine Gegenpartei brauchen, die ihre Orders aufnimmt.
+- Beim S&P 500 kommen 90 Prozent oder mehr des Volumens von großen Institutionen, und ohne Institution auf beiden Seiten einer Position wird kein Trade ausgeführt; ohne Institution hinter der Bewegung läuft nicht der kleinste Tick.
+- Die Märkte sind in wenigen Jahren von vollständig persönlichen zu vollständig elektronischen Trades gewandert und haben den Zugang demokratisiert, der dem Retail-Trader noch vor nicht vielen Jahren versperrt war.
+- Seit 2007 verarbeiten und matchen Computer die Orders; Futures sind zu 90 Prozent, Aktien zu 80 Prozent und Index-CDS zu 80 Prozent elektronifiziert.
+- Die Liquidität amerikanischer Aktien ist auf etwa 88 verschiedene Quellen verteilt, und fast 40 Prozent des Handels finden in nicht zentralisierten Märkten statt.
+- Der Handel in nicht zentralisierten US-Aktienmärkten liegt bei ungefähr 35 Prozent; Dark Pools machen 16 bis 18 Prozent aus, und einer Bloomberg-Studie zufolge liegt der Dark-Pool-Handel insgesamt über 30 Prozent des gesamten Handelsvolumens.
+- Damit die großen elektronisch bewegten Ordermengen täglich gefüllt werden, sind Gegenpartei, Liquidität und Order-Matching nötig.
+- Hochfrequenzalgorithmen werden in Arbitrage, direktionale Strategien aus Momentum und Event-Driven sowie Market Making über die Liquidity Ratio eingeteilt.
+- Die NYSE wird als die meistgehandelte und liquideste Börse der Welt genannt und betreibt einen eigenen Dark Pool.
+- Je niedriger der Spread zwischen BID und ASK, desto liquider ist das Asset.
+- Gehandelt werden sollte möglichst liquides Material, weil es dann schwieriger ist, dass ein einzelner großer Händler den Preis bewegen kann; das ist ein Schutz vor möglicher Manipulation.
+- Handelt ein Asset sehr wenig Volumen, kann eine große Institution den Preis mit relativer Leichtigkeit bewegen, und solche Umfelder sollten gemieden werden.
+- Aggressive Orders nehmen Liquidität, passive Orders stellen sie her.
+- Im steigenden Markt steigt der Preis, solange die Kaufinitiative das Angebot auf höheren Niveaus vollständig verbraucht; im fallenden Markt fällt er, solange die Verkaufsinitiative die Nachfrage tiefer vollständig verbraucht.
+- Zieht sich Angebot oder Nachfrage zurück, kann der Preis mit sehr wenig Gegenkraft laufen, weil weniger Kontrakte in ASK oder BID liegen.
+- Das Orderbuch, auch Depth of Market genannt, identifiziert alle zur Ausführung wartenden Orders, die Liquidität, in den Spalten BID und ASK.
+- Die sichtbare Liquidität ist nie die tatsächlich auf diesen Niveaus liegende; sie stammt nur aus Limit-Orders.
+- Market-Orders, Stop-Orders und bestimmte erweiterte Anweisungen sind nicht sichtbar, sodass nur ein nicht sehr hoher Prozentsatz aller wartenden Orders analysiert wird.
+- Die meisten Märkte zeigen auf Level II nur zehn Liquiditätsebenen über und unter dem Preis; dahinter liegt weitere Liquidität für Level III, vor allem bei den Liquiditätsprovidern.
+- Wartende Liquidität kann vor der Ausführung jederzeit entfernt werden.
+- Spoofing stellt falsche Liquidität als scheinbar unüberwindliche Barriere in BID oder ASK und löscht sie vor der Ausführung, damit der Preis auf die andere Seite läuft.
+- Wichtige Nachrichten in Krypto erzeugen Volatilität; viele Spekulanten handeln dann diese Volatilität, und Commercials suchen dort die Liquidität, an die sie große Orders verkaufen können.
+- Commercials, darunter Versicherungsfonds, Pensionsfonds, Hedgefonds und Institute, schützen Kapital über ein Portfolioprofil und können mit dem Markt gehen; der aktuelle Preis zählt wenig, etwa wenn bis Quartalsende ein Bitcoin-Anteil gehalten werden muss, und ihre Einstiege beeinflussen den Preis der gehandelten Kryptowährung.
+- Spekulanten, manuelle und algorithmische Trader, achten auf den Preis, berücksichtigen das Risiko ihrer Einstiege und handeln Marktanomalien; ihre Einstiege beeinflussen den Preis gewöhnlich nicht.
+- High-Frequency-Trader, Bots und andere Automationen, machen 90 Prozent des Handels, mit klar definierten Ein- und Ausstiegen für den höchsten Gewinn bei geringstem Risiko; diese Einstiege beeinflussen die Spekulanten, weil beide dieselben kurzfristigen Ziele haben.
+- Price Action ist am deutlichsten in Märkten mit hoher Liquidität und hoher Preisvolatilität.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze bedeutet hohe Liquidität: Käufer und Verkäufer sind beide im Spiel, und der Token ist leicht zu handeln.
+- Wo Volumen ist, können große Orders genommen werden; Banken, Fonds und andere große Spieler legen dort ihre größeren Orders dazu.
+- An kleineren zentralen Börsen zeigt ein starres Buch mit Kauforders zu tiefem Preis, Verkaufsorders zu höherem Preis und ohne laufende Abschlüsse einen Token ohne Liquidität.
+- Im Bild des Textes sind Limit-Orders Eisberge auf dem Kursweg: große sind schwer zu durchstoßen, eine Market Order schmilzt sie ab, und nach dem Durchbruch liegt der nächste Eisberg.
+- Der Futures-Markt ist liquider als der Spotmarkt, weil gehebelte Händler größere und häufigere Transaktionen ermöglichen und Orders schneller gefüllt werden.
+- Eine TWAP-Order verteilt einen großen Einstieg über die Zeit, damit er die Liquidität nicht zerstört.
 
 ## Funktionsweise
 
@@ -346,6 +399,8 @@ aktualisiert: 2026-12-17
 - Negotiable Certificates of Deposit sind Ansprüche auf Termineinlagen, die vor Fälligkeit verkauft werden dürfen. Die Einlage selbst hat eine feste Frist, der Satz hängt an der Laufzeit, und sie darf nicht vorzeitig abgezogen werden. Die Handelbarkeit gibt praktisch dieselbe Liquidität wie ein Abzug und erlaubt die höheren Sätze längerer Einlagen.
 - Direkt platziertes Commercial Paper wird so verkauft, dass es an jedem vom Geber gewünschten Tag in 3 bis 270 Tagen fällig wird. Einen Sekundärmarkt gibt es nicht; in der Not kann der Emittent früh zurückkaufen. Händlerplatziertes Papier verlangt, dass der Emittent offene Banklinien hält, um die Rückzahlung zu sichern.
 - Eine Privatplatzierung wird in der Regel bis zur Fälligkeit von den Ersterwerbern gehalten. Für die fehlende Marktgängigkeit gibt es einen etwas höheren Kupon und die Möglichkeit, einen größeren Teil der Emission zu zeichnen.
+- Ein großer oberer Docht auf dem 1-Sekunden-Timeframe nur an einer Börse kann ein einmaliger großer Ausstieg eines Commercials sein: jemand verkauft viel, und die anderen Teilnehmer kaufen die Orders zurück; das muss keinen Markttrend abbilden.
+- Mehrere solche Dochte lassen vermuten, dass jemand eine sehr große Order fortlaufend zu diesem Preis in kleine Orders aufteilt; dort ist mehr Verkaufsdruck zu erwarten als bei einem einzelnen Docht.
 
 ## Voraussetzungen
 
@@ -366,6 +421,8 @@ aktualisiert: 2026-12-17
 - Ein Wyckoff-Trader sucht liquide Märkte, um mögliche Manipulationen zu vermeiden.
 - Gemieden werden illiquide Assets wie sehr kleine Small Caps oder bestimmte Kryptowährungen.
 - Der Forex-Markt wird für Wyckoff gemieden, weil er nicht zentralisiert ist und die Volumendaten nicht völlig verlässlich sind; gesucht werden Aktien oder Futures.
+- Empfohlen wird ein Non-Dealing-Desk-Broker, der als Vermittler zwischen Kunde und übrigem Markt auftritt, und nicht ein Market Maker mit Dealing Desk.
+- Reicht das Kapital für den EUR/USD-Future mit dem Ticker 6E nicht, lässt sich das Asset im Future analysieren und über einen CFD bei einem Broker ausführen, der kein Market Maker ist; eine Zwischenstufe ist der Micro-Future mit dem Ticker M6E.
 
 ## Regeln und Kriterien
 
@@ -398,6 +455,7 @@ aktualisiert: 2026-12-17
 - Eurodollar-Anlagen sind aus Sicht des Gebers der Kauf von Dollar-CDs bei Banken außerhalb der USA. Regulierung, Offenlegung und Einlagensicherung lassen zu wünschen übrig.
 - Der Devisenterminmarkt der meisten Währungen wird jenseits von sechs Monaten dünn, und selbst in den aktivsten Währungen ist eine Bindung über wenige Jahre hinaus schwer.
 - Hochfrequenzstrategien handeln Wertpapiere typischerweise in bescheidenen Größen. Ohne große Bestände, die abzubauen wären, ist das Risikomanagement vergleichsweise einfach.
+- Besonders in den Mittagsstunden reichte die Zahl der gehandelten Kontrakte in den Futures, die sehr aktive Daytrader handelten, oft nicht für ihre Positionsgrößen. Das Warten auf größere Liquidität war für sie quälend.
 
 ## Beispiele
 
@@ -419,6 +477,8 @@ aktualisiert: 2026-12-17
 - Westinghouse Preferred notierte 1929 gewöhnlich 5 bis 10 Punkte unter der Stammaktie, obwohl der innere Wert je Aktie nicht geringer sein konnte als der der nachrangigen Aktie.
 - Bei White Rock Mineral Springs war der Abstand zwischen beteiligter Vorzugsaktie und Stammaktie 1929 und 1930 noch viel größer. Nahezu alle Inhaber der beteiligten Vorzugsaktien nahmen den Umtausch in Stammaktien an, obwohl das Einkommen nicht stieg und die Senior-Position verloren ging.
 - Der anhaltend weite Spread zwischen der Stammaktie und der Class B von R. J. Reynolds Tobacco beruht darauf, dass Führungskräfte und Angestellte, die die Stammaktie besitzen, Gewinnbeteiligungen erhalten, die den Inhabern der Class B nicht zustehen.
+- Nach 2000 verlor Daytrading für das Publikum an Reiz, und der Eigenhandel sank im Gefolge des automatisierten Market Making. Einzeltrader wurden weniger dominant, und Maxwells Profitabilität ging langsam und stetig zurück.
+- Größere Firmen stützten sich zunehmend auf Ausführungsalgorithmen, um den besten Preis zu bekommen. Die Preise bewegten sich anders als früher, und die alten Arten, Kauf- und Verkaufsniveaus zu lesen, funktionierten nicht mehr.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -514,6 +574,20 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Wyckoff-Schematic
@@ -51,6 +51,9 @@ aktualisiert: 2026-12-17
 - Alle Kampagnen brauchen Zeit bis zur Vollendung. Die Strukturen folgen allgemein wiederkehrenden Mustern. Wer Akkumulation oder Distribution richtig erkennt, kann Szenarien besser vorhersagen.
 - Die beschriebenen Grundstrukturen sind ideale Beispiele. Der Markt zeigt sie nicht immer gleich. Die Preisbewegung braucht Flexibilität, die Ereignisse und Phasen bleiben die festen Elemente der Lesart.
 - Der Preis kann je nach Marktbedingung verschiedene Strukturtypen entwickeln.
+- Wyckoff 2.0 führt die Hauptideen der Methode, die Prinzipien der Auktionstheorie sowie Volume Profile und Order Flow zusammen, um möglichst robuste Szenarien vorzuschlagen.
+- Die Methode ist der Eckstein, weil sie auf einer realen zugrunde liegenden Logik beruht, einen Kontext für Szenarien liefert und Werkzeuge bietet, um zu bewerten, wer die Kontrolle haben kann.
+- Angebot, Nachfrage, Käufer und Verkäufer erzeugen Strukturen, die in der Substanz wiederholt werden, und kleinere Strukturen passen in größere.
 
 ## Funktionsweise
 
@@ -80,9 +83,17 @@ aktualisiert: 2026-12-17
 - Eine Position wird mit dem Wyckoff-Schema plus dem Life Cycle Model aufgesetzt; Canada kauft nicht den Ausbruch, sondern den Secondary Test danach.
 - Wyckoff ist auf längere Frist und auf Wochencharts am nützlichsten; Schema und Life Cycle Model gemeinsam zeigen, wo ein Trend pausiert oder dreht.
 - Die Creek- und die Ice-Geschichte machen es im Seitwärtsmarkt leichter, zu lesen, welche Stelle des Schemas gerade läuft.
+- Das Arbeitsschema hat vier Schritte: Kontextanalyse für die Richtung, Identifikation von Zonen und Niveaus je Strategie, Szenario aus der aktuellen Preislage mit fortlaufendem Validierungsprotokoll und Alternativszenario, dann Positionsmanagement aus Einstieg, Stop-Loss und Take-Profit.
+- Der Kontext ist Range oder Trend. In der Range werden Extreme und Inneres unterschieden, im Trend die Interaktion mit der Value-Zone und die Lage fern von ihr.
+- Die Zonen sind die Handelszonen der Strukturen nach der Wyckoff-Methode sowie HVN und LVN. Die Niveaus sind VAH, VAL, VPOC und VWAP.
+- In Phase C wird oben der Upthrust und unten der Spring gesucht. Hat der Preis das Testereignis der Phase C entwickelt und ist die Range weit genug, ist der Einstieg die Trendbewegung innen in Phase D, gefiltert über ein gutes Chance-Risiko-Verhältnis.
+- Bei einem impulsiven Bruch der Struktur liegt der Einstieg am Ausbruchstest der Phase D.
+- Order Flow wird wegen seiner Ermessensspielräume nur auf den Schlüsselzonen genutzt, wenn ein potenzieller Einstieg vorliegt, um den Trigger über Absorption und Initiative zu prüfen. Wurde die Drehung verpasst, bleibt der Einstieg über Kontrolle plus Test. Ohne Fahrplan wird der Handel zum Münzwurf.
 
 ## Regeln und Kriterien
 
+- Drei Spuren unterscheiden am Ausbruch, ob Akkumulation oder Distribution vorliegt: die Tiefe des Shakeouts als Liquiditätssuche, Displacement und Volumen der Kerzen nach dem Shakeout und am Bruch, und die Akzeptanz außerhalb der Range ohne Wiedereintritt, verstärkt durch die VPOC-Wanderung.
+- Im idealen Akkumulationsschema treffen die Extrem-Gelegenheiten auf das Range-Prinzip. Nach dem Spring wird der Test der Oberseite mit dem Reversal zum gegenüberliegenden Value-Area-Ende zusammengeführt, und die Fortsetzung läuft über das Value Area High.
 
 ## Risiken und Grenzen
 
@@ -103,5 +114,6 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 153–172 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-009-p153-p172|S. 153–172]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen

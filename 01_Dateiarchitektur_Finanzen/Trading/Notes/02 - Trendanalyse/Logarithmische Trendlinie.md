@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Logarithmische Trendlinie
@@ -37,6 +37,10 @@ aktualisiert: 2026-12-13
 - Die Prinzipien der Proportion gelten für Ratio-Charts, Projektionen danach sind immer mit anderen Indikatoren zu verbinden, und proportionale Bewegungen beruhen immer auf Ratio-Charts.
 - Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt; die Trendlinienprojektion gehört dazu.
 - Misst der Chart Preis und Zeit gleich, ist der wahre Anstieg einer 45-Grad-Linie von einem Pivot 1 mal 1.
+- Die logarithmische Skala misst prozentuale Preisänderungen statt absoluter Änderungen. Die langfristige Trendlinienanalyse ist auf einer Log-Skala gültiger.
+- Logarithmische Skalierung arbeitet besser auf langfristigen Charts, die mehrere Jahre zurückreichen.
+- Eine logarithmische Preisskala erzeugt eine zuverlässigere langfristige Trendlinie. Das Dow-Gold-Verhältnis brach auf dieser Skala innerhalb von zwei Jahren nach 2000 eine zwei Jahrzehnte steigende Unterstützungslinie.
+- Die rechte Skala des Vergleichs von S&P 500 und Gold über 20 Jahre ist logarithmisch, damit die Trendlinie unter den Reaktionstiefs des säkularen Aktien-Bullenmarkts prozentual gelesen wird.
 
 ## Funktionsweise
 
@@ -67,5 +71,6 @@ aktualisiert: 2026-12-13
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 39–58 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-003-p039-p058|S. 39–58]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 39–58 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-003-p039-p058|S. 39–58]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
 
 ## Verwandte Themen

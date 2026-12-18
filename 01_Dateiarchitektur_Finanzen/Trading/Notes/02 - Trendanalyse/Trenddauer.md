@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Trenddauer
@@ -55,9 +55,16 @@ aktualisiert: 2026-12-13
 - Ein säkularer Preistrend dauert über mehrere Konjunkturzyklen, nicht ein bis zwei Jahre, und ist wegen der längeren Dauer wichtiger als der Primärtrend.
 - Die Vorläufe nach drei Anhebungen des Diskontsatzes haben seit Gründung der Federal Reserve von Zyklus zu Zyklus erheblich geschwankt.
 - Der Crash 1987 erfüllte die Größenordnung eines Bärenmarkts und nicht die Dauer.
+- Der Aktienmarkt verbringt nicht dieselbe Menge an Tagen, Monaten und Jahren mit Steigen und mit Fallen.
+- Wer den Markt beobachtet, weiß, dass er typischerweise schnell fällt und allmählicher steigt.
+- Misst man die Zeit dagegen über die Preisbewegung oder das gehandelte Volumen, beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
 
 ## Funktionsweise
 
+- Der Preis bleibt auf der y-Achse, die x-Achse stellt Ereignisse dar und nicht die Zeit.
+- Das einfachste Beispiel für Ereigniszeit statt chronologischer Zeit ist der Point-and-Figure-Chart: Das Ereignis ist die Preisbewegung, und ein neuer Balken entsteht jedes Mal, wenn der Markt eine bestimmte Schwelle überschreitet.
+- Viele mögliche Ereignisse können die x-Achse verankern: die Preisänderung, die relative Preisänderung, das gehandelte Volumen, Aufwärts- und Abwärtsticks und ausgeführte Trades.
+- Löst man sich von der Uhr und definiert die Zeit in Ereignissen, werden neue Beziehungen sichtbar.
 
 ## Voraussetzungen
 
@@ -112,5 +119,6 @@ aktualisiert: 2026-12-13
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 96–115 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-006-p096-p115|S. 96–115]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Last Point of Support
@@ -57,6 +57,21 @@ aktualisiert: 2026-12-17
 - In Phase C ist der Last Point of Support das letzte Unterstützungsniveau des Angebots, ein bärischer Test, der das Tief der Range nicht erreicht.
 - In Phase D sind die Last Points of Support die steigenden Tiefs auf dem Aufwärtsweg zum Widerstand.
 - Phase E ist eine Folge von Signs of Strength und Last Points of Support außerhalb der Range und erzeugt steigende Hochs und Tiefs.
+- Der Last Point of Support ist zusammen mit dem Last Point of Supply ein struktureller Fehlschlag, an dem der Preis nach dem Shakeout blockiert wird und von dem der Bruch der Struktur startet.
+- Der Fehlschlag der Stärke liegt vor, wenn der Preis den Boden der Struktur nicht erreicht, die er bisher abgearbeitet hat; die Käufer haben den weiteren Fall nicht zugelassen.
+- Hat der Preis eine Serie tieferer Hochs und tieferer Tiefs innerhalb der Grenzen gebildet und dreht er vor dem erneuten Test der Unterseite, ist das ein Zeichen von Marktstärke.
+- Schüttelt dieser Move zusätzlich ein relevantes früheres Tief aus, liegt ein potenzieller Spring mit größerer zugrunde liegender Stärke vor, weil er mit dem strukturellen Fehlschlag zusammenfällt.
+- Die Käufer sind dabei aggressiv eingestiegen, haben die Kontrolle zu ihren Gunsten verschoben und wollen niemanden sonst auf der Aufwärtsbewegung mitnehmen.
+- Dieses Zeichen legt keine sofortige Aufwärtsumkehr nahe, sondern ist ein weiteres Element der Kontextlesung.
+- Nach dem totalen Shakeout einer bärisch geneigten Akkumulation entwickelt der Preis einen Last Point of Support über dem VPOC der Struktur, gefolgt vom Jump Across the Creek und vom Back Up.
+- Ein interner Shock an einem früheren Hoch in Konfluenz mit dem wöchentlichen VWAP, nach dem der Markt den Boden der Struktur nicht mehr testen kann, ist ein struktureller Fehlschlag der Stärke und zeigt sich in diesem Last Point of Support.
+- Shakeout, Stärkemuster und dieser strukturelle Fehlschlag sind zusammen ein potenzielles Ungleichgewicht zugunsten der Käufer.
+- Test oben (UA) plus die Unfähigkeit, den Boden zu erreichen, zeigt viel zugrunde liegende Stärke; der bullische Ausbruch entsteht am wahrscheinlichsten irgendwo in der Mitte der Struktur als LPS, ohne den Spring am Boden.
+- Nach dem Ausbruch mit steigendem Preis und Volumen wird der Pullback auf das Niveau der gebrochenen Struktur angesetzt; in dieser BUEC-Position wird der anschließende Trend aus der Range bewertet.
+- Findet der Preis nach einem Test der Hochs Unterstützung und kann nicht weiter fallen, ist das die spätere Bestätigung, dass der Abwärtsdruck aufgenommen wurde.
+- Fehlt der Spring zu den Tiefs, liegt aber ein Test am oberen Ende und danach ein strukturelles Scheitern unten vor, ist der Phase-C-Test ein einfaches LPS, und BUEC sowie bullische Fortsetzung werden ebenso begünstigt.
+- In einem potenziellen BUEC nach bullischem Ausbruch wird, wenn die Spuren passen, eine kleine Reakkumulation als Test der gebrochenen Struktur gesucht, um danach den Trend aus der Range fortzusetzen.
+- Im potenziellen BUEC werden bärische Weis-Wellen mit mangelndem Interesse gebraucht; drückt starkes Volumen den Preis zurück in die Range und erscheint eine große bärische Welle, liegt stattdessen ein potenzieller Upthrust nahe.
 
 ## Funktionsweise
 
@@ -99,5 +114,9 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 153–172 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-009-p153-p172|S. 153–172]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen

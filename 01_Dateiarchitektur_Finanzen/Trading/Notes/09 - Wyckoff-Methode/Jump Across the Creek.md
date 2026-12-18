@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Jump Across the Creek
@@ -44,6 +44,9 @@ aktualisiert: 2026-12-17
 - In der Akkumulationsgrundstruktur ist das Sign of Strength zugleich der Jump Across the Creek: die bullische Bewegung nach dem Test der Phase C, die die Oberseite der Range erreicht.
 - Das anschließende Back Up heißt auch Back Up to the Edge of the Creek und ist die letzte große Reaktion, bevor der Bullenmarkt beginnt.
 - Das zweite Change of Character läuft vom Tief der Phase C zum Hoch dieses Sign of Strength und wechselt von der Konsolidierung in den Aufwärtstrend.
+- Rotiert eine gescheiterte kleine Akkumulation nach einem Fortsetzungsscheitern im potenziellen BUEC in eine größere Struktur, wird der Jump Across the Creek als einfacher Test gelesen, der Stärke anzeigt (UA).
+- Von diesem umgelesenen Test an erscheinen die übrigen kumulativen Ereignisse der größeren Struktur.
+- Die Automatic Rally der längeren Frist läuft in diesem Beispiel vom Tief des SC bis zum Hoch des UA der kleineren Struktur.
 
 ## Funktionsweise
 
@@ -79,5 +82,6 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 172–191 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-010-p172-p191|S. 172–191]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen

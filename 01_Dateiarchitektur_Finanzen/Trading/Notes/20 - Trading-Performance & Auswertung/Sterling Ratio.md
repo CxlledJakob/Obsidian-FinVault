@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Sterling Ratio
@@ -27,6 +27,10 @@ aktualisiert: 2026-12-11
 - Üblicherweise wird nur eine feste Zahl der größten Drawdowns gemittelt. Bacon schlägt vor, die 10 Prozent wegzulassen und die Sharpe-Form zu nutzen: (rp minus rF) geteilt durch den mittleren Drawdown. Die Zahl d der Beobachtungen setzt der Anleger fest.
 - Die häufigste Variante, die Sterling-Calmar-Ratio, setzt im Nenner den durchschnittlichen jährlichen Maximum Drawdown über drei Jahre: (rp minus rF) geteilt durch den mittleren Dmax.
 - Beim Rangordnen muss dieselbe Definition über denselben Zeitraum und mit derselben Datenfrequenz verwendet werden.
+- Die Sterling Ratio ist ein Gewinn-zu-Verlust-Maß, eng verwandt mit der Calmar Ratio.
+- Sinclair definiert sie als das Verhältnis der Überschussrendite zum durchschnittlichen jährlichen Maximum Drawdown der letzten drei Jahre minus willkürliche 10 Prozent.
+- Manchmal wird der Durchschnitt der fünf größten Drawdowns verwendet.
+- Die Mittelung macht die Sterling Ratio weniger abhängig von Ausreißern als die Calmar Ratio.
 
 ## Funktionsweise
 
@@ -42,6 +46,7 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Sterling und die anderen Alternativen zur Sharpe Ratio sind noch anfälliger für Fehler kleiner Stichproben und das Peso-Problem, weil sie weniger Daten nutzen.
 
 ## Beispiele
 
@@ -56,5 +61,6 @@ aktualisiert: 2026-12-11
 ## Quellen und Fundstellen
 
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 96–115 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-006-p096-p115|S. 96–115]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
 
 ## Verwandte Themen

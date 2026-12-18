@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Angebot und Nachfrage
@@ -478,6 +478,78 @@ aktualisiert: 2026-12-17
 - Die drei Grundgesetze bilden einen Rahmen aus realer Logik. Der Text nennt sie den Grundstein und die einzige Form, die logisch erklärt, was im Markt geschieht.
 - Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
 - Die Wyckoff-Methode beruht darauf, diese Intervention der Profis zu erkennen, um zu klären, wer den Markt kontrolliert, und mit ihnen zu handeln.
+- Fundamentales zählt für Allen erst, wenn Anleger danach handeln; der Schlüssel ist, wann Angebot und Nachfrage für seine Unternehmen deutlich kippen.
+- Die tägliche Zahl ausstehender Anteile großer ETFs ist für Steenbarger ein ausgezeichnetes Stimmungsmaß, weil sie die tatsächlichen Angebots- und Nachfragekräfte für Indizes und Sektoren erfasst.
+- Sehr erfolgreiche Market-Maker haben ein klares Bild, wer im Markt ist und was diese tun, verfolgen große Trades und hohes Volumen auf bestimmten Preisniveaus und reagieren schnell auf Angebot und Nachfrage dort.
+- Sie teilen diese Wahrnehmungen oft mit engen Kollegen und nutzen die Mustererkennung erfahrener Peers.
+- Weniger erfolgreiche Trader benennen nicht, wer im Markt ist und was diese tun.
+- Cara hielt über Branchenkontakte den Kontakt zu Nachfrage und Angebot, mit Schwerpunkt Edelmetalle und Energieprodukte.
+- Sie kannte die Futures-Kurven über die Produkte hinweg und empfahl Spreads ebenso wie Richtungstrades.
+- In nicht trendenden Märkten ließen sich daraus Spread-Ideen und volatilitätsbasierte Trades erzeugen, die mit den Positionen der anderen Teammitglieder nicht korreliert waren.
+- Ein Brent-WTI-Spread passte zu den Fundamentaldaten dieser Ölmärkte und drückte zugleich die relative wirtschaftliche Schwäche oder Stärke zwischen Europa und den USA aus.
+- Der Portfolio-Manager ging keine Position ein, solange keine zwingende fundamentale These vorlag, die vom Preisverhalten gestützt war.
+- Der Assistent mit technischer Analyse verfolgte, wann das Marktverhalten begann, sich mit den fundamentalen Ideen der Gruppe zu decken.
+- Das universelle Gesetz von Angebot und Nachfrage bleibt der Eckstein der Methodik, auch wenn sich Märkte und Händler seit Wyckoff wesentlich verändert haben.
+- Der Vorteil des Ansatzes liegt in diesen unveränderten Prinzipien, nicht in der ursprünglichsten historischen Form der Lehre.
+- Die fortlaufende Interaktion von Angebot und Nachfrage hinterlässt Spuren im Preis und erzeugt Muster, die sich in der Substanz wiederholen, nicht in der äußeren Form.
+- Villahermosa verbindet die gültigen Prinzipien mit Volume Profile und Order Flow und nimmt an, dass Wyckoff seine Lehre an neue Märkte angepasst und beim Studium des Volumens geblieben wäre.
+- Während der Struktur steht die Kontrolle auf dem Spiel und kann fortlaufend zwischen Käufern und Verkäufern wechseln, je nach Händlertyp und ihrer Bewertung des Assets.
+- Die strukturelle Logik entsteht durch erfolgreiche Berührungen, die eine Struktur aus zwei Zonen von Angebot und Nachfrage respektieren; je mehr Berührungen, desto mehr Vertrauen in diese Struktur.
+- Unter dem Prinzip, die bisherige Kontinuität zu bevorzugen, läuft der Preis von Extrem zu Extrem dieser Zonen.
+- Die fortlaufende Interaktion von Angebot und Nachfrage erzeugt die Strukturen und lässt sie auf unterschiedliche Weise entstehen.
+- In liquiden Märkten entsteht nach Al Brooks jede kleinste Preisbewegung, weil ein großer Händler kauft und ein anderer verkauft.
+- Wer mehr Kontrolle hat, bestimmt, welchen Strukturtyp der Preis entwickelt.
+- Aufwärtsneigung bedeutet größere Käuferkontrolle, Abwärtsneigung größere Verkäuferkontrolle.
+- In der stärksten Akkumulationsvariante bewerten die Käufer den Preis auf höheren Niveaus und schützen die Position, indem sie überverkaufte Bereiche nicht zulassen.
+- In der schwächsten Akkumulationsvariante haben bärische Händler die Kontrolle, und die Käufer erscheinen erst am Ende.
+- In der aufwärts geneigten Distribution zeigt die Serie steigender Hochs und Tiefs zunächst Hintergrundstärke, bis die Aggressivität der Verkäufer die Struktur distributiv dreht.
+- Geneigte Strukturen entstehen unter derselben Logik von Angebot und Nachfrage wie horizontale; nur die anfangs ungleiche Kontrolle verändert die Form.
+- Eine klare bullische Linie oder ein bullischer Kanal ist der objektive Beleg, dass die Käufer den Markt kontrollieren; eine klare bärische Bewegung zwischen zwei Extremen belegt die Kontrolle der Verkäufer.
+- Eine horizontale Seitwärtslage mit wiederholten Wendungen an zwei Extremen belegt das Gleichgewicht zwischen Käufern und Verkäufern.
+- Steigende Preise bedeuten nicht, dass eine trendfolgende Kaufstrategie bessere Ergebnisse haben muss als eine Gegentrend-Verkaufsstrategie; gesucht wird der Weg des geringsten Widerstands.
+- In Richtung dessen zu handeln, der die Kontrolle hat, bietet vorab die größere Erfolgschance.
+- Ein Test des oberen Teils, der die Hochs wenigstens leicht bricht und die Liquiditätszone erreicht, kann die Stop-Loss-Orders der Shorts aufnehmen, den Abwärtsdruck beseitigen und den Aufwärtsmove danach zu geringeren Kosten starten.
+- Diese Aufnahme wird später bestätigt, wenn der Preis Unterstützung findet und nicht weiter fallen kann.
+- Andere große Händler können denselben Test der Hochs für einen Abverkauf nutzen; bestätigt wird das später durch einen Besuch der Tiefs der Struktur.
+- Während der Entstehung der Ursache addieren die Spuren Indizien zugunsten der Käufer oder der Verkäufer, um zu bestimmen, wo die Imbalance auftreten wird.
+- Mit dem vorrangigen Ziel, die Verhandlung unter den Teilnehmern zu erleichtern, bewegt sich der Markt unter dem Gesetz von Angebot und Nachfrage stets auf der Suche nach Effizienz, auch Gleichgewicht oder Fair Value genannt.
+- Das Gesetz von Angebot und Nachfrage ist die Grundlage der Auction Theory und regiert alle Preisänderungen.
+- Wyckoffs ursprüngliche Studien sagten: Ist die Nachfrage größer als das Angebot, steigt der Preis des Produkts; ist das Angebot größer, fällt er; sind beide im Gleichgewicht, bleibt er gleich.
+- Diese Fassung ist sehr allgemein und muss eingeschränkt werden, weil sich darum begriffliche Fehler gebildet haben.
+- Angebot und Nachfrage sind die Limit-Orders, die Käufer und Verkäufer in den Spalten BID und ASK zur Ausführung liegen lassen; das wird Liquidität genannt.
+- Es gibt im Finanzmarkt nicht einen einzigen Preis: Der Teilnehmer findet einen Kaufpreis und einen Verkaufspreis, und der Ausführungsmechanismus bestimmt den Preis.
+- Der Spread zwischen BID und ASK ist ein Indikator der Liquidität des Assets: Je niedriger der Spread, desto liquider ist es.
+- Aggressive Teilnehmer sind Liquidity Taker mit Market-Orders; sie greifen Best BID und Best ASK an und initiieren die Transaktionen, sie sind der Motor des Marktes.
+- Passive Teilnehmer sind Liquidity Creator mit Limit-Orders: Verkäufer erzeugen Angebot in der ASK, Käufer erzeugen Nachfrage in der BID.
+- Passive Orders sind zunächst Absicht; ausgeführt können sie eine Bewegung stoppen, den Preis aber nicht bewegen, dazu braucht es Initiative.
+- Für einen Anstieg müssen Käufer alle Verkaufsorders auf dem Niveau aufnehmen und aggressiv weiterkaufen; nach oben bewegen nur Buy-to-Market-Orders oder Kreuzungen, die dazu werden, etwa Stop-Losses auf Shorts.
+- Für einen Fall müssen Verkäufer alle Kauforders auf dem Niveau aufnehmen und weiter nach unten drücken; nach unten bewegen nur Market-Sells oder Kreuzungen, die dazu werden, etwa Stop-Losses von Longs.
+- Fehlendes Angebot erleichtert den Anstieg, fehlende Nachfrage den Fall, weil dann weniger Kontrakte in ASK beziehungsweise BID liegen und wenig Kraft genügt.
+- Der Markt steigt auf der Suche nach Verkäufern und fällt auf der Suche nach Käufern, stets zum Gleichgewichtspunkt, an dem Angebot und Nachfrage gleich sind.
+- Mit steigendem Preis sinkt das Käuferinteresse und steigt das Verkäuferinteresse; mit fallendem Preis ist es umgekehrt.
+- Solange die Kaufinitiative das Angebot auf höheren Niveaus vollständig verbraucht, steigt der Preis; solange die Verkaufsinitiative die Nachfrage auf tieferen Niveaus verbraucht, fällt er.
+- Eine Wende hat normalerweise drei Schritte, Exhaustion, Absorption und Initiative, und dieses Protokoll ist Akkumulation und Distribution auf jedem Zeitmaßstab.
+- Die Aufgabe des Händlers ist, Ungleichgewichte zwischen Angebot und Nachfrage zu erkennen; sie zeigen sich schließlich im Chart von Preis und Volumen.
+- Hedging, Spekulation und Arbitrage erscheinen auf Bid und Ask. Direktionale Absicht, also die Suche nach einer Preisbewegung, haben nur die spekulativen Teilnehmer.
+- Nur spekulative Händler erscheinen erneut, um eine Position zu verteidigen, wenn sie aggressiv auf eine Preisbewegung hin eingestiegen sind.
+- Eine große Ausführung auf einem Preisniveau kann von einer Institution stammen, die eine Position in einem parallelen Markt absichert, oder von der Aktivierung einer Arbitrage-Strategie.
+- Unter den drei Gesetzen sticht das Gesetz von Angebot und Nachfrage als der mit der Wyckoff-Methode verbundene Standard hervor. Es bleibt der Motor der Finanzmärkte, auch nachdem sie sich entwickelt haben.
+- Unabhängig von Teilnehmertyp, Absicht, Bewertung oder Orderplatzierung läuft es am Ende auf das Ausführen einer Transaktion hinaus, auf Kaufen und Verkaufen, und das ist universell.
+- Das Zusammenspiel von Angebot, Nachfrage, Käufern und Verkäufern erzeugt Strukturen, die nicht in der Form, aber in der Substanz ständig wiederholt werden.
+- Die Analysen unter dem Gesetz von Effort und Result bestimmen Harmonie oder Divergenz der Bewegungen. Die Spuren werden zugunsten einer Seite aufaddiert, um zu bestimmen, wer wahrscheinlicher die Kontrolle hat.
+- Wollen große Händler kaufen oder verkaufen, führen sie Prozesse aus, die Spuren hinterlassen und auf den Charts über Preis und Volumen beobachtbar sind.
+- Die Methode identifiziert dieses Eingreifen der Profis, um zu klären, wer den Markt kontrolliert, mit dem Ziel, mit ihnen zu handeln.
+- Als drei grundlegende Gesetze werden Angebot und Nachfrage, Ursache und Wirkung sowie Aufwand und Ergebnis genannt. Der Text nennt dies die einzige diskretionäre Methode mit einer zugrunde liegenden Logik.
+- Die Lesart, weil sie auf der fortlaufenden Interaktion von Käufern und Verkäufern beruht, gilt unabhängig vom Asset und von der Saisonalität. Die Grundvoraussetzung ist ausreichende Liquidität des jeweiligen Assets.
+- Das Gesetz der Nachfrage ist eine inverse Beziehung zwischen Preis und nachgefragter Menge.
+- Ein 4K-Fernseher zum halben üblichen Marktpreis bei sonst gleichen Eigenschaften lässt die Nachfrage steigen; steigt der Preis, fällt die Nachfrage.
+- Das Gesetz des Angebots ist eine direkte positive Beziehung zwischen Preis und angebotener Menge: wird das Gut teuer und man bietet mehr davon an, verdient man mehr.
+- Der Market-Clearing-Preis ist der Schnittpunkt von Angebots- und Nachfragekurve, das Gleichgewicht, an dem die Nachfrage dem Angebot gleicht.
+- Ist der Preis zu niedrig, entsteht ein Mangel, zu wenig Angebot für zu viel Nachfrage, und der Preis wird zum Steigen gezwungen.
+- Ist der Preis zu hoch, entsteht ein Überschuss, zu viel Angebot für zu wenig Nachfrage, und der Preis wird zum Fallen gezwungen.
+- In einem freien Markt erreicht der Preis das Gleichgewicht.
+- Angebot und Nachfrage reagieren nicht proportional zur Preisbewegung; dieses Maß heißt Preiselastizität und erklärt die Schwankungen.
+- Diese Gesetze helfen Investoren, weil sich damit die Makrobedingungen vorhersagen lassen, und dieselben Kräfte sind am Kauf von Bitcoin zu prüfen.
 
 ## Funktionsweise
 
@@ -514,6 +586,17 @@ aktualisiert: 2026-12-17
 - Zu den theoretischen Prinzipien der Wyckoff-Methode gehören die drei Grundgesetze.
 - Zu den theoretischen Prinzipien der Wyckoff-Methode gehören die Prozesse der Akkumulation und der Distribution.
 - Eigene Handelselemente der Wyckoff-Methodik sind Ereignisse, Phasen und Strukturen.
+- Der Substitutionseffekt: wird der 4K-Fernseher zu teuer, wird ein 8K-Gerät erschwinglich, und umgekehrt.
+- Der Einkommenseffekt: steigt der Preis, können ihn weniger Menschen bezahlen; fällt er, können es mehr.
+- Der abnehmende Grenznutzen: ein zweites Gerät ist nicht nötig, fällt der Preis tief genug, kommt der Kauf für den anderen Raum infrage.
+- Die fünf Verschieber der Nachfrage sind Präferenzen, die Zahl der Käufer, der Preis verwandter Güter, das Einkommen und die Erwartungen.
+- Erwartet jemand niedrigere Preise zu Black Friday, wartet er und senkt so die Nachfrage in den Wochen davor.
+- Die fünf Verschieber des Angebots sind der Ressourcenpreis, die Technologie, staatliche Eingriffe, die Zahl der Verkäufer und die Erwartungen der Produzenten.
+- Mehr Verkäufer senken den Preis, weil einige über den Preis konkurrieren; weniger Verkäufer lassen ihn steigen.
+- Wetten Produzenten auf einen späteren Preisanstieg, halten sie das Angebot jetzt zurück, um dann einen größeren Bestand zu haben.
+- Treffen die Gesetze auf dem Chart aufeinander, ist zu viel Nachfrage bei zu wenig Angebot überverkauft oder Unterstützung gegen einen Fall und hilft dem Kurs nach oben, weil der Preis für Käufer attraktiv wird und die Orders gefüllt werden.
+- Zu viel Angebot bei zu wenig Nachfrage ist überkauft oder Widerstand gegen einen Anstieg und verleitet den Kurs zum Fallen; der Preis ist zu teuer, und die Verkäufer legen tiefere Verkaufsorders.
+- Wann der Preis zu hoch ist, bestimmt der Markt: die Käufer füllen ein Niveau und kaufen danach höher, bis sie nicht mehr kaufen wollen.
 
 ## Voraussetzungen
 
@@ -531,6 +614,9 @@ aktualisiert: 2026-12-17
 - Die Wyckoff-Methode ermöglicht, die Handelszonen mit hoher Wahrscheinlichkeit zu kennen.
 - Die Wyckoff-Methode ermöglicht, auf Grundlage eines festgelegten Fahrplans Szenarien vorzuschlagen.
 - Die Wyckoff-Methode ermöglicht, das Risiko zu steuern und passend zu handeln.
+- Allen screenet jeden Tag Kauf- und Verkaufsaktivität, um zu bestimmen, wann Angebot und Nachfrage deutlich kippen können.
+- Er aktualisiert fortlaufend, ob Aktien gute Nachfrage finden oder unter überhängendem Angebot stehen, für das Buch und für den Bullpen.
+- Allen wollte prüfen, ob sich die ausstehenden ETF-Anteile nutzen lassen, um Long/Short-Sektortrades zu informieren.
 
 ## Regeln und Kriterien
 
@@ -604,6 +690,8 @@ aktualisiert: 2026-12-17
 - Tabell sagte 1992 vor der Society for the Investigation of Recurring Events, es gebe kein Angebot und keine Nachfrage an sich; beides entstehe erst, wenn Menschen bereit seien zu kaufen oder zu verkaufen.
 - Die Chaostheorie stützt nach Tabell, dass höhere Preise durch Herdenmentalität mehr Nachfrage erzeugen können, weil Menschen einem Trend folgen.
 - Auch mitten im Wahnsinn der Menge wirken nach Tabell Kräfte, und man kann sie erkennen.
+- Der erste Interpretationsfehler lautet, Preise stiegen, weil es mehr Käufer als Verkäufer gibt, oder fielen, weil es mehr Verkäufer als Käufer gibt; im Markt gibt es immer gleich viele von beiden, denn ohne Gegenpartei kommt kein Geschäft zustande, und entscheidend ist die aggressive oder passive Haltung.
+- Der zweite Interpretationsfehler ist die Aussage, Preise stiegen, weil mehr Nachfrage als Angebot da sei, oder fielen, weil mehr Angebot als Nachfrage da sei; das Problem daran ist, alles Kaufen Nachfrage und alles Verkaufen Angebot zu nennen.
 
 ## Eigene Erkenntnisse
 
@@ -685,6 +773,19 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 514–533 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-028-p514-p533|S. 514–533]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 1–20 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-001-p001-p020|S. 1–20]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen
 

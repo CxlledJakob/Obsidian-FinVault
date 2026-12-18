@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Lineare Regression
@@ -263,6 +263,8 @@ aktualisiert: 2026-12-14
 - Bei 8 bis 15 Pferden ist sie 0,0665 plus 3,44 q minus 3,47 q zum Quadrat minus 0,0049 n, R² gleich 0,993.
 - Bei 16 oder mehr Pferden ist sie 0,0371 plus 4,47 q minus 6,29 q zum Quadrat minus 0,00164 n, R² gleich 0,998.
 - Die drei Gleichungen wurden an den Aqueduct-Daten 1981/82 geschätzt und gelten für q bis 0,6, bis 0,45 beziehungsweise bis 0,3.
+- Eine Regression der Änderungen der impliziten Aktienvolatilität auf die Änderungen der Indexvolatilität, gedacht als Schätzung des Volatilitäts-Betas, liefert voraussichtlich ein sehr verrauschtes und wahrscheinlich unsinniges Ergebnis.
+- Ist Beta die Steigung der Regression logarithmischer Aktienrenditen auf logarithmische Indexrenditen, gilt Gleichung 6.27 exakt: die Aktienvarianz ist Beta quadrat mal der Indexvarianz, nicht nur in sehr guter Näherung.
 
 ## Funktionsweise
 
@@ -653,5 +655,6 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 723–742 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-039-p723-p742|S. 723–742]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 780–799 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-042-p780-p799|S. 780–799]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Vorheriges Tief
@@ -34,6 +34,9 @@ aktualisiert: 2026-12-17
 - Bei der Falle überschreitet sie das vorherige Tief um bis zu 20 Prozent und dreht dann.
 - Ein früheres Tief wird als Stelle gelesen, an der der Preis schon einmal gedreht hat und künftig wieder drehen soll.
 - Die zweite Tiefenmessung vergleicht die Distanz vom vorherigen Tief zum neuen Tief.
+- Der Fall der Wohnungsbauaktien 2006 unter das vorherige Tief vom Oktober 2005 war das zweite Signal, dass ein neuer Abwärtstrend begonnen hatte, und vollendete das Top.
+- Eine Market Message vom 5. Juni 2006 zeigte den PHLX Housing Index unter genau diesem Oktobertief.
+- Die davor intakte Unterstützung war eine steigende Linie unter den Tiefs von 2003, 2004 und 2005, zuletzt berührt im Oktober 2005 und gebrochen im zweiten Quartal 2006.
 
 ## Funktionsweise
 
@@ -45,6 +48,8 @@ aktualisiert: 2026-12-17
 
 - Ein Doppelboden-Filter zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage, einen Spring.
 - Die beste Absicherung des Einstiegssignals ist der Schluss der Trigger-Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik.
+- Konnten Verkäufer ein vorheriges Tief nicht nehmen, nahm Maxwell schnell die Gegenseite.
+- Den Bruch einer wichtigen Unterstützung mit angstgetriebener Flucht aus Positionen fadete er, weil er bald die Gegenseite erwartete.
 
 ## Regeln und Kriterien
 
@@ -116,5 +121,7 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Geduld
@@ -263,6 +263,22 @@ aktualisiert: 2026-12-17
 - Die Ausführung zweifelhafter Trades ist das Produkt der Ungeduld.
 - Geduldig zu sein ist schwerer, als es klingt; es verlangt, der natürlichen menschlichen Neigung zu widerstehen, häufiger zu handeln, und Geduld zahlt sich aus.
 - Wer nur wenig Zeit am Tagesende hat und längerfristig handelt, muss mehr an der Geduld arbeiten; langfristiges Trading braucht weniger Zeit, im Tausch gegen mehr Geduld.
+- Veränderung tritt erst ein, wenn die angehäuften Probleme den Griff nach neuen Lösungen erzwingen.
+- Angela Duckworth von der University of North Carolina nennt diese Resilienz Grit: die Fähigkeit, nach einem Niederschlag wieder aufzustehen und noch eine Chance auf den Sieg zu haben.
+- Die kleinen Rückschläge zu meistern gibt die Werkzeuge und das Vertrauen für die viel größeren. Ohne solche Grit-Erfahrungen wird Wandel zur Bedrohung und nicht zur Herausforderung.
+- Hoch- und Tiefpunkte des Lebens sind oft ungefähr proportional. Wie Märkte durchlaufen Menschen Phasen hoher und niedriger Volatilität, und oft gehen die Hochvolatilitätsphasen den größten langfristigen Gelegenheiten voraus.
+- Nicht wenige der von Jack Schwager interviewten Market Wizards sind früh in der Karriere hochgegangen. Es brauchte große Täler, um die Selbsteinschätzungen und Neuordnungen zu erzwingen, aus denen später die großen Hochs entstanden.
+- Der Set-Point des Wohlbefindens ändert sich von Woche zu Woche und von Monat zu Monat kaum radikal. Über 17 Jahre änderte rund ein Viertel der Befragten die Lebenszufriedenheit vom ersten zum letzten Fünfjahresabschnitt dramatisch. Ihn zu verschieben verlangt Lebensstile, die das Wohlbefinden maximieren, nicht einen kurzen Schub.
+- Wer auf einer positiven Lernkurve ist, sollte über ein Jahr oder zwei die Trading-Praxis wachsen sehen und nicht nur die Profitabilität. Lassen sich keine wichtigen positiven Änderungen von Stil, Märkten und Prozessen benennen, spielt das Trading die Stärken nicht an oder die Umgebung übt sie nicht.
+- Biofeedback und Meditation lassen sich als Training für Aufmerksamkeit, Konzentration, Geduld, Achtsamkeit und ruhige, gelassene Zufriedenheit verstehen.
+- Wiederholtes Biofeedback macht nicht nur gut darin, die Zone aufzurufen, sondern trainiert auch, in dieser Zone gut zu funktionieren.
+- Ein System mit kleinem Gewinnvorteil genügt für Erfolg, solange die Regeln befolgt werden. Der Fehler vieler Trader ist, nicht geduldig genug zu warten.
+- Die Angst, nichts zu tun, kann so groß sein, dass aus dem Bedürfnis nach sofortiger Erleichterung gehandelt wird.
+- Meditation macht die nötigen Wartezeiten erträglich, in denen nichts zu tun ist außer zu warten.
+- In längerfristigen Trades steigt der Autor mit einem Bruchteil der maximalen Positionsgröße ein, weil er bei einem Fehler meist früh falsch liegt und weniger verliert, wenn er schnell ausgestoppt wird.
+- Die kleinere Anfangsgröße erlaubt zuzukaufen, wenn das Szenario wie geplant läuft, und normale, erwartbare Gegenbewegung auszuhalten.
+- Geduld wird oft als Tugend behauptet, weil sie nötig ist. Wie lange auf den Vorteil von Kelly zu warten ist, kann lästiger sein als erwartet.
+- Die Zeit, bis der lange Lauf die Volatilität dominiert, kann sehr lang sein. Eine einzelne Serie kann schlecht ausfallen, obwohl die langfristige Erwartung hoch ist, weil die Wachstumsrate die Schwankungen noch nicht überwogen hat.
 
 ## Funktionsweise
 
@@ -290,6 +306,11 @@ aktualisiert: 2026-12-17
 - Wer geduldiger und fokussierter werden will, nimmt ein Meditationstraining auf oder arbeitet mit jungen Kindern, die ihm etwas bedeuten.
 - Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten. Eine Rolle, die das gewünschte Verhalten routinemäßig verlangt, macht diese Person zur eigenen.
 - In der Tabelle zum langfristigen Handel steht ausdrücklich, dass man geduldig sein muss, und dass ein oder zwei Trades das ganze Jahr profitabel machen können, ein verpasster guter Trade aber ein Gewinnjahr in ein Verlustjahr drehen kann.
+- Maxwell saß lange und wartete, bis der Markt sich aufsetzte, und beobachtete in dieser Zeit den Volumenfluss auf den einzelnen Preisniveaus.
+- Ein wichtiger Teil seiner Edge war, nicht zu handeln, wenn er im Markt keinen Vorteil sah. Das meiste Sitzen fiel in langsame Phasen, in denen nach seiner Einschätzung niemand im Markt war.
+- Die kurzen Lebenszyklen der Marktregime sorgen dafür, dass die erfolgreichen Trader die schnellsten bei der Anpassung an veränderte Bedingungen sind.
+- In der Selbsthypnose mit den Händen sagt man sich, während die Hände näher kommen, man fühle sich immer entspannter, immer fokussierter und immer geduldiger und kontrollierter.
+- Minuten täglicher Übung tragen durch den Tag. Im Gefecht können Geübte ein paar Atemzüge nehmen, sich zentrieren und auf die Märkte fokussiert bleiben, statt auf die Erregung zu reagieren und sich aufzuziehen.
 
 ## Regeln und Kriterien
 
@@ -384,6 +405,10 @@ aktualisiert: 2026-12-17
 - Der Übergang zu echtem Geld soll nicht zu schnell gehen; das im Tradingplan festgelegte Risikomanagement wird nicht sofort vollständig angewendet.
 - Das Risiko wird in kleinen Schritten gesteigert, bis das anfangs im Tradingplan festgelegte Risiko erreicht ist.
 - Für diesen Anpassungsprozess gibt es keine feste Dauer: bei manchen dauert er Wochen, bei anderen Monate oder Jahre, abhängig von der Stärke der Strategie, der Klarheit des Tradingplans, der verfügbaren Zeit sowie von Risikoaversion und Emotionskontrolle.
+- BTC handelte bei 25.656, während das Kauf-Limit bei 25.643 lag. Gewartet wurde, bis der Preis den Trade erreicht.
+- Limit Orders werden akzeptiert, auch wenn sie nicht auslösen, und dem Preis wird nicht hinterhergerannt.
+- Vorsichtige Trader warten auf die Erholung, statt ein fallendes Messer zu fangen. Der Autor stimmt zu und nutzt trotzdem einen möglichen Pullback, auch wenn der Preis weiter fällt.
+- Ein Trade soll nicht über längere Zeit gehalten werden, außer in einem Trendfolge-System.
 
 ## Risiken und Grenzen
 
@@ -399,6 +424,8 @@ aktualisiert: 2026-12-17
 - Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil, der letzte hatte höchst beunruhigende Folgen. Der richtige Zeitpunkt bleibt auch in kleineren Zyklen zweifelhaft.
 - Ein Daytrader, der überzeugt war, mit mehrtägigem Halten deutlich Geld zu machen, wurde in Echtzeit von Gegentrendbewegungen herausgeschüttelt, weil er auf den Tag geeicht war. Schlimmer mischte er die Zeitebenen und versuchte, verlierende Daytrades in längere Holds umzuwandeln, und handelte außerhalb der Nische mit Anfängergebnissen.
 - Es liegt in der menschlichen Natur, den Einstieg aufzuschieben und auf einen Rücksetzer zu warten, der vielleicht nie kommt. Wer in einem schon laufenden Markt mit großem fundamentalem Potenzial zögert, verpasst den Trade.
+- Wer Wohlbefinden nicht ohne Drama erzeugen kann, gravitiert zum Drama. Das wird über die Zeit der emotionalen Gesundheit und dem Tradingvermögen gefährlich.
+- Daytrader, die sich an ein Tempo von durchschnittlich 100 Trades pro Tag oder mehr angepasst hatten, fanden es quälend, in Phasen niedriger Volatilität zurückzutreten und auf mehr Liquidität zu warten. Viele scheiterten nicht an geschäftigen, sondern an langweiligen Märkten.
 
 ## Beispiele
 
@@ -412,6 +439,9 @@ aktualisiert: 2026-12-17
 - Henry Carstens schreibt die Sensibilität für Muster und ihre Nuancen den Schachlektionen bei Großmeister Nigel Davies zu: die Macht der Nuance, kaskadierende Einsichten aus Erfahrung und dem ununterbrochenen Verfolgen eines einzigen Ziels.
 - Er sucht fortlaufend die nächste Einsicht, die noch eine Weile ein kleines Stück Kante bedeutet.
 - Chris Czirnich: das Unterbewusstsein so zu lehren, dass es seine Arbeit tut, braucht viel Bildschirmzeit und die Exposition gegenüber möglichst vielen Situationen, bis das Vertrauen da ist, für sich das Richtige zu tun.
+- Browne (2000): eine Aktie mit 15 Prozent Jahresrendite und 30 Prozent Volatilität gegen ein Konto mit 7 Prozent. Kelly legt 89 Prozent des Vermögens in die Aktie, den Rest aufs Konto, (0,15 minus 0,07) durch 0,3 quadrat.
+- Bis zu einer Wahrscheinlichkeit von 95 Prozent, das reine Geldkonto um 10 Prozent zu schlagen, vergehen 157 Jahre. Bis zu 95 Prozent Wahrscheinlichkeit, das reine Aktienportfolio um 10 Prozent zu schlagen, vergehen 10.286 Jahre. Die erwarteten Zeiten sind 2,8 Jahre und 184 Jahre.
+- Die erwartete Zeit, bis Kelly eine andere Strategie mit Einsatzbruch f′ um ε Prozent schlägt, ist 2 durch σ quadrat durch (f minus f′) quadrat, mal ln von (1 plus ε).
 
 ## Unterschiedliche Quellenpositionen
 
@@ -494,5 +524,12 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

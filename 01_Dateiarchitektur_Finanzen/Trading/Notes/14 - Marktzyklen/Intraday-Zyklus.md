@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Intraday-Zyklus
@@ -49,6 +49,11 @@ aktualisiert: 2026-12-17
 - In der asiatischen Session, 23 Uhr bis 8 Uhr GMT, ist die Aktivität unbedeutend, das Volumen sehr niedrig, und die Bewegungen sind wenige und meist überlappend.
 - Mit der europäischen Session, 7 Uhr bis 16 Uhr GMT, steigt das Volumen mit der Zahl der Händler; die höchste Aktivitätskonzentration liegt in der amerikanischen Session, 12 Uhr bis 21 Uhr GMT.
 - Die Sitzungen haben ihr höchstes Volumen in den Stunden der Überlappung, weil dann die meisten Händler aktiv sind.
+- Die Intraday-Volatilität folgt einem wiederkehrenden Muster: ein Gipfel zur Eröffnung, ein Abflauen über den Tag und ein leichtes Wiederaufleben zum Schluss. Gemessen wurde die mittlere Parkinson-Volatilität der 30-Minuten-Renditen von Microsoft, Citigroup und Genentech vom 23. April 2007 bis 4. Juni 2007. Dasselbe Muster ist für Währungen, Anleihen und Aktienindizes dokumentiert (Lequex 1999).
+- Über Zeiträume von mehr als ein paar Tagen mittelt sich dieses schnelle Muster heraus. Darunter dominiert die Pfadabhängigkeit die Ungenauigkeit der Volatilitätsprognose.
+- Auf der Tagesskala sind die Unterschiede klein. Aktienvolatilitäten sind freitags eher niedriger und montags eher höher.
+- Schnelle Intraday-Saisonalität mittelt sich heraus.
+- Für kürzere Zeiträume überwältigen die Effekte der Pfadabhängigkeit Ungenauigkeiten in der Volatilitätsprognose massiv.
 
 ## Funktionsweise
 
@@ -77,6 +82,7 @@ aktualisiert: 2026-12-17
 ## Beispiele
 
 - Die Intraday-Preisänderungen von IBM in dieser Stichprobe, gemessen in Ticks von 0,125 Dollar, haben die Häufigkeiten 0,66, 1,33, 14,53, 67,06, 14,53, 1,27 und 0,63 Prozent für ≤ −3 bis ≥ 3 Ticks.
+- Die Abbildungen 2.8 und 2.9 stellen die Intraday-Volatilität von C und von DNA über die Central Standard Time von 8 bis 16 Uhr dar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -91,5 +97,7 @@ aktualisiert: 2026-12-17
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-016-p286-p305|S. 286–305]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 305–324 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-017-p305-p324|S. 305–324]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 51–52 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-004-p051-p052|S. 51–52]]
 
 ## Verwandte Themen

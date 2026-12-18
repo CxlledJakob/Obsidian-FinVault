@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Ask
@@ -72,9 +72,38 @@ aktualisiert: 2026-12-17
 - Market Maker quotieren fortlaufend Verkaufspreise neben den Kaufpreisen und verdienen gewöhnlich an der Differenz zwischen Bid und Ask.
 - Der niedrigste Preis in der ASK-Spalte heißt Best ASK und ist der beste Preis, zu dem das Asset gekauft werden kann.
 - Am Markt werden zwei Preise gezeigt, Kaufpreis und Verkaufspreis, nicht ein einzelner Preis.
+- Die ASK-Spalte ist der Teil des Orderbuchs, in dem Verkäufer ihre schwebenden Verkaufsorders platzieren und Käufer die Gegenpartei für ihre Käufe finden.
+- Aggressive Käufer mit Eile greifen den Best ASK an, wo die Limit-Orders liegen.
+- Verkäufer erzeugen Angebot, indem sie ihre Orders in der ASK liegen lassen.
+- Zieht sich das Angebot zurück, liegen weniger Kontrakte in der ASK, und der Preis kann mit sehr wenig Kaufkraft steigen.
+- Die bullische Wende endet mit Kaufinitiative und Aggression im ASK.
+- Es gibt nicht einen einzigen Preis, sondern Kauf- und Verkaufspreis; die Differenz von BID und ASK ist der Spread.
+- In den Spalten BID und ASK wird nur die Aggressivität abgebildet, nicht die Absicht.
+- Buy-Market kreuzt Sell-Limit und erscheint in der ASK, weil der aggressive Kauf initiiert hat.
+- Eine Kreuzung in der ASK ist immer Buy-Market mit Sell-Limit, aber Herkunft und Absicht bleiben unbekannt.
+- Der Glaube, alles in der ASK habe den Ursprung einer Kaufinitiative, ist die Hauptfehlerquelle der Orderflow-Analyse.
+- Das manuelle Schließen eines Shorts per Buy-Market und der Buy-Stop als Stop-Loss dieses Shorts erscheinen in der ASK.
+- Der Take-Profit eines Longs ist eine Sell-Limit-Order und erscheint ebenfalls in der ASK.
+- Die ASK-Spalte enthält die wartenden Verkaufsorders; Market-Orders sind dort nirgends sichtbar, weil sie sofort ausgeführt werden.
+- Eine Kreuzung im Ask ist immer ein Buy Market gegen ein Sell Limit.
+- Die Hauptfehlerquelle der Orderflow-Analyse ist die Annahme, alles im Ask habe eine Kaufinitiative und alles im Bid eine Verkaufsinitiative.
+- Programme auf Basis der Orderkreuzung zeigen stets Aggressivität und können die Absicht hinter der Ausführung nicht unterscheiden.
+- Ein Stop Loss eines Buy Market, gekreuzt mit einem Take Profit eines Sell Limit, erscheint im Ask, obwohl beide Händler aus dem Markt sind und kein neuer Kaufdruck entsteht.
+- Objektiv ist nur die Kreuzung aus Buy Market und Sell Limit. Eine bestimmte Herkunft kategorisch zu behaupten, ist kein solides Vorgehen.
+- An der Spitze einer bullischen Footprint-Entwicklung liegt eine Imbalance zugunsten des Ask, im Text als grüner Boden bezeichnet, mit sofort anschließender Abwärtsdrehung.
+- Die Lesarten dieser Ask-Imbalance sind gefangene Käufer, Stop-Loss-Ausführungen von Longs, Gewinnmitnahmen von Longs und passiver Verkäufereinstieg über Sell Limits; am wahrscheinlichsten ist etwas von allem.
+- Wer eine bärische Bewegung sucht oder bereits short ist, liest große Ask-Orders leicht als gefangene Käufer, weil das die bärische These stützt.
+- Auch Orders aus Hedging, Spekulation und Arbitrage erscheinen im Ask, und nicht alle haben eine direktionale Absicht.
+- Order Flow bleibt ein hochgradig subjektives Werkzeug, besonders ohne genaues Verständnis der Orderkreuzung, und ist dem Wyckoff-Kontext unterzuordnen, weil solche Imbalances überall im Chart auftreten und allein keinen Vorteil bieten.
+- Das niedrigste Ask ist die erste rote Verkaufsorder im Orderbuch, also die Verkaufsseite, die dem letzten Preis am nächsten liegt.
 
 ## Funktionsweise
 
+- Ob eine Aktientransaktion näher am damaligen Best Bid oder am Best Offer stattfand, ergibt summiert über die Zeit ein Maß dafür, wie dringlich Käufer oder Verkäufer akkumulieren oder verteilen.
+- Teilnehmer haben zwei Preise, das BID und das ASK. Einen einzelnen Preis, an dem alle gleichzeitig handeln, gibt es nicht.
+- Käufer greifen das ASK aktiv an. Verkäufer können ihre Gebote auf dem ASK platzieren.
+- Aggressive Käufe kreuzen mit Limit-Verkäufen, und diese Interaktion erscheint in der ASK-Spalte.
+- Stärke oder Schwäche auf einem Preisniveau wird diagonal nach oben verglichen: ein BID-Niveau gegen ein höheres Niveau in der ASK-Spalte.
 
 ## Voraussetzungen
 
@@ -96,6 +125,8 @@ aktualisiert: 2026-12-17
 - Enger ist erlaubt, etwa 63,50 bis 64,50 oder 45,75 bis 46,25. Weiter als die Börsenregel ist nicht erlaubt.
 - Die Weitenregel gilt meist nur für die Mindestgröße. Bei einer Order von 1.000 Kontrakten darf er wegen des höheren Risikos weiter stellen, zum Beispiel 62,00 bis 66,00.
 - Der Kunde zeigt bei einer großen Order gewöhnlich an, dass er eine Quote für Größe will.
+- Große Trades in der ASK-Spalte auf oder nahe der Handelszone, ideal oben in den Kerzen, zeigen eine mögliche Kauf-Übernahme, weil begrenzte Verkäufe großer Händler auf hohem Preisniveau liegen.
+- Kaufinitiative und bullische Kontrolle werden an Imbalances in der ASK-Spalte gelesen. Bei der Kaufinitiative sollen die Imbalances im unteren Teil der Kerze und der Schluss zugunsten der Imbalance liegen.
 
 ## Risiken und Grenzen
 
@@ -133,5 +164,11 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 96–115 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-006-p096-p115|S. 96–115]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

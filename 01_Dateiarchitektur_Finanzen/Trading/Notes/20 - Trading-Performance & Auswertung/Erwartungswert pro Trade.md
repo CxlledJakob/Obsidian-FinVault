@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Erwartungswert pro Trade
@@ -131,6 +131,22 @@ aktualisiert: 2026-12-17
 - Für nachhaltige Profitabilität muss dieser durchschnittliche Gewinn je Trade größer als null sein; der Wert muss positiv sein, und je höher er ist, desto besser.
 - Bei 80 Prozent Verlusten und einem Verhältnis über 4 bleibt der Wert positiv, weil jeder Verlust 1 abzieht und jeder Gewinn 4 addiert.
 - Bei einer Trefferquote von 70 Prozent und einem Verhältnis von 0,4 ist der Wert negativ, weil jeder Gewinn 0,4 addiert und jeder Verlust 1 abzieht.
+- Im Beispiel ist der Edge positiv bei 50 Prozent Gewinnquote und einem durchschnittlichen Gewinn von 110 Prozent des durchschnittlichen Verlusts, negativ bei 50 Prozent und 90 Prozent, und null, wenn Gewinn- und Verlustgröße gleich sind.
+- Über 100 Trades wird dieser Edge sichtbar. Über etwa 10 oder 20 Trades dominieren zufällige Serien.
+- Ein kleiner Edge wird nach genügend Fällen sichtbar. Deshalb ist weiteres Setzen in Las Vegas sinnvoll, solange die Odds mit einem sind.
+- Alles auf eine einzelne Wette zu setzen, sucht den Ruin, weil die Zufälligkeit des Pfades aus dem Spiel nehmen kann. Mäßige Einsätze bei konstantem Edge lassen mehr Wetten den Zufall überwinden.
+- Eine hohe Trefferquote bedeutet keinen hohen Gewinn: 75 Prozent Treffer mit 1 Dollar Gewinn und 10 Dollar Verlust ergeben über 1.000 Trades minus 1.750 Dollar, 20 Prozent Treffer mit 10 Dollar Gewinn und 1 Dollar Verlust ergeben plus 1.200 Dollar.
+- Über lange Zeit ist die zweite Strategie profitabler; in den ersten Trades kann sie hinter der ersten liegen, analog zu vier, fünf oder sechs Köpfen in Folge bei einem fairen Münzwurf.
+- Zufällig meint hier nicht eine 50-zu-50-Chance: selbst ein Trade mit 99 Prozent Erfolgsquote scheitert über die Zeit in 1 von 100 Fällen, und jeder einzelne genommene Trade kann dieser eine sein.
+- Der Ausgang eines einzelnen Trades bleibt zufällig, weil sich nicht alle Faktoren berücksichtigen lassen, die in diesen Trade eingehen.
+- Fünf aufeinanderfolgende erfolgreiche Anwendungen einer Strategie sind statistisch irrelevant und sehen in einem Video trotzdem gut aus.
+- Venture-Capital-Firmen verlieren bei der Mehrheit ihrer Investments viel, holen alles wieder herein und kommen aus den besten 3 bis 4 Prozent der Investments mit Gewinn heraus.
+- Jeder Trade ist zufällig, weil sich nie alles berücksichtigen lässt, was in ihn eingeht: immer kann eine Nachricht, gehandelte Insiderinformation oder ein großer Venture-Capital-Fonds etwas tun, das nicht erwartet werden konnte.
+- Selbst wenn das gehandelte Muster Gewinn bringt, hatte dieser eine Trade einen zufälligen Ausgang.
+- Das Muster ist profitabel wegen der Statistik: über die Zeit wird das Handeln des Musters profitabel, nicht weil dieser eine Trade mit dem Muster profitabel ist.
+- Gegen einen zufälligen Markt wird mit einer profitablen Technik durch die Verluste hindurch gehandelt, im Wissen, dass man im Durchschnitt profitabel ist.
+- Zehn Verluste von je 1 Dollar und ein Gewinn von 30 Dollar beim elften Mal werden als tragfähiges Bild eines hohen R genannt.
+- Ein hochriskanter Trade, der in die andere Richtung läuft, wird auf Statistik und wahrscheinlich fehlende gründliche Planung zurückgeführt.
 
 ## Funktionsweise
 
@@ -164,6 +180,10 @@ aktualisiert: 2026-12-17
 ## Risiken und Grenzen
 
 - Bei den meisten kurzfristigen Systemen sind die Gewinne kleiner als die Verluste, manchmal entsteht ein negativer Erwartungswert, und ein einzelner großer Verlust kann das ganze System ruinieren.
+- Die Sichtbarkeit des Edge über 100 oder mehr Trades gilt besonders dann, wenn keine Strategie mit hoher Trefferquote und hohem Blowup gefahren wird, wie das nackte Verkaufen von Optionen.
+- Bei einer rein diskretionären Strategie lässt sich über eine begrenzte Zahl von Trades nicht wirklich wissen, ob die Performance auf Glück oder Können beruht.
+- Lässt sich eine Strategie objektiv und ohne Overfitting historischer Daten backtesten, kann man einen vernünftigen Satz von Leistungserwartungen bilden, auch ohne jüngsten Echtzeithandel.
+- Bei nur einigen Trades je Woche oder Monat kann ein ganzes Jahr schwächerer Performance Zufallspech sein.
 
 ## Beispiele
 
@@ -207,6 +227,7 @@ aktualisiert: 2026-12-17
 - In 100 Zügen dieses Spiels treten wahrscheinlich sechs oder sieben Verluste in Folge auf, und diese Serie kann den 5-zu-1-Verlust enthalten.
 - Am Ende verliert gewöhnlich die Hälfte Geld, und viele gehen wegen schlechten Money Managements pleite.
 - Das Spiel auf der Website gibt eine positive Erwartung vor und betont nur Positionsgröße und das Laufenlassen der Gewinne. Wer dort nicht gewinnt, hat nach Tharp im Markt keine Chance.
+- Beim Replay zufälliger vergangener Kerzen und beim Handel auf der Stelle gelingen meist die Trades, und es gibt immer einen Tag, an dem die meisten Trades scheitern, gewöhnlich wegen der Zufälligkeit des Marktes und nicht, weil die Einstiege nicht gut genug waren.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -242,5 +263,9 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

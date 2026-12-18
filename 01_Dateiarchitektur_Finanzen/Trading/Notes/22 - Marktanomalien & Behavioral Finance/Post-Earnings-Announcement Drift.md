@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Post-Earnings-Announcement Drift
@@ -69,6 +69,8 @@ aktualisiert: 2026-12-13
 - Allgemeiner können viele Nachrichten die erwarteten künftigen Gewinne ändern und eine Trendphase auslösen. Welche Nachricht das tut und wie lange der Trend anhält, ist im Einzelfall zu klären.
 - Wettbewerb verkürzt den Horizont, über den der Trend nach der Nachricht weiterläuft. Je schneller die Verbreitung und je früher andere Händler einsteigen, desto früher ist der Gleichgewichtspreis erreicht. Ein Trade danach ist unprofitabel.
 - Die schrittweise Ausführung großer Orders aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich mehr kurzfristiges Momentum als andere Ursachen und ist von der gewinngetriebenen Drift zu unterscheiden. Ausführungsalgorithmen verschleiern, ob eine solche Order dahintersteht.
+- Das klassische Finanzbeispiel für Konservatismus ist der Post-Earnings-Announcement Drift (Bernard 1993): Analysten aktualisieren ihre Meinung zu einer Aktie zu langsam, nachdem neue Fundamentalinformation veröffentlicht wurde (Amir und Ganzach 1998; Helbok und Walker 2004).
+- Dieselbe langsame Aktualisierung steht wahrscheinlich auch hinter der Renditepersistenz in Branchensektoren (Chan, Jegadeesh und Lakonishok 1996).
 
 ## Funktionsweise
 
@@ -131,6 +133,7 @@ aktualisiert: 2026-12-13
 - Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 153–172 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-009-p153-p172|S. 153–172]]
 - INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
 - Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
 
 ## Verwandte Themen
 

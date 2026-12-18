@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Out-of-Sample-Test
@@ -195,6 +195,10 @@ aktualisiert: 2026-12-17
 - Die Daten von Aqueduct, Santa Anita und Exhibition Park 1978 wurden nach Saisonschluss gesammelt; Exhibition Park 1980 und die Kentucky-Derby-Tage wurden Rennen für Rennen an der Bahn erfasst.
 - Ritter prüft verwandte Schwellen an 229 Trabrennen in Chicago, außerhalb der Kalibrierungsbahnen, und findet mit 2-Dollar-Wetten Gewinne von 24 und 16 Prozent.
 - Dieselbe 15-Prozent-Kante fällt auf minus 1 Prozent, sobald zwischen Entscheidungszeitpunkt und Wettende ein Zufallsschock liegt.
+- Zusätzliche Prädiktoren in quantitativen Marktgleichungen schienen in der Stichprobe Vorhersagekraft zu geben und fielen out-of-sample und besonders in Echtzeit vollständig auseinander, weil die Gleichungen kompliziert waren.
+- Was in der Stichprobe durch zusätzliche Prädiktoren vorhersagestark schien, brach out-of-sample und besonders in Echtzeit vollständig zusammen.
+- Die komplizierten Gleichungen waren passgenau auf die historischen Daten zugeschnitten und deshalb schlecht geeignet, sich an neue Daten anzupassen.
+- Gleichungen mit weniger, aber starken Prädiktoren waren fast immer am robustesten und lieferten eher künftigen Vorhersagewert.
 
 ## Funktionsweise
 
@@ -265,6 +269,12 @@ aktualisiert: 2026-12-17
 - Weitere Fehlermaße sind der durchschnittliche absolute Fehler, die Summe der Fehlerquadrate und der Root-Mean-Squared-Fehler.
 - Die Gewichte werden typischerweise mit kleinen Zufallswerten initialisiert. Stehen am Anfang alle Gewichte auf demselben Wert, lernt das Netz möglicherweise nie, weil die Fehleränderungen proportional zu den Gewichtswerten sind.
 - Nach der Modellwahl wird regelmäßig neu trainiert. Laufende Forschung ändert Eingaben, Ausgaben, Architektur und den Test- und Trainingsprozess, um Leistung und Vorhersagegenauigkeit zu verbessern.
+- Die Aufteilung ist 60 Prozent Training, 20 Prozent Validation und 20 Prozent Test.
+- Im Training wird das ganze Wissen genutzt, um die Strategie zu entwickeln und den Markt möglichst zu schlagen.
+- Auf den nächsten 20 Prozent der Zeitreihe wird getestet und modifiziert oder per Hyperopt verbessert.
+- Die letzten 20 Prozent werden nur einmal getestet, nachdem die Strategie ins private Repository committed wurde. Änderungen danach überanpassen die Strategie an dieses finale Testset.
+- Immer 100 Trades forward-testen, bevor paper-getradet und live gegangen wird.
+- Ein Freund, der mit denselben Bedingungen handelt, soll die Ergebnisse reproduzieren können.
 
 ## Risiken und Grenzen
 
@@ -284,6 +294,7 @@ aktualisiert: 2026-12-17
 - Die Verschlechterung der künftigen Performance gegenüber dem Backtest ist im Data Mining eine Tatsache: sie liegt aller Wahrscheinlichkeit nach unter der gebacktesteten Performance.
 - Das Absinken der Leistung im Testset ist das Signal, dass die Grenze zwischen Underfitting und Overfitting überschritten wurde und zusätzliche Komplexität begonnen hat, das Rauschen der Trainingsdaten anzupassen.
 - Übertraining zeigt sich als gute Leistung auf der Trainingsmenge und schlechte Leistung auf einer Out-of-Sample-Testmenge und später im echten Handel.
+- Liegen die 60 Prozent Training in einem Abwärtstrend und die letzten 40 Prozent in einem Aufwärtstrend, kann eine long-lastige Strategie besser aussehen, als sie ist. GroupTimeSeriesSplit verteilt die Daten besser.
 
 ## Beispiele
 
@@ -362,5 +373,8 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

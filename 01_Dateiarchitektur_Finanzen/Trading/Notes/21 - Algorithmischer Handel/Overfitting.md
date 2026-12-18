@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Overfitting
@@ -212,6 +212,19 @@ aktualisiert: 2026-12-17
 - Freiheitsgrade sind die Zahl der unabhängigen Beobachtungen minus der Zahl der zu schätzenden Parameter. Mehr Freiheitsgrade helfen allgemein, die vergangene Preisbewegung zu beschreiben, und schaden der Vorhersage der künftigen Preisbewegung.
 - Ein Post-dictive Error entsteht, wenn künftige Daten einfließen, die man nicht kennen darf. Wer jeden Tag zur Eröffnung kauft, falls der Schluss höher liegt, erhält potenziell ein großartiges System, aber nur wegen dieses Fehlers.
 - Ein Best-Case-Beispiel ist die ausgewählte Illustration, die den Markt scheinbar perfekt vorhersagt. Die meisten Beispiele desselben Punkts sind längst nicht so gut wie dieses eine.
+- Trader, die handelbare Systeme suchen, überanpassen oft nichtstationäre Märkte, indem sie universelle Muster über sehr verschiedene Märkte hinweg suchen.
+- Mehr Prädiktoren in den Gleichungen erzeugten in der Stichprobe scheinbare Vorhersagekraft, die out-of-sample und besonders in Echtzeit vollständig zusammenbrach, weil die Gleichungen kompliziert waren.
+- Overfitting entstand, weil komplizierte Gleichungen passgenau auf die historischen Daten zugeschnitten waren und sich schlecht an neue Daten anpassten.
+- Es erzeugte ein falsches Sicherheitsgefühl.
+- Die scheinbare Vorhersagekraft zusätzlicher Prädiktoren hielt in der Stichprobe und fiel out-of-sample und in Echtzeit auseinander.
+- Gleichungen mit weniger, aber starken Prädiktoren waren fast immer die robustesten und einfach in ihrer Raffinesse.
+- Charles Kirk beschreibt, dass eine Zeit lang Faktoren hinzugefügt werden: mehr zu beobachten, mehr Indikatoren, mehr Bildschirme, mehr Backtests, mehr Leute.
+- Die Komplexität selbst wird dann zur großen Ablenkung.
+- Als Regel wird einer funktionierenden Strategie nichts hinzugefügt, ohne zugleich etwas wegzunehmen.
+- Mut gehört dazu, das Nicht-Wesentliche zu streichen. Wer Krücken hinzufügt, dem fehlt oft das Vertrauen in die wenigen wesentlichen Bestandteile.
+- Vieles ist interessant, aber nicht hilfreich und nicht handlungsleitend, und wird ein weiteres Hindernis.
+- Erfahrung schlecht zu nutzen heißt, an vergangene Daten überanzupassen. Noch nie gesehene große Abweichungen bedeuten nicht den besten Trade; die bisherige Erfahrung kann irrelevant geworden sein.
+- Erfahrung gut zu nutzen heißt, das Wissen defensiv einzusetzen: aktiv nach Dingen suchen, die nicht zu dem passen, was man früher gesehen hat, und dann besonders vorsichtig zu sein.
 
 ## Funktionsweise
 
@@ -258,6 +271,12 @@ aktualisiert: 2026-12-17
 - Vermieden wird das, indem das Training periodisch an festgelegten Intervallen stoppt, im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien geprüft wird und weiterläuft, bis die Testleistung sich verschlechtert. Das deutet an, dass das Übertraining begonnen hat.
 - Genetische Algorithmen und Simulated Annealing beschleunigen die Suche in den Parameterräumen aus Trainingsparametern, Vorverarbeitung und Architektur. Bei hoher Temperatur lernt das Netz schnell, sinkt die Temperatur, verlangsamt sich das Lernen, während das Netz sich auf eine Lösung setzt.
 - Anpassbare Trainingsparameter sind Lernrate, Temperatur, Gain und Rauschen. Die Gewichtsänderungen sind proportional zur Lernrate.
+- Ein korrekter Strategietest berücksichtigt Overfitting und Underfitting zusammen mit Marktverzögerungen und API-Verzögerungen.
+- Änderungen, nachdem die letzten 20 Prozent einmal getestet und die Strategie committed wurde, überanpassen an das finale Testset.
+- Die Test-Checkliste verlangt, Overfitting und Underfitting einzurechnen, neben verspäteten Marktdaten und API-Verzögerungen.
+- Zusätzliche Regeln, die gescheiterte Trades ausfiltern, sind so zu bauen, dass Overfitting vermieden wird.
+- Jede objektive Ergänzung wird streng auf positive Wirkung getestet, bevor sie dauerhaft eingebaut wird. Genau diese Elemente können beim Backtesting zum Overfitting führen.
+- Begonnen wird mit einem einfachen profitablen System. Die Regeln, die das System immer befolgen oder meiden muss, kommen danach, erhalten den profitablen Kern und sollen die Rendite steigern.
 
 ## Risiken und Grenzen
 
@@ -310,6 +329,18 @@ aktualisiert: 2026-12-17
 - Märkte ändern sich mit dem Charakter der Teilnehmer. Der Aktienmarkt wird von professionellen Fondsmanagern beherrscht, und von den mehreren tausend haben weniger als zehn die langen Bärenmärkte der 1970er erlebt.
 - Der Futuresmarkt wird von professionellen CTAs beherrscht, die meist Trendfolgestrategien mit sehr großen Geldbeträgen einsetzen. In weiteren 10 bis 20 Jahren können die Teilnehmer und damit der Charakter der Märkte ganz anders sein.
 - Tharp stimmt nicht allen Schlüssen in Chandes Buch zu, besonders dort, wo Portfolios getestet und Schlüsse über die Positionsgröße gezogen werden.
+- Enthält der untersuchte Zeitraum wild verschiedene Marktbedingungen, zum Beispiel 2008 und 2014 bei Aktien, werden Äpfel mit Birnen verglichen.
+- Bevor sich Muster oder Regeln identifizieren lassen, braucht es eine stabile Analyseperiode.
+- Innerhalb eines stationären Regimes lässt sich trennen, wie viel der Preisaktion einem Trend, wie viel zyklischem Verhalten und wie viel unerklärtem Rauschen zuzuschreiben ist.
+- Der Filter, der Optionen nur bei einem VIX unter seinem gleitenden Durchschnitt verkauft, ist erheblich weniger robust als der Filter über das Niveau des VIX.
+- Das Potenzial für Curve Fitting bei diesem Moving-Average-Filter ist erheblich.
+- Der Moving-Average-Filter übertrifft den Niveaufilter vor allem wegen der Ergebnisse vor 2004.
+- Nach 2004 verdoppeln beide Strategien ihr Equity-Niveau.
+- Die Turbulenz von 2008 lässt sich mit fast jeder Wahl des gleitenden Durchschnitts vergleichsweise einfach vermeiden.
+- Phasen, in denen der VIX in einer Spanne oszilliert, etwa von 2000 bis 2003, sind damit nicht einfach zu handhaben.
+- Preisschocks sind selbst beim Backtesten sehr schwer zu erkennen.
+- Wird eine Strategie auf einem Timeframe mit zwei Preisschocks überangepasst und fängt beide, wirkt sie sehr gut, fängt aber den Gewinn einer volatilen Lage, die nichts mit den Indikatoren zu tun hat.
+- Mit echtem Kapital kann dieselbe Strategie ebenso das andere Ende des Schocks erwischen.
 
 ## Beispiele
 
@@ -325,6 +356,9 @@ aktualisiert: 2026-12-17
 - Colonel Leonard P. Ayres von der Cleveland Trust Company: die Aktienkurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent der Gesamtzahl fällt, und einen Hochpunkt, wenn er im Aufschwung die Marke von 60 Prozent durchläuft. Bulletin der Cleveland Trust Company vom 15. Juli 1924, zitiert bei David F. Jordan, Practical Business Forecasting, S. 203, Anmerkung, New York 1927.
 - Eine begleitende These von Ayres lautet, der Höchststand der Anleihekurse liege etwa 14 Monate nach dem Tief der Roheisenproduktion und der Höchststand der Aktienkurse etwa zwei Jahre nach diesem Tief. Pamphlet Business Recovery Following Depression, Cleveland Trust Company 1922, die Schlüsse sind auf S. 31 zusammengefasst.
 - Diese einfache Hochofen-Regel steht stellvertretend für alle mechanischen Prognosesysteme.
+- Im Beispiel der Kontrollillusion ist die kleine Änderung am Indikator nicht der Grund, dass die Strategie funktioniert, sondern die kleine Stichprobe, an die überangepasst wurde.
+- Eine Strategie auf 20 oder sogar 100 Prozent Profitabilität zu tweaken, indem nur der gerade getestete Markt angepasst wird, ist Overfitting an diesen Markt.
+- Der Parameter default_qty_value gleich 100000 verwandelte die MA-Cross-Strategie in eine Anzeige von 374.353,5 Prozent Nettogewinn.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -385,6 +419,15 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 229 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-022-p229-p229|S. 229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen
 

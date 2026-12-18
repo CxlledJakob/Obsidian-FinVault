@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendkanal
@@ -50,6 +50,28 @@ aktualisiert: 2026-12-17
 - Der ideale Kanal hat mehrere Berührungspunkte und soll den Großteil des Preises innerhalb seiner Grenzen einfangen.
 - Die Overbought-Linie, parallel am Hoch zwischen den zwei Tiefs der Demand Line verankert, bildet mit der Demand Line einen aufsteigenden Kanal, der steigende Preise anzeigt.
 - Die Oversold-Linie, parallel am Tief zwischen den zwei Hochs der Supply Line verankert, bildet mit der Supply Line einen absteigenden Kanal, der einen fallenden Markt anzeigt.
+- Trendlinien funktionieren auf Verhältnis-Charts sehr gut.
+- Das fallende Verhältnis aus S&P 500 und Treasury-Kurs war ab 2000 von zwei abwärts geneigten parallelen Trendlinien eingefasst. Es prallte Anfang 2009 von der unteren Linie ab und müsste die obere durchbrechen, um eine große Verschiebung zurück zu Aktien zu signalisieren.
+- Geneigte Wyckoff-Strukturen sind Kanäle: die Tiefs und Hochs der Phasen A, B und C werden verbunden, indem ein Ende gezeichnet und die Linie am gegenüberliegenden Ende geklont wird.
+- Der Kanal soll praktisch die gesamte Preisaktion enthalten; je mehr Berührungen die Extreme haben, desto stärker wird die Struktur respektiert.
+- Perfekte Preisberührungen sind nicht nötig; die Extreme dürfen als Zone bestimmter Breite verbunden werden, solange der Zusammenhang ins Auge fällt.
+- Die Identifikation ist subjektiv: die Struktur muss sehr visuell sein, nicht erzwungen, und den größten Teil der Preisaktion enthalten.
+- Aufwärtsneigung legt Stärke und größere Käuferkontrolle nahe, Abwärtsneigung Schwäche und größere Verkäuferkontrolle.
+- Mental lässt sich ein geneigtes Beispiel zur Horizontalen drehen; Verhalten, Events und Phasen entwickeln sich identisch, nur die anfängliche Kontrolle unterscheidet sich.
+- Die Grenzen der Phase A werden zuerst horizontal gezogen; erst wenn Phase B diese Extreme verlässt, wird der geneigte Kanal geprüft.
+- Horizontale Niveaus bleiben neben dem Kanal gültig, weil der Preis in die ursprüngliche Struktur zurückkehren kann und sie mehr Vertrauen geben.
+- Vier Kanäle sind möglich: Akkumulation aufwärts, Akkumulation abwärts, Distribution abwärts und Distribution aufwärts.
+- In der abwärts geneigten Akkumulation fluktuiert der Preis zwischen oberem und unterem Extrem des Kanals, bis ein Fehlschlag den Boden nicht mehr besucht.
+- In der abwärts geneigten Distribution ist der bärische Kanal die Form, an deren Extremen der Preis abprallt, ohne Shortening of the Thrust und ohne strukturellen Fehlschlag.
+- Parallele Kanäle findet man in Übersichten von Chartmustern selten; sie und die Keile sind die Lieblingsmuster des Autors.
+- Aufsteigende und absteigende Kanäle werden wie der horizontale Kanal gehandelt und sind schwächer als dieser.
+- Auf dem 4-Stunden-Chart von BTC liegen parallele Kanäle. Der zweite setzt den ersten fort. Ein weiterer Kanal ist schwerer zu bestimmen und weniger flüssig.
+- Kurzfristig liegt BTC in einem Abwärtskanal. Um 27.000 wird viel gekämpft, und die Volatilität ist hoch.
+- Setzt sich der Abwärtstrend fort, wird der parallele Kanal gehandelt, mit mehr Gewicht auf Short-Trades. Bricht BTC aus, wird starkes Momentum bis etwa 29.000 erwartet, ein guter Long.
+- Die nächsten Kanäle überlappen etwas und bleiben beide auf dem Chart.
+- Der zuvor bestimmte Kanal funktionierte, und an seinen Unterstützungs- und Widerstandsbereichen reagierte der Preis wie erwartet.
+- Auf die aufsteigende Trendlinie, die zu Jahresbeginn begann, wurde ein paralleler Kanal gelegt.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
@@ -87,6 +109,18 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Gängige Theorie im Aufwärtstrend: einen Rücksetzer zur Untergrenze kaufen und eine Rally zur Obergrenze verkaufen.
+- Bei drei Kontaktpunkten nahe starken Unterstützungs- und Widerstandslinien wird der parallele Kanal aus diesen Punkten gezeichnet.
+- Longs werden genommen, wenn der Kurs den Boden trifft, und Shorts, wenn er die Decke trifft.
+- Nach dem Autor stimmen diese Einstiege, bis der Kanal endet; dann kommt ein schlechter Trade.
+- Manchmal steigt der Kurs, bevor er den Boden erreicht, und manchmal fällt er nur bis zur Mitte und kehrt um.
+- Der Autor lehrt den Kanalhandel, weil er leicht zu fassen ist und leicht erste Gewinne bringt.
+- Im Seitwärtsmarkt ist ein paralleler Kanal leichter zu handeln als in den Trendmärkten: Long an der Unterseite und Short an der Oberseite.
+- Ein Filter findet den Kanal, das Setup wartet, bis der Preis nahe an einer der parallelen Unterstützungs- oder Widerstandslinien ist.
+- Ein Beispielplan handelt einen parallelen Kanal ohne Hebel; ein genanntes Ausstiegsziel ist das Kanalhoch, ein anderes der Schluss nach zwei roten Kerzen.
+- In einem seit Monatsbeginn kanalartig laufenden Aufwärtstrend wird der obere Teil des Kanals geshortet und der untere Teil long gegangen.
+- Voraussetzung ist, dass die Historie des Paares die RSI-Signale für überkauft und überverkauft sehr gut befolgt.
+- Ein paralleler Kanal, der mit den überkauften und überverkauften RSI-Signalen synchron läuft, gilt als extrem leicht zu handeln.
+- Nach einem Spike nach oben wird dieser Kanal für einen Short vorbereitet und der Einstieg schnell genommen.
 
 ## Regeln und Kriterien
 
@@ -103,12 +137,25 @@ aktualisiert: 2026-12-17
 - Nahe der Oberseite des Aufwärtskanals, der vom Tief der vorigen Korrektur gezogen ist, fehlt noch der Beleg, dass das Angebot die Nachfrage überwunden hat.
 - Überschreitet der Preis den oberen Teil des aufsteigenden Kanals, liegt Overbought vor; ist die Beschleunigung zu schnell, folgt allgemein eine abwärts gerichtete Korrektur.
 - Fällt der Preis unter den tiefsten Punkt des aufsteigenden Kanals, liegt nach diesem Abschnitt Oversold vor; ein zu schneller Abwärtstrend lenkt den Preis allgemein in eine aufwärts gerichtete Korrektur.
+- Ein klarer bullischer Kanal belegt Käuferkontrolle, ein klarer bärischer Kanal zwischen zwei Extremen Verkäuferkontrolle.
+- Besucht der Preis beide Extreme des Kanals, wird unter dem Prinzip der Fortsetzung am unteren Extrem ein Kauf in Richtung eines neuen Aufwärtsimpulses gesucht.
+- Die sinnvollsten Orte liegen an den Extremen; die Lage am Kanalboden allein ist kein Kaufgrund.
+- Die Kraft der Kanallinien endet bei Stimmungsfußabdruck und Richtungsvoreingenommenheit.
+- An der interessanten Lage wird auf eine Akkumulations- oder Distributionsstruktur gewartet, statt direkt zu handeln.
+- Liegt der Preis auf dem übergeordneten Chart an einem Extrem, das eine Wendung zum gegenüberliegenden Extrem nahelegt, wird die Zeitebene gesenkt, um die kleinere Struktur zu handeln, die diese Wendung erzeugt.
+- Die Vorhersagekraft des Kanals für sich überzeugt wenig.
 
 ## Risiken und Grenzen
 
 - Wer ohne Absicherung bis zur Untergrenze im Markt bleibt und dort nach unten ausgebrochen wird, hat den Gewinn auf diesem Weg bereits abgegeben.
 - Jeder Bruch erzeugt einen anderen Kanal, mit anderem Momentum und anderer Dauer. Das Lehrbuchbild ist nicht der Normalfall.
 - Eine erst hinterher gezeichnete statische Linie beschreibt den Kanal, hilft beim Einstieg aber nicht.
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein paralleler Kanal ist nie perfekt; die Unterstützungs- und Widerstandslinien, die den aktuellen Kanal fassen, müssen laufend fein justiert werden, und diese diskretionäre Strategie lässt sich nicht automatisieren.
+- Chartanalyse kann sich selbst erfüllen, wenn Trader an den theoriebasierten Linien des Kanals kaufen und verkaufen und den Preis zur erwarteten Reaktion zwingen.
 
 ## Beispiele
 
@@ -135,6 +182,10 @@ aktualisiert: 2026-12-17
 - Das Shortening of the Downward Thrust in dieser Oversold-Lage im Abwärtskanal legte nahe, dass ein Spring entstehen konnte.
 - Bei Deere lag vor dem Liftoff keine Oversold-Lage in den Abwärtskanälen vom Hoch im Dezember 2002.
 - IBM lief nach dem Schluss über dem Hoch vom 11. August zur Abwärtstrendlinie, bevor nahe 85 Widerstand kam.
+- Der Long entstand, weil der Preis auf die untere Kanalunterstützung gefallen war. Einstieg 25.643, Stop 25.012, Ziel 27.271, Teilziel 26.277, weil die Mittellinie als Widerstand wirken und der Preis zur unteren Linie zurückkehren kann.
+- ETH handelte in einem parallelen Kanal. Steigendes Volumen im Bruch aus dem Kanal war der Einstiegsgrund und zugleich ein Hedge, weil BTC schon long war. Der Trade wurde storniert, weil er davonlief.
+- Bei DATA/BUSD sprach für den Trade, dass BTC auf der Unterstützungslinie des parallelen Kanals lag und mit guter Wahrscheinlichkeit steigen würde. BTC auf der Unterseite des Kanals ließ eine Umkehr erwarten.
+- Ein kurzer Rutsch unter den Kanal bei Trade 1 war in der Vergangenheit gut sichtbar. Ein Stop-Timeout hätte ihn verhindert.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -158,5 +209,20 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

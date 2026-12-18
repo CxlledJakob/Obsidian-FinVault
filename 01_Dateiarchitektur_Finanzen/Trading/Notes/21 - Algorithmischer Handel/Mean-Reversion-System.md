@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Mean-Reversion-System
@@ -147,6 +147,10 @@ aktualisiert: 2026-12-14
 - Qbtrue ist von t gleich 1 bis t gleich 20 identisch null, wechselt bei t gleich 21 von β gleich 0,5 auf β gleich 1,5 und wächst danach linear, weil die Abweichungen zur neuen Basis konstant sind, während der Standard-Cuscore schneller als linear wächst.
 - Die lokale Steigung aus dem EWMA ist β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4).
 - Das lineare Wachstumsmodell in Pole, West und Harrison 1994 parametrisiert lokales Mittel und Trend, aktualisiert Schätzungen und Prognosen dynamisch und diagnostiziert eine Änderung der Steigung formal.
+- Der Mean-Reversion-Simulator handelt einen mean-revertierenden Prozess nach den Regeln aus Kapitel 6.
+- Der Tab „Normal Noise simple“ verwendet eine abgeänderte Einstiegsregel für einen Basiswert, der einem Ornstein-Uhlenbeck-Prozess mit normalverteilten Innovationen der Standardabweichung eins folgt.
+- Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
+- Die Fat-tailed-Tabs simulieren denselben Trade mit t-verteiltem Rauschen und führen damit Exzess-Kurtosis ein.
 
 ## Voraussetzungen
 
@@ -171,6 +175,8 @@ aktualisiert: 2026-12-14
 - Der erwartete Reversionsbetrag steuert den Gesamtgewinn einer Richtungswette. Das Verhältnis von Gewinn- zu Verlustbewegungen steuert einen Teil der Gewinnvolatilität. Bei gleicher unbedingter Preisverteilung senkt ein höheres Gewinner-Verlierer-Verhältnis die Gewinnvarianz.
 - Stop-Loss-Regeln und die Einsatzgröße verändern die Ergebnisse so stark, dass allgemeinere Absolutaussagen unklug sind.
 - Ohne aktienspezifische Ereignisse sollte höhere Spread-Volatilität aus einem gut kalibrierten Modell höhere Renditen erzeugen. 2000 lag über 2001 in Spread-Volatilität und Statistical-Arbitrage-Rendite.
+- Ein Trendhandelsalgorithmus lässt sich mit einer Mean-Reversion-Strategie ergänzen, die negativ zur Trendfolge korreliert.
+- Dieselbe Ergänzung, das Opfern von Rendite zur Risikosenkung oder das langsame Schließen von Positionen im Drawdown kann Overfitting sein.
 
 ## Regeln und Kriterien
 
@@ -290,6 +296,20 @@ aktualisiert: 2026-12-14
 - Zu den Detektorfragen gehören die Verteilung der Differenzen zwischen zugrunde liegendem Trend und Vorläufertrend, die Verteilung der Größe katastrophischer Reversionen, deren Beziehung zu Aufbau-Dauer und Trenddifferenz, die Menge ökonomisch wünschenswerter Katastrophen und die Kosten einer Falschidentifikation.
 - Je länger die Dauer vor der Steigungsänderung, desto größer ist der Anfangsvorteil des Cuscore mit den bekannten Steigungen vor und nach der Änderung gegenüber dem Standard-Cuscore und desto früher die wahrscheinliche Identifikation.
 - Ob der Cuscore mit lokalem Mittel oder der mit lokal geschätzter Steigung in der Praxis dominiert, hängt von der Dynamik der Katastrophen und der Vorperioden ab.
+- Nach der Händlerdefinition ist eine Reihe mean-reverting, wenn sie sich profitabel handeln lässt unter der Annahme, dass Bewegungen sich umkehren statt fortsetzen. Das lässt viele Prozesse zu und ist weiter als negative Autokorrelation. Klassische technische Indikatoren können die Grundlage eines solchen Systems sein. Über die allgemeine Wirksamkeit der technischen Analyse wird dabei nichts behauptet.
+- Das System auf dem VIX: zwei Standardabweichungen über einem EWMA verkaufen oder zwei Standardabweichungen darunter kaufen und am Schluss des nächsten Tages aussteigen.
+- Seit Januar 1990: 62,2 Prozent Gewinntrades, durchschnittlicher Gewinner 1,05 Punkte, durchschnittlicher Verlierer 0,93 Punkte. Kauf- und Verkaufsniveau ließen sich getrennt setzen, um die Asymmetrie zu berücksichtigen. Ziel ist kein handelbares System, sondern der Nachweis, dass der VIX tut, was ein Händler von einer mean-reverting Reihe erwartet.
+- In der Praxis ist das System unbrauchbar, weil der Kassa-VIX nicht gehandelt wird. Was sich leicht bepreisen lässt, ist gewöhnlich schwer zu handeln.
+- Der zentrale Gedanke des sehr einfachen Systems ist wichtig: Große Bewegungen der impliziten Volatilität kehren sich oft um und sind beim Eingehen von Optionspositionen zu beachten.
+- Das Einstiegsniveau steht in Zelle J3.
+- Der Wert 2 bedeutet den Einstieg bei einer Abweichung von zwei Standardabweichungen vom fairen Wert.
+- Beim Einstieg wird die Hälfte des verfügbaren Vermögens eingesetzt.
+- Die Position bleibt bestehen, bis der Basiswert zum fairen Wert zurückkehrt.
+- Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass das Skalierungsgesetz aus Gleichung 6.28 für diese Situation zu aggressiv ist.
+- Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
+- Ein Stop-Loss kann für ein Mean-Reversion-System ungeeignet sein, während er für ein Trendsystem in einem Trendmarkt wirksam ist.
+- Gewinnmitnahme ist für eine Mean-Reversion- oder Kurzfriststrategie nützlich.
+- Dieselbe Einschränkung des Stops gilt für einen nicht trendenden Markt.
 
 ## Risiken und Grenzen
 
@@ -436,5 +456,10 @@ aktualisiert: 2026-12-14
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-013-p229-p248|S. 229–248]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-017-p305-p324|S. 305–324]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 286 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-050-p286-p286|S. 286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

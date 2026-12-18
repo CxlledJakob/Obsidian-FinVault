@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Kapitalerhalt
@@ -394,6 +394,31 @@ aktualisiert: 2026-12-17
 - Diese Strategie ist weit entfernt von dem, was professionelle Manager tun; Trading soll so professionell wie möglich angegangen werden.
 - Viele der besten Strategien auf Plattformen, über die man in andere Trader investieren kann, nutzen diese Art Management; sie zu erkennen hilft, ein unannehmbares Risiko wie das des Martingale zu vermeiden.
 - Beim linearen Modell für Entnahmekonten werden Gewinne regelmäßig abgezogen und das Konto je Periode auf das Anfangskapital zurückgesetzt, damit nicht viel Geld beim Broker liegt.
+- Die Vermeidung tiefer Drawdowns ist viele Pfund Comeback-Heilung wert, weil Verluste, die das Portfolio zurückwerfen, auch den Trader zurückwerfen und den folgenden Handel beeinträchtigen.
+- Verliert man auf der ersten von drei guten Ideen viel Geld, stehen die Chancen gut, dass man die nächsten zwei kleiner oder nervöser handelt.
+- Alle drei Ideen mit klar definiertem Chance-Risiko zu handeln optimiert die Renditen über die Zeit fast sicher.
+- Bei 50 Prozent Trefferquote und 50 Trades im Jahr trifft man fast sicher vier und fünf aufeinanderfolgende Verlierer.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss. Höchstens 1 Prozent je Trade lässt eine erwartbare Serie Konto und Psyche wahrscheinlich unversehrt.
+- Drei Monate bei einem Monatsverlust von 10 Prozent würden über 40 Prozent auf dem verbleibenden Kapital zum Breakeven verlangen.
+- Längerfristige Trades steigt Steenbarger mit einem Bruchteil seiner maximalen Positionsgröße ein, weil er, wenn er falsch liegt, gewöhnlich früh im Trade falsch liegt.
+- Bescheidenes anfängliches Risiko verliert weniger, wenn er schnell ausgestoppt wird, und erlaubt zuzukaufen, wenn das Szenario wie geplant läuft.
+- Ist er maximal bemessen, werden Bewegungen gegen ihn zur Bedrohung. Ist er maßvoller bemessen, können sie weitere Gelegenheit sein.
+- In einem Positionstrade will er nie so groß sein, dass er normale und erwartbare Hitze gegen die Position nicht aushält.
+- Sein Handelskapital ist nur ein Bruchteil des Familienvermögens. Festzins und andere ertragsbringende Anlagen werfen jährlich eine vernünftige Rendite ab, sodass ein verlustreiches Handelsjahr dieses Einkommen nicht auslöscht.
+- Risikomanagement ist das beste psychologische Management. Man kann das Spiel nicht gewinnen, wenn man nicht im Spiel bleibt.
+- Keine Trade-Idee ist so gut, dass sie die Zukunft zu verspielen wert ist.
+- In der Erfolgsphase sparen Trader selten, geben frei aus und staffeln Gewinne in immer größere Trades.
+- Wenn der Edge erodiert, sind sie im Trading, mental, emotional und finanziell unvorbereitet.
+- Die Notiz auf dem Bildschirm lautet, dass auch dies vorübergeht. Nach Verlusten ist man nie so schlecht, wie man sich fühlt, und nach Gewinnen nie so gut, wie man glaubt.
+- Fette Zeiten folgen magere, und magere können wieder ertragreich werden, wenn das Geld der fetten Zeiten das Umlernen und die Anpassung finanziert.
+- Einst erfolgreiche Trader werden frühere Trader, weil sie ihre neue Lernkurve nicht finanzieren können.
+- Die Praxis ist, auf das Beste zu hoffen, das Schlimmste zu planen und durch Sparen im Spiel zu bleiben, für den Tag, an dem auch dieser Erfolg vorübergeht.
+- Märkte ändern sich fortlaufend, und das Einkommen ändert sich mit. Wer auf magere Zeiten finanziell vorbereitet ist, ist am besten aufgestellt, den neuen Erfolg zu finden.
+- Im Erfolg hören Trader oft auf, sich anzupassen, und spüren keinen Bedarf mehr an Reviews und Übung. Was funktionierte, bringt dann Verluste.
+- Der vorsichtige Trader kommt langsamer voran und verliert dabei weniger Geld.
+- Auch wenn in kurzer Zeit theoretisch viel gewonnen werden kann, ist das Startkapital begrenzt und kann verloren sein, bevor das Gewinnen beginnt.
+- Martingale verdoppelt den Einsatz nach jedem Verlust: von 10 Dollar auf Rot wird bei Schwarz auf 20, dann auf 40 Dollar erhöht. Nach zehnmal Schwarz in Folge summiert der Text die nötigen Einsätze 20 plus 40 plus 80 plus 160 plus 320 plus 640 plus 1.280 plus 2.560 plus 5.120 plus 10.240 auf 20.460 Dollar, nur um die ursprünglichen 10 Dollar zu gewinnen.
+- Eine Strategie mit 13 Prozent Jahresgewinn, 53 Prozent Gewinnquote und minus 50 Prozent Maximal-Drawdown kann aus 10.000 Dollar Einsatz zuerst 5.000 Dollar machen; 13 Prozent auf 5.000 Dollar sind etwa 650 Dollar im Jahr statt 1.300, und das Startkapital ist erst nach rund fünfeinhalb Jahren zurück.
 
 ## Funktionsweise
 
@@ -539,6 +564,27 @@ aktualisiert: 2026-12-17
 - Wäre der Weg so leicht, würde ihn jeder gehen und viel Geld verdienen; das ist nicht der Fall.
 - Wer verspricht, man könne von den Anlagen leben, ist daran zu prüfen, ob er selbst von seinen Anlagen lebt.
 - Beim Eröffnen eines Brokerkontos, beim Abschluss eines Bankprodukts und bei Finanzberatung sind Interessenkonflikte zu erkennen.
+- Eine der Hauptregeln ist der Kapitalerhalt: Wird die erwartete Bewegung verpasst, war man wenigstens nicht auf der falschen Marktseite positioniert und fügt keinen Verlust hinzu.
+- Wenn der Preis ohne einen läuft, wird nicht aus dem Gefühl, die Bewegung verpasst zu haben, per Momentum eingestiegen. Verzweifeltes Eintreten ist auf lange Sicht im Allgemeinen keine gute Strategie.
+- Läuft der Preis ohne einen davon, gehört das zum Spiel wie ausgelöste Stop-Losses. Hat sich die zugrunde liegende Idee nicht geändert, wird der Einstieg in neuen Handelszonen weiter gesucht.
+- Der Markt wird nicht kontrolliert. Die Aufgabe ist, Szenarien mit der höchstmöglichen Wahrscheinlichkeit aufzusetzen.
+- Verpasst wird dann nur der genaue Besuch der erwarteten Zone oder ein echter Trigger zum Senden der Orders.
+- Richtig zu liegen darin, wer den Markt kontrollierte und welche Bewegung am wahrscheinlichsten war, gilt für sich als Beleg, dass das Wissen sitzt.
+- Der vorsichtige Trader will das Geld schützen, bevor er etwas gewinnt.
+- Die Empfehlung an vorsichtige Trader lautet, Geld für Verluste zu reservieren: zum Verlieren, und nicht zum Riskieren.
+- Der ausgeglichene Trader hält eine finanzielle Reserve, die er nicht anrührt, für den Fall, dass Trading nicht zu ihm passt.
+- Das Futures-Konto ist meist vom Spot-Konto getrennt, sodass nur das dorthin übertragene Geld verloren gehen kann.
+- Mit Hebel soll erst begonnen werden, nachdem ohne Hebel durchgehend profitable Trades stehen, und dann nur mit kleinen Multiplikatoren zwischen 2x und 4x.
+- Nicht das ganze Geld auf eine Börse legen: über mehrere Börsen verteilen oder im On-Chain-Wallet halten und nur zum Handel überweisen, damit ein Ausfall wie der von FTX am 11. November 2022 nur das dort liegende Geld trifft.
+- Die Heat des Gesamtportfolios soll zwischen 15 und 30 Prozent bleiben, sodass ein plötzlicher Crash ohne Liquidität für den Stop-Loss höchstens 30 Prozent kostet.
+- Klassisch werden je Trade höchstens 2 Prozent des Equity und im Monat höchstens 6 Prozent des Portfolios riskiert; bei 10.000 Dollar sind das 200 Dollar je Trade und 600 Dollar im Monat, und wächst das Portfolio noch im selben Monat, darf anteilig mehr riskiert werden.
+- Für den API-Zugang von 3Commas zur Börse dürfen keine Auszahlungen freigeschaltet werden, nur der minimale Zugriff, den das Werkzeug braucht.
+- Sind die Gründe für den Trade nicht deutlich größer als die dagegen, bleibt man zum Schutz des Kapitals draußen.
+- Jeder Trade wird mit festen 880 Dollar eröffnet, mit wenigen Ausnahmen, in denen einem Trade Kapital nachgelegt wird, der gegen die Position läuft. Die feste Summe macht Trades über verschiedene Zeiträume vergleichbar.
+- Beim riskanteren DATA/BUSD-Trade wurden nur 440 Dollar eingesetzt.
+- Statt identische Muster auf demselben Ereignis zu doppeln, wird mehr Zeit in die Prüfung gelegt und die Stake-Größe über das Risikomanagement bestimmt.
+- Unter normalen Umständen wird nicht das gesamte Kapital in Trades gelegt, um es vor unerwarteten Marktverschiebungen zu schützen.
+- Für die Darstellung weiterer Trades setzt der Autor diese übliche Regel beiseite und handelt mit frei gewordenem Kapital weiter, obwohl er mit dem gesamten Kapital im Markt gerechnet hatte.
 
 ## Risiken und Grenzen
 
@@ -609,6 +655,11 @@ aktualisiert: 2026-12-17
 - Dafür ist eine zweite Schutzschicht aus persönlichen Versicherungen nötig, zugeschnitten auf Alter, Familienstand, unterhaltsberechtigte Angehörige, Einkommen, Vermögen und Gesundheit.
 - Die Lebensversicherung bietet Schutz bei Tod und Invalidität, die Angehörigen sind begünstigt, und sie soll ausstehende Kredite wie eine Hypothek einschließen.
 - Eine Haftpflichtversicherung schützt das persönliche Vermögen vor Ansprüchen wegen wirtschaftlicher, sachlicher oder persönlicher Schäden, die einem Kunden durch Fehler oder Fahrlässigkeit in der beruflichen Tätigkeit entstehen.
+- Missbrauch des Hebels kann das gesamte Guthaben innerhalb von zehn Sekunden vernichten.
+- Liquidation ist der Schutzmechanismus des Krypto-Futures-Marktes gegen weitere Verluste und greift, wenn die Verluste die Maintenance Margin übersteigen.
+- Ein Trade soll nicht lange gehalten werden, außer bei Trendfolge, weil Kriege, US-Präsidentschaftswahlen, Pandemien oder eine FTC-Anhörung am dritten Tag den Stop oder das Ziel auslösen können. Selbst bei einem Ausgang von 50 zu 50 beeinflusst so ein Ereignis die Rendite.
+- Preisschocks sind selbst im Backtest schwer zu erkennen. Eine auf einem Timeframe mit zwei Schocks überangepasste Strategie fängt deren Gewinn, der nichts mit den Indikatoren zu tun hat, und kann mit echtem Kapital das andere Ende erwischen.
+- Identische, nicht sauber getestete Muster, die denselben BTC-Move spiegeln, können zum Kapitalverlust führen.
 
 ## Beispiele
 
@@ -773,6 +824,14 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 324–343 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-018-p324-p343|S. 324–343]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 305–324 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-017-p305-p324|S. 305–324]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen
 

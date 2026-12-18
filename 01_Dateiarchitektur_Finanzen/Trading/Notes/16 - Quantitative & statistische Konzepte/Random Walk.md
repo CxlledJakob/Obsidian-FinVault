@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Random Walk
@@ -322,6 +322,23 @@ aktualisiert: 2026-12-17
 - Andrew Lo schloss 1988 in „Stock Market Prices Do Not Follow Random Walks: Evidence from a Simple Specification Test“ mit einem einfachen mathematischen Modell, dass die Aktienmarktrenditen von September 1962 bis Dezember 1985 nicht zufällig waren.
 - Tests gegen die Zufälligkeit zeigen zeitweise deterministisches Verhalten mit gewisser Vorhersagekraft und damit eine Anomalie; der Trader soll diesen Vorteil identifizieren und ausnutzen.
 - Der deterministische Ansatz führt Preisbewegungen auf externe Faktoren zurück: Kennt man sie, lässt sich die künftige Preisaktion prognostizieren und durch richtige Interpretation Gewinn erzielen.
+- Beim Wurf einer fairen Münze wächst die erwartete Differenz zwischen der Zahl der Köpfe und der Zahl der Zahlen in N Versuchen wie N hoch 1/2. Das ist ein Kennzeichen der Brownschen Bewegung.
+- Allgemein gilt für die Spannweite R ungefähr c mal N hoch h. Im Münzwurf ist der Skalenexponent h gleich 0,5, Gleichung 9.9.
+- Hurst (1951) verallgemeinerte diesen Sonderfall h gleich 0,5. Die reskalierte Spannweite erfüllt R/S gleich (a mal N) hoch h.
+- Ein großer Teil der Marktbewegungen ist von Natur aus zufällig und hat keine direktionale Absicht dahinter.
+- Manche Ranges schwanken auf und ab ohne Intentionalität und ohne eine Ursache zu bauen; das ist reine Zufälligkeit.
+- In diesen Ranges ist kein klarer Fußabdruck sichtbar, und es lässt sich nicht urteilsfähig sagen, wer den Markt kontrolliert.
+- Der Zufallsansatz besagt, der aktuelle Preis spiegele bereits alle Information über vergangene Ereignisse und über Ereignisse, die der Markt künftig erwartet; alles sei eingepreist, und die künftige Preisaktion sei nicht prognostizierbar.
+- Nutzen die Teilnehmer neue Information, neutralisieren sie den Vorteil gemeinsam; ohne privilegierten Zugang lässt sich die eigene Interpretation des Marktes nicht ausnutzen.
+- Zufälligkeit heißt, dass hinter der Bewegung keine logische Absicht steht, sondern eine Preisfluktuation aus unzähligen Variablen, weil niemand das Handeln der anderen kennt.
+- Wüsste jemand dieses Handeln, hätte er ein deterministisches System, dessen Prognosen jedes Mal zuträfen.
+- Zufälligkeit beruht auf der Prämisse der Markteffizienz, Determinismus auf der Marktineffizienz.
+- Wären Effizienzmarkthypothese und Marktzufälligkeit gültig, gäbe es keine wiederkehrenden Gewinne; historisch haben Händler mit technischen, fundamentalen und quantitativen Ansätzen dennoch gewonnen.
+- Die Effizienzmarkthypothese wird vor allem kritisiert, weil sie rationales Entscheiden voraussetzt.
+- Ein völlig deterministischer Markt ohne Zufall würde Strategien mit 100 Prozent Erfolgswahrscheinlichkeit bedeuten, und das ist ebenfalls nicht der Fall.
+- Finanzmärkte bestehen deshalb aus einem Anteil Zufall und einem Anteil Determinismus, ohne dass das Gewicht jedes Anteils bekannt ist.
+- Nicht jede Preisbewegung hat eine Absicht; der Markt ist nicht nur schwarz oder weiß.
+- Hochfrequenzalgorithmen stehen eher auf der zufälligen Seite, wegen ihrer Kategorien Arbitrage, direktional aus Momentum und Event-Driven sowie Market Making, und sie haben nicht notwendig eine direktionale Logik.
 
 ## Funktionsweise
 
@@ -422,6 +439,8 @@ aktualisiert: 2026-12-17
 - Viele Akademiker halten den Markt weiter für zufällig. Tharp verweist auf Burton G. Malkiel, A Random Walk Down Wall Street, Norton 1996, und hält die Annahme für falsch, weil die Verteilungen long tails und über die Zeit unendliche Varianz zeigen.
 - Larry Williams, The Definitive Guide to Futures Trading, Vol. II, Windsor Books 1989, S. 202: Nach drei oder vier Verlusttrades sei die Wahrscheinlichkeit, dass der nächste Trade ein erheblicher Gewinner ist, stark zu den eigenen Gunsten. Tharp hält das für den Gambler's Fallacy.
 - Behavioral Finance setzt dagegen, die Preisbildung der Assets sei nicht zufällig, sondern unvorhersagbar, weil auch die Reaktion der Akteure auf neu entstehende Information unvorhersagbar ist.
+- Die meisten Studien für die Zufälligkeit stützen sich auf Dreiecke, Schulter-Kopf-Schulter, Flaggen oder Preismuster ohne zugrunde liegende Logik.
+- Mit Trendlinien haben Studien nicht-zufälliges Verhalten gezeigt und eine Anomalie so weit ausgenutzt, dass bestimmte Renditen möglich waren.
 
 ## Eigene Erkenntnisse
 
@@ -493,6 +512,9 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen
 

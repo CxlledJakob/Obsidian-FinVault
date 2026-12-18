@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Bid
@@ -55,6 +55,24 @@ aktualisiert: 2026-12-17
 - Dieses Muster ist derselbe Grad von Distribution, den Wyckoff auf den Tape-Reading-Charts beobachtete.
 - Das Bid ist das Gebot des Käufers: Die Nachfrage bietet eine bestimmte Menge zu einem bestimmten Preis.
 - Der höchste Preis in der BID-Spalte heißt Best BID und ist der beste Preis, zu dem das Wertpapier verkauft werden kann.
+- Die BID-Spalte ist der Teil des Orderbuchs, in dem Käufer ihre Limit-Kauforders platzieren und Verkäufer ihre Verkaufsorders matchen.
+- Aggressive Verkäufer mit Eile greifen den Best BID an, wo die Limit-Orders liegen.
+- Käufer erzeugen Nachfrage, indem sie ihre Orders im BID liegen lassen.
+- Zieht sich die Nachfrage zurück, sinkt die Zahl der Kontrakte im BID, und der Preis kann mit sehr wenig Verkaufsinitiative fallen.
+- Es gibt nicht einen einzigen Preis, sondern Kauf- und Verkaufspreis; der Ausführungsmechanismus bestimmt den Preis.
+- Sell-Market kreuzt Buy-Limit und erscheint im BID, weil der aggressive Verkauf initiiert hat.
+- Eine Kreuzung im BID ist immer Sell-Market mit Buy-Limit, aber die Absicht dahinter ist nicht erkennbar.
+- Nicht alles im BID ist Verkauf mit der Absicht, Verkaufsdruck zu erzeugen.
+- Das manuelle Schließen eines Longs per Sell-Market und der Sell-Stop als dessen Stop-Loss erscheinen im BID.
+- Der Take-Profit eines Shorts ist eine Buy-Limit-Order und erscheint im BID.
+- Im BID stehen die wartenden Kauforders; jenseits der angezeigten Ebenen liegt weitere Liquidität, die nur Level III sieht.
+- Eine Kreuzung im Bid ist immer ein Sell Market gegen ein Buy Limit.
+- Nicht alles, was in der Bid-Spalte erscheint, ist Verkauf mit der Absicht, Verkaufsdruck aufzubauen.
+- Die Annahme, alles im Bid habe eine Verkaufsinitiative, ist die Hauptfehlerquelle der Orderflow-Analyse; die Software kann die Absicht hinter der Kreuzung nicht kennen.
+- Der Stop Loss einer Kaufposition, Sell Market, gekreuzt mit dem Take Profit einer Verkaufsposition, Buy Limit, erscheint im Bid, obwohl beide draußen sind und kein neuer Verkaufsdruck entsteht.
+- Wenig Nachfrage im Bid, also wenige Buy Limits, lässt wenige aggressive Verkäufe den Preis nach unten bewegen, nachdem passive Verkäufe aggressive Käufe im Ask blockiert haben.
+- Orders aus Hedging, Spekulation und Arbitrage erscheinen ebenfalls im Bid, und nicht alle haben eine direktionale Absicht.
+- Das höchste Bid ist die letzte grüne Kauforder im Orderbuch, also die Kaufseite, die dem letzten Preis am nächsten liegt.
 
 ## Funktionsweise
 
@@ -65,6 +83,11 @@ aktualisiert: 2026-12-17
 - Bewegt sich der Bid nicht oder bleibt die Verkaufs-Limit-Order ungefüllt, lässt sich wegen der großen Bid-Size voraussichtlich noch zum ursprünglichen Best Bid verkaufen, mit Verlust nur in Höhe der Kommission.
 - Beim Ticking liegt die Kauforder auf dem Best Bid plus einem Tick.
 - Beim Flipping auf Märkten mit Zeitpriorität wird eine große Buy-Limit-Order auf den Best Bid gelegt, um Kaufdruck vorzutäuschen, und nach Füllung der kleinen Gegenseite sofort storniert.
+- Die Lage jeder Transaktion näher am Best Bid oder am Best Offer, über die Zeit summiert, zeigt den Grad dringlicher Akkumulation oder Distribution.
+- Käufer lassen Nachfrage passiv auf dem BID liegen. Verkäufer greifen das BID mit Market-Orders an.
+- Die Verkaufs-Übernahme erscheint als starke Aktivität in der BID-Spalte: angreifende Verkaufsorders werden mit Kauf-Limit-Orders gematcht, und der Preis kann nicht fallen.
+- Große Trades in der BID-Spalte sind objektiv die Ausführung aggressiver Sell-Market-Orders.
+- Bärische Kontrolle wird an Imbalances in der BID-Spalte auf einer bärischen Kerze mit hohem Volumen und Schluss im unteren Drittel gelesen.
 
 ## Voraussetzungen
 
@@ -72,6 +95,7 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Um bei negativem Gamma eher zu kaufen, kann er Bid und Offer gemeinsam anheben, von 63,00 bis 65,00 auf 63,50 bis 65,50, wenn der theoretische Wert 64,00 ist.
+- Nach der tauben Fed-Mitteilung trifft der Beispiel-Trader Bids und schließt damit die langen Dollar-Positionen.
 
 ## Regeln und Kriterien
 
@@ -94,6 +118,7 @@ aktualisiert: 2026-12-17
 ## Beispiele
 
 - Im Paarbeispiel hat X einen wahren Bid von 100 Dollar, während Y einen wahren Ask von 105 Dollar hat.
+- Im Beispiel mit 400 Prozent wurden im BID viermal so viele Kontrakte gehandelt wie im diagonal gegenüberliegenden ASK-Niveau.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -120,5 +145,11 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 96–115 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-006-p096-p115|S. 96–115]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

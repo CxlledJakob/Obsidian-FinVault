@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # FOMO
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Market Orders, um einen Preis noch zu erwischen, bedeuten gewöhnlich Fear of Missing Out.
 
 ## Kernaussagen
 
@@ -61,6 +62,13 @@ aktualisiert: 2026-12-17
 - Die Angst, eine Bewegung zu verpassen, kann einen Trader, der aus dem Markt draußen war, in einer sehr schlechten Position einsteigen lassen, gerade wenn der Markt kurz vor der Drehung steht.
 - Diese Angst steht neben der Angst vor Zurückweisung, vor Geldverlust, unrecht zu haben, vor Unwissenheit und davor, schon verdientes Geld zu verlieren.
 - Der erste Schritt ist, diese Angst wahrzunehmen und zu wissen, wann sie aufgetreten ist; danach wird der Tradingplan weiter ausgeführt.
+- Unerträglich wird die Lage, wenn andere online oder auf dem Floor mit einer weit geteilten Idee Geld verdienen, an der man nicht beteiligt ist, und man selbst verliert, während andere Münze prägen.
+- Dann jagen Händler lieber Trades, die sich schon bewegt haben, um an dem Erfolg um sie herum teilzuhaben, statt passiv zuzusehen, wie die relative Performance nachgibt.
+- Emotionen im Moment können Fear of Missing Out erzeugen und dazu führen, schlechten Gelegenheiten hinterherzulaufen.
+- Die Angst, nichts zu tun, kann so groß sein, dass gehandelt wird, nur um die Angst zu stoppen und sofortige Erleichterung zu bekommen. John Hope-Robinson nennt das den Kernfehler.
+- Ein System mit kleinem Gewinnvorteil genügt, solange seine Regeln befolgt werden. Viele Trader sind nicht geduldig genug zu warten.
+- Meditation lehrt, in den nötigen Zeiten nichts zu tun außer zu warten, und nimmt über Ruhe und Klarheit den wahrgenommenen Drang zu handeln.
+- Norbert Beckstrom zählt im Review, wie viele Trades des Tages aus Angst gelegt wurden, eine Bewegung zu verpassen.
 
 ## Funktionsweise
 
@@ -91,15 +99,22 @@ aktualisiert: 2026-12-17
 - Nach einem erheblichen Gewinn in einem auslaufenden Markt wird nicht eilig wieder eingestiegen, um die letzten Punkte mitzunehmen. Den letzten Achtel überlässt man einem anderen. Zurückgekauft wird, wenn die Aktie sich richtig verhält, auch wenn das tiefer und erst nach sechs Monaten oder einem Jahr ist.
 - Überschüssiges Bargeld ist kein Grund, eilig in den Markt zu gehen. Auf eine wirkliche Gelegenheit wird gewartet. 5.000 Dollar, die drei Monate liegen, kosten bei 6 Prozent 75 Dollar Zins. Ein hastiger Trade kann zwölf Monate Zins kosten und das Vertrauen erschüttern.
 - Der große Operator verbreitet zur Verkaufszeit bullische Tipps und optimistische Meldungen, damit andere kaufen und er in diesen Markt verkaufen kann.
+- Dem Trade wird nicht hinterhergerannt. Es werden Limit Orders gesetzt, und es wird akzeptiert, wenn sie nicht auslösen. Es gibt immer einen weiteren Trade.
+- Market Orders des Autors kommen gewöhnlich nur bei einem laufenden Trend, den er fangen will. Handeln aus dem Moment heraus wird nicht empfohlen.
+- Auszurechnen ist, wie viel der Einsatz von Market Orders statt Limit Orders verloren oder gewonnen hat.
 
 ## Risiken und Grenzen
 
 - Dieser volle Einstieg bricht die Kapitalgrenze: Schon 73 statt höchstens 72 Aktien riskieren mehr, als ein logischer Tradingplan erlaubt, und führen nach dem Text schließlich zum Verlust des größten Teils oder des ganzen Kontos, auch wenn Google zunächst Glück bringt.
+- In der Faktorenmatrix der Disziplinlücken gehört der Gedanke, die Bewegung nicht verpassen zu dürfen, zu den Denkprozessen, die mit dem Nichtumsetzen der Handelspläne einhergehen, ebenso wie die Marktlage, dass sich der Markt ohne einen bewegt.
+- Andere Händler scheuten sich, Trades zu jagen, die sich schon bewegt hatten, und nahmen nie teil; der fluente Händler war in ungewöhnlichen Ideen dabei, weil er viele Mutationen erzeugt hatte und die Auslese des Marktes wirken ließ.
 
 ## Beispiele
 
 - Im AUD/USD-Wochenchart sprangen Händler in den Anstieg, nachdem sie ihn lange hatten steigen sehen, just als zwei weite Kerzen fast kein Volumen mehr zeigten.
 - Im ES war die Falle nach oben in der Nacht vorbereitet und erschien zur Session-Eröffnung als weite Aufwärtskerze auf niedrigem bis durchschnittlichem Volumen.
+- In der flachen Gewinnphase jagte Calvin Trades, um Bewegungen nicht zu verpassen, und stoppte Positionen auf bloßes Rauschen aus, obwohl er ein erfahrener Money Manager war.
+- Der ETH-Trade wurde storniert, weil der Zug verpasst wurde, statt ihm mit einer Market Order hinterherzulaufen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -130,5 +145,10 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 39–58 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-003-p039-p058|S. 39–58]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

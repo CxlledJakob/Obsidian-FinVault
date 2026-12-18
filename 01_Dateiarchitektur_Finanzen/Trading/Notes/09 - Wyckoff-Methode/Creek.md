@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Creek
@@ -39,6 +39,16 @@ aktualisiert: 2026-12-17
 - Die Creek-Zone ist die Widerstandszone der Struktur, die nun zur Unterstützung wird, und kann die zweite Handelszone sein.
 - Liegen zwei mögliche Handelszonen vor, ein Pivot nach der Akkumulationsstruktur und die Creek-Zone, kann jeder Zone 50 Prozent der Positionsgröße zugewiesen werden.
 - Erscheint in der Creek-Zone kein Einstiegstrigger und kehrt der Preis in die Range zurück, war die Bewegung ein False Breakout.
+- Der Creek ist hier das Niveau, an dem der Preis mehrfach abgelehnt wurde und das er schließlich bricht, um sich darüber zu positionieren.
+- Dieser Bruch mit Halten darüber ist das objektive Schlüsselzeichen einer möglichen Akkumulation darunter, auch wenn die übrige Struktur dem klassischen Schema nicht gleicht.
+- Die natürlichen Enden der Struktur, Creek und Ice, fallen manchmal mit den Enden der Value Area, Value Area High und Value Area Low, zusammen.
+- Ein Profil über diese Struktur zeigt, dass die gesamte in der Range enthaltene Preisaktion Teil der Value Area ist.
+- Sind die Strukturenden in unsauberer Preisaktion schlecht sichtbar, werden Value Area High und Value Area Low als die Range gelesen, die die Ursache der folgenden Bewegung erzeugt.
+- Der gebrochene Creek ist seiner Natur nach ein Low Volume Node.
+- Beim Einstieg in den Test nach dem Ausbruch wird der Preis zunächst im Bereich des gebrochenen Creek erwartet.
+- Bricht der Preis den Creek, wird der Test abgewartet, um Käufe zu suchen.
+- Während auf den gebrochenen Creek gewartet wird, werden die nahen Handelsniveaus mitbeobachtet, vor allem das Extrem der Value Area.
+- Nach der bestätigten bullischen Drehung im Spring-Test wird als nächste Bewegung der Lauf bis zum Creek vorgeschlagen.
 
 ## Funktionsweise
 
@@ -75,5 +85,8 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 1–20 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-001-p001-p020|S. 1–20]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

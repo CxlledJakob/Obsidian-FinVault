@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Scaling Out
@@ -26,6 +26,9 @@ aktualisiert: 2026-12-13
 - Immer zwei Units handeln und die erste an einem Ziel der kleineren Korrektur herausnehmen. Über die Zeit sollen die Nettoergebnisse mit dieser Strategie für alle Trades viel größer sein.
 - Im Einzelfall wäre der Gewinn größer, wenn beide Units wie die zweite geführt würden. Vorher ist nicht bekannt, ob nur eine kleinere Korrektur entsteht, obwohl alle Faktoren auf den größeren Trend zeigen.
 - Die erste Unit wird sehr schnell an einem kleineren Retracement mit kleinem Gewinn geschlossen. Der Stop der zweiten geht auf Breakeven und sichert damit mindestens diesen kleinen Gewinn, falls der Ausblick falsch ist.
+- Gus Joury skaliert am ersten und am zweiten Ziel aus.
+- Die letzte Position zieht er einen Tick unter das Tief oder über das Hoch des vorigen Bars nach, nachdem frühere Gewinne bereits realisiert sind.
+- Das macht ihn weniger ängstlich, Gewinne mitzunehmen, hilft, die Position länger zu halten, und lässt Gewinner viel größer werden als Verlierer.
 
 ## Funktionsweise
 
@@ -49,6 +52,10 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Manche der Trader, die sich erfolgreich an das fehlende Momentum anpassten, stiegen groß ein und stiegen fortschreitend aus, wenn die Trades in ihre Richtung liefen.
+- Andere gingen zu volatileren Assets, in denen Momentum-Muster wahrscheinlich ausspielten.
+- Diese andere Einstiegsausführung antwortete darauf, dass das Hineinskalieren in Gewinntrades gerade dann ins Minus drehte, wenn die Märkte nach dem Aufstocken umkehrten.
+- Das schrittweise Aussteigen aus Trades wird im Positions- und Risikomanagement geführt, zusammen mit Stops, Gewinnzielen, der Positionsgröße und dem schrittweisen Einsteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -86,5 +93,8 @@ aktualisiert: 2026-12-13
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 196–214 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-015-p196-p214|S. 196–214]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 723–742 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-039-p723-p742|S. 723–742]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
 
 ## Verwandte Themen

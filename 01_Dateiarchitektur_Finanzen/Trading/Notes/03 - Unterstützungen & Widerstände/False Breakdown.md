@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # False Breakdown
@@ -110,6 +110,9 @@ aktualisiert: 2026-12-17
 - Kakao brach am 18. Mai unter 2196 auf 2170 und schloss wieder darüber, ohne scharfe Volumenausweitung und ohne Zustrom neuen Verkaufs. Am 2. Juli fiel der Kurs auf 2158, einen Punkt unter das vorige Tief, bei mäßigem Volumenanstieg.
 - Am 6. August 2003 schloss IBM nach dem Bruch unter die zweimonatige Range deutlich über dem Tagestief und auf der Höhe des Rangebodens, ohne Volumenanstieg. Der versuchte Bruch war ein Fehlschlag.
 - Am 2. Januar sprach das winzige Volumen beim leichten Bruch für ein Auswaschen schwacher Longs und nicht dafür, dass Angebot die Nachfrage überwand.
+- Nach schwachen Schlagzeilendaten fielen die Aktien sofort, und der Händler sagte einen großen Preisbruch an; Festverzinsliches lief bereits Richtung unverändert, NASDAQ-Aktien hielten deutlich über den Overnight-Tiefs, und eine der Schlüsselzahlen der Veröffentlichung war nicht besonders schwach.
+- Aus dieser Sicht sah die Verkaufsreaktion eher wie ein Fakeout aus als wie ein tragfähiger Shakeout, der Händler bestand aber auf der Preisbestätigung.
+- Binnen Minuten wurde er zum Stop gezwungen, weil die Verkäufer der Nachricht von einer Kaufwelle gefangen wurden.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -135,5 +138,6 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trend-Following-System
@@ -114,6 +114,9 @@ aktualisiert: 2026-12-17
 - Als Branchensektoren nennt der Text Energie, Grundstoffe, zyklischen Konsum, Basiskonsum, Gesundheit, Finanzwerte und Informationstechnologie sowie Telekom, und als drei Aktienindizes den S&P 500, den NASDAQ 100 und den Russell 2000.
 - Zur Planung gehört, wie das System in stark trendenden Märkten arbeitet, neben volatilen, konsolidierenden und sehr dünnen Märkten.
 - In 10 bis 20 Jahren können andere Teilnehmer den Märkten einen anderen Charakter geben, auch den trendfolgenden Futuresmärkten.
+- Ein Trendhandelsalgorithmus lässt sich mit einer Mean-Reversion-Strategie ergänzen, die negativ zur Trendfolge korreliert. Alternativ wird Rendite gegen weniger Risiko geopfert oder Positionen werden im Drawdown langsam geschlossen.
+- Die im Kapitel gebaute Logik geht long, wenn der SMA über 9 den SMA über 21 nach oben kreuzt, und wechselt auf short oder steigt aus, wenn er nach unten kreuzt.
+- Ein einfacher Indikator, der bullische, bärische oder seitwärts laufende Trends unterscheidet, kann die Strategie stützen.
 
 ## Regeln und Kriterien
 
@@ -121,6 +124,11 @@ aktualisiert: 2026-12-17
 - Am Monatsende wird der Nearby-Future jedes Marktes mit seinem 12-Monats-Durchschnitt verglichen. Liegt der Preis darüber, wird für den nächsten Monat long gehalten, liegt er darunter, short.
 - Die meisten Trendfolge-Systeme erzeugen in 50 bis 65 Prozent der Fälle unprofitable Signale. Das geschieht, wenn die Märkte trendlos sind, und das ist die Mehrheit der Zeit.
 - In Drawdowns verlieren erfolgreiche Trendfolger nicht ungewöhnlich bis zu 30 Prozent ihres Handelskapitals. Großräumige Trends bieten eine Gewinngelegenheit, keine Garantie, und sie verlangt ausreichende Kapitalisierung und richtiges Hebelmanagement.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam.
+- Gewinnmitnahme ist in einem Trendmarkt oder bei langfristigem Ansatz weniger wirksam als bei einer Mean-Reversion- oder Kurzfriststrategie.
+- Der Screener wird auf Token gestellt, die schnell steigen, und auf Token, die auf den drei Zeitrahmen 15 Minuten, 1 Stunde und 4 Stunden zugleich schnell wachsen.
+- Als technischer Händler wird bei einem solchen Spike nicht nach dem fundamentalen Katalysator gesucht; die genannten Möglichkeiten sind, den Spike zu skalpen oder ihn long zu gehen.
+- Die offene Frage ist, ob die Bewegung der Gesamtmarktrichtung folgt oder ein eigener Katalysator den Preis treibt.
 
 ## Risiken und Grenzen
 
@@ -133,6 +141,7 @@ aktualisiert: 2026-12-17
 - Nur die 0,5-Prozent-Regel schlägt Buy-and-hold, und nur vor Transaktionskosten; die 12.514 Trades zehren das eingesetzte Kapital auf.
 - Der Test ist alt, zeigt aber das Grundproblem häufiger kurzfristiger Systeme: Überschussrenditen vor Kosten können nach Kosten verschwinden.
 - Chartisten, die kurze Preisbewegungen verfolgen, gibt es viele, beständige Gewinner darunter wenige.
+- Die Ergänzung der Trendfolge um eine negativ korrelierte Mean Reversion kann selbst Overfitting sein.
 
 ## Beispiele
 
@@ -176,6 +185,8 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen
 

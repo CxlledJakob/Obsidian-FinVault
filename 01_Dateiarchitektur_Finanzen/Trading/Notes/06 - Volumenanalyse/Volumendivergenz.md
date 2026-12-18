@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Volumendivergenz
@@ -120,10 +120,27 @@ aktualisiert: 2026-12-17
 - Divergenz einer kompletten Bewegung ist ein Impuls mit kleinerem Volumen als zuvor gesehen oder eine Korrektur mit relativ höherem Volumen. Bei der Korrektur ist zu prüfen, ob sie wirklich eine Korrektur ist.
 - In der Wellenanalyse liegt Divergenz vor, wenn der Preis steigt, die bullischen Wellen aber immer kleiner werden, oder wenn in diesem Anstieg die bärischen Wellen größere Stärke zeigen.
 - Die Dominanz von Käufern oder Verkäufern wird über Konvergenz oder Divergenz von Preis und Volumen beurteilt.
+- Verkürzt sich der Preisvorstoß bei starkem Volumen, hat großer Aufwand wenig Ertrag gebracht; das ist die Divergenz von Aufwand und Ergebnis.
+- Im bärischen Beispiel dieser Divergenz erscheint Nachfrage, im bullischen Beispiel erscheint Angebot.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, liegt keine solche Divergenz vor, sondern Erschöpfung: das Angebot beziehungsweise die Käufer ziehen sich zurück.
+- Der Impuls, der nach dem Shortening of the Thrust die Richtung wechselt, soll hohes Volumen haben und damit Absicht anzeigen.
+- Divergenz am Weis Wave: ein bullischer Move bricht einen vorherigen Widerstand, aber mit sehr kleiner Welle und damit sehr wenig gehandeltem Volumen; der große Professionelle stützt den Move nicht.
+- Harmonie dagegen: eine große bullische Welle, deren Preisbewegung die Widerstandszone bricht, liest sich als wirksamer Bruch des impulsiven Moves.
+- Die Grundregel: impulsive Bewegungen mit großen, zunehmenden Wellen, korrektive mit kleinen, abnehmenden Wellen.
+- Fehlendes Volumen auf einem Ausbruch ist unter normalen Bedingungen zunächst die Divergenz eines potenziellen Shakeouts, auch wenn ein echter Ausbruch auf niedrigem Volumen wegen fehlenden Interesses der Gegenseite möglich bleibt.
+- Die Lesart kann kippen: große bullische Welle durch den Creek, danach starkes Volumen zurück in die Range und eine große bärische Welle.
+- Im Footprint-Beispiel der Preisdivergenz liest der Preis-und-Volumen-Händler eine Divergenz von Aufwand und Ergebnis: die vielen ausgeführten Orders gehen höchstwahrscheinlich mit steigendem Volumen und enger Spanne einher.
+- Die folgende Abwärtsdrehung bestätigt diese Anomalie.
+- Ob die Ausführungen Stopps, Gewinnmitnahmen, Short-Einstiege oder gefangene Käufer waren, ist nachrangig. Relevant ist die finale Aktion, und ohne Orderflow kommt man zum selben Schluss.
 
 ## Funktionsweise
 
 - Steigt ein positiv gelesener Bericht mit starkem und steigendem Volumen, ist die Nachricht bestätigt. Fehlt das Volumen, wird sie ignoriert.
+- Fällt das Volumen, während der Kurs steigt, ist der Anstieg nicht vom Volumen getragen und gilt als ungesund: die Bullen gewinnen, aber wenige Bären sind im Kampf.
+- Fällt das Volumen, während der Kurs fällt, ist der Fall nicht getragen, weil die Bullen nicht mitgekämpft haben.
+- Ein neues lokales Hoch oder Tief auf fallendem Volumen lässt eine Umkehr erwarten.
+- Steigt das Volumen mit dem Kurs, ist die Bewegung getragen und beim Anstieg bullisch; steigt es im Fall, gewinnen die Bären.
+- Bei niedrigem Volumen ist das Signal schwach.
 
 ## Voraussetzungen
 
@@ -158,6 +175,7 @@ aktualisiert: 2026-12-17
 - Ein Fehlausbruch an einem mit Volumen angelaufenen Niveau ist Divergenz: das Volumen hat gegen die Ausbruchsrichtung teilgenommen. Ein echter Ausbruch desselben Anlaufs ist Harmonie.
 - Fehlt nach einem Klimax die Fortsetzung und kommt eine Umkehr, ist das eine klare Divergenz nach dem Gesetz von Aufwand gegen Ergebnis.
 - Ob ein Volumeneinsatz ein Buying Climax war, bestätigt erst die Preisreaktion. Bestätigt ist er, wenn der Markt aufhört zu steigen und nach unten dreht.
+- Ein Ausbruch auf hohem Volumen bestätigt die Struktur eines Chartmusters durch mehr Handel; auf niedrigem Volumen schaut niemand hin, und eine spätere Hinwendung kann die Bewegung umkehren.
 
 ## Risiken und Grenzen
 
@@ -220,5 +238,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

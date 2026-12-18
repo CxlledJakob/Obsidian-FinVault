@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitätsexpansion
@@ -31,6 +31,14 @@ aktualisiert: 2026-12-15
 - Die Volatilität steigt typischerweise, wenn ein Markt populär wird und Massenhysterie herrscht. Es kann dann viel Gewinnpotenzial geben, das Risiko ist aber viel größer als der mögliche Gewinn.
 - Eine dramatisch geänderte Volatilität verändert die Risikoparameter des Trades. Steigende Volatilität nach dem Einstieg ist deshalb ein Grund, Gewinne mitzunehmen.
 - Im San-Francisco-Fall bereitet sich der Trader auf den Ausstieg vor, während die Preisvolatilität in die Zielzone um 49 Dollar beschleunigt, nach dem Lauf von 43 auf 49 Dollar und bei extrem großem Volumen.
+- Wer Volumen und Volatilität im Verlauf des Trades nicht verfolgt, steigt leicht zu früh aus, wenn die Volatilität expandiert.
+- Bewegungen höherer Volatilität dehnen sich eher aus als Bewegungen niedrigerer Volatilität, die eher auslaufen und umkehren.
+- Das gilt besonders bei frischen Preishochs oder -tiefs und beim Verlassen früherer Preisspannen.
+- Nach dem Scheitern einer kritischen Masse von Aktien, den Anstieg zu tragen, steigen Verkauf, Volumen, Volatilität und Korrelation.
+- Der Absprung der breiten Durchschnitte aus einem Tief setzt typischerweise erhöhtes Volumen und erhöhte Volatilität fort.
+- Dorthin zu gehen, wo das Volumen ist, kann die Volatilität auf die Seite des kurzfristigen Traders bringen.
+- Ideal sind Gelegenheiten, in denen Richtung und Volatilität gemeinsam zugunsten der Position laufen.
+- Backtests zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
 
 ## Funktionsweise
 
@@ -77,5 +85,6 @@ aktualisiert: 2026-12-15
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 476–495 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-026-p476-p495|S. 476–495]]
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
 
 ## Verwandte Themen

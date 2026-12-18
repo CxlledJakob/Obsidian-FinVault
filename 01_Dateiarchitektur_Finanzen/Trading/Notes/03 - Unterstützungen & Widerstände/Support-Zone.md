@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Support-Zone
@@ -22,6 +22,8 @@ aktualisiert: 2026-12-17
 - Eine Support-Zone ist eine Preisstauung, deren Volumenkonzentration ein natürliches Fundament bildet.
 - Eine Support-Zone ist der Boden einer Stauzone, gesetzt durch ein Pivot-Tief oder allein durch die Preisaktion.
 - Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Die Linie verbindet zwei oder mehr Böden und wird besser am Rand der Stauzone gezogen als an den Extrempreisen.
+- Unterstützungszonen sind Orte, an denen der Kurs eine Konzentration von Nachfrage und einen Mangel an Angebot findet.
+- Unterstützung ist eine Zone, in der Käufer kaufen wollen und die Kräfte der Nachfrage die des Angebots überwältigen.
 
 ## Kernaussagen
 
@@ -69,6 +71,10 @@ aktualisiert: 2026-12-17
 - Käufer werden erwartet, wenn diese Zone künftig wieder besucht wird.
 - Dieselbe horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
 - Je öfter der Preis die Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
+- Starke Unterstützung liegt im Bereich um 23.000 und gute Unterstützung im Bereich um 24.000.
+- Gesucht wird die Reaktionszone, nicht der exakte Preis.
+- Gezeichnet werden die Hauptlinien vor und nach großen Swings und die zwei nächsten Linien um den aktuellen Preis.
+- Die Fläche des Fibonacci Golden Channel ist typischerweise eine mögliche Abprallzone nach schnellem Fall. Bleibt der Preis lange darin, wird sie für die aktuelle Analyse weniger relevant.
 
 ## Funktionsweise
 
@@ -80,6 +86,7 @@ aktualisiert: 2026-12-17
 - Kleine Unterstützung lässt pausieren, große lässt den Trend drehen.
 - Von oben angehandelt ist die Stauzone Unterstützung, von unten Widerstand. Dieselbe Zone kann die Rolle wechseln.
 - Im Aufwärtstrend erzeugen Schmerz der Bären und Bedauern der Bullen Unterstützung, sobald der Preis zum Ausbruchspunkt zurückkommt.
+- Zu viel Nachfrage und zu wenig Angebot macht die Zone überverkauft oder zur Unterstützung gegen einen möglichen Fall und hilft dem Kurs zu steigen; der Preis wird für Käufer attraktiv, und die Orders dort werden gefüllt.
 
 ## Voraussetzungen
 
@@ -91,6 +98,9 @@ aktualisiert: 2026-12-17
 - Ein Doppelboden-Filter identifiziert einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage.
 - Hohe Priorität haben Assets, die schon in der Trading-Zone oder auf dem Niveau sind und direkt auf den Einstiegstrigger warten; mittlere Priorität heißt, der Preis läuft auf die Zone zu; niedrige Priorität heißt, der Preis ist weit vom Interessengebiet entfernt und es fehlen noch zwei Bewegungen bis zum Trading-Niveau.
 - Bei mittlerer Priorität wird ein Alarm auf die Trading-Zone gelegt; erreicht der Preis sie, steigt der Titel auf hohe Priorität, und es wird nur noch auf den Einstiegstrigger gewartet.
+- Gekauft wird, wenn der Kurs in eine Unterstützungszone eintritt.
+- Auf mittleren Tokens werden Unterstützungs- und Widerstandsstrategien getestet.
+- Behalten wird die stärkere und nähere Linie, um den frühesten Moment zu sehen, in dem der Preis auf die Zone reagiert.
 
 ## Regeln und Kriterien
 
@@ -105,10 +115,17 @@ aktualisiert: 2026-12-17
 - Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Sehr alte Zonen werden schwächer, weil Neueinsteiger das Commitment der früheren Verlierer nicht haben.
 - Jeder Abprall macht die Zone stärker. Hohes Volumen stärkt sie, niedriges schwächt sie.
 - Die Dollarschätzung ist die Zahl der Tage in der Zone mal durchschnittliches Tagesvolumen mal Preis, nur innerhalb derselben Aktie.
+- Hält die Zone, wird sie stärker, weil mehr Marktteilnehmer wissen, dass es sie gibt, nach ihr handeln und sie durchsetzen.
+- Je öfter der Kurs ein Niveau berührt und im selben Muster reagiert, desto stärker wird es.
+- Die Zonen liegen auf allen Zeitebenen, und je höher die Zeitebene, desto stärker sind sie.
+- Horizontale Linien sind die häufigsten und stärksten Bereiche, runde Zahlen ein weiterer starker Bereich; dazu kommen Trendlinien, gleitende Durchschnitte, Fibonacci-Retracements und andere Indikatoren.
 
 ## Risiken und Grenzen
 
 - Je weiter man sich von der ursprünglichen Support-Zone entfernt und dem Widerstandsniveau nähert, an dem logisch eine Reaktion zu erwarten ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
+- Auch wenn die Unterstützung einen Anstieg fördert, wandern die Kräfte beim Bruch auf das tiefere Niveau, und die bisherige Unterstützung wird der neue Widerstand.
+- Im Beispiel bei 23.000 wird die mittlere Linie ignoriert; das kommt vor und ist mit Zufall und fehlender Information verträglich.
+- Zufällige horizontale Linien scheinen auf dem Chart Unterstützung zu markieren, weil die Unschärfe des Kurses von imaginären Linien abprallt; eine echte Zone braucht die Theorie, etwa eine runde Zahl mit emotionaler Wirkung, eine gehaltene Trendlinie oder einen früher beachteten gleitenden Durchschnitt.
 
 ## Beispiele
 
@@ -132,6 +149,9 @@ aktualisiert: 2026-12-17
 - Der XAU erreichte die im Voraus bestimmte, relativ enge Zielzone der Welle C, die je eine Projektion aus den drei Sätzen enthielt.
 - Die EUR/USD-Unterstützung lag bei 1,4299 bis 1,4308 und wurde am 20. Dezember um 13 Uhr MEZ erreicht; darin lagen 1,4303, 1,4305 und 1,4299 aus Retracement und APP, zusätzlich wurde 1,4208 für Welle 5 von 5 von C aufgeführt.
 - Gold konnte vor dem Long-Ausbruch zuerst auf 808 bis 800 zurücklaufen, entsprechend 807 bis 797 in den kontinuierlichen Tagesdaten.
+- Eine Unterstützungslinie wurde von 19.960 auf 20.000 Dollar verschoben, damit die runde Zahl auf dem niedrigeren Timeframe hervortritt.
+- Der Long bei 25.643 nutzte den Fall des Preises auf die untere Kanalunterstützung.
+- Die drei Linien von 19.960 bis 21.471 werden ausgeblendet oder gelöscht. Monatslinien werden meist versteckt, Wochen- und tiefere Linien gelöscht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -154,5 +174,7 @@ aktualisiert: 2026-12-17
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen

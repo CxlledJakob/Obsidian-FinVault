@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Rebalancing
@@ -246,6 +246,13 @@ aktualisiert: 2026-12-17
 - Der Fixed-Mix schichtet aus der Aktie um, wenn sie gut läuft, und in die Aktie, wenn sie schlecht läuft; dadurch liegt die Wachstumsrate über der jeder Einzelanlage.
 - Bei gleichem Wachstum von Aktie und risikofreiem Titel ist die Fixed-Mix-Wachstumsrate r plus (η minus η²) mal σ²/2 und damit für η zwischen 0 und 1 größer als r; der Überschuss wächst mit der Varianz.
 - Gleichgewichtung ist die optimale Lösung eines dynamischen Portfoliomodells, wenn die Renditen der Komponenten gleich und unabhängig sind.
+- Der Cash-VIX lässt sich augenblicklich replizieren, müsste aber fortlaufend rebalanciert werden, sowohl um die Laufzeit bei 30 Tagen zu halten als auch wegen der Konkavität durch die Quadratwurzel.
+- VXX bildet einen rollierenden 30-Tage-VIX-Future ab: jeden Tag wird ein Dreißigstel des Front-Futures gerollt und der zweite Future gekauft.
+- Ist der zweite Future teurer als der erste, verliert VXX am Rollen; Contango lässt VXX deshalb verfallen.
+- Gleichung 13.1, dL = L λ dS/S, gilt streng für eine stetig rebalancierte Strategie und ist eine brauchbare Näherung für tägliches Rebalancing.
+- Die grobe Idee der Rebalancing-Strategie ist ein Payoff der Form (S/S_0)^λ.
+- Itôs Lemma auf den Ansatz L = L_0 (S/S_0)^λ ergibt dL = L [λ dS/S + 1/2 λ(λ−1) σ² dt] und damit nicht die gewünschte Lösung.
+- Die um den Varianzterm ergänzte Entwicklung L = L_0 (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) bildet die von Gleichung 13.1 verlangte Handelsstrategie nach.
 
 ## Voraussetzungen
 
@@ -275,6 +282,8 @@ aktualisiert: 2026-12-17
 - Der Anfangsanteil der Equities beträgt 30 Prozent des Gesamtvermögens.
 - Hebt ein Anstieg des Marktniveaus diesen Anteil auf 40 Prozent, wird ein Achtel jedes Aktienbestands in Anleihen getauscht.
 - Senkt ein Marktrückgang den Anteil auf 15 Prozent, werden Anleihen verkauft und von jeder Aktie ein zusätzliches Drittel gekauft.
+- Nach größeren Läufen der Aktien im Buch sieht Allen die relativen Positionsgrößen an und entscheidet, ob das Portfolio neu gewichtet werden muss.
+- Auch wenn Trades im Portfolio bleiben, wird das Buch ständig angepasst, um verschobene Korrelationen und Faktorexposures auszugleichen.
 
 ## Risiken und Grenzen
 
@@ -315,6 +324,9 @@ aktualisiert: 2026-12-17
 - Die empfohlene Politik ohne Rebalancing hätte +117,6 Prozent gebracht, mit einem Rebalancing am 6. Oktober 1997 +199,4 Prozent; die Mehrgewinne gegen die Board-Politik betragen 475.935 und 1.359.826 Dollar.
 - In 0,62 Jahren stieg Berkshire um 60,4 Prozent und BioTime um 62,9 Prozent.
 - Der erwartete Medianunterschied zwischen 50 Prozent Margin und keinem Kredit beträgt 1.080.736 Dollar mal [exp(0,62 × 0,62) − exp(0,36 × 0,62)] = 236.316 Dollar oder 21,9 Prozent.
+- Die unerwünschte implizite Wette, long Midcaps und short Large Caps, wurde schnell rebalanciert.
+- Am 1. Juni 2011 handelte der Front-Future bei 17,9 und der zweite bei 19,5, der tägliche Rollverlust war (1/30) mal (19,5 minus 17,9) gleich 0,05.
+- Die VXX-VXZ-Strategie wird jeden Tag zum Schluss angepasst; ab 100 Dollar und mit voller Wiederanlage von Mitte August 2010 bis Mitte August 2012 betrug die annualisierte Rendite 99 Prozent, der maximale Drawdown 12 Prozent und die Sharpe Ratio 2,62.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -374,6 +386,9 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 245 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-030-p245-p245|S. 245]]
 
 ## Verwandte Themen
 

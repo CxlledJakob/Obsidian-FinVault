@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Retest
@@ -21,6 +21,8 @@ aktualisiert: 2026-12-17
 - Ein Test läuft über einen bekannten Referenzpunkt hinaus, etwa das Hoch oder Tief des Vortags oder die Bracket-Grenze, und prüft, ob dort neues Geschäft entsteht.
 - Der Test ist eines der zentralen Werkzeuge der Insider in allen Märkten und allen Zeitebenen.
 - Der Test prüft die Absicht der großen Händler, in dieser Richtung weiterzumachen. Er gilt als erfolgreich, wenn eine Kerze fehlende Beteiligung des Smart Money zeigt. Ohne diese Beteiligung kommt der Markt nicht weit.
+- Der Test der Kontrolle prüft eine frühere Zone, in der aggressive Händler, die Controls, potenziell eingestiegen sind.
+- Der Bounce, auch Retest genannt, bestätigt eine Bewegung und wird in den Musterbildern meist nicht gezeigt, im Text aber gewöhnlich erwähnt.
 
 ## Kernaussagen
 
@@ -100,6 +102,43 @@ aktualisiert: 2026-12-17
 - An diesem Test folgt der Markt einem der Endmuster Klimax, Doppeltop oder Doppelboden, Pullback oder Bullen- oder Bärenfalle.
 - Fehlt dem Rücklauf zum letzten Hoch oder Tief das Momentum, sichtbar an vielen überlappenden Unentschlossenheitskerzen, ist das Vertrauen in die Umkehr größer.
 - In der Range werden die Handelszonen an beiden Extremen gesucht, und es wird gewartet, bis der Preis an einem erzeugten Pivot steht und ein Umkehrmuster den Auslöser in die Gegenrichtung gibt.
+- Der Rohstoffboden 2001 war ein erfolgreicher Retest des Bodens von 1999. Die beiden Böden bildeten ein bullisches Doppelboden-Umkehrmuster, vollendet durch das Überschreiten des Hochs von 2000 gegen Ende 2002.
+- Der Retest eines markanten früheren Preishochs ist in der Chartarbeit immer gefährlich, weil genau dort neue Marktgipfel entstehen.
+- Der S&P 500 testete 2007 das Niveau seines Gipfels von 2000, sieben Jahre zuvor, und bestand den Test nicht.
+- Technische Händler beginnen oft, Gewinne mitzunehmen, wenn ein Markt ein prominentes früheres Hoch erreicht.
+- Zusätzlich zum Retest des alten Hochs hatte sich der S&P 500 vom Boden 2003 bis 2007 im Preis verdoppelt, ein Zeichen eines gefährlich überdehnten Marktes.
+- Der entscheidende Test ist der Test nach dem Bruch: dort bestätigt sich die Richtung der Struktur, oder Händler mit größerer Fähigkeit drehen sie.
+- Scheitert der Preis in diesem Test, obwohl alle Spuren für eine Richtung sprachen, entsteht das Ungleichgewicht zugunsten der Gegenseite.
+- Bei der gescheiterten Akkumulation ist dieser Test die potenzielle BUEC-Position, in der der Preis nicht weiter steigt.
+- Strukturell wird erwartet, dass der Preis von Extrem zu Extrem läuft und die Gegenseite erneut testet; bleibt dieser Test aus und dreht der Preis vorher, liegt ein struktureller Fehlschlag vor, der das letzte Drehen stärkt.
+- Je mehr erfolgreiche Berührungen eine aus zwei Angebots- und Nachfragezonen gebildete Struktur respektieren, desto mehr Vertrauen gibt sie für den nächsten Test der Gegenseite.
+- In der abwärts geneigten Distribution ist der Schlüssel der Test in Phase C, vorzugsweise als Upthrust After Distribution; je übertriebener er ist, desto mehr Liquidität wurde aufgenommen und desto mehr Momentum folgt.
+- Dieser Test kann ein Overshoot an der Oberseite bis in eine überkaufte Lage sein oder ein lokaler Shakeout an einem relevanten früheren Hoch.
+- Der Back Up nach dem Aufwärtsbruch läuft über die Oberseite, den Creek, in Konfluenz mit einem Volumen-Niveau, im Beispiel dem wöchentlichen VWAP.
+- Nach dem Shakeout folgen ein Last Point of Support über dem VPOC, der Jump Across the Creek und ein Back Up, der die Konfluenz aus wöchentlichem VWAP und Value Area High sucht, bevor Phase E außerhalb der Range weiterläuft.
+- Der Test nach dem Aufwärtsbruch sucht die Konfluenz aus dem Creek der gebrochenen Struktur, dem wöchentlichen VWAP und dem Value Area High des Profils.
+- Ein Aufwärtsrücksetzer testet den High Volume Node und lässt dort den Last Point of Supply für den bärischen Ausbruch.
+- Der Test nach dem bärischen Bruch sucht die Konfluenz aus gebrochener Struktur und VPOC.
+- Bei großer Schwäche kann der Test nach dem Bruch an der Unterseite ganz ausbleiben.
+- Bleibt der Preis ab dem ersten Touch im Secondary Test durchgehend über dem monatlichen VWAP, ist das eine Spur von Käuferkontrolle.
+- Ein interner Shock an einem früheren Hoch in Konfluenz mit dem wöchentlichen VWAP, nach dem der Boden nicht mehr getestet wird, ist der strukturelle Fehlschlag der Stärke.
+- Erreicht der Test der Phase C die Oberseite und schüttelt alle Hochs aus, stärkt das das bärische Szenario.
+- In der Lage eines potenziell echten Ausbruchs wird ein Test der gebrochenen Struktur erwartet, bevor die Entwicklung aus der Range weitergeht.
+- Der echte Wert eines Shakeouts liegt in der Fortsetzung; jede solche Aktion wird später bestätigt oder verworfen.
+- Ein Test oben und danach strukturelles Scheitern unten, ohne Spring zu den Tiefs, macht den Phase-C-Test zu einem einfachen LPS.
+- Bei einem Upthrust After Distribution, der die Tiefs nicht bricht, wird wenigstens das Erreichen dieses Tiefs als kleineres Sign of Weakness verlangt, sonst ist der Shakeout fraglich.
+- Im potenziellen BUEC wird die kleine Struktur als Test der gebrochenen Struktur gelesen, sofern die Spuren zur Fortsetzung passen.
+- Ein Fixed-Range-Profil über ein bärisches Momentum markiert die Zonen, an denen ein bullischer Rücklauf wahrscheinlich ist. Im Beispiel testet der Preis den VPOC dieses Momentums und dreht in eine neue Abwärtsbewegung; dort wird der Einstieg in Trendrichtung geprüft.
+- In einer Wyckoff-Seitwärtsstruktur sind Value Area High und Value Area Low die Niveaus, an denen der Test nach dem Ausbruch der Struktur gesucht wird. Der VPOC bestimmt dabei die Marktkontrolle.
+- Nach einer bullischen Bewegung und anschließender Seitwärtsphase wird der Einstieg in Trendrichtung an einem operativen Niveau gesucht. Das wichtigste Niveau des Profils ist der VPOC, an dem der Auslöser abgewartet wird.
+- Liegt der Preis über der Value Area der vorherigen Session, ist deren Value Area High das erste Niveau, an dem ein Test für die bullische Fortsetzung erwartet wird.
+- Überlappende Value Areas mehrerer Sessions werden in einem gemeinsamen Profil zusammengefasst, weil die Testniveaus dann größere Relevanz haben.
+- Nach dem Shock von oben ist der Test nach dem Ausbruch, der LPSY, zuerst am Value Area Low zu suchen, weil der Markt es zuerst trifft, und als nächstes und letztes Niveau am VPOC.
+- Im zweiten Beispiel liegt der Test nach dem Ausbruch knapp über dem Ende der Value Area, über dem Value Area High, und ist der Bereich für den Long-Auslöser.
+- Das Profil reicht vom Beginn der Rotation bis unmittelbar vor der Imbalance, damit der Test ein Handelsniveau der vorherigen Akkumulation oder Distribution sucht.
+- Ist der High Volume Node, der die bullische Bewegung getragen hat, nach unten gekreuzt, wird ein Short-Szenario zum Beispiel auf den Test dieses Node aufgesetzt.
+- Bei gesundem Anstieg, mit immer höheren Value Areas, werden Rückläufe in Handelszonen für Longs gesucht. Bei bärischer Kontrolle werden mögliche Widerstandszonen für Shorts gesucht.
+- Möglichst viele operative Niveaus in Handelsrichtung stützen das Szenario. Für einen Long liegen sie unter dem Preis, für einen Short darüber.
 
 ## Funktionsweise
 
@@ -115,6 +154,8 @@ aktualisiert: 2026-12-17
 - Ideal verengt sich die Tagesspanne und das Volumen läuft auf dem sekundären Test aus. Auf genaue Einhaltung des Ideals soll sich niemand verlassen.
 - Springs nach einem Bruch auf niedrigem Volumen werden seltener getestet. Über Springs und sekundäre Tests bleibt viel Mehrdeutigkeit.
 - Der sekundäre Test kann auf einem höheren Niveau halten, statt näher ans eigentliche Tief zurückzukehren.
+- Der Kurs ist dem Muster gefolgt und in die erwartete Richtung ausgebrochen; zur Prüfung der Absicht wartet man auf einen kurzen Bounce an der gebrochenen Widerstands- oder Unterstützungslinie.
+- Hält die Linie bei diesem Retest, ist die frühere Widerstandslinie die neue Unterstützung oder umgekehrt.
 
 ## Voraussetzungen
 
@@ -125,6 +166,7 @@ aktualisiert: 2026-12-17
 - Der Test liefert das natürliche Schutzniveau der Ausbruchsposition. Der Stop kann darunter, im unteren Bereich der verlassenen Zone, liegen.
 - Volumen trennt den echten Test von der Falle: niedrig auf dem Rücktest nach gültigem Bruch, hoch und steigend auf dem Bruch selbst.
 - Eine Strategie kauft den Rücksetzer nach der Hochvolumen-Rally vom Tief, oft eine flache Korrektur in die Spanne der Hochvolumen-Tage, im Beispiel nach dem 5. Dezember, dem 2. Januar und dem 6. Februar. Weitere Trades liegen in Absorptionszonen oder auf Tests von Ausbrüchen.
+- Riskante Trader handeln den Austritt aus dem Muster, Trader mit mittlerem Risiko den Bounce, und die vorsichtigsten den Punkt, an dem der Kurs über sein lokales Hoch bounce, also über die Stelle, von der er in den Bounce gefallen ist.
 
 ## Regeln und Kriterien
 
@@ -148,10 +190,50 @@ aktualisiert: 2026-12-17
 - Ist der Test gültig, kann in Richtung der Kraft gesetzt werden, die den meisten Druck ausübt und theoretisch mehr Kontrolle über den Markt hat.
 - Nach einer No Demand bestätigt ein Signal bullischer Absicht, das über dem Hoch der No Demand schließt. Nach einer No Supply bestätigt ein Signal bärischer Absicht, das unter dem Tief der No Supply schließt.
 - Nach einem Klimax ist mindestens auf eine solche Testkerze zu warten, bevor in Richtung der vermuteten Wende eröffnet wird. Der Klimax selbst ist kein Ort für eine Eröffnung, weil das Risiko zu hoch ist.
+- Der Secondary Test in Phase A ist der erste Hinweis der ganzen Struktur: die vertikale Distanz wird in zwei Teile geteilt, und die Lage des Tests informiert über die Kondition bis dahin.
+- Entwickelt sich der Secondary Test am Boden oder unter dem unteren Ende, zeigt das zugrunde liegende Schwäche; endet er oben oder über dem oberen Ende, zeigt das zugrunde liegende Stärke.
+- Das ist sehr früh, zeigt aber, mit welcher Kondition die weitere Entwicklung startet.
+- In Phase B zeigt ein Test zum oberen Ende Stärke, ein Test am unteren Ende Schwäche.
+- Weil dieser Test früh liegt, zeigt er Dringlichkeit in seiner Richtung: oben Kaufmomentum, unten große Marktschwäche.
+- Die folgende Preisaktion klärt, ob der Move die Stops der Gegenseite ausgelöst und den Markt von diesem Druck befreit hat oder ob er zum aggressiven Einstieg in die Gegenrichtung genutzt wurde.
+- Ein Test der Hochs, der sie wenigstens leicht bricht, kann schon ein Testevent der Phase C sein; die Reaktion danach ist deshalb entscheidend.
+- Kann der Preis das gegenüberliegende Extrem nicht besuchen, liegt ein strukturelles Scheitern vor und Stärke in der Gegenrichtung; war es der Schock in Phase C, sollte dieses Extrem wenigstens fast sofort erreicht werden.
+- Ein potenzieller Spring ohne wenigstens eine bullische Bewegung mit etwas Stärke, mindestens ein kleineres Sign of Strength, wird als Schwächetest gelesen; ein folgendes neues Tief macht daraus einen einfachen Test.
+- Im Umkehrprotokoll ist das erste Niveau, an dem auf den Preis und den Einstiegstrigger gewartet wird, das Ende der gebrochenen Value-Zone, also VAL oder VAH. Das zweite Niveau ist der VPOC.
+- Der Fortsetzungsgrundsatz ist der Test-Trade nach einem Ausbruch. Vor der Weiterentwicklung zugunsten des Ungleichgewichts wird auf einen Test gewartet.
+- Das größte Vertrauen haben Trigger, die in Konfluenz auf mehr als einem operativen Niveau liegen.
+- Es wird angenommen, dass die Händler, die das frühere Ungleichgewicht verursacht haben, wieder erscheinen, wenn der Markt die Zone besucht, und ihre Position verteidigen, indem sie den Preis nicht gegen sich laufen lassen.
+- Gesucht wird ein neues Umkehrmuster über der Zone, die die im Control identifizierten Preisniveaus umfasst.
+- Die Übernahme muss in diesem Kontext nicht mehr so auffällig sein, weil der große Aufwand schon zuvor geleistet wurde. Evident sein muss eine neue Initiative als aggressiver Einstieg der verteidigenden Händler. Das ist das endgültige Einstiegssignal.
+- Das fehlende Interesse muss deutlich sein, wie bei jedem anderen bekannten Test der Preis- und Volumenanalyse, und zeigt sich durch relativ niedriges Volumen.
+- Der Test kann sehr schnell auf der nächsten Kerze als Docht mit fehlendem Interesse und anschließender voller Umkehr erscheinen, als kleine Extension, die die Zone vorübergehend zu brechen scheint und dann ablehnt, oder praktisch nur als Anticken.
+- Als Control für den Test kann auch die erste Imbalance aus dem Beginn des Umkehrmusters dienen. Erfüllt sie die gesuchten Merkmale, ist sie die erste Zone, die für den Einstieg projiziert wird.
+- Der Wiedereinstieg über eine verpasste Drehung setzt voraus, dass zum Zielniveau noch ein beträchtlicher Abstand besteht.
+- Ist ein Trend erkannt, wird nur in seine Richtung gehandelt und auf Rücksetzer gewartet, um dem Markt beizutreten.
+- Nach bestätigtem Bruch wird in Trendrichtung auf einen Test an einem relevanten Handelsniveau gewartet.
+- Nach Wyckoff liegt der Einstieg am Ausbruchstest der Phase D, wenn eine impulsive Bewegung die Struktur absichtlich bricht.
+- Nach dem Volume Profile verlässt der Preis eine Value Area, und der Einstieg liegt im Test derselben.
+- Fern der Value Area, mitten in der Trendbewegung, wird auf einen Rücksetzer gewartet, um der laufenden Bewegung beizutreten.
+- Nach dem Spring wird der Test zur Oberseite der Struktur gesucht. Eine zweite Gelegenheit innen liegt am möglichen Test des Spring oder an einem höheren LPS.
+- Der VPOC eines impulsiven Beins ist die Kontrollzone, an deren künftigem Test das Ende des Rücksetzers und ein neuer Impuls gesucht werden. Im bärischen Beispiel wird dort short gegangen.
+- Die erste Imbalance aus dem Start des Umkehrmusters kann als Kontrolle dienen und ist die erste Zone, die für den Test und den Einstieg projiziert wird.
+- Im Trend abseits einer Value Zone wird ein Test an einem der identifizierten Handelsniveaus abgewartet, bevor in Richtung des Trendungleichgewichts weitergemacht wird.
+- Der Shakeout selbst ist der aggressivere Einstieg, der Test des Shakeouts der konservativere.
+- Nach Beginn des Ungleichgewichts und geprüfter Fortsetzung wird der Pullback am gebrochenen Strukturniveau, an den Extremen der Value Area und als Letztes am VPOC der Range abgewartet.
+- Liegt das erste Niveau zu nah, sucht der Preis wahrscheinlich das nächste, damit der Pullback zum vorherigen Momentum eine gewisse Proportion hat.
+- Der Wochen-VWAP ist in Trendkontexten besonders nützlich, um das Ende des Pullbacks und den Beginn einer neuen Impulsbewegung zu suchen.
+- Ein Ein-Zug-Szenario genügt, wenn der Preis schon zugunsten der Idee steht. In einer Range mit potenziellem Spring wird eine einzige Bewegung für den Test und den Kauftrigger abgewartet.
+- Soll gekauft werden, steht der Preis aber unter der Handelszone, wird zuerst eine Positionierung über der Zone und danach ein zweiter Test abgewartet.
+- Soll verkauft werden, steht der Preis aber über der Handelszone, wird zuerst die Rückeroberung der Zone und danach ein zweiter Test abgewartet.
+- Bricht der Preis den Creek, wird der Test für Käufe abgewartet. Bei einem gescheiterten Ausbruch wird ein Test in die Gegenrichtung für den Short abgewartet.
+- Im Spring wird zunächst nur die bärische Bewegung als Test vorgeschlagen. In der Drehzone werden Preis und Volumen erneut gelesen, bevor die nächste bullische Bewegung bis zum Creek vorgeschlagen wird.
+- Manchmal bleibt nach dem Bruch von VWAP oder VPOC kein Test. Der aggressivere Einstieg folgt dann der Intentionalitätsbewegung, die die Niveaus bricht.
+- Liegt der VPOC der Range weit vom gebrochenen Ende, wird das Pullback-Szenario zurückgestellt, weil der Preis mit Tiefe in die Value Area zurückgekehrt ist.
 
 ## Risiken und Grenzen
 
 - Wer auf die Testkerze wartet, bleibt manchmal außen vor, weil sie nicht immer erscheint. Ist der Markt durch Momentum wirklich bereit, startet er den Impuls ohne Test. In den zuvor gezeigten echten Charts ist eine Kerze mit diesen Merkmalen schwer zu finden.
+- Ein Fakeout kann während des Retests der Linie auftreten, nicht nur in der Kerze des Kreuzens oder in den Kerzen danach.
 
 ## Beispiele
 
@@ -196,6 +278,11 @@ aktualisiert: 2026-12-17
 - Kupfer testete den Upthrust im Juli 2011 erneut, und auf dem Abverkauf August bis September erschien Rekordverkauf.
 - Die Kaufstöße bei Freeport am 29. April und am 2. Mai, der zweite ein gescheiterter Spring, sind sekundäre Tests des Upthrusts vom 28. April.
 - Am 2. Februar durchstieß U.S. Steel das Januarhoch kaum und drehte nach unten. Zwei Tage später wiederholte sich dieselbe bärische Aktion.
+- Im Fortsetzungsbeispiel öffnet der Preis über dem Value Area High, lateralisiert und sucht die VAH-Zone, wo die bullische Drehung die Kaufgelegenheit bietet.
+- Nach dem ersten Wiedereintritt entsteht ein Innentest über dem VAH in Konfluenz mit dem wöchentlichen VWAP, und von dort läuft die bärische Bewegung durch die gesamte Value Area.
+- Nach der gescheiterten Umkehr entwickelt sich ein erfolgreicher Test über dem Value Area Low, von dem die bärische Bewegung startet.
+- Im bullischen Beispiel entsteht die Kontrolle mitten in der Bewegung. Die bärische Kerze erreicht das verlängerte Niveau mit fallendem Volumen, die folgende bullische Kerze erzeugt großes Volumen und eine neue ASK-Imbalance.
+- Liegt die Kontrolle auf 15 Minuten, kann der Einstieg auf 5 Minuten über das bärische Umkehrmuster aus Kauf-Übernahme und Verkäuferinitiative verfeinert werden. Im selben Zeitrahmen wird der Schluss der Kerze abgewartet, die die Kontrolle testet.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -231,5 +318,18 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen

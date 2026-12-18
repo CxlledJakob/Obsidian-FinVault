@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Bayesianische Inferenz
@@ -117,6 +117,17 @@ aktualisiert: 2026-12-14
 - Bei Fondsmanagern und ihren Anlegern ist der Benchmark ein beobachtbares Portfolio, im Beispiel der S&P 500; eine Anzeige von Standard and Poor's nennt unabhängig erhobene 3,5 Billionen Dollar, die professionell mit dem Ziel angelegt sind, diesen Index zu schlagen.
 - In diesem Fall hat das Kriterium keinen justierbaren Parameter und macht die schärfsten überhaupt möglichen Prognosen.
 - Die Likelihoods müssen berechnet werden, bevor die Entscheidung beobachtet wird: Parameter nachträglich so zu setzen, dass sie die Beobachtung exakt erklären, und die Likelihood dann auf 1 zu setzen, macht eine hinreichend flexible Hypothese nach Popper (1977) unwiderlegbar und damit unwissenschaftlich.
+- Der Schlüssel des volatilitätsbasierten Ansatzes ist eine Art bayesianisches Schließen, das die Schätzungen von Volumen und Volatilität mit jedem frischen Satz von Marktbeobachtungen aktualisiert.
+- Half-Kelly entspricht dem Mittel aus der eigenen Edge-Schätzung und der Alternative mit Edge null, dass der Markt künftige Werte perfekt vorhersagt. Das ist ein behelfsmäßiger Bayes-Schritt angesichts der Schwierigkeit, Märkte zu schlagen.
+- Nach w Gewinnen in N Versuchen ist die Posterior-Dichte der wahren Gewinnwahrscheinlichkeit proportional zum Prior mal der binomialen Likelihood, Gleichung 8.21. Die Likelihood hat Mittel p mal N, Gleichung 8.22.
+- Maximale Unwissenheit setzt den Prior gleich der Gleichverteilung von 0 bis 1. Ein Prior nur bis 0,75 kann die Schätzung vorsichtig nach unten ziehen.
+- Mit der Gleichverteilung ist die Posterior gleich (N plus 1) Fakultät durch w Fakultät durch (N minus w) Fakultät, mal p hoch w mal (1 minus p) hoch (N minus w), Gleichung 8.23.
+- Der Posterior-Mittelwert ist (w plus 1) durch (N plus 2), Gleichung 8.24. Sechs Gewinne aus zehn legen naiv 0,6 nahe und überschätzen immer. Der Prior nimmt den Beobachtungen Gewicht.
+- Bei sechs Gewinnen aus zehn liegen etwa 27 Prozent der Posterior-Masse unter 0,5, der Trade kann eine negative Erwartung haben, Abbildung 8.9. Die Varianz von p steht in Gleichung 8.25, die Standardabweichung in diesem Beispiel ist 0,137.
+- Kann die Gewinnwahrscheinlichkeit nur zwei Werte annehmen, ist die Kelly-Quote 2 mal die mittlere Gewinnwahrscheinlichkeit minus 1, Gleichungen 8.27 und 8.28. Zusammen mit dem Posterior-Mittel wird f gleich (2w minus N) durch (N plus 2), Gleichung 8.29.
+- Gegenüber der naiven Quote mit p gleich w durch N ist dieses f immer um den Faktor N durch (N plus 2) kleiner, Gleichung 8.30. Die naive Schätzung setzt zu hoch. Nach 100 Versuchen beträgt der Abstand nur noch 2 Prozent und verschwindet für großes N.
+- Die Delta-Methode setzt die Varianz von f gleich dem Quadrat der Ableitung von f nach p mal der Varianz von p, Gleichung 8.31. Daraus ist die Varianz von f das Vierfache der Varianz von p, Gleichung 8.32. Bei sechs aus zehn ist die Standardabweichung von f etwa 0,274, bei 60 aus 100 nur 0,097.
+- Für eine theoretische Gewinnwahrscheinlichkeit von 0,6 fällt die Standardabweichung der Kelly-Quote mit der Stichprobengröße, Abbildung 8.10.
 
 ## Funktionsweise
 
@@ -139,6 +150,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Ohne diese fortlaufende Anpassung an die wechselnde Marktteilnahme bleiben Gewinne liegen, wenn der Handel anzieht, und in langsameren Märkten werden Gewinne nicht mitgenommen.
+- Das kann Frustration erzeugen und den folgenden Handel stören.
 
 ## Regeln und Kriterien
 
@@ -193,5 +206,7 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-016-p286-p305|S. 286–305]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-021-p381-p400|S. 381–400]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
 
 ## Verwandte Themen

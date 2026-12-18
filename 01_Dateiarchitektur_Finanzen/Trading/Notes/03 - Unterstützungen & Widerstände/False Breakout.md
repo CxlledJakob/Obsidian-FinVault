@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # False Breakout
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-17
 - Fehlausbrüche nach unten nennt Weis Springs, Fehlausbrüche nach oben Upthrusts.
 - Die Bären- oder Bullenfalle ist eine der vier Endformen einer Bewegung: Die Bewegung, die ein neues Hoch oder Tief erreicht, überschreitet das vorherige Hoch oder Tief nur leicht, um bis zu 20 Prozent, und dreht dann.
 - Die traditionelle VSA definiert den Fehlausbruch allgemein als weite Kerze oder weiten Bar, der ein neues Extrem erzeugt, auf der Gegenseite schließt und von hohem Volumen begleitet wird. Das Extrem ist ein Gipfel beim Upthrust und ein Tief beim Shakeout.
+- Ein Fakeout liegt vor, wenn das Momentum für den Austritt nicht reicht und der Kurs den Ausbruch nur vortäuscht.
 
 ## Kernaussagen
 
@@ -141,6 +142,16 @@ aktualisiert: 2026-12-17
 - Als Abhilfe wird der Trailing Stop auf den zweitnächsten Pivotpunkt gelegt statt auf den nächsten, weil die Chance groß ist, dass dieser nähere Preis erreicht wird.
 - Kehrt der Preis in die Range zurück, weil in der zweiten Handelszone kein Einstiegstrigger erscheint, war die ganze Bewegung nur ein False Breakout.
 - Vorher muss die maximale Zone oder das Niveau feststehen, bis zu dem der Preis wieder eintreten darf; an diesem Punkt wird die Position ohne Zögern geschlossen.
+- Machen die kapitalisierungsgewichteten Dow- und S&P-Durchschnitte ein neues Hoch, bleibt aber ein großer Anteil der Einzeltitel in einer Spanne, ist der scheinbare Ausbruch oft infrage zu stellen.
+- Beim Toppen des breiten Marktes ist es üblich, dass Titel in einem oder mehreren Sektoren keine frischen Hochs machen, während Aktien in anderen Sektoren weiter steigen. Solche Divergenzen warnen vor einem nahen Markttop.
+- Volumen hilft, Bewegungen zu frischen Preishochs oder -tiefs und aus früheren Preisspannen zu beurteilen: Höhere Volatilität spricht dafür, dass die Bewegung sich ausdehnt, niedrigere dafür, dass sie ausläuft und umkehrt.
+- Ein Trader unterschied Preisausbrüche, die in Ausbruchsrichtung weiterliefen, von solchen, die in die vorherige Range zurückkehrten.
+- Differenzierend zwischen Breakout und Fakeout waren das Volumen der Bewegung, die Lage der Bewegung zur Aktivität der längeren Zeitebene und die Tageszeit des Ausbruchs.
+- Aus diesen Faktoren wurde eine Checkliste, und es wurden nur Ausbruchstrades mit hohem Score genommen, was viele Verlierer fernhielt.
+- Im Video-Review werden erfolgreiche Ausbrüche an einem Widerstandsniveau mit Failed Breakouts verglichen.
+- Entscheidend ist, was der Orderflow in der Markttiefe unterschiedlich tat.
+- Die Bibliothek hält eigene Best Setups und vermeidbare Fallen fest. Erklärt das Können den Unterschied nicht, bleibt das Material für später.
+- Jitender Yadav plant am Vorabend die Reaktion auf ein Breakout-Failure, auch wenn die Wahrscheinlichkeit gering ist. Spielt das Szenario, liegt der Plan bereit.
 
 ## Funktionsweise
 
@@ -148,6 +159,8 @@ aktualisiert: 2026-12-17
 - Ein Gap-Climax: Der Markt gapt an ein neues Extrem, zeigt keine Fortsetzung, fällt zurück und schließt in der Gegenrichtung der Climax-Bewegung. Eine weitere Möglichkeit ist, dass er an einem Folgetag beginnt, die Lücke zu schließen.
 - Zwei Beobachtungen tragen das Setup: Lücken zu einem Extrem werden tendenziell geschlossen, und Tage, die von einem Marktextrem drehen, setzen die Drehung am nächsten Morgen tendenziell fort.
 - Der Ablauf ist: Der Markt erreicht ein neues Extrem. Optional ist die Average True Range der letzten 5 Tage das Zwei- bis Dreifache der letzten 50 Tage. Schwäche zeigt sich, wenn der Schluss am entgegengesetzten Ende der Spanne zum Extrem liegt oder die Lücke an einem Folgetag zuläuft. Dann wird eine Order für eine kurzfristige Bewegung gegen den vorherigen Trend gelegt.
+- Der Kurs fällt danach zurück oder kehrt den Trend sogar um.
+- Das kann in derselben Kerze geschehen, die die Linie gekreuzt hat, in den folgenden Kerzen oder während eines Retests der Linie.
 
 ## Voraussetzungen
 
@@ -160,6 +173,7 @@ aktualisiert: 2026-12-17
 - Ein Spring wird hier als bärischer Fehlausbruch zu den Tiefs der Struktur gesucht und über einen Doppelboden-Filter angenähert, weil der Preis dann mit einem relevanten vorherigen Tief in einer Support-Zone interagiert.
 - Ein Doppeltop kann auf einen Upthrust hinweisen, also einen bullischen Fehlausbruch, und eine Lage markieren, in der ein Verkauf erwogen wird.
 - Nicht jeder Filtertreffer ist eine Handelsgelegenheit; die Treffer werden mit Preis und Volumen weiter geprüft.
+- Die meisten Trader warten deshalb auf einen Retest der Unterstützungs- oder Widerstandslinie.
 
 ## Regeln und Kriterien
 
@@ -200,6 +214,17 @@ aktualisiert: 2026-12-17
 - Bei einer Aktie um 60 Dollar gilt ein neues Hoch von 18 Cent selten als Upthrust, eher als sekundärer Test oder Doppeltop. Ein bruchteiliges neues Hoch bei einer Aktie von 2 Dollar kann ein Upthrust sein.
 - Ein Ausbruch mit enger Spanne ist kein Beweis aggressiver Nachfrage und immer misstrauisch zu betrachten.
 - Sieht die Ausbruchsbar höheres Volumen, können engere Spanne und Schluss die bullische Lesart außer Kraft setzen. Sammelt der Verkauf auf dem Retest keine Kraft, ist die Short-Position zu schließen.
+- Gelingt der Wiedereintritt in eine Value Area, wird der Preis aber am VPOC dieser Range stark abgelehnt, ist der Reversal-Trade aufgehoben, bis weitere Preisaktion vorliegt.
+- Erholt der Preis danach das Ende der Value Area, wird der Continuation-Trade aktiviert. Bricht er den VPOC wirksam, bleibt das Reversal-Szenario aktiv, mit dem Ziel, das gegenüberliegende Ende der Value Area zu testen.
+- Zuerst ist zu prüfen, dass neue Information keinen gescheiterten Ausbruch erzeugt, der einen Shakeout mit Wiedereintritt in die Value-Zone auslöst.
+- Hohes Volumen und Dochte an der Liquiditätszone des Ausbruchs sind zunächst kein Shakeout, weil Übernahmeverhalten genau diese Merkmale hat. Entscheidend ist der weitere Verlauf.
+- Nach einer Seitwärtsphase kann die Ineffizienz ein wirksamer Bruch oder ein Shock sein.
+- Kommt der Preis von einem Shock, liegt ein Umkehrkontext vor. Angewandt wird die angepasste 80-Prozent-Regel: nach dem Wiedereintritt in die Value Area liegt die Wahrscheinlichkeit beim Besuch des gegenüberliegenden Extrems.
+- Ein lokaler Shakeout an einem Hoch oder Tief innerhalb der Range gibt weniger Vertrauen als der totale Shakeout, der zuerst abgewartet wird.
+- Bei einem gescheiterten Ausbruch wird ein Test in die Gegenrichtung abgewartet, um short einzusteigen.
+- Relativ hohes Volumen und sichtbare Dochte am Ausbruch einer Liquiditätszone werden zunächst dem Übernahmeverhalten zugerechnet; erst der weitere Verlauf klärt, ob ein Shakeout vorliegt.
+- Tritt der Preis an der Oberseite einer Struktur wieder in die Range ein, verweigert den Anstieg stark und hinterlässt einen bullischen Ruck, einen Upthrust, wird das Szenario auf die Suche nach dem Short geändert.
+- Liegt der VPOC der Range nach dem Ausbruch weit vom gebrochenen Ende, ist der Preis mit Tiefe in die Value Area zurückgekehrt, und es wird der Handel der gescheiterten Umkehr aktiviert, die das Ende der Value Area zurückerobert.
 
 ## Risiken und Grenzen
 
@@ -246,6 +271,11 @@ aktualisiert: 2026-12-17
 - Der Schluss von Silver Wheaton am 11. April unter den Tiefs vom 8. und 7. April löscht den Ausbruch völlig.
 - Auf dem Fünf-Minuten-Chart kann ein einzelner Bar die Widerstandslinie durchstoßen und nach unten drehen. Der zugrunde liegende Bullentrend war zu stark, es war ein falscher Upthrust, der bei vernünftigem Risiko trotzdem einen schnellen Gewinn erlaubte.
 - Acht potenzielle Upthrusts im 60-Monats-Anstieg des S&P brachten keine ernste Abwärtswende, bis der siebte und der achte 2007 den schweren Rückgang einleiteten. Der achte überstieg das vorige Hoch nur um 21 Punkte und das Hoch von 2000 um 24 Punkte.
+- Beim täglichen Studium der Fünf-Minuten-Charts über zwei Jahre begann Steenbarger, Unterschiede zwischen Fakeout-Märkten und echten Breakout-Märkten zu beobachten.
+- Ein erwarteter Bruch nach oben trat nicht ein. Auf dem Bounce kam der NYSE TICK nicht über +500, der Preis nahm sein vorheriges Hoch nicht, und ein Schlüsselsektor bewegte sich während des Bounces des Gesamtmarkts kaum. Er stieg aus der Long-Position aus und drehte auf Short.
+- Die Session öffnet unter der vorherigen Value Area. Am Value Area Low wird das bärische Szenario aufgehoben und der Reversal ausgelöst. Am VPOC der vorherigen Session erscheinen Verkäufer, drücken den Preis wieder hinaus und lösen die gescheiterte Umkehr plus bärische Fortsetzung aus.
+- Danach entsteht ein erfolgreicher Test über dem Value Area Low. Mögliche Ziele der Abwärtsbewegung sind der wöchentliche VWAP und ein nackter VPOC darunter.
+- Die Abbildung zeigt ein aufsteigendes Dreieck zusammen mit einem Fakeout und einem anschließenden Breakdown.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -303,6 +333,14 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
 

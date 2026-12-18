@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Preisgedächtnis
@@ -32,6 +32,14 @@ aktualisiert: 2026-12-14
 - Die Stärke wächst mit jedem Treffer, weil Trader beim nächsten Erreichen auf eine erneute Drehung wetten.
 - Je länger eine Zone hält, desto stärker wird sie, bis sie sehr alt ist. Dann wird sie schwächer, weil die Verlierer aus dem Markt sind und Neue dasselbe Commitment nicht haben. Wer erst kürzlich verloren hat, erinnert sich noch und ist wahrscheinlich noch dabei.
 - Eine Zone von zwei Wochen gibt nur minimale Wirkung, eine von zwei Monaten eine mittlere, eine von zwei Jahren gilt als Wertstandard und gibt große Unterstützung oder Widerstand.
+- Die Grundsätze des Volume Profile ruhen darauf, dass der Markt ein Gedächtnis hat und Verhalten wiederholt. Bestimmte Zonen sollen sich künftig wieder so verhalten wie in der Vergangenheit.
+- Das Gedächtnis des Marktes ist vor allem kurzfristig. Jüngere Handelszonen sind wichtiger als ältere.
+- Startet der Preis eine Imbalance, ist die erste Zone die unmittelbar vorherige Balance-Zone.
+- Je länger der Preis von einer Akzeptanzzone entfernt war, desto geringer ist ihre Bedeutung. Ohne andere Referenz bleibt sie brauchbar, aber die unmittelbarsten Gleichgewichtszonen sucht der Markt zuerst, weil sie den gegenwärtigen Value am besten darstellen.
+- Frühere Balancezonen, in denen Käufer und Verkäufer Konsens hatten, sollen sich künftig genauso verhalten, den Preis anziehen und ihn dort halten.
+- Low Volume Nodes ohne früheren Konsens sollen auch künftig keinen Konsens bilden und Ablehnung erzeugen.
+- Der Zeitverbrauch in einer Zone ist ein unbestreitbares Zeichen, dass die Teilnehmer dort den Value festlegen.
+- Eine Anhäufung von TPOs bedeutet lange Verweildauer auf dem Niveau, eine Anhäufung von Volumen viele getauschte Kontrakte. Beides muss nicht auf dasselbe Niveau fallen.
 
 ## Funktionsweise
 
@@ -69,5 +77,8 @@ aktualisiert: 2026-12-14
 - A Complete Guide to Volume Price Analysis.pdf, S. 96–115 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-006-p096-p115|S. 96–115]]
 - The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
 - The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen

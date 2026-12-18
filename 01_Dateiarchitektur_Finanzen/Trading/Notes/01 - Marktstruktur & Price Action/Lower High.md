@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Lower High
@@ -82,6 +82,18 @@ aktualisiert: 2026-12-17
 - Objektiv gilt der Start eines neuen Trends erst, wenn der Preis nach dem Bruch des vorherigen Referenz-Pivots ein neues Hoch oder Tief in der neuen Richtung setzt; dann liegen zwei Bewegungen in derselben Richtung vor.
 - Fehlt dem Rücklauf zum Test des letzten Hochs das Momentum, belegt durch viele überlappende Unentschlossenheitskerzen, steigt das Vertrauen in die Umkehr.
 - Bei langsamen Trends fallen die Korrekturen unter die Hochs der vorherigen Impulse; das wird als Zeichen möglicher Erschöpfung gelesen.
+- Im Oktober 2007 standen die Dow Industrials auf einem neuen Hoch, die Transports fast 10 Prozent unter ihrem Sommerhoch. Dieses tiefere Hoch der Transports war die Dow-Theorie-Warnung.
+- Der Fall der Wohnungsbauaktien 2006 unter das Tief vom Oktober 2005 vollendete ein bärisches Muster aus tieferen Hochs und tieferen Tiefs.
+- Die Retail-Ratio verfehlte nach dem Gipfel Mitte 2005 das frühere Hoch deutlich, sichtbar an einer fallenden Trendlinie, während der absolute Retail Index in der ersten Hälfte 2007 noch ein Rekordhoch machte.
+- Der Breitenindikator der NYSE kam im Oktober 2007 nicht annähernd an sein vorheriges Hoch heran, als der Index ein neues Hoch markierte.
+- Kann der Preis nach mehrfacher Validierung der Struktur deren Oberseite nicht mehr erreichen und dreht vorher, liegt ein struktureller Fehlschlag vor, der Schwäche anzeigt.
+- Die Käufer kontrollieren den Markt dann nicht mehr, und die Verkäufer erscheinen deutlicher.
+- Dieses tiefere Ausbleiben des Tests zur Oberseite ist keine sofortige Abwärtsumkehr und kann nur eine Pause zur Reakkumulation sein.
+- Im Aufwärtstrend des Shortening of the Thrust legt jedes neue Hoch eine kürzere Strecke zurück als das vorige Hoch und zeigt eine Verschlechterung der Nachfrage mit möglicher bärischer Drehung.
+- Die abwärts geneigte Akkumulation und die abwärts geneigte Distribution laufen als Dynamik fallender Hochs und Tiefs.
+- In der aufwärts geneigten Distribution können die Hochs noch steigen und dennoch nur wenig Distanz zurücklegen; das zeigt fehlendes Momentum.
+- Ein struktureller Fehlschlag der Schwäche erreicht die Oberseite der Struktur nicht und legt eine Rotation der Kontrolle zu den Bären nahe.
+- In der rein abwärts geneigten Distribution fehlt dieser Fehlschlag zur Oberseite; fallende Hochs und Tiefs laufen im Kanal weiter.
 
 ## Funktionsweise
 
@@ -136,5 +148,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
 
 ## Verwandte Themen

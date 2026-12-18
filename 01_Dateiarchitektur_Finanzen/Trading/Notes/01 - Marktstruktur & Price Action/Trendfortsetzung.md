@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trendfortsetzung
@@ -18,6 +18,8 @@ aktualisiert: 2026-12-17
 
 ## Kurzdefinition
 
+- Fortsetzungsmuster bestätigen die Richtung, die in der vorherigen Drehung entstanden ist, und zeigen Einstiegspunkte, wenn eine Trendbewegung bereits läuft.
+- Das Muster besteht aus zwei Aktionen: der Erzeugung der Kontrolle und ihrem anschließenden Test.
 
 ## Kernaussagen
 
@@ -124,6 +126,19 @@ aktualisiert: 2026-12-17
 - Harmonie in der folgenden Verschiebung liegt vor, wenn Kerze und Volumen die Bewegung in derselben Richtung fortsetzen.
 - Hohes Volumen am Ursprung eines Impulses zeigt institutionelle Präsenz und eine höhere Wahrscheinlichkeit der Fortsetzung in dieser Richtung.
 - Bei Harmonie erzeugt ein großer Aufwand eine Bewegung von längerer Dauer und ein kleiner Aufwand eine von kürzerer Dauer.
+- Solange der Preis in der Trendbewegung ist, wird nur in diese Richtung gehandelt, mit dem sich entwickelnden VPOC und den übrigen operativen Niveaus als Bezug.
+- Ein längerfristiger Aufwärtstrend besteht intern aus mehreren P-Profilen. Sie sind reakkumulative Muster und tragen die fortlaufende Aufwärtsentwicklung.
+- Im längerfristigen Abwärtstrend erscheinen b-Profile mit redistributivem Charakter und sind gute Zonen, um sich dem Trend anzuschließen.
+- Gehandelt wird in Richtung des zuletzt entstandenen High Volume Node, bis diese Zone bricht. Läuft der Trend weiter, wird das Profil aktualisiert, um den jeweils letzten Node zu finden.
+- Gesundheit eines Anstiegs: die Value Areas und VPOCs der Sessions entstehen immer höher, der Value wird in den neuen Zonen akzeptiert, der Trend setzt sich wahrscheinlich fort, und Rückläufe werden für Longs gesucht.
+- Gesundheit eines Falls: die Value Areas der Sessions liegen immer tiefer. Gesucht werden mögliche Widerstandszonen für Shorts.
+- Viele lesen eine VPOC-Wanderung als Gesundheit und Fortsetzung. Ist der vorherige Trend gesund, soll nach der Wanderung ein neues Momentum entstehen, ohne viel Zeit zu verbrauchen.
+- Fehlt diese Fortsetzung, wird die Kontinuität zumindest infrage gestellt. Je länger die Zeit ohne Fortsetzung, desto eher ist eine Drehung wahrscheinlich.
+- Überlappende Value Areas oder Value Areas gegen die Trendrichtung nehmen der Bewegung die bisherige Dynamik und zeigen eine Konsolidierung.
+- Ein Control ist Teil der impulsiven Bewegung, der Test dieses Controls Teil der korrektiven Bewegung. Trendbewegungen bestehen aus Impulsen und Umkehren.
+- Ist ein Trend erkannt, wird nur in seine Richtung gehandelt und auf Rücksetzer für den Beitritt gewartet.
+- Ein Fortsetzungssignal liegt vor, wenn der Algorithmus den Trend als nach unten gedreht ansieht und die vorherigen Kerzen als den Pullback wertet; es ist dann kein Pullback-Signal.
+- Was als Trendwechsel erwartet wird, kann nur ein längerer Pullback sein, sodass der Aufwärtstrend weiterläuft.
 
 ## Funktionsweise
 
@@ -144,6 +159,8 @@ aktualisiert: 2026-12-17
 - Wer die Grundstrategie Handel mit dem Trend verfolgt, sucht genau diese Fortsetzung und wartet im Bereich des Referenz-Pivots auf den Einstiegsauslöser.
 - Wer mit dem Trend handelt, sucht den Einstiegsauslöser im Bereich des Referenz-Pivots.
 - Selbst nach einem bedeutsamen Trendlinienbruch wird weiter mit dem Trend geschaut, weil der Markt nach dem ersten Gegenimpuls fast immer das letzte Hoch oder Tief testet.
+- Folgen solche hintereinanderliegenden Imbalances auf ein Umkehrmuster, steigt das Vertrauen, auf der Seite des Großteils des professionellen Geldes zu liegen.
+- Auf einem 15-Minuten-Chart kann der Einstieg an der bärischen Kontrolle auf 5 Minuten über Kauf-Übernahme und Verkäuferinitiative verfeinert werden. Im selben Zeitrahmen wird der Schluss der testenden Kerze abgewartet.
 
 ## Regeln und Kriterien
 
@@ -239,6 +256,29 @@ aktualisiert: 2026-12-17
 - Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten weiter. Im breiten Abwärtstrend schrumpft er weiter.
 - Ein Trend gilt als bestehend, bis eindeutige Signale belegen, dass eine Umkehr stattgefunden hat.
 - Mit analytischen Werkzeugen ist zu beurteilen, ob der aktuelle Trend in derselben Richtung weiterläuft oder ob er dreht.
+- Will der Markt in Richtung der vorangehenden Bewegung weiterlaufen, startet der Preis nach der VPOC-Wanderung das neue Momentum mit einiger Geschwindigkeit. Die Dringlichkeit verbraucht vor der Fortsetzung relativ wenig Zeit.
+- Danach wird auf das eigene Setup als Einstieg gewartet.
+- Gelingt der Eintritt in eine Value Area nicht und wird der Preis am Ende der Value Area oder anderswo abgelehnt, startet am wahrscheinlichsten ein Ungleichgewicht zugunsten dieser Richtung. Das ist der Test-Trade nach einem Ausbruch.
+- Akzeptanz nach dem Verlassen der Value-Zone macht die Richtung des vorherigen Ausbruchs zur wahrscheinlichsten.
+- Der Preis kann von außen oder von innen auf diese Value Area zulaufen. Die operative Logik ist dieselbe.
+- Erholt der Preis nach starker Ablehnung am VPOC das Ende der Value Area, wird der Continuation-Trade aktiviert.
+- Die Idee gilt unabhängig davon, ob sie in einer Session, über mehrere Sessions oder als längerfristige Struktur entsteht.
+- Kontrolle ist das klarste Signal von Interesse zugunsten einer Richtung und wird durch Imbalances sichtbar. Sie ist im Wesen Initiative, tritt aber auf, nachdem die Bewegung initiiert wurde.
+- Eine bullische Kontrolle sind ASK-Imbalances auf einer Kerze mit gutem Volumen und Schluss im oberen Drittel. Je weiter unten in der Spanne die Imbalances liegen, desto stärker.
+- Eine bärische Kontrolle sind BID-Imbalances auf einer bärischen Kerze mit hohem Volumen und Schluss im unteren Drittel. Je höher die Spanne, desto besser.
+- Wurde das Drehmuster aus Übernahme plus Initiative verpasst, bieten die Kontrollen eine neue Einstiegsmöglichkeit, solange zum Zielniveau noch ein beträchtlicher Abstand besteht.
+- Beim Test muss eine neue Initiative evident sein. Die Übernahme darf unauffälliger sein, weil der große Aufwand schon zuvor geleistet wurde.
+- Der Test kann als schneller Docht, als scheinbarer Bruch mit anschließender Ablehnung oder als bloßes Anticken erscheinen. Relativ niedriges Volumen belegt das fehlende Interesse.
+- Die erste Imbalance aus dem Start des Umkehrmusters kann als die Kontrolle dienen, an der der Test gesucht wird, und ist dann die erste zu projizierende Zone.
+- Nach einem wirksamen Bruch, der mit der Value-Zone interagiert, wird der Bestätigungstest an der gebrochenen Struktur oder an einem näheren Niveau gesucht. Nach Wyckoff ist das der Test des Ausbruchs in Phase D.
+- Fern der Value Area, nach bestätigter Akzeptanz auf den neuen Niveaus, bleibt der Handel in dieser Richtung, und mitten in der Bewegung wird ein Rücksetzer für den Einstieg abgewartet.
+- Die erste Imbalance aus dem Beginn des Umkehrmusters kann als die Kontrolle dienen, an der der Test gesucht wird, und ist die erste projizierte Einstiegszone.
+- Drei Spuren sprechen für einen echten Ausbruch statt eines Shocks: ein möglichst tiefer totaler Shakeout, Kerzen mit gutem Displacement und hohem Volumen nach dem Shakeout und am Bruch, sowie danach Seitwärtsbewegung außerhalb der Range ohne Wiedereintritt, verstärkt durch die VPOC-Wanderung.
+- Ein Kursanstieg, den steigendes Volumen trägt, ist bullisch; ein fallendes Volumen während des Anstiegs ist ein ungetragener Anstieg und deutet auf eine Trendumkehr, und umgekehrt gilt dasselbe.
+- Bei niedrigem Volumen ist das Signal schwach.
+- Pullbacks, kurzfristige Kursrückgänge, sind bestätigt, wenn ihr Volumen niedriger ist; sonst können sie zu dauerhafteren Trendumkehren werden.
+- Ein Dreiecksausbruch auf hohem Volumen hat mehr Handel und mehr Potenzial für die Bewegung; auf niedrigem Volumen schaut niemand hin, und wenn doch, kann eine Umkehr kommen.
+- Verdeckte Divergenzen sind Fortsetzungssignale in einem bestehenden Trend, gewöhnlich nachdem ein Pullback darin beendet ist.
 
 ## Risiken und Grenzen
 
@@ -284,6 +324,9 @@ aktualisiert: 2026-12-17
 - Am 10-Jahres-Note erholten sich die Preise nach dem leichten Bruch bei Punkt 3 schnell zu einem neuen Hoch.
 - Am CRB-Index zeigen die Linien nicht das Ende des Aufwärtstrends; nach dem Tief im Januar 2005 wurde er steiler und lief noch mehrere Jahre.
 - Im LVLT-Chart bis Dezember 2003 blieben die Käufer dominant, und der Anstieg mit Schlüssen nahe den Tageshochs setzte sich fort, nachdem am 24. Oktober und am 17. November kein Breakdown kam.
+- Im Beispiel machen die Wanderungen nach der dritten, die nach unten umkehrt und die linke Aktion als distributiv zurücklässt, Fortsetzungssinn, weil bärische Impulse mit relativer Zügigkeit folgen.
+- Öffnet die Session über dem Value Area High, wartet das erste Szenario auf einen Test, bevor die Entwicklung zugunsten des bullischen Ungleichgewichts weiterläuft.
+- Im bullischen Akkumulationsbeispiel wird das Fortsetzungsszenario am Value Area High aktiviert.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -340,6 +383,12 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen
 

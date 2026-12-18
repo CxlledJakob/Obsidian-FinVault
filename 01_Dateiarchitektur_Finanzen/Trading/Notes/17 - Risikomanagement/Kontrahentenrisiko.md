@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Kontrahentenrisiko
@@ -167,6 +167,11 @@ aktualisiert: 2026-12-17
 - Die CFTC richtete im August 2008 eine Taskforce gegen Devisenbetrug ein. Im Januar 2010 nannte sie unter anderem Solicitation Fraud, fehlende Transparenz bei Preis und Ausführung, Ignorieren von Beschwerden und das Ansprechen unerfahrener, älterer und vermögensarmer Personen.
 - Das Wall Street Journal nennt nach CFTC-Unterlagen einen durchschnittlichen Verlust des einzelnen Devisenopfers von etwa 15.000 Dollar. Genannte Betrugsformen sind Churning, nutzlose Software, schlecht geführte Managed Accounts, falsche Werbung und Schneeballsysteme.
 - Häuser bezahlen Mitarbeiter mit einem Anteil der eingeworbenen Kundeneinlagen, weil sie das Geld der Kunden als praktisch schon ihres behandeln.
+- Ein Black Swan ist hier ein fast unmögliches Ereignis, das dennoch eintritt, etwa ein Hack einer zentralen Börse oder ihre Illiquidität bis zur Insolvenz.
+- Am 11. November 2022 trat der CEO von FTX zurück, die Firma meldete Insolvenz, und viele verloren Geld auf einer Börse aus den weltweiten Top fünf; der Autor verlor einen Teil seines Portfolios, der Großteil lag on-chain außerhalb jeder zentralen Börse.
+- Im Krypto-Handel kann die Börse über Nacht verschwinden oder gehackt werden, oder ein Zugriff auf das Konto leert es; traditionelle Broker sind gewöhnlich versichert und die Firmen stabiler.
+- Das Geld soll nicht auf einer einzigen Börse liegen, sondern über mehrere Börsen verteilt oder im On-Chain-Wallet gehalten und nur zum Handel an die Börse geschickt werden.
+- Beim API-Schlüssel für 3Commas, etwa an Binance, dürfen keine Auszahlungen freigeschaltet werden, nur der minimale Zugriff, den das Werkzeug für seine Aufgabe braucht.
 
 ## Funktionsweise
 
@@ -265,5 +270,6 @@ aktualisiert: 2026-12-17
 - The New Trading For a Living.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen

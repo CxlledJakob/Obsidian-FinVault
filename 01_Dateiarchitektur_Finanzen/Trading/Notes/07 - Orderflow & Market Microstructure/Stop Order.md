@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Stop Order
@@ -42,6 +42,17 @@ aktualisiert: 2026-12-17
 - Der Preis kann den Auslöser erzeugen und das Orderniveau dennoch verfehlen, dann drehen und zeigen, dass er für eine neue Bewegung noch nicht bereit ist.
 - Diese Stop-Order stellt sicher, dass nur bei einer gewissen Kontinuität der Bewegung eingestiegen wird.
 - Ein Einstieg per Market Order oder Limit Order brächte Verluste, wenn der Preis ein Fehlsignal gibt und dreht.
+- Eine Buy-Stop-Order liegt über dem aktuellen Preis und dient dem Kauf-Einstieg oder dem Schließen einer Verkaufsposition per Stop-Loss.
+- Stop-Losses auf Short-Positionen werden zu Buy-to-Market-Orders und gehören zu den Orders, die den Preis nach oben bewegen können.
+- Stop-Losses auf Long-Positionen werden zu Market-Sells und gehören zu den Orders, die den Preis nach unten bewegen können.
+- Eine Stop-Limit-Order erzeugt nach Erreichen des Stop-Niveaus eine Order auf einem bestimmten Limit-Niveau und funktioniert operativ genau wie eine Limit-Order.
+- Stop-Orders werden nicht im Orderbuch angezeigt, weil sie bei Erreichen ihres Preises zur Market-Order werden.
+- Stop-Limit-Orders werden zu Limit-Orders, wenn der vom Stop gesetzte Preis erreicht ist.
+- Eine Sell-Stop-Order liegt unter dem aktuellen Preis und dient dem Verkaufs-Einstieg oder dem Schließen einer Kaufposition per Stop-Loss.
+- Der Stop-Loss eines Shorts ist ein Buy-Stop und erscheint bei der Ausführung in der ASK; der Stop-Loss eines Longs ist ein Sell-Stop und erscheint im BID.
+- Eine Buy-Stop-Limit-Order liegt unter dem Preis, nachdem ein Niveau erreicht wurde, und dient dem Kauf-Einstieg oder dem Take-Profit eines Verkaufs.
+- Order-Sends-Order führt sekundäre Orders aus, wenn die erste ausgeführt wurde.
+- At-The-Opening führt eine Order zur Eröffnung der Sitzung aus und streicht sie, wenn das nicht möglich ist; At-The-Close führt sie zum Ende der Sitzung aus.
 
 ## Funktionsweise
 
@@ -72,6 +83,10 @@ aktualisiert: 2026-12-17
 - Ein Sell Stop ist eine schwebende Order unter dem aktuellen Preis und dient dem Verkaufs-Einstieg sowie dem Schließen einer Long-Position als Stop Loss.
 - Eine Stop-Limit-Order erzeugt nach Erreichen eines Stop-Niveaus eine Order auf einem bestimmten Limit-Niveau und arbeitet operativ wie eine Limit Order.
 - Ein Buy Stop Limit ist eine schwebende Order unter dem Preis nach Erreichen eines bestimmten Limits und dient dem Kauf-Einstieg sowie dem Take-Profit-Schließen einer Short-Position.
+- Eine Stop-Limit-Order hat einen Stop-Preis und einen Limit-Preis und wird erst zur Limit-Order, wenn der Kurs den Stop erreicht.
+- Eine Stop-Market-Order gibt es nur im Futures-Markt: am Stop wird eine Market Order gelegt, und der Verkauf läuft ab diesem Preis zum Markt, bis die Position ganz verkauft ist.
+- An manchen zentralen Börsen lassen sich Stop-Limit und Stop-Market mit einer Zeitgrenze versehen oder als Good-Till-Canceled markieren; Good-Till-Canceled bleibt aktiv, bis die Order von Hand gestrichen wird.
+- Eine OCO-Order gibt es nur in Spot und Margin. Sie verbindet ein Stop-Limit mit einer Limit-Order; wird eine ausgelöst, auch wenn sie nicht gefüllt wird, wird die andere gestrichen, damit keine vergessene Order später Geld kostet.
 
 ## Voraussetzungen
 
@@ -93,6 +108,11 @@ aktualisiert: 2026-12-17
 - Fällt der Markt weiter, wird der Buy-Stop am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und jeden Tag weiter gesenkt, bis er ausgelöst wird oder der Wochenindikator das Kaufsignal aufhebt.
 - Die alternative Short-Order ist ein Sell-Stop einen Tick unter dem Tief des letzten Balkens. Die Drehung nach unten stoppt auf der Short-Seite ein.
 - Läuft die Rally weiter, wird die Verkaufsorder täglich angehoben. Diese nachgezogene Sell-Stop-Technik soll den Intraday-Abwärtsausbruch in Richtung des Wochentrends fangen.
+- In diesem Ansatz werden Stop-Orders verwendet: über dem aktuellen Preis zum Kauf und unter dem aktuellen Preis zum Verkauf.
+- Die signifikante Kerze zeigt Interesse, die Stop-Order dient als Filter, der eine gewisse Fortsetzung der mit der Trigger-Kerze begonnenen Bewegung nahelegt.
+- Dreht eine zunächst intentional wirkende Kerze direkt nach dem Schluss scharf um, hat auf diesen Preisniveaus ein Übernahmeprozess stattgefunden. Die Stop-Order bewahrt in vielen solchen Fällen vor dem Einstieg und schützt nicht vor jeder dieser Lagen.
+- Liegt wirklich ein Ungleichgewicht vor, drückt starkes Momentum weiter in diese Richtung, und der Einstieg läuft zugunsten dieses Momentums.
+- Eine Market-Order nach dem Schluss der Trigger-Kerze, ein Einstieg nach einer Aggression im Tape ohne den Schluss oder eine Limit-Order auf einen Pullback können ebenfalls gültig sein. Der Trader soll diesen Abschnitt vertiefen.
 
 ## Risiken und Grenzen
 
@@ -107,6 +127,11 @@ aktualisiert: 2026-12-17
 - Nach der bullischen 15-Minuten-Umkehr im ES liegt der Buy-Stop für den Long bei 1441,75, einen Tick über dem Hoch des letzten abgeschlossenen Bars, und der Schutz-Sell-Stop bei 1435,25, einen Tick unter dem Tief.
 - Ein Buy-Stop für mehr als zwei Kontrakte ist bei diesem 20.000-Dollar-Konto nicht zulässig.
 - Beim Google-Swing-Einstieg liegt der anfängliche Schutz-Sell-Stop einen Tick unter dem kleineren Swing-Tief bei 505,79.
+- Kauf an der Unterstützung: der Stop liegt über der Linie, das Limit auf der Linie. Ein Fall durch die Unterstützung löst nichts aus; ein Prall bis zum Stop legt die Limit-Order nahe der Unterstützung.
+- Momentum bei ETH von 1.100 Dollar: Stop 1.150 Dollar, Limit 1.200 Dollar. Die Limit-Order wird erst bei 1.150 Dollar gelegt und kauft bis 1.200 Dollar.
+- Schutzverkauf nach einem Kauf bei 42.000 Dollar: Stop 40.500 Dollar, Limit 40.400 Dollar. Die Verkaufsorder bei 40.400 Dollar wird erst aktiv, wenn der Preis 40.500 Dollar erreicht, und verkauft bis 40.400 Dollar, weil ein schnelles Limit allein oft nicht voll gefüllt wird.
+- Range-Kauf bei ETH zwischen 1.100 und 1.200 Dollar per OCO: Limit-Kauf bei 1.100 Dollar, Stop-Limit mit Stop 1.210 Dollar und Limit 1.220 Dollar. Gekauft wird entweder unten in der Range oder beim Ausbruch, nicht beides.
+- Schutz-OCO nach Kauf bei 1.100 Dollar und Ziel 1.200 Dollar: Verkaufslimit bei 1.200 Dollar, Stop und Limit beide bei 1.050 Dollar. Das Limit verkauft zu jedem Preis von mindestens 1.050 Dollar, sobald der Stop dort auslöst.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -129,5 +154,9 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

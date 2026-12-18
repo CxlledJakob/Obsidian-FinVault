@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Sharpe Ratio
@@ -221,6 +221,11 @@ aktualisiert: 2026-12-14
 - Goetzmann und andere sowie Spurgin zeigen, dass Manager die Sharpe Ratio erhöhen können, indem sie Calls verkaufen und aus dem Erlös Puts kaufen und so die Portfoliovarianz kappen; das kann bei höherer Sharpe Ratio zu schlechterem Endvermögen führen.
 - Im CAPM liegt das Marktportfolio auf dem effizienten Rand in einem im Allgemeinen eindeutigen Punkt, und die Gerade von diesem Punkt zum Punkt Varianz null und Rendite r ist Tangente. Ihre Steigung ist die Sharpe Ratio (m_0 − r)/s_0.
 - Die maximale stetige Kelly-Wachstumsrate ist bei festem r nur eine Funktion dieser Sharpe Ratio: g∞(f*) = S²/2 + r.
+- Sinclair schreibt die Sharpe Ratio als SR gleich (μ minus r) geteilt durch σ, die annualisierte Rendite über dem risikofreien Satz geteilt durch die Volatilität (Sharpe 1966), Gleichung 9.1. Sind die Renditen normalverteilt, hängt das mit der Wahrscheinlichkeit zusammen, mehr als den risikofreien Satz zu verdienen. Renditen sind praktisch nie normal.
+- Dass die Sharpe Ratio nicht vollkommen ist, macht sie nicht nutzlos. Die Stärken brauchen bei Sinclair etwa vier Zeilen, die Schwächen fünf Seiten; das heißt, die Stärken sind offensichtlicher, nicht dass die Schwächen sie dominieren.
+- Wer den Handelsprozess gut versteht, kann mit der Sharpe Ratio die Ergebnisse quantifizieren. Wer den Prozess nicht gut genug versteht, um zu beurteilen, ob die Mängel überwiegen, dem hilft auch kein anderes statistisches Risikomaß.
+- Skalierbarkeit ist wahrscheinlich wichtiger als die Sharpe Ratio. Eine Sharpe Ratio von 3 ist sehr gut, eine Kapazität von nur einer Million Dollar trägt aber kein tragfähiges Geschäft.
+- Selbst sehr gute Trader können auf kurze Sicht sehr mittelmäßige Ergebnisse haben.
 
 ## Funktionsweise
 
@@ -264,6 +269,10 @@ aktualisiert: 2026-12-14
 - Die Ratio wird regelmäßig benutzt, um Portfoliorenditen um das Risiko zu bereinigen und diese risikobereinigten Renditen mit Marktdurchschnitten wie S&P 500 und DJIA zu vergleichen.
 - Sharpe- und Treynor-Ratio messen beide die Überschussrendite je Risikoeinheit. Die Sharpe Ratio liefert sie je Einheit Gesamtrisiko, gemessen als Standardabweichung, die Treynor Ratio je Einheit systematischen Risikos.
 - Die einfache Modifikation nimmt an, dass die Upside-Abweichung identisch mit dem Downside-Risiko ist, und liefert damit realistischere Ergebnisse.
+- Stärken: sie ist einfach zu rechnen und zu verstehen; sie ist intuitiv eine Rendite je Risiko, und die Volatilität erfasst nicht jedes Risiko, aber einen Teil; sie ist hebelunabhängig, sodass sich Strategien und Trader in verschiedenen Feldern vergleichen lassen; sie ist eine Art Industriestandard, für das Risiko ungefähr das, was Black-Scholes-Merton für die Optionsbewertung ist.
+- Der risikofreie Satz unterstellt, dass zu diesem Satz angelegt und geliehen werden kann. Üblicherweise nimmt Sinclair den Mid-Market-Wert der Clearingfirma. Eine Strategie mit 6 Prozent kann tragfähig sein, wenn zu 5 Prozent geliehen wird, und ist nutzlos, wenn der Leihsatz 6 Prozent beträgt.
+- Lo (2002) zeigt, dass die gemessene Sharpe Ratio asymptotisch normal um die wahre Sharpe Ratio verteilt ist, mit Varianz V gleich 1 durch Wurzel T mal (1 plus ein halb SR zum Quadrat), Gleichung 9.2. Die Standardabweichung der Sharpe Ratio hat damit dieselbe Größenordnung wie das Messergebnis.
+- Die Sharpe Ratio behandelt Aufwärts- und Abwärtsvolatilität gleich. Die Volatilität des Kontos aus großen Gewinnen ist gut; schlecht sind die Verluste. Es lassen sich Gewinnpfade bauen, bei denen die Rangfolge der Sharpe Ratio qualitativ falsch wirkt.
 
 ## Voraussetzungen
 
@@ -362,6 +371,12 @@ aktualisiert: 2026-12-14
 - Die Sharpe Ratio ist ein sehr nützliches Performancemaß, hat aber den Nachteil, dass sie auf der Mean-Variance-Theorie beruht und damit im Wesentlichen nur bei quadratischen Präferenzen oder Normalverteilungen gilt.
 - Schiefe Renditen können irreführende Schlüsse erzeugen, besonders bei überlegenen Anlegern mit vielen hohen Renditen.
 - Viele dieser Anleger setzen Capital-Growth-Wetten um; das erzeugt höhere Wachstumsraten und zugleich eine höhere Schwankung des Vermögens.
+- Die Sharpe Ratio beruht auf historischen Zahlen. Das Peso-Problem lautet: keine Verluste in der Vergangenheit bedeuten nicht, dass kein Risiko da ist. Viele oberflächlich verlockende Optionsstrategien sind von dieser Form.
+- Eine hohe Sharpe Ratio im zweistelligen Bereich ist leicht zu erreichen, indem weit aus dem Geld liegende Optionen verkauft werden. An den meisten Tagen wird ein kleiner Betrag verdient, irgendwann kommt ein großer Verlust. Die Strategie kann trotzdem profitabel sein; der Einwand bleibt gültig.
+- Jedes Risikomaß auf historischen Renditen zeigt nur, was geschehen ist, nicht was geschehen könnte. Gute Kennzahlen nehmen nicht die Pflicht, den Prozess zu prüfen, der die Renditen erzeugt. Die vergangenen Renditen von Hedgefonds scheinen fast keine Vorhersagekraft für ihre künftigen Renditen zu haben (Capocci 2007).
+- Stichprobenfehler sind ein Problem der Sharpe Ratio. Schon Kapitel 2 nannte die Messung historischer Renditen verrauscht und behandelte den Stichprobenfehler von Volatilitätsschätzungen.
+- Trader reagieren auf Anreize. Werden sie für eine hohe Sharpe Ratio belohnt, lernen sie schnell, sie zu spielen. Der Manager oder Kapitalgeber muss wissen, wie sich jedes Risikomaß täuschen lässt. Das Risikomanagement soll vom Handel getrennt sein, weil Trader Performancemaße auch ohne Absicht zu spielen beginnen. Eine unabhängige Aufsicht ist entscheidend.
+- Dass etwas Schreckliches in der Vergangenheit nicht geschehen ist, garantiert nicht, dass es künftig ausbleibt. Die Ratios quantifizieren die bisherige Balance von Risiko und Rendite; Urteil ist nötig, bevor sie etwas über die Zukunft sagen.
 
 ## Beispiele
 
@@ -462,6 +477,13 @@ aktualisiert: 2026-12-14
 - Medallion, Januar 1993 bis April 2005, arithmetische Mittel: Sharpe Ratio jährlich 1,68, vierteljährlich 1,09, monatlich 0,76; symmetrische Downside-Sharpe 26,4, 11,6 und 2,20. Die jährliche 26,4 ist die höchste gesehene und liegt über Princeton-Newports 13,8 der Jahre 1969 bis 1988.
 - Die Quartals-Standardabweichung der DSSR ist die Monats-Standardabweichung mal der Wurzel aus 3, die jährliche mal der Wurzel aus 12; geometrische Mittel ändern die Schlussfolgerungen im Wesentlichen nicht.
 - Über 1985 bis 2002 hatten die auf den S&P 500 verkauften Calls und die gekauften Puts im Durchschnitt beide negative Erwartungswerte.
+- Ein GBM mit annualisierter Drift 0,2 und annualisierter Volatilität 0,3 wurde 10.000-mal simuliert, die Sharpe Ratio der realisierten Renditen über 100 Tage gemessen. Die mittlere gemessene Sharpe Ratio war 0,5, etwas unter dem theoretischen Wert 0,66. Der Bias in kleinen Stichproben ist S durch 2T (Christie 2005). Die Standardabweichung betrug 1,61 und stimmt mit Lo überein. Damit ist die Sharpe Ratio ein besonders stumpfes Werkzeug, um Trader oder Strategien zu unterscheiden.
+- In Abbildung 9.4 hat die obere Equity-Kurve die Sharpe Ratio 4,7 und die untere 7,4, obwohl die obere in einem Sinn besser ist. Abbildung 9.5 zeigt zwei Dichten mit identischem Mittel und identischer Varianz, zwischen denen Anleger bei Chance und Risiko nicht indifferent wären.
+- Zwei Jahresströme haben jeweils 63 Prozent Rendite, 11,93 Prozent annualisierte Volatilität, Zinssatz null und damit die Sharpe Ratio 5,28, und beide bestehen aus genau 126 Tagen mit plus 1 Prozent und 126 Tagen mit minus 0,5 Prozent. Die Reihenfolge unterscheidet sie; die meisten ziehen Abbildung 9.6 vor.
+- Im IBM-Beispiel ist die Sharpe Ratio auf das genutzte Kapital 9,45 und auf das erlaubte Kapital 10,13.
+- In der Zielsimulation beträgt die erwartete Rendite 100 Prozent auf den Haircut und die Sharpe Ratio 4. Über ein Vierteljahr verdient ein Pfad 2.500.000 Dollar auf 1.000.000 Dollar Haircut, ein anderer verliert 100.000 Dollar.
+- Das Blatt Trading Goals simuliert die Ergebnisse einer Strategie mit vorgegebenem erwartetem Gewinn und Verlust und vorgegebener Sharpe Ratio in den Zellen C3 und C4.
+- Dargestellt werden 20 Realisationen des Prozesses über ein halbes Jahr.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -540,6 +562,8 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 780–799 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-042-p780-p799|S. 780–799]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Gap Risk
@@ -49,6 +49,20 @@ aktualisiert: 2026-12-17
 - Weil in der realen Welt nicht stetig angepasst werden kann, wachsen die Gefahren mit dem Hebel schnell; das gilt besonders für den steuerlich hochgerechneten Bruch.
 - Das Overnight-Risiko, die Position zu halten während der Markt geschlossen ist, ist zu berücksichtigen.
 - Eröffnung und Schluss der Märkte erzeugen viel Volatilität, die die Position verkleinern kann, und in diesem Zusammenhang gehört das Halten über die Schließung dazu.
+- Tausende Aktien zu kaufen und sie dann auf eine Gewinnwarnung tiefer gappen zu sehen berücksichtigt das Tail- und Gap-Risiko in der Positionsgröße nicht und kann einen lähmenden Verlust erzeugen.
+- Für eine über Nacht gehaltene S&P-Futures-Position sind Worst-Case-Szenarien von Overnight-Bewegungen im aktuellen Volatilitätsregime zu prüfen.
+- Diese Szenarien können eine adverse Excursion von 1 Prozent sein. Hoch gehebelt kann das lähmend sein.
+- Die Größe muss das Überleben in einem solchen Worst Case sichern und nicht nur den augenblicklichen Gewinnwunsch erfüllen.
+- Die Herleitung setzt stetige und glatte Änderungen des Basiswerts voraus, damit der Hedge fortlaufend angepasst werden kann. Das gilt nicht. Große Sprünge kommen vor. Aktien eines Biotech-Unternehmens springen nicht selten an einem Tag um 70 bis 80 Prozent.
+- Solche Sprünge lassen sich nicht hedgen, und die Replikationsstrategie scheitert vollständig. Das Risiko wird mit anderen Optionen gehedgt. Das ist das semi-statische Hedging, das in der Praxis nötig ist. Anpassungen des BSM-Formalismus für diese Lagen (Merton 1976) ändern daran nichts.
+- Wo die Stetigkeitsannahme in der realen Welt scheitert, kehrt die Richtungsabhängigkeit zurück, die sich unter den Idealannahmen weghedgen ließ.
+- Die Breite eines Delta-Bands wird gewöhnlich nach dem Dollar-Risiko einer nicht hedgebaren Lücke im Basiswert gewählt, etwa eines Eröffnungssprungs. Das kann vom Vorzeichen des Gammas abhängen. Bei langem Gamma darf lockerer gehedgt werden, weil eine ungünstige Bewegung teilweise vom Gamma versichert ist.
+- Das Problem dieser Ad-hoc-Wahl ist, dass die Bandbreite von der Optionsposition abhängen sollte und nicht fest sein darf. Die Methode erreicht das nur über nachträgliche Anpassungen.
+- Ein Volatilitätsgeschäft wird gegen Sprünge geimpft, indem Flügeloptionen gekauft werden, wenn man kurz am Geld liegende Optionen ist. Ist man lang Optionen, will man das Exposure in Sprüngen.
+- Den schlimmsten Fall nicht nach dem schlimmsten bisherigen Ereignis beurteilen. Wer Volatilität verkauft, erhält einen Teil der Prämie als Versicherungsprämie für Ereignisse, die noch nie eingetreten sind.
+- Kommt die ganze Bewegung in einem Sprung, hängt der Gewinn davon ab, wann er fällt. Beim am Geld liegenden Call ist das Delta größer als 0,5, wenn der Sprung am ersten Tag kommt, und gleich 0,5, wenn er unmittelbar vor dem Verfall kommt. Die Gewinndifferenz ist die Deltadifferenz mal S(T) minus S(0), Gleichungen 7.2 und 7.3.
+- Der Short-Call schneidet beim Sprung am ersten Tag besser ab, weil der Hedge dann mehr Aktien long ist.
+- Die Senkung der Gewinnstreuung durch häufigeres Hedgen gilt, wenn der Basiswert einem Diffusionsprozess folgt. Bei Sprüngen lässt sich das Problem durch häufigeres Hedgen nicht mildern. Manche Risiken lassen sich nicht weghedgen.
 
 ## Funktionsweise
 
@@ -92,6 +106,7 @@ aktualisiert: 2026-12-17
 - Man ist dort den Sponsoren und dem Specialist weitgehend ausgeliefert. Der Specialist steht für den Broker im Crowd, weil der Broker nicht an einem Posten nur auf den Stop achten kann.
 - Führende Aktien überspringen viel seltener große Bruchteile oder Punkte. Dort liegt die Ausführung am Stop-Preis oder sehr nahe daran, und Ein- und Ausstieg liegen nahe am letzten Umsatz.
 - Aktien mit sehr dünnem Markt werden nicht leerverkauft. Sie können an einem Morgen mehrere Punkte über dem Schluss des Vorabends eröffnen, und die Stop-Orders werden dann zu viel höheren Kursen ausgeführt als vorgesehen.
+- Dynamisches Hedging ist nicht verlässlich. Es muss mit statischem Hedging durch andere Optionen verbunden werden. Nur diese Verbindung gleicht die Risiken aus Sprüngen aus.
 
 ## Beispiele
 
@@ -121,5 +136,11 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
 
 ## Verwandte Themen

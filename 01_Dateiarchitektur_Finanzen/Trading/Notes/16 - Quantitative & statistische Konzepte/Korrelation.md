@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Korrelation
@@ -31,6 +31,10 @@ aktualisiert: 2026-12-17
 - Die Korrelation zweier Reihen wird konsistent durch die Stichprobenkorrelation geschätzt: Zähler ist die Summe der Produkte der Abweichungen vom jeweiligen Stichprobenmittel, Nenner die Wurzel aus dem Produkt der beiden Summen quadrierter Abweichungen.
 - Die gleichzeitige Kreuzkorrelation ist ρij(0) gleich Cov(rit, rjt) geteilt durch das Produkt der Standardabweichungen; es gilt ρij(0) gleich ρji(0), minus 1 ≤ ρij(0) ≤ 1 und ρii(0) gleich 1, sodass ρ0 symmetrisch mit Einsen auf der Diagonale ist.
 - Die Lag-ℓ-Kreuzkorrelation ist ρij(ℓ) gleich Cov(rit, rj,t minus ℓ) geteilt durch das Produkt der Standardabweichungen von rit und rjt.
+- Korrelation bezeichnet den Grad der Kopplung zweier Märkte.
+- Je höher der Wert über 0,50 liegt, desto stärker ist die Kopplung.
+- Positive Korrelation bedeutet, dass zwei Märkte in dieselbe Richtung laufen.
+- Negative Korrelation bedeutet, dass sie gegenläufig laufen.
 
 ## Kernaussagen
 
@@ -657,6 +661,130 @@ aktualisiert: 2026-12-17
 - Sind die Bewegungen eines Assets ohne Bezug zu denen des anderen, liegt die Korrelation bei 0, unkorrelierte Assets.
 - Die ideale Korrelation für ein diversifiziertes Portfolio ist null; je näher an 0, desto besser, weil das Portfolio sich unabhängig vom Marktgeschehen bewegt.
 - Historisch sind nicht alle Märkte gleichzeitig gestiegen oder gefallen; ein schlecht laufender Markt konnte neben einem unkorrelierten Markt stehen, der sich verbesserte.
+- In dem Aktienindex-Regime, das während der Arbeit an diesem Kapitel dominierte, waren Sentiment und Positionierung statistisch signifikante Treiber der künftigen Preisaktion.
+- Hohe Put/Call-Ratios auf Aktien zusammen mit Anstiegen der sektorübergreifenden Volatilität und der Korrelationen gingen tendenziell mit Erholungen der S&P-500-Index-Futures einher.
+- Niedrige Put/Call-Ratios und bescheidene Volatilität und Korrelationen führten zu unterlegenen Renditen des Index.
+- In anderen Marktperioden waren Sentiment und Positionierung nicht so wichtig. Momentum und Marktbreite waren dann als Prädiktoren weit wertvoller.
+- Ilmanen hält fest, dass die Treiber der Preisaktion über die Zeit wechseln.
+- Die Korrelation zwischen dem SPY-Volumen und der Average True Range für SPY betrug über das Jahr vor dem Schreiben 0,82.
+- Über 64 Prozent der Schwankung der Tagespreisbewegung lassen sich auf Änderungen des Volumens zurückführen.
+- Die gemeinsame Bewegung von Assetklassen ist der Grad, in dem verschiedene Märkte zur selben Zeit ähnlich laufen.
+- Steenbarger berechnet die Korrelation jedes Sektors seines Korbs mit jedem anderen Sektor und daraus einen laufenden Durchschnitt, typischerweise über gleitende 20-Tage-Perioden.
+- Fallende Volatilität und fallende Korrelation sind ein Vorwarnsignal für Topping-Märkte.
+- Gestreckte Volatilität und gestreckte Korrelation sind ein Vorwarnsignal für Bodenbildungen.
+- Backtests hoher und niedriger Korrelations- und Volatilitätswerte zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
+- Korrelation zeigt, wann Märkte im Gleichschritt laufen und sich wie ein Aktienmarkt verhalten, und wann sie idiosynkratisch laufen und sich wie ein Markt einzelner Aktien verhalten.
+- Starke Trends weisen typischerweise starke Korrelationen auf.
+- Range-Märkte treten häufig bei zurückhaltenderen Korrelationen auf.
+- Volatilität ist hoch mit dem Volumen korreliert und hilft zu sehen, wann große Marktteilnehmer aktiv sind.
+- Eine Bewegung mit hoher Korrelation und hoher Volatilität hat mehr Schub und eine höhere Fortsetzungswahrscheinlichkeit als eine Bewegung mit niedrigeren Werten beider Größen.
+- Aktien bilden ein Tief typischerweise bei erhöhter Korrelation unter den Aktien sowie bei erhöhtem Volumen und erhöhter Volatilität.
+- In der Topping-Phase sinken die Korrelationen, weil die Sektoren eigene Wege gehen.
+- Scheitert eine kritische Masse von Aktien am weiteren Anstieg, steigen Verkauf, Volumen, Volatilität und Korrelation.
+- Die Zählung von Titeln über und unter der Markteröffnung gibt auf der Tageszeitebene ein grobes Maß der Korrelation.
+- Wer die Korrelation der eigenen Aktie zum breiteren Markt nicht verfolgt, bleibt verwundbar, wenn der Orderflow der Aktie von der Nachfrage über ETFs und Sektorfonds überrollt wird.
+- S&P-Index und NASDAQ sind hoch korreliert und werden in Risk-off-Phasen besonders hoch korreliert. Long in beiden verdoppelte im Beispiel die Verluste im Abverkauf gegenüber der Erwartung.
+- Korrelationen zwischen Assetklassen nehmen zu und ab. Wer das nicht historisch prüft, kann bei einem unerwarteten Ereignis eine Korrelationskonvergenz und übergroße Verluste erleben.
+- Der typische Aktienmarktzyklus startet an einem Preistief, das typischerweise auf eine Phase hohen Volumens, hoher Volatilität und hoher Korrelation folgt.
+- In der Phase nach diesem Tief bleiben Volatilität und Korrelation hoch, während Käufer längerer Zeitebenen einsteigen.
+- Divergenzen, bei denen der Dow TICK sehr starken oder schwachen Druck zeigt und der NYSE TICK nicht, fand Steenbarger häufig nahe zyklischen Wendepunkten.
+- Die Zerlegung eigener Gewinner und Verlierer deckt manchmal Korrelationen von Märkten und Trades auf, die man nicht erwartet hatte.
+- Korrelationsbrüche können einen Wechsel des Marktregimes signalisieren.
+- 2000 führte die relative Schwäche der Technologieaktien und 2007 die der Finanzaktien den späteren breiten Marktrückgang an.
+- Die Korrelation zwischen den Volatilitätsschätzern ist an echten Marktdaten deutlich höher als an simulierten Daten (Brandt und Kinlay, 2005).
+- Simuliert im Fünf-Minuten-Takt über 25 Tage, bei stochastischer Volatilität mit Mittel 14 Prozent und Drift 8 Prozent, korreliert Schluss-zu-Schluss mit Parkinson zu 0,7, mit Garman-Klass zu 0,689, mit Rogers-Satchell zu 0,394 und mit Yang-Zhang zu 0,693. Parkinson korreliert mit Garman-Klass zu 0,768, mit Rogers-Satchell zu 0,745 und mit Yang-Zhang zu 0,777. Garman-Klass korreliert mit Rogers-Satchell zu 0,804 und mit Yang-Zhang zu 0,995. Rogers-Satchell korreliert mit Yang-Zhang zu 0,813.
+- Am S&P 500 im Fünf-Minuten-Takt vom 4. Januar 1988 bis 31. Dezember 2003 korreliert Schluss-zu-Schluss mit Parkinson zu 0,975, mit Garman-Klass zu 0,944, mit Rogers-Satchell zu 0,911 und mit Yang-Zhang zu 0,942. Parkinson korreliert mit Garman-Klass zu 0,991, mit Rogers-Satchell zu 0,976 und mit Yang-Zhang zu 0,99. Garman-Klass korreliert mit Rogers-Satchell zu 0,994 und mit Yang-Zhang zu 0,999. Rogers-Satchell korreliert mit Yang-Zhang zu 0,996.
+- Beta zu prognostizieren ist schwieriger als Volatilität zu prognostizieren, weil effektiv zwei Volatilitäten und eine Korrelation zu schätzen sind.
+- Die Ersatzannahme für das Volatilitäts-Beta setzt voraus, dass Änderungen der impliziten und der realisierten Volatilität perfekt korreliert sind. Unter dieser Annahme ist das Volatilitäts-Beta gleich dem Beta.
+- Durch den Verkauf von Indexvolatilität und den Kauf von Komponentenvolatilität lässt sich effektiv eine Short-Korrelationsposition aufbauen; diese Strategie heißt Dispersion Trading.
+- Viele Studien zeigen, dass diese Short-Korrelationsstrategie profitabel ist, mit Sharpe Ratios vergleichbar denen, die hier für den Verkauf von Strangles ausgewiesen werden (Driessen, Maenhout und Vilkov 2009).
+- Dispersion Trading leidet in Marktturbulenzen, wenn die Korrelationen steigen, also in denselben Perioden, in denen der Verkauf von Indexvarianz leidet.
+- Indizes haben typischerweise einen deutlich steileren impliziten Volatilitätsskew als Einzelaktien, teilweise ebenfalls infolge eines Korrelationseffekts.
+- Bei S&P-500-Optionen von 1996 bis 2009 geht etwa die Hälfte der Überschussrendite aus dem Verkauf aus dem Geld liegender Puts auf die Korrelation zwischen Renditen und Volatilität zurück, also auf die realisierte Schiefe.
+- Die Varianzprämie breiter Indizes beruht wahrscheinlich auf einer Kombination aus Schiefe- und Korrelationsprämien.
+- Die Korrelation von VXX zum VIX ist im Allgemeinen größer als 90 Prozent, die Volatilität des VIX aber 1,5- bis 2-mal so groß wie die von VXX.
+- VXZ ist stärker gedämpft: die Volatilität des VIX ist drei- bis viermal so groß wie die von VXZ.
+- Das Beta von VXZ auf die Renditen von VXX liegt um 0,45, das ist das Verhältnis von VXX zu VXZ im neutralen Ausblick bei einem IVTS zwischen 0,91 und 0,97, und es hängt zusätzlich vom Niveau des VIX ab.
+- Die Hedge-Ratio gegen den S&P 500 schätzen Simon und Campasano (2012) durch eine Regression der VIX-Renditen auf die Indexrenditen und auf die mit der Restlaufzeit skalierten Indexrenditen.
+- Seit 1998 sind Anleihe- und Aktienpreise invers korreliert.
+- Seit 2008 sind Aktien und Rohstoffe eng korreliert.
+- Der Dollar und die Rohstoffe laufen gegenläufig.
+- Anleihepreise und Rohstoffe laufen gegenläufig.
+- Alle globalen Aktienmärkte sind eng korreliert.
+- In Marktabschwüngen wird diese globale Aktienkorrelation besonders hoch.
+- Die meisten genannten Intermarket-Beziehungen blieben über die Jahrzehnte sehr konstant, einige änderten sich von Zeit zu Zeit.
+- Manche Intermarket-Korrelationen schwächen sich für kurze Zeit ab.
+- In solchen Phasen ist es besser, diese Beziehungen zurückzustellen, bis sie sich wieder festigen.
+- Es gibt Werkzeuge, die anzeigen, wann diese Korrelationen stark sind und wann sie nachlassen.
+- Nach 2008 waren Aktien und Rohstoffe eng korreliert, ähnlich wie in den deflationären 1930ern.
+- Beide Anlageklassen hingen dann eng am globalen Konjunkturzyklus.
+- REITs haben eine niedrige Korrelation zum Aktienmarkt.
+- REITs haben historisch eine negative Korrelation zu Technologietiteln.
+- 1997 und 1998 hielten alle traditionellen Intermarket-Beziehungen außer der zwischen Anleihen und Aktien.
+- Über das letzte Jahrzehnt bestand eine inverse Korrelation zwischen Anleihe- und Aktienpreisen. Steigt der eine, fällt der andere.
+- 2007 liefen die Zweijahresrendite und der Dollar-Index eng korreliert. Beide fielen ab Juli gemeinsam.
+- Gold und der Dollar waren 2007 bis Anfang 2008 nahezu ein perfektes Spiegelbild.
+- Globale Aktienmärkte sind eng korreliert. Große Bullen- und Bärenmärkte sind gewöhnlich global, und in Bärenmärkten wird die Korrelation noch enger.
+- Von Ende 2007 bis Frühjahr 2009 fielen der S&P 500 und der MSCI World ex USA so eng zusammen, dass die Linien kaum zu unterscheiden sind, auch wenn ausländische Aktien etwas stärker fielen.
+- Von Anfang 2006 bis Mitte 2008 zeigten Rohöl und das Verhältnis des S&P-500-Retail-Index zum S&P 500 eine allgemein inverse Korrelation.
+- 2007 war die Beziehung zwischen Rohöl und dem Verhältnis Dow Transports zu Dow Industrials invers. Steigendes Öl drückte die relative Performance der Transports, besonders in der zweiten Jahreshälfte.
+- Ist Deflation die Hauptgefahr, werden Aktien und Rohstoffe eng korreliert. In einem deflationären Klima steigen die Anleihepreise, während Aktien und Rohstoffe gemeinsam fallen.
+- Aktien und Rohstoffe gipfelten 1929 gemeinsam, bildeten 1932 gemeinsam den Boden und blieben durch den Rest der 1930er eng verbunden.
+- Der deflationäre Wohnungseinbruch 2008 zog die Korrelation zwischen Aktien und Rohstoffen enger.
+- Der deflationäre Trend nach 1998 entkoppelte Anleihen und Aktien. Nach dem Platzen der Dotcom-Blase waren Anleihen und Aktien vollständig entkoppelt, und zwölf Zinssenkungen der Fed halfen den Aktien weniger als früher.
+- In den 1930ern, 1970ern und 1980ern war die Bindung der Immobilien an die Inflation größer als die an die Zinsen.
+- 2007 liefen die Linien von Consumer Discretionary SPDR und Consumer Staples SPDR dramatisch gegenläufig. Zur Jahresmitte gipfelte der zyklische Konsum und fiel, während Basiskonsum drehte und stieg.
+- Von 2007 bis 2011 trendeten der Health-Care-SPDR und der S&P 500 im absoluten Vergleich im Allgemeinen in dieselbe Richtung. Der Gesundheitssektor war dabei stärker, und die relative Darstellung zeigte die Führungswechsel deutlicher als der absolute Chart.
+- Der Korrelationskoeffizient misst die Stärke einer Beziehung zwischen zwei Märkten. Die Beziehung kann positiv oder negativ sein. Plus 1,00 bedeutet vollständig gleichläufig, minus 1,00 vollständig gegenläufig. Beides ist sehr selten. Die Werte schwanken zwischen diesen Extremen.
+- Eine positive Zahl zeigt dieselbe Richtung, eine negative die entgegengesetzte. Je höher die Zahl in ihrer Richtung, desto stärker die Korrelation.
+- Eine negative Korrelation liegt vor, wenn der Koeffizient unter der Nulllinie liegt. Die wichtigsten Signale entstehen, wenn die Korrelationslinie über oder unter die Nulllinie wechselt.
+- Werte unter 0,50 bedeuten eine schwächere Korrelation, Werte nahe 0,75 eine starke, gleich ob positiv oder negativ.
+- Über weite Teile 2011 lag die negative Korrelation von Dollar und Rohstoffen nahe minus 0,75 und blieb unter der Nulllinie. Im Februar und September 2011 verstärkte sie sich. Das war ein Zeichen, dass der Dollar die Rohstoffpreise stärker beeinflussen würde.
+- Der Koeffizient gibt der Beziehungsstärke eine objektive Zahl und zeigt, ob sie sich verstärkt oder abschwächt. Das ist aus den zwei Preis-Charts allein nicht immer abzulesen. Er bestätigt den visuellen Intermarket-Vergleich statistisch.
+- Die inverse Beziehung zwischen US-Dollar und Rohstoffpreisen ist eine der beständigsten und verlässlichsten Intermarket-Beziehungen und ist seit 1997 bis 1998 sehr konstant geblieben.
+- Ausländische Währungen laufen gegen den Dollar und damit gewöhnlich in dieselbe Richtung wie die Rohstoffe. Der UUP hat wegen des Euro-Gewichts von 57 Prozent eine hohe inverse Korrelation zum Trend des Euro.
+- Gold korrelierte mit dem Euro von 2007 bis 2011 schwächer als der CRB. Die deutlichsten Abweichungen lagen 2008 und 2011. Gold läuft gewöhnlich gegen den Dollar und damit gleichläufig zu ausländischen Währungen, steigt aber nicht mit derselben Rate.
+- Rohstoffe und Aktien waren 2011 positiv korreliert. Seit dem deflationären Kollaps 2008 sind sie viel enger ausgerichtet, und Dollar und Aktien haben eine direktere inverse Beziehung entwickelt.
+- Schwellenländer sind enger mit dem Rohstofftrend korreliert als entwickelte Märkte. Hochzinsanleihen verhalten sich oft eher wie Aktien als wie Anleihen. Treasury-ETFs laufen gewöhnlich gegen den Aktienmarkt.
+- Euro und CRB laufen gewöhnlich in dieselbe Richtung. Sie gipfelten Mitte 2008 gemeinsam, bildeten Anfang 2009 gemeinsam den Boden und gipfelten im Frühjahr 2011 wieder gemeinsam.
+- Aktien und Rohstoffe wurden nach 2008 eng korreliert. Chartsignale im Rohstoffmarkt können dadurch die Aktienrichtung vorhersagen helfen und umgekehrt.
+- Vor 2008 schwankte die Korrelation von CRB-Index und S&P 500 zwischen positiv und negativ. In der zweiten Hälfte 2008 wurde sie positiv und blieb drei Jahre positiv, mit einer durchschnittlichen positiven Korrelation um 0,75.
+- Nicht alle Rohstoffe sind gleich wichtig. Kupfer gehört zu den konjunktursensibelsten Rohstoffen.
+- Kupfer und der S&P 500 liefen seit 2000 meist in dieselbe Richtung. Der Korrelationskoeffizient lag in 10 der 12 Jahre über null. Die Ausnahmen waren 2002 und Anfang 2003, als Kupfer und die meisten Rohstoffe vor den Aktien drehten, weil der Dollar einbrach, und die erste Hälfte 2008, als die Rohstoffpreise weiter stiegen, während die Aktien abstürzten. Seit Mitte 2008 ist die Korrelation viel enger.
+- Gold läuft nicht immer mit den anderen Rohstoffen. Das liegt teils an seiner Doppelrolle als Währung und als Rohstoff und teils daran, dass Anleger Barren als sicheren Hafen kaufen, wenn Aktien schwach sind. Wer Kupfer verkauft, kauft oft Gold.
+- Weil die Dollarrichtung die Rohstoffrichtung mitbestimmt, beeinflusste der Dollar nach der engeren Aktien-Rohstoff-Korrelation auch die Aktienrichtung.
+- Nach 1929 und in den deflationären 1930ern stiegen und fielen Aktien- und Rohstoffpreise allgemein gemeinsam.
+- Globale Aktienmärkte sind hoch korreliert: sie steigen und fallen gemeinsam, aber nicht unbedingt im selben Tempo.
+- Dollar und S&P 500 waren vom Frühjahr 2003 bis Ende 2011 negativ korreliert, auch durch das ganze Jahr 2011. Anfang 2012 drehte die Korrelation positiv, als beide gemeinsam stiegen.
+- Rohstoffe und der Dollar blieben über das Jahrzehnt invers korreliert, Rohstoffe und Aktien positiv korreliert. Daraus folgt, dass Aktien invers zum Dollar laufen, solange die positive Aktien-Rohstoff-Korrelation nicht nachlässt.
+- Seit 2000 besteht eine positive Verbindung zwischen der Rendite der zehnjährigen Treasury Note und dem S&P 500. Von 2009 bis 2011 ist dieselbe positive Korrelation sichtbar.
+- Brasilien und China sind eng miteinander und mit den Rohstoffpreisen verbunden. Brasilien ist einer der größten Rohstoffexporteure, China der größte Importeur derselben Rohstoffe; ein großer Teil der brasilianischen Exporte geht nach China. China ist der größte Treiber der globalen Rohstoffnachfrage.
+- Chinesische Aktien und Kupfer steigen und fallen gemeinsam. Weil Kupfer eng mit dem US-Aktienmarkt korreliert ist und China den Kupferpreis beeinflusst, beeinflusst China auch den US-Aktienmarkt.
+- Kanadische Aktien sind hoch mit dem US-Aktienmarkt korreliert, und es besteht eine enge historische Korrelation zwischen kanadischem Dollar und kanadischen Aktien. Beide hängen an den Rohstoffmärkten. Kanadische Unternehmen für Energie und Grundstoffe machen die Hälfte des Toronto Stock Index aus. Kanadischer Dollar, Canada iShares und CRB sind deshalb hoch korreliert.
+- Der australische Dollar ist eine weitere eng an Rohstoffe gebundene Währung. Die Lage am Pazifikrand verbindet ihn mit China, einem großen Käufer australischer Rohstoffe. Händler lesen den australischen Dollar als Barometer der Trends in dieser Region.
+- Anleihepreise und Anleiherenditen sind invers korreliert. Rohstoffpreise und Anleiherenditen laufen normalerweise in dieselbe Richtung, Anleihepreise und Rohstoffpreise normalerweise entgegengesetzt.
+- Änderungen der normalen Beziehung von Anleihen und Rohstoffen werden gewöhnlich durch Aktien oder den Dollar verursacht.
+- Der VIX läuft gewöhnlich entgegengesetzt zum S&P 500. Ein steigender VIX fällt gewöhnlich mit einem schwächeren Aktienmarkt zusammen. Mit der relativen Performance von Basiskonsumgütern ist er dagegen positiv korreliert.
+- High-Yield-Unternehmensanleihen sind eng positiv mit Aktien korreliert. Investment-Grade-Unternehmensanleihen liegen zwischen Aktien und Anleihen. Treasuries langer Laufzeit laufen entgegengesetzt zu Anleiherenditen und zum Aktienmarkt.
+- Seit 2002 hat Rohstoffinflation gleichzeitig mit Zinsdeflation bestanden, was die normale inverse Beziehung von Anleihe- und Rohstoffpreisen etwas gedämpft hat.
+- Kupfer ist positiv mit dem Trend der Aktienkurse und negativ mit den Anleihekursen korreliert. Von den 19 Rohstoffen im CRB-Index hängt Kupfer am engsten an der Konjunktur und damit am Trend des Anleihemarkts.
+- Zwischen 2000 und 2008 liefen Kupfer und Treasury-Kurse im Allgemeinen invers. Beide stiegen von Mitte 2007 bis Anfang 2008 gemeinsam, weil Aktien und Dollar fielen. Von Mitte 2008 bis ins erste Quartal 2012 liefen sie wieder gegenläufig, und der Korrelationskoeffizient war die meiste Zeit negativ.
+- Aktien sind positiv mit Rohstoffen und invers mit Anleihen korreliert. Seit 1998 laufen Anleihe- und Aktienkurse invers. Seit 2008 sind Aktien und Rohstoffe enger korreliert. Aktien und der US-Dollar sind negativ korreliert.
+- Die Korrelation zwischen dem CRB/Treasury-Verhältnis und dem S&P 500 war vor 2000 negativ und nach 2000 positiv. Von 1990 bis 1999 war ein fallendes Verhältnis gut für Aktien, nach 1999 schlecht.
+- Das CRB/Treasury-Verhältnis gipfelte 1981 und fiel die folgenden 20 Jahre. Von 1980 bis 2000 zeigte der fallende Verlauf, dass Treasuries der bessere Ort waren. 1997 und 1998 stürzte es in der asiatischen Währungskrise ab, was Anleihen begünstigte. 2002 brach es eine zwei Jahrzehnte fallende Trendlinie; bis 2008 begünstigte das steigende Verhältnis Rohstoffe. 2008 brach es ein, als die Rohstoffe abstürzten und die Treasuries hochschnellten.
+- Das CRB/Treasury-Verhältnis bildete im ersten Quartal 2009 einen Boden und stieg bis zum Frühjahr 2011; das steigende Verhältnis zeigte, dass Rohstoffe in diesen zwei Jahren der bessere Markt waren. Im Frühjahr 2011 schwang es zurück zu den Anleihen.
+- Das CRB/Treasury-Verhältnis und das Verhältnis Emerging Markets iShares EEM zum S&P 500 liefen von 2008 bis 2012 positiv korreliert. Der Hongkonger Aktienmarkt korrelierte über das letzte Jahrzehnt stark mit dem CRB-Index. Der fallende japanische Aktienmarkt korreliert seit 2000 stark mit der zehnjährigen Treasury-Rendite.
+- Die relative Performance der Grundstoffe, XLB geteilt durch den S&P 500, folgte von 2008 bis 2012 dem CRB/Treasury-Verhältnis. Das Verhältnis der Versorger, XLU zum S&P 500, lief in derselben Spanne gegenläufig.
+- Dollar und Rohstoffe laufen gegenläufig. Anleihekurse und Rohstoffpreise laufen gegenläufig. Steigende Rohstoffpreise lassen die Treasury-Kurse gewöhnlich fallen.
+- Alle globalen Märkte sind miteinander verknüpft, und die Analyse eines Marktes sollte die anderen einbeziehen. Die vier Anlageklassen sind Aktien, Anleihen, Rohstoffe und Währungen. Die Korrelationen der letzten Jahre sind so stark, dass ein einzelner Markt kaum noch ohne die übrigen zu verstehen ist.
+- Alle globalen Aktienmärkte sind eng miteinander korreliert.
+- Anleihe- und Rohstoffkurse wichen 2002 und von Mitte 2007 bis 2008 von ihrer normalen inversen Beziehung ab. Ab Mitte 2008 galt die inverse Beziehung wieder und blieb bis 2012 intakt.
+- Die direkteste Verwendung des CRB/Treasury-Verhältnisses ist zu bestimmen, welche der beiden Anlageklassen zu einem Zeitpunkt die stärkere ist.
+- Der Wechsel von Pine Script zu Python erschließt Korrelationsstudien neben statistischer Analyse und fortgeschrittenen mathematischen Modellen.
+- Die meisten Tokens an zentralen Börsen folgen BTC, wegen Market Makern, Arbitrage, Korrelationshandel und Hochfrequenzalgorithmen.
+- Altcoins fallen weiter, wenn BTC fällt, und erholen sich stärker, wenn BTC sich erholt. Manchmal korrelieren sie nicht wie erwartet. Sie sind volatiler und riskanter und bieten größere Belohnungen.
+- Identische Muster, die den Move von BTC spiegeln, auf denselben Timeframes und zur selben Zeit, setzen das Geld doppelt auf dieselbe Strategie.
+- Liegt BTC ebenfalls außerhalb der Spanne 20 bis 80 des RSI 14, findet der Screener gewöhnlich mehr Token; diese Token spiegeln BTC.
 
 ## Funktionsweise
 
@@ -715,6 +843,12 @@ aktualisiert: 2026-12-17
 - Zwischen den riskanten Assets gilt σ_ij gleich σ_i mal σ_j mal ρ_ij.
 - Das Hedge-Portfolio der Zustandsvariable maximiert die Korrelation zwischen Asset-Portfolio und Zustandsvariable.
 - Das Hedge-Portfolio gegen die Zustandsvariable liefert die maximale Korrelation mit dieser Variable und damit den bestmöglichen Hedge gegen ihre Varianz.
+- Die Varianz eines Index hängt mit den Varianzen der Bestandteile zusammen über σ² = Summe w_i² σ_i² plus 2 mal die Doppelsumme w_i w_j ρ_ij σ_i σ_j. w_i sind die Gewichte, ρ_ij die Korrelationen der Bestandteile. Gleichung 5.9.
+- Die Indexvolatilität kann auf zwei Wegen steigen: Die Volatilitäten der Bestandteile steigen, oder die Korrelationen steigen.
+- Gleichung 5.9 gilt gleichermaßen für realisierte Volatilität und Korrelation und für implizite Volatilität und Korrelation. Die implizite Volatilität eines Index enthält damit auch einen impliziten Korrelationseffekt.
+- Selbst wenn alle Bestandteile eine flache implizite Volatilitätsfläche haben, kann der Index ein Smile zeigen, wenn erwartet wird, dass die Korrelation steigt, während sich der Basiswert bewegt.
+- Es ist eine verbreitete Überzeugung, dass die Korrelation zwischen Aktien in Crashes oder scharfen Abwärtsbewegungen steigt.
+- Beim Long-Straddle vor Gewinnmeldungen ist jeder Zusammenhang des Ergebnisses mit KGV, Marktkapitalisierung, Dividendenrendite, Analystenzahl und Analystendispersion nichtlinear und wird von der Korrelation nicht erfasst.
 
 ## Voraussetzungen
 
@@ -731,6 +865,19 @@ aktualisiert: 2026-12-17
 - Bei hoher Korrelation wird das niedriger bewertete Instrument gekauft und gleichzeitig das teurer gehandelte verkauft, in der Hoffnung auf eine baldige Anpassung der Märkte.
 - Das gilt für dasselbe Asset an verschiedenen Orten oder in verschiedenen Märkten, etwa Derivatemarkt und Kassamarkt.
 - Die beiden Transaktionen müssen gleichzeitig erfolgen, damit kein Risiko bleibt, dass sich ein Preis ändert, bevor beide Geschäfte abgeschlossen sind.
+- Steenbarger wählt eine kleine, niedrig korrelierte Menge möglicher Markttreiber und prüft, welche in der jüngsten stabilen Periode die Preise beeinflussen.
+- Risiko in als diversifiziert bezeichneten Portfolios zu erhöhen, während Korrelationen und Volatilitäten ansteigen, ist ein Fall von Fehlanpassung.
+- Ein einfaches Maß aus Geldströmen und dieser gemeinsamen Bewegung erlaubte Einstiege danach, wie sich die Märkte bewegten, und nicht nur nach der Uhr.
+- Märkte verschieben sich von stärker korreliert zu weniger korreliert, von volatiler zu weniger volatil und von direktionaler zu weniger direktional; ein einheitlicher Ansatz führt dann zu suboptimalen Ergebnissen.
+- Als die Märkte korrelierter wurden, fand Nolan weniger Nutzen darin, mehrere Märkte zu handeln. Alles schien Risk-off oder Risk-on zu sein.
+- Die Diversifikationsvorteile schwanden. Er verdiente entweder an allen Trades oder verlor an allen, und die soliden risikoadjustierten Renditen mehrerer Jahre erodierten langsam.
+- Steenbarger aktualisiert jeden Tag Tabellen, die Volatilität, Korrelation und Breite über mehrere Indizes und Aktienmarktsektoren verfolgen.
+- Ein Risk-off-Gedanke, verstärktes Aktienverkaufen und Anleihekaufen, führt dazu, die Korrelation zwischen diesen Anlageklassen genauer anzusehen und zu prüfen, ob ähnliche Korrelationen dazukommen.
+- Das Aufmischen der Chartprüfung, mal über Anlageklassen und mal innerhalb einer Anlage, zeigt, wann Themen über Zinsen, Währungen und Aktien laufen und wann eine Geschichte nur einen Markt betrifft, etwa eine sich abflachende Zinskurve in einem Land und nicht in anderen.
+- Eine Trendfolge lässt sich mit einer Mean-Reversion-Strategie ergänzen, die zur Trendfolge negativ korreliert.
+- Zuerst werden die Fähigkeiten an BTC geschärft, danach kommen die Altcoins.
+- Der ETH-Trade war ein Hedge gegen den Trend, weil BTC bereits long war.
+- GRT/BUSD war ein fast identischer Trade zu DATA/BUSD und damit eine Verdopplung auf demselben Ereignis, keine zweite unabhängige Gelegenheit.
 
 ## Regeln und Kriterien
 
@@ -778,6 +925,7 @@ aktualisiert: 2026-12-17
 - Die Aktie mit der höheren Varianz der simulierten Werte kann mit den übrigen Anlagen eines diversifizierten Portfolios unkorreliert sein und kaum marginales Risiko beitragen. Sie nur wegen dieser Varianz abzulehnen, führt den Portfoliomanager in die Irre.
 - Als Erweiterung lässt sich argumentieren, dass die Wachstumsraten einer Firma korreliert sind: Rückgänge des Wachstums werden tendenziell von weiteren Rückgängen begleitet, und umgekehrt.
 - Hohe und statistisch signifikante R²-Werte lassen sich erzeugen, indem beliebige Variablen korreliert werden. Eine Umsatzprognose aus den Mondphasen bliebe ohne ökonomische Erklärung dennoch kaum zu verteidigen, selbst bei sehr gutem Fit.
+- Die Indikatoren in Freqtrade sind nicht immer zu 100 Prozent mit den Indikatoren von TradingView korreliert. Kleine Unterschiede im Algorithmus können völlig andere Ergebnisse erzeugen.
 
 ## Beispiele
 
@@ -882,6 +1030,25 @@ aktualisiert: 2026-12-17
 - Im Fallbeispiel mit Log-Nutzen liegen die Portfolio-Betas gegen GBP, JPY, EUR, CAD und CHF bei allen betrachteten Funding Ratios nahe null.
 - Die Bewegung des Spreads zwischen September 1996 und September 1997 Euromark war ein guter führender Indikator dafür, was in den einzelnen Monaten bevorstand.
 - Beispiele für gehandelte Beziehungen sind der Cross aus D-Mark und Yen, Kassaanleihen gegen Anleihefutures, der Basis-Trade, S&P gegen T-Bonds, Eurodollar gegen Euromark und Gold gegen Silber.
+- Die meisten Trades in Eileens Firma waren hoch mit dem Gesamtaktienmarkt korreliert, besonders mit den Small-Cap- und NASDAQ-Indizes, die beide in soliden Aufwärtstrends lagen und beträchtliches Kaufinteresse sahen.
+- Abbildung 2.3 zeigt die damals positive Korrelation von Treasury-Anleihepreisen und dem S&P 500 um 1981 und 1982.
+- Abbildung 2.6 zeigt 1994 und 1995 eine enge Korrelation von Treasury-Anleihepreisen und Versorgeraktien.
+- Zwischen dem japanischen Aktienmarkt und der Rendite der US-Treasury-Anleihe lag über die 20 Jahre seit 1990 eine Korrelation von 0,75.
+- CRB-Index und S&P 500 begannen unmittelbar nach dem Rohstoffhoch 2008 gemeinsam zu trendeln, bildeten im Frühjahr 2009 gemeinsam den Boden und korrigierten 2011 gemeinsam.
+- Kupfer und S&P 500 fielen 2001 gemeinsam, drehten 2003 gemeinsam nach oben, fielen 2008 gemeinsam und bildeten 2009 gemeinsam den Boden. Ab Mitte 2008 sind die beiden Reihen kaum zu unterscheiden; beide bildeten im Frühjahr 2009 den Boden und begannen im Frühjahr 2011 gemeinsam zu korrigieren.
+- Rohöl und der Energy SPDR (XLE) stiegen von Mitte 2010 bis Frühjahr 2011 gemeinsam, fielen bis Oktober gemeinsam und stiegen im vierten Quartal wieder gemeinsam.
+- Gold und Goldminen bildeten 2011 Hochs und Tiefs im Allgemeinen gleichzeitig und liefen weiter in dieselbe Richtung, auch wenn der Rohstoff in diesem Jahr deutlich besser abschnitt als die Aktien.
+- China iShares und Kupfer bildeten Anfang 2009 gemeinsam den Boden und stiegen bis Ende 2010 gemeinsam. China iShares und S&P 500 gipfelten 2007 gemeinsam, stiegen 2009 gemeinsam und fielen 2011 gemeinsam.
+- Der Euro und das Verhältnis EAFE iShares zu S&P 500 liefen eng zusammen. Der Euro und das Verhältnis France iShares zum CAC liefen ebenfalls zusammen. EMU iShares und Euro stiegen und fielen von 2009 bis 2012 gemeinsam.
+- Entwickelte und Schwellenländer-Aktien-ETFs trendeten seit 2009 allgemein in dieselbe Richtung und hielten sich über den Tiefs vom Frühjahr 2010.
+- Kanadischer Dollar, Canada iShares und CRB fielen 2008 gemeinsam, bildeten gegen Anfang 2009 gemeinsam den Boden, stiegen bis Frühjahr 2011 gemeinsam, korrigierten gemeinsam und bildeten im vierten Quartal 2011 gemeinsam den Boden.
+- Brasilien- und China-iShares gipfelten im Frühjahr 2011 gemeinsam, als der Dollar den Boden bildete, und verloren bis Oktober jeweils mehr als 30 Prozent. Der CRB-Index verlor 20 Prozent.
+- Von 2009 bis 2011 ist eine positive Korrelation zwischen S&P 500 und der Rendite der zehnjährigen Treasury sichtbar.
+- Der Korrelationskoeffizient unter dem Vergleich von HYG und S&P 500 zeigt von 2008 bis 2011 eine starke positive Korrelation. Das Verhältnis HYG zu LQD und das Verhältnis LQD zu IEF laufen ebenfalls mit dem S&P 500.
+- HYG und der 20+Year Treasury ETF TLT können in entgegengesetzte Richtungen laufen: 2008 verlor High Yield 30 Prozent, während Treasury-Preise 35 Prozent stiegen; 2009 gewann High Yield 30 Prozent, die lange Treasury verlor 20 Prozent.
+- Treasury- und Rohstoffpreise liefen von 1981 bis 2001 entgegengesetzt. Von 2003 bis 2006 kehrten sie zur normalen inversen Beziehung zurück. Die Ausnahme 2002: beide stiegen. In der zweiten Hälfte 2007 und im ersten Quartal 2008 stiegen sie wieder gemeinsam, danach liefen sie wieder entgegengesetzt.
+- TIPS und Gold liefen von Anfang 2010 bis Anfang 2012 eng zusammen, divergierten in der ersten Hälfte 2012 und stiegen nach QE3 im September 2012 wieder gemeinsam.
+- 2011 war der VIX positiv mit dem Verhältnis XLU zu S&P 500 korreliert. Das Verhältnis XLP zu S&P 500 war besonders 2000 bis 2002, 2008 und 2011 positiv mit dem VIX korreliert.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -1052,6 +1219,32 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 75 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-007-p075-p075|S. 75]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 230–231 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-023-p230-p231|S. 230–231]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 232 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-024-p232-p232|S. 232]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 19–38 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-002-p019-p038|S. 19–38]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 140–159 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-009-p140-p159|S. 140–159]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-010-p159-p178|S. 159–178]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 178–197 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-011-p178-p197|S. 178–197]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 197–216 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-012-p197-p216|S. 197–216]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 216–235 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-013-p216-p235|S. 216–235]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen
 

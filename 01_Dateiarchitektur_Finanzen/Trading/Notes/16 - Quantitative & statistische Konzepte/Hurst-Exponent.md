@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-18
 ---
 
 # Hurst-Exponent
@@ -40,6 +40,10 @@ aktualisiert: 2026-12-11
 - Ein Hurst-Index zwischen 0 und 0,5 spricht dafür, dass die Renditereihe eines Portfolio-Managers mean-reverting, also antipersistent, ist. Der Wert 0,5 spricht für eine völlig zufällige Reihe. Ein Wert zwischen 0,5 und 1 spricht für Persistenz, also Gedächtnis in der Renditereihe.
 - Persistente positive Renditen oder Überschussrenditen wären für einen Asset Manager eine wünschenswerte Eigenschaft.
 - H. E. Hurst entwickelte den Hurst-Index ursprünglich, um die optimale Wasserspeicherung am Nil zu bestimmen. Nilfluten sind extrem persistent mit einem Hurst-Index von 0,9. Aktienmärkte haben einen Hurst-Index von etwa 0,7, nach Clarkson (2001).
+- Reine Persistenz in den Renditen eines Traders lässt sich mit dem Hurst-Exponenten messen. Ein Exponent größer als ein halb zeigt Persistenz, einer kleiner als ein halb Antipersistenz oder Mean Reversion.
+- Der Hurst-Exponent gilt für statistisch selbstähnliche Datenmengen, deren statistische Eigenschaften konstant sind. Er hängt eng mit der fraktalen Dimension einer Datenmenge und der Chaostheorie zusammen; Sinclair verweist auf Peters (1996) und liegt damit außerhalb des Buchs.
+- Die einfache Näherung h gleich ln(R/S) geteilt durch ln(N/2) unterschätzt h, wenn h unter 0,4 liegt. Für kurze Datenreihen, bei denen die Regression unzuverlässig wird, gibt sie trotzdem eine brauchbare Schätzung.
+- Wird die Rescaled-Range-Analyse auf Handelsergebnisse angewendet, ist die betrachtete Zeitreihe die Reihe der logarithmischen Renditen.
 
 ## Funktionsweise
 
@@ -51,6 +55,13 @@ aktualisiert: 2026-12-11
 - Wer langfristiges Trendverhalten ohne festes Zeitfenster prüfen will, berechnet den Hurst-Exponenten zusammen mit dem Variance-Ratio-Test, um die Null eines Random Walk auszuschließen.
 - Dieselben Tests, in Kapitel 2 für Mean Reversion beschrieben, dienen hier als Momentum-Tests.
 - Im Ehlers-Code ist die Datenlänge die einzige Eingabe (Vorgabe 30, gerade Zahl); die fraktale Dimension wird in den Hurst-Koeffizienten H = 2 − D umgerechnet und anschließend mit einem 20-Bar-SuperSmoother geglättet.
+- Die Rescaled-Range-Analyse, oft R/S-Analyse, startet beim fairen Münzwurf: die erwartete Differenz zwischen der Zahl der Köpfe und der Zahl der Zahlen in N Versuchen wächst wie N hoch 1/2. Das ist ein Kennzeichen der Brownschen Bewegung. Allgemein gilt R ungefähr c mal N hoch h, und im Münzwurf ist h gleich 0,5, Gleichung 9.9.
+- Hurst (1951) verallgemeinerte den Sonderfall h gleich 0,5.
+- Aus der Reihe x tief t wird die kumulierte Abweichung D tief t,N als Summe von k gleich 1 bis t von (x tief k minus M tief N) gebildet. M tief N ist der Mittelwert von x tief t über N Perioden, Gleichung 9.10. Die Spannweite R ist das Maximum von D tief t,N minus das Minimum von D tief t,N, Gleichung 9.11.
+- Die reskalierte Spannweite R/S ist diese Spannweite geteilt durch die Standardabweichung der ursprünglichen Beobachtungen. Definiert ist h durch R/S gleich (a mal N) hoch h, Gleichung 9.12.
+- Logarithmiert wird ln(R/S) gleich h mal ln(N) plus ln(a), Gleichung 9.13, und das lässt sich durch lineare Regression schätzen. Dafür braucht es ziemlich viele Daten.
+- Hurst gab eine einfache Näherung aus einem einzigen Wert, h gleich ln(R/S) geteilt durch ln(N/2), Gleichung 9.14. Sie nimmt an, dass die Konstante a in Gleichung 9.14 gleich ein halb ist.
+- Diese Näherung neigt dazu, h zu überschätzen, wenn h über 0,7 liegt.
 
 ## Voraussetzungen
 
@@ -95,6 +106,8 @@ aktualisiert: 2026-12-11
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 115–134 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-007-p115-p134|S. 115–134]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 71–83 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-007-p071-p083|S. 71–83]]
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 115–134 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-007-p115-p134|S. 115–134]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trend-Exhaustion
@@ -70,9 +70,23 @@ aktualisiert: 2026-12-17
 - Fehlt ein Bruch der Kanallinie in eine solche Lage, liegt kein Hinweis auf einen Trendklimax vor, und der Handel mit dem Trend bleibt angezeigt.
 - Das Trendende und der Beginn des nächsten laufen über schnelle Muster, die vier Endformen auf höherer Ebene, oder über langsame Akkumulation und Distribution mit mehr Zeit.
 - Der frühe Klimax-Einstieg ist gelegentlich der Start einer vollen Umkehr, in den meisten Fällen aber nicht, solange die Dynamik nicht gebrochen ist.
+- Shortening of the Thrust misst die Erschöpfung einer impulsiven Bewegung daran, dass jedes neue Extrem eine kürzere Strecke zurücklegt als das vorige.
+- Verkürzt sich der Vorstoß bei schwachem Volumen, bedeutet das Erschöpfung: im Abwärtstrend zieht sich das Angebot zurück, im Aufwärtstrend ziehen sich die Käufer zurück.
+- Verkürzt sich der Vorstoß bei starkem Volumen, ist das keine reine Erschöpfung, sondern großer Aufwand mit wenig Ertrag; im Abwärtstrend erscheint dann Nachfrage, im Aufwärtstrend Angebot.
+- Der Momentumverlust kündigt einen größeren Rücksetzer an und manchmal eine Trendumkehr.
+- Gesucht wird die Verkürzung ab drei oder vier Momentum-Moves im letzten Stoß; bei mehr als vier anhaltenden Stößen mit fortgesetzter Verkürzung kann der Trend zu stark sein, um gegen ihn zu handeln.
+- Die Erschöpfung der Richtung gilt erst als bestätigt, wenn ein starker Impuls in die Gegenrichtung mit hohem Volumen erscheint.
+- Erschöpfung ist das fehlende Interesse der Gegenseite und erleichtert die Preisbewegung, obwohl der Preis für seine Bewegung Aggressivität braucht.
+- Zieht sich das Angebot zurück, liegen weniger Kontrakte in der ASK, und der Preis kann mit sehr wenig Kaufkraft steigen.
+- Zieht sich die Nachfrage zurück, sinkt die Zahl der Kontrakte im BID, und der Preis kann mit sehr wenig Verkaufsinitiative fallen.
+- Der erste der drei Wendeschritte ist diese Erschöpfung: Die Käufer verlieren das Interesse weiterzukaufen, oder die Verkäufer sind erschöpft.
+- Mit steigendem Preis nimmt das Kaufinteresse ab, weil der Preis teurer wirkt, und das Verkaufsinteresse nimmt zu; mit fallendem Preis ist es umgekehrt.
 
 ## Funktionsweise
 
+- Steigt der Markt und sieht man einen plötzlichen scharfen Anstieg von Volumen und Preis zugleich, kann der Trend enden und eine Umkehr möglich sein, weil alle aus Angst, etwas zu verpassen, eingestiegen sind und nicht mehr viele Käufer übrig bleiben.
+- Dasselbe gilt für einen Marktrückgang.
+- Erreicht der Preis ein neues lokales Hoch oder Tief auf fallendem Volumen, kann eine Umkehr erwartet werden.
 
 ## Voraussetzungen
 
@@ -128,6 +142,7 @@ aktualisiert: 2026-12-17
 - Zwei Tage nach dem Fehlausbruch über Linie C zeigte die enge Spanne müde Nachfrage. Am Junihoch zeigten enge Spanne und schwacher Schluss eine ermüdete Rally.
 - Der QQQ verengte am 10. März am Kanaltop die Tagesspanne und schloss nahe dem Tief. Am 24. März kamen Overbought, Schluss in der Spannenmitte und verminderter Fortschritt zusammen. Der Folgetag hob die Preise nur mit enger Spanne, niedrigem Volumen und schwachem Schluss.
 - Der Kakaoanstieg bis 1998 blieb zu mühsam, obwohl sich die Preise fast verdoppelt hatten, und nach dem kleinen Ausbruch 1997 fehlte die Folge.
+- In der Abbildung wurde das Tief um 13:00 auf fallendem Volumen berührt, erneut um 15:00, und danach drehte der Kurs auf steigendem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -155,6 +170,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen
 

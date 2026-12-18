@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Saisonale Zyklen
@@ -138,6 +138,12 @@ aktualisiert: 2026-12-17
 - Die Saisonanalyse beruht auf den fundamentalen Eigenschaften bestimmter Produkte, zu manchen Zeiten im Jahr höher und zu anderen Zeiten niedriger bepreist zu sein.
 - Das Ergebnis verbindet die Angebots-Nachfrage-Analyse der Fundamentalanalyse mit dem Timingwert der Trendfolge.
 - Gefundene saisonale Tendenzen brauchen einen gültigen Grund, bevor sie gespielt werden.
+- Bei Tagesrenditen gibt es Hinweise, dass Aktienvolatilitäten freitags niedriger und montags höher sind. Die Unterschiede sind sehr klein.
+- In Hochfrequenzdaten gibt es zwei wichtige saisonale Effekte, die Overnight-Rendite und das Muster innerhalb des Handelstags.
+- Die Intraday-Volatilität gipfelt zur Eröffnung, ebbt ab und lebt zum Schluss leicht auf. Das ist die mittlere Parkinson-Volatilität der 30-Minuten-Renditen von Microsoft, Citigroup und Genentech vom 23. April 2007 bis 4. Juni 2007 und ist ebenso für Währungen, Anleihen und Aktienindizes dokumentiert (Lequex 1999).
+- Über mehr als ein paar Tage mittelt sich diese schnelle Intraday-Saisonalität heraus. Auf kürzeren Fristen überwiegt die Pfadabhängigkeit die Fehler der Volatilitätsprognose. Für den Optionshandel zählt die über einen langen Zeitraum gemittelte, integrierte Volatilität.
+- Schnelle Intraday-Saisonalität mittelt sich heraus.
+- Für kürzere Zeiträume überwältigen Pfadabhängigkeitseffekte Ungenauigkeiten der Volatilitätsprognose massiv.
 
 ## Funktionsweise
 
@@ -249,5 +255,7 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 51–52 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-004-p051-p052|S. 51–52]]
 
 ## Verwandte Themen

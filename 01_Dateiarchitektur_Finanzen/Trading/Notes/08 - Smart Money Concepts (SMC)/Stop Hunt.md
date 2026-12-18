@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Stop Hunt
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Stop Hunting ist eine High-Frequency-Momentum-Strategie, die darauf setzt, liegende Stop-Orders auszulösen.
+- SL-Hunting ist ein angeblich von manchen Marktteilnehmern betriebenes Vorgehen, den Preis an Orte zu zwingen, an denen andere ihre Stop-Loss-Orders liegen haben, um deren Positionen zu eliminieren.
 
 ## Kernaussagen
 
@@ -51,6 +52,8 @@ aktualisiert: 2026-12-17
 - Der Schutzstop kann auf ein Niveau gelegt werden, das für den Markt nicht logisch ist und trotzdem jenseits des Rauschens liegt.
 - Dollarstops sind schlecht vorhersagbar. Die meisten Leute erraten den Einstieg nicht und damit auch nicht, dass der Stop 1.500 oder 1.000 Dollar entfernt liegt.
 - Wirken Unterstützungs- und Widerstandsstops zu offensichtlich, kann eine Konstante addiert werden: Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
+- Viele Dochte entstehen auf sehr niedrigen Timeframes und fangen den Stop, wenn er an der Börse liegt.
+- Bei 3Commas setzt der Autor ein Timeout von 300 Sekunden, damit diese Spikes den Stop nicht erwischen, und verkauft leer, sobald der Kurs hoch genug ist.
 
 ## Funktionsweise
 
@@ -67,6 +70,10 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- SL-Hunting traf Shorter, die dem Trend folgten, und die Gegenseite im Long profitierte davon.
+- Werden diese Shorter gejagt, nehmen die Long-Positionen Gewinne mit.
+- Sieht man SL-Hunting, kann man es mit einem SL-Timeout oder einem höher gezogenen Stop einbeziehen oder es als Teil der Statistik behandeln, einschließlich der Fälle, in denen man profitiert.
+- Stops unter einer lokalen Unterstützung bei Longs und an einer Widerstandslinie bei Shorts gelten als ausreichend sicher, außer wenn SL-Hunting stattfindet.
 
 ## Regeln und Kriterien
 
@@ -85,11 +92,16 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Die Märkte bleiben zufällig; die Darstellung dient dazu, solche Orte zu erkennen und sich zu schützen.
+- Ein vom Docht getroffener Stop kann Volatilität oder SL-Hunting sein.
+- Ohne gesetztes SL-Timeout wird ein Spike, der den Stop berührt, als Ausstoppung erwartet.
 
 ## Beispiele
 
 - KO-Tiefs: A 37,10 Dollar, B 37,05 Dollar, C 36,89 Dollar, D 37,14 Dollar. Die Menge legt Stops unter 36,89 Dollar. Nic's Stop geht auf 37,04 Dollar, einen Cent unter das zweittiefste Tief von Bar B.
 - ISRG-Hochs: A 447,50 Dollar, B 444,99 Dollar, C 447,75 Dollar, D 442,03 Dollar. Die Menge liegt über 447,75 Dollar. Nic's Stop geht auf 445,05 Dollar, wenige Cent über das zweithöchste Hoch von Bar B.
+- Bei XLM/BUSD testete der Preis den Widerstand jenseits des Stop-Loss, danach folgte ein SL-Hunt. Der Trade verlor, und der Autor hielt das Szenario weiterhin für gut.
+- Gleichartige Szenarien hat er oft gehandelt. Dieses Ergebnis gehört zu den wenigen leichten Gewinnen in Krypto.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -110,6 +122,9 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

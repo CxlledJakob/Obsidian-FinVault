@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Widerstand
@@ -25,6 +25,7 @@ aktualisiert: 2026-12-17
 - Widerstand ist das Preisniveau, auf dem die Verkäufer wiederholt die Käufer überwältigen und die Preise nach unten drücken; das gilt auch in der seitlichen Preisaktion.
 - Die Supply Line ist die Abwärtstrendlinie über aufeinanderfolgende Hochs.
 - Berührungspunkte, an denen Rallyes an dieser Linie haltmachen, erhöhen ihre Gültigkeit, auch wenn zwischen den Hochs Monate liegen.
+- Widerstand ist die Zone mit zu viel Angebot und zu wenig Nachfrage, überkauft, die einem möglichen Anstieg widersteht und den Kurs zum Fallen verleitet.
 
 ## Kernaussagen
 
@@ -314,6 +315,57 @@ aktualisiert: 2026-12-17
 - Ob der Bruch echt oder falsch ist, zeigt erst die Reaktion beim Test der Zone.
 - Die große Mehrheit solcher Ausbrüche scheitert, weil große Profis damit Liquidität aufbauen.
 - Die Handelszone ist der weiter zurückliegende Pivot oder die frühere Imbalance-Zone, in der mehrere Schwankungspunkte zusammenlaufen.
+- Gute Trade Location ist eine vorher festgelegte Unterstützungs- oder Widerstandszone, objektiv mit Ja oder Nein beantwortet.
+- Die Location allein kann den Einstieg begründen.
+- Gegentrades zur Intraday-Kontrolle, zum Momentum nach dem NYSE TICK oder zur größeren Zeitebene auf 30-Minuten- und Tageschart brauchen eine konservativere Location an dieser Zone.
+- Trades in Richtung der jeweiligen Kontrolle haben eine höhere Wahrscheinlichkeit, die Gewinnziele zu erreichen.
+- Mindestens zwei der Komponenten Location, Intraday-Kontrolle, Momentum und größere Zeitebene müssen auf jedem Trade zugunsten liegen.
+- Chris Britton vergleicht den Orderflow erfolgreicher Ausbrüche an einem Widerstandsniveau mit dem Orderflow von Failed Breakouts an diesem Niveau.
+- Der Unterschied ist, was der Orderflow tat.
+- Vor dem Markt markiert er Widerstand aus dem Value Area High, dem Value Area Low und dem VPOC des Vortags.
+- Am Chart und in der Markttiefe sucht er entstehende Widerstandsniveaus.
+- Das Video zeigt, warum an diesen Niveaus ein- oder nicht eingestiegen und warum ausgestiegen wurde.
+- Widerstand ist die Stelle über einem Markt, an der Verkauf auftreten kann. Unterstützung ist die Stelle darunter, an der Kauf wahrscheinlich ist.
+- Gold stieg zu Beginn 2003 über eine 15-jährige Widerstandslinie zurück bis 1987, zur selben Zeit, als der S&P 500 eine 20-jährige Unterstützungslinie brach.
+- Der Dollar vollendete sein Top, als er im April 2002 die Linie unter den Reaktionstiefs von Januar und September 2001 brach. Diese Linie war die Grenze, deren Bruch den großen Rückgang freigab.
+- Eine Trendlinie über den Hochs der vorigen neun Monate hielt den S&P 500 bis zum zweiten Quartal 2003. Der Anstieg darüber bestätigte den neuen Bullenmarkt bis 2007.
+- Widerstand ist ein Bereich oder Niveau über einem Markt, an dem er gewöhnlich auf Verkauf trifft. Die wichtigsten Widerstandsniveaus liegen an wichtigen früheren Gipfeln.
+- Der S&P 500 testete 2007 den Widerstand seines Gipfels von 2000 und bestand den Test nicht. Der gleichzeitige Bruch der Aufwärtstrendlinie Ende 2007 auf diesem alten Gipfelniveau machte die Wende glaubwürdiger und gefährlicher.
+- Technische Händler nehmen oft Gewinne mit, wenn ein Markt ein prominentes früheres Hoch erreicht. Der Retest eines solchen Hochs ist gefährlich, weil dort neue Gipfel wahrscheinlich sind.
+- Der S&P 500 hatte sich vom Boden 2003 bis zum Widerstandstest 2007 im Preis verdoppelt, ein zusätzliches Zeichen der Überdehnung.
+- Die Anleihe-Aktien-Ratio scheiterte 2003 an einem Doppeltop aus den Gipfeln vom Oktober 2002 und März 2003. Der Abschluss wurde im Juni deutlicher, als sie unter das Zwischentief des vierten Quartals fiel.
+- Das Hoch von 2010 im Regional Banking SPDR KRE war im ersten Quartal 2012 eine wichtige Chartbarriere. Ein Anstieg darüber wäre ein sehr starkes Zeichen für Bankaktien und den übrigen Aktienmarkt.
+- Das Hoch von 2010 der Home Construction iShares ITB begrenzte die seit 2009 laufende Seitwärtsphase. Erst der Anstieg darüber drehte die Bodenbildung in einen neuen Aufwärtstrend; das geschah im Juni 2012. Bis August erreichte der Index den höchsten Stand seit 2008.
+- Die obere Trendlinie über den Hochs des Dollarindex von 2009 und 2010 ist die Marke, über die der Kurs steigen muss, um den Dollartrend nach oben zu drehen. Darunter läuft der Index seit 2008 zwischen dem Tief von 2008 und dem Hoch von 2009 seitwärts.
+- Das Hoch von 2007 begrenzt das Nasdaq/Treasury-Verhältnis nach oben, das seitwärts zwischen diesem Hoch und dem Tief von 2002 läuft. Ein Überschreiten des Hochs von 2007 wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist.
+- Value Area High und Value Area Low wirken als Widerstands- und Unterstützungsbereiche, weil an ihnen eine Interaktion des Preises erwartet wird.
+- Eine unvollendete Auktion als High Volume Node am oberen Profilende zeigt Interesse, dort zu handeln, und legt einen späteren Besuch nahe. Dort kann die Auktion beendet und gedreht oder in derselben Richtung fortgesetzt werden.
+- Nahe dem VPOC ist Handeln allgemein zu meiden, weil der breite Konsens Schwankungen um dieses Niveau erzeugt, bis neue Information die Wahrnehmung aus dem Gleichgewicht bringt.
+- Eine vollendete Auktion am Extrem ist ein Low Volume Node mit abnehmendem Handel und klarer Ablehnung, weiter von der Value-Zone entfernt zu handeln.
+- Low Volume Nodes sind Zonen für Widerstand und Unterstützung. Fehlender früher Konsens lässt auch künftig Ablehnung erwarten, und dort werden Einstiege gesucht.
+- Beim V-Turn blockieren passive Orders die Bewegung. Die folgende Aggression bestätigt die Drehung zurück in die vorherige Value Area, sichtbar an prominenten Dochten.
+- Die schnelle Ablehnung eines Low Volume Node läuft mit weiten Kerzen und meist hohem Volumen durch das Niveau, wenn sich die Value-Wahrnehmung geändert hat.
+- In der Wyckoff-Struktur werden Value Area High und Value Area Low für den Test nach dem Ausbruch herangezogen.
+- Nach einem bullischen Ausbruch über die Value Area der Vortagssession ist deren Value Area High das erste Niveau für den Test der Fortsetzung.
+- Die Grenzen der Wyckoff-Strukturen sind Low Volume Nodes, weil der Preis an den Drehungen, die Unterstützung und Widerstand erzeugen, nicht handeln wollte.
+- Liegt der Preis die ganze Session unter VWAP und VPOC, wirken beide als Widerstand und stoßen neue bärische Bewegungen an.
+- Bei bärischer Kontrolle, erkennbar an immer tieferen Value Areas, werden mögliche Widerstandszonen für Shorts gesucht.
+- Nach dem Bruch des High Volume Node, der die Aufwärtsbewegung getragen hat, ist ein Short-Szenario zum Beispiel der Test dieses Node.
+- Der Test nach dem Ausbruch einer Distribution liegt zuerst am Value Area Low und danach am VPOC. Im bullischen Beispiel liegt er knapp über dem Value Area High.
+- Creek und Ice fallen manchmal mit Value Area High und Value Area Low zusammen und begrenzen dann die Value Area der Struktur.
+- Starker Widerstand liegt im Bereich um 29.000. Zwischen 28.000 und 29.000 wird wenig gehandelt, am fehlenden Volumen im Volume Profile erkennbar.
+- Ein Ausbruch aus dem Kanal hätte starkes Momentum bis etwa 29.000.
+- Es gibt keine exakten Widerstandspreise, nur Zonen. Die Linie sitzt nicht auf dem präzisen Preis.
+- Auf dem Wochenchart werden nur die zwei nächsten Widerstandslinien gesetzt.
+- Die Mittellinie des Kanals kann als Widerstand wirken, und der Preis kehrt dann zur unteren Linie zurück.
+- Behalten wird die stärkere und nähere Linie, damit der früheste Reaktionsmoment sichtbar wird.
+- Beim Spike suchte der Autor außer dem Widerstand keine Bestätigung für ein Retracement. Er erwartete dort eine Reaktion, sie blieb aus.
+- Der Widerstandsbereich 32.290 besteht seit Januar 2021 und kann wegen Juli 2021 etwas tiefer auf 31.791 verschoben werden.
+- Bei XLM/BUSD lief der Preis ein Stück über den wöchentlichen Widerstand hinaus.
+- Der stetige Anstieg von 13 Kerzen im Tages-Timeframe und der überdehnte RSI gaben trotzdem einen ausreichend starken Grund für ein Retracement, als der Preis den Widerstand traf.
+- Der Trade verlor, weil der Preis den Widerstand jenseits des Stop-Loss testete. Auf diesen Test folgte ein SL-Hunt, und der Autor hielt das Szenario weiterhin für gut.
+- Am zuvor bestimmten Kanal reagierte der Preis an den Widerstandsbereichen wie erwartet.
+- Jede SR-Linie unter 25.000 wird vorerst ignoriert, versteckt oder gelöscht.
 
 ## Funktionsweise
 
@@ -338,6 +390,9 @@ aktualisiert: 2026-12-17
 - Die Profis starten die Aufwärtsbewegung erst, wenn sie geprüft haben, dass sie nicht zu viel Widerstand, also Angebot, antreffen, der höhere Kurse verhindert; bis der Weg frei von Verkäufern ist, wiederholen sie Testmanöver.
 - In der Range gilt der obere Bereich als teuer und führt zu Verkäufen.
 - Linien helfen, die künftigen Widerstands- und Unterstützungsniveaus vorwegzunehmen, und dienen dazu, die Gesundheit der Bewegung, Preiserschöpfung und eine mögliche Umkehr zu beurteilen.
+- Der Preis ist dort zu teuer, als dass die Teilnehmer kaufen; die Verkäufer legen Verkaufsorders tiefer, um gefüllt zu werden.
+- Den zu hohen Preis bestimmt der Markt: Käufer füllen die Orders eines Niveaus und kaufen dann höher, bis der Preis plötzlich zu hoch ist.
+- Widerstandsbereiche sind Orte mit konzentriertem Angebot und fehlender Nachfrage.
 
 ## Voraussetzungen
 
@@ -366,6 +421,22 @@ aktualisiert: 2026-12-17
 - Stops nahe jüngstem Widerstand oder jüngster Unterstützung sind allgemein bekannt. Märkte stürmen oft in die Gegenrichtung, füllen alle Stop-Orders und kehren danach still in die Trendrichtung zurück.
 - Der Trader sucht Unterstützungs- und Widerstandszonen im Chart und legt die Stops typischerweise an deren Extreme. Wirken diese Stops zu offensichtlich, kann jenseits des Widerstands eine Konstante addiert werden.
 - Ein Stop, der für den Markt nicht logisch ist und trotzdem jenseits des Rauschens liegt, umgeht diese offensichtlichen Widerstandsmarken.
+- Verkauft wird, wenn der Kurs einen Widerstandsbereich erreicht.
+- Das Take-Profit kann auf einer Widerstandslinie liegen, neben einem R von 2:1 zum Stop oder einer Fibonacci-Folge.
+- Geteilte Ziele auf 4 Stunden: der erste Gewinn an der lokalen 4-Stunden-Widerstandslinie, der nächste vor dem Wochenwiderstand, der letzte vor einem sehr starken Monatswiderstand.
+- Fast immer lässt der Autor 10 Prozent des ursprünglichen Einstiegs bis zu einer höheren Widerstandslinie weiterlaufen oder behält sie als Tokens.
+- Eine frühe Invalidierung eines Longs ist ein Doppeltop oder eine starke Widerstandslinie.
+- Im Seitwärtsmarkt ist die Oberseite des parallelen Kanals der Ort für Shorts und das Kanalhoch ein genanntes Ausstiegsziel.
+- Monats- und Wochenlinien des Widerstands werden zusammen mit der Unterstützung auf den BTC-Chart gelegt, um das Verhalten des Preises daran zu beobachten.
+- Beim Kanal müssen die Widerstandslinien, die den aktuellen Bereich fassen, laufend nachgezogen werden, weil der Kanal nie perfekt ist.
+- Liegt eine Widerstandslinie nahe dem ersten Take-Profit, wird dort der erste von zwei Gewinnen genommen.
+- Um 3,27 bildete sich eine Struktur, später als Dreieck und als Rechteck markiert, die beim Einstieg nicht bemerkt wurde.
+- Für Shorts wird der Stop gewöhnlich an eine Widerstandslinie gelegt.
+- Das gilt als ausreichend sicher, außer bei SL-Hunting.
+- Zwei lokale Widerstandslinien bei 0,0095 und 0,008 sind der Grund, vor jeder einen Teilgewinn zu nehmen, wenn die Kraft des Moves unsicher ist.
+- Der Widerstand um 0,1898 lag vor dem Stop; der Preis brach diese erste Linie und stoppte um 0,2, mit Spikes darüber, die weiter wollten.
+- Ein Short vor dem lokalen Widerstand ohne weitere Bestätigung eines Rücksetzers scheitert, wenn der Token in einem Spike ist und an der Linie nicht reagiert.
+- Außer dem Widerstand wurde nichts geprüft, was das weitere Wachstum stoppen würde.
 
 ## Regeln und Kriterien
 
@@ -422,10 +493,25 @@ aktualisiert: 2026-12-17
 - Ein Upthrust ist in einer Range im oberen Teil, in einer Widerstandszone, an passender Stelle, sofern er ein vorheriges Hoch bricht.
 - No Demand wird in einer Range als Test des Upthrust in der Widerstandszone gesucht.
 - Im Abwärtstrend steht ein vertrauenswürdiger Upthrust nahe der Kanallinie und in überkauftem Zustand.
+- Eine berührte Widerstandslinie ist ohne statistische Studie kein Verkaufssignal für sich.
+- Im Aufwärtstrend wird erst verkauft, wenn die Linien der bullischen Dynamik gebrochen sind.
+- Ein Test, der die Hochs wenigstens leicht bricht, hat zwei Lesarten: Aufnahme der Short-Stops, danach Aufwärtsmove zu geringeren Kosten, oder Einstieg großer Händler in den Verkauf.
+- Die erste Lesart bestätigt später Unterstützung, ohne dass der Preis weiter fällt; die zweite bestätigt der Besuch der Tiefs.
+- Die Unfähigkeit, nach einem Test des Widerstands den Boden zu erreichen, fügt der Aufwärtsrichtung Stärke hinzu und legt den Ausbruch aus der Mitte nahe.
+- Runde Zahlen sind starke Widerstandsbereiche, horizontale Linien die häufigsten und stärksten; weiter zählen Trendlinien, gleitende Durchschnitte, Fibonacci-Retracements und andere Indikatoren.
+- Je höher die Zeitebene, desto stärker ist der Widerstand, und wiederholte Berührungen mit derselben Reaktion verstärken ihn.
+- Hält der Bereich, wird er stärker, weil mehr Teilnehmer ihn kennen, danach handeln und ihn durchsetzen.
 
 ## Risiken und Grenzen
 
 - Je näher man dem Widerstandsniveau kommt, an dem logisch eine Reaktion zu erwarten ist, und je weiter man von der ursprünglichen Support-Zone entfernt ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
+- Stops werden überraschend oft an offensichtliche Widerstandsniveaus im Chart gelegt.
+- Zusammen mit Stops an Unterstützung und an festen Preisen aus Retracement-Prozenten oder Fibonacci-Niveaus sind diese Methoden ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Verschiebungen der Spekulantenaktivität nicht an.
+- Steigt das Volumen, werden solche Stops vom zufälligen Rauschen getroffen.
+- Eine Linie wie die bei 23.000 kann ignoriert werden; das ist mit dem Zufall des einzelnen Trades und mit fehlender Information verträglich.
+- Ob eine scheinbare Reaktion an einer Linie echter Widerstand ist, prüft die Theorie: eine runde Zahl mit emotionaler Wirkung, eine dort gehaltene Trendlinie oder ein gleitender Durchschnitt, auf den der Markt früher reagiert hat.
+- Chartanalyse kann sich selbst erfüllen, wenn Trader Widerstand an theoriebasierten Niveaus handeln.
 
 ## Beispiele
 
@@ -496,6 +582,9 @@ aktualisiert: 2026-12-17
 - Bei Kupfer zeigte die Bündelung der Schlüsse zwischen Dezember 2010 und Februar 2011 auf Nettobasis, dass der Markt am Top des Aufwärtskanals nicht höher konnte.
 - Der September-2011-S&P bildete die Range um die Achse 1202,75 und machte um 13:55 ein Hoch bei 1212,50 ohne Follow-through. Der Upthrust testete den Punkt, an dem die Preise zuvor gebrochen waren.
 - Die Freeport-Range zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April hielt den größten Teil der nächsten fünf Sitzungen. Die Ausbruchsversuche am 26. und 28. April hielten nicht.
+- Die an Orens Markt angepasste Führung war, um die monatlichen Hochs zu erleichtern und um die monatlichen Tiefs aufzustocken.
+- Die Wochenlinie bei 29.998 entfällt, weil die Monatslinie bei 29.419 stärker ist. Die Zone liegt etwa bei 29.400 bis 31.100.
+- Die zweitoberste Wochenlinie wurde vom letzten Swing im Mai nach links gezogen, weil in dem Bereich schon im Mai des Vorjahres Widerstand lag, und näher an den Preis gerückt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -592,6 +681,24 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

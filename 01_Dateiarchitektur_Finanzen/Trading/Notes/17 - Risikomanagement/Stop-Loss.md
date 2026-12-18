@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Stop-Loss
@@ -274,6 +274,38 @@ aktualisiert: 2026-12-17
 - Hoffnung kann Trader veranlassen, den Stop-Loss weiter wegzuschieben, ihn zu streichen oder ohne ihn zu handeln, weil sie erwarten, der Markt drehe zu ihren Gunsten.
 - So gehen Handelskonten schnell bankrott.
 - Die Angst, einen Gewinn in einen Verlust umschlagen zu lassen, führt dazu, den Gewinn zu früh mitzunehmen und Geld auf dem Tisch zu lassen.
+- Einen kurzfristigen Trade in eine längerfristige Position zu verwandeln, statt auf einem vorher gewählten Niveau auszusteigen, erhöht die Variabilität der Renditen und lässt einen ungeplanten großen Verlust zu.
+- Zu enge Stops bei großen Positionen berücksichtigen die zugrunde liegende Volatilität nicht, und die Positionen werden häufig auf bloßem Rauschen ausgestoppt.
+- Ein Stop-Abstand, der ein Verhältnis von 5:1 erzeugen soll, ist nicht attraktiv, wenn die Chance, vor dem Ziel ausgestoppt zu werden, 8:1 beträgt.
+- Eine einfache historische Prüfung zeigt, wie wahrscheinlich ein gegebenes Abwärtsniveau von einem gegebenen Einstieg getroffen wird.
+- Ziele und Stops sehr weit vom Einstieg überschätzen oft die Volatilität der gewählten Haltedauer. Die Position läuft zunächst richtig und kehrt danach um.
+- Ohne klar definierte Haltedauer und ohne Stop kann auch eine verkleinerte, zeitlich gestreckte Position bedeutsame Verluste erleiden.
+- Geplante Ausstiege mental zu proben zeigt, ob man mit dem Stop leben kann. Ist man unwohl, läuft man Stops und Zielen voraus und höhlt den Edge aus.
+- Gus Joury hört für den Tag auf, sobald der tägliche Stop-Loss erreicht ist.
+- Er hört auch auf, wenn 50 bis 75 Prozent der Intraday-Gewinne verloren sind.
+- Die Abendroutine von MPortfolios scannt alle Positionen gegen ihre regelbasierten Stop-Niveaus, ob eines ausgelöst hat.
+- Dieselbe Routine prüft, ob Positionen über die maximalen Allokationsniveaus gestiegen sind, und legt fest, ob und welche Ersatzpositionen angezeigt sind.
+- Diese Abendroutine setzt die ersten Handlungen des nächsten Morgens.
+- Steve Spencer nimmt in jede Idee den Stop neben Entry, Ziel und Risikobetrag auf, bevor die Idee ins Journal kommt und Orders für die Eröffnung gelegt werden.
+- Pier Luigi Pellegrino legt bei der Kapitalallokation Stückzahl und Stop-Niveau fest.
+- Beim Ordermanagement nutzt er eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
+- Fehlt die Planung alternativer Szenarien, werden Pläne im Stress eher verletzt, weil Überraschung durch vorhersehbare Möglichkeiten Frustration und emotionale Störung erzeugt.
+- Um auf lange Sicht beständig zu gewinnen, müssen Verluste akzeptiert werden, bis hin dazu, sie nur als Kosten des Geschäfts zu sehen.
+- Getevenitis heißt, verlierende Positionen zu lange zu halten in der Hoffnung, sie erholten sich bis zu einem Ausstieg ohne Gewinn und Verlust.
+- Gilt der ursprüngliche Grund für einen Trade nicht mehr, gibt es keinen Grund, in der Position zu bleiben. Trotzdem wird irrational erwartet, die Position laufe gegen die Wahrscheinlichkeit gerade lange genug in die eigene Richtung, um auf einem besseren Niveau auszusteigen.
+- Ace Greenberg, früherer Chairman von Bear Stearns, definiert einen guten Trader als jemanden, der Verluste nimmt.
+- Trendiert der Preis oder beruht die Strategie auf dem Glauben an Trends, sind Verluste zu schneiden, weil das dazu passt, falsch zu liegen, und diese Verluste wachsen. In einem mean-revertierenden Umfeld wird die Begründung stärker, wenn kleine Beträge verloren werden. In beiden Fällen zählt, ob der Trade zum aktuellen Niveau wünschenswert ist, nicht der bisher realisierte Gewinn oder Verlust.
+- Aus einem Trade wird nie nur deshalb ausgestoppt, weil Geld verloren wurde.
+- Ausgestiegen wird, wenn der Trade nicht mehr gefällt.
+- Ein Verlust darf, so unangenehm er ist, nie das einzige Ausstiegskriterium sein.
+- Die einfache Händlerweisheit, immer einen Stop zu haben, ist zu simpel, weil sie die Dynamik des Trades nicht berücksichtigt.
+- Weil hohe Volatilität als vorübergehend erwartet wird, ist es keine gute Idee, sich nach jedem Schub hoher Volatilität herausstoppen zu lassen.
+- An die Stelle eines rein auf den Gewinn und Verlust gestützten Stops tritt ein Plan aus der Edge-Bewertung und der anfänglichen Trade-Größe.
+- Schlecht laufende Trades sollten nicht zu schmerzhaft sein, wenn sie klein genug gehalten werden.
+- Der Stop-Loss einer Short-Position ist ein Buy-Stop und erscheint bei der Ausführung in der ASK.
+- Der Stop-Loss einer Long-Position ist ein Sell-Stop und erscheint bei der Ausführung im BID.
+- Stop-Orders werden zu Market-Orders, wenn sie gefüllt werden, und stehen deshalb vorher nicht im Orderbuch.
+- Dieselbe Handlung, das Schließen mit Verlust, kann je nach Ordertyp in verschiedenen Spalten erscheinen, deshalb ist nicht jede ASK-Ausführung Kaufdruck und nicht jede BID-Ausführung Verkaufsdruck.
 
 ## Funktionsweise
 
@@ -298,6 +330,16 @@ aktualisiert: 2026-12-17
 - Take Profit und Stop Loss sind dieselben Grundordertypen und heißen beim Schließen nur anders, um Gewinn und Verlust zu unterscheiden.
 - Ein Buy Stop, eine schwebende Order über dem aktuellen Preis, schließt eine Verkaufsposition als Stop Loss.
 - Ein Sell Stop, eine schwebende Order unter dem aktuellen Preis, schließt eine Kaufposition als Stop Loss.
+- Ein Abwärtsbruch einer Unterstützung, die dreimal gehalten hat, beschleunigt das Verkaufen der überhebelten Händler, die aus Longs per Stop aussteigen müssen.
+- Derselbe Bruch zieht zusätzlich das frische Verkaufen derer an, die den Breakout-Trade spielen.
+- Die Browne-Überlegung lässt sich auf realistischere Fälle verallgemeinern, etwa einen Stop auf das Spielkapital zusammen mit einem Ziel auf der Oberseite.
+- Der Low Volume Node hinter dem Stop soll bei einem späteren Besuch eine V-Drehung erzeugen, und diese Ablehnung schützt die Position.
+- Durchquert der Preis die Niveaus schnell, erreicht und führt er den schützenden Stop aus. Genutzt wird die Zone mit der Prämisse, dass die Ablehnung die V-Drehung ist, weil unbekannt ist, was geschieht.
+- Die übrigen operativen Niveaus schützen, weil dort viel Volumen gehandelt wird und sie als Hebel eine Preisdrehung verursachen können.
+- Auch wenn diese Niveaus wegen der dort liegenden Liquidität als Magneten wirken, bleibt der Stop dahinter: zum Einstieg wird ein Ungleichgewicht auf Fortsetzung gehandelt, und der Preis entfernt sich von Niveaus, die Gleichgewicht und Akzeptanz darstellen.
+- Ist das Ungleichgewicht keines, können an diesen Niveaus wieder eintretende Teilnehmer den Markt drehen und die Position retten.
+- Die Stop-Loss-Sektion im SmartTrade von 3Commas nutzt eine bedingte Limit- oder Market-Order, ein Stop-Loss-Timeout für den Fall eines plötzlichen Spike oder Liquidity Grab, der schnell korrigiert wird, einen Trailing Stop Loss und Move to Breakeven nach dem ersten Gewinnziel.
+- Im Demo werden Take Profit und Stop Loss gemeinsam gesetzt und als Linien auf dem Chart von Hand oder über die Felder verschoben.
 
 ## Voraussetzungen
 
@@ -349,6 +391,14 @@ aktualisiert: 2026-12-17
 - Die Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April wird über dem Hoch vom 31. März geschützt.
 - Der Stop der Short-Position vom Schluss des 1. April oder der Eröffnung des 2. April liegt über dem Hoch vom 31. März.
 - Der Spring erlaubt den Einstieg am Gefahrenpunkt mit minimalem Risiko, weil der Ausgang schnell feststeht.
+- Ist die Session belebter als in der jüngeren Vergangenheit, sollten die Stops weiter sein.
+- Läuft der Handel langsamer als in der jüngeren Vergangenheit, werden die Stops entsprechend enger an die konservativeren Ziele gesetzt.
+- Wer Ziele und Stops an aktualisierte Schätzungen der Marktvolatilität anpasst, ist zugleich diszipliniert und flexibel.
+- Gebraucht wird eine Berechnung von Preiszielen und Stop-Niveaus, die zu den sich entwickelnden Bedingungen passt.
+- Steady Eddy plant die Trades mit Zielen und Stops, damit Gewinnen und Verlieren beide Teil des Spiels sind. Er erlebt dabei keine großen Ausschläge der positiven oder negativen Emotion und ändert die Einsatzgröße kaum.
+- Stops werden im Positions- und Risikomanagement geführt, zusammen mit Gewinnzielen, der Positionsgröße und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
+- Die Average True Range nutzt der Autor vor allem, um den Stop-Loss so zu legen, dass die Volatilität ihn nicht auslöst, bevor der Trade Zug bekommt.
+- ATR Trailing Stops von HPotter zeigen auf dem Hauptchart, wo ein Stop-Loss anhand von ATR-Vielfachen liegen kann.
 
 ## Regeln und Kriterien
 
@@ -616,6 +666,46 @@ aktualisiert: 2026-12-17
 - Der Plan legt fest, ob ein Trailing Stop gesetzt wird, bis wohin und wie, und ob Breakeven gilt.
 - Der Plan legt fest, ob aktiv gemanagt wird und ob und wo Teilgewinne genommen werden.
 - Absolut alles davon muss im Plan stehen, kein Szenario bleibt ausgespart.
+- Danach hatte jeder Trade einen konkreten Stop. Ziel, Stop und Größe durften nur geändert werden, wenn Calvin und der Assistent gemeinsam konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Ein Stop-Loss-Niveau soll abbilden, wann die Trade-Idee falsch ist, und nicht bloß eine Schmerzschwelle.
+- Aus einem Trade ausgestoppt zu werden ist ein Erfolg des Money Managements.
+- Aus einer Verlustlage auszusteigen ist der erste Schritt dahin, eine Gewinnlage zu finden.
+- Willkürliche, preisbasierte Stops zu einem Handelssystem hinzuzufügen ist eine schlechte Idee. Ausgestiegen wird, wenn man falsch liegt.
+- Dass die Volatilität gegen die Position läuft, zeigt nicht an, dass man falsch liegt.
+- Der Stop-Loss wird in Zonen früherer Ablehnung gelegt, und das sind die Bereiche geringen Handels, die Low Volume Nodes.
+- Der Preis erzeugte dort eine Drehung, und es wird erwartet, dass er sich künftig ebenso verhält. Deshalb ist das eine geeignete Zone für den schützenden Stop.
+- Je mehr operative Niveaus zusätzlich zum Low Volume Node zugunsten des Stops liegen, desto besser.
+- Die zu nutzenden Niveaus hängen vom Profiltyp und vom Handelsstil ab. Die Logik von Einstieg, Stop-Loss und Take-Profit bleibt für alle dieselbe.
+- Aus reiner Wyckoff-Sicht wird der Stop-Loss auf die andere Seite der signifikanten Kerzen, der SOS- oder SOW-Bar, und der Strukturen gelegt.
+- Die Logik ist, dass große Händler, die in diesen Entwicklungen aktiv eingestiegen sind, ihre Position verteidigen, wenn der Preis gegen sie läuft.
+- Zusätzlich soll der Stop-Loss auf der anderen Seite von möglichst vielen Niveaus und Handelszonen liegen.
+- Die erste gesuchte Zone dafür ist ein Low Volume Node.
+- Die Ausstiegsregel verlässt den Trade mit Verlust, wenn der Kurs um das Zweifache der Average True Range unter den Einstieg fällt; das heißt ein Stop bei 2 ATRs und ist eine Technik beim Ausstieg.
+- Der anfängliche Stop kann ein Vielfaches der ATR, eine Unterstützungs- oder Widerstandslinie, ein Fibonacci-Niveau, eine ganze Zahl oder eine Orderbuch-Bedingung sein; im Beispiel liegt er 2,5 ATR vom Einstieg. ATR sowie Unterstützung und Widerstand gelten als die besten gewöhnlichen Grundlagen.
+- Risikofrei wird der Stop auf den Einstieg gezogen, wenn der Preis über die lokale Unterstützung steigt, das erste Take-Profit kommt oder ein bestimmter prozentualer Anstieg erreicht ist.
+- Eine frühe Invalidierung liegt im Long bei einem Doppeltop oder einer starken Widerstandslinie, oder wenn der Preis zu lange weder in die eine noch in die andere Richtung läuft.
+- Volatilität wirkt auf die Stop-Loss-Orders, und die Handelsdauer kann einen Ausstieg vor dem Stop nahelegen.
+- Im Forward-Test bleibt offen, ob der Stop unter der jetzt weiter entfernten Unterstützung stehen bleibt, so wie die Strategie ihn definiert, oder ob das Verschieben eine Abwandlung ist, die getrennt gekennzeichnet werden muss.
+- In Freqtrade steht stoploss auf minus 1,0, der Stop-Loss-Ordertyp auf market und stoploss_on_exchange auf False. Der Text sagt, der stoploss werde nicht genutzt.
+- Die ATR-Bänder helfen beim Setzen des Stops. Der Stop liegt mindestens beim Doppelten des ATR-Volatilitätsbands.
+- Das Verhältnis 1,6 ist der Abstand vom Take-Profit zum Einstieg geteilt durch den Abstand vom Einstieg zum Stop.
+- Take-Profit und Stop-Loss werden aus den Long- oder Short-Positionsfeldern von TradingView kopiert und direkt in 3Commas eingesetzt.
+- Es gibt mehrere Arten, einen Stop zu setzen; gewählt wird, was in der Backtesting-Periode funktioniert hat.
+- Ohne eine bestimmte Strategie sind Stops diskretionär.
+- Üblich ist der Stop unter einer lokalen Unterstützung bei Longs und an einer Widerstandslinie bei Shorts; das gilt als ausreichend sicher, außer bei SL-Hunting.
+- Die Präferenz sind sehr enge Stops, um einen Verlierer schnell zu verlassen, selbst wenn mehr Gelegenheiten verloren gehen.
+- Der enge Stop erlaubt den Wiedereinstieg zu einem besseren Preis, ohne im Fall viel verloren zu haben, und ist riskanter als ein weiterer Stop.
+- Deshalb liegt R gewöhnlich über 1,5 bis 2.
+- Ein SL-Timeout von 300 Sekunden wird gesetzt.
+- Die Kerze des Einstiegs kann den Stop auslösen und den Trade mit einem sehr kleinen Verlust beenden, ohne dass die beabsichtigte Bewegung gefangen wird.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam und kann für einen nicht trendenden Markt oder ein Mean-Reversion-System ungeeignet sein.
+- Zu Lernzwecken stehen in allen Trades dieses Buchs Stops; im eigenen Handel setzt der Autor sie nicht immer, und gute Praxis gilt nicht in jeder Lage.
+- Wird das Stop-Signal des Indikators verpasst, hier um 8 Uhr UTC, läuft der Trade bis zum eigenen Stop-Loss.
+- Ein Spike in den Stop lässt sich aus den Spikes der anderen Hochs erwarten.
+- Riskiert wurden 10,74 Prozent Verlust für 30 Prozent Gewinn, R gleich 2,79; der Trade wurde ausgestoppt.
+- Der Widerstand um 0,1898 lag vor dem Stop; nach dem Bruch dieser Linie stoppte der Preis um 0,2, mit Spikes darüber.
+- Liegt der Stop-Loss an der Börse, fängt ihn der Docht. Bei 3Commas setzt der Autor ein Timeout von 300 Sekunden, damit Spikes auf sehr niedrigen Timeframes den Stop nicht auslösen.
+- In der Trade-Bestätigung prüft er, dass das Timeout von 300 Sekunden gesetzt ist.
 
 ## Risiken und Grenzen
 
@@ -654,6 +744,24 @@ aktualisiert: 2026-12-17
 - Ein Kontrakt mit 500 Dollar Risiko ist weniger riskant als zwei Kontrakte mit je 250 Dollar. Für enge Stops empfiehlt Tharp deshalb das Prozent-Volatilitätsmodell.
 - Ein sehr enger Stop-Loss an der richtigen Stelle kann bessere Verhältnisse bieten, bleibt aber eine eher riskante Methode, weil die Marktumgebung volle Unsicherheit ist und der Auslöser annimmt, der Preis laufe in die erhoffte Richtung.
 - Der Markt kann die Einstiegsorder mit einem Docht ausführen und danach das Schutzniveau erreichen, und das immer wieder.
+- Stops werden überraschend oft an offensichtliche Unterstützungs- oder Widerstandsniveaus oder an feste Preise aus Retracement-Prozenten oder Fibonacci-Niveaus gelegt, und diese Methoden sind ein fruchtbarer Boden für Handelsfrustration.
+- Feste Methoden passen sich den laufenden Echtzeit-Verschiebungen in der Aktivität der Marktspekulanten nicht an.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden.
+- Jede einheitliche Methode neigt dazu, schlechter abzuschneiden, wenn sich die Marktbedingungen ändern.
+- Werden Sichten und Positionen überfüllt, läuft der Markt in heftigen Kauf- und Verkaufswellen, und Trendfolge-Manager halten schwer an den Beständen fest.
+- Die Hackigkeit, verschärft durch Positionierungsextreme, spielt mit den Stops und mit solider Einstiegsausführung Havoc und erschwert kleine Drawdowns beim Reiten längerfristiger Bewegungen.
+- Bei schnellem Fall füllen große reine Verkaufs-Limits oft nicht vollständig, weil der Preis das Limit überrennt und Limit-Orders nur zum Limit oder besser verkaufen.
+- Volatilität wirkt auf die Stop-Loss-Orders, und die Dauer eines Trades kann anzeigen, dass vor dem Stop ausgestiegen werden sollte.
+- Fehlt im Crash die Liquidität, wird ein Stop-Loss nicht ausgeführt; die Heat von 15 bis 30 Prozent des Portfolios ist die Obergrenze für das, was in diesem Fall verloren gehen darf.
+- SHIELD markiert den Stop nur auf TradingView und verkauft bei Treffer nicht von Hand, sondern wechselt von der Trader-Rolle in die Investor-Rolle; der Trade wird im Journal trotzdem als Verlust geschrieben. Die Methode lehrt das Verlieren-Begrenzen nicht und kann Kapital über Jahre in entwerteten Coins binden.
+- Auf dem Weg vom Stundenchart zu 15 Minuten kann die Volatilität von BTC den Stop-Loss treffen, bevor der Preis in die gewünschte Richtung läuft. Diese tieferen Charts werden deshalb gewöhnlich an Altcoins genutzt.
+- Auf höheren Timeframes können plötzliche Marktereignisse selbst bei guter Strategie ausstoppen, weil der Trade länger Kapital bindet.
+- Wird ein Trade zu lange gehalten, kann die Volatilität eines unvorhergesehenen Ereignisses den Stop oder das Ziel auslösen, zum Beispiel eine FTC-Anhörung am dritten Tag. Ausnahmen sind Trendfolge-Systeme.
+- Ein Stop kann von einem Docht getroffen werden; als Ursachen werden Volatilität und SL-Hunting genannt.
+- Ohne gesetztes SL-Timeout wird ein Spike, der den Stop berührt, als Ausstoppung erwartet.
+- Bei sehr großen Kauforders kann der Spread so groß sein, dass der Spike viele Limit-Sell-Orders mitnimmt und den eigenen Stop verfehlt; das ist selten.
+- Der Spike, der den Stop verfehlte, dauerte weniger als eine Minute.
+- SL-Hunting zielt darauf, den Preis dorthin zu drücken, wo andere Teilnehmer ihre Stops platziert haben könnten.
 
 ## Beispiele
 
@@ -717,6 +825,27 @@ aktualisiert: 2026-12-17
 - An der nicht genommenen Stelle bei 31 Dollar hätte der Stop 3 Punkte entfernt bei 28 liegen müssen; an Punkt 28 oder 31 betrug das Risiko 3 bis 4 Punkte.
 - Im Beispiel vom 4.8.1997 liegt der Stop beim Dreifachen der Average True Range. Die Average True Range beträgt 104 Punkte, der Einstieg 2.511, der anfängliche Ausstieg 2.407.
 - Ein Stop, der einen Verlust bei 500 Dollar beendet, damit er nicht größer wird, legt das Basisrisiko dieses Trades auf 500 Dollar fest.
+- Kevin hielt sich bei normaler Größe religiös an seine Stops.
+- Bei übergroßer Größe in der Euphorie einer heißen Serie hielt er Positionen weit über die Niveaus, an denen er sonst ausgestoppt hätte, und wurde stur.
+- Es war die Zuversicht, mit der Sicht recht zu haben, die ihn die Niederlage spät eingestehen ließ, und nicht der Distress des Verlierens.
+- Die Makro-Traderin hielt längerfristige Sichten durch, indem sie die Positionen verkleinerte, die Stops weitete und Optionen nutzte. Vorher nahm die Zerhacktheit sie auf schlechten Niveaus aus den besten Ideen, weil das Risiko nach Verlusten von nur einigen Prozent des Kapitals gekürzt werden konnte.
+- In der Frustration stoppte Calvin Positionen auf bloßes Rauschen aus.
+- Der Assistent berichtete, Calvin nahm die geplanten Trades am nächsten Tag ab, sobald sie 25 Basispunkte tiefer standen.
+- Zum Jahresende profitierte der Verkauf der Konsenstrades davon, dass große Manager ausstiegen, als die Abwärts-Stops getroffen wurden, nachdem eine Datenveröffentlichung die erhoffte Bewegung nicht gebracht hatte.
+- Wäre der Trade am 3. Juli nicht geschlossen worden, hätte der 5. Juli einen empfindlichen Verlust gebracht.
+- Nach dem Verlust, der am 5. Juli ohne Ausstieg am 3. Juli entstanden wäre, wäre zu prüfen gewesen, ob bei der neuen Prognosevolatilität, der neuen impliziten Volatilität und dem noch verbleibenden Vega noch Edge besteht.
+- Der Verlust kam nicht von einer falschen Volatilitätsprognose: sie war fast genau richtig, aber eine große Bewegung führte vom Short-Strike weg, dort wo die Position short Gamma war, und danach war es ruhig, als kaum noch Volatilitätsexposure bestand.
+- Im Spring mit SOSbar liegt der Stop entweder unter der Trigger-Kerze oder unter der gesamten Struktur, geschützt durch die Ungleichgewichte der Kerze, einen VWAP und das Value Area Low, das im Wesen ein Low Volume Node ist.
+- Beim Short unter der SOWbar liegen mögliche Stops knapp über ihrem Hoch, am höchsten Hoch der Drehung oder jenseits des VPOC, geschützt durch die Kerze, einen VWAP und das Value Area Low, das mit dem Ice zusammenfällt.
+- Liegt der VPOC weiter weg, wird geprüft, ob der Stop dort noch ein akzeptables Chance-Risiko-Verhältnis hat.
+- Konvergieren alle Niveaus in einer engen Spanne, steigt das Vertrauen. Liegen sie getrennt, wird der optimalere Ort gewählt und geprüft, ob das Risiko sich lohnt.
+- Nach einem Kauf von ETH bei 1.100 Dollar mit Ziel 1.200 Dollar schützt eine OCO-Order das Geld mit einem Verkaufs-Limit bei 1.200 Dollar und einem Stop-Limit, dessen Stop und Limit beide bei 1.050 Dollar liegen; das Limit verkauft zu jedem Preis von mindestens 1.050 Dollar, und die andere Order wird gestrichen, sobald eine Seite auslöst.
+- Im BTC-Long liegt der Stop-Loss bei 25.012, der Einstieg bei 25.643 und das Take-Profit bei 27.271.
+- Move to Breakeven zieht den Stop-Loss auf den Einstiegspreis, sobald 3Commas das erste Take-Profit erreicht.
+- Die Preise können sich durch Slippage beim Market-Einstieg, durch den Tabwechsel und durch Gebühren leicht ändern.
+- Trade 1 schloss im Stop-Loss und trotzdem mit Gewinn, weil nach dem ersten Take-Profit der Stop auf den Einstieg gezogen war und der Preis dorthin zurückkehrte.
+- Ein Timeout auf dem Stop-Loss hätte den kurzen, in der Vergangenheit sichtbaren Rutsch unter den Kanal verhindert.
+- Bei XLM/BUSD verlor der Trade, weil der Preis den Widerstand jenseits des Stop-Loss testete. Danach folgte ein SL-Hunt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -848,5 +977,35 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-007-p115-p134|S. 115–134]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 305–324 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-017-p305-p324|S. 305–324]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen

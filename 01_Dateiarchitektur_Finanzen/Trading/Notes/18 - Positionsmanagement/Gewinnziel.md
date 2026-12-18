@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Gewinnziel
@@ -176,6 +176,12 @@ aktualisiert: 2026-12-17
 - Der Tradingplan soll genau sagen, wo bei jedem Trade die Gewinne mitgenommen werden.
 - Die Angst, einen Gewinn in einen Verlust umschlagen zu lassen, lässt Geld auf dem Tisch, weil der Gewinn zu früh mitgenommen wird.
 - Es kann schwer sein, aus einer gut aussehenden Position auszusteigen, die in die eigene Richtung läuft; meist ist genau dann der Ausstieg richtig.
+- Pier Luigi Pellegrino nutzt als Ordermanagement eine adaptive Ausstiegstaktik mit Trailing Stops und Gewinnzielen.
+- Steve Spencer verlangt in jeder Handelsidee neben Entry, Stop und Risikobetrag ein Ziel, bevor die Idee ins Journal kommt.
+- Dieselben Auswahlkriterien auf alle Trades anzuwenden erlaubt, Gewinner und Verlierer am Tagesende objektiv zu bewerten.
+- Browne (1999, 2000) sucht die dynamische Strategie, die die Wahrscheinlichkeit maximiert, ein vorgegebenes Vermögensniveau in einer festgelegten Zeit zu erreichen.
+- Die Browne-Strategie ist nützlich, um konkrete Ziele zu treffen.
+- Vor der Wahl eines Money-Management-Schemas müssen die monetären Ziele, die Zeitvorgaben und der maximal tragbare Drawdown im Voraus vollständig festgelegt sein.
 
 ## Funktionsweise
 
@@ -190,6 +196,16 @@ aktualisiert: 2026-12-17
 - Ein Sell Limit ist eine schwebende Order über dem aktuellen Preis und dient dem Verkaufs-Einstieg sowie dem Schließen einer Long-Position als Take Profit.
 - Für das Chance-Risiko-Verhältnis wird der Abstand zwischen Einstieg und Take Profit gemessen und geprüft, wie oft das R, der Abstand vom Einstieg zum Stop Loss, darin enthalten ist.
 - Ist der Gewinnabstand doppelt so groß wie der Stop-Abstand, ist das Verhältnis des Trades 2.
+- Browne (1999, 2000) sucht die dynamische Strategie, die die Wahrscheinlichkeit maximiert, ein gegebenes Vermögensziel in einer vorgegebenen Zeit zu erreichen.
+- Mit Restzeit T, Ziel B und aktuellem Vermögen W ist der optimale Bruch 1 durch σ durch die Wurzel aus T, mal B mal exp(minus r T) durch W, mal der Standardnormaldichte an der Stelle der inversen Verteilungsfunktion von W mal exp(r T) durch B, Gleichung 8.33. r ist der Zinssatz.
+- Diese Einsatzregel entspricht der Hedge-Strategie eines binären Calls. Dessen Wert unter geometrischer Brownscher Bewegung, Auszahlung B wenn der Kurs bei T über dem Strike K liegt, steht in Gleichung 8.35 nach Haug (2007b). Das Delta steht in Gleichung 8.36.
+- Dieselbe Überlegung lässt sich auf einen Stopp der Bankroll zusätzlich zum Oberziel erweitern.
+- Die Restzeit bis zum Ziel ist T, das Zielvermögen B, das aktuelle Vermögen W und der Zinssatz r. Der optimale investierte Anteil ist f* gleich 1 geteilt durch σ mal Wurzel T, mal B mal exp von minus rT, geteilt durch W, mal n von N hoch minus 1 von (W mal exp(rT) geteilt durch B). n ist die Dichte der Standardnormalverteilung und N die im Kapitel dazu gesetzte Integralfunktion, Gleichungen 8.33, 8.34a und 8.34b.
+- Das Ziel wird mit Wahrscheinlichkeit V erreicht, der Bankrott mit Wahrscheinlichkeit 1 minus V. V ist N von dem Ausdruck N hoch minus 1 von (W exp(rT) geteilt durch B) plus (μ minus r) geteilt durch σ mal Wurzel T. μ ist die erwartete Drift des Assets, Gleichung 8.39.
+- Die Take-Profit-Sektion im SmartTrade von 3Commas arbeitet mit Limit-Order oder Market Order, mit geteilten Zielen, also mehrfacher Gewinnmitnahme, und mit einem Trailing Take Profit, analog zum Trailing Stop.
+- Das Chance-Risiko-Verhältnis nutzt den Abstand vom Take-Profit zum Einstieg im Zähler und den Abstand vom Einstieg zum Stop im Nenner.
+- ATR Bands können ein Take-Profit-Band auf Basis der ATR anzeigen. Der Autor lässt es zunächst aus.
+- Take-Profit und Stop-Loss werden aus den Long- oder Short-Positionsfeldern von TradingView übernommen und direkt in 3Commas eingesetzt.
 
 ## Voraussetzungen
 
@@ -204,6 +220,14 @@ aktualisiert: 2026-12-17
 - Auch wenn ein Großteil der Position vor dem geplanten Ziel herausgenommen wird, kann ein kleines Reststück stehen bleiben, das entweder das Ziel erreicht oder auf null ausgeht. Mit der Zeit kann dieses Stück größer werden.
 - Statt einer klassischen Take-Profit-Order kann ein Trailing Stop die Gewinne mitnehmen, damit der Preis so weit wie möglich in die eigene Richtung läuft und ein zu frühes Take Profit die möglichen Gewinne nicht begrenzt.
 - Der Trailing Stop ist dafür besonders nützlich bei Trendfolge-Trades oder bei Trades, die einen langen Lauf suchen.
+- Trocknet das Volumen aus, sorgt die fehlende Volatilität dafür, dass Gewinnziele nie erreicht werden.
+- Eine adaptive Weise ist, die jüngste mediane Marktvolatilität zu verfolgen und die Chancen zu berechnen, bestimmte Aufwärts- und Abwärtsziele zu treffen, falls diese mediane Volatilität für den laufenden Tag hält.
+- Ist die Session belebter als in der jüngeren Vergangenheit, ist mehr Bewegung zu erwarten, und entferntere Ziele werden angesteuert.
+- Läuft der Handel langsamer als in der jüngeren Vergangenheit, bleiben die Preisziele konservativ.
+- Ohne Anpassung an die wechselnde Marktteilnahme bleiben Gewinne liegen, wenn der Handel anzieht, und in langsameren Märkten werden Gewinne nicht mitgenommen.
+- Wer Ziele und Stops an aktualisierte Schätzungen der Marktvolatilität anpasst, ist zugleich diszipliniert und flexibel.
+- Steady Eddy plant die Trades mit Zielen und Stops. Er sucht weder große Gewinne noch große Verluste, sondern moderate Einsätze mit möglichst viel Beständigkeit und eine positiv geneigte Gewinn-Verlust-Kurve. Gewinnen und Verlieren gehören beide zum Spiel.
+- Gewinnziele werden im Positions- und Risikomanagement geführt, zusammen mit Stops, der Positionsgröße und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
 
 ## Regeln und Kriterien
 
@@ -334,6 +358,35 @@ aktualisiert: 2026-12-17
 - Nach einem 4-R-Gewinn kann der Volatilitäts-Trailing-Stop vom Dreifachen auf das 1,6-Fache der Average True Range verengt werden, damit wenig Gewinn zurückgegeben wird.
 - Trader 1 hat ein anfängliches Gewinnziel von mindestens 10 R. Entweder wird er mit Verlust ausgestoppt oder er erreicht 10 R. Danach gilt ein Retracement-Stop von 30 Prozent: 30 Prozent des Gewinns werden zurückgegeben, bevor ausgestiegen wird. Die Gewinne sind gewöhnlich 20 R oder größer.
 - Trader 3 ist mit dem 0,6-Fachen der Average True Range der letzten 5 Tage als Gewinnziel zufrieden, weil dieses Ziel in mindestens 60 Prozent der Fälle erreicht wird. Entweder greift der Stop mit Verlust oder das Gewinnziel wird genommen.
+- Calvin und sein Assistent legten fest, dass jeder Trade ein konkretes Ziel, einen Stop und eine Größe hat. Geändert werden durfte das nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Oscar wollte je Wochenende in Las Vegas genau eine Einheit gewinnen. Jede Sitzung beginnt mit einer Einheit. Bei Gewinn wird aufgehört. Bei Verlust bleibt die nächste Wette gleich groß. Nach einem Gewinn ist die nächste Wette eine Einheit höher als die letzte. Keine Wette ist so groß, dass sie das Ziel überschreitet. Beschrieben bei Wilson (1965), ausführlicher untersucht von Ethier (1996).
+- Take-Profits werden in Zonen hoher früherer Verhandlung gelegt. High Volume Nodes erzeugen eine Magnetwirkung auf den Preis und sind deshalb geeignete Zielzonen.
+- Das Mindestziel einer Umkehr an den Extremen der Value Area ist der Test der Kontrollzone, des VPOC. Das ehrgeizigste Ziel ist der vollständige Durchlauf bis zum gegenüberliegenden Extrem.
+- Jeder Trade wird am ersten relevanten Handelsniveau geführt. Ein potenzieller Kauf am Value Area Low wird zwingend am VPOC der vorherigen Session geführt.
+- Läuft der Preis in die Richtung, in der Gewinne mitgenommen werden sollen, liefern High Volume Nodes in Handelsrichtung ein zusätzliches, objektiveres Ziel, weil diese Gebiete magnetisch sind.
+- Nach einem Ungleichgewicht läuft der Preis dorthin, wo zuvor hoch gehandelt wurde, weil dort erneut Händler mit entgegengesetztem Bias erwartet werden.
+- Die letzten Handelsgebiete haben für die Preisanziehung höhere Relevanz als die älteren.
+- Der High Volume Node ist eine Zone, die Gewinnorder aber ein bestimmtes Preisniveau. Der VPOC dieser Value Zone legt den genauen Ort fest: der HVN die wahrscheinliche Besuchsregion, der VPOC die exakte Lage.
+- Für den eher intradayen Handel sind ungetestete DVPOCs Ziele. Bereits getestete DVPOCs sind für die Zielsetzung ungültig.
+- Naked VPOCs, die endgültigen und noch ungetesteten VPOCs früherer Sessions, sind fast ausschließlich als mögliches Zielniveau nützlich. Angeführte Statistiken sagen, dass VPOCs früherer Sessions an den Folgetagen mit hoher Wahrscheinlichkeit getestet werden.
+- Als frühere Gewinnwege werden die klimatische Bar, besonders ohne Referenz links im Chart, der Stop nach der Phase A der vorherigen Trendbewegung und Liquiditätszonen aus relevanten Preiswenden an früheren Hochs und Tiefs genannt.
+- Liegt im Depth of Market eine große Verkaufswelle, die die Orders abfängt, soll das Take-Profit nicht hoch auf dieser Welle liegen, weil der Preis an den vielen Limit-Verkäufen schwer vorbeikommt.
+- Der Take-Profit kann auf R basieren, im Beispiel 2:1 vom Stop-Loss, auf einer Widerstandslinie, einer Fibonacci-Folge oder auf anderen Bedingungen.
+- Geteilte Ziele auf 4 Stunden: der erste Teil an der lokalen 4-Stunden-Widerstandslinie, der nächste vor dem Wochenwiderstand, der letzte vor einem sehr starken Monatswiderstand.
+- Fast immer bleiben 10 Prozent des ursprünglichen Einstiegs für eine höhere Widerstandslinie oder als Tokenbestand liegen, um exponentielle Krypto-Anstiege mitzunehmen; das schmälert den ausgewiesenen Gewinn wie eine Steuer und ist erst für den gedacht, der schon profitabel ist.
+- Ein Take-Profit bei 0 Prozent holt nur den Einsatz heraus und ersetzt dabei nicht die Variante, den Rest als Investment liegen zu lassen; der Trade wird im Journal trotzdem als Verlust geführt.
+- Im Forward-Test liegt das Take-Profit nach einem schon gelaufenen Move eher höher als im normalen Plan; ob das noch die Strategie oder eine Abwandlung ist, muss anders gekennzeichnet werden, damit die Ergebnisse nicht in die Originalstatistik eingehen.
+- Die Mittellinie des Kanals kann als Widerstand wirken, und der Preis kehrt dann zur unteren Kanallinie zurück.
+- Gewinn wird immer auf dem Anstieg mitgenommen.
+- Die erwartete konservative Monatsrendite liegt bei etwa 1 bis 3 Prozent auf 10.000 Dollar. Bei 1 Prozent sind das 100 Dollar im ersten Monat, bei 3 Prozent 300 Dollar.
+- Bei 3 Prozent im Monat nennt das Buch nach zwölf Monaten etwa 4.257 Dollar Gewinn und ein Endkapital von 14.257 Dollar aus 10.000 mal 1,03 hoch 12. Bei 1 Prozent sind es 1.268 Dollar Gewinn nach zwölf Monaten.
+- Gehandelt wird ohne Hebel, Bots oder andere Tricks und mit 24 Trades in diesem Monat. Mehr Trades, passender Hebel mit höherem Risiko und der Zinseszins können die Rendite verzehnfachen.
+- Die Präferenz sind große Take-Profits bei sehr engen Stops; dadurch liegt R gewöhnlich über 1,5 bis 2.
+- Werden Shorter, die dem Trend folgen, per SL-Hunting aus dem Markt genommen, nehmen die Long-Positionen Gewinne mit.
+- Gewinnmitnahme nützt einer Mean-Reversion- oder Kurzfriststrategie und ist in einem Trendmarkt oder bei langfristigem Ansatz weniger wirksam.
+- Bei KEY/BUSD stand ein Gewinn von 30 Prozent einem riskierten Verlust von 10,74 Prozent gegenüber, bei R gleich 2,79.
+- Ein Ziel bei 0,1743 wird verfehlt, wenn das Tief der Kerze nur 0,1748 erreicht; solche knappen Differenzen lassen sich nicht vorhersagen und gehören zum Handel.
+- Ein Einstieg auf 1R riskiert denselben Betrag, wie die mögliche Belohnung ausmacht.
 
 ## Risiken und Grenzen
 
@@ -405,6 +458,22 @@ aktualisiert: 2026-12-17
 - Ein Stop von nur 1 Dollar auf einer teuren Aktie verliert auf 100 Aktien 100 Dollar. Fünf solche Verluste kosten 500 Dollar. Eine Bewegung von 20 Dollar im Basiswert bringt 2.000 Dollar, netto 1.500 Dollar. Richtig ist man einmal von sechs Mal. Dafür dürfen nur der anfängliche 1-R-Stop und das Gewinnziel gelten.
 - Goldkauf bei 400 Dollar, Stop bei 390, Anfangsrisiko 10 Punkte oder 1.000 Dollar. Bei 420 Dollar, 2 R, wird nur noch ein Retracement von 30 Prozent des Gewinns erlaubt, 600 Dollar, Ausstieg bei 414. Bei 440 Dollar, 4 R und 4.000 Dollar Gewinn, wird nur noch 10 Prozent riskiert, der Stop geht auf 436 und erlaubt einen Rückgang von etwas über 400 Dollar. Die Prozentsätze sind eine Methode, keine Vorgabe.
 - Kaufman nimmt Gewinn mit, sobald die Effizienz ein vorgegebenes hohes Niveau erreicht, zum Beispiel 0,8.
+- Tabelle 8.2, Wahrscheinlichkeit, das Ziel von einer Einheit zu erreichen, bevor das Hauslimit zum Abbruch zwingt. Für die Limits 50, 100, 150, 200, 250, 300 und 350: bei p gleich 9/19 die Werte 0,99078112, 0,99464246, 0,99587158, 0,99646866, 0,99681764, 0,99704404 und 0,99720107; bei p gleich 244/495 die Werte 0,99620367, 0,99841219, 0,99902785, 0,99930553, 0,99946077, 0,99955895 und 0,99962624; bei p gleich 1/2 die Werte 0,99734697, 0,99904342, 0,99947577, 0,99965833, 0,99975501, 0,99981337 und 0,99985174.
+- Im Zahlenbeispiel ist das Ziel, in einer Sitzung von 100 Handelstagen 50 Prozent zu verdienen. Sinclair nennt das nicht völlig unvernünftig, angesichts von Drift und Volatilität des Underlyings aber sehr optimistisch.
+- Die Browne-Strategie ist anfangs viel aggressiver und drosselt das Risiko deutlich, je näher das Ziel rückt. In der Praxis würden die Ziele laufend überwacht und angepasst; das behandelt Kapitel 9.
+- Im Beispiel der gescheiterten Umkehr liegen mögliche Ziele am wöchentlichen VWAP und an einem nackten VPOC darunter.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 ist das erste Ziel die frühere Hochhandelszone mit Developing VPOC. Ohne weitere Volumenreferenzen links sind die folgenden Ziele Liquiditätszonen an relevanten früheren Hochs.
+- Im Pfund/Dollar liegt das Gewinnziel an einem alten, noch nicht getesteten VPOC, ersatzweise an einem früheren Hoch als klarer Liquiditätszone.
+- Im S&P 500 vom 17. Juli 2020 ist das erste Ziel das gegenüberliegende Ende der Value Area, das Value Area High, in Konfluenz mit einem früheren VPOC-Gebiet.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 ist die Gewinnmitnahme der Test des Value Area High des Handelsprofils.
+- Erreicht der Preis diesen Punkt nach einem potenziellen Spring, der die Aufwärtskontrolle aus dem Gleichgewicht bringt, müsste noch mindestens eine weitere Aufwärtsbewegung folgen. Der Test des Value Area High bleibt die erste Managementzone.
+- Dort kann die gesamte Position geschlossen oder ein Kontrakt gelassen werden. Mindestens wird der Stop auf den Einstieg gezogen.
+- Im Pfund/Dollar vom 3. August 2020 liegt ein mögliches Take-Profit an dem alten Niveau, das VPOC war und seiner Natur nach auch kurzfristig eine Zone hohen Handels darstellt.
+- Nach dem 80-Prozent-Prinzip ist das Ziel das gegenüberliegende Ende der Value Area, im Beispiel der Lauf zum Value Area High.
+- Im Demo-Short auf BTC/USDT werden Take Profit und Stop Loss zusammen aktiviert; auf dem Chart liegen dann drei Linien, vier wenn ein zusätzliches Take Profit eingeschaltet ist, verschiebbar von Hand oder über die Eingabefelder.
+- Im BTC-Long liegt das Take-Profit bei 27.271 und ein Teilziel bei 26.277, falls der Preis die Kanalmitte abweist.
+- Beim Listing einer neuen Münze auf Binance wurde bei 20 Prozent und mehr verkauft.
+- Trade 1 hatte zwei Take-Profits. Das erste wurde getroffen, danach kehrte der Preis zum Einstieg zurück, und der auf Breakeven gezogene Stop schloss mit Gewinn.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -471,5 +540,22 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 305–324 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

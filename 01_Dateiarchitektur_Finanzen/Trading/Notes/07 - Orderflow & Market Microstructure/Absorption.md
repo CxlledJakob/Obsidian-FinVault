@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Absorption
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-17
 
 - Absorption liegt vor, wenn Kauf den Verkauf oder Verkauf den Kauf aufnimmt, sodass weiterer Aufwand den Preis kaum noch voranbringt.
 - Absorption liegt vor, wenn Käufer Verkaufsdruck aufnehmen und hohes Volumen keine weite Abwärtskerze erzeugt.
+- Absorption ist hier eine Blockade durch Limit-Orders. Große Händler wollen den Preis nicht weiter in dieser Richtung laufen lassen und treten zunächst mit passiven Orders ein, damit die Bewegung stoppt.
 
 ## Kernaussagen
 
@@ -138,11 +139,41 @@ aktualisiert: 2026-12-17
 - In der Akkumulationsrange führen große Händler ein Absorptionsmanöver aus, um Bestand anzusammeln, den sie später zu höheren Preisen mit Gewinn auf der Differenz verkaufen.
 - In Phase B, während der Markt im Gleichgewicht ist, absorbieren die großen Händler den größten Teil des Bestands, den sie vor dem Ende der Kampagne brauchen. Diese Phase ist im Allgemeinen die längste.
 - Ist die Absorption zuvor gelungen, bricht der Preis die Struktur beim Ausbruch verhältnismäßig leicht und läuft über sie hinaus.
+- Nimmt das Volumen während der Phasen A und B einer geneigten Akkumulation ab, legt das Absorption nahe.
+- Fällt das Volumen gegenüber dem Selling Climax allmählich und folgt nach dem Shakeout ein Sign of Strength, stützt das die Absorption in einer bärisch geneigten Akkumulation.
+- Sehr hohes Volumen in einem scharfen Fall mit anschließender Aufwärtsreaktion wird so gelesen, dass in diesem Volumen aggressiv Käufer eingestiegen sind, weil der Preis sonst nicht hätte steigen können.
+- Hohes Volumen beim Ausbruch soll Intentionalität und die Absorption aller passiven Orders in dieser Liquiditätszone anzeigen.
+- Entscheidend ist, ob die Käufer dieses Angebot absorbieren, weiterdrücken und den Preis nicht wieder in die Range eintreten lassen.
+- Eine weite Kerze mit Docht am Ende in der Liquiditätszone liegt im erwartbaren Bereich, weil dort die Ausführung dieser Orders erwartet wird; ein oberer Docht beim bullischen Ausbruchsversuch kann zunächst einen Verkaufseinstieg nahelegen.
+- Abnehmendes Volumen in der Akkumulation legt nahe, dass die verfügbare Ware absorbiert wird: anfangs sind viele bereit zu verkaufen, es gibt mehr Transaktionen und höheres Volumen, im Verlauf sinkt die Intensität.
+- Bis zum Auslösen des Testevents der Phase C ist praktisch das gesamte frei schwimmende Angebot beseitigt.
+- Eine Marktwende läuft normalerweise in drei Schritten: Exhaustion, Absorption und Initiative.
+- Für die Umkehr einer Aufwärtsbewegung verbinden sich das nachlassende Interesse der Käufer, der erste passive Verkaufseinstieg der großen Akteure als Absorption und die aggressive Initiative der Verkäufer.
+- Für die bullische Wende gelten die Erschöpfung der Verkäufer, die passive Positionierung durch Absorption der Verkäufe und die Kaufinitiative mit Aggression im ASK.
+- Dieses Dreischritt-Protokoll ist im Kern Akkumulation und Distribution, unabhängig vom Zeitmaßstab.
+- Passive Orders sind zunächst eine Absicht; werden sie ausgeführt, können sie eine Bewegung stoppen, den Preis aber nicht selbst in Bewegung setzen.
+- Das klarste Bild einer Übernahme ist eine Iceberg-Order: Viele aggressive Käufer drücken die ASK, ihre Buy-Markets kreuzen aber die Sell-Limits des Icebergs, und der Preis darf nicht steigen.
+- Hinter dieser Order steht eine einzige große Quelle, nicht eine Ansammlung von Händlern, und nach der Füllung des sichtbaren Teils legt die große Order schnell nach.
+- Eine aggressive Order wird immer mit einer passiven gematcht; die passive Seite kann den Vorstoß aufnehmen, ohne dass die Spalte die Absicht zeigt.
+- Ein positives Delta kann entstehen, wenn viele aggressive Käufe, Buy Market, von passiven Verkäufen, Sell Limit, blockiert werden und den Preis nicht steigen lassen; alle diese Kreuzungen erscheinen im Ask.
+- Folgen darauf wenige Buy Limits im Bid, können wenige aggressive Verkäufe den Preis nach unten bewegen; so entsteht ein positives Delta auf einer bärischen Kerze.
+- Delta-Divergenzen identifizieren implizit eine Absorption, im Text Takeover. An der richtigen Stelle kündigen sie gewöhnlich interessante Wendungen an.
+- Nicht jede Divergenz setzt eine Wendung, weil sie manchmal über einer Zone geringen Interesses und ohne Absicht einer Absorption entsteht; willkürlicher Gebrauch ist deshalb problematisch.
+- Eine der Lesarten einer Ask-Imbalance an der Spitze ist der passive Einstieg von Verkäufern, eine Übernahme durch Sell-Limit-Orders.
+- Im Depth-of-Market-Chart absorbiert die größere Welle aus Limit-Orders die kleinere Gegenwelle und schiebt den Preis in ihre Richtung.
+- Große Kauf-Limit-Orders unter einem bestimmten Preis absorbieren die Verkäufer und treiben den Preis nach oben.
 
 ## Funktionsweise
 
 - Nach der Absorption prüfen die Insider mit einem Test auf niedrigem Volumen, ob noch weiterer Verkauf im Markt ist.
 - Zeigt dieser Test niedriges Volumen, ist der Verkauf abgebaut und der Markt bereit, höher zu laufen.
+- Nach diesem hohen Handel bewegt sich der Preis in dieser Richtung kaum oder gar nicht. Dauert der Prozess, wiederholen große Händler die Aktion über eine Preisspanne, sichtbar als Übernahme auf mehr als einem Footprint.
+- Eine mögliche Absorption soll zunächst auf relativ hohem Volumen erscheinen, damit die Chance sinkt, zum falschen Zeitpunkt im Markt zu sein, an dem diese Aktion gar nicht stattfindet.
+- Die Kerzenfarbe ist gleichgültig. Der Schlusskurs muss gegen die Imbalance liegen: bei möglicher Kauf-Übernahme bleiben die Imbalances über dem Schluss, bei möglicher Verkaufs-Übernahme darunter.
+- Übernahmen können Dochte hinterlassen, müssen es aber nicht. Sie können auch auf Kerzen erscheinen, die an demselben Ende schließen. Entscheidend ist, dass der Preis anschließend nicht in dieser Richtung weiterläuft.
+- Hohes Volumen, eine mögliche Übernahme und die Unfähigkeit des Preises, weiterzulaufen, erhöhen die Chance, dass wirklich eine Übernahme vorliegt. Bestätigt oder verworfen wird sie durch die folgende Reaktion.
+- Liegt man in einer bestimmten Handelszone und der Kontext stützt, wird das Erscheinen der Initiative in der erwarteten Richtung über das vorherige Visualisieren der Übernahme gestellt, weil die Übernahme nicht immer in der echtesten Form erscheint.
+- Anders als die Übernahme ist die Initiative für Trader, die den Order Flow lesen, unverzichtbar, weil die Spekulanten erscheinen müssen, die die Kontrolle endgültig aus dem Gleichgewicht bringen.
 
 ## Voraussetzungen
 
@@ -162,6 +193,9 @@ aktualisiert: 2026-12-17
 - Können die Preise sich nicht vom unteren Rand lösen und werden alle Abhebversuche blockiert, kann das mehrere Wochen dauern und ist intraday häufig; bricht die Unterstützung, ist ein scharfer Abverkauf zu erwarten, und spätere Rallys zum Test des Breakdowns bieten oft gute Short-Gelegenheiten.
 - Absorbieren die Käufer die Verkäufer, können Upthrusts auftreten, ohne eine Abwärtsbewegung zu erzeugen; absorbieren die Verkäufer die Käufer an einem Tief, materialisieren die Springs nicht.
 - Wiederholte Angriffe auf ein Hoch mit wenig sofortiger Fortsetzung, bei denen jeder Rücksetzer höher hält und die Rücksetzer flacher werden, sind der beste Hinweis, dass die Preise höher laufen.
+- Aggressive Käufe kreuzen mit Limit-Verkäufen, und diese Interaktion erscheint in der ASK-Spalte. Große Trades dort, auf oder nahe der Handelszone und ideal oben in den Kerzen, sind das Zeichen möglicher Kauf-Übernahmen, weil begrenzte Verkäufe auf hohem Preisniveau liegen.
+- Die Verkaufs-Übernahme zeigt sich als starke Aktivität in der BID-Spalte. Verkaufsorders, die das BID angreifen, werden mit Kauf-Limit-Orders gematcht, und der Preis kann nicht fallen. Diese großen Trades sollen unten im Footprint liegen.
+- Braucht der Markt vor der Initiative Zeit, stärkt eine Seitwärtsbewegung die Übernahme-Idee, weil der Markt in der bisherigen Richtung nicht weiterkann.
 
 ## Risiken und Grenzen
 
@@ -190,6 +224,8 @@ aktualisiert: 2026-12-17
 - Die Bündelung der Schlüsse bei Kupfer zwischen Dezember 2010 und Februar 2011 zeigte auf Nettobasis, dass der Markt nicht höher konnte.
 - Um die Linie bei 1.500 wurden die Rallyversuche des S&P wiederholt geblockt, nachdem die Verkäufer die Kontrolle hatten.
 - Die beiden Kaufstöße bei Freeport, darunter das schwerste Aufwärtsvolumen der Range in der ersten Stunde am 2. Mai als gescheiterter Spring, lassen sich zusammen als sekundäre Tests des Upthrusts vom 28. April lesen und sind großer Aufwand ohne Ertrag.
+- Im bullischen Chart markiert die Kerze mit Delta minus 536 eine mögliche Übernahme, weil der Preis danach steigt, statt weiter zu fallen. Die wirksame Drehung kommt im Zwei-Kerzen-Muster mit einer bärischen Kerze bei Delta minus 312.
+- Im Pfund/Dollar vom 3. August 2020 legt schon die letzte bullische Kerze eine Übernahme der Käufe nahe: hohes Volumen, viele Ausführungen in der ASK-Spalte und ausbleibende bullische Fortsetzung, sichtbar am oberen Docht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -226,5 +262,13 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 305–324 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 153–172 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-009-p153-p172|S. 153–172]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 134–153 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen

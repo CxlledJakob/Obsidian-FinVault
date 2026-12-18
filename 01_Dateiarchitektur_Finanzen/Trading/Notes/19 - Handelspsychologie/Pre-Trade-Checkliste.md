@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Pre-Trade-Checkliste
@@ -27,6 +27,43 @@ aktualisiert: 2026-12-17
 - Gehandelt werden nur Ideen mit einem Score von 7 oder höher und ohne eine einzige Zeile mit null. Danach wird schriftlich beantwortet, ob es ein A-Trade ist. Liegt die Summe unter 7, wird die Aktie verworfen und ein anderer Trade gesucht.
 - Das Apgar ist für ein System gebaut, „false breakout with a divergence“. Jedes andere System braucht einen anderen Test; das Formular ist der Startpunkt. Ein Optionsschreiber ersetzte einen Indikator durch RSI und Stochastic, ergänzte Fragen nur zum Optionsschreiben und handelte danach profitabler.
 - Einfache Punktesysteme machen Entscheidungen rationaler und weniger impulsiv. Kahneman beschreibt in Thinking, Fast and Slow die Apgar-Skala von Virginia Apgar: fünf Fragen zu Puls, Atmung, Muskeltonus, Reaktion auf einen Kniff und Hautfarbe, gut zwei Punkte, schlecht null, dazwischen eins, üblicherweise eine und fünf Minuten nach der Geburt. Sieben und mehr gilt als normal, 4 bis 6 als recht niedrig, unter 4 als kritisch niedrig. Der Trader macht das Gegenteil des Kinderarztes und behält nur die gesündesten Ideen.
+- Ein Trader machte aus Volumen der Bewegung, Lage zur Aktivität der längeren Zeitebene und Tageszeit des Ausbruchs eine Checkliste und nahm nur Breakout-Trades, die hoch abschnitten.
+- Diese Regeln hielten ihn aus vielen Verlierern heraus, nicht nur in Gewinnern.
+- Enis Taners Routinen für körperliche, emotionale, mentale und spirituelle Verfassung lassen sich in einer Checkliste festhalten, die an die persönlichen Best Practices koppelt.
+- Beim Planen eines Trades lautet die Übung, was zu sehen wäre, wenn man völlig falsch liegt. Ohne bewusst durchdachten Worst Case und ohne geplante Handlungen dafür ist Unsicherheit nicht akzeptiert.
+- Rahul Rijhwani öffnet nach Börsenschluss die Charts der Watchlist, analysiert sie, setzt Alerts an wichtigen Preisniveaus und notiert die berechnete Positionsgröße im Tagebuch.
+- Norbert Beckstrom stellt sich nach dem Tag zwölf Fragen, darunter ob er Trades mit hoher Wahrscheinlichkeit gelegt hat, aus denen er sich nicht leicht herausschrecken lässt, ob er auf Gewinn oder auf Nicht-Verlieren gehandelt hat, ob die Conviction-Trades genug Größe hatten, ob er Regeln gebrochen hat und warum, und wie viele Trades aus Angst vor einer verpassten Bewegung kamen.
+- Liegt das Review am Morgen vor der Eröffnung statt am Abend, sind die Antworten frischer und Handelsfehler unwahrscheinlicher.
+- Gus Joury prüft vor dem Handel Schlaf, Proteinfrühstück und Training und bewertet körperlichen Zustand, Ablenkungsgrad und emotional-mentalen Gesamtzustand.
+- Danach liest er auf mehreren Zeitebenen, ob der Markt handelbar, im Trend oder choppy ist, welche Werkzeuge und Setups passen und ob Handeln sich lohnt.
+- Awais Bokhari zerlegt jede gültige Trade-Idee in Komponenten, die im Journal oder in der Tabelle objektiv mit Ja oder Nein gemessen werden. Intuition wird nicht mitgeführt, weil sie sich nicht objektiv messen lässt.
+- Gute Trade Location heißt, der Trade liegt an einer vorher festgelegten Unterstützungs- oder Widerstandszone. Die Location allein kann in vielen Situationen den Einstieg begründen.
+- Die Intraday-Kontrolle wird daran gelesen, wo der Markt zum Hoch und Tief der ersten Stunde, zum Mittelpunkt, zu VWAP, zum VPOC, zum Overnight-Hoch und -Tief und zum Hoch und Tief des Vortags handelt.
+- Trades in Richtung der Intraday-Kontrolle erreichen ihre Gewinnziele wahrscheinlicher. Gegentrades brauchen eine konservativere Location.
+- Momentum wird über den NYSE TICK zusammen mit der Preisaktion gemessen. Trades in Momentumrichtung erreichen ihre Ziele wahrscheinlicher, Gegentrades brauchen konservativere Location.
+- Die Kontrolle der größeren Zeitebene wird für das Daytrading an 30-Minuten- und Tagescharts beurteilt. Trades in diese Richtung haben höhere Zielwahrscheinlichkeit, Gegentrades brauchen konservativere Location.
+- Je mehr dieser Komponenten zugunsten des Trades stehen, desto höher die Chancen. Als Regel müssen mindestens zwei auf jedem Trade zugunsten liegen.
+- Reward-to-Risk ist Filter und Voraussetzung für jeden Einstieg und ist subjektiv.
+- Das Framework macht die Qualität eines Setups in Echtzeit objektiv und schnell beurteilbar und erlaubt am Tagesende eine objektive Bewertung der Trades.
+- Das SMB PlayBook bricht einen Lieblingstrade in fünf Variablen: Big Picture, Intraday Fundamentals, Technical Analysis, Reading the Tape und Intuition.
+- Jeden Dienstag und Donnerstag um 13:30 Uhr Eastern stellt ein Junior-Trader einen solchen Trade vor und wird zu Aktienauswahl, Katalysator oder dessen Fehlen, Vorbereitung, Denken und Ausführung befragt.
+- Neue Trader archivieren täglich vor dem Verlassen des Floors das Setup, das ihnen am meisten Sinn ergab, und wählen daraus eines für den Checkup.
+- Der Checkup definiert Lieblingssetups, streicht Setups, die intellektuelles, finanzielles und emotionales Kapital nicht wert sind, und setzt den Qualitätsstandard des Desks.
+- Steve Ryans nächtlicher Finviz-Scan filtert auf durchschnittliches Tagesvolumen von mindestens 1 Million, ATR von 1,5 oder höher, Kurs über 20 Dollar sowie Preis und SMA 20 über oder unter der SMA 50, je nach Momentumrichtung.
+- Der Scan liefert gewöhnlich 150 bis 210 Aktien. Danach werden Tages-, Stunden-, 15- und 5-Minuten-Charts geprüft.
+- Paul Landry probt vor dem Tag sieben Szenarien mit je vier Teilen: Wahrscheinlichkeit, was Charts und Indikatoren zeigen, wahrscheinliche kurzfristige Richtung und die eigene Reaktion.
+- Ein robuster Handelsprozess liegt erst vor, wenn er sich in Checklisten fassen lässt, und prozessgetrieben ist man erst, wenn diese Checklisten die Entscheidungen leiten.
+- Checklisten schreiben nicht vor, was der Trader tut, sondern sichern, dass das Vorgesehene wirklich getan wird.
+- Gawande stellt fest, dass in der Geldbranche fast jede Idee für etwas mehr Geld sofort aufgesogen wird, Checklisten ausgenommen.
+- Das Kennzeichen eines gut gebauten Handelssystems kann sein, dass sich eine Checkliste daraus erstellen lässt. Je erfahrener und erfolgreicher der Trader, desto einfacher wird das System.
+- Ein Tradingplan legt Instrumente, Zeitpunkt und Ein- und Ausstiegsmethode fest. Ein Plan je Trade kann wichtiger sein als der Gesamtplan.
+- Jeder Trade muss mindestens 2:1 Chance-Risiko erfüllen, und das Verhältnis allein begründet den Einstieg nicht. Es ist notwendig, aber nicht hinreichend.
+- Steve Spencer füllt morgens den Game Plan mit Second-Day- und technischen Plays aus vorheriger Recherche und setzt in Gr8Trade Alerts für Second-Day-Plays an Schlüsselpreisen.
+- Jede Idee enthält Entry, Stop, Ziel und Risikobetrag. Die besten Ideen gehen ins Journal, Optionsideen an den Rand oben auf der Seite.
+- Zwei Minuten Atemübungen, das RT-Mikrofon und das Besprechen der Top-Ideen bringen ihn vor der US-Aktieneröffnung um 9:30 zurück in den Fokus.
+- Chris Britton markiert vor dem Markt die Schlüssellevels des Vortags: Value Area High, Value Area Low und VPOC.
+- Jitender Yadav imaginiert am Vorabend alle möglichen Szenarien, unabhängig von ihrer Wahrscheinlichkeit, einschließlich idealer Bedingungen für einen Long-Einstieg, der schlimmsten Bedingungen für überhaupt einen Trade, der Reaktion auf Breakout-Failure und des Plans bei einem Short Squeeze.
+- Pier Luigi Pellegrino setzt die tägliche Routine auf die regelmäßige Umsetzung von 24 Leistungselementen in den Bereichen Vision, Strategie, Ausführung und Feedback.
 
 ## Funktionsweise
 
@@ -37,6 +74,8 @@ aktualisiert: 2026-12-17
 - Perfection erhält null, wenn keine Zeitebene perfekt aussieht, einen Punkt, wenn nur eine, und zwei Punkte, wenn beide perfekt aussehen. Mindestens eine der zwei Zeitebenen muss ein perfektes Muster zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine perfekt aus, ist es kein A-Trade.
 - Wird Rot angekreuzt, kann daneben der Preis stehen, ab dem die Antwort auf Gelb oder Grün wechselt. Das hebt den Score und erlaubt den Einstieg auf diesem Niveau.
 - Ein Trade Apgar für eine Aktie dauert unter einer Minute. Bei Tausenden von Fahrzeugen soll keine Energie an schwache Kandidaten verschwendet werden.
+- Den Handelsplan in ein Aufnahmegerät zu sprechen und ihn vor der Eröffnung anzuhören bereitet auf Was-wäre-wenn-Szenarien vor.
+- Eine Mindmap, etwa zu einem erwarteten Anstieg der US-Zinsen, verknüpft Notenbankpolitik, Wirtschaftsstärke, Inflationserwartungen, Preisverhalten am Festverzinslichen, Währungsbewegungen gegen den Dollar, Aussagen von Notenbankern, Datenveröffentlichungen und den Arbeitsmarkt; die Durchsicht zeigt Evidenz, die die Annahmen stützt oder untergräbt.
 
 ## Voraussetzungen
 
@@ -95,12 +134,24 @@ aktualisiert: 2026-12-17
 - Werden mehrere Assets zugleich gehandelt, werden sie nach Lage priorisiert; am wichtigsten sind die, die das Einstiegssignal voraussichtlich früher geben.
 - Ist das unter Kontrolle, werden die Charts geöffnet; der Fokus liegt auf Trades in den Assets hoher Priorität, der Rest wird über Alarme weiter beobachtet.
 - Im letzten Teil des Buches wird das über eine Watchlist weiterentwickelt, die Assets nach Listen und Tags überwacht und klassifiziert.
+- Schriftlich festzuhalten sind die Begründung der Position, was zusätzliches Vertrauen gäbe und was zum Ausstieg führte.
+- Die Trade-Idee wird mit einem kundigen Kollegen besprochen, und dessen Information eingeholt, was zu mehr und was zu weniger Vertrauen in die Idee führte.
+- Vor einer Datenveröffentlichung werden Szenarien geprobt, nicht nur zur Schlagzeilenzahl, sondern zu den Komponenten, die für die Geldpolitiker der Fed relevant sind, und die jüngsten Marktreaktionen werden danach getrennt, wann sie zu Trendbewegungen führten und wann sie am Ende zurückgenommen wurden.
+- Der Spielplan aus diesen Szenarien wird aufgeschrieben, mit Kollegen besprochen und in den Minuten vor der Veröffentlichung laut durchgegangen.
+- Die Kriterien der Einstiegsausführung lassen sich als Checkliste festhalten, und der Einstieg folgt den Best Practices, indem die Liste abgearbeitet wird.
+- Durch Wiederholung werden diese Kriterien so vertraut, dass gute Ausführung eher eine automatische Gewohnheit wird als ein aktiver Entscheidungsprozess.
+- Best Practices werden, wo möglich, im Detail festgehalten, quantifiziert und zu einer Checkliste zusammengestellt, an der ein gleichbleibendes Qualitätsniveau gesichert werden soll.
+- Die Checkliste ist der Startpunkt für ein strukturiertes Training, in dem die Praktiken als abgestimmter Satz vermittelt werden, und nicht schon die Gewähr, dass die Punkte von allein befolgt werden.
+- Ein Pilot prüft vor dem Flug eine Checkliste, damit das Flugzeug sicher starten kann; Best Practices sind darin zu einem Prozess verbunden, und Ärzte nutzen forschungsgeleitete Protokolle ebenso als Checklisten.
+- Die vorläufige Checkliste wurde den Leitern der besten und der schlechtesten Einheiten vorgelegt, weil es Faktoren der Best Practices geben konnte, die der Beobachter nicht gesehen hatte.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Vor dem Kauf von S&P-E-Mini-Futures verneinte die Checkliste der Kriterien für Trendtage einhellig, dass der Tag ein Trendtag sei; damit war ein Handel in einer Range wahrscheinlich, oszillierend um einen zentralen Durchschnittspreis.
+- Ein Kandidat für diesen Preis wurde bestimmt, und der Long erfolgte, als die Preisaktion unter diesen Punkt lief, in einer Weise, die zu einem Range-Trade passte; das sparte mehrere Punkte und ersetzte Verwirrung durch Perspektive.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -117,5 +168,10 @@ aktualisiert: 2026-12-17
 - The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
 - The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Rachetrading
@@ -56,6 +56,15 @@ aktualisiert: 2026-12-17
 - Rache am Markt nach einem Verlust führt dazu, aus Emotionen zu handeln und mehr Risiko zu nehmen als anfangs geplant, und führt gewöhnlich zu größeren Verlusten.
 - Jeder neue Trade ist unabhängig von den anderen zu behandeln.
 - Trading ist kein Ereignis, das einen Tag, eine Woche oder einen Monat dauert; wichtig ist, langfristige Schlüsse zu ziehen.
+- Nach einem herben Verlust versuchen manche Trader aus Frustration zu hart, das Geld zurückzuholen, überhandeln und verlängern ihre Verluste.
+- Andere verkleinern nach einem steifen Verlust die nächste gute Gelegenheit oder verpassen sie ganz.
+- Ein großer, ungeplanter Verlust lenkt die Aufmerksamkeit auf den P&L und weg von den Märkten und wirft aus der Zone ruhigen Fokus.
+- Eldad Nahmnay sah viele Wiederholungstrades: weniger als fünf Minuten nach dem Schließen war er in einem neuen Trade, gewöhnlich nach einem Verlust.
+- Der Verlust war nicht vollständig akzeptiert, und es wurde eine Art Rache gesucht.
+- Die Fünf-Minuten-Regel schließt nach jedem Trade das System für fünf Minuten.
+- Die Fragen lauten: Was wurde in diesem Trade gut gemacht, was ist für spätere Trades mitzunehmen, gibt es offene Emotionen, die später wirken, und wurde eine Handelsregel verletzt.
+- Danach folgt ein bis zwei Minuten weg vom Bildschirm. Die Zahl schlechter Trades sank um mehr als 70 Prozent.
+- Die Pause unterbricht, dass aus einem schlechten Trade eine Serie wird, und macht das Unterbrechen negativer Zyklen zur Gewohnheit.
 
 ## Funktionsweise
 
@@ -104,5 +113,7 @@ aktualisiert: 2026-12-17
 - The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
 - The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
 
 ## Verwandte Themen

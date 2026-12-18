@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Doppeltop
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-17
 ## Kurzdefinition
 
 - Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf demselben Niveau wie das vorherige Hoch und dreht dann.
+- Double Top und Triple Top bedeuten eine bärische Trendumkehr, weil der Kurs starken Widerstand trifft und davon abprallt.
+- Das Muster ähnelt dem Buchstaben M.
 
 ## Kernaussagen
 
@@ -31,6 +33,10 @@ aktualisiert: 2026-12-17
 - Der Pullback erreicht das vorherige Hoch nicht; die Falle überschreitet es nur leicht, um bis zu 20 Prozent, und dreht dann.
 - Doppeltop oder Doppelboden gehört zu den vier Endmustern einer Bewegung, neben Klimax, Pullback und Bullen- oder Bärenfalle.
 - Zusammen mit dem Bruch der Korrektur-Trendlinie liefert dieses Endmuster einen späteren Einstieg und eine stärkere Bestätigung, dass die Bewegung umkehrt.
+- Ein Doppeltop liegt vor, wenn ein Markt oder ein Indikator nach zwei ausgeprägten Gipfeln zu fallen beginnt.
+- Doppeltops erscheinen auf Charts sehr häufig und gehören zu den am leichtesten zu erkennenden Mustern.
+- Die Anleihe-Aktien-Ratio gipfelte in zwei Stufen: im Oktober 2002 zum Beginn der Bodenbildung der Aktien und im März 2003 zum Beginn des neuen Bullenmarkts. Ein aufmerksamer Chartist konnte das Doppeltop erkennen.
+- Die Bestätigung des vollendeten Tops war im Juni deutlicher, als die Ratio unter das Tief des vierten Quartals fiel. Wer erst dann aus Anleihen in Aktien wechselte, lag mit dieser Allokation die nächsten vier Jahre richtig.
 
 ## Funktionsweise
 
@@ -45,9 +51,18 @@ aktualisiert: 2026-12-17
 ## Regeln und Kriterien
 
 - Idealerweise ist das Volumen bei der Bildung des zweiten Tops deutlich geringer als beim ersten Top. Dieselbe Regel, deutlich weniger Volumen als bei der ersten Extremstelle, gilt für den zweiten Boden eines Doppelbodens.
+- Die zwei Gipfel liegen ungefähr auf demselben Preis; was ungefähr heißt, beurteilt der Händler, und nach Hunderten Trades und Tausenden Charts entsteht ein Gefühl für die Größe dieses Bereichs.
+- Die Unterstützungslinie heißt auch Nackenlinie und wird zur Widerstandslinie, sobald der Kurs sie durchbricht.
+- Mit Unterstützungslinie ist der Bereich um die gezeichnete Linie gemeint, nicht die exakte Linie.
 
 ## Risiken und Grenzen
 
+- Ob man das Doppeltop handelt oder auf das Triple Top wartet, klärt sich nicht durch einen perfekten Zeitpunkt; den gäbe es, würde jeder gewinnen.
+- Es gibt kein Chartmuster mit einer Trefferquote von 68 Prozent, und wer sie behauptet, soll die Tabelle mit den Testbedingungen vorlegen.
+- Ob die Muster aus Thomas N. Bulkowskis Encyclopedia of Chart Patterns, 3. Auflage, auf Krypto zutreffen, ist selbst zu testen.
+- Maßgeblich ist die Geschichte des Musters, nicht eine perfekte Zeichnung.
+- Die erzählte Geschichte des Musters ist wahrscheinlich wahr, aber ausgeschmückt.
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
 
 ## Beispiele
 
@@ -73,5 +88,10 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht über viele Kerzen und braucht länger als ein Kerzenmuster.
+- Es gibt einen längeren Trend-Bias und längere Ein- und Ausstiege als ein Kerzenmuster.

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Volatility Clustering
@@ -113,6 +113,17 @@ aktualisiert: 2026-12-14
 - Modellierer haben für diese nichtkonstante Varianz Ansätze von GARCH und seinen Varianten bis zu Mandelbrots Fraktalen verwendet.
 - Die DEO-Strategie unterstellt, dass auf einen schlechten Tag ein Bündel weiterer schlechter Tage folgt, und nutzt die eigene jüngere Performance als Signal.
 - Risikoprämie, Volatilität und Korrelation treten in Schüben hoher Turbulenz auf, wie 2008 und in früheren Episoden, statt einem stationären Prozess zu folgen.
+- Die Zeitreihen der Volatilität zeigen neben dem Clustern Mean Reversion und Saisonalität und eine anhaltende Korrelation mit den Renditen und dem Volumen des Basiswerts.
+- Mandelbrot hielt 1963 fest, dass auf große Änderungen tendenziell große Änderungen folgen und auf kleine Änderungen kleine Änderungen.
+- Für den S&P 500 von 1950 bis 2011 ist die Autokorrelation der quadrierten Renditen und der absoluten Renditen über die gezeigten Lags deutlich, Abbildungen 3.2 und 3.3, während die Autokorrelation der Renditen selbst praktisch bei null liegt, Abbildung 3.4.
+- Absolute Renditen sind im Allgemeinen stärker korreliert als quadrierte Renditen, und der langsame Abfall der Autokorrelation heißt auch Long Memory.
+- Clustering hängt nicht vom Basisprodukt ab; es ist in Indizes, Aktien, Rohstoffen und Währungen beobachtet worden (Taylor 1986).
+- Das Clustering ist in entwickelten Märkten tendenziell größer als in Schwellenländern.
+- In Bärenmärkten ist es ausgeprägter als in Rallyes, die Autokorrelationen klingen dort aber schneller ab, und in Crashs oder großen Paniken klingen sie am schnellsten ab.
+- Große Renditen treten relativ häufig auf, und diese großen Bewegungen haben nachfolgende Nachbeben.
+- Das Zusammenspiel aus Clustering und Mean Reversion dominiert die Volatilitätsdynamik.
+- Um Volatilität handeln zu können, muss besonders das Zusammenspiel von Clustering und Mean Reversion verstanden werden.
+- Der größte Teil der Vorhersagbarkeit der Volatilität geht auf Clustering oder Mean Reversion zurück.
 
 ## Funktionsweise
 
@@ -129,6 +140,8 @@ aktualisiert: 2026-12-14
 
 ## Regeln und Kriterien
 
+- Clustering bedeutet, dass eine gute Schätzung der künftigen Volatilität die aktuelle Volatilität ist; die Faustregel der Optionshändler setzt die Volatilität von morgen gleich der von heute.
+- Der Basispreis hat diese Eigenschaft nicht; das ist der erste Grund, warum Volatilität relativ prognostizierbar ist.
 
 ## Risiken und Grenzen
 
@@ -172,5 +185,8 @@ aktualisiert: 2026-12-14
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 1–19 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-001-p001-p019|S. 1–19]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
 
 ## Verwandte Themen

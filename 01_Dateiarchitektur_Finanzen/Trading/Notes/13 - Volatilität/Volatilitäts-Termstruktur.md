@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-18
 ---
 
 # Volatilitäts-Termstruktur
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-01
 
 - Die Termstruktur der Volatilität ist die Wahrscheinlichkeit, dass die Volatilität über eine gesetzte Frist in eine gegebene Spanne fällt. Der Graph ist typischerweise kegelförmig.
 - Die Termstruktur ist die Verteilung der impliziten Volatilitäten über die verschiedenen Verfallsmonate desselben Basiswerts.
+- Burghart und Lane (1990) bestimmen den Zweck des Volatility Cone als Darstellung der Volatilitätsspannen, die über verschiedene Handelshorizonte erfahren wurden.
 
 ## Kernaussagen
 
@@ -68,6 +69,30 @@ aktualisiert: 2026-12-01
 - Der VIX selbst ist eine 30-Tage-Implizite aus den zwei Verfällen, die 30 Tage einklammern, gewichtet nach der Nähe zu 30 Tagen. Gehandelte VIX-Kontrakte verfallen typischerweise 30 Tage vor den SPX-Optionen, aus denen sie gerechnet werden.
 - Vor dem Verfall gibt es keine Optionen mit genau 30 Tagen Restlaufzeit, obwohl der VIX eine konstante 30-Tage-Implizite ist. Zwei Strips, die 30 Tage einklammern, werden so gewichtet, dass eine 30-Tage-Implizite entsteht. Am Verfall genügt eine einzelne Strip von SPX-Optionen, die in 30 Tagen verfallen.
 - Die kurze und die lange Strip einer VIX-Nachbildung verfallen nicht gleichzeitig. Die lange Strip wird am VIX-Verfalls-Mittwoch durch die besondere Eröffnungsrotation geschlossen, die kurze am Freitag unmittelbar davor oder danach.
+- Eine am Geld liegende Volatilität konstanter Laufzeit entsteht, indem das gewichtete Mittel der acht Geld- und Brief-Impliziten um den Geldpunkt mit dem entsprechenden Wert einer anderen Laufzeit gemittelt wird. Die Details dieser Konstruktion können die Endzahl deutlich verändern.
+- Abbildung 5.3 zeigt die Termstruktur der am Geld liegenden impliziten Volatilität von QQQQ am 1. August 2007. Abbildung 5.1 zeigt die ganze Fläche desselben Tages über Strikes und Laufzeiten.
+- Die Forward-Volatilität vom ersten Verfall T_1 bis zum zweiten Verfall T_2 ist die Wurzel aus (σ_2² T_2 − σ_1² T_1) geteilt durch (T_2 − T_1). Liegt die Frontmonats-Implizite unter der des zweiten Monats, wird einem anstehenden Ereignis keine Bewegung zugerechnet.
+- Die dem Ereignis zugerechnete Volatilität ist die Wurzel aus (σ_1² − σ_2²) mal T_1 mal T_2 geteilt durch (T_2 − T_1). Der erwartete absolute Sprung ist die Wurzel aus (2/π) mal dieser Ereignisvolatilität.
+- Teilt man alle Volatilitäten eines Monats durch die am Geld liegende Volatilität dieses Monats, ist die Kurve über die Verfälle bemerkenswert konstant. QQQQ am Morgen des 13. September 2007: skalierte 10-Delta-Werte Oktober, November, Dezember und März 1,47, 1,47, 1,46 und 1,44, 50-Delta überall 1,00, gegenüberliegendes 10-Delta 0,77, 0,77, 0,79 und 0,79. Bei Interpolation und der Breite der Geld-Brief-Spanne in Volatilität ließe sich sagen, alle Monate hätten dasselbe Smile gehabt.
+- Weil Volatilität mean-reverting ist, sollte ein Volatilitätspunkt Änderung im Frontmonat von einer kleineren Änderung in den hinteren Monaten begleitet sein. In der Praxis bewegen sich die hinteren impliziten Volatilitäten viel stärker, als rationale Erwartungen vorhersagen. Sie überreagieren.
+- Stein (1989) dokumentierte den Effekt zuerst. Er besteht mehr als 20 Jahre später noch. Das legt eine psychologische Komponente nahe, weil Ausführung, Anpassung der Fläche und Risikomanagement sich in dieser Zeit dramatisch geändert haben. Market Maker konzentrieren sich auf Orderflow und Risiko der kurzen Laufzeiten, wo das meiste Volumen liegt und sich das Gesamtrisiko am schnellsten ändert. Diese Aufmerksamkeit auf die Frontmonate schafft die Gelegenheit.
+- Hypothese: Die langfristige implizite Volatilität ist der Durchschnitt aus der kurzfristigen impliziten Volatilität und dem erwarteten Wert der kurzfristigen impliziten Volatilität in der Zukunft. Gleichung 5.22: σ_l − Mittel = ein halb mal (σ_s − Mittel + erwartete künftige kurzfristige Abweichung). σ_l ist die langfristige, σ_s die kurzfristige implizite Volatilität, das Mittel ist das langfristige Durchschnittsniveau.
+- Nach Erwartungswert und Umstellen gilt als Soll (künftige kurzfristige Volatilität minus heutige kurzfristige) minus 2 mal (langfristige minus kurzfristige) = 0. Gleichung 5.23.
+- Getestet wird die Fehlreaktion, indem der Prognosefehler, der erste Term von Gleichung 5.23, auf die Steigung der Termstruktur regressiert wird. Unter rationalen Erwartungen sollte der Prognosefehler nur Rauschen sein. Stein zeigte, dass das nicht stimmt. Der Fehler ist systematisch verzerrt.
+- Nimmt man für die instantane Volatilität einen AR(1)-Prozess an, ist die Proportionalitätskonstante zwischen vorderem und hinterem Niveau zu hoch. Theoretisch etwa 0,85, tatsächlich etwa 0,95. Die hinteren Monate überreagieren deutlich auf Bewegungen der kürzeren Optionen.
+- Beispiel: langfristiges Mittel 0,15, Frontmonat 0,25. Bei 0,85 sollte die längere Option 0,15 + 0,85 mal (0,25 − 0,15) = 0,235 implizieren. Nutzt der Markt 0,95, liegt sie bei 0,245. 1989 war diese Differenz wirtschaftlich nicht bedeutsam, 2012 ist sie es. Stein spielte die praktische Folge herunter.
+- Neben der Volatilität lassen sich Termstrukturen der impliziten Schiefe und der impliziten Kurtosis führen.
+- Die Regel, dass die Futures-Kurve bei hohem VIX fällt und bei niedrigem steigt, gilt nicht immer: lag der VIX unter 20, war die Kurve in 22 Prozent der Zeit fallend, lag er zwischen 40 und 50, in 46 Prozent der Zeit steigend.
+- Von 2006 bis 2011 mittelte die Frontmonats-Basis 0,66, das untere Dezil lag bei −1,40 und das obere bei 2,01; der VIX mittelte 23,7, die ersten beiden Futures 23,8 und 24,4.
+- Der VIX lief in dieser Stichprobe von 9,9 bis 81,1, der Frontmonat wegen der Mean Reversion nur von 10,3 bis 69,0.
+- VXX, gelistet im Januar 2009, war das erste erfolgreiche ETN auf den VIX und bildet den kurzfristigen VIX-Futures-Index von S&P ab, einen rollierenden 30-Tage-Future: täglich wird ein Dreißigstel des Front-Futures in den zweiten gerollt.
+- VXZ wurde im Februar 2009 eingeführt und bildet die mittlere Frist ab, den vierten und den siebten VIX-Future.
+- Liegt der zweite Future über dem ersten, verliert VXX am Rollen; eine steigende Termstruktur, also Contango, lässt VXX verfallen.
+- VXX ist eine leicht gedämpfte, verfallende VIX-Reihe: die Korrelation zum VIX liegt meist über 90 Prozent, die Volatilität des VIX ist aber im Allgemeinen 1,5- bis 2-mal so groß wie die von VXX.
+- VXZ ist stärker gedämpft, die Volatilität des VIX ist drei- bis viermal so groß.
+- Der VXV ist der Drei-Monats-Index der impliziten Volatilität der CBOE und wird abgesehen von der Laufzeit wie der VIX berechnet; IVTS gleich VIX geteilt durch VXV, und ein IVTS über eins heißt fallende Termstruktur und Backwardation der Futures.
+- Nach den Ergebnissen in Abschnitt 12.2 spricht ein IVTS über eins dafür, dass die Futures steigen.
+- Es gibt keine ETNs auf den Cash-VIX, weil der VIX nicht replizierbar ist, und keine ETNs, die einen VIX-Future direkt abbilden, weil ein ETN ein auslaufendes Produkt nicht nachbilden kann.
 
 ## Funktionsweise
 
@@ -76,15 +101,25 @@ aktualisiert: 2026-12-01
 - Der Long-Time-Butterfly bricht zusammen, wenn der Basiswert sich vom Ausübungspreis entfernt, hat deshalb negatives Gamma und positives Theta, und sein Wert fällt mit sinkender Volatilität, also positives Vega. Das ähnelt dem Long-Kalender.
 - Kalenderspreads heißen auch Time Spreads oder Horizontal Spreads, weil die Verfallsmonate auf den Anzeigetafeln der Optionsbörsen früher waagerecht standen.
 - Der Wert eines Kalenders hängt davon ab, wo der Markt beim Verfall der kurzen Option steht, was bis zum Verfall der langen Option geschieht, und von den Erwartungen künftiger Bewegung, wie sie die implizite Volatilität zeigt.
+- Gleichung 4.9 erzeugt aus einem GARCH(1,1) eine Termstruktur der Varianzprognose: E[σ²_{t+τ}] = V + (α + β)^τ (σ²_t − V).
+- GARCH-Modelle können nur Termstrukturen erzeugen, die exponentiell zum langfristigen Mittel streben.
+- Eine gehöckerte Termstruktur, in der zum Beispiel die Zweimonatsvolatilität über der Einmonats- und der Dreimonatsvolatilität liegt, liegt außerhalb dieses Modells; solche Höcker werden am Optionsmarkt oft beobachtet, und der Markt glaubt insofern nicht an GARCH.
+- Fallen die Futures auf den Cash zu, gewinnt der lange Front-Put wegen des höheren Gammas mehr, als der kurze zweite Put verliert; bei einem Spike des VIX verfallen beide Puts wertlos.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Tabelle Garch.xls zeigt die Volatilitäts-Termstruktur, die zum geschätzten GARCH(1,1)-Modell passt.
+- Auf dem Reiter Calendar Curve lässt sich in Zelle C7 die beste Schätzung der aktuellen Volatilität eintragen; angezeigt wird die vom angepassten GARCH-Modell implizierte Kalenderkurve.
 
 ## Regeln und Kriterien
 
+- Donninger (2011) setzt die Gewichte von VXX und VXZ nach dem IVTS: bis 0,91 sind sie −0,60 und 0,40, über 0,91 bis 0,97 sind sie −0,32 und 0,68, über 0,97 bis 1,05 sind sie −0,25 und 0,75, und über 1,05 sind sie −0,10 und 0,90.
+- Die Gewichte von VXX sind in allen vier Stufen negativ.
+- Bei IVTS über 0,97 wird ein steigender VIX erwartet, und der Short in VXX ist dort nur der Hedge gegen einen scharfen Rückgang.
+- Bei Contango kauft der Kalender-Put-Spread den ATM-Put des Frontmonats und verkauft für denselben Dollarbetrag den Put des zweiten Monats mit demselben Strike.
 
 ## Risiken und Grenzen
 
@@ -109,6 +144,12 @@ aktualisiert: 2026-12-01
 - Die abgebildete Kombination kauft aus dem Geld liegende Juni-Puts und verkauft aus dem Geld liegende März-Puts und verkauft zugleich aus dem Geld liegende Juni-Calls und kauft aus dem Geld liegende März-Calls. Das sind gekaufte Put-Kalender und verkaufte Call-Kalender.
 - Über vier Tage im Juli 2011 stieg der Index von etwa 19,4 auf 23,7, plus 4,4 Punkte. Der August-Future mit noch etwa drei Wochen Laufzeit stieg nur von 19,3 auf 21,3. An den letzten beiden Tagen stieg der Index von 23,0 auf 23,8, die Futures änderten sich kaum.
 - Über vier Tage im Dezember 2008 fiel der VIX von etwa 52,4 auf 44,9, minus 7,5 Punkte. Der Januar-Frontmonat fiel nur von 52,4 auf 47,4, minus 5,0.
+- Für MSFT am 21. Mai 2007, mit ω = 0,00000505, α = 0,053 und β = 0,884 aus den Tagesrenditen vom 21. Mai 2003 bis zum 21. Mai 2007, zeigt Abbildung 4.2 die GARCH-Termstruktur.
+- Der Volatility Cone von MSFT bis zum 30. April 2007 zeigt die erfahrenen Volatilitätsbereiche über 20, 40, 60, 120 und 240 Handelstage; in Tabelle 4.1 fällt das 20-Tage-Maximum von 0,465 auf ein 120-Tage-Maximum von 0,258, während die Mediane bei 0,159 und 0,181 liegen.
+- Am 1. Juni 2011 stand der Front-Future bei 17,9 und der zweite bei 19,5, sodass VXX je Tag (1/30) mal (19,5 minus 17,9) gleich 0,05 verlor.
+- Tägliche Anpassung zum Schluss, Start bei 100 Dollar und volle Wiederanlage brachten von Mitte August 2010 bis Mitte August 2012 eine annualisierte Rendite von 99 Prozent, einen maximalen Drawdown von 12 Prozent und eine Sharpe Ratio von 2,62.
+- Das Portfolio schlug den einfachen Short in VXX: VXX fiel nach Berücksichtigung der Splits von 95,12 auf 11,51, die Sharpe Ratio war 1,5, und der Drawdown lief vom 7. Juli 2011 bei 20,11 bis zum 3. Oktober 2011 bei 56,84.
+- Der Kalender-Put-Spread brachte von 2009 bis Ende 2011 im Mittel 15,2 Prozent annualisiert, bei einer Sharpe Ratio von 1,2 und einem größten Drawdown von 18 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -128,5 +169,11 @@ aktualisiert: 2026-12-01
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 514–533 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-028-p514-p533|S. 514–533]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 533–552 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-029-p533-p552|S. 533–552]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 552–571 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-030-p552-p571|S. 552–571]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 102–107 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-008-p102-p107|S. 102–107]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 282 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-046-p282-p282|S. 282]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 283 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-047-p283-p283|S. 283]]
 
 ## Verwandte Themen

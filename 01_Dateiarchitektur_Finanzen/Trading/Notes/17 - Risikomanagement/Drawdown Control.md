@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Drawdown Control
@@ -135,6 +135,17 @@ aktualisiert: 2026-12-17
 - Fünf Verlusttrades in Folge sind hochwahrscheinlich; ohne richtiges Risikomanagement wird die Lage sehr schwer aufholbar.
 - Handelskosten und Gebühren verschlechtern diese Zahlen zusätzlich.
 - Optimales Risikomanagement verlangt eine statistische Denkweise und objektive Daten, an denen diese Zusammenhänge geprüft werden.
+- Beim vollen Kelly-Einsatz werden die Schwankungen der Equity unangenehm groß. Die Chance, dass sich das Kapital halbiert, bevor es sich verdoppelt, ist ein Drittel.
+- Gegen extreme Drawdowns handeln Anhänger von Kelly häufig mit einem Bruch der Kelly-Quote. Das ist kein kostenloser Schutz: die kleinere Größe verlängert die Zeit bis zum Oberziel stark.
+- Tabelle 8.1: beim Bruch 0,2 ist die Wahrscheinlichkeit, zu verdoppeln bevor halbiert wird, 0,998, bei vollem Kelly 0,667.
+- Mehr als das Doppelte der Kelly-Quote dreht die Wachstumsrate ins Negative, und das Kapital schmilzt, je größer gesetzt wird. In Abbildung 8.4, Gewinne doppelt so groß wie Verluste und Trefferquote 45 Prozent, liegt der Gipfel bei der Kelly-Quote 0,175.
+- Ein Drawdown von 90 Prozent kostet einen Händler die Stelle so schnell wie ein Drawdown von 100 Prozent. Das theoretische Nie-pleite unter proportionalen Schemata deckt das nicht.
+- Auf einem Privatkonto, das niemand wegen eines Drawdowns schließt, kann Kelly genutzt und die Volatilität über einen Bruchteil justiert werden. Institutionell bindet die Drawdown-Vorgabe stärker.
+- Brownes dynamische Strategie lässt sich auf einen Stopp der Bankroll zusätzlich zu einem Oberziel hin denken.
+- Abbildung 8.8: Handel mit dem Doppelten der Kelly-Quote zieht die Wahrscheinlichkeitsdichte des Kapitals mit der Zeit gegen null.
+- Trader und Kapitalgeber sollten Drawdowns mehr beachten als jedes andere Performancemaß. In der Erholung von einem Drawdown wird man nicht bezahlt; es zählt nur die zusätzliche Leistung.
+- Man ist selten am Hoch der Equity-Kurve. Wann immer man im Drawdown ist, wird man nicht bezahlt.
+- Drawdowns sind eine Tatsache des Geschäfts und ein Grund, Money-Management-Verfahren und Parameter festzulegen, bevor der Handel beginnt. Im Loch zu sitzen ist immer schlecht; ein vorher beschlossener Plan für den Ausweg hilft.
 
 ## Funktionsweise
 
@@ -165,6 +176,8 @@ aktualisiert: 2026-12-17
 - Ein Umgang mit diesem Drawdown ist, die fundamentale Idee technisch umzusetzen: beim Kauf auf ein relatives Schnäppchen achten, in überbewerteten Zonen Gewinne mitnehmen und in den unvermeidlichen Rücksetzern zurückkaufen.
 - Dieser Plan verlangt hohe Aufmerksamkeit, Fokus und Ausdauer, und in einem großen Aufwärtstrend ist mehr als einmal zu kaufen und zu verkaufen.
 - Swing-Trades erzeugen keine zermürbenden Drawdowns von Positionstrades.
+- Je Underlying werden Betrag und Dauer des maximalen Drawdowns festgehalten. Das erfasst eine Pfadabhängigkeit des Ergebnisses, die im Histogramm der Tagesrenditen nicht sichtbar ist.
+- Eine Trendfolge lässt sich mit einer Mean-Reversion-Strategie ergänzen, die negativ zu ihr korreliert. Alternativ wird Rendite geopfert, um das Risiko zu senken, oder Positionen werden im Drawdown langsam geschlossen. Dieselbe Ergänzung kann Overfitting sein.
 
 ## Regeln und Kriterien
 
@@ -219,6 +232,10 @@ aktualisiert: 2026-12-17
 - Eigene Grenzen lassen sich setzen, etwa wenn die Kurve um einen erheblichen Prozentsatz wie 15 oder 20 Prozent fällt.
 - Vorher ist der Punkt festzulegen, an dem das System endgültig gestoppt wird, zum Beispiel bei einem Drawdown von 30 Prozent.
 - Ein Nettogewinn bei enormen Drawdowns und/oder niedrigem Recovery Factor zeigt eine sehr schlechte, wenn auch positive Performance.
+- Als grobe Faustregel, abhängig von vielen Variablen, wirft ein Drawdown von 10 Prozent Vermarktungsprobleme und unangenehme Fragen auf, und ein Drawdown von 30 Prozent stellt die Frage des Überlebens.
+- Es muss bekannt sein, wie viele Verlusttage in Folge typisch sind, weil das die schwersten Arbeitsphasen sind. Ähnliche frühere Perioden anzusehen hilft zu sehen, dass das aktuelle Elend nicht das Ende bedeuten muss.
+- Der Autor hält den Drawdown im Backtest unter 20 Prozent und erhält damit im Live-Handel weniger als 30 Prozent Drawdown. Das ist keine Regel.
+- Es gibt High-Risk-High-Reward-Strategien mit größerem Drawdown.
 
 ## Risiken und Grenzen
 
@@ -240,6 +257,10 @@ aktualisiert: 2026-12-17
 - Der Stop ist nur der Preis, zu dem der Broker verkaufen soll, und garantiert diesen Preis nicht. Drei Prozent Risiko können je nach Stop eine oder 30 Einheiten sein.
 - Ein Kontrakt mit 500 Dollar Risiko ist deutlich weniger riskant als zwei Kontrakte mit je 250 Dollar Risiko. Deshalb empfiehlt Tharp bei engen Stops das Prozent-Volatilitätsmodell.
 - Ein System, das den Markt perfekt folgt, immer recht hat, große Gewinne macht und einen Drawdown von null hat, existiert nicht.
+- Ein profitabler Backtest mit riesigem Drawdown kann live genau in eine Verlustserie fallen. Dann braucht es 100 Prozent Gewinn, um 50 Prozent Verlust aufzuholen, und 400 Prozent Gewinn, um 80 Prozent Verlust aufzuholen.
+- Ein Drawdown von 25 Prozent im ersten Monat senkt 10.000 Dollar auf 7.500 Dollar und verlangt 34 Prozent Rendite nur für den Breakeven.
+- Ein Drawdown gleich zu Beginn des Tests senkt das Startguthaben und macht das Aufholen der Verluste schwerer.
+- Tage im Drawdown oder Wochen ohne Trades können die Psyche im Live-Handel belasten.
 
 ## Beispiele
 
@@ -297,5 +318,8 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

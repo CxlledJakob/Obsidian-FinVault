@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Relative Volume
@@ -54,6 +54,11 @@ aktualisiert: 2026-12-17
 - 22.000 Aktien am 7. Oktober sind nach acht bis zehn Wochen außergewöhnlicher Flaute ungewöhnliche Aktivität.
 - Etwa 10.000 Aktien am 29. Oktober sind vergleichsweise leicht für eine Spanne von 1 1/8 Punkten; der Kurs hebt sich darauf eher leicht.
 - Über die letzte Woche vor dem Vergleich ist die Aktie viel aktiver als in fast drei Monaten, und das Volumen ist konsistenter groß, trotz täglicher Unregelmäßigkeit des Umsatzes.
+- Ungewöhnliches Volumen von Aktien und Sektoren relativ zu vergleichbaren Titeln warnt oft, dass institutionelle Anleger Aktien aufnehmen oder abgeben.
+- Gewinnt oder verliert ein Sektor auf diese Weise an Gunst, ist das Volumen relativ zu den anderen Sektoren das Signal.
+- Zieht ein Sektor ungewöhnlich hohes Volumen gegenüber anderen Sektoren an, ist das ein Hinweis auf einen Rotationstrade.
+- Der Vergleich des heutigen Volumens mit dem Volumen der jüngsten Tage zeigt die relative Beteiligung großer Trader, weil Volumen und Volatilität eng korreliert sind.
+- Das durchschnittliche Volumen zu jeder Tageszeit zeigt, ob der heutige Markt zu dieser Uhrzeit Geschäft anzieht oder abschneidet.
 
 ## Funktionsweise
 
@@ -64,6 +69,12 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Ein Climax lässt sich filtern, indem das Volumen um das X-fache gegenüber dem zuletzt gesehenen Volumen gestiegen ist; zusammen mit einem neuen Preistief ist das die Lage für einen möglichen Selling Climax.
+- Adaptive Trader vergleichen in häufigen Abständen des Tages das Volumen der laufenden Session mit dem Medianvolumen derselben Tageszeit.
+- Ist die Session belebter als in der jüngeren Vergangenheit, ist mehr Bewegung zu erwarten, entferntere Ziele werden angesteuert, und die Stops sollten weiter sein.
+- Läuft der Handel langsamer als in der jüngeren Vergangenheit, bleiben die Preisziele konservativ, und die Stops werden entsprechend gesetzt.
+- Der Schlüssel ist eine Art bayesianisches Schließen, das die Schätzungen von Volumen und Volatilität mit jedem frischen Satz von Marktbeobachtungen aktualisiert.
+- Jeff suchte Aktien, die den Tag mit ungewöhnlichem Volumen und ungewöhnlicher Bewegung eröffneten.
+- Der direktionale Appetit auf Aktien ließ sich daran messen, in welchem Grad überdurchschnittliche Volumenströme überwiegend Offers anhoben oder Bids trafen.
 
 ## Regeln und Kriterien
 
@@ -81,6 +92,10 @@ aktualisiert: 2026-12-17
 - Am Anfang eines Impulses steht gewöhnlich ein relativ hohes Volumen. Am Anfang einer Korrektur ist dieses Volumen nicht zu sehen.
 - Eine Divergenz im Vergleich liegt vor, wenn ein Impuls von kleinerem Volumen begleitet wird als zuvor gesehen, oder wenn eine Korrektur relativ höheres Volumen zeigt.
 - Harmonie im Vergleich heißt, dass die bullischen Impulse von Aufwärtswellen mit größerem Volumen begleitet werden als die bärischen Korrekturen und dass neue Hochs mit steigendem Wellenvolumen entstehen.
+- Der Vergleich läuft über die lokale Spanne der Volumenbalken, nicht über einen einzelnen Balken; der MA30 zeigt die historische Richtung.
+- Hohes Volumen vor 20 Kerzen und sehr niedriges Volumen jetzt heißt, dass das erkannte Muster für die Trader noch nicht interessant ist.
+- Steigt das Volumen gegenüber der letzten Periode auf einem bärischen Muster an, kann ein Marktrückgang folgen.
+- Dieselbe Methode lässt sich ohne die gesetzte MA-Länge 30 und ohne die mitgehandelte Richtung dieses Durchschnitts nicht nachbauen.
 
 ## Risiken und Grenzen
 
@@ -112,5 +127,8 @@ aktualisiert: 2026-12-17
 - The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

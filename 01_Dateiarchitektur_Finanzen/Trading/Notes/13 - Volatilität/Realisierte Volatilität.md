@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-18
 ---
 
 # Realisierte Volatilität
@@ -127,6 +127,102 @@ aktualisiert: 2026-12-01
 - Eine realisierte Volatilitätsposition, positives oder negatives Gamma, lässt sich mit Variance-Kontrakten absichern. Eine implizite Volatilitätsposition, positives oder negatives Vega, lässt sich mit VIX-Kontrakten absichern.
 - Dieselbe Strip erzeugt keine konstante Volatilitätsexposition. Steigt oder fällt die realisierte Volatilität, ist unsicher, ob sie eine Volatilitätsposition genau ausgleicht. Diese Unsicherheit ist der Grund, solche Kontrakte gewöhnlich in Varianzpunkten abzurechnen.
 - Bei einer realisierten Varianz von 400, entsprechend 20 Prozent Volatilität, sind Varianz- und Volatilitätsergebnis gleich. Je größer der Abstand zwischen dem Kontraktpreis 400 und der realisierten Varianz, desto größer der Unterschied der beiden Ergebnisse.
+- Steenbarger verfolgt die realisierte Volatilität jedes Sektors seines Korbs in einer Excel-Arbeitsmappe.
+- Realisierte Volatilität und Korrelation werden typischerweise über gleitende 20-Tage-Perioden verfolgt.
+- Fallende realisierte Volatilität zusammen mit fallender Korrelation ist ein Vorwarnsignal für Topping-Märkte.
+- Gestreckte realisierte Volatilität zusammen mit gestreckter Korrelation ist ein Vorwarnsignal für Bodenbildungen.
+- Backtests zeigten signifikant positivere Renditen bei hohen Niveaus von Korrelation und Volatilität als bei niedrigen Niveaus.
+- Er arbeitete an einem Volatilitätsmaß, das realisierte und implizite Volatilität verbindet.
+- Volatilität ist hoch mit dem Volumen korreliert und zeigt, wann große Marktteilnehmer aktiv sind.
+- Aktien bilden ein Tief typischerweise bei erhöhter Volatilität, erhöhtem Volumen und erhöhter Korrelation.
+- Der Absprung der breiten Durchschnitte aus einem Tief setzt typischerweise die erhöhte Volatilität und das erhöhte Volumen fort.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend. Nach dem Scheitern einer kritischen Masse von Aktien steigen Volumen, Volatilität und Korrelation.
+- Höhere Volatilität unterscheidet Bewegungen, die sich eher ausdehnen, von niedrigerer Volatilität, bei der sie eher auslaufen und umkehren. Das gilt besonders an frischen Hochs oder Tiefs und beim Verlassen früherer Spannen.
+- Unsicherheit lässt sich an der realisierten Volatilität ablesen, also daran, wie stark sich die Märkte bewegen, neben der impliziten Volatilität, die über Optionen eingepreist ist.
+- Historische Analysen aller früheren Gelegenheiten, die der heutigen Marktlage ähneln, zeigen die Spannweite der künftigen Ergebnisse: manchmal mit Richtungsvorteil, manchmal zufällig, manchmal hoch variabel, manchmal enger begrenzt.
+- Gehedgt wird, damit das eingegangene Risiko die realisierte Volatilität ist. Die Edge liegt dort, wo die implizite Volatilität von der Prognose der realisierten Volatilität abweicht.
+- Gehebelte ETFs sind ein verbreiteter und oft missverstandener Weg zu einem Exposure auf realisierte Volatilität. Sie haben optionsähnliche Eigenschaften, und auf sie sind Optionen gelistet.
+- Optionen auf UVXY, den doppelt gehebelten VIX-ETN von ProShares, hängen unter anderem von der realisierten Volatilität von VXX, der realisierten Volatilität des VIX und der realisierten Volatilität des S&P 500 ab.
+- Vor der Prognose wird die historische Volatilität gemessen, mit Schluss-zu-Schluss, Parkinson, Rogers-Satchell, Garman-Klass und Yang-Zhang. Für jeden Schätzer zählen Effizienz und Bias und die Störung durch Fat Tails, Trends und Mikrostrukturrauschen.
+- Der erwartete Gewinn einer gehedgten Option hängt von der Differenz zwischen impliziter und realisierter Volatilität ab. Sofort ist er proportional zu ein halb S² Gamma mal (σ² minus σ² implizit).
+- Wird die Option bis zum Verfall gehalten und beträgt die realisierte Volatilität im Mittel σ, wird der Vega-Betrag nur im Durchschnitt verdient. Er entsteht als Summe der Hedges beim Delta-Rebalancing und ist pfadabhängig, weil das Gamma vom Moneyness abhängt.
+- BSM übersetzt Optionspreise in die implizite Volatilität, damit sie mit der geschätzten realisierten Volatilität verglichen werden kann.
+- Im Mittel gilt (S_{t+1} minus S_t) zum Quadrat ungefähr σ² S², wobei σ die Standardabweichung der Renditen des Basiswerts ist.
+- Eine Edge braucht eine Schätzung der künftigen realisierten Volatilität, die gegen die von den Optionen implizierte gehandelt wird. Prognostizieren lässt sie sich erst, wenn gemessen wurde, was die Volatilität in der Vergangenheit war.
+- Die momentane Volatilität ist unbeobachtbar und braucht Zeit, sich zu zeigen. Sie lässt sich nur schätzen. Die Messungen sind verzerrte Abbilder der wahren Volatilität.
+- Realisierte Volatilität zu kaufen, weil sie billig wirkt, oder zu verkaufen, weil sie teuer wirkt, ist selten gut. Billig hat oft einen Grund. Die Prognose braucht zusätzlich eine Fundamentalanalyse, etwa den Katalysator eines Anstiegs oder das Ausbleiben eines Ereignisses bei einer Short-Position.
+- Anders als der Preis lässt sich Volatilität nicht augenblicklich messen; sie ist ein Durchschnitt und muss über die Zeit geschätzt werden.
+- Höherfrequente Daten sollen zur wahren, unbeobachtbaren Volatilität konvergieren und das Verwenden inzwischen irrelevanter Vergangenheitsdaten vermeiden.
+- Niederfrequente Volatilität ist laut Corsi (2009) sowie Lynch und Zumbach (2003) der bessere Prädiktor hochfrequenter Volatilität; als langfristiges Prognosewerkzeug sind Hochfrequenzdaten möglicherweise der falsche Ansatz.
+- Der Bid-Ask-Bounce beeinflusst die Preise, soll aber nicht zur langfristigen Volatilität beitragen.
+- Ist die aus Tagesrenditen gemessene Volatilität größer als die aus längeren Renditen gemessene, liegt Mean Reversion vor; die realisierte Volatilität zeigt dasselbe Muster wie der VIX, dessen annualisierte Volatilität von 1990 bis 2011 täglich 0,96, wöchentlich 0,84 und monatlich 0,59 beträgt.
+- Die Verteilung der Volatilität liegt nahe an der Lognormalverteilung, ist stark rechtsschief und enthält viel mehr Hochvolatilitätsphasen, als eine Normalverteilung erwarten ließe; gleichwertig verbringt die Volatilität viel mehr Zeit in niedrigen als in hohen Zuständen.
+- Von 1990 bis 2011 lag der Median der 30-Tage-Volatilität des S&P 500 bei 21,6 Prozent, wenn der Index unter dem 200-Tage-Durchschnitt stand, und bei 12,1 Prozent, wenn er darüber stand.
+- Dieser Bullen-Bären-Unterschied ist robust gegenüber dem Volatilitätsmaß und gegenüber der Länge des gleitenden Durchschnitts, der die Marktphase definiert.
+- Im Moving Window werden die nächsten N Tage wie die letzten N angesetzt; ein über 30 Tage gemessener Wert von 20 Prozent ist dann die Prognose für die nächsten 30 Tage.
+- Ein bereits eingetretener extremer Sprung verzerrt die Moving-Window-Prognose; über die vorangegangenen 30 Tage lag die Volatilität im Beispiel tatsächlich bei 100 Prozent, und die Prognose nach dem Sprung soll nicht 100 Prozent lauten.
+- Für Aktien und viele Futures dominieren Nachrichten jeden anderen Faktor bei der Projektion der realisierten Volatilität; der Vergleich der Impliziten mit der historischen Verteilung des Volatility Cone ist dann meist der bessere Maßstab.
+- Der VIX liegt fast immer über der rollierenden 30-Tage-Schluss-zu-Schluss-Volatilität des S&P 500; der Durchschnitt dieser Prämie in Abbildung 4.5 beträgt 3,09.
+- Sridharan (2012) findet, dass der Markt die künftige realisierte Volatilität bei hohen Forschungs- und Entwicklungskosten, hoher Cashflow-Volatilität und Earnings Management unterschätzt und bei großer Firma, hohem Return on Assets und hohem Leverage überschätzt.
+- Gehandelt wird nicht die realisierte oder die implizite Volatilität direkt, sondern die Spanne zwischen beiden. Vorteil kann auf beiden Seiten liegen. Die Prognose der realisierten Volatilität entspricht im Bild der Sportwette der Einschätzung, welches Team das Spiel eher gewinnt. Die implizite Volatilität entspricht der Bewegung der Linie des Buchmachers.
+- Technisch sollte die Prognose der realisierten Volatilität mit dem Implied-Volatility-Swap verglichen werden, nicht mit der am Geld liegenden impliziten Volatilität. Praktisch dominieren begrenzte Strikes, die Kosten des Kreuzens der Geld-Brief-Spanne und die Tatsache, dass die Bewegung der am Geld liegenden Volatilität die Fläche dominiert.
+- Der sofortige Gewinn einer gehedgten langen Option ist ein halb S² mal Gamma mal (realisierte Varianz minus implizite Varianz). Gleichung 1.7.
+- Volatilität ist nur ein grober Stellvertreter für die absolute Bewegung des Basiswerts. Jede endliche Stichprobe hat eine Volatilität. Ein kurzer Straddle, Abbildung 5.4, ist profitabel, wenn der Basiswert sich nicht zu stark bewegt oder nicht volatil ist.
+- Die realisierte Volatilität steigt typischerweise, wenn der Basiswert fällt, und das führt zu einem entsprechenden Anstieg der am Geld liegenden impliziten Volatilität.
+- Gleichung 5.9, die Indexvarianz aus gewichteten Bestandteilvolatilitäten und Korrelationen, gilt gleichermaßen für realisierte Volatilität und Korrelation.
+- Die tatsächlichen Renditen des Basiswerts sind nicht normalverteilt. Sie weisen Schiefe und Kurtosis auf.
+- Optionshandel braucht zwei Arten von Volatilität. Die realisierte misst die Schwankung des Basiswerts, die implizite ist der Marktpreis der Optionen. Interessant ist die Spanne zwischen beiden.
+- Implizite Volatilitäten bewegen sich langsamer als realisierte. Die impliziten haben zusätzlich eine Laufzeit- und eine Strike-Struktur, die berücksichtigt werden muss.
+- Die aus Corrado und Su implizierte Schiefe und Kurtosis lassen sich direkt mit den gemessenen realisierten Momenten vergleichen, analog zum Vergleich bei der Volatilität. Daraus lassen sich Schiefe- und Kurtosis-Kegel bauen.
+- Im Durchschnitt verdient der Volatilitätshandel nur, wenn implizite Volatilität über der realisierten verkauft oder unter der realisierten gekauft wird. Bei kostenlosem stetigem Hedge wäre der Gewinn eine Funktion genau dieser Differenz.
+- Beispiel einer zu teuer verkauften Volatilität: tatsächliche Volatilität 40 Prozent, verkauft zu 50 Prozent, short 1.000 Vega, ein Jahr, Aktie 100 Dollar, erwarteter Gewinn vor Hedge-Kosten 10.000 Dollar.
+- Leland verschiebt die Volatilität, mit der die kurze oder lange Option effektiv lebt, um die proportionalen Hedge-Kosten. Die angepasste Volatilität ist σ mal der Wurzel aus 1 plus oder minus (λ/σ) mal der Wurzel aus 8/(π Δt).
+- Short-Gamma- und Long-Gamma-Hedger sehen wegen des wiederholten Kreuzens der Geld-Brief-Spanne unterschiedliche realisierte Volatilitäten. Käufer am neuen Hoch zahlen den Offer und schieben das Hoch höher, Verkäufer treffen den Bid.
+- Nach dem Wechsel in die Handelszeit und zurück gilt σ²_t = α² µ_t. Die Varianz der Renditen je Einheit tatsächlicher Zeit hängt an den je Zeiteinheit gehandelten Aktien. Der Zusammenhang ist vielfach bestätigt, die Richtung der Verursachung bleibt offen.
+- Volatilität und Transaktionskosten sehen beim unruhigen Basiswert zunächst gleich aus, sind es aber nicht. Auch ein reibungsfreier Markt hat Volatilität. Geschätzt wird die Volatilität über einen Zeitraum mit vielen Trades einer für den Händler relevanten Größe, die Kosten getrennt als Abstand des Ausführungskurses zum vorigen Trade.
+- Werden Änderungen der impliziten und der realisierten Volatilität als perfekt korreliert angenommen, ist das Volatilitäts-Beta gleich dem Preis-Beta.
+- Aus der Varianzdefinition in Gleichung 2.1b folgt für die Varianzen der Aktie ungefähr Beta quadrat mal die Varianz des Index, Gleichung 6.27. Die Beziehung ist exakt, wenn Beta die Steigung der Regression der logarithmischen Renditen ist.
+- Eine richtige Prognose der realisierten Volatilität garantiert keinen Gewinn. Das ist das Risiko des nicht kontinuierlichen Hedgens.
+- Der Hedge zur realisierten Volatilität macht den Endgewinn sicherer und den zwischenzeitlichen Gewinn sehr verrauscht. Im Beispiel wird zu 40 Prozent verkauft und zu realisierten 30 Prozent bis zum Verfall gehedgt.
+- Beim einmaligen Hedge eines Straddles zählt nur die tatsächliche realisierte Volatilität und der Kurs zum Verfall, nicht die implizite Volatilität nach dem Geschäft, Gleichung 7.10.
+- Dass die realisierte Volatilität über die Laufzeit exakt 30 Prozent sei, stimmt so nicht. Der erzeugende Prozess hat 30 Prozent, die Beobachtung in diskreten Abständen erzeugt den Stichprobenfehler σ plus oder minus σ durch die Wurzel aus 2N, Gleichung 7.5.
+- Neben der Volatilitätswette bleiben ein Stichprobenrisiko der Volatilität, eng verwandt mit der Volatilität der Volatilität, und Pfadabhängigkeit.
+- In Gleichung 7.14 ist der systematische Teil des Ein-Schritt-Gewinns an die Differenz der quadrierten impliziten und realisierten Volatilität gebunden.
+- Gehandelt wird ein Parameter, die Volatilität, mit einem Instrument, der Option.
+- Es ist gut möglich, die realisierte Volatilität richtig zu prognostizieren und auf der gehedgten Optionsposition wegen der Pfadabhängigkeit trotzdem Geld zu verlieren.
+- Bei Aktien oder Futures gilt das nicht. Wird die Richtung richtig prognostiziert, wird fast sicher ein Gewinn realisiert.
+- Abbildung 11.1 stellt den VIX der 30-Tage-realisierten Volatilität des S&P 500 gegenüber.
+- Die Abbildung soll betonen, dass die implizite Volatilität im Allgemeinen höher ist als die realisierte.
+- Die implizite Volatilität breiter Indizes liegt im Allgemeinen über der realisierten Volatilität.
+- Diese Prämie ist bei Einzelaktien nicht vorhanden.
+- Der Verkauf von Straddles oder Strangles, mit dem die Prämie vereinnahmt wird, funktioniert am besten, wenn die Gesamtvolatilität niedrig ist.
+- Die implizite Volatilität des VIX liegt durchgehend über der anschließenden realisierten Volatilität.
+- Barnea und Hogan (2012) zeigen an synthetisch gebauten Varianzswaps, dass diese Prämie von Oktober 2006 bis November 2010 im Mittel 3,26 Prozent betrug.
+- Short-Straddles oder Short-Strangles auf den VIX haben ein ähnliches Chance-Risiko-Profil wie der Short der Aktienindex-Varianz aus Kapitel 11.
+- Gehebelte ETFs sind fortwährende Produkte auf realisierte Volatilität.
+- Volatility Drag heißt der Effekt (1 plus x) mal (1 minus x) gleich 1 minus x² kleiner als 1, wobei x die Tagesrendite ist, und er tritt bei allen Instrumenten auf.
+- Ihr Verständnis führt zu mehreren Trades, die von der Volatilität abhängen.
+- Die Wertentwicklung des gehebelten ETF hat zwei getrennte Teile: die naive gehebelte Rendite und den Drag durch die realisierte Varianz.
+- Der Varianzterm in der Fondsgleichung lautet exp(−1/2 λ(λ−1) σ² t), mit L = L_0 (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) (Gleichung 13.6).
+- In der angenommenen geometrischen Brownschen Bewegung des Referenz-ETF, dS = µ S dt + σ S dz, ist σ die Volatilität.
+- Die naive gehebelte Rendite kann den Drag der realisierten Varianz dominieren, sodass der gehebelte ETF eine Überperformance erzielt.
+- Im Zeitraum 2008 aus Tabelle 13.1 hatte FXI eine realisierte annualisierte Volatilität von 146 Prozent.
+- Im Zeitraum 2008 aus Tabelle 13.1 hatte FXI eine Rendite von 9 Prozent.
+- Die Kombination aus gehebeltem ETF und einer Position im Referenzfonds ergibt eine dauerhafte Position, die nur von der realisierten Volatilität abhängt.
+- Das Portfolio ist short realisierte Varianz.
+- Um Geld zu verdienen, braucht man stetige, anhaltende Bewegungen.
+- Die Breakeven-Niveaus sind S/S_0 = exp(σ² t) (1 ± √(1 − exp(−σ² t))) (Gleichung 13.10).
+- Für λ = 2 gilt E = (S/S_0)^2 exp(−σ² t) − 2 S/S_0 + 1 (Gleichung 13.9).
+- Leveraged ETFs haben Exposure gegenüber realisierter Volatilität.
+- Compounding erzeugt einen Volatility Drag für alle Instrumente.
+- Leverage verschärft diesen Volatility Drag.
+- Leveraged ETFs sind Produkte, die nicht verfallen.
+- Nach Diskussion und Sichtung der Daten lag die Konsensprognose der realisierten Volatilität über die nächsten drei Wochen, die Laufzeit der Juli-Optionskontrakte, bei 29.
+- Die eigene Volatilitätsprognose für den Gesamtmarkt betrug 12,6 Prozent.
+- Entscheidend ist die durchschnittliche Volatilität über die Laufzeit der Option; einige schlechte Tage sind verkraftbar.
+- Der direkteste Weg zu einem Edge im Volatilitätshandel ist das Messen und Prognostizieren der realisierten Volatilität.
+- Gehandelt wird, wenn die prognostizierte Volatilität deutlich von der im Optionsmarkt implizierten abweicht.
+- Die Volatilität richtig zu prognostizieren und trotzdem Geld zu verlieren, ist durchaus möglich.
 
 ## Funktionsweise
 
@@ -148,15 +244,27 @@ aktualisiert: 2026-12-01
 ## Anwendung im Trading
 
 - Beim Labeln kann eine variable Schwelle aus der rollierenden exponentiell gewichteten Standardabweichung der Renditen an die Stelle eines festen Tau treten.
+- Das Testen führte dazu, die Beziehung zwischen realisierter und impliziter Volatilität bei Aktien zu untersuchen.
+- Momentum-Gelegenheiten wurden identifiziert, wenn die implizite Volatilität, also die in der Optionspreisbildung antizipierte Volatilität, hoch ist relativ zu der Volatilität, die tatsächlich realisiert wurde.
+- Ohne sorgfältige Aufzeichnungen der Trades lässt sich nicht entscheiden, ob man Glück hatte oder wirklich eine Vorteilquelle gefunden hat. Man muss genau wissen, wie gut man war, um es besser zu machen.
+- Besonders wichtig ist die Ergebnisverfolgung, wenn mit Optionen Volatilität gehandelt wird, eben weil die richtige Volatilitätsprognose wegen der Pfadabhängigkeit nicht den Gewinn sichert.
+- Das Verständnis, dass Leveraged ETFs Exposure gegenüber realisierter Volatilität haben und nicht verfallen, erlaubt erfolgreicheres Handeln und die Konstruktion verschiedener volatilitätsabhängiger Spreads.
 
 ## Regeln und Kriterien
 
+- Die Abtastfrequenz richtet sich danach, warum die Volatilität geschätzt wird; hochfrequente Renditen können zur Marktimpact-Schätzung sinnvoll sein, Modell von Gatheral in Kapitel 6.
+- Die Stichprobenlänge soll irrelevante alte Perioden gegen einen dominierenden Stichprobenfehler bei zu wenig Daten abwägen.
+- Es gibt viele Messarten; nach der Wahl des statistischen Schätzers bleiben weitere Parameter, und in realen Märkten muss die Definition nicht zur besten Schätzung führen.
+- Ein einzelner Gewinnsprung soll aus der Prognose der künftigen realisierten Volatilität entfernt werden, außer die Prognose schließt künftige Gewinntermine ausdrücklich ein.
 
 ## Risiken und Grenzen
 
 - Weil die Varianz das Quadrat der Volatilität ist, kann der Abrechnungswert bei höherer Volatilität schnell eskalieren. Eine realisierte Volatilität von 50 bringt dem Käufer im Beispiel mit 250 Dollar je Varianzpunkt und Preis 20 einen Gewinn von 525.000 Dollar.
 - Viele Variance Swaps haben einen Cap. Caps sind am häufigsten bei Einzelaktien und seltener bei breiten Indizes. Die Kontrakte werden am häufigsten außerbörslich gehandelt, und die Parteien können die Spezifikationen einschließlich eines Caps aushandeln.
 - Die realisierte Volatilität ist für die Optionsbewertung wichtig, lässt sich aber zumindest im jeweiligen Moment nicht direkt beobachten.
+- Der Stichprobenfehler trifft kurze Messfenster dramatischer als lange, Tabelle 2.3.
+- Überlappende Renditefenster induzieren künstliche Korrelation; Hodges und Tompkins (2002) korrigieren die Varianz mit m = 1 / (1 − h/n + (h² − 1)/(3n²)), und für 60-Tage-Fenster aus 1.006 Punkten ist der Faktor 1,06 auf die Varianz und etwa 1,03 auf die Volatilität.
+- Im April 2007 wurde die Spanne zwischen VIX und 30-Tage-Schluss-zu-Schluss-Volatilität negativ, weil die historische Volatilität rückwärts schaut und einen bereits vergangenen Spike noch enthielt.
 
 ## Beispiele
 
@@ -184,9 +292,33 @@ aktualisiert: 2026-12-01
 - Ist 27 Prozent über sechs Wochen richtig, bringt ein Edge von 6,00 beim deltaneutralen dynamischen Hedgen einen erwarteten Gewinn von 6,00. Das Anfangsdelta von minus 297 wird dazu zuerst ausgeglichen.
 - Annualisierte Volatilität 25 über zwei Monate und 22 über den folgenden Monat ergeben über die gesamten drei Monate die annualisierte Varianz [(2/12) mal 625 plus (1/12) mal 484] geteilt durch (3/12) gleich 578.
 - Im Vergleich bei 10.000 Dollar Vega und Kaufpreis 20, Varianzpunkt 250 Dollar, Volatilitätspunkt 10.000 Dollar: Varianz 250 und Volatilität 15,81 ergeben minus 37.500 gegen minus 41.900 Dollar, Varianz 550 und Volatilität 23,45 ergeben plus 37.500 gegen plus 34.500 Dollar, und nur bei 400 und 20 sind beide Ergebnisse null.
+- Abbildung 3.1 zeigt die 30-Tage-Schluss-zu-Schluss-Volatilität von SPY vom Januar 2000 bis Dezember 2011.
+- Abbildung 3.10 zeigt die Verteilung der 30-Tage-Volatilität des S&P 500 von 1990 bis 2011; die Abbildungen 3.11 und 3.12 trennen Bären- und Bullenphasen.
+- Abbildung 4.1 zeigt das 30-Tage-Moving-Window der Schluss-zu-Schluss-Volatilität von TRLG vom 20. Juni 2006 bis zum 7. Mai 2007.
+- Der MSFT-Cone bis 30. April 2007 misst Schluss-zu-Schluss-Volatilität über nicht überlappende 20-, 40-, 60-, 120- und 240-Tage-Fenster; Tabelle 4.1 gibt für 20 Tage Maximum 0,465, Median 0,159 und Minimum 0,062, für 120 Tage Maximum 0,258, Median 0,181 und Minimum 0,136.
+- Ein Verkauf von 15 Prozent Einmonats-Impliziter bei einer Prognose von 12 Prozent ist im Licht einer historischen Spanne der realisierten Einmonatsvolatilität von 11 bis 35 Prozent ein anderer Trade.
+- Citigroup hatte in dem Beispiel 26 Prozent realisierte gegen 39 Prozent implizite Volatilität, der S&P 500 18 Prozent gegen 24 Prozent.
+- Tabelle 7.2, beide Pfade mit realisierter Jahresvolatilität 23,44 Prozent, perfekt prognostiziert: Hedge zur realisierten Volatilität bringt auf dem driftenden Pfad 10.516 Dollar und auf dem Pfad ohne Drift 3.078 Dollar.
+- Nach plus 5 Prozent und danach minus 5 Prozent wird aus 100 Dollar zuerst 105 Dollar und dann 99,75 Dollar.
+- TLT soll die Tagesrendite und UBT das Zweifache der Tagesrendite des Barclays Capital U.S. 20+ Year Treasury Index liefern.
+- Vom 1. Juni 2011 bis zum 1. Juni 2012 gewann TLT 37,9 Prozent und UBT 82,1 Prozent, eine Überperformance von 6,3 Prozent.
+- Abbildung 14.1 zeigt die 30-Tage-Close-to-Close-Volatilität; die Abbildungen 14.1 bis 14.5 zeigen die verschiedenen Volatilitätsmessungen.
+- In Tabelle 14.1 betrug die Yang-Zhang-Schätzung 31,1.
+- In Tabelle 14.1 betrug die Close-to-Close-Schätzung 28,3.
+- In Tabelle 14.1 betrug die Parkinson-Schätzung 27,2.
+- In Tabelle 14.1 betrug die Garman-Klass-Schätzung 29,9.
+- In Tabelle 14.1 betrug die Rogers-Satchell-Schätzung 27,4.
+- In Tabelle 14.1 betrug die GARCH-Schätzung 36,1.
+- In Tabelle 14.1 betrug die High-Frequency-Schätzung 21,0.
+- Die tatsächliche realisierte Close-to-Close-Volatilität betrug 30,1 Prozent.
+- Die Tagesspanne der Rally, die bis zum Schluss bei 127 führte, würde eine Volatilität von etwa 110 Prozent implizieren.
+- Die Volatilitätsprognose war fast genau richtig; der Verlust kam daher, dass eine große Bewegung vom Short-Strike wegführte.
+- Die große Bewegung, die vom Short-Strike wegführte, fiel dorthin, wo die Position short Gamma war, und danach war es ruhig, als kaum noch Volatilitätsexposure bestand.
 
 ## Unterschiedliche Quellenpositionen
 
+- Mehrere Studien beschreiben die Volatilitätsverteilung als lognormal, darunter Andersen, Bollerslev, Diebold und Ebbens (2001) sowie Cizeau et al. (1997); Liu et al. (1999) halten den Rand eher für ein Potenzgesetz.
+- Die genaue Verteilungsform ist nach Sinclair wahrscheinlich unwichtig; entscheidend ist die starke Rechtsschiefe mit übermäßig vielen Hochvolatilitätsperioden.
 
 ## Eigene Erkenntnisse
 
@@ -216,5 +348,32 @@ aktualisiert: 2026-12-01
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 514–533 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-028-p514-p533|S. 514–533]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 533–552 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-029-p533-p552|S. 533–552]]
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 552–571 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-030-p552-p571|S. 552–571]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 1–19 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-001-p001-p019|S. 1–19]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 51–52 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-004-p051-p052|S. 51–52]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 102–107 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-008-p102-p107|S. 102–107]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 131–143 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-011-p131-p143|S. 131–143]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 226 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-019-p226-p226|S. 226]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 243 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-028-p243-p243|S. 243]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 245 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-030-p245-p245|S. 245]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 246 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-031-p246-p246|S. 246]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 249 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-034-p249-p249|S. 249]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 251 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-036-p251-p251|S. 251]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 253 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-038-p253-p253|S. 253]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 256–257 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-041-p256-p257|S. 256–257]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
 
 ## Verwandte Themen

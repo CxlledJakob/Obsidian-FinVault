@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Diversifikation
@@ -644,6 +644,41 @@ aktualisiert: 2026-12-17
 - Auch die Aufteilung des gesamten Kapitals auf verschiedene Tätigkeiten ist Diversifikation, also Finanzanlagen, Immobilien und andere Geschäfte.
 - Die Aufteilung eines Portfolios ist persönlich und hängt vom Profil des Anlegers, seiner Risikotoleranz und dem Zeithorizont ab.
 - Das Alter gehört zu den einflussreichsten Faktoren der Allokation: ein längerer Zeithorizont bevorzugt meist einen Großteil in riskanteren Aktien mit höherer potenzieller Rendite, ältere Anleger gewichten weniger volatile Assets wie Festverzinsliche stärker.
+- Das Ideal einer Handelsfirma ist eine Gruppe von Tradern, von denen jeder überlegene risikobereinigte Renditen auf relativ unkorrelierte Weise liefert.
+- Diese Diversifikation gibt dem Geschäft eine relativ glatte Equity-Kurve und erlaubt, das Kapital wirksam zu hebeln.
+- Als die Märkte korrelierter wurden, schwanden die Diversifikationsvorteile, die Nolans Trading lange geholfen hatten. Er fand weniger Nutzen darin, mehrere Märkte zu handeln, und verdiente entweder an allen Trades oder verlor an allen.
+- Die soliden risikoadjustierten Renditen, die er einige Jahre genossen hatte, erodierten langsam.
+- Allen sieht seinen Erfolg darin, viele relativ unabhängige Wetten zu erzeugen, die Geschäftsgrundlagen und Marktdynamik verbinden.
+- Themen in Bullpen und Buch aufzunehmen ist ein zentraler Bestandteil, das Portfolio mit unabhängigen Wetten auszubalancieren.
+- Ein Händler kombinierte Paartrades, die von steigenden Märkten profitierten, mit solchen, die von fallenden profitierten, und traf damit auf den Wert der Portfoliokonstruktion: das Gesamtrisiko zu begrenzen, indem gegenläufige Trades gefunden werden, jeder mit eigener Kante.
+- Long S&P und zusätzlich Long NASDAQ zu nehmen diversifiziert nicht, weil die beiden Indizes hoch korreliert sind und in Risk-off-Phasen besonders hoch korreliert werden.
+- Im Abverkauf wurden beide Positionen getroffen, und die Verluste waren doppelt so groß wie der Trader erwartet hatte.
+- Positionen in zwei Assetklassen anzunehmen, sie seien diversifiziert, ohne das Zu- und Abnehmen ihrer Korrelationen historisch zu prüfen, ist dieselbe Art Fehler.
+- Ein unerwartetes Marktereignis kann eine scharfe Bewegung über die Märkte hinweg und eine Konvergenz der Korrelation auslösen und damit übergroße Verluste erzeugen.
+- Assets, die auf nicht hoch korrelierte Weise zulegen können, glätten die Gewinnkurven und erlauben, mehr bei niedrigerem Risiko anzulegen.
+- Diversifikation in Festzins und defensive Assets, etwa eine Kombination aus Long- und Short-Positionen, erlaubt, an Trends auf weniger zerrende Weise teilzunehmen.
+- Emotionale Diversifikation heißt, Quellen des Wohlbefindens außerhalb der Märkte aktiv zu verfolgen, damit Selbstwert und Energieniveau nicht mit Gewinnen und Verlusten steigen und fallen.
+- Auf Marktschwierigkeiten mit mehr Zeit am Handel zu antworten kann überwältigen. Im Drawdown soll man klüger arbeiten, nicht härter, damit ein Kapital-Drawdown nicht zum psychologischen Drawdown wird.
+- Zwei oder mehr Handelssysteme oder Methoden mit je positiver erwarteter Rendite und relativ unkorrelierten Renditeströmen puffern die erwartbare Verlustserie einer Methode durch die Renditen der anderen.
+- Steenbargers Handelskapital ist nur ein Bruchteil des gesamten Anlagekapitals der Familie.
+- Festzins und andere ertragsbringende Anlagen der Familie werfen jedes Jahr eine vernünftige Rendite ab.
+- Ein verlustreiches Handelsjahr würde das Einkommen aus diesem größeren Portfolio nicht auslöschen.
+- Wer für Hedgefonds mit gehebeltem Kapital handelt, setzt fast sicher andere Verlustprozentsätze als ein Privatlimit von 10 Prozent im Monat.
+- Ein Monatsverlust von 10 Prozent wäre an den meisten Orten, an denen Steenbarger gearbeitet hat, völlig unakzeptabel.
+- Verlustvermeidung wird stark durch Diversifikation gestützt: zwei oder mehr Systeme oder Methoden mit jeweils positivem Erwartungswert und relativ unkorrelierten Renditeströmen puffern die erwartbare Verlustserie einer Methode durch die Renditen der anderen.
+- Diversifikation kann auch im größeren Geldmanagement liegen. Das Handelskapital ist nur ein Bruchteil des gesamten Anlagekapitals der Familie, und festverzinsliche sowie andere ertragsbringende Anlagen werfen jährlich eine vernünftige Rendite ab, sodass ein verlustreiches Handelsjahr weiter Einkommen aus dem größeren Portfolio erntet.
+- Ist ein einzelnes Muster beherrscht, lässt sich zu weiteren übergehen und so eine diversifizierte Menge von Gelegenheiten aufbauen.
+- Merton (1976) argumentierte, extreme Sprünge ließen sich wegdiversifizieren. Händler können nur hoffen, dass das zutrifft.
+- Einzelpositionen auf einen kleinen Anteil des Gesamtportfolios zu begrenzen hilft gegen dieses Sprungrisiko. Weit aus dem Geld liegende Optionen können das Tail Risk oft zusätzlich deckeln.
+- Trader, die eine oder zwei Arten von Trades gut können, bekommen Angst, diese hörten auf zu funktionieren, und beschließen zu diversifizieren. Oder sie sind zu selbstsicher und meinen, wer in einer Sache Erfolg hat, habe ihn auch in fünf.
+- Neue Dinge zu versuchen bleibt wichtig, weil die Sorge um eine endliche Lebensdauer eines Trades einen wahren Kern hat. Wichtiger ist, das zu verstärken, was funktioniert.
+- Eine große Gefahr ist, aus einer Strategie nicht das meiste Geld zu holen, solange sie funktioniert. Ausgerechnet die Angst, der Trade könne verfallen, führt dazu.
+- Trading ist kein Sport. Im Golf lohnt es, die schwachen Teile zu üben. Im Handel muss man nicht jede Art von Trade machen. Erlaubt ist, nur die Arten zu machen, die für einen selbst funktionieren.
+- Überkonfidenz führt direkt zu schlecht diversifizierten Portfolios, sowohl bei den Ideen als auch bei den Positionen.
+- Beim Erforschen der Fundamentaldaten eines Unternehmens wird man leicht immer sicherer, mit der eigenen Position recht zu haben. Das kann ein klumpiges, undiversifiziertes Portfolio erzeugen.
+- REITs haben eine niedrige Korrelation zum Aktienmarkt und liefern dadurch Diversifikationswert, wenn der Aktienmarkt fällt.
+- REITs waren historisch negativ mit Technologietiteln korreliert.
+- REITs stiegen gewöhnlich, wenn Technologietitel fielen.
 
 ## Funktionsweise
 
@@ -703,6 +738,19 @@ aktualisiert: 2026-12-17
 - Asset Allocation kann heißen, die Hälfte des Kapitals in einer aktiven Anlage wie einem Aktienportfolio zu handeln und den Rest in kurzfristigen zinstragenden Papieren wie Staatsanleihen zu halten.
 - Asset Allocation kann auch heißen, viele Vehikel dynamisch zu verbinden, also Aktien, Rohstoffe und Devisen aktiv zu handeln.
 - Bei Gallacher sinkt das nötige Kapital je Einheit mit der Zahl gleichzeitiger Instrumente: je 1.000 Dollar Tagesrange eine Einheit je 40.000 Dollar, wenn das Instrument allein läuft, je 28.000 Dollar mit einem weiteren und je 20.000 Dollar mit drei weiteren.
+- Steenbarger sucht aus der Menge technischer Indikatoren eine kleine, niedrig korrelierte Gruppe möglicher Markttreiber und prüft, welche die Preisaktion in der jüngsten stabilen Marktperiode beeinflussen.
+- Antti Ilmanen zerlegt Märkte in Expected Returns in Bausteine und erklärt Renditen aus ihrem Zusammenspiel. Ein erfolgreicher Investor findet Werkzeuge, die eine Bandbreite von Treibern erfassen, und erntet so Gewinne über Marktregime hinweg.
+- Sorgfältigeres Überwachen der Volatilitätstrends und das Anpassen des Buchs an Verschiebungen der Volatilitätsregime schwächten seine Verluste deutlich ab.
+- Ein Trader, der in Microcaps erfolgreich war, weil Market-Making-Algorithmen dort weniger dominierten und Angebot und Nachfrage sich sauberer lesen ließen, sah den Markt in einer Risk-off-Phase fast austrocknen; die spekulative Aktion war im Bullenmarkt in Ordnung und gehörte zu dem Ersten, das in defensiven Phasen verschwand, sodass er andere Quellen der Gelegenheit brauchte.
+- Zum Zeitpunkt des Schreibens underperformten Large Caps die kleineren Kapitalisierungen, weil die Stärke des US-Dollars große Exporteure anders traf als kleine Binnenfirmen.
+- Emotional ausgeglichene Trader bauen relativ ausgeglichene Positionen und Portfolios und nutzen Hedges, unkorrelierte Positionen und Optionen, um das Risiko zu begrenzen.
+- Statt Diversifikation über mehrere Märkte zu suchen, begann Nolan, Volatilitätshandel als Quelle einzigartiger Renditen zu prüfen. Eine Priorität wurde, sich den Optionshandel beizubringen, weil er darin einen Teil der fehlenden Diversifikationsvorteile sah.
+- Ein sentimentgetriebenes Long/Short-Sektorbuch, zusätzlich zum Long/Short-Buch der Einzeltitel, sollte nach Allens Frage Alpha zur Performance liefern.
+- Er begrenzt sich nicht starr auf einen Sektor und nicht starr auf ein Netto-Long oder Netto-Short; das Buch soll die beste Kombination der gerade vorliegenden Gelegenheiten abbilden.
+- Diese Flexibilität erlaubte ihm, in der Immobilien- und Bankenkrise 2008 netto short und in der von den Notenbanken getragenen Erholung deutlich long zu sein.
+- Sein Gesamtrisiko war im Paarhandel geringer als im direktionalen Handel, und das erlaubte ihm, bei den Sichten länger zu bleiben.
+- Bald handelte er viele Trades in vielen Räumen, Zinsen und Rohstoffe eingeschlossen, und jeder lieferte Information, die ihm half, das Buch zu führen.
+- Das Portfolio- und Risikomanagement, eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes, kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
 
 ## Regeln und Kriterien
 
@@ -738,6 +786,18 @@ aktualisiert: 2026-12-17
 - Streuung kann so ins Extrem gehen wie Konzentration. Zu viele offene Positionen verziehen das Urteil durch Sorge oder durch fehlende Zeit, sie sorgfältig zu beobachten.
 - Nicht alle Positionen müssen am selben Tag eröffnet werden. Der Tag des ersten Geschäfts ist nicht unbedingt der richtige für die übrigen. Ist das Limit fünf und sind ein oder zwei eröffnet, wird der Rest des Kapitals nicht in diese ersten Werte gesteckt, sondern zurückgehalten, bis der richtige Zeitpunkt für die anderen da ist.
 - Nach dem vierten Engagement kann der fünfte Kandidat missfallen. Dann wird er ausgelassen, und dieser Teil des Betriebskapitals bleibt liegen, bis ein Wert sich so verhält, dass Leerverkauf oder Kauf gerechtfertigt ist.
+- Sprungrisiko ist über Produkte zu streuen. Das ist eine der grundlegenden Arten, mit den Risiken umzugehen, die dynamisches Hedging einer Volatilitätsposition lässt.
+- Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
+- Flexibilität bei der Wahl der Produkte ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt. Selbst als hypothetische Frage, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum, deckt sie Änderungen auf, an die anzupassen ist.
+- Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues. Einen Schlagdurchschnitt von 0,400 in den Minor Leagues zu treffen ist nicht dasselbe wie in den Major Leagues; im Handel sind alle Profis.
+- Verluste werden strategisch begrenzt, indem die Anlagearten gemischt, über verschiedene Märkte gehandelt und eine Überexposure in Trades oder auf zentralen Börsen vermieden wird; zu dünne Streuung erhöht das Risiko bei kleinerem Ertrag.
+- Je nach Kapital kann in Immobilien, Aktien, Anleihen und Krypto gestreut werden oder über Länder und Branchen; die Papiere dürfen nicht zu stark korrelieren, sonst wird im selben Pool gefischt.
+- Krypto-Kategorien bei CoinGecko sind unter anderem Exchange-Tokens wie BNB, Blockchain-Tokens wie AVAX, Meme-Coins wie DOGE, NFTs wie AXS und SAND, Privacy Coins, Yield Farming, dezentrale Börsen und Gaming, oder die Trennung in Large Caps, Mid Caps und Small Caps.
+- Manche Low-Cap-Coins haben den Bärenmarkt 2022 gut überstanden, wurden aber nicht an zentralen Börsen gehandelt.
+- Begonnen werden soll mit BTC, weil der größte Teil des Marktes an BTC hängt, danach mit ETH und wenigen weiteren Blockchain-Tokens hohen Volumens, und nicht sofort mit vielen Tokens über viele Kategorien.
+- Der Großteil des Portfolios darf weder in offenen Trades noch auf einer einzigen zentralen Börse liegen.
+- Das Geld soll über mehrere Börsen verteilt oder besser im On-Chain-Wallet liegen und nur zum Handel an die Börse geschickt werden.
+- Die Heat des Gesamtportfolios soll zwischen 15 und 30 Prozent bleiben, sodass ein plötzlicher Crash höchstens 30 Prozent kostet, falls die Trades keine Liquidität für den Stop-Loss finden.
 
 ## Risiken und Grenzen
 
@@ -809,6 +869,18 @@ aktualisiert: 2026-12-17
 - Alle Aktien heißen aktiv, wenn irgendein maximierendes Portfolio überall positive Gewichte hat, und strikt aktiv, wenn das für jedes solche Portfolio gilt. Dominierte Aktien sind oft inaktiv. Fehlender voller Rang der Kursvektoren senkt die wirksame Dimension von m auf eine kleinere Zahl.
 - Private Märkte lassen sich wegen ihrer Illiquidität nur schwer an veränderte Bedingungen anpassen, und die Spanne zwischen dem obersten Dezil und dem durchschnittlichen Manager ist dort groß.
 - Gallacher: verschiedene Anlagen zu handeln beschleunigt nur die Wirkung der Zeit. N Positionen über ein Jahr zu handeln entspricht beim möglichen Equity-Drawdown dem Handel einer Position über N Jahre.
+- Geldmanager, die das Risiko in als diversifiziert bezeichneten Portfolios erhöhen, während Korrelationen und Volatilitäten ansteigen, passen sich nach Steenbarger nicht an die veränderte Lage an.
+- ETFs haben die Möglichkeit geschaffen, viele Aktienmarktsektoren und Assetklassen kostengünstig zu handeln, und sie haben zu höheren Korrelationen beigetragen, die Long/Short-Investing herausfordernder machen.
+- In Phasen hoher Marktvolatilität stiegen bei einem Manager die Korrelationen zwischen den Positionen deutlich, und das Portfolio, das diversifiziert aussah, verhielt sich nicht mehr als eines.
+- Wegen dieser Korrelationen nahm er in Phasen steigender Volatilität viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
+- Die schmerzhaften Drawdowns dieses Managers, der in den meisten Monaten profitabel war und eine solide Trefferquote hatte, fielen in genau diese Phasen hoher Volatilität.
+- Ein Trader schnitt deutlich schlechter ab, wenn mehrere Trades gleichzeitig liefen, als wenn er sich auf einen Trade konzentrierte. Mehrere Positionen teilten seine Aufmerksamkeit und nahmen ihn aus jedem möglichen Flow-Zustand.
+- Steigende Korrelationen in Risk-off-Phasen können den Diversifikationsgrad im Buch stark senken; Allen und Misha prüfen die Korrelationen deshalb jede Woche.
+- Versteckte Faktorwette: Die Midcap-Longs wogen einmal schwerer als die Shorts, das Team war implizit long Midcaps und short Large Caps, und das war keine gewünschte Wette.
+- Wenige andere Positionen im Buch erzeugten ein Problem mangelnder Diversifikation.
+- Wegen dieser mangelnden Diversifikation mussten sie risikoaverser sein, besonders mit Blick auf den bevorstehenden Feiertag am 4. Juli.
+- In globalen Marktabschwüngen werden die Aktienmärkte hoch korreliert, sodass der Nutzen globaler Diversifikation stark abnimmt.
+- Das zeigte der Crash 1987, und dieselbe Lage wiederholte sich 2000 und 2008.
 
 ## Beispiele
 
@@ -865,6 +937,11 @@ aktualisiert: 2026-12-17
 - Mulvey (1993) nimmt Transaktionskosten einschließlich Preiseinfluss in ein Mehrperiodenmodell auf. Gegenüber myopischen Modellen entstehen mit den Daten von 1979 bis 1988 Effizienzgewinne, wenn Transaktionskosten vorliegen und die Netz- oder Linearstruktur genutzt wird.
 - Im gepaarten Test über 200 Quartale 1934 bis 1983 mit Leverage erreicht Power −50 gegen den risikofreien Titel t = 4,94, Power −15 gegen Government Bonds t = 3,08 und gegen Corporate Bonds t = 2,67, Power −20 gegen Portfolio A t = 2,82, jeweils signifikant auf 1 Prozent.
 - Ende 2008 verloren auch viele Alternative-Investoren 20 bis 30 bis 40 Prozent, bei gleichzeitig stark gestiegener Risikoprämie, Volatilität und Korrelation.
+- Im April 2000 waren REITs die stärkste Aktiengruppe, während der Nasdaq einbrach.
+- REITs begannen im April 2000 absolut zu steigen, gerade als der Nasdaq gipfelte, und schnitten nicht nur relativ besser ab.
+- Copy-Trader investierten nur in den Terra-Stablecoin mit 10 Prozent Staking-Rendite; das Portfolio war nicht diversifiziert.
+- Als das Terra-Ökosystem zusammenbrach, verloren die Trader, die Copy-Trader, die Investoren und die anderen Beteiligten ihr Geld.
+- Vor dem Terra-Crash hätten dieselben Trader auf der Plattform an der Spitze gestanden; danach sind ihre Gesamtergebnisse schlecht, und sie gelten nicht als erfolgreiche Trader.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -1033,6 +1110,26 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 58–77 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-004-p058-p077|S. 58–77]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-001-p001-p020|S. 1–20]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 256–257 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-041-p256-p257|S. 256–257]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 19–38 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-002-p019-p038|S. 19–38]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
 
 ## Verwandte Themen
 

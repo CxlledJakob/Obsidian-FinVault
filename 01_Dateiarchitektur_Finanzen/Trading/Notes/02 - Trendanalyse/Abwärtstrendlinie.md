@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Abwärtstrendlinie
@@ -84,6 +84,15 @@ aktualisiert: 2026-12-17
 - In schnellen Lagen, in denen ein klarer Trend noch fehlt, wird im Abwärtstrend zuerst die Demand Line gezeichnet und daraus die Supply Line erzeugt.
 - Diese umgekehrte Linienkonstruktion gilt nur für Trends, die gerade entstanden sind und deren Dynamik noch nicht definiert ist.
 - Damit wird hypothetisch geschätzt, wo der Preis reagieren könnte, falls das die strukturelle Dynamik des Marktes wird.
+- Gold stieg zu Beginn 2003 über eine fallende 15-Jahres-Trendlinie, die bis 1987 zurückreichte. Das Überschreiten dieser langfristigen Abwärtstrendlinie war das Zeichen, dass Gold einen neuen säkularen Bullenmarkt begonnen hatte.
+- Der S&P 500 stieg im zweiten Quartal 2003 über eine Trendlinie, die über die Hochs der vorangegangenen neun Monate gezogen war, und bestätigte damit einen neuen Bullenmarkt, der bis 2007 dauerte.
+- Auf dem Monatschart des S&P 500 definierte eine Abwärtstrendlinie den Bärenmarkt von 2000 bis 2003. Ihr Bruch 2003 signalisierte, dass der große Trend nach oben gedreht hatte.
+- Die Anleihe-Aktien-Ratio machte die Aufwärtswende 2000 deutlicher, als sie eine Abwärtstrendlinie über den Hochs von 1995 und 1998 brach.
+- Im April 2009 brach das Verhältnis aus Consumer Discretionary SPDR und Consumer Staples SPDR eine Abwärtstrendlinie, die entlang der Hochs von 2007 bis 2008 gezogen war. Das ließ wenig Zweifel, dass bei den zyklischen Konsumwerten und am Aktienmarkt eine große Wende zum Besseren stattgefunden hatte.
+- Im April 2011 begann die relative Performance der Energieaktien einer fallenden Trendlinie zu folgen, während Gesundheit, Basiskonsum und Versorger relativ nach oben drehten.
+- Nach dem Hoch 2002 fiel der Dollarindex sechs Jahre scharf und stieg 2008 über die fallende Trendlinie, die den vorherigen Abwärtstrend definiert hatte.
+- Das Verhältnis S&P 500 zum CRB-Index stieg gegen Ende des ersten Quartals 2012 über eine fallende Trendlinie, die bis 1999 zurückreicht, und erreichte den höchsten Stand seit fast fünf Jahren.
+- Das fallende Verhältnis aus S&P 500 und Treasury-Kurs war ab 2000 von zwei abwärts geneigten parallelen Trendlinien eingefasst.
 
 ## Funktionsweise
 
@@ -160,5 +169,9 @@ aktualisiert: 2026-12-17
 - Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
 
 ## Verwandte Themen

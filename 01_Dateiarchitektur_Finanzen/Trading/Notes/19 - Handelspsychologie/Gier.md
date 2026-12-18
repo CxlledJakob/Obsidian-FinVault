@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Gier
@@ -194,6 +194,7 @@ aktualisiert: 2026-12-17
 - Es kann schwer sein auszusteigen, wenn die Position gut aussieht und in die eigene Richtung läuft; meist ist genau dann der Ausstieg richtig.
 - Nicht realisierte Gewinne sind nur potenzielle Gewinne auf dem Papier; ein Trade ist nur ein Gewinner, wenn die Position geschlossen und der Gewinn festgeschrieben ist.
 - Der Tradingplan soll genau sagen, wo die Gewinne jedes Trades mitgenommen werden.
+- Emotionen von Gier, Angst und Frustration entziehen Energie und senken die Fähigkeit, Absicht aufrechtzuerhalten.
 
 ## Funktionsweise
 
@@ -248,6 +249,7 @@ aktualisiert: 2026-12-17
 - Bei den U.S. Open saß Greenberg neben zwei Hedgefonds-Managern, die er nicht kannte; ihr Gespräch während des Matches kreiste ausschließlich um verwaltetes Vermögen und Gebühren, eine Anlageidee kam nicht vor.
 - Ein Stuhl-Muster aus mindestens sechs Bars in einer Stauzone und einem siebten Ausbruchs-Bar wurde mit 92.000 Dollar Gewinn pro Jahr aus 10.000 Dollar Einsatz über zehn Jahre gezeigt. Beim typischen Anleger wurden aus denselben 10.000 Dollar große Verluste.
 - Heiße Investmentbücher sind voller Einstiegsstrategien, die 80 Prozent Zuverlässigkeit oder große Gewinne versprechen, jeweils mit einem Best-Case-Chart, auf dem der Markt gerade abhebt.
+- Mehrere sehr aktive Daytrader beschrieben sich offen als Trading-Junkies. Wie manche Spieler wurden sie high von hochriskanter Action; das Wohlbefinden, das sie aus der Marktteilnahme zogen, bestand aus Aktivität und Aufregung.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -299,5 +301,6 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-001-p001-p020|S. 1–20]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

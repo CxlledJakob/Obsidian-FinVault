@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Wahrscheinlichkeitsverteilung
@@ -48,6 +48,7 @@ aktualisiert: 2026-12-17
 - Der Verlust eines Portfolios über das Intervall von s bis s plus Δ ist minus der Wertänderung, also minus (V(s plus Δ) minus V(s)); die Verteilung dieser Größe heißt Verlustverteilung.
 - Die Gewinn-und-Verlust-Verteilung ist die Verteilung der Wertänderung und damit die Verteilung des negativen Verlusts; im Risikomanagement interessiert vor allem die Wahrscheinlichkeit großer Verluste und deshalb der obere Rand der Verlustverteilung.
 - Ein Zufallsvektor ist sphärisch, wenn UX dieselbe Verteilung hat wie X für jede orthogonale Abbildung U. In dieser Klasse ist Nd(0, Id) das einzige Modell mit gegenseitig unabhängigen Komponenten.
+- Ein stilisiertes Faktum ist in der Untersuchung von Finanzdaten ein Merkmal, das konsistent genug ist, um allgemein als Wahrheit zu gelten; es sind Allgemeinheiten, oft nur qualitativ, die breite Ähnlichkeiten zeigen und präzise Aussagen teilweise aufgeben.
 
 ## Kernaussagen
 
@@ -831,6 +832,42 @@ aktualisiert: 2026-12-17
 - Für jeden Variablensatz, der einen Edge definiert, gibt es eine zufällige Verteilung zwischen Gewinnen und Verlusten.
 - Ein Edge ist nichts weiter als der Hinweis auf eine höhere Wahrscheinlichkeit, dass eines eher geschieht als ein anderes.
 - Im Markt kann jederzeit alles geschehen, man muss nicht wissen, was als Nächstes geschieht, um Geld zu verdienen, und jeder Moment im Markt ist einzigartig.
+- Angenommen wird, die Volatilität sei der einzige Parameter der Renditeverteilung. Der Mittelwert lässt sich weghedgen, höhere Momente werden ignoriert. Das ist eine Normalverteilung der Renditen oder eine Lognormalverteilung der Preise.
+- In realen Märkten trifft das nicht zu und führt zum Volatility Smile. Zusätzlich werden stetige Änderungen unterstellt, damit der Hedge fortlaufend angepasst werden kann. Es gibt große Sprünge, bei Biotech-Aktien nicht selten 70 bis 80 Prozent an einem Tag, und die lassen sich nicht hedgen.
+- Die Varianzdefinition mit 1 durch N setzt keine Verteilung voraus, außer dass die Summe konvergiert. Jede endliche Stichprobe hat eine Varianz. Für die Optionsbepreisung braucht es Annahmen über den Prozess, der die Renditen erzeugt. BSM nahm normalverteilte Renditen an. Dann charakterisiert die Varianz die Form vollständig. Das trifft nicht zu, die Varianz bleibt der dominante Parameter der Breite.
+- Ist der wahre Prozess normal, hat die Stichproben-Standardabweichung eine Dichte, die mit der Gammafunktion und mit s hoch N minus 2 mal der Exponentialfunktion von minus N s² durch 2σ² gegeben ist. Größeres N verschiebt den Gipfel nach rechts zur Populations-Standardabweichung, die Verzerrung wird kleiner.
+- Der Schätzer aus der ersten Austrittszeit unterstellt eine Brownsche Bewegung des Logpreises und eine Drift, die für typische Austrittszeiten vernachlässigbar ist. Dann ist die mittlere Austrittszeit Δ² durch σ².
+- Die Renditen von Finanzinstrumenten sind nicht normalverteilt; sie sind gewöhnlich negativ schief und haben fette Ränder, sodass große Bewegungen weit häufiger auftreten, als die Normalverteilung erwarten ließe.
+- Die täglichen Logrenditen des S&P 500 von 1950 bis 2011 haben eine Exzess-Kurtosis von 21,3; 24 Tage lagen unter minus 5 Prozent, 17 Tage über 5 Prozent, und der 19. Oktober 1987 brachte minus 20,47 Prozent, ein Ereignis mit etwa 10 hoch minus 88 Wahrscheinlichkeit bei normalverteilten Renditen und 20 Prozent Volatilität.
+- Die Verteilung der Volatilität ist stark rechtsschief und liegt nahe an einer Lognormalverteilung; Volatilität verbringt viel mehr Zeit in niedrigen als in hohen Zuständen.
+- Von 1990 bis 2011 betrug der Median der 30-Tage-Volatilität des S&P 500 21,6 Prozent unterhalb des 200-Tage-Durchschnitts und 12,1 Prozent oberhalb; der Unterschied ist robust gegenüber Volatilitätsmaß und Durchschnittslänge.
+- Der größte Teil der Aktien-Kurtosis kommt aus den Overnight-Renditen, weil viele der wichtigsten Nachrichten bei geschlossenem Markt erscheinen.
+- Die Variationen der Assetpreise teilen nichttriviale statistische Eigenschaften, obwohl verschiedene Assets von ganz verschiedenen Nachrichten getroffen werden; Apple und Gold sind das Beispiel.
+- Alle diese Merkmale in ein Modell des Basiswerts einzubauen ist überraschend schwer, erst recht in ein Optionspreismodell, und oft reicht das Wissen nicht, um konkurrierende Erklärungen zu unterscheiden.
+- Die tatsächlichen Renditen des Basiswerts sind nicht normalverteilt. Sie weisen Schiefe und Kurtosis auf.
+- Eine symmetrische Verteilung hat die Schiefe null, eine Normalverteilung damit ebenfalls. Kurtosis über 3 heißt leptokurtisch und umfasst praktisch alle Verteilungen in der Finanzwelt. Kurtosis unter 3 heißt platykurtisch. Exzess-Kurtosis ist Kurtosis minus 3. Manche Autoren definieren Kurtosis als diese Exzessgröße. Die Excel-Funktion KURT berechnet die Exzess-Kurtosis.
+- Die Varianz der Stichprobenschiefe ist ungefähr 6/N, die Varianz der Stichprobenkurtosis ungefähr 24/N. N ist die Stichprobengröße.
+- Jarrow und Rudd (1982) stören die logarithmische Normalverteilung der Preise. Die höheren Momente der Preisverteilung sind über die Laufzeiten nicht konstant, ein mathematisches Artefakt, selbst wenn die wahre Verteilung sich nicht ändert.
+- Corrado und Su (1996) verwenden eine Gram-Charlier-Entwicklung der Renditeverteilung. Die Parameter bleiben zeitlich invariant, außer die Verteilung ändert wirklich ihre Form. Der europäische Call ist C = C_BSM + µ_3 Q_3 + (µ_4 − 3) Q_4.
+- d_1 = [ln(S/X) + (r + σ²/2) T] / (σ mal Wurzel aus T) und d_2 = d_1 − σ mal Wurzel aus T. N ist die kumulierte Standardnormalverteilung, n ihre Dichte. Der Put folgt aus P = C − S + X exp(−r T).
+- Zunächst sind Schiefe und Kurtosis rein implizite Parameter. Sie haben nur im Optionsmarkt Bedeutung und keinen direkten Bezug zur Renditeverteilung des Basiswerts. Ein Verfall liefert eine implizite Volatilität, eine Schiefe und eine Kurtosis statt einer Volatilität je Strike.
+- Ein mean-reverting Zufallsprozess der Renditen ist R_t = ρ (R_{t−1} − µ) + µ + σ Z_t, wobei Z eine Ziehung aus der Standardnormalverteilung ist.
+- Die Ergebnisverteilung des langen Earnings-Straddles hat Schiefe 5,4 und Exzess-Kurtosis 76,6, die des kurzen Straddles Schiefe −2,1 und Exzess-Kurtosis 12,2.
+- Die Gram-Charlier-Entwicklung der Renditeverteilung ist nur innerhalb eines Bereichs von Schiefe und Kurtosis eine Wahrscheinlichkeitsdichte. Abbildung 5.16. Nur relativ milde Abweichungen von der Normalverteilung sind zulässig. Jondeau und Rockinger (1999, 2001) leiten diese Grenze mit Barton und Dennis (1952) ab.
+- Außerhalb entstehen negative Optionspreise, nicht nur in unplausiblen Fällen. Basis 50, 50 Tage, Zins 5 Prozent, Volatilität 50 Prozent, Schiefe −0,7, Kurtosis 0: Preis des 65-Calls −0,21. Rubinstein (1998) gibt ungefähre Schiefe-Kurtosis-Werte an, bei denen das nicht geschieht.
+- Der europäische Call ist C = C_BSM + µ_3 Q_3 + (µ_4 − 3) Q_4. µ_3 ist die Schiefe der Renditen, µ_4 die Kurtosis. Die Parameter der Entwicklung sind zeitlich invariant, außer die Verteilung ändert wirklich ihre Form.
+- d_1 = [ln(S/X) + (r + σ²/2) T] / (σ mal Wurzel aus T), d_2 = d_1 − σ mal Wurzel aus T. N ist die kumulierte Normalverteilung, n ihre Dichte. Der Put ist P = C − S + X exp(−r T).
+- Zunächst haben die Parameter keinen direkten Bezug zur Renditeverteilung des Basiswerts. Sie sind nur im Optionsmarkt sinnvoll. Ein Verfall liefert drei Parameter: implizite Volatilität, Schiefe und Kurtosis.
+- Für GameStop am 5. September 2007 liegen diese Parameter bei 0,508, −0,701 und 4,42.
+- Das Modell gilt direkt nur für europäische Optionen. Amerikanische Randbedingungen lassen sich in einem Baum abbilden. Rubinstein (1998) nutzte dafür die Edgeworth-Entwicklung. Haug (2007b) gibt Code für Edgeworth- und Gram-Charlier-Bäume.
+- Hält man die Volatilität bei 0,50 und setzt ein Moment auf null, erzeugt das andere Moment allein nicht die intuitiv erwartete Dichtewirkung auf die implizite Kurve: Schiefe −0,70 ohne Kurtosis ist nicht die lineare Steigung, Kurtosis 10 ohne Schiefe ist nicht symmetrisch um am Geld.
+- Für den stetigen Fall hat das Handelsergebnis eine Verteilung, geschätzt aus historischen Ergebnissen oder aus der Theorie. An dieser Stelle werden die Trades als unabhängig und identisch verteilt vorausgesetzt.
+- Das optimale f erfüllt den Erwartungswert von g(x) durch (1 plus f mal g(x)) gleich null, das Integral gegen die Dichte der Handelsergebnisse, Gleichung 8.12. Die Gleichung gilt für alle Verteilungen, nicht nur für binäre Ausgänge.
+- Chapman (2007) gibt die Dichte des künftigen Kapitals bei Startkapital eins: exp von (1 minus 1 durch f) mal t, mal 1 durch die Wurzel aus 2π t, mal exp von minus (Logarithmus von x plus (3/2 minus 1 durch f) mal t) quadrat durch 2t, Gleichung 8.19.
+- Abbildung 8.6, volle Kelly-Quote: das Kapital diffundiert vom Start weg, die Verteilung ist stark schief, der Gipfel der Dichte liegt unter eins. Abbildung 8.7, halbes Kelly: der Gipfel rückt nach rechts, die Schiefe bleibt. Abbildung 8.8, doppeltes Kelly: die Dichte wird mit der Zeit gegen null gezogen.
+- Mit uniformem Prior ist die Posterior der wahren Gewinnwahrscheinlichkeit (N plus 1) Fakultät durch w Fakultät durch (N minus w) Fakultät, mal p hoch w mal (1 minus p) hoch (N minus w), Gleichung 8.23. Abbildung 8.9 zeigt sie für sechs Gewinne aus zehn.
+- Abbildung 8.3: dieselbe Gewinnwahrscheinlichkeit von 55 Prozent erzeugt über drei weitere Versuche sehr verschiedene Verteilungen des Endvermögens.
+- Brownes Zielstrategie benutzt die Dichte und die Verteilungsfunktion der Standardnormalverteilung, Gleichungen 8.33, 8.34a und 8.34b.
 
 ## Funktionsweise
 
@@ -924,6 +961,7 @@ aktualisiert: 2026-12-17
 
 ## Anwendung im Trading
 
+- Statt eines Modells, das alle stilisierten Fakten einfängt, werden die Fakten über Anpassungen in den Black-Scholes-Merton-Formalismus und in die Volatilitätsschätzung eingebaut.
 
 ## Regeln und Kriterien
 
@@ -1077,9 +1115,15 @@ aktualisiert: 2026-12-17
 - Die fünf Wetten sind unabhängig, mit den angegebenen Gewinn- und Auswahlwahrscheinlichkeiten. Fall I zieht die Auszahlung gleichverteilt aus dem Intervall von 0,75 bis 1,50. Fall II nutzt die Gauß-Annahme mit den Parametern von Siegel für Aktien und eine T-Bill-Rendite ohne Streuung.
 - Die empirische gemeinsame Verteilung der letzten n Perioden dient als Schätzung und kann mit Stein-Schätzern (Jorion 1985, 1986, 1991; Grauer und Hakansson 1995) oder einem Inflationsadapter (Hakansson 1989) verändert werden.
 - Blackjack wird als Bernoulli-Versuch mit Erfolgswahrscheinlichkeit 0,51 angenähert. Lotto hat typische erwartete Auszahlungen von 40 bis 50 Prozent. Ein Rennen mit zehn Pferden hat 120 mögliche Show-Ausgänge.
+- Tabelle 3.1 nennt die Exzess-Kurtosis von Gold 5,1 (2005–2011), WTI-Öl 2,1 (2006–2011), Nasdaq 9,9 (1971–2011), DAX 30 4,5 (2000–2011), FTSE 100 7,9 (1984–2011), Silber 5,1 (2006–2011), Hang Seng 32,7 (1986–2011), IBM 9,9 (1962–2011), MSFT 6,4 (1994–2011) und GOOG 8,8 (2005–2011).
+- Tabelle 3.2, Dow-Komponenten ab Januar 2002 wegen durchgängiger Penny-Notierung: Dow Jones 30 Overnight-Exzess-Kurtosis 17,3 gegen Intraday 9,9; Travelers 609,0 gegen 10,8; Merck 132,0 gegen 6,8; Johnson & Johnson 119,4 gegen 7,1; Exxon Mobil 11,1 gegen 10,2; Chevron 9,5 gegen 12,7.
+- Exxon Mobil und Chevron sind am wenigsten betroffen, weil sie sich oft mit den während der Handelszeit veröffentlichten Ölbestandszahlen bewegen.
+- Von 2000 bis 2011 waren die durchschnittlichen negativen Tagesrenditen von SPY und QQQ größer als die positiven: SPY 0,01007 gegen 0,008891, etwas über 13 Prozent, und QQQ 0,01504 gegen 0,013418, über 12 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
+- Andersen, Bollerslev, Diebold und Ebbens (2001) sowie Cizeau et al. (1997) stützen eine näherungsweise lognormale Volatilitätsverteilung; Liu et al. (1999) beschreiben den Rand besser als Potenzgesetz.
+- Sinclair hält die genaue Verteilung für wahrscheinlich unwichtig und die Rechtsschiefe für entscheidend; einen Überblick der stilisierten Fakten gibt Cont (2001).
 
 ## Eigene Erkenntnisse
 
@@ -1218,5 +1262,11 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 742–761 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-040-p742-p761|S. 742–761]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 102–107 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-008-p102-p107|S. 102–107]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Korrelationsrisiko
@@ -119,6 +119,14 @@ aktualisiert: 2026-12-14
 - Ende 2008 war die Korrelation über Aktien, Unternehmensanleihen aller Art, Rohstoffe und Mortgage-backed Securities sehr hoch, bei gleichzeitig stark gestiegener Risikoprämie und Volatilität.
 - In scharfen Abschwüngen wird die Korrelation von S&P 500 und langlaufenden US-Staatsanleihen in der Regel negativ, vor allem durch Flucht in Qualität in einer Rezession; Modelle mit konstanter Korrelation verfehlen das.
 - Scharfe Marktkorrekturen fallen mit steigender Volatilität und Korrelation zusammen, sodass Diversifikation zwischen Wertpapieren dann ausfällt.
+- ETFs haben zu höheren Korrelationen beigetragen, die Long/Short-Investing herausfordernder machen.
+- In Phasen hoher Marktvolatilität stiegen die Korrelationen zwischen den Positionen eines Managers deutlich, und das diversifiziert aussehende Portfolio verhielt sich nicht mehr als eines.
+- Wegen dieser Korrelationen nahm er in Phasen steigender Volatilität viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
+- Die Zyklen nach der Rückkehr an die Märkte hingen stärker mit den strukturellen Faktoren Volatilität, Korrelation und Sentiment zusammen als mit festen Zeitdauern und waren aperiodisch.
+- Wer Korrelationsrisiko anstelle der Einzelhedges akzeptiert, kann Deltas bündeln und Markt- sowie gegebenenfalls Sektorrisiken in Indexprodukten hedgen.
+- Die Indexposition hedgt Einzelaktienoptionen schlechter als ein Hedge in den Aktien selbst.
+- Der Preis der Bündelung sind Fehler aus Fehleinschätzung und die allgemein instabile Natur der Betafaktoren.
+- Durch den Verkauf von Indexvolatilität und den Kauf von Komponentenvolatilität lässt sich effektiv eine Short-Korrelationsposition aufbauen; diese Strategie heißt Dispersion Trading.
 
 ## Funktionsweise
 
@@ -129,6 +137,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Das sorgfältigere Überwachen der Volatilitätstrends und das Anpassen des Buchs an die Verschiebungen der Regime schwächten die Verluste deutlich ab.
+- Er hatte die wiederkehrenden Drawdowns für ein psychologisches Problem gehalten; sie kamen daher, dass Volatilitäts- und Korrelationsverschiebungen nicht erkannt und nicht angepasst wurden.
 
 ## Regeln und Kriterien
 
@@ -141,6 +151,7 @@ aktualisiert: 2026-12-14
 - Die Aufwärts-Halbekorrelation ist eine Näherung für das Klima gemeinsam steigender Märkte. Für die Abwicklung des Reflation-Trades ist die Abwärtsumgebung der passendere Maßstab, und dort sind die Korrelationen höher.
 - Der Diversifikationswert von Hedgefonds hat abgenommen.
 - Selbst eine breite eigene Streuung nähert die Risikoteilung einer Versicherungsgesellschaft praktisch nicht an. Wichtiger noch ist, dass viele riskante Papiere gerade in der Depression gemeinsam ausfallen.
+- Dispersion Trading leidet in Marktturbulenzen, wenn die Korrelationen steigen, also in denselben Perioden, in denen der Verkauf von Indexvarianz leidet.
 
 ## Beispiele
 
@@ -184,5 +195,8 @@ aktualisiert: 2026-12-14
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-010-p172-p191|S. 172–191]]
 - Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-011-p191-p210|S. 191–210]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 230–231 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-023-p230-p231|S. 230–231]]
 
 ## Verwandte Themen

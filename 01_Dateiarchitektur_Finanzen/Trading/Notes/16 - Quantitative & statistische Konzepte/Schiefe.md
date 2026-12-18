@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Schiefe
@@ -197,6 +197,53 @@ aktualisiert: 2026-12-17
 - Bei einer Normalverteilung der Kurse erfasst eine Standardabweichung der Kursänderung in beide Richtungen etwa 67 Prozent der Kurse, zwei Standardabweichungen etwa 97 Prozent.
 - Marktkurse sind nicht normal. Sie sind nach rechts schief, deshalb braucht die Standardabweichung eine Korrektur für diese Schiefe.
 - Die Korrektur beträgt etwa 10 Prozent auf der ersten Standardabweichung und etwa 20 Prozent auf der zweiten Standardabweichung.
+- Die Herleitung ignoriert höhere Momente und setzt damit normalverteilte Renditen oder lognormale Preise. Dass das in realen Märkten falsch ist, erzeugt das Volatility Smile. Die implizite Schiefe zu quantifizieren ist ein Weg, das zu korrigieren.
+- Die Renditen von Finanzinstrumenten sind nicht normalverteilt; sie sind gewöhnlich negativ schief und haben fette Ränder.
+- Die Verteilung der Volatilität ist stark rechtsschief, mit viel mehr Phasen hoher Volatilität, als eine Normalverteilung erwarten ließe, und die Volatilität verbringt viel mehr Zeit in niedrigen als in hohen Zuständen.
+- Von 2000 bis 2011 war die durchschnittliche negative Tagesrendite von SPY mit 0,01007 etwas über 13 Prozent größer als die durchschnittliche positive Tagesrendite von 0,008891.
+- Bei QQQ betrugen die Durchschnitte 0,01504 für negative und 0,013418 für positive Tagesrenditen, ein Abstand von über 12 Prozent.
+- Von den 24 Jahren dieser Stichprobe fehlte das Muster nur in drei Jahren: SPY 2000 sowie QQQ 2003 und 2004.
+- Jensen, Johansen und Simonsen (2003) zeigen, dass die erste Austrittszeit aus einem Preiskorridor bei Abwärtsbewegungen kleiner ist als bei Aufwärtsbewegungen.
+- Volatilität hat mehr große Bewegungen nach oben als nach unten.
+- Bakshi und Madan (2006) erwarten positive Volatilitätsspannen, wenn die Händler risikoavers sind und die physische Renditeverteilung negativ schief und fettsschwänzig ist.
+- In Gleichung 4.18 geht die Schiefe als −γ σ × Schiefe in die prozentuale Varianzspanne (σ²_rn − σ²) / σ² ein.
+- Am 3. August 2012 betrug die geschätzte Schiefe von SPY −0,1 und die von EEM −0,05.
+- Die Schätzungen der Schiefe sind zusammen mit der Kurtosis so verrauscht, dass sie keine subtilen Entscheidungen tragen, welcher Index-Volatilität reicher ist.
+- Das Volatilitätsniveau kann mit diesen höheren Momenten korreliert sein.
+- Die Varianz der aus einer Stichprobe der Größe N geschätzten Schiefe ist ungefähr 6/N. Gleichung 5.11.
+- Im Callpreis von Corrado und Su (1996) ist µ_3 die Schiefe der Renditen: C = C_BSM + µ_3 Q_3 + (µ_4 − 3) Q_4. Die Parameter der Gram-Charlier-Entwicklung der Renditeverteilung sind zeitlich invariant, außer die Verteilung ändert ihre Form wirklich.
+- Die Schiefe wird zunächst als rein implizit behandelt, ohne direkten Bezug zur Renditeverteilung des Basiswerts. Aus allen Optionen eines Verfalls folgen gemeinsam eine implizite Volatilität, eine implizite Schiefe und eine implizite Kurtosis.
+- Jarrow und Rudd (1982) arbeiten mit der Preisverteilung. Deren höhere Momente sind über die Laufzeiten nicht konstant, selbst wenn die wahre Verteilung sich nicht ändert.
+- Die Ergebnisverteilung des langen Straddles vor Gewinnmeldungen hat die Schiefe 5,4, die des kurzen Straddles über die Meldung die Schiefe −2,1. Stichprobe 73 Aktien, erstes Quartal 2005 bis drittes Quartal 2010.
+- Die tatsächlichen Renditen des Basiswerts sind nicht normalverteilt. Sie weisen Schiefe und Kurtosis auf. Das ist einer der Gründe, warum Smiles existieren, und der einzige in der genannten Liste, der nicht am Kauf- oder Verkaufsdruck im Markt der impliziten Volatilität hängt.
+- Im Call von Corrado und Su ist µ_3 die Schiefe der Renditen, C = C_BSM + µ_3 Q_3 + (µ_4 − 3) Q_4. Alle Optionen eines Verfalls liefern eine gemeinsame implizite Schiefe.
+- GameStop, Oktober-Verfall, 5. September 2007, am Geld liegender Strike 49,67: Die Minimierung der quadrierten Preisdifferenz ergibt µ_3 = −0,701, neben σ = 0,508 und µ_4 = 4,42.
+- Händler denken Schiefe als lineare Steigung der impliziten Kurve. Hält man die Volatilität fest und setzt die Kurtosis auf null, σ = 0,50 und µ_3 = −0,70, liefert Corrado und Su eine Kurve äquivalenter BSM-Impliziter, die dieser Intuition nicht entspricht. Abbildung 5.14.
+- Die Wirkungen von Schiefe und Kurtosis sind verflochten. Eine Formänderung lässt sich nicht direkt nur der Schiefe zuschreiben.
+- Bei Schiefe −0,7, Kurtosis 0, Basis 50, 50 Tagen, Zins 5 Prozent und Volatilität 50 Prozent wird der 65-Call mit −0,21 bepreist. Rubinstein (1998) gibt ungefähre Kombinationen an, in denen keine negativen Preise entstehen. Nur milde Abweichungen von der Normalverteilung halten die Gram-Charlier-Entwicklung als Dichte positiv, Abbildung 5.16.
+- Implizite Schiefe lässt sich wie implizite Volatilität führen: normale Spannen, Termstruktur der Schiefe, Vergleich mit der realisierten Schiefe und ein Schiefe-Kegel.
+- Zunächst ist die implizite Schiefe nur im Optionsmarkt sinnvoll und hat keinen direkten Bezug zur Renditeverteilung des Basiswerts.
+- Das Modell stellt die implizite Schiefe auf denselben Fuß wie die implizite Volatilität und gilt direkt nur für europäische Optionen.
+- Den Einsatz nach jedem Verlust zu verdoppeln ändert die Erwartung nicht und erzeugt eine große Schiefe: die Häufigkeit der Gewinne wird gegen die Größe der Verluste getauscht.
+- Bei der vollen Kelly-Quote ist die Verteilung der Ergebnisse stark schief. Der Gipfel der Dichte liegt unter dem Startkapital eins, Abbildung 8.6.
+- Halbes Kelly behält die Schiefe, die große Gewinne möglich macht, und verschiebt den Gipfel der Dichte nach rechts, Abbildung 8.7.
+- Oscars System erzeugt viele kleine Gewinne und seltene sehr große Verluste. In der Simulation verlieren die 66 Katastrophen im Mittel 13.000 Einheiten, bei einem Ziel von einer Einheit.
+- Auch der Bruchteil von Kelly tauscht, wie das Verdoppeln nach Verlusten, die Form der Auszahlungsverteilung: niedrigere Rendite gegen kleinere Drawdowns.
+- Der Skew Swap ist ein modellfreier Schiefe-Kontrakt, dessen Auszahlung der Differenz zwischen realisierter Schiefe und impliziter Schiefe entspricht.
+- Kozhan, Neuberger und Schneider (2011) untersuchten die Profitabilität des Verkaufs von Skew Swaps.
+- Indizes haben typischerweise einen deutlich steileren impliziten Volatilitätsskew als Einzelaktien, teilweise ebenfalls infolge eines Korrelationseffekts.
+- Ein Großteil der Varianzprämie stammt aus dem Verkauf aus dem Geld liegender Puts, die zu Volatilitäten handeln, die deutlich über dem Niveau am Geld liegen.
+- Bei S&P-500-Optionen von 1996 bis 2009 geht etwa die Hälfte der Überschussrendite aus dem Verkauf aus dem Geld liegender Puts auf die Korrelation zwischen Renditen und Volatilität zurück, also auf die realisierte Schiefe.
+- Der Optionsverkauf erzeugt Renditen mit deutlich negativer Schiefe und Exzess-Kurtosis.
+- Ein Kontrakt, der sich ähnlich wie Variance Swaps aus einem Portfolio von Vanilla-Optionen replizieren lässt, ermöglicht es, die in der impliziten Schiefe enthaltene Risikoprämie zu untersuchen, ohne die Fehlspezifikation eines bestimmten Optionspreismodells berücksichtigen zu müssen.
+- Anleger können wegen Agency-Effekten eine Präferenz für negative Schiefe entwickelt haben (Taleb 2004).
+- Das Verlangen nach regelmäßigen Gewinnen und damit regelmäßigen Boni kann Fondsmanager und Hedgefonds-Händler dazu bringen, die normale Präferenz für Long Skewness umzukehren.
+- Für die genaueren Gründe der Varianzprämie sind drei Fälle zu trennen: die Varianzprämie am Geld, die Varianzprämie aus dem Geld liegender Puts und die Varianzprämie aus dem Geld liegender Calls.
+- Bei der Varianzprämie aus dem Geld liegender Puts begünstigt die für den Abwärtsschutz verlangte Versicherungsprämie die Volatilitätsverkäufer.
+- Die Varianzprämie breiter Indizes beruht wahrscheinlich auf einer Kombination aus Schiefe- und Korrelationsprämien.
+- Entgegen Talebs Argumenten scheinen die Käufer weit aus dem Geld liegender Calls Schiefe zu suchen, und das hebt die Preise dieser Optionen.
+- Ni (2009) sowie Hodges, Tompkins und Ziemba (2003) zeigen, dass die Renditen long Calls umso schlechter werden, je weiter aus dem Geld der Strike liegt.
+- Das Blatt Corrado-Su Skew Curve extrahiert mit kleinsten Quadraten und Solver aus den quotierten Call-Preisen die Schiefe, die zusammen mit der impliziten Volatilität und der Kurtosis zum Corrado-Su-Modell passt.
 
 ## Funktionsweise
 
@@ -204,6 +251,7 @@ aktualisiert: 2026-12-17
 - Stichprobenmomente für die Schiefe lassen sich durch Teilen durch n − 1 statt durch n bilden.
 - Extreme Werte erhalten größeres Gewicht, weil sie kubiert werden und dabei ihr Vorzeichen behalten.
 - Die Schiefe weicht von null in die Richtung der größeren Abweichungen vom Mittel ab und erlaubt ein Urteil über die Möglichkeit großer negativer oder positiver Ausreißer beim Vergleich von Portfoliorenditen.
+- Solver minimiert die Summe der Quadrate der Differenzen zwischen den Marktpreisen der Calls und den Corrado-Su-Preisen, indem die Zellen C5 bis C7 verändert werden.
 
 ## Voraussetzungen
 
@@ -211,6 +259,8 @@ aktualisiert: 2026-12-17
 ## Anwendung im Trading
 
 - Cynthia Kase nennt den entsprechend korrigierten Stop Dev-Stop. Eine Stufe ist die Average True Range der letzten 30 Tage plus eine Standardabweichung plus 10 Prozent, eine andere plus zwei Standardabweichungen plus 20 Prozent.
+- Betrachtet wird der Verkauf des 30-Delta-Risk-Reversal auf QQQ, also Put verkaufen, Call kaufen und delta-hedgen; die Ergebnisse zeigt Abbildung 11.8.
+- Der Verkauf des 30-Delta-Risk-Reversal im zweiten Verfall der QQQ-Optionen erbrachte eine annualisierte durchschnittliche Wochenrendite von 13,5 Prozent, eine annualisierte Gesamtrendite von 22,2 Prozent, eine Sharpe Ratio von 0,69 und einen größten prozentualen Drawdown von 26,9 Prozent.
 
 ## Regeln und Kriterien
 
@@ -251,6 +301,8 @@ aktualisiert: 2026-12-17
 - Die zu starke Stützung durch Hotellings Test wurde auf die dicken Ränder der Aktienrenditen geprüft, auf die Fama 1965 und Blume 1970 hingewiesen haben. Friedmans verteilungsfreier Mehrstichprobentest an derselben Stichprobe stützt das Growth-Optimum-Modell ebenfalls zu stark.
 - Im Beispiel mit minus 60 oder plus 100 Prozent bei gleichen Chancen entsteht ein langer dünner oberer Schwanz, der den Erwartungswert auf eine Rendite von 20 Prozent hebt, während der typische Pfad mit minus 10,55 Prozent je Periode schrumpft.
 - Lotto und exotische Pferdewetten sind Anwendungen mit stark schiefen Auszahlungen. In einem Rennen mit zehn Pferden gibt es 120 mögliche Show-Ausgänge.
+- Abbildung 3.10 zeigt die rechtsschiefe Verteilung der 30-Tage-Volatilität des S&P 500 von 1990 bis 2011.
+- Abbildung 3.7 stellt die täglichen prozentualen S&P-500-Renditen der Normalverteilung gegenüber.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -309,7 +361,19 @@ aktualisiert: 2026-12-17
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 780–799 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-042-p780-p799|S. 780–799]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 66–82 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-006-p066-p082|S. 66–82]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 102–107 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-008-p102-p107|S. 102–107]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 230–231 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-023-p230-p231|S. 230–231]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 232 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-024-p232-p232|S. 232]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 233 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-025-p233-p233|S. 233]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 234 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-026-p234-p234|S. 234]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
 
 ## Verwandte Themen
 
 - Der Bera-Jarque-Test setzt für Normalität eine Schiefe nahe 0 voraus. Bei 5 Prozent Konfidenz wird verworfen, wenn BJ 5,99 überschreitet, bei 1 Prozent wenn BJ 9,21 überschreitet.
+- Fette Ränder und die Asymmetrie schlagen sich in der Struktur der impliziten Volatilitätsfläche nieder, behandelt in Kapitel 5.

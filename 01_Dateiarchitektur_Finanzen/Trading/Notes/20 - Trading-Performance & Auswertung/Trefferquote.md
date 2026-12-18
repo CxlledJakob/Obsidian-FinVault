@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Trefferquote
@@ -191,6 +191,33 @@ aktualisiert: 2026-12-17
 - 70 Prozent Gewinne bei einem Verhältnis von 0,4 sind eine Verluststrategie, weil jeder Gewinn 0,4 addiert und jeder Verlust 1 abzieht.
 - Trendfolge hat tendenziell niedrigere Trefferquoten und ein höheres Verhältnis; Mean Reversion tendenziell eine höhere Trefferquote und ein niedrigeres Verhältnis.
 - Für das Limit, eine Strategie zu stoppen, werden die Gewinnprozentsätze zusammen mit dem herangezogen, was zur Aufholung eines Drawdowns nötig ist.
+- Es ist sehr üblich, dass Trader bei etwa der Hälfte ihrer Trades Geld verlieren.
+- Ist akzeptiert, dass grob die Hälfte aller Trades Geld verliert, besteht die erste Aufgabe darin, schnell zu erkennen, wann man falsch liegt.
+- Die zweite Aufgabe besteht darin, aus den Verlusttrades zu lernen.
+- Ein rein individueller Ansatz zum Trading ist suboptimal und trägt zur niedrigen Erfolgsquote einzelner Trader bei.
+- Die Gewinne der Trader, die etwa die Hälfte der Trades verlieren, kommen daher, dass die Gewinntrades größer sind als die Verlusttrades.
+- Ryan Worch erhebt am Monatsende den Prozentsatz der Gewinner gegen die Verlierer.
+- Daneben stehen Average Win versus Loss, der prozentuale Equity-Einsatz und der prozentuale Gewinn oder Verlust je Trade.
+- Er fragt, welche Merkmale die Gewinner und welche die Verlierer hatten und ob ein Muster erkennbar ist, und zeichnet das auf.
+- Nur die Aufschlüsselung jedes Trades am Monatsende zeigt, ob gerade Breakouts, Mean Reversion oder Pullback-Trades belohnt werden.
+- Im Münzspiel ist die Trefferquote 55 Prozent auf eine ausgeglichene Wette, 550 Gewinne von 1.000. Die Kelly-Fraktion ist dann 0,1.
+- In Abbildung 8.4 wird in 45 Prozent der Fälle gewonnen, und Gewinne zahlen doppelt so viel wie Verluste. Die Kelly-Quote ist 0,175.
+- Für ein binäres günstiges Spiel mit Trefferquote p über 0,5 ist die Kelly-Quote 2p minus 1, Gleichung 8.20.
+- Sechs Gewinne aus zehn legen naiv die Quote 0,6 nahe. Der Posterior-Mittelwert ist (6 plus 1) durch (10 plus 2), also 7/12. Die naive Quote überschätzt immer. Etwa 27 Prozent der Posterior liegen unter 0,5.
+- Gegen die naive Kelly-Quote ist die posterior-korrigierte Quote um den Faktor N durch (N plus 2) kleiner.
+- Auch bei 55 Prozent Trefferquote verliert das Verdoppeln nach Verlusten irgendwann die Bankroll. Getauscht wird die Häufigkeit der Gewinne gegen die Größe der Verluste.
+- Eine negative Progression kann eine Sitzung gewinnen, in der mehr Wetten verloren als gewonnen wurden, weil die Einsätze nach Verlusten größer sind.
+- Für Oscars System im Craps ist die Trefferquote je Wette 244/495. Tabelle 8.2 rechnet außerdem mit 9/19 und mit 1/2.
+- Je Underlying wird der Anteil der Tage festgehalten, die Gewinner oder Verlierer sind.
+- Erfolgreiche Short-Volatilitäts-Trades können bis zum Verfall im Schnitt 75 Prozent Gewinntage haben.
+- Ein Short-Straddle gewinnt an mehr Tagen, als er verliert, seine Verluste sind aber tendenziell größer als seine Gewinne.
+- Eine hohe Trefferquote bedeutet keinen hohen Gewinn.
+- Selbst eine Erfolgsquote von 99 Prozent scheitert über die Zeit in 1 von 100 Fällen, und der einzelne Trade kann genau dieser eine sein.
+- Fünf aufeinanderfolgende Erfolge sind statistisch irrelevant.
+- Die Trefferquote lag bei 38,46 Prozent: 10 Trades gewonnen, 15 verloren, und einen Trade hat der Autor nicht erwischt.
+- Die niedrige Quote folgt daraus, dass in diesem Kapitel absichtlich riskantere Trades gewählt wurden, um verschiedene Perspektiven und Winkel zu zeigen.
+- Kalkulierte Risiken können wertvolle Lernerfahrung bringen, auch wenn die Trefferquote dadurch niedriger liegt.
+- Nur die sicherste Strategie für optimale Ergebnisse zu handeln kann eintönig sein und die Tiefe der gelernten Lektionen begrenzen.
 
 ## Funktionsweise
 
@@ -233,6 +260,15 @@ aktualisiert: 2026-12-17
 - Es wird viele Setups geben, die gar nicht ausgeführt werden, und viele Verluste, bei denen der Markt sofort dreht und den Trade ausstoppt. Die Verluste sollen dann relativ klein bleiben.
 - Anleger bevorzugen mehr Gewinn- als Verlustwetten und lesen das als stabilen Prozess. Dieser Schluss ist ohne die Beträge unzureichend.
 - Weniger als 20 Prozent der Marktteilnehmer haben überhaupt ein System, das den Handel leitet.
+- Die historische Analyse von Joes Trades fand Trefferquote und Gesamtprofitabilität bei den als hochüberzeugt markierten Ideen niedriger als bei den randständigeren Trades.
+- Erreichten seine Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen. Bei hohem Volumen und hoher Liquidität im Buch waren auch größere Trades eher profitabel.
+- Bei einer rein diskretionären Strategie lässt sich über eine begrenzte Zahl von Trades nicht wirklich wissen, ob die Performance auf Glück oder Können beruht.
+- Maxwell verdiente im Scalp-Modus überraschend konsistent und verdiente nicht mehr, wenn er Positionen über Stunden oder Tage auf vorhergesagten Niveaus hielt.
+- Sind 55 Prozent der Tage Gewinner, wird es nicht einfach dadurch besser, dass man diese Quote auf 65 Prozent hebt. Viele der Kennzahlen hängen zusammen.
+- Manche Trader brauchen die regelmäßigen Gewinne der Short-Volatilität, andere kommen mit langen Verlustphasen und großen Gewinnen der Long-Volatilität zurecht. Beides gleich gut zu können ist unwahrscheinlich.
+- Aus den letzten 50 Trades zu schließen, die Strategie funktioniere, ist Unempfindlichkeit gegenüber der Stichprobengröße: die Wahrscheinlichkeit einer Stichprobenstatistik wird ohne Rücksicht auf die Stichprobengröße beurteilt.
+- Nach 10 Trades zu sagen, die Strategie funktioniere korrekt, überschätzt, was diese Trefferquote trägt.
+- Über lange Zeit liegt die 20-Prozent-Variante vorn; in den ersten Trades kann die 75-Prozent-Variante trotzdem besser dastehen.
 
 ## Beispiele
 
@@ -286,6 +322,13 @@ aktualisiert: 2026-12-17
 - Trader 3 muss in mindestens 60 Prozent der Fälle recht haben. Das Gewinnziel beim 0,6-Fachen der Average True Range wird in mindestens 60 Prozent der Fälle erreicht.
 - Der Market Maker bekommt den Spread in etwa 90 Prozent der Fälle, hat in 5 Prozent kleine Verluste und in 5 Prozent die großen Verluste.
 - Im Vince-Spiel bleibt die Gewinnchance nach drei Verlusten 60 Prozent. Zu glauben, ein Gewinn sei jetzt fällig, ist die Spielerfehlannahme. Die Chance von vier Verlusten in Folge ist 0,0256.
+- Bei 50 Prozent Gewinnquote liegt kein Edge vor, wenn die durchschnittliche Gewinngröße gleich der durchschnittlichen Verlustgröße ist, ein negativer Edge, wenn der durchschnittliche Gewinn 90 Prozent des durchschnittlichen Verlusts beträgt, und ein positiver Edge, wenn er 110 Prozent beträgt.
+- Über 100 oder mehr Trades wird ein Edge tendenziell sichtbar, besonders außerhalb von Strategien mit hoher Trefferquote und hohem Blowup wie dem nackten Optionsverkauf. Über etwa 10 oder 20 Trades können zufällige Serien das Bild beherrschen.
+- Im IBM-Beispiel der Tabelle 9.1 stehen 16 Gewinntagen 6 Verlusttage gegenüber.
+- Ein Scalper von Commodity-Future-Spreads hatte 80 Prozent Gewinntage, also 20 Prozent Verlusttage. Zwei Verlusttage in Folge waren deshalb nicht ungewöhnlich.
+- 75 Prozent Treffer, 1 Dollar Gewinn in 75 Prozent der Fälle und 10 Dollar Verlust in 25 Prozent der Fälle, ergeben über 1.000 Trades minus 1.750 Dollar.
+- PrivateMACross hatte im Bullenmarkt-Backtest auf BTC/BUSD vom 27. März 2020 bis 28. März 2021 bei 8 Einstiegen eine Trefferquote von 62,5 Prozent.
+- Im Bärenmarkt-Backtest vom 11. August 2021 bis 12. August 2022 lag die Trefferquote bei denselben 8 Einstiegen bei 25 Prozent, bei minus 1,49 Prozent Gewinn.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -337,5 +380,13 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen

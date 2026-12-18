@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Vorheriges Hoch
@@ -41,6 +41,16 @@ aktualisiert: 2026-12-17
 - Bei der Bären- oder Bullenfalle überschreitet die Bewegung das vorherige Hoch nur leicht, um bis zu 20 Prozent, und dreht dann.
 - Der Klimax kehrt den vorherigen Impuls vollständig und kraftvoll um.
 - Der Referenz-Pivot ist der Pivot, der das letzte Hoch erzeugt hat; sein Bruch ändert die gelesene Natur des Trends.
+- Ein Aufwärtsausbruch liegt vor, wenn der Preis über ein vorheriges Hoch steigt. Je weiter dieses Hoch zurückliegt, desto bedeutsamer ist der Ausbruch.
+- Gold stieg gegen Ende 2002 über sein Hoch von 1999 nahe 320 Dollar, ein Fünfjahreshoch. Ein Fünfjahreshoch gilt in jedem Markt als großes Ereignis und signalisierte den großen Gold-Bullenmarkt.
+- Der Doppelboden der Rohstoffe war vollendet, als der CRB-Index gegen Ende 2002 das mittlere Hoch, den Gipfel von 2000, überschritt.
+- Der S&P 500 stieg im zweiten Quartal 2003 über die Hochs der vorangegangenen neun Monate und bestätigte den neuen Bullenmarkt.
+- Die wichtigsten Widerstandsniveaus liegen an wichtigen früheren Gipfeln. Der S&P 500 erreichte 2007 dasselbe Niveau, auf dem er sieben Jahre zuvor, im Jahr 2000, gegipfelt hatte, und bestand den Test nicht.
+- Der Retest eines markanten früheren Hochs ist gefährlich, weil genau dort neue Gipfel entstehen. Technische Händler nehmen an einem prominenten früheren Hoch oft Gewinne mit.
+- Der S&P 500 hatte sich vom Boden 2003 bis zu diesem Test im Preis verdoppelt.
+- Im Januar 2008 fiel der S&P 500 unter sein vorheriges Tief vom November 2007. Das war der eigentliche Chartbruch des Bärenmarkts.
+- Die Bestätigung des Doppeltops der Anleihe-Aktien-Ratio war im Juni deutlicher, als die Ratio unter das Tief des vierten Quartals fiel, also unter das vorherige Reaktionstief zwischen den beiden Gipfeln.
+- Im Oktober 2007 machten die Dow Industrials ein neues Hoch, die Transports blieben fast 10 Prozent unter ihrem Sommerhoch. Ein neues Hoch des einen Durchschnitts ohne das Hoch des anderen ist das Dow-Theorie-Warnzeichen.
 
 ## Funktionsweise
 
@@ -53,6 +63,8 @@ aktualisiert: 2026-12-17
 - Im bullischen Beispiel wird der Trailing Stop unter den letzten Pivotpunkt gelegt, sobald die laufende Bewegung das vorherige Hoch erreicht.
 - Diese Platzierung speist die am Pivot erwartete Liquidität; der Preis kann dorthin laufen, einen Fehlausbruch erzeugen und in der alten Richtung weiterlaufen.
 - Als Abhilfe liegt der Stop auf dem zweitnächsten Pivot statt auf dem nächsten, weil der nähere Preis mit hoher Chance erreicht wird.
+- Konnten Käufer ein vorheriges Hoch nicht nehmen, nahm Maxwell am Depth-of-Market-Schirm schnell die Gegenseite.
+- Beim Value-Manager war die Aktie 20 Prozent unter dem Hoch noch ein großer Kauf und wurde zur Last für das Portfolio, sobald sie 35 Prozent unter dem Hoch lag.
 
 ## Regeln und Kriterien
 
@@ -102,6 +114,8 @@ aktualisiert: 2026-12-17
 - Baumwolle thrustete 1995 das Hoch von 1980. Sojaöl thrustete 1974 und 1984 das Hoch von 1947.
 - Auf dem Fünf-Minuten-Chart entstand um 13:55 ein leicht neues Hoch bei 1212,50 über der Range um die Achse 1202,75, und der Markt lief nicht nach.
 - An Rekordhochs wird die Volatilität gewöhnlich größer als in vielen Monaten, sodass ein Upthrust auf dem Stundenchart einen Abwärtsmove größer als die Spanne des vorigen Jahres erzeugen kann.
+- Auf dem Bounce konnte der Preis sein vorheriges Hoch nicht nehmen. Zusammen damit, dass der NYSE TICK nicht über +500 kam und ein Schlüsselsektor während des Bounces des Gesamtmarkts kaum zuckte, sagte Steenbarger, das Kaufen sei versiegt, stieg aus der Long-Position aus und drehte auf Short.
+- Normalerweise wäre er ausgestiegen und hätte den Markt danach neu bewertet. Diesmal schien das Verhalten klar. Kurz darauf kamen die Verkäufer zurück, der Markt lief zu den Tagestiefs, und er deckte dort, in dem, was die ganze Zeit ein Range-Trade gewesen war.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -129,5 +143,9 @@ aktualisiert: 2026-12-17
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
 
 ## Verwandte Themen

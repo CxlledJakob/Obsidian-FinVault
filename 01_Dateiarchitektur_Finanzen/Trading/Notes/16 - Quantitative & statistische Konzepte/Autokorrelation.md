@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-18
 ---
 
 # Autokorrelation
@@ -272,6 +272,18 @@ aktualisiert: 2026-12-14
 - Für die gaußsche Rate Function eines kovarianzstationären Prozesses bringt ein effizienter Schätzer des Nenners, etwa Newey-West, wenig, wenn die seriellen Korrelationen der Logrenditen klein sind.
 - Der Satz von Gartner-Ellis gilt unter zwei Bedingungen auch für viele abhängige Prozesse: Der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden existiert für alle θ, wobei unendlich als Grenzwert erlaubt ist, und diese Grenzfunktion ist überall dort differenzierbar, wo sie endlich ist.
 - Ergodische Prozesse, die nicht IID sind, besitzen weiterhin begrenzende unendliche Zeitmittel; diese Mittel wären anders zu bezeichnen als E[log Rp].
+- Quadrierte Renditen und absolute Renditen, beides Proxies der Ein-Tages-Volatilität, zeigen signifikante Autokorrelation; die Abbildungen 3.2 und 3.3 zeigen das für den S&P 500 von 1950 bis 2011.
+- Die Autokorrelation der S&P-500-Renditen selbst ist über denselben Zeitraum und dieselben Lags praktisch nicht von null zu unterscheiden, Abbildung 3.4; Größe und Persistenz der Volatilitäts-Autokorrelationen stehen dazu im Gegensatz.
+- Absolute Renditen sind im Allgemeinen höher korreliert als quadrierte Renditen.
+- Der langsame Abfall der Autokorrelationsfunktion wird auch Long Memory genannt.
+- Das Clustering und damit diese Autokorrelation ist in entwickelten Märkten tendenziell größer als in Schwellenländern.
+- In Bärenmärkten ist das Clustering ausgeprägter als in Rallyes, der Abfall der Autokorrelationen ist dort aber schneller.
+- In Crashs oder anderen großen Paniken fällt die Autokorrelation am schnellsten ab.
+- Eine Zeitreihe ist nach der formalen Definition mean-reverting, wenn ihre Renditen negative Autokorrelation haben: Eine unterdurchschnittliche Rendite in einer Periode wird in späteren Perioden durch eine überdurchschnittliche Rendite ausgeglichen.
+- Unter dieser Definition ist der VIX mean-reverting. Seine Autokorrelation beträgt täglich −0,04, wöchentlich −0,21 und monatlich −0,12.
+- Das Modell lautet R_t = ρ (R_{t−1} − µ) + µ + σ Z_t. R ist die Rendite zur Zeit t, ρ die Autokorrelation, µ die mittlere Rendite, σ die Volatilität der Renditen und Z eine Ziehung aus der Standardnormalverteilung.
+- Abbildung 5.6 zeigt eine Realisation mit µ = 0, ρ = −0,2 und σ = 2,8.
+- Die Wochenrenditen des VIX im Jahr 1990, Abbildung 5.7, sind kein Beweis, legen aber nahe, dass diese Form der Mean Reversion beim VIX zumindest über kurze Zeiträume gilt.
 
 ## Funktionsweise
 
@@ -462,6 +474,8 @@ aktualisiert: 2026-12-14
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-008-p134-p153|S. 134–153]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
 - The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
 
 ## Verwandte Themen
 

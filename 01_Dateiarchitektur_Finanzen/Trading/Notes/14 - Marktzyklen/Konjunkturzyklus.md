@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-18
 ---
 
 # Konjunkturzyklus
@@ -159,6 +159,73 @@ aktualisiert: 2026-12-13
 - Tiefs des vierjährigen Konjunkturzyklus lagen in den Jahren 1986, 1990, 1994, 1998 und 2002.
 - Der globale Vierjahres-Aktienzyklus wiederholt sich ungefähr alle vier Jahre und nicht exakt. Gute Funktion seit den 1960er Jahren garantiert die künftige Funktion nicht.
 - Entwickelt sich der Vierjahreszyklus in einem säkularen Bullenmarkt, wird aus dem, was normalerweise ein dem Konjunkturzyklus zugeordneter Bärenmarkt wäre, gelegentlich ein Trading-Range-Markt.
+- Der Aktienmarkt ist ein führender Konjunkturindikator, weil Aktien gewöhnlich vor der Wirtschaft gipfeln und tiefen.
+- Die Große Rezession nach dem Immobilienkollaps begann im Dezember 2007, drei Monate nach dem Aktienhoch.
+- Sie endete im Juni 2009, drei Monate nach dem Aktientief.
+- Sie war der längste und tiefste Wirtschaftsabschwung seit der Großen Depression der 1930er Jahre.
+- Seit 2008 liefen Aktien und Rohstoffe weitgehend im Gleichschritt, weil beide an den globalen Konjunkturtrends hängen.
+- Wichtige Aktienhochs führen gewöhnlich zu wirtschaftlicher Schwäche oder Rezessionen.
+- Aktien nehmen Konjunkturtrends sechs bis neun Monate im Voraus vorweg.
+- Anleihen, Aktien und Rohstoffe gipfeln und tiefen an Konjunkturwenden in der Reihenfolge Anleihen, Aktien, Rohstoffe.
+- Diese Rotation ist an Böden weniger verlässlich als an Tops.
+- Zyklische Konsumtitel führen früh in einer wirtschaftlichen Expansion.
+- Energieführung liegt nahe dem Ende einer Expansion.
+- Basiskonsum ist während eines wirtschaftlichen Abschwungs am stärksten.
+- Steigende Ölpreise haben zu jeder US-Rezession der letzten 40 Jahre beigetragen.
+- Steigende Ölpreise zwingen die Fed gewöhnlich zu Zinserhöhungen, die den Aktienmarkt schwächen und die Wirtschaft bremsen.
+- Schwächt sich der Aktienmarkt, rotiert Geld aus Aktien in Anleihen.
+- An Marktböden rotiert Geld aus Anleihen zurück in Aktien.
+- Die Konjunkturzyklen nach 2000, und besonders nach dem Immobilienkollaps 2007, glichen anderen Abschwüngen seit dem Zweiten Weltkrieg nicht.
+- Deflationäre Drücke überlagerten damals die traditionellen fiskalischen und geldpolitischen Maßnahmen.
+- Nach 2008 hingen Aktien und Rohstoffe eng am globalen Konjunkturzyklus.
+- Steigende Rohstoffe wie Kupfer und Öl zeigten wirtschaftliche Stärke und stützten die Aktien.
+- Fallende Rohstoffmärkte zeigten wirtschaftliche Schwäche und schadeten den Aktien.
+- Der Wechsel der Führung von Energietiteln zu defensiven Gruppen wie Basiskonsum markiert den Übergang von später Expansion zu früher Kontraktion.
+- Basiskonsum gilt als defensiv und relativ widerstandsfähig gegen Konjunkturwenden, weil Güter wie Getränke, Nahrung, Tabak und Haushaltsprodukte in guten und schlechten Zeiten gebraucht werden.
+- Relative Stärke im Basiskonsum deutet oft auf eine wirtschaftliche Verlangsamung.
+- Gesundheit und Versorger ziehen in der Frühphase einer Abschwächung ebenfalls Geld an.
+- Eine inverse Zinskurve warnte früh vor einem Aktienhoch und wirtschaftlicher Schwäche.
+- Die Rezessionen 1970, 1974, 1980, 1982 und 1990 waren alle von inversen Zinskurven vorausgegangen.
+- Der Gefahrenpunkt ist erreicht, wenn die Fed die Kurzfristzinsen über die Langfristzinsen schiebt.
+- Eine offizielle inverse Zinskurve liegt vor, wenn der Zweijahressatz über den Zehnjahressatz steigt.
+- Die meisten Aktienhochs entstanden, weil die Fed die Kurzfristzinsen anhob, um den Ölpreisanstieg zu bremsen.
+- In einem deflationären Abschwung stabilisieren Zinssenkungen der Fed den Aktienmarkt deutlich schlechter als in einem gewöhnlichen Abschwung.
+- Bestimmte Sektoren laufen in verschiedenen Phasen des Konjunkturzyklus besser. In der frühen Phase eines Abschwungs gehört Basiskonsum zu den besten Gruppen, weil Getränke, Nahrung, Tabak und Haushaltsprodukte relativ resistent gegen die Konjunkturwendung sind. Relative Stärke dieser Gruppe deutet oft auf eine wirtschaftliche Verlangsamung.
+- Gesundheit und Versorger ziehen in der frühen Phase einer Verlangsamung ebenfalls Geld an, besonders wenn der Aktienrückgang von fallenden Zinsen begleitet wird, wie 2000.
+- Wandert die Führung von Energietiteln zu Basiskonsum, beginnen steigende Energiepreise die Wirtschaft zu bremsen. Wirklich gefährlich wird es, wenn Energie und Basiskonsum die zwei stärksten Sektoren sind. Das war in der ersten Hälfte 2000 der Fall.
+- Die Sektorrotation 2000 folgte der Abfolge, die normalerweise am Ende einer wirtschaftlichen Expansion eintritt.
+- Eine invertierte Zinskurve im ersten Quartal 2000, nach der Straffung der Fed, war seit 1970 jeder Rezession und jedem Markttop vorausgegangen.
+- Aktienkurse gipfeln gewöhnlich sechs bis neun Monate vor einer Rezession. Der Rohstoffgipfel ist gewöhnlich das Zeichen, dass eine Rezession begonnen hat oder kurz davor steht.
+- Die offizielle Rezession begann im März 2001, zwei Monate nach dem CRB-Gipfel im Januar 2001.
+- Aktien sind ein besserer Indikator der Wirtschaft als die Wirtschaft der Aktien.
+- Sektorrotation ist die Bewegung von Mitteln in Aktiensektoren hinein und aus ihnen heraus, abhängig vom Stand des Konjunkturzyklus und des Aktienmarkts.
+- Die amerikanische Wirtschaft durchläuft wiederholte Auf- und Abschwünge von im Schnitt vier Jahren. Alle vier Jahre durchläuft sie im Mittel Expansion und Kontraktion, und die Kontraktionen folgen gewöhnlich Abschwüngen am Aktienmarkt.
+- Die Kontraktionsphase wird oft zur Rezession mit negativem Wachstum und führt zur nächsten Expansion. In einer ungewöhnlich langen Expansion ohne Rezession kann zuvor nur eine Verlangsamung liegen. Der Abstand zwischen tatsächlichen Rezessionen dehnt sich dann auf acht Jahre.
+- Seit dem Zweiten Weltkrieg gab es elf Rezessionen von im Schnitt elf Monaten. Die Große Rezession von Dezember 2007 bis Juni 2009 dauerte 18 Monate und war die längste seit der Großen Depression.
+- Der Aktienmarkt dreht gewöhnlich vor Rezessionsbeginn nach unten und vor dem Ende nach oben. Weil er die Wirtschaft führt, hat das vierte Jahr einer Präsidentschaft historisch das beste Wirtschaftswachstum gezeigt.
+- Die Rezessionen 1970 und 1974 lagen genau vier Jahre auseinander. Die für 1978 angesetzte blieb aus. 1980 kam zwei Jahre zu spät, 1982 lag acht Jahre nach 1974, und nach 1982 dauerte es acht Jahre bis 1990.
+- Nach 1990 trat die USA in die längste Expansion der Aufzeichnung ein, etwas über zehn Jahre, länger als der Rekord der 1960er.
+- Geplante Abschwünge 1986 und 1994 blieben wirtschaftlich aus, Aktienabschwünge 1987 und 1994 hielten aber eng am Vierjahresmodell. 1998 blieb eine geplante Rezession aus, die Aktien schwächten sich in der zweiten Jahreshälfte. Die nächsten Rezessionen begannen 2001 und 2007, ein Jahr zu früh beziehungsweise ein Jahr zu spät gegenüber 2002 und 2006.
+- Nahe dem Ende einer Expansion drehen Anleihen gewöhnlich zuerst nach unten, dann Aktien, dann Rohstoffe. Die Reihenfolge der Tiefs ist weniger verlässlich. Das galt 2000 bis 2001 und 2007 bis 2008.
+- Die Zyklusphase bestimmt die Asset Allocation. Stärke begünstigt Aktien, Schwäche Anleihen. Der Beginn eines Aufschwungs begünstigt Aktien, der spätere Teil einer Expansion die Rohstoffe.
+- Steigender Inflationsdruck spät in der Expansion, meist durch Öl, veranlasst die Fed zu Zinserhöhungen, die Aktien und Wirtschaft schließlich schaden. Das geschah vor den Hochs 2000 und 2007 und führte beide Male zu Rezessionen.
+- Die Lage von Anleihen, Aktien und Rohstoffen hilft, den Stand des Zyklus zu bestimmen. Die Intermarket-Analyse kann damit zur Wirtschaftsprognose beitragen.
+- Längere Zyklen des letzten Jahrzehnts haben den deflationären Druck verstärkt, Abschwünge schwerer und Aufschwünge weniger kräftig gemacht. Seit 2000 sind die Abschwünge schwerer, besonders nach dem Wohnungseinbruch, und die Aufschwünge weniger robust.
+- Der Vierjahreszyklus ist der bekannteste, reicht aber nicht allein. Wer ihn nicht in die längere Geschichte von Kondratjew-Welle und Immobilienzyklus stellt, bleibt ratlos, warum die letzten zwei Zyklen so anders waren und warum fiskalische und geldpolitische Stützungsversuche weitgehend erfolglos blieben.
+- Immobilien gelten als gegenzyklisch, weil die Bautätigkeit am stärksten ist, wenn die Zinsen fallen, was gewöhnlich in einer schwächeren Wirtschaft geschieht.
+- Jeder 18-Jahres-Immobilienzyklus umfasst vier normale Konjunkturzyklen. Der Vierjahreszyklus drehte Ende 2007 ebenfalls nach unten.
+- Verschiedene Marktsektoren laufen in verschiedenen Phasen des Konjunkturzyklus besser. Das Geld fließt in einem wiederkehrenden Muster von einem Sektor zum nächsten, während die Wirtschaft von Expansion zu Kontraktion und zurück zur Expansion geht.
+- Welche Sektoren den Aktienmarkt führen, erlaubt eine vernünftigere Schätzung, wohin der Konjunkturzyklus läuft, und einen besseren Eindruck, wohin der Aktienmarkt läuft.
+- Man kann die Wirtschaftsanalyse nicht nutzen, um Wendungen des Aktienmarkts vorherzusagen. Wendungen des Aktienmarkts gehen denen der Wirtschaft voraus und lassen sich nutzen, um die Wirtschaftswendungen vorwegzunehmen.
+- An Marktböden führen zyklische Gruppen und Technologie. Später in der Expansion wechselt die Führung zu Grundstoffen und Energie. Energieführung zeigt gewöhnlich, dass die Expansion sich dem Ende nähert. Danach verschiebt sich die Führung allmählich zu Basiskonsum, Gesundheit und Versorgern.
+- Zyklische Aktien heißen so, weil sie sehr empfindlich auf Wendungen des Konjunkturzyklus reagieren und eng an seine Richtung gebunden sind. Sie umfassen zyklischen Konsum und Transporte.
+- Die Sektorrotationen 2000 signalisierten das Ende der Expansion der 1990er und den Beginn einer Kontraktion. Die Rotationen 2003 begünstigten Expansion und eine Aufwärtswende des Marktes.
+- 2007, im fünften Jahr von Expansion und Rally, führten Energie, Grundstoffe, Versorger und Basiskonsum. Im Modell sind das die Führer spät in der Expansion und früh in der Kontraktion, gewöhnlich verbunden mit einem Markthoch.
+- Die Aufwärtswende des Verhältnisses aus zyklischem Konsum und Basiskonsum im Frühjahr 2009 implizierte, dass die Rezession sich dem Ende näherte. Die Rezession 2007 bis 2009 endete drei Monate später.
+- Kleinere Aktien führen, wenn die Wirtschaft aus einer Rezession kommt. In sechs Rezessionen zwischen 1960 und 1991 schlugen Small Caps die Large Caps im ersten Jahr danach, ebenso nach den zwei Rezessionen nach 2000.
+- Nach einer Verlangsamung fallen die Ölpreise gewöhnlich. Nach der Rezession 2001 schwächten sich die Energieaktien mit dem fallenden Rohstoff, und stärkere Transporte zeigten 2003 die Besserung an.
+- Expansion begünstigt Aktien, Kontraktion begünstigt Anleihen.
+- Zeichen von Führung bei Finanzaktien treten gewöhnlich nahe dem Ende einer wirtschaftlichen Kontraktion und am Beginn einer wirtschaftlichen Expansion auf. Die Bankführung 2012 fiel in diese Lage und galt deshalb als ermutigend für den Aktienmarkt.
 
 ## Funktionsweise
 
@@ -201,6 +268,13 @@ aktualisiert: 2026-12-13
 - Dieselbe mäßige Verbesserung und derselbe Rückgang des Bruttos trafen die spekulativ kapitalisierte Rock Island viel härter als die konservativ kapitalisierte Union Pacific. Das Brutto stieg von 1922 bis 1927 um 5,7 gegen 12,9 Prozent, der Gewinn der Stammaktie um 26 gegen 1.158 Prozent und der Kurs um 28 gegen 130 Prozent. Von 1927 bis 1933 fiel das Brutto um 46 gegen 54 Prozent, der Gewinn der Stammaktie um 51 gegen 269 Prozent und der Kurs um 46 gegen 93 Prozent, auf 97 gegen 6 Dollar. Im Juni 1933 wurden für Rock Island Konkursverwalter bestellt.
 - Im Zyklus 1921 bis 1933, von Tief zu Tief, hätte das Babson-Schema 1921 den Kauf, vermutlich 1926 den Verkauf, den Verzicht auf den Boom 1927 bis 1929 und 1931 den Rückkauf verlangt, gefolgt von einem schweren Wertrückgang. 1932 bis 1933 waren sekundäre Titel gegenüber den Führern noch deutlicher billig. Im Rückgang 1937 bis 1938 notierten einst herausragende Titel überraschend niedrig gegenüber der Statistik.
 - Ende 1938 standen 31 Prozent der US-Bahnstrecke, 78.016 Meilen in 111 Gesellschaften, unter gerichtlicher Verwaltung, bei Gewinnen, die einige Jahre enttäuschend gegenüber der allgemeinen Wirtschaft blieben. Die tiefen Kurse vieler Erstpfrandrechte nahmen eine Zukunft vorweg, die auch zahlreiche damals noch zahlungsfähige Bahnen in Gefahr gebracht hätte.
+- Das Aktienhoch 2000 führte im folgenden Frühjahr in eine Rezession.
+- Das Ende der Rezessionen 2003 und 2009 folgte jeweils einem Marktanstieg einige Monate zuvor.
+- Der Führungswechsel von Energie zu Basiskonsum geschah im Frühjahr 2000.
+- Anfang 2000 schob die Fed die Kurzfristzinsen über die Langfristzinsen.
+- Die Fed hob ab Sommer 1999 die Kurzfristzinsen an, weil die Rohstoffpreise zu scharf stiegen, und bis zum ersten Quartal 2000 entstand die Inverse.
+- Die Verdreifachung des Öls 1999 löste diese Zinserhöhungen aus.
+- Der japanische Aktienmarkt war nach dem ersten Golfkrieg 1990 bis 1991 der einzige große Markt, der nicht wieder nach oben drehte.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -235,5 +309,12 @@ aktualisiert: 2026-12-13
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 134–153 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-008-p134-p153|S. 134–153]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 1–18 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-001-p001-p018|S. 1–18]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 19–38 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-002-p019-p038|S. 19–38]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 38–57 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-003-p038-p057|S. 38–57]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 107–120 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-007-p107-p120|S. 107–120]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
 
 ## Verwandte Themen

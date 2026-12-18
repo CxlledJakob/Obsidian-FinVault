@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # R-Multiple
@@ -24,6 +24,8 @@ aktualisiert: 2026-12-17
 - R ist das anfängliche Risiko einer Position, festgelegt durch den anfänglichen Stop-Loss.
 - Ein R-Multiple drückt Gewinne als Vielfaches dieses Anfangsrisikos aus. Ein 10-R-Multiple ist ein Gewinn vom Zehnfachen des Anfangsrisikos.
 - Bei 10 Dollar Anfangsrisiko sind 100 Dollar Gewinn ein 10-R-Gewinn.
+- R ist hier die Standardeinheit für Belohnung und Risiko und der optimale Risikobetrag, festgelegt als Standardpositionsgröße im Tradingplan.
+- Das R-Multiple ist der Gewinn oder Verlust eines Trades geteilt durch den Betrag, der riskiert werden sollte.
 
 ## Kernaussagen
 
@@ -55,6 +57,17 @@ aktualisiert: 2026-12-17
 - Bei einem Verhältnis größer als 4 addiert jeder Gewinntrade 4 und jeder Verlusttrade zieht 1 ab; bei 80 Prozent Verlusten bleibt die mathematische Erwartung damit positiv.
 - Bei einem Verhältnis von 0,4 addiert jeder Gewinn 0,4 und jeder Verlust zieht 1 ab; eine Trefferquote von 70 Prozent ist dann eine Verluststrategie.
 - Die Vergleichsbeispiele der Managementmethoden setzen ein Verhältnis von 1 voraus, sodass jeder Verlust 1 abzieht und jeder Gewinn 1 addiert.
+- R ist der Betrag, der riskiert wird. Bei einem Chance-Risiko von 2:1 wird 1R für mögliche 2R gesetzt, zum Beispiel 50 Dollar Risiko für 100 Dollar Gewinn.
+- Wer 1R für einen 4R-Gewinn riskiert und gewinnt, hat 1R riskiert; geht der Trade verloren, bleibt der Strategie ein Netto von 3R, nämlich 4 minus 1. Das R der Strategie zeigt, wie gut sie praktisch arbeitet.
+- Im Backtest werden die erfolgreichen Trades, die fehlgeschlagenen Trades, das R der Strategie und die Erfolgsquote ausgezählt.
+- Das Take-Profit kann als R im Verhältnis 2:1 zum Stop definiert sein.
+- Forward-Testing dient nicht der Berechnung des R; das Paper-Trading danach bringt das Ergebnis so nah wie möglich an das echte R.
+- Der KEY/BUSD-Trade hatte ein R von 2,79 bei 10,74 Prozent riskiertem Verlust und 30 Prozent angestrebtem Gewinn.
+- Hohe R-Verhältnisse werden bevorzugt.
+- 1,5 bis 2 R, wie die meisten Trader sie nehmen, sind ein psychologischer Faktor und keine Vorgabe der Strategie.
+- Wo Stop und Ziel liegen, bestimmen Strategie und Markt, nicht ein festes Chance-Risiko-Verhältnis.
+- Ein 1R-Trade riskiert denselben Betrag, den er als Belohnung anstrebt.
+- Das zugehörige Bild ist, zehnmal 1 Dollar zu verlieren und beim elften Mal 30 Dollar zu gewinnen.
 
 ## Funktionsweise
 
@@ -76,6 +89,8 @@ aktualisiert: 2026-12-17
 - Rücksetzer-Setups erlauben enge Stops und ziehen daraus Trades mit hohem Verhältnis von Gewinn zu Risiko.
 - Ein Engpass-Setup kann den Erwartungswert eines langfristigen Trendfolgesystems leicht um 10 bis 15 Cent je riskiertem Dollar erhöhen.
 - Nach einem 4-R-Gewinn kann der nachgezogene Volatilitätsstop vom Dreifachen auf das 1,6-Fache der Average True Range angehoben werden.
+- Vorgeschlagen wird ein R von 1,5 bis 2: bei 200 Dollar Risiko liegt die Gewinnchance bei 300 bis 400 Dollar.
+- Auch ein R von 0,2 kann profitabel sein, also 40 Dollar Gewinn auf 200 Dollar Risiko, wenn die Trefferquote sehr hoch ist; das höhere R von 1,5 bis 2 stützt vor allem die Emotionen bei Trefferquoten unter 50 Prozent und bei Verlustserien im manuellen Handel.
 
 ## Risiken und Grenzen
 
@@ -104,6 +119,8 @@ aktualisiert: 2026-12-17
 - Im Murmelspiel mit 10.000 Dollar, Zurücklegen und 100 Zügen sind 40 Prozent der Murmeln Verlierer, und eine davon verliert 5 zu 1, also ein Minus-5-R.
 - In 100 Zügen gibt es wahrscheinlich sechs oder sieben Verluste in Folge, und diese Serie kann den 5-zu-1-Verlust enthalten.
 - Am Ende des Spiels verliert gewöhnlich die Hälfte des Publikums Geld, und viele gehen pleite. Die Ursache ist schlechtes Money Management, nicht die Person, die die Verlustserie gezogen hat.
+- 500 Dollar geplantem Risiko und 2.000 Dollar Gewinn entsprechen 4R, weil 2.000 durch 500 geteilt wird.
+- Wird der Stop ausgelassen und werden 750 Dollar verloren, obwohl nur 500 Dollar riskiert werden sollten, ist das minus 1,5R, weil 750 durch 500 geteilt wird.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -120,5 +137,8 @@ aktualisiert: 2026-12-17
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

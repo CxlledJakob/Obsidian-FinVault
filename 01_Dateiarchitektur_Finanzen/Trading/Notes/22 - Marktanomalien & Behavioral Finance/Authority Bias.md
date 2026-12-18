@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Authority Bias
@@ -88,6 +88,24 @@ aktualisiert: 2026-12-17
 - Ein Guru muss mehrere Jahre originelle Forschung liefern und dann Glück haben, wenn der Markt sich in seine Richtung dreht.
 - Authority Bias und Social Proof betreffen den Einfluss anderer Menschen auf die eigenen Entscheidungen.
 - Hand in Hand mit dem Authority Bias steht Social Proof: das Verhalten anderer nachahmen, die dasselbe tun, in dem Glauben, sie wüssten etwas, das man selbst nicht weiß; das ist klassisches Herdenverhalten.
+- Eine autoritäre Kultur ist nach Steenbarger einer der besten Prädiktoren für scheiternde Teams und Handelsfirmen.
+- Sind Innovation und offener Dialog eine Bedrohung für die Mächtigen, innoviert die Organisation nicht.
+- Wer die Spitze verfolgt, entfremdet jene, die am Konsens hängen.
+- Ein sehr erfahrener Manager machte seine Marktmeinung unmissverständlich klar und wies konkurrierende Sichtweisen ab oder setzte sie herab.
+- Seine Research-Assistenten hingen für den Jahresbonus von ihm ab und hatten damit keinen Anreiz, neue oder umstrittene Sichtweisen einzubringen.
+- Die Meetings wurden zu Anfeuerungsrunden für die Trade-Ideen, die der Manager schon geäußert hatte, und große Reserven an Kreativität blieben ungenutzt, weil die Kultur Autonomie und intellektuelle Unabhängigkeit nicht belohnte.
+- In der Proprietary-Firma galt die Betriebszugehörigkeit in der Wahrnehmung der Belegschaft als Funktion davon, wie gut man mit dem Inhaber auskam.
+- Die größten Boni gingen an die Favoriten des Inhabers.
+- Beschäftigte mit Konflikten mit dem Inhaber oder den bevorzugten Managern wurden in den Beurteilungen herabgestuft und hatten weniger Gelegenheit zu Boni und Aufstieg.
+- Kritik an Abläufen im Unternehmen wurde als Illoyalität genommen.
+- In den Trader-Meetings warteten die Trader regelmäßig, bis der Inhaber begann und seine Sicht sagte; erst dann äußerten sie eigene Beobachtungen, und selten widersprachen diese der seinen.
+- Ein Backtest eines neuen quantitativen Analysten, der die Trade-Idee des Inhabers stark widersprach, wurde vom Inhaber als Overfit abgetan.
+- Der Inhaber nutzte den Analysten über die Zeit immer weniger, und der Verlust dieses Analysten wurde nie eingestanden oder korrigiert.
+- Viele Inhaber und Manager wollen die Kontrolle nicht an die Daten abgeben; sie wollen die Geschäfte so führen, wie sie sie führen wollen.
+- Eine prozessgetriebene Firma macht die Daten zum Chef.
+- Qualitätsorientiert arbeitet man mit denen, die einen besser machen, und mit denen, die bereit und fähig sind, auf die Urteile der objektiven Realität zu hören.
+- Als ein Trader Computerprobleme ansprach, die den Handel gestört hatten, warf der IT-Manager ihm vor, seine Verluste anderen zuzuschieben.
+- Andere Trader hatten ähnliche Computerprobleme und sprachen sie nicht an, weil der IT-Manager ein persönlicher Freund des Inhabers war.
 
 ## Funktionsweise
 
@@ -104,6 +122,8 @@ aktualisiert: 2026-12-17
 
 ## Risiken und Grenzen
 
+- Bei einer anderen Firma wurde der Hinweis auf ein Moralproblem nach dem Weggang vieler Neueingestellter sofort abgewehrt: bezahlt werde, was man verdient habe, und wer das nicht annehme, gehöre vielleicht nicht dorthin.
+- Offenheit für das Gespräch, wie die Leute gingen, fehlte; im folgenden Jahr verlor die Firma in großem Umfang Talent.
 
 ## Beispiele
 
@@ -123,6 +143,7 @@ aktualisiert: 2026-12-17
 - Verkäufer von Gann-Kursen und Gann-Software behaupten, W. D. Gann sei einer der besten Trader gewesen und habe 50 Millionen Dollar hinterlassen.
 - Ganns Sohn, Analyst einer Bank in Boston, sagte Elder, der berühmte Vater habe die Familie nicht vom Handel ernähren können, sondern von Lehrkursen, und habe sich keine Sekretärin leisten können.
 - Als W. D. Gann in den 1950er-Jahren starb, wurde der Nachlass einschließlich des Hauses auf etwas über 100.000 Dollar geschätzt; die Legende des Handelsriesen wird von denen fortgeschrieben, die Kurse an leichtgläubige Kunden verkaufen.
+- Ein Kollegen-Coach erklärte öffentlich, Steenbargers Arbeit mit Tradern sei weniger wirksam, weil sie die Einsichten der Freudschen Psychologie nicht einbeziehe; echte Psychologen gingen an den Kern der Probleme und nicht an die oberflächlichen Seiten der Lösungen.
 
 ## Eigene Erkenntnisse
 
@@ -141,5 +162,7 @@ aktualisiert: 2026-12-17
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
 - The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
 
 ## Verwandte Themen

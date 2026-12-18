@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-17
+aktualisiert: 2026-12-18
 ---
 
 # Resistance-Zone
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-17
 - Eine Resistance-Zone ist eine zuvor sichtbar gemachte Preisbarriere, oft eine Stauzone, die der Kurs beim erneuten Anlauf durchstoßen muss.
 - Eine Resistance-Zone ist die Decke einer Stauzone, markiert durch Pivot-Hochs oder durch wiederholte Tests desselben Niveaus.
 - Widerstand ist ein Preisniveau, an dem Verkauf stark genug ist, einen Aufwärtstrend zu unterbrechen oder umzukehren. Gezeichnet wird eine horizontale Linie durch zwei oder mehr Hochs, besser am Rand der Stauzone als an den Extrempreisen.
+- Widerstandsbereiche sind Orte, an denen der Kurs eine Konzentration von Angebot und einen Mangel an Nachfrage findet.
 
 ## Kernaussagen
 
@@ -64,6 +65,12 @@ aktualisiert: 2026-12-17
 - Eine horizontale Linie durch mindestens zwei Hochs kennzeichnet eine Widerstandszone, in der der Verkauf den Kauf übertraf und den Preisanstieg anhielt.
 - Verkäufer werden erwartet, wenn dieses Niveau künftig wieder erreicht wird.
 - Je öfter der Preis eine Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
+- Starker Widerstand liegt im Bereich um 29.000, und zwischen 28.000 und 29.000 wird wenig gehandelt, sichtbar am fehlenden Volumen im Volume Profile.
+- Es gibt keine exakten Preise, nur Zonen, in denen der Preis reagiert. Die Linie wird nicht auf den genauen Preis gelegt.
+- Gezeichnet werden die Hauptlinien vor und nach großen Swings und die zwei Linien vor und nach dem aktuellen Preis, nicht eine Spanne, die BTC im nächsten Jahr nicht erreicht.
+- Liegt der Monatsschluss unter den Schlüssen der enthaltenen Wochenkerzen, sitzt die monatliche Linie näher am Preis als die wöchentliche. Behalten wird die stärkere und nähere Linie, um den frühesten Reaktionsmoment zu sehen.
+- Die Mittellinie des Kanals kann als Widerstand wirken.
+- Der 4-Stunden-Chart ist für den Autor der beste Handelsort, danach kommen Wochen- und Monatschart. Monats- und Wochenchart liefern die starken Zonen.
 
 ## Funktionsweise
 
@@ -75,6 +82,9 @@ aktualisiert: 2026-12-17
 - Kleiner Widerstand lässt einen Trend pausieren. Großer Widerstand lässt ihn drehen.
 - Eine Stauzone wirkt von unten als Widerstand und von oben als Unterstützung und kann diese Rollen tauschen.
 - Nach einem Bruch nach unten aus der Range erzeugen der Schmerz der gefangenen Bullen und das Bedauern der Bären, die nicht mehr geshortet haben, eine Decke über dem Markt.
+- Zu viel Angebot und zu wenig Nachfrage macht die Zone überkauft oder zum Widerstand gegen einen möglichen Anstieg und verleitet den Kurs zum Fallen.
+- Der Preis ist den Teilnehmern dort zu teuer; die Verkäufer legen Orders auf einem tieferen Preis, damit sie gefüllt werden.
+- Wann der Preis zu hoch ist, bestimmt der Markt, indem Käufer ein Niveau füllen und danach höher kaufen, bis sie nicht mehr wollen.
 
 ## Voraussetzungen
 
@@ -86,6 +96,9 @@ aktualisiert: 2026-12-17
 - Volume at Price ergänzt die klassische Analyse und ersetzt sie nicht. Die Zone wird mit Volume Price Analysis bestätigt.
 - Der Stop sitzt auf der anderen Seite der Stauzone.
 - An einem Dreifachtop wird entweder short gegangen, wenn die Analyse es bestätigt, oder das Niveau wird nach einem Bruch als starkes Fundament behandelt.
+- Verkauft wird, wenn der Kurs eine Widerstandszone erreicht.
+- Linien weit über und unter dem Preis werden ausgeblendet. Monatslinien werden meist versteckt, Wochen- und tiefere Linien gelöscht. Die Chartzeichnung ist nicht eingefroren und wird bei Bedarf nachgezogen.
+- Chartanalyse kann sich selbst erfüllen, wenn Trader Widerstand an theoriebasierten Niveaus legen und den Preis zur Reaktion zwingen.
 
 ## Regeln und Kriterien
 
@@ -101,9 +114,16 @@ aktualisiert: 2026-12-17
 - Jeder Treffer, nach dem der Preis abprallt, macht die Zone stärker. Hohes Volumen stärkt sie, niedriges Volumen schwächt sie.
 - Die Dollarstärke ist Tage in der Zone mal durchschnittliches Tagesvolumen mal Preis, nur vergleichbar innerhalb derselben Aktie.
 - Linien nicht wahllos über jede kleine Bewegung ziehen; richtiges Zeichnen braucht Urteil, sonst verwirrt es die Begründung.
+- Erkannt werden die Bereiche an horizontalen Linien, den häufigsten und stärksten, an runden Zahlen, an Trendlinien, an gleitenden Durchschnitten, an Fibonacci-Retracements und an anderen Indikatoren.
+- Runde Zahlen sind starke Unterstützungs- und Widerstandsbereiche.
+- Je höher die Zeitebene, desto stärker sind die Zonen; sie liegen auf allen Zeitebenen.
+- Hält eine Zone, wird sie stärker, weil mehr Teilnehmer sie kennen, nach ihr handeln und sie durchsetzen.
+- Je öfter der Kurs ein Niveau berührt und im selben Muster darauf reagiert, desto stärker wird das Niveau.
 
 ## Risiken und Grenzen
 
+- Die mittlere Linie bei 23.000 wird vom Kurs nicht respektiert; eine Linie wird immer wieder ignoriert, und Zufall plus fehlende Information gehören dazu.
+- Zufällig gezeichnete horizontale Linien auf BTCUSD scheinen Reaktionen zu erzeugen, weil der Kurs an einem einzelnen Ort zufällig reagiert; ob die Linie echt ist, entscheidet die Theorie, etwa eine runde Zahl mit emotionaler Wirkung.
 
 ## Beispiele
 
@@ -119,6 +139,7 @@ aktualisiert: 2026-12-17
 - Die Zone 117,66 bis 118,14 aus 50%-Retracement und 100%-APP hatte die höheren Chancen für das korrektive Hoch.
 - Die einzige Zone mit je einer Projektion aus allen drei Sätzen war das wahrscheinlichste ABC-Hoch; das Hoch der Welle C entstand dort.
 - Bei Costco lag die Zone bei 71,66–72,56 und damit nur ein paar Punkte über dem letzten Bar, nach drei Monaten starkem Anstieg und einem neuen Hoch.
+- Die Wochenlinie bei 29.998 wurde gelöscht, weil die monatliche Linie bei 29.419 stärker ist. Die Zone liegt etwa bei 29.400 bis 31.100.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -138,5 +159,7 @@ aktualisiert: 2026-12-17
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
 - The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
 - Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
