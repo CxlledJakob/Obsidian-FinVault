@@ -19,9 +19,10 @@ kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (full thesis)"
 datum_status: aus_beitrag
 gmail_message_id: "1a280097bac62cce"
-inhalt_vollständig: false
-pdf: ausstehend
+inhalt_vollständig: true
+pdf: ausgewertet
 anhang: "NBIS Full Thesis.pdf"
+pdf_ausgewertet_am: 2026-12-19T13:00:00Z
 erwaehnte_ticker: [NBIS, NVDA]
 konzepte:
   - "[[Trading/Notes/15 - Intermarket-Analyse/Risk-off|Risk-off]]"
@@ -36,7 +37,9 @@ konzepte:
   - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
 pruefhinweise:
-  - "5 Abbildungen der Mail nicht geladen"
+  - "5 Abbildungen der Mail nicht geladen; die PDF enthält 5 Grafiken, deren Werte mit dem Text übereinstimmen; Zusatzangaben daraus sind mit \"aus PDF-Grafik\" markiert und wurden zweimal gelesen"
+  - "PDF \"NBIS Full Thesis.pdf\" am 19.12.2026 ausgewertet (Anweisung v1.4 §9.2); der Fließtext der PDF entspricht dem Mailtext"
+  - "Wachstum 2027 zu 2026: Mailtext \"more than 300% at the midpoint\", PDF-Grafik \"+317%\"; beides übernommen"
   - "Text nennt Käufe von 'Mitch' (Team des Analysten)"
   - "Begriffe ARR, Vorauszahlungen und abgegrenzte Umsätze stehen nicht im Register"
   - "Nachtrag NBIS-Historie am 19.12.2026 (Beitrag lag vor dem Start des neuen Imports)"
@@ -44,6 +47,10 @@ importiert_am: 2026-12-19T14:00:00Z
 verarbeitung:
   workflow: "Claude TLI-Import (NBIS-Historie)"
   prompt_version: "anweisung-tli-import v1.3"
+  modell: "claude-opus-5-5"
+pdf_verarbeitung:
+  workflow: "Claude PDF-Einspielung (Thread PDFs vom Desktop)"
+  prompt_version: "anweisung-tli-import v1.4 §9.2"
   modell: "claude-opus-5-5"
 ---
 
@@ -94,6 +101,7 @@ Welle C von Welle 2 testet auf dem 1-Stunden-Chart das 0.78 Fib bei 84 USD; ein 
 - Bewertung: Börsenwert bei 85 USD rund 24,9 Mrd. USD, geschätzter [[Trading/Notes/23 - Fundamentalanalyse/Enterprise Value|Enterprise Value]] 31,7 Mrd. USD; [[Trading/Notes/25 - Unternehmenskennzahlen/Auftragsbestand|Auftragsbestand]] zum 30. September 38,7 Mrd. USD; Meta und Microsoft zusammen bis zu 44,4 Mrd. USD; rund das 0,6-Fache des vertraglich gesicherten Umsatzes. Beispielrechnung: 40 Mrd. USD zugesagter Umsatz × angenommene 50 % EBITDA-Marge = 20 Mrd. USD EBITDA; Nettoverschuldung rund 6,8 Mrd. USD
 - Ausblick des Managements: 12–13 Mrd. USD Umsatz 2027 (2026 rund 3 Mrd. USD, mehr als 300 % Wachstum); damit rund das 2-Fache des erwarteten Umsatzes bzw. das 2,5-Fache EV/Umsatz; Gewinnschwelle vor Steuern bis Q4 2027 angestrebt ([[Trading/Notes/24 - Makroökonomie/Forward Guidance|Forward Guidance]])
 - Durchschnittliches Analystenziel 225 USD, rund 165 % Aufwärtspotenzial
+- Zusatz aus der PDF (Titelseite und „The Thesis at a Glance“): Kernzahlen +146 % Umsatz Q1 bis Q3, 38,7 Mrd. USD Auftragsbestand, ~2x Forward-Umsatz bei 85 USD, 225 USD Analystenziel; Ausblick 2027 gegenüber 2026 +317 % in der Mitte (aus PDF-Grafik); abgegrenzte Umsätze „nearly 2.0x“ (aus PDF-Grafik); Abstände zu 85 USD laut PDF-Grafik: 91 USD +7 %, 84 USD −1 %, 75 USD −12 %, 95 USD (NVIDIA-Einstieg) +12 %, 225 USD +165 %, 299,86 USD +253 %
 
 ## Änderungen gegenüber dem vorherigen Update
 Vergleich mit [[2026-12-16 - NBIS - Analysten-Update|16.12.2026]]:
@@ -215,7 +223,9 @@ Vergleich mit [[2026-12-16 - NBIS - Analysten-Update|16.12.2026]]:
 > Sold off on macro and sector fear. A business that accelerated through it. NVIDIA as a partner, not just a holder. A market cap below its own backlog. And customers funding the build-out.
 > NVIDIA paid $95. You can pay $85.
 
-Abbildungen der Mail wurden nicht geladen. Anhang: „NBIS Full Thesis.pdf“ (pdf: ausstehend, liegt hinter dem Patreon-Login).
+Abbildungen der Mail wurden nicht geladen. Anhang: „NBIS Full Thesis.pdf“ (11 Seiten, am 19.12.2026 ausgewertet). Die PDF enthält denselben Text wie die Mail, dazu Titelseite, „The Thesis at a Glance“ (sechs Punkte, Key Numbers 84 USD, 91 USD, 225 USD) und fünf Grafiken (Kennzahlen Q1 zu Q3, Finanzierung des Ausbaus, Unit Economics, Bewertung, technische Marken).
+
+PDF: ![[NBIS Full Thesis.pdf]]
 
 ## Quellenangabe
 
@@ -224,6 +234,7 @@ Abbildungen der Mail wurden nicht geladen. Anhang: „NBIS Full Thesis.pdf“ (p
 - **Veröffentlichungsdatum:** 2026-12-16
 - **Originalbeitrag:** https://www.patreon.com/thelonginvestor/posts/nbis-full-thesis-178452312
 - **Importart:** E-Mail, Gmail (Nachtrag NBIS-Historie)
+- **PDF:** [[NBIS Full Thesis.pdf]] (abgelegt in Trading/Inbox/New/)
 
 ## Verknüpfungen
 - **Wertpapierverlauf:** [[Trading/Research/Analysten/The Long Investor/NBIS/1 technische Analyse/Aktueller Stand/NBIS - Aktueller Stand|Aktueller Stand]]
