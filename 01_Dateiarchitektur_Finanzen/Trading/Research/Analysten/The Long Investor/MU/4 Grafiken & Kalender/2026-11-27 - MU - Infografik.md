@@ -8,6 +8,8 @@ veröffentlicht: 2026-11-27
 quartal: "Q3'26"
 instrument: "Micron Technology"
 ticker: MU
+instrument_2: "TSMC"
+ticker_2: TSM
 quell_url: "https://www.patreon.com/thelonginvestor/posts/mu-x-tsm-q326-176532083"
 vorgänger: ""
 nachfolger: ""
@@ -26,7 +28,7 @@ konzepte:
   - "[[Trading/Notes/25 - Unternehmenskennzahlen/Nettomarge|Nettomarge]]"
 pruefhinweise:
   - "Alle Werte aus der Grafik (zweimal gelesen: Vollbild und vergrößerte Ausschnitte, übereinstimmend); die Mail enthält keinen Beitragstext"
-  - "Vergleichsgrafik MU und TSMC; abgelegt nur bei MU, da kein TSM-Ordner angelegt wurde (Vorbild NVDA x AMD)"
+  - "Vergleichsgrafik MU und TSMC; Datei liegt bei MU (erster Ticker im Titel, Vorbild NVDA x AMD); TSM hat einen eigenen Ordner, Verweis unter Verknüpfungen"
   - "Linien nur mit dem beschrifteten letzten Wert Sep'26 übernommen; Zwischenwerte sind nicht beschriftet"
   - "Die Grafik nennt „Q3'26“; Micron hat ein vom Kalender abweichendes Geschäftsjahr"
   - "Dividendenrendite steht nicht im Register"
@@ -86,4 +88,5 @@ Seit dem Micron-[[Trading/Notes/03 - Unterstützungen & Widerstände/Allzeithoch
 ## Verknüpfungen
 
 - **Aktueller Stand:** [[Trading/Research/Analysten/The Long Investor/MU/1 technische Analyse/Aktueller Stand/MU - Aktueller Stand|Aktueller Stand]]
+- **TSM:** [[Trading/Research/Analysten/The Long Investor/TSM/1 technische Analyse/Aktueller Stand/TSM - Aktueller Stand|TSM – Aktueller Stand]]
 - **Theorie:** [[Trading/Notes/23 - Fundamentalanalyse/Marktkapitalisierung|Marktkapitalisierung]], [[Trading/Notes/25 - Unternehmenskennzahlen/Umsatzwachstum|Umsatzwachstum]], [[Trading/Notes/25 - Unternehmenskennzahlen/Free Cashflow|Free Cashflow]], [[Trading/Notes/25 - Unternehmenskennzahlen/Gewinn je Aktie|Gewinn je Aktie]], [[Trading/Notes/25 - Unternehmenskennzahlen/Investitionsausgaben|Investitionsausgaben]], [[Trading/Notes/03 - Unterstützungen & Widerstände/Allzeithoch|Allzeithoch]], [[Trading/Notes/25 - Unternehmenskennzahlen/Nettomarge|Nettomarge]]
