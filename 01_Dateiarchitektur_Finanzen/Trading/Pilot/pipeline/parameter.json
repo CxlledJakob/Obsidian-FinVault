@@ -15,7 +15,7 @@
     "leere_begriffe_pro_lauf": 40,
     "begriffe_pro_shard_suche": 10,
     "max_fragmente_pro_leerem_begriff": 5,
-    "seitenversatz": 20,
+    "seitenversatz": 2,
     "strenge_werte": "streng = nur Definition, Regel oder Kriterium, lieber zu wenige. mittel = erklärt den Begriff oder gibt eine konkrete Regel, eine Namensnennung reicht nicht. locker = eine tragende Erwähnung reicht, ein Inhaltsverzeichnis nicht."
   },
   "cursor": {

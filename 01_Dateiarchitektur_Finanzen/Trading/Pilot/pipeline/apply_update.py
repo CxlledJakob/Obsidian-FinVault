@@ -142,7 +142,7 @@ class Lauf:
     leere_pro_lauf: int = 40
     such_shard_size: int = 10
     max_fragmente: int = 5
-    seitenversatz: int = 20
+    seitenversatz: int = 2
 
 
 def detect_runtime(env: dict | None = None, branch: str = "") -> str:
@@ -1752,7 +1752,7 @@ def write_such_shards(roots: Roots, lauf: Lauf) -> tuple[list[Path], int]:
             "",
             "Unten stehen Begriffe, deren Notiz leer ist. Gesucht ist, unter welchen Wörtern und in welchen Kapiteln die Bücher sie behandeln.",
             "Die Bücher sind überwiegend englisch. Die Matching-Liste enthält je Buchordner das Inhaltsverzeichnis.",
-            "Lies die Matching-Liste einmal, falls sie da ist. Keine andere Datei. Keine Subagents. Kein Git. Keine Begriffsnotiz anfassen.",
+            "Lies die Matching-Liste einmal ganz, falls sie da ist. Sie ist lang, lies sie wenn nötig in mehreren Teilen. Keine andere Datei. Keine Subagents. Kein Git. Keine Begriffsnotiz anfassen.",
             "Schreibe ein JSON-Array. Pro Begriff genau ein Objekt, in dieser Reihenfolge:",
             '{"begriff": "Exakter Begriff", "suchwoerter": ["all-time high", "record high"], "kapitel": [{"buch": "ordnername", "von": 93, "bis": 115}]}',
             "begriff ist der Name aus dieser Datei, unverändert.",
@@ -1760,7 +1760,8 @@ def write_such_shards(roots: Roots, lauf: Lauf) -> tuple[list[Path], int]:
             "Ein Suchwort bezeichnet genau diesen Begriff im Sinn seines Hauptthemas. Kein Oberbegriff, kein verwandter Begriff und kein allgemeines Wort.",
             "Für Buy-Side Liquidity also nicht liquidity, für Imbalance Zone nicht imbalance.",
             "kapitel: Kapitel aus der Matching-Liste, deren Titel diesen Begriff oder sein direktes Oberthema nennt. Höchstens 4.",
-            "buch ist der Ordnername aus der Überschrift der Liste. von und bis sind die Seitenzahlen aus dem Inhaltsverzeichnis; bis ist die Seite vor dem nächsten Kapitel.",
+            "buch ist der Ordnername aus der Überschrift der Liste. von ist die Zahl am Ende der Kapitelzeile, bis die Zahl am Ende der Zeile des nächsten Kapitels.",
+            "Nimm das engste passende Unterkapitel. Eine Zeile ohne Zahl am Ende taugt nicht als Kapitel.",
             "kapitel bleibt leer, wenn die Liste fehlt, das Buch kein Inhaltsverzeichnis hat oder kein Titel passt. Nicht raten.",
             "Hier wird nur gesucht. Schreibe nichts über den Inhalt des Begriffs.",
             "",
@@ -1821,8 +1822,8 @@ def page_span(name: str) -> tuple[int, int] | None:
 def chapter_fragments(roots: Roots, chapter: object, tolerance: int) -> list[str]:
     """Fragmente zu einer Kapitelangabe aus der Matching-Liste.
 
-    Das Inhaltsverzeichnis zählt gedruckte Seiten, das Fragment PDF-Seiten.
-    Titelei und Vorwort schieben die PDF-Seite nach hinten, deshalb die Toleranz am Ende.
+    Die Liste nennt PDF-Seiten, dieselbe Zählung wie der Fragmentname.
+    Die Toleranz am Ende fängt eine um wenige Seiten verrutschte Kapitelgrenze ab.
     """
     if not isinstance(chapter, dict):
         return []
@@ -2548,7 +2549,7 @@ def self_test_pflege() -> None:
         if len(such) != 1 or waiting != 2 or "- Order Block (" not in such[0].read_text(encoding="utf-8"):
             raise SystemExit("Such-Shard falsch")
         found = [
-            {"begriff": "Allzeithoch", "suchwoerter": ["all-time high"], "kapitel": [{"buch": "book", "von": 80, "bis": 85}]},
+            {"begriff": "Allzeithoch", "suchwoerter": ["all-time high"], "kapitel": [{"buch": "book", "von": 92, "bis": 104}]},
             {"begriff": "Order Block", "suchwoerter": ["order block", "OB"], "kapitel": []},
         ]
         if cmd_kandidaten(roots, found, lauf) != 0:
