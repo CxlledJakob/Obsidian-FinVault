@@ -12,8 +12,8 @@ analyseart:
   - fundamental
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/asts-174465060"
-vorgänger: "[[2026-09-04 - ASTS - Analysten-Update]]"
-nachfolger: ""
+vorgänger: "[[2026-11-03 - ASTS - Analysten-Update]]"
+nachfolger: "[[2026-11-06 - ASTS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"
