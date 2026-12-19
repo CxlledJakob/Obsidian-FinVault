@@ -12,7 +12,7 @@ analyseart:
   - fundamental
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/sndk-watchlist-178632785"
-vorgänger: ""
+vorgänger: "[[2026-12-17 - SNDK - Analysten-Update]]"
 nachfolger: ""
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
