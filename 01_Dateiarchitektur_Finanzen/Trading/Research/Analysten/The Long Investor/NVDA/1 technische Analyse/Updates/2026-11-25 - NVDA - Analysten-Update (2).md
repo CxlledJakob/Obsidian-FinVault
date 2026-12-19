@@ -19,9 +19,10 @@ kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (full thesis)"
 datum_status: aus_beitrag
 gmail_message_id: "1a213e3b41a211e7"
-inhalt_vollständig: false
-pdf: ausstehend
+inhalt_vollständig: true
+pdf: ausgewertet
 anhang: "NVDA Full Thesis.pdf"
+pdf_ausgewertet_am: 2026-12-19T13:00:00Z
 erwaehnte_ticker: [NVDA]
 konzepte:
   - "[[Trading/Notes/25 - Unternehmenskennzahlen/Free Cashflow|Free Cashflow]]"
@@ -34,14 +35,20 @@ konzepte:
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Retest|Retest]]"
 pruefhinweise:
-  - "3 Bilder im Beitrag nicht geladen"
-  - "Anhang 'NVDA Full Thesis.pdf' hinter dem Patreon-Login (pdf: ausstehend)"
+  - "3 Bilder im Beitrag nicht geladen; die PDF enthält 4 Grafiken, Zusatzangaben daraus sind mit \"aus PDF-Grafik\" markiert und wurden zweimal gelesen"
+  - "PDF \"NVDA Full Thesis.pdf\" am 19.12.2026 ausgewertet (Anweisung v1.4 §9.2); der Fließtext der PDF entspricht dem Mailtext"
+  - "Rückgang: Mailtext \"nearly 50%\", PDF −49 %; beides übernommen"
+  - "Bewertungs-PDF vom selben Tag nennt 481 Mrd. USD FCF für \"FY28\", diese PDF 482 Mrd. USD für FY2029; Geschäftsjahre nicht einheitlich, nicht aufgelöst"
   - "Begriffe 'zirkuläre Finanzierung' und 'NTM' stehen nicht im Register"
   - "Nachtrag NVDA-Historie am 17.12.2026 (Beitrag lag vor dem Start des neuen Imports)"
 importiert_am: 2026-12-17T23:30:00Z
 verarbeitung:
   workflow: "Claude TLI-Import (NVDA-Historie)"
   prompt_version: "anweisung-tli-import v1.2"
+  modell: "claude-opus-5-5"
+pdf_verarbeitung:
+  workflow: "Claude PDF-Einspielung (Thread PDFs vom Desktop)"
+  prompt_version: "anweisung-tli-import v1.4 §9.2"
   modell: "claude-opus-5-5"
 ---
 
@@ -51,7 +58,7 @@ verarbeitung:
 Ausführliche Investment-These: Nach dem Rückgang um fast 50 % von 243 auf 124 USD ist der Analyst „extrem bullisch“. NVIDIA profitiere von KI-Anwendungen in vielen Branchen, ohne dass man die größte Anwendung vorhersagen müsse. Mit möglicherweise 330 Mrd. USD Free Cashflow pro Jahr habe das Unternehmen große Spielräume bei der Kapitalverwendung. Technisch soll der nächste Rücksetzer ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]] über 142–147 USD bilden; ein [[Trading/Notes/03 - Unterstützungen & Widerstände/Retest|Retest]] des [[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|200 WMA]] bei rund 124 USD ist die nächste klare Kaufgelegenheit.
 
 ## Marktstand zum Veröffentlichungszeitpunkt
-Rückgang von 243 auf 124 USD (fast 50 %), danach starke Erholung.
+Rückgang von 243 auf 124 USD (fast 50 %, laut PDF −49 %), danach starke Erholung; laut PDF-Grafik rund 150 USD „today“.
 
 ## Technisches Szenario
 
@@ -63,7 +70,7 @@ Erster Rückgang war Welle A; Welle-B-Erholung bis 184–198 USD, danach Welle C
 
 ## Unterstützungen
 - 142–147 USD – kleinere grüne 0.5 und 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]]
-- 124 USD – 200 WMA („around $124“)
+- 124 USD – 200 WMA („around $124“); laut PDF-Grafik zugleich jüngstes Tief („200 WMA and recent low“)
 
 ## Widerstände
 - 184–198 USD – Ziel Welle B (Alternativszenario)
@@ -82,6 +89,8 @@ Wie im TOP-20-Beitrag desselben Tages: Expanded Flat abgeschlossen oder Welle A/
 
 ## Fundamentale Aussagen
 Kapitalverwendung: Zukäufe, Aktienrückkäufe, neue Technologien, Beteiligungen. Der Analyst setzt auf Jensen Huang als Gründer und begrüßt die öffentliche Unterstützung durch den Präsidenten. Zahlen: NTM-Umsatz +77 %, EBITDA +73 %, erwarteter [[Trading/Notes/25 - Unternehmenskennzahlen/Free Cashflow|Free Cashflow]] 330 Mrd. USD (GJ 2028) und 482 Mrd. USD (GJ 2029). Bei rund 150 USD je Aktie etwa 9x bereinigter Gewinn GJ 2028 ([[Trading/Notes/25 - Unternehmenskennzahlen/Kurs-Gewinn-Verhältnis|KGV]]) und 7,5x erwarteter FCF GJ 2029; selbst bei 30 % weniger als der EPS-Schätzung von 16,61 USD wären es rund 13x. Bear Case (Größe, Kreditmärkte, zirkuläre Finanzierung, eigene Chips der Kunden, Hyperscaler-Ausgaben) hält er für überzeichnet; er erwartet aber Phasen mit langsamerem Wachstum, Margendruck und starker Volatilität.
+
+Zusatz aus der PDF: Kernzahlen −49 % Rückgang (243 auf 124 USD), ~9x bereinigter Gewinn GJ 2028, 330 Mrd. USD erwarteter FCF GJ 2028, 124 USD 200 WMA als Kaufgelegenheit. Aus PDF-Grafik: 9x = 150 USD ÷ 16,61 USD geschätzter bereinigter EPS; 7,5x entspricht rund 13,3 % FCF-Rendite auf 482 Mrd. USD; Stresstest mit rund 11,63 USD EPS ergibt rund 13x. Abstände zu rund 150 USD laut PDF-Grafik: 243 USD +62 %, 184–198 USD +23–32 %, 142–147 USD −2–5 %, 124 USD −17 %.
 
 ## Änderungen gegenüber dem vorherigen Update
 Vergleich mit [[2026-11-25 - NVDA - Analysten-Update|25.11.2026]]:
@@ -137,7 +146,9 @@ Vergleich mit [[2026-11-25 - NVDA - Analysten-Update|25.11.2026]]:
 > 
 > When we combine our conviction in Jensen, the longer term opportunity in AI, the fundamentals, valuation and technical setup, we struggle to find many businesses we'd rather accumulate and allow to compound over the next five to ten years.
 
-Abbildungen der Mail wurden nicht geladen. Anhang: „NVDA Full Thesis.pdf“ (pdf: ausstehend, liegt hinter dem Patreon-Login).
+Abbildungen der Mail wurden nicht geladen. Anhang: „NVDA Full Thesis.pdf“ (8 Seiten, am 19.12.2026 ausgewertet). Die PDF enthält denselben Text wie die Mail, dazu Titelseite, „The Thesis at a Glance“ (sechs Punkte, Key Numbers 142–147 USD, 124 USD, 184–198 USD) und vier Grafiken (Rückgang und Branchen, Kapitalverwendung, Bewertung, technische Marken).
+
+PDF: ![[NVDA Full Thesis.pdf]]
 
 ## Quellenangabe
 
@@ -146,6 +157,7 @@ Abbildungen der Mail wurden nicht geladen. Anhang: „NVDA Full Thesis.pdf“ (p
 - **Veröffentlichungsdatum:** 2026-11-25
 - **Originalbeitrag:** https://www.patreon.com/thelonginvestor/posts/nvda-full-thesis-176361003
 - **Importart:** E-Mail, Gmail (Nachtrag NVDA-Historie)
+- **PDF:** [[NVDA Full Thesis.pdf]] (abgelegt in Trading/Inbox/New/)
 
 ## Verknüpfungen
 - **Wertpapierverlauf:** [[Trading/Research/Analysten/The Long Investor/NVDA/1 technische Analyse/Aktueller Stand/NVDA - Aktueller Stand|Aktueller Stand]]
