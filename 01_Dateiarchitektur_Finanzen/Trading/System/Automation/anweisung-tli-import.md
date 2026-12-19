@@ -243,14 +243,14 @@ Nach jedem neuen Analyse-Update wird `<TICKER> - Aktueller Stand.md` **komplett 
 
 So entsteht das aktuelle Bild:
 1. Grundlage ist das **neueste Update**. Alle Marken und Aussagen daraus kommen hinein.
-2. Eine Marke aus einem **älteren** Update kommt nur hinein, wenn alles zutrifft:
-   - Sie wurde nicht durch einen neueren Wert derselben Marke ersetzt (z. B. 200 WMA 125 → 126 USD: nur 126 USD steht drin).
-   - Der Analyst hat sie nicht verworfen (z. B. „is now resistance“, „has broken below“).
-   - Sie passt noch zur aktuellen Lage laut neuestem Update: Unterstützungen liegen unter, Widerstände über dem zuletzt genannten Kurs; Kaufzonen, Kursziele und Invalidationen gehören zum aktuellen Wellen-/Szenario-Bild und nicht zu einer abgeschlossenen oder vom Analysten neu gezählten Bewegung (z. B. Ziele einer beendeten Welle B, alte Bear-Case-Marken, wenn der Analyst eine neue Bear/Bull-Schwelle nennt).
-   - Stunden- oder Intraday-Marken (z. B. 200 MA im 1-Stunden-Chart) nur, wenn sie im neuesten Update stehen.
-3. Ausgeführte Käufe des Analysten (BUY ALERTs) stehen nicht einzeln da, sondern als **eine** Zeile mit dem aktuellen Stand seiner Position (z. B. „insgesamt 90 % der Allokation investiert“) und, falls genannt, was noch aussteht.
+2. Marken aus **älteren** Updates bleiben mit ihrem Stand drin (Link auf das jüngste Update, das sie nennt), auch wenn das neueste Update sie nicht erwähnt. Sie fallen nur weg, wenn
+   - sie durch einen neueren Wert derselben Marke ersetzt wurden (z. B. 200 WMA 125 → 126 USD: nur 126 USD steht drin), oder
+   - der Analyst sie verworfen hat (z. B. „is now resistance“, „has broken below“), oder
+   - sie klar nicht mehr passen: eine Unterstützung liegt über dem zuletzt genannten Kurs bzw. ein Widerstand darunter. (Entscheidung Alex, 19.12.)
+   Alles andere bleibt stehen, auch Marken, die evtl. zu einem älteren Wellenbild gehören. Solche Fälle bekommen einen kurzen Eintrag in `pruefhinweise`, Alex entscheidet.
+3. Ausgeführte Käufe des Analysten (BUY ALERTs) bleiben als einzelne Marken mit Stand stehen.
 4. Textabschnitte (Kurzüberblick, Szenarien, Trigger, Elliott-Wellen-Stand, Trendstruktur, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten) geben **eine** aktuelle Fassung wieder, keine Liste nach Datum. Doppelte oder überholte Punkte fallen weg.
-5. Was beim Neuschreiben wegfällt, wird **nicht** in der Datei vermerkt. Der Grund (ersetzt / verworfen / passt nicht mehr zur Lage) kommt in den Hinweis der Log-Zeile und in den Laufbericht. Ist unklar, ob eine ältere Marke noch gilt, bleibt sie drin und bekommt einen kurzen Eintrag in `pruefhinweise`.
+5. Ersetzte und verworfene Marken werden **nicht** in der Datei vermerkt (die stehen im jeweiligen Update). Marken, die nach der Kurs-Regel unter 2. wegfallen, kommen als ein kurzer Eintrag in `pruefhinweise`. Alle Gründe kommen zusätzlich in den Hinweis der Log-Zeile und in den Laufbericht.
 
 - Nur Analyse-Updates (Kategorie 1) ändern den Aktuellen Stand. Earnings, Bewertung und Grafiken liegen nur in ihren Ordnern *(Annahme)*.
 - **Kein `_History`-Ordner** (Entscheidung Alex, 17.12.).
@@ -283,7 +283,7 @@ Eine Datei wird nur geschrieben, wenn alles stimmt:
 - **Zahlenprüfung Grafik:** Werte aus Bildern werden **zweimal unabhängig** ausgelesen (zweiter Durchgang ohne Blick auf den ersten). Weichen die beiden Lesungen ab oder ist ein Wert unscharf, bleibt das Feld leer und kommt in `pruefhinweise`. Jeder Grafikwert trägt „aus Grafik“.
 - **Plausibilität (nur prüfen, nie korrigieren):** Ist/Erwartung/Abweichung passen zueinander (z. B. beat bei positiver Abweichung), Einheiten stimmen (Mrd. vs. Mio., % vs. BPS), Marken stehen im richtigen Abschnitt (Unterstützung unter, Widerstand über dem genannten Kurs). Passt etwas nicht, wird nichts angepasst, sondern der Beitrag geht nach 9 mit Grund.
 - **Zuordnung:** Jede Marke gehört zur richtigen Bezeichnung (z. B. 50 MA ≠ 50 WMA, Stundenchart ≠ Wochenchart). Ist die Zuordnung im Text nicht eindeutig, steht die Marke ohne Deutung da, mit Hinweis.
-- **Aktueller Stand:** Jede Zahl darin muss in dem bei ihr verlinkten Update stehen. Kein `~~`, kein „ersetzt durch“, kein „nicht mehr gültig“, keine Abschnitte „Änderungen“ oder „Verwendete Analysten-Updates“. Vor dem Überschreiben wird alt gegen neu abgeglichen: Jede weggefallene Marke braucht einen Grund nach 7.4 (ersetzt / verworfen / passt nicht mehr zur Lage), der im Log steht.
+- **Aktueller Stand:** Jede Zahl darin muss in dem bei ihr verlinkten Update stehen. Kein `~~`, kein „ersetzt durch“, kein „nicht mehr gültig“, keine Abschnitte „Änderungen“ oder „Verwendete Analysten-Updates“. Vor dem Überschreiben wird alt gegen neu abgeglichen: Jede weggefallene Marke braucht einen Grund nach 7.4 (ersetzt / verworfen / Unterstützung über bzw. Widerstand unter dem Kurs), der im Log steht.
 - Jeder `[[Link]]` zeigt auf eine existierende Datei.
 - Die Zieldatei existiert noch nicht.
 - Kein Patreon-`token` und kein `token-hash` in Dateien oder Dateinamen.
