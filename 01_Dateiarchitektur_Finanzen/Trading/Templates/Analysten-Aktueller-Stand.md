@@ -52,3 +52,5 @@ verarbeitung:
 ## Noch ausstehende Bestätigungen
 
 ## Unsicherheiten und Risiken
+
+## Verknüpfte Analysten-Updates

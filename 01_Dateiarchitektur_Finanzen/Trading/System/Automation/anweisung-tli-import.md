@@ -178,7 +178,7 @@ Die Zeilen aus dem Template bleiben erhalten und werden so befüllt:
 | Analysten-Newsletter | Vorherige Ausgabe | jüngste Datei in `6 Newsletter` mit gleicher `ausgabe` |
 | Analysten-Newsletter | Erwähnte Wertpapiere | alle Ticker der Ausgabe |
 | Analysten-Sonstige | Erwähnte Wertpapiere | wie oben |
-| Analysten-Aktueller-Stand | (kein Abschnitt) | keine Liste der Updates; jede Aussage mit `Stand [[Update\|TT.MM.JJJJ]]` (Abschnitt 7.4) |
+| Analysten-Aktueller-Stand | Verknüpfte Analysten-Updates | reine Linkliste aller Updates, neuestes oben (Abschnitt 7.4); jede Aussage mit `Stand [[Update\|TT.MM.JJJJ]]` |
 
 Zusätzlich gilt für alle: `vorgänger` und `nachfolger` im Frontmatter als `"[[Dateiname ohne .md]]"`.
 
@@ -241,7 +241,7 @@ Vor dem Schreiben wird geprüft, ob `Research/Analysten/The Long Investor/<TICKE
 
 Nach jedem neuen Analyse-Update wird `<TICKER> - Aktueller Stand.md` **komplett neu geschrieben** (nicht ergänzt). Gibt es die Datei noch nicht, wird sie aus dem Template angelegt.
 
-**Gilt für alle Ticker und jeden Lauf (auch die Automatik alle 3 Std.).** Alte Hilfsskripte, die den Aktuellen Stand im früheren Format mit Historie erzeugen (z. B. `nvda-backfill/generator/stand18.py`), werden dafür nicht mehr benutzt. Bestehende Aktuelle Stände im alten Format (mit `~~`, „ersetzt durch“, „Änderungen durch das letzte Update“, „Verwendete Analysten-Updates“) werden beim nächsten Analyse-Update des Tickers nach diesen Regeln neu geschrieben. Vorlage für das Ergebnis: `NVDA - Aktueller Stand.md` (Stand 19.12.2026).
+**Gilt für alle Ticker und jeden Lauf (auch die Automatik alle 3 Std.).** Alte Hilfsskripte, die den Aktuellen Stand im früheren Format mit Historie erzeugen (z. B. `nvda-backfill/generator/stand18.py`), werden dafür nicht mehr benutzt. Bestehende Aktuelle Stände im alten Format (mit `~~`, „ersetzt durch“, „Änderungen durch das letzte Update“, „Verwendete Analysten-Updates“ mit Zählern) werden beim nächsten Analyse-Update des Tickers nach diesen Regeln neu geschrieben. Vorlage für das Ergebnis: `NVDA - Aktueller Stand.md` (Stand 19.12.2026).
 
 So entsteht das aktuelle Bild:
 1. Grundlage ist das **neueste Update**. Alle Marken und Aussagen daraus kommen hinein.
@@ -266,7 +266,8 @@ So entsteht das aktuelle Bild:
   - `- **<Preis> USD** – <Bezeichnung> (<Kontext>) · Stand [[<Update>|TT.MM.JJJJ]]`, Link auf das jüngste Update, das die Marke nennt.
   - Marke ohne Zahl: ohne Preis, mit Vermerk „Lage nicht als Zahl genannt“.
   - Verboten: `~~…~~`, „ersetzt durch“, „nicht mehr gültig“, „erstmals“, Wertpaare wie „125 → 126 USD“.
-- Es gibt **keine** Abschnitte „Änderungen durch das letzte Update“ und „Verwendete Analysten-Updates“ mehr.
+- Es gibt **keinen** Abschnitt „Änderungen durch das letzte Update“ mehr.
+- Abschnitt **„Verknüpfte Analysten-Updates“** am Ende: reine Linkliste auf **alle** Updates des Tickers, neuestes oben, je Zeile nur `- [[<Update>|TT.MM.JJJJ]]`, ohne Zähler oder Kommentare. Zweck: Im Wissensgraphen ist der Aktuelle Stand mit der ganzen Historie verbunden (Entscheidung Alex, 19.12.). Bei jedem neuen Update kommt eine Zeile oben dazu.
 - Frontmatter: `instrument`, `ticker`, `letztes_update`, `erstes_update` (als `"[[…]]"`), `stand`, `anzahl_updates`, `theorie` (Links der Begriffe, die im Aktuellen Stand vorkommen), `pruefhinweise`, `aktualisiert_am`, `verarbeitung`.
 
 ### 7.5 Earnings, Bewertung, Grafiken
@@ -285,7 +286,7 @@ Eine Datei wird nur geschrieben, wenn alles stimmt:
 - **Zahlenprüfung Grafik:** Werte aus Bildern werden **zweimal unabhängig** ausgelesen (zweiter Durchgang ohne Blick auf den ersten). Weichen die beiden Lesungen ab oder ist ein Wert unscharf, bleibt das Feld leer und kommt in `pruefhinweise`. Jeder Grafikwert trägt „aus Grafik“.
 - **Plausibilität (nur prüfen, nie korrigieren):** Ist/Erwartung/Abweichung passen zueinander (z. B. beat bei positiver Abweichung), Einheiten stimmen (Mrd. vs. Mio., % vs. BPS), Marken stehen im richtigen Abschnitt (Unterstützung unter, Widerstand über dem genannten Kurs). Passt etwas nicht, wird nichts angepasst, sondern der Beitrag geht nach 9 mit Grund.
 - **Zuordnung:** Jede Marke gehört zur richtigen Bezeichnung (z. B. 50 MA ≠ 50 WMA, Stundenchart ≠ Wochenchart). Ist die Zuordnung im Text nicht eindeutig, steht die Marke ohne Deutung da, mit Hinweis.
-- **Aktueller Stand:** Jede Zahl darin muss in dem bei ihr verlinkten Update stehen. Kein `~~`, kein „ersetzt durch“, kein „nicht mehr gültig“, keine Abschnitte „Änderungen“ oder „Verwendete Analysten-Updates“. Vor dem Überschreiben wird alt gegen neu abgeglichen: Jede weggefallene Marke braucht einen Grund nach 7.4 (ersetzt / verworfen / Unterstützung über bzw. Widerstand unter dem Kurs), der im Log steht.
+- **Aktueller Stand:** Jede Zahl darin muss in dem bei ihr verlinkten Update stehen. Kein `~~`, kein „ersetzt durch“, kein „nicht mehr gültig“, kein Abschnitt „Änderungen“; „Verknüpfte Analysten-Updates“ enthält jedes Update des Tickers genau einmal. Vor dem Überschreiben wird alt gegen neu abgeglichen: Jede weggefallene Marke braucht einen Grund nach 7.4 (ersetzt / verworfen / Unterstützung über bzw. Widerstand unter dem Kurs), der im Log steht.
 - Jeder `[[Link]]` zeigt auf eine existierende Datei.
 - Die Zieldatei existiert noch nicht.
 - Kein Patreon-`token` und kein `token-hash` in Dateien oder Dateinamen.
