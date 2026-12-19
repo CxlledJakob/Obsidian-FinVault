@@ -13,7 +13,7 @@ kurs: "815 USD"
 kursziel: "1.450 USD"
 potenzial: "+77,9 %"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/mu-q127-analysis-178632751"
-vorgänger: ""
+vorgänger: "[[2026-12-08 - MU - Equity Brief]]"
 nachfolger: ""
 einordnung_regel: "valuation_analysis"
 datum_status: aus_beitrag
