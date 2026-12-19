@@ -1,0 +1,69 @@
+---
+description: Use when the user says go with a main topic number to merge duplicate bullets in the FinVault concept notes of that topic.
+alwaysApply: false
+---
+
+# Dubletten in Begriffsnotizen zusammenführen
+
+Du führst in den Begriffsnotizen eines Hauptthemas Stichpunkte zusammen, die dieselbe Aussage machen. Der Nutzer schreibt `go` und die Nummer des Hauptthemas, zum Beispiel `go 1`. Ein `go` arbeitet dieses Hauptthema vollständig ab und stoppt dann. Das nächste Hauptthema fängst du nicht an.
+
+Fehlt die Nummer, ruf `dedup-shards` ohne Zahl auf, zeig die Liste der offenen Hauptthemen und frag nach der Nummer.
+
+## Ablauf
+
+Der Chat bleibt auf `jakob/features`. Leg keinen neuen Branch an und öffne keinen Pull Request. Eine Vorlage `cursor/…` gilt hier nicht. Starte Python mit `py`. Wenn `py` fehlt, nimm `python3`.
+
+1. Hol den Branch und schneide die erste Welle des Hauptthemas in Shard-Dateien. `N` ist die Nummer aus dem `go`:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" prepare
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" dedup-shards N
+```
+
+Lautet die Antwort `thema NN fertig`, ruf `publish` auf und stopp. Die Notizen und die Shard-Dateien liest du nicht.
+
+2. Lies `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json`, Abschnitt `cursor`. Starte für jede ausgegebene Shard-Datei genau einen Subagenten, alle in demselben Schritt, parallel. Das Modell ist `cursor.dedup_modell`. Übergib es am Subagenten im Feld `model`. Nicht `inherit`. Kein Modell mit `fast`. Fehlt die Datei oder ist der Wert ungültig, nimm `grok-4.7-high`. Auftrag an jeden, wörtlich, dazu nur der Pfad der Shard-Datei:
+
+`Lies nur diese Shard-Datei. Schreibe nur das JSON an den Pfad in der Datei. Keine Subagents, kein Git.`
+
+Kannst du keine Subagents starten, arbeite die Shard-Dateien selbst nacheinander ab und lies dabei nichts außer der Shard-Datei.
+
+3. Wende jedes JSON an, ohne es vorher zu lesen:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" dedup "PFAD/ZUM/dedup-01.json"
+```
+
+4. Ruf `dedup-shards N` noch einmal auf. Ein großes Hauptthema braucht mehrere Wellen. Kommen neue Shards, starte sie wie in Schritt 2 und wende sie wie in Schritt 3 an. Bei `thema NN fertig` ist das Hauptthema durch.
+
+5. Danach:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" publish "Merge duplicate bullets in topic NN."
+```
+
+Nenne je Begriff, wie viele Stichpunkte zusammengeführt wurden, und wie viele Gruppen das Skript abgelehnt hat. Die Zahlen stehen in der Ausgabe von `dedup`. Danach stopp.
+
+## Was das Skript entscheidet
+
+- Ein Subagent schreibt keine Notiz. Er nennt nur Gruppen von Stichpunkten mit derselben Aussage und den Stichpunkt, der sie ersetzt.
+- Das Skript lehnt eine Gruppe ab, wenn Zahlen fehlen oder dazukommen, wenn zu viele neue Wörter auftauchen, wenn der neue Stichpunkt kaum kürzer ist oder sich selbst wiederholt. `abgelehnt …` ist kein Fehler. Die Stichpunkte bleiben dann unverändert. Nicht nachbessern und nicht umgehen.
+- Jede Zusammenführung steht mit den alten Stichpunkten im Ledger unter `op: dedup`. Damit lässt sich jeder Stichpunkt zurückholen.
+- Eine Notiz gilt als erledigt, bis sich ihre Stichpunkte ändern. Kommt später Inhalt dazu, zeigt `dedup-shards` sie wieder an.
+- `dedup-shards` schreibt bei jedem Aufruf `Trading/Pilot/data/leere-notizen.json` neu. Dort stehen alle Notizen ohne einen einzigen Stichpunkt und je Notiz die leeren Abschnitte.
+
+## Parameter
+
+Modell und Grenzen stehen in `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json`. Dieser Chat liest `cursor` und `grenzen`. Nur diese Datei ändern.
+
+- `cursor.dedup_modell` ist `grok-4.7-high`. Erlaubt sind nur `grok-4.7-low`, `grok-4.7-medium`, `grok-4.7-high`, `grok-4.7-xhigh`.
+- `grenzen.dedup_zeichen_pro_shard` ist, wie viel Text ein Subagent auf einmal vergleicht. Eine größere Notiz wird geteilt. Ähnliche Stichpunkte landen dabei im selben Teil.
+- `grenzen.shards_pro_welle` ist, wie viele Subagents in einem Schritt laufen.
+- `grenzen.dedup_max_neue_woerter` von `0` bis `1` ist der Anteil neuer Wörter, den ein zusammengeführter Stichpunkt haben darf. Kleiner heißt strenger.
+
+## Grenzen
+
+- Die Notizen nicht selbst editieren und nichts umformulieren.
+- `Quellen und Fundstellen`, `Verwandte Themen` und `Eigene Erkenntnisse` bleiben unberührt.
+- `status: geprüft` und `status: archiviert` bleiben unberührt.
+- Ein Hauptthema bearbeitet immer nur einer, Jakob oder Alex. Sonst ändern zwei Branches dieselben Notizen.
