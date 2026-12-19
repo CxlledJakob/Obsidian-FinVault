@@ -241,6 +241,8 @@ Vor dem Schreiben wird geprüft, ob `Research/Analysten/The Long Investor/<TICKE
 
 Nach jedem neuen Analyse-Update wird `<TICKER> - Aktueller Stand.md` **komplett neu geschrieben** (nicht ergänzt). Gibt es die Datei noch nicht, wird sie aus dem Template angelegt.
 
+**Gilt für alle Ticker und jeden Lauf (auch die Automatik alle 3 Std.).** Alte Hilfsskripte, die den Aktuellen Stand im früheren Format mit Historie erzeugen (z. B. `nvda-backfill/generator/stand18.py`), werden dafür nicht mehr benutzt. Bestehende Aktuelle Stände im alten Format (mit `~~`, „ersetzt durch“, „Änderungen durch das letzte Update“, „Verwendete Analysten-Updates“) werden beim nächsten Analyse-Update des Tickers nach diesen Regeln neu geschrieben. Vorlage für das Ergebnis: `NVDA - Aktueller Stand.md` (Stand 19.12.2026).
+
 So entsteht das aktuelle Bild:
 1. Grundlage ist das **neueste Update**. Alle Marken und Aussagen daraus kommen hinein.
 2. Marken aus **älteren** Updates bleiben mit ihrem Stand drin (Link auf das jüngste Update, das sie nennt), auch wenn das neueste Update sie nicht erwähnt. Sie fallen nur weg, wenn
