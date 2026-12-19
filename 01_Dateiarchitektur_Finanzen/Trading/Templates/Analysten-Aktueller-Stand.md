@@ -21,6 +21,8 @@ verarbeitung:
 
 # {{ticker}} – Aktueller Stand
 
+<!-- Nur was aktuell gilt. Keine Historie: kein ~~, kein „ersetzt durch“, kein „nicht mehr gültig“. Verlauf steht in den Updates. Regeln: System/Automation/anweisung-tli-import.md, Abschnitt 7.4 -->
+
 ## Kurzüberblick
 
 ## Aktives Primärszenario
@@ -49,16 +51,4 @@ verarbeitung:
 
 ## Noch ausstehende Bestätigungen
 
-## Änderungen durch das letzte Update
-
-### Neu
-
-### Weiterhin gültig
-
-### Geändert
-
-### Nicht mehr gültig
-
 ## Unsicherheiten und Risiken
-
-## Verwendete Analysten-Updates

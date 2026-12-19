@@ -1,4 +1,4 @@
-# Anweisung: TLI-Mails ins FinVault einpflegen (v1.2, Stand 17.12.2026)
+# Anweisung: TLI-Mails ins FinVault einpflegen (v1.3, Stand 19.12.2026)
 
 > Diese Anweisung steuert die geplante Aufgabe „TLI-Mails ins Vault“. Mit Alex abgestimmt am 17.12.2026.
 > Stellen mit *(Annahme)* wurden ohne ausdrückliche Entscheidung festgelegt und können jederzeit geändert werden.
@@ -13,7 +13,7 @@ Diese Regeln gelten immer und gehen allem anderen vor:
 
 1. **Nichts erfinden.** Jede Zahl, jedes Niveau und jede Aussage muss im Beitrag stehen. Was fehlt, bleibt leer oder wird als „nicht genannt“ vermerkt.
 2. **Analyst statt Tatsache.** Aussagen werden als Einschätzung des Analysten formuliert („laut Analyst“) und nie als eigene Empfehlung.
-3. **Nie überschreiben.** Jeder Beitrag ist ein eigener historischer Stand. Existiert die Zieldatei schon, wird nichts geschrieben und der Fall im Log vermerkt. Ausnahmen: In bestehenden Dateien darf nur das Feld `nachfolger` gesetzt werden, und `<TICKER> - Aktueller Stand.md` wird fortgeschrieben (Abschnitt 7.4).
+3. **Nie überschreiben.** Jeder Beitrag ist ein eigener historischer Stand. Existiert die Zieldatei schon, wird nichts geschrieben und der Fall im Log vermerkt. Ausnahmen: In bestehenden Dateien darf nur das Feld `nachfolger` gesetzt werden, und `<TICKER> - Aktueller Stand.md` wird bei jedem Analyse-Update neu geschrieben, nur mit dem, was aktuell gilt (Abschnitt 7.4).
 4. **Status `review`.** Jede neue Datei bekommt `status: review`.
 5. **Nur der Bereich `Trading`.** Geschrieben wird nur unter `01_Dateiarchitektur_Finanzen/Trading/`. `.cursor/rules`, `Notes/` (Theorie) und alles von Jakob bleiben unangetastet.
 6. **Gmail: nur Label verschieben.** Erlaubt ist ausschließlich das Umlabeln nach erfolgreichem Push (Abschnitt 9.1, Freigabe Alex 17.12.). Nichts löschen, nichts in den Papierkorb, nicht als gelesen markieren, keine anderen Labels anfassen.
@@ -154,7 +154,7 @@ Regeln:
 - Jeder Begriff einmal je Datei, an der ersten passenden Stelle. Danach Klartext.
 - Nicht im Originaltext-Zitat verlinken, das bleibt unverändert.
 - Alle verlinkten Begriffe zusätzlich in Frontmatter `konzepte` und unter „Verknüpfungen → Theorie“.
-- Im Aktuellen Stand werden die Begriffe aller verwendeten Updates im Frontmatter `theorie` gesammelt (ohne Dubletten).
+- Im Aktuellen Stand stehen im Frontmatter `theorie` die Begriffe, die im Aktuellen Stand verlinkt sind (ohne Dubletten).
 
 ### 6.2 Verknüpfungen je Template (Abschnitt „Verknüpfungen“)
 
@@ -178,7 +178,7 @@ Die Zeilen aus dem Template bleiben erhalten und werden so befüllt:
 | Analysten-Newsletter | Vorherige Ausgabe | jüngste Datei in `6 Newsletter` mit gleicher `ausgabe` |
 | Analysten-Newsletter | Erwähnte Wertpapiere | alle Ticker der Ausgabe |
 | Analysten-Sonstige | Erwähnte Wertpapiere | wie oben |
-| Analysten-Aktueller-Stand | Verwendete Analysten-Updates | Liste aller Updates, neuestes oben; jede Aussage mit `*Stand: [[Update\|TT.MM.JJJJ]]*` |
+| Analysten-Aktueller-Stand | (kein Abschnitt) | keine Liste der Updates; jede Aussage mit `Stand [[Update\|TT.MM.JJJJ]]` (Abschnitt 7.4) |
 
 Zusätzlich gilt für alle: `vorgänger` und `nachfolger` im Frontmatter als `"[[Dateiname ohne .md]]"`.
 
@@ -203,7 +203,7 @@ Research/Analysten/The Long Investor/
 └── <TICKER>/                      (ein Ordner je Wertpapier)
     ├── 1 technische Analyse/
     │   ├── Aktueller Stand/
-    │   │   └── <TICKER> - Aktueller Stand.md   (EINE Datei, wird fortgeschrieben)
+    │   │   └── <TICKER> - Aktueller Stand.md   (EINE Datei, nur aktueller Stand, wird neu geschrieben)
     │   └── Updates/
     │       └── JJJJ-MM-TT - <TICKER> - Analysten-Update.md   (je Beitrag eine neue Datei)
     ├── 2 Earnings/
@@ -237,31 +237,35 @@ Vor dem Schreiben wird geprüft, ob `Research/Analysten/The Long Investor/<TICKE
 
 ### 7.4 Aktueller Stand (Template Analysten-Aktueller-Stand)
 
-Nach jedem neuen Update wird `<TICKER> - Aktueller Stand.md` mit den neuen Infos fortgeschrieben. Gibt es die Datei noch nicht, wird sie aus dem Template angelegt.
+**Grundsatz (Entscheidung Alex, 19.12.): Der Aktuelle Stand zeigt nur das, was jetzt gilt. Keine Historie.** Keine durchgestrichenen Werte, kein „ersetzt durch“, kein „nicht mehr gültig seit“, keine Liste früherer Fassungen. Die ganze Historie steht in den einzelnen Analysten-Updates (`Updates/`, dort Abschnitt „Änderungen gegenüber dem vorherigen Update“) und in der Git-Versionsgeschichte.
 
-- Je Abschnitt (Unterstützungen, Widerstände, Kaufzonen, Kursziele, Invalidation, Szenarien …) gilt:
-  - Vom Analysten neu genannte Marke → aufnehmen, mit „erstmals [[Update]]“.
-  - Erneut genannte Marke → bleibt, „zuletzt bestätigt [[Update]]“ wird aktualisiert.
-  - Geänderte Marke (z. B. neue Zone) → neuer Wert, alter Wert unter „Geändert“ vermerkt.
-  - Vom Analysten ausdrücklich verworfene Marke → wandert nach „Nicht mehr gültig“. Nicht erwähnte Marken bleiben gültig; sie werden nicht stillschweigend gelöscht.
-- „Änderungen durch das letzte Update“ (Neu / Weiterhin gültig / Geändert / Nicht mehr gültig) wird jedes Mal neu geschrieben.
-- „Verwendete Analysten-Updates“ bekommt einen Link auf das neue Update. Frontmatter `letztes_update`, `stand`, `anzahl_updates` werden aktualisiert.
-- Jede Aussage trägt ihren Stand als Link auf das Update, aus dem sie stammt.
-- **Kein `_History`-Ordner.** Der Aktuelle Stand wird direkt überschrieben. Die Historie liegt in `Updates/` (jeder Beitrag einzeln) und in der Git-Versionsgeschichte. (Entscheidung Alex, 17.12.)
+Nach jedem neuen Analyse-Update wird `<TICKER> - Aktueller Stand.md` **komplett neu geschrieben** (nicht ergänzt). Gibt es die Datei noch nicht, wird sie aus dem Template angelegt.
+
+So entsteht das aktuelle Bild:
+1. Grundlage ist das **neueste Update**. Alle Marken und Aussagen daraus kommen hinein.
+2. Marken aus **älteren** Updates bleiben mit ihrem Stand drin (Link auf das jüngste Update, das sie nennt), auch wenn das neueste Update sie nicht erwähnt. Sie fallen nur weg, wenn
+   - sie durch einen neueren Wert derselben Marke ersetzt wurden (z. B. 200 WMA 125 → 126 USD: nur 126 USD steht drin), oder
+   - der Analyst sie verworfen hat (z. B. „is now resistance“, „has broken below“), oder
+   - sie klar nicht mehr passen: eine Unterstützung liegt über dem zuletzt genannten Kurs bzw. ein Widerstand darunter. (Entscheidung Alex, 19.12.)
+   Alles andere bleibt stehen, auch Marken, die evtl. zu einem älteren Wellenbild gehören. Solche Fälle bekommen einen kurzen Eintrag in `pruefhinweise`, Alex entscheidet.
+3. Ausgeführte Käufe des Analysten (BUY ALERTs) bleiben als einzelne Marken mit Stand stehen.
+4. Textabschnitte (Kurzüberblick, Szenarien, Trigger, Elliott-Wellen-Stand, Trendstruktur, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten) geben **eine** aktuelle Fassung wieder, keine Liste nach Datum. Doppelte oder überholte Punkte fallen weg.
+5. Ersetzte und verworfene Marken werden **nicht** in der Datei vermerkt (die stehen im jeweiligen Update). Marken, die nach der Kurs-Regel unter 2. wegfallen, kommen als ein kurzer Eintrag in `pruefhinweise`. Alle Gründe kommen zusätzlich in den Hinweis der Log-Zeile und in den Laufbericht.
+
 - Nur Analyse-Updates (Kategorie 1) ändern den Aktuellen Stand. Earnings, Bewertung und Grafiken liegen nur in ihren Ordnern *(Annahme)*.
+- **Kein `_History`-Ordner** (Entscheidung Alex, 17.12.).
+- `pruefhinweise` enthält nur Hinweise zum aktuellen Stand (z. B. widersprüchliche Zahlen in den Mails, unklare Zuordnung), keine Chronik.
 
-**Zeilenformate im Aktuellen Stand** (wie in „NBIS - Aktueller Stand“, das Template enthält nur noch die Überschriften):
+**Zeilenformate im Aktuellen Stand:**
 
-- Unter dem Titel: `> **Datei-Stand:** [[<Update>|TT.MM.JJJJ]] · <n> Update(s) seit TT.MM.JJJJ · Einschätzungen des Analysten, keine Anlageempfehlung.`
-- Textabschnitte (Kurzüberblick, Szenarien, Trigger, Elliott-Wellen-Stand, Trendstruktur, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten) enden mit `*Stand: [[<Update>|TT.MM.JJJJ]]*`.
-- Marken (Unterstützungen, Widerstände, Kaufzonen, Kursziele, Invalidation):
-  - gültig: `- **<Preis> USD** – <Bezeichnung> (<Kontext>) · gültig · erstmals [[<Update>|TT.MM.JJJJ]] · zuletzt bestätigt [[<Update>|TT.MM.JJJJ]]`
-  - ersetzt: `- ~~**<alt> USD** – <Bezeichnung>~~ · ersetzt durch **<neu> USD** seit [[<Update>|TT.MM.JJJJ]] („<neue Bezeichnung>“)`
-  - verworfen: `- ~~**<Preis> USD** – <Bezeichnung>~~ · nicht mehr gültig seit [[<Update>|TT.MM.JJJJ]] („<Originalzitat als Beleg>“)`
+- Unter dem Titel: `> **Datei-Stand:** [[<Update>|TT.MM.JJJJ]] · <n> Update(s) seit TT.MM.JJJJ · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.`
+- Textabschnitte enden mit `*Stand: [[<Update>|TT.MM.JJJJ]]*` (das Update, aus dem die Fassung stammt).
+- Marken (Unterstützungen, Widerstände, Kaufzonen, Kursziele, Invalidation), absteigend nach Preis:
+  - `- **<Preis> USD** – <Bezeichnung> (<Kontext>) · Stand [[<Update>|TT.MM.JJJJ]]`, Link auf das jüngste Update, das die Marke nennt.
   - Marke ohne Zahl: ohne Preis, mit Vermerk „Lage nicht als Zahl genannt“.
-- „Änderungen durch das letzte Update“: erste Zeile `Bezug: [[<Update>|TT.MM.JJJJ]]`, je Eintrag `· <Art>` (Unterstützung / Widerstand / Kauf-/Beobachtungszone / Kursziel / Invalidation); unter „Weiterhin gültig“ zusätzlich `bestätigt` oder `nicht erwähnt, gilt weiter`; unter „Nicht mehr gültig“ das Originalzitat als Beleg.
-- „Verwendete Analysten-Updates“: neuestes oben, je Zeile `- [[<Update>|TT.MM.JJJJ]] – neu <n>, bestätigt <n>, geändert <n>, nicht mehr gültig <n>, Abschnitte aktualisiert <n>`.
-- Frontmatter: `instrument`, `ticker`, `letztes_update`, `erstes_update` (als `"[[…]]"`), `stand`, `anzahl_updates`, `theorie` (Liste der Links), `pruefhinweise`, `aktualisiert_am`, `verarbeitung`.
+  - Verboten: `~~…~~`, „ersetzt durch“, „nicht mehr gültig“, „erstmals“, Wertpaare wie „125 → 126 USD“.
+- Es gibt **keine** Abschnitte „Änderungen durch das letzte Update“ und „Verwendete Analysten-Updates“ mehr.
+- Frontmatter: `instrument`, `ticker`, `letztes_update`, `erstes_update` (als `"[[…]]"`), `stand`, `anzahl_updates`, `theorie` (Links der Begriffe, die im Aktuellen Stand vorkommen), `pruefhinweise`, `aktualisiert_am`, `verarbeitung`.
 
 ### 7.5 Earnings, Bewertung, Grafiken
 
@@ -279,7 +283,7 @@ Eine Datei wird nur geschrieben, wenn alles stimmt:
 - **Zahlenprüfung Grafik:** Werte aus Bildern werden **zweimal unabhängig** ausgelesen (zweiter Durchgang ohne Blick auf den ersten). Weichen die beiden Lesungen ab oder ist ein Wert unscharf, bleibt das Feld leer und kommt in `pruefhinweise`. Jeder Grafikwert trägt „aus Grafik“.
 - **Plausibilität (nur prüfen, nie korrigieren):** Ist/Erwartung/Abweichung passen zueinander (z. B. beat bei positiver Abweichung), Einheiten stimmen (Mrd. vs. Mio., % vs. BPS), Marken stehen im richtigen Abschnitt (Unterstützung unter, Widerstand über dem genannten Kurs). Passt etwas nicht, wird nichts angepasst, sondern der Beitrag geht nach 9 mit Grund.
 - **Zuordnung:** Jede Marke gehört zur richtigen Bezeichnung (z. B. 50 MA ≠ 50 WMA, Stundenchart ≠ Wochenchart). Ist die Zuordnung im Text nicht eindeutig, steht die Marke ohne Deutung da, mit Hinweis.
-- **Aktueller Stand:** Jede Zahl darin muss in einem der verlinkten Updates stehen. Vor dem Überschreiben wird geprüft, dass keine gültige Marke ohne Beleg verschwunden ist (Abgleich alt gegen neu).
+- **Aktueller Stand:** Jede Zahl darin muss in dem bei ihr verlinkten Update stehen. Kein `~~`, kein „ersetzt durch“, kein „nicht mehr gültig“, keine Abschnitte „Änderungen“ oder „Verwendete Analysten-Updates“. Vor dem Überschreiben wird alt gegen neu abgeglichen: Jede weggefallene Marke braucht einen Grund nach 7.4 (ersetzt / verworfen / Unterstützung über bzw. Widerstand unter dem Kurs), der im Log steht.
 - Jeder `[[Link]]` zeigt auf eine existierende Datei.
 - Die Zieldatei existiert noch nicht.
 - Kein Patreon-`token` und kein `token-hash` in Dateien oder Dateinamen.
