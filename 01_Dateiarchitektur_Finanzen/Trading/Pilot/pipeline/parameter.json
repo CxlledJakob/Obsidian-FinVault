@@ -9,16 +9,25 @@
     "wiederholung_schwelle": 0.72,
     "fragmente_pro_shard_ergaenzung": 3,
     "vorhandene_punkte_zeigen": 12,
+    "shards_pro_welle": 12,
+    "dedup_zeichen_pro_shard": 40000,
+    "dedup_max_neue_woerter": 0.35,
+    "leere_begriffe_pro_lauf": 40,
+    "begriffe_pro_shard_suche": 10,
+    "max_fragmente_pro_leerem_begriff": 5,
+    "seitenversatz": 20,
     "strenge_werte": "streng = nur Definition, Regel oder Kriterium, lieber zu wenige. mittel = erklärt den Begriff oder gibt eine konkrete Regel, eine Namensnennung reicht nicht. locker = eine tragende Erwähnung reicht, ein Inhaltsverzeichnis nicht."
   },
   "cursor": {
     "branch": "jakob/features",
     "zuordnung_modell": "grok-4.7-medium",
-    "ergaenzung_modell": "grok-4.7-high"
+    "ergaenzung_modell": "grok-4.7-high",
+    "dedup_modell": "grok-4.7-high"
   },
   "claude": {
     "branch": "alex/features",
     "zuordnung_modell": "sonnet",
-    "ergaenzung_modell": "opus"
+    "ergaenzung_modell": "opus",
+    "dedup_modell": "opus"
   }
 }
