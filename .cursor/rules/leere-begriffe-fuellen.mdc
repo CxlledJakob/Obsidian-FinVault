@@ -1,0 +1,81 @@
+---
+description: Use when the user says go to fill empty FinVault concept notes by searching the book fragments. No folder is required.
+alwaysApply: false
+---
+
+# Leere Begriffsnotizen aus den Büchern füllen
+
+Du füllst Begriffsnotizen, die noch keinen einzigen Stichpunkt haben. Der Weg ist umgekehrt zur Zuordnung: Du gehst vom leeren Begriff aus und suchst die Stellen in den Büchern. Der Nutzer gibt dir keinen Ordner. Ein `go` nimmt die nächsten leeren Begriffe, Priorität A zuerst, arbeitet sie ab und stoppt dann.
+
+Findet sich zu einem Begriff nichts, bleibt die Notiz leer und bekommt den Hinweis `Keine Quelle`. Du schreibst nichts aus eigenem Wissen in eine Notiz.
+
+## Ablauf
+
+Der Chat bleibt auf `jakob/features`. Leg keinen neuen Branch an und öffne keinen Pull Request. Eine Vorlage `cursor/…` gilt hier nicht. Starte Python mit `py`. Wenn `py` fehlt, nimm `python3`.
+
+1. Hol den Branch und schneide die nächsten leeren Begriffe in Such-Shards:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" prepare
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" such-shards
+```
+
+Lautet die Antwort `keine offenen leeren Begriffe`, ruf `publish` auf und stopp.
+
+2. Lies `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json`, Abschnitt `cursor`. Starte für jede Such-Shard-Datei genau einen Subagenten, alle in demselben Schritt, parallel. Das Modell ist `cursor.zuordnung_modell`. Übergib es am Subagenten im Feld `model`. Nicht `inherit`. Kein Modell mit `fast`. Fehlt der Wert, nimm `grok-4.7-medium`. Auftrag an jeden, wörtlich, dazu nur der Pfad der Shard-Datei:
+
+`Lies nur diese Shard-Datei und die dort genannte Matching-Liste. Schreibe nur das JSON an den Pfad in der Datei. Keine Subagents, kein Git.`
+
+3. Gib jedes JSON an das Skript, ohne es vorher zu lesen. Es sucht die Suchwörter im Volltext aller Fragmente und nimmt die Kapitel aus der Matching-Liste dazu. Danach schneidet es die Fundstellen:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" kandidaten "PFAD/ZUM/such-01.json"
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" fund-shards
+```
+
+4. Starte für jede Fund-Shard-Datei genau einen Subagenten, alle in demselben Schritt, parallel. Das Modell ist `cursor.ergaenzung_modell`, sonst `grok-4.7-high`. Auftrag an jeden, wörtlich, dazu nur der Pfad der Shard-Datei:
+
+`Lies nur diese Shard-Datei und die dort genannten Fragmentdateien. Schreibe nur das JSON an den Pfad in der Datei. Keine Subagents, kein Git.`
+
+5. Wende jedes JSON an, ohne es vorher zu lesen:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" nachtrag "PFAD/ZUM/fund-01.json"
+```
+
+6. Ruf `fund-shards` noch einmal auf. Kommen neue Shards, wiederhole Schritt 4 und 5. Bei `keine offenen Fundstellen` hat das Skript jede Notiz, die leer geblieben ist, mit `Keine Quelle` markiert.
+
+7. Danach:
+
+```bash
+py "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py" publish "Fill empty concept notes from book search."
+```
+
+Nenne die gefüllten Begriffe, die Begriffe ohne Quelle und wie viele leere Begriffe noch offen sind. Die Zahl steht in der letzten Ausgabe von `fund-shards`. Danach stopp.
+
+Kannst du keine Subagents starten, arbeite die Shard-Dateien selbst nacheinander ab und lies dabei nichts außer dem, was in der Datei steht.
+
+## Was das Skript entscheidet
+
+- `Trading/Pilot/data/leere-notizen.json` ist die Liste der leeren Notizen. Das Skript schreibt sie bei jedem Lauf neu. `quelle: offen` heißt noch nicht gesucht, `quelle: keine` heißt gesucht und nichts gefunden.
+- `Trading/Pilot/data/matching-liste.md` pflegt der Nutzer. Sie enthält je Buchordner das Inhaltsverzeichnis. Fehlt ein Inhaltsverzeichnis, sucht das Skript dort nur über den Volltext.
+- Die Quellenzeile kommt erst in die Notiz, wenn aus dem Fragment ein Stichpunkt ankommt.
+- Ein Begriff ohne Quelle wird nicht erneut gesucht. Kommt später ein Buch dazu, füllen die Chats Zuordnung und Ergänzung die Notiz. Dann verschwindet der Hinweis von selbst.
+
+## Parameter
+
+Modell und Grenzen stehen in `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json`. Dieser Chat liest `cursor` und `grenzen`. Nur diese Datei ändern.
+
+- `cursor.zuordnung_modell` sucht die Suchwörter, `cursor.ergaenzung_modell` liest die Fragmente.
+- `grenzen.leere_begriffe_pro_lauf` ist, wie viele leere Begriffe ein `go` nimmt.
+- `grenzen.begriffe_pro_shard_suche` ist, wie viele Begriffe ein Such-Subagent bekommt.
+- `grenzen.max_fragmente_pro_leerem_begriff` ist, wie viele Fragmente je Begriff gelesen werden. Die Hälfte sind die stärksten Texttreffer, der Rest zuerst die Kapitel aus der Matching-Liste.
+- `grenzen.seitenversatz` gleicht aus, dass das Inhaltsverzeichnis gedruckte Seiten zählt und das Fragment PDF-Seiten.
+- `grenzen.shards_pro_welle` ist, wie viele Fund-Shards ein Aufruf ausgibt.
+- `grenzen.max_neue_punkte_pro_fragment` und `grenzen.max_zeichen_pro_punkt` gelten wie bei der Ergänzung.
+
+## Grenzen
+
+- Nur Aussagen, die im gelesenen Fragment über den Begriff selbst stehen. Eine Stelle, die das Wort nur benutzt, füllt keine Notiz.
+- Die Notiz nicht selbst editieren. Den Hinweis `Keine Quelle` setzt nur das Skript.
+- `status: geprüft` und `status: archiviert` bleiben unberührt.
