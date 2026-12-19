@@ -15,4 +15,4 @@ Ist diese Sitzung keiner dieser Agenten, und er schreibt `go`, frag nach, welche
 
 Grenzen stehen in `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json` unter `grenzen`. Modelle und Branch stehen unter `claude`. Zuordnung und Suche nutzen Sonnet, Ergänzung und Dubletten nutzen Opus. Die Pakete übernehmen `link-shard`, `fill-shard`, `dedup-shard` und `such-shard`.
 
-`Trading/Pilot/data/leere-notizen.json` schreibt das Skript. `Trading/Pilot/data/matching-liste.md` pflegt Jakob von Hand. Ein Hauptthema entdoppelt immer nur einer, Alex oder Jakob.
+`Trading/Pilot/data/leere-notizen.json` schreibt das Skript. `Trading/Pilot/data/matching-liste.md` enthält die Inhaltsverzeichnisse der Bücher mit PDF-Seiten. Ein Hauptthema entdoppelt immer nur einer, Alex oder Jakob.

@@ -54,6 +54,6 @@ Kannst du keinen Subagenten starten, arbeite die Shard-Dateien selbst nacheinand
 
 Modell und Grenzen stehen in `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json` unter `claude` und `grenzen`. Den Abschnitt `cursor` und `.cursor/rules` nicht anfassen. Nur diese Datei ändern.
 
-`Trading/Pilot/data/leere-notizen.json` ist die Liste der leeren Notizen. Das Skript schreibt sie bei jedem Lauf neu. `quelle: offen` heißt noch nicht gesucht, `quelle: keine` heißt gesucht und nichts gefunden. `Trading/Pilot/data/matching-liste.md` enthält je Buchordner das Inhaltsverzeichnis. Fehlt ein Inhaltsverzeichnis, sucht das Skript dort nur über den Volltext.
+`Trading/Pilot/data/leere-notizen.json` ist die Liste der leeren Notizen. Das Skript schreibt sie bei jedem Lauf neu. `quelle: offen` heißt noch nicht gesucht, `quelle: keine` heißt gesucht und nichts gefunden. `Trading/Pilot/data/matching-liste.md` enthält je Buchordner das Inhaltsverzeichnis mit PDF-Seiten. Fehlt ein Buch oder eine Seitenzahl, sucht das Skript dort nur über den Volltext.
 
 Nur Aussagen, die im gelesenen Fragment über den Begriff selbst stehen. Eine Stelle, die das Wort nur benutzt, füllt keine Notiz. Die Quellenzeile kommt erst in die Notiz, wenn ein Stichpunkt ankommt. Die Notiz nicht selbst editieren. Den Hinweis `Keine Quelle` setzt nur das Skript. `geprüft` und `archiviert` nicht anfassen.

@@ -58,7 +58,7 @@ Kannst du keine Subagents starten, arbeite die Shard-Dateien selbst nacheinander
 ## Was das Skript entscheidet
 
 - `Trading/Pilot/data/leere-notizen.json` ist die Liste der leeren Notizen. Das Skript schreibt sie bei jedem Lauf neu. `quelle: offen` heißt noch nicht gesucht, `quelle: keine` heißt gesucht und nichts gefunden.
-- `Trading/Pilot/data/matching-liste.md` pflegt der Nutzer. Sie enthält je Buchordner das Inhaltsverzeichnis. Fehlt ein Inhaltsverzeichnis, sucht das Skript dort nur über den Volltext.
+- `Trading/Pilot/data/matching-liste.md` enthält je Buchordner das Inhaltsverzeichnis mit PDF-Seiten. Fehlt ein Buch oder eine Seitenzahl, sucht das Skript dort nur über den Volltext.
 - Die Quellenzeile kommt erst in die Notiz, wenn aus dem Fragment ein Stichpunkt ankommt.
 - Ein Begriff ohne Quelle wird nicht erneut gesucht. Kommt später ein Buch dazu, füllen die Chats Zuordnung und Ergänzung die Notiz. Dann verschwindet der Hinweis von selbst.
 
@@ -70,7 +70,7 @@ Modell und Grenzen stehen in `01_Dateiarchitektur_Finanzen/Trading/Pilot/pipelin
 - `grenzen.leere_begriffe_pro_lauf` ist, wie viele leere Begriffe ein `go` nimmt.
 - `grenzen.begriffe_pro_shard_suche` ist, wie viele Begriffe ein Such-Subagent bekommt.
 - `grenzen.max_fragmente_pro_leerem_begriff` ist, wie viele Fragmente je Begriff gelesen werden. Die Hälfte sind die stärksten Texttreffer, der Rest zuerst die Kapitel aus der Matching-Liste.
-- `grenzen.seitenversatz` gleicht aus, dass das Inhaltsverzeichnis gedruckte Seiten zählt und das Fragment PDF-Seiten.
+- `grenzen.seitenversatz` ist, um wie viele Seiten ein Kapitel über sein Ende hinaus gelesen wird. Die Matching-Liste nennt PDF-Seiten wie die Fragmentnamen, deshalb reicht ein kleiner Wert.
 - `grenzen.shards_pro_welle` ist, wie viele Fund-Shards ein Aufruf ausgibt.
 - `grenzen.max_neue_punkte_pro_fragment` und `grenzen.max_zeichen_pro_punkt` gelten wie bei der Ergänzung.
 
