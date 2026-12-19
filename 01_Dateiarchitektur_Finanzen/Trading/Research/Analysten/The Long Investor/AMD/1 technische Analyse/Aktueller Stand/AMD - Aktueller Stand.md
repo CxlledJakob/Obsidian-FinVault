@@ -1,111 +1,135 @@
 ---
-typ: analysten-wertpapierstatus
+typ: analysten-aktueller-stand
 status: review
 quelle: Patreon
 analyst: The Long Investor
-instrument: "AMD"
+instrument: "Advanced Micro Devices"
 ticker: AMD
-letztes_update: "[[2026-11-06 - AMD - Analysten-Update]]"
+letztes_update: "[[2026-12-13 - AMD - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-11-06
-erstes_update: "[[2026-11-05 - AMD - Analysten-Update]]"
-anzahl_updates: 2
+stand: 2026-12-13
+erstes_update: "[[2026-11-01 - AMD - Analysten-Update]]"
+anzahl_updates: 11
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|Unterstützungen & Widerstände]]"
-pruefhinweise: []
-aktualisiert_am: 2026-11-07T12:09:33.199Z
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fünf-Wellen-Impuls|Fünf-Wellen-Impuls]]"
+pruefhinweise:
+  - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.3). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
+  - "Zuletzt genannter Kurs: 420 USD (13.12.). Weggelassen, weil als Unterstützung über diesem Kurs: 1.618 Fib bei 494 USD (01.11.) und 200 Day MA bei 427 USD (15.11.)"
+  - "0.38 Fib bei 427 USD steht unter Widerstände, weil der Kurs von 420 USD knapp darunter liegt; der Analyst nennt die Marke selbst nicht Widerstand"
+  - "Am 04.11. und 15.11. heißt es „200 Day MA“ an der Konfluenz mit dem 0.38 Fib, am 19.11. „200 WMA“; unterschiedliche Durchschnitte, Zuordnung bitte prüfen"
+  - "600 USD (Welle-B-Widerstand, 29.11.) und 599 USD (0.618 Fib, 19.11.) bezeichnen evtl. dieselbe Zone; beide stehen drin"
+  - "Zwei 0.5-Fib-Marken: 580,50 USD (gelb, Widerstandszone) und 356 USD (Buy Zone); unterschiedliche Retracements, im Text nicht erklärt"
+  - "06.12.: „down to $451“ und „touched the 0.38 Fib at $427“; ob 451 USD Tief oder Kurs ist, bleibt offen"
+  - "Laut Beitrag vom 04.11. hält der Analyst bereits eine Position; ein BUY ALERT zu AMD wurde im Postfach nicht gefunden"
+  - "Konsens-Kursziel ist eine Fremdeinschätzung, vom Analysten nur zitiert"
+  - "Updates vom 05.11. (ohne Beitragstext) und 06.11. stammen aus dem alten n8n-Import und wurden nicht neu geschrieben"
+aktualisiert_am: 2026-12-19T13:30:00Z
 verarbeitung:
-  workflow: "FinVault Status fortschreiben v0.2"
-  prompt_version: "status-abgleich-v2"
-  modell: "claude-haiku-5-5"
+  workflow: "Claude TLI-Import (AMD-Historie)"
+  prompt_version: "anweisung-tli-import v1.3"
+  modell: "claude-opus-5-5"
 ---
 
-# AMD – Aktueller Analystenstand
+# AMD – Aktueller Stand
 
-> **Datei-Stand:** [[2026-11-06 - AMD - Analysten-Update|06.11.2026]] · 2 Update(s) seit 05.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
+> **Datei-Stand:** [[2026-12-13 - AMD - Analysten-Update|13.12.2026]] · 11 Update(s) seit 01.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Nach einem Einbruch von 17% in einer Sitzung sieht der Analyst die 200 Day MA bei 414 USD als Unterstützung, die kurz unterschritten wurde. Im Premarket steigt die Aktie um 8%, was der Analyst als Einstieg von Value-Käufern deutet. Entscheidend ist, ob der Kurs über der 200 Day MA stabilisiert und ein Higher Low bildet; das Abwärtsrisiko bei 356 USD (0.5 Fib) sieht er noch nicht als ausgeschlossen.
+Laut Analyst steht AMD bei 420 USD knapp unter dem 0.38 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 427 USD, nachdem der Kurs auf 402 USD fiel und den steigenden 50 WMA testete. Die Konfluenz um den 50 WMA bei rund 405 USD knapp unter dem 0.38 Fib haben die Käufer bisher gut verteidigt; diese Unterstützung soll halten. [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]] ist noch nicht abgeschlossen. Danach zeigt die [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Projektion]] auf das 1 Fib bei 962 USD. Der Analyst ist weiter „very bullish“, seine Aufmerksamkeit gilt derzeit aber NVDA.
 
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]*
 
 ## Aktives Primärszenario
-Der Analyst erwartet, dass der Pullback beendet ist, wenn der Kurs über der 200 Day MA bei 414 USD hält und ein Higher Low entsteht.
+Der steigende 50 WMA um 405 USD hält ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]). Nach Abschluss von Welle C zeigt die Projektion auf das 1 Fib bei 962 USD. Für Anleger, die auf einen besseren Preis gewartet haben, ist dieser Bereich laut Analyst die Art Zone, auf die man geduldig gewartet hat.
 
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]*
 
 ## Alternatives Szenario
-Der Analyst sieht die aktuelle Erholung als möglicherweise nur kurze Gegenbewegung nach einem sehr großen Rücksetzer, mit Abwärtsrisiko bis zum 0.5 Fib bei 356 USD.
+Rutscht der Kurs unter den 50 WMA, kann er tiefer in die Buy Zone fallen, Richtung 0.5 Fib bei 356 USD oder bei schwächerem Markt 0.618 Fib bei 285 USD, bevor Welle C abgeschlossen ist.
 
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]*
 
 ## Entscheidende Trigger
-- Stabilisierung und Halten über der 200 Day MA bei 414 USD
-- Bildung eines Higher Low
-
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+- Halten des steigenden 50 WMA um 405 USD · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- Abschluss von Welle C, danach Projektion bis 962 USD · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- Ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|höheres Tief]] zeigt laut Analyst, dass die Korrektur endet; danach Anstieg Richtung 600 USD (Welle-B-Widerstand, psychologische Marke) · Stand [[2026-11-29 - AMD - Analysten-Update|29.11.2026]]
+- Kaufsignale des Analysten in der Buy Zone, sobald sich Unterstützung bildet · Stand [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]
 
 ## Unterstützungen
-- **414 USD** – 200 Day MA (Unterstützung, kurz unterschritten) · gültig · erstmals [[2026-11-06 - AMD - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]
-- Buy Zone (Zone vom Vortag erreicht, Grenzen nicht genannt) · gültig · erstmals [[2026-11-06 - AMD - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]
+- **405 USD** – 50 WMA (steigend, um 405 USD; Konfluenz knapp unter dem 0.38 Fib; von Käufern bisher verteidigt, Tief 402 USD) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- **356 USD** – 0.5 Fib (Untergrenze der Buy Zone; Ziel im alternativen Szenario) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- **285 USD** – 0.618 Fib (Ziel im alternativen Szenario bei schwächerem Markt) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- 200 WMA (Lage nicht als Zahl genannt; steigt in die Obergrenze der Buy Zone, Konfluenz mit dem 0.38 Fib) · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
 
 ## Widerstände
+- **650 USD** – Hoch von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] (nahe 650 USD; nach Abschluss von Welle C soll ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|höheres Hoch]] darüber folgen) · Stand [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]
+- **600 USD** – Welle-B-Widerstand und psychologischer Widerstand · Stand [[2026-11-29 - AMD - Analysten-Update|29.11.2026]]
+- **599 USD** – 0.618 Fib (gelb; Obergrenze der Zone 580,50–599 USD, dort wurde Welle B abgewiesen) · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- **580,50 USD** – 0.5 Fib (gelb; Untergrenze der Zone 580,50–599 USD) · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- **427 USD** – 0.38 Fib (Kurs liegt mit 420 USD knapp darunter; Obergrenze der Buy Zone) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- 50 DMA (Lage nicht als Zahl genannt; Kurs ist darunter gefallen) · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
 
 ## Kauf- oder Beobachtungszonen
+- **356–427 USD** – Buy Zone (0.38 Fib bis 0.5 Fib; nach Abschluss von Welle C und bestätigter Unterstützung handeln) · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- Bereich am 50 WMA und 0.38 Fib: laut Analyst die Art Zone, auf die man geduldig gewartet hat (Lage nicht als eigene Zahl genannt) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- Buy Zone: Kaufsignale angekündigt, sobald sich Unterstützung bildet (Grenzen nicht als Zahl genannt) · Stand [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]
 
 ## Kursziele
+- **962 USD** – 1 Fib (Projektion nach Abschluss von Welle C; laut [[2026-11-29 - AMD - Analysten-Update|29.11.2026]] längerfristiges Bull-Case-Ziel) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- **646 USD** – durchschnittliches Kursziel der Analysten (Fremdeinschätzung) · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
 
 ## Invalidationsbedingungen
-- **356 USD** – 0.5 Fib (Abwärtsrisiko, Ausschluss zu früh) · gültig · erstmals [[2026-11-06 - AMD - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]
+- **405 USD** – Rutschen unter den 50 WMA: Kurs kann tiefer in die Buy Zone fallen (356 bzw. 285 USD), Welle C noch nicht abgeschlossen · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
 
 ## Elliott-Wellen-Stand
-Der Analyst beschreibt Wave A abwärts und eine Wave B Erholung bis zum 0.5 Fib bei 580 USD mit anschließender Ablehnung und einem weiteren Rückgang.
+Der [[Trading/Notes/10 - Elliott-Wellen/Fünf-Wellen-Impuls|Impuls]] ist abgeschlossen; Welle 5 erreichte im Oktober ihr Hoch (nahe 650 USD laut [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]). Seitdem läuft eine ABC-Korrektur: Welle A endete am 0.38 Fib bei 427 USD und am 200 WMA, Welle B wurde in der Zone 580,50 bis 599 USD abgewiesen (laut [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]). Welle C läuft noch; nach ihrem Abschluss zeigt die Projektion auf das 1 Fib bei 962 USD.
 
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]*
 
 ## Trendstruktur
+Rücksetzer vom Hoch der Welle 5 nahe 650 USD; zuletzt Tief bei 402 USD beim Test des 50 WMA, Kurs jetzt 420 USD knapp unter dem 0.38 Fib. Der Analyst wartet auf ein höheres Tief als Bestätigung der Umkehr.
+
+*Stand: [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 200 Day MA bei 414 USD: Unterstützung, die kurz unterschritten wurde
-
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+- 50 WMA bei rund 405 USD · Unterstützung, steigend · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- 200 WMA (Wert nicht genannt) · Unterstützung, steigt in die Obergrenze der Buy Zone · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- 50 DMA (Wert nicht genannt) · Kurs darunter · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
 
 ## Fibonacci-Niveaus
-- 0.5 Fib bei 580 USD: Wave-B-Erholung, danach Ablehnung
-- 0.5 Fib bei 356 USD: Abwärtsrisiko, Ausschluss laut Analyst zu früh
-
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
+- 1 Fib bei 962 USD · Projektion nach Abschluss von Welle C · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- 0.618 Fib (gelb) bei 599 USD · Widerstand · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- 0.5 Fib (gelb) bei 580,50 USD · Widerstand · Stand [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- 0.38 Fib bei 427 USD · knapp über dem Kurs, Obergrenze der Buy Zone · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- 0.5 Fib bei 356 USD · Unterstützung, Untergrenze der Buy Zone · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- 0.618 Fib bei 285 USD · Unterstützung · Stand [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Stabilisierung des Kurses über der 200 Day MA bei 414 USD
-- Bildung eines Higher Low
-- Buy Zone (Grenzen nicht genannt) wurde am Vortag erreicht
-
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
-
-## Änderungen durch das letzte Update
-Bezug: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]
-
-### Neu
-- **414 USD** – 200 Day MA (Unterstützung, kurz unterschritten) · Unterstützung
-- Buy Zone (Zone vom Vortag erreicht, Grenzen nicht genannt) · Unterstützung
-- **356 USD** – 0.5 Fib (Abwärtsrisiko, Ausschluss zu früh) · Invalidation
-
-### Weiterhin gültig
-
-### Geändert
-- Aktualisierte Abschnitte: Kurzüberblick, Primärszenario, Alternatives Szenario, Trigger, [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]-Stand, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten und Risiken
-
-### Nicht mehr gültig
+- Abschluss von Welle C [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- Höheres Tief als Bestätigung der Umkehr [[2026-11-29 - AMD - Analysten-Update|29.11.2026]]
+- Kaufsignale in der Buy Zone, sobald sich Unterstützung bildet [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]
+- Nächste Zahlen erwartet um den 2. Februar 2027 [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Zu frühe Entwarnung; Abwärtsrisiko bis 356 USD (0.5 Fib) nicht ausgeschlossen
-- Kurs-, Zeithorizont- und Buy-Zone-Grenzen nicht genannt
+- Rutschen unter den 50 WMA: tiefer in die Buy Zone bis 356 bzw. 285 USD [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- Leerverkäufer-Bericht von Hunterbrook (AMD weist die Vorwürfe zurück), Schlagzeilen-Risiko [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
 
-*Stand: [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]*
-
-## Verwendete Analysten-Updates
-- [[2026-11-06 - AMD - Analysten-Update|06.11.2026]] – neu 3, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 9
-- [[2026-11-05 - AMD - Analysten-Update|05.11.2026]] – neu 0, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 0
+## Verknüpfte Analysten-Updates
+- [[2026-12-13 - AMD - Analysten-Update|13.12.2026]]
+- [[2026-12-06 - AMD - Analysten-Update|06.12.2026]]
+- [[2026-11-29 - AMD - Analysten-Update|29.11.2026]]
+- [[2026-11-22 - AMD - Analysten-Update|22.11.2026]]
+- [[2026-11-19 - AMD - Analysten-Update|19.11.2026]]
+- [[2026-11-15 - AMD - Analysten-Update|15.11.2026]]
+- [[2026-11-08 - AMD - Analysten-Update|08.11.2026]]
+- [[2026-11-06 - AMD - Analysten-Update|06.11.2026]]
+- [[2026-11-05 - AMD - Analysten-Update|05.11.2026]]
+- [[2026-11-04 - AMD - Analysten-Update|04.11.2026]]
+- [[2026-11-01 - AMD - Analysten-Update|01.11.2026]]
