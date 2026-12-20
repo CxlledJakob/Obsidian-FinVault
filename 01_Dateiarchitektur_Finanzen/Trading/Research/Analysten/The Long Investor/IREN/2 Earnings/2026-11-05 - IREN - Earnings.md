@@ -18,7 +18,7 @@ eps_abweichung:
 ergebnis:
 guidance:
 quell_url: "https://www.patreon.com/thelonginvestor/posts/iren-q326-174505476"
-vorgänger:
+vorgänger: "[[2026-11-05 - IREN - Earnings (2)]]"
 nachfolger:
 betreff: "$IREN - Q3'26 Earnings Results -"
 einordnung_regel: "earnings"
