@@ -1,12 +1,15 @@
 ---
 typ: system
 status: entwurf
+aktiv: nur auf Zuruf
 version: 0.2
 ---
 
 # Abfrage-Anleitung
 
-Diese Datei sagt einer KI, die den Vault über MCP liest, welche Dateien sie für welche Frage öffnet und wie die Antwort aussieht. Lies sie vor jeder Antwort ganz. Alle Pfade gelten ab der Wurzel des Vaults.
+> **Nur auf Zuruf.** Diese Anleitung gilt erst, wenn der Nutzer sie ausdrücklich aufruft, zum Beispiel mit „Folge der Abfrage-Anleitung“. Stößt du ohne diesen Aufruf auf die Datei, wende sie nicht an. Sie ersetzt keine andere Anweisung im Vault und ändert nichts am Import der Analystenbeiträge.
+
+Diese Datei ist der übergeordnete Skill für den ganzen Vault. Sie sagt einer KI, die den Vault über MCP liest, welche Dateien sie für welche Frage öffnet und wie die Antwort aussieht. Wirst du auf sie verwiesen, lies sie ganz. Alle Pfade gelten ab der Wurzel des Vaults.
 
 ## Grundregeln
 
