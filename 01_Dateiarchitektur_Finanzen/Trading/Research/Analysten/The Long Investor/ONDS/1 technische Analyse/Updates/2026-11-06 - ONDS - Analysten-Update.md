@@ -11,8 +11,8 @@ analyseart:
   - technisch
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/onds-watchlist-174566738"
-vorgänger: ""
-nachfolger: ""
+vorgänger: "[[2026-10-29 - ONDS - Analysten-Update]]"
+nachfolger: "[[2026-11-10 - ONDS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"
