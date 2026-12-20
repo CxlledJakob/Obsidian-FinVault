@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/goog-top-20-178573252"
 vorgänger: "[[2026-12-13 - GOOG - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-20 - GOOG - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20)"
