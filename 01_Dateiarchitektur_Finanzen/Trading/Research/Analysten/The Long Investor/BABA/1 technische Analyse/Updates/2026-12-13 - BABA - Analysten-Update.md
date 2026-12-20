@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/baba-top-20-178146738"
 vorgänger: "[[2026-12-08 - BABA - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-20 - BABA - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20)"

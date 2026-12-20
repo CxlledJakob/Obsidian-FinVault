@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/amd-top-20-178145838"
 vorgänger: "[[2026-12-06 - AMD - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-20 - AMD - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"

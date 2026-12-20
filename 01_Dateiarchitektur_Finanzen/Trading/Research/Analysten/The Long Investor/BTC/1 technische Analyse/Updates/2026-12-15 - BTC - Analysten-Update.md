@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/btc-top-20-178337487"
 vorgänger: "[[2026-12-13 - BTC - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-20 - BTC - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"
