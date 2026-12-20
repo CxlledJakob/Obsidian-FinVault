@@ -17,7 +17,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/silver-safe-168578281"
 gmail_message_id: "1a06b9f6a69d8ee6"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-10-30 - SLV - Analysten-Update]]"
 importiert_am: 2026-09-04T18:00:33.300Z
 ---
 # 2026-09-04 - SLV - Analysten-Update
