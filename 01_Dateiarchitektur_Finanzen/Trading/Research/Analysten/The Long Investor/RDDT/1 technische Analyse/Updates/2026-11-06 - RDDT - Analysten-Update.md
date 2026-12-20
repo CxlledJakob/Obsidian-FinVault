@@ -12,8 +12,8 @@ analyseart:
   - fundamental
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/rddt-watchlist-174595119"
-vorgänger: ""
-nachfolger: "[[2026-12-17 - RDDT - Analysten-Update]]"
+vorgänger: "[[2026-10-30 - RDDT - Analysten-Update]]"
+nachfolger: "[[2026-11-10 - RDDT - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"
