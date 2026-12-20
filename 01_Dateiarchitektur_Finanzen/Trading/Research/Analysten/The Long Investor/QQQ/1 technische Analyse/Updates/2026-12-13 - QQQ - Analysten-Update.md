@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/qqq-top-20-178150357"
 vorgänger: "[[2026-12-06 - QQQ - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-20 - QQQ - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20)"

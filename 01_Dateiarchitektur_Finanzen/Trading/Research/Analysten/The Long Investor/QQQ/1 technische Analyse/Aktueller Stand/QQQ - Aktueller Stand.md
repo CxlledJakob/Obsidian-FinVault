@@ -5,121 +5,122 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Invesco QQQ Trust (Nasdaq-100)"
 ticker: QQQ
-letztes_update: "[[2026-12-13 - QQQ - Analysten-Update]]"
+letztes_update: "[[2026-12-20 - QQQ - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-13
+stand: 2026-12-20
 erstes_update: "[[2026-10-27 - QQQ - Analysten-Update]]"
-anzahl_updates: 14
+anzahl_updates: 15
 theorie:
+  - "[[Trading/Notes/02 - Trendanalyse/Kanaluntergrenze|Kanaluntergrenze]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]]"
+  - "[[Trading/Notes/24 - Makroökonomie/Leitzins|Leitzins]]"
 pruefhinweise:
   - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
   - "QQQ ist ein ETF auf den Nasdaq-100; Ordner beim Nachtrag neu angelegt"
-  - "200 WMA wechselt mit dem Kursverlauf: gegen 500 USD (01.11.), gegen 510 USD (13.12.); hier nur der letzte Wert"
-  - "1.618 Fib wurde mit 639,61 USD (01.11.) und 637 USD (ab 25.11.) genannt; Buy-Zone-Beginn 532 USD (01.11.) bzw. 531 USD (ab 29.11.)"
-  - "0.5 Fib 461 USD und 0.618 Fib 389 USD (01.11.) stammen aus einem anderen Fib-Raster als 0.5 Fib 684 USD und 0.618 Fib 702 USD (Welle-B-Raster, ab 29.11.); beide stehen hier, weil keine Marke ausdrücklich ersetzt wurde"
-  - "Kanal bei 660 USD (25.11.): laut 13.12. ist der Kurs aus dem Kanal gerutscht, Wert nicht neu genannt"
+  - "200 WMA wechselt mit dem Kursverlauf: gegen 500 USD (01.11.), gegen 510 bzw. nahe 510 USD (13.12., 20.12.); hier nur der letzte Wert"
+  - "0.5 Fib 461 USD und 0.618 Fib 389 USD (01.11.) stammen aus einem anderen Fib-Raster als die Welle-B-Zone 685–703 USD; beide stehen hier, weil keine Marke ausdrücklich ersetzt wurde"
+  - "Kanal bei 660 USD (25.11.): laut 20.12. kämpft der Kurs an der Unterkante des steigenden Kanals, Kanalwert nicht neu genannt"
+  - "Zuletzt genannter Kurs: 656 USD (20.12.)"
   - "Ziel 917 USD ist ein mechanischer Durchschnitt der Einzelwerte, keine Analystensicht auf den Fonds"
   - "Analyst nennt teils \"50/200 Day MA\" bzw. \"DMA\", teils \"50/200 WMA\""
-  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register"
-aktualisiert_am: 2026-12-20T05:58:00Z
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
+aktualisiert_am: 2026-12-20T17:40:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (QQQ-Historie)"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 
 # QQQ – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]] · 14 Update(s) seit 27.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]] · 15 Update(s) seit 27.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst sieht die Erholung vom 0.236 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 619 USD weiter nach [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle B]] aus; er traue ihr erst, wenn das 0.618 Fib bei 702 USD wieder [[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]] wird. QQQ schloss die Woche bei 640,50 USD, unter dem 50 WMA und knapp über dem 1.618 Fib bei 637 USD. Er würde QQQ gern am 200 WMA kaufen, dafür müsse AAPL fallen; hier kauft er QQQ nicht ([[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]).
+Laut Analyst stieg QQQ diese Woche um knapp 2 % auf 656 USD und kämpft an der [[Trading/Notes/02 - Trendanalyse/Kanaluntergrenze|Unterkante des steigenden Kanals]], knapp unter dem 50 WMA um 666 USD ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]); das 0.236 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] hält seit 5 Wochen. Nach dem Hoch von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] nahe 750 USD könnte das leicht ein Abprall in [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle B]] in den [[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]] vor einem weiteren Rückgang sein. Eine Rallye bis Jahresende und in den Januar hält er für möglich, eine Wende sei aber nicht bestätigt. Fällt QQQ 2027 in die Buy Zone, würde er gern eine Position beginnen ([[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]).
 
-*Stand: [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]*
+*Stand: [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]*
 
 ## Aktives Primärszenario
-Ein Wochenschluss unter 637 USD öffnet wieder das Tief von Welle A bei 619 USD; darunter läuft Welle C bis in die Buy Zone ab dem 0.38 Fib bei 531 USD ([[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]).
+Vorherrschende Zählung: Abprall in Welle B in die Zone 685–703 USD (0.5 und 0.618 Fib), danach ein weiterer Rückgang in die Buy Zone 460–532 USD. Vorsicht bei Erholungen in die Zone 685–703 USD, solange QQQ 729 USD nicht zurückerobert hat ([[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]).
 
-*Stand: [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]*
+*Stand: [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]*
 
 ## Alternatives Szenario
-Welle B hat mehr Raum; das bräuchte einen Wochenschluss zurück über dem 50 WMA, mit [[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]] am 0.5 Fib bei 684 USD, dann 702 USD ([[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]).
+Sauberer Bruch über 729 USD bestätigt den Bull Case und bringt 795 USD wieder ins Spiel ([[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]).
 
-*Stand: [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]*
+*Stand: [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]*
 
 ## Entscheidende Trigger
-- Wochenschluss unter 637 USD: Tief bei 619 USD wieder offen · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- Wochenschluss über dem 50 WMA: Welle B mit mehr Raum · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 0.618 Fib bei 702 USD als Unterstützung zurückgewonnen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]): erst dann traut er der Erholung · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- Bruch über 702 USD mit Halten: Rallye zurück zu Allzeithochs möglich · Stand [[2026-11-29 - QQQ - Analysten-Update|29.11.2026]]
+- Sauberer Bruch über 729 USD: Bull Case, Ziel 795 USD · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- Wochenschluss unter 620 USD: Bear Case übernimmt · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- Wochenschluss über dem 50 WMA · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
 
 ## Unterstützungen
 - **637 USD** – 1.618 Fib · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **619 USD** – Tief Welle A (0.236 Fib) · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **540 USD** – blaue Linie · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **531 USD** – 0.38 Fib, Beginn Buy Zone für Welle C · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **510 USD** – 200 WMA (steigend, gegen 510 USD) · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- **620 USD** – 0.236 Fib, unmittelbarer Boden (hält seit 5 Wochen) · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **540 USD** – Linie, darunter die eigentliche Buy Zone · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **510 USD** – 200 WMA (steigend, nahe 510 USD) · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **460–532 USD** – eigentliche Buy Zone · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 - **461 USD** – 0.5 Fib (älteres Raster) · Stand [[2026-11-01 - QQQ - Analysten-Update|01.11.2026]]
 - **389 USD** – 0.618 Fib (älteres Raster) · Stand [[2026-11-01 - QQQ - Analysten-Update|01.11.2026]]
 
 ## Widerstände
+- **750 USD** – Hoch von Welle 5 (nahe 750 USD) · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **729 USD** – sauberer Bruch darüber bestätigt den Bull Case · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **685–703 USD** – erste Welle-B-Zone (0.5 und 0.618 Fib) · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **666 USD** – 50 WMA (um 666 USD) · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 - **660 USD** – Rückkehr in den Kanal · Stand [[2026-11-25 - QQQ - Analysten-Update|25.11.2026]]
-- **670 USD** – 50 WMA (um 670 USD), jetzt Widerstand · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **684 USD** – 0.5 Fib · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **702 USD** – 0.618 Fib · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- **731,78 USD** – 2er-Fib, Bull-Case-Linie · Stand [[2026-11-01 - QQQ - Analysten-Update|01.11.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- Buy Zone für Welle C ab dem 0.38 Fib bei 531 USD, blaue Linie bei 540 USD, 200 WMA gegen 510 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- Kein Kauf bei QQQ auf diesem Niveau; Kauf am 200 WMA gewünscht · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- **460–532 USD** – eigentliche Buy Zone unter der Linie bei 540 USD, um den steigenden 200 WMA nahe 510 USD; fällt QQQ 2027 dorthin, will der Analyst eine Position beginnen · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **685–703 USD** – bei Erholungen in diese Zone vorsichtig bleiben, bis 729 USD zurückerobert ist · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Kursziele
-- **Allzeithoch** – nach Bruch über 702 USD mit Halten (kein Wert genannt) · Stand [[2026-11-29 - QQQ - Analysten-Update|29.11.2026]]
 - **917 USD** – rechnerisches 12-Monats-Ziel aus den Einzelwerten (mechanischer Durchschnitt, Fremdeinschätzung) · Stand [[2026-11-01 - QQQ - Analysten-Update|01.11.2026]]
+- **795 USD** – nach Bruch über 729 USD (Bull Case) · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Invalidationsbedingungen
-- Wochenschluss unter 637 USD öffnet 619 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- **620 USD** – Wochenschluss darunter: Bear Case übernimmt · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- **729 USD** – sauberer Bruch darüber: Bull Case · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Elliott-Wellen-Stand
-Rücksetzer nach dem Hoch von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] ([[2026-11-01 - QQQ - Analysten-Update|01.11.2026]]); der Rücksetzer seit Oktober gilt als Welle A ([[2026-12-06 - QQQ - Analysten-Update|06.12.2026]]), die Erholung vom Tief bei 619 USD als Welle B; Welle C mit Buy Zone ab 531 USD ([[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]).
+Hoch von Welle 5 nahe 750 USD; vorherrschende Zählung: Abprall in Welle B, danach ein weiterer Rückgang ([[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]). Der Rücksetzer seit Oktober gilt als Welle A ([[2026-12-06 - QQQ - Analysten-Update|06.12.2026]]).
 
-*Stand: [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]*
+*Stand: [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]*
 
 ## Trendstruktur
-Kurs ist aus dem steigenden Kanal gerutscht und unter den 50 WMA ([[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]).
+Kurs an der Unterkante des steigenden Kanals, knapp unter dem 50 WMA; 0.236 Fib hält seit 5 Wochen ([[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]).
 
-*Stand: [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]*
+*Stand: [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 50 WMA um 670 USD · Widerstand · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 200 WMA steigend, gegen 510 USD · Unterstützung · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- 50 WMA um 666 USD · Widerstand · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- 200 WMA steigend, nahe 510 USD · Unterstützung · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Fibonacci-Niveaus
-- 0.618 Fib bei 702 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 0.5 Fib bei 684 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- 0.5 und 0.618 Fib bei 685–703 USD · Welle-B-Zone · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 - 1.618 Fib bei 637 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 0.236 Fib bei 619 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 0.38 Fib bei 531 USD · Stand [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 2er-Fib bei 731,78 USD · Stand [[2026-11-01 - QQQ - Analysten-Update|01.11.2026]]
+- 0.236 Fib bei 620 USD · Stand [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Fundamentale Aussagen
+- Sorgen des Analysten: Bankensektor und AAPL; steigende [[Trading/Notes/24 - Makroökonomie/Leitzins|Zinsen]] kurz nach der Abweisung in Welle 5 nicht positiv für Banken [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 - Fed erhöhte auf 4,00 bis 4,25 %, weitere Erhöhungen 2027 projiziert; CPI 3,7 %; Nscale stoppt Rechenzentrum [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- Termine: PPI 15. Dezember, Einzelhandel 16. Dezember, EZB und Bank of England 17. Dezember, Bank of Japan 18. Dezember [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Rückeroberung des 50 WMA per Wochenschluss [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
-- 702 USD als Unterstützung [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- Rückeroberung von 729 USD [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- Bestätigung einer Wende (laut Analyst vom Chart nicht gestützt) [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Wochenschluss unter 637 USD [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
+- Abprall könnte nur Welle B sein [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- Bankensektor und AAPL; steigende Zinsen [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
+- Wochenschluss unter 620 USD [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-20 - QQQ - Analysten-Update|20.12.2026]]
 - [[2026-12-13 - QQQ - Analysten-Update|13.12.2026]]
 - [[2026-12-06 - QQQ - Analysten-Update|06.12.2026]]
 - [[2026-11-29 - QQQ - Analysten-Update|29.11.2026]]
