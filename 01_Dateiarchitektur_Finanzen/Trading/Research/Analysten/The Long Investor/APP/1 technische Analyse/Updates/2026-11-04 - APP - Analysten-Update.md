@@ -11,7 +11,7 @@ analyseart:
   - technisch
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/app-174385298"
-vorgänger: ""
+vorgänger: "[[2026-10-29 - APP - Analysten-Update]]"
 nachfolger: "[[2026-11-05 - APP - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"

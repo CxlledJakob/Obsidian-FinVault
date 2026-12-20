@@ -11,7 +11,7 @@ analyseart:
   - technisch
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/mu-watchlist-178600097"
-vorgänger: ""
+vorgänger: "[[2026-12-15 - MU - Analysten-Update]]"
 nachfolger: ""
 hauptkategorie: Technisch
 kategorie: "1 Analyse"

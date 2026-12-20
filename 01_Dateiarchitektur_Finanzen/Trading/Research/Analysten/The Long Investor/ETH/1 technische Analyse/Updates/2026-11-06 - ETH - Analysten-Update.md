@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: "Langfristig (laut Beitrag für Investment)"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/eth-top-10-174554875"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-18 - ETH - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"

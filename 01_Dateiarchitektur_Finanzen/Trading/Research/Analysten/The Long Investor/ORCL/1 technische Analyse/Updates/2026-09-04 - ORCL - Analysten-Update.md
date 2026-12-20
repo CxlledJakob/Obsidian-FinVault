@@ -17,7 +17,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/orcl-watchlist-1685944
 gmail_message_id: "1a06c8c978790a8a"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-10-28 - ORCL - Analysten-Update]]"
 importiert_am: 2026-09-04T18:01:16.030Z
 ---
 # 2026-09-04 - ORCL - Analysten-Update

@@ -11,8 +11,8 @@ analyseart:
   - technisch
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nflx-174457078"
-vorgänger: "[[2026-09-04 - NFLX - Analysten-Update]]"
-nachfolger: ""
+vorgänger: "[[2026-10-30 - NFLX - Analysten-Update]]"
+nachfolger: "[[2026-11-09 - NFLX - Analysten-Update]]"
 hauptkategorie: Technisch
 datum_status: aus_beitrag
 gmail_message_id: "1a1ab7c5a79538c4"

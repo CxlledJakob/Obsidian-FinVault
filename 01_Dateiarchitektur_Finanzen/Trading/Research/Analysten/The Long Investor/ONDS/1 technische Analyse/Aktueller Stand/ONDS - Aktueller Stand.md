@@ -1,123 +1,114 @@
 ---
-typ: analysten-wertpapierstatus
+typ: analysten-aktueller-stand
 status: review
 quelle: Patreon
 analyst: The Long Investor
-instrument: "ONDS"
+instrument: "Ondas Holdings"
 ticker: ONDS
-letztes_update: "[[2026-11-06 - ONDS - Analysten-Update]]"
+letztes_update: "[[2026-12-16 - ONDS - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-11-06
-erstes_update: "[[2026-11-06 - ONDS - Analysten-Update]]"
-anzahl_updates: 1
+stand: 2026-12-16
+erstes_update: "[[2026-10-29 - ONDS - Analysten-Update]]"
+anzahl_updates: 5
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]]"
+  - "[[Trading/Notes/04 - Chartmuster/Fallender Keil|Fallender Keil]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
-pruefhinweise: []
-aktualisiert_am: 2026-11-06T22:42:08.158Z
+pruefhinweise:
+  - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
+  - "Zuletzt genannter Kurs: etwa 3,62 USD (16.12.)"
+  - "Die Unterstützung 3,74 USD liegt knapp über dem letzten Kurs; sie bleibt drin, weil der neueste Beitrag sie ausdrücklich als zu verteidigende Marke nennt"
+  - "200 WMA zuvor 3,64 USD (08.12.), jetzt mit dem 0.78 Fib bei 3,74 USD; 0.78 Fib 3,72 USD (29.10.) entspricht 3,74 USD"
+  - "Unterstützungen 6,19 USD und 4,80 USD (29.10.) liegen über dem letzten Kurs und sind entfallen"
+  - "Ziel 27,57 USD (06.11.) durch 27,50 USD ersetzt; 42,33 USD (06.11.) seitdem nicht wiederholt, aber nicht verworfen"
+  - "Konsens 19 USD (06.11.) und 18,88 USD (10.11.) durch 16,68 USD ersetzt"
+  - "Begriffe \"Buy Zone\" und \"Bull Case\" sowie gleitende Durchschnitte (WMA) stehen nicht im Register"
+aktualisiert_am: 2026-12-20T01:30:00Z
 verarbeitung:
-  workflow: "FinVault Status fortschreiben v0.2"
-  prompt_version: "status-abgleich-v1"
-  modell: "claude-haiku-5-5"
+  workflow: "Claude TLI-Import (ONDS-Historie)"
+  prompt_version: "anweisung-tli-import v1.4"
+  modell: "claude-opus-5-5"
 ---
 
-# ONDS – Aktueller Analystenstand
+# ONDS – Aktueller Stand
 
-> **Datei-Stand:** [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] · 1 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
+> **Datei-Stand:** [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]] · 5 Update(s) seit 29.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Der Analyst sieht ONDS nach einem 5-Wellen-Impuls bis nahe 14 USD in Welle C einer [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]. Der Kurs von etwa 5,50 USD testet die 200 WMA innerhalb der Buy Zone zwischen 3,74 USD und 6,2 USD. Nachkäufe sollen erst nach Bestätigung der Unterstützung erfolgen.
+Laut Analyst hat ONDS rund 75 % vom Hoch von Welle B nahe 14 USD verloren und steht bei etwa 3,62 USD, am unteren Ende der Buy Zone in [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]]. Das 0.78 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 3,74 USD mit dem steigenden 200 WMA soll als [[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]] halten. Für ihn ist ONDS in der Buy Zone; er kauft nur wegen anderer Schwerpunkte nicht ([[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]).
 
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]*
 
 ## Aktives Primärszenario
-Der Analyst erwartet, dass Welle C an der 200 WMA bzw. in der Buy Zone abschließt und sich anschließend eine Aufwärtsbewegung in Richtung der Wave-3- und Wave-5-Ziele entwickelt.
+Bullen verteidigen 3,74 USD; danach ist das 0.618 Fib bei 6,20 USD der erste [[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]] und der 50 WMA bei etwa 8,50 USD das nächste Ziel ([[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]).
 
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]*
 
 ## Alternatives Szenario
-Ein Halten von 200 WMA und Buy Zone ist laut Analyst der risikoarme Pfad. Ein Bruch wird nicht ausdrücklich als Szenario genannt.
+Nicht genannt ([[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]).
 
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]*
 
 ## Entscheidende Trigger
-- Halten der 200 WMA und der Buy Zone (3,74 USD bis 6,2 USD) als Bestätigung der Unterstützung
-- Quartalszahlen am 12 November
-
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+- Verteidigung von 3,74 USD (0.78 Fib mit 200 WMA) · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- Rückkehr über das 0.5 Fib bei 7,93 USD als erstes Zeichen für das Ende von Welle C · Stand [[2026-10-29 - ONDS - Analysten-Update|29.10.2026]]
 
 ## Unterstützungen
-- **3,74 USD** – 0.78 Fib (Untere Grenze Buy Zone) · gültig · erstmals [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
-- 200 WMA (Bestätigung als Unterstützung gefordert) · gültig · erstmals [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
+- **3,74 USD** – 0.78 Fib mit steigendem 200 WMA (Kurs zuletzt knapp darunter) · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
 ## Widerstände
+- **6,20 USD** – 0.618 Fib, erster Widerstand · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- **7,93 USD** – 0.5 Fib · Stand [[2026-10-29 - ONDS - Analysten-Update|29.10.2026]]
+- **8,50 USD** – 50 WMA (etwa) · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- **11,70 USD** – grüne Linie, dazu obere Trendlinie des [[Trading/Notes/04 - Chartmuster/Fallender Keil|fallenden Keils]] · Stand [[2026-10-29 - ONDS - Analysten-Update|29.10.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- **3,74 – 6,2 USD** – Buy Zone (0.618 Fib bis 0.78 Fib) · gültig · erstmals [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
+- Buy Zone am 200 WMA; Niveau für Zukäufe · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
 ## Kursziele
-- **42,33 USD** – Wave 5 Ziel (2.618 Fib) (Laut Analyst Wave-5-Ziel) · gültig · erstmals [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
-- **27,57 USD** – Wave 3 Ziel (1.618 Fib) (Laut Analyst Wave-3-Ziel) · gültig · erstmals [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
+- **27,50 USD** – 1.618-Extension, Bull-Case-Ziel ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]) · Stand [[2026-11-10 - ONDS - Analysten-Update|10.11.2026]]
+- **42,33 USD** – 2.618 Fib, Ziel Welle 5 · Stand [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
+- **16,68 USD** – durchschnittliches Analystenziel (Fremdeinschätzung) · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
 ## Invalidationsbedingungen
+- Nicht genannt · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
 ## Elliott-Wellen-Stand
-Der Analyst sieht einen abgeschlossenen 5-Wellen-Impuls bis nahe 14 USD. Aktuell befindet sich der Kurs in Welle C einer ABC-Korrektur.
+Top von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] bei 15 USD im Januar ([[2026-12-08 - ONDS - Analysten-Update|08.12.2026]]); Welle A fand ihr Tief nahe 9,50 USD ([[2026-11-10 - ONDS - Analysten-Update|10.11.2026]]); Welle B hoch nahe 14 USD, Welle C am unteren Ende der Buy Zone ([[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]).
 
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+*Stand: [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]*
 
 ## Trendstruktur
+ABC-Korrektur seit dem Januar-Hoch; Welle C lief innerhalb eines fallenden Keils ([[2026-10-29 - ONDS - Analysten-Update|29.10.2026]]).
+
+*Stand: [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 200 WMA (ca. 5,50 USD Kurs testet diesen Durchschnitt; Bestätigung als Unterstützung gefordert)
-
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+- 200 WMA steigend, zusammen mit dem 0.78 Fib bei 3,74 USD · Unterstützung · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- 50 WMA bei etwa 8,50 USD · Widerstand · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
 ## Fibonacci-Niveaus
-- 0.618 Fib bei 6,20 USD (obere Grenze Buy Zone)
-- 0.78 Fib bei 3,74 USD (untere Grenze Buy Zone)
-- 1.618 Fib bei 27,57 USD (Wave-3-Ziel)
-- 2.618 Fib bei 42,33 USD (Wave-5-Ziel)
+- 0.78 Fib bei 3,74 USD · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- 0.618 Fib bei 6,20 USD · Stand [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- 0.5 Fib bei 7,93 USD · Stand [[2026-10-29 - ONDS - Analysten-Update|29.10.2026]]
 
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
+## Fundamentale Aussagen
+- Rekord-Q3 mit 167,5 Mio. USD Umsatz und 835 Mio. USD Auftragsbestand; Kursrückgang Anfang Dezember ohne Unternehmensnachrichten (KI- und Tech-Abverkauf) [[2026-12-08 - ONDS - Analysten-Update|08.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Bestätigung der 200 WMA als Unterstützung
-- Bestätigung der Buy Zone vor Nachkäufen
-- Quartalszahlen am 12 November
-
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
-
-## Änderungen durch das letzte Update
-Bezug: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
-
-### Neu
-- 200 WMA (Bestätigung als Unterstützung gefordert) · Unterstützung
-- **3,74 USD** – 0.78 Fib (Untere Grenze Buy Zone) · Unterstützung
-- **3,74 – 6,2 USD** – Buy Zone (0.618 Fib bis 0.78 Fib) · Kauf-/Beobachtungszone
-- **27,57 USD** – Wave 3 Ziel (1.618 Fib) (Laut Analyst Wave-3-Ziel) · Kursziel
-- **42,33 USD** – Wave 5 Ziel (2.618 Fib) (Laut Analyst Wave-5-Ziel) · Kursziel
-
-### Weiterhin gültig
-
-### Geändert
-- Aktualisierte Abschnitte: Kurzüberblick, Primärszenario, Alternatives Szenario, Trigger, [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]-Stand, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten und Risiken
-
-### Nicht mehr gültig
+- Halt von 3,74 USD [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Nächste Quartalszahlen am 12 November können den Kurs beeinflussen
-- Keine Invalidierungsmarke für das Zählmodell genannt
-- Kein Zeithorizont genannt
-- Keine konkrete Marke für die Haltebedingung unterhalb der 200 WMA genannt
-- Street-Konsens Strong Buy mit durchschnittlichem Kursziel von 19 USD (Spanne 13 bis 25 USD)
+- Hohe Schwankung, scharfer Rückgang [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- Kurs 3,62 USD knapp unter der genannten Unterstützung 3,74 USD [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
 
-*Stand: [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]*
-
-## Verwendete Analysten-Updates
-- [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]] – neu 5, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 9
+## Verknüpfte Analysten-Updates
+- [[2026-12-16 - ONDS - Analysten-Update|16.12.2026]]
+- [[2026-12-08 - ONDS - Analysten-Update|08.12.2026]]
+- [[2026-11-10 - ONDS - Analysten-Update|10.11.2026]]
+- [[2026-11-06 - ONDS - Analysten-Update|06.11.2026]]
+- [[2026-10-29 - ONDS - Analysten-Update|29.10.2026]]

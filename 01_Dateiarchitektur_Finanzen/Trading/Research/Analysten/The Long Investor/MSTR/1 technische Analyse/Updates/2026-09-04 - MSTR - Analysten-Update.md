@@ -16,7 +16,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/mstr-168584894"
 gmail_message_id: "1a06c0ad972385bb"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-11-03 - MSTR - Analysten-Update]]"
 importiert_am: 2026-09-04T17:50:11.478Z
 ---
 # 2026-09-04 - MSTR - Analysten-Update

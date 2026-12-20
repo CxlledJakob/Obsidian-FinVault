@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/cifr-174584024"
 vorgänger: "[[2026-11-04 - CIFR - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-11-10 - CIFR - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"
