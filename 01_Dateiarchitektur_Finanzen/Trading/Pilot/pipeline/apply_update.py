@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Hilfsskript für die zwei Cursor-Agenten.
+"""Hilfsskript für die Agenten, die Begriffsnotizen pflegen.
 
 Der Zuordnungs-Agent schreibt nur Quellenzeilen (link).
 Der Ergänzungs-Agent hängt nur neue Stichpunkte an (add).
-Keine der beiden Rollen schreibt eine Begriffsnotiz im Ganzen neu.
+Der Dubletten-Agent führt Stichpunkte mit derselben Aussage zusammen (dedup).
+Der Agent für leere Begriffe sucht Fragmente und trägt nach (nachtrag).
+Keine Rolle schreibt eine Begriffsnotiz im Ganzen neu.
 
 Aufrufe:
   python3 apply_update.py prepare
@@ -13,6 +15,13 @@ Aufrufe:
   python3 apply_update.py pending
   python3 apply_update.py link-shards
   python3 apply_update.py fill-shards
+  python3 apply_update.py bestand
+  python3 apply_update.py dedup-shards [Themennummer]
+  python3 apply_update.py dedup dedup-01.json
+  python3 apply_update.py such-shards
+  python3 apply_update.py kandidaten such-01.json
+  python3 apply_update.py fund-shards
+  python3 apply_update.py nachtrag fund-01.json
   python3 apply_update.py publish "Commit-Nachricht"
   python3 apply_update.py self-test
 
@@ -21,6 +30,7 @@ Modell und Grenzen liegen in parameter.json neben diesem Skript.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -45,6 +55,11 @@ SECTIONS = (
     "Verwandte Themen",
 )
 FORBIDDEN_SECTIONS = frozenset({"Eigene Erkenntnisse"})
+CONTENT_SECTIONS = tuple(
+    title for title in SECTIONS if title not in {"Quellen und Fundstellen", "Verwandte Themen"}
+)
+NO_SOURCE_PREFIX = "> Keine Quelle:"
+PRIORITY_ORDER = {"A": 0, "B": 1, "C": 2}
 LOCKED_STATUS = frozenset({"geprüft", "archiviert"})
 MAX_BULLET_CHARS = 2000
 PAGE_DASH = "–"
@@ -80,6 +95,8 @@ NOTES_PREFIX = "01_Dateiarchitektur_Finanzen/Trading/Notes/"
 LEDGER_REL = "01_Dateiarchitektur_Finanzen/Trading/Pilot/data/ledger.jsonl"
 APPLY_REL = "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/apply_update.py"
 PARAMETER_REL = "01_Dateiarchitektur_Finanzen/Trading/Pilot/pipeline/parameter.json"
+EMPTY_REL = "01_Dateiarchitektur_Finanzen/Trading/Pilot/data/leere-notizen.json"
+MATCHING_REL = "01_Dateiarchitektur_Finanzen/Trading/Pilot/data/matching-liste.md"
 
 
 @dataclass(frozen=True)
@@ -118,6 +135,14 @@ class Lauf:
     wiederholung_schwelle: float = 0.72
     fill_shard_size: int = 3
     vorhandene_punkte: int = 12
+    dedup_modell: str = ""
+    dedup_zeichen: int = 40000
+    welle: int = 12
+    dedup_neue_woerter: float = 0.35
+    leere_pro_lauf: int = 40
+    such_shard_size: int = 10
+    max_fragmente: int = 5
+    seitenversatz: int = 2
 
 
 def detect_runtime(env: dict | None = None, branch: str = "") -> str:
@@ -171,17 +196,22 @@ def clamp_int(value: object, default: int, low: int, high: int, label: str) -> i
     return number
 
 
-def clamp_schwelle(value: object, default: float) -> float:
+def clamp_schwelle(
+    value: object,
+    default: float,
+    label: str = "wiederholung_schwelle",
+    high: float = 0.95,
+) -> float:
     if value is None or value == "":
         return default
     try:
         number = float(value)
     except (TypeError, ValueError):
-        print(f"parameter wiederholung_schwelle ungültig, {default}", file=sys.stderr)
+        print(f"parameter {label} ungültig, {default}", file=sys.stderr)
         return default
-    if number < 0 or number > 0.95:
-        bounded = min(max(number, 0.0), 0.95)
-        print(f"parameter wiederholung_schwelle auf {bounded} begrenzt", file=sys.stderr)
+    if number < 0 or number > high:
+        bounded = min(max(number, 0.0), high)
+        print(f"parameter {label} auf {bounded} begrenzt", file=sys.stderr)
         return bounded
     return number
 
@@ -206,6 +236,7 @@ def load_lauf(env: dict | None = None, branch: str = "") -> Lauf:
             branch=branch_name,
             zuordnung_modell=zuordnung_default,
             ergaenzung_modell=ergaenzung_default,
+            dedup_modell=ergaenzung_default,
         )
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -277,6 +308,43 @@ def load_lauf(env: dict | None = None, branch: str = "") -> Lauf:
             40,
             "vorhandene_punkte_zeigen",
         ),
+        dedup_modell=clamp_modell(chosen.get("dedup_modell"), ergaenzung_default, allowed),
+        dedup_zeichen=clamp_int(
+            grenzen.get("dedup_zeichen_pro_shard"),
+            defaults.dedup_zeichen,
+            5000,
+            120000,
+            "dedup_zeichen_pro_shard",
+        ),
+        welle=clamp_int(grenzen.get("shards_pro_welle"), defaults.welle, 1, 40, "shards_pro_welle"),
+        dedup_neue_woerter=clamp_schwelle(
+            grenzen.get("dedup_max_neue_woerter"),
+            defaults.dedup_neue_woerter,
+            "dedup_max_neue_woerter",
+            1.0,
+        ),
+        leere_pro_lauf=clamp_int(
+            grenzen.get("leere_begriffe_pro_lauf"),
+            defaults.leere_pro_lauf,
+            1,
+            200,
+            "leere_begriffe_pro_lauf",
+        ),
+        such_shard_size=clamp_int(
+            grenzen.get("begriffe_pro_shard_suche"),
+            defaults.such_shard_size,
+            1,
+            30,
+            "begriffe_pro_shard_suche",
+        ),
+        max_fragmente=clamp_int(
+            grenzen.get("max_fragmente_pro_leerem_begriff"),
+            defaults.max_fragmente,
+            1,
+            20,
+            "max_fragmente_pro_leerem_begriff",
+        ),
+        seitenversatz=clamp_int(grenzen.get("seitenversatz"), defaults.seitenversatz, 0, 60, "seitenversatz"),
     )
 
 
@@ -584,7 +652,11 @@ def drop_placeholder(body: list[str]) -> list[str]:
         "> [!info] Platzhalter",
         "> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).",
     }
-    return [line for line in body if line.strip() not in skip]
+    return [
+        line
+        for line in body
+        if line.strip() not in skip and not line.strip().startswith(NO_SOURCE_PREFIX)
+    ]
 
 
 def append_ledger(roots: Roots, record: dict) -> None:
@@ -811,9 +883,22 @@ def cap_sections(begriff: str, sections: dict, lauf: Lauf) -> dict:
     return kept
 
 
-def cmd_add(roots: Roots, records: list[dict], *, dry_run: bool) -> int:
+def cmd_add(
+    roots: Roots,
+    records: list[dict],
+    *,
+    dry_run: bool,
+    with_source: bool = False,
+    lauf: Lauf | None = None,
+) -> int:
+    """with_source schreibt die Quellenzeile mit, sobald ein Stichpunkt ankommt.
+
+    Der Nachtrag für leere Begriffe kennt das Fragment aus einer Suche, nicht
+    aus einer Zuordnung. Ohne Stichpunkt bleibt die Notiz ohne Quellenzeile.
+    """
     register = load_register(roots.register)
-    lauf = load_lauf()
+    if lauf is None:
+        lauf = load_lauf()
     errors = 0
     for record in records:
         begriff = str(record.get("begriff") or "").strip()
@@ -892,6 +977,7 @@ def cmd_add(roots: Roots, records: list[dict], *, dry_run: bool) -> int:
             errors += 1
             continue
         fragment_rel = vault_rel(roots, fragment)
+        linked = ""
         if added == 0 and corrected == 0:
             if not done:
                 print(f"leer {begriff} {fragment.name} bleibt offen")
@@ -900,13 +986,30 @@ def cmd_add(roots: Roots, records: list[dict], *, dry_run: bool) -> int:
         else:
             if status == "platzhalter":
                 set_field(front, "status", "entwurf")
-                body = drop_placeholder(body)
+            body = drop_placeholder(body)
+            if with_source and added:
+                line = source_line(roots, fragment)
+                if line not in body:
+                    body, _ = append_bullets(body, "Quellen und Fundstellen", [line[2:]])
+                    linked = line
             set_field(front, "aktualisiert", today())
             print(f"ergänzt {begriff} +{added} ~{corrected}")
         if dry_run:
             continue
         if added or corrected:
             write_document(path, front, body)
+        if linked:
+            append_ledger(
+                roots,
+                {
+                    "ts": today(),
+                    "op": "link",
+                    "begriff": begriff,
+                    "fragment": fragment_rel,
+                    "note": vault_rel(roots, path),
+                    "line": linked,
+                },
+            )
         append_ledger(
             roots,
             {
@@ -1065,10 +1168,22 @@ def write_link_shards(roots: Roots, lauf: Lauf | None = None) -> list[Path]:
     return paths
 
 
-def write_fill_shards(roots: Roots, lauf: Lauf | None = None) -> list[Path]:
-    pairs = pending_pairs(roots)
+def write_fill_shards(
+    roots: Roots,
+    lauf: Lauf | None = None,
+    *,
+    pairs: list[tuple[str, str, str]] | None = None,
+    prefix: str = "fill",
+    search: dict[str, list[str]] | None = None,
+) -> list[Path]:
+    """search ist gesetzt, wenn die Paare aus der Suche für leere Begriffe stammen.
+
+    Es trägt je Begriff die Zeilen mit Hauptthema und Suchwörtern.
+    """
+    if pairs is None:
+        pairs = pending_pairs(roots)
     directory = work_dir(roots)
-    clear_shard_files(directory, "fill")
+    clear_shard_files(directory, prefix)
     if not pairs:
         return []
     if lauf is None:
@@ -1078,12 +1193,14 @@ def write_fill_shards(roots: Roots, lauf: Lauf | None = None) -> list[Path]:
         by_fragment.setdefault(fragment_rel, []).append((begriff, note_rel))
     sections = ", ".join(title for title in SECTIONS if title != "Quellen und Fundstellen")
     paths: list[Path] = []
-    fragments = sorted(by_fragment)
-    for index, group in enumerate(split_groups(fragments, lauf.fill_shard_size), start=1):
-        path = directory / f"fill-{index:02d}.md"
-        json_path = directory / f"fill-{index:02d}.json"
+    groups = split_groups(sorted(by_fragment), lauf.fill_shard_size)
+    if search is not None:
+        groups = groups[: lauf.welle]
+    for index, group in enumerate(groups, start=1):
+        path = directory / f"{prefix}-{index:02d}.md"
+        json_path = directory / f"{prefix}-{index:02d}.json"
         lines = [
-            f"# Fill {index}",
+            f"# {prefix.capitalize()} {index}",
             "",
             f"JSON: {display_path(roots, json_path)}",
             "",
@@ -1102,12 +1219,24 @@ def write_fill_shards(roots: Roots, lauf: Lauf | None = None) -> list[Path]:
             "Eine Korrektur nur, wenn das Fragment eine vorhandene Aussage ausdrücklich anders sagt.",
             "",
         ]
+        if search is not None:
+            lines[-1:-1] = [
+                "Diese Fragmente hat eine Wortsuche gefunden. Die Notiz des Begriffs ist bisher leer.",
+                "Die meisten Treffer benutzen das Wort nur. Dann sections leer lassen. Eine leere Notiz ist besser als eine falsch gefüllte.",
+                "Ein Stichpunkt muss etwas über den Begriff selbst sagen: was er ist, wie er entsteht, wann er gilt oder wie er gehandelt wird.",
+                "Ein Kursverlauf, ein Datum oder ein Beispiel zu einem anderen Thema, in dem das Wort nur vorkommt, sagt nichts über den Begriff.",
+                "Der Begriff ist im Sinn seines Hauptthemas gemeint. Meint das Fragment mit dem Wort etwas anderes oder etwas Allgemeineres, sections leer lassen.",
+                "Im Fragment kann der Begriff unter einem der Suchwörter stehen.",
+                "Erklärt das Fragment den Begriff, fülle zuerst Kurzdefinition und Kernaussagen. Nichts aus eigenem Wissen.",
+            ]
         for fragment_rel in group:
             lines.append(f"## {fragment_rel}")
             lines.append("")
             for begriff, note_rel in sorted(by_fragment[fragment_rel]):
                 lines.append(f"### {begriff}")
                 lines.append(f"Notiz: {note_rel}")
+                if search is not None:
+                    lines.extend(search.get(begriff, []))
                 lines.append("Vorhanden:")
                 bullets: list[str] = []
                 try:
@@ -1157,9 +1286,701 @@ def cmd_fill_shards(roots: Roots) -> int:
     return print_shards(roots, write_fill_shards(roots, lauf), "keine offenen Fragmente")
 
 
+def ledger_rows(roots: Roots):
+    if not roots.ledger.is_file():
+        return
+    with roots.ledger.open(encoding="utf-8") as handle:
+        for line in handle:
+            if line.strip():
+                yield json.loads(line)
+
+
+def concept_notes(roots: Roots, register: dict[str, dict] | None = None):
+    if register is None:
+        register = load_register(roots.register)
+    rows = sorted((str(row["zielpfad"]).replace("\\", "/"), name, row) for name, row in register.items())
+    for rel, name, row in rows:
+        path = roots.vault / rel
+        try:
+            front, body = split_document(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        yield name, rel, path, front, body, row
+
+
+def filled_lines(body: list[str], title: str) -> list[str]:
+    bounds = section_bounds(body, title)
+    if bounds is None:
+        return []
+    start, end = bounds
+    return [line for line in body[start + 1 : end] if line.strip()]
+
+
+def note_is_empty(body: list[str]) -> bool:
+    return not any(filled_lines(body, title) for title in (*CONTENT_SECTIONS, *FORBIDDEN_SECTIONS))
+
+
+def inventory_path(roots: Roots) -> Path:
+    return roots.trading / "Pilot" / "data" / "leere-notizen.json"
+
+
+def write_inventory(roots: Roots) -> dict:
+    """Leere Notizen und leere Abschnitte, aus den Notizen selbst gelesen."""
+    no_source = {
+        str(row.get("begriff")) for row in ledger_rows(roots) if row.get("op") == "keine-quelle"
+    }
+    empty: list[dict] = []
+    partial: list[dict] = []
+    for name, rel, _path, _front, body, row in concept_notes(roots):
+        if note_is_empty(body):
+            empty.append(
+                {
+                    "begriff": name,
+                    "hauptthema": Path(rel).parent.name,
+                    "prioritaet": str(row.get("prioritaet") or ""),
+                    "notiz": rel,
+                    "quelle": "keine" if name in no_source else "offen",
+                }
+            )
+            continue
+        missing = [title for title in CONTENT_SECTIONS if not filled_lines(body, title)]
+        if missing:
+            partial.append({"begriff": name, "notiz": rel, "leere_abschnitte": missing})
+    data = {
+        "hinweis": (
+            "Erzeugt von apply_update.py bestand. Nicht von Hand ändern. "
+            "leer = Notiz ohne einen einzigen Stichpunkt. quelle offen = noch nicht in den Büchern gesucht, "
+            "keine = gesucht und nichts gefunden."
+        ),
+        "stand": today(),
+        "anzahl_leer": len(empty),
+        "leer": empty,
+        "teilweise_leer": partial,
+    }
+    path = inventory_path(roots)
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        old = None
+    # Nur das Datum allein ist keine Änderung und gibt keinen Commit.
+    if not isinstance(old, dict) or {**old, "stand": ""} != {**data, "stand": ""}:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return data
+
+
+def cmd_bestand(roots: Roots) -> int:
+    data = write_inventory(roots)
+    without = sum(1 for row in data["leer"] if row["quelle"] == "keine")
+    print(f"leer {len(data['leer'])} offen {len(data['leer']) - without} keine-quelle {without}")
+    print(f"teilweise-leer {len(data['teilweise_leer'])}")
+    print(display_path(roots, inventory_path(roots)))
+    return 0
+
+
+def topic_number(note_rel: str) -> int:
+    try:
+        return int(Path(note_rel).parent.name[:2])
+    except ValueError:
+        return 0
+
+
+def note_bullets(body: list[str]) -> list[tuple[str, str]]:
+    found: list[tuple[str, str]] = []
+    for title in CONTENT_SECTIONS:
+        for line in filled_lines(body, title):
+            if line.strip().startswith("- "):
+                found.append((title, bullet_text(line)))
+    return found
+
+
+def bullets_hash(bullets: list[tuple[str, str]]) -> str:
+    joined = "\n".join(f"{title}\t{text}" for title, text in bullets)
+    return hashlib.sha1(joined.encode("utf-8")).hexdigest()
+
+
+def open_dedup_notes(roots: Roots) -> dict[int, tuple[list[tuple[str, str, list]], int]]:
+    """Je Hauptthema die Notizen, deren Stichpunkte seit dem letzten Durchgang anders sind."""
+    done = {
+        str(row.get("note")): str(row.get("stand"))
+        for row in ledger_rows(roots)
+        if row.get("op") == "dedup-fertig"
+    }
+    topics: dict[int, tuple[list[tuple[str, str, list]], int]] = {}
+    for name, rel, _path, front, body, _row in concept_notes(roots):
+        if field_value(front, "status") in LOCKED_STATUS:
+            continue
+        bullets = note_bullets(body)
+        if len(bullets) < 2:
+            continue
+        open_notes, total = topics.get(topic_number(rel), ([], 0))
+        if done.get(rel) != bullets_hash(bullets):
+            open_notes.append((name, rel, bullets))
+        topics[topic_number(rel)] = (open_notes, total + 1)
+    return topics
+
+
+def similarity_order(texts: list[str]) -> list[int]:
+    """Reiht ähnliche Stichpunkte nebeneinander, damit ein Schnitt sie selten trennt."""
+    tokens = [content_tokens(text) for text in texts]
+    remaining = list(range(len(texts)))
+    order = [remaining.pop(0)]
+    while remaining:
+        current = tokens[order[-1]]
+        best_position, best = 0, 0.0
+        if current:
+            for position, index in enumerate(remaining):
+                shared = len(current & tokens[index])
+                if not shared:
+                    continue
+                score = shared / len(current | tokens[index])
+                if score > best:
+                    best_position, best = position, score
+        order.append(remaining.pop(best_position))
+    return order
+
+
+def cut_parts(bullets: list[tuple[str, str]], limit: int) -> list[list[tuple[str, str]]]:
+    size = sum(len(text) for _title, text in bullets)
+    if size <= limit:
+        return [bullets]
+    # Gleich große Teile statt voller Teile und eines kleinen Rests.
+    count = -(-size // limit)
+    parts: list[list[tuple[str, str]]] = [[]]
+    used = 0
+    for index in similarity_order([text for _title, text in bullets]):
+        if used >= size / count and len(parts) < count:
+            parts.append([])
+            used = 0
+        parts[-1].append(bullets[index])
+        used += len(bullets[index][1])
+    return parts
+
+
+DEDUP_RULES = (
+    "Unten stehen Stichpunkte aus Begriffsnotizen. Jede Zeile hat eine Kennung, den Abschnitt in eckigen Klammern und den Text.",
+    "Lies jede Zeile genau einmal. Keine andere Datei. Keine Subagents. Kein Git. Die Notizdateien nicht öffnen.",
+    "",
+    "Suche innerhalb eines Begriffs Stichpunkte, die dieselbe Aussage machen. Das gilt auch über Abschnitte hinweg.",
+    "Schreibe ein JSON-Array. Pro Gruppe genau ein Objekt:",
+    '{"alt": ["n12", "n40"], "neu": "Ein Stichpunkt, der alles aus n12 und n40 enthält."}',
+    "Gibt es keine Gruppe, schreibe [].",
+    "",
+    "Der Inhalt hat Vorrang vor der Kürze:",
+    "- Eine Gruppe nur, wenn die Stichpunkte dieselbe Aussage machen oder einer vollständig in einem anderen enthalten ist. Dasselbe Thema reicht nicht.",
+    "- neu enthält jede Tatsache, Zahl, Bedingung, Ausnahme und Einschränkung, jeden Namen und jedes Beispiel aus allen Stichpunkten der Gruppe. Nichts weglassen, nichts abschwächen, nichts verallgemeinern.",
+    "- Enthält ein Stichpunkt der Gruppe schon alles, ist neu genau dieser Stichpunkt, wörtlich.",
+    "- Sonst nimm den vollständigsten Stichpunkt als Grundlage und ergänze nur, was ihm aus den anderen fehlt.",
+    "- Erhalten bleibt die Information, nicht der Wortlaut. Zwei Formulierungen derselben Aussage ergeben in neu eine Formulierung.",
+    "- neu sagt jede Aussage genau einmal. Die Stichpunkte nicht aneinanderhängen: was in mehreren steht, steht in neu einmal, was nur in einem steht, kommt dazu.",
+    "- neu besteht aus vollständigen deutschen Sätzen. Kein Stückwerk aus Satzteilen beider Stichpunkte und keine Doppelung wie Volume-Price-Analyse und Volumen-Preis-Analyse.",
+    "- Spart neu weniger als die Hälfte des kürzesten Stichpunkts der Gruppe, sind es keine Dubletten. Dann keine Gruppe.",
+    "- Nichts hinzufügen, was in keinem Stichpunkt der Gruppe steht. Kein eigenes Wissen.",
+    "- Keine Gruppe bei Spiegelaussagen: Aufwärts und Abwärts, Kauf und Verkauf, Hoch und Tief, bullisch und bärisch.",
+    "- Keine Gruppe, wenn sich Zahlen, Bedingungen oder Schlussfolgerungen unterscheiden. Das sind unterschiedliche Quellenpositionen, beide bleiben stehen.",
+    "- Keine Gruppe aus verschiedenen Beispielen, auch wenn sie dieselbe Regel zeigen.",
+    "- Keine Gruppe über zwei Begriffe hinweg. Im Zweifel keine Gruppe.",
+    "- Jede Kennung steht höchstens in einer Gruppe.",
+    f"- neu ist ein einzelner Stichpunkt auf Deutsch mit höchstens {MAX_BULLET_CHARS} Zeichen.",
+    '- Optional "abschnitt": der Abschnitt, in dem neu stehen soll. Er muss der Abschnitt eines Stichpunkts der Gruppe sein. Ohne Angabe steht neu am Platz des ersten Stichpunkts.',
+    "Das Skript prüft Zahlen, Länge und neue Wörter. Es lehnt eine Gruppe ab, die etwas verliert oder hinzufügt.",
+)
+
+
+def write_dedup_shards(
+    roots: Roots,
+    lauf: Lauf,
+    number: int,
+    notes: list[tuple[str, str, list]],
+) -> tuple[list[Path], int]:
+    """Schneidet eine Welle. Gibt die Shards und die Zahl der danach noch offenen Notizen zurück."""
+    directory = work_dir(roots)
+    clear_shard_files(directory, "dedup")
+    shards: list[list[tuple[str, str, int, int, list]]] = []
+    current: list[tuple[str, str, int, int, list]] = []
+    used = 0
+    taken = 0
+    for name, rel, bullets in notes:
+        if len(shards) + bool(current) >= lauf.welle:
+            break
+        parts = cut_parts(bullets, lauf.dedup_zeichen)
+        for part_number, part in enumerate(parts, start=1):
+            size = sum(len(text) for _title, text in part)
+            if current and used + size > lauf.dedup_zeichen:
+                shards.append(current)
+                current, used = [], 0
+            current.append((name, rel, part_number, len(parts), part))
+            used += size
+        taken += 1
+    if current:
+        shards.append(current)
+    paths: list[Path] = []
+    state: dict = {"thema": number, "erledigt": [], "notes": {}}
+    for index, shard in enumerate(shards, start=1):
+        stem = f"dedup-{index:02d}"
+        path = directory / f"{stem}.md"
+        lines = [f"# Dedup {index}", "", f"JSON: {display_path(roots, directory / f'{stem}.json')}", ""]
+        lines.extend(DEDUP_RULES)
+        bullets_map: dict[str, dict] = {}
+        counter = 0
+        for name, rel, part_number, part_count, part in shard:
+            state["notes"].setdefault(rel, [])
+            if stem not in state["notes"][rel]:
+                state["notes"][rel].append(stem)
+            suffix = f" (Teil {part_number} von {part_count})" if part_count > 1 else ""
+            lines.extend(["", f"## Begriff: {name}{suffix}", ""])
+            for title, text in part:
+                counter += 1
+                key = f"n{counter}"
+                bullets_map[key] = {"note": rel, "begriff": name, "abschnitt": title, "text": text}
+                lines.append(f"{key} [{title}] {text}")
+        path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+        (directory / f"{stem}.map.json").write_text(
+            json.dumps(bullets_map, ensure_ascii=False), encoding="utf-8"
+        )
+        paths.append(path)
+    (directory / "dedup-state.json").write_text(json.dumps(state, ensure_ascii=False), encoding="utf-8")
+    return paths, len(notes) - taken
+
+
+def cmd_dedup_shards(roots: Roots, number: int | None) -> int:
+    try:
+        lauf = require_lauf()
+    except RuntimeError as exc:
+        print(f"fehler: {exc}", file=sys.stderr)
+        return 1
+    topics = open_dedup_notes(roots)
+    if number not in topics:
+        for topic, (open_notes, total) in sorted(topics.items()):
+            print(f"thema {topic:02d} offen {len(open_notes)} von {total}")
+        if number is None:
+            return 0
+        print(f"fehler: Hauptthema {number} gibt es nicht", file=sys.stderr)
+        return 2
+    inventory = write_inventory(roots)
+    paths, rest = write_dedup_shards(roots, lauf, number, topics[number][0])
+    print(f"app {lauf.app}")
+    print(f"branch {lauf.branch}")
+    print(f"modell {lauf.dedup_modell}")
+    print(f"leere-notizen {inventory['anzahl_leer']}")
+    if paths:
+        print(f"danach-offen {rest}")
+    return print_shards(roots, paths, f"thema {number:02d} fertig")
+
+
+NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)*")
+
+
+def numbers_in(text: str) -> set[str]:
+    return {match.replace(",", ".") for match in NUMBER_RE.findall(text)}
+
+
+def word_stems(text: str) -> set[str]:
+    return {word[:5] for word in content_tokens(text)}
+
+
+def dedup_reject(texts: list[str], neu: str, lauf: Lauf) -> str:
+    """Grund, aus dem eine Gruppe abgelehnt wird. Leer heißt angenommen."""
+    if not neu:
+        return "neu fehlt"
+    if len(neu) > MAX_BULLET_CHARS:
+        return "zu lang"
+    # Echte Dubletten sparen etwa einen ganzen Stichpunkt. Wer kaum kürzt, hat nur aneinandergehängt.
+    if len(neu) > sum(len(text) for text in texts) - min(len(text) for text in texts) / 2:
+        return "spart zu wenig"
+    if numbers_in(neu) != set().union(*(numbers_in(text) for text in texts)):
+        return "zahlen weichen ab"
+    new = word_stems(neu)
+    old = set().union(*(word_stems(text) for text in texts))
+    if new and len(new - old) / len(new) > lauf.dedup_neue_woerter:
+        return "neue wörter"
+    # Aneinandergehängte Stichpunkte sagen dasselbe zweimal und sind keine Zusammenführung.
+    sentences = [part for part in re.split(r"(?<=[.;!?])\s+", neu) if part]
+    for index, sentence in enumerate(sentences):
+        if any(too_similar(sentence, other, 0.5) for other in sentences[:index]):
+            return "wiederholt sich"
+    return ""
+
+
+def cmd_dedup(roots: Roots, json_path: Path, *, dry_run: bool, lauf: Lauf | None = None) -> int:
+    if lauf is None:
+        lauf = load_lauf()
+    stem = json_path.stem
+    try:
+        bullets_map = json.loads(json_path.with_name(f"{stem}.map.json").read_text(encoding="utf-8"))
+        records = load_records(json_path)
+    except (OSError, ValueError) as exc:
+        print(f"fehler: {stem}: {exc}", file=sys.stderr)
+        return 1
+    used: set[str] = set()
+    by_note: dict[str, list[tuple[list[dict], str, str]]] = {}
+    for record in records:
+        keys = record.get("alt") if isinstance(record, dict) else None
+        if not isinstance(keys, list) or len(set(map(str, keys))) < 2 or len(set(map(str, keys))) != len(keys):
+            print(f"abgelehnt alt ungültig {keys}")
+            continue
+        keys = [str(key) for key in keys]
+        entries = [bullets_map.get(key) for key in keys]
+        if any(entry is None for entry in entries) or used & set(keys):
+            print(f"abgelehnt kennung unbekannt oder doppelt {keys}")
+            continue
+        if len({entry["note"] for entry in entries}) != 1:
+            print(f"abgelehnt zwei begriffe {keys}")
+            continue
+        neu = normalize_bullet(str(record.get("neu") or ""))
+        reason = dedup_reject([entry["text"] for entry in entries], neu, lauf)
+        if reason:
+            print(f"abgelehnt {reason} {keys}")
+            continue
+        used.update(keys)
+        by_note.setdefault(entries[0]["note"], []).append(
+            (entries, neu, str(record.get("abschnitt") or ""))
+        )
+    for rel, groups in by_note.items():
+        path = roots.vault / rel
+        try:
+            front, body = split_document(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            print(f"fehler: {rel}: {exc}", file=sys.stderr)
+            continue
+        if field_value(front, "status") in LOCKED_STATUS:
+            print(f"gesperrt {groups[0][0][0]['begriff']}")
+            continue
+        free: dict[tuple[str, str], list[int]] = {}
+        for title in CONTENT_SECTIONS:
+            bounds = section_bounds(body, title)
+            if bounds is None:
+                continue
+            for index in range(bounds[0] + 1, bounds[1]):
+                if body[index].strip().startswith("- "):
+                    free.setdefault((title, bullet_text(body[index])), []).append(index)
+        replace: dict[int, str] = {}
+        delete: set[int] = set()
+        rows: list[dict] = []
+        saved = 0
+        for entries, neu, wanted in groups:
+            wants = [(entry["abschnitt"], entry["text"]) for entry in entries]
+            # Zwei Kennungen mit demselben Text im selben Abschnitt brauchen zwei Zeilen.
+            if any(len(free.get(key, [])) < wants.count(key) for key in set(wants)):
+                print(f"abgelehnt veraltet {entries[0]['begriff']}: {entries[0]['text'][:60]}")
+                continue
+            positions = sorted((free[key].pop(0), key[0]) for key in wants)
+            sections = {title for _index, title in positions}
+            target = wanted if wanted in sections else positions[0][1]
+            keep = next(index for index, title in positions if title == target)
+            replace[keep] = f"- {neu}"
+            delete.update(index for index, _title in positions if index != keep)
+            saved += sum(len(entry["text"]) for entry in entries) - len(neu)
+            rows.append(
+                {
+                    "ts": today(),
+                    "op": "dedup",
+                    "begriff": entries[0]["begriff"],
+                    "note": rel,
+                    "abschnitt": target,
+                    "alt": [{"abschnitt": title, "text": text} for title, text in wants],
+                    "neu": neu,
+                }
+            )
+        if not rows:
+            continue
+        print(f"zusammengeführt {rows[0]['begriff']} gruppen {len(rows)} stichpunkte -{len(delete)} zeichen -{saved}")
+        if dry_run:
+            continue
+        body = [replace.get(index, line) for index, line in enumerate(body) if index not in delete]
+        set_field(front, "aktualisiert", today())
+        write_document(path, front, body)
+        for row in rows:
+            append_ledger(roots, row)
+    if dry_run:
+        return 0
+    state_path = json_path.with_name("dedup-state.json")
+    try:
+        state = json.loads(state_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        state = {"erledigt": [], "notes": {}}
+    if stem not in state["erledigt"]:
+        state["erledigt"].append(stem)
+    state_path.write_text(json.dumps(state, ensure_ascii=False), encoding="utf-8")
+    # Eine große Notiz liegt in mehreren Shards. Fertig ist sie erst, wenn alle angewendet sind.
+    for rel in sorted({entry["note"] for entry in bullets_map.values()}):
+        if set(state["notes"].get(rel, [stem])) - set(state["erledigt"]):
+            continue
+        try:
+            _front, body = split_document((roots.vault / rel).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        append_ledger(
+            roots,
+            {"ts": today(), "op": "dedup-fertig", "note": rel, "stand": bullets_hash(note_bullets(body))},
+        )
+    return 0
+
+
+def matching_path(roots: Roots) -> Path:
+    return roots.trading / "Pilot" / "data" / "matching-liste.md"
+
+
+def candidates_path(roots: Roots) -> Path:
+    return work_dir(roots) / "such-kandidaten.json"
+
+
+def load_candidates(roots: Roots) -> dict[str, dict]:
+    try:
+        data = json.loads(candidates_path(roots).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def write_such_shards(roots: Roots, lauf: Lauf) -> tuple[list[Path], int]:
+    directory = work_dir(roots)
+    clear_shard_files(directory, "such")
+    register = load_register(roots.register)
+    waiting = [row for row in write_inventory(roots)["leer"] if row["quelle"] == "offen"]
+    waiting.sort(key=lambda row: (PRIORITY_ORDER.get(row["prioritaet"], 9), row["notiz"]))
+    batch = waiting[: lauf.leere_pro_lauf]
+    matching = matching_path(roots)
+    paths: list[Path] = []
+    for index, group in enumerate(split_groups(batch, lauf.such_shard_size), start=1):
+        path = directory / f"such-{index:02d}.md"
+        lines = [
+            f"# Such {index}",
+            "",
+            f"JSON: {display_path(roots, directory / f'such-{index:02d}.json')}",
+            f"Matching-Liste: {display_path(roots, matching) if matching.is_file() else 'fehlt'}",
+            "",
+            "Unten stehen Begriffe, deren Notiz leer ist. Gesucht ist, unter welchen Wörtern und in welchen Kapiteln die Bücher sie behandeln.",
+            "Die Bücher sind überwiegend englisch. Die Matching-Liste enthält je Buchordner das Inhaltsverzeichnis.",
+            "Lies die Matching-Liste einmal ganz, falls sie da ist. Sie ist lang, lies sie wenn nötig in mehreren Teilen. Keine andere Datei. Keine Subagents. Kein Git. Keine Begriffsnotiz anfassen.",
+            "Schreibe ein JSON-Array. Pro Begriff genau ein Objekt, in dieser Reihenfolge:",
+            '{"begriff": "Exakter Begriff", "suchwoerter": ["all-time high", "record high"], "kapitel": [{"buch": "ordnername", "von": 93, "bis": 115}]}',
+            "begriff ist der Name aus dieser Datei, unverändert.",
+            "suchwoerter: die englische Fachbezeichnung, Synonyme, Schreibvarianten und Abkürzungen, unter denen ein Fachbuch genau diesen Begriff nennt. Höchstens 8.",
+            "Ein Suchwort bezeichnet genau diesen Begriff im Sinn seines Hauptthemas. Kein Oberbegriff, kein verwandter Begriff und kein allgemeines Wort.",
+            "Für Buy-Side Liquidity also nicht liquidity, für Imbalance Zone nicht imbalance.",
+            "kapitel: Kapitel aus der Matching-Liste, deren Titel diesen Begriff oder sein direktes Oberthema nennt. Höchstens 4.",
+            "buch ist der Ordnername aus der Überschrift der Liste. von ist die Zahl am Ende der Kapitelzeile, bis die Zahl am Ende der Zeile des nächsten Kapitels.",
+            "Nimm das engste passende Unterkapitel. Eine Zeile ohne Zahl am Ende taugt nicht als Kapitel.",
+            "kapitel bleibt leer, wenn die Liste fehlt, das Buch kein Inhaltsverzeichnis hat oder kein Titel passt. Nicht raten.",
+            "Hier wird nur gesucht. Schreibe nichts über den Inhalt des Begriffs.",
+            "",
+            "## Begriffe",
+            "",
+        ]
+        for row in group:
+            unterthema = str(register.get(row["begriff"], {}).get("unterthema") or "")
+            lines.append(
+                f"- {row['begriff']} (Hauptthema {row['hauptthema']}, Unterthema {unterthema}, Priorität {row['prioritaet']})"
+            )
+        path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+        paths.append(path)
+    return paths, len(waiting)
+
+
+def cmd_such_shards(roots: Roots) -> int:
+    try:
+        lauf = require_lauf()
+    except RuntimeError as exc:
+        print(f"fehler: {exc}", file=sys.stderr)
+        return 1
+    paths, waiting = write_such_shards(roots, lauf)
+    print(f"app {lauf.app}")
+    print(f"branch {lauf.branch}")
+    print(f"modell {lauf.zuordnung_modell}")
+    print(f"leer-offen {waiting}")
+    return print_shards(roots, paths, "keine offenen leeren Begriffe")
+
+
+def word_patterns(words: list[str]) -> list[re.Pattern[str]]:
+    """Ein Muster für alle Suchwörter und eines für kurze Abkürzungen.
+
+    Eine Abkürzung wie FVG zählt nur in Großbuchstaben, sonst trifft sie Füllwörter.
+    Bindestrich, Leerzeichen und Zusammenschreibung gelten als dieselbe Schreibweise.
+    """
+    groups: dict[int, list[str]] = {}
+    for word in words:
+        parts = [re.escape(part) for part in re.split(r"[\s\-–]+", word.strip()) if part]
+        if len("".join(parts)) < 3:
+            continue
+        flags = 0 if word.isupper() and len(word) <= 5 else re.IGNORECASE
+        groups.setdefault(flags, []).append(r"[\s\-–]*".join(parts))
+    return [
+        re.compile(
+            r"(?<![A-Za-zÄÖÜäöüß0-9])(?:" + "|".join(found) + r")(?:e?s)?(?![A-Za-zÄÖÜäöüß0-9])",
+            flags,
+        )
+        for flags, found in groups.items()
+    ]
+
+
+def page_span(name: str) -> tuple[int, int] | None:
+    found = re.search(r"-p(\d+)-p(\d+)\.md$", name)
+    return (int(found.group(1)), int(found.group(2))) if found else None
+
+
+def chapter_fragments(roots: Roots, chapter: object, tolerance: int) -> list[str]:
+    """Fragmente zu einer Kapitelangabe aus der Matching-Liste.
+
+    Die Liste nennt PDF-Seiten, dieselbe Zählung wie der Fragmentname.
+    Die Toleranz am Ende fängt eine um wenige Seiten verrutschte Kapitelgrenze ab.
+    """
+    if not isinstance(chapter, dict):
+        return []
+    book = str(chapter.get("buch") or "").strip()
+    try:
+        start = int(chapter.get("von"))
+        end = int(chapter.get("bis") or start)
+    except (TypeError, ValueError):
+        return []
+    folder = roots.blocks / book
+    if not book or Path(book).name != book or not folder.is_dir():
+        print(f"buch-unbekannt {book}")
+        return []
+    found = []
+    for fragment in sorted(folder.glob("*.md")):
+        span = page_span(fragment.name)
+        if span and span[0] <= max(start, end) + tolerance and span[1] >= start:
+            found.append(vault_rel(roots, fragment))
+    return found
+
+
+def cmd_kandidaten(roots: Roots, records: list[dict], lauf: Lauf | None = None) -> int:
+    if lauf is None:
+        lauf = load_lauf()
+    register = load_register(roots.register)
+    tried = load_applied(roots)
+    state = load_candidates(roots)
+    texts = {
+        vault_rel(roots, path): " ".join(path.read_text(encoding="utf-8").split())
+        for path in sorted(roots.blocks.rglob("*.md"))
+    }
+    errors = 0
+    for record in records:
+        begriff = str(record.get("begriff") or "").strip() if isinstance(record, dict) else ""
+        if begriff not in register:
+            print(f"unbekannt {begriff}")
+            errors += 1
+            continue
+        words = [begriff]
+        given = record.get("suchwoerter") or []
+        for word in given if isinstance(given, list) else []:
+            word = " ".join(str(word).split())
+            if word and word.lower() not in {item.lower() for item in words}:
+                words.append(word)
+        words = words[:9]
+        patterns = word_patterns(words)
+        counted = []
+        for rel, text in texts.items():
+            count = sum(len(pattern.findall(text)) for pattern in patterns)
+            if count and (begriff, rel) not in tried:
+                counted.append((-count, rel))
+        by_text = [rel for _count, rel in sorted(counted)]
+        by_chapter: list[str] = []
+        chapters = record.get("kapitel") or []
+        for chapter in chapters[:4] if isinstance(chapters, list) else []:
+            for rel in chapter_fragments(roots, chapter, lauf.seitenversatz):
+                if rel not in by_chapter and (begriff, rel) not in tried:
+                    by_chapter.append(rel)
+        # Die Hälfte der Plätze gehört den stärksten Texttreffern, der Rest zuerst den Kapiteln.
+        half = (lauf.max_fragmente + 1) // 2
+        chosen = by_text[:half]
+        for rel in by_chapter + by_text[half:]:
+            if len(chosen) >= lauf.max_fragmente:
+                break
+            if rel not in chosen:
+                chosen.append(rel)
+        state[begriff] = {"suchwoerter": words, "fragmente": chosen}
+        print(f"kandidaten {begriff} {len(chosen)} (text {len(by_text)}, kapitel {len(by_chapter)})")
+    candidates_path(roots).write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 1 if errors else 0
+
+
+def mark_no_source(body: list[str]) -> list[str]:
+    line = (
+        f"{NO_SOURCE_PREFIX} In den ausgewerteten Büchern steht nichts zu diesem Begriff "
+        f"(Suche vom {today()})."
+    )
+    body = [item for item in body if not item.strip().startswith(NO_SOURCE_PREFIX)]
+    for index, item in enumerate(body):
+        if item.strip() == "> [!info] Platzhalter":
+            end = index + 1
+            while end < len(body) and body[end].startswith(">"):
+                end += 1
+            return body[:end] + [line] + body[end:]
+    for index, item in enumerate(body):
+        if item.startswith("# "):
+            return body[: index + 1] + ["", "> [!info] Platzhalter", line] + body[index + 1 :]
+    return body
+
+
+def cmd_fund_shards(roots: Roots, lauf: Lauf | None = None) -> int:
+    if lauf is None:
+        try:
+            lauf = require_lauf()
+        except RuntimeError as exc:
+            print(f"fehler: {exc}", file=sys.stderr)
+            return 1
+    register = load_register(roots.register)
+    state = load_candidates(roots)
+    applied = load_applied(roots)
+    pairs = [
+        (begriff, rel, str(register[begriff]["zielpfad"]).replace("\\", "/"))
+        for begriff, info in state.items()
+        if begriff in register
+        for rel in info.get("fragmente", [])
+        if (begriff, rel) not in applied
+    ]
+    print(f"app {lauf.app}")
+    print(f"branch {lauf.branch}")
+    print(f"modell {lauf.ergaenzung_modell}")
+    search = {
+        begriff: [
+            f"Hauptthema: {Path(str(register[begriff]['zielpfad'])).parent.name}, "
+            f"Unterthema: {register[begriff].get('unterthema') or ''}",
+            f"Suchwörter: {', '.join(info.get('suchwoerter') or [begriff])}",
+        ]
+        for begriff, info in state.items()
+        if begriff in register
+    }
+    paths = write_fill_shards(roots, lauf, pairs=pairs, prefix="fund", search=search)
+    if paths:
+        return print_shards(roots, paths, "")
+    # Alle Kandidaten sind gelesen. Was jetzt noch leer ist, hat in den Büchern keine Quelle.
+    for begriff, info in sorted(state.items()):
+        if begriff not in register:
+            continue
+        try:
+            path = note_path(roots, register[begriff])
+            front, body = split_document(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not note_is_empty(body) or field_value(front, "status") in LOCKED_STATUS:
+            continue
+        write_document(path, front, mark_no_source(body))
+        append_ledger(
+            roots,
+            {
+                "ts": today(),
+                "op": "keine-quelle",
+                "begriff": begriff,
+                "note": vault_rel(roots, path),
+                "suchwoerter": info.get("suchwoerter", []),
+                "gelesen": len(info.get("fragmente", [])),
+            },
+        )
+        print(f"keine-quelle {begriff}")
+    candidates_path(roots).unlink(missing_ok=True)
+    inventory = write_inventory(roots)
+    waiting = sum(1 for row in inventory["leer"] if row["quelle"] == "offen")
+    print(f"leer {inventory['anzahl_leer']} offen {waiting}")
+    print("keine offenen Fundstellen")
+    return 0
+
+
 def allowed_work_path(path: str) -> bool:
     path = path.replace("\\", "/").lstrip("./")
-    if path in {LEDGER_REL, APPLY_REL, PARAMETER_REL}:
+    if path in {LEDGER_REL, APPLY_REL, PARAMETER_REL, EMPTY_REL, MATCHING_REL}:
         return True
     return path.startswith(NOTES_PREFIX)
 
@@ -1619,8 +2440,167 @@ def self_test() -> int:
         )
         if empty != 1:
             raise SystemExit("leere Ergänzung auf gesperrter Notiz muss fehlerhaft bleiben")
+    self_test_pflege()
     print("apply_update self-test ok")
     return 0
+
+
+def self_test_pflege() -> None:
+    """Dubletten zusammenführen, Bestand der leeren Notizen, Suche und Nachtrag."""
+    import tempfile
+
+    def note_text(title: str, status: str, sections: dict[str, list[str]]) -> str:
+        lines = ["---", "typ: wissen", f"status: {status}", "aktualisiert: 2026-10-26", "---", "", f"# {title}", ""]
+        if status == "platzhalter":
+            lines += [
+                "> [!info] Platzhalter",
+                "> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).",
+                "",
+            ]
+        for section in (*CONTENT_SECTIONS, "Eigene Erkenntnisse", "Quellen und Fundstellen", "Verwandte Themen"):
+            lines += [f"## {section}", "", *[f"- {item}" for item in sections.get(section, [])], ""]
+        return "\n".join(lines)
+
+    flat = "Flaches Open Interest ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich dahinter."
+    flat_again = "Immer wenn das Open Interest flach wird, blinkt eine gelbe Warnung: der Trend altert, und die besten Gewinne liegen wahrscheinlich hinter ihm."
+    percent = "Steigende Volatilität weitet den Kanal, ein Abstand von 8 bis 10 Prozent ist dann nicht ungewöhnlich."
+    widen = "Steigende Volatilität weitet den Kanal."
+    overbought = "Erreicht der Preis die Overbought-Linie nicht mehr, warnt das vor einer Abwärtswende."
+    with tempfile.TemporaryDirectory() as tmp:
+        trading = Path(tmp) / "Trading"
+        roots = Roots(
+            vault=Path(tmp),
+            trading=trading,
+            notes=trading / "Notes",
+            blocks=trading / "Pilot" / "blocks",
+            register=trading / "System" / "Automation" / "concept-links.json",
+            ledger=trading / "Pilot" / "data" / "ledger.jsonl",
+        )
+        concepts = {
+            "Trendwende": "Trading/Notes/01 - A/Trendwende.md",
+            "Allzeithoch": "Trading/Notes/03 - B/Allzeithoch.md",
+            "Order Block": "Trading/Notes/08 - C/Order Block.md",
+        }
+        roots.register.parent.mkdir(parents=True)
+        roots.register.write_text(
+            json.dumps(
+                {
+                    "konzepte": [
+                        {"begriff": name, "zieltyp": "wissensnotiz", "primaer": True, "zielpfad": rel, "prioritaet": "A"}
+                        for name, rel in concepts.items()
+                    ]
+                }
+            ),
+            encoding="utf-8",
+        )
+        for name, rel in concepts.items():
+            (roots.vault / rel).parent.mkdir(parents=True)
+            filled = {"Kernaussagen": [flat, percent, overbought], "Regeln und Kriterien": [flat_again, widen]}
+            (roots.vault / rel).write_text(
+                note_text(name, "entwurf", filled) if name == "Trendwende" else note_text(name, "platzhalter", {}),
+                encoding="utf-8",
+            )
+        book = roots.blocks / "book"
+        book.mkdir(parents=True)
+        hit = book / "book-block-001-p001-p020.md"
+        hit.write_text("# Book — pages 1–20\n\nThe index made a new all-time\nhigh in March.\n", encoding="utf-8")
+        chapter = book / "book-block-005-p090-p110.md"
+        chapter.write_text("# Book — pages 90–110\n\nNothing here.\n", encoding="utf-8")
+        lauf = load_lauf({"CURSOR_AGENT": "1"})
+
+        inventory = write_inventory(roots)
+        if [row["begriff"] for row in inventory["leer"]] != ["Allzeithoch", "Order Block"]:
+            raise SystemExit(f"Bestand leer falsch: {inventory['leer']}")
+        if [row["begriff"] for row in inventory["teilweise_leer"]] != ["Trendwende"]:
+            raise SystemExit(f"Bestand teilweise leer falsch: {inventory['teilweise_leer']}")
+
+        topics = open_dedup_notes(roots)
+        if sorted(topics) != [1] or len(topics[1][0]) != 1:
+            raise SystemExit(f"offene Dubletten-Notizen falsch: {topics}")
+        shards, rest = write_dedup_shards(roots, lauf, 1, topics[1][0])
+        if len(shards) != 1 or rest != 0 or f"n4 [Regeln und Kriterien] {flat_again}" not in shards[0].read_text(encoding="utf-8"):
+            raise SystemExit("Dedup-Shard falsch")
+        answer = shards[0].with_suffix(".json")
+        answer.write_text(
+            json.dumps(
+                [
+                    {"alt": ["n1", "n4"], "neu": flat},
+                    {"alt": ["n2", "n5"], "neu": widen},
+                    {"alt": ["n3", "n1"], "neu": overbought},
+                ]
+            ),
+            encoding="utf-8",
+        )
+        if cmd_dedup(roots, answer, dry_run=False, lauf=lauf) != 0:
+            raise SystemExit("dedup fehlgeschlagen")
+        merged = (roots.vault / concepts["Trendwende"]).read_text(encoding="utf-8")
+        if merged.count(flat) != 1 or flat_again in merged:
+            raise SystemExit("gleiche Aussage wurde nicht zusammengeführt")
+        if percent not in merged or f"- {widen}\n" not in merged:
+            raise SystemExit("Zusammenführung hat Zahlen verloren")
+        if overbought not in merged:
+            raise SystemExit("Kennung wurde in zwei Gruppen benutzt")
+        if open_dedup_notes(roots)[1][0]:
+            raise SystemExit("geprüfte Notiz bleibt für Dubletten offen")
+        if dedup_reject([flat, flat_again], flat + " Das gilt nach Murphy seit 1986 als Faustregel.", lauf) == "":
+            raise SystemExit("hinzugefügter Inhalt wurde angenommen")
+
+        such, waiting = write_such_shards(roots, lauf)
+        if len(such) != 1 or waiting != 2 or "- Order Block (" not in such[0].read_text(encoding="utf-8"):
+            raise SystemExit("Such-Shard falsch")
+        found = [
+            {"begriff": "Allzeithoch", "suchwoerter": ["all-time high"], "kapitel": [{"buch": "book", "von": 92, "bis": 104}]},
+            {"begriff": "Order Block", "suchwoerter": ["order block", "OB"], "kapitel": []},
+        ]
+        if cmd_kandidaten(roots, found, lauf) != 0:
+            raise SystemExit("kandidaten fehlgeschlagen")
+        state = load_candidates(roots)
+        if state["Allzeithoch"]["fragmente"] != [vault_rel(roots, hit), vault_rel(roots, chapter)]:
+            raise SystemExit(f"Kandidaten falsch: {state['Allzeithoch']}")
+        if state["Order Block"]["fragmente"]:
+            raise SystemExit("Order Block hat Kandidaten")
+        if cmd_fund_shards(roots, lauf) != 0:
+            raise SystemExit("fund-shards fehlgeschlagen")
+        fund = sorted(work_dir(roots).glob("fund-*.md"))
+        if len(fund) != 1 or "Suchwörter: Allzeithoch, all-time high" not in fund[0].read_text(encoding="utf-8"):
+            raise SystemExit("Fund-Shard falsch")
+        late = [
+            {
+                "begriff": "Allzeithoch",
+                "fragment": str(hit),
+                "sections": {"Kurzdefinition": ["Ein Allzeithoch ist der höchste je gehandelte Kurs."]},
+                "fertig": True,
+            },
+            {"begriff": "Allzeithoch", "fragment": str(chapter), "sections": {}, "fertig": True},
+        ]
+        if cmd_add(roots, late, dry_run=False, with_source=True, lauf=lauf) != 0:
+            raise SystemExit("nachtrag fehlgeschlagen")
+        high = (roots.vault / concepts["Allzeithoch"]).read_text(encoding="utf-8")
+        if "status: entwurf" not in high or "Platzhalter" in high or "höchste je gehandelte" not in high:
+            raise SystemExit(high)
+        if "book-block-001-p001-p020|S. 1–20]]" not in high or "book-block-005" in high:
+            raise SystemExit("Quellenzeile des Nachtrags falsch")
+        if cmd_fund_shards(roots, lauf) != 0:
+            raise SystemExit("Abschluss fehlgeschlagen")
+        block = (roots.vault / concepts["Order Block"]).read_text(encoding="utf-8")
+        if block.count(NO_SOURCE_PREFIX) != 1 or "status: platzhalter" not in block:
+            raise SystemExit(block)
+        inventory = write_inventory(roots)
+        if inventory["leer"] != [
+            {
+                "begriff": "Order Block",
+                "hauptthema": "08 - C",
+                "prioritaet": "A",
+                "notiz": concepts["Order Block"],
+                "quelle": "keine",
+            }
+        ]:
+            raise SystemExit(f"Bestand nach Nachtrag falsch: {inventory['leer']}")
+        if write_such_shards(roots, lauf)[0]:
+            raise SystemExit("Begriff ohne Quelle wird erneut gesucht")
+        _front, body = split_document(block)
+        if any(NO_SOURCE_PREFIX in line or "Platzhalter" in line for line in drop_placeholder(body)):
+            raise SystemExit("Hinweis keine Quelle bleibt nach dem Füllen stehen")
 
 
 def main(argv: list[str]) -> int:
@@ -1645,14 +2625,29 @@ def main(argv: list[str]) -> int:
         return cmd_link_shards(roots)
     if command == "fill-shards":
         return cmd_fill_shards(roots)
-    if command in {"link", "add"}:
+    if command == "bestand":
+        return cmd_bestand(roots)
+    if command == "dedup-shards":
+        if args and not args[0].isdigit():
+            print("Aufruf: apply_update.py dedup-shards [Themennummer]", file=sys.stderr)
+            return 2
+        return cmd_dedup_shards(roots, int(args[0]) if args else None)
+    if command == "such-shards":
+        return cmd_such_shards(roots)
+    if command == "fund-shards":
+        return cmd_fund_shards(roots)
+    if command in {"link", "add", "dedup", "kandidaten", "nachtrag"}:
         if len(args) != 1:
             print(f"Aufruf: apply_update.py {command} datei.json", file=sys.stderr)
             return 2
+        if command == "dedup":
+            return cmd_dedup(roots, Path(args[0]), dry_run=dry_run)
         records = load_records(Path(args[0]))
         if command == "link":
             return cmd_link(roots, records, dry_run=dry_run)
-        return cmd_add(roots, records, dry_run=dry_run)
+        if command == "kandidaten":
+            return cmd_kandidaten(roots, records)
+        return cmd_add(roots, records, dry_run=dry_run, with_source=command == "nachtrag")
     print(f"unbekanntes Kommando: {command}", file=sys.stderr)
     return 2
 
