@@ -12,7 +12,7 @@ from collections import defaultdict
 
 from common import PAGES_JSONL, PILOT_DIR, file_key, iter_jsonl, slug
 
-TEXT_DIR = PILOT_DIR / "text"
+TEXT_DIR = PILOT_DIR / "Buecher-Volltext"
 
 
 def main() -> None:

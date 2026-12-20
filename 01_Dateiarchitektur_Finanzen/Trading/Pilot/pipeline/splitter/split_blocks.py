@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 PILOT_ROOT = Path(__file__).resolve().parents[2]
-TEXT_DIR = PILOT_ROOT / "text"
+TEXT_DIR = PILOT_ROOT / "Buecher-Volltext"
 BLOCKS_DIR = PILOT_ROOT / "blocks"
 
 MAX_PAGES_PER_BLOCK = 20

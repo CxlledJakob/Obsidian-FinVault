@@ -4,7 +4,7 @@
     python3 parse_pdf.py --pdf-dir /pfad/zu/den/pdfs
     python3 parse_pdf.py --self-test
 
-The Markdown files land in Trading/Pilot/text. The splitter reads them next.
+The Markdown files land in Trading/Pilot/Buecher-Volltext. The splitter reads them next.
 """
 
 from __future__ import annotations
