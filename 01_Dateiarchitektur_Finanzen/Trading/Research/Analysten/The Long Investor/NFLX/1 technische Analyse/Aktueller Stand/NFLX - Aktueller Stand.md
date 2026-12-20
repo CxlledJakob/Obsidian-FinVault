@@ -1,115 +1,132 @@
 ---
-typ: analysten-wertpapierstatus
+typ: analysten-aktueller-stand
 status: review
 quelle: Patreon
 analyst: The Long Investor
-instrument: "NFLX"
+instrument: "Netflix"
 ticker: NFLX
-letztes_update: "[[2026-11-05 - NFLX - Analysten-Update]]"
+letztes_update: "[[2026-12-16 - NFLX - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-11-05
-erstes_update: "[[2026-11-05 - NFLX - Analysten-Update]]"
-anzahl_updates: 1
+stand: 2026-12-16
+erstes_update: "[[2026-09-04 - NFLX - Analysten-Update]]"
+anzahl_updates: 15
 theorie:
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|Unterstützungen & Widerstände]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
-pruefhinweise: []
-aktualisiert_am: 2026-11-05T21:32:48.779Z
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+  - "[[Trading/Notes/04 - Chartmuster/Fallender Keil|Fallender Keil]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+pruefhinweise:
+  - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
+  - "Zuletzt genannter Kurs: 58 USD (16. Dezember)"
+  - "200 WMA früher 81 USD (30. Oktober), 74 USD (5. November) und um 67–70 USD (13. November); 50 WMA früher 83 USD und um 80 USD; zuletzt beide nahe 75 USD"
+  - "Bear-Case-Bedingung „Wochenschluss unter dem 0.618 Fib“ (29. Oktober) nicht übernommen: Der Kurs liegt seitdem darunter, der Analyst nennt stattdessen den Bruch von 57 USD als Abwärtsrisiko"
+  - "Ziel 254 USD (1.618 Fib, 29. Oktober) seitdem nicht wiederholt, aber nicht verworfen; 182 USD hieß dort 1 Fib, später 1-Extension bzw. 1 Fib"
+  - "0.786 Fib bei 41,59 USD (13. November) entspricht dem späteren 0.78 Fib bei 41 USD"
+  - "Konsens zuletzt 84 USD (11. Dezember); am 19. November 85 USD von 51 Analysten"
+  - "Begriffe \"Buy Zone\", \"Bull Case\", \"Bear Case\" sowie gleitende Durchschnitte (WMA) stehen nicht im Register"
+aktualisiert_am: 2026-12-20T01:42:00Z
 verarbeitung:
-  workflow: "FinVault Status fortschreiben v0.1"
-  prompt_version: "status-abgleich-v1"
-  modell: "claude-haiku-5-5"
+  workflow: "Claude TLI-Import (NFLX-Historie)"
+  prompt_version: "anweisung-tli-import v1.4"
+  modell: "claude-opus-5-5"
 ---
 
-# NFLX – Aktueller Analystenstand
+# NFLX – Aktueller Stand
 
-> **Datei-Stand:** [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]] · 1 Update(s) seit 05.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
+> **Datei-Stand:** [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]] · 15 Update(s) seit 04.09.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Der Analyst sieht NFLX nach einem sauberen Test des 0.618 Fib bei 61 USD in einer klaren ABC-Korrektur. Der Kurs liegt bei 66 USD und notiert unter dem 200 WMA, aber in der Buy Zone. Als nächstes Ziel nennt der Analyst das 200 WMA bei 74 USD, darüber soll das 50 WMA bei 83 USD folgen.
+Laut Analyst steht NFLX bei 58 USD in der Buy Zone auf dem Wochenchart zwischen dem 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 61 USD und dem 0.65 Fib bei 57 USD. Er beobachtet das Zusammentreffen aus unterer gelber Trendlinie des [[Trading/Notes/04 - Chartmuster/Fallender Keil|fallenden Keils]] und 0.65 Fib als [[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]]; gestaffeltes Einsteigen sei für Bullen völlig verständlich ([[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]).
 
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+*Stand: [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]*
 
 ## Aktives Primärszenario
-Der Analyst erwartet eine Rückeroberung des 200 WMA nach einigen Monaten unter diesem Niveau, ähnlich wie 2022, als der Kurs etwa fünf bis sechs Monate unter dem 200 WMA verblieb.
+Halt am 0.65 Fib, dann das 0.618 Fib bei 61 USD als ersten [[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]] zurückerobern; die blaue Bull/Bear-Linie bei 70 USD muss fallen, bevor NFLX in den Bull Case zurückkehrt. Danach soll der Kurs das Zusammentreffen nahe 75 USD von unten testen und zur Unterstützung machen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]) ([[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]). Eine Rückeroberung von 70 USD öffnet laut Analyst den Weg Richtung 133 USD, 137 USD und 182 USD ([[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]).
 
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+*Stand: [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]*
 
 ## Alternatives Szenario
+Hält 57 USD nicht, ist das 0.78 Fib bei 41 USD das nächste Abwärtsrisiko ([[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]).
+
+*Stand: [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]*
 
 ## Entscheidende Trigger
-- Rückeroberung des 200 WMA (74 USD) als Unterstützung
-- Bruch über das 50 WMA bei 83 USD
-
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+- Halt bei 57 USD (0.65 Fib mit unterer Keillinie) · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- Rückeroberung von 61 USD (0.618 Fib) · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- Rückeroberung der blauen Bull/Bear-Linie bei 70 USD · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- Higher Low und Ausbruch aus dem Keil · Stand [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
 
 ## Unterstützungen
-- **61 USD** – 0.618 Fib / Unterstützung (Getestet, Käufer sollen eingestiegen sein) · gültig · erstmals [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]] · zuletzt bestätigt [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]
+- **57 USD** – 0.65 Fib mit unterer gelber Trendlinie des fallenden Keils · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- **41 USD** – 0.78 Fib, nächstes Abwärtsrisiko · Stand [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
 
 ## Widerstände
-- **83 USD** – 50 WMA (Bruch darüber erwartet) · gültig · erstmals [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]] · zuletzt bestätigt [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]
+- **61 USD** – 0.618 Fib, erster Widerstand · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- **70 USD** – blaue Bull/Bear-Linie · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- **75 USD** – 200 WMA, 50 WMA und 0.5 Fib (nahe) · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- Buy Zone (Grenzen nicht genannt) · gültig · erstmals [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]] · zuletzt bestätigt [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]
+- Buy Zone zwischen 61 und 57 USD; gestaffeltes Einsteigen für Bullen verständlich · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
 
 ## Kursziele
-- **74 USD** – 200 WMA (Nächstes Ziel) · gültig · erstmals [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]] · zuletzt bestätigt [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]
+- **133 USD** · Stand [[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]
+- **137 USD** – 0.618 Fib ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]) · Stand [[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]
+- **182 USD** – 1 Fib · Stand [[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]
+- **160 USD** – Pfad bis 2028 · Stand [[2026-11-19 - NFLX - Analysten-Update|19.11.2026]]
+- **254 USD** – 1.618 Fib · Stand [[2026-10-29 - NFLX - Analysten-Update|29.10.2026]]
+- **84 USD** – Konsens-Kursziel (Fremdeinschätzung) · Stand [[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]
 
 ## Invalidationsbedingungen
+- Bruch von 57 USD: Abwärtsrisiko bis 41 USD · Stand [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
 
 ## Elliott-Wellen-Stand
-Der Analyst sieht eine klare ABC-Korrektur.
+Top von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] nahe 133 USD Mitte 2025 ([[2026-11-13 - NFLX - Analysten-Update|13.11.2026]]); seitdem [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]: Welle A etwa 76 USD Anfang 2026, Welle B Richtung 108 USD im Frühjahr ([[2026-11-19 - NFLX - Analysten-Update|19.11.2026]]); Welle C läuft im fallenden Keil und hält zwischen 61 und 57 USD ([[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]).
 
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+*Stand: [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]*
 
 ## Trendstruktur
-Der Kurs liegt unter dem 200 WMA. Der Analyst hält es für selten, dass NFLX unter das 200 WMA fällt; der letzte vergleichbare Fall war 2022.
+Fallender Keil in Welle C; Kurs unter dem 200 WMA ([[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]). Laut Analyst fällt NFLX selten unter den 200 WMA, zuletzt 2022 für fünf bis sechs Monate ([[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]).
 
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+*Stand: [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 200 WMA bei 74 USD: vom Kurs verloren, Rückeroberung erwartet; nächstes Ziel des Analysten
-- 50 WMA bei 83 USD: Widerstand, Bruch darüber erwartet
-
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+- 200 WMA und 50 WMA beide nahe 75 USD, zusammen mit dem 0.5 Fib · Widerstand · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
 
 ## Fibonacci-Niveaus
-- 0.618 Fib bei 61 USD: Unterstützung, laut Analyst sauber getestet, Käufer sollen eingestiegen sein
+- 0.78 Fib bei 41 USD · Stand [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
+- 0.65 Fib bei 57 USD · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- 0.618 Fib bei 61 USD · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- 0.5 Fib nahe 75 USD · Stand [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
 
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
+## Fundamentale Aussagen
+- Q3 (20. Oktober): Umsatz 12,9 Mrd. USD (+12 %), EPS 0,87 USD (Erwartung 0,82 USD), operative Marge 34,6 %; Werbeumsatz-Prognose 2026 auf etwa 2,7 Mrd. USD gesenkt; Wachstum von 16 % auf etwa 12 % verlangsamt [[2026-11-19 - NFLX - Analysten-Update|19.11.2026]]
+- Nächste Zahlen um den 19. Januar 2027 [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Rückeroberung des 200 WMA (74 USD) als Unterstützung
-- Bruch über das 50 WMA bei 83 USD
-- Invalidierungsniveau nicht genannt
-- Zeithorizont nicht genannt
-
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
-
-## Änderungen durch das letzte Update
-Bezug: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]
-
-### Neu
-- **61 USD** – 0.618 Fib / Unterstützung (Getestet, Käufer sollen eingestiegen sein) · Unterstützung
-- **83 USD** – 50 WMA (Bruch darüber erwartet) · Widerstand
-- Buy Zone (Grenzen nicht genannt) · Kauf-/Beobachtungszone
-- **74 USD** – 200 WMA (Nächstes Ziel) · Kursziel
-
-### Weiterhin gültig
-
-### Geändert
-- Aktualisierte Abschnitte: Kurzüberblick, Primärszenario, Trigger, [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]-Stand, Trendstruktur, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten und Risiken
-
-### Nicht mehr gültig
+- Halt bei 57 USD und Higher Low [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
+- Rückeroberung von 70 USD [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Kein Invalidierungsniveau genannt
-- Kein Zeithorizont genannt
-- Grenzen der Buy Zone nicht genannt
-- Der Kurs liegt aktuell unter dem 200 WMA
+- Fall bis 41 USD, falls 57 USD bricht [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
+- Wachstumsverlangsamung und gesenkte Werbeumsatz-Prognose [[2026-11-19 - NFLX - Analysten-Update|19.11.2026]]
 
-*Stand: [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]*
-
-## Verwendete Analysten-Updates
-- [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]] – neu 4, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 9
+## Verknüpfte Analysten-Updates
+- [[2026-12-16 - NFLX - Analysten-Update|16.12.2026]]
+- [[2026-12-11 - NFLX - Analysten-Update|11.12.2026]]
+- [[2026-12-07 - NFLX - Analysten-Update|07.12.2026]]
+- [[2026-12-01 - NFLX - Analysten-Update|01.12.2026]]
+- [[2026-11-27 - NFLX - Analysten-Update|27.11.2026]]
+- [[2026-11-25 - NFLX - Analysten-Update|25.11.2026]]
+- [[2026-11-23 - NFLX - Analysten-Update|23.11.2026]]
+- [[2026-11-19 - NFLX - Analysten-Update|19.11.2026]]
+- [[2026-11-13 - NFLX - Analysten-Update|13.11.2026]]
+- [[2026-11-09 - NFLX - Analysten-Update|09.11.2026]]
+- [[2026-11-05 - NFLX - Analysten-Update|05.11.2026]]
+- [[2026-10-30 - NFLX - Analysten-Update|30.10.2026]]
+- [[2026-10-29 - NFLX - Analysten-Update|29.10.2026]]
+- [[2026-10-27 - NFLX - Analysten-Update|27.10.2026]]
+- [[2026-09-04 - NFLX - Analysten-Update|04.09.2026]]
