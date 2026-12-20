@@ -1,4 +1,4 @@
-# Anweisung: TLI-Mails ins FinVault einpflegen (v1.3, Stand 19.12.2026)
+# Anweisung: TLI-Mails ins FinVault einpflegen (v1.4, Stand 19.12.2026)
 
 > Diese Anweisung steuert die geplante Aufgabe „TLI-Mails ins Vault“. Mit Alex abgestimmt am 17.12.2026.
 > Stellen mit *(Annahme)* wurden ohne ausdrückliche Entscheidung festgelegt und können jederzeit geändert werden.
@@ -16,7 +16,7 @@ Diese Regeln gelten immer und gehen allem anderen vor:
 3. **Nie überschreiben.** Jeder Beitrag ist ein eigener historischer Stand. Existiert die Zieldatei schon, wird nichts geschrieben und der Fall im Log vermerkt. Ausnahmen: In bestehenden Dateien darf nur das Feld `nachfolger` gesetzt werden, und `<TICKER> - Aktueller Stand.md` wird bei jedem Analyse-Update neu geschrieben, nur mit dem, was aktuell gilt (Abschnitt 7.4).
 4. **Status `review`.** Jede neue Datei bekommt `status: review`.
 5. **Nur der Bereich `Trading`.** Geschrieben wird nur unter `01_Dateiarchitektur_Finanzen/Trading/`. `.cursor/rules`, `Notes/` (Theorie) und alles von Jakob bleiben unangetastet.
-6. **Gmail: nur Label verschieben.** Erlaubt ist ausschließlich das Umlabeln nach erfolgreichem Push (Abschnitt 9.1, Freigabe Alex 17.12.). Nichts löschen, nichts in den Papierkorb, nicht als gelesen markieren, keine anderen Labels anfassen.
+6. **Gmail: nur Label verschieben.** Erlaubt ist ausschließlich das Umlabeln nach erfolgreichem Push (Abschnitt 9.1 und 9.2, Freigabe Alex 17.12., Label `FinVault/Download` Alex 19.12.). Nichts löschen, nichts in den Papierkorb, nicht als gelesen markieren, keine anderen Labels anfassen.
 7. **Keine Zugangsdaten speichern.** Patreon-Links enthalten einen persönlichen `token`. Gespeichert wird nur die bereinigte Beitrags-URL, z. B. `https://www.patreon.com/thelonginvestor/posts/be-watchlist-178548380`.
 
 ---
@@ -76,6 +76,8 @@ Sonderfälle:
 - **Equity Brief** (z. B. „$SNDK - Q1'27 Equity Brief“): wird wie 3 Bewertung behandelt (Template Analysten-Valuation-Analysis), weil der Inhalt nur als PDF kommt *(Annahme)*.
 - **„Jetzt ansehen“-Mails** (z. B. „NVIDIA Vera Rubin“): Enthält die Mail statt Beitragstext nur „Jetzt ansehen“, ist es ein Video → 7, keine Datei *(Annahme)*.
 - **PDF-Beiträge** (Valuation, Equity Brief): Der Inhalt liegt hinter dem Patreon-Login. Es wird trotzdem sofort eine Datei aus dem Template angelegt, mit `inhalt_vollständig: false`, `pdf: ausstehend` und dem Namen des Anhangs (z. B. „VA HOOD - Q3'26.pdf“). Liegt eine PDF mit genau diesem Namen in `Trading/Inbox/New/`, wird sie ausgelesen und die ausstehende Datei befüllt (einzige erlaubte Ausnahme vom Überschreib-Verbot), danach `pdf: ausgewertet`. Niemals mit Login-Daten auf Patreon zugreifen.
+  - **Postfach (Entscheidung Alex, 19.12.):** Jede Mail, deren Datei mit `pdf: ausstehend` angelegt wurde (auch „Full Thesis“ oder andere Beiträge mit PDF-Anhang), kommt nach dem Push ins Label `FinVault/Download` statt nach `FinVault/Verarbeitet` (Abschnitt 9.1). So sieht Alex auf einen Blick, welche PDFs er bei Patreon herunterladen muss.
+  - **Ablauf für Alex:** PDF aus dem Patreon-Beitrag herunterladen, Dateinamen nicht ändern, in `Trading/Inbox/New/` ablegen. Der nächste Lauf wertet es aus und schiebt die Mail nach `FinVault/Verarbeitet` (Abschnitt 9.2).
 
 **Dateinamen:** `JJJJ-MM-TT - <TICKER> - <Art>.md`, also z. B. `2026-12-17 - BE - Analysten-Update.md`, `… - Earnings.md`, `… - Valuation Analysis.md`. Ohne Ticker: `JJJJ-MM-TT - <Kategorie> - <Titel>.md`. Gibt es am selben Tag schon eine Datei mit diesem Namen, wird ` (2)` angehängt.
 
@@ -311,6 +313,7 @@ Erst wenn der Push auf `main` geklappt hat, wird jede Mail des Laufs umgelabelt:
 | Ergebnis im Log | Ziel-Label |
 |---|---|
 | `geschrieben` | `FinVault/Verarbeitet` |
+| `geschrieben`, Datei hat `pdf: ausstehend` | `FinVault/Download` |
 | `manuelle Prüfung` (Datei in `9 Manuelle Prüfung/`) | `FinVault/Fehler` |
 | `übersprungen` (Video, fremder Absender) | `FinVault/Ignoriert` |
 | `abgebrochen` oder Push fehlgeschlagen | bleibt in `FinVault/Eingang_jakob` |
@@ -320,8 +323,18 @@ Erst wenn der Push auf `main` geklappt hat, wird jede Mail des Laufs umgelabelt:
 - Scheitert das Umlabeln, bleibt die Mail im Eingang; der nächste Lauf erkennt sie über das Log (Abschnitt 2) und holt nur das Umlabeln nach.
 - Im Log je Mail zusätzlich `ziel_label` eintragen.
 
+### 9.2 PDFs aus `Trading/Inbox/New/` und Label `FinVault/Download`
+
+Bei jedem Lauf, auch wenn keine neue Mail da ist:
+
+1. Alle Dateien mit `pdf: ausstehend` suchen und ihr Feld `anhang` mit den PDFs in `Trading/Inbox/New/` vergleichen (Name exakt gleich).
+2. Passt ein PDF: auslesen, die wartende Datei befüllen (Abschnitt 4), `pdf: ausgewertet`, `inhalt_vollständig: true` (nur wenn wirklich alles ausgelesen werden konnte), Prüfhinweise ergänzen. Das PDF bleibt liegen *(Annahme)*, es wird nichts gelöscht.
+3. Erst nach erfolgreichem Push: die Mail mit der `gmail_message_id` der Datei nach `FinVault/Verarbeitet` verschieben (hinzufügen, dann `FinVault/Download` entfernen). Log-Zeile mit Ergebnis `pdf ausgewertet` und `ziel_label`.
+4. Liegt in `Trading/Inbox/New/` ein PDF, zu dem keine wartende Datei passt: nichts verschieben, im Bericht melden.
+5. Scheitert das Auslesen, bleibt die Mail in `FinVault/Download` und die Datei auf `pdf: ausstehend`; im Bericht melden.
+
 ---
 
 ## 10. Bericht
 
-Kurze Meldung nach jedem Lauf: Wie viele Mails, welche Dateien, wohin sie im Postfach verschoben wurden, was in die manuelle Prüfung ging und warum. Keine Bewertung, keine Kaufempfehlung.
+Kurze Meldung nach jedem Lauf: Wie viele Mails, welche Dateien, wohin sie im Postfach verschoben wurden, was in die manuelle Prüfung ging und warum. Dazu: welche PDFs ausgewertet wurden und wie viele Mails noch in `FinVault/Download` auf ein PDF warten (mit Anhangsnamen). Keine Bewertung, keine Kaufempfehlung.
