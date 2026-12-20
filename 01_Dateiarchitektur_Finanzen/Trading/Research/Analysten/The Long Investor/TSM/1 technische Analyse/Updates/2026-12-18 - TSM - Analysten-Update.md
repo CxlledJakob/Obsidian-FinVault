@@ -12,7 +12,7 @@ analyseart:
   - fundamental
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/tsm-178633764"
-vorgänger: ""
+vorgänger: "[[2026-12-11 - TSM - Analysten-Update]]"
 nachfolger: ""
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
