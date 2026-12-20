@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Hidden-Markov-Modell
@@ -27,6 +27,11 @@ aktualisiert: 2026-11-05
 - In Zustand i gilt rt = βi√ht + √ht εt und ht = αi0 + αi1 ht−1 + αi2 a²t−1, mit at = √ht εt und gaußschem weißem Rauschen εt vom Mittel 0 und der Varianz 1; zur eindeutigen Beschriftung wird β2 > β1 gesetzt.
 - Eine Prognose ist eine Mischung über die möglichen Zustandskonfigurationen und hat deshalb oft hohe Unsicherheit in der Punktprognose.
 - Die Posterior-Verteilung der Übergangswahrscheinlichkeit ei ist Beta(γi1 + ℓi, γi2 + ni − ℓi), mit ℓi Wechseln aus Zustand i und ni Beobachtungen in diesem Zustand.
+- Hidden-Markov-Modelle, neben Kalman-Filter und neuronalen Netzen, werden eingesetzt, um zu erkennen, ob die Kurse in einem Mean-Reversion- oder einem Trendregime sind. Allgemeine Theorien dieser Art hat der Autor für den Handel nicht nützlich gefunden.
+- Der akademische Aufbau eines Regimewechsels bei Aktienkursen hat vier Schritte. Die Regime haben verschiedene Verteilungen der Kurse. Im einfachsten Fall sind die Logkurse beider Regime normal mit verschiedenen Mitteln oder verschiedenen Standardabweichungen. Zwischen den Regimes besteht eine Übergangswahrscheinlichkeit. Die Parameter werden per Maximum Likelihood an vergangene Kurse angepasst. Aus dem angepassten Modell folgen das erwartete Regime des nächsten Zeitpunkts und, wichtiger, der erwartete Aktienkurs.
+- Dieser Ansatz heißt Markov Regime Switching oder Hidden-Markov-Modell und ruht gewöhnlich auf einem bayesianischen Wahrscheinlichkeitsrahmen. Genannt werden Nielsen und Olesen 2000, van Norden und Schaller 1993 sowie Kaufmann und Scheicher 1996.
+- Trotz des eleganten Rahmens sind solche Modelle für den tatsächlichen Handel im Allgemeinen unbrauchbar. Sie unterstellen zu jeder Zeit konstante Übergangswahrscheinlichkeiten.
+- Praktisch, wie bei Nielsen und Olesen, besteht jederzeit nur eine sehr kleine Wahrscheinlichkeit für den Wechsel aus einem normalen ruhigen Regime in ein volatiles Regime. Händler brauchen den Zeitpunkt und die genauen Bedingungen, unter denen diese Wahrscheinlichkeit plötzlich ihren Gipfel erreicht. Diese Frage behandeln Turning-Points-Modelle.
 
 ## Funktionsweise
 
@@ -74,5 +79,6 @@ aktualisiert: 2026-11-05
 
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-012-p210-p229|S. 210–229]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
 
 ## Verwandte Themen

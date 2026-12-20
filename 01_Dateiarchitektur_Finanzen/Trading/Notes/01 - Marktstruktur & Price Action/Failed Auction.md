@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Failed Auction
@@ -28,6 +28,14 @@ aktualisiert: 2026-10-30
 - Scheitert der Bruch unter ein Tief, das mehrere Monate gehalten hat, weil kein neues Geschäft kommt, erfasst die Gegenreaktion oft alle Timeframes und läuft Tage, Wochen oder länger dagegen.
 - Eine Failed Auction an einem langfristigen Referenzpunkt kann den Beginn eines großen langfristigen Aufwärtstrends setzen.
 - Eine verkaufende Failed Auction kann langfristiges Short Covering auslösen.
+- Die Extreme eines Profils, höchstes und tiefstes Preisniveau, sind stets zentrale Referenzpunkte und gelten je nach dort entstandenem Handel als vollendete oder unvollendete Auktion.
+- Eine vollendete Auktion zeigt zum Ende hin abnehmendes Handeln, fehlendes Interesse abseits der Value-Zone und eine klare Ablehnung; ihrer Natur nach ist sie ein Low Volume Node.
+- Der Volumenrückgang entsteht, weil eine Seite den Preis als vorteilhafte Gelegenheit nutzt und einsteigt, während die Gegenseite nicht teilnimmt.
+- Eine unvollendete Auktion erscheint als High Volume Node am Profilende, zeigt Interesse am Handel in dieser Zone und legt einen späteren Besuch nahe, wenn der Preis sich entfernt hat.
+- Beim späteren Besuch kann die Absicht das Beenden der Auktion mit Drehung sein oder die Fortsetzung des Handels in dieser Richtung.
+- Soll eine Gleichgewichtszone nach oben verlassen werden, ist unten eine vollendete Auktion erwünscht. Eine mögliche unvollendete Auktion dort legt nahe, das Szenario zurückzustellen, weil vor dem Anstieg ein Test dieser tiefen Zone wahrscheinlich ist.
+- Im Zweifel wird die Auktion als vollendet behandelt. Unvollendete Auktionen sollen sehr sichtbar sein, in der Regel als abnormaler Schnitt der Profilverteilung, und fallen oft mit einer Value-Area-Grenze zusammen.
+- Im Market Profile ist die unvollendete Auktion, Poor High und Poor Low, an einem Ende mit mindestens zwei TPOs objektiv. Die vollendete Auktion ist ein einzelner TPO, ein Single Print.
 
 ## Funktionsweise
 
@@ -111,6 +119,7 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 269–288 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-017-p269-p288|S. 269–288]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 317–336 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-021-p317-p336|S. 317–336]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Überkonfidenz
@@ -23,6 +23,9 @@ aktualisiert: 2026-11-05
 - Der Overconfidence Bias ist die belegte Tendenz, dass Selbsteinschätzungen zur hohen Seite der Wahrheit abweichen: Menschen halten ihre Eigenschaften, ihre Fähigkeiten und auch Umfang und Genauigkeit ihres Wissens für besser, als die objektive Evidenz zeigt.
 - Der Optimism Bias ist Überkonfidenz, die sich zu einer allgemeinen und unberechtigten Zuversicht über die Zukunft ausweitet; die meisten Menschen erwarten für das eigene Leben mehr günstige und weniger ungünstige Ereignisse als für das Leben ihrer Peers.
 - Die Knowledge Illusion ist ein falsches Vertrauen in Umfang und Qualität des eigenen Wissens und beruht auf der Prämisse, mehr Information ergebe mehr Wissen.
+- Überkonfidenz ist das Gefühl der Unverwundbarkeit in einer Gewinnserie; Zuversicht in die Strategie und in die Fähigkeit, sie auszuführen, ist dagegen gut.
+- Der Overconfidence-Bias heißt bei Steenbarger, die Wahrscheinlichkeit gegebener Ergebnisse zu überschätzen und ebenso die eigene Fähigkeit, Ergebnisse vorherzusagen.
+- Der Overconfidence Effect ist ein belegter Bias, bei dem das subjektive Vertrauen in die eigenen Urteile verlässlich größer ist als die objektive Genauigkeit dieser Urteile, besonders wenn das Vertrauen relativ hoch ist.
 
 ## Kernaussagen
 
@@ -226,9 +229,251 @@ aktualisiert: 2026-11-05
 - Grove et al.: Nur acht von über 130 Arbeiten sprachen für den Menschen, und nur dort, wo er Information hatte, die dem Modell fehlte. Bei gleicher Information lagen die Modelle vorn, im Schnitt 73,2 gegen 66,5 Prozent.
 - Goldbergs Regel war außer Stichprobe rund 70 Prozent genau und schlug die besten Psychologen auch dann, wenn diese die Regelvorhersage nutzen durften.
 - Hinzu kommt ein selbstwertdienlicher Bias: Was wäre die Branche, wenn 18 von 20 durch Computer ersetzt würden. Zusammen mit Trägheit und der schweren Verkäuflichkeit hält das Quant am Rand, wie erfolgreich es auch aussieht.
+- Überkonfidenz gehört zu den robustesten empirischen Befunden der experimentellen Psychologie; Kahneman schrieb 2011, wir überschätzten, wie viel wir von der Welt verstehen, und unterschätzten die Rolle des Zufalls.
+- Überkonfidenz kann zu suboptimalen Ergebnissen führen; die stärksten Schwimmer ertrinken oft.
+- Wir übergewichten eigene Fähigkeiten und eigenes Wissen, leiden unter einer Kontrollillusion und unterschätzen die Wahrscheinlichkeit schlechter Ereignisse und ungünstiger Ausgänge.
+- Überkonfidenz löst Hindsight Bias aus, die Vergangenheit gelte als vorhersehbarer, als sie war, sowie Self-Attribution, Erfolg den eigenen Fähigkeiten und Misserfolg äußeren Faktoren oder Pech zuzuschreiben.
+- Anleger handeln zu viel aus Überkonfidenz und aus dem Dispositionseffekt, der sie zur falschen Zeit gierig und ängstlich macht.
+- Barber und Odean (2000) stellen fest, dass die Nettorenditen durchschnittlicher Haushalte vernünftige Benchmarks um ökonomisch und statistisch signifikante Beträge verfehlten.
+- Privatanleger schlagen 80 Prozent ihrer Portfolios jährlich um.
+- Privatanleger sind tendenziell überkonfident und überhandeln ihre Aktienbestände.
+- Für jeden Käufer gibt es einen ebenso gut informierten Verkäufer, und beide glauben, die richtige Entscheidung zu treffen.
+- Benjamin Graham beschrieb den Markt als eine große Wäscherei, in der Institutionen gegenseitig große Blöcke ihrer Wäsche annehmen.
+- Warren Buffett meint, die Anstrengungen kluger Hedgefonds-Manager neutralisierten sich weitgehend selbst, und ihr IQ überwinde die Kosten nicht, die sie den Anlegern aufbürden.
+- Weber et al. (2014) finden, dass 5.000 europäische Privatanleger von 1999 bis 2011 leicht negative risikobereinigte Renditen erzielten und wie ihre US-Pendants nur wenige, oft hoch korrelierte Aktien hielten.
+- Michael Steinhardt antwortete auf die Frage, was der durchschnittliche Anleger von ihm lernen könne: Ich bin ihr Wettbewerber.
+- Überkonfidenz hat mehrere Formen. Überschätzung heißt, sich in einer Sache für besser zu halten, als man ist. Overplacement heißt, sich bei bestimmten Aufgaben für besser als andere zu halten. Überpräzision, die hier wichtige Form, heißt, sich seiner Kenntnis sicherer zu sein, als man sein sollte. Menschen überschätzen Fähigkeiten, Wissen und Können durchgängig, besonders außerhalb ihrer Expertise.
+- Als Wertpapieranalysten Spannen zu Fragen angaben, die sie kaum wissen konnten, etwa die gesamte Landfläche Afrikas in Quadratmeilen oder Kilometern, lag die richtige Antwort nur in 64 Prozent der Fälle innerhalb der Spanne. Bei Fondsmanagern lag diese Quote bei 50 Prozent.
+- Beim Schätzen der hohen und niedrigen Szenarien für das Umsatzwachstum ist ein häufiger Fehler eine zu enge Ergebnisspanne. Ist die Spanne zu eng, kann der Turbo-Trigger fälschlich als Kosten oder Investitionen identifiziert werden, obwohl der Umsatz zu wählen wäre; unpassende Spannen erzeugen irreführende Signale.
+- Überpräzision lässt sich mindern, indem die Spanne mit früheren Ergebnissen des Unternehmens, der Peers und einer breiteren Firmenpopulation verglichen wird, Rückmeldung anderer eingeholt wird und frühere Analysen festgehalten werden, um aus Fehlern zu lernen.
+- Die Innensicht scheitert oft an einer zu engen Ergebnisspanne und enthält eine ungesunde Dosis Optimismus; das ist ein häufiger Fehler in der Investmentbranche. Die Außensicht wird zu wenig genutzt, weil auch Analysten die eigene Information ungerechtfertigt hoch schätzen und viele keinen Zugang zu Baserates haben.
+- Die Außensicht wird zu wenig genutzt, weil die meisten Menschen, einschließlich Investmentanalysten, die eigene Information und den eigenen Input ungerechtfertigt hoch schätzen; das ist das bereits eingeführte Problem der Überkonfidenz. Der zweite Grund ist fehlender Zugang zu Baserates, sodass Auszahlungen und Wahrscheinlichkeiten unbekannt bleiben.
+- Die Innensicht enthält oft eine ungesunde Dosis Optimismus und betrachtet eine zu enge Spanne von Ergebnissen. Das ist ein häufiger Fehler in der Investmentbranche.
+- Vor Überkonfidenz des Managements ist zu warnen: Manager glauben fast immer, die eigene Aktie sei unterbewertet, und verstehen die im Kurs eingebetteten Erwartungen selten vollständig.
+- Die Geschichte ist voll von Firmen, die Aktien zurückkauften, die sie für unterbewertet hielten, und danach sehen mussten, wie sich die Geschäftsaussichten verschlechterten und die Aktien underperformten.
+- Dieselben Chefs, die den eigenen Kurs öffentlich als zu niedrig bezeichnen und deshalb bar zahlen müssten, geben große Mengen Aktien zu diesem Kurs aus, um Übernahmen zu bezahlen.
+- Viele Übernahmen scheitern, weil die Konditionen die Erwartungslatte zu hoch legen, noch bevor die Prämie dazukommt.
+- Overprecision, übertriebenes Vertrauen, genau zu wissen, wie die Zukunft abläuft, ist ein häufiger Fehler, wenn Szenarien und ihre Wahrscheinlichkeiten gesetzt werden.
+- Philip Tetlock fand in Expert Political Judgment, dass das Vertrauen der Experten ihre Fähigkeit überstieg: ihre Prognosen politischer, sozialer und ökonomischer Ausgänge waren kaum besser als der Zufall und nur geringfügig besser als die beiläufig informierter Laien.
+- Ein Premortem nach Gary Klein wirkt der Overprecision entgegen, indem jede Person unabhängig Gründe aufschreibt, warum eine bereits als vollzogen angenommene Entscheidung, etwa eine Übernahme, ein Jahr später gescheitert ist.
+- Vage Wahrscheinlichkeitsworte liefern psychologische Deckung: Tausende Menschen legten reale Möglichkeit irgendwohin zwischen 25 und 85 Prozent, und egal ob das Umsatzwachstum 10 Prozent überschreitet oder nicht, lässt sich die Formulierung im Nachhinein als bestätigt darstellen.
+- Das Ziel ist Kalibrierung: wer sagt, etwas geschehe in 70 Prozent der Fälle, und dann nachhält, sollte in etwa 7 von 10 Fällen richtig liegen; das Nachhalten von Wahrscheinlichkeiten und Ausgängen verbessert die Kalibrierung mit der Zeit.
+- Noise Trader können die Riskanz der Renditen falsch wahrnehmen, vielleicht weil sie überkonfident sind, und wählen ihre Portfolios auf Basis dieser falschen Überzeugungen.
+- Sind sie überkonfident, ein verbreiteter Bias, investieren sie zu viel in das unsichere Asset.
+- Ein positives mittleres Missverständnis entspricht übertriebenem Optimismus, den Kahneman und Riepe (1998) als verbreitete Urteilsverzerrung beschreiben; nur dann kann der Hold-more-Effekt den Noise Tradern eine höhere erwartete Rendite verschaffen.
+- Sind beide Seiten risikoaverser als bei logarithmischer Präferenz und sind die Noise Trader überkonfident, können ihre Portfolios näher an denen rationaler Investoren mit logarithmischer Präferenz liegen und ihre langfristige Überlebenschance besser sein (De Long et al. 1991, im Anschluss an Merton und Samuelson 1974).
+- In den meisten Übernahmen entscheiden die Manager der Käuferfirma, nicht ihre Aktionäre, ob übernommen wird und wie viel gezahlt wird. Das Motiv kann dann das Eigeninteresse der Manager sein.
+- Roll (1986), The Hubris Hypothesis of Corporate Takeovers, hält fest, dass ein erheblicher Teil des Übernahmeprozesses und der gezahlten Preise durch Stolz und Ego des Managements erklärbar ist. Der Text sagt, dieses Ausmaß werde möglicherweise unterschätzt.
+- Die Verhaltensfinanzierung hat erhebliche Evidenz angesammelt, dass überkonfidente CEOs eher auf Übernahmen drängen und dabei den Nutzen oft überschätzen und die Kosten unterschätzen.
+- Empire Building: das Interesse mancher Topmanager liegt darin, die Firma zur größten und dominantesten der Branche oder des ganzen Marktes zu machen. Das, und nicht Diversifikation, kann die Übernahmestrategien von Gulf & Western und ITT in den 1960er und 1970er Jahren erklären. Beide hatten in der Zukaufsphase willensstarke CEOs, Charles Bludhorn und Harold Geneen.
+- Bei mehreren Bietern werden Übernahmen zu Proben des Durchsetzungsvermögens. Keine Seite will verlieren, auch wenn der Sieg die eigenen Aktionäre Milliarden kostet.
+- Fusionen können Managementverträge neu schreiben. Sind die privaten Gewinne der Manager groß, können sie die Kosten für die eigenen Aktionäre übersehen.
+- Ist das Motiv das Eigeninteresse der Manager, folgt die Wahl der Zielfirma den Interessen der Manager und nicht ökonomischen Gründen. Die Zielfirma hat dann die Merkmale, die Ego und Machtbedürfnis des CEO am besten bedienen.
+- Werte von Firmen mit willensstarken CEOs sind möglicherweise schon abdiskontiert, wenn die heutige Kapitalrendite und die Reinvestitionsquote die gescheiterten Übernahmen spiegeln und dieselbe Kapitalrendite fortgeschrieben wird. Fehlt dem neuen CEO dieser Drang, kann die künftige Kapitalrendite deutlich höher liegen, und der Wert steigt. Ein Wechsel an der Spitze ist ein Grund, die Bewertung neu aufzusetzen.
+- ITT wurde später selbst Ziel eines feindlichen Gebots von Hilton Hotels und trennte sich von dem, was es als Nicht-Kerngeschäfte bezeichnete, also von den in der Konglomeratsphase zugekauften Geschäften.
+- Manche sehen Mr. Market die Preise heben und kaufen, als wisse er mehr als sie. Er weiß nichts und ist nur das gemeinsame Handeln vieler, die nicht immer fundamental motiviert sind.
+- Steigt der Kurs nach dem Kauf, hält man das Papier leicht für mehr wert als zuvor gedacht und setzt das Markturteil über das eigene, sogar wenn die Grundlagen sich verschlechtern.
+- New-Era-Denken dehnt die Wahrheit, um überbewertete Papiere zu rechtfertigen: Dieses Mal sei anders, und konservative Annahmen werden für immer höhere Preise revidiert.
+- Selbst nach dem Platzen der Junk-Bond-Blase klammerten sich viele Verfechter an die Gültigkeit des Konzepts, obwohl die Papiere über einen vollen Konjunkturzyklus unerprobt gewesen waren und das Emissionsvolumen 200 Milliarden Dollar überstieg.
+- Im Länderfonds-Boom erschien der Kauf neuer Emissionen als schneller, leichter und fast sicherer Weg zum Geld. Der Spain Fund stieg von 92 Prozent des NAV im Juni 1989 auf über 260 Prozent drei Monate später und fiel bis zum Spätsommer 1990 wieder zum NAV zurück.
+- Wer die eigenen jüngsten Erfahrungen fortschreibt, behandelt jeden künftigen Ausverkauf, unabhängig von der Ursache, wie Pawlows Hund als Kaufgelegenheit, weil 1987, der Schock vom Oktober 1989 und der Junk-Bond-Kollaps 1990 sich schnell erholten.
+- Ein paar optimistische Annahmen genügen, um für praktisch jede Aktie oder Anleihe einen vernünftig klingenden Anlagefall zu bauen. Bei so viel Blick auf die Oberseite gerät das Risiko leicht aus dem Blick. Für die Wall Street ist es leicht, bullisch zu sein.
+- Die Wall Street hat eine starke bullische Neigung, die mit dem Eigeninteresse zusammenfällt. In guten Märkten lassen sich mehr Emissionen platzieren, Broker machen mehr Geschäft und haben glücklichere Kunden, und Handelsbestände steigen im Preis. Optimismus eines Analysten oder Brokers ist mit Vorsicht zu nehmen.
+- Research zielt stark auf Kauf- statt Verkaufsempfehlungen, auch weil jeder mit Geld ein Kaufkandidat ist, aber nur Besitzer verkaufen können, und ein optimistischer Bericht mehr Geschäft bringt. Negative Aussagen über begleitete Firmen werden gescheut.
+- Auch Anleger, Firmen und Aufsicht bevorzugen steigende Kurse. Ein steigender Kurs gilt als Vertrauensbeweis, hebt den Wert der Aktien und Optionen des Managements und erleichtert weiteres Eigenkapital. Die Aufsicht will das Vertrauen erhalten; ein Abschwung soll geordnet und ohne Panik verlaufen. Ungeordnet steigende Märkte sind offenkundig kein Thema. Die ungleiche Circuit-Breaker-Regel kann dazu ermutigen, überbewertete Papiere zu kaufen und zu halten.
+- Der frühe Erfolg einer Finanzinnovation sagt ihren endgültigen Wert nicht verlässlich. Käufer und Verkäufer müssen an den kurzfristigen Nutzen glauben, sonst verlässt sie das Reißbrett. Weder kapitalshungrige Emittenten noch gierige Anleger prüfen notwendig jedes denkbare Wirtschaftszenario. Was neu und verbessert scheint, kann sich als fehlerhaft oder trügerisch erweisen. Gelingt ein Geschäft, sieht die Wall Street darin das Zeichen, dass noch eines geht, und erzeugt Angebot, bis es die Nachfrage übersteigt.
+- Anleger sind oft zu optimistisch über die Dauer eines Trends, die Marktdurchdringung und die Gewinnspannen.
+- Die Käufer von IOs und POs nahmen optimistisch an, die zwei Teile seien mindestens so viel wert wie die ungeteilte Hypothek, vielleicht mehr. Es war möglich, dass sie weniger wert waren.
+- Der durchgängige Optimismus der Anleger führte zu einer Lockerung der Anlagestandards. Emittenten, Underwriter und Anleger gaben etablierte Wertmaßstäbe zugunsten neuer, weniger strenger Kriterien auf.
+- Emittenten und Anleger nahmen an, der Cashflow werde immer wachsen und Fälligkeiten ließen sich immer refinanzieren. Die meisten waren sich wahrscheinlich nicht bewusst, wie viel sie damit über die anhaltende Gesundheit der Wirtschaft und des Junk-Bond-Marktes unterstellten.
+- Anleger wollten glauben, viel höhere Renditen bei nicht größerem oder sogar geringerem Risiko zu erzielen. High-Yield-Anleihen wurden von optimistischen, kurzfristig orientierten und leichtgläubigen Käufern gekauft, nicht von vorsichtigen.
+- Die frühen Erfolge erzeugten unrealistische Erwartungen und machten andere mutig. Selbst schlechte Deals, die von Wachstum und höheren Bewertungen gerettet wurden, festigten die Vorstellung einer niedrigen Ausfallquote.
+- Die Lockerung der Standards war so subtil, dass viele Junk-Bond-Käufer sie wahrscheinlich nicht einmal bemerkt haben.
+- Viele Menschen glauben heute, das Risiko komme nicht vom Besitz von Aktien, sondern davon, keine zu besitzen, und Aktien würden wie in der Vergangenheit Anleihen oder Cash über die Zeit schlagen. Glauben das genug Anleger, können sie Geld in Aktien schütten und die Kurse auf Niveaus bieten, auf denen die überlegene Rendite nicht mehr besteht.
+- Es ist möglich, jede gewünschte Rendite als erreichbar vorherzusagen, indem man nur die Schätzung künftiger Aktienkurse zurechtbiegt. Das Anvisieren von Renditezielen lenkt den Blick auf das Aufwärtspotenzial statt auf das Abwärtsrisiko.
+- In der Inflation können Anleger nachlässig werden und die Standards lockern, sodass sie 1 Dollar Assets für 70 oder 80 Cent oder sogar 1,10 Dollar statt für 50 Cent kaufen.
+- In einem starken Markt scheinen hohe Risiken sich auszuzahlen und im Rückblick vernünftig. Man erkennt nicht, wer nackt schwimmt, bevor die Ebbe kommt. Ein Abschwung ist der wahre Test der Anlagephilosophie.
+- Wer zu einem Preis gekauft hat, der übermäßig optimistische Annahmen abbildete, erleidet Verluste, wenn der Kurs schließlich auf den zugrunde liegenden Wert zurückfällt.
+- Der Kurs von Compaq am 6. März 1991 bei 72 bildete Erwartungen hohen Gewinnwachstums ab. Als das Unternehmen einen Rückgang des Gewinns im ersten Quartal meldete, fiel die Aktie bis zum 14. Mai auf 36.
+- Von Eigennutz und Gier getrieben akzeptierten Underwriter und Käufer die Behauptung einer niedrigen Ausfallquote, nutzten EBITDA als Hauptdeterminante des Werts und argumentierten sogar, ein gut diversifiziertes Junk-Bond-Portfolio sei sicher. Als der Markt 1990 zusammenbrach, wurden die bullischen Annahmen durch bärische ersetzt.
+- Viele Anleger bestehen darauf, ihren Anlagen exakte Werte anzuheften, und suchen Präzision in einer ungenauen Welt. Die Fähigkeit, NPV und IRR auf viele Stellen zu rechnen, wird mit der Fähigkeit verwechselt, zutreffend zu bewerten, und erzeugt ein falsches Gefühl von Sicherheit.
+- Die Tabelle erzeugt die Illusion gründlicher Analyse selbst bei planlosen Versuchen. Das Gewicht liegt auf dem Output, die Annahmen werden kaum beachtet.
+- Wachstumsorientierte Anleger zeigen häufig mehr Vertrauen in ihre Fähigkeit, die Zukunft vorherzusagen, als gerechtfertigt ist, und lassen sich von vorübergehend robusten Ergebnissen zu übermäßig optimistischen Projektionen verleiten.
+- Anleger sind in der Beurteilung der Zukunft oft übermäßig optimistisch. Abschreibungen werden enthusiastisch begrüßt, und die danach höhere Eigenkapitalrendite wird fortgeschrieben, als sei die Vergangenheit fehlerfrei und als werde kein profitables Geschäft je sauer.
+- Viele nutzen 10 Prozent als Diskontsatz unabhängig von der Anlage, weil die Zahl rund und leicht zu merken ist.
+- Sich auf das Urteil eines Unternehmerskäufers zu verlassen kann Anleger selbstzufrieden machen, sodass sie die eigene unabhängige Bewertung unterlassen. Klarman bewertet danach, was er selbst zahlen würde.
+- Die feste Überzeugung, sofortiger Reichtum stehe bevor, ist eine gefährliche Emotion für unabhängiges quantitatives Trading, ebenso die Lust an Nervenkitzel und Gefahr.
+- Sofortiger Reichtum ist nicht das Ziel des quantitativen Tradings.
+- Quantitativer Handel soll die Emotion aus der Order nehmen. Psychologisch unvorbereitete Händler übersteuern das automatische System trotzdem, besonders bei einer Position oder einem Tag mit abnormalem Gewinn oder Verlust.
+- In einem langen schweren Drawdown verdoppeln übertrieben selbstsichere Händler die Einsätze auf das verlierende Modell, um die Verluste bei einer Erholung zurückzuholen. Folgt die Allokation Kelly, ist das irrational. Die Allokation des verlierenden Modells wird allmählich gesenkt.
+- Das größte Risiko eines sehr großen Verlusts durch Überkonfidenz und Überhebelung trägt ein bisher hervorragend laufendes Modell. Ein Modell, das nie gut funktioniert hat, wird typischerweise nicht überhebelt.
+- In der Gewinnphase hebt Gier den Hebel schnell über die Kelly-Vorgabe und über die Vorsicht wegen Fat Tails.
+- Die Vorbereitung beginnt mit kleinem Portfolio. Mit der Fähigkeit, die täglichen P&L-Schwankungen auszuhalten und die Modelle nicht von Hand zu übersteuern, rückt die tatsächliche Performance an die theoretisch erwartete heran.
+- Die Haltung des Risikomanagements ist, weder der Verzweiflung noch der Gier nachzugeben.
+- Es ist leicht, Genie mit einem Bullenmarkt zu verwechseln.
+- Fed-Eingriffe können Value-Investoren in ein falsches Gefühl der Sicherheit locken.
+- Die bis zum Extrem getriebene Wachstumssicht hält keine Aktie für zu teuer und eine gute Aktie bei 200 für ebenso sicher wie bei 25.
+- Dass Aktien langfristig überlegen seien, ist als offenbarte Wahrheit in den Kanon eingegangen; in den 1930er Jahren sah das alles andere als offensichtlich aus, und Graham widersprach der unkritisch bullischen Anwendung von Smith.
+- Die bequeme Überzeugung von 1925, man bewege sich stetig zu mehr Stabilität und Wohlstand, war nach den folgenden Umbrüchen nicht mehr zu halten, und aus der seither größeren Instabilität auf noch mehr künftige Instabilität zu schließen wäre ebenso tollkühn.
+- Selbst der erfahrene Anleger legt die Warnung nach Lowenstein in den entlegenen Teil des Gedächtnisses und hält den Unfall für unwahrscheinlich, weil er auf das Geldverdienen schaut und nicht auf das Abwenden der möglichen Wracks.
+- Die Fehlvorstellung, ernstes Geld verlange ernstes Risiko, lässt Graham und Dodd unbeachtet.
+- Zwischen 1924 und 1929 entstand ein bequemes Vertrauen, das Wachstum solider Aktien sei unbegrenzt und jeder Timingfehler heile sich von selbst.
+- Die Begeisterung hat keine quantitativen Bremsen, und der Markt hat seinen Optimismus ausnahmslos zu weit getrieben.
+- Menschen schwanken weiter zwischen manischen Hochs und depressiven Tiefs, hungern nach sofortigem Gewinn und scheuen ernsthaftes Studium und unabhängiges Denken.
+- Anleger kauften 1929 Anleihen von Versorgersystemen auf die Theorie, die Gewinne würden mit Sicherheit weiter steigen, sodass die kleine Sicherheitsspanne kein Nachteil sei. Diese klare Vorhersage erwies sich als falsch, und es folgten schwere Verluste.
+- Weil die Fortschreibung des Trends Zahlen benutzt, halten die Leute sie irrtümlich für mathematisch solide. Es lässt sich keine Grenze festlegen, wie weit der Trend vorausprojiziert werden darf, und der Vorgang ist psychologisch und willkürlich.
+- Qualitative Faktoren werden, wenn sie erkannt werden, meist überbetont. Urteile, die vor allem auf dem Ausblick ruhen, unterliegen keinen mathematischen Kontrollen und werden fast unvermeidlich ins Extrem getrieben.
+- Der Managementfaktor wird doppelt gezählt, die bereits erzielten Gewinne plus ein eigener Aufschlag für gutes Management, und das erzeugt häufig Überbewertung.
+- Das Versäumnis, Anlage und Spekulation richtig zu unterscheiden, war in hohem Maß für die Marktexzesse von 1928 bis 1929 und die folgenden Kalamitäten verantwortlich, und ebenso für viel fortlaufende Verwirrung in den Vorstellungen angehender Anleger.
+- Es wird gewöhnlich angenommen, Anlage in diesem besonderen Sinn sei für jedermann und zu allen Zeiten gut. Spekulation kann gut oder schlecht sein, je nach den Bedingungen und der Person.
+- Der Analyst ist vor Überkonfidenz in den praktischen Nutzen seiner Befunde zu warnen. Die Wahrheit zu kennen ist immer gut, nach ihr zu handeln ist nicht immer klug, besonders an der Wall Street.
+- Was er aufdeckt, ist nicht die ganze und nicht die unveränderliche Wahrheit, sondern nur eine nahezu richtigere Fassung der Vergangenheit.
+- Auch die erschöpfendste Analyse kann den Anlageerfolg verfehlen. Einen sicheren Weg, Aktien auszuwählen, gibt es nicht, und die Wertpapieranalyse ist weder leicht noch eine Gewinngarantie.
+- Die Information kann ihre Relevanz verloren haben, bis der Analyst sie hat, und jedenfalls bis der Markt bereit ist, darauf zu reagieren.
+- Die große Illusion ist die unbegründete Sicherheit, jeder könne mit sehr wenig Aufwand an der Börse reich werden, weil viele andere reich geworden sind. Alle, die Abrams kennt und die dort Vermögen aufgebaut haben, haben sehr hart gearbeitet. Graham und Dodd verlangten harte und systematische Arbeit.
+- Wer die Mathematik der Instrumente nicht versteht, überschätzt, was er von der Gegenseite eines Geschäfts weiß, und kann selbst der Patsy sein. Abrams nahm sich danach vor, neue Lagen mit mehr Respekt vor der Gegenseite und mit mehr Demut über die Grenzen des eigenen Wissens zu betreten.
+- Viele Anleger formulieren weiter eine eigene Marktmeinung und hören Marktstrategen, obwohl in der Marktanalyse keine Sicherheitsmarge existiert: Man hat recht oder unrecht, und bei Unrecht verliert man Geld.
+- Professoren der University of Chicago sagten angehenden Analysten, der Markt sei zu effizient, die Mühe lohne nicht, man solle etwas anderes tun. Abrams hält den Markt für ineffizient genug, um oft genug große Gelegenheiten zu finden.
+- Anleger romantisieren Grahams Ära als leicht, mit Aktien zum Siebenfachen der Gewinne und unter dem Working Capital. Dieses Bild übersieht, dass auch später Lagen mit sehr günstigem Chance-Risiko-Verhältnis vorkamen.
+- Händler, die den Vorteil des Chartlesens gegenüber Markttipps bemerken, sind sicher, weitere Verfeinerung der Technik werde die Verlässlichkeit so steigern, dass dauerhafte Gewinne gesichert sind. In diesem Schluss steckt ein doppelter Fehlschluss.
+- Die gängige Ansicht hält Aktienhandel für wie jedes andere Geschäft: mit Intelligenz und Fleiß oder mit guter professioneller Führung seien Gewinne zu erzielen. Graham ist skeptisch. Unabhängig von Vorbereitung und Methode ist Erfolg im Handel entweder zufällig und unbeständig oder einem höchst ungewöhnlichen Talent geschuldet, und die große Mehrheit der Aktienhändler ist unausweichlich zum Scheitern verurteilt.
+- Für die Wall Street als Institution ist es ein Glück, dass eine kleine Minderheit erfolgreich handeln kann und dass viele andere glauben, sie könnten es. Graham erwartet nicht, dass der Schluss vom Scheitern der großen Mehrheit das Publikum erreicht.
+- Trotz aller Erfahrung redet sich der Spekulant ein, Gewinne ließen sich erzielen und behalten, und greift gierig und unkritisch nach jedem plausiblen Mittel. Der Reiz des Chartlesens gleicht dem eines Geheimmittels für einen unheilbaren Kranken.
+- Bescheidenheit verträgt sich mit Selbstvertrauen. Wer nicht qualifiziert ist, andere beruflich zu beraten, soll sich nicht ohne Hilfe selbst verordnen. Der nichtberufliche Anleger soll seine Ideen der Kritik eines Berufsanalysten vorlegen, etwa dem Statistiker einer Firma an der New York Stock Exchange.
+- Bei der höchsten Frustration und zugleich der höchsten Überkonfidenz fallen die schlechtesten Entscheidungen, und die Handelsprinzipien werden verletzt.
+- Die Motivation vielen positiven Denkens ist die Verleugnung von Schwäche. Schwächen werden als Fehler, Pech oder Ausnahmen abgetan, ein Teilbild wird aufrechterhalten, und die Gebrechen bleiben aus dem bewussten Gewahrsein, sodass sie das Lernen nicht leiten.
+- Die Fiktion des positiven Denkens hält diese Selbstspaltung aufrecht. Der mentale Ballast wird unter den Teppich gekehrt, bis der Raum unbewohnbar wird.
+- Slumps beginnen oft mit Überkonfidenz und dem Verlassen der eigenen Nische.
+- Ein häufiges Muster ist, außerhalb des Rahmens zu viel zu handeln, Geld zu verlieren und dann die Kühnheit zu vermissen, den Vorteil zu nutzen, wenn echte Sweet Spots da sind.
+- Mit einem sehr großen Gewinn auf einem einzelnen Trade zu prahlen verdeckt oft, dass eine volatile Position zu aggressiv bemessen wurde und das Risiko schlecht gemanagt war.
+- Ein häufiges Muster ist, in einer Gewinnphase überkonfident zu werden und mehr marginale oder ungeplante Trades zu nehmen.
+- Am Handel wird gearbeitet, wenn Geld verloren wird, aber nicht, wenn Geld verdient wird. Gerade die guten Phasen sind die Zeit, die Stärken maximal bewusst zu nutzen und den Vorteil voll zu pressen.
+- Abstraktes positives Denken wie die Affirmation „Ich werde ein erfolgreicher Trader“ ist bestenfalls leer und schlimmstenfalls selbsttäuschend, weil es nicht mit dem täglichen Handeln verbunden ist.
+- Beim Gewinnen behelligt man sich selbst, verdoppelt die Disziplin und bleibt wach für Überkonfidenz, die alte Gewohnheiten wieder in den Trade lässt. Die Formel lautet, die Bedrängten zu trösten und die Bequemen zu behelligen.
+- Wer nur die Verlusttrades, die zu früh geschlossenen und die zu spät beendeten Trades betont und die Botschaft pflegt, nichts sei gut genug, glaubt, sich zum Erfolg zu coachen, verletzt aber das Selbstwertgefühl.
+- Über Tage, Wochen und Monate zu sagen, das Trading sei nicht gut genug, untergräbt die Fähigkeit, mit großer Größe zuversichtlich zu handeln. An der Stelle, das Risiko zu erhöhen und größere Gewinne zu verfolgen, steht dann eine Wand.
+- Überkonfidenz gehört zu den häufigsten kognitiven Mustern, die Trader zur Veränderung vornehmen, neben Perfektionismus, sich nach Verlusten selbst zu schlagen, Sorge und dem Persönlichnehmen adverser Marktereignisse.
+- Wer seinen Wert über die Gewinn- und Verlustrechnung sieht, wird überkonfident und ausgreifend, wenn er Geld verdient, und risikoavers und selbstzweifelnd in einer Flaute. Solange die Handelsergebnisse durch dieses Schema gefiltert sind, wird über die Profitabilität verzerrt gedacht und auf sie verzerrt reagiert.
+- Zu den automatischen Gedanken gehört: ich habe diesen Markt im Griff.
+- Die Gefühle können von überkonfident und großspurig zu Verzweiflung und Wertlosigkeit schwingen. Die stärksten Gefühle spiegeln die am tiefsten sitzenden Denkmuster.
+- Bei den schlechtesten Trades kann ein Selbstwertschema sagen, wie großartig es wäre, wenn dieser Trade ein Home Run würde. Die Gefühle während dieser Trades, die Angst und die Überkonfidenz, sind Hinweise auf die automatischen Gedanken, die damals erzeugt wurden.
+- Im ausführlichen Journal löst dasselbe Selbstwertschema erst überkonfidente Gedanken aus, dann frustrierte, dann solche von Niederlage und Versagen. Die verdoppelte Größe folgt dem Gedanken, dieser Trade könne den Tag machen und der verpasste Trade sei vielleicht ein Glück gewesen.
+- Sich zu sagen, man sei der beste Trader und werde so viel Geld machen, ist kein positives Denken, sondern Wahn.
+- Dieses Selbstgespräch verstärkt unrealistische Erwartungen und legt Enttäuschung an.
+- Positives Denken im Sinne dieses Kapitels ist konstruktives Denken und nicht optimistische Selbstüberschätzung.
+- Die Einschätzung, man handle gerade nicht gut und könne es besser, kann zutreffen und ist dann ein Anstoß.
+- Der Gedanke, eine Idee sei großartig und müsse vollständig eingesetzt werden, ließ einen großen Kapitalanteil auf eine Sektoridee laufen.
+- Viele Namen galten dabei fälschlich als Diversifikation.
+- Ein Trade galt nur als Erfolg, wenn er ein großer Treffer war, und auf jeden solchen Treffer kam ein erschütternder Verlust.
+- Das Muster, vollständig einzusteigen, um das verlorene Geld zurückzuholen, zehrte emotional und finanziell.
+- Ray Barros ist in einer starken Gewinnserie wachsamer als im Drawdown; diese Wachsamkeit soll Überkonfidenz und Disziplinbrüche verhindern.
+- Bevor er in so einer Phase die Größe erhöht, sichert er die Disziplin vor dem nächsten Trade.
+- Jason Goepferts Journal hält ihn ehrlich: nicht zu weit vorzupreschen, wenn der Handel gut läuft, und nicht zu tief zu fallen, wenn er schlecht läuft.
+- Die Wahrnehmung, eine Aktie zu dominieren, kann falsch sein; die Statistik zeigte Mike Bellafiore Aktien, die er zu schlagen glaubte und nicht schlug.
+- John Forman: Nach einem erreichten Erfolgsniveau wird Selbstzufriedenheit leicht; der Maßstab eines Traders ist, wie hart er in Gewinnphasen am Handel arbeitet.
+- Die besten Trader und Portfoliomanager in den Firmen des Autors suchen Coaching, wenn sie gut laufen, nicht nur wenn sie verlieren.
+- Zielsetzung und Review dürfen Zuversicht und Motivation nicht beschädigen; vage oder ferne Ziele geben zu wenig Rückmeldung, zu schwere Ziele erzeugen Frustration, und ein Blick, der nur die Lücken betont, macht das Coaching bestrafend.
+- Niemand hält einen Prozess durch, der einen über die Zeit schlechter über sich selbst denken lässt.
+- Gewinn auf dem ersten und dem zweiten Trade kann die Täuschung hinterlassen, Geldverdienen an den Märkten sei leicht; Elder brauchte ein paar Jahre, um diese Vorstellung loszuwerden.
+- Einfach besser als der Durchschnitt zu sein genügt nicht; in einem Minussummenspiel muss man der Menge deutlich überlegen sein.
+- Als Gruppe sind Traderinnen disziplinierter und weniger arrogant als Männer, und der Anteil erfolgreicher Trader ist unter ihnen höher.
+- Die Propaganda, Trading sei ein Nullsummenspiel, verleitet dazu, Konten zu eröffnen; die Eröffnenden erkennen nicht, dass es ein Minussummenspiel ist, in dem die Branche Geld abzieht.
+- Ein Anfänger kann ein paarmal gewinnen und sich dann brillant und unbesiegbar fühlen; dann nimmt er wilde Risiken und erleidet schwere Verluste.
+- Die meisten Amateure fühlen sich nach einer kurzen Gewinnserie wie Genies und glauben, alle ihre Trades seien sichere Gewinner; dann weichen sie von den Regeln ab.
+- Verlierer glauben, sie hätten verloren, weil ihnen geheimes Wissen fehlt, und erfolgreiche Trader besäßen dieses Geheimnis.
+- Intelligente Menschen, die in ihrem Beruf Erfolg hatten, scheitern oft im Trading; was Gewinner von Verlierern trennt, ist nicht Intelligenz, nicht Geheimnisse und nicht Bildung.
+- Trading ist intellektuell ziemlich einfach; gute Trader sind gewitzt, wenige sind Intellektuelle, viele waren nie am College, und manche haben die Schule abgebrochen.
+- Im Ariely-Experiment hielten sich die Personen, die nur dank Spickzettel besser abgeschnitten hatten, für klug genug, um auch ohne Hilfe höhere Noten vorauszusagen, und diese falsche Vorhersage kostete sie Geld.
+- Wunschdenken ist stärker als Dollar; ein Profi kann sich keine Illusionen leisten und muss seine Fähigkeiten und Grenzen kennen.
+- Ein Bekannter hielt nach einem Tagesverlust von über 200 Millionen Dollar immer noch ein zu kleines Konto für die Ursache und nicht die eigene Risikoaufnahme.
+- Nach einer Reihe profitabler Trades meint ein Anfänger, er könne über Wasser laufen, nimmt wilde Risiken und sprengt das Konto.
+- Das bekannte Anfängerglück kommt aus der Vorsicht der ersten Versuche; nach ein paar Treffern meint der Anfänger, er sei so gut wie die Profis oder besser und könne davon leben, und steigt zu oft ein.
+- Ein optimistischer Freund hielt 90 bis 95 Prozent der Broker für ahnungslos in der Research und meinte, Unvorbereitete verschenkten ihr Geld; die Theorie war falsch, und leichtes Geld gibt es nicht, weil gefährliche Profis um dieselben Chancen kämpfen.
+- Die meisten halten sich für den Mittelpunkt der Welt und erwarten, der Markt sei gut oder böse zu ihnen; am völlig unpersönlichen Markt funktioniert das nicht.
+- Wer aufhört, sich als gefährdet zu sehen, verliert die Vorsicht, so wie ein trockener Alkoholiker wieder trinkt, wenn er meint, den Alkoholismus besiegt zu haben.
+- Deshalb jeden Morgen, auch nach einem Gewinntag, sagen, man sei ein Verlierer und könne dem Konto schweren finanziellen Schaden zufügen.
+- Profis befriedigen irrationale Ziele außerhalb des Marktes; Amateure agieren sie im Handel aus, und wenige werden zu Profis, die vom Trading leben können.
+- Gewinner denken, fühlen und handeln anders als Verlierer; die Illusionen müssen abgelegt und die Persönlichkeit verändert werden, wenn man professionell handeln will.
+- Die Hubris-Hypothese, bei Debbie Galant 1995, sagt, CEOs, die Übernahmen anstoßen, handelten aus übersteigertem Stolz und Arroganz.
+- Zu den vertrauten Theorien, die Galant neben der neuen Behavioral Finance nennt, gehören auch das nächste Mal wird es anders und die Greater-Fool-Theorie.
+- Das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hebt unter fünf oft übersehenen Prinzipien die mentale Disziplin hervor, die nötig ist, das Greater-Fool-Spiel zu gewinnen und es rechtzeitig zu verlassen.
+- Linda Raschke: Man kann überkonfident werden, zu groß handeln und weitere Fehler machen. Etwa 100 Wiederholungen desselben Fehlers waren nötig, zweimal lernte nicht.
+- Wer mit steigenden Buchgewinnen zuversichtlicher, selbstzufriedener oder übermütig wird, hebt die Gewinnziele auf unrealistische Niveaus, oft unbewusst.
+- Trader mit viel Anfangserfolg verlieren leicht die Perspektive und glauben plötzlich, sie seien größer als die Märkte. Der Markt lehrt Demut, indem er das meiste oder das ganze Kapital auslöscht.
+- Viele machen irgendwann viel Geld und geben es zurück, weil sie den Gesamtzusammenhang aus dem Blick verlieren und den Markt benutzen, um sich etwas zu beweisen, das mit dem Handel nichts zu tun hat.
+- Sie steigern den Handel dramatisch oder versuchen, wenn sie groß genug sind, den Markt in die Ecke zu treiben, wie die Hunts bei Silber, scheitern, verlieren alles und werden aus dem Markt gedrängt.
+- Überkonfidenz kann dazu führen, dass Einschätzungen falsch ausfallen.
+- Überkonfidenz lässt einen fühlen, man könne nichts falsch machen.
+- Weil Trading ein Spiel von Chancen ist, erleben Trader Gewinnserien, aber diese Momente sind vorübergehend.
+- Eine positive Serie erhöht das Vertrauen, und fast unbemerkt wird man nachlässig, und die Risikowahrnehmung sinkt spürbar.
+- Ein überkonfidenter Trader handelt übermäßig oder nimmt zu viel Risiko pro Trade; die Ergebnisse sind desaströs.
+- Der vorab festgelegte Betrag, den man zu riskieren bereit ist, wird nicht willkürlich erhöht.
+- Viele erhöhen das Risiko pro Trade nach ein oder zwei Gewinntrades deutlich und sind emotional noch nicht bereit, dieses Risikoniveau zu tragen.
+- Gutes Vertrauen ruht auf einem System mit positivem, bewiesenem und langfristig profitablem Edge und wird durch wiederholte Nutzung auch in schwierigen Phasen gebaut, ohne übermäßig zu handeln oder zu viel zu riskieren.
+- Der Overconfidence Bias ist die Tendenz, das eigene Wissen zu überschätzen und eine falsche, irreführende Einschätzung der eigenen Fähigkeiten, des Intellekts oder Talents aufrechtzuerhalten; es ist der Glaube, besser zu sein, als man wirklich ist.
+- Deshalb kann der Bias dazu führen, größere Risiken einzugehen, weil die Entscheidungen nicht vorsichtig genug sind.
+- Zahlt sich der Ansatz in der Gegenwart aus, entsteht Vertrauen, und dieses Vertrauen kann zur Überkonfidenz werden. Man verhält sich, als habe man eine dauerhafte Lösung gefunden und könne im gegenwärtigen Modus weitergehen, ohne je wieder ein Verlustjahr zu erleben.
+- Überkonfidenzverzerrungen lassen die Odds überschätzen, dass ein erwarteter Trade oder ein Marktszenario aufgeht.
+- Scott, Stumpp und Xu schlossen 2003 nach der Literatur, eine beträchtliche Menge Forschung lege nahe, dass Menschen überkonfident seien und Investoren insbesondere überkonfident in ihrer Fähigkeit, die Zukunft vorherzusagen, Seite 80. Solche Verzerrungen finden sich über eine Vielfalt von Märkten und Ländern.
+- Spiegelt die Risikohöhe das Niveau der Überzeugung, ist man immer dann am verwundbarsten und am wenigsten fähig, sich an veränderte Märkte anzupassen, wenn man am stärksten überkonfident ist.
+- Der Glaube an sich selbst ist für Erfolg nötig. Flexibilität in diesem Selbstglauben ist für fortdauernden Erfolg nötig.
+- In Zeiten maximaler Zuversicht handelte Kevin seine größte Größe.
+- Überzeugt, mit seiner Sicht recht zu haben, ließ er Trades weit gegen sich laufen, bevor er die Niederlage eingestand.
+- Es war die Euphorie einer heißen Serie und einer vielversprechenden Idee, die ihn aus der Achtsamkeit schob, und nicht der Distress des Geldverlierens.
+- Jede Form emotionaler und physiologischer Erregung, auch Zuversicht und Aufregung, kann einen außer sich bringen.
+- Aufregung und Zuversicht waren auf dem emotionalen Thermometer ausdrücklich als heiße Zustände definiert.
+- Viele begabte Trader sind zugleich Vorsichtige und Kämpfer: Sie gehen Risiko ein und halten sich von Überkonfidenz-Verzerrungen frei, indem sie sich fortlaufend auf ungünstige Ausgänge vorbereiten.
+- Die Mischung aus positiver und negativer Emotion hilft ihnen zu überlegenen risikobereinigten Renditen. Positive Erfahrung kommt aus der Freude an Ideen, negative aus dem Risikomanagement und dem Blick auf Schwachstellen in und zwischen den Positionen.
+- Negative emotionale Erfahrung kann beim Führen von Tradingrisiken sehr nützlich sein.
+- Zuversicht zusammen mit einem großen Breakout zu den eigenen Gunsten, fehlenden Gesprächen in der Vorbereitung und dem Verriegeln auf den einen Trade wird als Spielen mit Hausgeld gelesen: Im Gewinn lässt die Wachsamkeit nach.
+- Eine prozessbasierte Scorecard soll sichern, dass die breite Sicht auch dann bleibt, wenn man sich im laufenden Trade wohlfühlt.
+- Self-Talk kann nach Erfolgen überschwänglich werden und die nüchterne Verarbeitung von Marktinformation entgleisen lassen.
+- Nach einer Serie oder einem großen Gewinn kann man sich sagen, man habe die Ecke umrundet, die Dinge durchschaut und sehe sie gut.
+- In diesem Modus projiziert man künftige Gewinne und hängt daran, den großen Score zu machen.
+- Das kann zu unklugem Risikomanagement und schludrigem Handel führen.
+- Ein kognitives Journal während des Handelstags hilft, diesen überkonfidenten Self-Talk zu erkennen, wenn er auftritt.
+- Nach Gewinnen wird man leicht überkonfident, nach Verlusten fehlt leicht das Vertrauen. Kippen Geist und Körper, geht der Zugang zu Denken und Planung der besten Trades verloren.
+- Der Wunsch, als geheimnisvolles Genie statt als erfolgreicher Trader zu gelten, stammt aus einem falschen Realitätsgefühl und verwechselt Intuition mit Wunschdenken.
+- Selbst bei dauerhaftem Edge sichert die Zufallsstreuung um diesen Edge einen erheblichen Anteil Verlusttrades.
+- Risikomanagement beginnt mit dem Eingeständnis, dass vieles an der Zukunft unbekannt ist und man in jedem Moment sehr wohl falsch liegen kann.
+- Aktienkurse lassen sich nicht vorhersagen, ganz gleich wie viel gelernt oder den Charts hinzugefügt wird.
+- Eine gründliche Chart-Durchsicht einzelner Aktien zeigt Stärke, Schwäche und Konsolidierung, statt die eigene Marktthese aufzuzwingen.
+- Overfitting durch passgenaue Gleichungen auf historischen Daten erzeugte ein falsches Sicherheitsgefühl.
+- Weniger, aber starke Prädiktoren waren fast immer robuster als die komplizierten, historisch passgenauen Gleichungen.
+- Wer einer Strategie Krücken hinzufügt, dem fehlt oft das Vertrauen in ihre wenigen wesentlichen Bestandteile.
+- Das Streichen des Nicht-Wesentlichen erzwingt das Commitment und das Setzen auf genau dieses Commitment.
+- Wetten gegen das eigene beste Urteil ist eine der zersetzendsten Handlungen.
+- Wer handelt, wer er ist, verstärkt, wer er ist, und das stützt das Vertrauen.
+- Schichten von Komplexität in der öffentlichen Darstellung sind ein Geständnis geringen Selbstvertrauens und geringer Selbstakzeptanz.
+- Im Erfolg glauben Trader oft, es halte ewig, hören auf sich anzupassen und spüren keinen Bedarf mehr an Reviews und Übung.
+- Nach Gewinnen ist man nie so gut, wie man glaubt, und nach Verlusten nie so schlecht, wie man sich fühlt.
+- Auch der Erfolg geht vorbei, und ohne Sparen aus den fetten Zeiten fehlt die Finanzierung für das Umlernen.
+- Überkonfidenz ist ein kognitiver Bias, ein unvernünftiger Glaube an die eigenen Fähigkeiten. Scott Plous nennt kein Problem von Urteil und Entscheidung verbreiteter und potenziell katastrophaler.
+- Überkonfidenz führt direkt zu schlecht diversifizierten Portfolios aus Ideen und Positionen, zu Overtrading und dazu, die Risiken extremer Bewegungen unzureichend zu bedenken. Das sind auf lange Sicht sichere Verlierer.
+- Das Wichtigste ist, im Spiel zu bleiben. Hat man einen Edge und kann lange genug spielen, macht das Gesetz der großen Zahlen auf Dauer reich. Nichts darf den künftigen Handel gefährden.
+- Chuang und Lee (2006): Wegen Überkonfidenz überreagieren Trader auf private Information und unterreagieren auf öffentliche, etwa die persönliche Prognose zu schwer und den Marktkonsens zu leicht zu gewichten. In Kapitel 8 ist das die Begründung für Fractional Kelly.
+- Chuang und Lee (2006): Gewinne steigern die Konfidenz, und die Trader handeln danach tendenziell aggressiver. Der übermäßige Handel Überkonfidenter erhöht die Volatilität. Zusammen helfen diese beiden Effekte wahrscheinlich die Bildung von Preisblasen, die durch stark trendende Preise und steigende Volatilität gekennzeichnet sind.
+- Glaser et al. (2007): Menschen unterschätzen die Volatilität von Aktienindexrenditen und sind damit in ihrer Renditeprognose überkonfident. Wird nach Renditeschätzungen statt nach Prognosen von Preisniveaus gefragt, sind die Volatilitätsschätzungen niedriger und die Überkonfidenz höher.
+- Menschen sind schlechte intuitive Statistiker und schlecht im Schätzen von Wahrscheinlichkeiten (Cosmides und Tooby 1996; Elstein 1999). Ereignisse, die weit von Sicherheit entfernt sind, werden mit einer Wahrscheinlichkeit nahe 100 Prozent projiziert.
+- Certainty-Overconfidence am Beispiel AtherGenics (AGIX): im Januar 2007 handelte die Aktie um 11 Dollar, die Phase-drei-Ergebnisse zu AGI-1067 sollten bis Ende des ersten Quartals kommen, ein binäres Ereignis, und manche Analysten sahen eine 50-Dollar-Aktie. Der April-45-Call handelte bei 1,15 Dollar. Am 19. März verfehlten die Studien den primären Endpunkt, die Aktie fiel 60 Prozent, und die stark gehandelten Upside-Calls verfielen wertlos.
+- Prediction-Overconfidence im selben Fall: die Analystenmeinung für den Upside-Wert lag zwischen 19 und 50 Dollar. Die Elastizität einer Option gibt die beste Kapitalrendite der Option, die mit dem kleinsten Betrag im Geld verfällt. Die 45er Calls verlangten, fast genau recht zu haben; die 12,5er Calls, damals zu 4,5 verfügbar, hätten eine breitere Gewinnspanne gegeben. Eine isoliert töricht wirkende Position kann in einem Portfolio aus Optionen oder Strategien akzeptabel sein.
+- Russo und Shoemaker (1992): Bei zehn Fragen, deren Antwort die Teilnehmer wahrscheinlich nicht kannten, enthielten die 90-Prozent-Intervalle der Finanzanalysten die richtige Antwort im Schnitt nur in 64 Prozent der Fälle, die der Geldmanager nur in 50 Prozent.
+- Je weniger Können jemand hat, desto überkonfidenter ist er tendenziell. Kompetenz umfasst die gewachsene Fähigkeit, die eigenen Grenzen zu erkennen. David Denning und Justin Kruger: begrenztes Wissen in einem Gebiet führt nicht nur zu falschen Schlüssen und bedauerlichen Fehlern, sondern die Inkompetenz raubt auch die Fähigkeit, das zu erkennen.
+- Fähigkeiten werden beständig überschätzt, besonders völlig außerhalb des eigenen Kompetenzkreises. Nach langem Studium wird das Wissen nuanciert, weil sichtbar wird, wie viel unbekannt bleibt. Das gilt nicht für Felder, die man nur flüchtig kennt. Trading und Finance sind schwer wirklich zu beherrschen, weil so viele sich ändernde Variablen zu bedenken sind, und zugleich gilt Konfidenz als große Tugend.
+- Überkonfidenz ist nur ein Teil des Problems, Trader neigen zusätzlich zum Überoptimismus. Eine überhöhte Sicht von Urteil und Fähigkeit ist schlimm, eine beständig positive Verzerrung ist schlimmer. Es werden immer mehr und bessere Handelsgelegenheiten gesehen, als existieren.
+- Jim Cramers Aktienauswahlen in CNBCs Mad Money gewannen nach Barron's (Alpert 2007) im untersuchten Zeitraum 2005 bis 2007 12 Prozent, während der Dow 22 Prozent und der S&P 500 16 Prozent stieg. CNBC wollte Lightning-Round-Auswahlen ausschließen, eine Woche Wartezeit, nur die am tiefsten recherchierten Aktien und einen vor allem bildenden Charakter der Sendung gelten lassen. Trotz der schwachen Performance gibt er weiter Tipps, und die Zuhörer bleiben überoptimistisch.
+- Viele Anfänger kultivieren absichtlich überschüssige Konfidenz, weil sie glauben, mangelnde Konfidenz halte sie zurück. Steenbarger nennt das emotionalen Sozialismus: Konfidenz werde verdient, statt aus entwickeltem Können zu folgen. Die Siegesgewissheit der größten Erfolgreichen ist Folge von Vorbereitung und Fähigkeit, nicht die Ursache des Siegs. Der Überschuss trifft unerfahrene Trader wahrscheinlich schwerer.
+- Oechlesser, Roider und Schmitz (2008): höhere Werte im Cognitive Reflection Test von Frederick (2005) korrelieren mit seltenerem Konservatismus und seltenerer Überkonfidenz. Auch bei höherer kognitiver Fähigkeit bleiben die Biases erheblich.
+- Der Bias Blind Spot (West, Meserve und Stanovich 2012): bei Fragen zu sieben kognitiven Biases zeigten alle Teilnehmer signifikante blinde Flecken, die Werte korrelierten positiv mit Intelligenzmaßen aus SAT, CRT und weiteren Maßen, und wer sich des blinden Flecks bewusst war, überwand ihn nicht wahrscheinlicher.
+- Es ist nicht klar und wahrscheinlich nicht wahr, dass Wissen über diese Biases das eigene Verhalten ändert. Dass es hilft, ähnliche eigene Fehler zu vermeiden, ist durch Evidenz nicht eindeutig gestützt. Die systematischen Fehler anderer zu kennen, hilft dagegen, Gelegenheiten zu sehen.
+- Eine genaue Einschätzung der eigenen Lage ist mit Depression verknüpft (Alloy und Abramson 1988 und die dort genannte Literatur). Überkonfidenz scheint ein Merkmal erfolgreicher Paarungsstrategien zu sein (Perilloux, Easton und Buss 2012). Durchbrüche gegen die Chancen nützen der Menschheit, im Trading führt Überkonfidenz höchstwahrscheinlich nur zum Scheitern ohne Nebennutzen.
+- Wir sehen immer mehr und bessere Handelsgelegenheiten, als tatsächlich existieren. Das kann die anhaltende Beliebtheit von Anlageberatung, Newslettern und Fernsehsendungen mit Handelstipps teilweise erklären.
+- Dieselben Wechsel können im Handel geschehen, wo sich Emotionen zusammen mit den Preisbewegungen oder vielleicht schon in Erwartung davon ändern.
 
 ## Funktionsweise
 
+- Daniel, Hirshleifer und Subrahmanyam 1998: überkonfidentes Kaufen treibt Preise hoch, die Überreaktion auf bestätigende Nachrichten verstärkt die Trends und erhält positives Momentum.
+- Dieselbe Überschätzung gab Nutzern von Optionspreismodellen ein falsches Sicherheitsgefühl; Merrill Lynch warnte, mathematische Risikomodelle könnten mehr Sicherheit vortäuschen, als gerechtfertigt ist.
 
 ## Voraussetzungen
 
@@ -240,9 +485,13 @@ aktualisiert: 2026-11-05
 - Je konfidenter ein Vortragender wirkt, desto eher glaubt das Publikum die Botschaft, auch wenn sie logisch fehlerhaft ist.
 - Fünf Hürden stehen davor, Unternehmensgespräche als Kernstück des Anlageprozesses zu behandeln: Leitungen teilen dieselben Verzerrungen, Informationsüberladung, Bestätigungsfehler mit Biased Assimilation und Predecisional Distortion, Gehorsam gegenüber Autorität, und die Unfähigkeit, Täuschung von Wahrheit zu trennen. Die Verzerrungen lassen sich schwer ausgleichen, deshalb sind solche Gespräche vielleicht am besten zu meiden.
 - Weil Menschen Täuschung so schlecht von Wahrheit trennen, sollte man der eigenen Fähigkeit, das Management im Gespräch zu beurteilen, kein großes Vertrauen schenken. Einer der besten europäischen Fondsmanager, den Montier kennt, trifft Unternehmen überhaupt nicht.
+- Ein Thermometer neben der Trade-Station erfasst neben der Frustration die Konfidenztemperatur, damit der Zustand in der Session sichtbar wird, bevor er die Leistung stört.
 
 ## Regeln und Kriterien
 
+- Wenn die A-Trades, die klar in der Nische liegen, nicht mehr laufen, ist das der Punkt, an dem die Größe gekürzt und Märkte sowie Trends neu bewertet werden, statt aus Überkonfidenz außerhalb der Nische weiterzuhandeln.
+- Stay Humble ist ein Schild, das ein Trader schrieb, nachdem er ein Muster überkonfidenten, arroganten Denkens erkannt hatte. Solche Schilder helfen, über das eigene Denken nachzudenken und aus den Mustern herauszutreten, die negative Gefühle und schlechte Entscheidungen auslösen.
+- Ich mache das großartig, das ist die Zeit, aggressiv zu sein, ist selbstbezogene Aufmerksamkeit, die unterbrochen wird. Beim Blick auf die Märkte soll man weder übermäßig positiv noch übermäßig negativ über sich und die eigene Leistung denken.
 
 ## Risiken und Grenzen
 
@@ -250,6 +499,30 @@ aktualisiert: 2026-11-05
 - Der Bruch, vielleicht aus einem erst im Nachhinein erkennbaren fundamentalen Grund, trifft oft nach einer ungebrochenen Erfolgsserie beim maximalen Leverage, und der seltene Verlust kann katastrophal sein.
 - Die erste Stichprobe, 13 graue und 7 weiße Perlen von 20, schließt mit Sicherheit aus, dass der Grauanteil der ganzen Schachtel 0 oder 1,0 ist, und lässt jeden genaueren Wert unsicher.
 - Der Markt hört nicht auf, gegen die Position zu laufen. Das Ende ist ein großer Verlust oder das Schließen durch den Broker, wenn das Kapital für die Margin aufgebraucht ist.
+- Realistisch sind stetig steigende Gewinne, höchstwahrscheinlich aber nicht 200 Prozent im Jahr.
+- Überhebeln auf der Jagd nach Reichtum über Nacht ist gefährlich.
+- Graham warnte 1940 vor luftiger Zuversicht bei einem Rekordhoch der Anleihen, zwei katastrophalen Einbrüchen in 20 Jahren und einem laufenden Krieg.
+- Börsenfernsehen erweckt den Eindruck, Investieren sei leicht und aufwärts die einzige vernünftige Marktrichtung.
+- Es nährt die Ansicht, man müsse zu allem am Finanzmarkt eine Meinung haben.
+- Ein Coaching-Ton, der Nachlässigkeit und die ruinierte Woche betont und das Schlimmste ausmalt, untergräbt Sicherheit und Zuversicht und führt zu weiterem schlechtem Trading. Ein Ton, der an eine Serie von Gewinntagen ohne große Positionsgröße erinnert, coacht die Rückkehr zum guten Handel.
+- Begeisterung blendet für Hindernisse, die man nicht überwinden kann, und macht für Suggestion empfänglich.
+- Beruflicher Erfolg aus Ehrgeiz wird im Markt zu Starrsinn, die Position nicht zu ändern, obwohl der Trend sich geändert hat.
+- Robert Anton Wilson notiert die Ähnlichkeit zwischen den völlig Überzeugten und den völlig Dummen. Überzeugungen machen zu Verurteilten: Man wird vom eigenen Glaubenssystem eingesperrt.
+- Ein Trader mit absoluter Überzeugung in ein statistisches Modell kann einen erheblichen Verlust erleiden, wenn die Gegenwart idiosynkratisch von der Vergangenheit abweicht. Verpflichtung sieht aus wie bewundernswerte Disziplin, bis sie zur Zwangsjacke wird.
+- Viele Trader und selbst Coaches bestehen darauf, Überzeugungen zu handeln und das Risiko bei hoher Überzeugung zu erhöhen. Wer das befolgt, nimmt das meiste Risiko genau bei der größten Überkonfidenz. In großen Positionen mit Über-Überzeugung werden auch flexible Trader unflexibel und unterbrechen Gewinnphasen mit übergroßen Drawdowns.
+- Der Fokus auf Überzeugung hält oft davon ab, Änderung zu verfolgen. In einer wechselnden, gefährlichen Umgebung bringt Überzeugung um. Zuversicht im Trading lässt sich nur verklären, wenn Märkte nicht mehr als gefährliche Umgebungen gelten, und das selbst ist ein Akt der Überkonfidenz.
+- Höchste Zuversicht erlaubt selten höchste Flexibilität. Der Blick nur auf die, die das meiste Geld gemacht und bei manchen Trades alles gesetzt haben, führt leicht zu der Annahme, höchste Zuversicht und Risikobereitschaft definierten den Erfolg. Das ist eine Folge von Survivorship Bias, weil die schlechteste Kohorte die hohen Risikonehmer ebenfalls enthält.
+- Kahneman, zitiert von den Heath-Brüdern in Decisive (2013) aus Thinking, Fast and Slow (2011), Seite 2: Ein bemerkenswerter Zug des geistigen Lebens ist, dass man selten ratlos ist. Gegenmittel sind Multitracking, also mehrere Alternativen zugleich zu erwägen, und das aktive Prüfen der Gegenseite. Eine alternative Zukunft lässt sich erst verfolgen, wenn Alternativen vorstellbar sind.
+- Bei normaler Größe hielt er sich an die Stops; bei der größten Größe, und damit am verwundbarsten für übergroße Drawdowns, wurde er stur.
+- Der Firmeninhaber machte klar, dass das Verhalten aufhören müsse, sonst würde der Handel in signifikanter Größe unterbunden.
+- Gerade wenn man sich beim Trading am besten fühlt, fällt man Überkonfidenz, Bestätigungsfehlern und Kontrollillusionen zum Opfer.
+- Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen. Den Geistesrahmen zu verbessern, verbessert das Trading nicht notwendig.
+- DeVries und Kollegen: Je positiver die Stimmung, desto früher wechselten die Personen in einer regelbasierten Aufgabe vom besten zum schlechtesten Gamble, weil jüngste Ergebnisse schwerer wogen als die logische Analyse der Regeln (2012, S. 3).
+- Stimmungszustände beeinflussen die Anfälligkeit stark. Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend. Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird.
+- Wo andere sich auf wenige High-Conviction-Trades beschränkten, nahm der fluente Händler alles mit vernünftiger Begründung ins Buch und hielt drei- bis fünfmal so viele Einzelpositionen.
+- Der Händler bestand nach schwachen Schlagzeilendaten auf der Preisbestätigung eines großen Bruchs, sah den Markt eindimensional und wurde binnen Minuten ausgestoppt, als die Verkäufer der Nachricht von Käufen gefangen wurden.
+- Zuversicht gehört zu den Stimmungslagen, die mit Disziplinlücken einhergehen, im Raster neben einem Markt, der gegen einen dreht, Informationsüberflutung und Selbstbeschimpfung.
+- Extreme Erfolgsbeispiele wie Bill Gates und Steve Jobs enthalten ein Glückselement, möglicherweise ein extremes; das realistische Ziel sind die mäßig erfolgreichen Leute.
 
 ## Beispiele
 
@@ -268,6 +541,30 @@ aktualisiert: 2026-11-05
 - Eine Blase wird wahrscheinlicher bei vielen unerfahrenen gegenüber erfahrenen Händlern, größerer Unsicherheit über den Fundamentalwert, hohen Lotterieeigenschaften, möglichem Margin-Kauf und schwierigem Leerverkauf.
 - Fishers Glaube an die Rationalität des Marktes wurde vom Crash 1929 zerstört. Dieselbe Liste, mit der er die Bewertungen gerechtfertigt hatte, geänderte Gewinnerwartungen, höhere einbehaltene Gewinne, geänderte Risikoprämien und längere Horizonte, war in der späteren Blase wieder zu hören.
 - Neue Bewertungsmaße, vom Kurs-Umsatz-Verhältnis über Pro-forma-Gewinne bis zu Eyeballs, Clicks und ARPU, und in Japan Tobins Q sowie stille Reserven, dienen dazu, die Preise der neuen Ära zu rechtfertigen.
+- Marvin Roffman, Analyst bei Janney Montgomery Scott, verlor 1990 offenbar seine Stelle, weil er einen negativen Bericht über die Atlantic-City-Hotels und Kasinos von Donald Trump schrieb, einem möglichen Kunden des Hauses.
+- Home Shopping Network wurde Anfang 1987 mit 4,2 Milliarden Dollar bewertet, was nur die optimistischsten Annahmen trugen. Ein Jahr später war die Aktie mehr als 90 Prozent gefallen.
+- Das Reset wurde als fast eiserne Garantie akzeptiert, obwohl der gesamte Reset-Markt viel kleiner war als die RJR-Emission allein und die bisherigen Versuche erbärmlich verlaufen waren. Käufer von Zeros glaubten, eine attraktive Rendite bis zur Fälligkeit festzuschreiben.
+- Die Ratingagenturen legten Studien vor, die das Investment-Grade-Rating der CBO-Senior-Tranche als gerechtfertigt zeigen sollten, und vernachlässigten Rezession und Kreditklemme.
+- Solange die Einlagen bis 100.000 Dollar je Konto über die FSLIC versichert waren, mussten die meisten Einleger nicht auf die Bonität des Thrifts oder seiner Assets schauen. Der Markt konnte dem Anlageverhalten keine Disziplin auferlegen und tat es nicht.
+- Graham-Newman ging in den Bruch von 1929 mit der tief sitzenden Überzeugung, die gehaltenen Aktien seien billig genug, jeden denkbaren Schlag auszuhalten; Graham war an der Spitze besorgt und handelte trotzdem nicht nach seiner bärischen Ahnung.
+- Vor dem Crash sprach man unbekümmert von dauerhaften Anlagen; Lovett warnte im April 1937, finanzielle Sicherheit in Aktien und Anleihen gebe es nicht, weil Kapital verbraucht werde.
+- Dieselben Leute setzten General Electric bei optimistischer Stimmung auf 64 7/8 und bei pessimistischer auf 27 1/4.
+- Wer die Begeisterung für American Home Products 1927 erinnert, kann der Unterscheidung zu Abbott Laboratories 1939 kaum zu sicher sein.
+- Japanische Finanzinstitute schrieben in den späten 1980er Jahren mehrjährige Puts auf den Nikkei und nahmen die gesamte Prämie sofort als Ertrag, weil sie so überzeugt waren, ihr Markt falle nie. Manche Beobachter sahen darin eine neue Ära wirtschaftlicher Weltherrschaft Japans und nicht eine Blase.
+- Subprime-Anleihen galten bei Käufern und Ratingagenturen als sicher, weil die Annahmen über die Entwicklung der Hypotheken geteilt wurden. Die Sicherheiten waren viel riskanter und stärker nach unten ausgesetzt, als diese Käufer ursprünglich annahmen.
+- In der Guyon-Studie änderte sich die Methode mit dem Fortschreiten des Bullenmarkts unbeabsichtigt: Der als vernünftig geltende Gewinn wurde angehoben, Stops, die bei tiefen Preisen frei saßen, fehlten oben im Allgemeinen, und das erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten großen Rücksetzer von den Extremhochs.
+- Carter legte aus Begeisterung das ganze Konto von etwas über 150.000 Dollar in einen Trade und behielt 15.000 Dollar.
+- Park und Kollegen fanden bei südkoreanischen Investoren auf Online-Foren, dass größerer Bestätigungsfehler mit größerer Überkonfidenz, häufigerem Handel und höheren Verlusten einherging als bei Teilnehmern mit geringerer Überzeugung.
+- In der Medizinstudentenklasse hielten sich durchgängig 90 Prozent für besser als der Durchschnitt auf der Skala von 1, weit darunter, über 3, Durchschnitt, bis 5, weit darüber. In Tradergruppen war die Verzerrung ebenso klar: Die meisten bewerteten ihre Fähigkeit über dem Durchschnitt, obwohl die Ergebnisse das im Allgemeinen nicht trugen, und nannten Potenzial, jüngste Verbesserung und situative Hemmnisse.
+- Maxwell war in den Gewinnjahren so zuversichtlich, dass er keinen Bedarf sah, Gewinne und Verluste zu analysieren oder sich anzupassen, bis die Gewinne aufhörten.
+- Joes Coach verlangte, das Risiko an die Überzeugung zu knüpfen, und sagte, man müsse dabei sein, um zu gewinnen. Gerade wenn Joe dabei war, verlor er. Trefferquote und Profitabilität der hochüberzeugten Ideen lagen unter denen der randständigeren Trades, und am überzeugtesten war er in einer Serie.
+- Trader, die ihre Fähigkeiten überschätzen, erkennen wahrscheinlich nicht von sich aus den Bedarf, sich anzupassen. Joe nannte die schwache Phase einen Einbruch und suchte psychische Hilfe, obwohl die Market-Making-Umgebung sich geändert hatte.
+- Die Frage, was nötig sei, um ein Weltklasse-Händler zu werden, führte bei Verlusten zu Frustration und dem Gefühl, weiter zurückzufallen; der Fortschritt kam, als diese ferne Zielmarke nicht mehr der Maßstab war.
+- Das Beispiel lautet: Nach 10 Trades lässt sich sagen, dass die Strategie korrekt funktioniert.
+- Optimism Bias lässt jemanden glauben, ein negatives Ereignis treffe ihn weniger wahrscheinlich; das Beispiel ist, die Strategie nicht über einen größeren Zeitraum zu testen, weil die ersten Trades ziemlich erfolgreich waren und man weiß, dass sie funktioniert.
+- Die Titanic galt bei Bau und Jungfernfahrt 1912 als technisches Wunder und als unsinkbar; Passagiere und Besatzung waren optimistisch über die scheinbar sichere Reise.
+- Nachdem das Schiff einen Eisberg getroffen hatte und zu sinken begann, schlug dieser Optimismus rasch in Panik um.
+- Das Unglück dient als Erinnerung an die möglichen Folgen von Überkonfidenz.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -319,6 +616,57 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 552–571 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-030-p552-p571|S. 552–571]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 628–647 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-034-p628-p647|S. 628–647]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 647–666 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-035-p647-p666|S. 647–666]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 39–58 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-003-p039-p058|S. 39–58]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 58–77 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-004-p058-p077|S. 58–77]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 115–134 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-007-p115-p134|S. 115–134]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 134–153 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-008-p134-p153|S. 134–153]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 191–210 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-011-p191-p210|S. 191–210]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 210–229 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-012-p210-p229|S. 210–229]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 39–58 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-003-p039-p058|S. 39–58]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 723–742 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-039-p723-p742|S. 723–742]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 20–39 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-002-p020-p039|S. 20–39]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 39–58 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-003-p039-p058|S. 39–58]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-005-p077-p096|S. 77–96]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 96–115 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-006-p096-p115|S. 96–115]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-008-p134-p153|S. 134–153]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 23–30 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-002-p023-p030|S. 23–30]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 117–136 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-009-p117-p136|S. 117–136]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 1–20 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-001-p001-p020|S. 1–20]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 39–58 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-003-p039-p058|S. 39–58]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 58–77 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-004-p058-p077|S. 58–77]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-005-p077-p096|S. 77–96]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 134–153 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-008-p134-p153|S. 134–153]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 457–476 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-025-p457-p476|S. 457–476]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 666–685 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-036-p666-p685|S. 666–685]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 742–761 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-040-p742-p761|S. 742–761]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 23–42 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-003-p023-p042|S. 23–42]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 119–138 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-009-p119-p138|S. 119–138]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 151–170 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-011-p151-p170|S. 151–170]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 183–202 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-013-p183-p202|S. 183–202]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 202–214 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-014-p202-p214|S. 202–214]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The New Trading For a Living.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-001-p001-p020|S. 1–20]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 77–96 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-005-p077-p096|S. 77–96]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen
 

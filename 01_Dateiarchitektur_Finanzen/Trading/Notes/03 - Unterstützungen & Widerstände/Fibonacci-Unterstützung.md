@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Fibonacci-Unterstützung
@@ -37,6 +37,13 @@ aktualisiert: 2026-10-30
 - Automatische Programme für Unterstützung und Trendumkehrziele sind zu meiden, weil sie Annahmen treffen müssen und nicht alle Variablen programmierbar sind.
 - Der Kurs darf innerhalb der Fibonacci-Unterstützung und am Regressionskanal spielen, ohne dass das Setup ungültig wird.
 - Ein Einstiegssignal innerhalb dieser Zone bleibt gültig, auch wenn der Markt danach noch tiefer in die Zone läuft.
+- Die 50-Prozent-Regel ist das bekannteste Prinzip der Proportion.
+- Das Zwei-Drittel-Retracement ist nur eine Richtlinie, nach der die meisten Retracements innerhalb dieser Spanne liegen sollten.
+- Ein Rücklauf von mehr als zwei Dritteln, auch von 100 Prozent einer Bewegung und mehr, zeigt für sich nicht, dass der Trend umgekehrt hat.
+- Eine Fibonacci-Fan-Linie ist eine vernünftige Stelle, eine Umkehr zu erwarten; andere Indikatoren müssen geprüft werden, bevor gekauft wird.
+- Wird die Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, aber erst nach Prüfung der übrigen Indikatoren; der Preis kann dort oversold sein.
+- Proportionale Projektionen gehören auf Ratio-Charts, nicht auf arithmetische Charts, und werden immer zusammen mit anderen Indikatoren genutzt.
+- Preise bewegen sich auf arithmetischen Charts nicht proportional.
 
 ## Funktionsweise
 
@@ -77,5 +84,6 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 97–116 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-008-p097-p116|S. 97–116]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 116–124 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-009-p116-p124|S. 116–124]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

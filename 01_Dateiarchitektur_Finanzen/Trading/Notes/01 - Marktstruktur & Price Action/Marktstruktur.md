@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-17
 ---
 
 # Marktstruktur
@@ -22,6 +22,7 @@ aktualisiert: 2026-11-01
 - Marktstruktur ist die sichtbarste Information des Market Profile, die Glockenkurve aus TPOs und den Halbstundenauktionen.
 - Marktstruktur ist neben der Marktzeit eine der zwei Kategorien, um die Kontrolle des Other Timeframe zu beurteilen. Zu ihren Merkmalen gehören TPO-Count, Tails, Range Extension sowie Initiative und Responsive Activity.
 - Marktstruktur ist die ungleiche Verteilung von Zeit und Volumen auf die Preise im fortlaufenden Two-Way-Auction. Das Market Profile macht diese Struktur sichtbar.
+- Die grundlegende Marktstruktur erscheint nur in einer von zwei Formen: Trends, aufwärts oder abwärts, oder Ranges, Akkumulations-Ranges am Zyklusbeginn oder Distributions-Ranges im höheren Teil.
 
 ## Kernaussagen
 
@@ -50,6 +51,24 @@ aktualisiert: 2026-11-01
 - Eine Momentumumkehr zeigt nicht, wo der Markt im Preistrend steht und ob der Trend selbst an oder nahe einer Umkehr ist; das leistet die Musterposition.
 - Abweichungen des Live-Handels vom Backtest entstehen oft durch einen grundlegenden Wandel der Marktstruktur, einen Regimewechsel infolge staatlicher Regulierung oder makroökonomischer Änderungen, und nicht durch Fallstricke des Backtests.
 - Auch bei einer angeblich automatischen Strategie bleibt die Aufgabe, anhand des fundamentalen Marktverständnisses zu beurteilen, ob die Modelle noch gültig sind.
+- Die Peak-and-Trough-Analyse ist ein grundlegendes Werkzeug der technischen Analyse, das nicht unterschätzt und zusammen mit anderen Werkzeugen im Weight-of-the-Evidence-Ansatz verwendet werden soll.
+- Die Prinzipien der Peak-and-Trough-Progression gelten für jedes Wertpapier in jedem Zeitrahmen, auch auf einem 5-Minuten-Balkenchart.
+- Der säkulare Trend bestimmt die Eigenschaften des Primärtrends, und der Primärtrend bestimmt die Eigenschaften des Intermediate-Trends.
+- Große Trades lassen sich an jedem Chartpunkt fangen, erscheinen aber häufiger an den Rändern von Trading Ranges.
+- Trading Ranges haben keine festen Muster; die Preise können sich auf vielerlei Art winden, bevor eine Range aufgelöst wird.
+- Gegenstand ist die Dynamik der Trading Ranges, nicht ihre geometrische Form.
+- Im Allgemeinen sind sie rechteckig, mit Pendeln zwischen oberer und unterer Grenze, oder sie rollen sich zu Apexen ein.
+- Entwickeln sie sich über viele Monate oder Jahre, weiten sie ihre Grenzen oft aus und enthalten zahlreiche kleinere Ranges.
+- Trends bestehen aus einzelnen Ranges; die Wendepunkte treten hervor, wenn Unterstützung und Widerstand wiederholt gerahmt werden.
+- Diese Wendepunkte sind Springs, Upthrusts, Absorption und Tests von Breakouts oder Breakdowns, und sie dienen als Handlungssignale.
+- Ein Chart ohne Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Das Verhalten gilt auf allen Charts, unabhängig von ihrem Zeitrahmen.
+- Die Preisbewegungen in diesen Phasen laufen in Wellen.
+- Ein Zyklus gilt als vollständig, wenn Akkumulation, Aufwärtstrend, Distribution und Abwärtstrend durchlaufen sind; diese vollständigen Zyklen erscheinen in allen Zeitebenen.
+- Die kleineren Chartstrukturen hängen immer von den größeren ab; alle Zeitebenen sind zu berücksichtigen, weil jede in einer anderen Stufe sein kann.
+- Zu wissen, wo der Markt im Preiszyklus steht, ist ein erheblicher Vorteil und hilft, nicht am falschen Ende einzusteigen.
+- In Akkumulation oder Aufwärtstrend gilt der Markt als Kaufposition, in Distribution oder Abwärtstrend als Verkaufsposition, und ohne Interesse und ohne Kampagne als neutrale Position.
+- Sind die vier Phasen der Price Action richtig erkannt und ist der Blick unparteiisch, unabhängig von Nachrichten, Gerüchten, Meinungen und eigenen Vorurteilen, ist man näher daran, das Handelssystem zu nutzen.
 
 ## Funktionsweise
 
@@ -80,6 +99,7 @@ aktualisiert: 2026-11-01
 - Die an einem Preis verbrachte Zeit ist relativ zur Dauer der Pit-Session zu lesen und verändert die Beurteilung.
 - Auch wenn Value höher entsteht, kann das Profil strukturelle Schwäche und nachlassendes Momentum zeigen.
 - Punkte struktureller Schwäche werden oft noch in derselben oder in der folgenden Session wieder besucht.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
 
 ## Risiken und Grenzen
 
@@ -110,5 +130,8 @@ aktualisiert: 2026-11-01
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 63–82 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-006-p063-p082|S. 63–82]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 82–96 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-007-p082-p096|S. 82–96]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 199–214 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-015-p199-p214|S. 199–214]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 16–18 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-002-p016-p018|S. 16–18]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen

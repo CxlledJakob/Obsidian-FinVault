@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Trendfolge
@@ -19,6 +19,12 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Trends sind große, lang anhaltende Änderungen des Niveaus einer Reihe; sie machen feste Schwellenregeln unpraktisch und kommen häufig bei Assetpreisen wie dem S&P 500 und bei Renditen wie der AAA-Anleiherendite vor.
+- Trendfolge ist eine Strategie aus Berechnungen oder Techniken, die vergangene Preise nutzen, um die allgemeine Richtung eines Marktes zu bestimmen.
+- Nach der National Futures Association ist ein CTA eine Person oder Organisation, die andere zum Wert oder zur Ratsamkeit von Käufen und Verkäufen von Futures, Optionen auf Futures oder außerbörslichen Retail-Devisen berät.
+- Weil Futures auf den meisten Global-Macro-Märkten gehandelt werden, gilt der CTA als Global-Macro-Strategie.
+- Trendfolge wartet, bis der Trend zuerst dreht, und folgt ihm dann. Indikatoren sagen, wann die Richtung von aufwärts nach abwärts oder von abwärts nach aufwärts gewechselt hat.
+- Trendfolge ist der systematische Prozess, extreme Marktbewegungen einzufangen und so lange im Markt zu bleiben, wie die Bewegung anhält.
+- Handel mit dem Trend heißt, den Beginn des Trends zu erkennen und mit ihm zu handeln, unter der Prämisse, dass der Markt in diese Richtung weiterläuft, bis der Trend erschöpft ist.
 
 ## Kernaussagen
 
@@ -94,15 +100,293 @@ aktualisiert: 2026-11-05
 - Trendfolge bedeutet meist, eine Einstiegsgelegenheit zu identifizieren und schnell auszusteigen, wenn sich der Trend nicht entwickelt. Man kann mit wenigen Trades viel Geld verdienen, hat aber unterwegs viele Verlusttrades.
 - Alternativ kann ein Trendtrader eine Position durch Widrigkeiten halten, um langfristig zu profitieren; das bedeutet meist, große Drawdowns zu akzeptieren.
 - Ehlers meint, Trendhandel funktioniere, weil der Gesamtmarkt unbegrenzt ist und durch Wirtschaftswachstum und Inflation einen Aufwärtsdrall hat.
+- Dual Momentum ist die Kombination aus Relative Strength und Trendfolge, eingeführt in zwei preisgekrönten Papers von Antonacci.
+- Antonacci’s Paper heißt Absolute Momentum: A Simple Rule-Based Strategy and Universal Trend-Following Overlay.
+- Andrew Lo schrieb 2012, Buy and Hold funktioniere nicht mehr, weil die Volatilität zu bedeutend sei und fast jedes Asset plötzlich viel riskanter werden könne.
+- Nötig sei ein Paradigma, das sich dynamisch an das Marktrisiko anpasst und langfristig Überrenditen bei begrenztem Abwärtsrisiko ermöglicht.
+- Trendfolge ist eine Form des Momentum-Investierens; Livermore sagte, großes Geld liege nicht in Einzelschwankungen, sondern darin, den Gesamtmarkt und seinen Trend zu erfassen.
+- Ricardo sagte 1838, Verluste abzuschneiden und Gewinne laufen zu lassen.
+- Momentum war stets der Motor des spekulativen Rohstoffhandels.
+- Die großzügige Rohstoff-Risikoprämie der Spekulanten von den 1970ern bis in die 1990er war in den 2000ern weitgehend verschwunden, weil die Zahl der Spekulanten stark gestiegen war und sich die begrenzte, von Hedgern gestellte Prämie auf mehr Teilnehmer verteilte.
+- Rohstoffhandel hat Kapazitätsgrenzen; einige der besten Trader geben Anlegergelder zurück und handeln vor allem eigene Konten.
+- Der Autor nutzte nach fast 20 Jahren wieder systematisches Preismomentum, um Markttrends auszunutzen, im Kern dasselbe Prinzip.
+- Managed Futures nutzen typischerweise Trendfolgemethoden und handeln die Long- und die Short-Seite der Rohstoff-Futures.
+- Jede Überschussrendite aus aktiv verwalteten Futures hängt weiter davon ab, die Risikoprämie der kommerziellen Hedger einzufangen, oder sie stammt aus der schwierigen Aufgabe, andere Spekulanten zu überlisten.
+- In den 1980er Jahren erlaubte eine reichliche Rollprämie vielen CTAs zu prosperieren.
+- In den letzten Jahren konkurrieren viel mehr Spekulanten um dieselben Trendfolgegewinne, sodass attraktive risikobereinigte Renditen deutlich schwerer zu erzielen sind.
+- Die Konkurrenz der Spekulanten untereinander ähnelt der aktiven Aktienverwaltung, in der alle dieselben Informationen haben.
+- Bei Aktien gibt es eine Aufwärtsdrift und eine belegte Risikoprämie, bei Rohstoffen nicht.
+- Forschung zum tatsächlichen Futures-Handel seit Mitte der 1980er bestätigt fehlende Profitabilität quantitativer Timing-Strategien.
+- Marshall, Cahan und Cahan (2008) fanden über 7.000 Regeln aus fünf Familien auf 15 großen Rohstoffmärkten von 1984 bis 2005 nach zwei Bootstrap-Verfahren und Data-Snooping-Bereinigung nicht profitabel.
+- Das verwaltete Futures-Vermögen stieg von 50,9 Milliarden Dollar 2007 auf 325 Milliarden Dollar 2014.
+- Die durchschnittliche Rendite von Managed Futures ist seit 2007 negativ, und die rollierende Jahresrendite ist seit 21 Monaten negativ.
+- Nach Survivorship- und Backfill-Bereinigung lag die CTA-Überschussrendite über Treasury Bills 1994 bis 2012 bei 1,8 Prozent pro Jahr, die Gebühren bei 4,3 Prozent.
+- 2008 stieg der Credit Suisse Managed Futures Index um 17,6 Prozent, das letzte Jahr mit einem Gewinn für Managed Futures, während der S&P 500 um 38,4 Prozent fiel.
+- Hurst, Ooi und Pedersen (2014) erreichten auf 58 liquiden Futuresmärkten von Juni 1985 bis Juni 2012 mit einer einfachen trendfolgenden Absolute-Momentum-Strategie vor Kosten vergleichbare CTA-Ergebnisse und umgingen damit die hohen Gebühren.
+- Absolutes Momentum ist die eigentliche Trendfolge, mit dem Ziel, Buffetts erster Regel zu folgen und kein Geld zu verlieren.
+- Trendfolgemethoden haben langsam akademische Anerkennung gefunden und gelten für viele nicht mehr als Voodoo Finance.
+- Eine Reihe von Forschern findet Profitabilität und bescheidene Vorhersagekraft von Trendfolgemethoden und Signalen der technischen Analyse.
+- Lemperiere et al. (2014), Two Centuries of Trend Following, finden hoch signifikante anomale Überschussrenditen einer exponentiell gewichteten Glättung auf Aktienindizes, Rohstoffe, Währungen und Anleihen in sieben Ländern, stabil über Zeit und Assetklasse und für Aktienindizes und Rohstoffe zurück bis 1800.
+- In einem Sinn ist jedes Momentum Trendfolge: relative Stärke betrachtet den Trend eines Assets gegen ein anderes, absolutes Momentum den Trend gegen die eigene Vergangenheit.
+- Beide Formen identifizieren Preisstärke, die wahrscheinlich anhält.
+- Die Forschung hat relatives Momentum 20 Jahre lang gründlich geprüft und trendfolgendes absolutes Momentum bis vor kurzem weitgehend ignoriert.
+- Gerald Tsai, ein bekannter diskretionärer Momentum-Anleger, verlor seinen Vorsprung rasch, als er eine Änderung der Marktrichtung nicht erkennen konnte.
+- In der heutigen hohen Investmentvolatilität sollten aktiv Investierende irgendeine Form von Schutz nutzen.
+- Absolutes Momentum senkt das Abwärtsrisiko stark, indem es in Bärenmärkten früh aussteigt, im Sinn der Regel von Paul Tudor Jones, starke Verteidigung sei wichtiger als starker Angriff.
+- 2010 begann der Autor, absolutes Momentum zu untersuchen, indem er risikoreiche Assetrenditen mit den Renditen kurz- und mittelfristiger Anleihen verglich, die gewöhnlich stärker sind als Aktien, wenn Aktien abwärts trendeln.
+- Ein Papier von 2013, Absolute Momentum: A Universal Trend-Following Overlay, zeigt den Nutzen als Trendfolge-Overlay und als eigenständige Strategie und bestätigt den 12-Monats-Lookback.
+- Dasselbe Papier zeigt, dass absolutes Momentum Risk-Parity-Portfolios verbessern kann, indem es ihr Anleihe-Exposure und ihren Hebelbedarf senkt.
+- Absolutes Momentum ist langfristige Trendfolge und reagiert nicht auf kurze Marktkorrekturen wie die vom Oktober 1987.
+- Scharfe Korrekturen erzeugen oft überverkaufte Bedingungen und schnelle Markterholungen, deshalb kann das Ausbleiben einer Reaktion vorteilhaft sein.
+- Langfristige Gipfel brauchen gewöhnlich Zeit, weil die Märkte von Akkumulation in Distribution übergehen, und Techniker suchen dabei nach Doppeltops oder Kopf-Schulter-Formationen.
+- Die Regel konnte die exakten Gipfel 1981, 1989, 2000 und 2007 nicht treffen, gab vor dem Ausstieg aber relativ wenig Gewinn zurück und brachte das Kapital früh in jedem Bärenmarkt aus der Gefahrenzone.
+- In Bullenmärkten bleibt sie gewöhnlich ruhend und steigt wieder ein, wenn der Trend positiv wird.
+- Trendfolge hinkt der Marktaktion typischerweise hinterher.
+- Der langfristige Nettoeffekt dieser Verzögerung ist für GEM trotzdem sehr positiv.
+- GEM lag hinter dem ACWI zurück, wenn der Markt aus tief überverkauften Bärenlagen scharf erholte, so Anfang 1975, Ende 2002 und Anfang 2009.
+- Vor den 2000er Jahren bestand unter den meisten Akademikern Einigkeit, dass Market Timing nicht funktioniert. Malkiel (1995) nannte technische Analyse der akademischen Welt ein Gräuel.
+- Nach Brock et al. (1992), Simple Technical Trading Rules and the Stochastic Properties of Stock Returns, änderte sich die akademische Haltung zu technischer Analyse und Trendfolge langsam. 26 Regeln auf dem DJIA von 1897 bis 1986 stützten technische Handelsstrategien.
+- Brock et al. verringerten den Data-Snooping-Bias durch das Berichten aller möglichen Ergebnisse, einen sehr langen Datensatz und Robustheitsprüfungen über Teilperioden und gehörten zu den Ersten, die Standardtests mit dem Bootstrap erweiterten.
+- Fang, Jacobsen und Qin (2013) fanden schwache Out-of-Sample-Performance, als sie dieselben 26 Regeln auf 25 Jahre neuer Daten erneut testeten.
+- Park und Irwin (2007): Unter 95 modernen Studien von 1988 bis 2004 waren 56 positiv, 29 negativ und 19 gemischt. Die meisten litten unter Data Snooping, nachträglicher Regelauswahl und unzureichender Berücksichtigung von Risiken und Transaktionskosten.
+- Bajgrowicz und Scaillet (2012) wandten 7.846 Handelsregeln auf den täglichen DJIA von 1897 bis 2011 an. Mit der False-Discovery-Rate-Korrektur hätten Anleger die besten Regeln nie im Voraus wählen können, und Transaktionskosten hätten vorhandene Gewinne beseitigt.
+- Fang, Qin und Jacobson (2014): 93 Marktindikatoren, 50 zum Sentiment und 43 zur Marktstärke, auf S&P-500-Daten von im Schnitt 54 Jahren. Nach Kosten schlug keiner Kaufen und Halten auf risikobereinigter Basis, und keine Prognosekraft für künftige Aktienrenditen war erkennbar.
+- Data Mining nach neuen Handelsregeln ist gefährlich. Bootstrapping kann Konfidenzniveaus stützen, genaue Zeitreihen-Simulationen setzen aber Ergodizität und Stationarität voraus, die Finanzmärkte nicht erfüllen.
+- Die Einfachheit und Robustheit des absoluten Momentums gibt ihm einen Vorsprung gegenüber unbewiesenen alternativen Trendfolgemethoden.
+- Gleitende Durchschnitte gehören zu den populärsten und ältesten praktischen Methoden, Preistrends zu bestimmen. Gordon zeigte 1968 auf Daten von 1897 bis 1967 die siebenfache Rendite, wenn der DJIA über seinem 200-Tage-Durchschnitt lag, gegenüber Zeiten darunter.
+- Absolutes Momentum ist von Natur aus Trendfolge, weil die eigene vergangene Überschussrendite die künftige Performance vorhersagt.
+- Trendfolgemethoden haben in der akademischen Diskussion langsam Anerkennung gefunden, genannt werden Brock, Lakonishok und LeBaron (1992), Lo, Mamaysky und Wang (2000), Zhu und Zhou (2009) sowie Han, Yang und Zhou (2011).
+- Absolutes Momentum funktioniert in extremen Marktumgebungen, über Rohstoffe, Aktienindizes, Anleihemärkte und Währungspaare und zurück bis zur Jahrhundertwende, nach Hurst, Ooi und Pedersen (2012).
+- Zhou und Zhu (2014) identifizieren Gleichgewichtsrenditen aus der Risikoteilung, die trendfolgende Regeln wie absolutes Momentum bereitstellen. Brown und Jennings (1989) bauten ein rationales Gleichgewichtsmodell auf historischen Preisen und technischer Analyse.
+- Trotz der Forschung ist niemand sicher, warum es funktioniert. Die häufigsten Erklärungen sind behavioral: Anchoring, Herding und der Dispositionseffekt.
+- Risikomanagement, das in schwachen Märkten verkauft und in starken kauft, kann Trends verlängern, nach Gârleanu und Pedersen (2007). Confirmation Bias behandelt jüngere Kursbewegungen als repräsentativ für die Zukunft und schichtet Kapital in kürzlich gestiegene Anlagen.
+- Als regelbasierter Ansatz kann absolutes Momentum den Regimewechsel erkennen und sowohl allein als auch als Trendfolge-Overlay erheblichen Wert hinzufügen, geprüft an Aktien, Anleihen, realen Assets, einem 60/40-Portfolio und einem einfachen Risk-Parity-Portfolio.
+- In der Sektorrotation nimmt trendfolgendes absolutes Momentum alle Aktienpositionen heraus, nachdem defensive Sektoren wie Versorger und defensiver Konsum einen Markthoch oft schon eine Weile getragen haben.
+- Das trendfolgende Market Timing des zwölfmonatigen absoluten Momentums kann heute wertvoller sein als in der Vergangenheit, weil die Welt stärker vernetzt ist, die Asset-Korrelationen höher liegen und Diversifikation allein das Abwärtsrisiko schlechter senkt.
+- Auf das 60/40 gelegt, erreicht dieses Overlay Marktrenditen bei einem vernünftigeren Abwärtsrisiko: dieselbe Rendite wie der normale MSCI-US-Index, halbe Volatilität und ein um mehr als 70 Prozent niedrigerer Maximum Drawdown.
+- Auf dem nichtparametrischen Parity-Portfolio hält die Trendfolge-Überlagerung über alle Dekaden die höchste Sharpe Ratio und den niedrigsten Drawdown und gleicht die Korrelation zu Aktien und Anleihen an.
+- Jedes einzelne Asset, von MSCI US und MSCI EAFE über Treasuries, Credit, High Yield, REITs und den GSCI bis zu Londoner Gold, zeigt mit der zwölfmonatigen Trendfolge-Überlagerung höhere Sharpe Ratio, niedrigeren Maximum Drawdown und mehr profitable Monate, 1974 bis 2012.
+- Absolute Momentum ist trendfolgend und kann Festzinsanlagen in Phasen steigender Zinsen verlassen.
+- Trendbestimmung durch Absolute Momentum hilft, Abwärtsrisiko zu steuern, Regimepersistenz zu nutzen und höhere risikobereinigte Renditen zu erzielen.
+- Der Anhang behandelt Absolute Momentum als einfache regelbasierte Strategie und als universelles Trendfolge-Overlay.
+- Dieser Risk-Parity-Ansatz kommt mit einer dauerhaften Festzinsquote von 40 Prozent aus, ermöglicht durch Absolute Momentum.
+- Einfaches Absolute Momentum kann eine kostengünstigere Alternative zu Managed Futures sein (Hurst, Ooi und Pedersen 2014).
+- Trendfolgemethoden neigen oft zu positiver Schiefe.
+- Trendfolgemethoden können negative Schiefe und das zugehörige linke Tail Risk verringern (Rulle 2004).
+- Cowles und Jones (1937) belegten die 12-Monats-Look-back-Periode mit US-Aktien von 1920 bis 1935, und Moskowitz et al. (2012) fanden 12 Monate als beste Periode für Absolute Momentum auf 58 liquiden Futuresmärkten von 1969 bis 2009.
+- Absolute Momentum ist der trendfolgende Bestandteil von Dual Momentum und wird mit relativem Stärke-Preismomentum kombiniert.
+- Trendfolge wird mit gleitenden Durchschnitten verbunden.
+- Trendfolge wird mit Momentum verbunden.
+- Die meisten CTAs nutzen eine hoch automatisierte Trendfolge, die der systematischen Macro-Strategie in mancher Hinsicht ähnelt.
+- Viele größere CTAs fahren modellgetrieben und können technisch oder fundamental arbeiten.
+- Wie andere Trendfolgestrategien laufen CTAs über Zeiträume von mehreren Jahren sehr gut und sind dabei großen Drawdowns von Hoch zu Tief ausgesetzt.
+- Die Positionsgrößenmethode der meisten CTAs stammt von den Turtle Traders und wird in diesem Buch ebenfalls genutzt.
+- Momentum und Trendfolge können auf lange Sicht profitabel sein, besonders bei Rohstoffen.
+- Momentum gilt als eigene Bewertungskategorie, ist aber letztlich ein technischer Indikator.
+- Unter Technikern gilt, der Trend sei der Freund; ein Trend ist die Richtung, in die sich ein Asset bewegt.
+- Menschen und Marktteilnehmer sind irrational; technische Analyse soll Marktextreme und Verzerrungen identifizieren und aus historischen Preisbewegungen künftiges Verhalten sowie das Chance-Risiko jedes Trades ableiten.
+- Ein Argument gegen die technische Analyse lautet, sie gelte nur, weil so viele sie glauben, und sei damit eine sich selbst erfüllende Prophezeiung; Techniker sehen genau diese Verbreitung als weiteren Grund, sie zu nutzen, Gegner bestreiten, dass eine solche Prophezeiung eine Grundlage für Anlageentscheidungen ist.
+- Es gibt keinen richtigen oder falschen Weg, solange der Händler mit seinem System Geld verdient.
+- Der Satz, der Trend sei der Freund, ist der Kern vieler Strategien, wie sie CTAs umsetzen; in einem Relative-Value-Modell müssen die Beschränkungen dieses Trends bestimmt werden.
+- Erb und Harvey, Dezember 1982 bis Mai 2004: Long der vier besten und Short der vier schlechtesten Rohstoffe des letzten Jahres ergab eine Sharpe Ratio von 0,55, und Diversifikation der Trendfolge erhöhte sie.
+- Asness, Moskowitz und Pedersen zeigen 2009, dass einfache Trendfolge über verschiedene Assetklassen profitabel ist, bei Festzins am schlechtesten abschneidet und im Devisenmarkt seit den 1990er Jahren an Wirksamkeit verliert.
+- Kurzfristig hat Momentum, besonders bei Rohstoffen, ein stark positives Profil; ideal ist, diesen Move zu fangen und danach Mean Reversion zu handeln, weil Momentum mit der Zeit ausläuft.
+- Mit der Zeit nimmt man eine negative Wette gegen einen positiven Trend, nicht auf ein einzelnes Asset, sondern auf die Differenz eines Assets zu seinen Peers.
+- Die Konjunkturanalogie ist, in Erholung und Wachstum long im kurzfristigen positiven Trend zu sein und am Peak short, bevor die Rezession kommt.
+- Nützlich sind ein kurzfristiger und ein längerfristiger Trendindikator; ideal ist long der kurze und short der lange, um die Umkehr zu timen.
+- Laufen beide in dieselbe Richtung, ist long in diesem Trend sinnvoll; der Idealfall ist der Gegensatz, weil dann Value und Trend zugleich attraktiv sind und die Positionsgröße steigen soll.
+- Trend und Value sind negativ korreliert; zeigen beide dieselbe Richtung, wird die Größe erhöht, und das Modell senkt sie, sobald der kurze Trend wieder mit dem langen gleichläuft.
+- Der Erfolg hängt davon ab, die Bewegung bei ihrem Beginn zu erwischen.
+- Trend ist einer von vier Stilen neben Value, Carry und Fundamentals, und die vier summieren sich zu 100 Prozent.
+- Viele Optionshändler beginnen im Basiswert, wo die Richtung zählt, und behalten einen Stil: Trendfolge nach dem Satz, der Trend sei der Freund, oder antizyklisch nach dem Satz, Schwäche kaufen und Stärke verkaufen. Diesen Stil bauen sie ein, indem sie vorweg bedenken, welche Anpassungen eine Strategie braucht, wenn der Markt sich bewegt.
+- Ein Händler mit negativem Gamma passt immer mit dem Trend des Basiswerts an, einer mit positivem Gamma immer gegen den Trend.
+- Wer mit dem Trend handeln will, wählt positives Gamma mit seltener Anpassung oder negatives Gamma mit häufiger Anpassung. Wer gegen den Trend handeln will, wählt negatives Gamma mit seltener Anpassung oder positives Gamma mit häufiger Anpassung.
+- Für den rein theoretischen Händler gibt es keinen Trend, weil die Preismodelle die Bewegung des Basiswerts als zufällig annehmen. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
+- Traditionell kauft der Anleger, wenn der entmutigte Spekulant verkauft; wartet er, bis der Markt ihn ermutigt, unterscheidet er sich nicht vom Spekulanten.
+- Das Jahrzehnt bis 1940 zeigte sehr weite Schwankungen ohne langfristigen Aufwärtstrend außer bei wenigen Titeln, sodass die Prognose großer Marktschwünge als Teil der Anlagekunst galt.
+- Zwischen 1924 und 1929 schien jeder Timingfehler durch die Erholung auf immer höhere Niveaus geheilt.
+- Innerhalb der vorrangigen Grenzen von Preis und Wert kann es Verfeinerungen der Technik geben, die das Timing verbessern; Graham lässt das offen.
+- Die erste Art der Marktanalyse schöpft ihre Prognosen ausschließlich aus dem vergangenen Aktienmarkt. Die Formel lautet, der Markt sei sein eigener bester Prognostiker. Studiert wird das mit Charts einzelner Aktien oder von Durchschnitten. Wer vor allem diese Kursbewegungen studiert, heißt Chartist, das Verfahren Chartlesen.
+- Chartlesen kann keine Wissenschaft sein. Wäre es eine, wären die Schlüsse in der Regel verlässlich, jeder könnte die Kursänderung von morgen oder der nächsten Woche vorhersagen und fortlaufend Geld verdienen. Das ist offensichtlich unmöglich.
+- Eine wissenschaftliche Prognose wirtschaftlicher Ereignisse, die unter menschlicher Kontrolle stehen, kann es nicht geben. Gerade die Verlässlichkeit einer solchen Prognose würde Handlungen auslösen, die sie entwerten.
+- Chartlesen hat sich in der Vergangenheit nicht als verlässliche Methode erwiesen, an der Börse Gewinne zu machen.
+- Die theoretische Grundlage des Chartlesens ruht auf fehlerhafter Logik oder auf bloßer Behauptung.
+- Die Prämisse, das Marktgeschehen spiegele Tun und Haltung der Interessierten, kann durchaus stimmen. Der Schluss, die Aufzeichnung sage deshalb, was als Nächstes geschieht, folgt nicht notwendig. Man kann aus dem Chart viel über die technische Lage eines Titels lernen und doch nicht genug, um ihn mit Gewinn zu handeln.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
+- Kurzfristige Bewegungen gegen den Primärtrend sind oft schwach und erzeugen zahlreiche Whipsaws; auch der kurzfristige Händler braucht deshalb eine Meinung zum Primärtrend.
+- Anleger brauchen die Richtung des langfristigen Trends, um sich für die lange Frist richtig zu positionieren.
+- Perfektion ist an Finanzmärkten, deren Preise von der Psychologie bestimmt werden, nie erreichbar.
+- Zeiträume, die auf einen Monat, eine Woche und einen Tag gestiegen waren, wirken als klarer Aufwärtstrend, Zeiträume, die über alle drei gefallen waren, als klarer Abwärtstrend. Wer nach den Anstiegen kaufte, hätte deutlich schlechter abgeschnitten als die Marktdurchschnitte. Wer nach den Rückgängen verkaufte, hätte erheblich Geld verloren.
+- Die offensichtliche Trendstrategie scheitert, weil sie offensichtlich ist. Ist der Trend leicht erkennbar, sind die Momentum- und Trendfolger bereits an Bord. Sie drängen hinaus, wenn die Richtung dreht, und lassen jene mit Verlusten zurück, die auf das Offensichtliche gehandelt haben.
+- Große Bewegungen sind häufiger als bei einer Normalverteilung und nähren die Suche nach großen Trends.
+- Dieselbe leptokurtische Struktur erzeugt viele falsche Trends: der Markt scheint zu trenden, kehrt um und schließt kaum verändert.
+- Wer Trends aufspringt, wird in diesen falschen Ausbrüchen zerhackt.
+- Gewinntrades bis zum Ziel laufen zu lassen hatte ein junger Trader gelernt, bevor eine zu schnelle Größenerhöhung die Disziplin brach.
+- Dieselbe Idee trennt oft exzellente von durchschnittlichen Tradern: der eine nimmt nach einem Rücksetzer den kleinen Gewinn, der andere stockt auf.
+- Viele werden aus guten Trendtrades geschüttelt, wenn sie nicht verlieren wollen, statt Gewinne zu maximieren.
+- Aufregung über den laufenden Gewinn ist der erste Schritt zur Panik, wenn dieser Gewinn bedroht wird.
+- Steenbargers Intraday-Swing-Trades mit geplanter Haltedauer über einer Stunde sind trendfolgend und beruhen auf historischer Forschung zu den Chancen, Preisniveaus zu nehmen, die aus den Pivotpunkten des Vortags abgeleitet sind.
+- Seine Overnight-Trades sind ebenfalls trendfolgend und beruhen auf längerfristiger historischer Forschung, die einen Richtungskanten der Märkte zeigt.
+- Im Beispiel macht ein Trendfolger auf nur 40 Prozent der Trades Geld und reitet diese Gewinner für relativ große Gewinne im Vergleich zu den Verlierern.
+- Fällt diese Quote plötzlich auf 25 Prozent, kann ein hackiger, richtungsloser Markt die Ursache sein; gab es solche Phasen historisch schon, wird die Methode nicht zwingend gewechselt, sondern auf Märkte oder Tageszeiten mit größerer Gelegenheit fokussiert.
+- Die Rede, der Trend sei der Freund, hielt der Blog-Recherche nicht stand: nach Gewinn-Tagen, -Wochen und -Monaten folgten konsistent schlechtere Renditen als nach Verlustperioden.
+- Gleitende-Durchschnitts-Strategien sind nicht robust: seit 1980 betrug der Gewinn der nächsten 200 Tage im S&P 500 8,68 Prozent über dem 200-Tage-Durchschnitt und 7,32 Prozent darunter.
+- Muster, die in einem Bullenmarkt wie Trendfolge aussehen, können in einem Bärenmarkt vollständig verschwinden; wer sie mechanisch handelt, ist überdurchschnittlich oft hochgegangen.
+- Eine bedingte Fortsetzung beschreibt Rennie Yang: nach einem NYSE-Breitentag über 3:1, dem drei feste Tage folgen, lag der S&P in 25 von 30 Fällen zehn Handelstage später höher, 83 gegen 57 Prozent.
+- Ohne diese Bestätigung können dieselben einseitigen Breitentage Buying Climaxes sein und der Markt kurzfristig tiefer handeln.
+- Ist auf dieser Frist kein Unterschied zwischen starken und schwachen Tagen sichtbar, wird weder angenommen, dass Trends Freunde sind, noch werden Bewegungen automatisch gefadet.
+- Der Autor ist durch die Ergebnisse ein weniger naiver Trendfolger: steigende Märkte steigen nicht automatisch weiter durch, fallende stürzen nicht automatisch weiter ab.
+- Werkzeuge dafür, wann trendende Märkte Kraft gewinnen oder verlieren, halfen, Umkehren vorwegzunehmen.
+- Für manche Märkte setzen sehr starke Märkte die Stärke in der nahen Frist fort; schwächer steigende Märkte drehen eher.
+- Oft zeigt die Mehrheit der Fälle eine Gegentrend-Tendenz, und nur eine relative Handvoll sehr großer Bewegungen trendet.
+- Nach schwachen Tagen im S&P 500 waren die Folgerenditen am positivsten und nach starken Tagen am gebremstesten, also eher Gegentrend als Fortsetzung.
+- Die bedingte Fortsetzung sehr starker Märkte und die Umkehr schwächer steigender Märkte unterscheiden sich oft noch einmal von den Mustern der fallenden Tage.
+- Mengen sind stark genug, Trends zu erzeugen; nie gegen einen Trend angehen.
+- Ist der Trend aufwärts, nur kaufen oder beiseite stehen; nie shorten, nur weil die Preise zu hoch scheinen.
+- Man muss nicht mit der Menge laufen, soll aber nicht gegen sie laufen.
+- Ein Bulle ist ein Käufer, der auf einen Anstieg setzt und von steigenden Preisen profitiert; ein Bär ist ein Verkäufer, der auf einen Rückgang setzt und von fallenden Preisen profitiert.
+- Sind die Bullen viel stärker, kaufen und halten; sind die Bären viel stärker, verkaufen und shorten; sind beide etwa gleich stark, beiseite stehen, bis einigermaßen klar ist, wer gewinnt.
+- Manche bleiben nach der Trendumkehr in der Position und warten weiter auf Gewinne; diese Schweine werden geschlachtet.
+- Ein gewiefter Trader steigt in ruhigen Zeiten ein, in denen die Preise in kleinen Schritten laufen, und nimmt Gewinne mit, wenn die Menge emotional wird und die Preise springen.
+- Amateure tun das Gegenteil: sie springen hinein, wenn die Preise laufen, und verlieren das Interesse, wenn der Markt schläfrig ist.
+- Märkte ändern sich; man braucht verschiedene Werkzeuge für Bullenmärkte, Bärenmärkte und Übergangsphasen sowie eine Methode, den Unterschied zu erkennen.
+- Schafe folgen Trends, Tipps und Gurus passiv und ängstlich.
+- Trendfolgeindikatoren umfassen gleitende Durchschnitte, MACD-Linien, das Directional System, On-Balance Volume und Accumulation/Distribution. Sie sind koinzident oder nachlaufend und drehen nach der Trendumkehr.
+- Oszillatoren umfassen MACD-Histogramm, Force Index, Stochastic, Rate of Change, Momentum, Relative Strength Index, Elder-ray und Williams %R. Sie sind führend oder koinzident und fangen Wendepunkte, geben im beginnenden Trend aber verfrühte Signale.
+- Die wichtigste Botschaft eines gleitenden Durchschnitts ist die Steigung. Sie zeigt die Trägheit des Marktes. Steigt der EMA, wird long gehandelt, fällt er, wird short gehandelt.
+- Profis prognostizieren nicht. Sie messen die relative Kraft von Bullen und Bären, verfolgen den Trend und führen die Position.
+- Das Directional System von J. Welles Wilder, Jr. aus der Mitte der 1970er Jahre ist eine Trendfolgemethode: sie erkennt Trends, zeigt, wann ein Trend schnell genug ist, um ihm zu folgen, und nimmt Stücke aus der Mitte wichtiger Trends.
+- Trendfolgemethoden werden nur eingesetzt, wenn der ADX steigt.
+- Fällt der ADX oder zeigt er nach unten, wird keine Trendfolgemethode verwendet, weil viele Whipsaws wahrscheinlich sind und der Markt weniger direktional wird.
+- Liegt der ADX unter beiden Directional Lines, ist der Markt flach und schläfrig: kein Trendfolgesystem, aber bereit bleiben, weil große Trends aus der Flaute entstehen.
+- Gleitende Durchschnitte identifizieren und folgen Trends, führen in Trading Ranges aber zu Whipsaws.
+- Gehandelt wird mit der oberen Directional Line: long nur, wenn die positive über der negativen liegt, short nur im umgekehrten Fall.
+- Handeln in Richtung einer MACD-Kreuzung heißt, mit dem Strom des Marktes zu gehen, und erzeugt weniger Whipsaws als ein einzelner gleitender Durchschnitt.
+- Das Triple Screen verbindet trendfolgende Indikatoren auf langfristigen Charts mit Gegentrend-Oszillatoren auf den Zwischencharts.
+- Trendfolgende Indikatoren steigen in Aufwärtstrends und geben Kaufsignale. In Abwärtstrends drehen sie nach unten und geben Short-Signale.
+- Sie sind profitabel, wenn die Märkte sich bewegen, führen in Trading Ranges aber zu Whipsaws.
+- Oszillatoren werden in Aufwärtstrends überkauft und geben Verkaufssignale, in Abwärtstrends überverkauft und geben Kaufsignale. In Ranges sind sie profitabel, bei beginnenden Trends vorzeitig und gefährlich.
+- Trader sagen, der Trend sei der Freund und Gewinne solle man laufen lassen, und zugleich, tief kaufen und hoch verkaufen. Warum verkaufen, wenn der Trend aufwärts läuft, und wie hoch ist hoch.
+- Die Stimmen von Trendfolgern und Oszillatoren zu mitteln ist leicht zu frisieren, je nachdem welche Gruppe man stärker gewichtet. Das Triple Screen filtert die Nachteile beider und behält die Stärken.
+- Der Zweck eines Trend-Charts ist, mit dem Trend im Einklang zu bleiben.
+- Der Trend ist die Linie des geringsten Widerstands und das Wichtigste, was man über den Markt oder eine einzelne Aktie wissen muss.
+- Im Bullenmarkt liegen die meisten Trades auf der Long-Seite, im Bärenmarkt auf der Short-Seite. Das soll die Gewinnchancen erheblich erhöhen.
+- Kauft man im Aufwärtstrend auf einer Ausbuchtung und der Kurs läuft dagegen, gibt der Aufwärtstrend bei Geduld wahrscheinlich einen Gewinn.
+- Geht man im Abwärtstrend long und der Markt fällt weiter, droht ein wachsender Verlust.
+- Die Ausnahme ist, dass nicht alle Aktien gemeinsam steigen oder fallen.
+- Der beste Weg ist ein Trend-Chart aus den Bewegungen vieler Aktien: New York Times mit 25 Industrie- und 25 Eisenbahnwerten, zusammen 50; Herald Tribune mit 70 Industrie- und 30 Eisenbahnwerten, zusammen 100; Dow-Jones mit 30 Industrie-, 20 Eisenbahn- und 20 Versorgerwerten, zusammen 70. Die Industriedurchschnitte von Times und Tribune enthalten eine Anzahl Versorger.
+- Wer in New York oder nahe genug wohnt, findet den Trend-Chart jeden Morgen auf der Finanzseite der New York Herald Tribune oder der New York Times. Das Wall Street Journal und andere Blätter bringen ähnliche Charts.
+- Eigene Blätter im Loseblattordner haben den Vorteil, dass man bei jedem Eintrag die Wirkung auf die kleineren und größeren laufenden Bewegungen und das, was sie prognostizieren, studiert.
+- Um den Trend zu bestimmen, benutzt man Figure Chart und Vertical Chart zusammen. Jeder ist für sich gut, zusammen sind sie viel besser. Zuerst kommen die Vertical Charts mit Volumen, dann die Figure Charts.
+- Wenn die Zeit knapp ist, hält man den Großteil als Figure Charts und dazu eine Dauerablage der Tageszeitung oder der Daily Stock Chart Reports. Das Durchsehen von Preispanne und Volumen ist ein Vertical Chart im Kopf und erhöht die Genauigkeit, sobald der Figure Chart eine interessante Lage zeigt.
+- Beim Entscheiden, wann zu handeln ist, sind das Tape oder der Wave Chart der Tape Readings der beste Führer.
+- Ein neuer Vertical Chart braucht die Geschichte von zwei oder vorzugsweise drei Monaten zurück oder genug Zeit, um die Aktion um das letzte wichtige Angebots- oder Unterstützungsniveau zu zeigen.
+- Das Wichtigste am Markt ist der Trend. Der tägliche Vertical Chart eines zusammengesetzten Durchschnitts ist der Ausgangspunkt aller Schlüsse, weil man gewöhnlich im Einklang mit diesem Trend operiert.
+- Ist der Trend aufwärts, handelt man weiter long, bis eine Änderung angezeigt ist oder der Trend zweifelhaft wird.
+- Ist der Trend zweifelhaft, nimmt man eine neutrale Position ein und ist aus dem Markt.
+- Man handelt gewöhnlich im Einklang mit dem Gesamtmarkt und in den vielversprechendsten Gruppen, in den Aktien, die am frühesten, am schnellsten und am weitesten laufen, und meidet dumpfe, tote Titel.
+- Investieren und Handeln ist eine Kunst und keine Wissenschaft. Man erwartet keine Präzision von einem allgemeinen Durchschnitt und passt die Schlüsse aus dem Trend-Chart häufig an Wave Chart, Gruppencharts oder Position Sheet und die Einzelcharts an.
+- Niemand hat einen vollkommenen Durchschnitt gefunden, der die Aktion des Marktes als Ganzes zu allen Zeiten unfehlbar darstellt, und kein Durchschnitt ist durchgehend besser als ein anderer.
+- Der New York Times Average von 50 Aktien ist ein im Allgemeinen befriedigender Führer zu Trend und Lage des Gesamtmarktes. Der Herald Tribune Average von 100 ist ein weiterer. Fehlen beide, genügt fast jeder gängige Durchschnitt der großen Zeitungen, oder man zieht die drei Dow-Jones-Durchschnitte aus Industrie, Eisenbahn und Versorgern zu zusammen 70 Aktien zusammen, sofern sie täglich gedruckt werden. Dieses Zusammenziehen verlangt eine Anpassung der Zahlen.
+- Das Tape zeigt den psychologischen Moment für Kauf oder Verkauf. Kann man es nicht beobachten, übernimmt der Wave Chart der Tape Readings diese Arbeit. Wyckoff hat ihn 1916 für seine eigenen Operationen entworfen.
+- Beim Lernen beschränkt man die Aufzeichnungen auf die 20 Charts, die dem Kurs beiliegen. Besser zwanzig Charts gründlich studieren als zweihundert führen und die freie Zeit nur mit dem Eintragen verbrauchen.
+- Die empfohlene Mappe führt New York Times 50 oder Herald Tribune 100, Dow-Jones 30 Industrials, Dow-Jones 20 Railroads, Dow-Jones 20 Utilities und die Wyckoff Group Averages als Ein-Punkt-Figure, Drei-Punkt-Figure und täglichen Vertical mit Volumen, dazu 25 bis 200 einzelne Aktien als Ein-Punkt- und Drei-Punkt-Figure, und den Wave Chart als Ein-Punkt-, Drei-Punkt- und Zehn-Punkt-Figure sowie als durchgehende Linie.
+- Am Anfang genügen Vertical Charts des Trend-Charts und der wichtigsten Gruppendurchschnitte, Eisenbahnen, Industrie, Versorger, Stähle, Öle und Motoren. Verspricht eine Gruppe etwas, geht man zu den Figure Charts ihrer Einzeltitel, verengt auf ein oder zwei und baut erst dann deren Vertical Chart zum Timing. Ist der Move fertig, setzt man diese Vertical Charts aus, bis eine neue Gelegenheit erscheint.
+- Wochencharts mit Volumen und Monatscharts ohne Volumen geben den historischen Hintergrund, die Perspektive der langen Bewegung und alte Widerstands- und Unterstützungspunkte. Allein ohne Tagescharts sind sie für genaues Timing nicht empfindlich genug. Für denselben Zweck genügen auch der 1-Punkt- und der 3- oder 5-Punkt-Figure-Chart.
+- Der Trend-Chart ist die großmaßstäbliche Karte der größeren Wellen und der wahrscheinlichen Bestimmung. Der Wave Chart ist die örtliche Karte und zeigt den Anmarsch der Wendepunkte der Zwischenschwingungen häufig zwei bis vier Tage im Voraus.
+- Je mehr Charts man führen kann, desto größer ist die Auswahl und desto weiter die Perspektive. Man lernt mehr, wenn man die meisten selbst zeichnet, auch wenn ein genauer Zeichner die reine Eintragsarbeit übernehmen kann.
+- Tabell: Durch positives Feedback gewinnen Kräfte ein eigenes Momentum, und höhere Preise können über die Herdenmentalität mehr Nachfrage erzeugen, weil Menschen einem Trend folgen.
+- Ein steigender Preis ist nach Ridley ein Bandwagon. Moving-Average-Timing und Breakout-Signale erzeugen Gewinne über den Zufall hinaus, weil sie das Verhalten der Handelnden treffen.
+- Preise enthalten Hinweise darauf, was sie als Nächstes tun. Effizienz löscht Zeit-Arbitrage aus fehlender Information und widerlegt nicht, dass der Markt schlagbar ist.
+- Chartisten rechtfertigen ihre Technik damit, das Verhalten der Menschen vorherzusagen, die im Markt handeln, nicht den Index an sich.
+- Gould: Die Aktienmarktaktion ist nichts anderes als Massenpsychologie in Aktion.
+- Der hoch bewertete Redner handelte selbst ein Trendfolgesignal, nicht die sechs bis acht Signale für Trendwechsel, die er vorstellte, weil das Publikum Einstiege hören wollte.
+- Tom Basso steigt ein, wenn der Trend wechselt. In genau diesem Augenblick ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten.
+- Langfristige automatisierte Trendfolge ist der Ausfluss seines Vorteils aus strategischem Denken, Geduld, Distanz und Programmierung.
+- Er ist Generalist und handelt 20 Futures-Märkte, 15 Kassadevisen und 30 Fonds, alle sehr liquide.
+- Top- und Bottom-Fishing ist nach Tharp die schwierigste Handelsart, weil ein etablierter Trend nicht jederzeit drehen muss.
+- Jeder Händler braucht einen Trend, um Geld zu verdienen. Nach einem Kauf muss ein Aufwärtstrend kommen, sonst lässt sich nicht höher verkaufen. Nach einem Leerverkauf muss ein Abwärtstrend kommen, sonst lässt sich nicht tiefer zurückkaufen.
+- Gewinne laufen lassen und Verluste kurz abschneiden beschreibt die Trendfolge genau. Im Trend wird die Fahrt abgesessen. Dreht die Richtung gegen die Position, wird sofort glattgestellt.
+- Der Vorteil ist, dass kein großer Move eines beobachteten Marktes verpasst wird. Jeder Trendfolge-Indikator muss ein Kaufsignal geben, wenn der Markt von abwärts nach aufwärts dreht. Es ist nur die Frage, wann.
+- Die Zuverlässigkeit kann weit unter 50 Prozent liegen und trotzdem Gewinn zeigen, weil die Gewinntrades im Schnitt viel größer sind als die Verlusttrades. Ein Trade kann das ganze Jahr machen.
+- Je langfristiger die Indikatoren, desto niedriger die Transaktionskosten. Das ist ein klarer Vorteil.
+- Trendfolge ist wahrscheinlich eine der leichtesten Techniken für neue Händler. Tharp hält sie für die erfolgreichste der in diesem Kapitel besprochenen Konzepte, und fast alle späteren Systemmodelle des Buches funktionieren wegen ihr.
+- Tom Basso geht davon aus, dass Märkte gelegentlich lange in eine Richtung laufen. Diese Trends lassen sich einfangen und bilden die Grundlage einer Handelsart.
+- Die Grundidee ist, ein Kriterium zu finden, wann der Markt trendet, in Trendrichtung einzusteigen und auszusteigen, wenn der Trend vorbei ist oder das Signal sich als falsch erweist. Die Technik ist leicht zu befolgen und verdient gutes Geld, wenn das Konzept verstanden und konsequent befolgt wird.
+- Die Trendrichtung richtig zu erkennen, ist für erfolgreiches Handeln entscheidend. Trendvorhersage, verglichen mit Trendfolge, bietet einen Weg, Trends und Richtungswechsel zu erkennen, während sie geschehen, und nicht erst danach.
+- VantagePoint prognostiziert Trends, indem es gleitende Durchschnitte bis zu 4 Tage im Voraus vorhersagt. Die Durchschnittsprognosen bestimmen die Trendrichtung. Ein eigenes Netz, der Neural Index, zeigt an, wann der Markt ein Hoch oder ein Tief bilden will.
+- Klassische Durchschnittssysteme steigen erst nach der Richtungsänderung ein, oft mehrere Tage zu spät.
+- Handel in Trendrichtung ist nach Kaufman ein sicherer, konservativer Ansatz. Trendfolge muss den Trend vom zufälligen Rauschen trennen.
+- Längere Trends sind die verlässlichsten, reagieren aber sehr langsam. Langfristige gleitende Durchschnitte bilden eine große kurzfristige Bewegung kaum ab und signalisieren oft erst, wenn sie vorbei ist. Deshalb braucht es eine adaptive Methode, die bei Bewegung schneller einsteigt und im Seitwärtsmarkt nichts tut.
+- Märkte bewegen sich etwa 15 bis 20 Prozent der Zeit deutlich auf oder ab. Die übrige Zeit laufen sie seitwärts. Die vorherrschende Richtung der letzten 6 Monate ist der langfristige Trend.
+- Die meisten Aktien, 75 Prozent oder mehr, bewegen sich in Richtung der Marktindizes. Vor dem Kauf will man deshalb positive Zeichen für den Gesamtmarkt.
+- Ein gutes Trendfolgesystem hat gewöhnlich eine Zuverlässigkeit unter 50 Prozent. Es verdient an wenigen guten Trades je Jahr und konzentriert sich auf hohe R-Multiples. Die meisten Einstiege, darunter Oszillatoren und Kreuzungen gleitender Durchschnitte, schlugen in den Tests von LeBeau und Lucas den Zufall nicht.
+- Das Ziel eines Trendfolgers, keinen großen Trend zu verpassen, beantwortet der klassische Channel-Breakout: Long auf dem höchsten Hoch der letzten X Tage, Short auf dem tiefsten Tief der letzten X Tage.
+- Unter den besten Einstiegen steht ein Channel-Breakout von über 40 Tagen.
+- Trendfolgesysteme verdienen meist an wenigen guten Trades im Jahr und zielen auf hohe R-Multiples. Ihre Zuverlässigkeit liegt oft nicht viel über dem Zufall.
+- Die meisten Leute fahren besser damit, in Richtung eines großen Trends einzusteigen, als im Trend nach einem bestimmten Muster zu suchen.
+- Märkte trendeten etwa 15 Prozent der Zeit. Systeme, die nur aufwärts und abwärts kennen, werden in der übrigen Konsolidierungszeit sägezahnartig ausgestoppt.
+- Der Erwartungswert von Trader 1 ist weit besser als der der meisten langfristigen Trendfolger. Ob das zu mehr Geld wird, hängt davon ab, wie oft das System gehandelt werden kann.
+- Langfristige Trendfolger denken wenig über Handelskosten nach, weil die Kosten gegen den möglichen Gewinn unbedeutend sind.
+- Langfristige Trader sind gewöhnlich erfolgreich wegen weniger hoher R-Multiples im Jahr und können es sich nicht leisten, diese Trades zu verpassen. Fehlt der größte Trade des Jahres, ist das Jahr oft nicht profitabel.
+- Ein Trending Day läuft von der Eröffnung bis zum Schluss im Wesentlichen in eine Richtung, entweder aufwärts oder abwärts.
+- Ein Grundsatz der technischen Analyse, auf dem viele Strategien beruhen: Der Markt entwickelt Auf- und Abwärtstrends und bleibt in der Regel in dieser Richtung, bis klare Zeichen einer Absicht in die Gegenrichtung auftreten.
+- Das Prinzip entspricht der Trägheit: Wie ein Körper im bestehenden Zustand bleibt, solange keine äußere Kraft ihn ändert, bleibt der Markt am ehesten im aktuellen Zustand.
+- Im Bullenmarkt ist ein weiterer Anstieg am wahrscheinlichsten, im Bärenmarkt ein weiterer Rückgang.
+- Prognosen sollen vom Fortbestand des aktuellen Marktkontexts ausgehen.
+- Viele große Anleger kombinieren die Ansätze: Die Fundamentalanalyse bestimmt, was gekauft wird, die technische Analyse, wann.
+- Trading, eher der technischen Analyse zugeordnet, nutzt kürzere Horizonte von Minuten bis Tagen; Investieren, eher der Fundamentalanalyse zugeordnet, Horizonte von Wochen bis Jahren.
+- Das Wort einfach steht in Anführungszeichen, weil den Trend zu erkennen nicht immer leicht ist: es braucht objektive Regeln und die Entscheidung für den Zeitrahmen, Wochen-, Tages- oder Stundenchart.
+- Vielen gilt diese Strategie als die mit der größten Rendite und der größten Erfolgswahrscheinlichkeit; ohne statistische Studie, deren Durchführung geprüft werden kann, ist das sinnlos.
+- Die wahre Erfolgsquote bestimmen das Chance-Risiko-Verhältnis und der Anteil erfolgreicher Trades.
+- Korrekturen, selbst kleinere Trends, scheitern wahrscheinlich und bieten die Gelegenheiten, mit dem Trend zu handeln.
+- Al Brooks nennt als wichtigste Faustregel, gegen den Trend nur nach einem bedeutsamen Bruch der Trendlinie zu erwägen, und selbst dann weiter mit dem Trend zu schauen, weil der Markt nach dem ersten Gegenimpuls fast immer das letzte Hoch oder Tief testet.
+- Trendfolge-Strategien haben tendenziell niedrigere Trefferquoten und ein höheres Chance-Risiko-Verhältnis.
+- Mean-Reversion-Strategien haben tendenziell eine höhere Trefferquote und ein niedrigeres Verhältnis.
+- Ab 2013 neigte Fünf-Tage-Stärke dazu, weitere Stärke zu bringen, und Trader, die Bewegungen nicht hinterherjagten, wurden von den Rallyes abgehängt.
+- Kurzfristige Trader sind oft Momentum-Trader und brauchen die Fortsetzung der Bewegung, um zu verdienen; sie verdienen, wenn die Volatilität anzieht, und geben in langsamen Phasen zurück.
+- Einer der häufigsten Fehler kurzfristiger Trader ist, sich auf kurzfristige Setups zu fokussieren und dann von größeren Trendbewegungen überrollt zu werden.
+- Idealerweise hat man Trend und Momentum im Rücken. Zumindest kämpft man nicht gegen die Marktgezeiten.
+- Das Verständnis längerer Zeitebenen setzt die kurzfristige Bewegung in Perspektive.
+- Sieht man einen Trendtag, will man früh in der Session Käufer oder Verkäufer auf der Trendseite sein und die Richtungsbewegung reiten.
+- Frühe Stärke zu kaufen oder frühe Schwäche zu verkaufen ist an einem Trendtag nicht notwendig eine schlechte Strategie.
+- Erkennt man einen Range-Tag, will man Stärke und Schwäche faden und nicht hinterherjagen.
+- Dasselbe Setup kann sehr verschiedene Ausgänge haben, je nachdem ob die Marktgezeiten mit einem laufen, gegen einen laufen oder gar nicht laufen.
+- Ein Ausbruch der Zahl neuer Hochs oder Tiefs nach einer Konsolidierung kann den Übergang vom Range- in den Trendmodus anzeigen.
+- Divergenzen der Breite bereiten eine Umkehr des Trends vor, führen aber nicht notwendig sofort dazu.
+- Trendiert ein Assetpreis oder führt der Trader eine Strategie aus dem Glauben an Trends aus, sind Verluste zu schneiden, weil das dazu passt, falsch zu liegen. In einem Trendumfeld wachsen diese Verluste.
+- Unterreaktion führt zu Trends, Überreaktion führt zu Umkehrungen.
+- Preisblasen sind durch stark trendende Preise und steigende Volatilität gekennzeichnet. Zu ihrer Bildung tragen wahrscheinlich bei, dass Gewinne die Konfidenz steigern und danach aggressiver gehandelt wird, und dass der übermäßige Handel Überkonfidenter die Volatilität erhöht.
 
 ## Funktionsweise
 
 - Der gleitende Durchschnitt und der Alexander-Reversal-Filter, auch Zickzack-Filter genannt, definieren variable Schwellen für trendbehaftete Reihen.
 - Die Moving-Average-Cross-Regel setzt die Ausgabe auf +1, wenn die Zeitreihe über ihrem gleitenden Durchschnitt liegt, und auf −1, wenn sie darunter liegt.
 - Trendbehaftete Reihen lassen sich durch Differenzen oder Verhältnisse in eine stationäre Reihe überführen, damit anschließend feste Schwellen möglich sind.
+- Donchian hielt Preisbewegungen in Aktien und Rohstoffen oft für zu optimistisch oder pessimistisch, weil sie Emotionen spiegeln, und glaubte, Trendfolger könnten von dieser Überdehnung profitieren.
+- Ein gleitender Durchschnitt bildet fortlaufend Mittelwerte aus verschobenen Datenteilmengen, glättet kurzfristige Schwankungen und zeigt längerfristige Trends.
+- Technische Analyse prognostiziert die Marktbewegung, indem sie die Marktdaten selbst analysiert.
+- Sind der kurzfristige und der langfristige gleitende Durchschnitt beide positiv, ist der Trader long den Trend. Ist er short, während beide positiv sind, ist er counter-trend.
+- Ist er long, während beide Durchschnitte negativ sind, ist er ebenfalls counter-trend, weil von der eigenen Position aus gezählt wird.
+- Wer den Countertrend short ist, zählt als long den Trend. Die Vorzeichen der Zuordnung werden dafür umgedreht.
+- Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt und der lange noch positiv ist. Wer dann den Trend long ist, verliert wahrscheinlich.
+- Die zweite Art der Marktanalyse betrachtet wirtschaftliche Faktoren, etwa die allgemeine und die besondere Geschäftslage, die Geldzinsen und die politischen Aussichten. Das Verhalten des Marktes ist dabei nur eines von vielen Elementen. Viel heutige Marktanalyse mischt beides: das Marktgeschehen überwiegt, die allgemeinen Wirtschaftszeichen bleiben nachgeordnet, aber bedeutsam. Beim Deuten der technischen Zeichen und beim Abgleich mit äußeren Faktoren bleibt erheblicher Raum für persönliches Urteil.
+- Continuation-Gaps entstehen während eines Trends.
+- An der Position festzuhalten ist schwierig, weil die Preise nicht geradlinig laufen, sondern im Zickzack aus abwechselnden Kauf- und Verkaufswellen.
+- Nach Jake Bernstein gliedert sich der Handel in Setup, Trigger und Follow-through: das Setup liefert das Life-Cycle-Modell, den Trigger liefern Wyckoffs Preis und Volumen, und am Follow-through scheitern die meisten, weil sie zu viel Angst haben zu kaufen und weitere Bestätigung verlangen.
+- Gemessen werden Richtung und Drehung über Charts oder mathematische Darstellungen des Marktes.
+- Ohne Trends wäre die Preisänderungsverteilung ziemlich zufällig. Tatsächlich hat sie einen sehr langen Schwanz großer Änderungen. Der S&P-Future, eröffnet 1982, hatte innerhalb von fünf Jahren einen Move, den man einmal in hundert Jahren erwarten würde. Solche Änderungen machen Trendfolge funktionsfähig.
+- Blieben Trends längere Zeit aus, würden organisierte Märkte wahrscheinlich aufhören zu existieren.
+- Tom Basso handelt zwei computerisierte Trendfolgesysteme. Mit instabilerer Wirtschaftswelt entstehen ständig neue Trends, die der Trendfolger ausnutzen kann.
+- Wer am Aktienmarkt long und short geht, findet unter Tausenden Titeln immer gut trendende Märkte.
+- Der schnellste nutzbare Trend ist durch das Rauschen begrenzt. Steigt die Volatilität, muss der Trend langsamer gefasst werden, sonst wird man hin- und hergeworfen. Eine sauberere oder schnellere Bewegung erlaubt einen kurzen Einstiegszeitrahmen, eine verrauschte oder langsame einen langen.
+- Kaufmans Efficiency Ratio teilt die Nettobewegung, Schluss gestern minus Schluss vor 10 Tagen, durch die Summe der absoluten Tagesschlussänderungen über 10 Tage. Sie läuft von 1 bis 0. Ein Wert über 0,6 kann die Voraussetzung für ein Einstiegssignal sein.
+- Der Channel-Breakout, Ziel eines Trendfolgers, der keinen großen Trend verpassen will, steigt beim höchsten Hoch der letzten X Tage long ein und beim tiefsten Tief short. Donchian beschrieb ihn in den 1960er-Jahren; die Turtles gingen von 20-Tage- auf 40-Tage-Ausbrüche. Ausbrüche von 40 bis über 100 Tagen funktionieren nach der Forschung weiterhin recht gut, kürzere vor allem auf der Short-Seite, weil Bärenmärkte schnell und scharf laufen.
+- Nach einem Trendfolgesignal folgt gewöhnlich ein Rücksetzer, mindestens intraday. Wyckoff sagte, man solle nicht auf dem Ausbruch kaufen, sondern den Rücksetzer-Test abwarten. Der Rücksetzer erlaubt enge Stops, dient dem Swing- und dem Positionshandel, holt einen verpassten Markt nach und öffnet den Wiedereinstieg nach einem Stop.
 
 ## Voraussetzungen
 
+- Bevor der Markt gescannt wird, muss festliegen, ob der Ansatz Range oder Trend ist und, bei Trends, ob mit oder gegen den Trend gehandelt wird.
 
 ## Anwendung im Trading
 
@@ -116,6 +400,30 @@ aktualisiert: 2026-11-05
 - Kapitel 4 projiziert die wahrscheinlichen Trendziele im Voraus und das Preisniveau, an dem ein Trend vollständig sein sollte, einschließlich neuer Ratios außerhalb der Fibonacci-Reihe, und bereitet auf die konkreten Preisniveaus für Trend- und Gegentrendumkehrungen vor.
 - Die über 20 Jahre entwickelten dynamischen Zeit- und Preisstrategien benennen im Voraus Zielzonen vor allem für die Trendumkehr; W. D. Gann lehrte, wenn die Zeit um ist, sei Veränderung unvermeidlich.
 - Die Dynamic Time Strategies projizieren die wahrscheinlichen minimalen und maximalen Zeitziele einer Trendumkehr und Zeitbänder auf eine relativ enge Zeitspanne mit hoher Wahrscheinlichkeit für eine Trendänderung in jedem Zeitrahmen.
+- Prechter blieb von 1982 bis 1987 im Gleichklang, weil er die Prämisse hielt, der Dow könne in einem kraftvollen Bullenmarkt über 3000 laufen; ohne diese Überzeugung bezweifelte er, so lange im Takt geblieben zu sein.
+- Drei Szenarien bleiben offen, damit die Position geändert oder umgekehrt werden kann, wenn der Markt Optionen abschneidet. Das wahrscheinlichste bei bestätigtem Bullenmarkt ist ein Anstieg mit flachen Korrekturen.
+- Ein wissenschaftlicher Grund unter dem Trade soll mehr Vertrauen geben, Trends zu folgen.
+- Ed Seykotas visueller Trendfolgeeinstieg: Ist der Trend eines langfristigen Charts vom anderen Ende des Raums offensichtlich, wird in dieser Richtung eingestiegen.
+- Zeigt der Preis einen klaren Trend, liegt die Chance einer Fortsetzung für einige Zeit wohl bei bis zu 60 Prozent.
+- Die Turtles handelten den Channel-Breakout, zuerst 20 Tage, später 40 Tage. Ihr Erfolg hing nach der Anmerkung viel stärker vom Position Sizing ab als vom Channel-Breakout selbst.
+- Langfristige Trendfolge mit großem R-Ziel: 40-Tage-Channel-Breakout als Setup, Einstieg nach dem Retracement, Stop knapp darunter, Anfangsziel mindestens 10 R, danach 30 Prozent Retracement. Gewinn in 18 Prozent der Trades, durchschnittlicher Gewinn etwa 23-mal der durchschnittliche Verlust, Erwartungswert 3,32 Dollar, nach Kosten 2,90 Dollar. Die offene Frage ist, wie oft ein 23-R-Gewinn kommt.
+- Der Standard-Trendfolger nutzt einen adaptiven gleitenden Durchschnitt als Einstieg und einen Trailing Stop beim Dreifachen der Volatilität. Durchschnittlicher Verlust 0,5 R, durchschnittlicher Gewinn 2,4 R, etwa 44 Prozent Gewinntrades, Erwartungswert 77,6 Cent, nach Kosten 63 Cent. Die Überschrift nennt 40 Prozent und 2 zu 1.
+- Die meisten langfristigen Trendfolger nutzen Trailing Stops von mehreren durchschnittlichen Tagesspannen, verdienen in 40 bis 50 Prozent der Fälle und haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5.
+- Das 55-Tage-Breakout mit 21-Tage-Trailing-Stop erzeugt überdurchschnittliche Gewinne, wenn genug Geld da ist. Getestet 1981 bis 1991, zehn Rohstoffe, eine Million Dollar.
+- Das erste Beispiel liegt in der Zone des Pivots des vorherigen Hochs, einer Handelszone im Kontext eines normalen Trends.
+- Das zweite Beispiel liegt dort, wo die Umkehr an einem neu entstandenen Pivot entsteht, der den Pivot des vorherigen Impulses nicht erreicht hat, also ein Stück Stärke zeigt.
+- In diesen Zonen wird das Ende der Bewegung mit einem der vier Muster oder mit dem Einstiegsauslöser gesucht.
+- Ideal ist dieses Verhalten in Konfluenz mit der Trendlinie; je mehr solche Elemente zusammenlaufen, desto mehr Vertrauen.
+- Die Handelszonen liegen um frühere Pivotpunkte, Achsenlinien, oder um erzeugte Pivotpunkte.
+- Idealerweise wird eine Strategie beherrscht, bevor die andere hinzukommt.
+- Der Trailing Stop ist von seiner Natur her besonders nützlich für Trendfolge-Trades oder für Trades, die einen langen Lauf suchen.
+- Statt eines klassischen Take Profit kann er dafür sorgen, dass der Preis im Trend so weit wie möglich läuft und ein zu frühes Gewinnziel die möglichen Gewinne nicht begrenzt.
+- Läuft der Preis nach einem Zeichen zugrunde liegender Stärke schon mit dem Trend, werden zwei Bedingungen bestätigt: das Stärkezeichen und die Trendbewegung.
+- Eine Umsetzung ist der Filter Doppelboden zusammen mit einem Preis über einem gleitenden Durchschnitt von zum Beispiel 20 Perioden.
+- Reicht 20 nicht, wird auf 50 oder mehr Perioden erhöht; je mehr Perioden, desto weiter ist der Preis gelaufen, desto zuverlässiger das Signal und desto weniger Gewinn bleibt übrig.
+- Unter den Anpassungen steht mehr relativer Handel gegenüber direktem, direktionellem Handel und mehr Gewicht auf Mean-Reversion-, Spannen- und Umkehrmustern gegenüber Momentum-, Trend- und Fortsetzungsmustern.
+- Der eigene Handel ging von kürzeren Fristen zu längeren, variableren Haltedauern über, erst nachdem die Zyklusforschung in Echtzeit aufgegangen war.
+- Viele kurzfristige Muster, die zuverlässig gewesen waren, waren nicht mehr profitabel, besonders die kurzfristige Mean Reversion in Aktien, und der kürzerfristige Handel, der das täglich Brot gewesen war, wurde zugunsten größerer Zyklusideen beiseitegelegt.
 
 ## Regeln und Kriterien
 
@@ -131,6 +439,100 @@ aktualisiert: 2026-11-05
 - Die Fractional Position innerhalb eines Themas setzt die Positionsgröße proportional zum Nettoanteil der einfachen Regeln, die long oder short signalisieren.
 - DTF-Regel 2 erlaubt die Ausführung nach der Umkehr des kleineren Zeitrahmens in Richtung des größeren; mindestens zwei Momentum-Zeitrahmen sollen dieselbe Richtung haben, sonst ist der Trader stark im Nachteil.
 - DTF-Regel 1 lautet, nur in Richtung des Momentumtrends des größeren Zeitrahmens zu handeln, außer die Momentum-Position ist overbought oder oversold.
+- Gartley führte 1935 in Profits in the Stock Market trendfolgende gleitende Durchschnitte ein.
+- Donchian legte 1949 den ersten Managed-Futures-Fonds auf und startete 1960 einen wöchentlichen Newsletter mit einem Trendfolgesystem aus 5- und 20-Tage-Durchschnitten; seine 4-Wochen-Kanalausbruchsmethode inspirierte Ed Seykota und Richard Dennis.
+- Dennis lehrte den Turtle Traders eine Version des Donchian-Kanalausbruchs, mehrere wurden sehr erfolgreiche CTAs; Seykota entwickelte das erste großmaßstäbliche kommerzielle computergestützte Handelssystem und später Ed’s Six Step Program für andere Trendtrader.
+- Ein Trendtrader soll so viele Tage wie möglich long im Trend sein. Es gibt keinen Grund, warum das nicht 75 bis 80 Prozent der Zeit sein kann.
+- Je früher die Trendwende erkannt wird, desto früher der Ausstieg. Wird der kürzere Durchschnitt negativ, kann die Position geschlossen oder verkleinert werden.
+- Wer die Position schneidet, bevor die Trendwende beginnt, schützt mehr Gewinne. Der Text sagt, der Trend sei der Freund.
+- Der Verkäufer von Straddles hat negatives Gamma. Steigt der Markt, wird sein Delta negativ, fällt er, wird es positiv. Handelt er gegen den Trend, vermeidet er Anpassungen, weil die Position den Rücksetzer von selbst sucht, egal wohin der Markt läuft. Handelt er mit dem Trend, passt er bei jeder Gelegenheit an und kauft im Anstieg Basiskontrakte und verkauft sie im Fall, um delta-neutral zu bleiben.
+- Der Käufer von Straddles hat positives Gamma. Steigt der Markt, wird das Delta positiv, fällt er, negativ. Handelt er mit dem Trend, passt er möglichst wenig an, weil er eine Fortsetzung erwartet. Handelt er gegen den Trend, passt er so oft wie möglich an; jede Anpassung ist eine Gewinnchance, wenn der Markt tatsächlich dreht.
+- Wer mit dem Trend handelt und short Straddles ist, passt bei jeder Gelegenheit an. Um delta-neutral zu bleiben, kauft er Basiskontrakte, wenn der Markt steigt, und verkauft sie, wenn er fällt.
+- Negatives Gamma wird immer mit dem Trend des Basiswerts angepasst, positives Gamma immer gegen den Trend. Mit dem Trend passen positives Gamma und seltene Anpassung oder negatives Gamma und häufige Anpassung. Gegen den Trend passen negatives Gamma und seltene Anpassung oder positives Gamma und häufige Anpassung.
+- Der rein theoretische Händler muss diese Wahl nicht treffen, weil es für ihn keinen Trend gibt. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
+- Der vorherrschende Trend gilt als intakt, bis das Gewicht der Evidenz das Gegenteil beweist. Der wahrscheinliche Ausbruch wird in Richtung dieses Trends erwartet.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eingestiegen wird.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, solange sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Das Ziel steht am Anfang und liegt so, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Ausgestiegen wird am Ziel oder am Stop und nicht beim ersten Rücksetzer aus Angst um den Buchgewinn.
+- Im Aufwärtstrend wird gekauft, im Abwärtstrend geshortet, jeweils mit weiterem Stop, damit der Trend nicht vorschnell aufgegeben wird.
+- Kombiniert werden das Muster der Hochs und Tiefs, ein EMA von 20 bis 30 Bars, dessen Steigung den Trend zeigt, ein Oszillator wie das MACD-Histogramm und das Directional System.
+- Ein neues Gipfelhoch des MACD-Histogramms zeigt einen kraftvollen Trend und legt nahe, dass das letzte Hoch erneut getestet oder übertroffen wird.
+- Das Directional System fängt frühe Stadien neuer Trends besonders gut.
+- Bestätigen sich die Werkzeuge, ist die Botschaft deutlich wahrscheinlicher richtig. Widersprechen sie sich, wird der Trade ausgelassen. Eine einzelne Methode erkennt nicht alle Trends zuverlässig.
+- Ein Tages-Aufwärtsausbruch wird gekauft, wenn der Wochenchart einen neuen Aufwärtstrend nahelegt.
+- Steigt der EMA, wird bei Rücksetzern nahe dem Durchschnitt gekauft, der Stop unter das letzte kleine Tief gelegt und auf Breakeven gezogen, sobald höher geschlossen wird. Fällt er, wird bei Rallyes zum EMA geshortet, mit Stop über dem letzten kleinen Hoch.
+- Liegt der EMA flach, wird keine Trendfolgemethode benutzt.
+- Die Länge liegt für die meisten Trader zwischen 10 und 30 Tagen und nicht unter 8. Für längere Trends wird ein längerer Durchschnitt genommen, für Haupttrends ein 200-Tage-Durchschnitt. Dieselben Parameter gelten für alle Titel desselben Zeitrahmens, sobald es mehr als eine Handvoll sind.
+- Parameter werden nicht während der Suche nach Trades verbogen. Gehandelt wird nur, wenn das Signal eindeutig ist. Muss man die Augen zusammenkneifen, wird der Titel ausgelassen.
+- Mehrere Indikatoren aus verschiedenen Gruppen werden kombiniert, damit sich ihre Schwächen aufheben. Eine Entscheidung steht nie auf einem einzelnen Indikator.
+- Im Trend sind die Positionen kleiner und die Stops weiter. Der Abstand zum Stop mal die Größe bleibt unter 2 Prozent des Kontos.
+- Die erste Leinwand nutzt einen trendfolgenden Indikator auf dem Wochenchart und handelt nur in dieser Richtung. Mit der Gezeit schwimmen oder aus dem Wasser bleiben.
+- Ursprünglich war das die Neigung des wöchentlichen MACD-Histogramms, später die Neigung eines wöchentlichen EMA, danach das Impulse-System.
+- Die meisten trendfolgenden Indikatoren taugen als erste Leinwand, solange der Wochentrend zuerst gelesen wird und Tagestrades nur in dieser Richtung gesucht werden. Steve Notis nutzte dafür das Directional System.
+- Elders zweite Strategie ist der Rücksetzer zum Wert während eines kraftvollen Trends.
+- Triple Screen handelt in Richtung der Marktströmung: Die strategische Entscheidung Bulle oder Bär fällt auf dem längeren Chart, Einstieg und Stop auf dem mittleren.
+- Ist der Lieblingschart täglich, wird zuerst der Wochenchart analysiert und dort die strategische Richtung festgelegt.
+- Ein kurzfristiger Momentum-Trader kauft, sobald beide Zeitebenen grün werden.
+- Beim Daytrading definiert der 30-Minuten-Chart oder der 39-Minuten-Chart die langfristige Richtung, der kürzere Chart die Ausführung.
+- Verlierenden Trades wird wenig Raum gegeben, weil mit der Strömung gegangen oder ausgestiegen wird.
+- Zuerst werden Lage und wahrscheinlicher Trend des Gesamtmarkts bestimmt und die Gruppen geprüft, die am ehesten mit dem Markt gehen und ihn führen. Dann werden die einzelnen Aktien ausgesondert, die für ein Operieren im Einklang mit dem angezeigten Trend am besten liegen.
+- Bis alle Prinzipien gelernt sind und koordiniert werden können, wird im Einklang mit dem herrschenden Trend operiert und nicht gleichzeitig auf beiden Seiten Verpflichtungen eingegangen.
+- Es gibt Zeiten, eine einzelne Aktie gegen den Trend des Gesamtmarkts zu handeln: klar angezeigte Schwäche in einem sonst starken Markt rechtfertigt, sie short zu verkaufen, und umgekehrt in einem vergleichsweise schwachen Markt. Nicht alle Aktien laufen jederzeit mit dem herrschenden Trend.
+- Gegen den allgemeinen Trend zu gehen verlangt hohes Können und Erfahrung, um zu wissen, wann und wo das sicher ist, und volle Selbstbeherrschung, um solche Trades auszuführen, zu halten und erfolgreich abzuschließen.
+- Vor dem Engagement muss die Position der einzelnen Aktie mit dem Trend des Gesamtmarkts harmonieren. Tut sie das nicht, werden andere Titel gesucht, die im vorherrschenden Trend liegen.
+- Deduktiv werden zuerst der Gesamtmarkt, dann die Gruppen und zuletzt die Einzeltitel beurteilt, und es werden die Titel gewählt, die schneller oder im Gleichklang mit dem Markt laufen sollen, nicht die, die gegen den Trend oder gar nicht laufen.
+- Stimmen Position Sheet und Trendchart der Durchschnitte beide aufwärts, wird die Position long.
+- Gewählt werden die Aktien, die am frühesten, am schnellsten und am weitesten laufen.
+- Für den durchschnittlichen Trader und Investor, der den Markt nicht den ganzen Tag sehen kann, sind die langen Moves der Positionen 2 und 4 der Ansatzpunkt, nicht der ständige kurze Schwung.
+- Gruppen, die dem festgestellten Markttrend zuwiderlaufen, werden gemieden; operiert wird in den Gruppen, die den Aufwärtstrend am einhelligsten zeigen.
+- Alle Käufe werden so getimt, dass in jedem Fall auf den Abwärtswellen des Gesamtmarkts gekauft wird. Zusätzlich wird jedes einzelne Engagement für sich zum besten Zeitpunkt gesetzt.
+- Nehmen Stärke und Volumen zu und droht Verzug höhere Preise, wird sofort zu den Marktpreisen gekauft. Ist der Markt vorübergehend schwach oder weichen Auswahlen vor dem Anstieg zurück, wird die Reaktion abgewartet und dann gekauft.
+- Arbeitet der Gesamtmarkt in eine zweifelhafte Lage, wird neutral gestellt und alle Aktien werden verlassen.
+- Der Markt ist der Boss und seine Vorgaben werden befolgt. Er lässt sich nicht davon beugen, was man hofft oder fürchtet.
+- Käufe und Verkäufe erfolgen nur, wenn technische Überlegungen sie anzeigen. Vorurteil aus der Politik und Vorurteil aus eigenen Engagements dürfen das Urteil nicht verzerren.
+- Engagements richten sich danach, ob der Technical Position Barometer die Marktposition stärker oder schwächer werden lässt.
+- Gegen den Trend zu handeln ist einer der drei Gründe, warum Stops zu häufig getroffen werden. Wer im steigenden Markt weiter leerverkauft, setzt die Stops den Ausbeulungen aus. Wer vermeintliche Reaktionen kauft und dabei regelmäßig ausgestoppt wird, ist auf der falschen Seite: Der Trend läuft abwärts, und diese Bewegungen sind Liquidationswellen.
+- Wer nur long handeln kann, ist ein halber Händler. Er hält alles für steigend und sieht auf der Short-Seite kein Geld. Ein chronischer Bär hat die bessere Chance als ein chronischer Bulle. Ein großer Teil der Publikumsverluste wäre Gewinn, wenn die Short-Seite genommen würde, sobald die richtige Zeit da ist.
+- Nicht gekauft wird, nur weil die Lage bullisch ist, und nicht leerverkauft, nur weil sie bärisch ist. Gewartet wird auf das Ende der Vorbereitung, das äußere Ende des Sprungbretts. Gesucht werden die Werte, die anzeigen, am ehesten, am schnellsten und am weitesten zu laufen, und die Medien der größten Operationen, mit dem besten Verhalten, Ein- und Ausstieg nahe am letzten Umsatz und der größten Sicherheit für Stop-Orders.
+- Verluste werden begrenzt, Gewinne laufen gelassen. Wer das nicht kann, fängt besser nicht an. Es zählt, was behalten wird.
+- Die Stunde am Tag eignete sich dazu, den Trend zu bestimmen, die wichtigen Wendepunkte vorwegzunehmen und die besten Aktien für den meisten Gewinn in der kürzesten Zeit zu wählen. Verglichen wurden relative Stärke oder Schwäche, die Antwort auf bullische oder bärische Einflüsse und die Absicht der Manipulateure.
+- In zwei Monaten, Oktober und November 1929, wurde der Gewinn von vierzehn Monaten ausgelöscht. Shorts in den oberen Lagen vom Juli bis September 1929 wären das Gegengewicht gegen das zügellose Hinaufsetzen und Kaufkraft auf dem Weg nach unten gewesen.
+- Ist ein Abwärtstrend angezeigt, ist man short. Ist der Rückgang zu Ende, wird eingedeckt, und bei Zeichen der Umkehr wird gleichzeitig long gegangen. Am Top einer wichtigen Rally in einem weiter abwärts beurteilten Trend wird erneut leerverkauft. Eine kleine Rally ist noch nicht der Kauf.
+- Nicht jede Wendung wird mitgenommen. Die besten Öffnungen werden abgewartet. In den erfolgreichsten Kurzschwung-Kampagnen wurde im Schnitt einmal im Monat Position genommen. Die Verluste blieben durch den Stop klein, und die Gewinne waren gewöhnlich ein Mehrfaches des Risikos.
+- Geübt wird, den Handelstrend zu erkennen und ihm zu folgen, wohin er führt. Das eigene Urteil wird nicht gegen den Markt gestellt. Der Trend von heute und der von morgen können verschieden sein. Binnen vierundzwanzig Stunden kann die Lage das Schließen und das Umkehren verlangen.
+- Durch Rallys oder Reaktionen wird gehalten, bis ein solider Grund zum Schließen da ist. Fünf Punkte mitzunehmen, wo zehn oder zwanzig möglich waren, verlässt den Lauf zu früh.
+- Ist der Trend zweifelhaft, bleibt man Tage oder Wochen draußen. Das Ziel ist der große Gewinn am Jahresende nach Kosten, nicht die ständige Teilnahme.
+- Wer auf halbem Weg eines richtig vorausgesagten Anstiegs nach einer anderen Lehre verkauft und short geht, handelt gegen den angezeigten Trend, verpasst den Rest des Anstiegs und den späteren Leerverkauf an den angezeigten Tops.
+- Alle Trades sind im Einklang mit dem Trend des Marktes zu tätigen, den die Durchschnitte anzeigen.
+- Die Position wurde häufig zu spät genommen, nachdem die Bewegung schon gut im Gang oder tatsächlich abgeschlossen war.
+- Wave Chart und die Durchschnitte sollen anzeigen, ob der nächste Swing aufwärts oder abwärts geht und ob er weit genug läuft, um eine Position zu rechtfertigen.
+- Den Trend des Gesamtmarkts liefert nicht das Studium einer oder weniger Aktien.
+- Die vertikalen Charts der Durchschnitte mit Volumen und die Figure Charts derselben ergeben zusammen die Grundlage dieser Prognose.
+- Bei Atchison lag der Kauf über 20 Punkte über dem Niveau, auf dem mehrere Kaufanzeichen erschienen waren.
+- Die drei Phasen eines Bullenmarkts und eines Bärenmarkts in der Dow-Theorie helfen, dem Primärtrend zu folgen und daran festzuhalten.
+- Ein verlässliches Maß des Primärtrends ist der Referenzpunkt der Markteinschätzung; man braucht dafür mindestens ein unzweideutiges mechanisches System.
+- Cammacks Warnung lautet, keine Aktien zu verkaufen, wenn der Saft die Bäume hinaufläuft.
+- Eine der ersten Regeln der technischen Analyse lautet, im Einklang mit dem Primärtrend zu handeln. Ihn zu ignorieren oder ihm zu trotzen ist eine Torheit.
+- Granville: Wer nicht mit der Tide des Primärtrends schwimmt, ertrinkt. Die Dow-Theorie setzt den Primärtrend zuerst, den Zwischentrend danach und den Tagestrend zuletzt.
+- Im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im Bärenmarkt Verkäufe an Zwischenhochs, in der Dow Theory Line long und short an den Wendepunkten.
+- Gegen den Trend nur bei sehr starken Zwischen- und starken Nebenzyklus-Anzeichen einer unmittelbar bevorstehenden Korrektur, die ein Drittel bis zwei Drittel der vorigen unkorrigierten Primärbewegung zurückholen kann.
+- Mit dem großen Trend zu gehen und nicht gegen das Tape zu kämpfen widerspricht wörtlich der Maxime, gegen die vorherrschende Mehrheitsstimmung zu denken. Der Ausweg ist, der Stimmung in der Mitte des Trends zu folgen und an extremen Tops und Böden dagegen zu gehen.
+- Das verlangt zu wissen, was ein Top und was ein Boden ist.
+- Die allgemeine Regel lautet, im Einklang mit dem etablierten Trend zu investieren: bei Aufwärtstrend die Long-Position halten, bei Abwärtstrend die Short-Position halten.
+- Der allgemeine Trend wird mit dem Primary Trend Projector definiert.
+- Trotz Rallys oder Reaktionen in der Gegenrichtung ist anzunehmen, dass der zugrunde liegende Trend, die Linie des geringsten Widerstands, sich wieder durchsetzt.
+- Ein Trendfolger sucht Märkte, die gut trendn: Aktien mit guter relativer Stärke oder Futures, die typischerweise mehrmals im Jahr gute Trends zeigen. Was die Kriterien früher erfüllt hat, wird sie wahrscheinlich wieder erfüllen. Je weniger Kapital man hat, desto wichtiger ist diese Auswahl.
+- Am meisten gewinnt, wer relativ unabhängige Märkte wählt, weil dann eher mindestens ein Markt in einem echten Gewinntrend liegt, als wenn alle Märkte voneinander abhängen. Tom Basso wies darauf hin, dass unter extremen Bedingungen alle Märkte tendenziell korreliert werden; unabhängig ist deshalb das bessere Wort als unkorreliert.
+- Saisonale Muster handeln Landwirtschafts- oder Energieprodukte. Elliott-Wave handelt die Märkte, in denen Elliott Wave am besten zu funktionieren scheint.
+- Gegen einen starken Volatility Breakout soll man nicht positioniert sein. Ein solider Abwärts-Breakout in einem starken Aufwärtstrend zeigt an, dass der Trend vorbei ist und die neue Richtung zu handeln ist.
+- Zusätzliche Stärkezeichen: die meisten Impulskerzen zeigen Absicht und überlappen sehr wenig, die meisten Korrekturkerzen sind Unentschlossenheit, überlappen und zeigen mangelnde Teilnahme.
+- Gesehen werden normale und schnelle Trendtypen.
+- Keine bedeutsame Trendlinie ist gebrochen, und gebrochene kleinere führen zu seitlichen Korrekturen.
+- Keine Bewegung bricht die Kanallinie in eine Overbought- oder Oversold-Lage, die einen Trendklimax nahelegen könnte.
+- Je stärker die Bewegung ist, die die Trendlinie bricht, desto wahrscheinlicher gelingt eine Umkehr.
+- Nach Ehlers soll man als Trendfolger handeln, soweit die lineare Trendkomponente die Zeitreihe dominiert, und Stärke wie Schwäche faden, soweit die zyklische Komponente dominiert.
+- Große Trader sind weder der Long- noch der Short-Seite verheiratet. Sie folgen dem Hinweis des Marktes.
 
 ## Risiken und Grenzen
 
@@ -149,12 +551,55 @@ aktualisiert: 2026-11-05
 - Nennt man einen Trendindikator und ein Beispiel, zeigt er zwei schnelle Fehlschläge; auf jedes nachträgliche Beispiel mindestens zwei, in denen die Umkehr nicht rechtzeitig kam, und Preisumkehren fallen immer wieder nicht mit den Indikatorumkehren zusammen.
 - Divergiert das größere Momentum bärisch bei noch bullischem Preis, bleibt man aus Trades draußen, während der Trend sich verlangsamt.
 - Keine einzelne Technik taugt für sich, die künftige Trendrichtung zu erkennen; zusammen mit dem Plan können Trendlinie, Volatilitätskanal, Kreuzung gleitender Durchschnitte oder Momentum-Indikator nützlich sein.
+- Manche Trader sind starke Momentum-Trader und verlieren Geld, wenn der Markt hakelig ist und mean-revertet.
+- Wer dieses Regime bei sich erkennt, holt Rat bei einem Trader, der dort verdient hat, wo man selbst verloren hat.
+- Die Past Performances von Rennpferden geben erhebliche Auskunft über die relativen Meriten und treffen oft den Sieger, aber nicht oft genug, um Wetten profitabel zu machen. Ebenso kann das Studium vergangener Kurse viel zeigen und doch nicht oft genug das liefern, was für Gewinn nötig wäre.
+- Präzise und vertrauenswürdige Chartsignale scheinen nur in weiten Abständen aufzutreten.
+- Es gibt keine allgemein bekannte Methode des Chartlesens, die über eine lange Zeit ununterbrochen erfolgreich war.
+- Regeln bremsen diese normale menschliche Tendenz. Eine einfache Gegenregel, nur zu kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
+- Eine Gegenbewegung zur Trendrichtung riskiert, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
+- Trends ändern sich, zusammen mit den Teilnehmern, den Themen und den Niveaus von Volatilität und Risiko; Edges verschwinden.
+- Momentum-Handel von Technologieaktien in den späten 1990ern war erfolgreich, bis die Strategie nicht mehr zu den Marktbedingungen passte.
+- Ein Händler, dessen Strategien sämtlich den Aufwärtstrend eines Bullenmarkts brauchten, verdiente nichts mehr, als der Markt erst in eine seitwärts begrenzte Phase und dann in eine anhaltende Abwärtsbewegung ging.
+- Sofortkauf im klaren Aufwärtstrend legt die Stops weiter weg und erhöht das Risiko. Warten auf den Rücksetzer verkleinert das Risiko, trifft aber vier konkurrierende Gruppen, und ein tiefer Rücksetzer kann die Umkehr sein.
+- Fehlausbrüche saugen Trendfolger ein, kurz bevor der Preis in die Range zurückkehrt. Profis geben der Range den Vorteil des Zweifels.
+- Trendfolgeindikatoren verlieren in flachen Märkten scharf an Qualität. Gleitende Durchschnitte koppeln sich an Trends, erzeugen in Ranges aber Whipsaws.
+- Mechanische Filter gegen Whipsaws, etwa ein zweiter Schluss jenseits des Durchschnitts oder ein Mindestdurchstoß, kürzen Verluste und Gewinne und nehmen die frühe Trendankopplung.
+- Donchians Kreuze der Durchschnitte von 4, 9 und 18 Tagen, ein Signal erst wenn alle drei in dieselbe Richtung drehen, funktionierten nur in stark trendenden Märkten.
+- Viele Indikatoren auf derselben Basis aus Eröffnung, Hoch, Tief, Schluss und Volumen vertiefen die Analyse nicht. Eine Abstimmung vieler Indikatoren wird von der Auswahl der Indikatoren verzerrt.
+- Der technische Handel ist zu wettbewerbsintensiv geworden, um sich allein auf ein einfaches System aus einem oder zwei Indikatoren zu verlassen.
+- Nach Daniel H. Pink bleibt regelbasiertes Trading wichtig, reicht aber nicht mehr; Chartlesen und das Hören der Geschichte, die der Markt erzählt, wie bei Wyckoff und Livermore, sitzen in der rechten Hemisphäre.
+- Der Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne erzeugen kleine Verluste, die sich summieren und zum Aufgeben verleiten.
+- Die meisten Märkte verbringen viel Zeit ohne Trend. Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Gehandelt werden muss auch dort, damit der große Trend nicht fehlt.
+- Das Ziel des Trendfolgers ist der Mond. Er hatte noch keins dort ankommen sehen. Passt der Markt, bliebe er lebenslang im Trade, sobald die Trendkriterien erfüllt sind. Der Trend endet gewöhnlich irgendwann.
+- Skalper auf dem Floor, Hedger mit passivem ökonomischem Hedge und Daytrader, die zum Tagesende glattstellen müssen, sind Fälle, in denen Trendfolge nicht passt.
+- Am Aktienmarkt sind die Schwierigkeiten, dass manchmal sehr wenige Titel aufwärts trenden und die besten Chancen nur short liegen, dass viele Shorten nicht verstehen und dass die Börsenaufsicht Shorten erschwert: die Aktie muss leihbar sein, und der Short erfolgt auf einem Uptick.
+- Erfolg liegt nicht darin, Momentum-Trader zu sein. Wer sich als Trendfolger identifiziert, setzt sich in Märkten mit niedriger Volatilität und seitlicher Spanne der Frustration aus.
+- Momentum-Trader, die in solchen Märkten auf Breakouts spielen, sind ein Fall von Fehlanpassung.
+- Ausdauernde Bullen und Bären treffen am Ende auf Kummer. An der Kante einer Range kann die zuvor passende Strategie im Breakout-Modus in den Ruin führen.
+- Sichten und Positionen werden zeitweise so überfüllt, dass Trendfolge-Manager schwer an den Beständen festhalten, weil die Märkte in heftigen Wellen von Kauf und Verkauf laufen.
+- Die Hackigkeit, verschärft durch Positionierungsextreme, spielt mit Stops und Einstiegsausführung Havoc und erschwert es, Drawdowns klein zu halten, während längerfristige Bewegungen geritten werden.
+- Über mehrere Jahre fehlte die Fortsetzung für Trader, die sich auf Momentum und Preisausweitung verließen, nachdem aktivistische Zentralbanken die Volatilität über die Assets zerdrückt hatten.
 
 ## Beispiele
 
 - Seit 1995 wertete der Dollar gegen den Yen auf, mit kurzer Pause 1997, bei positivem Zinsdifferential. Der Carry, Leihe in Yen und Kauf von Dollar-Assets, galt als hoch profitabel und wurde von fast allen massiv genutzt.
 - Nach dem russischen Ausfall im August 1998 fiel der Dollar bis Anfang Oktober noch relativ geordnet um weniger als 10 Prozent gegen Yen und D-Mark. In der Woche ab dem 5. Oktober schloss er 15 Prozent schwächer gegen den Yen.
 - Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses spielten im Crash 1987 eine große Rolle und werden als positives Feedback gedeutet, nach Shiller 1987 und 1989.
+- Berkshire Hathaway verlor seit 1998 bei zwei Gelegenheiten fast 50 Prozent seines Marktwerts.
+- Man AHL und Winton Capital Management, beide in London, gelten als die führenden CTAs und verwalten jeweils rund 20 Milliarden Dollar.
+- Diskretionäre Macro-Manager können gegen den Trend den Aktienmarkt shorten, während andere Hedgefonds-Strategien und Publikumsfonds long bleiben, und in einem Ausverkauf stark verdienen, während Aktienmanager viel Kapital verlieren.
+- Paul Tudor Jones erwartete den Black Monday am 19. Oktober 1987, ging short und erzielte an diesem Tag eine enorme Rendite.
+- Im Jahresbeispiel war der Trader an 162 von 252 Tagen im Trend, 64 Prozent, und machte dort 9,8 Prozent. Das Jahr insgesamt brachte 8,9 Prozent.
+- Die Trendwende umfasste 39 Tage, 15 Prozent, und kostete in der Tabelle 2,2 Prozent. Der Fließtext nennt minus 2,4 Prozent. Neuer Trend: 29 Tage, 12 Prozent, plus 2,4 Prozent. Countertrend: 22 Tage, 9 Prozent, minus 1,1 Prozent.
+- Ed Seykota nahm einen Markt in Betracht, wenn der Trend auf dem Chart noch von der anderen Seite des Raums offensichtlich war. Das passte zu den langen Trends der 1960er- und 1970er-Jahre. Das Prinzip gilt, kürzere Kriterien können heute passender sein, weil Trends tendenziell kürzer geworden sind.
+- Bei etwa 3 Punkten durchschnittlicher Tagesvolatilität ist ein 4-Punkte-Move wenig bedeutsam, ein 30-Punkte-Move über etwa einen Monat ist handelbar, und ein 20-Punkte-Move an einem Tag macht das Tagesrauschen von 3 Punkten wenig bedeutsam.
+- Ein Zufallseinstieg mit Stop beim Dreifachen eines exponentiellen 10-Tage-Durchschnitts der Average True Range, nachgezogen nur zugunsten der Position, und mit 1 Prozent Risiko verdiente auf 10 Märkten in 100 Prozent der Läufe Geld, bei 38 Prozent Trefferquote, etwa dem Durchschnitt der Trendfolge. Mit nur einem Kontrakt waren es 80 Prozent der Läufe, inklusive 100 Dollar je Kontrakt Slippage und Kommissionen.
+- Gallacher kritisiert den Systemhandel und zeigt eine einfache Umkehrmethode, die trotz ihrer Mängel 350 Prozent zu bringen scheint. Umkehrsysteme bleiben die ganze Zeit im Markt und haben keine ausgefeilten Ausstiege; Tharp hält eine deutliche Verbesserung für möglich.
+- Bei Oren war die an die Bedingungen angepasste Strategie eine Kern-Long-Position, Erleichtern um die Monatshochs und Aufstocken um die Monatstiefs, begleitet von einem deutlichen Aufwärtstrend und einem dominanten Zyklus von 20 bis 30 Handelstagen.
+- Der Versuch, Intraday-Bewegungen und Wochenschwünge zu timen, ließ ihn von der längerfristigen Direktionalbewegung überrollen.
+- Aus Frustration kämpfte er gelegentlich gegen den Trend, indem er sich sagte, ein Rücksetzer sei fällig; reichte die Bewegung über den Swing-Horizont hinaus, konnte er die Anpassung nicht machen.
+- Trendfolger und Ausbruchstrader kämpften in unfreundlichen Marktperioden, während Jeff dorthin ging, wo die ungewöhnliche Aktivität am größten war.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -165,6 +610,11 @@ aktualisiert: 2026-11-05
 - Wäre diese Annahme wahr, enthielte der Preis keine prognostische Information: ein Muster, das bei 50 Dollar einen Gang auf 60 Dollar impliziert, wäre beim Auftreten des Musters schon im Preis enthalten und damit als Prognose entwertet.
 - Dieselbe Annahme, Preise bildeten alle verfügbare Information vollständig ab, trägt die EMH, die die Wirksamkeit der technischen Analyse bestreitet; die technische Analyse kann nicht auf derselben Prämisse stehen wie ihr Gegner.
 - Ehlers behauptet, es gebe keine prädiktiven Indikatoren für Trends; deshalb passt dieser Handelsstil nicht zu seinem bevorzugten Vorgehen. Prädiktive Indikatoren eignen sich eher für kurzfristige Prozesse wie Swing- oder Momentum-Handel.
+- In den Jahren vor 1940 wurde dem Kauf und Verkauf zum richtigen Zeitpunkt, unterschieden vom richtigen Preis, wachsende Bedeutung zugeschrieben; früher, als Anlagewerte gewöhnlich nicht weit schwankten, galt der Kaufzeitpunkt als wenig wichtig.
+- Grahams Urteil: Markt-Timing gelingt allgemein nicht, wenn der Kaufzeitpunkt nicht an ein analytisch attraktives Preisniveau gebunden ist.
+- Das Verkaufssignal kommt primär nicht aus technischen Marktsignalen, sondern aus einem Kursanstieg über den durch objektive Wertstandards gerechtfertigten Punkt.
+- Der verbreitetste Timinggrundsatz, erst nach einem eindeutig angekündigten Aufschwung zu kaufen, widerspricht dem Wesen der Anlage.
+- Die Dow-Theorie ist die bekannteste Methode der Marktanalyse und beschränkt sich im Wesentlichen auf das Verhalten des Marktes. Ihre Anhänger beanspruchen langjährigen ununterbrochenen Erfolg. Graham hält diese Behauptung für stark zweifelhaft, unter anderem wegen strittiger Deutungen, was die Theorie an entscheidenden Zeitpunkten angezeigt habe.
 
 ## Eigene Erkenntnisse
 
@@ -193,7 +643,71 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 457–476 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-025-p457-p476|S. 457–476]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 609–628 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-033-p609-p628|S. 609–628]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 1–20 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-001-p001-p020|S. 1–20]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 58–77 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-004-p058-p077|S. 58–77]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 96–115 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-006-p096-p115|S. 96–115]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 153–172 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-009-p153-p172|S. 153–172]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 229–236 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-013-p229-p236|S. 229–236]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-001-p001-p020|S. 1–20]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-002-p020-p039|S. 20–39]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-003-p039-p058|S. 39–58]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 96–115 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-006-p096-p115|S. 96–115]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 248–267 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-014-p248-p267|S. 248–267]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 267–286 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-015-p267-p286|S. 267–286]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-005-p077-p096|S. 77–96]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 742–761 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-040-p742-p761|S. 742–761]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 138–150 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-010-p138-p150|S. 138–150]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 215–234 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-015-p215-p234|S. 215–234]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-003-p039-p058|S. 39–58]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-021-p381-p400|S. 381–400]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 20–39 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-002-p020-p039|S. 20–39]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
 
 ## Verwandte Themen
 
 - Mean Reversion
+- Die Saisonanalyse verbindet Angebots- und Nachfrageanalyse mit dem Timingwert der Trendfolge.

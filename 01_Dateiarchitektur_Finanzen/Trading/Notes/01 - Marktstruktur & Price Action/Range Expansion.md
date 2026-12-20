@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Range Expansion
@@ -27,6 +27,9 @@ aktualisiert: 2026-10-30
 - Frühe Trendaktivität ist dramatischer und zeigt mehr Range Extensions, elongierte Profile und substanzielle Tails.
 - Ein Outside Day dehnt die Session über beide Extreme des Vortags aus.
 - Viele substanzielle Preisbewegungen im Day-Timeframe sind zugleich Outside Days.
+- Leichtigkeit der Bewegung zeigt sich in einer großen Spanne. Die wahre Spanne umfasst die Lücke und kann groß sein, obwohl die tatsächliche Spanne eng ist.
+- Auf die Kontraktion folgt nach Crabel die Expansion. Märkte wechseln zwischen Ruhe und Aktivität.
+- Tagesspannen dienen als Stellvertreter für Volumen, wenn das Volumen Hoch und Tief kaum trennt.
 
 ## Funktionsweise
 
@@ -83,6 +86,14 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Am 1. Dezember weitete sich U.S. Steel auf 1,64 Punkte, die größte Spanne seit dem 30. Oktober mit einer True Range von 1,97. Am 8. Dezember betrug die True Range 1,99 Punkte bei festem Schluss.
+- Der Dow hatte am 2. Januar 2004 das erste Außen-Abwärtsreversal seit dem Novembertief und die größte Spanne aller bisherigen Abwärtsbalken. Am 9. und 13. Januar folgten weitere weite Spannen. Am 28. Januar kam der größte Intraday-Abverkauf seit April 2003.
+- Die Intraday-Rally am 21. Januar umspannte 153 Punkte, die größte in mehreren Monaten. Am 11. Februar gewann der Dow 174 Punkte vom Tief zum Hoch.
+- Der Bruch vom Hoch von Tag 10 zum Tief von Tag 11 war der größte Zweitage-Rückgang in über drei Monaten.
+- Auf den Abwärtslücken der Beispiele 7 und 8 ist die wahre Spanne einschließlich der Lücke groß, die tatsächliche Spanne eng.
+- Am 1. Dezember beträgt die Spanne 1,64 Punkte, die größte seit der True Range von 1,97 am 30. Oktober. Am 8. Dezember beträgt die True Range 1,99 Punkte. Am 11. und am 29. Dezember erneut 1,97 Punkte. Am 15. Dezember beträgt die True Range 1,26, die viertgrößte seit dem 21. November.
+- Im Zucker sind 179 Punkte vom Tief von Tag 30 zum Hoch von Tag 32 der steilste Dreitageanstieg. Tag 36 ist der größte Abwärtsbalken. Der Fall nach Tag 42 umfasst in neun Sitzungen 183 Punkte.
+- Außer Tag 2 hatten die drohenden Abwärtstage weite Spannen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -106,5 +117,7 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 231–250 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-015-p231-p250|S. 231–250]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 250–269 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-016-p250-p269|S. 250–269]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
 
 ## Verwandte Themen

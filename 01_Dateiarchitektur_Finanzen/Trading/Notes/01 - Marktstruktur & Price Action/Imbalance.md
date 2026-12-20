@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Imbalance
@@ -43,10 +43,91 @@ aktualisiert: 2026-10-30
 - Bereiche niedrigen Volumens liegen eher in unbalancierten, trendenden Märkten, weil niedriges Volumen die direktionale Überzeugung des anderen Timeframes anzeigt.
 - Eine Lage, in der der Markt zu long ist, baut sich oft über mehrere Sessions auf, mit nachlassendem Volumen und einem weniger elongierten Profil.
 - Eine Auktion kann vorübergehend ausgesetzt sein, wenn das Inventar zu long oder zu short ist. Daraus entstehen kurzfristige Gegenauktionen.
+- Bullenmärkte und Bärenmärkte beginnen mit einem Ungleichgewicht zwischen den Aktien- und Cash-Positionen der Insider und der Institutionen.
+- Ein Ungleichgewicht der Kaufnachfrage über die Verkaufsaufträge wird ausgeglichen, indem der Preis auf ein Niveau steigt, das genug Verkäufer anzieht; ein Ungleichgewicht der Verkaufsaufträge, indem der Preis auf ein Niveau fällt, das genug Käufer anzieht.
+- Hat der Specialist ein negatives Inventar, also eine Netto-Short-Position, ist er auf einen Markdown vorbereitet.
+- Der endgültige Ausbruch aus der Range und der Trendstart können erst eintreten, wenn ein klares Ungleichgewicht zwischen Angebot und Nachfrage entstanden ist.
+- Dann steht der Markt unter der Kontrolle gut informierter Profis, die geprüft haben, dass ihre Richtung der Weg des geringsten Widerstands ist.
+- In der Range besteht ein relatives Gleichgewicht zwischen Angebot und Nachfrage.
+- Ohne professionelles Interesse werden Bewegungen in eine Richtung durch Gegenbewegungen neutralisiert, und der Preis schwankt, weil er im Gleichgewicht ist.
+- Ist das Angebot überwältigend, liegt der Weg des geringsten Widerstands nach unten, und der Preis kann an diesem Punkt nur fallen.
+- Eine horizontale Linie kennzeichnet eine alte Zone des Ungleichgewichts zwischen Angebot und Nachfrage.
+- Ist dieses Ungleichgewicht erzeugt, muss der Markt in der Hand gut informierter Profis liegen, die den Weg des geringsten Widerstands geprüft haben.
+- Vor einem geplanten Anstieg prüfen sie, dass kein Verkauf den Weg sperrt; vor einem geplanten Rückgang muss die schwebende Nachfrage vergleichsweise niedrig sein.
+- Eine Kerze, die Absicht zeigt, deutet den bevorstehenden Beginn der Imbalance-Bewegung an.
+- Kerzen mit starker Absicht sind der Beleg für Aggressivität und ein Ungleichgewicht zugunsten einer Teilnehmerseite.
+- Die VSA-Methodik ist darauf ausgelegt, Ungleichgewichte zwischen Angebot und Nachfrage auf jedem Asset und in jedem Zeitrahmen zu finden.
+- Das Ziel des Einstiegs ist der genaue Moment, in dem ein Ungleichgewicht entstehen soll, das den Preis in Richtung der Position schiebt.
+- Der Einstiegstrigger identifiziert ein Ungleichgewicht auf kürzester Frist; ist die Analyse richtig, soll die erhoffte Impulsbewegung beginnen.
+- Geschieht etwas anderes, bleibt man nicht im Markt, weil die Botschaft lautet, dass der Markt noch nicht bereit ist, in diese Richtung zu laufen, und sich vielleicht erst anders bewegen muss.
+- Breakeven wird auch gesetzt, wenn ein Ungleichgewicht oder Ereignis eine Stimmungsänderung gegen die Position nahelegt.
+- Ein unerwartetes Ereignis oder eine neue Information kann die Bewertungen der Akteure ändern und ein Ungleichgewicht erzeugen, das nicht zugunsten der Position liegt.
+- Die Bedeutung der Positionsführung steigt, je kürzer der Zeitrahmen des Trades ist, und das Timing des Einstiegs wird bei kürzerfristigen Operationen kritisch.
+- Der Vorteil liegt darin, in Richtung des letzten Ungleichgewichts zu handeln; dafür muss das dominante Event, der Shock, identifiziert werden.
+- Der Shakeout ist die bestimmendste Aktion im Funktionieren des Marktes; seine Logik führt dazu, stets in seine Richtung zu positionieren, long nach einem potenziellen Spring und short nach einem Upthrust, wenn die übrigen Spuren mitgehen.
+- Ein Kontinuitätsversagen liegt vor, wenn das Ungleichgewicht zu einer Seite im entscheidenden Moment von der Gegenseite aggressiver überdrückt wird.
+- Was zunächst zu einer Seite unausgeglichen schien, kann sich durch das Erscheinen eines kapazitätsstärkeren Händlers zur Gegenseite bestätigen.
+- In liquiden Märkten entsteht jede kleinste Bewegung, weil ein großer Händler kauft und ein anderer verkauft; ein Teil dieser Kapitale erzeugt dabei Verluste.
+- Der Zustand, wer mehr Kontrolle hat, bestimmt, welchen Strukturtyp der Preis entwickelt.
+- Shakeout, Stärkemuster und struktureller Fehlschlag zusammen ergeben ein potenzielles Ungleichgewicht zugunsten der Käufer.
+- Ein interner Shakeout als Test der Phase C kann das endgültige Ungleichgewicht und die Fortsetzung nach oben verursachen.
+- Nach dem Bruch der bärischen Struktur durch starkes Aufwärtsmomentum wird der bärische Pullback gesucht, um sich dem Ungleichgewicht der Käufer anzuschließen.
+- In der abwärts geneigten Distribution ist das Ungleichgewicht bärisch und der Preis bewegt sich wegen der fast totalen Verkäuferkontrolle sehr schnell.
+- Je übertriebener der finale Shakeout, desto mehr Liquidität wurde aufgenommen und desto mehr Momentum hat die folgende Bewegung.
+- Der Fokus liegt darauf, die Spuren bis zur Gegenwart möglichst objektiv zu lesen, um zu bestimmen, wo die Imbalance auftreten wird.
+- Indizien während der Entstehung der Ursache werden zugunsten der Käufer oder der Verkäufer addiert.
+- Ein Test, der ein Ende der Struktur erreicht und sogar etwas eindringt, setzt große Händler voraus, die den Move mit Überzeugung stützen; das spricht dafür, dass der Move Harmonie in seiner Entwicklung hat.
+- Die Unfähigkeit, nach einem Test das gegenüberliegende Extrem zu besuchen, fügt der Gegenrichtung Stärke hinzu.
+- Ineffizienz oder Imbalance zeigt sich in den Trendbewegungen und gilt als Zustand, in dem der Markt die Verhandlung nicht erleichtert.
+- Neue Information kann die von Käufern und Verkäufern wahrgenommene Value ändern; eine Seite übernimmt dann die Kontrolle und entfernt den Preis von der vorherigen Gleichgewichtszone, was eine profitable Handelsgelegenheit bietet.
+- Die Trendbewegung zwischen zwei Gleichgewichtszonen beginnt, wenn die Stimmung von Käufern und Verkäufern über die aktuelle Value auseinanderfällt.
+- Eine Imbalance-Zone verbraucht wenig Zeit, und der Preis hält sich nur sehr kurz in Zonen, die nur einer Seite vorteilhaft sind.
+- Vertikale Entwicklung ist Imbalance: ein Markt auf der Suche nach Value und nach Teilnehmern, mit denen verhandelt werden kann.
+- Im Trend fallen Preis und Value nicht zusammen; der Preis läuft voraus, und die Value folgt oder folgt nicht.
+- Eine Zone der Ineffizienz oder Imbalance verbraucht wenig Zeit, während der Preis in Zonen, die nur einer Seite nützen, nur sehr kurz verweilt.
+- Steidlmayers Trendphase ist vertikale Entwicklung mit dem Preis im Ungleichgewicht zugunsten einer Richtung.
+- Die Transitionsphase beginnt, wenn der Preis die Range verlässt und eine neue Imbalance auf der Suche nach Value startet; die Bewegung kann Umkehr oder Fortsetzung sein.
+- Verlässt der Preis eine Handelszone, kann sich die Wahrnehmung der Value ändern.
+- Ungleichgewichte zwischen Angebot und Nachfrage zeigen sich schließlich im Chart von Preis und Volumen.
+- Startet der Preis eine Imbalance, ist die erste zu berücksichtigende Zone die unmittelbar vorherige Balance-Zone, weil das Gedächtnis des Marktes vor allem kurzfristig ist.
+- Im Footprint liegt an der Spitze einer bullischen Entwicklung eine Imbalance zugunsten des Ask. Lesarten sind gefangene Käufer, Stop-Loss von Longs, Gewinnmitnahmen und passiver Verkauf; eine Abwärtsdrehung folgt sofort, und das Delta ist höchstwahrscheinlich negativ.
+- Solche Orderflow-Imbalances entstehen wegen der Orderkreuzung in jedem Chartabschnitt und bieten für sich keinen Vorteil. Die Analyse ist dem Wyckoff-Kontext unterzuordnen.
+- Neue Information bringt die Wahrnehmung der Teilnehmer aus dem Gleichgewicht. Bis dahin schwankt der Preis um den VPOC, weil dort breiter Konsens liegt.
+- Ein Low Volume Node steht für Imbalance und Ablehnung. Weder Käufer noch Verkäufer waren einverstanden, die Preise gelten als unfair und erscheinen als Täler. Fehlender früher Konsens soll auch künftig fehlen und Ablehnung erzeugen.
+- Die Ablehnung an einem Low Volume Node hat zwei Formen. Beim V-Turn ist die Value-Wahrnehmung unverändert: der Markt dreht vollständig in die vorherige Wohlfühlzone zurück. Passive Orders blockieren die Bewegung, anschließende Aggression bestätigt die Rückkehr in die vorherige Value Area, sichtbar an prominenten Dochten.
+- Hat sich die Value-Wahrnehmung geändert, läuft der Preis die Low-Volume-Node-Niveaus schnell durch. Stop-Loss-Orders der Gegenseite und aggressive Momentum-Strategien mit Market Orders erzeugen weit gespreizte Kerzen, in der Regel mit hohem Volumen.
+- Wird der Markt einseitig unbalanciert, stellt der VWAP keine Effizienz mehr dar, weil sich die Value-Wahrnehmung geändert hat. Im Gleichgewicht gilt ein Preis darunter als günstig und darüber als teuer.
+- Das P-Profil zeigt Käuferstärke bis zum Erscheinen der Verkäufer und danach den Beginn einer Rotationszone. Solange der Trend läuft, wird nur in Trendrichtung gehandelt.
+- Das theoretische P besteht zuerst aus der Aufwärts-Imbalance und danach aus der Value-Bildung. Die umgekehrte Reihenfolge sieht weiter wie ein P aus und hat geringe Handelsgültigkeit.
+- Die nächste handelbare Imbalance entsteht aus der neu gebildeten Value-Zone. P und b sind nur interessant, wenn die letzte Aktion diese Range ist.
+- Ein b-Profil zeigt einzeln eine Imbalance zugunsten der Verkäufer, die den Preis stark nach unten schieben, bis Käufer erscheinen und eine Rotation beginnt.
+- Käuferkontrolle wird daran festgemacht, dass der Preis über VWAP und VPOC steht, Verkäuferkontrolle daran, dass er unter beiden steht.
+- Möglichst viele operative Niveaus in Handelsrichtung legen nahe, dass der Markt in diese Richtung unbalanciert ist und dort der Weg des geringsten Widerstands liegt.
+- Liegen VWAP und VPOC relativ nah beieinander, ist der Markt insgesamt balanciert, und der Ansatz ist die Umkehr an den Extremen.
+- Ein Shakeout von unten legt den möglichen Beginn einer Imbalance nach oben nahe. Der Kontext kann dann schwerer wiegen als die Zahl der Niveaus zugunsten des Trades.
+- Das b-Profil löst die bärische Imbalance aus. Ein Short-Szenario wird vorgeschlagen, wenn der Preis unter der Value Area dieses b liegt, nach der vorher analysierten Verteilung.
+- Für das Muster ist gleichgültig, wann die Imbalance auftritt, solange sie abgelehnt wird und der Preis in die Value Area zurückkehrt. Weniger brauchbar ist eine Imbalance am Sitzungsende mit Schluss außerhalb der Value Area.
+- Eine Eröffnung oberhalb der Value Area des Vortags zeigt ein Ungleichgewicht zur bullischen Seite und legt zunächst Kaufkontrolle nahe. Diese Kontrolle muss durch Akzeptanz des Ungleichgewichts bestätigt werden.
+- Eine Eröffnung unter der vorherigen Value Area bedeutet Ungleichgewicht und potenzielle bärische Kontrolle, die erst bestätigt werden muss.
+- Scheitert der Eintritt in eine Value Area durch Ablehnung am Ende oder anderswo, startet am wahrscheinlichsten ein Ungleichgewicht zugunsten dieser Richtung.
+- Aufwärts- und Abwärtstrendbewegungen stellen im Wesen Ineffizienz und Imbalance dar. Seitwärtsbewegungen entsprechen der Balance.
+- Der Markt befindet sich nur in Balance oder in Imbalance, und die Antwort darauf bestimmt, ob Range- oder Trendstrategie angewandt wird.
+- Neue Information, die in den Markt kommt, erzeugt das Ungleichgewicht und wirft den Preis aus der Gleichgewichtszone.
+- Innerhalb der Range hat zunächst keine Seite die totale Kontrolle, bis das endgültige Ungleichgewicht ausgelöst wird. Deshalb wird die Position an den Extremen der Balancezone geführt.
+- Ist das Ungleichgewicht nach den Spuren auf einer Seite, wird in diese Richtung gehandelt und auf einen Test an einem relevanten Handelsniveau gewartet.
+- Hat sich der Preis außerhalb der Value Area positioniert und bleibt er dort, gilt ein Ungleichgewicht als eingetreten und die Bewegung als nicht abgelehnt. Dann wird der Einstieg in diese Richtung gesucht.
+- Das Momentum hinter dem ersten Ungleichgewicht soll die Fortsetzung mit einer gewissen Zügigkeit auslösen.
+- Märkte bewegen sich in Auf- und Abwärtswellen. Vor der Fortsetzung in Richtung des Trendungleichgewichts wird die korrektive Welle abgewartet.
+- Die Handelslogik ist in allen Kontexten, Profilen und Zeitrahmen dieselbe: Handelszonen und -niveaus bestimmen und dort auf den Trigger warten, der das Ungleichgewicht bestätigt.
+- Ein echtes Ungleichgewicht hat starkes Momentum, das weiter in diese Richtung drückt.
+- Die Wyckoff-Methode sucht den Einstieg in die Trendbewegung außerhalb der Range der Phase E.
+- Erreicht der Preis im Spring die Zone, in der er drehen sollte, werden Preisaktion und Volumen erneut geprüft, ob das Ungleichgewicht entsteht, das die bullische Drehung erzeugt.
 
 ## Funktionsweise
 
 - Imbalance entsteht, wenn Käufer oder Verkäufer des anderen Timeframes überwiegen. Der Local, der zwischen beiden steht, behält das Ungleichgewicht im Bestand.
+- Zum Einstiegszeitpunkt wird zugunsten eines Preisungleichgewichts auf Fortsetzung gearbeitet. Der Preis entfernt sich dann von Niveaus, die allgemein Gleichgewicht und Akzeptanz darstellen.
+- Ist das Ungleichgewicht im Ernstfall keines, bleibt die Chance, die Position zu retten, wenn an diesen Niveaus Teilnehmer wieder eintreten, die den Markt drehen.
 
 ## Voraussetzungen
 
@@ -106,6 +187,17 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Im Umkehrbeispiel ist der Change of Character die Aufwärts-Imbalance, nachdem VPOC-Wanderung, fehlende Kontinuität und Zeitverbrauch vorlagen.
+- Erscheinen am VPOC wieder Verkäufer, wird der Markt erneut aus dem Gleichgewicht gebracht. Die gescheiterte Umkehr kippt dann in die bärische Fortsetzung.
+- Im Euro/Dollar vom 2. bis 6. Juli 2020 leiten der Spring und sein Test das bullische Ungleichgewicht ein und heben den Markt mit relativer Leichtigkeit.
+- Die Kontrolle plus der Test ist dort das Fortsetzungsmuster, von dem aus das Ungleichgewicht nach oben weiterläuft.
+- Im Pfund/Dollar erzeugt die kleinere Struktur ein erstes Aufwärtsungleichgewicht, das das Profil an seiner Oberseite bricht.
+- Im S&P 500 vom 17. Juli 2020 wird in der Lage eines potenziellen Backup to the Edge of the Creek der Einstiegstrigger abgewartet, der das bullische Ungleichgewicht auslösen soll.
+- Die bullische Kerze mit relativ höherem Volumen als dem Durchschnitt und vergleichsweise sehr positivem Delta zeigt dieses Ungleichgewicht, und danach wird die Kauforder gesendet.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 wird der aggressive Kauf über der Spring-Zone gebraucht, um den möglichen Start des Ungleichgewichts nach oben zu bestimmen.
+- Das Ungleichgewicht in der ASK-Spalte kann den spekulativen Kauf nahelegen, bevor Orders gesendet werden. Danach läuft der Preis durch die gesamte Value Area zum gegenüberliegenden Extrem.
+- Im Pfund/Dollar vom 3. August 2020 legt das große negative Delta den möglichen Beginn des bärischen Ungleichgewichts nahe, und die SOWbar bestätigt die Verkäuferkontrolle.
+- Die Initiative der Spekulanten bringt die Kontrolle endgültig aus dem Gleichgewicht und ist für Order-Flow-Trader unverzichtbar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -139,5 +231,23 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 317–336 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-021-p317-p336|S. 317–336]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 96–115 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-006-p096-p115|S. 96–115]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 39–58 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-003-p039-p058|S. 39–58]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 305–324 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
 
 ## Verwandte Themen

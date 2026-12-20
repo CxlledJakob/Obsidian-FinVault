@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Korrekturbewegung
@@ -24,6 +24,8 @@ aktualisiert: 2026-10-30
 - Diese eine Musterleitlinie ist sehr zuverlässig als Warnung, dass der Markt wahrscheinlich eine Korrektur macht.
 - Ein Gegentrend ist eine Korrektur gegen den Haupttrend.
 - Eine komplexe Korrektur ist jede Korrektur mit mehr als drei Abschnitten, also Wellen.
+- Korrekturen sind die Wellen gegen die Trendrichtung, die die Impulse trennen.
+- Eine Bewegung gegen den aktuellen Trend ist korrektiv; eine Bewegung in Trendrichtung ist impulsiv.
 
 ## Kernaussagen
 
@@ -140,10 +142,176 @@ aktualisiert: 2026-10-30
 - Zeit- und Kursziele einer komplexen Korrektur lassen sich im Voraus nicht so leicht bestimmen wie bei einer einfachen ABC-Korrektur.
 - Die meisten Korrekturen enden an oder sehr nahe bei einem der vier zentralen internen Retracements von 38,2 Prozent, 50 Prozent, 61,8 Prozent und 78,6 Prozent.
 - Einfache ABC-Korrekturen sind gewöhnlich im Zeit-Retracement von 38,2 bis 61,8 Prozent abgeschlossen, komplexe Korrekturen gewöhnlich bis zum Zeit-Retracement von 100 Prozent des vorherigen Trendabschnitts.
+- Gegen den Trend des nächstgrößeren Grades bewegen sich Märkte nur unter einem scheinbaren Kampf. Der größere Trend verhindert eine volle Motivstruktur. Korrekturwellen sind dadurch weniger klar, vielfältiger, und ihr Ende ist weniger vorhersagbar. In einer mäandernden Korrektur ist mehr Vorsicht nötig als in einem anhaltenden Motivtrend.
+- Die wichtigste Regel aus den Korrekturmustern: Korrekturen sind nie Fünfen. Nur Motivwellen sind Fünfen. Eine erste Fünf-Wellen-Bewegung gegen den größeren Trend ist nie das Ende einer Korrektur, nur ein Teil davon.
+- Zwei Stile: scharfe Korrekturen laufen steil gegen den größeren Trend. Seitwärtskorrekturen erzeugen immer einen Netto-Rücklauf und enthalten typischerweise eine Bewegung zurück auf oder über den Start.
+- Vier Kategorien: Zigzags 5-3-5 in drei Typen, Flats 3-3-5 in drei Typen, Triangles 3-3-3-3-3 in vier Typen, sowie Double Threes und Triple Threes.
+- Technisch gleichgradige Unterwellen können durch Komplexität oder Zeitlänge wie von anderem Grad wirken, weil Korrekturen sich im Verlauf verkomplizieren oder vereinfachen können.
+- Scharfe Korrekturen enthalten nie ein neues Preisextrem jenseits des orthodoxen Endes der vorangehenden Impulswelle und sind fast immer Zigzags. Seitwärtskorrekturen umfassen Flats, Triangles und doppelte sowie dreifache Korrekturen und enthalten gewöhnlich ein solches neues Extrem.
+- Das Musterende kann vom Preisextrem abweichen und heißt dann orthodoxes Hoch oder Tief. Projektionen von Länge und Dauer gehen von diesen orthodoxen Punkten aus.
+- Eine Zählung von 7, 11 oder 15 mit zahlreichen Überlappungen ist wahrscheinlich korrektiv. Kombinationen führen von der Dreierzählung zu 7 oder 11 Wellen.
+- Unter dem Wellenprinzip kommen in den breiten Indizes keine weiteren Formationen vor. Bei festgesetzten Preisen, etwa Gold und Silber über die Hälfte des zwanzigsten Jahrhunderts, registrieren die eingeschränkten Wellen nicht.
+- Von den zwei Korrekturprozessen innerhalb eines Impulses führt einer zum oder über das Ende des vorangehenden Impulses zurück, der andere nicht.
+- Kein anderer Ansatz beantwortet so befriedigend, wie weit ein Bärenmarkt gehen kann. Die primäre Leitlinie: Korrekturen, besonders wenn sie selbst vierte Wellen sind, registrieren den maximalen Rücklauf innerhalb der Spanne der vorherigen vierten Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- Ist die erste Welle erweitert, hat die Korrektur nach der fünften als typische Grenze das Tief der zweiten Welle kleineren Grades. Der Rückgang bis März 1978 endete genau am Tief der zweiten Welle vom März 1975 nach erweiterter erster Welle ab Dezember 1974.
+- Flats oder Triangles, besonders nach Extensionen, verfehlen gelegentlich knapp das Gebiet der vierten Welle. Zigzags schneiden gelegentlich tief in das Gebiet der zweiten Welle kleineren Grades, fast nur wenn sie selbst zweite Wellen sind. So entstehen manchmal Doppeltiefs.
+- Ist die fünfte eines Anstiegs eine Extension, wird die folgende Korrektur scharf und findet Unterstützung am Tief von Welle zwei der Extension. Manchmal endet sie dort. Das gilt nicht für eine fünfte Extension innerhalb einer fünften Extension. Der Rücklauf ist typischerweise schnell.
+- Das Tief jener zweiten Welle liegt gewöhnlich im oder nahe dem Preisgebiet der vorangehenden vierten Welle eines größeren Grades. Dass A-Wellen genau dort umgekehrt sind, ist bei wenigen Beispielen dennoch bemerkenswert genau.
+- Eine klare Drei-Wellen-Rally statt einer Fünf ist das Zeichen einer Aufwärtskorrektur und widerlegt, dass ein kleines Tief schon das große war.
+- 1962 blieb der Rückgang knapp über dem Hoch von 1956, statt die vierte Welle innerhalb von Welle [3] zu erreichen, nach starker Extension der dritten, flacher A und starker B. Die Leitlinie ist deshalb keine Regel.
+- 1929 bis 1932 endete im Gebiet der vorherigen vierten Welle vom Cycle-Grad. Der Zigzag 1937 bis 1942 endete im Gebiet der Primary-Welle [4] von 1932 bis 1937. Das Tief 1974 lag im Gebiet der Primary-Welle [4]. Zwanzig Jahre kleiner Grade stützen dieselbe Grenze.
+- In A-Wellen hält man den Rückgang allgemein nur für einen Rücksetzer. B-Wellen sind praktisch immer zur vollständigen Rücknahme durch C verurteilt, selten technisch stark, oft unbestätigt und oft auf eine enge Liste beschränkt.
+- Fallende C-Wellen haben die meisten Eigenschaften dritter Wellen, sind breit und ausdauernd, und außer Cash gibt es kaum ein Versteck. Steigende C-Wellen in größeren Bärenmärkten sind ebenso dynamisch, laufen in fünf Wellen und können für einen neuen Aufschwung gehalten werden.
+- D-Wellen sind als Anstiege innerhalb von Korrekturen ebenso scheinbar wie B-Wellen. E-Wellen wirken auf die meisten Beobachter wie der dramatische Start eines neuen Abwärtstrends, begleitet von stark stützenden Nachrichten und oft einem falschen Bruch der Triangle-Grenze. Ihre Psychologie ist so emotional wie die fünfter Wellen.
+- In trägen Korrekturen sind Komplexität und Lustlosigkeit für den Analysten besonders frustrierend, gehören aber zur Marktwirklichkeit. Längerfristige Charts verdichten die Struktur oft. Ist Welle zwei ein Zigzag, lässt sich die seitliche vierte Welle vorhersehen.
+- Auf jedem Grad unterteilt sich ein Bärenmarkt in drei Wellen. Mit der fünfteiligen Unterteilung des Bullenmarkts ergibt das die 5-3-Beziehung als mathematische Grundlage des Elliott-Wellen-Prinzips.
+- Die einfachste Form eines Bear Swing ist ein gerader Rückgang. Im nächsten Komplexitätsgrad ist die entsprechende Zahl 3, neben 5 für den Bull Swing und 8 für den kompletten Zyklus.
+- Korrektive Wellen sind der zweite Modus und unterteilen sich in die konsonante Klasse mit Buchstaben. Der korrektive Modus hat zwei Gruppen, einfach und kombiniert.
+- Es gibt zwei Ordnungen korrektiver Kombinationen, Double und Triple Correction, mit nur einem Dreieck und nur einem Zigzag pro Kombination. Die acht Familien sind zig/flat, zig/tri., flat/flat, flat/tri., zig/flat/flat, zig/flat/tri., flat/flat/flat und flat/flat/tri.
+- Scharfe Korrekturen retracen häufiger 61,8 Prozent oder 50 Prozent, besonders als Welle 2, als Welle B eines größeren Zigzags oder als Welle X. Seitwärtskorrekturen retracen häufiger 38,2 Prozent, besonders als Welle 4.
+- Im Zigzag ist C gewöhnlich gleich A, nicht selten das 1,618- oder 0,618-Fache; dasselbe gilt vom zweiten Zigzag zum ersten. In der regulären Flat sind A, B und C ungefähr gleich.
+- In der Expanded Flat ist C oft das 1,618-Fache von A, manchmal um das 0,618-Fache von A jenseits von A, selten das 2,618-Fache; B ist manchmal das 1,236- oder 1,382-Fache von A.
+- In Double- und Triple-Korrekturen steht der Netto-Weg eines einfachen Musters manchmal in Gleichheit oder, besonders wenn ein Three ein Dreieck ist, in 0,618.
+- Welle 4 überspannt häufig eine Brutto- oder Nettopreisspanne in Gleichheit oder einer Fibonacci-Beziehung zur entsprechenden Welle 2, gewöhnlich in Prozent.
+- Der Fortschritt hat die von der Natur bevorzugte Form drei Schritte vor und zwei zurück, nicht eine Gerade, keinen Zufall und keinen Zyklus.
+- Nach Rhea liefen Bärenmärkte 61,1 Prozent der Zeit der Bullenperioden, und die sekundären Reaktionen retraceten 62,1 Prozent des Nettoanstiegs.
+- Eine Korrektur von glatt drei Fünfteln des vorigen Anstiegs in Zeit und Amplitude ist selten. Die Tendenz zum Goldenen Schnitt bleibt trotzdem vorhanden.
+- Das Dreieck der Welle IV alterniert mit dem Zigzag der Welle II.
+- In den Subwellen I, III und V ist jede Primary-Welle [2] ein Zigzag und jede Primary-Welle [4] ein Expanded Flat.
+- Welle IV bleibt über dem Preisgebiet der Welle I.
+- Eine sekundäre Reaktion ist eine antizyklische Preisbewegung; die primäre Intermediate-Preisbewegung läuft in Richtung des Haupttrends und ist länger und größer.
+- Sekundäre Korrekturen können seitwärts verlaufen und müssen keine Aufwärts- oder Abwärtsbewegung sein.
+- Eine Intermediate-Rally im Bärenmarkt ist antizyklisch und dauerte von 1932 bis 1982 im Schnitt 7 Wochen, gegenüber 24 Wochen für eine Intermediate-Rally im Bullenmarkt.
+- Intermediate-Korrekturen im Bullenmarkt können extrem tückisch sein; Contratrend-Bewegungen enden eher als Whipsaws als Protrend-Bewegungen.
+- Nach Gartley, Aktienmarkt 1895 bis 1935, sind zwei Liquidationsphasen die Norm einer Intermediate-Korrektur im Bullenmarkt; die zweite Welle leitet oft die Give-up-Phase ein, in der Teilnehmer um jeden Preis verkaufen, das gilt aber nicht in jedem Fall.
+- Legitime Ursachen einer solchen Korrektur sind ein sich verschlechterndes politisches Klima, fallende Zinsen, steigende Zinsen und gesenkte Gewinnerwartungen.
+- Vier Einflüsse wirken jederzeit auf die Preise und rechtfertigen eine Korrektur: psychologische, technische, monetäre und ökonomische.
+- Je stärker die vorangegangene Intermediate-Rally im Bullenmarkt, desto schwächer tendenziell das Retracement.
+- Erwarten die Kommentare am Ende einer sekundären Reaktion im Bullenmarkt breit eine viel tiefere Korrektur nach nur einem Bruchteil Retracement, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Intermediate-Trends werden von der Haltung der Teilnehmer zu den entstehenden Fundamentaldaten bestimmt; Zinsen und andere Fundamentaldaten zählen, entscheidend bleibt diese Haltung, die frühere Anlässe auch ignorieren kann.
+- Setzt eine Position etwas zurück, nimmt der eine Trader den kleinen Gewinn aus Angst, der andere stockt auf dem Rücksetzer auf.
+- Ein Trader behandelte den Rücksetzer eines Teils der Gewinne als Fehler und stieg auf dem ersten Rebound aus, um einen verpassten besseren Verkauf nachzuholen.
+- Wird ein Aufwärtstrend von einem Rückgang unterbrochen, zieht das Volumen oft in einer Welle der Gewinnmitnahme an. Läuft der Dip weiter und das Volumen schrumpft, ist der Verkaufsdruck verbraucht. Trocknet das Volumen aus, geht die Reaktion zu Ende, und der Aufwärtstrend setzt wieder ein.
+- Große Abwärtstrends werden oft von Rallyes unterbrochen, die mit schwerem Volumen beginnen. Sind die schwachen Bären ausgespült, schrumpft das Volumen und gibt das Signal zu shorten.
+- Auch ein schneller, heftiger Aufwärtstrend hat gelegentliche Rückläufe. Wer mit dem Kauf wartet, bis die 2-Tage-EMA des Force Index negativ wird, kauft näher an einem kurzfristigen Boden.
+- Nach einer Volumenspitze im Aufwärtstrend kann eine kurze Pause entstehen; danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Sobald die 2-Tage-EMA des Force Index negativ ist, werden Kauforders über dem Hoch des letzten Balkens gelegt, damit der Long ausgelöst wird, sobald die Abwärtswelle ihre Kraft verliert.
+- Das Triple Screen handelt nur in Richtung der Gezeit, des Trends auf dem langfristigen Chart, und nutzt die Wellen gegen die Gezeit für den Einstieg.
+- Ist der Wochentrend aufwärts, erzeugen tägliche Rückgänge Kaufgelegenheiten. Ist der Wochentrend abwärts, liefern tägliche Rallys Short-Gelegenheiten.
+- Rhea empfahl, in Richtung der Gezeit zu handeln, die Wellen zu nutzen und die Kräuselungen zu ignorieren.
+- Fast jede Rally wird von gelegentlichen Rücksetzern durchdrungen. Statt eine Prämie für den Ausbruch zu zahlen, wird im Rücksetzer unter dem Wert gekauft.
+- Elders zweite Strategie ist ein Rücksetzer zum Wert in einem kraftvollen Trend.
+- Kein Nettofortschritt über vier Tage, abflachendes Volumen, kürzere Aufwärtsstöße und der Schluss unter dem Vortag bei abrupt gestiegenem Volumen um den 9. Januar sind der Beweis, dass eine korrigierende Reaktion naht. Die Long-Position bleibt, solange keine wichtige Distribution angezeigt ist.
+- Die Reaktion beginnt am 12. Januar, der Tiefpunkt liegt am 16. Das Volumen auf der Reaktion nimmt spürbar ab gegenüber dem Volumen des Anstiegs vom Tief des 29. Dezember, und das ist eine bullische Anzeige, weil der Verkaufsdruck leicht ist.
+- Eine sekundäre Reaktion nach der technischen Rally, bei der die Preise um die Climax-Tiefs oder darüber halten und das Volumen spürbar schrumpft, zeigt abgeschlossene Liquidation. Das Verhalten auf diesen sekundären Reaktionen zeigt gewöhnlich den nächsten wichtigen Move.
+- Die typische sekundäre Reaktion verbreitert die Unterstützungszone, im Beispiel um 136 bis 140, und trägt damit einen verhältnismäßig substantielleren Anstieg als die erste Erholung.
+- Drei Tage tieferer Unterstützung mit Schlüssen jeweils zwischen 140 und 141 lassen den Durchschnitt nach einer beträchtlichen Reaktion fast unverändert. Der Verkaufsdruck verliert die Kraft.
+- Nach vier Tagen fast senkrechten Anstiegs ist am vorherigen Hoch vom 9. Januar Zögern oder eine Reaktion zu erwarten.
+- Statt mindestens den halben Weg zum Tief vom 19. Januar zurückzulaufen, verengt sich die Bewegung in eine vergleichsweise kleine Spanne. Die Aktien werden nicht auf den Markt gedrückt.
+- Am 15. Januar zeigt ein ziemlich deutlicher Volumenzuwachs einen kleinen Selling Climax innerhalb der Reaktion.
+- Eine normale Halbweg-Reaktion wird als Maßstab genommen. Ein Rücklauf, der etwa einen Punkt über einer normalen halben Reaktion endet, und ein Rücklauf auf die Stützpunkte bei vergleichsweise leichtem Volumen können die sekundäre Reaktion abschließen.
+- Die sekundäre Reaktion ist abgeschlossen, wenn der Markt das Niveau oder das vorige Tief hält. Das bestätigt die vorige Aktion als Shake-out. Fallendes Volumen, ein höherer Schluss und ein höheres Tief bestätigen diesen Abschluss und geben das Signal für Trading-Käufe der angezeigten weiteren Erholung.
+- Vier Tage Seitwärtsbewegung, die den steilen Winkel des Anstiegs brechen, ein totes Zentrum und fehlende Volumenzunahme auf den Rallyversuchen sind bärisch. Die nun wahrscheinlich bevorstehende Reaktion kann die Stützbasis bestätigen, sie widerlegen und die Wiederaufnahme des Bärenmarkts anzeigen, oder unklar bleiben.
+- Sind die Hinweise unklar, bleibt die Position neutral. Zu erwarten ist ein professioneller Markt relativ kleiner Schwünge zwischen den jüngsten Tiefs und Hochs, bis der nächste wichtige Zwischenmove vorbereitet ist.
+- Gewöhnliche technische Rallyes, die aus einer überverkauften Lage in einem Bärenmarkt entstehen, sind nicht der Beginn eines Bullenmarkts. Die empfindlichen Führer können scharf aus einem Selling Climax rallyen, die Mehrheit rallyt träge.
+- Eine normale Reaktion auf halbem Weg zurück zum Ausgangstief, der die Aktie besser standhält als der Durchschnitt, ist ein Zeichen vergleichender Stärke.
+- Schließen Gruppen ihre Reaktionsbewegung gleichzeitig und mehrere Tage vor dem Composite-Durchschnitt ab und halten sie um und über den vorigen Tiefs, während der Durchschnitt noch tiefer gleitet und die alte Stützung etwas unterschreitet, ist das vergleichende Stärke.
+- Weigern sich diese Gruppen, den Rücksetzer voll mitzumachen, und reagieren sie relativ weniger als der Markt, hilft das, den Bruch im Durchschnitt als technische korrektive Reaktion zu diagnostizieren und nicht als Beginn eines Bärentrends.
+- Diese Diagnose setzt voraus, dass der Composite-Durchschnitt auf dem Anstieg keine Anzeichen ausgedehnter Distribution gegeben hat und die übrigen Aufzeichnungen nur die Wahrscheinlichkeit einer korrektiven Reaktion anzeigen.
+- Die relative Stärke bedeutet dann, dass diese Gruppen unter der Deckung der rotierenden Angebote in anderen Gruppen, die noch reagieren dürfen, gestützt oder reakkumuliert werden.
+- Der Wendepunkt im Gesamtmarkt kommt wahrscheinlich, wenn genügend andere Gruppen ihre Reaktionen abgeschlossen haben, um wieder einen überwiegenden Anteil in bullische Positionen zu bringen.
+- Nach dem Selling Climax kann ein Teilrücklauf auf 15 versucht werden, ein dauerhafter großer Anstieg aber noch nicht.
+- Der illustrative Kauf am 27. Juli zielte zuerst auf einen Trading-Turn aus einer möglichen normalen Korrektur des gesamten Rückgangs von 15 auf 10 und sollte nur offen bleiben, wenn die Folgeaktion eine Basis für einen lohnenden Anstieg baut.
+- Der Rebound am 6. August folgte prompt auf den Abschluss einer normalen Korrektur der Rally von 10 auf 11 3/4, vom 26. Juli bis 3. August.
+- Bis zum 13. August hatte die Aktie eine besser als normale Korrektur des Juli-Rückgangs von 15 auf 10 abgeschlossen.
+- Vom 14. bis 18. August fiel der Preis auf halbem Weg zum vorherigen Unterstützungspunkt 10 5/8 zurück, dem Tief vom 6. August.
+- Die Rally vom 31. Juli bis 3. August war in der zurückgelegten Strecke im Verhältnis zum Juli-Rückgang relativ schwach.
+- Tempo und scharfer Winkel des Anstiegs vom 6. bis 13. August ergaben eine überkaufte Lage, und die erwartete Reaktion entwickelte sich.
+- Die sekundäre Reaktion, die gewöhnlich auf einen Selling Climax folgt, war am 6. August wahrscheinlich abgeschlossen.
+- Nachdem die Aktie zwei Wochen in der Spanne 12–13 1/2 gehalten wurde, kann der Rücksetzer ziemlich wichtig werden, wenn sie jetzt nach unten startet.
+- An der Unterstützung um 12 und der Stride-Linie D-F wäre eine Rally auf 12 1/2 oder besser an diesem Punkt normal; bleibt sie aus, wo sie logisch zu erwarten wäre, ist das akute Schwäche.
+- Eine kleine Rezession zum 29. September bringt den Preis in den toten Punkt; reagiert er weiter unter die vorläufigen Unterstützungen vom 24. und 25. September oder über die Halbwegmarke zurück nach 10 1/2 hinaus, ist die Long-Position sofort zu schließen.
+- Das erwünschte bullische Bild um Mitte November wäre ein Rücklauf auf halbem Weg nach 10 bei kleinem Volumen und dann eine Einebnung gewesen.
+- Die Reaktion zum 4. Dezember überlief die Halbwegmarke; man kann den Preis auf halbem Weg zum letzten Tief bei 10 1/2 zurückfallen lassen, um das Verhalten nach einer normalen Korrektur zu sehen, muss aber hinaus, wenn er über diese Marke hinaus reagiert.
+- Bis zum 2. März hatte Anaconda das Gegenstück einer Teilerholung, auf der das Volumen abnahm.
+- Der Stop kann etwas unter die Halbwegmarke zwischen dem Hoch von 18 und dem letzten Unterstützungspunkt bei 15 1/8 vom 15. Mai gezogen werden.
+- Am 27. Mai ist eine beträchtliche Reaktion zur Korrektur des Anstiegs von März bis Mai wahrscheinlich, wenn nicht ein wichtigerer Trendwechsel.
+- Der schnelle Rücksetzer vom 28. Mai bis 1. Juni lässt die Aktie in eine überverkaufte Lage fallen; Unterstützung wird in den oberen Rändern des kleinen Handelssockels von Anfang Mai gesucht oder, wenn das scheitert, um 13 und einen Bruchteil, wo sie am 29. April und 8. Mai zweimal gestützt wurde.
+- Der schnelle Zweitageslauf am 3. und 4. Juni vollendet eine normale oder 50-prozentige Erholung des vorherigen Verlusts von 18 auf 14; niedriges, konstantes Volumen kennzeichnet ihn als technischen Rebound.
+- Der Rücksetzer zum 7. Juni läuft etwas über die Grenzen einer Halbwegreaktion hinaus und trägt einen Anflug von Schwäche.
+- Der Stop der Short-Position wird auf 15 5/8 gesenkt, um eine weitere 50-prozentige Erholung des unmittelbar vorangehenden Rückgangs zu erlauben.
+- Zu prüfen ist, ob der Rückgang von 18 auf 14 ein Abwärtstrend oder nur eine Korrektur des langen Anstiegs von 8 auf 18 ist; es kann ein weniger als normaler Rücksetzer sein, auf dem die Aktie wieder aufgenommen wird.
+- Die Reaktion zum 20. Juli war extrem flach, viel weniger als normal.
+- Nach etwa zehn Sitzungen Flaute um 14 wird die Aktie nicht weit genug reagieren gelassen, damit eingeschlossene Shorts und ausgestiegene Bullen auf einer lohnenden Reaktion einsteigen.
+- Der Anstieg bis 30 wird von einer korrektiven Reaktion und erneuter Aufnahme im Bereich 26–30 unterbrochen.
+- Die kleinen Rücksetzer zum 3. und 18. April bleiben deutlich über der Trend-Support-Line P-R-S.
+- Auf dem dreitägigen Rücksetzer an 10–10 1/2 schrumpft das Volumen sofort, und am dritten Tag springt der Preis vom Tief weg und schließt nahe dem Hoch: ein neuer Kaufpunkt.
+- Eine erste Bewegung von 10 Punkten, die am Punkt der Akkumulation oder Distribution begonnen hat, wird gewöhnlich von einer Gegenbewegung von 3 bis 5 Punkten gefolgt. Der Stop muss diese Gegenbewegung zulassen.
+- Je größer die erste Bewegung, desto größer ist die erwartete Rally oder Reaktion.
+- Ein Anstieg von 60 auf 70 ist keine Garantie, dass die nächste Bewegung nicht auf 50 führt.
+- Wer die Drehung für nur eine Reaktion hält oder für eine gesunde Zwischenreaktion in einem großen Bullenmarkt, lässt den bereits entstandenen Gewinn weiter schrumpfen.
+- Nach einem Ausbruch ist ein Rücksetzer zum Test normal. Bleibt die Korrektur flach und gibt niemandem einen billigeren Kauf auf Schwäche, bezeugt sie die Trendstärke und sperrt Kaufwillige aus.
+- Geringe bärische Verhaltensänderungen an neuen Hochs zeigen eine Korrektur an, nicht schon das Ende des größeren Anstiegs.
+- Als Korrektur gelesen sind Absorptionsbereiche gewöhnlich flach.
+- Sie bilden sich oft dort, wo die Preise zuletzt nach oben beschleunigt haben oder das Volumen scharf gestiegen ist.
+- Ein Positionstrader mit längerem Ausblick kann eine solche Korrektur aushalten, während Trader, die Wochen oder Monate früher gekauft haben, gewöhnlich liquidieren.
+- Die Korrektur vom Hoch testet die senkrechte Zone der vorherigen Beschleunigung, und die Unterstützung kann leicht über der früheren Widerstandslinie liegen.
+- Longs, die auf tieferen Niveaus gekauft haben, nehmen Gewinne mit, und Shorts, die ein mögliches Top wittern, erhöhen den Druck, den die Absorption überwinden muss.
+- Steigt der Markt über das Hoch der beiden vorherigen Kaufwellen, ist eine Korrektur irgendeines Grades im Gang.
+- Die Kaufwelle von 10105 gewann 7/32 in 36 Minuten auf 71 Ticks, scheiterte am 50-Prozent-Retracement des Falls von 10200 auf 10105 und am Widerstand 10116 bis 10115; das ist bisher eine typische Korrektur auf niedrigem Volumen im Abwärtstrend.
+- Korrekturen testen häufig die Zone, in der der Trend auf schwerem Volumen beschleunigte; nach der Seitwärtsphase zwischen 10115 und 10116 fiel der Markt 10/32 auf 10105, und die Rally kehrte dorthin zurück, wo die Verkäufer die Käufer überwältigt hatten.
+- Der steilere Abverkauf mit scharf steigendem Volumen ist entweder der Beginn eines viel größeren Sturzes oder ein Stopppunkt unbekannten Grades; das entscheidet nur die größere Preishistorie.
+- Aus der kleinen beobachteten Bewegung allein lässt sich nicht sagen, ob der Abverkauf Teil eines größeren Abwärtstrends, ein kurzes Washout in einem Aufwärtstrend oder Teil einer breiteren Trading Range ist.
+- Die kleinen, kurzlebigen Rallys im Abverkauf des Australischen Dollars vom Hoch dienen dazu, eine Short-Position aufzustocken oder einzusteigen, wenn der Top verpasst wurde; dasselbe gilt für die kleinen Korrekturen auf niedrigem Volumen in der vorangehenden Rally.
+- Auf dem Weg zum Tageshoch der Fünfjahresnote dauern die meisten Abwärtswellen 3 bis 9 Minuten; zwei Ausnahmen von 15 und 18 Minuten entsprechen nur dem minimalen Zwei-Tick-Reversal.
+- Die Abwärtsbewegung nach dem Hoch deckt wenig Boden ab, aber die 36 Minuten sind die größte Abwärtszeit und verlaufen ohne Erholung.
+- Beim S&P folgte auf Upthrust und Aufwand ohne Ertrag kein Rücksetzer auf niedrigem Volumen; der Markt fiel drei Punkte auf 187k Volumen, bevor eine kleine Korrektur auf 1452,50 kam.
+- Der Rücksetzer von 9k vor dem Lauf zum Tageshoch des handgezeichneten S&P-Charts zeigte keinerlei Verkaufsdruck und bot eine Kaufgelegenheit.
+- Hält Hecla den nächsten Rücksetzer über 4,45, können die größeren Counts später erfüllt werden.
+- Bei TVIX stellte der Rücksetzer auf niedrigem Volumen an Punkt 7 die Aktie auf das Sprungbrett.
+- Das Wellenvolumen der Abwärtsbewegung nach der klimaktischen S&P-Aufwärtswelle war kleiner als das Volumen im zweiten Brick dieser Aufwärtswelle.
+- Korrektive Bewegungen werden nach Dow von niedrigem Volumen begleitet, was mangelnde Beteiligung anzeigt, und bestätigen zusammen mit dem Volumen der Trendbewegung die Gesundheit des Trends.
+- Ein Trend gilt als bestehend, bis eindeutige Signale belegen, dass eine Umkehr stattgefunden hat.
+- Zu schnelle Beschleunigung, bei der der Preis den oberen Teil des aufsteigenden Kanals überschreitet, lenkt den Preis allgemein in eine abwärts gerichtete Korrektur.
+- Ein zu schneller Abwärtstrend lenkt den Preis allgemein in eine aufwärts gerichtete Korrektur.
+- Nach einer Bewegung über eine gewisse Distanz kann der Preis einen Widerstand erreichen, das Tempo ändern und in eine Pause aus Seitwärtsbewegung oder Range übergehen.
+- In dieser Pause kann die Kraft, die den Trend ursprünglich getrieben hat, erneuert oder sogar verstärkt werden.
+- Normal: die Korrektur erzeugt einen neuen Pivot auf dem Niveau, auf dem der vorherige Impuls endete.
+- Schnell: die Korrektur erreicht das Ende des vorherigen Impulses nicht, dreht und entwickelt eine neue Bewegung in Trendrichtung.
+- Langsam: die Korrektur fällt unter das Ende des vorherigen Impulses und erzeugt den neuen Impuls.
+- Beim Pullback erreicht die Bewegung, die ein neues Hoch oder Tief setzen soll, das vorherige Hoch oder Tief nicht und dreht vorher.
+- Die Tiefe beurteilt die Distanz der Trendkorrekturen, um zu sehen, ob die Schwäche zu- oder abgenommen hat.
+- Im Trendkontext wird angenommen, dass Korrekturen, die selbst kleinere Trends sind, wahrscheinlich scheitern und damit Gelegenheiten für den Handel mit dem Trend bieten.
+- Ein Stärkezeichen ist die Umkehr an einem neu entstandenen Pivot, der den Pivot des vorherigen Impulses nicht erreicht hat.
+- Die meisten Kerzen gegen den Trend sind Unentschlossenheitskerzen, überlappen sich und deuten auf mangelnde Teilnahme.
+- Gebrochene kleinere Trendlinien führen zu seitlichen Korrekturen, solange keine bedeutsame Trendlinie bricht.
+- Erschöpfung zeigt sich unter anderem an immer größeren Korrekturen und an langsamen Trends, in denen die Korrekturen unter die Hochs der vorherigen Impulse fallen.
+- Ein Einstieg wartet auf den Bruch der Trendlinie der Korrektur, nachdem die Dynamik der Bewegung zum Handelsniveau identifiziert und ihre Trendlinie gezogen wurde.
+- Dieser Bruch sucht den Pivot, der die Umgebung von der Korrektur wieder zum Impuls dreht.
+- Die Korrektur ist hier der Zustand der Pause oder Konsolidierung, der Impuls der Zustand der Trendkontinuität.
+- Am Anfang einer Korrektur ist das relativ hohe Volumen, das einen Impuls stützt, nicht zu sehen.
+- Eine Bewegung ohne großes Volumen am Ursprung erscheint objektiv ohne institutionelle Beteiligung und legt eine Korrektur nahe.
+- Bewegungen korrektiver Natur werden von geringerem Volumen begleitet. Harmonie liegt vor, wenn die Korrektur von fallendem Volumen begleitet wird.
+- Relativ höheres Volumen bei einer vermeintlichen Korrektur ist eine Divergenz. Dann ist zu prüfen, ob es wirklich eine Korrektur ist.
+- Harmonie im Anstieg verlangt, dass die bärischen Korrekturen von Wellen mit geringerem Volumen begleitet werden als die bullischen Impulse.
+- Korrektive Bewegungen sollen im Weis Wave mit kleinen und abnehmenden Wellen erscheinen, was mangelndes Interesse in diese Richtung nahelegt.
+- In einem potenziellen BUEC werden bärische Wellen mit mangelndem Interesse gesucht, um das bullische Szenario sicherer vorzuschlagen.
+- Nach einem potenziell echten Ausbruch wird ein Test der gebrochenen Struktur erwartet, bevor der Trend aus der Range weitergeht.
+- Beim Spike suchte der Autor für ein mögliches Retracement keine Bestätigung außer dem Widerstand. Die erwartete Reaktion blieb aus.
+- Der stetige Anstieg von 13 Kerzen im Tages-Timeframe und der überdehnte RSI gaben einen ausreichend starken Grund für ein Retracement, als der Preis den Widerstand traf.
+- Auch ohne Fall erwartet der Autor einen Pullback auf die untere Kanalunterstützung beziehungsweise die Trendlinie.
 
 ## Funktionsweise
 
 - Märkte laufen nie als Gerade. Das erste Pivot nach dem Bruch ist das erste Zeichen eines Rücklaufs und kann zugleich die äußere Region des neuen Trends markieren.
+- Unter den fünf oft übersehenen Prinzipien, die das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hervorhob, stehen absteigende Preisspitzen, der dissipative Gradient, als Anzeichen des bevorstehenden Rückgangs.
+- Ein Retracement-Setup hat drei Teile: den längerfristigen Trend finden, einen Rücksetzer aus diesem Trend abwarten und dann in Trendrichtung einsteigen, ausgelöst durch ein drittes Signal, etwa die Wiederaufnahme mit einem neuen Hoch.
+- Wyckoff sagte, man solle nicht auf Ausbrüchen kaufen, sondern den Rücksetzer-Test abwarten. Nach einem ausgelösten Trendfolgesignal folgt gewöhnlich ein Rücksetzer, mindestens innerhalb des Tages, und dieser Intraday-Rücksetzer kann ein Einstieg mit niedrigem Risiko sein.
+- Bei etwa 3 Punkten durchschnittlicher Tagesvolatilität kann eine Bewegung von 4 Punkten leicht in das Rauschen zurücklaufen.
+- Endet eine Welle, beginnt eine andere in der Gegenrichtung.
+- Trifft ein steigender Markt auf Verkaufswiderstand, überwindet er ihn oder der Preis dreht; fällt der Preis und trifft auf Kauf, überwindet er das gesamte Kaufen oder dreht.
+- Diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Aus Dauer, Geschwindigkeit und Reichweite der Wellen lässt sich die Natur des Trends bestimmen, einschließlich des Endes einer Welle und des Beginns der Gegenwelle.
 
 ## Voraussetzungen
 
@@ -160,6 +328,20 @@ aktualisiert: 2026-10-30
 - Neue Ratios, die nicht zur Fibonacci-Ratio-Reihe gehören, sind ein Schlüssel zu den Preiszielen von Korrektur und Trend.
 - Die Dynamic Price Strategies bereiten auf die konkreten Preisniveaus für Umkehrungen von Trend und Gegentrend vor, nicht nur auf vorübergehende Unterstützung und Widerstand.
 - Ein wichtiger Teil eines Tradingplans ist, das mögliche Ende einer Korrektur zu erkennen, um einen Trade in Richtung des Trends zu platzieren.
+- Rücksetzer erlauben enge Stops und damit ein hohes Verhältnis von Gewinn zu Risiko. Sie taugen für kurzfristiges Swing-Trading und für langfristiges Positionstrading, sie öffnen einen Markt, den man ursprünglich verpasst hat, und sie öffnen den Wiedereinstieg, nachdem man ausgestoppt wurde.
+- Stalking eines langfristigen Trades kann denselben Rücksetzer auf kürzerer Zeitebene als Setup nutzen.
+- Die empfohlene Oszillatornutzung wartet erst auf ein klares, preisbasiertes Trendsignal, dann auf eine leichte Gegenbewegung, deren Oszillator ein wahrscheinliches Extrem anzeigt, und steigt erst danach wieder in Richtung des vorherigen Trends ein, zum Beispiel wenn der Kurs zum Hoch vor dem Extremoszillator zurückkehrt, bei einem Short zum entsprechenden Tief.
+- Dieser Ablauf ist ein Retracement-Setup und nach der Meinung des Autors der beste Weg, Oszillatoren zu nutzen. Der Stop sitzt am Extrem der Gegenbewegung und kann sehr klein sein.
+- Der Channel-Breakout kann das Setup sein: nach dem Ausbruch auf einem Retracement einsteigen und danach einen weiteren Ausbruch auf einem kürzeren Zeitrahmen handeln.
+- Für ein Retracement-Setup mit Beschleunigung wird direkt nach dem Channel-Breakout eine Verlangsamung gesucht. Sobald sie in Beschleunigung umschlägt, liegt ein Signal mit engem Stop und potenziell sehr hohem R-Multiple.
+- Der Swing-Trader nimmt auf diese Korrekturhinweise Gewinne mit. Der Positionstrader lässt die Stops bei 30,51.
+- Im Aufwärtstrend wird in den Handelsniveaus auf Klimax, Pullback, Doppelboden oder Bärenfalle als Ende der Korrektur gewartet und danach auf die Absichtskerze oder das Umkehrmuster als endgültiges Einstiegssignal.
+- Ein weit verbreiteter Einstieg wartet auf den Bruch der Trendlinie der Korrektur; dazu wird die Dynamik der Bewegung bestimmt, die in diese Richtung läuft.
+- In den Zonen des vorherigen Hoch-Pivots und des neuen, kürzeren Pivots wird das Ende der Bewegung mit einem der vier Muster oder mit dem Einstiegsauslöser gesucht.
+- Vorsichtige Trader warten die Erholung ab, statt ein fallendes Messer zu fangen. Der Autor stimmt zu und sieht trotzdem einen möglichen Pullback, auch wenn der Preis weiter fällt.
+- Bei GRT/BUSD formte sich eine weiße, also grüne Kerze, und der Preis versuchte den Pullback.
+- Bei DATA/BUSD wurde eine Umkehr erwartet, weil BTC auf der Unterseite des Kanals lag.
+- Gewöhnlich handelt der Autor mit eigenen Indikatoren, die Trends und Pullback-Bereiche erkennen oder ein gut getestetes Signal für Ein- und Ausstieg geben.
 
 ## Regeln und Kriterien
 
@@ -194,6 +376,66 @@ aktualisiert: 2026-10-30
 - Die Strategie kann das Fenster manchmal auf nur zwei oder drei Bars verengen und wird auf allen aktiv gehandelten Märkten und allen Zeitebenen benutzt.
 - Überlappende Abschnitte warnen, dass ein Anstieg wahrscheinlich eine komplexe Korrektur und kein neuer Bullentrend ist.
 - Handelt der Markt zurück in die Spanne des letzten Abschnitts, warnt die Overlap-Leitlinie, dass eine Korrektur und kein neuer Trend entstehen sollte.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eingestiegen wird.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Die Probe imaginiert den Rücksetzer, der einen Teil des Gewinns auffrisst, so lange, bis er keine Furcht mehr auslöst, und hält dabei die Ausstiege des Plans.
+- In einer Range ist die Rückkehr in die Spanne eines der Ziele erfolgreicher kurzer Trades, neben Ausbruch und Fehlausbruch.
+- Ist der Wochentrend aufwärts, nimmt das Triple Screen nur die Kaufsignale der Tagesoszillatoren und shortet ihre Verkaufssignale nicht.
+- Der 2-Tage-EMA des Force Index gibt Käufe, wenn er unter null fällt, solange das kein neues Mehrwochentief ist. Shorts gibt er bei fallendem Wochentrend, wenn er über die Mittellinie steigt, solange das kein neues Mehrwochenhoch ist.
+- Steigt das wöchentliche MACD-Histogramm, fällt der tägliche Stochastic aber unter 30, ist das ein überverkaufter Bereich und eine Kaufgelegenheit.
+- Fällt das wöchentliche MACD-Histogramm, steigt der tägliche Stochastic aber über 70, ist das ein überkaufter Bereich und eine Short-Gelegenheit.
+- Die Tiefe normaler Rücksetzer unter den schnellen EMA wird an den letzten vier bis sechs Wochen des Tagescharts gemessen.
+- Nach einem Anstieg von 5 Punkten, von 30 auf 35, ist eine Reaktion von 3 Punkten auf 32 etwas mehr als die Hälfte und zeigt, dass der Druck für den Moment auf die Abwärtsseite gedreht hat.
+- Eine Rally von 2 Punkten nach einem Rückgang von 3 Punkten liegt über der Hälfte und ist bullisch.
+- Die Reaktion von 3 Punkten auf 36 nach dem Anstieg auf 39 ist eine Halbwegsreaktion von 33 und gilt als normal; man bleibt sitzen.
+- Nach 8 Punkten Anstieg von 36 auf 44 ist eine Reaktion von 4 Punkten vernünftig; bei 44 ist keine Distribution erkennbar, und eine Reaktion von nur 2 Punkten zeigt weitere Stärke.
+- Eine schnelle Reaktion von 4 Punkten auf 46 nach einem steilen Anstieg von 15 Punkten mit nur drei dazwischenliegenden Reaktionen ist nicht überraschend.
+- Die Rally auf 58 bleibt unter der Hälfte des Wegs vom Hoch 61 zum Tief 56, und das Volumen ist nicht eindrucksvoll; das bestätigt die Schwäche.
+- Vier Hochs bei 60 einschließlich einer Leerstelle zeigen eine Reaktion von vier Punkten auf 56; das ist zu wenig für einen Leerverkauf, weil der mögliche Gewinn das Drei- oder Vierfache des Risikos sein muss.
+- Nach dem Rückgang von 71 auf 59 ist eine Rally auf halbem Weg zurück nach 71 eine normale Korrektur; danach fällt der Preis schnell auf 61 und erholt sich auf 66.
+- Ein steiler Fall ohne dazwischenliegende Korrekturrallys, hier von 66 bis auf 50, erzeugt eine überverkaufte Lage.
+- Eine normale Reaktion von 54 ginge auf 51, die Mitte zwischen 48 und 54; aus bullischer Sicht sind die Chancen gegen den Widerstand um 55 besser, wenn der Preis nicht einmal so weit zurückfällt.
+- Der Rebound nach dem Fall auf 46 holt mehr als die Hälfte des Verlusts von 54 auf 46 zurück und bestätigt den Shake-out.
+- Eine Erholung, die einen angezeigten Abschwung erschöpft und deutlich mehr als die Hälfte des Verlusts auslöscht, spricht gegen die Fortsetzung des Falls.
+- Bei 64 entstehen mehrere kleine Rallys an der Halbwegsmarke; danach sackt der Preis ab und macht 60.
+- Erholt sich der Kurs von 61 nur 2 Punkte statt einer normalen 4, wird ein weiterer Rückgang angenommen.
+- Der Marsch von der alten 50er-Stützung auf 40 läuft ohne eine 3-Punkt-Rally.
+- Bei U.S. Steel beträgt die Rally von 95 nur 4 Punkte gegen normale 5; danach fällt der Kurs an die Unterkante der Verteilungszone 99 bis 105 zurück.
+- Steigt eine Aktie 10 Punkte, wäre eine normale Reaktion die Hälfte, also 5 Punkte; das heißt nicht, dass sie 5 Punkte reagieren muss, sondern dass das Ausmaß nach dem Stopp des Anstiegs Stärke oder Schwäche anzeigt.
+- Stärke zeigt eine kleinere Reaktion als die Hälfte, Schwäche eine Reaktion größer als die Hälfte.
+- Fällt eine Aktie 10 Punkte, wäre eine normale Rally etwa 5 Punkte; eine kleinere Rally zeigt technische Schwäche, eine größere als die Hälfte technische Stärke.
+- Diese Anzeigen stehen zu jeder Stunde auf dem Tape und von Tag zu Tag, von Woche zu Woche und von Monat zu Monat auf den Charts.
+- Eine überverkaufte Lage entsteht, wenn normale Korrekturrallys oder ausreichende Rastpausen im Abschwung ausbleiben oder der Rückgang zu schnell beschleunigt.
+- Eine überkaufte Lage entsteht, wenn eine Rally zu schnell beschleunigt oder während eines verlängerten Anstiegs die Korrekturreaktionen und Rastpausen fehlen; der Preis wird verwundbar für Realisierungsverkäufe und den Rückzug erfahrener Käufer.
+- Eine exakte Punktgrenze, an der der Markt eindeutig überverkauft oder überkauft ist, lässt sich nicht geben.
+- Überverkauft ist im Wesentlichen dasselbe wie eine starke technische Lage, und überkauft ist verwandt mit einer schwachen technischen Lage.
+- Käufe sollen möglichst am Boden von Reaktionen erfolgen, Verkäufe am Top von Rallys.
+- Die Positionen 1 und 3 sagen, wann Rallys und Reaktionen kommen, und helfen so, den Zeitpunkt der Position zu wählen.
+- Ist der Markt vorübergehend schwach oder zeigen einzelne Auswahlen, dass sie vor dem Anstieg zurückweichen, wird die Reaktion zu Ende abgewartet und dann gekauft.
+- Westinghouse soll reagieren, bevor es ansteigt.
+- Ein festgestellter Fehler war, häufig auf Bulges zu kaufen, statt auf Reaktionen zu warten.
+- Gegen den Primärtrend zu handeln ist nur zulässig, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen zeigen, dass eine Gegentrendkorrektur unmittelbar bevorsteht.
+- Diese oft schnellen Abwärts- oder Aufwärtsstöße können ein Drittel bis zwei Drittel einer vorangegangenen unkorrigierten Primärbewegung zurückholen.
+- Bei bestätigtem Bullenmarkt ist das wahrscheinlichste Szenario ein Aufwärtstrend mit flachen Korrekturen; ein gemächlicherer Verlauf zeigt einen bescheideneren Anstiegswinkel mit häufigeren und vielleicht relativ tieferen Korrekturen.
+- Die Tiefe hat zwei Maße: die Gesamtdistanz der Korrektur vom Ursprung bis zum Ende und die Distanz, die der Preis vom vorherigen Tief zum neuen Tief zurücklegt.
+- Ist die Korrekturdistanz zwischen 3 und 4 kleiner als zwischen 1 und 2, ist der Trend stark.
+- Ist die Korrekturdistanz zwischen 5 und 6 größer als zwischen 3 und 4, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 2 und 3 kleiner als zwischen den Tiefs 1 und 2, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 3 und 4 größer als zwischen den Tiefs 2 und 3, ist der Trend stark.
+- Pullbacks, kurzfristige Kursrückgänge, sind bestätigt, wenn sie niedrigeres Volumen haben.
+- Ohne dieses niedrigere Volumen können sie zu Trendumkehren werden, also zu dauerhafteren Änderungen des Trends.
+- Verdeckte Divergenzen erscheinen gewöhnlich, wenn ein Pullback innerhalb eines bestehenden Trends beendet ist.
+- Ein Pullback-Kauf setzt überverkauften RSI, den Preis exakt an historischer Unterstützung und Kampf am unteren Keltner-Band voraus.
+- vFMSS setzt spezifische Kerzenbedingungen für starke Pullbacks oder eine Trendwende.
+- Das vFMSS-Signal meldet einen einfachen Einstieg, wenn es Zeit für einen Pullback oder eine Preisumkehr ist.
+- SL-Hunting an den Shortern, die dem Trend folgen, ist ein zusätzliches Argument, dass es sich um einen Pullback handelt.
+- Der saubere Einstieg wartet auf den Pullback in eine Zone, in der der Preis zurücksetzt, bevor er den Trend wieder schiebt.
+- Was als Trendwechsel erwartet wird, kann nur ein längerer Pullback sein, nach dem der bisherige Trend weiterläuft.
+- Wird ein Pullback gesucht, obwohl der Preis nicht trendet und nirgendwo hingeht, wäre der Trade bei klarem Kopf und genommener Zeit nicht genommen worden.
+- Eine starke Überdehnung ist der Grund, einen Rücksetzer zu erwarten.
+- Ein paralleler Kanal, der mit überkauften und überverkauften RSI-Signalen läuft, wird nach einem Spike nach oben für einen Short vorbereitet.
+- Fehlt jede Bestätigung eines möglichen Rücksetzers außer dem lokalen Widerstand, läuft ein Spike durch diese Linie, ohne zu reagieren.
+- Was als Trendwechsel erwartet wurde, war nur ein längerer Pullback; der Aufwärtstrend läuft weiter.
 
 ## Risiken und Grenzen
 
@@ -208,6 +450,7 @@ aktualisiert: 2026-10-30
 - Nicht jedes korrektive Hoch oder Tief entsteht, wenn Zeit, Preis, Muster und Momentum zugleich auf eine Umkehr zeigen, aber viele tun es.
 - Zeitfaktoren nennen oft nicht den exakten Bar. Ihr Wert ist häufig die Warnung, was wahrscheinlich und was unwahrscheinlich ist.
 - Liegt ein neues Hoch jenseits des 100-Prozent-Zeitretracements, ist die bis hier gelernte Dynamic Time Strategy kaum noch brauchbar. Die Ziele sind wahrscheinlich, nicht sicher.
+- Eine Chartanzeige gilt nur so lange, wie das Verhalten weiter zur ursprünglichen Anzeige passt; man muss damit rechnen, dass sie umgekehrt wird.
 
 ## Beispiele
 
@@ -244,6 +487,20 @@ aktualisiert: 2026-10-30
 - Das Muster von Gold nach dem Hoch vom 8. November wurde als wahrscheinliche Korrektur gelesen, nach der der Aufwärtstrend weiterlaufen sollte.
 - Am 23. Januar zeigte der 60-Minuten-Chart des S&P einen wahrscheinlichen kleinen ABC-Rückgang bis zum 78,6-Prozent-Retracement, am Tag nach dem Extrempunkt des Tagescharts.
 - Beim GBP wurde der zweite Short verlassen, sobald eine kleine ABC-Korrektur bestätigt war und der Kurs über das Tief der kleinen Welle A handelte.
+- Die weniger als normale Reaktion des Durchschnitts auf 51 nach dem Mai-Hoch bei 54 sagte weiteren Anstieg voraus; die Rally auf 303 blieb bei 3 Punkten statt der normalen 305 oder 306, dem halben Weg zurück auf 311.
+- Das kritische Niveau 72 wäre die Mitte zwischen dem Hoch 80 und der letzten wichtigen Stützung bei 64 gewesen, und der Markt verweigerte den Bruch dorthin.
+- Eine normale Reaktion vom Gebiet 35 1/2 wäre etwa auf 32, den halben Weg zurück auf 30. Eine Linie von zwei 34ern im Ein-Punkt-Chart bei C-D bestätigt das.
+- Nach dieser Reaktion bleibt die technische Lage schwach: statt leicht zu rallyen, geht der Preis in eine enge Spanne, das Volumen schrumpft beim Rally-Versuch, und bei F liegt ein Apex oder toter Punkt. Drei 33er im Figure Chart sagen dann einen Dip zurück auf 30 voraus.
+- Für eine definitive Position 3 sollen Gründe für einen Rücksetzer von vorzugsweise 4 Punkten vorliegen, weil das ungefähr 10 Prozent Kursschwund erfüllt.
+- Abbildung 7-3 zeigt bei Anleihen einen klaren Ausbruch vom 23. bis 25. Juli, einen leichten Rücksetzer am 28. und 29. Juli und danach am 30. Juli einen Ausbruch auf ein neues Hoch mit sehr niedrigem Risiko. Ein noch besserer Einstieg kann intraday direkt nach dem ersten großen Ausbruch am 23. oder 24. Juli gelegen haben.
+- Nach dem 1. Dezember nehmen Longs drei Sitzungen Gewinne mit. Die flache Korrektur testet den Ausbruch nicht tief. Auch die zwei engen Tage nach dem 8. Dezember sind solche flachen Korrekturen.
+- Der 30. Dezember, größter Intraday-Bruch und größter Verlust an einem Inside Day, und der mögliche Upthrust am letzten Tag zeigen nur eine Korrektur. Der Abverkauf bodete neun Sitzungen später bei 33,19. Der größere Anstieg gipfelte im März 2004 bei 40,15.
+- Im Zucker gab die enge Spanne an Tag 35, gehalten auf Tag 24, den Käufern noch eine Chance. Erst Tag 36 und Tag 41 machten den größeren Abwärtsmove wahrscheinlich.
+- Weil der Eurodollar am 2. April vom Tief entfernt schloss, wäre ein kurzer Rebound zu erwarten gewesen. Die Tagesspannen verengten sich auf der folgenden Rally, bevor der Kontrakt in drei Monaten 100 Punkte fiel.
+- Der Schluss am 29. April lässt im Baumwollchart eine Erholung zu, sie kann die Abwärtstrendlinie aber nicht durchstoßen.
+- Die Springs vom 10. Februar und 9. März werfen die Preise zurück an das Top der Trading Range AB. Der Spring vom Tief des 13. April testet nur die untere Linie der Range.
+- Im Chartbeispiel entwickelt sich in der Handelszone am vorherigen Pivot eine Korrektur, die mit einem Fallenmuster endet, bevor eine bullische Kerze die Trendlinie dieser Korrektur bricht.
+- Ein kurzer Rutsch unter den Kanal bei Trade 1 war in der Vergangenheit gut sichtbar. Ein Timeout auf dem Stop-Loss hätte ihn ausgespart.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -280,6 +537,47 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 270–289 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-019-p270-p289|S. 270–289]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 20–39 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-002-p020-p039|S. 20–39]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 39–58 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-003-p039-p058|S. 39–58]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 58–77 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-004-p058-p077|S. 58–77]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 77–96 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-005-p077-p096|S. 77–96]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-003-p039-p058|S. 39–58]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-005-p077-p096|S. 77–96]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-007-p115-p134|S. 115–134]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-011-p191-p210|S. 191–210]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-012-p210-p229|S. 210–229]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

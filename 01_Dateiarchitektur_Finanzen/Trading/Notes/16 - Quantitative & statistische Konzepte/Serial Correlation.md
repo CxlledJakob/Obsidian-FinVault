@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Serial Correlation
@@ -175,6 +175,93 @@ aktualisiert: 2026-11-05
 - Im Markov-Switching-GARCH-M (12.55) folgt aus der Abhängigkeit der Rendite von der Volatilität, dass die Rendite seriell korreliert ist und das Modell eine gewisse Vorhersagbarkeit besitzt.
 - Weil die künftigen Zustände unbekannt sind, ist jede Prognose eine Mischung über Zustandskonfigurationen, und die Punktprognose künftiger Renditen hat oft hohe Unsicherheit.
 - Die Ljung-Box-Statistiken der standardisierten Residuen und ihrer Quadrate des GE-GARCH-M von 1926 bis 1999 zeigen keine Modellunzulänglichkeit an.
+- Akademiker dokumentierten Persistenz der Aktienkurse durch positive serielle Korrelation, was der Random-Walk-Theorie widerspricht.
+- Mandelbrot argumentierte, dass selbst ohne Autokorrelation der Preise ihre Volatilität über die Zeit korreliert: große Ausschläge clustern, und eine überdurchschnittliche Bewegung wird wahrscheinlich, ohne dass die Richtung bekannt ist.
+- Diese Abhängigkeit der Volatilität widerlegt die Unabhängigkeitsannahme moderner Finanzmodelle.
+- Absolutes Momentum ist eine Wette auf die fortgesetzte serielle Korrelation der Renditen.
+- Rangfolgen nach Sharpe Ratios können in die Irre führen, wenn sie nicht um den Einfluss der seriellen Korrelation bereinigt werden.
+- Bei verrauschtem Signal der Periode 1 sind die Renditen auf kurzen Horizonten positiv korreliert und über zwei Perioden negativ korreliert.
+- Die kurze Fortsetzung entsteht, weil Bewegungen von Periode 0 zu Periode 1 sich im Mittel bis Periode 2 fortsetzen, während die Preise in Periode 3 zu den Fundamentalwerten zurückkehren.
+- Das Vorzeichenmuster stimmt mit der positiven seriellen Korrelation der Renditen über mehrere Monate und mit der Mean Reversion über mehrere Jahre aus Kapitel 5 überein.
+- Sind die Jahresrenditen über die Zeit unkorreliert und soll die Risikoprämie für das nächste Jahr geschätzt werden, ist das arithmetische Mittel der beste unverzerrte Schätzer. Empirisch sind Aktienrenditen negativ seriell korreliert, deshalb überschätzt das arithmetische Mittel die Prämie wahrscheinlich.
+- Fama und French (1988) belegen negative serielle Korrelation der Aktienrenditen umfangreich. Die Einjahreskorrelationen sind niedrig, die Fünfjahres-Serienkorrelationen in allen Größenklassen stark negativ. Gute Jahre folgen eher auf schlechte und umgekehrt.
+- Bewertungsmodelle sind einperiodig, werden aber für erwartete Renditen über lange Zeiträume wie fünf oder zehn Jahre genutzt. In diesem Rahmen spricht noch mehr für geometrische Durchschnittsprämien als für arithmetische.
+- Die ausgewiesenen Standardfehler historischer Prämien unterstellen unkorrelierte Jahresrenditen und sind deshalb wahrscheinlich zu niedrig. Korrelation der Renditen über die Zeit vergrößert diesen Standardfehler deutlich.
+- Little (1960) fand zwischen den Wachstumsraten aufeinanderfolgender Perioden häufig negative Korrelationen; die durchschnittliche Korrelation lag nahe null, bei 0,02.
+- Die serielle Korrelation des Gewinnwachstums ist bei aufeinanderfolgenden Einjahresperioden durchgängig höher als bei Dreijahres- und Fünfjahresperioden.
+- In vielen Immobilienrendite-Reihen, besonders in den auf Gutachtendaten beruhenden, besteht eine hohe positive serielle Korrelation, zurückgeführt auf die Glättung der Gutachten in diesen Reihen.
+- Gutachtenbasierte Reihen können die wahre Volatilität unterzeichnen; der NCREIF verwendet Gutachtenwerte, weil einzelne Gewerbeimmobilien und Farmland selten transaktiert werden, während Case und Shiller tatsächliche Transaktionspreise für Wohnimmobilien nutzen.
+- Temperaturablesungen heißen seriell korreliert: ohne weitere Information ist die beste Schätzung für die nächste Periode das Ergebnis der letzten.
+- Volatilität zeigt diese serielle Korrelation. Was künftig geschieht, hängt oft davon ab, was vergangen ist.
+- Die Volatilität einer Periode korreliert mit der Volatilität der vorigen Periode, wenn beide dieselbe Länge haben.
+- Lag die Vierwochenvolatilität bei 15 Prozent, liegt die nächsten vier Wochen eher nahe bei 15 Prozent als weit davon entfernt.
+- Das historische Fenster mit der Länge, die der Restlaufzeit am nächsten kommt, erhält deshalb das größte Gewicht: lange Daten für lange Optionen, kurze für kurze.
+- Für Optionen mit fünf Monaten Restlaufzeit, näher an 26 als an 12 oder 52 Wochen, erhält die 26-Wochen-Volatilität das größte Gewicht.
+- Das EWMA ignoriert die wahrscheinliche Korrelation aufeinanderfolgender Renditen.
+- Die Korrelationskomponente von GARCH bildet ab, dass die Größe aufeinanderfolgender Renditen korreliert.
+- Serielle Korrelation ist zu vermuten, wenn eine der unabhängigen Variablen eine verzögerte Fassung der abhängigen Variable ist.
+- In der Kursgleichung der Second Philadelphia ist der durchschnittliche Kurs der Vorperiode, Pt minus 1, mit dem Koeffizienten 0,76 eine unabhängige Variable.
+- Die Renditen von Wertpapieren scheinen über die Zeit unabhängig, mit wenig oder gar keiner seriellen Korrelation, und deshalb von der Haltedauer unabhängig.
+- Die frühen Random-Walk-Arbeiten wollten zeigen, dass aufeinanderfolgende Preisänderungen statistisch voneinander unabhängig sind.
+- Preisänderungen von Transaktion zu Transaktion werden als unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen beschrieben.
+- Die verfeinerte Theorie kann eine sehr bescheidene serielle Korrelation aufeinanderfolgender Preisänderungen akzeptieren, weil sie keinen Random Walk mit Erwartungswert null, sondern ein Submartingal mit Erwartungswert größer als null annimmt.
+- Der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war angesichts des allgemeinen Aufwärtstrends überraschend schwach.
+- Serielle Korrelation der Störterme einer Regression tritt besonders bei Zeitreihendaten auf und senkt die Effizienz der Schätzer.
+- Der Durbin-Watson-Test kann serielle Korrelation erkennen. Die weitere Behandlung liegt außerhalb dieses Buchs.
+- Finanzielle Risikofaktoränderungen haben geringe serielle Korrelation, zeigen aber Volatilitätsmuster, die mit einem iid-Modell unvereinbar sind.
+- Überlappende Risikofaktorrenditen vermeiden den Datenverlust bei der Aggregation auf niedrigere Frequenz, führen aber neue serielle Abhängigkeiten ein und werden nicht empfohlen, weil sie die statistische Modellierung stark verkomplizieren.
+- Bei Ein-Schritt-Schätzungen eines bedingten Einperioden-VaR sollen die Verletzungsindikatoren sich wie iid Bernoulli-Zufallsvariablen mit Erwartungswert 1 − α verhalten.
+- Ein stilisiertes Faktum ist, dass Renditereihen nicht iid sind, obwohl sie wenig serielle Korrelation zeigen.
+- Ein weiteres stilisiertes Faktum ist, dass Reihen absoluter oder quadrierter Renditen eine ausgeprägte serielle Korrelation zeigen.
+- Diese Beobachtungen gelten für die Mehrheit täglicher Logrenditen von Aktien, Indizes, Wechselkursen und Rohstoffpreisen und bleiben oft bei wöchentlichen, monatlichen und untertägigen Intervallen bestehen.
+- Im Finanzbereich kann man nicht allgemein annehmen, dass die Beobachtungen iid-Zufallsvektoren sind; verlangt wird mindestens eine identische Verteilung.
+- Die beschriebenen Tests auf elliptische Symmetrie vernachlässigen die serielle Abhängigkeit der Daten.
+- Die Rohrenditen der DAX-Reihe 1985 bis 1994 und der simulierten Vergleichsreihen zeigen kaum serielle Korrelation; die Beträge der echten Finanzdaten zeigen serielle Abhängigkeit, und mehr als 5 Prozent der geschätzten Korrelationen liegen außerhalb der 95-Prozent-Bänder.
+- Diese serielle Abhängigkeit der Beträge wäre bei den quadrierten Renditen ebenso sichtbar und bestätigt die Volatilitätscluster; für die DAX-Renditen gibt es starke Evidenz gegen die iid-Hypothese, für die echt iid simulierten Reihen nicht.
+- Ljung-Box-Tests der Dow-Jones-30-Titel 1993 bis 2000 sprechen vor allem bei den Beträgen der Tagesrenditen gegen iid; bei Monatsrenditen ist serielle Abhängigkeit deutlich schwerer nachzuweisen, für 20 von 30 Titeln wird die Null bei Rohdaten und Beträgen auf 5 Prozent nicht verworfen.
+- Weil die Rohrenditen kaum seriell korreliert sind, lässt sich die nächste Rendite aus der Historie kaum vorhersagen; ein kleiner positiver erster Lag kann eine Vorzeichenträgheit andeuten, in den DAX-Daten ist sie nicht sichtbar.
+- Weißes Rauschen ist kovarianzstationär mit serieller Korrelation 1 bei Lag 0 und 0 sonst; striktes weißes Rauschen ist die engere iid-Fassung mit endlicher Varianz. Kovarianzstationäre ARCH- und GARCH-Prozesse sind weißes Rauschen, aber nicht striktes.
+- Selbst iid-Ausgangsdaten erzeugen serielle Abhängigkeit, sobald man überlappende h-Perioden-Renditen bildet; überlappende Wochenrenditen aus täglichem weißem Rauschen haben die Abhängigkeit eines MA(4).
+- Für GARCH hängt es von der Randschwere ab, ob die üblichen gaußschen Bänder der seriellen Korrelation gelten.
+- Ein kovarianzstationärer ARCH oder GARCH ist weißes Rauschen und damit ohne serielle Korrelation der Reihe selbst; die quadrierten Werte sind seriell abhängig.
+- Bei endlichem viertem Moment ist die Autokorrelation der Quadrate eines ARCH(1) gleich α1 hoch |h|, und die Quadrate eines GARCH(1, 1) folgen einem ARMA(1, 1).
+- Die Microsoft-Rohrenditen 1997 bis 2000 zeigen keine serielle Korrelation, ihre Beträge scheitern am Ljung-Box-Test auf den ersten zehn Korrelationen zum 5-Prozent-Niveau.
+- Die standardisierten Residuen des angepassten GARCH(1, 1) mit Hebelterm zeigen keine serielle Korrelation und bestehen die Ljung-Box-Tests auf Rohwerten und Beträgen; sie sollen sich wie striktes weißes Rauschen verhalten.
+- Multivariates weißes Rauschen ist kovarianzstationär mit Korrelationsmatrix P bei Lag null und der Nullmatrix bei jedem anderen Lag. Serielle Kreuzkorrelation fehlt, gleichzeitige Kreuzkorrelation bleibt zulässig.
+- Eine multivariate Martingaldifferenz mit endlicher Kovarianz hat Γ(t, s) = 0 für t ungleich s. Ist die Kovarianzmatrix zusätzlich für alle t dieselbe, ist der Prozess multivariates weißes Rauschen.
+- Stammen die Daten aus multivariatem striktem weißem Rauschen, konvergieren die Stichproben-Kreuzkorrelationen für Lag ungleich null mit wachsender Stichprobe gegen null.
+- Identisch verteilte unkorrelierte Bernoulli-Variablen sind iid. Das nutzt der Nachweis, dass VaR-Verletzungsindikatoren mit konstantem bedingtem Erwartungswert p iid Bernoulli sind.
+- Unabhängigkeit der Mischungsvariablen über verschiedene Jahre kann wegen der Konjunkturzyklen unrealistisch sein. Die Maximum-Likelihood-Methode fehlspezifiziert dann die serielle Abhängigkeit, bleibt aber als Quasi-Maximum-Likelihood brauchbar, weil sie die Randverteilung der jährlichen Ausfälle korrekt spezifiziert.
+- Serielle Abhängigkeit der Ausfallzahlen aufeinanderfolgender Perioden lässt sich erfassen, indem die systematischen Faktoren eine seriell abhängige Zeitreihenstruktur erhalten, oder indem Kovariaten den Zustand der Wirtschaft abbilden.
+- Die im Buch für die Likelihood verwendete Vereinfachung nimmt an, die jährlichen zufälligen Effekte seien unabhängig und identisch normalverteilt. Dann zerfällt die Likelihood in ein Produkt eindimensionaler Integrale.
+- McNeil und Wendin (2003) schätzen mit Markov-Chain-Monte-Carlo Modelle, in denen die zufälligen Effekte eine autoregressive Zeitreihenstruktur haben.
+- Lando und Skodeberg (2002) schätzen stetige Markov-Ketten aus S&P-Daten mit den exakten Transitionszeitpunkten und finden nicht-markovsches Verhalten sowie Ratings-Momentum: die frühere Ratinghistorie jenseits des aktuellen Ratings sagt das Herabstufungsrisiko voraus.
+- Ohne die Annahme unabhängiger zufälliger Effekte von Periode zu Periode ist die Likelihood ein n-dimensionales Integral, bei p Faktoren je Periode ein (n mal p)-dimensionales.
+- Langfristige serielle Korrelation lässt sich direkt durch eine Autoregression sehr hoher Ordnung erfassen, die Schätzung scheitert aber an der hohen Parameterzahl.
+- ARFIMA-Modelle umgehen dieses Zählproblem, indem sie nach fraktionaler Differenzenbildung ARMA-Modelle an die Reihe anpassen.
+- Der 75-Prozent-Satz lässt sich auf korrelierte Variable erweitern, indem die Unabhängigkeit durch symmetrische Konturen der gemeinsamen Verteilung ersetzt wird, im einfachsten Fall durch Korrelation null bei symmetrischer Dichte.
+- Mit r gleich Kovarianz geteilt durch Varianz von Pt−1 und a gleich (1 minus r zum Quadrat) hoch minus 1/2 gilt die Wahrscheinlichkeit 0,75 für die Ereignisse, in denen Pt auf der richtigen Seite von (a hoch minus 1 plus r) mal Pt−1 liegt, sofern die Linearkombination die Randverteilung behält.
+- Das gilt für normale und bivariate Student-t-Variablen, nicht allgemein; bei r gegen 1 bricht der Satz zusammen.
+- a hoch minus 1 plus r, gleich der Wurzel aus (1 minus r zum Quadrat) plus r, hat das Maximum Wurzel 2 bei r gleich der Wurzel aus 1/2.
+- Bei Volatilitätsschüben sind die Varianzen seriell korreliert statt täglich unabhängig; die 75-Prozent-Regel gilt trotzdem exakt.
+- Hakansson (1971), On Optimal Myopic Portfolio Policies, with and without Serial Correlation of Yields: Logarithmischer Nutzen erzeugt Myopie für allgemeine Renditeverteilungen. Für Potenznutzenfunktionen braucht Myopie die Unabhängigkeit der Renditen von Periode zu Periode.
+- Bei seriell korrelierten Renditen ist die optimale Investitionspolitik myopisch nur für den logarithmischen Nutzen des Endvermögens. Potenznutzen, negativ-exponentieller Nutzen und log(x plus μ) mit μ ungleich null sind es nicht, wenn die Zinsen positiv und zustandsabhängig sind.
+- Das Modell fasst die serielle Abhängigkeit als Markov-Prozess von Zuständen der Ökonomie. Zins, Anlagemenge und Aufzinsungsfaktoren sind zustandsabhängig, die Übergangswahrscheinlichkeiten bilden je Periode eine Verteilung, und die gemeinsamen Verteilungen der Ausgänge sind über die Perioden unabhängig.
+- Für den Endnutzen x hoch 1/2 bestätigt sich Mossins Myopie-Resultat nur, wenn jede Periode genau einen Zustand hat, die Renditen also statistisch unabhängig sind. Bei mehreren Zuständen verletzt schon die induzierte Nutzenfunktion eine Periode vor dem Horizont die Bedingung einer positiven linearen Transformation, weil die Maxima der Folgezustände sich unterscheiden.
+- Die Maximierung des erwarteten Logarithmus des Periodenendkapitals maximiert die erwartete Kapitalwachstumsrate auch bei serieller Korrelation. Hakansson und Liu leiten dazu ein Separationstheorem her: die optimale Investitionsfolge hängt nicht von der Folge der Vermögensniveaus ab, und die Myopie bleibt bei zeitlicher Abhängigkeit erhalten.
+- Die scheinbare serielle Korrelation der Renditen und die Schwierigkeit, künftige Renditen zu schätzen, machen diese Myopie des Logarithmus praktisch gewichtig.
+- Algoet und Cover verallgemeinern 1988 Breimans Resultate von unabhängigen identisch verteilten Renditen auf beliebige abhängige Renditeverteilungen. Den bedingten erwarteten Logarithmus in jeder Periode t gegeben die Information bis t zu maximieren, maximiert die asymptotische Wachstumsrate für beliebige Assetrenditen.
+- Der zeitliche Mittelwert des Logvermögens konvergiert in jedem ergodischen Markt mit Wahrscheinlichkeit 1 gegen eine Konstante. Das ist der Rahmen, in dem die bedingte Log-Strategie asymptotisch optimal ist.
+- Hakansson und Liu zeigen, dass die optimale Investitionsfolge auch bei stochastisch über die Zeit abhängigen Renditen unabhängig von der Folge der Vermögensniveaus ist und dass die Myopie bei dieser zeitlichen Abhängigkeit erhalten bleibt.
+- Finkelstein und Whitley übertragen 1981 Breimans Sätze auf beliebige unabhängige identisch verteilte Zufallsvariablen mit endlichem Erwartungswert, nicht nur auf diskrete. Für nicht unabhängige Assets verweisen die Herausgeber auf Algoet und Cover 1988 und Thorp 2006.
+- Das universelle Portfolio benutzt nur die vergangenen Renditen bis zur laufenden Periode und setzt keine Annahme über die Abhängigkeit der künftigen Renditen voraus.
+- Für die Logrenditen vieler Aktienportfolios gibt es wenig Evidenz serieller Korrelation, und die vorhandene Evidenz findet niedrige serielle Korrelation.
+- Deshalb bringt ein effizienter Schätzer der kovarianzstationären gaußschen Rate Function wenig, zum Beispiel ein Newey-West-Schätzer ihres Nenners.
+- Die beiden Grenzwertbedingungen des Satzes von Gartner-Ellis gelten für eine breite Klasse unabhängiger und auch abhängiger Prozesse, mit denen die Partialsumme der Logrenditedifferenz zum Benchmark modelliert wird, einschließlich des IID-Bernoulli-Beispiels.
+- Ergodische Prozesse, die nicht IID sind, haben begrenzende unendliche Zeitmittel, die anders zu bezeichnen wären als E[log Rp].
+- Lo zeigt 2002, dass Sharpe-Ratios bei nicht unabhängig und identisch verteilten Renditen vorsichtig zu schätzen sind; für abhängige, aber stationäre Renditen leitet er eine Korrektur her, die künstlich hohe Werte mit der seriellen Korrelation der Renditen nach unten berichtigt.
+- Das geometrische Mittel mildert autokorrelierte und zeitvariable Mittel und weitere statistische Eigenschaften von Renditen, die nicht unabhängig und identisch verteilt sind.
+- Durch die Glättung übersteigen die Sharpe Ratios aus Jahresdaten gewöhnlich die aus Quartalsdaten und diese die aus Monatsdaten.
 
 ## Funktionsweise
 
@@ -182,6 +269,8 @@ aktualisiert: 2026-11-05
 - Das erste MCMC-Anwendungsmodell ist eine Regression mit seriell korrelierten Fehlern: zt = φ zt−1 + at, at unabhängig und identisch normal mit Mittel null und Varianz σ².
 - Für die Zinsänderungen wird ein AR(2) der Fehler angesetzt: zt = φ1 zt−1 + φ2 zt−2 + at.
 - Die klassische Schätzung lautet zt = 0,183 zt−1 − 0,036 zt−2 + at mit σ̂a = 0,068.
+- Die Erweiterung des theoretischen Reversionsresultats auf serielle Korrelation steht in Abschnitt 4 von Kapitel 4.
+- Für seriell korrelierte Reihen wird erwartet, dass die erwartete Bewegung bedingt auf das 60. Perzentil nicht mehr kleiner ist als bedingt auf den Median.
 
 ## Voraussetzungen
 
@@ -204,6 +293,9 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Prognosegleichungen dieser Art sind mit großer Vorsicht zu nutzen.
+- Bei den Cashflows einer Firma ist der abhängige Fall der wahrscheinlichere: auf ein schlechtes Jahr folgt dann ein weiteres, und ein für schlechte Jahre angesammelter Kassenbestand ist bald erschöpft.
+- Serielle Korrelation vereitelt es, aus einer Reihe mit vorhersehbar abweichenden Varianzen einfach die abweichenden Tage zu streichen und die Unabhängigkeitsresultate auf den Rest anzuwenden.
 
 ## Beispiele
 
@@ -237,9 +329,16 @@ aktualisiert: 2026-11-05
 - Die residuelle Autokorrelationsfunktion ist an den Lags 4 und 6 nur marginal signifikant.
 - Das AR(3) der 600 Dreijahresänderungen hat die Ljung-Box-Statistik Q(12) = 11,4, insignifikant auf dem 5-Prozent-Niveau.
 - Bei großem n = 2466 und einfachem Modell liegen die Posteriormittel nahe an der klassischen Schätzung.
+- Ein AR(1) mit r = 0,71 und 1.000 normalen Termen zeigt 62 Prozent reversive Ein-Tages-Bewegungen; die am lokalen Median mit Fensterlänge 10 adjustierte Reihe zeigt 65 Prozent.
+- Die Roh-Hoch-Tief-Spanne der US-30-Jahres-Bond-Futures hat über viele Lags Autokorrelationen von 0,15 bis 0,2; nach täglicher Anpassung an den Median der vorigen 20 Handelstage sind keine signifikanten Autokorrelationen mehr da.
+- Die lokal medianbereinigte Reihe von AA hat starke serielle Korrelation erster Ordnung und eine schwächere, aber deutliche zweiter Ordnung. Das ist wahrscheinlich weitgehend verantwortlich für die Lücke zwischen 75 Prozent theoretischer und 58 Prozent tatsächlicher reversionärer Bewegungen.
+- Ein AR(1) mit Parameter r gleich 0,71 und normalverteilten Störungen, 1.000 Terme, zeigt 62 Prozent reversionäre Bewegungen, eine offenbarte Reversion von 315 und eine reine von 601.
+- Ignoriert man die serielle Korrelation und nutzt nur die empirische Randverteilung, ist die theoretische offenbarte Reversion dieses AR(1) gleich 592, fast doppelt so hoch wie 315.
+- Nach lokaler Medianbereinigung mit Fensterlänge 10 sind es 65 statt 62 Prozent, die offenbarte Reversion 342 statt 315 und die reine 605 statt 601.
 
 ## Unterschiedliche Quellenpositionen
 
+- Mossin schließt, Logarithmus und Potenzfunktionen induzierten vollständig myopische Nutzen, lineare Risikotoleranz tue das bei Zins null vollständig und bei positivem Zins teilweise, und all das gelte mit und ohne serielle Korrelation. Hakansson zeigt, dass die Aussagen zur linearen Risikotoleranz selbst bei serieller Unabhängigkeit nur stark eingeschränkt gelten, und dass bei Abhängigkeit nur der Logarithmus myopisch ist. Leland kommt außer bei der letzten Behauptung zu denselben Schlüssen wie Mossin.
 
 ## Eigene Erkenntnisse
 
@@ -288,5 +387,29 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-035-p647-p666|S. 647–666]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-036-p666-p685|S. 666–685]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 20–39 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-002-p020-p039|S. 20–39]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 172–191 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-010-p172-p191|S. 172–191]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 172–191 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-010-p172-p191|S. 172–191]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 286–305 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-016-p286-p305|S. 286–305]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 761–780 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-041-p761-p780|S. 761–780]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 400–419 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-022-p400-p419|S. 400–419]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 210–229 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-012-p210-p229|S. 210–229]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-027-p495-p514|S. 495–514]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 552–571 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-030-p552-p571|S. 552–571]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 58–77 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-004-p058-p077|S. 58–77]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 115–134 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-007-p115-p134|S. 115–134]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-009-p153-p172|S. 153–172]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 381–400 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-021-p381-p400|S. 381–400]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-009-p153-p172|S. 153–172]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-002-p020-p039|S. 20–39]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-008-p134-p153|S. 134–153]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-009-p153-p172|S. 153–172]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
 
 ## Verwandte Themen

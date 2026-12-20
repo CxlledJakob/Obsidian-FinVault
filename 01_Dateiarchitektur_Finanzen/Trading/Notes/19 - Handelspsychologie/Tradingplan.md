@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Tradingplan
@@ -21,6 +21,10 @@ aktualisiert: 2026-11-05
 - Eine Handelsstrategie ist eine konkrete Handlung einschließlich des konkreten Kauf- und Verkaufspreises; etwas um ein Niveau, ein Volatilitätsband oder einen Indikator herum zu tun, ist keine Handelsstrategie.
 - Es gibt keine konservativen oder aggressiven Trader, sondern nur Trader, die einem Tradingplan folgen oder nicht.
 - Ein Tradingplan legt fest, wie das Trading-Geschäft geführt wird, einschließlich der Einstiegsbedingungen, der Strategien vom Einstieg bis zum Ausstieg, der maximalen Kapitalbindung und des Trade-Managements.
+- Ein System ist ein Satz Regeln, um Trades zu finden, einzusteigen und auszusteigen. Jeder ernsthafte Trader hat eines oder mehrere.
+- Der Tradingplan ist ein Dokument mit zwei Grundaspekten: dem System oder der Methodik, die Kauf- und Verkaufssignale erzeugt, und dem Risikomanagement, das alle Regeln der Kapitalverwaltung festlegt.
+- Ein Tradingplan setzt die Bedingungen für Ein- und Ausstieg, legt fest, wie viel Geld riskiert wird, und bereitet einen Weg mit einer Gewinnerwartung.
+- Ein Tradingplan setzt die Bedingungen für Ein- und Ausstieg, bestimmt das riskierte Geld und bereitet einen Weg mit einer Gewinnerwartung.
 
 ## Kernaussagen
 
@@ -122,6 +126,198 @@ aktualisiert: 2026-11-05
 - Jeder erfolgreiche Trader hat einen Tradingplan.
 - Kapitel 9 behandelt die vier Schlüsselelemente eines Tradingplans; der Index verweist sie auf die Seiten 240–241.
 - Ein wichtiger Teil eines Tradingplans ist, das mögliche Ende einer Korrektur zu erkennen, um einen Trade in Richtung des Trends zu platzieren.
+- Jeder Trader braucht einen Plan fürs Verlieren.
+- Vorbereitung der Ideen für den Tag oder die Woche erzeugt mentale Meisterschaft, besonders wenn sie Was-wäre-wenn-Szenarien enthält, die die Entscheidung unter verschiedenen Marktmöglichkeiten leiten.
+- Die mentale Probe der Handelspläne unter diesen Eventualitäten erzeugt eine Form von Erfahrung. Erfolgreiche Erfahrung ist eine starke Quelle von Meisterschaft.
+- Veränderung ist eine Funktion von Vorbereitung und Training. Die richtigen Reaktionen werden gedrillt, bis sie zweite Natur sind, wenn ein Marktdesaster droht.
+- Positionsgrößengrenzen, Tradingpläne und Stop-Loss-Niveaus sind wie Winterreifen: sie tun scheinbar wenig, solange es gut läuft, und helfen bei widrigen Bedingungen.
+- Bedeutsame Lebensziele neben dem Handel sind psychologische Diversifikation. Liegen alle psychologischen Eier im Handels-Korb, ist Energie und Begeisterung schwer zu halten, wenn Gewinne knapp sind.
+- Für den aktiven Trader ist alles vorher geplant: wo Gelegenheit gesucht wird, wo man zurücklehnt, wo Gewinn genommen und wo Verlust begrenzt wird. Guter Handel ist reine Intentionalität.
+- Körperliche Bewegung ist eine der am meisten vernachlässigten Seiten eines Tradingplans. Stunden vor dem Schirm fördern keine aerobe Fitness, und über die Zeit verliert die Energiereserve ihre Ladung.
+- Trades werden vorbereitet, man selbst oft nicht. Ohne persönliche Disziplin bei Schlaf, Essen, Geist, Körper und Pausen halten disziplinierte Handelsentscheidungen nicht.
+- Ohne Intentionalität fehlt die Fähigkeit, dem Tradingplan zu folgen. Erschöpfung lässt Regeln roboterhaft werden, ohne den breiteren Kontext.
+- Mentale Vorbereitung gehört zur Tagesvorbereitung wie das Studium der jüngsten Marktaktion, das Sichten der Charts und das Markieren von Gelegenheitszonen. Ein Teil jedes Morgens gilt dem ruhigen Geist.
+- Kürzere und längere Ziele erlauben, beim nahen Ziel zufrieden zu sein und auf die größeren hungrig zu bleiben.
+- Der Handel ist eine von mehreren erfüllenden Tätigkeiten. Alle psychologischen Eier in diesen einen Korb zu legen führt zu Burnout und aus der Zone.
+- Den Tradingplänen zu folgen bleibt der Weg, Vertrauen ins eigene Urteil und Integrität aufzubauen, auch wenn die Pläne nicht perfekt sind und zeitweise schlecht funktionieren.
+- Je klarer die Marktsicht und je genauer Handlungen unter verschiedenen Szenarien samt Trade-Begründungen kartiert sind, desto leichter wird nach dem Urteil gehandelt.
+- Die Strategie wird der jeweiligen Lage angepasst. Ein einziges Verfahren für alle Märkte entspricht nicht einem durchdachten Plan.
+- Vor Handelsbeginn wird eingeübt, wie man mit sich spricht, wenn ein Trade nach Buchgewinn auf null gedreht werden muss: nichts gewagt, nichts gewonnen, ein kleinerer Anteil darf auf null gehen, wenn ein größerer laufen darf. Adverse Excursions werden vorbereitet, damit sie an Bedrohung verlieren.
+- Ohne vordefiniertes Ziel, abgeleitet etwa aus Volatilität, Unterstützung und Widerstand und dem Zeitrahmen des Musters, ist es leicht, tickweise aus Angst und Gier zu handeln, die mit der ursprünglichen Idee nichts zu tun haben.
+- Setups, die ohne eigenen Test übernommen werden, weder per Paper Trading noch per historischer Analyse, tragen kein tiefes inneres Vertrauen. Normale Rücksetzer auf dem Weg zum Ziel werden dann zur Bedrohung der Buchgewinne statt zur Gelegenheit, günstig aufzustocken.
+- Viele Trades stützen sich auf historische Wahrscheinlichkeiten, bestimmte Niveaus zu erreichen, etwa Hoch oder Tief des Vortags und Pivots aus Hoch, Tief und Schluss des Vortags. Diese Niveaus sind die Ziele.
+- Eine Coping-Checkliste im täglichen Journal hält fest, welche Bewältigungsweisen zum guten und welche zum schlechten Handel gehören, und wird zum Skript für schwierige Lagen.
+- Die häufigsten und teuersten Abweichungen vom Tradingplan, mit den Gefühlen und Situationen, die sie begleiteten, sind der Einstieg, um die Muster zu kristallisieren, die künftiges Trading stören.
+- Das neue Ich steuert das Trading durch die Planung und lässt den Markt tun, was er tut. Das alte Ich wurde wütend und frustriert, wenn es seinen Willen nicht durchsetzen konnte, weil Kontrollverlust verhasst war.
+- Die Frage, ob ein Gedanke oder eine Handlung zu der Art gehört, wie man Geld verdient oder wie man Geld verliert, unterbricht das automatische Abspielen alter Muster.
+- Aus Angst vor Verlust wird dem Tradingplan vorgegriffen und früh ausgestiegen, statt bis zum logischen Stop oder zum Gewinnziel zu halten.
+- Ist das Muster Flucht, werden sichere Wege gesucht, gemäß den Plänen im Trade zu bleiben.
+- Die Angst wird so gelenkt, dass sie den Tradingplan nicht entgleist. Die Abwehr zu verweigern und im Trade zu bleiben ist die neue Endung.
+- Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle. Ausgeführt wird nur bei günstigem Chance-Risiko, und die Setups bleiben auf klare, geprüfte Muster beschränkt.
+- Die gefürchteten Folgen des Regelgehorsams können sich in diesem Experiment als beherrschbar erweisen.
+- Die Regeln unterscheiden sich nach Markt und Stil; entscheidend ist zu wissen, was man tut, wenn man am erfolgreichsten ist.
+- Ist der Umgang mit dem schlimmsten Fall klar, verliert die Sorge ihren Wert als Ablenkung.
+- Sorgen über einen einzelnen Trade sind unnötig, wenn Größe und Stop schon so stehen, dass das Ergebnis verkraftbar ist.
+- Als eigener Trading-Coach ist man auch Manager und Unternehmer des Handelsgeschäfts und braucht einen tragfähigen Plan für den Erfolg; nicht zu planen kommt dem Planen des Scheiterns gleich.
+- Der Plan soll sagen, wie Märkte gelernt und Handelskompetenzen erworben werden, und wie das Geschäft so kapitalisiert wird, dass aus realistischen, soliden risikoadjustierten Renditen ein gutes Einkommen wird.
+- Der erste Planungsschritt ist zu wissen, warum gehandelt wird.
+- Für einen Anfänger heißt das Ziel, die Seile zu lernen, Marktmuster zu verinnerlichen und Ausführung sowie Risikomanagement zu üben, mit wenig oder keinem riskierten Kapital, über einen Lernplan und eine Simulationsplattform.
+- Der Plan des Nebenberufs unterscheidet sich vom Plan des Vollerwerbs: im Nebenberuf soll nach Kosten mehr als der risikolose Satz verdient werden, etwa von einem Sparbrief oder Bankzertifikat, und es wird nur ein Teil der Ersparnisse eingesetzt.
+- Im Vollerwerb sind die Fragen: was gehandelt wird und wie, gestützt auf welche simulierte und welche Live-Erfahrung; wie hoch der Overhead aus Software, Hardware, Kommissionen, Daten, elektronischen Verbindungen und Lernmaterial ist; wie viel pro Trade, Monat und Jahr zu erwarten ist, wie variabel das Einkommen wahrscheinlich ist und ob das handhabbar ist. Nötig sind harte Daten aus Erfahrung.
+- Michael Seneadza ging in einer rauen Stelle auf die Grundlagen zurück, vor allem einen detaillierten Geschäftsplan zu erstellen und ein Journal zu führen.
+- Solange er an diesem Geschäfts- und Tradingplan blieb und gute Setups weiter nahm, sollte über die Zeit Geld entstehen.
+- Chris Czirnich handelt sein eigenes System. Es gibt keinen Guru, der sagt, was zu tun ist; ob ein anderer das mitgeteilte Wissen nutzen kann, hängt von diesem allein ab.
+- Das Bedürfnis nach einem Guru gesteht ein, dass die Selbstführung fehlt.
+- Der Notfallplan sagt, wie und wann Größe und Risiko gekürzt werden, wenn schlecht gehandelt wird, und wie man mit den besten Handelsideen aus dem Drawdown wieder aufsteht.
+- Den Plan zu entwickeln und zu befolgen heißt, die Verantwortung für den Handel zu übernehmen.
+- Für jede Lage braucht es einen Plan. In einer plötzlich ungewollten Position ist Chris draußen, wenn ihm der Chart nicht gefällt, sonst führt er den Trade; Panik übernimmt nie.
+- Erfahrene Trader haben einen Plan je Trade für den Umgang mit Verlust und einen Gesamtplan für Drawdown-Phasen.
+- Jeff Miller: Ohne ein System, dem man vertraut, verkauft man Gewinner zu früh und hält Verlierer zu lang; richtige Entscheidungen sind nicht immer die gewinnenden.
+- Ray Barros prüft, ob ein Verlust aus der Unvereinbarkeit von Plan und aktuellen Marktbedingungen oder aus einem Disziplinbruch kommt; im ersten Fall kürzt er die Größe oder pausiert.
+- Rob Hanna trug zu jedem Trade einen Grund ein; stand dort nur Hunch, zeigte die Datenbank die Kosten, und er stellte den Handel aus reinem Bauchgefühl ein.
+- Fehlt ein solider Grund, ist der Trade kein Teil des Plans.
+- Mike Bellafiores Listen, wann zu halten, wieder einzusteigen und auszusteigen ist, wurden zu seinem System.
+- Chris Perruna handelt konsistenter und profitabler als mittel- und langfristiger Trendtrader denn als Daytrader, besonders auf der Long-Seite; man sucht die Märkte und Stile, die zu einem passen, statt sich jedem Stil anzupassen, und bleibt bei dem, was man am besten kann.
+- John Forman: Der Platz des Tradings im Leben bestimmt, wie es angegangen wird, und dieser Platz kann sich ändern; periodisch ist die Sicht aus 30.000 Fuß neu zu nehmen.
+- Zum Gewinnen braucht es drei Stücke: solide Psychologie, ein logisches Handelssystem und einen wirksamen Risikomanagementplan; fehlt eines, fällt das Ganze wie ein Schemel ohne Bein.
+- Ein typischer Anfängerfehler ist, sich ausschließlich auf Indikatoren und Handelssysteme zu konzentrieren.
+- Die Trades müssen auf klar definierten Regeln beruhen, und das Money Management muss so gebaut sein, dass keine Verlustserie einen aus dem Spiel wirft.
+- Ein Rat verlangt, einen Trade zu planen und den Plan zu handeln und während der Handelszeit keine Entscheidungen zu treffen; ein anderer verlangt, ohne vorgefasste Meinung einzutreten und die Pläne zu ändern, wenn der Markt sich ändert.
+- Gute Systeme müssen mit eigenem Urteil überwacht und angepasst werden; die Verantwortung lässt sich nicht an ein mechanisches System abgeben.
+- Verlierer, die sich unterkapitalisiert nennen, fehlt ein realistischer Money-Management-Plan und die Disziplin, ihn zu befolgen.
+- Ein Profi analysiert die Märkte ohne Abkürzungen, beobachtet sich selbst und macht realistische Pläne; Illusionen kann er sich nicht leisten.
+- Die Ziele stehen in dieser Reihenfolge: langfristiges Überleben, stetiges Kapitalwachstum, hohe Gewinne; die meisten stellen die hohen Gewinne nach vorn und kennen die ersten beiden Ziele nicht.
+- Die Analysemethode hat die Form: Wenn A geschieht, dann ist B wahrscheinlich, und mehrere Methoden bestätigen den Trade.
+- Alles an historischen Daten testen und danach mit echtem Geld; für Bullenmärkte, Bärenmärkte und Übergangsphasen braucht es verschiedene Werkzeuge und eine Methode, die Lagen zu unterscheiden.
+- Der Money-Management-Plan begrenzt das Risiko je Trade auf höchstens zwei Prozent des Kontoguthabens.
+- Der Trader ist das schwächste Glied; Impulstrades brauchen eine eigene Schranke oder die Lektion eines Meetings der Anonymen Alkoholiker.
+- Entscheiden, auch in 20 Jahren noch Trader sein zu wollen, so viel wie möglich lernen und Experten nicht beim Wort nehmen, und nicht gierig in den Handel stürzen.
+- Zum Erfolg braucht man Antrieb, Wissen und Disziplin; Geld ist wichtig, aber weniger als jede dieser drei Eigenschaften.
+- Profis nehmen das, was sie tun, extrem ernst und befriedigen irrationale Ziele außerhalb der Märkte; Amateure agieren sie im Markt aus, und wenige erreichen den Stand, vom Handel leben zu können.
+- Ein brauchbarer Plan ist schriftlich und nennt genau, unter welchen Bedingungen ein- und ausgestiegen wird.
+- System und Geldmanagementregeln sind die rationalen Einzelentscheidungen, die vor dem Einstieg getroffen wurden.
+- Bei offener Position darf der Plan nicht geändert werden.
+- Trader scheitern, wenn sie ohne Plan handeln oder vom Plan abweichen. Der schwächste Teil jedes Handelssystems ist der Trader selbst.
+- Ein schriftlicher Analyseplan legt vorher fest, welche Indikatoren beobachtet, wie sie gedeutet und wie sie in Handlungen umgesetzt werden.
+- Erfolgreiches Trading steht auf drei Säulen: die Machtbalance von Bullen und Bären, gutes Geldmanagement, und die Disziplin, dem Plan zu folgen, ohne im Markt hoch oder deprimiert zu werden.
+- Ein System wird entworfen, wenn die Märkte geschlossen sind und man ruhig ist, und es wird aufgeschrieben, weil Stress wesentliche Schritte löscht.
+- Ein gutes diskretionäres System lässt Freiheit und enthält unverletzliche Regeln, besonders im Risikomanagement.
+- Der vor dem Einstieg geschriebene Plan ist die Insel der Vernunft und Stabilität, wenn das Eigenkapital schwankt und Stress Aufgaben vergessen lässt.
+- Ein guter Plan enthält eine Qualitätsskala. Die Bewertung dauert unter einer Minute und soll dazu führen, Randpläne zu verwerfen und grenzwertigen Ideen nicht hinterherzulaufen.
+- Passt ein Trade in kein System, gibt es keinen Trade. Je System gibt es zwei Tradebills, eines für Käufe und eines für Shorts. Erst kommt der Score; nur bei genug hohem Score wird der Plan zu Ende geschrieben, sonst wandert das Blatt in den Papierkorb.
+- Ein schriftlicher Spielplan, der Ideen mit geringem Risiko erzeugt, ist eine kritische Aufgabe auf dem Weg zum Top-Trader.
+- Fehlt der Ausstieg im Plan, bevor die Position eröffnet wird, ist das Risiko nicht ausreichend berechnet. Vorher müssen die Chance, richtig zu liegen, und das Verhältnis von möglichem Gewinn zu möglichem Verlust zumindest ungefähr feststehen.
+- Ein richtig gebauter Low-Risk-Plan liefert die optimalen Gewinne innerhalb der eigenen Komfortzone. Gewinnmaximierung heißt, den Plan zu befolgen.
+- Ein Plan mit 50 Prozent Jahresrendite, Jahr für Jahr gehalten und aufgezinst, genügt für die Weltspitze. Manche Klientenpläne zielen auf dreistellige Jahresrenditen, scheitern dann aber an Selbstsabotage durch Gier oder Furcht.
+- Wer sich auf etwas anderes konzentriert als das Halten der Konsistenz, hat die Konzentration falsch gesetzt.
+- Pläne erfüllen sich nicht von selbst; die Handelsergebnisse müssen überwacht und angepasst werden, und Planung ist durch Kontrolle zu ergänzen.
+- Kontrolle ist die Reihe von Verfahren, die die tatsächlichen Ergebnisse an die gewünschten heranführt, wobei die Ziele in einer Spanne liegen müssen, die nicht zwangsläufig Unzufriedenheit erzeugt.
+- Der Trader vergleicht die beobachteten Ergebnisse mit den gewünschten durch tägliches Debriefing, Debriefing nach dem Trade und periodische Review und schließt bei zu großer Abweichung die Lücke durch Kontrollhandlungen.
+- Kontrolle setzt voraus, dass Standards oder Ziele gesetzt sind, die tatsächlichen Ergebnisse beobachtbar sind, nicht alle Ergebnisse akzeptabel sind und Mittel bereitstehen, auf die Differenz einzuwirken.
+- Der Managementprozess gliedert sich in Analyse, Planung, Umsetzung und Kontrolle, und dieselben Prozesse stehen in den Ten Tasks of Top Trading.
+- Analyse sucht Gelegenheiten mit niedrigem Risiko an einer konkreten Marktlage und scannt den längeren Zeithorizont auf Chancen und Bedrohungen, die in den Plan eingehen.
+- Der Plan ist häufig eine Wyckoff-Kampagne für eine bevorstehende Bewegung, mit Ersteinstieg, Aufstocken und Ausstieg.
+- Kontrolle hält den Trader im Einklang mit dem Plan, damit die Chancen maximal und die Verluste minimal werden, weil der Markt nie vollkommen vorhersehbar ist und Störungen von innen oder außen kommen.
+- Ein Mann, der angehenden CTAs Geld gibt und als Experte für Systementwicklung gilt, rät, mindestens 50 Prozent der Entwicklungszeit auf Ziele zu verwenden. Wenige tun das.
+- Solange man nicht weiß, wohin man will, kommt man nie an. Zuerst wird festgelegt, was erreicht werden soll, dann ob das realistisch ist, dann wird das System dafür gebaut.
+- Ohne Zeit für Ziele entsteht kein System, das zur Person passt. Die Bestandsaufnahme gilt Stärken und Schwächen, Zeit, Ressourcen, Kapital, Fähigkeiten, gewünschte Rendite und erträglichen Drawdown.
+- Die verfügbare Zeit diktiert fast die Art des Systems. Wer einen Vollzeitjob hat und die Märkte nur abends sieht, braucht ein ziemlich langfristiges System.
+- Wer 30 Prozent oder mehr nur zum Überleben braucht, ist kaum haltbar und lässt dem Kapital wenig Wachstum. Bei etwa 100.000 Dollar Kapital und etwa 50.000 Dollar Lebensbedarf macht ein möglicher Drawdown von 30 Prozent die Lage sehr dünn.
+- Ziele sind das Fundament allen erfolgreichen Tradings, das Tharp kennt, und zugleich der am leichtesten vernachlässigte Bereich. Wer sie nicht ernst durchdenkt, soll nicht an der Systementwicklung arbeiten.
+- Teil III der Ziele ist der konkrete Plan zu Märkten, Einstieg, Ausstieg und Money Management.
+- Tom Basso verwaltete zum Zeitpunkt des Gesprächs etwa 95 Millionen Dollar. Sein Lebensbedarf lag bei etwa 80.000 Dollar im Jahr, nichts davon aus Tradinggewinnen, sondern aus dem Gehalt von Trendstat.
+- Er hat etwa sechs Stunden am Tag, meist für das Management des Geschäfts, und viele Ablenkungen. Er plant nicht, kurzfristig zu handeln.
+- Sein Vorteil ist strategisches Denken, weil viele das nicht tun, dazu Geduld und Distanz und Programmierung auf einem Niveau, das die meisten nicht erreichen. Langfristige automatisierte Trendfolge ist der Ausfluss davon.
+- Persönlich erwartet er 20 bis 40 Prozent im Jahr, bei einem Risiko von etwa der Hälfte des möglichen Gewinns, also maximal etwa 20 Prozent Verlust im Jahr, und etwa 25 Prozent als größtem Peak-to-Trough-Drawdown.
+- Ein System, das halb richtig liegt und Gewinne vom Doppelten der Verluste hat, kann durch Zufall zehn Verluste in Folge haben und wie erwartet arbeiten. Basso hat das erlebt und erwartet es.
+- Für Kunden: vier Programme mit Renditen von 10 bis 20 Prozent, angestrebt 20 Prozent bei 10 Prozent Drawdown. Erwartetes Risiko 5 bis 10 Prozent. Ein Drawdown über 15 Prozent oder länger als ein Jahr ist tödlich.
+- Gewinne über 25 Prozent verleiten Kunden, die Performance als Gerade zum Mond fortzuschreiben. Gebühren sind 2 Prozent Management und 20 Prozent Incentive. Zufriedenheit heißt 15 bis 20 Prozent nach Gebühren bei erträglichen Drawdowns.
+- Er spielt Worst-Case-Szenarien mit Best- und Worst-Case durch. Innerhalb der Erwartungsspanne ist alles geplant, außerhalb wird repariert. Ein Jahr über 40 Prozent führte zur Senkung des Risikos.
+- Der schlimmste Fall in der Kundenbeziehung ist eine Überraschung. Er bildet die Kunden, auch mit Panic Proof Investing, Wiley 1994. Große Zuflüsse sind eingeplant, große Abzüge übernimmt die Software.
+- Basso beschreibt sich als strategisch, geduldig und selbstbewusst genug, den Systemen zu vertrauen. Trading ist für ihn ein Geschäft und ein Denkspiel, nicht aufregend, und er folgt dem System ohne Disziplinproblem.
+- Anspannung zeigte sich bei ihm zuerst in den Fingern. Sobald er das bemerkte, ging er in Entspannung, und das wurde automatisch.
+- Chuck Branscomb nahm sich nach dem falschen Vortagstief im Kanadischen Dollar vom 10. Juli 1995 vor, die Tagesdaten jedes Futures-Kontrakts zu prüfen. Zu seinen Zielen gehört, nie einen Einstieg zu verpassen.
+- Seit Abschluss des Interviews ist das verwaltete Vermögen von Trendstat auf über eine halbe Milliarde Dollar gewachsen.
+- Wer den Fragebogen nicht zu seiner Zufriedenheit ausgefüllt hat, ist nicht bereit zu handeln. Tharp empfiehlt das nicht, bevor jede Frage und die eigene Antwort gründlich verstanden sind.
+- Die Fragen setzen die Grenzen, innerhalb derer das Handelssystem entworfen werden muss. Danach ist das System noch zu bauen, passend zu diesen Kriterien.
+- Die Fragen beantworten, das Buch gründlich lesen und die Fragen erneut beantworten. Dann ist klar, was für ein passendes System zu tun ist.
+- Ein Sinn der Fragen ist, den wichtigsten Teil des Tradings zu erkennen: sich selbst.
+- Wer die Antworten aufschiebt oder bei Fragen wütend oder verstört wird, hat psychologische Themen und soll trotzdem bis zu tragbaren Antworten durcharbeiten.
+- Die Vorbereitung dient einem soliden Tradingplan, der alle möglichen Situationen berücksichtigt, sodass nur noch das Geplante ausgeführt wird.
+- Mark Douglas' Trading in the Zone ist nach dem Autor das einzige Buch, das man studieren muss, um den Plan wirksam auszuführen, ohne sich selbst zu behindern.
+- Werden die Ängste erkannt, wird mit aller Anstrengung weiter der Plan ausgeführt; dem Plan wird gefolgt und nie davon abgewichen.
+- Der Plan soll genau sagen, wo bei jedem Trade die Gewinne mitgenommen werden.
+- Eine Strategie wird entwickelt und buchstabengetreu befolgt; gehandelt wird nach dem, was man sieht, nicht nach dem, was man hofft.
+- Vertrauen wird gebaut, indem Plan und Methode über lange Zeit immer wieder genutzt werden, auch in schwierigen Marktphasen.
+- Nur der eigene Tradingplan dient als Leitfaden, und die volle Verantwortung für die Trades wird übernommen; nur so entsteht das Vertrauen für den weiteren Fortschritt.
+- Eine Serie von Gewinn- oder Verlusttrades darf nicht vom Plan abweichen lassen.
+- Fürchtet man, das System werde nicht funktionieren, oder vertraut man der Methode nicht, geht man aufs Demo oder in die Simulation zurück, statt vom Plan abzuweichen.
+- Er muss klar definiert sein, je detaillierter desto besser, möglichst so, als führte ihn ein Roboter aus: keine Möglichkeit bleibt ununtersucht, kein Szenario unerklärt, und er sagt jederzeit, was zu tun ist und wie.
+- Er muss völlig objektiv sein, sodass nicht gedacht und improvisiert werden muss, und vermeidet so Entscheidungen aus Emotionen.
+- Er soll mindestens Notfallmanagement, Strategiedefinition, Marktwahl, Risikoparameter und Planungsroutine ausarbeiten.
+- Trading ist wie jedes andere Geschäft und verlangt Ressourcen, Planung und Überprüfung; die Stützelemente liefern das Feedback, um die Ergebnisse zu verbessern.
+- Das Notfallmanagement enthält alle Anweisungen für den Notfall; viele Trader lassen es aus, und wenn eine Notlösung gebraucht wird, kann es buchstäblich vor dem Bankrott retten.
+- Zuerst steht die Telefonnummer des zugewiesenen Verkäufers im Plan; ist keiner zugewiesen, wird beim Broker einer zugewiesen, und bei Problemen im echten Handel, etwa einer nicht ausgeführten Order, ist er die Rettungsleine.
+- Für praktisch jedes Werkzeug, Hardware oder Software, braucht es einen Plan B: Stromausfall mit Generator, Laptop und geladenem Akku, defekte Peripherie mit Ersatzteilen und einem zweiten vorbereiteten Computer, eine zweite unabhängige Internetverbindung und ein Backup, wenn die Plattform nicht lädt.
+- Welche Notfallfragen nötig sind, hängt von den Umständen ab; jede wird sorgfältig durchdacht, damit eine geplante Lösung das Risiko mindert.
+- Die Strategiedefinition legt die Handelsphilosophie fest: knappe Beschreibung, Prinzipien, Zeitrahmen, Ziele und der Zeitrahmen der Arbeitssitzung.
+- Die Regeln beantworten, ob gekauft oder verkauft wird, in welchem Bereich auf den Einstiegstrigger gewartet wird, wie der Preis sich vor der Zone bewegen muss und was er für das endgültige Signal tun muss.
+- Die Strategie soll das meiste Vertrauen geben und wird anhand der eigenen Persönlichkeit definiert; vorgestellt werden Price Action, Volume Spread Analysis und die Wyckoff-Methode, und man kann sich auf eine oder auf alle spezialisieren.
+- Wer eine dieser drei nutzt, nimmt mindestens auf: Kontextanalyse der Richtung, Marktstruktur, Handelszonen und Niveaus, Szenarioprognose nach der Preislage, gesuchte Trade-Arten, Einstiegstrigger sowie Lage von Stop-Loss und Take-Profit.
+- Dazu wird entschieden, ob in der Range oder im Trend, mit oder gegen den Trend gehandelt wird, ob Volumenanalyse einbezogen wird und welche besonderen Aktien gesucht werden.
+- Zuerst entsteht ein einziger Plan mit einer einzigen Strategie; mit Erfahrung lässt sich mit mehr als einem System handeln, und was in den Werkzeugkasten kommt, wird ohne Shortcut durch Analysieren und Ausprobieren bestimmt.
+- Die Risikoparameter legen den Prozentsatz je Trade fest, 1, 2 oder 3 Prozent, ob ein Handelslimit gilt, und schließen einen Martingale-Ansatz aus.
+- Für jeden Trade stehen Einstieg, Stop-Loss und Take-Profit genau fest, ebenso aktives Management, Teilgewinne, Trailing Stop, Breakeven und ob gemittelt oder pyramidenartig aufgestockt wird; absolut alles muss im Plan stehen.
+- Der Plan ist ein lebendes Dokument und wird mit Erfahrung aktualisiert; unvollständige erste Entwürfe sind völlig normal.
+- Die Marktwahl, von Aktien über Futures, Optionen, CFDs und Kryptowährungen bis zu Rohstoffen und Währungen, hängt zuerst von den verfügbaren Stunden und den Mitteln ab.
+- Die Strategie muss sich auf den gewählten Markt richtig anwenden lassen: für Wyckoff wird der nicht zentralisierte Forex-Markt gemieden, weil die Volumendaten nicht völlig verlässlich sind, und es werden liquide Aktien- oder Futures-Märkte gesucht.
+- Der Ansatz des Autors beruht auf Price Action, VSA, Wyckoff und Volume Profile und nutzt nur die Mindestzahl an Werkzeugen, die die Analyse mit möglichst hoher Sicherheit tragen.
+- Was Trader gut macht, sind Best Practices: tragfähige Methoden, Kapital einzusetzen und Risiko zu steuern.
+- Einen Edge zu besitzen erklärt den Erfolg der besten Trader nicht allein. Sie hatten Wege gefunden, diesen Edge fortlaufend zu schärfen und auszuweiten.
+- Sie waren anpassungsfähig und flexibel, empfindlich für Marktumgebungen und änderten den Handel, damit er zur veränderten Landschaft passte. Oft änderten sie die Risikoexposition schnell, je nachdem ob die Marktaktion ihre Erwartungen bestätigte oder nicht.
+- Sie passten sich wechselnden Regimen an, indem sie neue Fertigkeiten lernten, das Handelsuniversum verbreiterten und ihre Analytik überarbeiteten.
+- Schwager (2012) fand, dass jeder Market Wizard einen Ansatz fand, der zur eigenen Persönlichkeit passte. Erfolgreiche Trader besaßen nicht einen einzigen Persönlichkeitstyp und nicht einen einheitlichen Satz von Eigenschaften, sondern ausgeprägte Stärken und einen Weg, sie in der Marktteilnahme auszudrücken.
+- Der gewissenhafte Trader führt den Plan als klare, explizite Regeln und Prozesse, methodisch, manchmal als Handelssystem oder als Verbindung diskretionärer Entscheidungen mit rückgetesteten Signalen.
+- Leidenschaftliche Trader lieben das Erzeugen von Ideen, das Finden von Ausdrücken dieser Ideen, das Führen der zugehörigen Risiken und Erträge und den Verbesserungsprozess. Der Geldanreiz allein ist die extrinsische Motivation.
+- Erfolg verlangte bei einem Trader nicht, sich zu ändern, sondern mehr von dem zu sein, was er schon war, wenn er gut handelte. Er hörte auf, Trading im Allgemeinen auf zu viele Arten betreiben zu wollen, und fokussierte das Trading, das zu seinen Fähigkeiten passte.
+- Folgt stetige Profitabilität nur aus der treuen Ausführung der Absichten, würden ein guter Plan und ein paar psychologische Übungen für ein Leben Erfolg genügen; der Handel verlangt aber die Integration vieler Rollen, von der Ideenerzeugung über die Recherche bis zum Risikomanagement.
+- Händler haben Probleme an den Märkten nicht einfach, weil ihnen Disziplin oder Pläne fehlen, sondern weil sie schlecht ausgerüstet sind, ein Weltklasse-Geschäft zu führen.
+- Tadas Viskanta legt im Tradingplan die Instrumente fest, wann sie gehandelt werden und mit welcher Methode ein- und ausgestiegen wird.
+- Noch wichtiger kann die Strategie sein, Verluste im einzelnen Trade und im Gesamtportfolio zu begrenzen.
+- Ein Plan je Trade kann wichtiger sein als der Gesamtplan.
+- Trading ist ein Geschäft mit Erlösen, Gemeinkosten und variablen Kosten. Aus dem Handgelenk ohne Plan und ohne Messung der Performance ist ein Rezept für Enttäuschung.
+- Manche scheuen den Plan, weil er Kreativität oder die Reaktion auf schnelle Marktänderungen ersticken könnte.
+- Erfahrene Trader schnitzen Ideen über die Zeit zu einem Plan, der für sie funktioniert und vielleicht für niemand sonst.
+- Ein robuster Prozess liegt erst vor, wenn er sich in Checklisten fassen lässt und diese die Entscheidungen leiten. Checklisten diktieren nicht, sie sichern die Ausführung.
+- Das Kennzeichen eines gut gebauten Systems kann die Erstellbarkeit einer Checkliste sein. Je erfahrener, desto einfacher das System.
+- Die befragten Trader brachten Jahresziele und Listen von Richtig und Falsch mit, aber keine konkreten Pläne, wie das Lernen des Vorjahres auf die neuen Ziele hinarbeitet.
+- Charles Kirk fügt einer funktionierenden Strategie nichts hinzu, ohne zugleich etwas wegzunehmen.
+- Steve Spencer füllt den Game Plan mit Second-Day- und technischen Plays und verlangt zu jeder Idee Entry, Stop, Ziel und Risikobetrag.
+- Pier Luigi Pellegrino zerlegt das Trading in 24 Leistungselemente unter Vision, Strategie, Ausführung und Feedback und richtet die Tagesroutine auf deren Umsetzung.
+- Märkte ändern sich auf jeder Zeitebene ständig. Erfolg im Trading ist deshalb keine Folge davon, eine feste Edge zu finden und auszunutzen, sondern kommt vom Anpassen an die Marktveränderungen und vom ständigen Erneuern der Quellen der Edge.
+- Der Übergang von Best Practices zu Best Processes beginnt damit, das Trading in sieben Grundtätigkeiten zu teilen: Recherche, Ideengenerierung, Trade-Strukturierung, Positions- und Risikomanagement, Portfolio- und Risikomanagement, Selbstmanagement und Performance-Management.
+- Leistung lässt sich nicht verbessern, wenn die Treiber der eigenen Leistung nicht klar benannt sind. Es geht nicht um Disziplin und nicht darum, angelernte Setups mechanisch abzuarbeiten, sondern darum, zu verstehen, wie Märkte funktionieren, und Strategien zu definieren, die dieses Verständnis ausnutzen.
+- Der am meisten vernachlässigte Entwicklungsbereich unter Tradern ist die Kreativität. Der Schwerpunkt liegt auf dem Ausführen der Trades und dem Steuern des Risikos, selten auf der Erweiterung der kreativen Fähigkeit, Ideen zu erzeugen.
+- Im Trading-Geschäft wird an der Erzeugung von Ideen gearbeitet, an der Führung der Trades und an der eigenen Person und der eigenen Leistung.
+- Die vier Best Processes sind die Anpassung an sich ständig ändernde Märkte, der Aufbau sozialer, emotionaler, kognitiver und persönlicher Stärken, die Pflege der Kreativität und die Entwicklung von Best Practices in jedem Teil des Tradings.
+- Bevor ein Money-Management-Schema gewählt wird, müssen monetäre Ziele, Zeitvorgaben und der maximal tragbare Drawdown festliegen. Die Benchmarks stehen, bevor der Handel beginnt, damit die Übersteuerung durch einen selbst oder die Kapitalgeber schwerer fällt.
+- Drei Stufen werden im Voraus definiert. Erfolg ist die Rendite für einen uneingeschränkten Erfolg der Periode. Respektabilität ist angemessen, aber unauffällig. Scheitern ist das Niveau, auf dem der Betrieb gestoppt wird.
+- Ziele setzen erst nach realistischer Einschätzung der eigenen Fähigkeit und der Gelegenheiten. Eine Rendite von 100 Prozent ist für einen Long-only-Händler bei 10 Prozent typischer Drift und 30 Prozent annualisierter Volatilität wild unrealistisch.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
+- Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
+- Die Planung und Analyse vor dem Trade ist gewöhnlich der wichtigste Teil jedes Geschäfts.
+- Das gilt besonders für den Volatilitätshandel, weil der Vorteil nur langsam und verrauscht angesammelt wird.
+- Ohne einen guten Plan ist es sehr leicht, sich während des Trades selbst infrage zu stellen.
+- Eine alte Handelsweisheit lautet: den Trade planen und dann den Plan handeln.
+- Das Ziel muss klar definiert, leicht ausdrückbar und genau eine Sache sein.
+- „Möglichst viel Geld bei minimalem Risiko und stetigem Einkommen“ ist kein Ziel, sondern drei Ziele.
+- Wer das Ziel nicht klar ausspricht, erreicht nichts.
+- Die übrigen Teile der Handelsstrategie werden nach dem Ziel entwickelt und immer danach beurteilt, wie sie in den vom Ziel gesetzten Rahmen passen.
+- Ein Modell ist keine Strategie, und eine Strategie ist kein Geschäft.
+- Technisches Wissen über Preismodell, Volatilität, Hedging, Positionsgröße und einfache Psychologie muss gelernt werden, weil es lernbar ist.
+- Technisches Wissen über Preismodell, Volatilität, Hedging, Positionsgröße und einfache Psychologie garantiert keinen Erfolg, weil weitere Aspekte ebenfalls vorhanden sein müssen.
+- Ein großer Teil des Erfolgs liegt in der Wahl guter Produkte.
+- Das Ziel ist, Geld zu verdienen, nicht zu zeigen, welch großer Händler man ist.
 
 ## Funktionsweise
 
@@ -130,6 +326,47 @@ aktualisiert: 2026-11-05
 - Praktisches Market Timing, also konkrete Zeitzielzonen für eine Trendänderung, sollte ein wichtiger Teil jedes Trader-Plans sein.
 - Kapitel 6 lehrt, die maximale Positionsgröße für jeden Trade schnell zu bestimmen; die richtige Positionsgröße für jedes Setup auf jedem Zeitrahmen ist einer der wichtigsten Schlüssel zum langfristigen Erfolg.
 - Kapitel 7 ist nach Ansicht des Autors das Herz des Buches, weil dort das Führen eines Trades vom Einstieg bis zum Ausstieg und sichere, logische Entscheidungen im gesamten Prozess gelernt werden.
+- Das Tradebill begleitet den Trade von der Planung bis zum Schlusstag. Teil 1 ist die Identifikation: Kennzeichnung als Long, Miniaturbild der Strategie, Ticker, nächstes Earnings-Datum, Dividendentermin und Datum des Plans.
+- Teil 2 ist das Trade Apgar und die schriftliche Frage, ob es ein A-Trade ist. Liegt die Summe unter 7, wird die Aktie verworfen.
+- Teil 3 ist Markt, Einstieg, Ziel, Stop und Risikokontrolle. Er fragt, ob das Spike-Bounce-Signal in Kraft ist, ob der Indikator der Aktien über ihren gleitenden Durchschnitten bullisch oder bärisch ist, wie hoch das Short Interest ist und wie viele Tage bis zum Cover bleiben, plus eine kurze Zusammenfassung.
+- Im Kern von Teil 3 stehen die drei Zahlen Einstieg, Ziel und Stop. Das Dollarrisiko darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen und wird gewöhnlich deutlich darunter gehalten. Die Größe in Aktien oder Futures folgt aus diesem Dollarrisiko und dem Abstand vom Einstieg zum Stop.
+- Teil 4 gilt nach dem Einstieg. Das A-Ziel des Long-Plans ist 30 Prozent der Höhe des Tageskanals, addiert zum Einstiegspreis. Der Soft-Stop bleibt im Kopf, der harte oder katastrophale Stop ist die echte Order und darf nicht tiefer liegen als der Stop aus Teil 3. Eingetragen wird das Preisniveau, an dem der Stop auf Breakeven geht. Abgehakt werden Stop, Tagebucheintrag und Gewinnmitnahme-Order.
+- Teil 5 ist die Zeile, wann das Tradebill aktualisiert wurde. Die aktuelle Fassung kann an info@elder.com erbeten werden.
+- Das nächste Earnings-Datum wird bei Briefing.com, earnings.com oder Finviz.com nachgesehen, weil die meisten Trader Zahlen unmittelbar vor der Veröffentlichung meiden. Der Dividendentermin steht bei finance.yahoo.com; Longs haben Steuerfolgen, Shorts müssen die Dividende zahlen und wollen den Tag meiden.
+- Der Handelsplan folgt dem Zwölf-Schritte-Modell: Inventur, offener Geist und Information, Ziele, Zeithorizont, historische Musterbewegungen, objektiv messbares Konzept mit Setup und Einstieg, Stops und Kosten, Gewinnausstiege und Erwartungswert, optional die Jagd auf sehr große R-Multiples, Positionsgröße, fortlaufende Verbesserung und Katastrophenplanung.
+- Die Ziele sollen 20 bis 50 Prozent der Entwurfszeit einnehmen.
+- Der Plan ist vollständig, wenn die Reaktionen auf jede durchdachte Katastrophe festgelegt und geprobt sind.
+- Man handelt die eigenen Überzeugungen über die Märkte. Das System muss zu Fertigkeiten, Temperament, Zeit, Mitteln, Stärken und Schwächen passen.
+- Ein vollständiges System hat Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
+- Viele käufliche Systeme haben nicht alle diese fünf Teile.
+- Ein Setup ist der Teil des Systems, in dem bestimmte Kriterien vorliegen müssen, bevor man einen Einstieg sucht.
+- Setup, Timing, Schutzstops und Gewinnausstiege ergeben zusammen ein System mit hoher Erwartung.
+- Die Gelegenheit hängt mit den Handelskosten zusammen, die Eigenkapitalgröße mit den antimartingalen Positionsalgorithmen.
+- Die sechs Schlüsselelemente sind Systemzuverlässigkeit, Chance-Risiko-Verhältnis, Handelskosten, Gelegenheitsniveau, Eigenkapitalgröße und der Positionsgrößenalgorithmus.
+- In der Stufe bewusster Inkompetenz entstehen frühe Versionen des Tradingplans, zusammen mit dem Wissen über Teilnehmer, Ordertypen und Ordnungspaare, Broker, Plattform, Gebühren und fundamentale Ereignisse.
+- In der Stufe bewusster Kompetenz ist das System nahezu vollständig definiert, es liegen mehrere weitere Versionen des Tradingplans vor, und die ersten Backtests sind gelaufen.
+- Erst nach guten Ergebnissen auf dem Demokonto wird mit echtem Geld gehandelt, und bis die Trades durchgehend profitabel sind, werden nur kleine Beträge riskiert.
+- Das Ziel der unbewussten Kompetenz ist, das im Tradingplan erlaubte maximale Risiko zu erreichen und das Kontoguthaben zu erhöhen.
+- Die Elemente in der Definition der Planstrategie sind Kontext, Struktur, Trading-Zone, Art des Trades, Trigger und der Ort der Orders, jeweils wo und warum.
+- Märkte ändern sich fortlaufend; deshalb wird periodisch geprüft, ob die Regeln des Tradingplans noch angemessen sind.
+- Geprüft wird abseits der Bildschirme und mit klarem Kopf; die Unterlagen sind zuerst das Trading Journal und danach der Tradingplan.
+- Nach der Prüfung von Performance, Stärken, Schwächen und gemeinsamen Mustern werden nötige Änderungen im Tradingplan umgesetzt.
+- Der Tradingplan wird im Lauf der Laufbahn mehrfach geändert, wenn Wissen dazukommt und der Ansatz verfeinert wird.
+- Ein Flussdiagramm des Handelsprozesses reicht von der Ideenfindung über die Ausführung bis zum Positionsmanagement und soll so detailliert sein, dass ein Leser vieles vom Handel nachbilden kann.
+- Lineare Diagramme laufen von A nach B nach C; andere sind voller Schleifen und Wenn-dann-Zweige: Tut der Markt X, folgt Y, tut er X nicht, wird Y gemieden und Z getan.
+- Stark verzweigte Diagramme enthalten Regeln für Kauf und Verkauf und für das Risikomanagement.
+- Manche Diagramme sind Sätze verschachtelter Diagramme, ein Zweig für längerfristige Trends und ein anderer für kurzfristiges taktisches Handeln.
+- Ein Diagramm aus vielen Diagrammen erfasst mehrere Arten zu gewinnen und nicht nur eine Strategie, die auf die Mitwirkung des Marktes angewiesen ist.
+- Wer mehrere Modalitäten nutzt, macht aus dem Plan ein blutleeres Schriftstück zu einem lebendigen Handlungsführer und reagiert auf ein Ereignis flexibler als der eindimensionale Händler.
+- Zu den Modalitäten gehören: das Instrument über mehrere Zeitebenen zu verfolgen und die jüngste Aktion in den weiteren Preisverlauf zu setzen; es gegen verwandte Instrumente zu halten, ob sie gemeinsam oder getrennt laufen und ob sie mit bekannten Nachrichten sympathisieren; die Begründung, das zusätzliche Vertrauen und den Ausstieg schriftlich zu skizzieren; die Idee mit einem kundigen Kollegen zu besprechen; den Plan in ein Aufnahmegerät zu sprechen und ihn vor der Eröffnung anzuhören.
+- Recherche heißt, marktbezogene Information zu sammeln.
+- Ideengenerierung heißt, Information zu Trade-Ideen zu verdichten.
+- Trade-Strukturierung heißt, tragfähige Chance-Risiko-Ausdrücke der Trade-Ideen zu finden.
+- Positions- und Risikomanagement führt Stops, Gewinnziele, die Positionsgröße und das schrittweise Ein- oder Aussteigen.
+- Portfolio- und Risikomanagement kombiniert unkorrelierte oder negativ korrelierte Trades, um zu diversifizieren und die Renditen zu glätten, und steuert das Risiko über mehrere Trades.
+- Selbstmanagement hält den mentalen, emotionalen und körperlichen Zustand auf dem Höchstniveau für optimale Entscheidungen.
+- Performance-Management prüft die Leistung in jedem dieser Bereiche, lernt aus guter und aus schlechter Leistung, setzt Ziele für die künftige Leistung und folgt Plänen, um diese Ziele zu erreichen.
+- Der Trade läuft von der Suche nach einem aussichtsreichen Geschäft und von Messung und Prognose der Volatilität über Ausführung und Hedging der Optionen und das Nachhedgen nach dem vorher festgelegten Plan bei fortlaufender Neubewertung bis zum Ausstieg und zur Nachhandelsanalyse.
 
 ## Voraussetzungen
 
@@ -137,6 +374,17 @@ aktualisiert: 2026-11-05
 - Die CD ist keine Wiederholung des Buchstoffs, sondern zeigt weitere Beispiele dafür, wie die Strategien in vielen Märkten und Zeitrahmen Balken für Balken angewendet werden.
 - Man weiß nie, was auf der rechten Seite des Charts geschieht; Entscheidungen gelten für die Seite ohne Balken und nur mit der Information bis zum letzten Balken.
 - Die konkreten Strategien eines späteren Kapitels halten gewöhnlich aus dem Trade, wenn Momentum und Preis divergieren, und begrenzen zumindest Verluste; Verluste zu minimieren ist wesentlich.
+- Trader, die rigoros vorbereiten, fühlen, dass sie verdienen zu gewinnen. Wer nur Zeitungen, Charts oder Webseiten überfliegt und dann Orders platziert, hat dieses Gefühl nicht.
+- Gewinne folgen über die Zeit, sofern die Regeln tragfähig sind. Das Vertrauen kommt aus der Selbstmeisterschaft, nicht daraus, die Ergebnisrechnung zu kontrollieren.
+- Vor dem Lebensunterhalt müssen vier Dinge aus einer Erfahrung bekannt sein, die verschiedene Marktzyklen und Bedingungen umfasst: die durchschnittliche Größe des Gewinntrades, das durchschnittliche Verhältnis der Zahl der Gewinn- zu den Verlusttrades, der durchschnittliche Prozentsatz der Gewinn- versus Verlusttrades und die durchschnittliche Variabilität der Renditen pro Tag, Woche und Monat.
+- Daraus folgt, ob der Verdienst aus einer höheren Trefferzahl, aus größeren Gewinnern oder aus beidem kommt, wie viel Variation von Gewinnquote und Größenverhältnis normal ist, und welche Handelsgröße samt Kapital akzeptable Renditen ohne drastische Schwankungen trägt.
+- Reicht die Erfahrung nicht über verschiedene Zyklen und Bedingungen, ist das Geschäft schlecht vorbereitet auf Verschiebungen von Volatilität und Trend.
+- Kann das Kapital für einen Lebensunterhalt aus realistisch guten Renditen nicht aufgebracht werden, gehört zum Plan, für Handelsfirmen attraktiv zu werden, die Kapital vorstrecken.
+- Der Startplan wird für den Fall gestresst, dass die Renditen in den ersten paar Jahren bescheiden sind, und erfahrenen Tradern vorgelegt, die vom Markt leben.
+- Wer Trading lernt, ist mit Schlusskurs-Charts viel besser bedient. Daytrading erst erkunden, wenn man ein durchgehend profitabler Swingtrader ist. Ein Neuling, der ins Daytrading stolpert, ist ein Geschenk an die Profis.
+- Vor dem Scan brauchen Strategie und Tradingplan eine grundsätzliche Festlegung, einschließlich Range oder Trend und, bei Trends, mit oder gegen den Trend; ohne diese Festlegung ist unklar, wonach gesucht wird.
+- Scanner und Watchlist sind auf mittel- und langfristigen Handel ausgerichtet; wer intraday handelt, hat das Asset oder die Assets vorher festgelegt, scannt den Markt dafür nicht und sortiert sie nicht nach Einstiegspriorität, weil er sie in den Stunden vor dem Schirm aktiv beobachtet.
+- Mindestrollen: Assistent für Nachrichten, Fundamentales, Kollegennetz und Marktaktion; Researcher, der Gelegenheiten untersucht, testet und neue Ideen entwickelt; Trader, der Ideen in Trades mit attraktivem Chance-Risiko-Verhältnis strukturiert und sie ausführt, überwacht und führt; Risikomanager für die Exposition innerhalb und zwischen den Positionen; Technologiemanager mit Backups; Coach für Lernen und Höchstleistung.
 
 ## Anwendung im Trading
 
@@ -155,6 +403,35 @@ aktualisiert: 2026-11-05
 - Nach den Bedingungen für einen Trade folgt die Ausführung: konkreter Einstiegspreis und erster schützender Stop, danach Ausstieg und Trade-Management, bis der Plan von Einstieg bis Ausstieg vollständig ist.
 - Dieses Kapitel ist der Einstieg mit konkretem Preis und erstem Stop. Nachziehen des Stops und Ausstieg folgen in Kapitel 7.
 - Märkte laufen aufwärts und abwärts. Beide möglichen Trends sollen genutzt werden.
+- Zum Plan gehört eine Pipeline neuer Märkte, Strategien oder Zeitrahmen: aktuelle Ansätze auf neue Märkte zu übertragen oder neue Strategien für vertraute Märkte zu kultivieren.
+- Frische Quellen von Edge erhalten das Geschäft; ein einzelner Edge genügt nicht auf Dauer.
+- Wer sich kurz vor der Eröffnung hinsetzt, den Tag durchhandelt und nach Hause geht, verhält sich wie der Angestellte des Geschäfts, nicht wie der Eigentümer.
+- Wer als sich entwickelnder Trader erwartet, erfahrene Geldverwalter Jahr für Jahr zu schlagen, ersetzt Fantasien durch Geschäftspläne.
+- Ein Star bei den Firmen, mit denen Steenbarger arbeitet, hält etwa 30 Prozent im Jahr ohne unangemessenes Risiko; 15 Prozent konsistent bei bescheidenem Risiko genügen bei den meisten Firmen.
+- Für Lebensunterhalt plus wachsendes Konto, wenn 30 Prozent nach Kosten stellar sind, ist ein Startkapital weit im sechsstelligen Bereich das Minimum.
+- Charles Kirks BOO-Buch enthält jede Strategie und jeden Screen mit der Performance über verschiedene Zeiträume und die neuen Strategieideen, die er integrieren will.
+- Der evidenzbasierte Umgang ließ ihn früh erkennen, wann bestimmte Strategien unter bestimmten Marktbedingungen aufhörten zu arbeiten, damit er den Handel anpassen und überleiten konnte.
+- Henry Carstens teilt auf www.verticalsolutions.com einen Rahmen zum Testen von Handelsideen.
+- Die Aufgabe der Lektion ist ein Ziel und ein Plan, nur ein Stück kreativer zu werden, indem genau eine zusätzliche Ideenquelle fest in die Erzeugung der Handelsideen eingebaut wird.
+- Brian Shannon verlässt sich auf das eigene Urteil aus Jahren des Lernens und filtert Meinungen, bleibt aber offen für Information aus den Märkten.
+- Die Kante im Handel ist so klein und oft so flüchtig, dass er Marktdynamik und Marktstruktur und den Ort seiner persönlichen Kante verstehen muss.
+- Lieber ein Fehler aus dem eigenen Urteil, aus dem gelernt wird, als ein glücklicher Trade auf fremde Tipps.
+- Bei knappem Zeitbudget besteht der Plan aus einem langfristigen System, etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
+- Ein guter Plan arbeitet in vielen Märkten. Verbesserung kommt durch zusätzliche unabhängige Märkte und durch unkorrelierte Systeme mit jeweils eigenem Positionsgrößen-Modell.
+- Marktforschung bleibt eine laufende Aufgabe, weil sich die Teilnehmer und damit der Charakter der Märkte ändern.
+- In der Demo-Stufe wird das Marktverhalten gesucht und erkannt, auf dem der Tradingplan beruht, durch das Studium historischer Preise am angehaltenen Chart und dessen, was man zum Ein- oder Ausstieg getan hätte; der Autor nennt das Analyse im Hindsight und kein Trading.
+- Der Start mit echtem Geld bedeutet nicht, sofort das im Tradingplan festgelegte Risikomanagement anzuwenden; das Risiko bleibt zuerst so niedrig wie möglich und steigt schrittweise bis zum dort festgelegten Anfangsrisiko.
+- Wie lange diese Anpassung dauert, hängt davon ab, wie klar der Tradingplan ist, wie stark die Strategie ist, wie viel Zeit der Trader hat und wie hoch Risikoaversion und Emotionskontrolle sind.
+- Ein großer Insiderkauf zusammen mit einer möglichen Akkumulationsstruktur ist die praktische Kopplung von Meldeliste und Chart.
+- Aktiv verwaltete Fonds, besonders mit Value-Ansatz, werden über Morningstar oder YahooFinance gesucht, mit aktivem Stil und gegebenenfalls Small und Mid Cap; eine große Position ist Anlass, die Lage technisch zu prüfen und eine Trading-Zone für den Anschluss zu suchen.
+- Ungewöhnliche Optionsaktivität ist ein Ungleichgewicht zwischen Open Interest und einer neuen Order; viele offene CALLs über dem aktuellen Preis verstärken eine Akkumulation oder ein Stärkezeichen, wenn sie als Käufe aus dem Geld gelesen werden, während große Titel mit hohem Open Interest auf beiden Seiten, wie Apple, ignoriert werden und eher Mid und Low Caps lesbar sind.
+- Open Interest allein zeigt nicht, ob die offenen Kontrakte Käufe oder Verkäufe sind; eine viel größere Order als das bestehende Open Interest ist am ehesten eine Eröffnung, eine ähnliche Order am selben Preis am ehesten eine Schließung, und dieselbe Menge mit späterer Fälligkeit am ehesten ein Roll, bei dem die Stimmung bleibt und der Zeithorizont sich verlängert.
+- Community-Quellen, Foren, Twitter, YouTube und Telegram sparen Suchzeit, bleiben aber der eigenen Analyse untergeordnet; Unabhängigkeit geht vor, weil die meisten dieser Quellen schwach oder irreführend sind und ihre Bewertung nicht zum eigenen Plan passen muss.
+- Listen nach Asset-Typ sind optional; der Autor führt fünf Listen, darunter Aktien, Kryptowährungen, Dividendenaktien, Futures und Aktien vom Optionsradar, und färbt niedrige Priorität rot, mittlere orange und hohe Priorität sowie offene Positionen grün.
+- An einem Handelsplan festzuhalten ist leichter, wenn der Nutzen konkret sichtbar auf einen zukommt.
+- Ist das neue Verhaltensmuster zur Gewohnheit geworden, braucht das Durchhalten keine Willenskraft mehr.
+- Mehrere Trader teilten ihre Bücher in Strategien; die experimentelleren nahmen weniger Positionen mit weniger Risiko, und gute Ideen erzeugten kleine Siege, die ein Hochskalieren trugen.
+- Handelnswert waren bei einem Trader nur getestete Muster, die zu bestimmten Tageszeiten und ab einem Schwellenwert des Volumens auftraten.
 
 ## Regeln und Kriterien
 
@@ -194,6 +471,165 @@ aktualisiert: 2026-11-05
 - Lässt sich der künftige emotionale Zustand nicht simulieren, sind vorab festgelegte und automatisch umgesetzte Handlungsabläufe die Alternative zu einer Wahl in der Hitze des Moments.
 - Eine einfache Handelsregel ändert das Ergebnis der Empathielücke: Verfehlt die Aktie die Gewinnzahl, wird sofort verkauft, statt zu erklären, im nächsten Quartal werde alles gut. Dieselbe Logik gilt für eine Hausregel, nach einer Gewinnwarnung zu verkaufen.
 - Eine formale Verkaufsdisziplin gehört in jeden erfolgreichen Anlageprozess. Der Prozess selbst verlangt, aus der täglichen Markthektik zurückzutreten und psychologische Befunde auf das eigene Verhalten anzuwenden.
+- Das von Roger Babson entwickelte Schema bestimmt einen angezeigten Normalwert, indem ein geeigneter Multiplikator auf Durchschnittsgewinne von gewöhnlich sieben bis zehn Jahren angewandt wird. Der Multiplikator kann die Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen kapitalisieren. Gesamtkäufe der Liste erfolgen bei etwa zwei Dritteln dieses Werts oder auf einer Abwärtsskala ab etwa 80 Prozent. Verkauft wird etwa ein Drittel darüber oder auf einer Skala 20 bis 50 Prozent höher.
+- Vor 1925 lieferte dieses Schema recht zufriedenstellende Ergebnisse. Im Zyklus 1921 bis 1933 hätte es 1921 den Kauf, vermutlich 1926 den Verkauf, den Verzicht auf den Boom 1927 bis 1929 und 1931 den Rückkauf verlangt, gefolgt von einem schweren Wertrückgang. Das verlangt zu viel Standhaftigkeit. Seit 1933 ist die Bestimmung normaler Gewinne besonders schwierig. Hohe Genauigkeit beim Erfassen der Schwünge ist nicht zu erwarten. Der Nutzen liegt darin, im Durchschnitt auf innerlich attraktiven Niveaus zu kaufen.
+- Auf Margin und per Leerverkauf ist das Verfahren undurchführbar. Der Volleigentümer muss erwarten, zu früh zu kaufen und zu verkaufen und den Markt danach weiter gegen sich laufen zu sehen. Der Marginhändler braucht unmittelbare Ergebnisse und scheitert in der Regel daran, die Wende auf den Augenblick zu treffen.
+- Der Zeitfaktor ist untergeordnet. Den Einstieg zu genau zu terminieren, ist zu vermeiden. Ein Spielraum von mehreren Monaten und manchmal länger gehört dazu. Engagements sind zu vermeiden, wenn der Gesamtmarkt statistisch viel zu hoch ist.
+- Der Stop-Loss ist der Plan für einen verlierenden Trade.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und die Anstrengung auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren. Das ist der Plan für eine Drawdown-Periode.
+- Immer wissen und mental proben, was einen aus Trades und aus Märkten holt, für einen erheblichen Verlusttrade, einen Verlusttag, eine Verlustwoche und einen Verlustmonat.
+- Gemeinden zeichnen für Hurrikane und Tornados nicht nur Katastrophenpläne. Sie halten Übungen ab, die die Pläne in die Praxis setzen.
+- Von mehreren gewünschten Änderungen nur eine intensiv und täglich verfolgen, bis sie hält, dann die nächste. Jedes Ziel bekommt konkrete tägliche Tätigkeiten.
+- Der Tag beginnt mit Positionsgrößen-Leitlinien, Verlustgrenzen je Trade, Kurszielen je Trade und Tagesverlustgrenzen, mit denen man leben kann.
+- Einstiegsregeln, Positionsgrößenregeln, Ausstiegsregeln und die Grundlogik des Trades werden aufgeschrieben oder laut gesprochen und sind der Plan, unter Kontrolle zu handeln statt zu pressen.
+- Für jede Störung liegt ein geprobter Plan B bereit, mit Redundanz bei Broker, Verbindung, Rechner und Daten.
+- Immer Erfolg erwarten, und Erfolg immer so definieren, dass er herausfordernd, aber erreichbar ist.
+- Steenbargers Leistungsziel ist bescheiden und erreichbar: nach Kosten mehr als der risikolose Satz, bei Risiko von weniger als diesem Kapitalanteil. Ein Prozent im Monat bei deutlich geringerem Risiko wäre ein sehr gutes Ergebnis. Die konkreten Zahlen müssen nicht die eigenen sein; entscheidend ist, dass die Ziele realistisch und erreichbar sind.
+- Jeder Tag und jede Woche beginnt mit realistischen, erreichbaren Zielen. Wie ein Trainer in einem Slump Würfe mit hoher Trefferquote aufsetzt, setzt man sich psychologischen Erfolg auf, der einen und den Handel voranbringt.
+- Nur ein kleiner Teil des Kontos je Trade hält den Plan im Fokus, weil diese eine Position nicht tragen muss.
+- Neue Märkte, Stile oder Zeitrahmen werden parallel auf dem Papier geführt, mit denselben Zielen, Stops und Größenentscheidungen wie echte Trades, bevor sie die Nische erweitern.
+- Korrigierende emotionale Erfahrungen gehören in den täglichen Tradingplan und sollen an jedem einzelnen Tag entstehen.
+- Für einen Tag so zu handeln, wie ein geachteter Mentor es tun würde, erzeugt eine abweichende Erfahrung und unterläuft die eigenen negativen Muster.
+- In einem den ganzen Tag choppy Markt nimmt der Plan Gewinne schneller mit.
+- Einem davonlaufenden Markt wird nicht hinterhergejagt; der erste Rücksetzer geht Richtung null im NYSE-TICK, und der Einstieg liegt auf dem nächsten Bounce nur, wenn das Niveau hält.
+- Long wird nicht bei hohem NYSE-TICK eingegangen, und short wird nicht bei niedrigem NYSE-TICK eingegangen.
+- Der Einstiegspreis wird so gesetzt, dass das Chance-Risiko günstig ist, und der Markt muss zum Trader kommen.
+- Ein Stop innerhalb der geplanten Grenzen wird als gültiger Trade akzeptiert.
+- Jede Regel wird als Experiment geführt: bei striktem Befolgen werden Ergebnisse, Stimmung und Entscheidungen beobachtet.
+- Was-wäre-wenn-Szenarien des Tages werden lebendig geprobt, jedes mit einer konkreten Antwort, die gutes Handeln verkörpert.
+- Geprobt wird der Handel ebenso wie die einzelnen Trades.
+- Zu den geprobten Regeln gehören Themen über Sektoren oder Assetklassen und das Warten auf Rücksetzer im Trend.
+- Das Ziel steht zu Beginn so, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Je Idee wird ein fester, kleiner Prozentsatz des Portfolios riskiert.
+- Profitable längerfristige Trades werden auf Rücksetzern aufgestockt, und ausgestiegen wird am Stop oder am Ziel.
+- Läuft der Markt in die eigene Richtung, wird der ursprüngliche Plan bekräftigt.
+- Für den schlimmsten Fall einer großen Kapitalkürzung wird ein Plan gemacht, der sich auf die erfolgreichsten Trades konzentriert und zur früheren Portfoliogröße zurückführen soll.
+- Im Augenblick wird nicht entschieden, weil man dann von der Menge eingesogen werden kann.
+- Gründe für den Einstieg und Ausstiegsregeln werden aufgeschrieben, bevor die Position offen ist.
+- Ein ernsthafter Trader plant die erwartete Dauer jedes Trades.
+- Für das Daytrading ist aufzuschreiben, was zum Ein- oder Ausstieg und was zum Halten oder Abschneiden veranlasst. Es verschlingt lange Stunden vor mehreren Bildschirmen.
+- Fundamentale Analyse kann eine Aktie finden, die einen Kauf wert sein kann. Die technische Analyse timt die Ein- und Ausstiege.
+- Beim Kauf technische Signale prüfen, damit man ein relatives Schnäppchen bekommt und nicht den vollen Preis zahlt. Läuft die Anlage, überbewertete Zonen technisch erkennen, dort Gewinne mitnehmen und für den Rückkauf in den Rücksetzern bereit sein.
+- In einem großen Aufwärtstrend ist damit zu rechnen, mehr als einmal zu kaufen und zu verkaufen.
+- Wer in mehr als einem Zeitrahmen arbeitet, sollte getrennte Konten führen, um die Leistung je Zeitrahmen getrennt zu bewerten.
+- Man entwirft es, wenn die Märkte geschlossen sind und man ruhig ist. Es ist der Anker rationalen Verhaltens in der Turbulenz.
+- Ein richtiges System ist aufgeschrieben, weil unter Stress wesentliche Schritte leicht vergessen werden. Gawandes The Checklist Manifesto begründet Checklisten für anspruchsvolle Tätigkeiten bis hin zum Trading.
+- Ein gutes diskretionäres System lässt Freiheit und enthält mehrere unverletzliche Regeln, besonders im Risikomanagement.
+- Ein mechanisches System ist ein Handlungsplan, doch selbst die besten Pläne verlangen ein Maß an Urteil.
+- Jeder geplante Trade verlangt drei Winkel. Die Disziplin dieser drei Forderungen ist für jeden wesentlich, der Trading ernst meint.
+- Den Einstieg, das Ziel und den Stop aufschreiben. Vorher entscheiden, wie viel man zahlt, wie viel man riskiert und wie viel Gewinn man erwartet.
+- Das Verhältnis von möglicher Belohnung zu Risiko soll normalerweise besser als zwei zu eins sein. Abweichen ist nur erlaubt, wenn die technischen Signale besonders stark sind.
+- Das Ziel nicht zurechtbiegen, um einen Grenzfall akzeptabel zu machen. Das Ziel muss realistisch sein.
+- Vorher festlegen, wie viele Dollar man riskiert, und durch den Abstand vom Einstieg zum Stop teilen. Das ergibt die Stückzahl.
+- Jeder Trade muss auf einem bestimmten System oder einer bestimmten Strategie beruhen. Es sieht gut aus ist kein System. Aktientipps und davonlaufenden Trends hinterherjagen ist vorbei.
+- Alle relevanten Zahlen vor dem Einstieg aufschreiben, weil man vorher objektiver ist.
+- Elder nimmt nur Trades, die zu einer von drei Strategien passen: falscher Ausbruch mit Divergenz, Rücksetzer zum Wert in einem kraftvollen Trend, und gelegentlich die Wette auf die Umkehr eines überdehnten Trends.
+- Strenge Regeln, die er nicht verletzt: nicht über der oberen Kanallinie kaufen, nicht unter der unteren Kanallinie shorten, keine Trades gegen das Impulse-System.
+- Ein Plan für jeden Trade nennt die Strategie, prüft die Termine von Zahlen, Dividenden oder Kontrakt-Rolls, und legt Einstieg, Ziel, Stop und Größe fest. Die Termine sollen verhindern, dass vorhersehbare Nachrichten blind treffen.
+- Den Plan aufzuschreiben macht ihn real. Schwankt das Kapital, wird unter Stress leicht eine Aufgabe vergessen. Der vorher geschriebene Plan ist dann die Insel der Nüchternheit und Stabilität.
+- Ein guter Plan enthält eine Skala für seine Qualität. Die Benotung dauert weniger als eine Minute, lässt Randpläne fallen und verhindert, Grenzideen hinterherzulaufen. Eine zu niedrige Note wandert in den Papierkorb, bevor der Plan zu Ende geschrieben wird.
+- System und Strategie werden gleichbedeutend benutzt. Beide meinen einen Trade-Plan. Im September 2013 waren drei Pläne aktiv: falscher Bruch mit Divergenz als Hauptplan, gelegentlich Rücksetzer zur Value Zone, selten Handel gegen das Extrem. Die Nummern waren 1, 4 und 7. Was in keinen Plan passt, wird nicht gehandelt, auch wenn Tipp oder Idee groß sind.
+- Ideen kommen und gehen. Strategien bleiben und werden mit dem Alter besser, weil man lernt, wie sie unter verschiedenen Marktbedingungen arbeiten. Neue Strategien können dazukommen, andere entfallen.
+- Eine Strategie wird definiert, getestet, und ein Chart, der sie vollkommen darstellt, wird neben den Schreibtisch gehängt. Gesucht werden Trades, die an ihrem Einstiegstag so aussahen. Die Handelsweise ist so persönlich wie eine Handschrift.
+- Die Frage, ob dies ein A-Trade ist, steht auf dem Tradebill. Nur bei Ja folgen Risiko, Größe und Einstieg.
+- Tradebills sind vorgedruckte Formulare, analog zu Frachtbriefen, und begleiten den Trade von der Planung bis zum Schlusstag. Für jedes System gibt es zwei, eines für den Kauf und eines für den Short. Offene Tradebills werden mitgeführt, am Schreibtisch neben der Tastatur und unterwegs zwischen Tastatur und Bildschirm.
+- Die Morgenroutine endet mit dem Satz, wie heute gehandelt wird: aktiv, konservativ, defensiv nur schließend, als Daytrade oder gar nicht. Danach werden Stops und Ziele der offenen Trades angepasst und die Kandidaten mit ihren geplanten Einstiegen, Zielen und Stops durchgesehen.
+- Es gibt keinen Plan, der für alle passt. Die Grundsätze stehen im Buch, die Umsetzung kann die eigene sein. Die Vorlagen für Hausaufgaben, Long- und Short-Pläne und das Journal dürfen verändert werden.
+- Ab einem Score von 7 ohne eine Zeile mit null werden Einstieg, Ziel und Stop festgelegt und die Größe entschieden.
+- Wer eigene Tradebills baut, kann die Abschnitte 1, 3 und 4 übernehmen und Abschnitt 2 für das eigene System neu bauen. Das Short-Formular ist gleich außer einem anderen Apgar.
+- Die Pläne werden aufgeschrieben, besonders die drei Zahlen Einstieg, Stop und Ziel. Offene Tradebills werden mitgeführt, neben der Tastatur oder zwischen Tastatur und Bildschirm.
+- Die Aufzeichnungen sind elektronisch, die Tradepläne auf Papier, auf vorgedruckten Tradebills, analog zu Waybills. Elder entwirft sie in PowerPoint, zwei je Seite, und druckt nicht zu viele vor, weil er die Formulare weiter anpasst.
+- Vor jedem Engagement stehen vier Schritte: den Gefahrpunkt im Voraus bestimmen, die Gewinnmöglichkeiten berechnen, verlangen, dass der wahrscheinliche Gewinn das Risiko um mindestens drei zu eins überwiegt, und im Augenblick der Ausführung den Stop unter den Gefahrpunkt beim Long und darüber beim Short legen.
+- Erfüllt eine beobachtete Aktie die ersten drei Bedingungen nicht, wird gewartet oder eine andere Gelegenheit gesucht. Jede Idee wird im Voraus an der Lage des nötigen Stops geprüft.
+- Im Aktienmarkt ist ständig damit zu rechnen, dass etwas geschieht. Gefahr steckt in jedem Trade, ob Anlage oder Spekulation.
+- Drei feste Handgriffe: bei jedem Engagement sofort einen Stop legen, Good till countermanded oder auf Woche oder Monat befristet; diesen Stop, sobald es gefahrlos geht, so weit nachziehen, dass er Kommissionen und Steuern deckt; Gewinne schützen, indem der Stop umsichtig mitläuft, solange der Markt in die eigene Richtung geht.
+- Stop-Orders haben vier Aufgaben im Plan: Risiko begrenzen, Risiko vermindern, Gewinne versichern und neue Trades über oder unter dem laufenden Markt beginnen.
+- Mit platziertem Stop muss der Ticker nicht ständig beobachtet werden. Der Broker haftet für die Ausführung, und das Kapital bleibt für neue Gelegenheiten frei, statt in verlierenden Positionen und angegriffenen Margins festzuliegen.
+- Märkte ändern sich und der Trader ändert sich. Die Regeln müssen danach noch zu beiden passen.
+- Ist ein solider Geschäftsplan einmal da, werden die Regeln nicht aus dem Moment und nicht ohne gründliche Prüfung geändert. Der Tag der periodischen Überprüfung ist der Zeitpunkt für Regeländerungen, und an diesem Tag ist man vom Markt weg.
+- Die Prüfung geht den gesamten Geschäftsplan Schritt für Schritt durch, nachdem die geschriebenen Nachbesprechungen frisch sind, und bestimmt am Handelstagebuch Stärken und Schwächen. Dafür wird ein ganzer Tag genommen.
+- Die wichtigsten Gelegenheiten sind Zwischenschwungzyklen von etwa 5 Prozent oder mehr im DJIA, ungefähr sechs bis acht im Jahr, und kleine Zyklen von 5 Prozent oder weniger, ungefähr 15 bis 20 im Kalenderjahr, meist Oszillationen um den Zwischentrend.
+- Ein Beispielziel ist 100 Prozent Rendite auf das Anfangskapital, mindestens 50 Prozent der kleinen Zyklen und 75 Prozent der Zwischenschwünge mitzunehmen und mindestens vier gute Bewegungen von 5 Prozent oder mehr im Jahr zu fangen.
+- Ein Beispielstandard für die ersten sechs Monate 2007 ist ein Gewinn-Verlust-Verhältnis von mindestens 3:1, der Versuch, jeden kleinen Zyklus zu handeln, und keinen Zwischenschwung von 10 Prozent oder mehr zu verpassen.
+- Die Umsetzung zieht jeden Trade mit den Ten Tasks durch, führt Ersteinstiege und Aufstockungen aus, setzt und verschiebt schützende Stops, hält je Kampagne einen frischen Notfallplan und bleibt für das intuitive Selbst empfindsam.
+- Alle zwei Monate steht eine schriftliche Review an, mit gewonnenen, verlorenen und verpassten Chancen sowie Gewinn-, Verlust- und weiteren Verhältnissen der Wirksamkeit und Effizienz; das Ziel ist Konsistenz.
+- Aus der Kontrolle läuft die Leistung bei zu vielen Verlusten, zu wenigen Gewinnen, zu viel liegengelassenem Gewinn oder zu großen Drawdowns, und auch nach einem übermäßig guten Schub, der die Wahrnehmung färbt.
+- Ist die Leistung zufriedenstellend, endet die Review; sonst wird geprüft, ob Umsetzung, Standards, Plan, ursprüngliche Ziele oder die Chancenanalyse schuld sind, und bei zu vielen Fehlern der Chancenanalyse werden System und Trader überarbeitet oder neu aufgebaut.
+- Standards zu ändern wird nicht leicht genommen und bleibt der Halbjahres- oder Jahresreview vorbehalten; wer die kleinen Zyklen auslässt und nur die besten Gelegenheiten nimmt, kann mit ein oder zwei Trades im Jahr bei höchstem Einsatz das 100-Prozent-Ziel leichter erreichen.
+- Der Plan wechselt mit den Umständen: manchmal ein ausgefeilter Einsatz, manchmal ein schlichtes Commitment ohne Pyramide.
+- Zu hohe Ziele drücken in die Panikzone, zu niedrige lassen in der Drohnenzone; Ziele können für Können, Wissen und den Stand des Tradings zu ehrgeizig sein.
+- Ein Logbuch der Trades und ein psychologisches Trading-Tagebuch sind zu führen.
+- Ist der Trend etabliert, darf in Bullen- und Bärenmärkten auf Reaktionen oder Rallys an die Trendlinien zu Gewinnpositionen aufgestockt werden.
+- Schritt 1 ist, einen Tradingplan zu haben und ihn zu testen. Das Ziel ist Vertrauen und ein festes Verständnis des gehandelten Konzepts.
+- Man bestimmt, was man von einem System will, und arbeitet einen Plan mit den passenden Zielen aus.
+- Schritt 4 ist globale Planung. Alles, was im Geschäft schiefgehen kann, wird aufgelistet, und zu jedem Fall werden mehrere Handlungswege entwickelt und geübt, bis sie zur zweiten Natur werden.
+- Am Tagesbeginn wird festgelegt, was im Trading schiefgehen kann und wie man reagiert. Jede Option wird mental geprobt, bis sie sitzt.
+- Für das Spiel mit positiver Erwartung soll ein Plan entstehen, in die Top 10 zu kommen, ohne viel Risiko zu nehmen. Ein Beispiel steht in den Briefings.
+- Wer diesen Plan im Spiel nicht umsetzt, hat nach Tharp im Markt keine Chance.
+- Averaging ist nur sinnvoll, wenn es einer Methode folgt und Teil des Tradingplans ist; Averaging um seiner selbst willen ist wenig sinnvoll.
+- Mindestparameter müssen in allen Trades erfüllt sein, bevor der Handelsansatz, der Tradingplan, bewertet wird; zusätzliche Signale ändern danach die Größe.
+- Ein Einstieg, der den Tradingplan nicht befolgt, bietet keine Garantien und kein Vertrauen; die Position wird sofort verlassen.
+- Dabei werden Gefühle beiseitegelegt und so kühl wie möglich gehandelt, und in dieser Lage gibt es keine Ausreden.
+- Der Trade wird immer gemäß seinem Handelszeitrahmen geführt.
+- Von Trades, die aus einer kurzfristigen Analyse stammen, ist kein großer langfristiger Trend zu erwarten; in 90 Prozent der Fälle wird aus ihnen keiner, auch wenn es gelegentlich geschieht.
+- Das Schlimmste daran ist, einen guten Trade, der für diesen Zweck nicht gut genug ist, schlechter zu führen und dadurch weniger Gewinn zu erzielen, weil der Zeitrahmen nicht richtig gemanagt wird.
+- Ein Gewinner, der den Tradingplan nicht strikt befolgt hat, ist ein schlechter Trade; der Markt hat dann eine schlechte Ausführung belohnt.
+- Ein plötzlicher Einbruch der Profitabilitätskurve kann von einer schlechten Umsetzung des Tradingplans kommen und ist Grund zur Neubewertung.
+- Mathematiker raten von Schlüssen aus weniger als 30 Beispielen ab; 30 ist hier das Minimum, obwohl es dem Autor für eine signifikante Darstellung zu niedrig erscheint, und die weitere Prüfung erfolgt wöchentlich, monatlich oder nach jeweils 30, 40 oder 50 neuen Trades.
+- Finviz erlaubt fundamentale und technische Filter und ihre Kombination; die Filter werden auf das gesetzt, was gehandelt werden soll.
+- Je genauer die gesuchte Lage im Filter abgebildet wird, desto näher liegt man an den besten Titeln; nicht jeder Treffer ist eine Gelegenheit.
+- Für einen Wyckoff-Spring, den bärischen Fehlausbruch zu den Tiefs, dient ein Doppelboden-Filter, weil der Preis dann mit einem relevanten vorherigen Tief in einer Support-Zone interagiert.
+- Ein Doppeltop kann einen Upthrust anzeigen, den bullischen Fehlausbruch, und einen möglichen Verkauf.
+- Ein Kopf-Schulter-Filter sucht eine mögliche laufende Distribution; das Muster ist je nach normaler oder inverser Form eine Akkumulations- oder Distributionsstruktur, und die Treffer werden einzeln mit Preis und Volumen geprüft.
+- Stärke plus laufender Trend wird mit Doppelboden und einem Preis über einem gleitenden Durchschnitt von 20 Perioden gesucht, ersatzweise 50 oder mehr; mehr Perioden heißt weiter gelaufen, zuverlässiger, aber weniger verbleibender Gewinn.
+- Gegen den Trend werden für eine überkaufte Verkaufslage Titel gesucht, die 40 oder 50 Prozent über dem 50-Perioden-Durchschnitt liegen; der Markt muss noch nicht zum Mittel zurückkehren, aber ein großer Abstand ist dann eine notwendige Bedingung.
+- Ein Selling Climax wird gesucht, wenn das Volumen um das X-fache gegenüber dem zuletzt Gesehenen gestiegen ist und der Preis ein neues Tief markiert.
+- Muster werden auf dem Tageschart gesucht und der Einstiegstrigger danach auf einem kürzeren Zeitrahmen.
+- Insider-Meldungen sind nur ein weiteres Zeichen von Stärke oder Schwäche und bestätigen oder verwerfen die eigene Hypothese; ausschließlich danach wird nicht gehandelt, und der Chart aus Preis und Volumen entscheidet.
+- Die Watchlist bekommt drei Prioritäten: hoch, wenn der Titel in der Trading-Zone auf den Trigger wartet; mittel, wenn der Preis auf die Zone zuläuft; niedrig, wenn er weit weg ist und noch zwei Bewegungen bis zum Niveau fehlen.
+- Alarme liegen bei mittlerer Priorität auf der Zone, auf die der Trend zuläuft, und bei hoher Priorität auf dem Niveau, das die Trigger-Kerze erreichen soll; entschieden wird erst nach dem Schluss, und die beste Absicherung ist Schluss über dem vorherigen Pivot plus Bruch der laufenden Abwärtsdynamik.
+- Strikte Befolgung mittelmäßiger Pläne schreibt mittelmäßige Ergebnisse fest.
+- Es gibt viele Formen des Tradings, und jede verlangt eigene Fertigkeiten und Lernprozesse.
+- Steenbarger hat nie einen außerordentlich erfolgreichen Trader gekannt, der in seinem Marktzugang nicht außerordentlich originell war. Solche Trader sehen Märkte einzigartig, finden eigene Wege, Ideen zu erzeugen, und drücken ihre Sicht so aus, dass die Belohnung relativ zum Risiko maximal wird.
+- Bei erfolgreichen Tradern ist Flexibilität von Anfang an in die Handelspläne eingebaut. Der Schlüssel ist, den Trade flexibel zu planen, also Plan B aktiv zu bauen und zu proben.
+- Plan A im Dollar-Beispiel: Das Modell aus Trend und Momentum, Zinsdifferenzen und ökonomischen Überraschungen gibt ein starkes Kaufsignal, lange Dollar-Positionen gegen einen Korb anderer Währungen werden eröffnet, und die Fed-Mitteilung am Nachmittag wird verfolgt. Bleibt die Politik unverändert und die Sprache hawkisch wie erwartet, wird auf Dips der Dollarstärke aufgestockt.
+- Plan B: Die Positionen verlassen und sogar umkehren, wenn die Fed unerwartet geldpolitische Lockerung stützt. Dann treten die historischen Odds des Modells hinter das idiosynkratische Risiko der Gegenwart zurück, weil eine taubenhafte Neigung voraussichtlich eine neue Klasse von Dollar-Verkäufern anzieht.
+- Unerschütterliche Überzeugung, der Dollar müsse wegen Momentum oder Zinsen im Makromodell steigen, macht Plan B unmöglich.
+- Das Diagramm soll die Vorbereitung des Tages, die Nachbereitung des Handels und die Zeiten erfassen, in denen nicht gehandelt werden sollte.
+- Ist der Prozess auf dem Papier nicht flexibel, liefert er in der Hitze des Gefechts keine tragfähigen Alternativen.
+- Probleme entstehen, wenn die Flexibilität des Marktes größer ist als die Flexibilität in den Prozessen.
+- Selbst erfolgreiche kurzfristige Teilnehmer brauchen Differenzierung, und sei es nur die Abbildung, wie ruhige gegen belebte oder seitwärts laufende gegen trendende Märkte gehandelt werden.
+- Einheitsgröße funktioniert in vollkommen statischen Märkten; verschieben sich Märkte in Korrelation, Volatilität oder Direktionalität, führt ein starrer Ansatz zu suboptimalen Ergebnissen.
+- Die erste Priorität von Calvin und seinem Assistenten war, während des Tages vom Desk und von den Bildschirmen wegzugehen, um Ideen und Positionen zu prüfen und Handlungen zu planen, statt auf Preisoszillationen zu reagieren.
+- Sie setzten sehr konkrete Regeln für die Einstiegsausführung: Aufstocken nur auf Rücksetzern, Ersteinstiege in einer Schwellengröße, und jeder Trade mit konkretem Ziel, Stop und Größe. Geändert werden durfte das nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Bildet der Tageskalender nicht alles ab, was zum Erfolg als Händler nötig ist, bleibt das Nötige dem Zufall überlassen.
+- Best Practices der Ideenerzeugung, der Übersetzung in Trades und der Ausführung und Führung müssen zu konkreten, wiederholbaren Prozessen verflochten werden.
+- Vor einer Datenveröffentlichung werden Szenarien geprobt, zur Schlagzeile und zu den für die Fed relevanten Komponenten, die jüngsten Reaktionen werden in Trendbewegungen und später zurückgenommene Bewegungen getrennt, und der Spielplan wird aufgeschrieben, besprochen und in den Minuten davor laut durchgegangen.
+- Die Mindmap einer Trade-Idee, etwa eines erwarteten Anstiegs der US-Zinsen, macht die Annahmen sichtbar und warnt vor Evidenz, die sie stützt oder untergräbt.
+- Beispiel im ersten Jahr auf einem durchschnittlichen Haircut von 1 Million Dollar: 1 Million Dollar Gewinn ist das Ziel. Zwischen 400.000 und 1 Million Dollar wird weitergemacht. Zwischen einem Verlust von 200.000 und einem Gewinn von 400.000 Dollar wird die Größe zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Nach einem Quartal wird geprüft, ob sich materiell etwas geändert hat, etwa Penny-Quotierung bei Optionen. Gewinne über 400.000 Dollar können mehr Kapital für diesen Trade rechtfertigen. Zwischen 0 und 200.000 Dollar bleibt die Zuteilung, bei vorsichtigem Optimismus. Verluste über 250.000 Dollar stoppen den Handel und lösen die Neubewertung aus.
+- Kontogröße und Sizing-Schema werden gewählt und gehalten. Die Größe nach jüngsten Ergebnissen stark zu ändern ist suboptimal. Ein vorher beschlossener Plan für den Weg aus einem Drawdown-Loch ist Teil der Vorbereitung, weil Drawdowns eine Tatsache sind.
+- Weiter gehandelt wird, wenn die Grundidee weiter gefällt, die Ergebnisse zur Vergangenheit und zum Backtest passen, der Markt nicht offensichtlich und dramatisch anders ist und das Gesamtportfolio des Kapitalgebers sich nicht dramatisch geändert hat. Fehlt das Vertrauen, wird der Trade gar nicht gemacht.
+- Die Frage, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum, deckt schleichende Änderungen an einem selbst oder am Markt auf. Flexibilität bei der Produktwahl ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt; als hypothetische Übung hilft die Frage trotzdem.
+- Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues.
+- Jede Übersteuerung eines Signals, durch Trader oder Manager, wird festgehalten, damit der Erfolg solcher Eingriffe bekannt ist.
+- Alle Trades haben vorher festgelegte Ziele, sodass Erfolg und Scheitern im Voraus definiert sind.
+- Gesucht werden Lagen, in denen die implizite Volatilität deutlich von den eigenen Prognosen abweicht, für die einzelne Aktie und im Marktkontext.
+- Die fundamentale Ursache der Abweichung zwischen impliziter Volatilität und der eigenen Prognose ist zu bewerten.
+- Der Trade wird in passender Größe ausgeführt und innerhalb vorab festgelegter Hedging-Bänder abgesichert.
+- Gehalten wird, bis der Edge realisiert ist, die Volatilitätsprognose sich deutlich ändert oder die Position verfällt.
+- Das Risiko wird fortlaufend im Kontext des Gesamtportfolios bewertet.
+- Statt eines rein auf Gewinn und Verlust gestützten Stops gilt ein Plan aus der Edge-Bewertung und der anfänglichen Trade-Größe.
+- Gefällt der Trade nach der fortlaufenden Neubewertung von Prognosevolatilität, impliziter Volatilität und verbleibendem Vega noch, wird er behalten oder aufgestockt.
+- R, der optimale Risikobetrag, wird in diesem Plan als Standardpositionsgröße definiert.
+- Die besten Trader wissen vor dem Trade, wann sie einsteigen, wann sie aussteigen und in welchen Situationen sie davon abweichen; die meisten folgen dem Trade nicht sekündlich, sondern über Alarme, mehrere Take-Profits oder Stops.
+- Bausteine sind der Zeitrahmen, also Positions-, Swing- oder Daytrading, der Markttyp Bulle, Bär oder Seitwärts, der Einstieg, etwa ein Ausbruch oder ein Kanal ohne Hebel, die Ausstiegsbedingung, etwa nach zwei roten Kerzen oder am Kanalhoch, die Positionsgröße, etwa 2 Prozent Risiko, die Erwartung, etwa eine wöchentliche Profitabilität über x Prozent beim Daytrading, und die Auswertung aller Trades eine Woche nach dem Schluss.
+- Ein Plan kann ein einzelner Satz sein: ein Swing-Trade im Bullenmarkt, Einstieg mit 2 Prozent Risiko jedes Mal, wenn BTC um 10 Prozent fällt, Ausstieg bei 10 Prozent Gewinn. Oder jeden Monat 1.000 Dollar in einen Fonds einzahlen und einen Prozentsatz entnehmen, wenn er um X Prozent gewachsen ist.
+- Die persönlichen Pläne des Autors hängen an der Profitabilität: liegt sie über dem erwarteten Prozentsatz, wird nichts zu genau geprüft; liegt sie darunter, auch wenn noch Gewinn dasteht, wird untersucht, was nicht ging oder ob sich Markt oder eine emotional wirkende Nachricht geändert haben.
+- Die ausführliche Vorlage umfasst Filter, Setup, Trigger, Stop, Take-Profit, optionale Größe, den Status von Backtest bis Ausführung und ein Review mit emotionalem Teil, technischen Nebenbedingungen, Ideen und den Backtest-Ergebnissen.
+- Das Konto wird in Dollar gemessen, nicht in BTC und nicht in Euro oder anderen Währungen, weil die Charts sonst anders aussehen und nicht mehr erkennbar ist, warum runde Zahlen von der Price Action ignoriert werden.
+- Im Bullenmarkt kann ein in BTC gehaltenes Konto bei 13 Prozent BTC-Anstieg und minus 2 Prozent Systemgewinn in Dollar um 11 Prozent wachsen und in BTC zugleich 2 Prozent verlieren; im Bärenmarkt sind minus 5 Prozent BTC und plus 1 Prozent System in Dollar minus 4 Prozent und in BTC plus 1 Prozent. Die Messung muss festlegen, welche der beiden Sichten gilt.
+- Live wird der Plan eingehalten, obwohl Rausch, Euphorie, Panik und Sucht erst mit echtem Geld auftreten.
 
 ## Risiken und Grenzen
 
@@ -209,6 +645,15 @@ aktualisiert: 2026-11-05
 - Bruce Babcock, Herausgeber des Commodity Traders Consumer Report, sagte: You can't buy success.
 - Wer Erfolg über ein Handelssystem oder ein automatisches Preis- oder Zeitsystem kaufen will, erlebt eine sehr teure Lektion.
 - Die Kosten der richtigen Werkzeuge sind im Verhältnis zum Handelsgeschäft gering; es gibt keine Ausrede, sie nicht zu haben.
+- Bei Anleihen fehlt ein dem Gewinnquoten-Test der Aktien entsprechender Maßstab für billig und teuer. Verkauf nahe dem Hoch und Rückkauf nahe dem Tief der Anleihezyklen ist im typischen Fall zweifelhaft, auch wegen des Zinsverlusts zwischen den Zeitpunkten und wegen der psychologischen Gefahren, die entstehen, wenn der Anleger Marktbewegungen betont.
+- Daten, Software, Testverfahren, Orderausführung, Portfoliodesign, die Verwaltung fremden Geldes und der Handelsprozess mit seiner Disziplin sind in diesem Buch nur angerissen.
+- Flexibilität in einem einzelnen Trade genügt nicht, wenn der ganze Ansatz und die ganze Karriere keinen Plan B haben, so wie eine Pharmafirma ohne Pipeline, während die Patente auslaufen.
+- In Handelsroutinen gefangen, entstehen keine Brücken in die Zukunft.
+- Das Versprechen schneller Belohnung aus einem kurzfristigen Trade überwältigt vorübergehend das längerfristige Glück, einen soliden Geschäftsplan für den eigenen Handel zu befolgen.
+- In der kurzfristigen Marktaktion gefangen gehen Trader Positionen ein, die sie bei achtsamer Planung nie erwogen hätten.
+- Bei geleckter Energie fehlt die Durchführung der Pläne. Der Versuch, Calvin über das Planen des Tradings gewissenhafter zu machen, wäre an der fehlenden Energie gescheitert.
+- Wenn sich Märkte ändern, hält starre Disziplin am Plan fest, der die falschen Dinge tut; Eileens Firma hatte keinen Prozess, den Stil an andere Marktbedingungen anzupassen.
+- Handelspläne zu erzeugen, sie aber nicht verlässlich umzusetzen, ist die Lücke, deren Situationsfaktoren die Matrix aus Stimmung, Markt, Vorbereitung und Denkprozess auflistet.
 
 ## Beispiele
 
@@ -217,6 +662,19 @@ aktualisiert: 2026-11-05
 - Ende der 1990er Jahre erschien Dynamic Trader Version 1 mit vielen Routinen, die es in anderer Handelssoftware nicht gab.
 - Wer nur wenige Märkte handelt, kann die Preisstrategien mit Handcharts und Taschenrechner machen; der Autor tat das jahrelang.
 - Der EUR/USD-Ausstieg war nach dem Plan richtig, obwohl weitere sechs Wochen Anstieg den Gewinn hätten mehr als verdoppeln können und die zweiwöchige Oktober-Korrektur im Nachhinein wie eine Kaufgelegenheit aussah. Der erste Filter, die Momentum-Lage auf zwei Zeitebenen, erlaubte das Halten nicht.
+- Ford 2007: nach dem neuen CEO, der zuvor Boeing mitgerettet hatte, sah Elder einen falschen Abwärtsausbruch mit bullischer Divergenz, kaufte und hielt durch den Bärenmarkt, mit dem Ziel des alten 30-Dollar-Hochs.
+- 2011 nahm er Gewinne mit, als Ford über den damaligen engeren Monatskanal ausschlug, einen Kangaroo Tail zeichnete und das monatliche MACD schwächer wurde, und kaufte zurück, als die Monatspreise sich in der Value Zone stabilisierten.
+- Abbildung 38.1 ist ein Trade-Plan, den Elder mehrere Tage vor dem Schreiben des Kapitels zeichnete. Die Umsetzung steht in Kapitel 55. Bei SpikeTrade gehört in den wöchentlichen Plan Einstieg, Ziel und Stop.
+- Am 10. November 2014 nahm Steenbarger die Zeit von den x-Achsen seiner Marktcharts und ersetzte sie durch eine Ereignisuhr. In vergangenen Märkten fand er dabei Regelmäßigkeiten, die er zuvor nicht gesehen hatte, und wollte prüfen, ob sie in Echtzeit handelbare Einsichten geben.
+- Ein Trader nahm Zweige für Aufstocken und Abbauen auf und hatte mehr Wege zum Gewinn, weil das Positionsmanagement ausdrücklicher Teil seines Vorsprungs war.
+- Ein bekannter Trader hat eine Kernstrategie für den Aktienindex; sind die Bedingungen dafür ungünstig, prüft er Chancen in Einzelaktien.
+- Gute Trader finden mehrere Wege zu gewinnen; der Neuling bleibt auf wenige mechanische Chart-Setups beschränkt.
+- Gute Mannschaften haben ein Spielbuch aus Lauf- und Passspielen und ziehen flexibel daraus, um die Verteidigung auf dem Feld auszunutzen.
+- Steady Eddys Plan umfasst wenige Muster, Ziele und Stops, kaum abweichende Ausführung, moderate beständige Einsätze und die Regel, nicht zu handeln, wenn die Muster fehlen. Der Plan hält sein emotionales Gleichgewicht.
+- Billy verarbeitet neue Entwicklungen, bewertet ihre Relevanz und passt den Tag über seine Tradingpläne und Positionen an, um schnelle Entwicklungen zu erfassen. Der Stil funktioniert über verschiedene Marktzyklen und erzeugt zugleich niedrige Herzratenvariabilität.
+- Die Frage nach dem Ausführungsort der E-Mini-Order blieb ohne Lösung; die Frage, ob es ein Trendtag sei, verneinte die Checkliste einhellig, und der Long unter dem zentralen Durchschnittspreis, passend zum Range-Trade, sparte mehrere Punkte.
+- Die Eintrittsregel des fluenten Händlers verlangte eine fundamentale Geschichte und günstige Preisaktion; die Ideen sollten fundamentale Entwicklungen weltweit und Preistrends in den Märkten nutzen, die Größe war moderat, Stops und Kursziele waren leidlich weit, und er blieb länger bei den Ideen als der durchschnittliche Geldmanager.
+- Auch erwartete 100 Prozent Rendite auf den Haircut und eine Sharpe Ratio von 4 können über ein Vierteljahr einen Gewinn von 2.500.000 Dollar auf 1.000.000 Dollar Haircut oder einen Verlust von 100.000 Dollar erzeugen. Realistische Ziele am Start ersparen den Ärger, eine kurze schlechte Stichprobe mit dem Ende der Strategie zu verwechseln.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -224,6 +682,8 @@ aktualisiert: 2026-11-05
 - Lehrt ein Buch oder Kurs, ein Indikator und eine Einstellung erzeugten verlässlich Umkehren an Hochs und Tiefs, ist das Buch wegzulegen oder der Raum zu verlassen.
 - Kein Handelsbuch und kein Kurs sollte nur Beispiele zeigen, in denen jeder Markt auf das gelehrte Signal reagiert; dieses Buch stellt auch Fälle vor, die nicht aufgehen.
 - Sagt ein Autor oder Lehrer nicht klar, dass die gelehrte Strategie nicht bei jedem Trade profitabel ist, und zeigt er keine fehlgeschlagenen Beispiele, ist so schnell wie möglich auszusteigen, bevor viel verdientes Geld verloren geht.
+- Die alte Handelspsychologie verlangte, Trades zu planen und die Pläne zu handeln; Trading Psychology 2.0 verlangt frische Pläne für neue Eventualitäten, weil die Märkte sich ändern.
+- Erfolg für den Händler-Unternehmer ist weit mehr, als einen Plan zu haben und ihn zu handeln: Es ist, eine Vision zu haben und sie zu verwirklichen.
 
 ## Eigene Erkenntnisse
 
@@ -247,5 +707,57 @@ aktualisiert: 2026-11-05
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 251–270 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-018-p251-p270|S. 251–270]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 270–289 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-019-p270-p289|S. 270–289]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 58–77 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-004-p058-p077|S. 58–77]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 723–742 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-039-p723-p742|S. 723–742]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 42–52 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-004-p042-p052|S. 42–52]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 87–106 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-007-p087-p106|S. 87–106]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 106–118 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-008-p106-p118|S. 106–118]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 151–170 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-011-p151-p170|S. 151–170]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 170–182 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-012-p170-p182|S. 170–182]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 202–214 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-014-p202-p214|S. 202–214]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 281–300 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-019-p281-p300|S. 281–300]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-001-p001-p020|S. 1–20]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 250 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-035-p250-p250|S. 250]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

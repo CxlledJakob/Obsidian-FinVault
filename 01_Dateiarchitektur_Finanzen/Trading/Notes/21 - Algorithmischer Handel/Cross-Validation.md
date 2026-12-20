@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Cross-Validation
@@ -77,6 +77,10 @@ aktualisiert: 2026-11-05
 - Für die monatlichen prozentualen IBM-Logrenditen einschließlich Dividenden dient Januar 1926 bis Dezember 1997 mit 864 Beobachtungen der Modellierung und dienen 1998 und 1999 der Prognosebewertung.
 - Der mittlere quadratische Prognosefehler der Ein-Schritt-Prognosen beträgt 91,85, wenn durchgehend das Stichprobenmittel der ersten Teilstichprobe verwendet wird, 91,70 für das AR(1) und 91,74 für das 3–2–1-Netz, also im Wesentlichen derselbe Wert wie beim AR(1).
 - Mit den voreingestellten Startgewichten von nnet in S-Plus schwankt der Out-of-Sample-MSE eines 3–2–1-Netzes für diese IBM-Reihe zwischen 89,46 und 93,65; ändert sich die Zahl der Knoten in der verborgenen Schicht, wird die Spanne noch größer.
+- Dass ein Zwölfmonats-Lookback sowohl bei relativem als auch bei absolutem Momentum gut funktioniert, dient als Kreuzvalidierung dafür, dass zwölf Monate eine gute Länge der Lookback-Periode ist.
+- Der Zwölfmonats-Lookback von GEM ist in Hunderten von In- und Out-of-Sample-Momentum-Studien über viele verschiedene Märkte und über zwei Jahrhunderte Marktdaten validiert.
+- López de Prado zeigt, dass Standardverfahren gegen Overfitting, darunter die Trennung in ein Development-Set zum Testen und ein Holdout-Set zur Kreuzvalidierung, beim Backtesting ungenau bleiben können.
+- Die Holdout-Methode berücksichtigt die Zahl der unternommenen Versuche nicht, und Forscher kennen oft schon, was in der zweiten Hälfte der Daten geschieht.
 
 ## Funktionsweise
 
@@ -199,5 +203,6 @@ aktualisiert: 2026-11-05
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 14–33 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-002-p014-p033|S. 14–33]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-012-p210-p229|S. 210–229]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-013-p229-p248|S. 229–248]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

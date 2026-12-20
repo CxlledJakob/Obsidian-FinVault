@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Responsive Activity
@@ -26,6 +26,11 @@ aktualisiert: 2026-10-30
 
 - Der Aufwärtstrend endet, wenn keine Käufer mehr übrig sind. Der responsive Verkäufer auktioniert den Preis abwärts und beginnt damit das Bracket.
 - Im Bracket sind Käufer und Verkäufer des längeren Timeframes beide responsive. Diese Aktivität entwickelt sich gewöhnlich viel langsamer und allmählicher.
+- Passive Kauforders verlangsamen die Abwärtsbewegung, können den Preis aber nicht selbst nach oben treiben; passive Verkaufsorders verlangsamen nur den Aufwärtslauf.
+- Weil der fairste Wert in der Mitte liegt, gilt das obere Ende den Käufern als teuer und den Verkäufern als billig, und ihre Aktionen schicken den Preis dorthin zurück.
+- Ein Besuch des unteren Endes gilt den Käufern als billig und den Verkäufern als teuer, sodass die Drehung nach oben folgt.
+- Das Range-Trading kauft die Tiefs und verkauft die Hochs in der Erwartung fortgesetzter Ablehnung der Extreme, und das setzt sich normalerweise fort, bis die Marktbedingung wechselt.
+- Ausgeführte passive Orders können eine Bewegung stoppen; in Bewegung setzen kann sie nur Initiative.
 
 ## Funktionsweise
 
@@ -124,6 +129,7 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 250–269 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-016-p250-p269|S. 250–269]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 269–288 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-017-p269-p288|S. 269–288]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen
 

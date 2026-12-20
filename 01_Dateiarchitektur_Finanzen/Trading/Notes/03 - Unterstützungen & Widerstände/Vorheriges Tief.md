@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Vorheriges Tief
@@ -23,6 +23,20 @@ aktualisiert: 2026-10-30
 
 - Käufer starten eine Aufwärtsauktion mit Überzeugung oft erst, nachdem sie unter diesem Tief geprüft haben, ob dort neues Geschäft liegt.
 - Bekannte Referenzpunkte sind Kontrollpunkte, an denen die Richtungsüberzeugung lesbar wird, bevor die Gelegenheit entgleitet.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus.
+- Die nächste Unterstützung im Kupferbeispiel lag bei D, weil dieses Niveau zwei frühere kleinere Tiefs enthält.
+- Unterstützung entsteht auf dem Weg nach unten und ist eine Konzentration von Nachfrage, die den Rückgang vorübergehend aufhält.
+- Eine leichte Penetration eines früheren Tiefs ohne starken Nachfrageschub, danach ein enger Anstieg bei kleinem Volumen und ein tieferes Gap am nächsten Open, rechtfertigt den Short.
+- Schweres Volumen und eine weite Spanne machen es nahezu sicher, dass ein früheres Tief durchschlagen wird.
+- Bleiben die folgenden Sitzungen in der Spanne dieser weiten Abwärtsbar, ohne weiteren Abwärtsfortschritt, ist der Bruch des früheren Tiefs noch nicht vollzogen.
+- Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf dem Niveau des vorherigen Tiefs und dreht dann.
+- Beim Pullback erreicht sie das vorherige Tief nicht und dreht vorher.
+- Bei der Falle überschreitet sie das vorherige Tief um bis zu 20 Prozent und dreht dann.
+- Ein früheres Tief wird als Stelle gelesen, an der der Preis schon einmal gedreht hat und künftig wieder drehen soll.
+- Die zweite Tiefenmessung vergleicht die Distanz vom vorherigen Tief zum neuen Tief.
+- Der Fall der Wohnungsbauaktien 2006 unter das vorherige Tief vom Oktober 2005 war das zweite Signal, dass ein neuer Abwärtstrend begonnen hatte, und vollendete das Top.
+- Eine Market Message vom 5. Juni 2006 zeigte den PHLX Housing Index unter genau diesem Oktobertief.
+- Die davor intakte Unterstützung war eine steigende Linie unter den Tiefs von 2003, 2004 und 2005, zuletzt berührt im Oktober 2005 und gebrochen im zweiten Quartal 2006.
 
 ## Funktionsweise
 
@@ -32,6 +46,10 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Ein Doppelboden-Filter zeigt einen Markt in einer Support-Zone, in der der Preis mit einem relevanten vorherigen Tief interagiert, und damit eine mögliche bärische Fehlausbruchslage, einen Spring.
+- Die beste Absicherung des Einstiegssignals ist der Schluss der Trigger-Kerze über einem vorherigen Pivotpunkt bei gleichzeitigem Bruch der laufenden Abwärtsdynamik.
+- Konnten Verkäufer ein vorheriges Tief nicht nehmen, nahm Maxwell schnell die Gegenseite.
+- Den Bruch einer wichtigen Unterstützung mit angstgetriebener Flucht aus Positionen fadete er, weil er bald die Gegenseite erwartete.
 
 ## Regeln und Kriterien
 
@@ -63,6 +81,12 @@ aktualisiert: 2026-10-30
 - Das Tief des Vortags und das Overnight-Tief ziehen oft überdurchschnittlichen Handel an.
 - Das linke Tal der Formation muss über dem vorherigen Tief, dem Prior Trough, liegen.
 - Zusammen mit der linken Schulter über dem vorherigen Hoch ist das die von Chang und Osler verlangte Bedingung, dass vor dem Schulter-Kopf-Schulter-Top ein Aufwärtstrend bestand.
+- Ist die Distanz zwischen den Tiefs 2 und 3 kleiner als zwischen den Tiefs 1 und 2, ist der Trend schwach.
+- Ist die Distanz zwischen den Tiefs 3 und 4 größer als zwischen den Tiefs 2 und 3, ist der Trend stark.
+- Das Ende der Bewegung an einem Tief steht erst fest, wenn ein vollständiger Pivot mit der gewählten Kerzenzahl links und rechts vorliegt.
+- Ein Shakeout oder Spring braucht den Bruch eines vorherigen Tiefs und eine passende Lage: im Abwärtstrend nach einem Selling Climax unter den letzten Kerzen, im Aufwärtstrend nahe der Kanallinie und überkauft, oder unten in der Range an einer Unterstützung.
+- Die kleineren Tiefs der Pivotpunkte sind die Liquiditätszonen, an denen auf diesen Fehlausbruch nach unten gewartet wird.
+- Beim Shakeout trifft der Preis ein neues Tief und schließt am oberen Ende der Kerze. Ob das über eine oder mehrere Kerzen geschieht, ändert die Schlussfolgerung der Ablehnung nicht.
 
 ## Risiken und Grenzen
 
@@ -71,6 +95,8 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Silber Juli 2012 hielt über der Unterstützung am Tief vom März 2012; am 4. April schloss der Preis 2,22 Dollar tiefer bei passend gestiegenem Volumen, elf Sitzungen blieben in dieser Spanne, und der Bruch ab dem 23. April brachte in den nächsten Tagen 1,88 Dollar Abverkauf.
+- Die erste Abwärtsbewegung endet nicht an der ersten Liquiditätszone, weil dort links keine zwei tieferen Kerzen liegen und kein neuer Pivot entstanden ist, sondern an der zweiten.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -90,5 +116,12 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 153–172 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-009-p153-p172|S. 153–172]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
 
 ## Verwandte Themen

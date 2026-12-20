@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Self-Attribution Bias
@@ -20,6 +20,7 @@ aktualisiert: 2026-11-05
 
 - Der Self-Attribution Bias ist die Neigung, vergangene Erfolge und Misserfolge verzerrt und selbstgerecht auszulegen.
 - Self-Attribution lässt Menschen sich Ergebnisse als Verdienst anrechnen, auch wenn sie durch Glück entstanden sind, und die Verantwortung für schlechte Ergebnisse abstreiten, indem sie sie auf Pech zurückführen.
+- Das Fragment beschreibt den Attribution Bias als systematische Fehler, wenn Menschen das eigene Verhalten und das Verhalten anderer bewerten oder Gründe dafür suchen.
 
 ## Kernaussagen
 
@@ -65,9 +66,32 @@ aktualisiert: 2026-11-05
 - Auspacken mildert das Überbeanspruchen von Verdienst und hat einen Preis: Es senkt Zufriedenheit und Interesse an künftiger Zusammenarbeit bei denen, die mehr beigetragen haben oder glauben, mehr beigetragen zu haben. Wir sind am glücklichsten, wenn wir uns täuschen.
 - Menschen glauben, andere handelten nach ihrer Disposition, und gleichzeitig, sie selbst handelten nach ihren Umständen. Schlechtes Verhalten wenigen schlechten Äpfeln zuzuschreiben liegt nahe; die Masse der Evidenz spricht für die situationale Sicht, dass gute Leute in der falschen Situation schlecht werden.
 - Den Erfolg von CEOs lesen wir als Folge ihrer Disposition, der fundamentale Attributionsfehler, und stehen solchen Personen in Ehrfurcht gegenüber.
+- Kahneman schrieb 2011, wir überschätzten, wie viel wir von der Welt verstehen, und unterschätzten die Rolle des Zufalls; Überkonfidenz gehört zu den robustesten Befunden der experimentellen Psychologie und kann zu suboptimalen Ergebnissen führen.
+- Trader in Schwierigkeiten schieben die Schuld auf andere, auf Pech oder auf sonst etwas, weil es schmerzt, die Ursache des Scheiterns in sich selbst zu suchen.
+- Verlierer schreiben das Scheitern der Kontogröße zu; sich unterkapitalisiert zu nennen, vermeidet die Anerkennung von Overtrading, schlampigem Money Management und fehlender Disziplin.
+- Nach dem Ausstoppen gilt die verspätete Marktwende als Beweis, die eigene Methode sei richtig gewesen und nur das zu kleine Konto schuld.
+- Elder verlangt, mit dem Beschuldigen aufzuhören und die Verantwortung für die eigenen Handelsergebnisse zu übernehmen.
+- Positive Attributionsverzerrungen schreiben positive Ausgänge uns selbst zu und negative Ausgänge den Umständen. Einen guten Marktcall klopft man sich auf die Schulter, wenn man Geld verdient, und beklagt manipulierte Märkte, wenn man verliert.
+- Dieselbe Verzerrung lässt Menschen sich im Vergleich mit anderen ungewöhnlich günstig sehen.
+- In einer Medizinstudentenklasse bewerteten die Teilnehmer sich gegenüber den Kommilitonen auf einer Fünf-Punkte-Skala, auf der 1 weit unter dem Durchschnitt, 3 Durchschnitt und 5 weit über dem Durchschnitt bedeutet, für Eigenschaften wie fürsorglich und motiviert. Sehr wenige setzten sich auf Durchschnitt oder darunter. Durchgängig hielten sich 90 Prozent der Gruppe für besser als der Durchschnitt.
+- Dieselbe Übung in Tradergruppen zeigte die positive Attributionsverzerrung ebenso klar. Die meisten Trader bewerten sich in der Fähigkeit über dem Durchschnitt, obwohl die Ergebnisse diese Sicht im Allgemeinen nicht tragen.
+- Nach der Kluft zwischen Selbstbild und tatsächlicher Performance gefragt, nennen sie ihr Potenzial, ihre jüngste Verbesserung und situative Einflüsse, die die Performance behindern.
+- Der Self-Attribution Bias ist kognitiv. Ein gewisses Maß ist für unternehmerischen Erfolg wahrscheinlich nötig; ohne Kenntnis der richtigen Handelswahrscheinlichkeiten wird er zum Rezept für ein Desaster.
+- Den Bias bei anderen zu erkennen ist viel leichter als bei sich selbst. Zu glauben, man sei ungewöhnlich selbstbewusst und gegen ihn immun, ist selbst ein typisches Beispiel.
+- Zwei Gefahren: Wer eigene Fehler nicht als Fehler erkennt, kann aus ihnen nicht lernen. Glückliche Ausgänge dem Können gutzuschreiben erzeugt danach Überkonfidenz, Overtrading und aggressives Position Sizing.
+- Viele Market Maker verkauften Puts mit 20 bis 30 Delta und hedgeten mit at-the-money- oder Upside-Optionen. Sie schreiben die Strike-Wahl, den Verkauf am Offer, ein quantitatives Skew-Bewertungsmodell und das Hedging dem eigenen Können zu. Nach dem Blow-up, den nicht alle erleben, folgt eine Pechgeschichte: das Clearinghouse habe panisch reagiert, die Technik habe versagt oder der Broker habe einen Fehler gemacht. In Wirklichkeit war es ein Spiel mit positivem Erwartungswert und extremem Abwärtsrisiko.
+- Beim Market Making in einer Glückssträhne werden Gewinne der Fähigkeit zugeschrieben, den Informationsgehalt von Trades zu lesen, obwohl Glück wahrscheinlicher ist. Das führt zu zu aggressivem Handel und zu Quotes, die auf vermeintliche Information reagieren und das Inventar vernachlässigen. Schutz ist, nach Erfolgen nicht mehr Risiko zu nehmen, als die Kontogröße rechtfertigt.
+- Gewinnende Trades hängen typischerweise von vielen Faktoren ab, und Glück ist die größte Komponente jedes einzelnen Trades. Selbst danach bleiben viele Faktoren, die vor dem Trade nie bedacht wurden. Solide statistische Analyse ist die beste Verteidigung. Gute Trades sind nicht dasselbe wie gewinnende Trades.
+- Gervais und Odean (2001) legen nahe, dass der Self-Attribution Bias mit der Erfahrung abnimmt. Ältere Trader haben gelernt, dass viel Glück im Spiel ist.
+- Beim Erforschen der Fundamentaldaten eines Unternehmens wird man leicht immer überzeugter, mit der Position recht zu haben. Das kann ein klumpiges, undiversifiziertes Portfolio erzeugen.
 
 ## Funktionsweise
 
+- Daniel, Hirshleifer und Subrahmanyam schlugen 1998 ein Feedback-Modell vor, das Überkonfidenz und verzerrte Self-Attribution verbindet: Anleger kaufen überkonfident und treiben Preise hoch, anschließend überreagieren sie auf bestätigende Nachrichten, was Preistrends verstärkt und positives Momentum erhält.
+- Überkonfidenz löst auch den Hindsight Bias aus, vergangene Ereignisse für vorhersehbarer zu halten, als sie waren.
+- Die Erklärungen von Barberis und Koautoren 1998 und von Daniel und Koautoren 1998 führen Momentum-Gewinne auf Marktineffizienzen aus Anlegerverhalten zurück, im Unterschied zu Hong und Stein, die Marktunvollkommenheiten betonen.
+- Wer Verluste erleidet, schreibt sie leicht einem geheimnisvollen Sie zu, das die Preise manipuliert, dem Random Walk, dem Präsidenten oder allem anderen, nur nicht der eigenen Unwissenheit.
+- Lefèvre nennt Unwissenheit den ersten tödlichen Feind. Helle und beruflich erfolgreiche Menschen scheitern am Markt häufig, weil Ehrgeiz und Durchhaltevermögen dort zu Starrsinn werden und die eigene Rolle am Verlust verdecken.
 
 ## Voraussetzungen
 
@@ -81,6 +105,9 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Trader, die ihre Fähigkeiten überschätzen, werden wahrscheinlich nicht von sich aus erkennen, dass sie sich an verschobene Marktbedingungen anpassen müssen.
+- Der Glaube an sich selbst ist für Erfolg nötig. Flexibilität in diesem Glauben ist für fortdauernden Erfolg nötig.
+- Dieselbe Verzerrung, die einzelne Trades trifft, kann Handelskarrieren bedrohen.
 
 ## Beispiele
 
@@ -92,6 +119,11 @@ aktualisiert: 2026-11-05
 - So nähren am Ende sowohl Gewinne als auch Verluste das Kompetenzgefühl, und der Glaube an die eigene Fähigkeit bleibt trotz wachsender Verluste erhalten.
 - Aronson hörte als Händler häufig solche Rationalisierungen und war selbst daran beteiligt, bis er früh ein Handelslogbuch mit vorher festgelegten Ausstiegspunkten führte, an denen er eine frühere Prognose als falsch anerkennen musste.
 - Seine Prognosen beruhten auf subjektiver technischer Analyse, die Bewertungskriterien waren aber im Voraus objektiv definiert; erst eine beträchtliche Menge negativen Feedbacks erschütterte den Glauben an die eigenen Fähigkeiten.
+- Joe hielt sich für einen sehr erfolgreichen Trader und schrieb die jüngste schwache Performance einem Einbruch zu. Deshalb suchte er Hilfe für die Psyche, obwohl er eine Anpassung an die veränderte Market-Making-Umgebung brauchte.
+- Maxwell deutete den Rückgang als Stress, Burnout, Hochgeschwindigkeitsalgorithmen und pures Pech.
+- Das Beispiel lautet: Dieser eine Trade gelang wegen der eigenen Technik, und nicht wegen zufälliger Marktbewegungen.
+- In der Verlustserie fällt der Autor in den Attribution Bias und begründet seine Verluste weg.
+- Er notiert den Vorgang, weil er während des Tradings ablief. Dieselben Prozesse entstehen beim Leser und müssen durchdacht werden, damit man ihnen nicht zum Opfer fällt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -111,6 +143,13 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 96–115 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-006-p096-p115|S. 96–115]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 134–153 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-008-p134-p153|S. 134–153]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 628–647 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-034-p628-p647|S. 628–647]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 39–58 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 

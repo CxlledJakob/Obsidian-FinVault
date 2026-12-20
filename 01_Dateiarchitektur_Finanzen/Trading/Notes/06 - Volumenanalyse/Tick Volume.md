@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Tick Volume
@@ -22,6 +22,7 @@ aktualisiert: 2026-10-30
 - Ein Tick-Chart baut jede Kerze aus einer festen Zahl von Ticks statt aus einer festen Uhrzeit. Ein Tick ist ein Auftrag, der einen oder hundert Kontrakte umfassen kann.
 - Tick-Daten sind schlicht Änderungen des Preises.
 - Volumen ist Aktivität und kann sich in diesem Sinn im Preis zeigen.
+- Tick Volume ist die Zahl der Preisänderungen in einer gewählten Zeitspanne, etwa 10 Minuten oder einer Stunde. Es heißt so, weil die meisten Änderungen einen Tick betragen.
 
 ## Kernaussagen
 
@@ -41,6 +42,26 @@ aktualisiert: 2026-10-30
 - Ein Qualitäts-FX-Broker liefert normalerweise einen Qualitäts-Feed.
 - Im Spot-Forex gibt es immer Marktmanipulation. Coulling hält ihn in vielerlei Hinsicht für den am stärksten manipulierten Markt und nennt die Währungskriege als Beleg.
 - Coulling garantiert, dass man mit Tick Volume erheblich erfolgreicher ist als ohne.
+- Manche Börsen melden kein Intraday-Volumen; Daytrader nutzen dann Tick Volume als Ersatz für das echte Volumen.
+- Die Zahl der Geschäfte ist eine andere, weniger objektive Volumenmessung, weil sie ein Geschäft über 100 Stück nicht von einem über 5000 Stück unterscheidet. Tick Volume zählt Preisänderungen, nicht diese Geschäftszahl und nicht die Stückzahl.
+- Im dezentralen Devisenmarkt ohne Volumenmeldung dient ersatzweise das Volumen der Währungs-Futures gegen den US-Dollar, gehandelt in Chicago und an den elektronischen Börsen, weil beide Märkte auf dieselben Kräfte reagieren.
+- Forex-Trader haben kein tatsächliches Volumen, auf Intraday-Charts aber Tick Volume.
+- Tick Volume misst die Zahl der Geschäfte in einer Zeitperiode und nicht die Kontraktzahl je Geschäft und spiegelt damit die Handelsaktivität.
+- Die Gipfel und Täler der True Range decken sich mit dem Tick Volume.
+- Weis plottet das Tick Volume als Linie über dem True-Range-Histogramm und darunter die Netto-Auf- und Abwärtsdifferenzen.
+- Für das Histogramm der Aktie verwendet er tatsächliches Volumen, nicht Tick Volume.
+- Spanne 30 Pips, Netto-Abwärtsvolumen minus 99 Ticks und Tick-Volumen 441 waren an Bar 2 zugleich neue Hochs; das größte Tick-Volumen des Tages lag an Bar 13 bei 546.
+- Der Drei-Tick-Wellenchart der September-2001-Bonds zählt das Wellenvolumen in Ticks; 300 Ticks auf der 3/32-Welle sind höchst ungewöhnlich und wären auf einer 8/32- oder 16/32-Welle unauffällig.
+- Für Intraday-Devisen bevorzugt Weis einen empfindlichen Tick-Bar, der nicht an eine feste Uhrzeit gebunden ist: ein 250-Tick-Bar kann wenige Sekunden oder 20 Minuten und mehr dauern.
+- Zur gröberen Preisstruktur sieht er auch den 5000-Tick-Bar bei Währungen und den 9000-Tick-Bar beim S&P.
+- Abbildung 10.1 konstruiert eine 3-Pip-Welle aus den Schlüssen von 250-Tick-Bars und trägt das gesamte Kontraktvolumen jedes Tick-Bars.
+- Das Tick-Bar-Volumen unterscheidet die Säulen kaum; das kumulierte Wellenvolumen zeigt den Rücksetzer von 1100 Kontrakten und den Abverkauf von 4100 Kontrakten.
+- Im programmierten Wellenchart spiegelt der Abstand zwischen den Wellen ihre Dauer, und die Breite der Volumenbalken ist eine Funktion der Zeit.
+- Ein Tick ist eine Transaktion, eine Verhandlung zwischen zwei Parteien; die aktuelle Kerze schließt und eine neue öffnet, wenn eine festgelegte Zahl von Ticks stattgefunden hat.
+- Die Zahl der Ticks wird von Markt zu Markt anders gesetzt, weil die Volatilität sich unterscheidet, und durch Tests gefunden.
+- Das Volumen der Kerzen ist im Allgemeinen sehr ähnlich; feine Unterschiede bleiben informativ, weil der Chart Transaktionen zählt und nicht die in diesen Transaktionen gehandelte Menge.
+- Ein Chart auf 1000 Ticks erzeugt eine neue Kerze nach 1000 Ticks; die Menge dieser 1000 Transaktionen unterscheidet sich, und eine Transaktion kann einen oder mehrere Kontrakte umfassen.
+- Gegenüber dem Volumen-Chart ignoriert der Tick-Chart, wie viele Kontrakte, Aktien oder Einheiten je Transaktion gehandelt wurden; der Volumen-Chart wartet, bis eine feste Menge gehandelt ist, unabhängig von der Zahl der Trades.
 
 ## Funktionsweise
 
@@ -48,6 +69,11 @@ aktualisiert: 2026-10-30
 - Während der Veröffentlichung und unmittelbar danach entsteht jeder dieser Balken in Sekunden.
 - Ein Chart, der zuvor eine Stunde zum Füllen gebraucht hat, ist dann innerhalb von Minuten ein volles Bild.
 - Diese Beschleunigung ist Aktivität und darf als repräsentativ für Volumen gelten.
+- In den 1990er Jahren war bei Bond-Futures kein Volumen je Geschäft verfügbar, und das verwendete Tick Volume ergab sehr kleine Zahlen.
+- Um jedem Trade ein Volumen zuzuweisen, gilt jedes Geschäft des Tages als Schluss am Ende der Ein-Minuten-Periode; das begrenzt die Tagessession auf 400 Preisänderungen und liefert zu jeder Preisänderung ein Volumen.
+- Folge-Minutenschlüsse zum selben Preis werden im Volumen addiert.
+- Ohne einen einzigen wiederholten Schluss wären 400 Datenpunkte in einer Session denkbar; statistisch möglich, kam das nicht vor.
+- Ein vollständiger 1/32-Chart vom 29. November 1993 hatte 258 von höchstens 400 Wellen; die Reversal von 3/32 reduzierte die Wellen auf 32.
 
 ## Voraussetzungen
 
@@ -68,6 +94,12 @@ aktualisiert: 2026-10-30
 - Volumen ist relativ, deshalb sind kleine Abweichungen zwischen den Feeds unerheblich, solange immer derselbe Feed verwendet wird.
 - Verglichen wird der eigene Volumenbalken nur mit früheren Balken desselben Feeds.
 - Für Tick-Daten im Spot-Forex genügt dieser Balkenvergleich, solange der Feed Aktivität anzeigt.
+- Ein scharfer Tick-Anstieg über vier Minuten, dessen Kaufaufwand nur 1/32 über das Eröffnungshoch netto bringt, zeigt, dass die Eröffnungsrally ihr Ende erreicht hat.
+- Sinkt das Volumen auf den nächsten Upticks auf 9 und 5, ist die Nachfrage schwächer und der Abverkauf nicht beendet.
+- Ein Volumenstoß von 21 Ticks stoppt den Anstieg vorübergehend.
+- Fünf Minuten und der größte Block des Tages, 33 Ticks, die nur 1/32 Gewinn bringen, zeigen Mühe, aufwärts voranzukommen.
+- 60 Ticks auf einer Welle, die nur 1/32 über das vorige Hoch gewinnt und schwerer ist als die früheren Rallys, zeigen Angebot; 60 Ticks waren zugleich der schwerste Wert des Tages auf der verkürzten letzten Aufwärtswelle.
+- Das Volumen am Downtick 11629 war das größte seit dem 28. November, und der Abverkauf von 11631 auf 11628 trug das größte Volumen seit dem Tief bei 11608.
 
 ## Risiken und Grenzen
 
@@ -104,6 +136,11 @@ aktualisiert: 2026-10-30
 - A Complete Guide to Volume Price Analysis.pdf, S. 20–39 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-002-p020-p039|S. 20–39]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 115–134 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-007-p115-p134|S. 115–134]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 134–153 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-008-p134-p153|S. 134–153]]
+- The New Trading For a Living.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-008-p134-p153|S. 134–153]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen
 

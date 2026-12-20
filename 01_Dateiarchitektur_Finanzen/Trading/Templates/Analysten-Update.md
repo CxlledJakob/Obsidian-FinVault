@@ -1,127 +1,76 @@
----  
+---
+typ: analysten-update
+status: review
+quelle: Patreon
+analyst: The Long Investor
+veröffentlicht:
+instrument:
+ticker:
+isin:
+analyseart:
+  - technisch
+zeithorizont:
+quell_url:
+vorgänger:
+nachfolger:
+hauptkategorie: Technisch
+kategorie: "1 Analyse"
+einordnung_regel:
+datum_status:
+gmail_message_id:
+erwaehnte_ticker: []
+konzepte: []
+pruefhinweise: []
+importiert_am:
+verarbeitung:
+  workflow:
+  prompt_version:
+  modell:
+---
 
-typ: analysten-update  
+# {{date}} – {{ticker}} – Analysten-Update
 
-status: review  
+## Zusammenfassung
 
-quelle: Patreon  
+## Marktstand zum Veröffentlichungszeitpunkt
 
-analyst: Analyst-01  
+## Technisches Szenario
 
-veröffentlicht:  
+### Primärszenario
 
-instrument:  
+### Alternatives Szenario
 
-ticker:  
+## Unterstützungen
 
-isin:  
+## Widerstände
 
-analyseart:  
+## Kauf- oder Beobachtungszonen
 
-- technisch / fundamental
+## Invalidationsmarken
 
-zeithorizont:  
+## Kursziele
 
-quell_url:  
+## Elliott-Wellen-Struktur
 
-vorgänger:  
+## Fundamentale Aussagen
 
-nachfolger:  
+## Änderungen gegenüber dem vorherigen Update
 
----  
+## Bedingungen für eine Neubewertung
 
-  
+## Unsicherheiten und Risiken
 
-# {{date}} – [Instrument] – Analysten-Update  
+## Originalabbildungen und Anhänge
 
-  
+**Originaltext:**
 
-## Zusammenfassung  
+## Quellenangabe
+- **Plattform:** Patreon
+- **Analyst:** The Long Investor
+- **Veröffentlichungsdatum:**
+- **Originalbeitrag:**
+- **Importart:** E-Mail, Gmail-Automation
 
-  
-
-## Marktstand zum Veröffentlichungszeitpunkt  
-
-  
-
-## Technisches Szenario  
-
-  
-
-### Primärszenario  
-
-  
-
-### Alternatives Szenario  
-
-  
-
-## Unterstützungen  
-
-  
-
-## Widerstände  
-
-  
-
-## Kauf- oder Beobachtungszonen  
-
-  
-
-## Invalidationsmarken  
-
-  
-
-## Kursziele  
-
-  
-
-## Elliott-Wellen-Struktur  
-
-  
-
-## Fundamentale Aussagen  
-
-  
-
-## Änderungen gegenüber dem vorherigen Update  
-
-  
-
-## Bedingungen für eine Neubewertung  
-
-  
-
-## Unsicherheiten und Risiken  
-
-  
-
-## Originalabbildungen und Anhänge  
-
-  
-
-## Quellenangabe  
-
-  
-
-- **Plattform:** Patreon  
-
-- **Analyst:** Analyst-01  
-
-- **Veröffentlichungsdatum:**  
-
-- **Originalbeitrag:**  
-
-- **Importart:** E-Mail / Patreon-Post / manuell  
-
-  
-
-## Verknüpfungen  
-
-  
-
-- **Wertpapierverlauf:**  
-
-- [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]  
-
-- [[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|Unterstützungen & Widerstände]]
+## Verknüpfungen
+- **Wertpapierverlauf:**
+- **Theorie:**

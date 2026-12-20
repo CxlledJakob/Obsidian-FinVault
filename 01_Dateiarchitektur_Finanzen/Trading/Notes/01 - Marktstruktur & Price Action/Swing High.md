@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Swing High
@@ -18,6 +18,7 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Ein Pivot ist eine Preisformation, die einen Wendepunkt im Markt erzeugt, gebildet mit mindestens zwei Kerzen links und rechts der Kerze, die den Pivotpunkt erreicht.
 
 ## Kernaussagen
 
@@ -43,6 +44,24 @@ aktualisiert: 2026-10-30
 - Der Einstieg der Swing-Strategie liegt über diesem Swing-Hoch.
 - Ein neues Hoch, dem eine scharfe Umkehr durch das davor liegende Swing-Tief folgt, nimmt dem Muster die bullische Qualität.
 - Der Stop wird nachgezogen, nachdem ein vorausliegendes Hoch genommen wurde, weil das zugehörige Tief dann als abgeschlossen gelten kann.
+- Ein lokales Maximum der Preisreihe ist ein Wendepunkt, wenn der Kurs danach so weit fällt, dass der Betrag der negativen Rendite größer ist als ein festgelegter Bruchteil der lokalen annualisierten Renditevolatilität.
+- Nach einem lokalen Minimum muss der nächste Wendepunkt ein lokales Preismaximum sein. Im Intervall von a bis t wird der lokale Höchstpreis p gesucht, und der Rückgang von p bis t muss größer sein als k Prozent der lokalen Volatilität bei t, rückwärts blickend.
+- Im General-Motors-Beispiel ist die Antwort bei p gleich m und t gleich t1 noch nein. Erst wenn b als lokales Maximum feststeht, t größer als t2, und dann erst bei t gleich t3, lautet die Antwort ja.
+- Die Spezifikation nutzt ein Fenster von 20 Tagen für die lokale Volatilität, einen Annualisierungsfaktor von 16 und einen qualifizierenden Bruchteil von 30 Prozent.
+- Ein Rückgang vom Gipfel um 25 Prozent der lokalen Volatilität erkennt vier zusätzliche lokale Extrema gegenüber 30 Prozent, ohne den Reihenendpunkt. Zwei lokale Gipfel Mitte 1997 bleiben unerkannt und liefern in wenigen Tagen etwa minus 4 Prozent.
+- Ein Rückgang um 20 Prozent der lokalen Volatilität erkennt acht zusätzliche lokale Extrema gegenüber dem 30-Prozent-Kriterium, die vier des 25-Prozent-Kriteriums und vier weitere.
+- In anderen Beispielen erfasst ein weniger strenges Kriterium bei geänderter Fensterlänge nicht immer die vollständige Menge der Wendepunkte eines strengeren Kriteriums. Die Analyse ist strikt statistisch; die Ereignisse spiegeln Sentiment, das von branchenfremden Nachrichten oder von keiner benennbaren Ursache getrieben sein kann.
+- Zur Risikominimierung werden Paare gesucht, deren Gipfel zeitnah liegen und zwischen den Ereignissen ähnlich große Bewegungen zeigen.
+- Im Popcorn-Prozess ist ein Gipfel nur dann von Handelsinteresse, wenn er weit genug vom Mittel entfernt ist, dass die Rückkehr zum Mittel ökonomisch lohnt. Ein Gipfel, der zwei Täler trennt, kann nahe am Mittel liegen.
+- Ein legitimes Hoch in der Peak-and-Trough-Analyse verlangt, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
+- Das Beispiel mit vorangehendem Hoch 6, Tief 4 und Schluss 4,25 bei A war kein legitimes Hoch, weil dieses Retracement fehlte.
+- Andere Autoren akzeptieren kleinere Pivots mit nur einer Kerze links und rechts; keine Konfiguration ist besser, der Trader wählt sie, und objektiv gilt: je mehr Kerzen den Pivot bilden, desto größer seine Stärke.
+- Pivots dienen der Trendanalyse, dem Finden von Handelsgelegenheiten und der Positionsführung, weil dort Limit Orders liegen.
+- Teilnehmer sehen den Pivot als Unterstützung oder Widerstand, an dem der Preis früher gedreht hat, und erwarten, dass er in derselben Zone wieder dreht.
+- Beim Doppeltop bleibt die Bewegung, die ein neues Hoch erreicht, auf dem Niveau des vorherigen Hochs und dreht dann.
+- Beim Pullback erreicht die Bewegung das vorherige Hoch nicht und dreht vorher.
+- Bei der Bären- oder Bullenfalle überschreitet sie das vorherige Hoch um bis zu 20 Prozent und dreht dann.
+- Der Klimax kehrt den vorherigen Impuls nach dem letzten Impuls vollständig und kraftvoll um.
 
 ## Funktionsweise
 
@@ -107,6 +126,10 @@ aktualisiert: 2026-10-30
 - Der Go-long-Einstieg des Swing-Breakouts liegt einen Tick über dem jüngsten Swing-Hoch.
 - Der Trade in Aufwärtsrichtung wird eingegangen, wenn der Markt ein Swing-Hoch in der erwarteten Trendrichtung überschreitet.
 - Der initiale Schutzstop der Momentum-Reversal-Strategie wird einen Tick über dem Swing-Hoch gelegt, das vor dem Einstieg entstanden ist.
+- Liegen mehrere Pivotpunkte beisammen, werden vorrangig die Orders im zeitlich am weitesten zurückliegenden Pivot berücksichtigt.
+- Im Aufwärtstrend werden nur Pivots berücksichtigt, die während dieses Aufwärtstrends entstanden sind; nach einem vollen Zyklus ist ein bullischer Pivot im folgenden Abwärtstrend weniger bedeutsam, besonders weit zurück.
+- Je länger der Zeitrahmen der Entstehung, desto stärker der Pivot; je weiter er zeitlich zurückliegt, desto unwichtiger wird er.
+- Das Ende einer Bewegung ist erst erkannt, wenn ein vollständiger Pivot in der gewählten Konfiguration vorliegt.
 
 ## Risiken und Grenzen
 
@@ -164,5 +187,8 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 270–289 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-019-p270-p289|S. 270–289]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

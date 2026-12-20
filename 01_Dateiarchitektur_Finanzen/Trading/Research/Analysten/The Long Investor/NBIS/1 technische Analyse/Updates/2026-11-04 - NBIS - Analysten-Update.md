@@ -12,7 +12,7 @@ analyseart:
   - fundamental
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nbis-new-count-174367692"
-vorgänger: ""
+vorgänger: "[[2026-10-30 - NBIS - Analysten-Update]]"
 nachfolger: "[[2026-11-05 - NBIS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"

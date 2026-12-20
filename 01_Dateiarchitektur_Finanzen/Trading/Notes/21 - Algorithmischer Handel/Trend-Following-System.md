@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-18
 ---
 
 # Trend-Following-System
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-01
 
 ## Kurzdefinition
 
+- Trendfolge ist der systematische Prozess, extreme Bewegungen im Markt einzufangen, mit dem Ziel, im Markt zu bleiben, solange der Markt seine Bewegung fortsetzt.
 
 ## Kernaussagen
 
@@ -66,6 +67,24 @@ aktualisiert: 2026-11-01
 - Beispiel 1.1 erzeugt eine Renditereihe mit der Kurtosis der TU-Futures, aber ohne serielle Autokorrelationen, und trifft in 12 Prozent der Zufallsziehungen die Renditen der TU-Momentum-Strategie.
 - Der kumulierte Verlust aufeinanderfolgender Verlustpositionen kann trotz begrenztem Einzelverlust ruinös sein.
 - Momentum-Strategien überstehen Risiken und können in ihnen gedeihen, schnitten aber in der Folge riskanter Ereignisse schlecht ab.
+- Gilt ein Trend und ist der Kurs derzeit niedrig, wird jetzt leerverkauft und später noch tiefer gekauft. Ist der Kurs hoch, wird jetzt gekauft und später höher verkauft.
+- Trendende Kurse haben Momentum. Die Strategie heißt dann Momentum-Strategie.
+- Ursachen sind die langsame Diffusion von Information, geänderte Gewinnerwartungen mit PEAD, die schrittweise Ausführung großer Orders und Herdenverhalten.
+- Die schrittweise Großorder aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich die meisten Fälle von kurzfristigem Momentum.
+- Wettbewerb verkürzt den Horizont, über den der Trend anhält. Nach dem Gleichgewichtspreis sind neue Einstiege unprofitabel.
+- Momentum aus Liquiditätsbedarf und aus der Herde hat keinen zuverlässig schätzbaren Horizont und lässt sich darauf nicht profitabel handeln.
+- Prognosen von Volatilitätsregimen mit GARCH helfen Optionshändlern und geben einem Aktien-Trendfolge-System keine Hilfe.
+- Manche Hochfrequenzstrategien sind trendfolgend, andere mean-reverting. Manche sind marktneutrale Paarhändler, andere direktionale Long-only-Händler.
+- Im Allgemeinen nutzen sie winzige Ineffizienzen oder stellen vorübergehend Liquidität gegen eine kleine Gebühr.
+- Die feste Haltedauer ist der Standardausstieg auch für ein Momentum-Modell. Sie wird typischerweise kürzer, wenn mehr Händler die Gelegenheit aufgreifen.
+- Ein Ausstieg, sobald ein jüngeres Einstiegssignal gegen die Position steht, ist bei Momentum aus der Modelllogik begründet und ersetzt einen willkürlichen Stop-Preis.
+- Die Jahr-für-Jahr-Strategie nach Heston und Sadka 2007 ist eine saisonale Trendstrategie: jeden Monat die Titel kaufen, die im selben Monat des Vorjahres am besten waren, und die damals schlechtesten leerverkaufen.
+- Hedger zahlen über lange Zeiträume und im Mittel erwartete Kosten, und die Gegenseite der Spekulanten hat einen positiven Erwartungswert; der Index nimmt deshalb Positionen mit positivem Erwartungswert.
+- Als bekanntes Beispiel einer erfolgreichen Overlay-Strategie auf Trendfolge verweisen die Autoren auf Mulvey, Kaul und Simsek (2004); weitere Belege nennen Bodie und Rosansky (1980), Chan, Jegadeesh und Lakonishok (1996), Erb und Harvey (2006) sowie Rouwenhorst (1998).
+- Der Futuresmarkt wird von professionellen CTAs beherrscht, die meist Trendfolgestrategien mit sehr großen Geldbeträgen einsetzen.
+- Ein großes Trendfolgesystem zusammen mit einem sehr kurzfristigen System für Konsolidierungen soll in trendlosen Phasen Geld verdienen, die Drawdowns des Trendsystems mildern und in die Trends mit höherer Kapitalbasis laufen.
+- Wer einen großen Trend erfassen will, nutzt einen recht weiten Stop, verdient nur an 30 bis 50 Prozent der Positionen und zielt auf Gewinne bis zum 20-Fachen des durchschnittlichen Risikos.
+- Wer einsteigt, weil einfach ein großer Trend beginnen soll, gibt dem Markt viel Raum und einen sehr weiten Stop.
 
 ## Funktionsweise
 
@@ -75,6 +94,14 @@ aktualisiert: 2026-11-01
 - Weitere Einstiege sind ein neues N-Tage-Hoch, das Überschreiten des N-Tage-Durchschnitts oder des exponentiellen Durchschnitts, das Überschreiten des oberen Bollinger-Bandes und ein Übergewicht der Aufwärtstage in einem gleitenden Fenster.
 - Der Alexander-Filter kauft, wenn die Tagesrendite um mindestens x Prozent steigt, und verkauft und geht short, wenn der Preis von einem folgenden Hoch um mindestens x Prozent fällt.
 - Der S&P DTI ist long, wenn ein Future über seinem exponentiellen Durchschnitt liegt, und short, wenn er darunter liegt, mit monatlichem Rebalancing über 24 Futures.
+- Eine Filterregel kauft, wenn der Preis um X Prozent über ein früheres Tief steigt, und hält, bis er um X Prozent unter ein früheres Hoch fällt.
+- Sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus: was stark gestiegen ist, steigt eher weiter, als dass es fällt.
+- Kleinere Schwellen erzeugen mehr Transaktionen je Periode und höhere Transaktionskosten.
+- Die Relative Stärke ist eine Variante: sie setzt jüngere Preise ins Verhältnis zum Durchschnitt über eine festgelegte Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
+- Der Princeton University Index wendet Momentum- und Terminkurvenfaktoren auf Futures-Märkte an und erweitert die klassischen Trendfolgeregeln von Frank Vannerson bei Commodity Corp und später bei Mt. Lucas.
+- Als zweiter Faktor wird das Rendite-Momentum jedes Rohstoffs über die vergangenen sechs bis zwölf Monate gemessen; ist es positiv, wird das Exposure in diesem Rohstoff erhöht, und das Portfolio wird zweimal im Monat rebalanciert.
+- Dynamisches DEO nutzt die Trendeigenschaft der Zinsen und das Volatilitätsniveau der Aktienrenditen.
+- Die erwartete Rendite von Rohstoff-Futures hängt davon ab, wie stark Produzenten oder Konsumenten hedgen, ablesbar an der Form der Terminkurve; scharfes Contango spricht für Konsumenten als Haupthedger, Backwardation für Produzenten.
 
 ## Voraussetzungen
 
@@ -85,6 +112,11 @@ aktualisiert: 2026-11-01
 - Die fünf getesteten Trendfolge-Systeme waren Channel-Breakout, das Kreuz zweier gleitender Durchschnitte, zwei Fassungen von Momentum und MACD gegen seine Signallinie.
 - Die acht getesteten Marktsektoren waren Devisen, Zinsen, Aktienindex, Metalle, Energie, Getreide, Fleisch und Softs.
 - Als Branchensektoren nennt der Text Energie, Grundstoffe, zyklischen Konsum, Basiskonsum, Gesundheit, Finanzwerte und Informationstechnologie sowie Telekom, und als drei Aktienindizes den S&P 500, den NASDAQ 100 und den Russell 2000.
+- Zur Planung gehört, wie das System in stark trendenden Märkten arbeitet, neben volatilen, konsolidierenden und sehr dünnen Märkten.
+- In 10 bis 20 Jahren können andere Teilnehmer den Märkten einen anderen Charakter geben, auch den trendfolgenden Futuresmärkten.
+- Ein Trendhandelsalgorithmus lässt sich mit einer Mean-Reversion-Strategie ergänzen, die negativ zur Trendfolge korreliert. Alternativ wird Rendite gegen weniger Risiko geopfert oder Positionen werden im Drawdown langsam geschlossen.
+- Die im Kapitel gebaute Logik geht long, wenn der SMA über 9 den SMA über 21 nach oben kreuzt, und wechselt auf short oder steigt aus, wenn er nach unten kreuzt.
+- Ein einfacher Indikator, der bullische, bärische oder seitwärts laufende Trends unterscheidet, kann die Strategie stützen.
 
 ## Regeln und Kriterien
 
@@ -92,6 +124,11 @@ aktualisiert: 2026-11-01
 - Am Monatsende wird der Nearby-Future jedes Marktes mit seinem 12-Monats-Durchschnitt verglichen. Liegt der Preis darüber, wird für den nächsten Monat long gehalten, liegt er darunter, short.
 - Die meisten Trendfolge-Systeme erzeugen in 50 bis 65 Prozent der Fälle unprofitable Signale. Das geschieht, wenn die Märkte trendlos sind, und das ist die Mehrheit der Zeit.
 - In Drawdowns verlieren erfolgreiche Trendfolger nicht ungewöhnlich bis zu 30 Prozent ihres Handelskapitals. Großräumige Trends bieten eine Gewinngelegenheit, keine Garantie, und sie verlangt ausreichende Kapitalisierung und richtiges Hebelmanagement.
+- Ein Stop ist für ein Trendsystem in einem Trendmarkt wirksam.
+- Gewinnmitnahme ist in einem Trendmarkt oder bei langfristigem Ansatz weniger wirksam als bei einer Mean-Reversion- oder Kurzfriststrategie.
+- Der Screener wird auf Token gestellt, die schnell steigen, und auf Token, die auf den drei Zeitrahmen 15 Minuten, 1 Stunde und 4 Stunden zugleich schnell wachsen.
+- Als technischer Händler wird bei einem solchen Spike nicht nach dem fundamentalen Katalysator gesucht; die genannten Möglichkeiten sind, den Spike zu skalpen oder ihn long zu gehen.
+- Die offene Frage ist, ob die Bewegung der Gesamtmarktrichtung folgt oder ein eigener Katalysator den Preis treibt.
 
 ## Risiken und Grenzen
 
@@ -101,6 +138,10 @@ aktualisiert: 2026-11-01
 - Stop-Losses widersprechen Mean-Reversion-Einstiegen.
 - Eine einzelne Mean-Reversion-Position kann einen enormen Drawdown erzeugen, und aufeinanderfolgende Momentum-Verluste können trotzdem ruinös werden.
 - In Beispiel 1.1 erreicht eine Reihe mit der Kurtosis der TU-Futures, aber ohne serielle Autokorrelation, in 12 Prozent der Ziehungen dieselben Renditen wie die TU-Momentum-Strategie.
+- Nur die 0,5-Prozent-Regel schlägt Buy-and-hold, und nur vor Transaktionskosten; die 12.514 Trades zehren das eingesetzte Kapital auf.
+- Der Test ist alt, zeigt aber das Grundproblem häufiger kurzfristiger Systeme: Überschussrenditen vor Kosten können nach Kosten verschwinden.
+- Chartisten, die kurze Preisbewegungen verfolgen, gibt es viele, beständige Gewinner darunter wenige.
+- Die Ergänzung der Trendfolge um eine negativ korrelierte Mean Reversion kann selbst Overfitting sein.
 
 ## Beispiele
 
@@ -113,6 +154,12 @@ aktualisiert: 2026-11-01
 - RYMFX und WDTI bilden den DTI ab.
 - Nach Kaufman zeigte eine Studie von Dunn & Hargitt 1970, dass ein Channel-Breakout über vier Wochen, Donchians Vier-Wochen-Regel, das beste von mehreren populären Systemen war, getestet auf 16 Jahren Daten von sieben Rohstoffmärkten.
 - Im Vergleich von Kaufman an Eurodollars für 1985 bis 1994 hatte Channel-Breakout die höchste risikobereinigte Performance gegenüber exponentieller Glättung, der Steigung der linearen Regression, Swing-Breakout und Point-and-Figure.
+- Tabelle 6.1, Fama und Blume (1966) sowie Jensen und Bennington (1970), nennt Strategie-Rendite, Buy-and-hold, Tradezahl und Rendite nach Kosten: 0,5 Prozent ergibt 11,5 gegen 10,4 Prozent, 12.514 Trades, nach Kosten minus 103,6 Prozent; 1 Prozent ergibt 5,5 gegen 10,3, 8.660, minus 74,9; 2 Prozent ergibt 0,2 gegen 10,3, 4.764, minus 45,2; 3 Prozent ergibt minus 1,7 gegen 10,1, 2.994, minus 30,5.
+- Weiter in derselben Tabelle: 4 Prozent ergibt 0,1 gegen 10,1 Prozent, 2.013 Trades, nach Kosten minus 19,5 Prozent; 5 Prozent ergibt minus 1,9 gegen 10,0, 1.484, minus 16,6; 6 Prozent ergibt 1,3 gegen 9,7, 1.071, minus 9,4; 7 Prozent ergibt 0,8 gegen 9,6, 828, minus 7,4; 8 Prozent ergibt 1,7 gegen 9,6, 653, minus 5,0; 9 Prozent ergibt 1,9 gegen 9,6, 539, minus 3,6; 10 Prozent ergibt 3,0 gegen 9,6, 435, minus 1,4.
+- Die längeren Filter derselben Tabelle: 12 Prozent ergibt 5,3 gegen 9,4 Prozent, 289 Trades, nach Kosten 2,3 Prozent; 14 Prozent ergibt 3,9 gegen 10,3, 224, 1,4; 16 Prozent ergibt 4,2 gegen 10,3, 172, 2,3; 18 Prozent ergibt 3,6 gegen 10,0, 139, 2,0; 20 Prozent ergibt 4,3 gegen 9,8, 110, 3,0.
+- Vor 2002 lag ihre durchschnittliche Jahresrendite über 13 Prozent vor Transaktionskosten. Der Autor findet den Effekt danach verschwunden.
+- Sein Backtest auf dem S&P-500-Bestand vom 23. November 2007, mit Survivorship Bias, ergibt minus 0,9167 durchschnittliche Jahresrendite und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
+- Auf 100 Prozent, Juli 1999 bis Juni 2009, hat PUI eine annualisierte geometrische Rendite von 7,32 Prozent, ein Verhältnis Rendite zu Volatilität von 0,95, ein Verhältnis Rendite zu maximalem Drawdown von 0,90, einen schlechtesten Monat von −6,37 Prozent und einen besten Monat von 5,56 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -132,6 +179,14 @@ aktualisiert: 2026-11-01
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 495–514 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-027-p495-p514|S. 495–514]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-011-p144-p163|S. 144–163]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 163–165 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-012-p163-p165|S. 163–165]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen
 

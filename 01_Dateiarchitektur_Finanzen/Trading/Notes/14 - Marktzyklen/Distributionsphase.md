@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Distributionsphase
@@ -43,6 +43,8 @@ aktualisiert: 2026-10-30
 - Die Distributionsphase ist die letzte der drei Dow-Stufen, nach Akkumulation und technischer Trendfolge.
 - In der klassischen Zeichnung mit drei fertigen Stufen ist man beim Einstieg bereits am Anfang dieser Phase.
 - Sie entsteht dort, wo auch Akkumulation, Selling Climax und Buying Climax entstehen: in Unterstützung und Widerstand.
+- Nach dem dritten Grundsatz der Dow-Theorie ist die Distributionsphase die dritte Phase der Haupttrends, nach Akkumulation und Public Participation.
+- Die Phasenfolge folgt dem Gesetz von Ursache und Wirkung: die Range ist die Ursache, der Trend die Wirkung.
 
 ## Funktionsweise
 
@@ -50,6 +52,10 @@ aktualisiert: 2026-10-30
 - Die Zielzone nach dem Anstieg wird als schwach oder erschöpft beschrieben, weil die Insider solche Stauzonen vor der Kampagne als natürliche Verteilungspunkte anvisieren.
 - Auf den Rückläufern eines Preiswasserfalls verkaufen die Insider Inventar zurück, das sie von panischen Verkäufern aufgenommen haben. Sie kaufen ungern irgendwo außer zum Großhandelsziel.
 - Das Volumen dieser Rückläufer ist überdurchschnittlich oder hoch und zeigt weitere Schwäche.
+- Die Phase wird so terminiert, dass der Anstieg ungefähr mit einer günstigen Ankündigung kulminiert, die der Operator dreißig oder sechzig Tage im Voraus kennt. Am Tag der Nachricht macht die Aktie oft den höchsten Preis seit vielen Monaten. Die Bewegung ist hergestellt.
+- In den letzten fünf Sessions vor der Ankündigung wird der Preis mit zunehmender Geschwindigkeit markiert und am Ankündigungstag am Höchstpunkt der ganzen Kampagne geschlossen, mit großer Aktivität und großem Volumen.
+- Publicity, Gerüchte und vage Andeutungen der Insider, dass etwas Gutes komme, ziehen Brokerkunden und eine öffentliche Außenfolge an und verbreitern den Markt, damit eine große Linie abgeladen werden kann.
+- Der breite Markt entsteht durch viele Transaktionen, große Aktivität und Handel in einer großen Zahl von Aktien. Im kleinen Maßstab entsprechen dem die Buying Climaxes.
 
 ## Voraussetzungen
 
@@ -82,5 +88,7 @@ aktualisiert: 2026-10-30
 - A Complete Guide to Volume Price Analysis.pdf, S. 58–77 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-004-p058-p077|S. 58–77]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 77–96 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-005-p077-p096|S. 77–96]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 96–115 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

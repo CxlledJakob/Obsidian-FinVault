@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Stationarität
@@ -41,6 +41,11 @@ aktualisiert: 2026-11-05
 - Der Extremalindex und Leadbetters Sätze sind für streng stationäre Reihen formuliert, nicht nur für schwach stationäre.
 - Notwendig und hinreichend für die schwache Stationarität eines VAR(1) ist, dass alle Eigenwerte von Φ betragsmäßig kleiner als 1 sind, sofern die Kovarianzmatrix von at existiert. Im univariaten AR(1) reduziert sich das auf den Betrag von φ kleiner als 1.
 - Eine Reihe heißt Unit-Root-stationär und I(0), also nicht integriert, wenn alle Nullstellen der Determinante |Φ(B)| außerhalb des Einheitskreises liegen.
+- Bilden die Risikofaktoränderungen eine stationäre Zeitreihe mit stationärer Verteilung, ist die Verteilung der Reihe gegenüber Zeitverschiebungen invariant.
+- Strenge Stationarität bedeutet, dass (Xt1, …, Xtn) für alle Zeitpunkte, alle Verschiebungen k und alle n dieselbe Verteilung hat wie die um k verschobene Auswahl; Kovarianzstationarität, auch schwache oder Stationarität zweiter Ordnung, bedeutet konstante erste und zweite Momente, also konstantes µ und eine nur vom Lag abhängende Autokovarianz.
+- Eine Zeitreihe ist stationär, wenn sie sich nie immer weiter von ihrem Anfangswert entfernt. Technisch ist sie integriert von der Ordnung null, I(0), nach Alexander 2001.
+- Ein Prozess ist stationär, wenn für jedes m und jede messbare Funktion die Verteilung der aus m+1 aufeinanderfolgenden Werten gebildeten Größe nicht von der Zeit abhängt. Alle wahrscheinlichkeitstheoretischen Eigenschaften sind dann zeitlich invariant.
+- Ein Markt heißt stationär, wenn der Zustandsprozess stationär ist und die Preise nicht explizit von der Zeit abhängen, also Pt = p(st). Zusätzlich werden Ergodizität und ein endlicher Erwartungswert von |ln pk| für jedes Asset vorausgesetzt.
 
 ## Kernaussagen
 
@@ -238,6 +243,145 @@ aktualisiert: 2026-11-05
 - Beim GE-GARCH faktorisiert das AR-Polynom (1 − 1,765B + 0,775B²) als (1 − 0,945B)(1 − 0,820B); beide charakteristischen Wurzeln sind reell und vom Betrag kleiner als 1, deshalb ist die unbedingte Varianz von rt endlich.
 - Die Parameter αij erfüllen Regularitätsbedingungen, sodass die unbedingte Varianz von at existiert; im Gibbs-Lauf für das Markov-Switching-GARCH-M wird zusätzlich αi1 + αi2 < 1 erzwungen.
 - Der Persistenzparameter αi1 + αi2 von Zustand 1 erreicht bei den GE-Monatsrenditen häufig die Grenze 1,0, der von Zustand 2 nicht.
+- Genaue Zeitreihen-Bootstraps und Simulationsergebnisse hängen von Ergodizität und Stationarität der Daten ab.
+- Finanzmärkte sind nichtstationär und nicht-ergodisch, mit möglichen Preissprüngen und nicht-endlichen Varianzen. Bootstrap-Simulationen können deshalb eigene Probleme haben.
+- Ergodizität ist die Eigenschaft, dass jede Folge oder jede Stichprobe der Daten gleichermaßen repräsentativ für das Ganze ist. Finanzmärkte sind eindeutig nicht-ergodisch.
+- Manche Aktienmarktregime wiederholen sich nie, andere wiederholen sich mit deutlich anderen Eigenschaften. Die Parameter der Renditeverteilung sind zeitvariabel und regimeabhängig.
+- Relativ kurze Datenstichproben, etwa 15 Jahre, sind meist nicht repräsentativ für das Ganze und geben oft keine wiederholbaren Backtests.
+- Volatilität und Korrelation sind von Natur aus instabil und nichtstationär. Wer Portfoliogewichte darauf stützt, führt zusätzliches Schätzrisiko und mögliche Instabilität des Portfolios ein.
+- Finanzmärkte können eine nichtstationäre Varianz haben, neben autokorrelierten und voneinander abhängigen Renditeverteilungen.
+- Data-Snooping-basierte Portfoliokonstrukte beruhen auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen.
+- Die Idee, die Unterreaktion erzeugt und die Bernard und das Modell teilen, ist, dass Anleger die Gewinne typischerweise, aber nicht immer, für stationärer halten, als sie wirklich sind.
+- Im Modell ist der wahre Prozess ein Random Walk, also nicht mean-reverting; der Anleger hält zeitweise das stationärere Modell 1 für richtig, in dem Schocks eher umgekehrt werden.
+- Der Random Walk ist nur eine konkrete Fassung: die Gewinnwachstumsraten sind auf ein bis drei Quartale tatsächlich leicht positiv autokorreliert. Nötig ist allein die relative Fehleinschätzung der Stationarität.
+- Künftige Wachstumsraten sind stationärer, als es die aus den Bewertungsmultiplikatoren abgelesenen Erwartungen unterstellen; diese Erwartungen bleiben zu eng an das vergangene Wachstum gebunden.
+- Die meisten in der Praxis für Risikofaktoränderungen verwendeten Zeitreihenmodelle erfüllen diese Stationarität.
+- In den meisten für das Risikomanagement relevanten stationären Modellen ist die bedingte Verteilung der nächsten Änderung gegeben die aktuelle Information nicht gleich der stationären Verteilung; bei einer unabhängig und identisch verteilten Reihe stimmen beide überein.
+- Die unbedingte Verlustverteilung ist die Verteilung des Verlustoperators unter der stationären Verteilung der Risikofaktoränderungen und beschreibt den Portfolioverlust bei einer generischen Änderung mit derselben Verteilung wie die beobachteten Änderungen.
+- Selbst in einer stationären Umgebung ist es schwierig, die Verlustverteilung genau zu schätzen, besonders bei großen Portfolios.
+- Ändern sich die Gesetze der Finanzmärkte, sind auf der Vergangenheit beruhende Schätzungen der Verlustverteilung für die Vorhersage künftigen Risikos nur begrenzt brauchbar.
+- Die Historical Simulation ist unbedingt. Ist der Prozess der Risikofaktoränderungen stationär mit Verteilungsfunktion FX, dann ist die empirische Verteilungsfunktion unter weiteren technischen Bedingungen ein konsistenter Schätzer von FX, und die empirische Verteilungsfunktion der historisch simulierten Verluste schätzt konsistent die Verteilung von l[t](X).
+- Stichprobenmittel und Stichprobenkovarianz in der Varianz-Kovarianz-Methode analysieren die unbedingte Verlustverteilung und unterstellen stillschweigend, dass die Risikofaktoränderungen aus einem stationären Prozess stammen.
+- Wie Risikomaße des h-Perioden-Verlusts mit h skalieren, hängt davon ab, ob die unbedingte Verteilung oder die bedingte Verteilung gegeben Ft betrachtet wird. Für beide Fragen gibt es wenig Theorie.
+- Eine streng stationäre Reihe mit endlicher Varianz ist kovarianzstationär; Prozesse mit unendlicher Varianz, darunter gewisse ARCH- und GARCH-Prozesse, können streng stationär sein, ohne kovarianzstationär zu sein.
+- Systematische Änderungen von Mittel, Varianz oder den Kovarianzen gleich abständiger Beobachtungen sind mit Stationarität unvereinbar.
+- Nach der hier verwendeten Definition gibt es keinen ARMA-Prozess, der nicht kovarianzstationär ist; ob er zusätzlich streng stationär ist, hängt vom Innovationsprozess ab und gilt, wenn die Innovationen iid oder selbst streng stationär sind.
+- Ein ARMA ist genau dann kausal, wenn AR- und MA-Polynom keine gemeinsame Wurzel haben und das AR-Polynom keine Wurzel im Einheitskreis |z| ≤ 1 hat; Invertierbarkeit verlangt, dass das MA-Polynom keine Wurzel in diesem Kreis hat.
+- Für d > 1 sind ARIMA-Prozesse nichtstationär; integrated bezeichnet einen nichtstationären Prozess, der durch Differenzieren stationär werden kann.
+- Die Stationaritätsannahme wird fraglicher, wenn das Datenfenster lang ist oder bekannte wirtschaftspolitische Brüche enthält; zwischen möglichst aktuellen Daten und genügend Daten für präzise Schätzung besteht ein Spannungsverhältnis, und ob ein halbes Jahr, ein Jahr, fünf oder zehn Jahre passen, hängt von der Situation ab.
+- Ein zentraler Grenzwertsatz gilt für viele stationäre Zeitreihen, einschließlich der GARCH-Modelle, auch wenn die täglichen Renditen nicht als iid gelten.
+- Ein ARCH(1) hat genau dann eine streng stationäre Lösung, wenn E(ln(α1 Z²t)) < 0. Bei standardnormalen Innovationen liegt die Schranke ungefähr bei α1 < 3,562, bei skalierter t-Verteilung mit vier Freiheitsgraden und Varianz eins bei α1 < 5,437.
+- Kovarianzstationarität des ARCH(1) gilt genau bei α1 < 1 und hängt nicht von der Verteilung der Innovationen ab; strenge Stationarität hängt davon ab. Für α1 = 1,2 und α1 = 3 mit gaußschen Innovationen ist der Prozess streng stationär, aber nicht kovarianzstationär; α1 = 4 erzeugt einen explosiven, nicht stationären Pfad.
+- Der GARCH(1, 1) ist streng stationär, wenn E(ln(α1 Z²t + β)) < 0, und kovarianzstationär genau dann, wenn α1 + β < 1.
+- Für GARCH(p, q) ist die notwendige und hinreichende Bedingung der Kovarianzstationarität, dass die Summe der αi und der βj kleiner als 1 ist. Die Bedingung der strengen Stationarität haben Bougerol und Picard (1992) hergeleitet.
+- IGARCH, die Summe der Koeffizienten gleich 1, hat unendliche Varianz und ist nicht kovarianzstationär. Ist die Summe größer als 1, gilt dasselbe. Geschätzte Summen für tägliche oder höherfrequente Renditen liegen oft sehr nahe bei eins, manchmal knapp darüber.
+- Die Lösung der stochastischen Rekursion ist streng stationär, weil sie eine Funktion iid-Variablen ist; der Schlüssel dazu ist E(ln|At|) < 0.
+- Exponentielles Glätten setzt kein stationäres Modell voraus. Es ist zugleich die bedingte-Erwartungswert-Prognose eines nichtstationären ARIMA(0, 1, 1).
+- Ein ARMA mit GARCH-Fehlern wird hier als kovarianzstationär definiert und verlangt dafür, dass die Summe der GARCH-Koeffizienten kleiner als 1 ist; die AR- und MA-Polynome dürfen keine Wurzel im Einheitskreis und keine gemeinsame Wurzel haben.
+- Strenge Stationarität einer multivariaten Zeitreihe bedeutet, dass jede endliche Familie von Zufallsvektoren dieselbe Verteilung hat wie die um eine ganze Zahl k verschobene Familie, für jedes n und jede Wahl der Zeitpunkte.
+- Kovarianzstationarität, auch schwache Stationarität oder Stationarität zweiter Ordnung, verlangt existierende erste und zweite Momente, einen zeitlich konstanten Mittelwert und eine Kovarianzmatrixfunktion, die nur vom zeitlichen Abstand abhängt.
+- Strenge Stationarität zusammen mit einer endlichen Kovarianzmatrix impliziert Kovarianzstationarität. Prozesse mit unendlicher Varianz, darunter gewisse multivariate ARCH- und GARCH-Prozesse, können streng stationär und zugleich nicht kovarianzstationär sein.
+- Die Bedingung für die Kovarianzstationarität von GARCH gab Bollerslev (1986). Die Bedingung für strikte Stationarität bewies Nelson (1990) für GARCH(1,1) und Bougerol und Picard (1992) für GARCH(p, q).
+- Kausale lineare Prozesse mit absolut summierbaren Koeffizienten sind kovarianzstationär. Ein VAR(1) ist genau dann kausal, wenn alle Eigenwerte der Matrix Φ betragsmäßig kleiner als eins sind.
+- Ein CCC-GARCH ist genau dann kovarianzstationär, wenn für jede Komponente die Summe der zugehörigen ARCH- und GARCH-Koeffizienten kleiner als eins ist.
+- IGARCH ist nicht kovarianzstationär. Die Volatilitätsprognose im GARCH(1,1) setzt Kovarianzstationarität voraus, damit E(X²_t) = E(σ²_t) endlich ist.
+- Annahme 4.28 verlangt, dass der Verlustprozess einem stationären Modell der Form Lt = µt + σt Zt folgt, mit Ft−1-messbaren µt und σt und Innovationen aus striktem weißem Rauschen.
+- Ein homogener Poisson-Prozess mit Intensität λ > 0 ist ein Zählprozess mit N(0) = 0 fast sicher, stationären und unabhängigen Zuwächsen und N(t) poissonverteilt mit Parameter λt.
+- Für 0 < u < v sind die Zuwächse auf disjunkten Intervallen unabhängig, und N(v) − N(u) hat dieselbe Verteilung wie N(v − u), also Poi(λ(v − u)).
+- Äquivalent gelten P(N(t) = 1) = λt + o(t) und P(N(t) ≥ 2) = o(t) für t gegen 0. Die Intensität ist der Grenzwert von (1/t) mal P(N(t) = 1), und der Prozess lässt keine Häufung von Ereignissen zu, weil der Grenzwert von P(N(t) ≥ 2) null ist.
+- Die Zwischenereigniszeiten sind unabhängig und identisch Exp(λ)-verteilt. Der einzige Markovsche Erneuerungsprozess ist der homogene Poisson-Prozess; bei einem allgemeinen Erneuerungsprozess bleiben die Zwischenzeiten unabhängig und identisch, folgen aber einer allgemeinen Verteilung.
+- Ein inhomogener Poisson-Prozess hat unabhängige, aber nicht notwendig stationäre Zuwächse: N(t) − N(s) ist poissonverteilt mit Parameter gleich der Differenz der kumulativen Intensitäten Λ(t) − Λ(s), wobei Λ(t) das Integral der deterministischen Rate λ(s) ist.
+- Der inhomogene Poisson-Prozess modelliert einen deterministischen Trend oder eine Saison in der Verlusthäufigkeit.
+- Ist die kumulative Intensität streng wachsend, ist der zeittransformierte Prozess N von Λ hoch −1 ein homogener Poisson-Prozess mit Intensität 1 und damit stationären Zuwächsen.
+- Das rechtfertigt die vereinfachende Annahme, ein Verlusthäufigkeitsmodell sei homogen Poisson mit Rate 1, oft nur in operationaler Zeit: die ursprüngliche Zeitskala wird so verlangsamt oder beschleunigt, dass der transformierte Prozess im Mittel einen Schaden je Zeiteinheit hat, während der ursprüngliche im Mittel Λ(1) Schäden hat.
+- Mehr Daten machen einen Backtest nur dann statistisch robuster, wenn die Finanzzeitreihe von einem stationären Prozess erzeugt wird.
+- Finanzzeitreihen gelten als notorisch nichtstationär, wegen des gewachsenen Wettbewerbs quantitativer Fonds, sich ändernder Bid-Ask-Spreads, Survivorship Bias und Regimewechseln durch Regulierung oder Makroereignisse.
+- Ist die Preisreihe eines Wertpapiers stationär, ist sie ein starker Kandidat für eine Mean-Reversion-Strategie. Die meisten Aktienkurse sind nicht stationär und folgen einem geometrischen Random Walk weg vom Ausgabekurs.
+- Long ein Titel und short ein anderer können einen stationären Marktwert haben. Dann sind die beiden Reihen kointegriert, weil eine Linearkombination I(0) ist.
+- Ist die Preisreihe einer Aktie, eines Paares oder allgemein eines Portfolios stationär und bleibt die Stationarität in der Zukunft bestehen, ist eine Mean-Reversion-Strategie garantiert profitabel. Das Fortbestehen ist keineswegs garantiert.
+- Eine erfolgreiche kurzfristige Mean-Reversion-Strategie setzt keine stationäre Preisreihe voraus. Auch eine nichtstationäre Reihe bietet viele kurzfristige Umkehrungen.
+- Stationarität ist nicht auf Aktienspreads beschränkt. Der Wechselkurs CAD/AUD ist recht stationär, weil beide Rohstoffwährungen sind.
+- Eine stationäre Preisreihe ist für einen Mean-Reversion-Trade ideal.
+- Zwei oder mehr nichtstationäre Preisreihen lassen sich zu einer stationären verbinden, wenn sie kointegrieren.
+- Stationarität und Kointegration gehören zum Standardwerkzeug der in diesem Buch behandelten Statistical Arbitrage.
+- Die klassischen Zeitreihenmodelle dieses Abschnitts brauchen ein erhebliches Maß an Stationarität: die Parameter werden über eine lange Historie geschätzt und sollen unverändert bleiben.
+- In der Finanzpraxis sind Beziehungen selten auch nur näherungsweise über längere Zeit unverändert; das universelle Gegenmittel ist das Neutrimmen auf gleitenden Fenstern, wie bei lokalem Mittel und lokaler Volatilität.
+- Im Kointegrationssinn heißt stationär hier, dass die Differenz nichtstationärer Reihen in gutem Maß durch eine Autoregression angenähert wird.
+- Das Dynamic Linear Model bildet die zeitliche Bewegung definierender Größen, etwa des lokalen Mittels, direkt ab, statt Stationarität der Parameter zu unterstellen.
+- Die leitende, bis zum Anwendungsteil unausgesprochene Annahme des 75-Prozent-Satzes ist Stationarität: zunächst unabhängig identisch verteilte Spreads, später mit serieller Korrelation gelockert, im Zeitreihenkontext implizit stationär.
+- Aktienpreisreihen sind nicht stationär, und Spreads sind es typischerweise auch nicht.
+- Dynamisch an lokale Schätzungen von Lage und Varianz angepasst, lässt sich eine brauchbare Näherung an Stationarität herstellen; die zugehörige Erweiterung der Kointegration heißt lokal kointegriert.
+- In dieser informierten dynamischen Näherung hat das theoretische Ergebnis leitende Gültigkeit.
+- Viele Aktienpreise und Spreads erfüllen die Bedingungen über kurze Zeiträume näherungsweise, und die Änderungsrate ist oft langsam genug, dass ein kalibriertes dynamisches Modell mit lokalem Mittel ähnliche Reversion zeigt wie die Theorie.
+- Der einfachste untersuchte Fall ist ein stationärer Zufallsprozess: die Preise entstehen jeden Tag unabhängig aus derselben stetigen Verteilung mit unveränderlichen Parametern.
+- Reale Spread-Reihen sind mit Nichtstationarität und verunreinigendem Rauschen belastet. Die stilisierten rauschfreien Modelle sind gefügiger.
+- Die Tagespreise von AA, 1987 bis 1990, sind nicht unabhängig und nicht aus derselben Verteilung. Lokale Lage- und Streuungsbereinigung mildert das etwas. Das 75-Prozent-Resultat wird trotzdem nicht erwartet, weil die serielle Korrelation unbearbeitet bleibt.
+- Der beobachtete Anteil reversionärer Bewegungen der lokal lagebereinigten AA-Reihe liegt zwischen 55 und 65 Prozent, bei 10 Börsentagen und Median bei 58 Prozent.
+- Die lokale Medianbereinigung ist ein pragmatisches Verfahren, das 75-Prozent-Resultat auf echte, nichtstationäre Reihen anzuwenden.
+- Nichtstationarität wird hier als inhomogene Varianz gefasst: dieselbe Verteilungsfamilie, die Mitglieder nur durch die Varianz unterschieden, die Ziehungen weiterhin unabhängig. Die realisierte Varianzfolge bestimmt, was sich über die Reihe sagen lässt.
+- Im stationären Modell sind Zins, Renditeverteilungen, Geduld, Anlagemenge und Nichtkapitaleinkommen über die Perioden dieselben, und die Renditen sind zeitlich unabhängig. Die Lösung der Funktionalgleichung ist dann zeitlos.
+- Im nichtstationären Modell dürfen Geduldfaktor, Zahl der Anlagen, Leerverkaufsmenge, Renditen, Zins und Nichtkapitaleinkommen von Periode zu Periode wechseln. Die Lösung bleibt qualitativ dieselbe wie im stationären Fall.
+- Bei endlichem Horizont muss auch im stationären Modell jeder Wert zeitindiziert werden, weil der Endnutzen am Horizont null gesetzt wird. Qualitativ bleibt die Lösung gleich, außer dass die Konsumquote mit der Zeit steigt, am Ende 1 ist und dann nichts mehr investiert wird. Eine Lösung existiert auch für Modell I.
+- Bis zum Abschnitt über serielle Korrelation werden die Periodenrenditen als stochastisch unabhängig behandelt, bei stochastisch konstanten Skalenerträgen, vollständiger Liquidität und Teilbarkeit, ohne Transaktionskosten, Entnahmen, Kapitaleinlagen und Steuern.
+- Serielle Abhängigkeit wird als Markov-Kette von Wirtschaftszuständen gefasst, deren zustandsbedingte Verteilungen über die Perioden unabhängig sind. Ein einziger Zustand je Periode ist gleichbedeutend mit statistischer Unabhängigkeit der Renditen.
+- Ist der Markt stationär ergodisch, ist die maximale Kapitalwachstumsrate fast sicher eine Konstante und gleich der maximalen erwarteten Logrendite bedingt auf die unendliche Vergangenheit.
+- Log-optimale Politiken, die zur Zeit n nur die n-Vergangenheit verwenden, liegen in der asymptotischen Wachstumsrate zwischen Politiken mit fester k-Vergangenheit und Politiken mit unendlicher Vergangenheit. Die Lücke schließt sich, wenn k gegen unendlich geht.
+- Die Informationsfelder der Vergangenheit wachsen auf die σ-Algebra der unendlichen Vergangenheit. Jeder Häufungspunkt der zur t-Vergangenheit log-optimalen Portfolios ist log-optimal gegeben diese Grenz-σ-Algebra, und die maximale erwartete Logrendite steigt monoton gegen den zugehörigen Grenzwert.
+- Die asymptotische Gleichverteilung besagt, dass (1/n) ln des log-optimalen Vermögens gegen das maximale erwartete Logvermögen bedingt auf die unendliche Vergangenheit konvergiert.
+- Ein stationärer Markt ist eine Mischung stationär ergodischer Moden. Keine endliche Zahl von Beobachtungen identifiziert den zufälligen Modus exakt. Die unendliche Vergangenheit legt ihn eindeutig fest, und das dazugehörige log-optimale Portfolio ist genau auf diesen Modus zugeschnitten.
+- Für einen stationären, nicht notwendig ergodischen Markt konvergiert (1/n) log S_n* fast sicher gegen E{log(b_∞*′X_0) | J}, J die invariante σ-Algebra. Die Rate ist dieselbe, als wäre der Modus von Anfang an bekannt.
+- Asymptotisch mittelstationär heißt ein dynamisches System, wenn die Cesàro-Mittel n^{−1} Σ P(T^t F) für jedes Ereignis F konvergieren. Der Limes definiert eine stationäre Verteilung, die mit der Ausgangsverteilung auf der invarianten σ-Algebra übereinstimmt.
+- Für einen asymptotisch mittelstationären Markt gilt dieselbe fast sichere Wachstumsrate, wenn das Portfolio zur unendlichen Vergangenheit unter dem stationären Mittel log-optimal ist und n^{−1} log S_{k_n}* fast sicher gegen 0 geht für eine Folge k_n → ∞ mit k_n/n → 0. Der Anleger darf vor dem asymptotischen Regime nicht ruiniert sein.
+- Ist der Markt stationär ergodisch von endlicher Markov-Ordnung, folgt die Gleichverteilungseigenschaft direkt aus dem Ergodensatz. Der allgemeine Fall wird durch ein Sandwichargument auf den Ergodensatz zurückgeführt: k-Vergangenheit, tatsächliche Vergangenheit und unendliche Vergangenheit schließen sich für k → ∞.
+- Dempster, Evstigneev und Schenk-Hoppe (2009) setzen voraus, dass die periodenweisen Renditen der Assets stationär sind.
+- Unter dieser Annahme erzeugt Fixed-Mix-Rebalancing Vermögenswachstum aus der Volatilität, auch wenn die Mittel nicht strikt positiv sind; Wachstum bei Mittelwert null wird als Beispiel diskutiert.
+- Das Wachstum bleibt bei hinreichend kleinen Transaktionskosten erhalten. Höhere Volatilität erzeugt jedoch nicht allgemein eine höhere induzierte Wachstumsrate.
+- Die allgemeinen Resultate über Fixed-Mix-Strategien setzen voraus, dass die Märkte ein gewisses Maß an Stationarität entweder der relativen Preise oder der Renditen aufweisen.
+- Diese Stationaritätsannahme ist in der Finanztheorie weit akzeptiert und die Grundlage praktischer Anlageempfehlungen.
+- Sie lässt erwartetes exponentielles Preiswachstum und Mean-Reversion zu, außerdem Volatilitätscluster und sehr allgemeine zeitliche Abhängigkeit, einschließlich langer Gedächtniseffekte der Renditen.
+- Die Stationarität der Renditen ist ein hervorstechendes Merkmal des binomialen Assetpreis-Modells von Cox, Ross und Rubinstein.
+- Ist der Prozess stationär und der Erwartungswert des Betrags von φ endlich, konvergieren die zeitlichen Mittel fast sicher nach dem Ergodensatz von Birkhoff. Ist jeder solche Grenzwert nichtzufällig, heißt der Prozess ergodisch, und der Grenzwert ist fast sicher der zeitunabhängige Erwartungswert.
+- Die Stationarität der Renditen ist in der Finanzierungstheorie weithin akzeptiert. Sie erlaubt erwartetes exponentielles Preiswachstum, Mean Reversion, Volatilitätscluster und sehr allgemeine zeitliche Abhängigkeit einschließlich langer Erinnerung und ist ein Merkmal des Binomialmodells von Cox, Ross und Rubinstein.
+- Bei stationären Preisen ist die Wachstumsrate jedes Preises null. Oft realistischer ist nur die Stationarität der relativen Preise: Ein Preisindex ξt mal einem stationären normierten Preis trennt den Trend von den trendbereinigten Preisen.
+- Der Renditeprozess wird als stationär und ergodisch mit endlichem E|ln R^k| angenommen. Brownsche Bewegung und Random Walk sind nicht stationär. Unabhängige Renditen, also ein geometrischer Random Walk, sind eine stärkere Annahme als Stationarität und tragen die Theorie von Black, Scholes und Merton.
+- Ein stationärer Prozess wird als Gegensatz zu einem Martingal beschrieben. Bei stationären Preisen gibt es eine Rückkehr zum Median; bei stationären Renditen wäre die entsprechende Deutung billig oder teuer der Fehlschluss des Spielers.
+- Nimmt der Preisvektor der riskanten Assets nur endlich viele Werte an, existiert in dem reibungsfreien stationären Markt mit einem risikolosen Asset zum konstanten Preis 1 und ohne Portfoliobeschränkungen über einen endlichen Horizont eine Arbitrage. Ist die Verteilung stetig, gibt es keine Arbitrage.
+- Die Wachstumsresultate für Fixed-Mix gelten in Märkten, in denen Preise oder Renditen stationär und ergodisch sind, sofern etwas Volatilität vorhanden ist. Wie viel Stationarität reale Märkte aufweisen, bleibt offen.
+- Für isoelastische Periodennutzen gibt es eine stationäre optimale Politik: In jeder Periode wird ein fester Anteil des aktuellen Vermögens investiert, unabhängig vom Vermögensstand und von den Konsum-Spar-Entscheidungen.
+- Bei logarithmischem Nutzen sind Sparen und Portfolioauswahl getrennt. Die Portfolioentscheidung hängt nicht vom Sparproblem ab.
+- Im Samuelson-Modell werden die Renditen zu verschiedenen Zeitpunkten gewöhnlich als unabhängig angenommen, sodass die gemeinsame Verteilung das Produkt der Einperiodenverteilungen ist.
+- Bei stationären Renditen und stationären Politiken geht das Vermögen gegen null, wenn der erwartete Logarithmus der Bruttorendite negativ ist, und gegen unendlich, wenn er positiv ist. Dieselbe Vorzeichenregel für die durchschnittliche Log-Rendite gilt unter milden Bedingungen auch über das Gesetz der großen Zahlen.
+- Die Renditeverteilungen dürfen nichtstationär sein. Sie werden als von Periode zu Periode unabhängig oder als Markov-Prozess angenommen. Algoet und Cover (1988) zeigen, dass die Grundeigenschaften der wachstumsoptimalen Strategie unter beliebigen Renditeprozessen erhalten bleiben.
+- Myopie gilt nicht nur bei nichtstationären unabhängigen Renditen, sondern auch wenn die Renditen einem Markov-Prozess folgen. Künftige Renditestrukturen beeinflussen die aktuelle Entscheidung dann nicht.
+- Die Konvergenz der induzierten Nutzenfunktion auf die Potenzfamilie wird für unabhängige, aber nichtstationäre Renditen gezeigt und unter zusätzlicher Stationarität verschärft (Hakansson 1974).
+- Luenberger setzt für die Präferenzbegründung unabhängige, nichtnegative, identisch verteilte Renditen voraus und betrachtet unendliche Vermögensfolgen nach einer einmaligen Anfangsausstattung ohne weitere Ein- oder Auszahlungen.
+- Die Anlageumgebung gilt als stationär, wenn in jeder Periode dieselbe feste Menge von Anlagemöglichkeiten verfügbar ist und die Renditen über die Perioden unabhängig und identisch verteilt sind; Abhängigkeit zwischen den verschiedenen Anlagen innerhalb einer Periode ist zugelassen.
+- Die Renditevektoren Zk sind unabhängig, identisch verteilt, nichtnegativ und nach oben beschränkt; die daraus erzeugten Einperiodenrenditen Xk sind ebenfalls unabhängig, identisch verteilt und nichtnegativ.
+- Die Tail-Eigenschaft verlangt, dass die Präferenz nur vom Schwanz der Vermögensfolge abhängt: Zwei Folgen, die sich nur in endlich vielen Gliedern unterscheiden, werden gleich eingeordnet, weil nur das langfristige Verhalten zählt.
+- Nach dem Null-Eins-Gesetz von Hewitt-Savage hat jedes messbare Schwanzereignis auf dem unabhängigen Prozess der Renditepaare die Wahrscheinlichkeit 0 oder 1.
+- Deshalb lässt sich die Präferenz auf stochastische Vermögensprozesse durch fast sichere Gleichheit fortsetzen, und die Beziehung bleibt vollständig, reflexiv und transitiv.
+- log Xk hat unter den Annahmen endliche erste und zweite Momente.
+- Die exakte Decay Rate für normale Logrenditen wird für einen kovarianzstationären Prozess mit absolut summierbaren Autokovarianzen hergeleitet.
+- Ist der Logrenditeprozess im Mittel ergodisch, konvergiert der zeitliche Mittelwert der Log-Bruttorendite gegen E[log Rp].
+- Der nichtparametrische Schätzer in Abschnitt 3 setzt zusätzlich identisch und unabhängig verteilte Logrenditen mit unbekannter Verteilung voraus.
+- Der Satz von Gartner-Ellis wird unter der Annahme angewendet, dass der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden für jedes θ existiert, gegebenenfalls als plus unendlich, und an jeder Stelle mit endlichem Grenzwert differenzierbar ist.
+- Diese Annahmen schließen stabile Lévy-Prozesse mit charakteristischem Exponenten kleiner als 2 und unendlicher Varianz aus.
+- Bei IID-Renditen und Samuelsons CRRA-Potenznutzen des Konsums hängen die optimalen Gewichte nicht von der Länge des Horizonts ab.
+- Die empirischen Schätzungen der Decay Rate setzen identisch und unabhängig verteilte Renditen voraus.
+- Serielle Korrelation der Logrenditen von Aktienportfolios ist der vorhandenen Evidenz nach niedrig, sodass der IID-Schätzer daran wenig verliert.
+- GARCH-Effekte bedeuten dagegen, dass die bedingte Varianz nicht konstant ist, und motivieren Schätzer der Decay Rate unter anderen Prozessannahmen als IID.
+- Für den Satz von Gartner-Ellis muss der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden für jedes θ existieren, unendlich eingeschlossen, und an allen endlichen Stellen differenzierbar sein; das gilt für viele abhängige Prozesse.
+- Gesetze der großen Zahlen für den Binomialprozess und für realistischere Prozesse liefern die Konvergenz des mittleren Logarithmus gegen seinen Erwartungswert; nicht-IID-ergodische Prozesse haben ebenfalls solche Zeitmittel.
+- Das Prognosemodell unterstellt keinen stationären Prozess; Risikoprämie sowie Volatilität und Korrelation durchlaufen Schübe hoher Turbulenz, wie 2008 und in früheren Episoden.
+- Viele Portfoliomodelle halten die Korrelation von Aktien und langlaufenden Staatsanleihen konstant, obwohl sie in scharfen Abschwüngen das Vorzeichen wechselt.
+- Regime heißen hier die Tatsache, dass das, was den Preis in einer Periode treibt, die Märkte zu anderen Zeiten nicht bewegt.
+- Ein Trade wettet nicht nur darauf, dass der Markt steigt oder fällt. Er nimmt zusätzlich an, dass das stabile, stationäre Regime der jüngsten Vergangenheit in die unmittelbare Zukunft fortbesteht.
+- In dem beschriebenen Aktienindex-Regime waren Sentiment und Positionierung statistisch signifikante Treiber. In anderen Perioden waren Momentum und Marktbreite weit wertvoller.
+- Jeder Markt lässt sich als Summe einer Trendkomponente und einer oder mehrerer zyklischer Komponenten modellieren.
+- Eine stabile, stationäre Periode ist eine, die konsistentes Verhalten zeigt.
+- Nach dem Entfernen des Trends einer Marktzeitreihe lassen sich dominante Zyklen in jeder stabilen Rückblickperiode identifizieren.
+- Ist der Volatilitätsprozess unverändert, bringen mehr Daten die Schätzung näher an den wahren Wert. In Finanzmärkten sind zu viele Daten nicht mehr der aktuelle Marktzustand. Zu wenige Daten sind wegen des Stichprobenfehlers verrauscht.
+- 250 Halbstundenperioden umfassen 20 Handelstage. Die Stationarität der Volatilität über diesen kurzen Zeitraum anzunehmen ist weit weniger optimistisch, als die aktuelle Volatilität aus den letzten 250 Handelstagen zu schätzen.
 
 ## Funktionsweise
 
@@ -258,6 +402,11 @@ aktualisiert: 2026-11-05
 - Das Detrending für die Renditerechnung erzeugt eine neue Marktreihe, deren durchschnittliche tägliche Preisänderung null ist, indem diese durchschnittliche Änderung von jedem Tag abgezogen wird.
 - Ein Testtyp, mit dem festgestellt wird, dass eine Zeitreihe stationär ist, heißt Unit-Root-Test und wird bei Alexander, Market Models, auf den Seiten 324–328 und 353–361 beschrieben.
 - Der Operator YY normierte seine Werte mit dem Standardfehler der Regression und machte, anders als die Kointegrationsanalyse, keinen expliziten Test auf die Stationarität der Residuen.
+- Ein AR(1) yt = β mal yt−1 plus εt wird dynamisch zu yt = βt mal yt−1 plus εt und βt = βt−1 plus ωt; die Varianz von ωt steuert, wie schnell sich der Koeffizient ändern darf.
+- Ist ωt identisch null, fällt das dynamische Modell auf das statische zurück; bei großer Varianz von ωt wird die Historie sofort diskontiert, sodass βt = yt geteilt durch yt−1.
+- Das Dynamic Linear Model enthält ARIMA, EWMA und Regression als Sonderfälle; Monitoring und Intervention lassen sich je Komponente getrennt und kombiniert definieren.
+- Innerhalb eines stationären Regimes lässt sich trennen, wie viel der Preisaktion einem Trend, wie viel zyklischem Verhalten und wie viel unerklärtem Rauschen zuzuschreiben ist.
+- Trader, die handelbare Systeme suchen, überanpassen oft nichtstationäre Märkte, indem sie universelle Muster über sehr verschiedene Märkte hinweg suchen.
 
 ## Voraussetzungen
 
@@ -280,6 +429,11 @@ aktualisiert: 2026-11-05
 - Für Assetrenditen wird der gemeinsame Faktor ft als m-dimensionaler stationärer Prozess angesetzt, mit Erwartungswert μf und Kovarianzmatrix Σf.
 - Die Stichprobenkovarianz und die Stichprobenkorrelation des Renditevektors sind unter Regularitätsbedingungen konsistent, wenn die Renditen schwach stationär sind und die Daten aus rt für t = 1 bis T bestehen.
 - Das statistische Faktormodell setzt voraus, dass die Renditereihe rt schwach stationär ist, mit Mittelwert µ und Kovarianzmatrix Σr.
+- Die Informationsfelder müssen monoton wachsen. Information über die Vergangenheit darf nicht gelöscht werden, und nach Verschiebung auf eine gemeinsame Referenzperiode müssen spätere Anleger einen Informationsvorteil haben. Die Geschichte der skalierten Renditen muss in dem jeweiligen Informationsfeld enthalten sein.
+- Die empirische Verteilung der letzten n Perioden erzeugt nichtstationäre Szenarien der möglichen Ausgänge und kann mit Stein-Schätzern oder einem Inflationsadapter verändert werden.
+- Im Konsummodell mit geschlossener Lösung werden Zinsen und Arbeitseinkommen als deterministisch angenommen. Sind Einkommensströme, Zahlungsverpflichtungen und Zinsen stochastisch, gibt es in der Regel keine geschlossene Lösung.
+- Bevor sich Muster oder Regeln identifizieren lassen, braucht es eine stabile Analyseperiode.
+- Enthält die untersuchte Periode wild verschiedene Bedingungen, zum Beispiel 2008 und 2014 bei Aktien, werden Äpfel mit Birnen verglichen.
 
 ## Anwendung im Trading
 
@@ -287,6 +441,7 @@ aktualisiert: 2026-11-05
 - Die Fixed-Width-Reihe zum kleinsten d mit ADF-p-Wert unter 5 Prozent wird als prognostisches Feature empfohlen.
 - Die so gewählte Fixed-Width-Reihe soll als prognostisches Feature verwendet werden.
 - Walk-Forward-Tests sind besonders attraktiv für nichtstationäre Phänomene wie Finanzmärkte, weil das wandernde Datenfenster eine dynamische Anpassung hinzufügt und in jedem neuen Fenster eine neue Regel formuliert werden kann.
+- Lokal definierte Momente sollen an Aktiendaten die bedingte Stationarität nähern, wenn geprüft wird, ob das stationäre Chancenresultat handelbar ist.
 
 ## Regeln und Kriterien
 
@@ -313,6 +468,9 @@ aktualisiert: 2026-11-05
 - Komponentenweises Differenzieren eines kointegrierten Systems überdifferenziert und erzeugt Unit Roots im MA-Matrixpolynom.
 - Fourier-Transformationen setzen voraus, dass die Daten über die Stichprobe stationär sind, also unveränderliche Eigenschaften haben; flüchtige Marktzyklen, die kommen, gehen und ihre Periode ändern, verletzen diese Voraussetzung.
 - Eine längere Datenstichprobe verbessert die Auflösung der Fourier-Analyse, verschärft aber die Probleme mit der Stationarität.
+- Varianzcluster sind häufig. Nur bei sehr guter Prognose der morgigen Varianz lässt sich vorausschauend etwas sagen.
+- Der Sonderfall stets doppelter Freitagsvarianz erlaubt, die Freitage zu streichen, solange die Tage unabhängig sind. Serielle Korrelation schließt diese einfache Lösung aus.
+- Bedingt auf bekannte, aber verschiedene Tagesvarianzen ließe sich eine normierte Reihe bilden, auf die der stationäre Fall direkt zutrifft. Vorausschauend ergibt sich daraus nicht ohne Weiteres eine Handelsregel.
 
 ## Beispiele
 
@@ -335,6 +493,12 @@ aktualisiert: 2026-11-05
 - Der Augmented-Dickey-Fuller-Test auf diesen Residuen mit AR(2) verwirft die Unit Root: Statistik −6,04, p-Wert 0,01.
 - Der Maximum-Likelihood-Spread wt = p1t − 0,718 p2t wird als stationär mit Mittel 1,81 angegeben.
 - Der Text setzt die endliche unbedingte Varianz von rt gleich 0,546/(1 − 1,765 + 0,775) ≈ 49,64.
+- Long 1 GLD und short 1,6766 GDX bilden eine stationäre Reihe.
+- Der Spread long 1 KO und short 1,01 PEP aus der linearen Regression ist nicht stationär. Die CADF-t-Statistik −2,14 liegt über dem 10-Prozent-Kritikwert −3,038.
+- Beim Bond-Future wird der Median jeden Tag aus den vorangegangenen 20 Handelstagen geschätzt, um evolutionäre Änderung zu mindern; die Rohreihe, entsprechend einem konstanten Median, hat Autokorrelationen von 0,15 bis 0,2, die lokal adjustierte Reihe keine signifikanten.
+- In der AR(1)-Illustration mit r = 0,71 hebt ein lokales Medianfenster von 10 den Anteil reversiver Bewegungen von 62 auf 65 Prozent.
+- An einer tatsächlich stationären Normalstichprobe, Fenster der vorangehenden 10 Punkte, verschiebt die Medianbereinigung den Anteil von 74 auf 77 Prozent, die reine Reversion von 952 auf 900 und die offenbarte von 794 auf 753.
+- Im AR(1) mit r gleich 0,71 sinkt der Anteil reversionärer Bewegungen auf 62 Prozent. Die theoretische offenbarte Reversion aus der Randverteilung, 592, ist fast doppelt so hoch wie der tatsächliche Wert 315.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -412,5 +576,39 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-036-p666-p685|S. 666–685]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 121–140 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-011-p121-p140|S. 121–140]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 153–172 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-009-p153-p172|S. 153–172]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 134–153 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 39–58 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-003-p039-p058|S. 39–58]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 58–77 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-004-p058-p077|S. 58–77]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-009-p153-p172|S. 153–172]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-011-p191-p210|S. 191–210]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-027-p495-p514|S. 495–514]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 175–178 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-012-p175-p178|S. 175–178]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-008-p134-p153|S. 134–153]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-009-p153-p172|S. 153–172]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-008-p134-p153|S. 134–153]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-010-p172-p191|S. 172–191]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-011-p191-p210|S. 191–210]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-018-p324-p343|S. 324–343]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 438–457 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-024-p438-p457|S. 438–457]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 457–476 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-025-p457-p476|S. 457–476]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 476–495 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-026-p476-p495|S. 476–495]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 609–628 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-033-p609-p628|S. 609–628]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 628–647 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-034-p628-p647|S. 628–647]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 51–52 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-004-p051-p052|S. 51–52]]
 
 ## Verwandte Themen

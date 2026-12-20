@@ -18,7 +18,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/wyfi-168583961"
 gmail_message_id: "1a06bfc3d2ad53cb"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-12-18 - WYFI - Analysten-Update]]"
 importiert_am: 2026-09-04T17:52:00.390Z
 ---
 # 2026-09-04 - WYFI - Analysten-Update

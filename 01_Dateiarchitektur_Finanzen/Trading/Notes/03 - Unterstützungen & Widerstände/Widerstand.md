@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-18
 ---
 
 # Widerstand
@@ -18,6 +18,14 @@ aktualisiert: 2026-11-01
 
 ## Kurzdefinition
 
+- Auf einem Chart ist die Widerstandslinie die obere Grenze, über die die Preise kaum vorstoßen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
+- Widerstand ist ein Preisniveau, an dem Verkauf stark genug ist, einen Aufwärtstrend zu unterbrechen oder umzukehren. Er liegt wie eine Decke über dem Preis.
+- Eine Supply Line kennzeichnet den Abstiegswinkel eines Bären-Swings durch zwei aufeinanderfolgende Widerstandspunkte, die Hochs der Rallys.
+- Eine Overbought-Position-Line läuft parallel zur Support Line durch das erste Rallyhoch zwischen zwei aufeinanderfolgenden Unterstützungspunkten und markiert, wo die Aktie überkauft zu werden neigt.
+- Widerstand ist das Preisniveau, auf dem die Verkäufer wiederholt die Käufer überwältigen und die Preise nach unten drücken; das gilt auch in der seitlichen Preisaktion.
+- Die Supply Line ist die Abwärtstrendlinie über aufeinanderfolgende Hochs.
+- Berührungspunkte, an denen Rallyes an dieser Linie haltmachen, erhöhen ihre Gültigkeit, auch wenn zwischen den Hochs Monate liegen.
+- Widerstand ist die Zone mit zu viel Angebot und zu wenig Nachfrage, überkauft, die einem möglichen Anstieg widersteht und den Kurs zum Fallen verleitet.
 
 ## Kernaussagen
 
@@ -79,6 +87,285 @@ aktualisiert: 2026-11-01
 - Intraday-Breakout-Einstiege können an verschiedenen Widerstandsniveaus erfolgen.
 - Diese Niveaus können täglich von Banken oder Brokern gemeldet sein oder runde Zahlen nahe dem aktuellen Preis.
 - Viele Stop-Orders liegen auf oder nahe dem Widerstand, und ihr Auslösen treibt den Preis weiter in Bruchrichtung.
+- Auf ein Widerstandsniveau folgt typischerweise Verkaufsdruck.
+- Unterstützung und Widerstand spielen in Trends eine Schlüsselrolle.
+- Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um; eine gebrochene Unterstützungslinie kann das neue Widerstandsniveau werden.
+- Ein Widerstandsniveau wird typischerweise von Verkaufsdruck gefolgt.
+- Triple Tops haben eine Widerstandslinie, sind selten und entsprechen dem Three-Mountain-Top im Kerzenchart.
+- In einem Abwärtstrend bilden aufeinanderfolgend tiefere Hochs eine Trendlinie, die eine Umkehr signalisieren kann.
+- Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um.
+- Im aufsteigenden Dreieck ist die obere Linie horizontal, im absteigenden Dreieck fällt sie.
+- Beim klassischen Schulter-Kopf-Schulter ist die Nackenlinie zunächst Unterstützung und wird nach dem Bruch von etwa 3 Prozent und der Rückrally zur Verkaufszone, bevor der Kurs um den Abstand von Kopf zu Nackenlinie fällt.
+- Widerstand ist eine Konzentration von Angebot, die eine Rally vorübergehend anhält.
+- Widerstand entsteht auf dem Weg nach oben, Unterstützung auf dem Weg nach unten.
+- Widerstand wird zur Unterstützung, wenn er nach oben durchstoßen wird; Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird.
+- Ein Abprallen von der Unterstützung kehrt deren Rolle nicht um, und Widerstand wechselt die Rolle nicht schon auf dem Weg nach oben.
+- Runde Zahlen, emotionale Punkte, bedeutende Trendlinien und proportionale Retracement- und Projektionsniveaus können Widerstand erzeugen; mäßig overbought Niveaus haben keine große Bedeutung.
+- Die Bedeutung hängt von der Aktivität an dem Punkt, von Tempo und Ausmaß der vorangegangenen Bewegung, von der Menge des zuvor gewechselten Assets und von der Zeit seit dem letzten Kontakt ab.
+- Die Zahl der zuvor ausgestoppten Teilnehmer ist nicht die Quelle dieser Bedeutung.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- In einem steigenden Markt heißt die obere Kanallinie Return-Linie.
+- Am Gipfel 1987 hielt der Preis nach einem Fehlausbruch nicht über der Trendlinie; das zeigte ihre Bedeutung als Widerstand, während zu viele solche Brüche die Bedeutung senken würden.
+- Kehrt der Preis zu einer verlängerten, zuvor verletzten Trendlinie zurück, wird aus Unterstützung Widerstand und umgekehrt.
+- Eine Kurslücke ist ein emotionaler Punkt im Chart. Obere und untere Begrenzung der Lücke werden oft zu späteren Unterstützungs- und Widerstandspunkten.
+- Point-and-Figure-Charts bilden Unterstützung und Widerstand gut ab.
+- Die künftige Ichimoku-Wolke zeigt mögliche Unterstützungs- und Widerstandsbereiche.
+- Die Prinzipien der Proportion, darunter die 50-Prozent-Regel als bekanntestes, gehören auf Ratio-Charts und werden zusammen mit anderen Indikatoren genutzt.
+- Der Markt erinnert Preisniveaus. Horizontaler Widerstand ist deshalb sinnvoll, diagonale Trendlinien sind subjektiv und offen für Selbsttäuschung.
+- Profis beobachten, ob die Menge jüngste Widerstandsniveaus durchbricht.
+- Widerstandszonen aus horizontalen Preisniveaus gehören zu den wenigen klassischen Mustern, die objektiv genug sind.
+- Widerstand ist dort, wo Verkäufer mit größerer Intensität verkaufen, als Käufer kaufen.
+- Rallys scheinen oft an einer unsichtbaren Decke zu stoppen. Die obere Kanallinie zeigt, wo den Bullen die Kraft ausgeht und der Markt überbewertet ist.
+- Verkäufe aus Gewinnmitnahmen und neuen Shorts deckeln den Anstieg, sobald die Preise über den Wert steigen.
+- Bei relativ flachem Kanal ist die Nähe zur Oberseite fast immer ein guter Verkauf.
+- Eine Rally, die die obere Kanallinie nicht erreicht, ist bärisch.
+- An der oberen Linie ist die Massen-Bullishness übertrieben.
+- Ein Stich über plus 3 ATRs warnt vor einem Extrem des Aufwärtstrends. Halten plus 2 ATRs nicht, werden Longs geschlossen.
+- Rohstoffe handeln selten über bestimmten Preisdecken. Die Decke hängt von den Substitutionskosten ab.
+- Wird Sojaschrot, ein wichtiges Futtermittel, zu teuer, wechselt die Nachfrage zu Fischmehl. Wird Zucker zu teuer, wechselt die Nachfrage zu Maissüßstoffen.
+- Weder Boden noch Decke sind in Stein gemeißelt. Märkte können sie kurz verletzen.
+- Die meisten Spekulanten haben nicht den Mut, einen Markt zu shorten, der nahe Rekordhochs kocht. Die menschliche Natur arbeitet gegen den Verkauf an der Decke und den Kauf am Boden.
+- Hedger dominieren tendenziell die Short-Seite der Märkte, während die meisten Spekulanten dauerhafte Bullen sind.
+- Widerstand im Anstieg ist Verkauf. Die Aktie muss stark genug sein, ihn zu überwinden, sonst dreht sie unweigerlich nach unten.
+- Die Punkte, an denen der Preis diesen Widerstand durchbricht und in ein neues Feld läuft, gehören zu den kritischen Momenten.
+- Charts zeigen den Druck zusammen mit der Unterstützung.
+- Aus der Preisbewegung allein beurteilt man die Punkte des Widerstands.
+- Figure Charts schätzen die Punkte von Widerstand und Unterstützung und zeigen die Angebotslinien klar.
+- In der horizontalen Formation erkennt man, wann eine Aktie auf Widerstand trifft, nämlich wenn sie etwa am Ende ihrer Bewegung angekommen ist.
+- An der Spitze einer Schwingung zeigt schrumpfendes Volumen unter bestimmten Bedingungen nachlassende Nachfrage.
+- Für den Hintergrund eines Vertical Charts braucht man die Aktion um das letzte wichtige Angebotsniveau.
+- Im Buying Climax dieses Kurses treffen die Bullen auf Widerstand gegen den Anstieg, bieten die Preise hoch, um zaghafte Käufer anzulocken, und Angebot guter Qualität überwältigt die Nachfrage schlechter Qualität.
+- Das vorherige Hoch vom 9. Januar bei 156 1/2 wirkt am 23. Januar weiter: nach vier Tagen fast senkrechten Anstiegs ist Zögern oder eine Reaktion zu erwarten, und ein Volumenschub warnt vor einem Buying Climax.
+- Dreizehn Sitzungen bleibt der Markt in 156 bis 151 und muss das Angebot derer aufnehmen, die um das Hoch vom 9. Januar gekauft haben.
+- Der Wave Chart zeigt die kritischen Punkte von Widerstand und Unterstützung.
+- Der Vertical Chart zeigt die Punkte des Widerstands, das Heruntermarkieren und die Angebotslinien.
+- Am 17. Februar scheitert der Versuch eines neuen Hochs, der Schluss liegt fast am Tief, und das Volumen steigt spürbar über die drei vorherigen Sitzungen.
+- Vom 6. bis 10. Januar liegen die Schlüsse in etwa einem Punkt. Der Weg von 150 auf 155 ist harte Arbeit, die Aufwärtsstöße vom 3. bis 7. werden kürzer, und die Käufer folgen ungern.
+- Die endgültige Bestätigung der Umkehr ist das Überwinden des Hochs der letzten Rally, um 150 am 18. Dezember, vollzogen am 3. Januar über 152.
+- Fähigkeit, von einer möglichen Gefahrenzone wegzulaufen, und Bereitschaft, den Widerstand um die Hochs der Spanne zu verhandeln, können bei niedrigerem Volumen bedeuten, dass das Angebot knapp geworden ist. Der folgende Anstieg absorbiert die überhängenden Angebote auf steigendem Volumen.
+- Das Gefahrenniveau und der Widerstand für Short-Stops sind die Hochpunkte des Anstiegs, 1 bis 3 Punkte darüber, und später der Widerstandspunkt des Klimax-Hochs.
+- Große Interessen helfen den Markt nicht weit in das alte Distributionsgebiet zurück, damit das dort hängende Publikum nicht glattgestellt wird. Der Durchschnitt schwankt dann etwa einen Punkt unter dem Hoch der Rallye.
+- Mehrere Sessions Zögern knapp unter den Tiefs der vorigen Trading Range und die Unfähigkeit, das Rally-Hoch auch nur zu erreichen, definieren den Widerstand und bestätigen die Shorts.
+- Eine Erholung läuft in Widerstand knapp unter früheren temporären Tiefs. Diesen Widerstand bilden die Angebote der Käufer, die jene Tiefs irrtümlich für einen Boden hielten und nun glatt herauswollen. Das ist eine weitere Verkaufsgelegenheit im Vorgriff auf die Wiederaufnahme des Hauptrückgangs.
+- Die alte Angebotslinie am oberen Rand der Handelszone wird erreicht, ohne dass das Volumen an die vorigen Rallytage heranreicht.
+- Nähert sich eine Rallye zum zweiten Mal dem unteren Rand einer Angebotzone und läuft dann zum früheren Tief, ohne dass dort echte Unterstützung erscheint, bleibt die Angebotzone wirksam.
+- Beim Aufwärtsbruch auf großem Volumen müssen die überhängenden Angebote um die früheren Hochs aufgenommen werden, wenn jemand den Preis höher drücken will.
+- Die Punkte des Widerstands, ein von Wyckoff vor vielen Jahren geprägter Ausdruck, sind zusammen mit den Stützpunkten zu beobachten. An ihnen wird auf Rallyes abgeladen, während der Preis auf Reaktionen gestützt wird, wenn die Aktie über dem Wert liegt und Trouble vorausgesehen wird.
+- Starker Widerstand in einer Aktie, während der übrige Markt steigt, heißt, der Verkauf ist besser als der Kauf. Die Insider verkaufen, weil der Ausblick sauer wird oder weil sie später tiefer reakkumulieren zu können glauben.
+- James R. Keene sagte, man solle die Aktie beobachten, die bei schwachem Markt starken Widerstand gegen Druck zeigt, und diese Aktien mit allem kaufen, was man hat.
+- Klimax-Anzeichen, sobald der Durchschnitt den vorigen Widerstandspunkt erreicht, kündigen einen weiteren Rücksetzer an.
+- Die langfristige Angebotslinie eines Bärenmarkts läuft durch die aufeinanderfolgenden Hochs der Zwischenrallyes. Erreicht der Durchschnitt sie, überwindet das Angebot die Nachfrage.
+- Zwischen den jüngsten Tiefs und den jüngsten Hochs, hier 79 bis 100, kann ein professioneller Markt relativ kleiner Schwünge laufen, bis der nächste wichtige Zwischenmove vorbereitet ist. Die jüngsten Hochs begrenzen diese Spanne nach oben.
+- Eine träge Rallye zu einem tieferen Top im Angesicht eines neuen Hochs im Durchschnitt bestätigt vergleichende Schwäche. Ein kurzer schwacher Dreitages-Vorstoß zu einem tieferen Top ist der letzte Versuch, von einer Gefahrenzone wegzulaufen. Der sofortige Verlust dieses Gewinns in einem sonst starken Markt heißt aussteigen und, wenn man geneigt ist, short verkaufen.
+- Treffen Gruppen Widerstand gegen den weiteren Anstieg, wechselt die Nachfrage aggressiv zu den Gruppen, deren Vorbereitung noch läuft.
+- Antwortet eine Gruppe kaum auf den Lauf des Composite-Durchschnitts, ist das ein Zeichen zunehmenden Drucks. Dreht ihr Durchschnitt nach unten, während die anderen noch stark sind, ist die Nachfrage in ihr erschöpft.
+- Nach einem Zusammenbruch werden die stärkeren Aktien und Gruppen daran erkannt, welche dem Rückgang den stärksten Widerstand bieten. Sie reagieren relativ viel weniger als die schwächeren.
+- Die Angebotslinie liegt bei 33; der Anstieg auf 34 und 35 zeigt, dass die Nachfrage das Angebot übersteigt, eine Vorbereitung eines wichtigen Moves ist an dieser Oberkante noch nicht angezeigt.
+- Der Keil oder tote Punkt entsteht, wenn man vom zweiten 30 zum letzten 33 und vom Hoch 35 zum letzten 33 zieht; auf dem vertikalen Chart laufen die Linien von 29 7/8 durch 32 und von 35 5/8 nach 33 5/8.
+- Das frühe Hoch bei 34 kann gehalten werden oder zu einer Reaktion führen; die letzte Reaktion um 34 ist der Widerstandspunkt, an dem der Stop des dritten Hunderts bei 32 7/8 liegt.
+- Der Figure Chart zeigt Angebot bei 49 und 50, und vier Ziffern auf der 49er-Linie zeigen eine weitere Reaktion auf 46.
+- Wollte der Operator verkaufen, hätte er beim zweiten oder dritten Berühren von 50 ein großes Paket abgeworfen; stattdessen stützt er um 47 und treibt den Kurs durch das alte Hoch auf 51, 52 und 55.
+- Vier Hochs bei 60 einschließlich einer Leerstelle zeigen eine Reaktion auf 56; die letzte Angebotslinie der Shorts liegt bei 57, und die Stops stehen einen Bruchteil darüber.
+- Ein Move einen Punkt über der Formation kann dazu geplant sein, Shorts mit Ein-Punkt-Stops über den alten Hochs zu fangen.
+- Die Zone um 60 ist als Angebotszone wichtig genug für eine Short-Position, und die Rally-Hochs fallen von 61 7/8 über 61 1/4 auf 60.
+- Das Abflachen in eine enge Spanne bei 66 sagt, dass die Rally auf Angebot trifft und die Verteilung dort abgeschlossen werden kann.
+- Die Rally auf 55 erschöpft die Nachfrage bei 50 und trifft Widerstand am früheren Congestion-Sims; unter dem vorherigen Hoch von 55 flacht die Bewegung ab.
+- Die Chancen, den Widerstand um 55 zu überwinden, sind besser, wenn der Preis von der Unterseite der kleinen Spanne 52 bis 54 wegrallyt, statt normal bis 51 zurückzufallen.
+- Sechs 53er und ein Scharnier beim letzten 53 machen die Lage kritisch; ein Dip auf 51 würde Schwäche bedeuten und ein Absacken auf 50 die Erwartung eines frühen Anstiegs auf 64 aufheben.
+- Am früheren Staugebiet 59 bis 60 zögert der Anstieg, und bei 70 liegt reichlich Angebot, sichtbar an verkürzten Upthrusts und engem Abflachen am November-Hoch.
+- Die 69er-Linie sagt, dass 72 oder 75 nicht geschafft werden; die Rally auf 65 stockt an einem tieferen Hoch, und die schwache Rally auf 59 wird zum neuen Widerstandspunkt für den Stop.
+- U.S. Steel läuft bei 147 in beträchtliches Angebot, die Verteilung setzt sich auf 150 fort, der Bereich 100 bis 105 liegt unter dem Mai-Gebiet 110 bis 115, der Bulge auf 84 trifft Angebote, und der dritte Versuch wird bei 79 angehalten.
+- Zwölf Kreuzungen des Niveaus 44 zeigen den Anstieg auf etwa 254 bis 256, bevor substantieller Widerstand kommt.
+- Zehn Aufzeichnungen von 84 einschließlich Zwischenräume zeigen eine Reaktion auf 75 bis 74, die eintritt; das wichtige Stützniveau 73 wird dabei nicht gebrochen.
+- Nach 307 trifft der Markt genug Angebote, um auf 297 zurückzufallen, und bei 308 hält das Angebot den Fortschritt erneut an.
+- Die Linie des geringsten Widerstands ist der Trend, den der Manipulator durch seine Operationen mitbestimmt.
+- Bis die Linie voll ist, legt der Operator großen Verkauf gerade über den Markt, über mehrere Broker und die Specialists; das Angebot ist in diesem Stadium künstlich.
+- Floor Trader fragen, wie viel in den nächsten fünf Punkten aufwärts angeboten wird; die Specialists sollen das nicht sagen, oft ist es trotzdem zu erfahren.
+- Eine überkaufte Lage ist verwundbar für Realisierungsverkäufe und für den allgemeinen Rückzug erfahrener Käufer.
+- Die 5 Punkte von 80 auf 85 waren ein viel größerer Kampf als der Anstieg von 45 auf 80, und nach der Berührung von 80 stockte der Preis, weil das Angebot stetig zunahm.
+- Kleines Volumen an der Spitze zeigt, dass die Nachfrage gefüllt ist oder versiegt und das Angebot sie wahrscheinlich überwindet.
+- Nachdem ein Durchschnitt oder eine Aktie eine Strecke in eine Richtung gelaufen ist, kann sie auf genug Widerstand gegen diese Bewegung treffen, um das Tempo zu ändern oder zu ruhen.
+- In der Ruhepause kann die ursprüngliche Kraft erneuert oder stark verstärkt werden, sodass der Move mit größerem Schwung wieder aufgenommen wird.
+- Es ist schlechte Praxis, eine Aktie nur deshalb zu kaufen, weil sie eine etablierte Supply Line durchstoßen hat.
+- Die Qualität von Kauf oder Verkauf am Durchstoß alter Widerstandsniveaus entscheidet, ob die Bewegung weitergeht oder die Änderung nur vorübergehend ist.
+- Verkauf oder Short liegen häufig nahe einer Supply Line oder einer Overbought-Position-Line.
+- Kleines Volumen an der Spitze eines Anstiegs ist häufig bärisch, weil die Nachfrage gefüllt oder ausgetrocknet ist.
+- Flacht der Preis im Anstieg ab oder wölbt er sich, kann die Nachfrage absterben oder auf überlegenes Angebot treffen.
+- Stoppt der Preis vor einer Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf Tempowechsel oder Trendwechsel.
+- Frühere Punkte von Unterstützung und Widerstand gehören zu den Einflüssen der Preisbewegung, und Volumen beurteilt die Qualität von Angebot und Nachfrage um frühere Widerstandsniveaus.
+- Zwischen 14 und 17 lag von November 1933 bis Juli 1934 eine schwere Stauzone; die Sponsoren lassen die Aktie nicht sofort in dieses frühere Angebot laufen, nur um Bullen herauszuholen, sondern tragen den Widerstand durch Flaute oder Shake-outs ab.
+- Für einen großen Anstieg war die Aktie noch kein logischer Kauf, weil das Fundament die alte Decke nicht überwand; ein Teilrücklauf auf 15 ist möglich, und Titel ohne diese Sperre bieten bessere Chancen.
+- Die Overbought-Linie N-P markiert die Grenze späterer Aufwärtswellen, wo die Aktie überkauft zu werden neigt.
+- Verkauf oder Short liegen nahe einer Supply Line oder einer Overbought-Linie, und das Wegziehen von einer Overbought-Linie deutet häufig auf einen Tempowechsel.
+- Tempo und scharfer Winkel vom 6. bis 13. August ergaben eine überkaufte Lage, nachdem eine besser als normale Korrektur des Rückgangs von 15 auf 10 abgeschlossen war.
+- Zwischen der Trendlinie F-H und der flachen Hochlinie über 13 1/2–13 3/8 hat der Preis seit dem Volumenschub vom 9. August fast keinen Fortschritt gemacht und trifft dort wieder auf das Angebot vom 9. und 13. August, als der Durchschnitt am 25. August sein Hoch erreicht.
+- Eine Rally trifft wahrscheinlich zuerst auf Widerstand am Hoch der Woche vom 13. Oktober und danach um das Rallyhoch von Ende September; klarere Anzeigen kommen erst, wenn die Aktie diese Hochs zu verhandeln versucht.
+- Der gescheiterte Upthrust am 13. November am Oktober-Rallyhoch zeigt, dass die Sponsoren die Rally stoppen und die Aktie noch nicht steigen lassen wollen.
+- Ein Versuch im Dezember hat ernsthafte Schwierigkeiten mit der alten Widerstandszone 14–17, zu der das zusätzliche Angebot aus der Spanne von etwa 12 bis 13 1/2 infolge des gescheiterten August-Anstiegs hinzugekommen ist.
+- Klimaktisches Volumen, als die Aktie am 6. und 7. Dezember den alten September-Widerstand trifft, mahnt zur Vorsicht auf der bullischen Seite.
+- Der Rücklauf bis zum 2. März in die unteren Ränder der langen Handelszone 10–12 bringt die Aktie in ein starkes Widerstandsgebiet.
+- Bei 10 1/2–10 5/8 ist ein wenig Widerstand zu erwarten, weil die Aktie auf Angebote aus verfrühtem Kauf um die alte Unterstützung 10–10 1/2 trifft; es gibt nur einen kurzen dreitägigen Rücksetzer, und die Sponsoren verkaufen nicht.
+- An den alten Hochs um 12 bis 12 1/2 in der Woche zum 20. April wurden die Angebote entweder im Einbruch von Februar und März abgeschüttelt oder werden aufgenommen.
+- Am 25. April waten die Sponsoren durch allen Widerstand auf dem Weg von 12 auf 13 1/2, um die Aktie an ihr Ziel zu bringen.
+- Um 17–18 überwindet das Angebot die Nachfrage; sechs Tage ohne wesentlichen Fortschritt auf relativ großem Volumen, und eine ausgeprägte Reaktion würde den scharfen Winkel brechen.
+- Zögern am 10. und erhöhtes Volumen am nächsten Tag, ohne weiteren Fortschritt durch den Widerstand bei 16 1/8, zeigen überlegenes Angebot gegen die Erholung vom 1. Juni.
+- Vom 10. bis 13. Juli ist auf Zögern zu rechnen, wenn der Preis zum Juni-Rallyhoch um 16 und einen Bruchteil zurückkehrt; danach wird der Preis hartnäckig gegen die alte Distributionsspanne 16 1/2–18 gehalten, wo Angebote derer aufzunehmen sind, die glatt aussteigen wollen.
+- Drei Wochen oder mehr werden die Angebote um die Mai-Hochs aufgenommen, bevor das nächste Manöver wahrscheinlich ein aktives Marking Up ist.
+- Die Reaktion zum 31. August ebnet sich in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ein.
+- Nachdem der Anstieg weit genug gelaufen ist, um auf Widerstand zu treffen, steht die ausgesperrte Kaufkraft zur Verfügung, die Markup-Phase weiterzutragen.
+- Am 27. Mai liegt der tote Punkt in der Spanne 18–16 1/2, eingekeilt so, dass der letzte scharfe Aufwärtswinkel brechen kann.
+- Das Niveau 26 ist eine kritische Widerstandszone.
+- Läuft ein neues Markup, soll die Aktie nach dem Treffen der alten Hochs zögern und vielleicht reagieren, aber diese Reaktion darf nicht groß sein, wenn das alte Angebotsniveau durchstoßen werden soll.
+- Am 10. März wird 26 bei noch sehr schwerem Volumen erreicht, die Spanne verengt sich, der Upthrust ist kurz und der Schluss liegt am Tief.
+- Die folgende Rally entwickelt frische Klimaxanzeichen und stirbt deutlich unter dem Hoch 26.
+- Am 7. Januar liegt der Preis um die früheren Hochs, während das Volumen unter dem Standard des Dezember-Anstiegs bleibt.
+- Der Utility-Durchschnitt bleibt in 33-36 ohne erkennbare Neigung, auf der Oberseite auszubrechen.
+- Der Lauf in die Widerstandszone des früheren Tops zwischen 34 und 35 bei C-D ist ein Grund, die bullische Position aufzuheben.
+- Die Angebotslinie A-B des Abwärtstrends stoppt die Rally zusätzlich zur Schwäche des Gesamtmarkts.
+- Vom Widerstand um 25 am 18. und 19. Juli schrumpft das Volumen auf einem kurzen, unter normalen Rücksetzer prompt, und dieses Verhalten hält bis zum 6. August an.
+- Die lokalen Figure-Chart-Ziele sind Stellen, an denen Widerstand gegen den weiteren Anstieg erwartet wird: zuerst 28 aus zehn 22ern plus 18, dann 37 aus dreizehn 24ern, dann 54 aus neunundzwanzig 24ern einschließlich loser Enden und Leerstellen.
+- Tiefere Tops sind ein Verkaufs-Test und werden am Vertikal- oder Figure-Chart gelesen.
+- Wo die Führer auf Anstiegen Widerstand finden, liegt das Niveau, auf dem kluge Halter verkaufen. Erscheint dort eine große Menge, laden Insider und große Operatoren das Publikum mit Titeln, die sie verteilen wollen.
+- Die August-Erholung lief in eine sehr starke Widerstandszone direkt unter den Tops vom Juli 1933. Der Figure-Chart ebnet sich unter dem vorherigen Hoch bei 419 ein; um 416 bis 418 stockt der Vorstoß.
+- Innerhalb der Sitzung wird der Index an den Tops der Perioden 1, 3 und 5 dreimal zurückgewiesen. Beim Anlaufen dieser früheren Hochs ist Zögern oder eine Reaktion zu erwarten.
+- Kurz vor 14 Uhr trifft der Index das Angebot, das am vorherigen Freitag und Samstag an denselben Hochs gelegen hatte. Wäre es noch gewichtig, müsste der Markt die Gewinne schnell hergeben; stattdessen weicht er nur widerspenstig, Volumen und Aktivität schrumpfen prompt.
+- Am 29. August brechen die Bullen die Widerstandslinie bis 421 und können den Widerstand um 415 danach nicht mehr überwinden. Drei Rallys locken keine Nachfrage guter Qualität an, der Markt ist mit Angebot gesättigt.
+- Unterstützung und Widerstand der Führer werden am fortlaufenden Linienchart, am 1-Punkt-Figure-Chart oder an beiden zusammen gelesen.
+- Bei Engelhard wurde der Aufwärtstrend zuerst um 57 Dollar angehalten und bei 62 Dollar entschieden gestoppt; von diesem Punkt wird die horizontale Widerstandslinie gezogen.
+- Die Unterstützung unter dieser Widerstandszone liegt bei 49 Dollar.
+- Der erneute Anlauf von 49 auf 64 Dollar scheitert im scharfen Bruch auf ausweitendem relativem Volumen bis 52 Dollar, in dem das Angebot die Kontrolle hat.
+- Horizontale Widerstandslinien werden zusammen mit Unterstützungslinien, Supply-Linien und Oversold-Linien gezeichnet und mit dem Figure-Chart koordiniert.
+- Schwächer werdende Rallyes, die an derselben Widerstandszone stoppen und sie schließlich nicht mehr erreichen, warnen vor dem Abschluss der Distribution.
+- Der Jump durchstößt den äußeren Widerstand auf vergleichsweise höherem Volumen und weiterer Spanne; der Long kommt nach dem Backup an diesen Rand, wenn Spanne und Volumen dort schrumpfen.
+- Für die Reakkumulation ist der Bruch der horizontalen Widerstandslinie an der Oberkante der Range der Kauf-Test anstelle des erreichten Abwärtsziels.
+- Bei einem Keil oder Dreieck wird beim bedeutenden Preis- und Volumenbruch der Widerstandslinie eingestiegen.
+- Nach dem Fall durch die Unterstützung wird diese frühere Haltung zum Widerstand der folgenden Rallyes.
+- Die vorhergesagte tägliche Hoch-Tief-Spanne entspricht den Unterstützungs- und Widerstandslinien der klassischen Einmarkt-Analyse, gespeist aus der Mustererkennung des Netzes und der Intermarket-Analyse von 10 verwandten Märkten.
+- An einem erwarteten Aufwärtstag wird die Longposition intraday knapp unter dem vorhergesagten Hoch glattgestellt.
+- An einem erwarteten Abwärtstag wird eine Shortposition knapp unter dem vorhergesagten Hoch eröffnet und ein paar Ticks über dem vorhergesagten Tief geschlossen.
+- Das Zusammenspiel des Preises mit Trendlinien, Kanälen und Widerstandslinien hebt oft die Preis-Volumen-Geschichte hervor.
+- Nach dem Durchstoßen des Widerstands ist auf Follow-through oder auf sein Ausbleiben zu achten.
+- Wiederholtes Rahmen der Widerstandslinien zeigt, wie Trends aus einzelnen Ranges bestehen und die Wendepunkte aus der Preisbewegung hervortreten.
+- Die Grenzen werden wiederholt getestet oder durchstoßen, während Käufer und Verkäufer um die Vorherrschaft ringen.
+- Wird die Grenze durchstoßen, entscheidet das Follow-through oder sein Ausbleiben.
+- Ein Chart ohne diese Linien gleicht einer Weltkarte ohne Grenzlinien.
+- Eine Rallye über die Oberseite eines Aufwärtskanals ist oft eine bessere Overbought-Anzeige als die meisten mathematischen Werkzeuge.
+- Die obere Linie wird nicht so gelegt, dass sie fast die gesamte Preisarbeit durchschneidet.
+- Eine Achsenlinie kann wiederholt Widerstand sein, ohne selbst ein Verkaufssignal zu geben.
+- Ein Überschreiten der Reverse-Trendlinie über steigenden Hochs mahnt zur Trendumkehr, und kein anderer Trendlinienbruch hat nach Weis einen solchen Vorhersagewert.
+- Die Supply Line ist die Parallele zur Demand Line durch ein zwischenliegendes Hoch. Ein Anstieg darüber ohne Folge ist Overbought, zuverlässiger als mathematische Indikatoren, und der Schluss am Top-Tag zeigt Angebot.
+- Horizontale Linien über alten Hochs bleiben über Jahre die Bezugspunkte, an denen spätere Bewegungen halten, durchstoßen oder zurückkehren.
+- Auf dem Retest eines früheren Widerstands müssen die Käufer Liquidation, Gewinnmitnahmen und neues Short-Selling absorbieren. Gelingt das nicht und verengt sich die Spanne über den alten Hochs, wird der Ausbruch zum Upthrust.
+- Eine gebrochene Unterstützung wirkt als Widerstand für den Rücklauf.
+- Aufeinanderfolgende Hochs, über die horizontale Linien gelegt werden, zeigen die Verkürzung der Aufwärtsstöße und damit den Widerstand gegen weiteren Fortschritt.
+- Die obere Linie des Aufwärtskanals und die Reverse-Trendlinie durch zwei Hochs markieren den Punkt, an dem der Anstieg overbought ist oder das Hoch am genauesten getroffen wird.
+- Die erste Voraussetzung eines Upthrusts ist ein vorheriges Hoch, über das eine Widerstandslinie gezogen wird. Der Move darüber ist nur potenziell.
+- Wie man erkennt, ob der Ausbruch über den Widerstand scheitert, entscheidet vor allem der Trend. Im Aufwärtstrend gehen solche Upthrusts selten auf, im Abwärtstrend über dem Hoch einer früheren Korrektur gedeihen sie.
+- Hält der Markt nach mehreren drohenden Preisaktionen weiter am Widerstand und dreht nicht nach unten, ist Absorption zu prüfen.
+- Upthrusts und Springs entstehen um die Widerstands- und Unterstützungslinien, mit denen die Trading Ranges gefasst werden. Oft genügt ein einzelner Fünf-Minuten-Bar, der die Linie durchstößt und nach unten dreht.
+- An der rechten Seite eines Absorptionsbereichs drücken die Preise gegen die Widerstandslinie, ohne Boden preiszugeben, und dieses Pressen führt zum Breakout.
+- Die Angebotslinie eines normalen Aufwärtskanals kann zweimal als Widerstand dienen.
+- Die Schwünge einer Absorption können beide Seiten einer Widerstandslinie kreuzen, wenn die Range über ein früheres Hoch arbeitet.
+- Wiederholte Angriffe auf ein Hoch wirken wie ein Rammbock: wenig sofortige Fortsetzung, aber jeder Rücksetzer hält höher, während die Käufer das Overhead-Angebot durcharbeiten.
+- Die Unterstützung der folgenden Korrektur kann leicht über der früheren Widerstandslinie entstehen.
+- Die Widerstandslinie wird über das Hoch gezogen, gegen das die Preise in der Absorption drücken, bis sie darüber gappen.
+- Die Achsenlinie über dem Hoch von Tag 4 wird zum Widerstand, dessen Bruch die Longs fängt, die darüber gekauft haben.
+- Tests dieser Achsenlinie mit starken Eröffnungen und schwachen Schlüssen, besonders wenn die Rally an der Linie scheitert, sind schädlicher als frühere fehlgeschlagene Rallys.
+- Ein Point-and-Figure-Count kann vom Hoch an dieser Achsenlinie genommen werden.
+- Ein Spring, der an der Angebotslinie des Abwärtskanals scheitert, bestätigt diesen Widerstand.
+- Zwölf Tage lang versuchten die Käufer, durch das Overhead-Angebot zu absorbieren, ohne Erfolg.
+- Die Rally trifft Widerstand am Hoch der vorigen Aufwärtswelle.
+- Die Verkäufer heben ihre Angebote an, und ein Downtick mit dem meisten Verkauf seit kurz nach der Eröffnung warnt, dass die Aktie auf Angebot trifft.
+- Ein steiler Winkel, der die Preise über die Angebotslinie des Aufwärtskanals treibt, erzeugt eine überkaufte Lage.
+- Unterstützung bildet sich auf der früheren Widerstandszone zwischen 84 3/4 und 84 5/8.
+- Der erste Stoß über den nächsten Viertelpunkt wird gehemmt, weil Longs dort Gewinne mitnehmen.
+- Eine Häufung von Ein-Minuten-Schlüssen auf einem Preis, trotz des größten Volumenblocks, zeigt Mühe, aufwärts voranzukommen.
+- Fehlender Aufwärtsfortschritt bei großem Aufwand sagt, dass der Markt auf Angebot getroffen ist.
+- Nahe der Oberseite des Aufwärtskanals fehlt dieser Angebotsbeleg noch, auch wenn ein großer Teil der Point-and-Figure-Projektion bereits erfüllt ist.
+- Das 50-Prozent-Niveau des Falls von 10200 auf 10105 liegt bei etwa 10118; aus Hoch 10201 und Tief 10105 liegt es präzise bei 10119.
+- Das Regal zwischen 10116 und 10115 von 10:28 bis 10:44 kann die Korrekturrally aufhalten.
+- Die Kaufwelle von 10105 gewann 7/32 in 36 Minuten auf 71 Ticks, scheiterte an diesem Widerstand und am 50-Prozent-Retracement und erstarb bei 10115 auf vier Ticks in sechs Minuten.
+- 10105 bis 10108 ist Overhead-Widerstand, weil nach dem Fall von 102 dort vorübergehende Unterstützung lag und die ersten Verkaufswellen bei 10108 hielten; die Kaufwelle bis 14:49 brach ihn nicht.
+- Im Abwärtstrend wirken frühere Unterstützungsniveaus oft als Widerstand.
+- Im Juni-2011-S&P vom 6. Mai 2011 liegt eine Widerstandslinie bei 1349,50, die wenige Stunden später durchstoßen wird; das Aufwärtsvolumen erreicht den höchsten Stand aller vorherigen Aufwärtswellen.
+- Der nächsten Aufwärtswelle fehlt danach jede Leichtigkeit nach oben, und das Risiko zurück zum vorherigen Hoch beträgt nur 0,75 Punkte oder 37,50 Dollar je Kontrakt.
+- Bei Boeing stoppten zwei kleine Rallys an der Linie durch das Tief der ersten Abwärtswelle; die kurze Rally vom Kanaltief konnte nicht über das erste Tief nach dem Hoch steigen.
+- Gold verweigert auf dem Secondary Test trotz 4,1k Wellenvolumen ein neues Hoch und ist auf Angebot gestoßen.
+- Zwischen den Punkten 4 und 6 hielt der Composite Operator bei Hecla einen Deckel auf der Aktie, um die Linie zu vervollständigen.
+- Eine Rally über das Hoch einer Dreimonats-Trading-Range mit Umkehr nach unten macht diesen Widerstand zur übergeordneten Lage.
+- Trendlinien, Kanäle und Widerstandslinien werden von den genauen Hochs und Tiefs gezogen, wenn der Wellenchart über den Preisbars liegt.
+- Renko zeigt Unterstützung und Widerstand nach der wiederholten Literaturaussage äußerst gut.
+- An Punkt 3 versuchte der S&P auf 4-Punkt-Bricks, durch den Overhead-Widerstand zu absorbieren; ein Brick über der horizontalen Linie zeigte abgeschlossene Absorption und führende Käufer, danach rallyte der Index weitere 24 Punkte, bevor Angebot kam.
+- Während der nächste 1-Punkt-Brick zwischen 1190 und 1191 entsteht, kann der Preis zwischen 1191,75 und 1189,25 schwanken, bis 1192 oder 1189 gedruckt wird.
+- Silber testet an Punkt 2 das frühere Hoch ohne Follow-through; die leichte Abwärtsbewegung an Punkt 3 zeigt die stärkeren Verkäufer.
+- Nach einem gescheiterten Aufwärts-Brick des Australischen Dollars liegen die Buy-Stops knapp über dem Hoch dieses Bricks.
+- Die Abwärtsdrehung nach dem Upthrust des S&P dauerte 35 Minuten, die größte Abwärtszeit seit der Eröffnung der Tagessitzung.
+- Eine horizontale Linie durch mindestens zwei Hochs kennzeichnet eine Zone, in der der Verkauf den Kauf übertraf und den Anstieg anhielt.
+- Verkäufer werden erwartet, sobald dieses Niveau künftig wieder erreicht wird.
+- Overbought, also Widerstand gegen weitere Höhen, entsteht, wenn der Preis den oberen Teil des aufsteigenden Kanals überschreitet.
+- Ist die Beschleunigung dann zu schnell, wird der Preis hoch empfindlich gegen Gewinnmitnahmen und den Rückzug erfahrenerer Käufer.
+- Dient dieselbe Linie auch als Unterstützung, heißt sie Achsenlinie.
+- Ein Pivot wird als Widerstand gelesen, weil der Preis dort früher gedreht hat und die Teilnehmer erwarten, dass er in derselben Zone wieder dreht.
+- Daraus liegen an den meisten solchen Punkten Limit Orders: vorwegnehmende, Momentum-Einstiege und Stop-Loss unter der Annahme, dass ein Überschreiten den Widerstand bricht und die Analyse widerlegt.
+- Je öfter der Widerstand besucht wird, desto weniger Liquidität bleibt und desto eher absorbiert eine aggressive Gegenseite die Orders und läuft weiter.
+- Bei mehreren benachbarten Widerstandspivots ist der zeitlich früheste vorrangig.
+- Je länger der Zeitrahmen, in dem dieser Pivot entstand, desto stärker der Widerstand als Liquiditätszone.
+- In der Range wird an den Widerstandsniveaus verkauft, um die Rückkehr zum Mittel zu handeln, solange das Gleichgewicht hält und die Extreme als unfair gelten.
+- Ausbrüche durch Widerstand, durch vorherige Hochs oder durch Trendlinien sind das Momentum-Trading, das hier nicht am Bruchpunkt gehandelt wird.
+- Ob der Bruch echt oder falsch ist, zeigt erst die Reaktion beim Test der Zone.
+- Die große Mehrheit solcher Ausbrüche scheitert, weil große Profis damit Liquidität aufbauen.
+- Die Handelszone ist der weiter zurückliegende Pivot oder die frühere Imbalance-Zone, in der mehrere Schwankungspunkte zusammenlaufen.
+- Gute Trade Location ist eine vorher festgelegte Unterstützungs- oder Widerstandszone, objektiv mit Ja oder Nein beantwortet.
+- Die Location allein kann den Einstieg begründen.
+- Gegentrades zur Intraday-Kontrolle, zum Momentum nach dem NYSE TICK oder zur größeren Zeitebene auf 30-Minuten- und Tageschart brauchen eine konservativere Location an dieser Zone.
+- Trades in Richtung der jeweiligen Kontrolle haben eine höhere Wahrscheinlichkeit, die Gewinnziele zu erreichen.
+- Mindestens zwei der Komponenten Location, Intraday-Kontrolle, Momentum und größere Zeitebene müssen auf jedem Trade zugunsten liegen.
+- Chris Britton vergleicht den Orderflow erfolgreicher Ausbrüche an einem Widerstandsniveau mit dem Orderflow von Failed Breakouts an diesem Niveau.
+- Der Unterschied ist, was der Orderflow tat.
+- Vor dem Markt markiert er Widerstand aus dem Value Area High, dem Value Area Low und dem VPOC des Vortags.
+- Am Chart und in der Markttiefe sucht er entstehende Widerstandsniveaus.
+- Das Video zeigt, warum an diesen Niveaus ein- oder nicht eingestiegen und warum ausgestiegen wurde.
+- Widerstand ist die Stelle über einem Markt, an der Verkauf auftreten kann. Unterstützung ist die Stelle darunter, an der Kauf wahrscheinlich ist.
+- Gold stieg zu Beginn 2003 über eine 15-jährige Widerstandslinie zurück bis 1987, zur selben Zeit, als der S&P 500 eine 20-jährige Unterstützungslinie brach.
+- Der Dollar vollendete sein Top, als er im April 2002 die Linie unter den Reaktionstiefs von Januar und September 2001 brach. Diese Linie war die Grenze, deren Bruch den großen Rückgang freigab.
+- Eine Trendlinie über den Hochs der vorigen neun Monate hielt den S&P 500 bis zum zweiten Quartal 2003. Der Anstieg darüber bestätigte den neuen Bullenmarkt bis 2007.
+- Widerstand ist ein Bereich oder Niveau über einem Markt, an dem er gewöhnlich auf Verkauf trifft. Die wichtigsten Widerstandsniveaus liegen an wichtigen früheren Gipfeln.
+- Der S&P 500 testete 2007 den Widerstand seines Gipfels von 2000 und bestand den Test nicht. Der gleichzeitige Bruch der Aufwärtstrendlinie Ende 2007 auf diesem alten Gipfelniveau machte die Wende glaubwürdiger und gefährlicher.
+- Technische Händler nehmen oft Gewinne mit, wenn ein Markt ein prominentes früheres Hoch erreicht. Der Retest eines solchen Hochs ist gefährlich, weil dort neue Gipfel wahrscheinlich sind.
+- Der S&P 500 hatte sich vom Boden 2003 bis zum Widerstandstest 2007 im Preis verdoppelt, ein zusätzliches Zeichen der Überdehnung.
+- Die Anleihe-Aktien-Ratio scheiterte 2003 an einem Doppeltop aus den Gipfeln vom Oktober 2002 und März 2003. Der Abschluss wurde im Juni deutlicher, als sie unter das Zwischentief des vierten Quartals fiel.
+- Das Hoch von 2010 im Regional Banking SPDR KRE war im ersten Quartal 2012 eine wichtige Chartbarriere. Ein Anstieg darüber wäre ein sehr starkes Zeichen für Bankaktien und den übrigen Aktienmarkt.
+- Das Hoch von 2010 der Home Construction iShares ITB begrenzte die seit 2009 laufende Seitwärtsphase. Erst der Anstieg darüber drehte die Bodenbildung in einen neuen Aufwärtstrend; das geschah im Juni 2012. Bis August erreichte der Index den höchsten Stand seit 2008.
+- Die obere Trendlinie über den Hochs des Dollarindex von 2009 und 2010 ist die Marke, über die der Kurs steigen muss, um den Dollartrend nach oben zu drehen. Darunter läuft der Index seit 2008 zwischen dem Tief von 2008 und dem Hoch von 2009 seitwärts.
+- Das Hoch von 2007 begrenzt das Nasdaq/Treasury-Verhältnis nach oben, das seitwärts zwischen diesem Hoch und dem Tief von 2002 läuft. Ein Überschreiten des Hochs von 2007 wäre ein starkes Signal, dass das Jahrzehnt der Anleihen beendet ist.
+- Value Area High und Value Area Low wirken als Widerstands- und Unterstützungsbereiche, weil an ihnen eine Interaktion des Preises erwartet wird.
+- Eine unvollendete Auktion als High Volume Node am oberen Profilende zeigt Interesse, dort zu handeln, und legt einen späteren Besuch nahe. Dort kann die Auktion beendet und gedreht oder in derselben Richtung fortgesetzt werden.
+- Nahe dem VPOC ist Handeln allgemein zu meiden, weil der breite Konsens Schwankungen um dieses Niveau erzeugt, bis neue Information die Wahrnehmung aus dem Gleichgewicht bringt.
+- Eine vollendete Auktion am Extrem ist ein Low Volume Node mit abnehmendem Handel und klarer Ablehnung, weiter von der Value-Zone entfernt zu handeln.
+- Low Volume Nodes sind Zonen für Widerstand und Unterstützung. Fehlender früher Konsens lässt auch künftig Ablehnung erwarten, und dort werden Einstiege gesucht.
+- Beim V-Turn blockieren passive Orders die Bewegung. Die folgende Aggression bestätigt die Drehung zurück in die vorherige Value Area, sichtbar an prominenten Dochten.
+- Die schnelle Ablehnung eines Low Volume Node läuft mit weiten Kerzen und meist hohem Volumen durch das Niveau, wenn sich die Value-Wahrnehmung geändert hat.
+- In der Wyckoff-Struktur werden Value Area High und Value Area Low für den Test nach dem Ausbruch herangezogen.
+- Nach einem bullischen Ausbruch über die Value Area der Vortagssession ist deren Value Area High das erste Niveau für den Test der Fortsetzung.
+- Die Grenzen der Wyckoff-Strukturen sind Low Volume Nodes, weil der Preis an den Drehungen, die Unterstützung und Widerstand erzeugen, nicht handeln wollte.
+- Liegt der Preis die ganze Session unter VWAP und VPOC, wirken beide als Widerstand und stoßen neue bärische Bewegungen an.
+- Bei bärischer Kontrolle, erkennbar an immer tieferen Value Areas, werden mögliche Widerstandszonen für Shorts gesucht.
+- Nach dem Bruch des High Volume Node, der die Aufwärtsbewegung getragen hat, ist ein Short-Szenario zum Beispiel der Test dieses Node.
+- Der Test nach dem Ausbruch einer Distribution liegt zuerst am Value Area Low und danach am VPOC. Im bullischen Beispiel liegt er knapp über dem Value Area High.
+- Creek und Ice fallen manchmal mit Value Area High und Value Area Low zusammen und begrenzen dann die Value Area der Struktur.
+- Starker Widerstand liegt im Bereich um 29.000. Zwischen 28.000 und 29.000 wird wenig gehandelt, am fehlenden Volumen im Volume Profile erkennbar.
+- Ein Ausbruch aus dem Kanal hätte starkes Momentum bis etwa 29.000.
+- Es gibt keine exakten Widerstandspreise, nur Zonen. Die Linie sitzt nicht auf dem präzisen Preis.
+- Auf dem Wochenchart werden nur die zwei nächsten Widerstandslinien gesetzt.
+- Die Mittellinie des Kanals kann als Widerstand wirken, und der Preis kehrt dann zur unteren Linie zurück.
+- Behalten wird die stärkere und nähere Linie, damit der früheste Reaktionsmoment sichtbar wird.
+- Beim Spike suchte der Autor außer dem Widerstand keine Bestätigung für ein Retracement. Er erwartete dort eine Reaktion, sie blieb aus.
+- Der Widerstandsbereich 32.290 besteht seit Januar 2021 und kann wegen Juli 2021 etwas tiefer auf 31.791 verschoben werden.
+- Bei XLM/BUSD lief der Preis ein Stück über den wöchentlichen Widerstand hinaus.
+- Der stetige Anstieg von 13 Kerzen im Tages-Timeframe und der überdehnte RSI gaben trotzdem einen ausreichend starken Grund für ein Retracement, als der Preis den Widerstand traf.
+- Der Trade verlor, weil der Preis den Widerstand jenseits des Stop-Loss testete. Auf diesen Test folgte ein SL-Hunt, und der Autor hielt das Szenario weiterhin für gut.
+- Am zuvor bestimmten Kanal reagierte der Preis an den Widerstandsbereichen wie erwartet.
+- Jede SR-Linie unter 25.000 wird vorerst ignoriert, versteckt oder gelöscht.
 
 ## Funktionsweise
 
@@ -90,6 +377,22 @@ aktualisiert: 2026-11-01
 - Ein erneutes Scheitern an einer alten Decke, besonders wenn der Markt dort früher schon scheiterte, spricht für einen extrem schwachen Markt.
 - Diese Zonen sind die Ziele, an denen der Markt kämpfen oder drehen kann, und sie bleiben als DNA auf der Chart liegen.
 - Gelingt der Bruch einer lange gehaltenen Decke, ist der überwundene Widerstand bedeutender, und danach liegt eine starke Plattform.
+- Die Wertspanne aus einem Bewertungsmodell kann die Niveaus bestimmen: Der maximale Wert wird zur Widerstandslinie und der minimale Wert zur Unterstützungslinie.
+- Bewertung spielt im Charting kaum eine Rolle. Ein Weg, sie zu nutzen, ist, Widerstand und Unterstützung daraus zu bestimmen.
+- Gezeichnet wird horizontal durch zwei oder mehr Hochs, besser am Rand der Stauzone als an den Extrempreisen, die nur die Panik der schwächsten Trader zeigen.
+- Kleiner Widerstand lässt pausieren, großer lässt drehen. Verkäufe an der Decke machen die Wirkung zur sich selbst erfüllenden Erwartung.
+- Nach einem Bruch nach unten wird der Ausbruchspunkt zum Widerstand, weil Bullen dort glatt werden wollen und Bären die verpasste Short-Chance nutzen.
+- Nach einem entschiedenen Bruch nach oben wird der alte Widerstand zur Unterstützung.
+- Die Overbought Line liegt parallel zur Demand Line und markiert die extrem überkauften Throw-overs aus übermütigem Kauf.
+- Eine durchstoßene Unterstützungslinie wird zur Widerstandslinie, an der versuchte Rallys nach unten gedreht werden.
+- Die Supply Line verbindet im Abwärtstrend die fallenden Gipfel und ist die definierende Widerstandslinie dieses Abstiegs.
+- Trifft ein steigender Markt auf Widerstand in Form von Verkauf, überwindet er diesen Widerstand oder der Preis dreht; diese Wendepunkte sind kritische Momente und ausgezeichnete Handelszonen.
+- Die Profis starten die Aufwärtsbewegung erst, wenn sie geprüft haben, dass sie nicht zu viel Widerstand, also Angebot, antreffen, der höhere Kurse verhindert; bis der Weg frei von Verkäufern ist, wiederholen sie Testmanöver.
+- In der Range gilt der obere Bereich als teuer und führt zu Verkäufen.
+- Linien helfen, die künftigen Widerstands- und Unterstützungsniveaus vorwegzunehmen, und dienen dazu, die Gesundheit der Bewegung, Preiserschöpfung und eine mögliche Umkehr zu beurteilen.
+- Der Preis ist dort zu teuer, als dass die Teilnehmer kaufen; die Verkäufer legen Verkaufsorders tiefer, um gefüllt zu werden.
+- Den zu hohen Preis bestimmt der Markt: Käufer füllen die Orders eines Niveaus und kaufen dann höher, bis der Preis plötzlich zu hoch ist.
+- Widerstandsbereiche sind Orte mit konzentriertem Angebot und fehlender Nachfrage.
 
 ## Voraussetzungen
 
@@ -98,6 +401,42 @@ aktualisiert: 2026-11-01
 
 - Der Stop sitzt auf der anderen Seite der Stauzone.
 - An einem mehrfach gescheiterten Hoch wird short gegangen, wenn Volume Price Analysis und die Zeitebenen bestätigen, oder das Niveau wird nach einem Bruch als starkes Fundament behandelt.
+- Gewinnziele von Positionstrades liegen gewöhnlich an früheren Widerständen und Unterstützungen. Zusammen mit gleitenden Durchschnitten und Hüllen zeigen diese Niveaus, was genug ist.
+- VRSN schloss über dem gestrichelten Widerstand und öffnete am nächsten Tag wieder darunter. Der gescheiterte Widerstand wurde zum Short, die Deckung erfolgte in der Value Zone und nicht erst an einem fernen Ziel.
+- Die obere Kanallinie dient als Ziel. Bei EGO lag sie auf dem 25-Minuten-Chart nahe 9,75 Dollar. Weizen zielte nahe 680 Cent an der oberen Kanallinie.
+- IGOI handelte knapp über 3 Dollar. Das alte Hoch lag über 60 Dollar, markiert durch einen Känguru-Schwanz. Zwei Zwischenrallyes scheiterten nahe 22 Dollar und nahe 15 Dollar. Das erste Ziel liegt nahe 15 Dollar, das nächste nahe 22 Dollar. Jede der früheren Rallyes holte etwa die Hälfte des vorigen Bärenmarkts zurück.
+- Im Abwärtstrend ist Rauschen der Teil der Tagesrange, der über das Hoch des Vortags ragt. Short-Stops gehören außerhalb dieses Rauschens und nicht einen Tick über das auffällige Hoch, an dem sich die Stops sammeln.
+- Fallen Angels sind Aktien, die mehr als 90 Prozent von ihrem Hoch verloren haben, den Fall gestoppt haben, einen Boden gebildet haben und langsam steigen. Eine Aktie, die 90 Prozent verloren hat, hätte sterben dürfen. Entscheidet sie sich zu leben, ist eine Rallye wahrscheinlich. Die beste Suche ist, wenn ein Bärenmarkt Bodenbildungszeichen zeigt.
+- Der Short-Stop kann einen Punkt über dem Hoch vom 14. Januar liegen.
+- Das Aufrunden der Unterstützungspunkte seit dem 22. Februar arbeitet die Aktie auf einen Test des früheren Tops bei 26 hin.
+- Widerstandspunkte sind zusammen mit Unterstützungspunkten der Leitfaden für das Platzieren und Nachziehen von Stops.
+- Ein Buy-Stop wird gelegt, wenn eine Aktie in einer Handelsspanne liegt und ein Überwinden des bisherigen Widerstands einen klaren Markup erwarten lässt.
+- Berührt sie eine bestimmte Kursmarke auf der Oberseite, gilt sie als bereit zu laufen. Erreicht sie diese Marke nicht, bleibt man abseits, bis das Aufwärtssignal kommt.
+- Im Beispiel wäre ein schneller Anstieg auf 32 das Zeichen für das Sprungbrett, während ein Bruch auf 29 oder 28 bei steigendem Volumen einen weiteren scharfen Rückgang bringen würde.
+- Bei sehr teuren Aktien kann der Stop 3 bis 5 Punkte über einem Widerstandspunkt oder -niveau liegen, über der Marke einer 50-Prozent-Rally oder über einer klaren Trendangebotslinie. Bei mittelteuren Aktien etwa 2 bis 3 Punkte, unter 50 Dollar etwa 1 bis 2 Punkte.
+- Der Abstand bleibt mit vernünftiger Sicherheit nahe am Gefahrpunkt. Ein willkürlicher Stop von 2, 3 oder mehr Punkten nur, wenn weder ein Widerstandsniveau noch ein Widerstandspunkt noch ein anderer Hinweis zu sehen ist.
+- Short 100 zu 73, Widerstandspunkt 75: Bricht der Kurs durch 75, wird mit Kauf von 200 XYZ zu 75 1/8 Stop aus dem Short ein Long, und auf die dann langen 100 Stück kommt ein Stop von 2 Punkten.
+- Stops, die genau einen Punkt über einem alten Widerstand auf der vollen Zahl liegen, werden von Specialists und Floor-Tradern gejagt. Besser ist ein Abstand von 1 3/8 bis 2 5/8 Punkten auf einem ungeraden Bruch.
+- Je näher der Kurs dem geschätzten Rally- oder Wendepunkt kommt, desto näher rückt der Stop an den Markt. Bei 10 oder 12 Punkten Gewinn auf eine gerechnete Bewegung von 15 Punkten wird er bei Zögern dicht hinter den Kurs gezogen.
+- Stops nahe jüngstem Widerstand oder jüngster Unterstützung sind allgemein bekannt. Märkte stürmen oft in die Gegenrichtung, füllen alle Stop-Orders und kehren danach still in die Trendrichtung zurück.
+- Der Trader sucht Unterstützungs- und Widerstandszonen im Chart und legt die Stops typischerweise an deren Extreme. Wirken diese Stops zu offensichtlich, kann jenseits des Widerstands eine Konstante addiert werden.
+- Ein Stop, der für den Markt nicht logisch ist und trotzdem jenseits des Rauschens liegt, umgeht diese offensichtlichen Widerstandsmarken.
+- Verkauft wird, wenn der Kurs einen Widerstandsbereich erreicht.
+- Das Take-Profit kann auf einer Widerstandslinie liegen, neben einem R von 2:1 zum Stop oder einer Fibonacci-Folge.
+- Geteilte Ziele auf 4 Stunden: der erste Gewinn an der lokalen 4-Stunden-Widerstandslinie, der nächste vor dem Wochenwiderstand, der letzte vor einem sehr starken Monatswiderstand.
+- Fast immer lässt der Autor 10 Prozent des ursprünglichen Einstiegs bis zu einer höheren Widerstandslinie weiterlaufen oder behält sie als Tokens.
+- Eine frühe Invalidierung eines Longs ist ein Doppeltop oder eine starke Widerstandslinie.
+- Im Seitwärtsmarkt ist die Oberseite des parallelen Kanals der Ort für Shorts und das Kanalhoch ein genanntes Ausstiegsziel.
+- Monats- und Wochenlinien des Widerstands werden zusammen mit der Unterstützung auf den BTC-Chart gelegt, um das Verhalten des Preises daran zu beobachten.
+- Beim Kanal müssen die Widerstandslinien, die den aktuellen Bereich fassen, laufend nachgezogen werden, weil der Kanal nie perfekt ist.
+- Liegt eine Widerstandslinie nahe dem ersten Take-Profit, wird dort der erste von zwei Gewinnen genommen.
+- Um 3,27 bildete sich eine Struktur, später als Dreieck und als Rechteck markiert, die beim Einstieg nicht bemerkt wurde.
+- Für Shorts wird der Stop gewöhnlich an eine Widerstandslinie gelegt.
+- Das gilt als ausreichend sicher, außer bei SL-Hunting.
+- Zwei lokale Widerstandslinien bei 0,0095 und 0,008 sind der Grund, vor jeder einen Teilgewinn zu nehmen, wenn die Kraft des Moves unsicher ist.
+- Der Widerstand um 0,1898 lag vor dem Stop; der Preis brach diese erste Linie und stoppte um 0,2, mit Spikes darüber, die weiter wollten.
+- Ein Short vor dem lokalen Widerstand ohne weitere Bestätigung eines Rücksetzers scheitert, wenn der Token in einem Spike ist und an der Linie nicht reagiert.
+- Außer dem Widerstand wurde nichts geprüft, was das weitere Wachstum stoppen würde.
 
 ## Regeln und Kriterien
 
@@ -139,9 +478,40 @@ aktualisiert: 2026-11-01
 - Ohne deutlich überdurchschnittliches Volumen ist der scheinbar gebrochene Widerstand eine Falle.
 - Die Opening-Gap-Long-Bedingung ist erfüllt, wenn das Open über dem Vortageshoch mal (1 plus 0,1 mal der verschobenen 90-Tage-Standardabweichung der Close-to-Close-Rendite) liegt.
 - Vor dem 38-Prozent-Zeitretracement ist an einem Preisziel mit Momentumumkehr eher nur vorübergehender Widerstand zu erwarten, kein Abschluss der Korrektur.
+- Ein Schluss zurück in der Stauzone nach einem falschen Ausbruch nach oben ist ein Short-Signal, mit Stop nahe dem Hoch des Fehlausbruchs.
+- Nähert sich der gerittene Trend dem Widerstand, wird der Schutzstop enger gezogen. Auf dem Wochenchart wiegt Widerstand schwerer als auf dem Tageschart.
+- Die Höhe staffelt sich mit einem, drei und sieben oder mehr Prozent des Marktwerts von klein über mittel bis groß genug, einen Haupttrend aufzuhalten. Die Dauer staffelt sich mit zwei Wochen, zwei Monaten und zwei Jahren. Sehr alte Decken werden schwächer.
+- Werden die überhängenden Angebote an der Barriere 16 aufgenommen und läuft das Markup, darf die Aktie nicht wieder zurückfallen.
+- Beginnt das Markup, muss der überhängende Widerstand bei 16 kraftvoll durchstoßen werden.
+- Der erste Schritt ist das Zeichnen der Trading Ranges und verlangt ein Auge für horizontale Beziehungen.
+- Das gilt für Ranges jeder Größe und für jeden Zeitrahmen, nicht nur an Tops.
+- Nähert sich der Preis der Linie oder berührt er sie, soll man nach zusätzlichen Signalen für eine mögliche Umkehr suchen.
+- Je öfter der Preis eine Linie berührt, desto bedeutsamer wird das Niveau für die Analyse.
+- Wahlloses Ziehen von Linien über jede kleine Bewegung führt ohne gutes Urteil zu Verwirrung in der Begründung.
+- Horizontale Widerstände gehören zu den Niveaus, an denen Aufwand und Ergebnis von echtem Ausbruch und Fehlausbruch geprüft werden, neben Trendlinien, Kanallinien und dynamischen Niveaus wie VWAP, gleitenden Durchschnitten und Bändern.
+- Hält der Preis jenseits des Widerstands, ist der Bruch im Grundsatz echt, auch wenn der nächste Impuls auf sich warten lässt. Geht das Niveau verloren, gilt das nicht.
+- Ein Upthrust ist in einer Range im oberen Teil, in einer Widerstandszone, an passender Stelle, sofern er ein vorheriges Hoch bricht.
+- No Demand wird in einer Range als Test des Upthrust in der Widerstandszone gesucht.
+- Im Abwärtstrend steht ein vertrauenswürdiger Upthrust nahe der Kanallinie und in überkauftem Zustand.
+- Eine berührte Widerstandslinie ist ohne statistische Studie kein Verkaufssignal für sich.
+- Im Aufwärtstrend wird erst verkauft, wenn die Linien der bullischen Dynamik gebrochen sind.
+- Ein Test, der die Hochs wenigstens leicht bricht, hat zwei Lesarten: Aufnahme der Short-Stops, danach Aufwärtsmove zu geringeren Kosten, oder Einstieg großer Händler in den Verkauf.
+- Die erste Lesart bestätigt später Unterstützung, ohne dass der Preis weiter fällt; die zweite bestätigt der Besuch der Tiefs.
+- Die Unfähigkeit, nach einem Test des Widerstands den Boden zu erreichen, fügt der Aufwärtsrichtung Stärke hinzu und legt den Ausbruch aus der Mitte nahe.
+- Runde Zahlen sind starke Widerstandsbereiche, horizontale Linien die häufigsten und stärksten; weiter zählen Trendlinien, gleitende Durchschnitte, Fibonacci-Retracements und andere Indikatoren.
+- Je höher die Zeitebene, desto stärker ist der Widerstand, und wiederholte Berührungen mit derselben Reaktion verstärken ihn.
+- Hält der Bereich, wird er stärker, weil mehr Teilnehmer ihn kennen, danach handeln und ihn durchsetzen.
 
 ## Risiken und Grenzen
 
+- Je näher man dem Widerstandsniveau kommt, an dem logisch eine Reaktion zu erwarten ist, und je weiter man von der ursprünglichen Support-Zone entfernt ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
+- Stops werden überraschend oft an offensichtliche Widerstandsniveaus im Chart gelegt.
+- Zusammen mit Stops an Unterstützung und an festen Preisen aus Retracement-Prozenten oder Fibonacci-Niveaus sind diese Methoden ein fruchtbarer Boden für Handelsfrustration.
+- Sie passen sich den laufenden Verschiebungen der Spekulantenaktivität nicht an.
+- Steigt das Volumen, werden solche Stops vom zufälligen Rauschen getroffen.
+- Eine Linie wie die bei 23.000 kann ignoriert werden; das ist mit dem Zufall des einzelnen Trades und mit fehlender Information verträglich.
+- Ob eine scheinbare Reaktion an einer Linie echter Widerstand ist, prüft die Theorie: eine runde Zahl mit emotionaler Wirkung, eine dort gehaltene Trendlinie oder ein gleitender Durchschnitt, auf den der Markt früher reagiert hat.
+- Chartanalyse kann sich selbst erfüllen, wenn Trader Widerstand an theoriebasierten Niveaus handeln.
 
 ## Beispiele
 
@@ -161,9 +531,64 @@ aktualisiert: 2026-11-01
 - Das korrektive Hoch im ES lag am 50-Prozent-Retracement. IBM berührte ebenfalls das 50-Prozent-Preisretracement am 100-Prozent-Zeitretracement.
 - Der ES hatte am Morgen des 10. März 2008 eine größere Widerstandszone erreicht, mit drei kleineren 100-Prozent-APPs, dem 127-Prozent-Ext-Ret von Welle B, dem 50-Prozent-Retracement vom Hoch des 7. März und dem 78,6-Prozent-Retracement vom frühen Hoch desselben Morgens.
 - Die Sojabohnen wurden am 13. Juli geschlossen, als die Zwei-Standardabweichungs-Decke des Regressionskanals berührt wurde.
+- Beim Goldman-Sachs-Software-ETF dient die obere Hülle in etwa 19 Monaten Daten nur einmal als Widerstand. Sie ist zu weit konstruiert, um regelmäßig praktisch nützlich zu sein.
+- Der Dow-Bereich 950 bis 1050 beendete von 1966 bis 1982 die großen Rallyes und wurde nach dem Durchbruch zur Unterstützung. Gold scheiterte viermal an 1.000 Dollar je Unze und machte das Niveau nach dem fünften Bruch zur Unterstützung.
+- Die Supply Line durch 35 5/8 (D) und 33 7/8 (K), gezogen beim Rücklauf auf 30 1/8 nahe L, bestimmte die ungefähren Grenzen späterer Rallys, bis die Seitwärtsbewegung nach M einen Schrittwechsel anzeigte.
+- Die technische Rally wurde bei G an der Supply Line A-B-C gestoppt; schrumpfendes Volumen und das Zögern dort kündigten das Ende der Rally an.
+- Bei U. S. Steel ist N-P die Overbought-Linie, die die späteren Aufwärtswellen begrenzt; Overbought-Beispiele sind außerdem B-D, F-H und O-R, die Supply-Line-Beispiel ist J-L.
+- Ein Anstieg durch die Supply Line mit zunehmendem Volumen oder wesentlichem Preisgewinn oder beidem zeigte, dass die Nachfrage aus der Spanne 30–35 freigesetzt wurde.
+- Die Basis über 46 auf dem 1-Punkt-Chart zeigte im Voraus, dass die nächste Rally die Supply Line A-B-C wahrscheinlich durchstoßen und eine mögliche Erholung von 13 Punkten auf 57–59 tragen würde.
+- Die Supply Line A-B-C wurde am Rallyhoch berührt und war ein Grund, eine Reaktion zu erwarten; sie stellt den Abstiegswinkel dar.
+- Um 13 1/2 fehlte der Schwung, den Widerstand zu überwinden; die flache Hochlinie lag bei 13 1/2–13 3/8, und Angebot war am 9. und 13. August getroffen worden.
+- Als der Durchschnitt am 25. August sein Hoch machte, stand Anaconda nur wieder an dem Punkt, an dem sie am 9. und 13. August auf Angebot getroffen war.
+- Nach dem Buying Climax vom 17. Februar werden Rallys der Utilities wiederholt um das Niveau 33 gestoppt; bis zum 30. April ist die Kraft dieses Angebots abgearbeitet, vier Punkte quer durch 33.
+- Um 16 sind große Angebote wahrscheinlich, und die Aktie wird Mühe haben, diesen Widerstand zu verhandeln.
+- Die wiederholten Anläufe an 16 scheitern, jedes Mal mit Spitzenvolumen; die Decke bei 16 bleibt der Ort eines möglichen weiteren Fehlstarts.
+- Die alten Hochs 16-17 waren ein Widerstand, der früher zu stark war, um überwunden zu werden; die jüngeren Wochen zeigen Vorbereitung auf einen wichtigen Anstieg durch diese alte Barriere.
+- In der alten Distributionszone 16 1/2 bis 18 liegen Angebote der Käufer, die zum Einstand herauswollen.
+- Die Reaktion bis zum 31. August flacht in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ab.
+- Im Engelhard-Beispiel wird die horizontale Widerstandslinie bei 62 Dollar gezogen, wo der Aufwärtstrend nachdrücklich gestoppt wurde, nachdem er zuerst um 57 Dollar angehalten worden war; die Unterstützung liegt bei 49 Dollar.
+- Bei Nokia stoppten die Rallyes von den Punkten 1 bis 4 nahe 540 bei abnehmendem Volumen; die Rally von Punkt 4 erreichte die horizontale Linie nicht und hielt im Juli nahe 500, dem Niveau des Preliminary Supply.
+- Nach der kleinen Basis 2004 lief der Preis in den Widerstand um 110, darüber blieb schwebendes Angebot, und ein weiterer Creek-Arm lag knapp über 110.
+- Bei der San Francisco Company brach der Preis den Widerstand bei 31 Dollar auf dem Weg zu Punkt 22 auf weiter Bewegung und ausgedehntem Volumen und später die fallende Linie der Punkte 27 und 30.
+- Nach dem Bruch um 425 stoppten die Tests am zweiten und dritten Last Point of Supply.
+- Im LVLT-Chart liegt Widerstand über dem Hoch vom 25. September und später über dem Hoch vom 4. November, das die zwei Dezember-Rallyes blockte.
+- Die LVLT-Range umspannte etwa 20 Prozent des Oktober-Höchstpreises; kleine Ranges auf Stundencharts schwingen oft um weniger als 1 Prozent.
+- Am Bond-Chart widerstand die Linie A im Februar 2006 zweimal, nachdem sie Ende November 2005 über das Hoch gelegt worden war.
+- Die Supply Line im Live Cattle liegt über dem frühen Oktoberhoch bei 90 Cent.
+- Das Hoch am 27. Oktober im S&P über dem Reverse-Trendkanal führte zu einem Ausverkauf von 142 Punkten.
+- U.S. Steel stieg im Juni 2008 über die Reverse-Trendlinie, und der Aufwärtstrend endete.
+- Im Sojaöl liegt Linie B über dem Hoch vom 5. Februar, Linie C über dem Hoch vom 15. März, Linie E über dem Julihoch und Linie F nach dem Verkauf vom letzten Hoch über dem Kanal. Am Aprilhoch traf die Supply-Linie eines kleinen Kanals auf Linie C. Am letzten Hoch liefen F, X' und Y zusammen, und es entstand nur ein bruchteiliges neues Hoch über F.
+- Im Jahreschart liegen Linien über den Hochs von 1935, 1947 und 1956. Der Anstieg 1973 riss das Hoch von 1956 weg, teils durch Exportnachfrage, lief durch den Gipfel von 1947 und kehrte prompt in den Bereich von 1956 zurück. Von 1952 bis 1972 stabilisierte sich der Markt auf dem Hoch von 1935.
+- Die oberste Bondlinie über dem Hoch 1998, verursacht durch Long Term Capital Management, stoppte die Rally 2001. Drei obere Kanallinien am Top 2003 warnten vor grobem Overbought. Dasselbe Reverse-Trendlinienbündel berührte 147 im September 2011.
+- Der QQQ verengte am 10. März am Top des Aufwärtskanals die Tagesspanne und schloss nahe dem Tagestief. Zehn Tage konsolidierte er auf der Januar-Range, bevor er von diesem früheren Widerstand weiter nach oben abstieß.
+- Die Linie über dem Tief von 4b hält 8b auf, trotz des zweitschwersten Aufwärtsvolumens im Chart.
+- An Tag 31 verengt sich die S&P-Spanne am oberen Ende der Range. Tag 35 rallyt über das Hoch von Tag 32, gibt nach und schließt nahe dem Tief. Erhöhtes Volumen zeigt Angebot. Tag 36 scheitert ein weiterer Versuch, und der Schluss liegt näher am Tagestief. Die Chancen sprechen für einen weiteren Abschwung.
+- U.S. Steel überwindet den wichtigen Widerstand bei 22 Ende Oktober 2003 mit weiten Spannen und steigendem Volumen. Der Fortschritt verlangsamt sich über 24.
+- Die Zuckerlinien liegen bei 20,29, 21,14, 23,05 und 23,99. Die Reverse-Trendlinie über Tag 2 und Tag 21 trifft das Hoch am genauesten.
+- U.S. Steel steht am 11. Dezember overbought im Aufwärtskanal und erreicht am 29. Dezember mit 1,97 Punkten erneut die Obergrenze, danach fünf Sitzungen seitwärts auf dem vorherigen Hoch.
+- Bei Union Pacific diente jedes wichtige Unterstützungsniveau auf späteren Rallys als Widerstand.
+- IBM traf nach der Rally zur Abwärtstrendlinie nahe 85 auf Widerstand. Aufwärts-Spike und schwacher Schluss am 22. August kündigten den nächsten Abverkauf an. Danach fand der Kurs erneut Halt auf dem Hoch vom 11. August.
+- Der erste Hochpunkt der Eurodollar-Range BC endete leicht innerhalb der Tagesspanne des 3. Oktober, wo die Preise auf erhöhtem Volumen nach unten beschleunigten.
+- Die Range DE lag im Wesentlichen auf BC und größtenteils in der Spanne des Ausbruchs vom 11. und 12. Dezember. In drei Sitzungen hält der Markt eng an der Widerstandslinie, während die Käufer das überhängende Angebot absorbieren.
+- Am 10. Januar stoppt die Rally. Die Preise konsolidieren auf der Widerstandslinie A und stoßen dann zum Hoch des 23. Januar. Der verkürzte Stoß über dem Hoch vom 10. Januar ist ein möglicher Upthrust der Range AB.
+- Die Verengung der Tagesspannen über 98,00 zeigt ermüdende Nachfrage. Die Unterstützung G ist fast die Verlängerung der Widerstandslinie D.
+- Die flache Korrektur HJ testet die senkrechte Spanne des 11. Februar und ist Absorption um das Top von FG und auf AB.
+- Der Move hat das Hoch vom Juni 2003 bei 98,39 kaum überschritten. Das Austrocknen der Nachfrage an dieser Spitze ist dadurch bedrohlicher.
+- Die Erholung nach dem 29. April kann die Abwärtstrendlinie nicht durchstoßen.
+- Die Baumwoll-Springs vom 10. Februar und 9. März reichen bis zum Top der Range AB, der Spring vom 13. April nur noch bis zur unteren Linie.
+- Das Hoch vom Juni 2003 bei 98,39 wurde kaum überschritten und dann als Upthrust zurückgewiesen.
+- Um die Linie bei 1.500 wurden die S&P-Rallyversuche wiederholt geblockt, nachdem die Verkäufer die Kontrolle gewonnen hatten.
+- Bei Kupfer zeigte die Bündelung der Schlüsse zwischen Dezember 2010 und Februar 2011 auf Nettobasis, dass der Markt am Top des Aufwärtskanals nicht höher konnte.
+- Der September-2011-S&P bildete die Range um die Achse 1202,75 und machte um 13:55 ein Hoch bei 1212,50 ohne Follow-through. Der Upthrust testete den Punkt, an dem die Preise zuvor gebrochen waren.
+- Die Freeport-Range zwischen dem Hoch der ersten Stunde und dem Tief der zweiten Stunde am 25. April hielt den größten Teil der nächsten fünf Sitzungen. Die Ausbruchsversuche am 26. und 28. April hielten nicht.
+- Die an Orens Markt angepasste Führung war, um die monatlichen Hochs zu erleichtern und um die monatlichen Tiefs aufzustocken.
+- Die Wochenlinie bei 29.998 entfällt, weil die Monatslinie bei 29.419 stärker ist. Die Zone liegt etwa bei 29.400 bis 31.100.
+- Die zweitoberste Wochenlinie wurde vom letzten Swing im Mai nach links gezogen, weil in dem Bereich schon im Mai des Vorjahres Widerstand lag, und näher an den Preis gerückt.
 
 ## Unterschiedliche Quellenpositionen
 
+- Wyckoff kannte die Bedeutung von Trendlinien, Kanälen und Unterstützungs- sowie Widerstandslinien; im modernen Kurs bekommen sie eine größere Behandlung.
 
 ## Eigene Erkenntnisse
 
@@ -199,7 +624,83 @@ aktualisiert: 2026-11-01
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 144–152 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-011-p144-p152|S. 144–152]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 166–179 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-013-p166-p179|S. 166–179]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 20–39 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 39–58 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 115–134 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-004-p058-p077|S. 58–77]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- The New Trading For a Living.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-015-p267-p286|S. 267–286]]
+- The New Trading For a Living.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-003-p039-p058|S. 39–58]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-004-p058-p077|S. 58–77]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-005-p077-p096|S. 77–96]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-007-p115-p134|S. 115–134]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-008-p134-p153|S. 134–153]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-011-p191-p210|S. 191–210]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-012-p210-p229|S. 210–229]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-013-p229-p248|S. 229–248]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-016-p286-p305|S. 286–305]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-018-p324-p343|S. 324–343]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 115–134 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-007-p115-p134|S. 115–134]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 134–153 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-008-p134-p153|S. 134–153]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 172–191 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-010-p172-p191|S. 172–191]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 1–15 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-001-p001-p015|S. 1–15]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 16–18 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-002-p016-p018|S. 16–18]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 19–33 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-003-p019-p033|S. 19–33]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 98–100 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-008-p098-p100|S. 98–100]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 101–111 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-009-p101-p111|S. 101–111]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 210–229 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-012-p210-p229|S. 210–229]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-005-p076-p095|S. 76–95]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 121–140 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-008-p121-p140|S. 121–140]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 235–250 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-014-p235-p250|S. 235–250]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 
 - Balance
+- Chartisten sehen die Preise ebenso von der Anlegerpsychologie getrieben wie von finanziellen Variablen. Sie nehmen an, dass Preise in vorhersagbaren Mustern laufen und dass nicht genug marginale Investoren diese Muster beseitigen.

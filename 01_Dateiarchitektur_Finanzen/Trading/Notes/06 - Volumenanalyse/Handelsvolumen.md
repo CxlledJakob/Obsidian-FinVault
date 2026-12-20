@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Handelsvolumen
@@ -20,6 +20,13 @@ aktualisiert: 2026-11-05
 
 - Volumen misst, wie erfolgreich eine Auktionsgelegenheit war.
 - Die gewöhnliche Volumenspalte zeigt nur das Gesamtvolumen zur Preisspanne der Kerze und nicht das Volumen auf den einzelnen Preisniveaus.
+- Volumen ist die Zahl der gehandelten Aktien.
+- Volumen spiegelt die Aktivität von Tradern und Anlegern. Jede Volumeneinheit ist das Handeln zweier Personen: eine verkauft ein Stück oder einen Kontrakt, eine andere kauft es.
+- Das Tagesvolumen ist die Zahl der an einem Tag gehandelten Aktien oder Kontrakte.
+- Joseph Granville sagte, Volumen sei der Dampf, der die Lokomotive antreibt.
+- Volumen ist die Zahl der Aktien, Kontrakte oder Einheiten, die zu einem gegebenen Zeitpunkt gehandelt worden sind.
+- Das Marktvolumen, auch Handelsvolumen, Volumen oder Volumenindikator, misst, wie viel der Token in jeder Kerze gehandelt hat.
+- Je höher das Volumen, desto heftiger war der Kampf in dieser Kerze.
 
 ## Kernaussagen
 
@@ -117,6 +124,461 @@ aktualisiert: 2026-11-05
 - Die tägliche Zahl der Transaktionen und der zeitliche Abstand zwischen den Trades stehen bei IBM im Dezember 1999 in einem inversen Verhältnis.
 - Ein Kennzeichen des Blasenendes ist der Zusammenbruch der Umsätze, das Zeichen verlorenen Glaubens an die Aktienkultur. Die laufenden Umsätze bleiben auf massiven, rekordhohen Niveaus.
 - Der verwendete Umsatz ist das gemeldete Volumen relativ zur durchschnittlichen Zahl gelisteter Aktien, danach trendbereinigt, um die zunehmende Gewohnheit herauszunehmen, dass Händler miteinander handeln. Selbst nach dieser Bereinigung bleiben die Umsätze auf Rekord.
+- Elliott benutzte das Volumen, um Wellenzählungen zu prüfen und Extensionen zu projizieren. In einem Bullenmarkt neigt es dazu, sich mit der Geschwindigkeit der Kursänderung auszudehnen und zusammenzuziehen.
+- Spät in einer Korrekturphase zeigt fallendes Volumen oft nachlassenden Verkaufsdruck. Ein Volumentief fällt oft mit einem Wendepunkt zusammen.
+- In normalen fünften Wellen unterhalb des Primary-Grades ist das Volumen tendenziell geringer als in den dritten Wellen.
+- Ist das Volumen einer steigenden fünften Welle unter Primary gleich dem der dritten oder größer, ist eine Extension der fünften in Kraft. Das warnt vor den seltenen Fällen, in denen dritte und fünfte Welle beide erweitert sind, und ist oft schon zu erwarten, wenn die erste und die dritte etwa gleich lang sind.
+- Ab Primary-Grad und darüber ist das Volumen in einer steigenden fünften Welle tendenziell höher, nur wegen des langfristigen Wachstums der Teilnehmerzahl. Am Endpunkt eines Bullenmarktes oberhalb Primary läuft es tendenziell auf einem Allzeithoch.
+- An Throw-over-Punkten im Gipfel fünfter Wellen springt das Volumen oft kurz an, an einer Kanallinie oder am Ende eines Diagonal Triangle. Beides kann zugleich eintreten, wenn eine diagonale fünfte genau an der oberen Parallele des größeren Kanals endet.
+- Nähert sich die fünfte ihrer oberen Trendlinie bei nachlassendem Volumen, trifft sie die Linie oder bleibt davor. Hohes Volumen zeigt einen möglichen Throw-over. Der Bruch kann in einem letzten Volumenschub erfolgen.
+- Unterhalb des Primary-Grades nimmt das Volumen durch aufeinanderfolgende Impulswellen gewöhnlich nur zu, wenn die fünfte Welle sich erweitert. Ab Cycle-Grad oder größer ist die Zunahme durch die Impulswellen hindurch gewöhnlich.
+- Etwa die Hälfte der ersten Wellen zeigt oft eine leichte Zunahme von Volumen und Breite. Zweite Wellen erzeugen bei niedrigem Volumen und niedriger Volatilität häufig Dow-Theory-Kaufstellen, weil der Verkaufsdruck austrocknet.
+- Dritte Wellen erzeugen gewöhnlich das größte Volumen und die größte Preisbewegung. Die dritte einer dritten ist der Punkt der Volumenausweitung und der davonlaufenden Bewegung.
+- B-Wellen vom Intermediate-Grad und darunter zeigen gewöhnlich abnehmendes Volumen. B-Wellen vom Primary-Grad und darüber können schwereres Volumen zeigen als der vorangehende Bullenmarkt.
+- D-Wellen in allen Triangles außer Expanding Triangles gehen oft mit erhöhtem Volumen einher.
+- Gute Breite ist im Allgemeinen eine Eigenschaft von Impulswellen, nicht von Korrekturen.
+- Nach der Preisänderung sind Volumen und Open Interest die nächstwichtigsten Größen; Volumen gilt für alle Märkte, Open Interest nur für den Futures-Markt.
+- Volumen ist die gesamte gehandelte Menge eines Assets, und seine Größe gibt Aufschluss über Preisbewegungen und mögliche Stimmung; auf den Charts steht es unter dem Preis.
+- Open Interest ist die Zahl der aktuell offenen Long- oder Short-Positionen in einem Futures-Kontrakt.
+- Ein Futures-Kontrakt braucht einen Käufer und einen Verkäufer, um einen Kontrakt zu erzeugen; bei der Berechnung des Open Interest werden Käufer und Verkäufer nicht doppelt gezählt.
+- Änderungen des Open Interest können die Stärke einer Bewegung in einem Asset bestätigen.
+- Der Bericht stammt von der CFTC und ist auch auf Bloomberg; die Commitments of Traders liefern nach Bloomberg Daten der CFTC sowie von UK ICE und NYSE LIFFE.
+- Der CFTC-Bericht schlüsselt das Open Interest jedes Dienstags für Märkte auf, in denen 20 oder mehr Händler Positionen auf oder über den von der CFTC festgelegten Meldegrenzen halten.
+- Historische Positionierung zeigt, ob Spekulanten zu long oder zu short sind; man kann erkennen, ob Futures vor allem gekauft oder verkauft werden, und die Gründe dahinter zuordnen, etwa Wetter, das eine Ernte schädigt.
+- Commitment of Traders erlaubt zusätzliche Analysen wie Spread-Daten, Regression und Saisonalität.
+- Beim Goldpreisrückgang 2013 fiel die Netto-Long-Positionierung nichtkommerzieller und nichtmeldepflichtiger Spekulanten drastisch auf Zehnjahrestiefs der Long-Positionen.
+- In der Bid-Ask-Spread-Regression für Nasdaq-Aktien zum Ende 2000 ist das monatliche Handelsvolumen in Dollar, geteilt durch den Firmenwert, eine unabhängige Variable mit dem Koeffizienten minus 0,11. Für eine Privatfirma wird dieses Volumen auf null gesetzt.
+- Die Gleichung lautet Spread gleich 0,145 minus 0,0022 mal ln des Jahresumsatzes minus 0,015 mal der Dummy für positiven Gewinn minus 0,016 mal Kasse zu Firmenwert minus 0,11 mal monatliches Handelsvolumen zu Firmenwert.
+- Bei ausreichendem Handelsvolumen, also zahlreichen Transaktionen, können Geschäfte sehr nahe am letzten Transaktionspreis stattfinden.
+- In sehr dünnen Märkten ist die Zahl der Abschlüsse so klein, dass Kaufgebote deutlich über und Verkaufsgebote deutlich unter dem letzten Preis liegen. Davon sind zahlreiche Aktien und noch mehr Anleihen betroffen.
+- Eine Aktie mit nur 100.000 Stück im Publikum, die jährlich nur 10 Prozent der ausgegebenen und ausstehenden Aktien umschlägt, also 10.000 Aktien, hat wahrscheinlich keine Tiefe und kann von Abschluss zu Abschluss stark springen.
+- Täglich werden in den USA Aktien und Anleihen im Wert von Milliarden Dollar gehandelt. Das gesamte Dollarvolumen an den Börsen ist geringer als im Freiverkehr, je Papier ist es bei gelisteten Titeln im Allgemeinen höher.
+- Der Staatsanleihenmarkt läuft fast ausschließlich außerbörslich, und das Dollarvolumen einzelner Staatstitel kann sehr groß sein.
+- An der Börse wird jeder Abschluss festgehalten; der Anleger sieht den letzten Preis, die Eröffnung des Tages und die aktuelle Notiz. Im Freiverkehr kann die Information über die letzte Transaktion fehlen.
+- Eine nur selten gehandelte Aktie ist gewöhnlich kein Listing-Kandidat.
+- Unter festen Kommissionen je 100 Aktien brachten große Orders, etwa über 100.000 Aktien, den Brokern enorme Provisionen. Bei Discount-Brokern liegen die Kommissionen heute oft unter einem Penny je Aktie.
+- Für eine Beispielaktie XYZ liegt eine Historie des täglichen Transaktionsvolumens je einzelnem Trade über mehr als zehn Jahre vor, das sind 2.500 Tage.
+- Jede Aktie hat einen eigenen Charakter ihres Handelsmusters über den Tag, einen Fußabdruck.
+- Die kumulierte Transaktionsvolumen-Kurve hat über die Jahre eine ähnliche Form, aber jüngere Muster kumulieren früh am Tag und wieder spät am Tag schneller als frühere.
+- Die letzten drei Monate sind 60 Charts; ein Dreimonatssatz von vor zehn Jahren überlappt in den Grundformen stark, die Aktie handelt jetzt aber mit viel höherem Volumen.
+- Werden die Graphen auf den kumulierten Prozentanteil des Tagesgesamtvolumens skaliert, liegen alle auf derselben Skala von 0 bis 100, und die Muster des letzten Quartals variieren viel weniger.
+- Ob ein Tag relativ hohes oder relativ niedriges Volumen hat, es zeigt sich ein ähnliches Muster des Handels über den Tag.
+- Das Ziel der Kurve des kumulierten prozentualen Tagesvolumens ist, den Anteil des Tagesvolumens zu einer bestimmten Uhrzeit zu liefern, etwa den bis 14 Uhr umgesetzten Anteil.
+- Viele mathematische Funktionen haben die nötige S-Form; die Verteilungsfunktionen von Wahrscheinlichkeitsverteilungen sind eine natürliche Menge, und eine bequeme Form für den statistischen Modellbau ist die logistische Funktion.
+- Im Beispiel sind bis 11:30 Uhr typischerweise 30 Prozent des Tagesvolumens umgesetzt und bis 14 Uhr 40 Prozent.
+- An einem schweren Handelstag mit 4 Millionen Aktien bis 11:30 Uhr werden über die nächsten 90 Minuten 1,3 Millionen Aktien erwartet.
+- Wer an diesem Tag 100.000 Aktien handeln will, sollte dafür nicht viel zahlen müssen.
+- Orders bis zu einer als Sichtbarkeitsschwelle bezeichneten Größe haben an Tagen mit großem Volumen weniger Impact auf den Preis.
+- Aus den geschürften Daten wurden Muster des Transaktionsvolumens nach Aktie, Wochentag, Tageszeit und Volumen des laufenden Tages gebaut.
+- Allein die Fähigkeit, mit messbarer Wirksamkeit zu prognostizieren, wie viel vom aktuellen Kurs aufzugeben ist, um eine bestimmte Stückzahl in einer festen Frist zu kaufen oder zu verkaufen, war für Händler eine verblüffende Entwicklung.
+- Die Bedeutung einer Unterstützungs- oder Widerstandszone hängt davon ab, wie viel von einem Asset zuvor in diesem Bereich den Besitzer wechselte, von Tempo und Ausmaß der vorangegangenen Preisbewegung und davon, wie viel Zeit seit dem letzten Kontakt vergangen ist.
+- Eine Support-Resistance-Zone gewinnt Bedeutung aus der Aktivität an einem bestimmten Punkt und aus der Geschwindigkeit der vorangegangenen Bewegung.
+- Die Zahl der Teilnehmer, die an diesem Niveau zuvor ausgestoppt wurden, ist nicht die Quelle dieser Bedeutung.
+- In der Dow-Theorie ist Volumen ein Hintergrundfaktor zur Deutung von Wendepunkten und kein integraler Bestandteil der Theorie.
+- Normal ist, dass das Volumen mit dem Trend läuft, den Preis führt und sich zusammenzieht, wenn die Preise fallen.
+- Volumen läuft gewöhnlich mit dem Trend und führt den Preis oft.
+- Volumen ist eine vom Preis völlig unabhängige Variable, und diese Unabhängigkeit hilft bei der Interpretation der Charts.
+- Volumen spricht nicht jederzeit.
+- Steigendes Volumen bei fallenden Preisen ist ein bärisches Merkmal.
+- Rekordvolumen ist gewöhnlich ein starkes und verlässliches Signal, auch wenn es kein perfekter Indikator ist; im Vergleich zu Selling Climax, fallendem Volumen und steigendem Volumen ist es das stärkste.
+- In der technischen Analyse gibt es keine Gewissheiten.
+- Volumen führt den Preis während Rallys gewöhnlich.
+- Ein hoher Wert im Volumen-Rate-of-Change zeigt nur ein hohes Volumenniveau; das kann in einer Rally oder in einem Rückgang auftreten und ist nicht schon overbought oder oversold.
+- Fallen der Preis und steigt das Volumen, ist das bärisch.
+- Werden in diesem Fall die Trendlinien von Preis und Volumenoszillator verletzt, fällt der Preis.
+- Erreicht der Volumenoszillator einen Gipfel und beginnt zu drehen, ist das eine wahrscheinliche Erschöpfungsbewegung im Volumen, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Der Demand Index verbindet Preis und Volumen in einem Indikator und bewegt sich, anders als Volumen-Rate-of-Change und Volumenoszillator, immer in derselben Richtung wie der Preis.
+- Ein hoher Stand des Demand Index zeigt eine overbought Lage.
+- Der Demand Index wird mit Overbought-Oversold-Niveaus, mit Trendlinienbrüchen und mit Divergenzanalyse gelesen.
+- Der Arms Index bewegt sich invers zum Preis und wird aus Volumen- und Breadth-Daten gebildet.
+- Ein Wert der 10-Tage-Reihe des Arms Index über 1,5 ist bullisch.
+- Ein hoher Volumenstand zeigt nur hohes Volumen an. Er kann in einer Rally oder in einem Rückgang entstehen.
+- Fällt der Preis und steigt das Volumen, ist das bärisch.
+- Ein Gipfel im Oszillator zeigt eine wahrscheinliche Erschöpfungsbewegung im Volumen an, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Der Demand Index bewegt sich, anders als die Volume Rate of Change und der Volumenoszillator, immer in dieselbe Richtung wie der Preis.
+- Spricht nur die Chance für eine Ausweitung des Volumens, ist die Richtung der kommenden Preisbewegung daraus nicht gegeben.
+- In Bullenmärkten steigt das Volumen tendenziell, weil Händler und Anleger Gewinne leichter realisieren als Verluste.
+- Das Volumen der laufenden ersten Halbstunde, verglichen mit dem Durchschnitt derselben Halbstunde über 20 Tage, misst die Marktaktivität und korreliert positiv mit der Preisvolatilität.
+- Es gibt ein relatives Maß dafür, ob große institutionelle Teilnehmer im Markt sind, etwa wenn in den ersten 30 Minuten eine Range bricht.
+- Nimmt das Volumen mit der Marktrichtung zu oder ab, lässt sich die institutionelle Teilnahme in Echtzeit lesen.
+- Sehr hohes oder sehr niedriges Volumen gehört zu den Extremen, an denen die größten Richtungs-Edges zu suchen sind, neben starken oder schwachen Put/Call-Verhältnissen und großen Eröffnungslücken.
+- Bei Intraday-Daten kann die Spalte nach Datum, Uhrzeit, Open, High, Low und Close das Volumen der Periode sein, von einer Minute über fünf Minuten bis zur Stunde.
+- Tage mit steigendem Volumen lassen sich mit 1 und Tage mit fallendem Volumen mit 0 codieren, um die Folgerendite danach zu trennen, ob Anstieg oder Rückgang auf steigendem oder fallendem Volumen lag.
+- Schwache gegen starke Tage lassen sich auch am Verhältnis von Up-Volumen zu Down-Volumen festmachen.
+- Excel stößt bei langfristigen Untersuchungen hochfrequenter Daten an Grenzen der Tabellengröße und der Handhabung; dafür empfiehlt er eine saubere Datenbank wie Tick Data und stärkere Werkzeuge als Excel.
+- Echte Ausbrüche werden von schwerem Volumen bestätigt, falsche Ausbrüche von leichtem Volumen.
+- Die Stärke einer Unterstützungs- oder Widerstandszone hängt von Länge, Höhe und dem dort gehandelten Volumen ab. Hohes Volumen zeigt starkes emotionales Commitment, niedriges Volumen schwache Beteiligung.
+- Die Stärke einer Zone lässt sich in Dollar schätzen: Zahl der Tage in der Stauzone mal durchschnittliches Tagesvolumen mal Preis. Verglichen werden nur Zonen derselben Aktie.
+- Der Abstand von Hoch zu Tief eines Bars misst die Konfliktintensität. Ein halb so hoher Bar wie der Durchschnitt zeigt einen schläfrigen Markt, ein doppelt so hoher einen kochenden.
+- Märkte schwanken auf der Suche nach dem Niveau, das das höchste Handelsvolumen erzeugt. Zieht eine Rallye keine Orders an, wird tiefer nach Orders gesucht. Trocknet das Volumen im Rückgang aus, wird höher nach Orders gesucht.
+- Ein 5-Tage-Durchschnitt des Volumens zeigt das öffentliche Interesse. Fällt das Volumen unter diesen Durchschnitt, ist das Interesse am kleinen Trend geringer, und eine Umkehr wird wahrscheinlicher.
+- Übersteigt das Volumen seinen gleitenden Durchschnitt, zeigt das starkes öffentliches Interesse und bestätigt den Preistrend.
+- Ein nach unten zeigender Kangaroo Tail scheitert, weil die tiefen Preise kein Volumen anziehen.
+- Geben Shorts in einer Rally auf, kaufen sie zur Deckung und schieben den Markt höher; der Anstieg füttert sich selbst. Geben Longs in einem Rückgang auf, verkaufen sie und füttern den Fall. Verlierer, die aufgeben, treiben Trends.
+- Ein Trend auf stetigem Volumen läuft wahrscheinlich weiter: neue Verlierer ersetzen die Ausgespülten.
+- Fällt das Volumen, geht der Nachschub an Verlierern aus, und der Trend ist umkehrbereit. Alte Verlierer steigen weiter aus, neue kommen seltener. Fallendes Volumen ist ein Zeichen, dass der Trend gleich umkehrt.
+- Steigendes Volumen in einer Rally bestätigt den Aufwärtstrend und ruft höhere Preise; schrumpfendes Volumen bei Rally-Versuchen warnt die Bullen. Steigendes Volumen kann auch die Kraft der Bären bestätigen.
+- Manche ignorieren Volumen, weil die Preise schon alles Bekannte enthielten und man auf dem Preis bezahlt werde, nicht auf dem Volumen. Profis wissen, dass Volumenanalyse Märkte tiefer verstehen und besser handeln lässt.
+- Ein Stoß extrem hohen Volumens zeigt, dass ein Trend sich seinem Ende nähert und Massen von Verlierern aussteigen. Die meisten Menschen reagieren ähnlich auf Stress und steigen ungefähr gleichzeitig aus. Profis halten nicht aus, während der Markt sie schlägt: sie schließen Verlierer schnell, drehen oder warten bereit zum Wiedereinstieg.
+- Volumenspitzen signalisieren die baldige Umkehr eines Abwärtstrends eher als die eines Aufwärtstrends. Spitzen im Abwärtstrend sind Furcht-Explosionen, kurz und dann umkehrträchtig. Spitzen im Aufwärtstrend treibt Gier; nach einer kurzen Pause setzt der Trend ziemlich wahrscheinlich wieder ein.
+- In Trading Ranges bleibt das Volumen gewöhnlich relativ niedrig, weil wenig Schmerz da ist. Kleine Preisänderungen fühlen sich bequem an, und flache Märkte können lange dauern.
+- Ein Ausbruch ist oft von einem dramatischen Volumenanstieg begleitet, weil Verlierer zu den Ausgängen laufen. Ein Ausbruch auf niedrigem Volumen zeigt wenig emotionales Engagement, und die Preise kehren wahrscheinlich in die Range zurück.
+- Steigendes Volumen in der Rally zeigt nachströmende Käufer und Shorts; die gehenden Verlierer werden ersetzt. Schrumpfendes Volumen in der Rally entzieht dem Aufwärtstrend den Treibstoff.
+- Trocknet das Volumen im Rückgang aus, sind Bären weniger erpicht zu shorten und Bullen laufen nicht mehr hinaus. Fallendes Volumen markiert eine Zone, in der der Abwärtstrend wahrscheinlich umkehrt.
+- Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter. Das gilt in allen Zeitebenen.
+- Hohes Volumen ist für einen Markt mindestens 25 Prozent über seinem Durchschnitt der letzten zwei Wochen, niedriges mindestens 25 Prozent darunter. Die Begriffe sind relativ zum eigenen Markt.
+- Hohes Volumen bestätigt Trends. Neuer Kursgipfel und neues Volumenhoch: der Gipfel wird wahrscheinlich erneut getestet oder übertroffen. Neues Kurstief und neues Volumenhoch: der Boden wird wahrscheinlich erneut getestet oder unterschritten.
+- Ein Climax-Boden mit sehr hohem Volumen wird fast immer bei niedrigem Volumen erneut getestet und ist eine ausgezeichnete Kaufgelegenheit.
+- Schrumpfendes Volumen bei laufendem Trend macht den Trend umkehrreif. Ein neues Hoch bei niedrigerem Volumen als am vorigen Hoch: Long-Gewinne mitnehmen oder eine Short-Gelegenheit suchen. In Abwärtstrends funktioniert das schlechter, weil ein Rückgang bei niedrigem Volumen anhalten kann: zum Steigen brauche es Käufe, fallen können Preise aus eigenem Gewicht.
+- Im Rücksetzer gegen den Aufwärtstrend zieht das Volumen oft in der Gewinnmitnahme an. Schrumpft es im weiteren Dip, ist der Verkauf verbraucht; trocknet es aus, geht die Reaktion zu Ende und der Aufwärtstrend setzt wieder ein.
+- Rallyes, die große Abwärtstrends unterbrechen, beginnen oft mit hohem Volumen. Sind die schwachen Bären ausgespült, schrumpft das Volumen und gibt das Short-Signal.
+- Eine 5-Tage-EMA des Volumens: steigend bestätigt sie den Preistrend, fallend zeigt sie Schwäche. Volumenbasierte Indikatoren wie On-Balance Volume, Accumulation/Distribution und Force Index zeitieren genauer als die Volumenbalken.
+- Der Force Index ist das Volumen des Tages mal der Differenz aus heutigem und gestrigem Schluss. Rallyes und Rückgänge auf hohem Volumen haben mehr Trägheit und laufen eher weiter. Niedriges Volumen zeigt einen dünnen Nachschub an Verlierern, und der Trend geht wahrscheinlich zu Ende.
+- Preise spiegeln, was die Teilnehmer denken; Volumen spiegelt die Stärke ihrer Gefühle. Bestätigt das Volumen die Preisänderung nicht, flacht der Force Index ab und warnt vor der Umkehr. Dasselbe gilt, wenn hohes Volumen nur eine kleine Preisbewegung erzeugt.
+- Die Menge, die in jeder folgenden Transaktion den Besitzer wechselt, misst die Kraft der Kauf- und der Verkaufsmacht.
+- Aus dieser Menge lässt sich der Zweck lesen: kaufen ohne den Preis zu heben, den Preis hochzutreiben, ihn herunterzumarkieren oder fremdes Kaufen oder Verkaufen zu entmutigen.
+- Die Preisbewegung allein kann Angebot und Nachfrage manchmal beurteilen. Das Volumen der Umsätze ist dazu ein zusätzlicher und lebenswichtiger Faktor.
+- Die wenigen Tatsachen vom Tape oder Chart sind die Preisbewegung, das Volumen als Intensität des Handels, die Beziehung zwischen Preisbewegung und Volumen und die Zeit, die alle Bewegungen für ihren Verlauf brauchen.
+- Im Vertical Chart wird das Tagesvolumen als senkrechte Linie von unten nach oben eingetragen, mit einer Skala an der Seite.
+- Am Samstag darf über dem Volumen der Buchstabe S stehen, damit das Volumen der zweistündigen Sitzung vom Volumen eines vollen Handelstages unterschieden wird.
+- Je wichtiger die Operationen, desto leichter entdeckt man sie am Volumen, an der Aktivität und am Verhalten auf dem Tape, zusammen mit der Preisbewegung.
+- Das Volumen zeigt die Intensität des Handels und die Qualität von Kauf und Verkauf und hilft wesentlich beim Beurteilen von Angebot und Nachfrage.
+- Der Zeitfaktor schätzt die Geschwindigkeit von Anstieg und Rückgang, also ob Kauf oder Verkauf dringend oder gemächlich ist.
+- Aus Volumen und Preisbewegung bestimmt man die Richtung kommender Bewegungen, den Zeitpunkt für Kauf oder Verkauf, long oder short, das Sprungbrett und die Kulmination einer Bewegung.
+- Auf Figure Charts wird das Umsatzvolumen nicht eingetragen.
+- Schrumpfendes Volumen bedeutet unter bestimmten Bedingungen an der Spitze nachlassende Nachfrage und am Boden eines Rückgangs nachlassenden Druck. Das zeigt der Vertical Chart, nicht der Figure Chart.
+- Außergewöhnlich großes Volumen zeigt die Vollendung einer Bewegung an.
+- Das mit S markierte Samstagsvolumen wird vom Volumen der fünfstündigen Sitzungen unterschieden.
+- Tageszeitung und Daily Stock Chart Reports zeigen Höchst-, Tiefst- und Schlusskurs und das Volumen. Daraus wird der Vertical Chart gemacht.
+- Im Tabellenbeispiel baut sich das Tagesvolumen auf, während der Preis ab dem 29. Januar steigt, und schrumpft prompt auf der Reaktion vom 6. bis zum 8. Februar.
+- Wer die Zeitung oder die Tagesberichte Zeile für Zeile liest und nur die bedeutsamen Änderungen von Preis und Volumen notiert, sieht die Aktion der Aktie fast so klar wie auf dem Chart, der aus derselben Tabelle gezeichnet ist.
+- Das Volumen im Vertical Chart zeigt die Intensität des Handels, den zu- oder abnehmenden Druck von Angebot und Nachfrage und die Buying und Selling Climaxes. Daraus folgt, wann zu kaufen, wann zu verkaufen und wann zu schließen ist.
+- Ein anormaler Anstieg des Volumens ist eines der kennzeichnenden Symptome eines Selling Climax, weil Angebot und Nachfrage dabei beide scharf zunehmen müssen.
+- Das anormale Volumen kann einen Tag oder mehrere Tage anhalten, es kann dem extremen Tief um einen oder mehrere Tage vorausgehen, der Climax kann an einem Tag fertig sein oder sich über ein paar Tage ziehen, und das Volumen kann am Tag des Tiefs oder einige Tage vor dem endgültigen Tief ungewöhnliche Ausmaße erreichen.
+- Im Beispiel steigt das Volumen von etwa 2.000.000 am 8. Dezember auf 5.000.000 am Tag des Tiefs. Ein großer Teil dieses Volumens fällt auf das extreme Tief und auf die Rally von den Tiefs.
+- Niedrigeres Volumen auf der Reaktion, verglichen mit dem Volumen des vorigen Rückgangs, bestätigt nachlassenden Verkaufsdruck.
+- Fast völliges Austrocknen des Volumens auf einem Rückgang auf dasselbe Tiefniveau, im Beispiel am 19. Januar, bestätigt zusammen mit höherer Unterstützung am 17., dass die Reaktion nahezu vorbei ist.
+- Beim Gruppenchart werden die Volumen nur addiert. Sie werden nicht geteilt und nicht gemittelt.
+- Am Wave Chart vergleicht man das Volumen der abwechselnden Kauf- und Verkaufswellen mit Aktivität und Zeit, um Qualität und Dringlichkeit von Angebot und Nachfrage zu lesen.
+- Vom 9. auf den 10. Februar steigt das Volumen auf 4.000.000 Aktien und mehr, gegen 1.000.000 oder 2.000.000 am Tag in den dreizehn Tagen davor.
+- Wochencharts mit Volumen und Monatscharts ohne Volumen darf man nicht allein ohne Tagescharts benutzen. Sie sind für genaues Timing nicht empfindlich genug, und in der Verdichtung geht zu viel Detail von Preis und Volumen verloren.
+- Der begleitende Chart des New York Times Average trägt das Gesamtvolumen aller an dem Tag gehandelten Aktien als senkrechte Linien vom unteren Rand, und diese Volumen sind zusammen mit der Preisbewegung zu lesen.
+- Viele Transaktionen, große Aktivität und Handel in einer großen Zahl von Aktien sind das, was ein breiter Markt genannt wird. Große Aktivität und Breite veranlassen große Operatoren auf dem Floor und außerhalb, in großen Mengen zu handeln, und ermöglichen das Abladen einer großen Linie.
+- Der Anschein schwerer Liquidation beim Aufbau einer Linie wird erzeugt, indem Verkaufsorders über eine große Zahl von Brokern geschickt werden.
+- Am hergestellten Hoch der Kampagne laufen große Aktivität und ein großes Handelsvolumen.
+- Vergleichende Schwäche bleibt auch bei dünnem Markt und kleinem Tagesumsatz lesbar. Das Volumen kann meist unter 500 Aktien am Tag liegen und 1.000 nur an wenigen Tagen in sechs Monaten erreichen oder kreuzen.
+- Für den Tape- und Chartleser ist gleichgültig, ob das Volumen aus echten Käufen und Verkäufen des Publikums oder aus künstlichen Käufen und Verkäufen großer Operatoren stammt.
+- Sehr wenige Verkäufe auf dem Dip zur 30er-Linie und leichteres Volumen als bei jeder vorherigen Reaktion auf 30 zeigen, dass zwischen 32 und 30 kaum noch Material übrig ist.
+- Ein Dip auf 32 bei sehr kleinem Volumen und das schnelle Zurückschnappen auf ein neues Hoch von 34 zeigen, dass unter 33 wenig oder keine Aktie zu haben ist und der Operator seine Kauflimits angehoben hat.
+- Nimmt das Volumen auf der Erholung vom toten Punkt bei 30 zu, ist das die letzte Bestätigung der bullischen Position.
+- Vier Tage schweres Volumen um 60 ohne Preisvorschub, danach eine schnelle Reaktion auf 56, dann Verengung der Tagesbewegung und schrumpfendes Volumen, während die Aktie zur Ruhe kommt.
+- Ein Volumenschub auf 61 7/8 fängt die Stops; bleibt das Volumen auf der Reaktion nach 58 deutlich höher als auf früheren Reaktionen, ist das klar bärisch.
+- Schrumpfendes Volumen an der Spitze einer Rally nach einem Volumenpeak, bei verengter Spanne und Zögern, ist bärisch.
+- Sehr schweres Volumen auf dem schnelleren Dip nach 58 zeigt, dass der Operator die restlichen Aktien an die Käufer auf den Reaktionen abgibt.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs oder einer Reaktion zeigt gewöhnlich fehlenden Druck und ein Austrocknen des Verkaufs.
+- Kleines Volumen an der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist häufig bärisch: die Nachfrage ist gefüllt oder ausgetrocknet.
+- Ausnahme: kleines Volumen und Einengung nach einem Anstieg kann Ruhe und Verdauen vorheriger Gewinne sein, vor einem weiteren Anstieg, statt einer Reaktion.
+- Baut sich das Volumen auf einem Anstieg ziemlich stetig auf, ist ein weiterer Anstieg zu erwarten; im Rückgang kündigt zunehmendes Volumen oder das Ausbleiben eines deutlichen Rückgangs gewöhnlich tiefere Preise an.
+- Eine ungewöhnliche, plötzliche Volumenzunahme zeigt allgemein die Kulmination oder die nahende Kulmination einer Bewegung.
+- Bärenmärkte enden allgemein in engen Preisbewegungen bei niedrigem Volumen und lustlosem Handel; Bullenmärkte enden in relativ weiten Preisschwüngen bei hohem Volumen und mehr oder weniger fieberhafter Aktivität.
+- Wichtig ist der Wechsel von Flaute zu Aktivität oder umgekehrt, unabhängig vom absoluten Volumen, und die Art des Wechsels; er mahnt, weitere Anzeichen abzuwarten, die die Richtung bestätigen oder verneinen.
+- Stumpfe Perioden entsprechen allgemein dem Ende eines Kapitels in einem Buch; ein neues Kapitel beginnt früher oder später.
+- Zu- oder Abnahme des Volumens, allmählich oder plötzlich, hilft Wendepunkte zu erkennen, den Trend zu bestimmen, einen Trade zu öffnen oder zu schließen, Stops zu ändern und zu sehen, wann ein Move kulminiert oder kurz davor steht.
+- Feste Regeln für steigendes oder fallendes Volumen sind nicht brauchbar, weil zu viele Ausnahmen sie eher täuschend als verlässlich machen.
+- Was für den Gesamtmarkt gilt, gilt im Allgemeinen für einzelne Aktien und Gruppen; einzelne Titel zeigen oft eigene Gewohnheiten und können lange mehr oder weniger unabhängig vom Markt laufen.
+- Manche Aktien toppen bei schwerem, andere bei relativ leichtem Volumen; manche bilden Böden bei schwerem, andere bei leichtem Volumen.
+- Volumen kann die Preisbewegung bestätigen, abwandeln oder ihr widersprechen und ist entscheidend für Climaxes, die Qualität von Angebot und Nachfrage an alten Niveaus und Trendlinien, Shake-outs, Terminal Thrusts, überkaufte und überverkaufte Lagen, Akkumulations- und Distributionszonen, neutrale Ranges und das Verhalten an kleinen und großen Zielen.
+- Aus Preis und Volumen zusammen ergibt sich, wann ein Move beginnt und wann er kulminiert.
+- Vertikalcharts zeichnen Volumen und Preis auf und sind nötig, um zu bestimmen, wohin Markt, Gruppe oder einzelne Aktie gehen; sie sind wirksamer als Figure Charts für Stärke- und Schwächevergleich und für Trendlinien.
+- Vertikalcharts sind am besten, um die Wendepunkte kleiner Moves vorauszusehen, der Schwünge von 3 bis 5 oder etwa 8 Punkten, und um sehr niedrig bewertete Aktien zu lesen.
+- Figure Charts zeichnen nur die Preisbewegung auf, messen die wahrscheinliche Kraft von Akkumulation und Distribution und die Ziele, taugen aber außer in sehr geübten Händen nicht gut zur Trendbestimmung und lassen in ausgedehnten Stauzonen ohne Volumen im Zweifel.
+- Zunehmendes Volumen, als der Preis am 27. August zu reagieren beginnt, bestätigt die bärische Überzeugung; der Bruch der September-Tiefs bleibt trotz weiter niedrigen Volumens bärisch, weil die Nachfrage schlecht ist und nicht, weil Liquidation drückt.
+- Ein schneller Upthrust am 5. September auf sehr kleinem Volumen, sofort von einem Downthrust aufgehoben, betont die Schwäche.
+- Auf dem Weg von 13 1/2 abwärts ist der Umsatz stetig leicht; am 17. September gibt es nur eine relativ leichte Zunahme, nichts, was den Move als Klimax ausweist, und die Juli-Tiefs sind deshalb wenig gefährdet.
+- Auf der Rally zu 12 vom 19. bis 22. September schrumpft das Volumen, und der Preis flacht über die nächsten fünf Sitzungen ab.
+- Am 1. Oktober ist das Volumen auf der Reaktion deutlich größer als in irgendeiner einzelnen Sitzung seit mehr als drei Wochen.
+- Ab etwa dem 1. Oktober baut sich das Volumen auf Rückgängen auf; am 5. November liegen vier Tage enge Spanne auf niedrigem Volumen um 10.
+- Am 14. November bleibt das Volumen auf dem leichten Abwärtslauf vergleichsweise hoch, eine bärische Anzeige; am 26. November kommt klimaktisches Volumen auf der Kaufseite, danach eine Woche abnehmenden Volumens.
+- In den letzten drei Wochen vor dem 5. Dezember neigt das Volumen dazu, sich aufzubauen und etwas größer zu laufen als im August, September und Oktober.
+- Am 6. und 7. Dezember ist das Volumen klimaktisch, und der Preisgewinn steht nicht im Verhältnis dazu; in den folgenden Wochen kommt Volumen nur stoßweise und stets auf den Spitzen der Rallys.
+- Am 18. Februar begleitet Spitzenvolumen eine abrupte Rally; der Rücklauf in die Spanne 10–11 nach dem 26. Februar läuft auf allmählich schwindendem Volumen.
+- Am 13. März zeigt sich ein kleiner Selling Climax; vom 13. bis 15. März liegt relativ großes Volumen in einer Halbpunkt-Spanne, und am 15. schließt der Preis am Hoch auf relativ großem Volumen.
+- Leichtes Volumen vom 18. bis 23. März bedeutet knappes Angebot und ist in diesem Stadium normal; am 28. März baut sich das zuvor sprunghafte Volumen stetiger auf, und auf dem dreitägigen Rücksetzer schrumpft es sofort auf sehr kleine Ausmaße.
+- In der Woche zum 20. April fällt das Volumen auf der flachen Rezession sofort ab; das ungewöhnlich hohe Volumen vom 25. April kommt mit fast 2 Punkten Spanne und wird als Aufnahme der Angebote gelesen, nicht als Klimax.
+- Danach läuft das Volumen viel höher als in der Akkumulation, weil das Publikum geweckt ist.
+- Am 16. Mai mahnt Spitzenvolumen zur Wachsamkeit; am 17. Mai bleibt das Volumen hoch bei unter 1 Punkt Gewinn, und eine zweitägige Reaktion mit deutlichem Volumenschrumpfen kündigt eine weitere Rally an.
+- Danach reicht das Volumen nicht mehr an den früheren Maßstab heran, während sechs Tage um 17–18 auf relativ großem Volumen ohne Fortschritt verlaufen.
+- Am 28. Mai ist das Volumen auf der Reaktion extrem schwer; am 31. Mai und 1. Juni nimmt es scharf ab.
+- Der Samstagsumsatz von zwei Stunden wäre auf eine volle Fünfstundensitzung umgerechnet ungefähr doppelt so groß; der Volumenschub am 20. Juni mit hohem Schluss nach einem neuen Tief kennzeichnet den Klimax der Reaktion.
+- Am 27. Juni wird ein weiterer Abwärtsstoß mit klimaktischem Volumen sofort gestoppt; am 28. und 29. Juni und am 1. Juli verengen sich die Spanne und das Volumen extrem.
+- Allmählich sich ausweitendes Volumen danach zeigt wiedererwachtes Interesse; der dreitägige Buying Climax ab dem 20. August wird von einer Reaktion begleitet, deren Volumen prompt schrumpft.
+- Volumenstudien werden zusammen mit den Phänomenen der Preisbewegung gelesen; die Art zu schließen ist dieselbe wie beim Trendchart eines Gesamtmarkt-Durchschnitts.
+- Volumenstudien und vergleichende Stärke und Schwäche helfen zu beurteilen, wann eine Aktie bereit ist zu laufen und wann sie die Vorbereitung auf einen Move abgeschlossen hat.
+- Allmählich sich ausweitendes Volumen zeigt eine Wiederbelebung des Interesses an der Aktie.
+- Der Wechsel von Flaute zu Aktivität ist bedeutsam, auch wenn der tägliche Umsatz unregelmäßig bleibt.
+- Vertikalcharts sind für die Positionen 1 und 3 praktisch unentbehrlich, weil die Volumenanzeigen das beste Mittel sind, die Wendepunkte dieser kleinen Schwünge zu beurteilen.
+- Die Rally am 30. Dezember auf 25 1/2 läuft auf weniger als der Hälfte des täglichen Umsatzes des vorangegangenen Anstiegs.
+- Am 7. Januar steigt das Volumen abrupt, bleibt aber unter dem Standard des Dezember-Anstiegs, während der Preis um die früheren Hochs liegt.
+- Am 16. Januar bringt eine Rally-Anstrengung keinerlei Volumen.
+- Eine deutliche Volumenzunahme am vierten steigenden Tag legt einen Buying Climax nahe.
+- Schrumpfendes Volumen, während der Kurs nach der Reaktion auf 32 zu rallyen versucht, zeigt die weiter schwache technische Lage.
+- Auf dem steilen letzten Abschnitt des Falls von D ist das Volumen eher scharf gestiegen.
+- Nehmen Stärke und Volumen des Marktes zu und droht Verzug höhere Preise, wird sofort zu den Marktpreisen gekauft.
+- Für Wyckoff braucht der Trader harte Fakten über Angebot und Nachfrage, Aufwand gegen Ergebnis und Ursache und Wirkung, dazu verlässliche vollständige Balkencharts und genaue Point-and-Figure-Charts.
+- Preis, Volumen, Sentiment und Zeit gelten als konzeptionell unabhängige Parameter, die sich quantifizieren und addieren lassen, um stärkere Kauf- oder Verkaufssignale zu bilden.
+- Volumen ist im Life-Cycle-Modell einer von vier voneinander unabhängigen Parametern, neben Preis, Zeit und Sentiment; die Indikatoren lassen sich addieren und ergeben zusammen eine bindendere Aussage über Lage und wahrscheinlichen Trend.
+- Volumen wird auf der Glockenkurve unter der S-Kurve des Preises gelesen.
+- Die Hierarchie der Volumenindikatoren läuft vom gröbsten zum feineren: Gesamtvolumen, Aufwärts- gegen Abwärtsvolumen, dann Verfeinerungen wie On-Balance Volume.
+- Volumen ist die Zahl der in einer Stunde, einem Tag oder einer Woche gehandelten Aktien; das gemeldete Volumen ist eine Gleichung, weil Verkaufsaufträge immer zu Kaufaufträgen passen müssen.
+- Überwiegt die Nachfrage die Verkaufsaufträge, steigt der Preis, bis genug Verkäufer das Gleichgewicht herstellen; überwiegt das Angebot, fällt der Preis, bis genug Käufer da sind.
+- Der Beginn einer Bewegung liegt im linken Schwanz der Glockenkurve, die Aktivität wölbt sich in der Mitte, das Ende liegt bei leichterem relativem Volumen im rechten Schwanz.
+- Für einen intermediären Options- oder Future-Trader kann das Volumen aus dem täglichen NYSE-Gesamtvolumen, einem Maß von Aufwärts- gegen Abwärtsvolumen und einer On-Balance-Volume-Studie der 30 DJIA-Aktien bestehen.
+- Großes relatives Volumen begleitet im Allgemeinen das Ende einer Bewegung.
+- Preisrückgänge auf kleinem Volumen sind häufig bärisch.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs, am Boden einer Reaktion oder eines kleinen Rutschers, oder am Hoch einer kleinen Rally, zeigt gewöhnlich fehlenden Druck: das Austrocknen von Verkaufsdruck oder Kaufkraft.
+- Bärenbewegungen enden in engen Preisbewegungen mit niedrigem Volumen und lustlosem Handel; Bullenbewegungen enden mit relativ weiten Schwüngen, hohem Volumen und mehr oder weniger fieberhaftem Handel, wobei das Volumen am Ende geringer sein kann als in früheren Stadien.
+- Der Wechsel von Flaute zu Aktivität oder umgekehrt ist vielleicht wichtiger als das absolute Volumenniveau.
+- Internes Volumenverhalten geht dem äußeren Preisverhalten voraus, und Volumen und Preis gehen äußeren Fundamentaldaten und Nachrichten voraus.
+- Der Preis behandelt das Was des Marktes, das Volumen das Wie: ob die Preise auf vergleichsweise leichtem Volumen steigen, auf schwerem Volumen fallen oder auf massivem Volumen nirgends hinlaufen.
+- Zu- oder Abnahme des Volumens, allmählich oder plötzlich, hilft Wendepunkte zu erkennen, den Trend zu bestimmen, Ein- und Ausstieg und die Änderung der Stops zu timen und eine Kulmination zu erkennen.
+- Preis, Volumen, Sentiment und Zeit sind die vier technischen Parameter der Entscheidung im angepassten Adoptionsmodell. Für einen Kauf mit geringem Risiko definiert der untere linke Quadrant die passende Mischung aus Preis, Volumen, Zeit und Sentiment.
+- Großes Volumen, das im März und im Mai bis Juni 2005 an den Markttiefs in den Markt kam, spricht für Akkumulation.
+- Vergleichsweise schweres Volumen in den letzten Juliwochen und der ersten Augustwoche 2005 zeigte erheblichen Aufwand und eine Gefolgschaft der Bären. Der Rückgang setzte sich nicht fort.
+- Der erfolgreiche Test eines Spring läuft auf kleinerer Preisspanne und niedrigerem Volumen. Bis Mitte September 2005 war der Rückgang sehr flach und das Volumen ließ nach.
+- Von Punkt 1 nach Punkt 2 stieg der Markt scharf auf ausweitendem Volumen. Das Sign of Strength Ende September und Anfang Oktober hatte weite Preisspanne und schweres Volumen und bestätigte den Kauf.
+- Wyckoff schrieb 1910 unter dem Pseudonym Rollo Tape das Buch Studies in Tape Reading und behandelte darin Stop-Orders, Volumenindikationen, flaue Märkte und ihre Chancen sowie weitere Techniken, die um 1931 in seine Methode eingingen.
+- Für die Deutung der Marktbotschaft genügten Magee Preis, Volumen und Zeitpunkt der Transaktionen vom Ticker.
+- Das Sign of Strength Ende September und Anfang Oktober verband weite Preisspanne mit schwerem Volumen.
+- Der Selling Climax kurz nach Punkt 4 lief auf hohem Volumen, die sekundären Tests danach auf vermindertem Volumen und enger werdender Preisspanne.
+- Die Rally zur Erschöpfung zeigte abnehmendes Volumen und kürzere Aufwärtsstöße, der parabolische Spurt von 54 auf 58 Dollar gegenüber Punkt 6 vermindertes Volumen.
+- Alle Trades hinterlassen nach Elder unauslöschliche Spuren auf Preis- und Volumencharts.
+- Beim Übertragen des Tape Readings auf Balkencharts legt Wyckoff den Schwerpunkt auf die Preisspanne, die Lage des Schlusses und das Volumen.
+- Die wechselnden Höhen der Preisbalken zusammen mit steigenden oder fallenden Volumenbalken sind die Grundelemente von Weis’ Analyse.
+- Zu beobachten sind Tests von Hochvolumenbereichen oder vertikalen Bereichen, in denen der Preis nach oben oder unten beschleunigte.
+- Weis’ Anpassungen der ursprünglichen Tape-Reading-Werkzeuge sind auf die große Volatilität heutiger Aktien- und Futures-Märkte zugeschnitten und gelten für Intraday- und Tagesbewegung.
+- Ein allmählicher Anstieg bei gleichbleibendem Transaktionsvolumen zeigt nach Humphrey Neill bessere Kaufqualität als Stöße und weite Preisänderungen.
+- Allmähliche Anstiege ziehen Leerverkäufer an, die das langsame Tempo für schwache Nachfrage halten. Ihre Eindeckung liefert Stoff für weitere Kursgewinne.
+- Auf einer halblogarithmischen Skala werden die Balken bei fallenden Preisen größer. Die Kakaospannen von 1987 und 1996 waren deshalb nicht kleiner als die von 2000.
+- Volumen misst die Kraft und wird zusammen mit Preisspanne und Lage des Schlusses gelesen.
+- Steigende Preise bei fallendem Volumen können bedeuten, dass weniger Trader gegen einen starken Aufwärtstrend wetten. Fallende Preise bei schwindendem Volumen können bedeuten, dass die Käufer zurückweichen.
+- Sehr schweres Volumen auf Rally oder Abverkauf kann Klimax oder Stopping anzeigen. Sehr niedriges Volumen bedeutet oft Erschöpfung.
+- Viele Trends beginnen mit einem Volumenstoß als Prime Mover. Danach schwindet das Volumen oft.
+- Wyckoff: Der Markt gleicht einem langsam drehenden Rad, dessen weitere Drehung, Stillstand oder Umkehr von den Kräften an Nabe und Lauffläche abhängt und das nach dem Kontakt noch den Impuls der letzten dominierenden Kraft behält.
+- Die vier Richtungsformeln aus Preis und Volumen sind zu simpel und nur grobe Leitlinien.
+- Nicht alle Springs laufen auf hohem Volumen. Preise können auf neue Tiefs rutschen, ohne dass das Volumen scharf steigt, und dann nach oben drehen.
+- Geringes Volumen, das fehlenden Verkaufsdruck spiegelt, kann zur kleinen Penetration unter die Trading Range beitragen.
+- Liegt der erste Bruch auf hohem Volumen, besteht die Neigung zu einem sekundären Test. Springs nach einem Bruch auf niedrigem Volumen werden seltener getestet.
+- Wird das Volumen an den Tiefpunkten jedes Abwärtsmoves schwer und der Fortschritt kleiner, entsteht Nachfrage auf tieferen Niveaus. Nimmt das Volumen ab, während der Abwärtsstoß kürzer wird, ermüden die Verkäufer.
+- Hohes Volumen über den ganzen Aufwärtstrend spiegelt anhaltenden Verkauf, der absorbiert werden muss, bevor der Trend weiterläuft.
+- Wyckoffs Indikator der Marktaktivität maß, wie viele Zoll das Tickerband pro Stunde lief; heute wäre das unpraktisch, weil eine Stunde Band die Länge eines Footballfelds erreichen kann.
+- Wo keine Volumendaten vorliegen, dient eine große True Range als Stellvertreter des Volumens, weil sie oft mit schwerem Volumen zusammenfällt.
+- Forex-Trader haben kein tatsächliches Volumen, auf Intraday-Charts aber Tick Volume, das die Zahl der Geschäfte in der Zeitperiode zählt und nicht die Kontraktzahl je Geschäft.
+- Ein niedrigvolumiger Secondary Test nach dem Hoch zeigt nachlassendes Kaufinteresse; der Bruch unter das Tief dieses Tests zeigt, dass die Käufer ihre Gebote zurückgezogen haben.
+- Deutlich niedrigeres Volumen auf einer späteren Penetration als auf den früheren Penetrationen derselben Linie zeigt nachlassenden Verkaufsdruck.
+- Das Volumen am Buying Climax von Tag 47 war das schwerste in sechs Monaten.
+- Aus dem Point-and-Figure-Chart allein erkennt man Unterstützung, Widerstand, Trendlinien, Kanäle und Projektionen; das Volumen erzählt, was im Markt geschieht, und warnt am Wendepunkt.
+- Nach Neill zeigt die Aktion des Volumens Angebot und Nachfrage, und der Preis bezeichnet nur den Wert dieses Volumens.
+- Auf Wyckoffs Volume-Figure-Chart stehen statt der X und O die Hunderter von Aktien auf jeder 1/8-Punkt-Schwankung; Folgegeschäfte zum selben Preis werden im Volumen addiert.
+- Nullen zwischen den Preisen zeigen, wo keine Geschäfte stattfanden.
+- Schlusskurs und Eröffnung des nächsten Tages werden eingekreist.
+- Ist die Preisskala gleich der Mindestschwankung, besteht kein Unterschied zwischen Wave Chart und Volume-Figure-Chart.
+- Die einfachste Filterung vergrößert die Mindestwelle: eine 1/8-Skala mit 1/4-Welle filtert die 1/8-Reaktionen, entfernt Uptick und Downtick aus derselben Spalte und verkleinert den Chart.
+- In den 1990er Jahren fehlte bei Bond-Futures das Volumen je Geschäft; jeder Trade wurde als Schluss der Ein-Minuten-Periode genommen, begrenzt auf 400 Preisänderungen der Tagessession, und Folge-Schlüsse zum selben Preis wurden addiert.
+- Sind dreistellige Volumenzahlen im Gitter unpraktisch, wird das Volumen als Histogramm unter der Preisbewegung geplottet.
+- Das Publikum wird von Preisänderungen angezogen und analysiert das Volumen nicht.
+- Dasselbe Preis-Volumen-Verhalten von 1932 erscheint über achtzig Jahre später unverändert.
+- Tape Reading braucht Länge, Volumen und Dauer der Wellen; stehen die Wellen nicht mehr gleichabständig, zeigt der Abstand die Dauer, und die Breite der Volumensäule ist ebenfalls eine Funktion der Zeit.
+- 300 Volumen auf dem 3/32-Wellenchart der Bonds ist höchst ungewöhnlich und ein Hauptzeichen von Schwäche; eine Welle von 300 Ticks auf einem 8/32- oder 16/32-Chart stünde nicht heraus.
+- Bleiben am Pit-Schluss 50 Ticks in der Verkaufswelle auf 10104, werden sie bei einer Eröffnung bei 10104 oder tiefer diesem Volumen zugeschlagen; öffnet der Markt am 18. Juni bei 10107 oder höher, gehören die 50 Ticks zum neuen Aufwärtsvolumen.
+- Die 50 Ticks werden als durchgezogene schwarze Linie gezeichnet und das neue Aufwärtsvolumen rot darüber.
+- Wyckoffs Wellenchart der Marktführer endete stets mit dem Tagesschluss; Wellen respektieren Schlüsse nicht, und das Fortsetzen über den Tag zeigt ihre Kraft im kumulierten Volumen.
+- Ein 250-Tick-Bar kann bei volatilem Handel wenige Sekunden und sonst 20 Minuten oder länger dauern; zur gröberen Struktur dienen der 5000-Tick-Bar bei Währungen und der 9000-Tick-Bar beim S&P.
+- Abbildung 10.1 ist eine 3-Pip-Welle aus den Schlüssen von 250-Tick-Bars des Dezember-2012-Euro vom 18. September 2012 und enthält das Kontraktvolumen je Tick-Bar.
+- Die große Aufwärtswelle dieses Euro hat 5400 Volumen, das schwerste Aufwärtsvolumen in etwa vier Stunden.
+- Das Wellenvolumen der zwei großen Abwärtswellen von U.S. Steel im Oktober 2010 beträgt 56 und 64 Millionen Aktien; sieben höhere Schlüsse danach liefen auf 91 Millionen, dem schwersten Aufwärtsvolumen seit Anfang März, während das tatsächliche Volumen dieser Spanne nicht heraussticht.
+- Unter der einzelnen Tick-Bar steht die tatsächliche Zahl der Aktien oder Kontrakte; jede 3000-Tick-Bar hat dieselbe Zahl von Preisänderungen, aber die Dauer kann 4 oder 18 Minuten betragen.
+- Nach einer Wirtschaftszahl können drei 3000-Tick-Bars des S&P innerhalb von fünf Minuten entstehen, während ein solcher Bar sonst etwa fünf Minuten umfasst.
+- Wyckoff konnte keine Tick-Bar-Charts bauen und maß die Aktivität des Gesamtmarkts als die Strecke, die das Tickerband je Welle in Zoll zurücklegte.
+- Auf Forex-Charts wird Tick-Volumen genutzt; jeder 250-Tick-Bar hat damit 250 Ticks Gesamtvolumen, der Wellenchart dagegen eine kumulierte Summe.
+- S&P-Wellenvolumen werden in Tausend Kontrakten notiert.
+- Der minimale Tick in Kupfer ist 0,0005 und 12,50 Dollar wert; ein Cent von 4,38 auf 4,39 entspricht 250 Dollar.
+- Das Stopping-Volumen der Abwärtswelle auf 1339,75 im 100-Tick-Chart des Juni-2012-S&P zeigte, dass das Ende nahe war; das sehr hohe Volumen der Aufwärtswelle vom Tief eröffnete eine Rally auf 1356,75 in der nächsten Stunde.
+- Oft hat eine 10-Minuten-Welle mehr Volumen als die unmittelbar vorangehende 5-Minuten-Welle; bei Kupfer folgte auf 1,40 Cent mit gerundet 300 Kontrakten in 5 Minuten eine Welle von 0,60 Cent mit 200 Kontrakten in 10 Minuten.
+- Zeit kann das Volumen auf dem Point-and-Figure ersetzen; ein Indikator zeichnet die Dauer jeder Säule als Histogramm unter die Preisarbeit.
+- Zeit und Volumen jedes einzelnen X oder O lassen sich nur bestimmen, wenn der Chart von Hand geführt wird; Abbildung 9.3 gab nicht die Minuten je Plot.
+- Computergestützte Renko-Charts liefern Volumen und Dauer jedes Bricks, sodass das Wellenvolumen unter den Schwingungen stehen kann; sie kommen Wyckoffs Tape-Reading-Charts am nächsten, außer dass er die Zeit zwischen den Wellen nicht zeigte.
+- In der Literatur heißt es wiederholt, Renko sei vor etwa einem Jahrhundert in Japan erfunden, bestehe aus Bricks oder Renga, zeige Unterstützung und Widerstand sehr gut und behandle nur den Preis ohne Rücksicht auf Zeit und Volumen.
+- Die Brick-Zeit entsteht aus Brickgröße und Handelsgeschwindigkeit: schnelle Bewegung lässt Bricks nur Sekunden dauern, eine lange Zeit kann auftreten, während durch Unterstützung oder Widerstand absorbiert wird.
+- Endet der letzte Aufwärts-Brick eines 1-Dollar-Renko bei 10, braucht der nächste Aufwärts-Brick einen Handel bei 11 und ein Abwärts-Brick einen Fall auf 8; vorher kann der Preis 2,50 Dollar Spanne laufen, und der neue Brick kann 50 Minuten dauern.
+- Ein Daytrader in Forex oder Währungsfutures kann einen 5-Pip-Brick nutzen, ein Swingtrader einen 20-Pip-Brick; für Aktien über 20 Dollar je Aktie nutzt Weis gern 30-Cent-Bricks.
+- 4-Punkt-Bricks aus S&P-Fortsetzungsdaten filtern das Intraday-Rauschen und erleichtern Trades über 20 Punkte je Kontrakt; zwischen dem zweiten und dem letzten Brick der großen Aufwärtswelle wurden 28 Punkte erfasst.
+- Übernachtdaten machen die Minuten je Säule ungewöhnlich groß und überragen die Tagessitzung; Weis passt die Skala an und kappt damit die größeren Lesungen.
+- Im Brick steht oben das Volumen und unten die Zeit; Wellenvolumen und Dauer stehen an den Wendepunkten.
+- Der minimale Tick der Fünfjahresnote ist ein Viertel 32stel und 7,8125 Dollar wert; der Chart nutzt die Box 0,0078125 und das doppelte Reversal 0,015625, also 1:2, aus 3-Minuten-Schlüssen.
+- Die Fünfjahresnote ist wegen niedriger Margin und großem Volumen ein Fahrzeug für wenig kapitalisierte oder weniger erfahrene Trader; große Trader handeln Size, damit die kleineren Schwingungen sich lohnen.
+- Die erste große S&P-Aufwärtswelle auf 4-Punkt-Bricks umfasst den größten Teil von drei Sitzungen und 4,74 Millionen Kontrakte; ein Viertel dieses Volumens erschien im zweiten Brick und noch einmal im letzten.
+- Preis und Volumen sind die zwei Hauptinformationsquellen der technischen Analyse; die übrigen Analysewerkzeuge werden von ihnen bestimmt.
+- Der technische Analyst bewertet Preisbewegungen und Handelsvolumen, um den Marktzustand zu verstehen und die wahrscheinlichste künftige Preisrichtung zu prognostizieren.
+- Die technische Analyse untersucht die Marktaktion, also die Interaktion von Käufern und Verkäufern, die sich in Preis und Volumen niederschlägt.
+- Hohes Volumen zeigt hohe Liquidität an; je mehr in einem Markt gehandelt wird, desto leichter lassen sich Assets kaufen und verkaufen.
+- Niedrige Liquidität deutet auf geringes Interesse der Agenten hin und zeigt sich an einem niedrigen Handelsvolumen.
+- Assets mit sehr geringem Volumen sollte man meiden, weil eine große Institution den Preis dort mit relativer Leichtigkeit bewegen kann.
+- Je liquider das gehandelte Asset, desto unwahrscheinlicher kann ein einzelner großer Händler den Preis beeinflussen; das dient als Schutz vor Manipulation.
+- Reicht das Volumen auf einem einzelnen Preisniveau nicht, läuft der Preis bei großen Market Orders durch mehrere Niveaus, um die nötige Liquidität zu finden.
+- Die Signale der Marktteilnehmer schlagen sich in Preis und Volumen nieder.
+- Volume Spread Analysis, in der englischsprachigen Gemeinschaft VSA genannt, ist die Analyse von Preis und Volumen. Als Vater dieses Ansatzes gilt Tom Williams.
+- Tom Williams war Syndicate-Trader, spezialisiert auf die Lehren Richard Wyckoffs, und entwickelte eine eigene Marktlesart anhand der Aktionen der großen Spieler, die er Smart Money nannte.
+- Um objektiv zu lesen, was geschieht, und die wahre Marktstimmung wahrzunehmen, müssen alle Preisdaten, besonders die Spanne der Kerze und der Schlusskurs, zusammen mit dem Volumen verstanden werden.
+- Diese Lesart zeigt, ob die großen Händler beteiligt oder abwesend sind, wann sie den Markt betreten oder verlassen und welchen Grad an Interesse und Teilnahme sie in den Bewegungen zeigen.
+- Volumen ist die Zahl der Transaktionen zu einem gegebenen Zeitpunkt, also die Zahl der Aktien, Kontrakte oder Einheiten, die zwischen den Marktteilnehmern gehandelt wurden. Es informiert über die Aktivität in einem bestimmten Zeitrahmen.
+- Allgemein anerkannt ist, dass hohes Volumen hohe Beteiligung und viel Interesse am Handel nahelegt und niedriges Volumen geringe Beteiligung und wenig Interesse.
+- Hohe Volumen können nur von den großen Händlern stammen, dem Smart Money, von dem Tom Williams sprach. Hohe Volumen sind damit ein Hinweis, dass große Händler tätig werden.
+- Zu klären ist dann, warum diese Händler in der Zone teilnehmen, welche Absicht sie haben und was sie vom Preis erwarten. Die Antwort liegt darin, was der Preis mit diesem Volumen tut.
+- Die Volume Spread Analysis sucht dazu die allgemeine Marktstimmung am Ort solcher Aktionen und bestimmte Verhaltensweisen, die Zeichen von Stärke und Schwäche.
+- VSA ist komplexer als ein rein auf Price Action gestützter Ansatz, weil das Volumen hinzukommt. Komplexer bedeutet nicht bessere Ergebnisse, weil manchmal der einfachste Ansatz besser ist.
+- Die Volumendaten liefern dennoch objektiv sehr wertvolle Information für die Analyse.
+- Jede Deutung erfolgt vergleichend, im Verhältnis zu dem, was zuvor im Chart zu sehen war. Das gilt für die VSA ebenso wie für die Price-Action-Analyse.
+- Beim echten Ausbruch hatte das Volumen die Absicht, auszuweiten, und hat die am Niveau liegenden Orders absorbiert. Beim Fehlausbruch hat das Handelsvolumen in der Gegenrichtung teilgenommen.
+- Die Theorie lässt einen Klimax mit hohem oder ultrahohem Volumen erscheinen, auf weitem Bar oder weiter Kerze und mit Schluss an den Extremen. Dieselbe Beteiligung kann auch bei relativ enger Spanne mit hohem, konstantem Volumen über mehrere Bars auftreten.
+- Zeichen von Stärke und Schwäche sind Aktionen großer Händler. Sie informieren über deren Interesse und Positionierung, können die Marktstimmung einordnen und sollen so schnell wie möglich erkannt werden.
+- Die großen Akteure warten nach ihrer Preisbewertung auf überkaufte oder überverkaufte Lagen und erscheinen dann mit Überzeugung. Weil sie den Markt beeinflussen können, sucht der Retail-Trader dieselbe Richtung, um neben ihnen eine Rendite zu erzielen.
+- Die VSA benennt mehrere Aktionen verschieden, auch wenn das Verhalten ähnlich ist, je nachdem, ob die Positionierung des Smart Money bullisch oder bärisch ist. Betrachtet werden hier nur die Hauptsignale.
+- Wer nach den Prinzipien der Wyckoff-Methode handelt, sollte den Devisenmarkt meiden, weil er nicht zentralisiert ist und die Volumendaten deshalb nicht völlig verlässlich sind.
+- Standardmäßig werden dafür der Aktien- oder der Futures-Markt gesucht.
+- Für Volumen-Trader in Europa, deren freie Zeit am Vormittag liegt, ist der deutsche DAX eine der besten Optionen.
+- Ob Volumenanalyse einbezogen wird, gehört zur Definition der Strategie.
+- Die Volumenspalte hat keine Auf- oder Abwärtsrichtung; sie zeigt nur die Zahl der Trades.
+- Rote und grüne Volumenbalken nach der Kerzenfarbe, grün bei einer bullischen und rot bei einer bärischen Kerze, können in die Irre führen; eine neutrale Farbe erlaubt eine objektivere Lesart.
+- Für die Analyse von Angebot und Nachfrage ist die Mindestkonfiguration des Charts Preis und Volumen.
+- Die Volume Spread Analysis ist eine von drei Methoden der technischen Analyse auf hohem Niveau, neben Price Action und der Wyckoff-Methode.
+- Wollen große Akteure kaufen oder verkaufen, führen sie Prozesse aus, deren Spur sich in den Charts über Preis und Volumen erkennen lässt.
+- Wyckoff 2.0 führt zwei der stärksten Konzepte der technischen Analyse zusammen: die beste Preisanalyse und die beste Volumenanalyse.
+- Wyckoff 2.0 verbindet die Logik der Wyckoff-Methode mit der Objektivität des Volume Profile.
+- Volumen ändert sich häufig und spiegelt fortlaufende Verschiebungen der Marktteilnahme.
+- Das durchschnittliche Tagesvolumen in SPY lag über das Jahr vor dem Schreiben etwas über 122 Millionen Aktien, bei einer Standardabweichung von fast 43 Millionen Aktien.
+- Die Korrelation zwischen SPY-Volumen und der Average True Range für SPY betrug über dieses Jahr 0,82, und über 64 Prozent der Schwankung der Tagespreisbewegung lassen sich auf Volumenänderungen zurückführen.
+- Die zusätzlichen Teilnehmer an Tagen mit höherem Volumen sind tendenziell direktionale Spekulanten; ihr gemeinsames Handeln bewegt Märkte eher als die Bid-Offer-Teilnahme der Market Maker.
+- Niedriges Volumen heißt, dass relativ wenige Spekulanten im Markt sind, und die Chancen einer großen Bewegung sind verringert.
+- Volumen ist wichtig, aber alles entscheidend ist, wie das Volumen auf dem Tape erscheint.
+- Die großen Akteure, die Bewertungen letztlich steuern, steigen und aussteigen auf charakteristische Weise, besonders vor Gewinnveröffentlichungen.
+- Das auf den Preisniveaus umgesetzte Volumen verankerte bei den erfolgreichen Market-Makern die Wahrnehmung von Value und von Bewegungen weg von der Value.
+- Sie verfolgten große Trades und hohes Volumen auf bestimmten Preisniveaus und reagierten schnell auf Angebot und Nachfrage dort.
+- Weniger erfolgreiche Trader wurden überwältigt, wenn das Volumen anzog und die Preise sich volatil bewegten, und sie schalteten ab, wenn der Markt ungewöhnlich geschäftig wurde.
+- Aktien in Ranges mit anziehendem Volumen sind Kandidaten für Ausbruchstrades.
+- Trocknet das Volumen kurz nach dem Ausbruch aus, werden die Gewinne schnell mitgenommen.
+- Weitet sich das Volumen am Ausbruch aus, wird der Trade eher als Swing-Position gehalten, besonders aus einer lang gezogenen Range.
+- Verdient wird in der Regel in Märkten mit gutem Volumen und guter Volatilität, weil diese Bewegungen am ehesten Fortsetzung zeigen.
+- Aktien bilden ein Tief typischerweise bei erhöhtem Volumen, erhöhter Volatilität und erhöhter Korrelation unter den Aktien.
+- Springen die breiten Durchschnitte aus einem Tiefbereich, geschieht das typischerweise bei fortgesetzt erhöhtem Volumen und erhöhter Volatilität.
+- Ein Momentum-Hoch ist erreicht, wenn ein großer Anteil der Aktien auf solidem Kaufvolumen frische neue Preishochs macht.
+- In der Topping-Phase sind Volumen und Volatilität eher zurückhaltend.
+- Scheitert danach eine kritische Masse von Aktien daran, den Anstieg zu tragen, folgen verstärktes Verkaufen und ein Anstieg von Volumen, Volatilität und Korrelation.
+- Volumen und Volatilität sind so eng korreliert, dass der Vergleich des heutigen Volumens mit dem der jüngsten Tage die relative Beteiligung großer Trader anzeigt.
+- Eine Marktbewegung zu halten braucht ein gesundes Maß an Beteiligung großer, gerichteter Akteure.
+- Volumen hilft, Bewegungen zu trennen, die sich ausdehnen, von solchen, die eher auslaufen und umkehren. Höhere Volatilität spricht für Ausdehnung, niedrigere für Auslaufen und Umkehr.
+- Dieser Unterschied ist besonders hilfreich bei Bewegungen zu frischen Preishochs oder -tiefs und beim Verlassen früherer Preisspannen.
+- Das Wissen, welches durchschnittliche Volumen zu jeder Tageszeit üblich war, zeigt, ob der heutige Markt Geschäft anzieht oder abschneidet.
+- Ungewöhnlich hohes Volumen gegenüber vergleichbaren Titeln warnt, dass institutionelle Anleger Aktien aufnehmen oder abgeben.
+- Tritt ungewöhnlich hohes Volumen über mehrere Sektoren auf, kann es eine breitere Trendbewegung ankündigen.
+- Zieht ein Sektor ungewöhnlich hohes Volumen gegenüber anderen Sektoren an, ist das ein Hinweis auf einen Rotationstrade.
+- Der kurzfristige Trader braucht Bewegung, um zu verdienen. Dorthin zu gehen, wo das Volumen ist, kann die Volatilität auf die eigene Seite bringen.
+- Wer Volumen und Volatilität im Verlauf eines Trades nicht verfolgt, bleibt in Märkten mit schrumpfender Volatilität leicht zu lange und steigt zu früh aus, wenn die Volatilität expandiert.
+- Schon in den Eröffnungsminuten zeigt der Vergleich mit dem jüngeren Volumen die wahrscheinliche Volatilität und den Grad der direktionalen Beteiligung.
+- Deutlich unterdurchschnittliches Volumen und sehr wenig Kauf- oder Verkaufsdruck in den Eröffnungsminuten machen die Trade-Location selektiver und die Gewinnmitnahme opportunistischer, und oft wird der Tag ausgelassen.
+- Regeln zu Volumen und zur direktionalen Schiefe der Beteiligung helfen, Gelegenheiten zu nutzen und in langsamen Märkten nicht zerschnitten zu werden.
+- Das Volumen der Bewegung unterschied fortlaufende Ausbrüche von Rückläufen in die vorherige Range, zusammen mit der Lage zur längeren Zeitebene und der Tageszeit.
+- Gehandeltes Volumen ist ein Ereignis, das die x-Achse verankern kann, sobald die Zeit in Ereignissen und nicht nach der Uhr definiert wird.
+- Misst man die Zeit über das gehandelte Volumen oder die Preisbewegung, beginnen Anstiege und Rückgänge eine ähnlichere Dauer zu zeigen.
+- In derselben Messung erscheinen Zyklen mit größerer Regelmäßigkeit.
+- Ein erheblicher Teil der Volatilität wird vom Handelsvolumen getrieben, und praktisch das gesamte Volumen fällt in die öffentlichen Handelszeiten.
+- Das Handelsvolumen ist mit allen Volatilitätsmaßen stark korreliert; der Zusammenhang gilt über alle Zeitskalen, wenn das Wachstum des Gesamtmarktvolumens kontrolliert wird.
+- Die Kausalrichtung ist schwer zu bestimmen: Volumen kann den Basispreis bewegen und Volatilität erzeugen, und Volatilität kann Anleger zum Handel bewegen und so das Volumen erhöhen.
+- Für SPY im Jahr 2011 beträgt die Korrelation zwischen täglicher Range und Tagesvolumen 0,85, Abbildung 3.8, und die Korrelation zwischen täglicher absoluter Rendite und Tagesvolumen 0,68, Abbildung 3.9.
+- Gallant, Rossi und Tauchen (1993) finden, dass verzögertes Volumen die asymmetrische Reaktion der Volatilität auf das Vorzeichen der Rendite deutlich abschwächt.
+- Andersen (1996) schlägt vor, die Dynamik von Renditen und Volumen gemeinsam zu schätzen; diese Forschungslinie ist nicht breit entwickelt worden.
+- Trades finden nicht in konstanten Abständen statt. Zur Vereinfachung wird die Zeitskala so gewechselt, dass sie in gleichen Abständen liegen. Diese Transformation ist in der Wirklichkeit nie erkennbar, konzeptionell aber möglich. Die neue Zeit heißt Handelszeit.
+- In der Handelszeit ist die Zahl der Trades in einem Intervall, N_Δt, Poisson-verteilt mit konstantem Parameter λ. Die erwartete Zahl der Trades je Einheit Handelszeit ist konstant. Ist die Aktie belebt, fließt die Handelszeit schnell, ist sie ruhig, langsam. Die Poisson-Verteilung ist nur für ganzzahlige k definiert. Abbildung 6.10 zeigt λ = 5 und λ = 10.
+- Für diese Poisson-Verteilung gilt E[N_Δt] = Var[N_Δt] = λ Δt.
+- Mehrere Forscher schließen, dass der Market Impact mit der Wurzel der Trade-Größe skaliert (Hasbrouck 1991; Madhavan und Smidt 1991; BARRA 1997): F(n) = α mal Wurzel aus n. α ist der Market-Impact-Parameter.
+- Daraus folgt Var[Δ ln S] = α² µ Δt. µ ist die Zahl der je Einheit Handelszeit gehandelten Aktien. Der Zeitwechsel wurde so gebaut, dass µ konstant ist. Damit ist auch die Varianz der Renditen je Einheit Handelszeit konstant.
+- Macht man den Zeitwechsel rückgängig, sind sowohl die Volatilität σ_t als auch µ_t, die je Einheit tatsächlicher Zeit gehandelten Aktien, Zufallsvariablen. Nach Kürzen von Δt gilt σ²_t = α² µ_t. Gleichung 6.21.
+- Das ist ein direkter Zusammenhang von Volumen und Volatilität. Er ist in vielen Studien bestätigt (Clark 1973; Tauchen und Pitts 1983; Karpoff 1987). Wenige Händler bestreiten ihn, sie streiten aber, ob Volumen die Volatilität verursacht oder umgekehrt.
+- Offen bleibt, ob Handelszeit in der Zahl der Trades oder im Aktienvolumen gemessen wird. In diesem Modell sind die beiden Wahlen äquivalent.
+- Der Market-Impact-Parameter ist α = σ_t / Wurzel aus µ_t. Gleichung 6.22. Die Volatilität wird wie üblich geschätzt, zu messen bleibt das je Zeiteinheit gehandelte Aktienvolumen.
+- Je mehr Aktivität in einer Aktie, desto kleiner der eigene Market Impact. Das entspricht der Intuition des Modells.
+- Gleichung 6.21 verknüpft Renditevarianz und Volumen: die Varianz zum Zeitpunkt t ist Alpha quadrat mal μt, wobei μt die Zahl der je Einheit tatsächlicher Zeit gehandelten Aktien ist.
+- Die Beziehung von Volumen und Volatilität ist in vielen Studien bestätigt, darunter Clark 1973, Tauchen und Pitts 1983 und Karpoff 1987. Wenige Händler bestreiten sie. Offen bleibt, ob Volumen die Volatilität verursacht oder umgekehrt.
+- Gleichung 6.20 setzt die Varianz der Änderung von ln S gleich Alpha quadrat mal μ mal Δt. μ ist die Zahl der Aktien je Einheit Handelszeit. Der Wechsel auf Handelszeit ist so gebaut, dass diese Größe konstant ist, also ist auch die Renditevarianz je Einheit Handelszeit konstant.
+- Wird die Zeittransformation rückgängig gemacht, sind sowohl die Volatilität als auch die je tatsächlicher Zeit gehandelte Aktienzahl Zufallsvariablen.
+- Das Modell lässt offen, ob die Handelszeit in der Zahl der Geschäfte oder im Aktienvolumen gemessen wird. In diesem Modell sind beide Wahlen gleichwertig.
+- Für die Schätzung des Market Impact genügt das je Zeiteinheit gehandelte Volumen. Daten einzelner Transaktionen sind nicht nötig.
+- Intraday-Volumen kann je nach Tageszeit irreführen: zur Eröffnung der amerikanischen Session des S&P 500 in lokaler Zeit (ETH) ist es stets deutlich höher als zuvor in den Regular Trading Hours (RTH).
+- Beim ES, dem Future auf den S&P 500, fallen die höchste Volatilität und die Preisbewegung in die amerikanische Session, während in den Regular Trading Hours die Teilnahme klar fehlt.
+- Niedriges Volumen in den Regular Trading Hours ist hier keine Interessenlosigkeit an der Bewegung, sondern die Abwesenheit von Händlern zu dieser Uhrzeit.
+- Zur Mittagspause fehlt die Teilnahme ebenfalls, und kurz vor dem letzten Tagesabschnitt steigt das Volumen wieder deutlich.
+- Wer auf Intraday-Zeitebenen handelt, muss Preis und Volumen der lokalen Stunden und der Regular Hours getrennt vergleichen.
+- Der Tageschart fasst ETH und RTH zusammen und macht diese Trennung unnötig, verlangt dafür aber einen anderen Handelsstil.
+- Der Preis ist die grafische Darstellung aller bereits ausgeführten Orders und bleibt ohne Wissen über die Sessionzeit lesbar; Preisdaten gelten hier als relevanter als Volumendaten.
+- Ohne Volumen fehlt ein großer Teil der Information; gehandelt werden soll trotzdem nicht ohne Volumenanalyse.
+- Tick-, Volumen- und Range-Charts reduzieren das Rauschen von Zeitcharts, weil sie die Zeitvariable streichen, und eignen sich, wenn der Markt unterschiedliche Aktivitätsumfelder umfasst.
+- Ein Tick ist eine Transaktion zwischen zwei Parteien; der Tick-Chart schließt die aktuelle Kerze und öffnet eine neue, sobald eine festgelegte Zahl von Transaktionen stattgefunden hat.
+- Die Tick-Zahl wird je Markt anders gewählt, weil die Volatilität sich unterscheidet, und durch Tests ermittelt.
+- Die Kerzen eines Tick-Charts haben im Allgemeinen sehr ähnliches Volumen, mit feinen Unterschieden, weil der Chart Transaktionen zählt und nicht die darin gehandelte Menge.
+- Ein auf 1000 Ticks gesetzter Chart erzeugt nach 1000 Ticks eine neue Kerze; die gehandelte Menge dieser Transaktionen unterscheidet sich, und eine Transaktion kann einen oder mehrere Kontrakte umfassen.
+- Volumen-Charts messen die Zahl der Kontrakte, Aktien oder Einheiten, die gehandelt werden, bevor eine neue Kerze entsteht, unabhängig von der Zahl der Trades.
+- Ein auf 1000 Volumen gesetzter Chart erzeugt eine neue Kerze, sobald diese Menge gehandelt ist.
+- Der Hauptnachteil von Volumen-Charts ist, dass sie die Techniken der Volumenanalyse unbrauchbar machen.
+- Range-Charts beruhen auf Preisdaten: alle Balken haben dieselbe Größe, unabhängig von der Entstehungszeit; bei hoher Volatilität erscheinen mehr Balken, bei niedriger weniger.
+- Ist der Range-Chart auf 15 gesetzt, erscheint ein neuer Balken, wenn der Preis 15 Ticks in eine Richtung läuft.
+- Beim Shortening of the Thrust bedeutet starkes Volumen bei verkürztem Vorstoß großen Aufwand mit wenig Ertrag, schwaches Volumen bei verkürztem Vorstoß bedeutet Erschöpfung.
+- Das Gesamtvolumen während der Range ist der drittwichtigste Fußabdruck: Akkumulation mit abnehmendem Volumen, Distribution mit hohen oder ungewöhnlichen Volumen. Das Muster gilt nicht immer.
+- Abnehmendes Volumen in der Akkumulation: anfangs viele Verkaufswillige, mehr Transaktionen, höheres Volumen; im Zeitverlauf sinkende Intensität, bis beim Phase-C-Test praktisch das frei schwimmende Angebot beseitigt ist.
+- Distribution läuft schneller, die Transaktionen mit einer gewissen Geschwindigkeit, bei hohem und konstantem Volumen und hoher Volatilität.
+- Der Weis-Wave-Indikator addiert das in einer Preisbewegung gehandelte Volumen und zeichnet es als Welle von einer Basis bei 0, wie das klassische vertikale Volumen; er gehört nicht zu den herkömmlichen Indikatoren.
+- Impulsive Bewegungen sollen große, zunehmende Weis-Wellen haben, korrektive kleine, abnehmende.
+- Eine große bullische Weis-Welle durch eine Widerstandszone ist Harmonie; eine sehr kleine Welle beim selben Bruch ist Divergenz und zeigt, dass der Professionelle den Move nicht stützt.
+- Die Preis- und Volumenaktion in Phase D, weite Spanne und hohes Volumen, ist nach dem Shakeout die zweitwichtigste Spur.
+- Fehlendes Volumen auf einem Ausbruch stellt die Aktion unter normalen Bedingungen zunächst als potenziellen Shakeout ein, auch wenn ein Ausbruch auf niedrigem Volumen wegen fehlenden Interesses der Gegenseite möglich ist.
+- Der große BUEC im Beispiel entwickelt sich knapp über dem High Volume Node, der zugleich mit dem VPOC der gesamten Struktur zusammenfällt.
+- Je höher das gehandelte Volumen eines Assets, desto mehr Intervention kommt von großen Teilnehmern.
+- Beim S&P 500 kommen 90 Prozent oder mehr des Volumens von großen Institutionen; es ist ein Kampf zwischen ihnen.
+- Kein Trade wird ausgeführt, ohne dass eine Institution eine Seite und eine andere die Gegenseite übernimmt. Der Markt läuft nicht den kleinsten Tick, wenn nicht hinter jeder Bewegung eine Institution steht.
+- Assets mit sehr wenig Volumen können von weniger fähigen Händlern beeinflusst werden.
+- Seit 2007 sind die Börsen vollautomatisch und elektronisch; Computer verarbeiten und matchen die Orders, und der elektronische Handel stellt die Mehrheit des gehandelten Volumens.
+- Die höchste Elektronifizierung zeigen Futures mit 90 Prozent, Aktien mit 80 Prozent und Index-CDS mit 80 Prozent. Unternehmensanleihen liegen als stärker maßgeschneiderte Produkte am unteren Ende, bei 40 Prozent und 25 Prozent.
+- High Frequency Trading stellt am amerikanischen Aktienmarkt noch über 50 Prozent des gesamten gehandelten Volumens; in Europa liegt der Anteil etwas niedriger.
+- Die Krise 2009 ließ die HFT-Beteiligung sinken, vor allem durch mehr Wettbewerb, hohe Kosten und niedrige Volatilität.
+- Dass heute der größte Teil des Volumens von Hochfrequenzalgorithmen kommt, beeinflusst die strukturbasierte Analyse nicht stark, weil nicht dieselben Anomalien ausgenutzt werden.
+- Volumen ist heute noch bedeutsamer als in früheren Jahrzehnten, weil immer mehr Geld durch alle Finanzmärkte läuft und das die Handelsweise sowie das Aufkommen neuer Werkzeuge verändert hat.
+- In den heutigen Märkten stammt der größte Teil des gehandelten Volumens von Hochfrequenzalgorithmen.
+- Die Krise 2009 ließ die Beteiligung des Hochfrequenzhandels sinken, vor allem wegen gestiegener Wettbewerbsintensität, hoher Kosten und niedriger Volatilität.
+- Hochfrequenzhandel kostet Millionen Dollar und wurde von großen Finanzfirmen entwickelt, um täglich mit bedeutenden Beträgen zu arbeiten.
+- Automatische Systeme eines Retail-Traders, etwa EAs, Roboter oder Bots, fallen eher unter algorithmischen Handel und sind in der Regel nicht sehr wirksam; sie sind nicht mit Hochfrequenzhandel zu verwechseln.
+- Anfang des 20. Jahrhunderts liefen die Märkte vollständig manuell und wurden vor allem von kognitiven Verzerrungen gelenkt; Angst und Gier verursachten einen großen Teil der Entscheidungen und schufen sehr profitable Lagen für die gut informierten Händler der Zeit.
+- Heute wird der weit überwiegende Teil des gehandelten Volumens elektronisch bewegt, täglich in riesigen Mengen; damit alle Orders gefüllt werden, zählen Gegenpartei, Liquidität und Order-Matching.
+- Volumen steht für die Aktivität, die getauschte Menge eines Assets, und zeigt Interesse oder Desinteresse auf bestimmten Niveaus.
+- Anhand des Volumens sind manche Zonen wertvoller als andere; die Grundregel lautet, je mehr Aktivität eine Zone sieht, desto höher ist der Value, den die Marktteilnehmer ihr zuweisen.
+- Preis plus Zeit plus Volumen ergibt Value.
+- Die Wyckoff-Methodik gibt einen strukturellen Rahmen, der das Rauschen der kleineren Skalen mindert und die aktuellen Bedingungen in einem größeren Kontext lesbar macht als der, den diese Algorithmen abdecken.
+- Das Volume Profile wurde nicht als Ersatz des klassischen Volumens entwickelt. Beide liefern verschiedene Information und ergänzen einander.
+- Volumen in der Zeit ist das klassische, vertikal gezeichnete Volumen: die Zahl der Kontrakte innerhalb eines Zeitraums. Es sagt, wann die großen Händler aktiv sind.
+- Volumen im Preis ist das Volume Profile in horizontalen Balken: die Zahl der Kontrakte auf einem Preisniveau. Es sagt, wo die Aktivität der großen Händler stattgefunden hat.
+- Das vertikale Volumen einer Kerze nennt die Kontraktzahl, aber nicht die Verteilung über die Preisniveaus. Diese Verteilung liefert das horizontale Volumen, das klassische Volumen nicht.
+- Solide Analysen sind ohne Volume Profile möglich. Entscheidend ist zu verstehen, welche Information die Auswertung hinzufügt.
+- Das Market Profile ist auf Zeit aufgebaut, das Volume Profile auf Volumen. Eine TPO-Anhäufung bedeutet lange Verweildauer, eine Volumenanhäufung viele getauschte Kontrakte.
+- Das meistgehandelte Niveau muss nicht das Niveau mit der meisten Zeit sein. Der Preis kann in wenigen Sekunden viele Orders sammeln und drehen; der Volume-Profile-POC liegt dann dort, der Market-Profile-POC nicht.
+- Angesichts der Bedeutung des Volumens erscheint die Kombination aus Preis und Volumen interessanter als Preis und Zeit. Die Zeit bleibt ein Schlüsselelement: Zeitverbrauch in einer Zone ist ein unbestreitbares Zeichen von Akzeptanz und Value-Aufbau.
+- Ein Hammer ist ein stärkeres Signal, wenn das Handelsvolumen deutlich gestiegen ist, weil dann mehr Marktteilnehmer am Konflikt beteiligt waren, als die Umkehr eintrat.
+- Der Morning (Doji) Star ist noch kraftvoller, wenn starkes Handelsvolumen ihn begleitet; das zeigt, dass der Kampf größer war.
+- Dieselbe Volumenbedingung gilt für den Evening (Doji) Star, weil er dieselben Prinzipien umgekehrt nutzt.
+- Hohes Volumen auf einer großen weißen oder grünen Kerze heißt, dass die Bullen klar gewonnen haben, der Token interessant war und hohe Liquidität im Spiel war, also Käufer und Verkäufer, sodass der Token leicht zu handeln ist.
+- Wo Volumen ist, lassen sich große Orders unterbringen; Banken, Fonds und andere große Spieler können dort ihre größeren Orders dazulegen.
+- Der Autor nutzt Volumen vor allem im manuellen Handel und ignoriert es im automatischen, weil er dort sehr klare Zahlen und Bedingungen will, die er aus dem Volumen gewöhnlich nicht bekommt.
+- Als zweiten Standardindikator der Volumenkategorie nennt er On-Balance Volume.
+- Trades starten gewöhnlich im Minus, weil die Transaktionsgebühren sofort anfallen.
+- Die meisten Tokens an zentralen Börsen folgen BTC, unter anderem wegen Market Makern, Arbitrage, Korrelationshandel und Hochfrequenzalgorithmen.
+- Das Volumen ist sehr niedrig im Vergleich zum Jahresanfang. Die Bewegung wurde von den Bären nicht bekämpft, war ein leichter Gewinn und hat ein großes Risiko, bald zu fallen.
+- Der Trend hat sein Volumen verloren, deshalb ist sein Anstieg sehr riskant.
 
 ## Funktionsweise
 
@@ -141,10 +603,41 @@ aktualisiert: 2026-11-05
 - Im Market-Making-Kalman-Filter hängt die Messunsicherheit Ve von der Handelsgröße ab: ist die Größe T groß gegenüber einer Benchmark Tmax, ist die Unsicherheit des beobachteten Transaktionspreises klein, und umgekehrt.
 - Ist T gleich Tmax, ist diese Unsicherheit null, der Kalman-Gain gleich 1, und der neue Schätzer des Mittelpreises ist exakt der beobachtete Preis.
 - Der Filter gewichtet größere Trades stärker und zusätzlich jüngere Preise stärker. Das entspricht einem volumen- und zeitgewichteten Durchschnittspreis, nicht nur einem VWAP.
+- Volumen wird gewöhnlich als Histogramm unter den Preisen gezeichnet. Seine Änderungen zeigen, wie Bullen und Bären auf Preisschwünge reagieren, und geben Hinweise, ob Trends weiterlaufen oder umkehren.
+- Volumen hängt von der Größe der Handelsmenge und vom Aktivitätsgrad von Käufern und Verkäufern ab. Der Vergleich zweier Märkte zeigt, welcher aktiver oder liquider ist.
+- Es gibt drei Messarten: die tatsächliche Zahl der Aktien oder Kontrakte, die objektivste, so berichtet sie die New York Stock Exchange; die Zahl der Geschäfte, weniger objektiv, weil ein 100-Stück-Geschäft und ein 5000-Stück-Geschäft nicht unterschieden werden, so manche internationalen Börsen; und Tick Volume, die Zahl der Preisänderungen in einer Periode wie 10 Minuten oder einer Stunde, weil die meisten Änderungen einen Tick betragen.
+- Manche Börsen melden kein Intraday-Volumen und zwingen Daytrader, Tick Volume als Ersatz für echtes Volumen zu nutzen.
+- Der Devisenmarkt ist dezentral und meldet kein Volumen; als Ersatz dient das Volumen der Währungs-Futures. Futures der großen Währungen gegen den US-Dollar werden in Chicago und an den elektronischen Börsen gehandelt, und ihre Volumentrends ähneln denen des Devisenmarkts, weil beide auf dieselben Kräfte reagieren.
+- Volumen spiegelt das Ausmaß von finanziellem und emotionalem Engagement sowie von Schmerz. Die Entscheidung kann rational sein, der Kauf oder Verkauf erzeugt bei den meisten aber eine emotionale Bindung. Jeder Tick nimmt Verlierern Geld und gibt es Gewinnern; je größer das Volumen, desto mehr Schmerz im Markt.
+- Eine plötzliche Preisänderung lässt Trader vor Schmerz aus Verlustpositionen springen; wachsen die Verluste allmählich, können Verlierer sehr geduldig sein.
+- Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze zurück, ist der Markt bereit umzukehren. Trends können lange bei moderatem Volumen laufen und nach einem Volumenstoß erlöschen.
+- Wer eine verlierende Long-Position verkauft, trifft auf einen Short, der decken und Gewinn mitnehmen will, oder auf einen Schnäppchenjäger, dem die Preise zu tief sind. Der Bodenpicker übernimmt die Position des Ausgespülten: er erwischt den Boden oder wird der nächste Verlierer.
+- Wer einen verlierenden Short deckt, trifft auf einen Anleger, der Long-Gewinne mitnimmt, oder auf einen Top-Picker, der shortet, weil ihm die Preise zu hoch sind.
+- Mattheit kann zum Zweck der Akkumulation herbeigeführt werden; Insider ziehen alle Orders heraus, um zu sehen, was die Aktie tut, wenn man sie sich selbst überlässt.
+- Wollen sie kaufen, nehmen sie das Angebotene ohne zu bieten, nie alles, und lassen immer etwas auf der Angebotsseite, um den Preis gedrückt zu halten; von 500 angebotenen Aktien nehmen sie 200 oder 300.
+- Haben sie einen substantiellen Teil der Linie, können sie bis zu einem Punkt für alles bieten oder bis eine außenstehende Gefolgschaft entsteht; dann ziehen sie die Orders zurück und lassen die Aktie absacken und matt werden, um fehlendes weiteres Interesse vorzutäuschen.
+- Das von der Börse stündlich gemeldete Aktienvolumen zeigt nicht das Volumen jeder einzelnen Kauf- und Verkaufswelle, weil der Markt innerhalb einer Stunde mehrmals auf und ab schwingen kann.
+- Deshalb wird das ungefähre Gesamtvolumen aller Titel auf jeder Welle eigens festgehalten, gerundet auf tausend Aktien.
+- Preisbewegung, verstrichene Zeit und vergleichende Hebekraft oder Druck werden zuerst beherrscht; erst danach werden Volumen und Intensität der Aktion studiert.
+- Die Aktivität, also die Intensität des Handels, wird an jedem Wendepunkt der Preislinie gleich weit nach oben und nach unten abgetragen. Die Enden dieser Senkrechten werden mit gepunkteten Linien zu kleinen Parallelogrammen verbunden.
+- Im Beispiel endet Periode 1 um 10:25 Uhr bei 385 1/2 mit einem Aktivitätsindex von 5 1/2; Periode 2 endet um 10:35 Uhr bei 382 3/4 mit einem Index von 4.
+- Die Volumenzahlen jeder Welle stehen neben dem Chart, gerundet auf tausend Aktien, und sind das ungefähre Gesamtvolumen aller Titel auf dieser einen Kauf- oder Verkaufswelle.
+- Die Aktivität steht als Index in der Tabelle und als zwei gepunktete Linien über und unter der Preislinie. Auseinanderlaufen heißt zunehmende Aktivität, Zusammenrücken abnehmende, parallele Linien unverändertes Tempo gegen die vorherige Periode.
+- Der Aktivitätsindex misst das Tempo des Orderflusses. Er hat keine Beziehung zur Preisbewegung der Tabelle und nur eine indirekte zu Zeit und Volumen.
+- Die Qualität wird nebenbei, nicht rechnerisch, aus Aktivität, Volumen und Dauer gelesen. Zwei Wellen von je 10 Minuten und 100.000 Aktien, Index 5 gegen Index 3, bedeuten auf der aktiveren Welle kleinere Lose und damit schlechtere Qualität.
+- Lose von 100 Aktien sind Kleintrader und schlechte Qualität, Lose von 1.000 bis 2.000 oder 5.000 Aktien sind wichtige Quellen und gute Qualität. Verglichen wird nur, wenn die Aktion kritisch wird.
+- Der Weis Wave summiert das während einer Preisbewegung gehandelte Volumen und zeichnet es als Welle; alle Wellen starten bei 0, grüne Wellen sind Aufwärtsbewegungen und rote Abwärtsbewegungen.
+- An der Wellenhöhe lässt sich die Beteiligung je Bewegung lesen und Harmonie oder Divergenz nach Aufwand gegen Ergebnis prüfen.
+- Das Volume Profile zeigt das je Preisniveau gehandelte Volumen: die vertikale Achse ist der Preis, die horizontale das Volumen; ein längerer Balken ist höheres Volumen und größeres Interesse, ein Tal ist niedrigeres Volumen und fehlendes Interesse.
+- Der VWAP ist der Durchschnittspreis aller in einem bestimmten Zeitraum gehandelten Kontrakte und wird wie ein gleitender Durchschnitt gezeichnet, dessen Lage sich mit den Ausführungen verschiebt.
+- Der Session-VWAP wird von Intraday-Tradern genutzt, der Wochen- und der Monats-VWAP von mittel- und langfristigen Tradern; VWAPs gelten als sehr wichtige institutionelle Niveaus.
+- Wyckoff 2.0 behandelt die Grundlagen und die objektive Analyse des Order Flow.
+- Order-Flow-Muster lassen sich im Intraday-Handel umsetzen.
 
 ## Voraussetzungen
 
 - Eine Volumenbeurteilung setzt eine bestimmbare versuchte Richtung voraus. Fehlt sie, unterbleibt die Beurteilung, weil der Markt dann wahrscheinlich balanciert war.
+- Gute Forschung sammelt Preis-, Volumen- oder Sentimentfakten systematisch und nur soweit sie für Timing-Entscheidungen nützlich sein können; planloses Sammeln ist teuer und verschwenderisch.
 
 ## Anwendung im Trading
 
@@ -156,6 +649,28 @@ aktualisiert: 2026-11-05
 - Richard Arms entwickelte Equivolume und veröffentlichte es 1994 in Volume Cycles in the Stock Market. Sein Satz dazu: trüge der Markt eine Armbanduhr, wäre sie in Aktien geteilt, nicht in Stunden.
 - Das Handelsvolumen kann ein Schlüsselindikator der Endphasen einer Blase sein.
 - Als Stimmungsindikator dient der trendbereinigte Umsatz der NYSE, gemeldetes Volumen geteilt durch die durchschnittliche Zahl gelisteter Aktien. Darüber wurde zuvor im Global Strategy Weekly vom 29. November 2001 geschrieben.
+- Selbst ohne fortlaufende Vertikalcharts für alle Titel einer Liste von 200 Aktien setzt der Volumenschub vom 7. Oktober, gelesen aus Zeitungen oder den Daily Reports, auf die Prüfung von Electric Power & Light an; das ist die Anzeige der anfänglichen Aktivität.
+- Auf den Volumenschub vom 7. Oktober wird nicht sofort gehandelt, weil die Bandaktivität wahrscheinlich Börsensaal-Trader angezogen hat und ein sofortiger Kauf das Risiko trägt, Tage oder Wochen festzuhängen und in einen Shake-out zu geraten.
+- Ein Volumenfilter sucht Titel, deren Volumen um das X-fache gegenüber dem zuletzt gesehenen Volumen gestiegen ist; zusammen mit einem neuen Preistief ist das die Lage für einen möglichen Selling Climax.
+- Nach einem Kopf-Schulter-Filter werden die Titel einzeln mit Preis- und Volumenanalyse auf die Qualität des Signals geprüft.
+- Ob Insider-Meldung, Fondsposition oder eine andere Ideequelle: entschieden wird immer am Chart aus Price Action und Volumen, und dieser Chart bestätigt oder verwirft die Handelsidee.
+- Wyckoff 2.0 richtet sich an erfahrene und anspruchsvolle Trader, die mit fortgeschrittenen Volumenwerkzeugen wie Volume Profile und Order Flow einen Qualitätssprung im Handel suchen.
+- Die Universalität von Wyckoff 2.0 erlaubt die Umsetzung für kurz-, mittel- und langfristige Trader, wobei Daytrader einen größeren Nutzen ziehen können.
+- Maxwell beobachtete beim Warten den Volumenfluss auf den einzelnen Preisniveaus. Am Depth-of-Market-Schirm sah er, wann Käufer auf einem Niveau kamen oder gingen.
+- Je größer der Orderflow, desto größer die Gelegenheit, Bullen und Bären in schlechten Positionen zu finden. Ein wichtiger Teil der Edge war, nicht zu handeln, wenn er keinen Vorteil sah. Das meiste Sitzen fiel in langsame Phasen.
+- Seine Fähigkeit, Ebbe und Flut des Volumens zu lesen, hielt ihn aus Trades heraus, die in die falsche Richtung liefen, auch als Wendepunkte viel schwerer vorwegzunehmen waren.
+- Er definierte starke, neutrale und schwache Märkte anhand früher Lesungen, wie der Markt relativ zu seinem volumengewichteten Durchschnittspreis handelte, und fadete die sehr starken und sehr schwachen Märkte nicht.
+- Steigt das Volumen, sorgt die höhere Volatilität dafür, dass Stops vom zufälligen Rauschen getroffen werden; trocknet es aus, werden Gewinnziele nie erreicht.
+- Adaptive Trader vergleichen in häufigen Abständen das Volumen der laufenden Session mit dem Medianvolumen derselben Tageszeit.
+- Der direktionale Appetit auf Aktien ließ sich daran messen, in welchem Grad überdurchschnittliche Volumenströme überwiegend Offers anhoben oder Bids trafen.
+- Jeff suchte Aktien, die den Tag mit ungewöhnlichem Volumen und ungewöhnlicher Bewegung eröffneten, und handelte nur Namen mit breiter öffentlicher Teilnahme.
+- Allen verfolgt Preis- und Volumenmuster intraday und zum Tagesende und aktualisiert, ob Aktien gute Nachfrage finden oder unter überhängendem Angebot stehen.
+- Eileen lernte, den Orderflow einzelner Aktien zu lesen und Plays zu finden, in denen Aktien kleiner Unternehmen auf abnormal hohem Volumen handelten; das galten als Pump-and-Dump-Kandidaten, die man steigen lässt und dann aggressiv shortet, wenn das Kaufen erschöpft ist.
+- Momo-Aktien sind die, die mit hohem Volumen und Momentum laufen, und die, die ihre Stärke verlieren; sie zogen viele Erwähnungen in den sozialen Medien.
+- Muster im Volumen gaben brauchbare Hinweise auf zu- und abnehmendes Interesse an Aktien und halfen, die Wahrscheinlichkeit einzuschätzen, dass Bewegungen sich ausdehnen oder umkehren.
+- Am dritten Prall von einem dreimal getesteten Abwärtsniveau ließ das Volumen nach, und der Anteil der Käufer, gemessen am Verhältnis von Upticks zu Downticks, war recht bescheiden; die tiefen Preise zogen längere Zeitebenen nicht an.
+- Händler sollen das Volumen bei der Volatilitätsprojektion berücksichtigen, und sei es nur als letzter Filter gegen Fehlsignale.
+- Eine Prognose bestätigt er gewöhnlich mit Information aus mindestens drei Indikatorenkategorien.
 
 ## Regeln und Kriterien
 
@@ -221,6 +736,70 @@ aktualisiert: 2026-11-05
 - Volumen validiert den Preis. Zuerst kommt die Kerze, dann die Volumenbar als Bestätigung oder Anomalie.
 - Ein Shooting Star gewinnt seine Bedeutung erst durch das zugehörige Volumen. Die Preisaktion allein nennt nur mögliche Schwäche.
 - Mehrere gleiche Kerzen im selben Preisbereich steigern die Stimmung schon über die Preisaktion. Das Volumen hebt diese Lesart auf die nächste Stufe.
+- Beim Aufwärtsausbruch ist das Volumen wichtig. Nimmt es ab, ist der Ausbruch verdächtig. Steigt es deutlich, gibt das erweiterte Volumen dem Ausbruch Glaubwürdigkeit.
+- Beim Abwärtsausbruch kann der Preis bei schrumpfender oder bei steigender Aktivität fallen, und der Ausbruch ist in beiden Fällen gültig. Expandierendes Volumen gibt dem Signal mehr Gewicht.
+- Beim Kopf-Schulter-Top sind schweres Volumen auf der linken Schulter und/oder dem Kopf und leichtes Volumen auf der rechten Schulter kennzeichnend. Das Volumen des Abwärtsausbruchs ist nicht das entscheidende Merkmal.
+- Beim Kopf-Schulter-Boden ist eine deutliche Volumenausweitung während des Ausbruchs ein kennzeichnendes Merkmal.
+- Beim Doppeltop und beim Doppelboden soll das Volumen an der zweiten Extremstelle jeweils deutlich unter dem Volumen der ersten liegen.
+- Bei einer Flagge fällt das Volumen idealerweise deutlich und schrumpft fast auf null. Das gilt als feines Gleichgewicht zwischen Käufern und Verkäufern.
+- Beim Abwärtsbruch eines Keils im Bärenmarkt ist mehr Volumen nicht zwingend. Kommt es, zeigt es Verkaufsdruck und nicht nur ein Fehlen von Käufern und verstärkt den Bruch.
+- Die Volumenmuster eines Rounded Top und eines Untertassenbodens sind weitgehend gleich. Völlig verschieden ist die Preisaktion.
+- Eine kurze Checkliste prüft, ob das Volumen in Richtung des Trades expandiert, ob mehr Volumen am Markt-Bid oder am Offer umgesetzt wird, und ob eine wachsende Zahl von Aktien an ihrem Bid oder an ihrem Offer handelt.
+- Auch ein sehr kurzfristiger Trader kann diese Kriterien schnell prüfen, wie ein Jagdpilot in gefährlicher Lage Anzeigen und Radar prüft. Die Furcht ist das Signal, die eigenen Anzeigen zu prüfen.
+- Bewegungen setzen sich kurzfristig kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, Volumen und TICK, mitnehmen.
+- Das durchschnittliche Volumen zu jedem Zeitpunkt des Tages zeigt, ob der Tag langsam und niedrigvolatil oder geschäftig und höhervolatil verläuft, und ob ein Ausbruch aus einer Spanne von großen Teilnehmern getragen wird, die den Wert neu bewerten. Verlangsamt sich dieser Prozess, wird der Handel zurückgenommen.
+- Manche Trader nutzen einen 5-Tage-Durchschnitt des Volumens. Fällt das Volumen unter diesen Durchschnitt, zeigt das geringeres öffentliches Interesse am kleinen Trend und eine wahrscheinliche Umkehr.
+- Übersteigt das Volumen seinen gleitenden Durchschnitt, zeigt das starkes öffentliches Interesse und bestätigt den Preistrend.
+- Durchschnitte eines Indikators werden beim Force Index eingesetzt.
+- Eine plötzliche oder abnorme Volumenzunahme, nachdem eine Preisbewegung schon läuft, zeigt gewöhnlich das Ende oder das nahende Ende dieser Bewegung, aufwärts oder abwärts. Erscheint ungewöhnliches Volumen dagegen beim Bruch durch eine wohldefinierte Trading Range oder Stauzone, zeigt es wahrscheinlicher die Fortsetzung in Bruchrichtung. Die Regel gilt nicht mechanisch und nicht als starre Vorschrift, sondern nur zusammen mit anderen gleichzeitigen technischen Erscheinungen.
+- Fallende Märkte gehen normalerweise mit niedrigerem Volumen einher als steigende, außer bei aktiver Liquidation, weil Bullenbewegungen viel mehr Publikum anziehen als Bärenbewegungen.
+- Der Umsatz einer zweistündigen Samstagssession wird verdoppelt, um ihn mit den vollen fünf Stunden zu vergleichen. Am 21. Februar waren es tatsächlich 2.435.000 Aktien, im Vergleich zur Zunahme vom Vortag relativ groß, also umgerechnet ein Tag von 5.000.000.
+- Prompt schrumpfendes Volumen auf Rücksetzern im Anstieg sagt, dass noch ein weiterer Anstieg kommt. Bleibt das Volumen auf dem Rücksetzer zum ersten Mal hoch, ist das eine ausgeprägte Verhaltensänderung.
+- Volumen auf einer Erholung, das dem Standard des vorigen Anstiegs nicht entspricht, markiert sie als technisch. Eine Rallye auf deutlich verringertem Volumen ist keine Nachfrage, die den Preisen folgen will.
+- Sofortiges Schrumpfen des Volumens auf Rallyes betont die Schwäche. Geringes Volumen beim stetigen Abwärtsdriften ist in den späteren Stadien eines Bärenmarkts bärisch, weil das Publikum Leerverkäufe scheut und das Tagesvolumen kleiner wird.
+- Ein Anstieg des Volumens von unter 1.000.000 auf umgerechnet etwa 5.000.000 nach einem langen Rückgang ohne ernsthafte Unterbrechung warnt, die Stops eng an die temporären Rally-Hochs zu ziehen und nach scharfer Rallye oder Wendepunkt zu suchen.
+- Kleines Volumen auf dem Rückfall vom Hoch einer kurzen Rallye impliziert ein Nachlassen des Verkaufsdrucks.
+- Fällt das Volumen nach bärischem Verhalten unter 1.500.000, sieht das eher nach einem Schwung in ein totes Zentrum vor neuer Schwäche aus als nach nachlassender Kraft des Angebots. Hängt der Schluss an der Kante der Stützlinie und kann der Markt von dort nicht prompt rallyen, liegt mehr Rückgang voraus. Ein Bruch des Tiefs auf steigendem Volumen ist der Anlass, weitere Aktien short zu verkaufen.
+- Ein Schluss innerhalb eines Punkts des Tiefs bei mehr als 3.000.000 Aktien und erneut scharf beschleunigtem Fall warnt, vorsichtig zu werden. Der Chart allein gibt an diesem Tag noch keinen Deckungsgrund. Ein tiefer Schluss legt tiefere Preise in der nächsten Session nahe. Bestätigt der Markt das nicht, ist das eine zusätzliche Warnung eines Wechsels.
+- Eine schwere Zunahme auf 4.500.000 Aktien bei einer Erholung von etwa 11 Punkten, der aggressivsten seit dem langen Fall, betont den Wechsel. Wer das Tape an diesem Tag nicht gesehen hat und auch die übrigen Charts keine Umkehr zeigten, deckt, nachdem er das Tagesergebnis prüfen konnte.
+- Verengt sich der Markt und fällt das Volumen auf 800.000, ist das das Zeichen einer kommenden Reaktion.
+- Ein Rücklauf auf die Stützpunkte bei vergleichsweise leichtem Volumen, ohne Volumenzunahme auf dem Weg nach unten, und danach fallendes Volumen ohne Nettoänderung des Schlusses zeigt keine weitere Liquidation und keine Fortsetzung nach unten.
+- Keine Volumenzunahme auf den Rallyversuchen ist bärisch. Klimaktisches Volumen auf einem kleinen weiteren Upthrust heißt, aus den Longs zu gehen und short zu werden.
+- Bei einem Nachzügler, der um ein Tief seitwärts läuft, während die Gruppe steigt, ist besonders das Volumenverhalten zu studieren und ob nach einiger Zeit in der Spanne die Stützpunkte steigen.
+- Viel lässt sich aus dem Volumen der gekauften und verkauften Aktien im Gesamtmarkt, in Gruppen und in einzelnen Titeln ableiten.
+- Kleines Volumen zeigt, dass Trader und das Publikum die Aktie vernachlässigen.
+- Am Boden eines beträchtlichen Rückgangs, einer Reaktion oder eines kleinen Dips zeigt kleines Volumen gewöhnlich fehlenden Druck und versiegenden Verkauf.
+- An der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist kleines Volumen häufig bärisch, weil die Nachfrage gefüllt ist oder versiegt und das Angebot sie wahrscheinlich überwindet.
+- Kleines Volumen und eine Verengung der Preisbewegung nach einem Anstieg können ausnahmsweise bedeuten, dass die Aktie rastet und bisherige Gewinne verdaut, vor einem weiteren Anstieg.
+- Beim Beurteilen von Volumenanzeigen ist immer die Aktion zu berücksichtigen, die dem betreffenden Abschnitt vorausgeht.
+- Bullische Aktivität: das Volumen nimmt auf Rallys normal zu und auf Reaktionen ab. Bärische Aktivität: das Volumen nimmt auf Reaktionen normal zu und auf Rallys ab.
+- Eine abnorme Volumenausweitung nach der scharfen Verlängerung einer Abwärtsbewegung zeigt den Höhepunkt dieser Bewegung.
+- Das Volumen der zweistündigen Samstagssitzung wird gegenüber der fünfstündigen Sitzung nicht nach starrer Regel verdoppelt. Geplottet wird das tatsächliche Volumen; ein kleines s wird so gesetzt, dass seine Oberkante die Höhe der verdoppelten Linie markiert, oder die untere Hälfte des Balkens ist ausgefüllt und die obere gepunktet.
+- Willkürliches Verdoppeln aller Samstage kann den Eindruck eines toten Zentrums zerstören: im Beispiel bei F war das Volumen auf der Rally sehr leicht, verdoppelt erschiene praktisch kein Gewinn auf relativ hohem Volumen, nur ein Achtel bei engerer Spanne.
+- Dieselbe starre Verdopplung würde zwischen O und P die anhaltende scharfe Volumenschrumpfung auf der Reaktion verwischen, also das Zeichen, dass wenig Material zum Verkauf steht.
+- Im Beispiel war das Volumen der zweistündigen Samstagssitzung fast so groß wie an den beiden vollen Vortagen; relativ hat das Volumen auf der Rally also zugenommen, und das ist bullisch.
+- Ein Aktivitätsindex von 1 oder 2 bedeutet Flaute, 3 bis 4 mäßig aktiven Handel, 6 bis 7 hohe Aktivität. In extrem aktiven Märkten, wenn das Band nachhängt, kann der Index auf 10 oder mehr steigen.
+- Um die Spitze eines Absorptionsbereichs steigt das Volumen.
+- Anhaltend schweres Volumen, das gegen ein Tief hämmert, kündigt gewöhnlich den Bruch an.
+- Eine weit gespannte Bar mit hohem Volumen stoppt eine zuvor volatilitätsarme Aufwärtsbewegung vorübergehend.
+- Die schwersten Volumen einer Range auf den Abwärtstagen geben der Upthrust-Lesart zusätzliches Gewicht.
+- Steigt das Abwärtsvolumen auf den höchsten Stand seit dem letzten Hoch und fehlt am nächsten Tag die Folge, liegt Bag-Holding vor.
+- Beim Test eines vorherigen Breakdowns fällt das Volumen scharf, während sich die Spanne verengt.
+- Ein Auftrieb nach einem schwachen Spring mit kleinem Volumen und engen Spannen zeigt keine starke Nachfrage.
+- Bleibt das Volumen über eine Absorptionsrange etwa gleich und sticht nur die Abwärtsumkehr als höchstes Abwärtsvolumen seit dem letzten Hoch heraus, ohne Folge am nächsten Tag, ist das Bag-Holding.
+- Nach Dow muss das Volumen den Trend bestätigen: Trendbewegungen werden von Volumen begleitet und zeigen Interesse in diese Richtung, korrektive Bewegungen von niedrigem Volumen und zeigen mangelnde Beteiligung; beides bestätigt die Gesundheit des Trends.
+- Erreichten Joes Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens zu dieser Zeit, stiegen die Chancen dramatisch, dass die Trades gegen ihn liefen.
+- In Phasen hohen Volumens und hoher Liquidität im Buch waren seine Trades, auch größere, eher profitabel.
+- Man schaut nicht auf einen einzelnen Volumenbalken, sondern auf die lokale Spanne der Balken; deshalb liegt der MA30 auf dem Volumenindikator.
+- War das Volumen vor 20 Kerzen hoch und ist es jetzt sehr niedrig, ist das erkannte Muster für die Trader noch nicht interessant.
+- Beginnt das Volumen gegenüber der letzten Periode auf einem bärischen Muster zu steigen, kann ein Marktrückgang folgen.
+- Zur Volumenkategorie zählt er Marktvolumen, On-Balance Volume, Open Interest, den volumengewichteten Durchschnittspreis, den Money Flow Index und Ease of Movement.
+- Fehlendes Volumen ist ein Grund gegen den Long.
+- Obere Dochte, die bei hohem Volumen abgelehnt werden, sind ein Einstiegsgrund gegen den Anstieg.
+- Steigt das Volumen im Anstieg und ist es auf den schwarzen oder roten Kerzen groß, die den Preis nicht herunterbringen, kämpfen die Bären und gewinnen nicht; das spricht dagegen, den Trade zu nehmen.
+- Eine sehr große Kauforder kann in weniger als einer Minute viele Limit-Sell-Orders mitnehmen.
+- Das Volumen einer noch offenen Kerze ist unvollständig: eine Tageskerze nach 6 Stunden und 30 Minuten hat weiteres Volumen vor sich, auch wenn sie bisher sehr niedrig aussieht.
+- Die Kerzendauer muss gelesen werden, bevor ein Urteil „sehr niedriges Volumen“ gilt.
 
 ## Risiken und Grenzen
 
@@ -235,6 +814,12 @@ aktualisiert: 2026-11-05
 - Indikatoren und käufliche Systeme können die Preis-Volumen-Beziehung nach Coulling nicht richtig lesen, weil die Auswertung subjektiv ist und Trading eine Kunst und keine Wissenschaft ist.
 - Die Methode eignet sich nicht für Automatisierung.
 - Dark Pools schränken die Sichtbarkeit ein, weil große Transaktionen erst nach dem Abschluss öffentlich werden.
+- Die Analyse der Orderzusammenführung wirft Probleme auf.
+- Ein hoher Volumenausschlag in einer populären Aktie führt zu einem Ansturm von Daytradern.
+- Die Händler screenten nur auf hohe Niveaus von Volumen und Volatilität und nicht auf deren Trends und merkten deshalb nicht, dass sie ungewöhnlich kräftige Trends bekämpften.
+- Bei den ultra-populären Ideen weiteten sich die Volumen deutlich aus, und mit der steigenden Beteiligung kam höhere Volatilität.
+- Dass der größte Teil des Volumens von Hochfrequenzalgorithmen stammt, beeinflusst die strukturbezogene Analyse nicht stark, weil diese nicht dieselben Anomalien ausnutzen will.
+- Manche Algorithmen handeln direktional, um von Preisbewegungen zu profitieren, decken aber die kürzere Frist ab und können die Analyse verzerren.
 
 ## Beispiele
 
@@ -249,6 +834,57 @@ aktualisiert: 2026-11-05
 - Das Volumen relativ zur Marktkapitalisierung blieb auf erstaunlich hohem Niveau, vergleichbar den späten 1920ern.
 - Im Labormarkt handelten die Diplom-Ökonomen zum richtigen Preis, aber die Umsätze lagen viel höher, als die Theorie erwarten ließe.
 - Bei den Undergraduates und bei den Geschäftsführern entstanden Blasen in demselben einfachen Markt. Die Executives trieben den Preis im Hoch auf 570 Prozent des Fundamentalwerts, die Undergraduates auf eine Lücke von 270 Prozent.
+- Bei Chez Pierre ergibt Volumen null, zusammen mit Umsatz 1,2 Millionen, positivem Gewinn und der eingesetzten Kassenquote, einen Spread von 12,94 Prozent.
+- Am SPY-Unterstützungstest ging der NYSE TICK scharf auf minus 500, lag aber deutlich über den vorherigen Tiefs des TICK in dieser Bewegung, und das Volumen nahm ab. Das waren Zeichen, dass der Verkauf austrocknete.
+- Viele Tage 2.000 Aktien am Tag in einer Spanne von 2 Punkten sind nur ein Tradermarkt; ein Bruch der bisherigen Unterstützung bei 3.000 oder 4.000 Aktien am Tag ist eine relativ große Änderung und zeigt Angebot, das die kleinere Nachfrage überwindet.
+- 5 Punkte Aufwärts bei etwa 60.000 Aktien am Tag und eine Zwei-Punkte-Reaktion bei etwa 15.000 zeigen eine Ruhepause mit vergleichsweise wenig Angebot.
+- Liegt das Tagesvolumen um 700.000 bis 500.000 oder weniger, ist der Handel weitgehend professionell; ein Sprung an einem Tag auf 1.000.000 oder 1.250.000 ist wahrscheinlich ein Wendepunkt.
+- Ein stetiger Aufbau von 1.000.000 über 1.500.000 auf etwa 2.000.000 zeigt, dass das Publikum hereinkommt und die Bewegung längere Zeit trägt.
+- Am 16. Juli brach Anaconda die Spanne 14 1/4–15 1/8 bei steigendem Volumen; der Druck hielt ohne Rallykraft bis zum 26. Juli.
+- Am 26. Juli begleitete ungewöhnlich großes Volumen die plötzliche Beschleunigung auf 10 Dollar.
+- Am 28. Juli waren Volumen und Spanne sehr klein; am 30. und 31. Juli war der Dip zum Tief leicht im Volumen.
+- Bis zum 3. August blieb das Volumen konstant sehr klein, und die Rally vom 31. Juli zog keine Zunahme an.
+- Am 6. August nahm das Volumen auf der Rally leicht zu, und an den nächsten zwei Sitzungen war es besser als auf der Rally zum 3. August.
+- Am 9. August kam eine abrupte Volumenzunahme zur Preisaufpeitschung; am 10. und 11. schrumpfte das Volumen prompt bei verengter Spanne.
+- Am 13. August kam ein weiterer ausgeprägter Volumenschub zur verkürzten Stoßweite; vom 14. bis 18. August war das Volumen sehr klein und lief aus.
+- Am 22. August nahm das Volumen plötzlich auf der Spitze der Ausbuchtung zu und schrumpfte danach; bis zum 25. August war das Schrumpfen um das Rallyhoch deutlich, und die Ausweitung auf den Anstiegen seit dem 9. August war nicht stetig.
+- Mehrere Wochen schwingt der Kurs in einer Spanne von zwei Punkten auf im Allgemeinen kleinem Volumen um die alte Unterstützung 14. Gelegentliche Rallys an die Oberkante 16 gehen mit sporadischen Volumenschüben einher, danach verblasst die Nachfrage sofort und die Aktivität fällt in extreme Flaute.
+- Am 18. und 25. Juni neigt das Volumen dazu, sich auf den Dips auszuweiten.
+- Vom 14. bis 24. Juli nimmt das Volumen stetig ab, während der Kurs zurückweicht.
+- Anfang Februar schrumpft das Volumen auf den Dips zurück zum Niveau 22 wiederholt scharf.
+- Am 8. März nimmt das Volumen auf dem Anstieg nach 24 5/8 deutlich zu und steigt am 9. März auf ungewöhnlich große Ausmaße; am 10. März ist es an 26 noch sehr schwer.
+- Der Rückfall am 12. März auf 22 7/8 läuft auf kleinem Volumen.
+- Trocknet das Volumen bei 45 5/8 aus, gilt die Reaktion als beendet.
+- Vom 9. bis 15. Juli baut sich das Volumen konsistent auf, während der Kurs die Unterstützungszone verlässt.
+- Auf dem kurzen, unter normalen Rücksetzer vom Widerstand um 25 am 18. und 19. Juli schrumpft das Volumen prompt, und dasselbe Verhalten hält bis zum 6. August an.
+- Von 10 Uhr bis 13 Uhr bleiben Volumen und Aktivität sehr klein. Die Abwärtswelle bis 13 Uhr setzt 120.000 Aktien in 60 Minuten um gegen 135.000 in 40 Minuten zuvor; die folgende Aufwärtswelle setzt 72.000 in 30 Minuten um.
+- Am 28. August werden am Top 2.120.000 Aktien umgesetzt gegen 3.500.000 am Vortag. Im Juli erreichte der Tagesumsatz auf Anstieg und Distribution 6 bis 9 Millionen.
+- Prudens Umfrage der frühen 1980er nutzte Preis und Volumen des Wyckoff Wave und das Wyckoff Optimism/Pessimism Barometer, einen On-Balance-Volume-artigen Indikator; die Daten kamen vom Wyckoff Stock Market Institute.
+- Bei 82 Wendepunkten mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
+- Das Wochenvolumen von Schlumberger zum 4. Dezember 1998 ist das größte im Chart und klimaktisch. Auf dem Wochenchart lag Anfang Dezember ein Selling Climax.
+- Das Silbervolumen im August 1977 war das niedrigste seit über einem Jahr und zeigte erschöpften Verkaufsdruck. Ungewöhnliches Volumen im November und Dezember 1976 markierte Tiefs, unter die der Preis erst viele Jahre später fiel.
+- Der QQQ brach am 15. März auf dem schwersten Abwärtsvolumen seiner Geschichte. Die Rally zum 24. März weitete das Volumen nicht aus, und der Folgetag zeigte enge Spanne, niedriges Volumen und schwachen Schluss.
+- Am 3. April setzten Tagesspanne und Volumen beim QQQ neue Rekorde.
+- Das Abwärtsvolumen am letzten Tag des Home-Depot-Apex war das größte seit dem Augusttief. Bei 35 signalisierte enormes Volumen klimaktische Aktion.
+- Beim S&P unterscheiden die Tagesvolumen kaum. Gelesen wird über Spanne und Schluss.
+- Auf 10a ist das Volumen das niedrigste eines Unterstützungsbruchs seit Beginn des Abwärtsmoves, niedriger als auf 3a und 8a.
+- 9a und 9b mit engen Spannen und niedrigem Volumen zeigen ermüdenden Verkauf, weil sie ein Hochvolumentief erneut testen. Dieselben Formen auf 3b und 4a mitten im Rückgang zeigen fehlende Nachfrage.
+- Das Volumen auf 8b ist das zweitschwerste aller Aufwärtstage und brach den Widerstand trotzdem nicht.
+- Bei U.S. Steel steigt das Volumen, als die Nachfrage über 22 das Angebot überwindet, und es schrumpft auf dem Test. Nach dem 8. Dezember ist das Abwärtsvolumen der zwei engen Tage das schwerste seit dem Novembertief und zeigt Nachfrage, weil kein Abwärtsfortschritt entsteht.
+- Am 11. Dezember erreicht U.S. Steel das höchste Volumen seit April, am 12. Dezember ein noch höheres. Das Abwärtsvolumen der zwei engen Tage nach dem 8. Dezember ist das schwerste seit dem Novembertief.
+- Der Feiertagshandel erklärt das niedrige Volumen am Tag nach dem 24. Dezember.
+- Tag 32 hat das größte Volumen im Zuckerchart. Tag 36 verbindet hohes Volumen mit weiter True Range und schwachem Schluss. Nach Tag 41 nehmen Spanne und Volumen ab, der Schluss liegt nur vier Ticks tiefer.
+- Außer Tag 26 hatten die drohenden Abwärtstage 2, 13, 17, 21, 24 und 26 schweres Volumen.
+- Im August 1982 begleitete den Dow-Spring das bis dahin höchste Monatsvolumen der Börse. Vor diesem Monat hatte das tägliche NYSE-Volumen nie 100 Millionen Aktien erreicht, in dem Monat geschah es an fünf Tagen.
+- Das monatliche NYSE-Volumen im März 1982 erreichte ein historisches Hoch, der große Verkaufsaufwand brachte aber nur einen kleinen Ertrag und verstärkte das bullische Bild.
+- Das niedrige Volumen des September-Springs bei Deere testete die senkrechte Hochvolumenzone vom 12. und 13. August und spiegelte fehlendes Angebot dort, wo die Nachfrage zuvor das Angebot überwunden hatte.
+- Winziges Volumen beim Bruch am 2. Januar sprach für ein Auswaschen schwacher Longs. Niedriges Volumen und enge Spanne am nächsten Tag unterstrichen das fehlende Angebot.
+- Am 29. Januar sprang das Eurodollar-Volumen auf den höchsten Stand im Chart, bei engerer Spanne, Schluss in der Mitte und geringem Abwärtsfortschritt.
+- Beim QQQ-Test am 26. Mai fiel das Volumen deutlich. Bei Caterpillar am 22. März sank es auf den niedrigsten Wert seit dem Bruch am 10. März. Am 15. März zeigte der Inside Day mit enger Spanne keinen aggressiven Verkauf.
+- Steigendes Volumen im Bruch aus dem parallelen Kanal von ETH war der Grund für diesen Trade.
+- Bei DATA/BUSD war steigendes Volumen bei fallendem Preis ein Argument gegen den Einstieg.
+- Nimmt das Volumen auf immer kleineren Kerzen mit unteren Dochten zu, die abgewiesen werden, schwächt das den Trend und sprach bei DATA für den Trade.
+- Bei POLS/BUSD lag der Abwärtstrend bei niedrigerem Volumen, zusammen mit einer bullischen Divergenz und einer Widerstandslinie.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -296,8 +932,102 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 267–286 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-015-p267-p286|S. 267–286]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 476–495 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-026-p476-p495|S. 476–495]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 495–514 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-027-p495-p514|S. 495–514]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 39–58 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-003-p039-p058|S. 39–58]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 704–723 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-038-p704-p723|S. 704–723]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 248–252 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-014-p248-p252|S. 248–252]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 39–58 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-003-p039-p058|S. 39–58]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-012-p210-p229|S. 210–229]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 39–58 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 58–77 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-004-p058-p077|S. 58–77]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-008-p134-p153|S. 134–153]]
+- The New Trading For a Living.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-003-p039-p058|S. 39–58]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-004-p058-p077|S. 58–77]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-005-p077-p096|S. 77–96]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-006-p096-p115|S. 96–115]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-007-p115-p134|S. 115–134]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-009-p153-p172|S. 153–172]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-010-p172-p191|S. 172–191]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-011-p191-p210|S. 191–210]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-012-p210-p229|S. 210–229]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-013-p229-p248|S. 229–248]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-015-p267-p286|S. 267–286]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-016-p286-p305|S. 286–305]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-018-p324-p343|S. 324–343]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 77–96 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-005-p077-p096|S. 77–96]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 96–115 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-006-p096-p115|S. 96–115]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 229–248 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-013-p229-p248|S. 229–248]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 1–15 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-001-p001-p015|S. 1–15]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 54–73 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-005-p054-p073|S. 54–73]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 73–78 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-006-p073-p078|S. 73–78]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 112–120 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-010-p112-p120|S. 112–120]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 121–129 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-011-p121-p129|S. 121–129]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 130–149 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-012-p130-p149|S. 130–149]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 149–168 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-013-p149-p168|S. 149–168]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 187–206 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-015-p187-p206|S. 187–206]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-007-p115-p134|S. 115–134]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-009-p153-p172|S. 153–172]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 267–286 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-015-p267-p286|S. 267–286]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 286–305 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-016-p286-p305|S. 286–305]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 476–495 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-026-p476-p495|S. 476–495]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 514–533 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-028-p514-p533|S. 514–533]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 32–51 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-003-p032-p051|S. 32–51]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 108–127 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-009-p108-p127|S. 108–127]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 127–130 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-010-p127-p130|S. 127–130]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 1–20 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-001-p001-p020|S. 1–20]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 20–39 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-002-p020-p039|S. 20–39]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 305–324 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-017-p305-p324|S. 305–324]]
 
 ## Verwandte Themen
 
 - Point of Control
 - Als Studien dazu, dass Handelsvolumen nützliche Information enthält, werden Blume, Easley und O'Hara 1994, Cooper 1999 zu Filterregeln aus Preis und Volumen bei der Überreaktion einzelner Titel, Lee und Swaminathan 2000 zu Preismomentum und Handelsvolumen sowie Stickel und Verecchia 1994 dazu, dass Handelsvolumen Aktienkursänderungen trägt, genannt.
+- Aktiv gesponserte Aktien sind gewohnheitsmäßig aktiv, schwingen bereitwillig mit dem Gesamtmarkt und haben relativ hohen Tagesumsatz, die spekulativen Favoriten; passiv gesponserte schwingen lange in engen Spannen und beteiligen sich träge oder gar nicht.
+- Die aktiv gesponserten üben erheblichen Einfluss auf den Gesamtmarkt aus, weil Trader ihr Verhalten als Hinweis auf den Trend der ganzen Liste beobachten; passive haben diese Führungsqualität nicht.
+- Gelegentlich werden passiv gesponserte Aktien nach oben gewirbelt, damit die Sponsoren einen schnellen Umsatz machen, der die Kosten eines zufriedenstellenden Marktes zwischen den Moves deckt; die Ziele solcher Kampagnen bleiben meist begrenzt.
+- Ein Wechsel der Führungsart kann einen Wechsel der Anlage- oder Spekulationsqualität anzeigen, und das Publikum braucht gewöhnlich lange, um den Wechsel zu bemerken.
+- Wyckoff 2.0 ist die natürliche Weiterentwicklung der Wyckoff-Methode.
+- Zur B-Seite des Finanzmarkts gehören die unterschiedlichen Teilnehmer und ihre Interessen.
+- Zur B-Seite des Finanzmarkts gehört die Natur dezentraler Märkte (OTC).
+- Zur B-Seite des Finanzmarkts gehört, was Dark Pools sind und wie sie den Markt beeinflussen.
+- Als Belege für den Volumen-Volatilitäts-Zusammenhang nennt der Text Tauchen und Pitts (1983) sowie Lee und Rui (2002).
+- Zum Weiterlesen nennt er Anna Coulling, A Complete Guide To Volume Price Analysis: Read the book then read the market.

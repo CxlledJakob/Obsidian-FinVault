@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Leverage Effect
@@ -67,6 +67,36 @@ aktualisiert: 2026-11-05
 - Die zugehörige Zustandsübergangsgleichung zt+1 = α zt + ρ ση εt + η*t wird nach Einsetzen von εt = (rt − x't β) exp(−zt/2) / σ0 nichtlinear: zt+1 = G(zt) + η*t mit G(zt) = α zt + ρ ση (rt − x't β) exp(−zt/2) / σ0.
 - Wegen dieser nichtlinearen Übergangsgleichung gilt der Kalman-Filter aus (12.45) nicht mehr; die Näherung ist ein zeitvariabler linearer Kalman-Filter mit zt+1|t = G(zt|t) und der Varianzfortschreibung g(zt|t)² mal der geglätteten Zustandsvarianz plus σ²η(1 − ρ²), wobei g die erste Ableitung von G an zt|t ist.
 - Im Vergleichsmodell ohne Leverage-Effekt sind {εt} und {ηt} zwei unabhängige gaußsche weiße Rauschreihen; mit Leverage-Effekt ist ihre Korrelation gleich ρ.
+- Die Modellannahme, die Volatilität sei vom Preis des Basiswerts unabhängig, widerspricht der Handelserfahrung. Ein Aktienindex-Händler erwartet typischerweise mehr Volatilität bei fallenden Kursen, ein Rohstoffhändler mehr Volatilität bei steigenden Kursen.
+- In manchen Märkten wird bei einer Abwärtsbewegung mehr und bei einer Aufwärtsbewegung weniger Volatilität erwartet, in anderen Märkten umgekehrt. Die Volatilität hängt von der Richtung der Preisbewegung ab.
+- Das Constant-Elasticity-of-Variance-Modell lässt die Volatilität mit dem Basispreis variieren. Die Preisänderungen bleiben zufällig, Ausmaß und Volatilität hängen aber vom Preis ab. Das Modell ist mathematisch komplex, braucht die funktionale Beziehung zwischen Volatilität und Preis und hat sich unter Optionshändlern wenig durchgesetzt. Quellen sind Cox und Ross, Journal of Financial Economics, März 1976, Seiten 145–166; Beckers, Journal of Finance, Juni 1980, Seiten 661–673; Schroder, Journal of Finance 44(1), 1989, Seiten 211–219; Haug, 2. Auflage 2006.
+- Fällt eine Aktie von 100, wird der 95-Put stärker am Geld und sein Vega steigt; wird der Markt zugleich volatiler, steigt der Volatilitätswert dieses Puts. Der 105-Call gewinnt bei einem Anstieg weniger, weil der Markt dann weniger volatil wird. Der 95-Put trägt deshalb eine höhere implizite Volatilität als der 105-Call.
+- Märkte mit Investment-Skew, typisch Aktien und Aktienindizes, zeigen einen inversen Zusammenhang: steigt der Basispreis, fällt die implizite Volatilität tendenziell, und fällt der Basispreis, steigt die implizite Volatilität tendenziell.
+- Märkte mit Demand-Skew, typisch Agrar- und Energieprodukte, zeigen einen direkten Zusammenhang: steigt der Basispreis, steigt die implizite Volatilität tendenziell, und fällt er, fällt sie.
+- Ein theoretisch delta-neutrales am Geld liegendes Straddle ist in einem Aktienindexmarkt real delta-negativ, weil der Händler höhere Volatilität bevorzugt und diese eher in einem fallenden Markt auftritt. In einem Rohstoffmarkt, der bei steigenden Preisen volatiler wird, ist dasselbe Straddle real delta-positiv. Das reale Delta hängt davon ab, wie schnell die Volatilität mit dem Basispreis steigt oder fällt.
+- Theoretisch ist die Volatilität unabhängig von der Richtung des Basiswerts. In der Praxis werden manche Märkte volatiler, wenn der Preis steigt, und andere, wenn er fällt. Weit verbreitet ist die Ansicht, dass Aktienindexmärkte zum zweiten Typ gehören.
+- Der VIX ist im Allgemeinen negativ mit dem S&P 500 korreliert: fällt der Index, steigt der VIX, und steigt der Index, fällt der VIX. Für 2003 bis 2012 beträgt die Korrelation der prozentualen Tagesänderungen minus 0,7444, und die prozentuale VIX-Änderung ist ungefähr 5,7-mal so groß wie die des S&P 500, in entgegengesetzter Richtung.
+- Im Vergleich von 30-Tage-Indexänderung und realisierter 30-Tage-Volatilität, 2003 bis 2012, liegen mehr Fälle hoher Volatilität links der Null, also bei fallendem Index, und mehr Fälle niedriger Volatilität rechts. Die Korrelation beträgt minus 0,3895. Es gibt damit einen Grund anzunehmen, dass fallende Aktienmärkte volatiler sind als steigende.
+- Ein Haupteinwand gegen Standard-ARCH und Standard-GARCH ist, dass die Volatilität auf jüngere Renditen unabhängig vom Vorzeichen starr symmetrisch reagiert.
+- Die ökonomische Begründung des Leverage-Effekts ist, dass schlechte Nachrichten, die den Aktienwert senken, die Volatilität erhöhen: der fallende Aktienwert hebt das Verhältnis von Fremd- zu Eigenkapital, den Leverage, und die Aktie sollte dadurch volatiler werden.
+- Weniger theoretisch können fallende Aktienkurse mehr Nervosität der Anleger auslösen als Anstiege derselben Größe.
+- Ein GARCH(1, 1) mit Hebel erweitert die Varianzgleichung zu σ²t = α0 + α1 (Xt−1 + δ |Xt−1|)² + β σ²t−1, mit δ im abgeschlossenen Intervall von −1 bis 1 und α1 ≥ 0.
+- Für nichtnegative Xt−1 wirkt dabei der Faktor α1(1 + δ)², für negative der Faktor α1(1 − δ)². Erwartet wird δ < 0, sodass schlechte Nachrichten die größere Wirkung haben.
+- Dieselbe Gleichung ist ein Threshold-GARCH mit Schwelle null: σ²t = α0 + α̃1 X²t−1 + δ̃ mal dem Indikator von Xt−1 < 0 mal X²t−1 + β σ²t−1, wobei α̃1 = α1(1 + δ)² und δ̃ = −4 δ α1.
+- Threshold-GARCH kann auch Schwellen ungleich null setzen und ist damit allgemeiner als GARCH mit Hebelterm. Eine seltenere Variante lässt den Koeffizienten der vergangenen bedingten Varianz vom Vorzeichen abhängen, zusätzlich δ mal dem Indikator von Xt−1 < 0 mal σ²t−1.
+- Asymmetrie lässt sich auch über eine asymmetrische, auf Mittel null und Varianz eins normierte Innovationenverteilung einführen, etwa aus der verallgemeinerten hyperbolischen Familie.
+- Der Leverage-Effekt ist die anhaltende Tendenz, dass die Volatilität steigt, wenn der Basispreis fällt.
+- Der Name stammt aus einer Aktien-Erklärung: Fällt der Kurs und wird keine neue Schuld begeben, steigt der finanzielle Hebel der Firma, damit ihr Risiko und in der Folge die Volatilität.
+- Diese Hebel-Erklärung klingt plausibel, erklärt den Effekt in der Praxis aber offenbar nicht, so Figlewski und Wang (2000).
+- Der Effekt ist bei Aktienindizes besonders ausgeprägt und gilt auch für Einzelaktien, Anleihen und viele Rohstoffe.
+- Er scheint ein Merkmal jedes Assets zu sein, in das Menschen investieren und das deshalb eine positive erwartete Rendite hat; für Währungen gilt er im Allgemeinen nicht.
+- In den meisten Märkten sind Volatilität und Renditen negativ korreliert, und der Effekt ist asymmetrisch: negative Renditen lassen die Volatilität scharf steigen, positive Renditen führen zu einem kleineren Volatilitätsrückgang; am ausgeprägtesten ist das in Aktienmärkten.
+- Die Asymmetrie ist robust gegenüber der genauen Messmethode; die meisten Studien betrachten die Korrelation zwischen Renditen und Varianzen oder Volatilitäten.
+- Die realisierte Volatilität steigt typischerweise, wenn der Basiswert fällt, und das führt zu einem entsprechenden Anstieg der am Geld liegenden impliziten Volatilität.
+- Sticky Delta erzeugt diesen Effekt nicht. Es hält die implizite Volatilität des sich verschiebenden am Geld liegenden Strikes konstant.
+- Ein Versuch, das zu beheben, lässt die Volatilitätskurve auf einem Backbone oder Pfad schwimmen, der eine fallende Funktion des Strikes ist. Abbildung 5.12.
+- Die Steigung dieses Pfads lässt sich schätzen, indem historische Änderungen der impliziten Volatilität auf historische Renditen des Basiswerts regressiert werden. Das dürfte ziemlich ergebnislos bleiben. In der Praxis wählt der Händler die Steigung so, dass sie zum aktuellen Marktverhalten passt.
+- Bei S&P-500-Optionen von 1996 bis 2009 geht etwa die Hälfte der Überschussrendite aus dem Verkauf aus dem Geld liegender Puts auf die Korrelation zwischen Renditen und Volatilität zurück, also auf die realisierte Schiefe.
 
 ## Funktionsweise
 
@@ -80,6 +110,8 @@ aktualisiert: 2026-11-05
 - Die Quadrattransformation yt = ln[(rt − x′t β)² / σ²0] behält eine vorhandene Korrelation zwischen ηt und εt nicht, sodass das angenäherte Zustandsraummodell den Leverage-Effekt nicht schätzen kann.
 - Artigas und Tsay (2004) setzen ηt = ρ ση εt + η*t mit η*t unabhängig von εt und Var(η*t) = σ²η(1 − ρ²) und erhalten die nichtlineare Übergangsgleichung zt+1 = G(zt) + η*t.
 - G(zt) = α zt + ρ ση (rt − x′t β) exp(−zt/2) / σ0; angenähert wird mit einem zeitvariablen linearen Kalman-Filter, zt+1|t = G(zt|t) und Σt+1|t = g(zt|t)² Σt|t + σ²η(1 − ρ²).
+- Jensen, Johansen und Simonsen (2003) vergleichen, im Geist der First-Exit-Time-Volatilität aus Kapitel 2, die ersten Austrittszeiten aus einem Korridor nach oben und nach unten; die erste Austrittszeit ist bei Abwärtsbewegungen kleiner als bei Aufwärtsbewegungen.
+- Gallant, Rossi und Tauchen (1993) finden, dass die Aufnahme von verzögertem Volumen die asymmetrische Reaktion der Volatilität auf das Renditevorzeichen deutlich verkleinert.
 
 ## Voraussetzungen
 
@@ -104,6 +136,10 @@ aktualisiert: 2026-11-05
 - Ohne Leverage lauten die Posterior-Mittel μ = 0,0080, σo = 0,0775, α = −0,0613 und ση = 2,5827 bei Standardfehlern 0,0279, 0,0266, 0,1164 und 0,3783.
 - Der Text hebt ρ̂ = −0,39 hervor und nennt diesen Wert nahe an dem in der Literatur üblichen; die posterioren Mittel der geschätzten Volatilität mit und ohne Leverage-Effekt liegen sehr nah beieinander.
 - Gegenüber der kürzeren Reihe in Beispiel 12.3 haben die geschätzten Volatilitäten ähnliche Muster und dieselbe Größenordnung.
+- Bei den Microsoft-Tageslogrenditen 1997 bis 2000 verbessert ein Hebelterm das GARCH(1, 1). Die Maximum-Likelihood-Schätzung unter t-Innovationen ist δ = −0,178 bei Standardfehler 0,123, Verhältnis −1,45; zugleich α1 = 0,108 (Standardfehler 0,0369) und β = 0,778 (0,0673). Die Freiheitsgrade sind 6,30 bei Standardfehler 1,07.
+- Von 2000 bis 2011 betrug die durchschnittliche positive Tagesrendite von SPY 0,008891 und die durchschnittliche negative Rendite 0,01007; die negativen Renditen waren damit etwas über 13 Prozent größer.
+- Bei QQQ lagen die Durchschnitte bei 0,013418 für positive und 0,01504 für negative Tagesrenditen, ein Unterschied von über 12 Prozent.
+- Von den 24 Jahren dieser Stichprobe galt das Muster in allen Jahren außer drei: SPY im Jahr 2000 sowie QQQ in den Jahren 2003 und 2004.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -122,5 +158,18 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 552–571 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-030-p552-p571|S. 552–571]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-036-p666-p685|S. 666–685]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-008-p134-p153|S. 134–153]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 495–514 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-027-p495-p514|S. 495–514]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 514–533 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-028-p514-p533|S. 514–533]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 533–552 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-029-p533-p552|S. 533–552]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 552–571 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-030-p552-p571|S. 552–571]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-009-p153-p172|S. 153–172]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 53–65 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-005-p053-p065|S. 53–65]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 232 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-024-p232-p232|S. 232]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 235–242 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-027-p235-p242|S. 235–242]]
 
 ## Verwandte Themen
+
+- Die Beobachtung ist alt: Black (1976) und Christie (1982); spätere Arbeiten sind unter anderem Edderington und Guan (2010) sowie Abura und Wagner (2010).
+- Fette Ränder und die Asymmetrie spiegeln sich in der impliziten Volatilitätsfläche, behandelt in Kapitel 5.

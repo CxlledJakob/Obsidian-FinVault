@@ -1,111 +1,133 @@
 ---
-typ: analysten-wertpapierstatus
+typ: analysten-aktueller-stand
 status: review
 quelle: Patreon
 analyst: The Long Investor
 instrument: "SPCX"
 ticker: SPCX
-letztes_update: "[[2026-11-04 - SPCX - Analysten-Update]]"
+letztes_update: "[[2026-12-18 - SPCX - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-11-04
+stand: 2026-12-18
 erstes_update: "[[2026-11-04 - SPCX - Analysten-Update]]"
-anzahl_updates: 1
+anzahl_updates: 2
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|Unterstützungen & Widerstände]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
-pruefhinweise: []
-aktualisiert_am: 2026-11-06T23:40:53.763Z
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
+pruefhinweise:
+  - "Erster Aktueller Stand im neuen Format"
+  - "Beiträge zwischen 04.11. und 18.12. fehlen im Vault"
+aktualisiert_am: 2026-12-18T12:15:00Z
 verarbeitung:
-  workflow: "FinVault Status fortschreiben v0.2"
-  prompt_version: "status-abgleich-v1"
-  modell: "claude-haiku-5-5"
+  workflow: "Claude TLI-Import (Automatik alle 3 Std.)"
+  prompt_version: "anweisung-tli-import v1.2"
+  modell: "claude-opus-5-5"
 ---
 
-# SPCX – Aktueller Analystenstand
+# SPCX – Aktueller Stand
 
-> **Datei-Stand:** [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]] · 1 Update(s) seit 04.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
+> **Datei-Stand:** [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · 2 Update(s) seit 04.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
 
 ## Kurzüberblick
-Der Analyst sieht SPCX nach einem vorherigen Anstieg in einem Rücksetzer, der Kurs liegt im Premarket bei 134 USD knapp über dem 0.618 Fib bei 132 USD. Bis zu einer bestätigten Unterstützung rät er ausdrücklich zur Geduld und zu keinen Käufen. Ein tieferer Pullback für Welle C unter 105 USD bleibt möglich.
+Laut Analyst schloss SPCX bei 152 USD und ist wieder über der blauen Linie bei 147 USD, die Bull Case und Bear Case trennt. Die Korrektur seit dem Oktoberhoch nahe 176 USD endete am 0.78 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 120 USD, inzwischen gab es ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|höheres Hoch]]. Käufer sollen 147 USD in eine Unterstützung verwandeln ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]). Vorerst will der Analyst nur sehen, dass der Kurs über 147 USD bleibt.
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Aktives Primärszenario
-Der Analyst erwartet, dass das Ende des Pullbacks früh signalisiert wird, wenn der Kurs am 0.618 Fib bei 132 USD eine Unterstützung findet und anschließend über dem 50 Day MA bei 149 USD hält.
+147 USD wird zur Unterstützung; jeder Rücksetzer, der dort hält, ist die Marke zum Beobachten. Marken nach oben: Oktoberhoch bei 176 USD und 1 Fib bei 185 USD ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]).
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Alternatives Szenario
-Der Analyst hält einen tieferen Pullback für Welle C für möglich, mit einem Rückgang unter 105 USD.
+Rückfall unter 147 USD: Bear Case wieder am Zug, 0.618 Fib bei 132 USD wieder im Spiel.
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Entscheidende Trigger
-- Verhalten des Kurses am 0.618 Fib bei 132 USD (bestätigte Unterstützung als Kaufzone)
-- Rückeroberung und Halten über dem 50 Day MA bei 149 USD
-- Rückgang unter 105 USD als Hinweis auf tieferen Pullback für Welle C
+- 147 USD als Unterstützung halten [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- Rückfall unter 147 USD (Bear Case, 132 USD) [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Unterstützungen
-- **132 USD** – 0.618 Fib (Buy Zone bei bestätigter Unterstützung) (Bestätigung abwarten) · gültig · erstmals [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]] · zuletzt bestätigt [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]
+- **147 USD** – blaue Linie, Trennlinie Bull Case / Bear Case (soll zur Unterstützung werden) · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- **120 USD** – 0.78 Fib, Tief der Korrektur · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- **132 USD** – 0.618 Fib (04.11.: Buy Zone bei bestätigter Unterstützung) · gültig · erstmals [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 
 ## Widerstände
+- **176 USD** – Oktoberhoch (nahe 176 USD) · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 - **149 USD** – 50 Day MA (Zurückerobern und Halten als frühes Signal) · gültig · erstmals [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]] · zuletzt bestätigt [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]
 
 ## Kauf- oder Beobachtungszonen
+- **147 USD** – Rücksetzer, die dort halten, sind laut Analyst die Marke zum Beobachten · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 - **132 USD** – Buy Zone bei bestätigter Unterstützung am 0.618 Fib · gültig · erstmals [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]] · zuletzt bestätigt [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]
 
 ## Kursziele
+- **176 USD** – Oktoberhoch · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- **185 USD** – 1 Fib · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 
 ## Invalidationsbedingungen
+- **147 USD** – Rückfall darunter: Bear Case, 132 USD wieder im Spiel · gültig · erstmals [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 
 ## Elliott-Wellen-Stand
-Der Analyst sieht einen möglichen Pullback als Welle C.
+Die Korrektur seit dem Oktoberhoch nahe 176 USD endete laut Analyst am 0.78 Fib bei 120 USD. Eine Wellenbezeichnung nennt er nicht.
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Trendstruktur
+Korrektur am 0.78 Fib bei 120 USD beendet, danach höheres Hoch.
+
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 50 Day MA bei 149 USD: Zurückerobern und Halten gilt als frühes Signal, dass der Pullback abgeschlossen ist
+- Nicht genannt.
+- 50 Day MA bei 149 USD laut [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]; am 18.12. nicht erwähnt
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Fibonacci-Niveaus
-- 0.618 Fib bei 132 USD: Mögliche Buy Zone bei bestätigter Unterstützung; bis zur Bestätigung abwarten
+- 0.78 Fib bei 120 USD (Tief der Korrektur) [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- 0.618 Fib bei 132 USD [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- 1 Fib bei 185 USD [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Noch ausstehende Bestätigungen
-- Bestätigte Unterstützung am 0.618 Fib bei 132 USD
-- Rückeroberung und Halten über dem 50 Day MA bei 149 USD
+- 147 USD als Unterstützung halten
+- Rückfall unter 147 USD (Bear Case, 132 USD)
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Änderungen durch das letzte Update
-Bezug: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]
+Bezug: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
 
 ### Neu
-- **132 USD** – 0.618 Fib (Buy Zone bei bestätigter Unterstützung) (Bestätigung abwarten) · Unterstützung
-- **149 USD** – 50 Day MA (Zurückerobern und Halten als frühes Signal) · Widerstand
-- **132 USD** – Buy Zone bei bestätigter Unterstützung am 0.618 Fib · Kauf-/Beobachtungszone
+- 147 USD – blaue Linie, Trennlinie Bull Case / Bear Case (soll zur Unterstützung werden) · Unterstützung
+- 120 USD – 0.78 Fib, Tief der Korrektur · Unterstützung
+- 176 USD – Oktoberhoch (nahe 176 USD) · Widerstand
+- 147 USD – Rücksetzer, die dort halten, sind laut Analyst die Marke zum Beobachten · Kauf-/Beobachtungszone
+- 176 USD – Oktoberhoch · Kursziel
+- 185 USD – 1 Fib · Kursziel
+- 147 USD – Rückfall darunter: Bear Case, 132 USD wieder im Spiel · Invalidation
 
 ### Weiterhin gültig
+- **132 USD** – 0.618 Fib · Unterstützung · bestätigt (jetzt: wieder im Spiel bei Rückfall unter 147 USD)
+- **149 USD** – 50 Day MA · Widerstand · nicht erwähnt, gilt weiter
+- **132 USD** – Buy Zone am 0.618 Fib · Kauf-/Beobachtungszone · nicht erwähnt, gilt weiter
 
 ### Geändert
-- Aktualisierte Abschnitte: Kurzüberblick, Primärszenario, Alternatives Szenario, Trigger, [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]-Stand, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten und Risiken
+- Aktueller Stand auf das neue Template umgestellt (vorher analysten-wertpapierstatus)
 
 ### Nicht mehr gültig
 
 ## Unsicherheiten und Risiken
-- Möglicher tieferer Pullback für Welle C unter 105 USD
-- Kein Invalidierungsniveau genannt
-- Kein Kursziel genannt
-- Kein Zeithorizont genannt
+- Rückfall unter 147 USD möglich [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- Nicht genannt: Buy Zone, Zeithorizont, Wellenzählung [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]
+- Möglicher tieferer Rücksetzer (Welle C) unter 105 USD laut [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]; am 18.12. endete die Korrektur laut Analyst bei 120 USD
 
-*Stand: [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]]*
+*Stand: [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]]*
 
 ## Verwendete Analysten-Updates
+- [[2026-12-18 - SPCX - Analysten-Update|18.12.2026]] – neu 7, bestätigt 1, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 10
 - [[2026-11-04 - SPCX - Analysten-Update|04.11.2026]] – neu 3, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 9

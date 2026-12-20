@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Chaikin Money Flow
@@ -22,6 +22,9 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Die Berechnung des Chaikin Money Flow unterstellt, dass die Preise in einem Anstieg bei steigendem Volumen nahe dem Hoch schließen und in einem Rückgang bei steigendem Volumen nahe dem Tief.
+- Die stärkste Interpretationsmethode ist die Divergenz.
+- Gleitende Durchschnitte, Overbought-Oversold-Kreuzungen und Trendlinienanalyse sind ebenfalls zulässige Lesarten, die Divergenz ist aber die stärkste Eigenschaft des Indikators.
 
 ## Funktionsweise
 
@@ -55,5 +58,7 @@ aktualisiert: 2026-10-30
 ## Quellen und Fundstellen
 
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 400–419 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-022-p400-p419|S. 400–419]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 153–172 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-009-p153-p172|S. 153–172]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 172–191 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen

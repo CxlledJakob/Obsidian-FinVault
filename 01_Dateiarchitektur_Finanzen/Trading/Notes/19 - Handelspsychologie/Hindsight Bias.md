@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Hindsight Bias
@@ -20,6 +20,8 @@ aktualisiert: 2026-11-05
 
 - Hindsight Bias zeigt sich daran, dass der passende Trade im Rückblick leicht zu sehen ist, während das Ausführen in der Lage selbst extrem schwer war.
 - Der Hindsight Bias erzeugt die Illusion, die Vorhersage eines unsicheren Ereignisses sei leichter gewesen, als sie wirklich war, sobald der Ausgang im Rückblick bekannt ist.
+- Hindsight-Bias heißt bei Steenbarger, die eigenen Vorhersagefähigkeiten zu überschätzen, nachdem man die Bewertung der Information geändert hat, sobald die Ergebnisse bekannt sind.
+- Hindsight Bias heißt auch Knew-it-all-along-Phänomen oder schleichender Determinismus: Menschen halten vergangene Ereignisse für vorhersagbarer, als sie waren, und glauben nach dem Ereignis oft, sie hätten den Ausgang schon vorher mit hohem Grad an Gewissheit vorhergesagt oder gekannt.
 
 ## Kernaussagen
 
@@ -63,6 +65,34 @@ aktualisiert: 2026-11-05
 - Graham hält es für möglich, dass einzelne Aktien insgesamt mehr wert sind als früher, aber nicht dafür, dass sie so viel mehr wert sind, dass vergangene Niveaus und Verhaltensmuster verworfen werden können.
 - Graham: Kaum lässt sich sagen, dass die vergangenen sechs Jahre irgendetwas über Spekulation gelehrt haben, das nicht schon vorher bekannt war.
 - Ob ein Bullen- oder ein Bärenmarkt vorliegt, lässt sich erst im Rückblick feststellen.
+- Nach dem Zwangsverkauf dreht der Markt oft in die erwartete Richtung, und der Verlierer meint im Nachhinein, eine weitere Woche hätte ein Vermögen gebracht statt des Verlusts.
+- Dieselbe verspätete Wende gilt ihm als Bestätigung seiner Methode, und daraus entsteht die Fantasie, ein größeres Konto hätte erlaubt, länger im Markt zu bleiben und zu gewinnen, obwohl er bereits ausgestoppt war.
+- Perfektionismus schaut auf die eigenen Markthandlungen zurück, oft mit Hindsight Bias, und sagt, man hätte anders handeln sollen.
+- Das verstärkt nicht nur Bedauern, sondern auch Selbstbeschuldigung.
+- Über die Zeit höhlt das Gefühl, ständig zu kurz zu kommen, das Selbstvertrauen aus.
+- Erinnerungen sind verzerrt durch Emotionen, durch Hindsight und durch die Salienz einzelner Ereignisse.
+- Ohne genaue Erinnerung lässt sich das Trading nicht wirksam reviewen, besonders wenn an einem aktiven Tag Faktoren und die konkrete Begründung fehlen.
+- Vor den Aufzeichnungen fürchtete Chris Britton die Review von Verlusttrades und den Versuch, sich zu erinnern, was falsch lief. Das öffnete dem Bias die Tür und erschwerte das Lernen aus Fehlern.
+- Die Aufnahme macht die eigene Verantwortung für Fehler unausweichlich, weil Kontext der Preisaktion, Orderflow und Ausstiegsgrund sichtbar bleiben.
+- Der Hindsight Bias heißt auch I-knew-it-all-along-Effekt. Der eine realisierte Ausgang ist viel leichter zu fassen als die Vielzahl möglicher Ausgänge, die nicht eingetreten sind, und die eigenen Prognosen werden nachträglich an die Daten angepasst, wodurch ihre Genauigkeit überschätzt wird.
+- Der Effekt ist in der Politik (Blank, Fischer und Erdfelder 2003), in der Medizin (Arkes 1981), in Strafprozessen (Bryant und Brockway 1997) und in Wettbewerben (Louie, Curren und Harich 2000) beobachtet worden.
+- Diskretionärer Handel ist besonders anfällig, weil oft klare Regeln für die Trade-Auswahl oder die Haltedauer fehlen und viele mehrdeutige Informationen zu verarbeiten sind. Ein einzelnes Preischart zeigt eine Vielzahl von Mustern, die sich auf viele Arten deuten lassen. Im Nachhinein wirkt der Verlauf offensichtlich, in Echtzeit ist er das nicht.
+- Der Bias trifft auch professionelle Historiker. Er ist selbst dann schwer zu vermeiden, wenn man ausdrücklich vor ihm gewarnt wird, weil die Neigung tief sitzt.
+- Wissen wird gespeichert, indem es mit ähnlichen Ereignissen verknüpft wird, etwa Gewinnmeldungs-Trades miteinander, und nicht als Abfolge, etwa die Trades vom 23. November. Ist das Ergebnis bekannt, wird der Trade bei ähnlichen Trades abgelegt, und was zu welchem Zeitpunkt bekannt war, lässt sich schwerer erinnern.
+- Gute Aufzeichnungen mildern den Effekt, weil sich dann nüchtern feststellen lässt, was in jedem Zeitraum bekannt war.
+- Ein Trading-Journal, dem alle Lippenbekenntnisse zollen, das aber wenige wirklich führen, hilft gegen den Hindsight Bias, zusammen mit guten Aufzeichnungen, die nüchtern zeigen, was in jedem Zeitraum bekannt war.
+- Prognosen so formulieren, dass ein Fehlschlag klar definiert ist, macht sie falsifizierbar. Wenn der Volatilitätsspread innerhalb des nächsten Monats nicht zum Mittel zurückkehrt, aus dem Trade auszusteigen, ist eine klar definierte, falsifizierbare Prognose. Die Aussage, die Volatilität werde zurückkehren, ist keine.
+- Das gilt auf jeder Ebene einer Handelsoperation. Bei einem neuen Trade oder einem neuen Trader braucht es klar definierte Zeitpläne und Ziele.
+- Die größte Gefahr des Hindsight im Handel ist, zu groß zu handeln. Es ist leicht, das Ergebnis anzusehen, zu denken, man habe gewusst, dass es so kommt, und beim nächsten Mal viel größer zu handeln.
+- Der Bias führt dazu, Menschen nach dem Ereignis ungebührlich zu tadeln, weil im Rückblick jede Marktentwicklung offensichtlich wirkt. Wer andere Trader führt, muss das besonders beachten, sonst wirkt er nur als jemand, der am Montagmorgen das Offensichtliche erklärt.
+- Im Rückblick auf einen Chart sind Muster sehr leicht zu sehen; es gibt immer eine bullische Flagge, die nicht bemerkt wurde, oder einen parallelen Kanal, der handelbar gewesen wäre.
+- Geht man mit Bar Replay an den Zeitpunkt, an dem ein Muster entsteht, sind die frühen Stadien leicht zu übersehen, oder ein anderes Muster ist zu diesem Zeitpunkt genauso gültig wie das, das sich danach gebildet hat.
+- Chartlesen ist kein klar definierter Prozess; es bleibt immer Mehrdeutigkeit, und Muster werden übersehen.
+- In jeder Analyse werden Dutzende Muster verpasst, und das soll nicht stören, solange das Handelsergebnis netto positiv ist.
+- Kommentare und Erklärungen, die nach dem Trade ergänzt werden, sind standardmäßig verzerrt.
+- Die Gründe für den Einstieg wurden beim Einstieg notiert und danach nicht aktualisiert; deshalb bleiben Feststellungen wie „das habe ich nicht bemerkt“ stehen.
+- Erklärungen können Annahmen sein, die erst nach dem bekannten Ausgang gebildet werden.
+- Mehr Gewinne als Verluste in der nachträglichen Darstellung widersprechen der zuvor betonten Verluststatistik; der Autor hatte mehr Glück als gewöhnlich und hatte diese Ergebnisse nicht erwartet.
 
 ## Funktionsweise
 
@@ -89,6 +119,7 @@ aktualisiert: 2026-11-05
 - Die Prognose, der Markt steige vom aktuellen Niveau 20 Prozent, bevor er 20 Prozent fällt, ist falsch, sobald der Markt zuerst 20 Prozent fällt.
 - Eine falsifizierbare Form lautet, der Markt stehe in sechs Monaten höher und falle innerhalb dieser Frist nicht mehr als 20 Prozent unter das aktuelle Niveau.
 - Ein Kaufsignal, das bis zum Verkaufssignal gehalten wird, hat als Bewertung den Gewinn oder Verlust vom Datum des Kaufs bis zum Datum des Verkaufssignals.
+- Die Vorbewertung im Trading Journal hält die Gründe des Trades und die ursprüngliche Prognosebegründung fest, ausdrücklich ohne den Einfluss des Hindsight und ohne das Ergebnis des Trades.
 
 ## Risiken und Grenzen
 
@@ -102,6 +133,8 @@ aktualisiert: 2026-11-05
 - Man weiß nie, was auf der rechten Seite des Charts geschieht, der Seite ohne Balken; Entscheidungen gelten nur mit der Information bis zum letzten Preisbalken.
 - Bei der Auswahl von neun historischen Blasen besteht immer das Risiko eines Hindsight Bias, weil es selektive Episoden der Geschichte sind, und zusätzlich das Risiko der Repräsentativität, also der Beurteilung nach Ähnlichkeit statt nach statistischer Wahrscheinlichkeit.
 - Die Märkte wurden nach zwei Kriterien gewählt: ein frei gehandeltes Asset mit klarem Fall irrationaler Überschwänglichkeit und brauchbare Daten; das erste schloss Wohnimmobilien aus, das zweite berühmte Blasen wie die Tulpenmanie.
+- Die Informationsverarbeitung wird verzerrt, weil Evidenz nicht unparteiisch und vollständig gewogen wird. Stimmungen beeinflussen die Anfälligkeit stark: Nach Verlusten und nach Gewinnen wird man unangemessen risikoavers oder risikosuchend.
+- Man wird Opfer von Bias-Blindspots, wenn das Bewusstsein für Faktoren verloren geht, die einen verzerren können. Ohne Achtsamkeit lässt man sich von positiven Emotionen ebenso beeinflussen wie von negativen.
 
 ## Beispiele
 
@@ -123,6 +156,11 @@ aktualisiert: 2026-11-05
 - Ganze Pläne auf Preis-Momentum-Divergenz mit gut gewählten Beispielen hat er nie Geld verdienen sehen; sie werden an naive Trader verkauft, die nicht selbst prüfen, wie nützlich oder nutzlos die Setups sind.
 - Systeme, die Einstellungen an historischen Daten optimieren und erstaunliche Ergebnisse behaupten, hält er für Unsinn in Handelspublikationen.
 - Wer die TMT-Blase der späten 1990er als Blase bezeichnete, galt als Trottel. Heute meint jeder, es gewusst zu haben, obwohl er damals voll investiert war.
+- Das Chart-Beispiel lautet, man sehe, wie oft sich die Strategie anwenden lässt, hier, hier und hier.
+- Die Übung ordnet das „Ich hab’s dir gesagt“ nach einer Trennung und das „Ich wusste, sie gewinnen“ nach dem Spiel dem Hindsight Bias zu, wenn vor dem Ereignis nur die offene Frage stand, ob sie gewinnen.
+- Die Auflösung der Übung lautet, die Antwort auf eine bereits vergangene Lage sei leicht zu kennen, den Ausgang zu bestimmen, solange die Lage noch in der Zukunft liegt, gelinge daraus nicht.
+- In den überlappenden Abbildungen sind Bullenflagge und Schulter-Kopf-Schulter beide vorhanden; je nachdem, welche Abbildung man ansieht, wirkt die andere Lesart klar falsch.
+- Der Hindsight Bias sabotiert dazu, sich für falsch zu halten, obwohl beide Muster da waren.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -151,5 +189,17 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 305–324 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-017-p305-p324|S. 305–324]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 514–533 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-028-p514-p533|S. 514–533]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 533–552 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-029-p533-p552|S. 533–552]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 218–224 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-017-p218-p224|S. 218–224]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 248–267 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-014-p248-p267|S. 248–267]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 267–286 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-015-p267-p286|S. 267–286]]
 
 ## Verwandte Themen

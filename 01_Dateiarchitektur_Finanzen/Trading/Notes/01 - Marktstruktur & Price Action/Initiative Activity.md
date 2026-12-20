@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Initiative Activity
@@ -22,6 +22,8 @@ aktualisiert: 2026-10-30
 - Initiative Activity ist die Bewegung weg von der Value durch das Other Timeframe, oft mit hoher Geschwindigkeit und Überzeugung.
 - Im Bracket ist Initiative Activity, hier in einem weiteren Sinn, jeder Trade in der Mitte der Balance-Area. Diese Lage hat eine schlechte Trade Location.
 - Initiative Activity beginnt, wenn der Markt zuvor etablierte Value durchläuft, nachdem der längerfristige Teilnehmer aggressiv eingestiegen ist.
+- Initiative ist die Aggressivität nach einer möglichen Übernahme. Die Ausführung passiver Orders allein kann den Preis nicht bewegen.
+- Sie zeigt sich als große Trades mit Market-Orders in der Spalte der Einstiegsrichtung: Aggression in der ASK-Spalte für Käufe und in der BID-Spalte für Verkäufe.
 
 ## Kernaussagen
 
@@ -30,10 +32,20 @@ aktualisiert: 2026-10-30
 - Der Übergang entsteht, wenn die Initiative-Teilnehmer mehr Kontrolle über den Preis haben als die responsiven.
 - Ein Aufwärtstrend beginnt gewöhnlich mit dem aggressiven Einstieg des längerfristigen Käufers und mit Excess als langfristigem Buying Tail oder Buying Gap.
 - Ein 3-to-I-Tag vereint Initiative Tail, TPO-Count und Range Extension in dieselbe Richtung. An einem 3-to-I-Buying-Tag sind das Initiative-Buying-Tail, Initiative-Buying-TPOs und Initiative-Buying-Range-Extension.
+- Initiative ist die aggressive Teilnahme, ohne die der Preis sich nicht bewegt; passive Orders können eine Bewegung nur stoppen.
+- Für den Anstieg müssen die Käufer alle Verkaufsorders auf dem Niveau kaufen und aggressiv weiterkaufen, um den Preis ein Niveau höher zu neuen Verkäufern zu zwingen.
+- Nach oben bewegen nur Buy-to-Market-Orders oder Kreuzungen, die dazu werden, etwa Stop-Losses auf Short-Positionen.
+- Für den Fall müssen die Verkäufer alle Kauforders auf dem Niveau aufnehmen und weiter nach unten drücken; nach unten bewegen nur Market-Sells oder Stop-Losses von Longs.
+- Im steigenden Markt steigt der Preis, solange die Kaufinitiative das Angebot auf höheren Niveaus vollständig verbraucht; im Bärenmarkt fällt er, solange die Verkaufsinitiative die Nachfrage auf tieferen Niveaus vollständig verbraucht.
+- Der dritte Schritt einer Wende ist diese Initiative: nach Erschöpfung und passiver Absorption die Aggression der Gegenseite, bei der bullischen Wende im ASK.
+- Steidlmayers Transitionsphase startet eine neue Imbalance auf der Suche nach Value und kann Umkehr oder Fortsetzung sein; die Wyckoff-Abfolge nennt das Initiieren der Trendbewegung.
+- Anders als der Übernahmeprozess ist die Initiative für Trader, die den Order Flow analysieren, unverzichtbar, weil auf die Spekulanten gewartet wird, die die Kontrolle endgültig aus dem Gleichgewicht bringen.
+- Liegt man in einer bestimmten Handelszone und der Kontext stützt, wird das Erscheinen der Initiative in der erwarteten Richtung über das Visualisieren der vorherigen Übernahme gestellt, weil die Übernahme nicht immer in der echtesten Form erscheint.
 
 ## Funktionsweise
 
 - Eine Gap wird von Initiative-Teilnehmern des längeren Timeframes verursacht, die zwischen Close und dem nächsten Open ihre Value-Einschätzung ändern.
+- Die Drehung kann in ein oder zwei Kerzen als V-Turn erscheinen. Andernfalls verbraucht der Markt nach der Übernahme mehr Zeit, bevor die Initiative kommt. Seitwärtsbewegung in dieser Zeit stärkt die Übernahme-Idee.
 
 ## Voraussetzungen
 
@@ -71,6 +83,13 @@ aktualisiert: 2026-10-30
 - Eine Break-away Gap wird von neuen Initiative-Teilnehmern der längeren Zeitebene mit starker Richtungsüberzeugung getragen.
 - Eine Eröffnung über einem Buying Spike zeigt Initiative-Käufer in offensichtlicher Kontrolle. Longs werden ideal nahe der Unterstützung am oberen Spike-Ende gesucht.
 - Ein Balance-Area-Bruch ist gewöhnlich der Anfang einer größeren Bewegung. Trades mit dem Initiator sind letztlich früh.
+- Erscheint die Initiative am richtigen Ort nach der Übernahme, ist sie das endgültige Signal, das die gesuchte Marktdrehung bestätigt.
+- Folgt auf eine mögliche Initiative sofort eine Preisbewegung in diese Richtung, lässt sich die Aktion bestätigen. Jede Aktion wird durch die folgende Marktreaktion bestätigt oder verworfen.
+- Das große Volumen ist auf der Spur als Imbalance gegenüber den übrigen Niveaus derselben Periode erkennbar. Das Volumen dieser Kerze soll relativ hoch sein.
+- Anders als bei der Übernahme soll der Schlusskurs zugunsten der Imbalance liegen: Kaufinitiative mit Imbalances im unteren Teil der Kerze, Verkaufsinitiative im oberen Teil.
+- Diese Kerze ist im Wesen derselbe SOS- oder SOW-Bar der Wyckoff-Methode und soll relativ hohes Volumen, weite Spanne und Schluss am Extrem haben.
+- Manche Autoren nutzen den Begriff für mehrere Imbalances zusammen. Je mehr Imbalances, desto stärker der Ansatz. Eine Einstellung von 150 Prozent zeigt sie viel häufiger als eine von 400 Prozent.
+- Kontrolle ist im Wesen dasselbe wie Initiative, mit dem Unterschied, dass sie auftritt, nachdem die Bewegung bereits initiiert wurde.
 
 ## Risiken und Grenzen
 
@@ -81,6 +100,10 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Im bullischen Beispiel belegt Delta plus 607 mit ASK-Imbalances und relativ hohem Volumen die Rotation zugunsten der Käufer.
+- Im bärischen Beispiel liegt die BID-Imbalance oben, mit Abwärtsverschiebung und Schluss am Tief, als SOW-Bar, bei einer Delta-Drehung von plus 197 auf minus 171.
+- Im Pfund/Dollar vom 3. August 2020 legt das große negative Delta eine Verkaufsinitiative und den möglichen Beginn des bärischen Ungleichgewichts nahe.
+- Die folgende weite bärische Kerze mit gutem Volumen und Schluss an den Tiefs bestätigt die Verkäuferkontrolle.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -108,6 +131,9 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 250–269 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-016-p250-p269|S. 250–269]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 269–288 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-017-p269-p288|S. 269–288]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 317–336 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-021-p317-p336|S. 317–336]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 248–267 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
 
 ## Verwandte Themen
 

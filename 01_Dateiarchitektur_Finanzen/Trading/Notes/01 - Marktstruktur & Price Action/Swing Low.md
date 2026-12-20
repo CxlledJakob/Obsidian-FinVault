@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Swing Low
@@ -18,6 +18,7 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Der grundlegendste Baustein der Price Action ist der Pivot, ein Wendepunkt aus mindestens zwei Kerzen links und rechts der Kerze, die den Punkt erreicht.
 
 ## Kernaussagen
 
@@ -42,6 +43,18 @@ aktualisiert: 2026-10-30
 - Nach einem idealen Fünf-Wellen-Rückgang auf ein neues Tief wird das nächste wöchentliche Swing-Tief wahrscheinlich von einer Rallye gefolgt, die in Zeit und Preis größer ist als jede Rallye seit Beginn des Bärentrends.
 - Momentum, Preis und Zeitposition helfen, das nächste Swing-Tief und ein mögliches Tief der Welle 5 zu identifizieren.
 - Nimmt der Markt das Extrem der Welle 4 aus, im Beispiel ein Tief, ist das das Mustersignal eines abgeschlossenen Fünf-Wellen-Trends; dieses Tief kann weit vom Hoch der Welle 5 entfernt sein.
+- Ein lokales Preisminimum ist ein Wendepunkt, wenn der Kurs danach so weit steigt, dass die Rendite größer ist als ein festgelegter Bruchteil der lokalen annualisierten Renditevolatilität.
+- Punkt a im General-Motors-Chart ist klar ein lokales Minimum; der nächste Wendepunkt muss deshalb ein lokales Preismaximum sein.
+- Die Beispielspezifikation nutzt 20 Tage für die lokale Volatilität, den Annualisierungsfaktor 16 und 30 Prozent als qualifizierenden Bruchteil. Bei 25 Prozent kommen vier, bei 20 Prozent acht zusätzliche lokale Extrema gegenüber 30 Prozent hinzu, ohne den Reihenendpunkt.
+- Zwei lokale Täler Mitte 1997 werden vom 30-Prozent-Kriterium nicht erkannt und liefern in wenigen Tagen etwa minus 4 Prozent.
+- Ein lockereres Kriterium erfasst bei anderer Fensterlänge nicht immer jedes Tal, das ein strengeres Kriterium markiert hat. Die Ereignisse sind statistisch und können Sentiment ohne benennbare Ursache spiegeln.
+- Zur Risikominimierung sollen die Täler der beiden Aktien zeitnah liegen und die Bewegungen zwischen den Ereignissen ähnlich groß sein. Solche Paare reagieren nach einer Marktstörung weniger wahrscheinlich divergent, außer vielleicht unmittelbar danach.
+- Im Popcorn-Prozess kann auf einen fernen Tiefpunkt ein weiterer ferner Tiefpunkt folgen, ohne dass dazwischen ein ferner Gipfel liegt. Zwei Täler sind durch einen Gipfel getrennt, aber dieser Gipfel muss nicht deutlich über dem Mittel liegen.
+- Das Umkehrsignal einer Serie fallender Tiefs liegt nicht schon an dem Punkt, an dem die Serie noch intakt ist; im Beispiel war sie bei D intakt, und das Signal lag bei E.
+- Kleinere Pivots mit nur einer Kerze je Seite werden von anderen Autoren akzeptiert; je mehr Kerzen den Pivot bilden, desto größer ist seine Stärke, und keine Konfiguration ist objektiv besser.
+- Beim Doppelboden bleibt die Bewegung, die ein neues Tief erreicht, auf dem Niveau des vorherigen Tiefs und dreht dann.
+- Beim Pullback erreicht sie das vorherige Tief nicht; bei der Falle überschreitet sie es um bis zu 20 Prozent und dreht dann.
+- Teilnehmer erwarten an einem früheren Tief-Pivot, dass der Preis dort wieder dreht, und legen deshalb unterschiedliche Limit Orders.
 
 ## Funktionsweise
 
@@ -95,6 +108,8 @@ aktualisiert: 2026-10-30
 - Der Go-short-Einstieg des Swing-Breakouts liegt einen Tick unter dem jüngsten Swing-Tief.
 - Der Trade in Abwärtsrichtung wird eingegangen, wenn der Markt ein Swing-Tief in der erwarteten Trendrichtung unterschreitet.
 - Der initiale Schutzstop der Momentum-Reversal-Strategie wird einen Tick unter dem Swing-Tief gelegt, das vor dem Einstieg entstanden ist.
+- Das Ende einer Bewegung verlangt einen vollständigen Pivot mit zwei Kerzen links und rechts oder mit der gewählten Konfiguration.
+- Bei mehreren beieinanderliegenden Pivots ist der zeitlich früheste vorrangig, weil die Orders gewöhnlich dort liegen.
 
 ## Risiken und Grenzen
 
@@ -127,6 +142,7 @@ aktualisiert: 2026-10-30
 - Die zweite ES-Einheit bekam den Stop bei 1356,25, ein Tick unter einem kleineren Swing-Tief.
 - Bei den Bohnen entstand am 8. Mai ein Swing-Tief bei 765; der Stop nach dem zweitägigen Abverkauf lag auf dem Tief vom 30. Mai bei 823 und nach dem Ausbruch auf dem Tief vom 29. Juni bei 875.
 - Der ES-Short wurde ausgelöst, als das Ein-Bar-Tief 1291,75 genommen wurde.
+- Die erste Abwärtsbewegung endet nicht an der ersten Liquiditätszone, weil dort links keine zwei tieferen Kerzen liegen und kein neuer Pivot entstanden ist, sondern an der zweiten.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -152,5 +168,8 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 215–234 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-016-p215-p234|S. 215–234]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 270–289 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-019-p270-p289|S. 270–289]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-003-p039-p058|S. 39–58]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 229–248 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

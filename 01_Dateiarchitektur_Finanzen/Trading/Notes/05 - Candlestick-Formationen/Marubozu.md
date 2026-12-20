@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Marubozu
@@ -19,6 +19,9 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Entsteht kein Docht, signalisiert das starke Marktstimmung in Richtung des Schlusskurses.
+- Das Marubozu ist ein starkes Muster und ein starker Stoß in eine Richtung, bullisch oder bärisch.
+- Nach einem Abwärtstrend ist das bullische Marubozu ein Anstieg ohne Docht, ein klarer bullischer Lauf.
+- Nach einem Aufwärtstrend ist das bärische Marubozu ein Fall ohne Docht, ein klarer bärischer Gewinn.
 
 ## Kernaussagen
 
@@ -36,6 +39,7 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Zu jedem erkannten Muster ist die Geschichte auf einer niedrigeren Zeitebene zu prüfen.
 
 ## Regeln und Kriterien
 
@@ -43,6 +47,8 @@ aktualisiert: 2026-10-30
 
 ## Risiken und Grenzen
 
+- Ein Muster mit 51 Prozent Erfolg kann zehnmal hintereinander ausbleiben.
+- Scheinen die Muster beim eigenen Handel nie und beim Chartlesen immer zu funktionieren, fehlt andere Information; zunächst zählt, sie auf dem Chart zu erkennen.
 
 ## Beispiele
 
@@ -57,5 +63,9 @@ aktualisiert: 2026-10-30
 
 - A Complete Guide to Volume Price Analysis.pdf, S. 20–39 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-002-p020-p039|S. 20–39]]
 - A Complete Guide to Volume Price Analysis.pdf, S. 58–77 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 77–96 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-005-p077-p096|S. 77–96]]
 
 ## Verwandte Themen
+
+- Das Muster entsteht in einer oder wenigen Kerzen und bildet sich Kerze für Kerze schnell.
+- Es gibt einen kürzeren Trend-Bias und schnellere Ein- und Ausstiege als ein Chartmuster.

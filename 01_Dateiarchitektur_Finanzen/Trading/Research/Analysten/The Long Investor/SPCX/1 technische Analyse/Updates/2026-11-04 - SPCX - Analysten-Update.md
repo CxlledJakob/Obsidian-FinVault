@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/spcx-174358827"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-18 - SPCX - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"

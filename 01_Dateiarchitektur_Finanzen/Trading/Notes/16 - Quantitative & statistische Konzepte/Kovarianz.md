@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Kovarianz
@@ -25,6 +25,7 @@ aktualisiert: 2026-11-05
 - Eine k-dimensionale Reihe rt ist schwach stationär, wenn die ersten und zweiten Momente zeitlich unveränderlich sind; Mittelwertvektor und Kovarianzmatrix sind dann konstant.
 - Der Mittelwert ist μ gleich E(rt), die gleichzeitige Kovarianzmatrix Γ0 gleich E[(rt minus μ)(rt minus μ)′]. Das i-te Diagonalelement ist die Varianz von rit, das Element (i, j) die Kovarianz zwischen rit und rjt.
 - Im VAR(1) ist {at} eine Folge seriell unkorrelierter Zufallsvektoren mit Mittel 0 und Kovarianzmatrix Σ. Σ muss positiv definit sein, sonst lässt sich die Dimension von rt reduzieren. Oft wird at als multivariat normal angenommen.
+- Die Kovarianz misst die Neigung von Portfolio- und Benchmarkrenditen, sich gemeinsam zu bewegen: Summe von (rPi minus r quer P) mal (bi minus b quer), geteilt durch n.
 
 ## Kernaussagen
 
@@ -140,6 +141,167 @@ aktualisiert: 2026-11-05
 - Die Inverse ist (1/ω) S plus die Matrix, die nur an der (1,1)-Stelle Eins ist; R = Summe btb′t ist die 2×2-Kreuzproduktmatrix der Innovationen.
 - Die bedingte Posterior von q21,t ist normal; ihre Präzision ist a1t² / g22,t + (1 + γ1²) / σ²u, und der Mittelwert mischt µt mit a2t/a1t.
 - Der erste Faktor dieser Posterior ist normal mit Mittel a2t/a1t und Varianz g22,t / a1t², der zweite normal mit Mittel µt und Varianz σ² = σ²u / (1 + γ1²).
+- Im CAPM ist das Beta einer Anlage die Kovarianz ihrer Rendite mit der Marktrendite, geteilt durch die Varianz der Marktrendite. Die Kovarianz misst die Sensitivität, die Division durch die Marktvarianz normiert sie so, dass der Markt als Ganzes ein Beta von 1,0 hat.
+- Die Portfoliovarianz hängt teils an den Varianzen der einzelnen Anlagen und teils daran, wie sie sich gemeinsam bewegen. Das Gemeinsame misst die Kovarianz oder der Korrelationskoeffizient. Der Kovarianzterm erklärt, warum und wie stark Diversifikation das Risiko senkt.
+- Im CAPM ist das Risiko, das eine einzelne Anlage hinzufügt, ihre Kovarianz mit dem Marktportfolio. In der Varianz nach der Aufnahme verschwindet der Term mit der eigenen Varianz, weil das Marktgewicht einer einzelnen Anlage klein ist. Übrig bleibt die Kovarianz als Maß des hinzugefügten Risikos.
+- Beta ist die Kovarianz der Anlage mit dem Marktportfolio geteilt durch die Varianz des Marktportfolios. Die Kovarianz des Marktes mit sich selbst ist seine Varianz, deshalb hat das Marktportfolio und die durchschnittliche Anlage Beta 1. Die risikolose Anlage hat Beta 0. Beta über 1 heißt riskanter als der Durchschnitt, Beta unter 1 sicherer.
+- Eine Kovarianz von 55 Prozent, im Beispiel Boeing mit dem Markt, sagt allein nicht, ob die Anlage riskanter oder sicherer ist als der Durchschnitt. Deshalb wird durch die Marktvarianz standardisiert.
+- Das Beta aus der Regression der Aktienrendite auf die Marktrendite ist die Steigung, und diese Steigung ist die Kovarianz der beiden Renditen geteilt durch die Varianz der Marktrendite.
+- Der Nontrading-Bias drückt die Kovarianz und damit das Beta: Renditen in Zeiten ohne Handel werden null gesetzt, obwohl der Markt sich bewegt hat, und die Korrelation der Aktienrendite mit dem Markt sinkt.
+- Für die Bewertung optimaler Portfolios werden zwei Parameter gebraucht: die erwartete Rendite aus dem Halten eines Papiers und die Kovarianzen der Renditen aller Papiere im Portfolio.
+- Die Varianz muss vorliegen, bevor die Kovarianzen geschätzt werden können.
+- Die Standardabweichung eines Portfolios ist die Wurzel aus der Doppelsumme über i und j von αi mal αj mal Cij, wobei Cij die Kovarianz der Renditen von Titel i und j ist.
+- Neben der erwarteten Rendite und der Standardabweichung jedes Titels ist die Kovarianz jedes Titels mit jedem anderen zu schätzen. Das sind (n zum Quadrat minus n) geteilt durch 2 Kovarianzen, bei n gleich 1000 also 499.500.
+- Die Rechenverfahren verlangen in der Regel, die Kovarianzmatrix für jedes zu analysierende Portfolio zu invertieren. Die Inversion einer 1000-mal-1000-Matrix ist selbst mit Computer extrem zeitaufwendig.
+- Das Minimum-Risiko-Portfolio bei vorgegebener erwarteter Rendite µ* und voller Anlage minimiert die Doppelsumme αi αj Cij plus λ1 mal (Summe αi µi minus µ*) plus λ2 mal (Summe αi minus 1). Die λ sind Lagrange-Multiplikatoren und konzeptionell ein Dual der Programmierung oder ein Schattenpreis.
+- Die Varianz eines Drei-Titel-Portfolios ist α1 zum Quadrat mal σ1 zum Quadrat plus α2 zum Quadrat mal σ2 zum Quadrat plus α3 zum Quadrat mal σ3 zum Quadrat plus 2 α1 α2 C12 plus 2 α1 α3 C13 plus 2 α2 α3 C23. Nach Einsetzen der Gewichtssumme eins ist das die Gleichung einer Ellipse. Alle Portfolios mit derselben Varianz liegen auf einer solchen Isovarianzkurve; größere gleiche Varianzen bilden größere Ellipsen mit demselben Zentrum, und dieses Zentrum ist das Minimum-Varianz-Portfolio.
+- Quadratische Programmierung kann Ungleichungen als Nebenbedingungen verarbeiten, aber keine negativen Variablen wie Hebel oder Leerverkäufe. Die Verfahren über Ableitungen verhalten sich in beiden Punkten umgekehrt. Künstliche Variablen oder zusätzliche Lagrange-Nebenbedingungen heben diese Grenzen auf. Die Inputs µi, σi und Cij sind in allen Fällen dieselben.
+- Das Sharpe-Diagonalmodell nimmt an, dass Titel nur über einen Index korreliert sind, und reduziert damit die von null verschiedenen Elemente der Kovarianzmatrix auf die Diagonale.
+- Der nicht diversifizierbare Teil des Risikos eines einzelnen Wertpapiers ist die Kovarianz seiner Renditen mit dem Markt insgesamt: CiM gleich σi mal σM mal riM.
+- Sharpe (1964) bestimmt den Preis eines Wertpapiers nicht nach seinem Gesamtrisiko, weil es mit anderen kombiniert wird und ein Teil des Einzelrisikos durch Diversifikation entfällt, sofern nicht alle vollkommen positiv korreliert sind.
+- Die Security Market Line setzt die Rendite einzelner Wertpapiere zu ihrer Kovarianz mit dem Markt in Beziehung. Im Gleichgewicht und unter den Annahmen des Kapitels liegen die Parameter jedes Wertpapiers auf dieser Linie.
+- Das Risiko eines Portfolios ist die gewichtete Summe des nicht diversifizierbaren Risikos seiner Bestandteile, deshalb liegen im Gleichgewicht auch alle Portfolios auf der Security Market Line.
+- Ist CiM kleiner als die Varianz der Marktrendite σ²M, sind die marktbedingten Renditeänderungen des Wertpapiers kleiner als die Marktänderungen selbst, und das Wertpapier gilt als defensiv.
+- Mehrere Autoren unterscheiden defensive und aggressive Wertpapiere danach, ob die Kovarianz mit dem Markt kleiner oder größer ist als die Varianz der Marktrendite.
+- Im CAPM müssen neben den erwarteten Renditen, den Varianzen und dem risikofreien Zins die Kovarianzen aller Wertpapiere untereinander bestimmt werden.
+- Das relevante Risikomaß ist die erwartete Rendite eines Wertpapiers im Verhältnis zu seiner Kovarianz mit dem Marktportfolio. Die Beziehung zwischen Marktkovarianz und erwarteter Rendite heißt Securities Market Line.
+- Beta setzt diese Kovarianz der Wertpapierrenditen mit dem Marktportfolio ins Verhältnis zur Varianz des Marktportfolios.
+- Die Kovarianz zweier Zufallsvariablen ist Cov(X, Y) = E[(X − µX)(Y − µY)] und nach dem Ausmultiplizieren E(XY) − µX µY. Sie zeigt, wie die beiden Größen sich gemeinsam verändern.
+- Es gilt Cov(X, Y) = ρxy σx σy.
+- Die Varianz der Summe ist V(Y) + V(X) + 2 Cov(X, Y). Bei Renditeanteilen α wird die Kovarianz mit 2 αy αx gewichtet: V = αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
+- Die Stichprobenkovarianz ist SXY = 1/(n−1) mal Summe (Xi − X quer)(Yi − Y quer). Vereinfacht gilt (n−1)SXY = Summe Xi Yi minus n mal X quer mal Y quer.
+- Bei einer elliptischen Darstellung sind Dispersionsmatrix und charakteristischer Generator nur bis auf eine positive Konstante bestimmt. Sind die zweiten Momente endlich, ist die Kovarianzmatrix proportional zur Dispersionsmatrix, und es gibt eine Darstellung, in der Σ die Kovarianz ist.
+- Stichprobenmittel und Stichprobenkovarianz sind bei iid oder unkorrelierten Vektorbeobachtungen unverzerrt für Mittelwert und Kovarianz und unter schwachen Annahmen konsistent. Bei schweren Rändern und kontaminierten Daten sind sie nicht notwendig die besten Schätzer von Lage und Dispersion.
+- Maronnas M-Schätzer von Lage und Dispersion gewichten Beobachtungen mit großem Mahalanobis-Abstand herab. Der Dispersionschätzer ist im Allgemeinen verzerrt für die wahre Kovarianz.
+- Der Algorithmus startet mit Stichprobenmittel und Stichprobenkovarianz, erneuert die Lage als gewichtetes Mittel mit w1(Di) und die Dispersion als Mittel der mit w2(D²_i) gewichteten äußeren Produkte, und wiederholt das bis zur Konvergenz.
+- Die Gewichte w1(x) = (d + ν)/(x² + ν) und w2(x²) = w1(x) entsprechen genau der EM-Schätzung einer multivariaten td(ν, μ, Σ) mit bekanntem ν.
+- Eine andere Wahl gibt dem Zentrum volles Gewicht und senkt nur Ausreißer: w1(x) = 1 für x ≤ a, w1(x) = a/x für x > a, und w2(x²) = (w1(x))².
+- Aus einer bivariaten Korrelationsschätzung und dem Verhältnis der Standardabweichungen λ = (σ22/σ11)^{1/2} wird eine Dispersionsmatrix mit 1 und λ² auf der Diagonale und λρ daneben. λ kann aus gestutzten Stichprobenstandardabweichungen kommen, bei denen in beiden Reihen gleich viele Ausreißer entfallen.
+- Werden t- oder NIG-Modelle angepasst, liefern das beste Modell einen Mittelwertschätzer und die impliziten Schätzungen von Kovarianz- und Korrelationsmatrix.
+- Die Faltung unabhängiger elliptischer Vektoren bleibt elliptisch, wenn beide dieselbe Dispersionsmatrix haben. Unterscheiden sich die Dispersionsmatrizen um mehr als einen konstanten Faktor, bleibt die Faltung nicht notwendig elliptisch, selbst bei identischen Generatoren.
+- Das lineare Faktormodell erzwingt die Kovarianzstruktur Σ = BΩB′ + Υ mit Faktor-Kovarianz Ω und diagonaler Fehlerkovarianz Υ; nach Orthogonalisierung der Faktoren gilt Σ = B*(B*)′ + Υ.
+- Die theoretischen Hauptkomponenten sind unkorreliert mit Kovarianzmatrix Λ, also Varianz λj in der j-ten Komponente, und die Summe der Eigenwerte ist die Spur von Σ.
+- Die Stichprobenkovarianz wird als Sx = (1/n) Summe (Xt − X̄)(Xt − X̄)′ gebildet; die rotierten Daten haben die diagonale Stichprobenkovarianz aus den geordneten Eigenwerten von Sx.
+- Werden die ersten k Hauptkomponenten als Faktoren verwendet, hat der verbleibende Term Γ2 Y2 keine diagonale Kovarianz; seine Einträge sind nur klein gegenüber der Kovarianz von Γ1 Y1.
+- M-Schätzer von Dispersionsmatrizen sind lokal robust gegen kleine Datenstörungen, haben in hohen Dimensionen aber relativ niedrige Bruchpunkte und können bei größerer Kontamination schlecht werden.
+- Im Äquikorrelationsmodell mit standardisierten Rändern ist Σ = ρ Jd + (1 − ρ) Id, wobei Jd die Matrix aus Einsen und Id die Einheitsmatrix ist.
+- Die Autokovarianzfunktion ist γ(t, s) = E((Xt − µ(t))(Xs − µ(s))); es gilt γ(t, s) = γ(s, t) und γ(t, t) = var(Xt).
+- Kovarianzstationarität verlangt existierende erste und zweite Momente, einen konstanten Mittelwert µ(t) = µ und γ(t, s) = γ(t + k, s + k); die Kovarianz hängt dann nur vom Lag ab, und man schreibt γ(h) = γ(h, 0).
+- Eine streng stationäre Reihe mit endlicher Varianz ist kovarianzstationär; Prozesse mit unendlicher Varianz, darunter gewisse ARCH- und GARCH-Prozesse, können streng stationär und zugleich nicht kovarianzstationär sein.
+- Für einen kausalen linearen Prozess ist γ(h) = σε² mal der Summe ψi ψi+|h|.
+- Für den kausalen AR(1) ist γ(h) = φ hoch |h| mal σε² geteilt durch (1 − φ²).
+- Eine Martingaldifferenzenfolge mit endlicher Varianz hat Autokovarianzen null.
+- Systematische Änderungen des Mittels, der Varianz oder der Kovarianzen gleich abständiger Beobachtungen sind mit Stationarität unvereinbar.
+- Die Stichprobenautokovarianz zum Lag h ist (1/n) mal der Summe (Xt+h − X̄)(Xt − X̄) von t = 1 bis n − h.
+- Überlappende Wochenrenditen aus täglichem weißem Rauschen mit Varianz σ² haben im Abstand l die Kovarianz (5 − l)σ² für l = 0, 1, 2, 3, 4 und die Kovarianz 0 für l mindestens 5.
+- Die Kovarianzmatrixfunktion einer multivariaten Zeitreihe ist Γ(t, s) = E((Xt − µ(t))(Xs − µ(s))'), sofern die Momente existieren, und Γ(t, t) = cov(Xt). Die Elemente erfüllen γij(t, s) = γji(s, t), also Γ(t, s) = Γ(s, t)'.
+- Kovarianzstationarität verlangt existierende erste und zweite Momente, einen konstanten Mittelwert und Γ(t, s) = Γ(t+k, s+k). Die Kovarianz zwischen Xt und Xs hängt dann nur vom Lag ab; anders als univariat ist das Vorzeichen des Lags bedeutsam. Man schreibt Γ(h) = Γ(h, 0), und Γ(0) = cov(Xt).
+- Die Stichproben-Kovarianzmatrixfunktion ist Γ̂(h) = (1/n) mal der Summe von t = 1 bis n−h von (Xt+h − X̄)(Xt − X̄)' für 0 ≤ h < n; X̄ ist das Stichprobenmittel und schätzt µ.
+- Ein kausaler VARMA-Prozess hat die Darstellung Xt = Summe von i = 0 bis unendlich von Ψi εt−i mit absolut summierbaren Matrixeinträgen. Für h ≥ 0 ist Γ(h) = Summe von i = 0 bis unendlich von Ψ_{i+h} Σε Ψi'.
+- Ein VAR(1), Xt = Φ Xt−1 + εt, besitzt genau dann eine kausale Lösung, wenn alle Eigenwerte von Φ betragsmäßig kleiner als eins sind. Die eindeutige Lösung ist das VMA(∞) Xt = Summe Φ^i εt−i, und Γ(h) = Φ^h Γ(0) für h = 0, 1, 2, ….
+- Volle VARMA-Modelle sind seltener als die Unterfamilien VAR und VMA, unter anderem wegen Identifizierbarkeit: ein VARMA(1,1) kann mit völlig anderen Parametermatrizen dieselbe Gleichung erfüllen. VAR-Modelle lassen sich leichter schätzen, von multivariaten Kleinste-Quadrate-Schätzungen ohne starke Verteilungsannahme bis zur vollen Maximum Likelihood; VAR mit multivariatem GARCH schätzt man bedingt per Maximum Likelihood.
+- Im multivariaten GARCH ist die bedingte Kovarianz cov(Xt | Ft−1) = Σt, und die unbedingte Kovarianz eines kovarianzstationären Prozesses ist Σ = E(Σt).
+- Im CCC-GARCH ist Σt fast sicher positiv definit, sobald Pc positiv definit ist und die Einzelvolatilitäten strikt positiv sind. Kovarianzstationarität gilt genau dann, wenn jede Komponentenpersistenz kleiner als 1 ist; die Cauchy-Schwarz-Ungleichung sichert dann endliche unbedingte Kovarianzen σij = ρij E(σt,i σt,j).
+- Das VEC-Modell spezifiziert die Dynamik nur für vech(Σt), einen Vektor der Länge d(d+1)/2. In der allgemeinen Form hat es (1 + (p+q) d(d+1)/2) d(d+1)/2 Parameter; ein trivariates Modell hat bereits 78. Die übliche Vereinfachung macht die Parametermatrizen diagonal und ergibt das DVEC-Modell.
+- Das DVEC mit Hadamard-Produkt verlangt symmetrische Parametermatrizen. Hinreichend für eine fast sicher positiv definite bedingte Kovarianz ist ein positiv definites A0 zusammen mit positiv semidefiniten Ai und Bj. Eine Cholesky-Parametrisierung, eine Rang-1-Form ai ai' oder ein positives Vielfaches der Einheitsmatrix erzwingt das.
+- Im bivariaten DVEC(1,1) lauten die drei Gleichungen: die bedingte Varianz der ersten Reihe hängt von ihrem eigenen Quadrat und ihrer eigenen vergangenen Varianz ab, die bedingte Kovarianz vom Produkt der beiden verzögerten Werte und von der vergangenen Kovarianz, und die zweite Varianz analog nur von der zweiten Reihe.
+- Das BEKK sichert die positive Definitheit der bedingten Kovarianz konstruktiv. Für die Ordnung 1 und v ungleich 0 ist v'Σt v gleich v'A0 v plus einem Quadrat plus einer quadratischen Form in Σt−1, also strikt positiv, sobald A0 positiv definit ist.
+- Für den linearisierten Verlust −(ct + b't x) ist die bedingte Kovarianz b't Σt+1 bt.
+- Im PC-GARCH haben bedingte und unbedingte Kovarianz die Spektralform Σt = Γ Δ²_t Γ' und Σ = Γ E(Δ²_t) Γ' mit orthogonalem Γ. Beide Matrizen sind symmetrisch und positiv definit.
+- Die multivariate EWMA aktualisiert die ganze bedingte Kovarianzmatrix als Σ̂_{t+1} = α Xt Xt' + (1−α) Σ̂_t mit α etwa 0,04, gleich einer exponentiell gewichteten Summe der vergangenen Xt Xt'.
+- Die Parameterzahl des VEC ist d(d+1) (1 + (p+q) d(d+1)/2) / 2. Bei p = q = 1 sind das 21, 465 und 6105 Parameter in den Dimensionen 2, 5 und 10. BEKK hat dann 11, 65 und 255, das Cholesky-DVEC 9, 45 und 165.
+- Im idealen GARCH-Faktormodell ist die Kovarianz der idiosynkratischen Fehler diagonal. Ob das zutrifft, prüft man an der Korrelationsmatrix der GARCH-Residuen und ihrer Nähe zur Einheitsmatrix.
+- Höffdings Formel: sind die Varianzen endlich, ist cov(X1, X2) das Doppelintegral über die ganze Ebene von F(x1, x2) − F1(x1) F2(x2).
+- Der Beweis setzt 2 cov(X1, X2) = E((X1 − X̃1)(X2 − X̃2)) mit einer unabhängigen Kopie und schreibt die Differenz a − b als Integral der Differenz der Indikatoren I{b ≤ x} − I{a ≤ x}.
+- Bei festen Rändern wird der Integrand von Höffding punktweise maximiert, wenn die gemeinsame Verteilung die obere Fréchet-Schranke hat, und minimiert bei der unteren Schranke. Die extremen Korrelationen liegen damit genau bei Komonotonie und Kontramonotonie.
+- Kovarianz und Korrelation hängen nicht nur von der Copula ab, sondern auch an den Randverteilungen. Deshalb können die erreichbaren Korrelationen ein echtes Teilintervall von [−1, 1] bilden, sobald die Varianzen endlich und positiv sind.
+- Für die lognormalen Grenzen mit ln X1 standardnormal und ln X2 normal mit Mittel 0 und Varianz σ² gilt bei Komonotonie (X1, X2) verteilt wie (e^Z, e^{σ Z}) und bei der minimalen Korrelation wie (e^Z, e^{−σ Z}), Z standardnormal. Daraus folgen ρmax = ρ(e^Z, e^{σ Z}) und ρmin = ρ(e^Z, e^{−σ Z}).
+- Die analytischen Grenzen sind ρmin = (e^{−σ} − 1) / Quadratwurzel aus (e − 1)(e^{σ²} − 1) und ρmax = (e^σ − 1) / Quadratwurzel aus (e − 1)(e^{σ²} − 1). Abbildung 5.8 zeigt, wie beide Grenzen mit wachsendem σ rasch gegen null rücken.
+- Spearmans Rho nutzt die Kovarianz der wahrscheinlichkeits-transformierten Variablen. Weil jede davon uniform mit Varianz 1/12 ist, gilt ρS = 12 cov(F1(X1), F2(X2)), und Höffdings Formel auf diese uniformen Ränder liefert die Integraldarstellung über die Copula.
+- In höherer Dimension ist die Matrix von Kendalls Tau eine Kovarianzmatrix, nämlich die Kovarianz der komponentenweisen Vorzeichen von X − X̃, und deshalb positiv semidefinit. Die Matrix von Spearmans Rho ist eine Korrelationsmatrix transformierter Variablen und ebenfalls positiv semidefinit.
+- Das Kovarianzprinzip der Kapitalallokation: Ist das Risikomaß die Standardabweichung des Portfoliverlusts und Σ die Kovarianzmatrix der Einzelverluste, dann ist das auf eine Einheit von Li im Portfolio λ entfallende Kapital die i-te Komponente von Σλ, geteilt durch die Standardabweichung von L(λ), also cov(Li, L(λ)) geteilt durch die Wurzel aus der Varianz von L(λ).
+- Für das Ausgangsportfolio λ = 1 ist das der Anlage i zugeteilte Kapital cov(Li, L) geteilt durch die Wurzel aus der Varianz von L, mit L = L(1).
+- Korollar 6.27: Bei elliptischen, um null zentrierten Verlusten L ~ Ed(0, Σ, ψ) ist das Verhältnis der Euler-Kapitalien von i und j gleich dem Verhältnis der Zeilensummen von Σ, für jedes positiv homogene, nur verteilungsabhängige Risikomaß. Die Kovarianzmatrix legt die relativen Anteile fest, das Risikomaß nur das zu verteilende Gesamtkapital.
+- In der Kelly-Allokation ist C die Kovarianzmatrix der Strategie-Renditen. Das Element Cij ist die Kovarianz der Renditen der i-ten und der j-ten Strategie.
+- Die optimale Allokation ist F* = C hoch −1 mal M, mit M als Vektor der mittleren einperiodigen ungehebelten Überschussrenditen.
+- Sind die Strategien statistisch unabhängig, ist C diagonal, und auf der Diagonale stehen die Varianzen der einzelnen Strategien. Dann gilt fi = mi / si hoch 2.
+- Die maximale zusammengesetzte Wachstumsrate ist g(F*) = r + F* transponiert C F* / 2, und die Sharpe Ratio ist die Wurzel aus F* transponiert C F*.
+- Kelly teilt das Kapital zwischen Strategien anhand der Kovarianz ihrer Renditen auf.
+- Konstruiert die Hauptkomponentenanalyse Faktor-Exposures und Faktorrenditen, werden die Faktorrenditen als unkorreliert angenommen, ihre Kovarianzmatrix aus b mal b transponiert ist also diagonal.
+- Nimmt man die Eigenvektoren der Kovarianzmatrix der Renditen als Spalten von X in R = Xb + u, ist diese Kovarianz der Faktorrenditen diagonal, und die Eigenwerte der Renditekovarianz sind die Varianzen der Faktorrenditen b.
+- Im Beispiel wird vor der Kovarianz der Mittelwert der Tagesrenditen über das Fenster abgezogen.
+- Die Funktion smartcov schätzt die Kovarianz aus Tagesrenditevektoren vieler Aktien, ignoriert Tage ohne Rendite, also NaN, und normiert mit N statt mit N minus 1. Die eingebaute MATLAB-Funktion cov tut das nicht.
+- Unter den Annahmen des Faktormodells, unabhängige Faktoren mit Varianz eins und von ihnen und untereinander unabhängige Fehler mit Spezifität σ²j, ist die Kovarianz von rj und rk für j ungleich k die Summe der Produkte der zugehörigen Faktorladungen.
+- Die Varianz von rj ist die Summe der quadrierten Ladungen plus σ²j.
+- In Matrixform ist die Kovarianz Γ = LL′ plus Ψ, wobei Ψ die Diagonalmatrix der Spezifitäten σ²1 bis σ²p ist.
+- Die generalisierte Kleinste-Quadrate-Schätzung der Faktorscores gewichtet mit der Inversen dieser Spezifitätsmatrix.
+- Der alternative Schätzer von Press lässt die Fehlerkovarianzen weg und setzt die Faktorscores als Linearkombination der gleichzeitigen Aktienrenditen.
+- Für korrelierte aufeinanderfolgende Spreads mit Kovarianz c wird die Korrelation r als Kovarianz geteilt durch die Varianz von Pt−1 benutzt, um eine Linearkombination Zt zu bilden, die mit Pt−1 unkorreliert ist.
+- Der Skalenfaktor a gleich (1 minus r zum Quadrat) hoch minus 1/2 setzt die Varianz von Zt gleich der Varianz von Pt.
+- Die Grenze der gleichwahrscheinlichen Regionen ist dann Pt gleich (Wurzel aus (1 minus r zum Quadrat) plus r) mal Pt−1; ihr Maximum Wurzel 2 liegt bei r gleich der Wurzel aus 1/2.
+- Geht die Korrelation gegen 1, wird die Kovarianzstruktur singulär, die zwei Beobachtungen kollabieren zu einem Freiheitsgrad, und der 75-Prozent-Satz gilt nicht mehr.
+- Chopra und Ziemba (1993): Bei nahezu null liegender Arrow-Pratt-Absolutrisikoaversion wiegen Fehler in den Mittelwerten im Sicherheitsäquivalent etwa hundertmal so schwer wie Fehler in den Varianzen und Kovarianzen.
+- Roll (1973): Wachstumsoptimum und CAPM setzen die erwartete Rendite gleich dem risikofreien Satz, wenn die Kovarianz der Anlagenrendite mit der Marktrendite null ist. In den meisten Fällen liegt die erwartete Rendite im Wachstumsoptimum genau dann darüber, wenn diese Kovarianz positiv ist. Bei manchen stark schiefen Verteilungen gilt das für das Wachstumsoptimum nicht.
+- Unter identischen Erwartungen aller Investoren oder bei einem repräsentativen Investor hat (1 plus Rendite des Titels) geteilt durch (1 plus Marktrendite) für alle Titel denselben Mittelwert. Die Marktrendite ist nur näherungsweise beobachtbar, weil es keine umfassenden wertgewichteten Indizes aller Anlagen gibt.
+- Markowitz braucht als Inputs Erwartungen, Standardabweichungen und Kovarianzen. Für 100 Papiere sind das 100 Erwartungen und 4950 Kovarianzen. Die Kovarianz wird gebraucht, um die Portfoliovarianz aus den Varianzen der Bestandteile zu rechnen.
+- Sind die Anlagen unabhängig, ist im Beispiel mit Gleichverteilung auf [1, 3] und [10, 100] die Varianz der Mischung f1 zum Quadrat durch 3 plus 675 mal f2 zum Quadrat.
+- Thorp verlangt gemeinsame Verteilungen statt nur der ersten beiden Momente und der Kovarianzen. In der Praxis scheint diese schärfere Forderung nicht viel schwerer, weil sich aus denselben Quellen, Historie, Analysteneinschätzungen und Regressionsmodellen, genug zusätzliche Information für E log des einperiodigen Vermögensverhältnisses ziehen lässt.
+- Die umgestellte Growth-Optimum-Bedingung bewertet das Papier mit der Kovarianz seiner Rendite gegen 1 geteilt durch (1 plus Marktrendite), ins Verhältnis gesetzt zur Kovarianz der Marktrendite gegen denselben Kehrwert. Diese Marktkovarianz ist negativ.
+- Aus einer positiven Kovarianz der Aktienrendite mit der Marktrendite folgt im Allgemeinen nicht eine negative Kovarianz der Aktienrendite mit 1 geteilt durch (1 plus Marktrendite). Gegenbeispiele gibt es bei stark schiefen Verteilungen. Im logarithmisch normalen Fall stimmt das Growth-Optimum-Modell doch mit der Linearität im Beta überein.
+- Ist die Kovarianz der Aktienrendite mit der Durchschnittsrendite aller Anlagen null, verlangen sowohl Growth-Optimum als auch Sharpe-Lintner eine erwartete Rendite gleich dem risikofreien Satz.
+- Hotellings Statistik benutzt die Stichproben-Kovarianzmatrix der Differenzen benachbarter Renditeverhältnisse, gerade weil die Beobachtungen nicht unabhängig sind und die Varianzen nicht gleich sein müssen.
+- Nach Kallberg und Ziemba sind Kovarianzfehler etwa halb so wichtig wie Varianzfehler und etwa ein Zehntel so wichtig wie Mittelwertfehler. Chopra und Ziemba finden für logarithmische Risikoaversion ein Verhältnis von etwa 100 zu 3 zu 1 für Mittelwert-, Varianz- und Kovarianzfehler.
+- Chopra und Ziemba trennen Fehler in Varianzen und Kovarianzen. Bei Risikotoleranz 50 sind Varianzfehler etwa doppelt so wichtig wie Kovarianzfehler, und Kovarianzfehler sind damit nur halb so wichtig, wie die gemeinsame Behandlung bei Kallberg und Ziemba nahelegte.
+- Das Resultat für Kovarianzen gilt ebenso für Korrelationskoeffizienten, weil sich Korrelationen von Kovarianzen nur um den Skalenfaktor aus dem Produkt der beiden Standardabweichungen unterscheiden.
+- Im Mittel über die Fehlergrößen k ist das Verhältnis der Cash-Equivalent-Verluste von Mittelwertfehlern zu Kovarianzfehlern 5,38 bei Risikotoleranz 25, 22,50 bei Risikotoleranz 50 und 56,84 bei Risikotoleranz 75.
+- Die Verhältnisse der Varianzfehler zu den Kovarianzfehlern betragen im Mittel 1,67, 2,05 und 2,68 bei den Risikotoleranzen 25, 50 und 75.
+- Schätzaufwand soll zuerst auf die erwarteten Renditen, dann auf die Varianzen gehen. Kovarianzen haben den geringsten Einfluss auf das optimale Portfolio.
+- Im MV-Problem geht die Kovarianz E[σ_ij] in den Strafterm ein: (1/t) mal die Doppelsumme von x_i x_j E[σ_ij], mit Risikotoleranz t, nichtnegativen Gewichten und Gewichtssumme 1.
+- Die marginale Kovarianz der Logpreise zur Zeit t ist t zum Quadrat mal Prior-Kovarianz plus t mal idiosynkratische Varianzmatrix.
+- Die Kovarianz der Logpreis-Inkremente zerfällt in einen gemeinsamen Teil vom Rang der latenten Faktoren und eine spezifische Diagonalmatrix.
+- Ist dieser Rang l kleiner als die Zahl der Assets, liefert eine Maximum-Likelihood-Faktoranalyse der Stichprobenkovarianz einen effizienten Schätzer beider Teile; das Produkt der Ladungsmatrix mit ihrer Transponierten schätzt die gemeinsame Kovarianz.
+- Beim j-ten Rebalancing wird die ausgewertete Kovarianz mit wachsender Zeit stärker auf die beobachtete Stichprobenkovarianz gewichtet, um die Schätzung zu stabilisieren.
+- Fehler in Varianzen und Kovarianzen verändern die optimale Mischung, doch Fehler im Mittelwert wirken bei weitem am stärksten (Chopra und Ziemba 1993).
+- Im Mehr-Aktien-Fall bleiben die Wertfunktionen der Ein-Aktien-Probleme erhalten. Geändert wird nur die Auswertung des Parameters γ über die Kovarianzstruktur, und die optimale Kontrolle wird zum Vektor K = A⁻¹(μ − r·1) mit A = σσ′.
+- Vollständigkeit des Marktes bedeutet, dass A invertierbar ist. Damit übertragen sich die Ein-Aktien-Resultate auf n riskante Aktien.
+- Γ ist die Kovarianzmatrix der zufälligen erwarteten Renditen der Wertpapiere, Σ die Kovarianz der idiosyncratischen Logrendite-Inkremente. Die Randkovarianz der Logpreise zur Zeit t ist t Σ plus t² Γ.
+- Die Korrelation der Preise wird an ein Faktormodell gebunden. Mit p kleiner als der Zahl der Papiere wird auf der Kovarianz der Inkremente eine Faktorenanalyse gerechnet. Ladungsmatrix und spezifische Varianzmatrix schätzen die Bausteine von Σ für den nächsten Planzyklus.
+- Die Jahresmittel relativ zu Cash gleich 100 betragen 108,75 für Aktien und 103,75 für Anleihen, bei Standardabweichungen 12,36 und 5,97 und Korrelation 0,32.
+- Die wachstumsoptimale Strategie ist π* gleich Σ hoch minus 1 mal (μ minus r mal Einsvektor). Σ gleich σσ' ist die Kovarianzmatrix der korrelierten geometrischen Brownschen Bewegungen, und σ hat vollen Rang, sodass die Inverse existiert.
+- Der Parameter γ, über den die erwartete Zeit bis zum Schlagen des Benchmarks vom Benchmark abhängt, ist (π* minus η) transponiert mal Σ mal (π* minus η), geteilt durch 2.
+- Im risikosensitiven Modell gehen die optimalen riskanten Gewichte mit der Inversen (ΣΣ') hoch minus 1 in die Allokation ein. Im unkorrelierten Spezialfall ist h* gleich 1 geteilt durch (θ plus 1) mal dieser Inversen mal (a plus A X).
+- Im Merton-Modell ist Σ die Diffusionsmatrix mit Einträgen σ tief ij, P gleich μ minus r mal Einsvektor, und die optimale Allokation h* gleich 1 geteilt durch (1 minus γ) mal (ΣΣ') hoch minus 1 mal P.
+- Dieselbe Inverse (ΣΣ') hoch minus 1 bildet im risikosensitiven Modell den Kelly-Fonds und den Korrekturfonds. Im Benchmark-Fall enthält der Korrekturfonds den Term (ΣΣ') hoch minus 1 mal Σξ, den Vektor der Betas gegenüber dem Benchmark.
+- Fehler in Mittelwerten, Varianzen und Kovarianzen haben beim Cash-Equivalent des Endvermögens eine Bedeutung von etwa 20 zu 2 zu 1 (Chopra und Ziemba 1993). Der Mittelwert dominiert Varianzen und Kovarianzen.
+- Die durchschnittlichen Verhältnisse des Certainty-Equivalent-Verlusts betragen bei Risikotoleranz 25 für Mittelwert gegen Kovarianz 5,38, für Mittelwert gegen Varianz 3,22 und für Varianz gegen Kovarianz 1,67. Bei Toleranz 50 sind es 22,50, 10,98 und 2,05, bei Toleranz 75 sind es 56,84, 21,42 und 2,68.
+- Je niedriger die Arrow-Pratt-Risikoaversion, desto höher das relative Gewicht von Mittelwertfehlern gegenüber Varianz- und Kovarianzfehlern. Beim Logarithmus ist diese Risikoaversion 1 durch w.
+- Der Portfolioumschlag ist bei Mittelwertfehlern größer als bei Varianz- und Kovarianzfehlern, der Abstand ist aber viel kleiner als bei der Wertentwicklung (Chopra 1993).
+- In stetiger Zeit geht die Varianz als Sigma hoch 2 mal Gewicht hoch 2 in die Wachstumsgleichung ein: erwartete Log-Rendite gleich Erwartungswert minus halbe Varianz.
+- Eine zusammengesetzte Tail-Nutzenfunktion ist eine Funktion des erwarteten Logarithmus und der Varianz des Logarithmus und erzeugt eine Grenze der Art von Markowitz, die Williams (1936) vorgeschlagen hat. Das Kelly-Portfolio liegt nicht notwendig auf der gewöhnlichen Mittelwert-Varianz-Grenze (Thorp 1971).
+- Für die Umsetzung müssen alle Momente und Komomente der gemeinsamen Renditeverteilung der nächsten Periode geschätzt werden. Ein Weg ist die gemeinsame empirische Verteilung der letzten n Perioden.
+- Das Mittelwert-Varianz-Problem maximiert die Risikotoleranz mal (1 plus erwartete Rendite) minus die halbe Portfoliovarianz. Die Näherung an die Potenzfunktionen setzt die Risikotoleranz gleich 1 geteilt durch (1 minus den Potenzexponenten). Unter bestimmten Bedingungen gilt das in stetiger Zeit exakt (Merton 1973 und 1980).
+- Bei vierteljährlicher Revision nähert das Mittelwert-Varianz-Modell das exakte Potenzmodell sehr gut an (Grauer und Hakansson 1993). Bei jährlicher Revision haben Zusammensetzung und Rendite der risikoscheueren Potenzstrategien wenig Ähnlichkeit mit den Mittelwert-Varianz-Näherungen. Quadratische Näherungen sind noch schlechter.
+- Kallberg und Ziemba (1983) erhalten im quadratischen Fall bei kleineren Varianzen gute Näherungen für Horizonte bis zu einem Jahr.
+- In stetiger Zeit mit Diffusionen sind die optimalen Portfolios momentan mittelwert-varianz-effizient, weil bei kürzerem Handelsintervall die ersten beiden Momente dominieren (Samuelson 1970). Über ein festes Intervall sind die Auszahlungen durch die Aufzinsung meist lognormal.
+- Bei normalverteilten riskanten Renditen hält die wachstumsoptimale Lösung 100 Prozent risikofrei, die Kovarianzstruktur zieht sie also nicht in das riskante Asset. Bei ziemlich symmetrischen Renditen liegt das Portfolio dennoch meist nahe der Mittelwert-Varianz-Grenze.
+- Für einen kovarianzstationären normalen Logrenditeprozess ist die logarithmierte Momentenerzeugende im Grenzwert E[log Rp] mal θ plus (Summe aller Autokovarianzen) mal θ²/2.
+- Die Decay Rate ist dann (1/2) mal (E[log Rp] minus log r) zum Quadrat, geteilt durch die Summe der Autokovarianzen von Lag minus unendlich bis unendlich.
+- Diese Summe gleicht dem Grenzwert von Var[log(WT/W0)] geteilt durch T und heißt im Text die asymptotische Varianz.
+- Die Varianz der Partialsumme der Logrenditen ist T mal Cov0 plus die Summe (T minus r) mal (Cov r plus Cov minus r) über die Lags r = 1 bis T minus 1.
+- Im IID-Fall überlebt nur Cov0 = Var[log Rp], und die allgemeine Formel fällt auf (1/2) mal (E[log Rp] minus log r) zum Quadrat geteilt durch Var[log Rp] zurück.
+- Die Maximierung dieser Decay Rate belohnt eine hohe erwartete Wachstumsrate und eine niedrige asymptotische Varianz; das unterscheidet sie von Bielecki, Pliska und Sherris (2000), deren Kriterium näherungsweise die asymptotische erwartete Wachstumsrate abzüglich eines Vielfachen der asymptotischen Varianz ist.
+- Die Stichproben-Kovarianzmatrix der zehn Branchen ist invertierbar; das Tangentialportfolio der Sharpe Ratio entsteht, indem diese Inverse mit dem Vektor der mittleren Überschussrenditen multipliziert und das Ergebnis normiert wird.
+- Nach Chopra und Ziemba 1993 beeinflussen Fehler in Mittel, Varianz und Kovarianz die Anlageleistung ungefähr im Verhältnis 20 zu 2 zu 1.
+- Bei niedriger Risikoaversion, wie beim Logarithmus, wiegen Mittelfehler noch schwerer und können die Wirkung von Kovarianzfehlern um den Faktor 100 übersteigen.
+- Die Kovarianz verändert den optimalen Einsatzbruch wesentlich: bei zwei gleichen günstigen Münzen ist f* = m/(2(2c + m)), und die gemeinsame Verteilung legt c fest.
+- Die Varianz jeder der beiden Münzen ist 1 − m².
+- Bei Korrelation 1 beträgt f* je Münze m/2, bei Korrelation 0 beträgt es m/(1 + m²), bei der unteren Korrelation −(1 − m)/(1 + m) beträgt es 1/2.
+- Die Portfoliovarianz ist die quadratische Form aus Gewichtsvektor und Kovarianzmatrix der riskanten Titel.
+- Die optimalen Gewichte sind die Inverse der Kovarianzmatrix mal (M − R), und dafür muss die Determinante der Kovarianzmatrix ungleich null sein.
+- Ist die Kovarianzmatrix diagonal, also sind die Titel unkorreliert, gilt f_i* = (m_i − r)/s_i².
+- Für die genaue simultane Lösung genügt die Kovarianz nicht; g wird aus der gesamten gemeinsamen Verteilung gebaut.
+- Hätten BRKA und BRKB immer exakt das Preisverhältnis 30 zu 1, hätten sie dieselben Kovarianzen mit jedem anderen Titel, die Determinante wäre null und die Inverse existierte nicht.
+- In den Log-Monatsrenditen März 1992 bis Juni 1997 ist die Kovarianz Berkshire gegen BioTime negativ; die monatlichen Standardabweichungen sind 0,0582 und 0,2237.
 
 ## Funktionsweise
 
@@ -168,6 +330,39 @@ aktualisiert: 2026-11-05
 - Die Kovarianz der Cholesky-transformierten Schocks bt ist die Diagonalmatrix Gt. Die Determinante der bedingten Kovarianz ist das Produkt der positiven Diagonaleinträge gii,t.
 - Im schwach stationären Constant-Correlation-Modell, alle Eigenwerte von alpha1 plus beta1 positiv und kleiner als 1, sind die unbedingten Varianzen (I minus alpha1 minus beta1) hoch minus 1 mal phi0, und die unbedingte Kovarianz ist die konstante Korrelation mal dem Produkt der unbedingten Standardabweichungen.
 - Die ℓ-Schritt-Prognose der Kovarianz zweier Schocks im Constant-Correlation-Modell ist die geschätzte Korrelation mal der Wurzel aus dem Produkt der beiden prognostizierten bedingten Varianzen.
+- Je Periode wird die Portfoliorendite über dem Portfoliomittel mit der Benchmarkrendite über dem Benchmarkmittel multipliziert. Gleiches Vorzeichen liefert einen positiven Beitrag, ungleiches Vorzeichen einen negativen.
+- Positive Kovarianz heißt, die Renditen gehören zusammen und bewegen sich gemeinsam. Negative Kovarianz heißt, sie laufen gegenläufig. Eine niedrige oder fast null betragende Kovarianz heißt, zwischen Portfolio und Benchmark besteht kein Zusammenhang.
+- Für sich genommen ist die Kovarianz schwer zu deuten; die Korrelation standardisiert sie.
+- Sharpes Beta bei gegebenem µI ist die Kovarianz des Wertpapiers mit dem Index, CiI, geteilt durch die Varianz des Index σ²I. Stellt der Index den Markt gültig dar, ist bi gleich CiM geteilt durch σ²M.
+- Die Gleichgewichts-Risikoprämie ist (µi minus reiner Zins) gleich [(µM minus reiner Zins) geteilt durch σ²M] mal CiM, gleich (µI minus reiner Zins) mal bi.
+- Die Abszisse eines Punkts auf der Security Market Line in Einheiten von bi ist das 1/σ²M-fache der Abszisse desselben Punkts in Einheiten von CiM.
+- Ist die Kovarianz CiM größer als die Varianz der Marktrendite, reagiert das Wertpapier überproportional auf Marktänderungen und gilt als aggressiv. Ist sie kleiner, gilt es als defensiv.
+- Defensive Wertpapiere haben ein bi kleiner als eins, aggressive ein bi größer als eins.
+- Ein Markowitz-Ansatz für alternative Anlagen müsste die Kovarianz der Renditen zwischen jedem Bestand und jedem anderen Bestand schätzen. Dafür ist ein Indexansatz nötig.
+- Der Sharpe-Einzelindex ist für gemischte Assetportfolios wahrscheinlich zu grob, weil kein einzelner Index wie das Bruttoinlandsprodukt oder der Prime Rate alle Assets treffen könnte, ohne viel Rauschen einzuschließen.
+- Die erste Form des Mehrfachindexmodells bezieht die Renditen jeder Assetklasse auf ihren passenden Index und verknüpft die Indizes mit einem Markowitz-Kovarianzansatz. Die zweite stapelt ein Indexmodell auf ein anderes, oft mit dem Bruttoinlandsprodukt als oberem Index.
+- Im Einperioden-Revisionsmodell ist Cij die Kovarianz der Rendite zwischen Wertpapier i und j. Maximiert wird Z gleich der Summe von (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij.
+- Leerverkäufe und Kreditaufnahme sind in diesem Revisionsmodell ausgeschlossen: αi, βi und γi sind für alle i von 0 bis n größer oder gleich null.
+- Sind Mittelvektor µ und Kovarianzmatrix Σ der Risikofaktoränderungen bekannt, sind die ersten beiden Momente des linearisierten Aktienportfolio-Verlusts sofort berechenbar: der Erwartungswert ist minus Portfoliowert mal w′µ, die Varianz ist das Quadrat des Portfoliowerts mal w′Σw.
+- Dieselbe Rechnung mit dem bedingten Mittelvektor und der bedingten Kovarianzmatrix liefert die ersten beiden Momente der bedingten Verlustverteilung, mit den unbedingten Größen die der unbedingten Verlustverteilung.
+- Im Varianz-Kovarianz-Ansatz, auch Delta-Normal-Ansatz genannt, wird bei linearisierten Verlusten und multivariat normalverteilten Risikofaktoränderungen die resultierende Verlustverteilung normal, und der VaR ist µ plus σ mal dem α-Quantil der Standardnormalverteilung.
+- In der Varianz-Kovarianz-Methode sind die Risikofaktoränderungen, unbedingt oder bedingt, multivariat normal Nd(μ, Σ) mit Mittelwertvektor μ und Kovarianzmatrix Σ.
+- Der linearisierte Verlustoperator hat die Form −(ct + b′t x). Eine lineare Funktion multivariat normaler Risikofaktoränderungen ist univariat normal, mit Mittel −ct − b′t μ und Varianz b′t Σ bt.
+- VaR dieser Verlustverteilung folgt aus der Normalformel, der Expected Shortfall aus ESα = μ + σ φ(Φ^{−1}(α)) / (1 − α).
+- Stichprobenmittel und Stichprobenkovarianz der historischen Risikofaktoränderungen ergeben die unbedingte Analyse und unterstellen stillschweigend einen stationären Prozess.
+- Die bedingte Fassung setzt Xt+1 gegeben Ft als Nd(μ_{t+1}, Σ_{t+1}) und ersetzt diese Momente durch Prognosen, etwa aus einem multivariaten GARCH oder aus EWMA.
+- Dieselbe geschlossene Rechnung trägt auf andere multivariate Familien, die unter linearen Operationen abgeschlossen sind, darunter multivariate t-Verteilungen und multivariate verallgemeinerte hyperbolische Verteilungen.
+- Für Xt+1 ~ td(ν, μ, Σ) ist der linearisierte Verlust t-verteilt mit demselben ν, Lage −ct − b′t μ und Dispersion b′t Σ̃ bt. VaR und Expected Shortfall folgen dann aus den t-Formeln.
+- Die Varianz der Spread-Rendite S gleich A minus B ist V[A] plus V[B] minus 2 V[A, B]. Die Kovarianz V[A, B] entscheidet, ob die Spread-Volatilität unter, über oder auf der Volatilität einer der beiden Aktien liegt.
+- Sind A und B dieselbe Aktie, ist die Kovarianz gleich der Varianz und die Spread-Varianz null.
+- Bei unverbundenen Aktien ist die Kovarianz null, und die Spread-Varianz reduziert sich auf V[A] plus V[B].
+- Negative Kovarianz vergrößert die Spread-Varianz über beide Einzelvarianzen hinaus.
+- Bei A gleich minus B wird aus minus 2 V[A, minus A] ein Zuschlag von 2 V[A, A], sodass die Spread-Varianz 4 V[A] ist.
+- V ist die n-mal-n-Kovarianzmatrix der riskanten Assets, V_AL der Vektor der Kovarianzen der n Assets mit den Liabilities und V_AY der Vektor der Kovarianzen mit der Zustandsvariable.
+- Es gilt σ_A² gleich w′ V w, σ_AL gleich w′ V_AL und σ_AY gleich w′ V_AY.
+- Die erwartete Asset-Rendite ist μ_A gleich w′(m_A minus r e) plus r, und die Asset-Varianz folgt aus den momentanen Korrelationen über σ_ij gleich σ_i σ_j ρ_ij.
+- Der Zustandshidge maximiert w′ V_AY unter der Nebenbedingung w′ V w gleich σ_A²; die zweite Ableitung ist genau dann negativ, wenn V positiv definit ist.
+- Multipliziert man die Anteile des Asset-Portfolios mit dem Regressionskoeffizienten β_AY, erhält man die Anteile des Hedge-Portfolios.
 
 ## Voraussetzungen
 
@@ -179,9 +374,20 @@ aktualisiert: 2026-11-05
 - Prognostizierte Renditen, Ledoit-Wolf-Shrinkage und Black-Litterman-Sichten lassen sich in den hierarchischen Ansatz einbauen.
 - Dieselbe Idee, Matrixinversionen zu vermeiden, kann instabile Verfahren wie VAR oder VECM ersetzen.
 - Weitere Einsätze bei fast singulärer Kovarianzmatrix sind die Kapitalallokation auf Manager, algorithmische Strategien, Bagging, Boosting und Random-Forest-Prognosen.
+- Die Aufgabe des Analysten ist die Schätzung der Wertpapierrendite, des Risikos und der Kovarianz mit den Renditen der anderen Wertpapiere.
 
 ## Regeln und Kriterien
 
+- Sind die Risikofaktoränderungen iid Nd(0, Σ), ist die Summe über h Perioden Nd(0, hΣ), und der linearisierte h-Perioden-Verlust ist normal mit Varianz h b′t Σ bt. Varianz skaliert also linear mit h.
+- Das Element σij der Kovarianzmatrix ist E(Xi Xj) − E(Xi)E(Xj). Die Diagonale enthält die Varianzen der Komponenten.
+- Unter linearen Abbildungen gilt cov(BX + b) = B cov(X) B′. Deshalb ist jede Kovarianzmatrix positiv semidefinit: a′Σa = var(a′X) ≥ 0 für jedes a. Sie ist positiv definit und invertierbar, wenn a′Σa > 0 für alle a ≠ 0.
+- Eine positiv definite Kovarianzmatrix hat eine Cholesky-Zerlegung Σ = AA′ mit unterer Dreiecksmatrix A und positiven Diagonalelementen. A wird mit Σ^{1/2} bezeichnet, die Inverse mit Σ^{−1/2}. Andere Wurzeln, etwa die symmetrische Zerlegung, werden hier nicht so bezeichnet.
+- Die Stichprobenkovarianz S = (1/n) Summe (Xi − X̄)(Xi − X̄)′ ist verzerrt. Die unverzerrte Fassung ist Su = nS/(n − 1). Bei iid oder unkorrelierten identisch verteilten Vektoren gilt cov(X̄) = Σ/n und n E(S) = nΣ − Σ.
+- Bei iid multivariater Normalität sind Stichprobenmittel und Stichprobenkovarianz die Maximum-Likelihood-Schätzer. Für finanzielle Risikofaktorrenditen über kurze Fristen, oft auch über längere, ist die Normalverteilung kein gutes Modell, und andere Schätzer von μ und Σ können effizienter und robuster sein.
+- Effizienter heißt ein kleinerer erwarteter Schätzfehler. Robuster heißt, dass Ausreißer die Güte weniger beeinträchtigen.
+- Bei einer normalen Varianzmischung mit endlichem E(W) ist cov(X) = E(W) Σ. Die Dispersionsmatrix Σ ist nur dann die Kovarianz von X, wenn E(W) = 1. μ und Σ heißen allgemein Lagevektor und Dispersionsmatrix.
+- Bei der multivariaten t-Verteilung ist cov(X) = (ν/(ν − 2)) Σ, definiert nur für ν > 2, weil E(W) = ν/(ν − 2).
+- Bei der Mean-Variance-Mischung mit m(W) = μ + Wγ und endlicher Varianz von W ist cov(X) = E(W) Σ + var(W) γγ′. Nur für γ = 0 reduzieren sich die Momentformeln auf die der Varianzmischung.
 
 ## Risiken und Grenzen
 
@@ -190,6 +396,10 @@ aktualisiert: 2026-11-05
 - Die Annahme einer diagonalen Kovarianzmatrix bringt dem Inverse-Varianz-Portfolio etwas Stabilität, seine Varianz liegt aber weiter über der von Hierarchical Risk Parity.
 - Simulierte Renditen verfehlen serielle Korrelationen, die in historischen Strategierenditen stecken können, in die Zukunft fortbestehen und den maximalen Drawdown in der realen Welt senken können.
 - Historische Strategierenditen erfassen diese Korrelationen vollständig.
+- Die zweite Indexform ist leichter zu lösen, weil das Sharpe-Modell zweimal läuft, zuerst auf den Assets und dann auf den Indizes. Das zweistufige Schätzen erzeugt viel Rauschen.
+- Über die Zeit ändern sich die Kovarianz der Aktie mit anderen Wertpapieren, die Erwartungen an Ertragskraft und Dividende, das Risiko, der Kurs und das Zinsniveau. Jeder dieser Faktoren kann das Portfolio suboptimal machen und eine Revision erfordern.
+- Die Bequemlichkeit kostet zwei grobe Annahmen. Die Linearisierung trifft die Beziehung zwischen wahrem Verlust und Risikofaktoränderungen nicht immer, und Normalität ist für Tagesdaten unrealistisch, wahrscheinlich auch für Wochen- und Monatsdaten.
+- Sind die Risikofaktorrenditen leptokurtisch und schwerer schwänzig als die Gauß-Verteilung, unterschätzt die Normalannahme den Rand der Verlustverteilung und damit VaR und Expected Shortfall. Das gilt auch für die bedingte Fassung, weil die Innovationen meist schwerer schwänzig sind als normal.
 
 ## Beispiele
 
@@ -206,6 +416,11 @@ aktualisiert: 2026-11-05
 - Die Datengewichte des globalen Minimum-Varianz-Portfolios lauten Alcoa −0,0073, A.G. Edwards −0,0085, Caterpillar 0,0866, Ford −0,0232, FedEx 0,0943, General Motors 0,0916, Hewlett-Packard 0,0345, Kimberly-Clark 0,2296, Mellon 0,0495, New York Times 0,1790, Procter & Gamble 0,2651, Chicago Tribune 0,0168 und Texas Instruments −0,0080.
 - Die Hauptkomponentenanalyse der Stichprobenkovarianz der fünf Monats-Logrenditen von IBM, Hewlett-Packard, Intel, J.P. Morgan Chase und Bank of America hat die Eigenwerte 284,17, 112,93, 57,43, 46,81 und 29,87, die Anteile 0,535, 0,213, 0,108, 0,088 und 0,056 sowie die kumulierten Anteile 0,535, 0,748, 0,856, 0,944 und 1.
 - Für Hang Seng und Nikkei 225 beträgt der EWMA-Parameter lambda etwa 0,9305.
+- Im Beispiel ist die Kovarianz 338,44 geteilt durch 24 gleich 14,1. Das Regressions-Beta ist diese Kovarianzbeziehung geteilt durch die Benchmark-Abweichungsquadratsumme, 338,44 geteilt durch 338,83 gleich 1,0.
+- Für die Aktien X und Y ist E(XY) = (4.000)(1.000)(0,5) + (−2.000)(0)(0,5) = 2.000.000, das Produkt der Mittel (1.000)(500) = 500.000 und die Kovarianz 1.500.000.
+- Die Portfoliovarianz ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000.
+- Für die Tagesüberschussrenditen von OIH, RKH und RTH, abzüglich 0,04/252, ist die annualisierte Kovarianz 252 mal die Stichprobenkovarianz. Die Matrix lautet zeilenweise 0,1109, 0,0200, 0,0183; 0,0200, 0,0372, 0,0269; 0,0183, 0,0269, 0,0420.
+- Die negative kurzfristige Kovarianz der Elsevier-Aktien ENL und RUK erklärt, warum ihre Spread-Volatilität in den ersten sechs Monaten 1999 über beiden Einzelvolatilitäten liegt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -242,5 +457,48 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 628–647 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-034-p628-p647|S. 628–647]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-035-p647-p666|S. 647–666]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-036-p666-p685|S. 666–685]]
+- Financial Statement Analysis and Security Valuation 5e -- Stephen H_ Penman, Professor -- 5_ ed, New York, NY, 2012 -- McGraw-Hill School Education -- isbn13 9780071326407 -- 1bc02ca6faf08795dfa9eb150972f92a -- Anna.pdf, S. 115–134 → [[Trading/Pilot/blocks/financial-statement-analysis-and-security-valuation-5e-stephen-h/financial-statement-analysis-and-security-valuation-5e-stephen-h-block-007-p115-p134|S. 115–134]]
+- Financial Statement Analysis and Security Valuation 5e -- Stephen H_ Penman, Professor -- 5_ ed, New York, NY, 2012 -- McGraw-Hill School Education -- isbn13 9780071326407 -- 1bc02ca6faf08795dfa9eb150972f92a -- Anna.pdf, S. 134–153 → [[Trading/Pilot/blocks/financial-statement-analysis-and-security-valuation-5e-stephen-h/financial-statement-analysis-and-security-valuation-5e-stephen-h-block-008-p134-p153|S. 134–153]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-005-p077-p096|S. 77–96]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 191–210 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-011-p191-p210|S. 191–210]]
+- Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-005-p077-p096|S. 77–96]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 305–324 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-017-p305-p324|S. 305–324]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 438–457 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-024-p438-p457|S. 438–457]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 457–476 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-025-p457-p476|S. 457–476]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-027-p495-p514|S. 495–514]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 514–533 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-028-p514-p533|S. 514–533]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 552–571 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-030-p552-p571|S. 552–571]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 39–58 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-003-p039-p058|S. 39–58]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 58–77 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-004-p058-p077|S. 58–77]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 77–96 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-005-p077-p096|S. 77–96]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 96–115 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-006-p096-p115|S. 96–115]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 115–134 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-007-p115-p134|S. 115–134]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-011-p191-p210|S. 191–210]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 210–229 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-012-p210-p229|S. 210–229]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 267–286 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-015-p267-p286|S. 267–286]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 117–136 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-009-p117-p136|S. 117–136]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-006-p096-p115|S. 96–115]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 115–134 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-007-p115-p134|S. 115–134]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-002-p020-p039|S. 20–39]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-006-p096-p115|S. 96–115]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-009-p153-p172|S. 153–172]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-015-p267-p286|S. 267–286]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-016-p286-p305|S. 286–305]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-019-p343-p362|S. 343–362]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-021-p381-p400|S. 381–400]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 400–419 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-022-p400-p419|S. 400–419]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 419–438 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-023-p419-p438|S. 419–438]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 590–609 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-032-p590-p609|S. 590–609]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 609–628 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-033-p609-p628|S. 609–628]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 780–799 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-042-p780-p799|S. 780–799]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 818–837 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-044-p818-p837|S. 818–837]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
 
 ## Verwandte Themen

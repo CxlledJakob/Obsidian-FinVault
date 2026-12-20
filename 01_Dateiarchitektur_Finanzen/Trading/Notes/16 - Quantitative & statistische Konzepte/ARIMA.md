@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # ARIMA
@@ -21,6 +21,8 @@ aktualisiert: 2026-11-05
 - Lässt man im AR-Polynom eines ARMA-Modells die charakteristische Wurzel 1 zu, entsteht das autoregressive integrierte Moving-Average-Modell; es ist unit-root-nichtstationär, weil das AR-Polynom eine Einheitswurzel hat.
 - McLeod und Li (1983) prüfen ein ARMA(p, q), indem sie die Ljung-Box-Statistik auf die Autokorrelationen der quadrierten Residuen anwenden.
 - Das lokale Trendmodell ohne Messfehler, σe gleich 0, ist ein ARIMA(0,1,0), weil dann yt gleich dem Random Walk μt ist. Mit Messfehler, σe größer 0, ist yt ein ARIMA(0,1,1).
+- Box und Jenkins (1976) analysieren und prognostizieren univariate Zeitreihen mit einem autoregressiven integrierten Moving-Average-Modell; ein Wert der Reihe ist eine Linearkombination vergangener Werte und vergangener Fehler, der Schocks.
+- ARIMA(p, d, q) bezeichnet den Grad p des autoregressiven Teils, den Grad d der Differenzenbildung und den Grad q des Moving-Average-Prozesses.
 
 ## Kernaussagen
 
@@ -92,9 +94,35 @@ aktualisiert: 2026-11-05
 - Die j-Schritt-Prognose eines Zustandsraummodells ist analog zu ARMA-Modellen der bedingte Erwartungswert yt(j) = E(yt+j | Ft).
 - Moving-Average-Parameter eines ARMA-Modells sind nichtlineare Parameter; ihre bedingte Posterior hat keine geschlossene Form, sodass Gibbs-Sampling selbst mit Metropolis–Hastings aufwendig wird.
 - Für die wöchentlichen US-Treasury-Zinsänderungen wurde in Kapitel 2 eine lineare Regression mit MA(1)-Fehler verwendet; hier wird stattdessen ein AR(2)-Fehlerprozess angesetzt.
+- Die moderne Zeitreihenanalyse wurzelt in der ARIMA-Methodik, auch wenn seither fast zahllose Erweiterungen und Verallgemeinerungen entstanden sind.
+- Die Parameter p, d und q sind nichtnegative ganze Zahlen.
+- Gleichung 5.1 schreibt das Modell so: (1 minus die Summe von i gleich 1 bis p von φi mal L hoch i) mal (1 minus L) hoch d mal Xt gleich μ plus (1 plus die Summe von i gleich 1 bis q von θi mal L hoch i) mal εt.
+- Xt ist die Zeitreihe, t eine ganze Zahl, L der Lag-Operator mit L hoch k mal Zt gleich Zt minus k, μ der Gesamtmittelwert, φi die Parameter der Autoregression, θi die des Moving Average und εt die Fehlerterme.
+- ARIMA und seine Abkömmlinge und Verwandten sind äußerst flexibel und geben starken Einblick in Zeitreihenphänomene. Sie sind stark darin, Trends und Saisonalität zu diagnostizieren und zu prognostizieren.
+- Die Reihe Yt heißt ARIMA(p, d, q), wenn die d-fach differenzierte Reihe Xt = ∇ hoch d von Yt ein ARMA(p, q) ist; der Differenzenoperator ist ∇Yt = Yt − Yt−1, und für d > 1 ist ∇ hoch d gleich ∇ hoch d−1 angewandt auf Yt − Yt−1.
+- Für d größer als 1 sind ARIMA-Prozesse nichtstationär; einmaliges oder mehrmaliges Differenzieren soll eine offensichtlich nichtstationäre Reihe in eine Reihe überführen, die sich plausibel durch einen stationären ARMA-Prozess beschreiben lässt.
+- Integrated meint hier einen nichtstationären Prozess, der durch Differenzieren stationär werden kann.
+- Modelliert man die täglichen Logrenditen einer Preisreihe St durch einen ARMA(p, q), dann folgt die logarithmierte Preisreihe ln St einem ARIMA(p, 1, q).
+- Die Box-Jenkins-Prognose verwendet angepasste ARMA- oder ARIMA-Modelle.
+- Exponentielles Glätten ist, obwohl oft als modellfrei angesehen, die natürliche Prognose über den bedingten Erwartungswert für ein nichtstationäres ARIMA(0, 1, 1).
+- Beim IGARCH(1, 1) erfüllt die quadrierte Reihe ∇X²t = α0 − (1 − α1) Vt−1 + Vt und erinnert an ein ARIMA(0, 1, 1); Vt ist aber weder weißes Rauschen noch eine Martingaldifferenz im Sinn der Definition, weil E(σ²t) unendlich und damit E|Vt| nicht definiert ist.
+- Der Moving-Average-Teil eines ARIMA ist hier keine gleichgewichtete Fenster-Mittelung, sondern eine mathematische Kurzform für einen sehr langen Durchschnitt vergangener Werte, geschrieben als Durchschnitt weniger imaginärer Terme.
+- Integrated bedeutet eine Differenzenbildung, bevor die autoregressive Struktur untersucht wird: zeigen die Tagesdifferenzen zt = pt minus pt−1 Autoregression, heißt das Modell der Rohpreisreihe integrierte Autoregression.
+- Die EWMA-Prognosefunktion ist als optimale Prognose eines integrierten Modells herleitbar.
+- Multivariate ARIMA-Formen können sehr verwickelte Strukturen abbilden, einschließlich gleichzeitiger und verzögerter Rückkopplung zwischen den Reihen.
+- ARFIMA-Modelle erfassen langfristige serielle Abhängigkeit, indem sie nach fraktionaler Differenzenbildung ARMA-Modelle anpassen, und umgehen so die Parameterzahl einer Autoregression sehr hoher Ordnung.
+- Das Dynamic Linear Model enthält ARIMA-Modelle als Sonderfälle.
 
 ## Funktionsweise
 
+- Das Modell lautet wt = φ1 wt−1 + … + φp wt−p + θ0 − θ1 at−1 − … − θq at−q + εt; wt ist die Originalreihe oder ihre Differenz vom Grad d, die φ sind die autoregressiven Parameter, θ0 die Konstante, die θ die Moving-Average-Parameter und εt unabhängige Störungen.
+- ARIMA-Modelle passen, solange die Daten keinen Zeittrend und keine Abhängigkeit von äußeren Ereignissen oder Variablen zeigen.
+- Saisonalität wird als SARIMA(p, d, q) × (p, d, q)s=n geschrieben; s ist der saisonale Parameter der Länge n.
+- Die meisten Gewinn-Zeitreihenmodelle nutzen den vierteljährlichen Gewinn je Aktie. Bathke und Lorek (1984) nennen drei brauchbare Modelle, sämtlich saisonale ARIMA, weil der Quartalsgewinn je Aktie stark saisonal ist.
+- Foster (1977) setzt SARIMA(1, 0, 0) × (0, 1, 0)s=4 an: EPSt = φ1 EPSt−1 + EPSt−4 − φ1 EPSt−5 + θ0 + εt.
+- Griffin und Watts ergänzen einen Moving-Average-Parameter, SARIMA(0, 1, 1) × (0, 1, 1)s=4: EPSt = EPSt−1 + EPSt−4 − EPSt−5 − θ1 εt−1 − Θ εt−4 − Θ θ1 εt−5 + εt; θ1 ist der MA(1)-Parameter, Θ der saisonale MA-Parameter erster Ordnung, εt die Störung am Quartalsende.
+- Brown und Rozeff (1979) nutzen SARIMA(1, 0, 0) × (0, 1, 1)s=4: EPSt = φ1 EPSt−1 + EPSt−4 − φ1 EPSt−5 + θ0 − Θ εt−4.
+- Die meisten Statistik- und Tabellenkalkulationsprogramme haben Zeitreihenfunktionen, weil alle diese Verfahren rechenintensiv sind.
 
 ## Voraussetzungen
 
@@ -105,10 +133,17 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- Zeitreihenmodelle sagen den Gewinn je Aktie des nächsten Quartals besser voraus als naive Modelle aus vergangenen Gewinnen; der Prognosefehler, tatsächlicher minus prognostizierter Gewinn je Aktie, ist im Schnitt kleiner. Der Vorsprung schwindet bei längeren Horizonten, was auf nicht stationäre Parameter deutet.
+- Kein einzelnes Modell minimiert den Prognosefehler für jede Firma. Der Gewinn daraus, je Firma das beste Modell statt eines gemeinsamen Modells zu nehmen, ist relativ klein.
+- Die Modelle brauchen viele Beobachtungen und werden deshalb auf Quartalsgewinne gebaut. Die meisten Firmen haben nur 10 bis 15 Jahre, also 40 bis 60 Quartale; Schätzfehler der Parameter und der Prognosen sind groß. Schätzen lässt sich ab etwa 30 Beobachtungen, der Fehler sinkt mit mehr Beobachtungen.
+- Der Vorsprung gegenüber naiven Schätzungen lässt nach, sobald der Horizont über wenige Quartale hinausgeht. Bewertungen brauchen Mehrjahresprognosen, deshalb bleibt der Nutzen begrenzt. Studien zufolge schlagen Analystenprognosen selbst die besten Zeitreihenmodelle.
+- Am besten arbeiten die Modelle bei langer Gewinnhistorie und Parametern, die sich nicht deutlich verschoben haben. In der Bewertung übersteigen die Kosten meist den Nutzen.
 
 ## Risiken und Grenzen
 
 - Überdifferenzierung kann entstehen, wenn einzelne Komponenten eines kointegrierten Systems differenziert werden. Vermutet man das, wird die exakte Maximum-Likelihood-Methode wichtig.
+- ARIMA-Modelle haben diejenigen durchweg enttäuscht, die damit Finanzphänomene prognostizieren wollten.
+- Selbst eine einführende Darstellung der Kernbegriffe läge außerhalb des vorgesehenen Rahmens dieses Buchs.
 
 ## Beispiele
 
@@ -119,6 +154,7 @@ aktualisiert: 2026-11-05
 
 ## Unterschiedliche Quellenpositionen
 
+- Akademische Forschung, beschrieben bei Givoly und Lakonishok (1984), zeigt die Überlegenheit der Schätzungen des Value Line Investment Survey gegenüber anspruchsvollen Zeitreihenmodellen.
 
 ## Eigene Erkenntnisse
 
@@ -144,5 +180,11 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-035-p647-p666|S. 647–666]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-036-p666-p685|S. 666–685]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
+- INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 286–305 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-016-p286-p305|S. 286–305]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-011-p191-p210|S. 191–210]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-008-p134-p153|S. 134–153]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-009-p153-p172|S. 153–172]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-010-p172-p191|S. 172–191]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen

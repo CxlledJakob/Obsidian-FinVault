@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Momentumwechsel
@@ -27,6 +27,8 @@ aktualisiert: 2026-10-30
 - Die langsame Linie eines Indikators ist gewöhnlich nur ein gleitender Durchschnitt der schnellen Linie und reagiert langsamer auf eine Momentumänderung.
 - Eine bärische Momentumumkehr ist der Wechsel von einem bullischen zu einem bärischen Momentumtrend; bei einem Zweilinien-Indikator kreuzt die schnelle Linie unter die langsame.
 - Eine bullische Momentumumkehr ist der Wechsel von einem bärischen zu einem bullischen Momentumtrend; die schnelle Linie kreuzt über die langsame.
+- Momentum-Trendumkehren sind neben den Momentum-Eigenschaften eine der zwei großen Gruppen der Momentum-Deutung.
+- Momentum ist ein kurzfristiger Schub, der gegen den aktuellen Trend laufen kann; der Trend ist die allgemeine Richtung über einen hinreichend langen Zeitraum.
 
 ## Kernaussagen
 
@@ -61,6 +63,16 @@ aktualisiert: 2026-10-30
 - Eine bärische Umkehr der niedrigeren Zeitebene, nachdem die höhere die überkaufte Zone erreicht hat, fällt oft mit einem Hoch der höheren Zeitebene zusammen. Der Stop wird dann sehr nah am Markt nachgezogen.
 - Momentum-Umkehren entstehen nicht immer in den überkauften oder überverkauften Zonen.
 - Eine bärische Wochenumkehr aus der überkauften Zone wird typischerweise von seitwärts bis abwärts über mehrere Wochen gefolgt. Longs sind erst wieder zulässig, wenn das Wochenmomentum überverkauft ist oder bullisch umkehrt.
+- Verschiebungen in der Breite der Kauf- und Verkaufssignale, etwa aus Bollinger-Bändern über NYSE-Aktien, sollten Marktwendepunkten vorausgehen.
+- Die Kombinationen aus hohem oder niedrigem Kauf und hohem oder niedrigem Verkauf waren entscheidend dafür, wann Stärke und Schwäche zur Fortsetzung oder zur Umkehr bereit waren.
+- Abnehmender Kauf- oder Verkaufsdruck geht Umkehren generell voraus.
+- Der Kaufdruck, die kumulative Summe der Upticks, fällt sehr häufig, während Märkte toppen, auch wenn der Verkaufsdruck zunimmt.
+- Der kumulative TICK gipfelt nicht selten vor dem Preis, und einzelne TICK-Werte bilden vor dem Preis einen Boden.
+- Das Momentum des kumulativen TICK neigt dazu, in mittleren Marktzyklen vor dem Preis zu gipfeln und zu boden.
+- Divergenzen mit sehr starkem oder schwachem Druck nur beim Dow TICK und nicht beim NYSE TICK fand Steenbarger häufig nahe zyklischen Wendepunkten.
+- An wichtigen Tiefs fällt der NYSE TICK bei weiterer Schwäche auf höhere Tiefs. Scheitert das Verkaufen daran, frische Preistiefs zu erzeugen, sind die Verkäufer oft erschöpft, und die nächste Zyklusphase beginnt.
+- Zyklen ändern sich, weil sich etwas unter den Preistreibern geändert hat, etwa Makroökonomie, Geldpolitik oder Geopolitik.
+- Zeichen von US-Stärke und einer höher eingepreisten Wahrscheinlichkeit von Fed-Zinserhöhungen, mit starkem Dollar und Verkauf von Festzins und Aktien, waren ein Hinweis auf einen möglichen Zykluswechsel bei Aktien.
 
 ## Funktionsweise
 
@@ -91,12 +103,21 @@ aktualisiert: 2026-10-30
 - Nach einer Momentum-Umkehr auf der kleineren Zeitebene in Richtung des Momentums der größeren Zeitebene wird der Einstiegspreis einen Tick über oder unter dem letzten abgeschlossenen Balken nachgezogen.
 - Der Einstiegspreis wird mit jedem neuen Balken angepasst, solange der Trade nicht ausgeführt ist und das Momentum der kleineren Zeitebene keine weitere Umkehr in die Gegenrichtung gemacht hat.
 - Der Trade wird nur eingegangen, wenn der Markt ein Balkhoch oder Balkentief in Handelsrichtung nimmt.
+- Jede Marktbewegung in jeder Zeitebene lässt sich mit zwei Kriterien beschreiben: Trägheit als Steigung des schnellen EMA und Kraft als Steigung des MACD-Histogramms.
+- Steigt der letzte Histogramm-Balken gegenüber dem vorigen oder ist er weniger tief, drückt die Kraft nach oben. Liegt er tiefer, drückt die Kraft nach unten. Die Lage über oder unter null ist dafür unerheblich.
+- Steigen beide Indikatoren, ist der Balken grün und bullisch. Fallen beide, ist er rot und bärisch. Laufen sie gegeneinander, ist er blau und neutral, und nichts ist verboten.
+- Besonders bedeutsam ist ein steigendes Histogramm unter null für Grün und ein fallendes Histogramm über null für Rot.
+- Eine sehr steile Momentumkurve, sehr überverkauft auf kurzen Zeitrahmen und stark auf langen, hat in der Vergangenheit im Allgemeinen eine Rally gebracht und fasst einen Dip in einem Aufwärtstrend.
+- Die gegenläufige Form, überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent bei den 100- und 200-Tage-Perioden, ist ein anderes Bild von Stärke und Schwäche.
+- Nicht nur die Form der Kurve, sondern ihre Bewegung von Tag zu Tag trägt die Information.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Professionelle Trader nutzen den Rate of Change, um den Punkt zu bestimmen, an dem das Momentum die Richtung wechselt.
+- In der Kategorieliste des Autors steht der Rate of Change unter der Volatilität.
 
 ## Regeln und Kriterien
 
@@ -141,9 +162,18 @@ aktualisiert: 2026-10-30
 - Ist das höhere Tagesmomentum bärisch überverkauft und das Tief in der Lage einer Welle 5 von 5, wird der Schutzstop näher an den Markt gezogen.
 - Wird der Einstieg ausgeführt, liegt der initiale Schutzstop einen Tick unter dem Swing-Tief oder über dem Swing-Hoch, das vor dem Einstieg entstanden ist.
 - Eine vollständig objektive Ausstiegsform zieht den Stop nach einer Momentum-Umkehr am One-Bar-High oder One-Bar-Low nach.
+- Nulllinien-Kreuze von Oszillatoren erzeugen die meiste Zeit zu viele Whipsaws für einen praktischen Nutzen. Ausnahmen gibt es vor allem bei langfristigen Zeitrahmen. Die langfristige Historie muss zeigen, dass der Ansatz für den gewählten Titel und Zeitrahmen trägt.
+- Durchstoßen Preis und Momentum gleichzeitig ihre Trendlinien, ist das Signal gewöhnlich viel stärker.
+- Eine negative Divergenz wird zum Verkauf, wenn ein Trendbruch im Preis sie bestätigt. Eine weitere Divergenz kann sich noch bilden.
+- Ein automatisches System, das Grün kauft und Rot shortet, fing im Backtest jeden Trend, wurde in Trading-Ranges aber zersägt, weil es zwischen Grün und Rot umsprang. Das Impulse-System ist deshalb ein Zensursystem.
+- Ist der Wochen- oder der Tagesbalken rot, ist kein Kauf erlaubt. Ist einer von beiden grün, ist kein Shorten erlaubt.
+- Die besten Signale für Wendepunkte kommen vom Verschwinden von Grün oder Rot. Die beste Kaufzeit ist unmittelbar nachdem Rot verschwindet.
+- Zeigt bei einem erwarteten Boden auch nur Woche oder Tag weiter Rot, ist der Abwärtstrend in Kraft und Kaufen nicht erlaubt.
 
 ## Risiken und Grenzen
 
+- Oszillatoren arbeiten schlecht in linearen Aufwärtstrends, linearen Abwärtstrends und in jedem Verlauf ohne normalen zyklischen Rhythmus. Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise, bis der Preis bestätigt.
+- Was wie ein Auslaufen von Momentum aussah, war bei anziehendem Volumen und trendenden Indizes eine Pause in einer impulsiven Bewegung nach oben und keine Umkehr.
 
 ## Beispiele
 
@@ -216,5 +246,10 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 251–270 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-018-p251-p270|S. 251–270]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 270–289 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-019-p270-p289|S. 270–289]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 115–134 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen

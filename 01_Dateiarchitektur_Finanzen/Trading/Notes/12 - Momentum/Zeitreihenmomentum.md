@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-14
 ---
 
 # Zeitreihenmomentum
@@ -20,6 +20,10 @@ aktualisiert: 2026-11-01
 
 - Zeitreihenmomentum bedeutet, dass vergangene Renditen einer Preisreihe positiv mit ihren künftigen Renditen korreliert sind, nach Moskowitz, Yao und Pedersen 2010.
 - Zeitreihenmomentum bezeichnet die positive Korrelation der vergangenen und der künftigen Renditen einer Preisreihe.
+- Moskowitz, Ooi und Pedersen (2012) nennen das absolute oder longitudinale Momentum Time-Series-Momentum.
+- Longitudinal wäre der passendere Name, weil Preiszeitreihen die Grundlage jedes Momentums sind und nicht nur dieser einen Form.
+- Absolutes Momentum ist der vom Autor bevorzugte Name, analog zu absoluten Renditen, die nur das Asset selbst betreffen.
+- Absolutes Momentum wird auch Zeitreihenmomentum genannt. Betrachtet wird nur die eigene Überschussrendite eines Assets über die Lookback-Periode, nicht die Performance gegenüber anderen Assets.
 
 ## Kernaussagen
 
@@ -69,6 +73,27 @@ aktualisiert: 2026-11-01
 - Von den vier Hauptursachen wirkt intraday alle außer der Persistenz der Rollrendite, weil deren Betrag und Volatilität intraday zu klein sind.
 - Auf der kürzesten Skala erzeugen Bid-Ask-Ungleichgewicht, Änderungen im Orderflow und ungleich verteilte Stop-Orders Zeitreihenmomentum.
 - Dass Ereignisse Zeitreihenmomentum erzeugen, ist lange bekannt; der Text stellt Forschung zu den einzelnen Ereigniskategorien vor, und die Dauer wird kürzer, je bekannter der Effekt ist.
+- Ein 12-Monats-Lookback hatte bei einmonatiger Haltedauer die höchste statistische Signifikanz unter den Lookbacks von 1 bis 48 Monaten.
+- Die Gewinne waren für jedes der 58 untersuchten Assets positiv.
+- Die annualisierte Sharpe Ratio lag über alle Märkte über 1, rund das 2,5-Fache der Sharpe Ratio ohne Momentum, bei geringer Korrelation zu passiven Benchmarks und zu den Standard-Pricing-Faktoren.
+- Die Renditen waren am größten, wenn die Aktienmarktrenditen am extremsten waren.
+- Hurst, Ooi und Pedersen (2012) finden diese Form zurück bis 1903 profitabel, über 59 Märkte und vier Assetklassen, und nach Kosten sowie 2 und 20 Gebühren bei einer Sharpe Ratio von 1.
+- Die monatlichen Korrelationen zum S&P 500 und zu zehnjährigen US-Treasuries betrugen über 1903 bis 2011 jeweils nur minus 0,05.
+- Es besteht eine signifikante positive Autokovarianz zwischen der Rendite im folgenden Monat und der Überschussrendite des vergangenen Jahres, nach Moskowitz, Ooi und Pedersen (2012).
+- Zu relativem Strength-Momentum ist viel mehr geforscht worden als zu absolutem oder Zeitreihenmomentum.
+- Zeitreihenmomentum in dieser Form ist Trendfolge. Es funktioniert in extremen Umgebungen, über Rohstoffe, Aktienindizes, Anleihemärkte und Währungspaare und zurück bis zur Jahrhundertwende, nach Hurst, Ooi und Pedersen (2012).
+- Es lässt sich auf jedes Asset oder Portfolio anwenden, ohne andere Assets aus dem Beitrag zu drängen. Die Baseline ist long bei positiver Überschussrendite über die Formationsperiode und wechselt bei negativer Überschussrendite in 90-Tage-Treasury-Bills.
+- Von 1974 bis 2012 hat jedes geprüfte Asset mit zwölfmonatigem absolutem Momentum höhere Sharpe Ratio, niedrigeren Maximum Drawdown und mehr profitable Monate.
+- Die besten Formationsperioden clustern bei zwölf Monaten, im Einklang mit relativem Momentum, dessen beste Längen von 3 bis 12 Monaten reichen und ebenfalls bei 12 Monaten clustern. Zwölf Monate Formation und ein Monat Haltung sind die übliche Forschungs-Benchmark.
+- Absolutes Zeitreihenmomentum erkennt den Regimewechsel und senkt damit das Abwärtsrisiko von Long-only, was relatives Momentum nicht in derselben Weise leistet, nach Antonacci (2012).
+- Moskowitz et al. (2012) fanden eine Look-back-Periode von 12 Monaten als beste, wenn Absolute Momentum auf 58 liquide Futuresmärkte von 1969 bis 2009 angewendet wird.
+- Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
+- Cutler, Poterba und Summers (1991) finden 1960 bis 1988 in den Überschussrenditen von Aktien-, Anleihe- und Devisenindizes über Horizonte von einem Monat bis einem Jahr überwiegend positive Autokorrelationen.
+- Die durchschnittliche Einmonats-Autokorrelation beträgt bei Aktien-Überschussrenditen weltweit und in den USA etwa 0,1, bei Anleihen weltweit etwa 0,2 und in den USA etwa null.
+- Über drei bis fünf Jahre ist die Autokorrelation der Aktienrenditen in vielen Märkten relativ schwach negativ, nach Fama und French (1988), Poterba und Summers (1988) und Cutler et al. (1991).
+- Positive Autokorrelationen über relativ kurze Horizonte können aus der langsamen Aufnahme von Nachrichten in die Kurse entstehen.
+- Die aggregierte Zeitreihe von Aktien- und Anleiherenditen liefert oft nicht genug Information, um effiziente Märkte zu verwerfen; die meisten Anomalien, die das Modell erklären soll, liegen im Querschnitt der Aktienrenditen.
+- Lehmann (1990) findet Autokorrelationen auf Tageshorizont; sie lassen sich über Geld-Brief-Schwankungen der notierten Preise erklären und gelten nicht als nötig für das Verhaltensmodell.
 
 ## Funktionsweise
 
@@ -83,6 +108,9 @@ aktualisiert: 2026-11-01
 - Das sauberere Signal ist deshalb die verzögerte Rollrendite statt der verzögerten Gesamtrendite, long über einer Schwelle, short unter der negativen Schwelle, sonst flach.
 - Das Rebalancing gehebelter ETFs erzeugt kurzfristiges Momentum in Richtung der Marktrendite seit dem vorigen Schluss.
 - Die TU-Momentum-Strategie kauft den TU-Future bei positiver und verkauft ihn bei negativer 12-Monats-Rendite und hält die Position einen Monat.
+- Betrachtet wird die Überschussrendite über Treasury Bills in einem Lookback: über null ist das Zeitreihenmomentum positiv, unter null negativ.
+- Zeitreihenmomentum entspricht ungefähr relativem Momentum eines Assets, das mit Treasury Bills gepaart ist.
+- Zeitreihenmomentum ist eine Wette darauf, dass die serielle Korrelation der Renditen anhält.
 
 ## Voraussetzungen
 
@@ -92,6 +120,9 @@ aktualisiert: 2026-11-01
 
 ## Regeln und Kriterien
 
+- Der Princeton University Index misst das Rendite-Momentum jedes Rohstoffs über die vergangenen sechs bis zwölf Monate und erhöht das Exposure, wenn dieses Momentum positiv ist.
+- Die Szenarien der nächsten fünf Tage hängen unter anderem von den jüngeren Momentum-Renditen ab.
+- Dynamisches DEO nutzt die Trendeigenschaft der Zinssätze.
 
 ## Risiken und Grenzen
 
@@ -146,5 +177,10 @@ aktualisiert: 2026-11-01
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-011-p144-p163|S. 144–163]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 163–165 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-012-p163-p165|S. 163–165]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 166–179 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-013-p166-p179|S. 166–179]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 77–96 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-005-p077-p096|S. 77–96]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 134–153 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-008-p134-p153|S. 134–153]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 115–134 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-007-p115-p134|S. 115–134]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
 
 ## Verwandte Themen

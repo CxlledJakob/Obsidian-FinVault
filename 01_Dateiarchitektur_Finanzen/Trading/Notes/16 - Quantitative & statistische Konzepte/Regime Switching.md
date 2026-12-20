@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Regime Switching
@@ -19,6 +19,9 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Ein Regimewechsel ist der Übergang von einem Marktregime in ein anderes, etwa von einem Mean-Reversion-Muster zu einem Momentum-Muster.
+- Ersetzt man die konstante Intensität eines Poisson-Prozesses durch eine Markov-Kette mit endlichem Zustandsraum, entsteht ein Regime-Switching-Modell: in jedem Zustand hat die Intensität ein anderes konstantes Niveau, und der Prozess verweilt dort eine exponentialverteilte Zeit, bevor er in einen anderen Zustand springt.
+- Ein Regimewechsel liegt vor, wenn sich die Struktur des Finanzmarkts oder das makroökonomische Umfeld so stark ändert, dass zuvor profitable Strategien ihre Profitabilität verlieren.
+- Renditen und Zins gehorchen einem Markov-Prozess mit N tief j Zuständen der Ökonomie. Zahl der Anlagen, Leerverkaufsmenge, Zins und Aufzinsungsfaktoren hängen vom Zustand m am Entscheidungspunkt und vom Folgezustand n ab. P tief i m n ist die Übergangswahrscheinlichkeit von m nach n.
 
 ## Kernaussagen
 
@@ -95,6 +98,49 @@ aktualisiert: 2026-11-05
 - In Zustand i gilt rt = βi√ht + √ht εt und ht = αi0 + αi1 ht−1 + αi2 a²t−1; die Übergänge sind P(st = 2 | st−1 = 1) = e1 und P(st = 1 | st−1 = 2) = e2 mit 0 < ei < 1, und ein kleines ei bedeutet Verharren im Zustand i mit erwarteter Dauer 1/ei.
 - Zur Identifizierbarkeit gilt β2 > β1, sodass Zustand 2 die höhere Risikoprämie trägt; die Beschränkung dient nur der eindeutigen Beschriftung der Zustände.
 - Weil die Rendite von der Volatilität abhängt, ist sie seriell korreliert; künftige Zustände sind unbekannt, die Prognose ist eine Mischung über Zustandskonfigurationen, und die Punktprognose hat oft hohe Unsicherheit.
+- Das Parity-Portfolio mit Absolute Momentum umging durch Anpassung an den Regimewechsel die großen Aktienmarkteinbrüche seit Datenbeginn 1974.
+- Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes nutzen.
+- Das Regime-Switching-Modell ist der Spezialfall eines doppelt stochastischen Poisson-Prozesses, in dem die Intensität eine Markov-Kette ist. Alternativ kann die Intensität eine Diffusion sein.
+- Doppelt stochastische Zufallszeiten entsprechen dem ersten Sprung eines doppelt stochastischen Poisson-Prozesses.
+- Regimewechsel können bedeuten, dass Finanzdaten einer früheren Periode nicht zu dem Modell passen, das heute gilt.
+- Große Wechsel entstehen durch Änderungen der Marktregulierung, etwa die Dezimalisierung der Aktienkurse oder die Abschaffung der Leerverkaufsregel, auf die Kapitel 5 anspielt.
+- Sie entstehen auch durch makroökonomische Ereignisse wie den Zusammenbruch der Subprime-Hypotheken.
+- Solche Wechsel lassen sich in ein aufwendiges Supermodell fassen, wie in Beispiel 7.1.
+- Einfacher ist die Forderung, dass das Modell auf den jüngeren Daten gut abschneidet.
+- Nach den einfachen Diagnosen, Softwarefehler, abweichende Trades, zu hohe Ausführungskosten und Market Impact illiquider Titel, bleiben Data-Snooping-Bias und Regimewechsel die zwei gefürchtetsten Ursachen dafür, dass der Live-Handel hinter dem Backtest zurückbleibt.
+- Zwei öffentlich bekannte Regimewechsel der Markt- und Regelstruktur sind die Dezimalisierung und die Abschaffung der Plus-Tick-Regel.
+- Vor Anfang 2001 liefen US-Kurse in Vielfachen von einem Sechzehntel und einem Achtzehntel eines Penny. Seit dem 9. April 2001 sind alle US-Aktien dezimal. Das trifft Statistical Arbitrage besonders, weil die Dezimalisierung Reibungen der Preisfindung senkt und diese Strategien überwiegend als Market Maker von genau diesen Reibungen leben.
+- Backtests der Statistical Arbitrage vor 2001 sind deshalb voraussichtlich weit besser als die heutige Performance.
+- Bis Juni 2007 durfte eine Aktie nur auf einem Plus-Tick oder Zero-Plus-Tick leerverkauft werden. Backtests, die frühere Tage enthalten, können Shorts zeigen, die so nicht oder nur mit großem Slippage möglich waren, und die Performance vor 2007 gegenüber der damals realisierbaren überhöhen.
+- Davon getrennt sind Titel hard to borrow, besonders Small Caps und illiquide Namen. Ohne Verleiher war ein historisch profitabler Short nicht möglich.
+- Neben diesen bekannten Wechseln kann es leisere Regimewechsel in der eigenen Titelgruppe geben, die kaum bekannt und für die Profitabilität ebenso störend sind.
+- Ein Modell, das Regimewechsel automatisch erkennt, wird als Sonderthema in Kapitel 7 behandelt.
+- Phasen von Mean Reversion und von Trend sind Regime. Der Wechsel zwischen ihnen ist ein eigenes Thema. Bullen- und Bärenmärkte sind Regime, und die Vorhersage solcher Wendepunkte ist so alt wie die Märkte.
+- Wäre die Vorhersage des Wechsels von Bull zu Bear auch nur leicht erfolgreich, könnte sich die ganze Diskussion darauf beschränken. Die Schwierigkeit führt dazu, andere Regimearten zu suchen, die vorhandenen statistischen Werkzeugen zugänglicher sind.
+- Zwei Wechsel der Markt- und Regelstruktur, die nicht zurücksprangen, sind die Dezimalisierung der Aktienkurse 2003 und die Abschaffung der Plus-Tick-Regel 2007. Der Staat kündigt sie an. Die genauen Folgen sagen wenige voraus.
+- Weitere übliche Regime sind inflationär gegen rezessiv, hohe gegen niedrige Volatilität und Mean Reversion gegen Trend. Volatilitätswechsel sind für GARCH am zugänglichsten, nach Klaassen 2002. Die Prognosen helfen Optionshändlern und nicht Aktienhändlern.
+- Markov-Regime-Switching und Hidden-Markov-Modelle unterstellen konstante Übergangswahrscheinlichkeiten und sind für den Handel im Allgemeinen unbrauchbar, weil die Wahrscheinlichkeit des Wechsels aus dem ruhigen in das volatile Regime jederzeit nur sehr klein ist. Händler brauchen den Zeitpunkt, an dem diese Wahrscheinlichkeit gipfelt.
+- Turning-Points-Modelle data-minen nach Chai 2007. Inputs sind unter anderem die aktuelle Volatilität, die Rendite der Vorperiode, Änderungen des Verbrauchervertrauens, Ölpreisänderungen und Anleihepreisänderungen.
+- Schiller 2007 vermutet, das Crescendo der Medienrede über einen bevorstehenden Boom oder Bust sage einen Wendepunkt am Immobilienmarkt vorher.
+- Im GS-Beispiel steht eine große prozentuale Kursänderung als Stellvertreter für Zinsverschiebungen, Makrodaten oder Gewinnmeldungen, weil diese Nachrichten zum Zeitpunkt des Textes noch nicht in der Alphacet-Datenbank waren. Zusätzlich gilt ein N-Tage-Hoch oder -Tief unmittelbar vor diesem Sprung als Zeichen, dass das alte Regime zu Ende geht. N ist der Einfachheit halber 10 und selbst optimierbar.
+- Folge-Einstiegssignale überschreiben bereits aufgebaute Positionen, das ist die Voreinstellung.
+- Ein Perceptron, ein Typ neuronales Netz, gewichtet die Regeln auf einem gleitenden Fenster so, dass der Gesamtgewinn im Fenster maximal wird. Alternativ stehen ein genetischer Algorithmus und K-Nearest-Neighbor bereit.
+- Das Perceptron hält nicht starr N Tage. Jeden Tag entscheidet es Kauf, Verkauf oder nichts aus der neuesten Optimierung.
+- Dieselbe Suche lässt sich nach Einschätzung des Autors profitabel auf viele ETFs, Futures oder den Devisenhandel übertragen. Die Performance kann besser werden, wenn die Kursbewegung mit Makro- oder Unternehmensnachrichten bestätigt wird.
+- Mean-Reversion-Regime sind häufiger als Trendregime.
+- Trendregime werden gewöhnlich durch die Diffusion neuer Information, die Ausführung einer großen institutionellen Order oder durch Herdenverhalten ausgelöst.
+- Regimewechsel lassen sich manchmal mit einem Data-Mining-Ansatz und zahlreichen Eingabemerkmalen erkennen.
+- Faktormodelle haben typischerweise lange Drawdowns wegen Regimewechseln und eine relativ lange Haltedauer.
+- Regime Switching gehört zum Standardwerkzeug der Statistical Arbitrage, wie sie in diesem Buch beschrieben wird.
+- Wer lange halten muss, weil er zu groß ist, um Liquidität billig zu bekommen, setzt das Portfolio makroökonomischen Änderungen aus, also Regimewechseln, die großen Schaden anrichten können.
+- Auch bei tragfähigen Modellen lassen sich die gelegentlichen scharfen Drawdowns daraus nicht vermeiden. Langfristig kann die Strategie trotzdem profitabel bleiben.
+- Umbrüche und große Regimewechsel können etwa einmal im Jahrzehnt auftreten und trotzdem einzelne Strategien plötzlich töten.
+- Solange die Finanzmärkte sofortige Liquidität verlangen, bleibt eine profitable Nische für den quantitativen Handel.
+- Strategien verlieren mit der Zeit ihre Kraft, wenn mehr Händler sie aufgreifen. Es braucht fortlaufende Forschung, die neue Strategien nachliefert.
+- Die optimale Anlage- und Kreditpolitik ist zustandsabhängig. Der Anteil v tief i j m ist der Teil des Kapitals, der im Zustand m in Chance i investiert wird.
+- Ist die Zahl der Zustände in jeder Periode 1, sind die Renditen statistisch unabhängig, und für den Endnutzen x hoch 1/2 ist die Politik myopisch. Gibt es mehr als einen Zustand, hängen die optimalen Anteile schon eine Periode vor dem Horizont von den verschiedenen zustandsbedingten Maxima der nächsten Periode ab.
+- Nur der logarithmische Endnutzen induziert bei dieser Zustandsabhängigkeit myopische Kurzfristnutzen: der Nutzen im Zustand m ist log x plus einer zustands- und periodenabhängigen Konstanten.
+- Die modifizierte No-easy-money-Bedingung muss in jedem Zustand gelten: keine riskante Kombination, kein Leerverkauf und keine mischfinanzierte Kombination darf den zustandsabhängigen Zins mit Wahrscheinlichkeit 1 erreichen oder einen Verlust dagegen ausschließen. Sie ist eine Gleichgewichtsbedingung an alle Assetpreise.
 
 ## Funktionsweise
 
@@ -107,6 +153,33 @@ aktualisiert: 2026-11-05
 - Der Schwellenwert 0,04753 ist das 70. Perzentil und wird unter den Perzentilen 60, 65, …, 95 gewählt, weil er die Log-Likelihood maximiert; die Schwellenvariable ist xi−1.
 - Die gemeinsame Durationgleichung lautet ψi = 0,0013 + 0,1539 xi−1 + 0,8131 ψi−1, Standardfehler 0,0003, 0,0164 und 0,0215; ϵi folgt W(2,2756) bei xi−1 ≤ 0,04753 und W(2,7119) sonst, Standardfehler 0,0394 und 0,0717.
 - Bei derselben Schwelle 0,04753 betragen die Log-Likelihood-Werte für d = 2 und d = 3 6,069×10³ und 6,070×10³ und liegen unter dem Wert bei d = 1.
+- Der Anleger glaubt, die Welt wechsle zwischen zwei Regimes. In Regime 1 bestimmt Modell 1 die Gewinne und ist mean-reverting; in Regime 2 bestimmt Modell 2 die Gewinne und sie trenden. Keines der beiden Modelle ist ein Random Walk.
+- Beide sind Markov-Prozesse: die Gewinnänderung in t hängt nur von der Änderung in t−1 ab. Der Unterschied liegt in den Übergangswahrscheinlichkeiten.
+- π_L, die Wahrscheinlichkeit eines Folgeschocks mit gleichem Vorzeichen unter Modell 1, liegt zwischen 0 und 0,5; π_H unter Modell 2 liegt zwischen 0,5 und 1. Ein positiver Schock wird unter Modell 1 eher umgekehrt, unter Modell 2 eher fortgesetzt.
+- Auch der Regimewechsel ist Markov und in der Vorstellung des Anlegers fest: kleine λ1 und λ2, mit λ1 + λ2 < 1, sodass Wechsel selten sind. Der Anleger ist sicher, π_L, π_H und den Wechselprozess zu kennen.
+- Die unbedingte Wahrscheinlichkeit von Zustand 1 ist λ2/(λ1+λ2). Ist λ1 kleiner als λ2, hält er Modell 1 im Mittel für wahrscheinlicher. Die dokumentierten Effekte können auch bei λ1 > λ2 auftreten.
+- Er ändert die Regime und die Übergangswahrscheinlichkeiten nie, auch nach langer Datenreihe nicht. Er schließt nur, welches Regime gerade erzeugt: q_t ist die Wahrscheinlichkeit, dass der Schock in t aus Modell 1 kommt.
+- Zwei gleichgerichtete Schocks senken q, ein Vorzeichenwechsel erhöht q. Im Beispiel π_L = 1/3, π_H = 3/4, λ1 = 0,1, λ2 = 0,3, q_0 = 0,5 steigt q bis Periode 4 auf 0,94 und fällt nach fünf positiven Schocks in Periode 14 auf 0,36.
+- Proposition 1: glaubt der Anleger an dieses Regimewechsel-Modell, ist P_t = N_t/δ + Y_t (P1 − P2 q_t), mit Konstanten P1 und P2, die von π_L, π_H, λ1 und λ2 abhängen. Numerisch sind beide über den meisten interessierenden Bereich positiv; ein allgemeiner Beweis ist schwierig.
+- Unterreaktion im Mittel verlangt, dass P1 nicht zu groß gegen P2 ist: P1 < P2 q_durchschnitt, damit ein positiver Schock den Preis im Mittel unter dem Fundamentalwert lässt. Überreaktion auf Serien verlangt P1 > P2 q_niedrig. Zusammen: P2 q_niedrig < P1 < P2 q_durchschnitt.
+- Proposition 2 gibt hinreichende Bedingungen an die vier Parameter, damit die Preisänderung beide Ungleichungen erfüllt; die Formulierung nutzt die absolute Preisänderung statt der Rendite und eine positive Gewinnänderung statt einer besseren als erwarteten Meldung. Weil die erwartete Änderung immer zwischen −y und +y liegt, ist eine positive Änderung tatsächlich eine positive Überraschung.
+- Für die Simulation gelten λ1 = 0,1, λ2 = 0,3, π_L = 1/3 und π_H = 3/4; sie erfüllen Proposition 2. Barberis et al. (1998) finden die Bedingungen für die meisten vernünftigen Parameter erfüllt.
+- Der Preis ist der Barwert der künftigen Gewinne in der Erwartung des uninformierten Anlegers. Weil E_t(N_{t+j}) = N_t plus die Summe der erwarteten künftigen Schocks ist, hängt alles an E_t(Y_{t+j}).
+- Der Zustandsvektor enthält vier Wahrscheinlichkeiten: Regime 1 oder 2, jeweils kombiniert mit einem Folgeschock gleichen oder entgegengesetzten Vorzeichens. Er wird mit der transponierten Übergangsmatrix Q fortgeschrieben, und Q hängt von λ1, λ2, π_L und π_H ab.
+- Die Wahrscheinlichkeit, nach einem Schock vom Vorzeichen Y_t im anderen Regime einen gleichgerichteten Schock zu sehen, enthält zum Beispiel den Faktor λ1 π_H für den Wechsel von Regime 1 nach Regime 2.
+- Unter π_L < π_H und λ1 + λ2 < 1 sind die Funktionen der Glaubensänderung über [0, 1] so beschaffen, dass q nach gleichgerichteten Schocks fällt und nach entgegengesetzten steigt, solange q in einem Intervall zwischen einer unteren Grenze q und einer oberen Grenze liegt, mit 0 < untere Grenze < obere Grenze < 1.
+- Liegt q_t einmal in diesem Intervall, bleibt es für alle späteren Zeitpunkte darin. Eine sehr lange Serie gleichgerichteter Schocks lässt q gegen die untere Grenze laufen, eine lange Folge abwechselnder Vorzeichen gegen die obere.
+- Mit Wahrscheinlichkeit eins landet q irgendwann in dem Intervall, auch wenn die Vorüberzeugung außerhalb liegt, und verlässt es danach nicht mehr.
+- Für die im Anhang der Tabelle 5.2 zugeordneten Parameter betragen die untere Grenze 0,28 und die obere 0,95.
+- Die Differenz f(q) der erwarteten Preisänderung nach einem positiven und nach einem negativen Schock, bedingt auf q_t = q, ist f(q) = 2Y(P2 q − P1) + Y P2 (Δ(q) + ψ(q)), wobei Δ die Zunahme von q bei Vorzeichenwechsel und ψ die Abnahme bei gleichem Vorzeichen misst.
+- Eine hinreichende Bedingung für Überreaktion ist f an der unteren Grenze < 0, umgeschrieben P1 > P2 (untere Grenze + Δ(untere Grenze)/2). Für eine hinreichend lange Serie nähert sich die bedingte erwartete Preisänderung derjenigen bei q gleich der unteren Grenze.
+- Eine hinreichende Bedingung für Unterreaktion ist P1 < P2 k, wobei k eine obere Schranke des um die Glaubensänderungen korrigierten unbedingten Mittelwerts von q ist. Das setzt P2 ≥ 0 voraus. Für die zulässigen Parameterbereiche ist P2 praktisch immer positiv; einen Beweis geben die Autoren nicht.
+- Beide Änderungsfunktionen sind konkav, ihre Summe ebenfalls, und die Erwartung von q wird über Geraden begrenzt, die parallel zur Sekante durch die Intervallenden liegen; die Steigung dieser Sekante ist kleiner als 1.
+- Der Prozess wird nicht als stationär unterstellt; Risikoprämie, Volatilität und Korrelation durchlaufen Schübe hoher Turbulenz, wie 2008 und in früheren Episoden.
+- Die Prognose beruht auf mehreren Regimes und einer eingebetteten Markov-Übergangsmatrix, nach Guidolin und Timmermann (2007), Hamilton (1989), Kim (1994) sowie Mulvey und Bilgili (2009).
+- In jeder Periode wird das aktuelle Regime, zum Beispiel normal, Blase oder Crash, aus Bedingungen wie Volatilität und Korrelation der letzten 5 bis 10 Tage geschätzt.
+- Zu drei Aktienregimes gehören drei in sich stimmige Szenariomengen mit Wahrscheinlichkeiten π1, π2 und π3; die Zahl der Szenarien je Menge bildet die relativen Wahrscheinlichkeiten ab, die Übergänge die Markov-Matrix.
+- Die Renditen der nächsten fünf Tage hängen von der jüngeren Volatilität, den jüngeren Momentum-Renditen und der aktuellen Risikoprämie ab.
 
 ## Voraussetzungen
 
@@ -127,6 +200,8 @@ aktualisiert: 2026-11-05
 - Ein Stop-Loss ist nach einem solchen Wechsel wirksam gegen katastrophale Verluste und gibt Zeit, die Strategie vor einem Verlust von 100 Prozent abzuschalten.
 - Er verbessert die Performance, wenn die Preise nach dem Wechsel trendfolgen, und senkt sie, solange Mean Reversion bestehen bleibt.
 - Ein Backtest auf Daten vor einem solchen Wechsel kann wertlos sein, und ein Backtest auf jüngeren Daten ist nicht aussagekräftiger, sobald ein künftiger Wechsel eintritt.
+- Regime 1 allein passt zum Drift in Richtung der Ankündigungsrendite über sechs Monate bis fünf Jahre. Eine Dividendensenkung nach einer langen Serie schlechter Gewinne kann den Anleger aber schon in Regime 2 versetzt haben, sodass das volle Modell eine Überreaktion statt der beobachteten weiteren Unterreaktion erwarten ließe.
+- Ein isoliertes Ereignis anderen Typs, Dividendensenkung, Insiderverkauf oder Erstemission, muss der Anleger nicht einfach als weiteres Glied der Gewinnserie lesen.
 
 ## Beispiele
 
@@ -142,6 +217,13 @@ aktualisiert: 2026-11-05
 - Zustand 1 hat die Posterior-Mittel α10 = 2,070, α11 = 0,844 und α12 = 0,033, Zustand 2 α20 = 2,740, α21 = 0,869 und α22 = 0,068, jeweils aus den letzten 2000 von 5000 plus 2000 Gibbs-Iterationen.
 - Die angepassten Volatilitäten des einfachen GARCH-M und des Markov-Switching-GARCH-M folgen beide den quadrierten Logrenditen; das einfache GARCH-M ist glatter und liefert niedrigere geschätzte Volatilitäten.
 - Die Priors sind β1 ~ N(0,3, 0,09), β2 ~ N(1,3, 0,09) und ei ~ Beta(5, 95); Abbildung 12.14(b) zeigt die Posterior-Wahrscheinlichkeit für Zustand 2.
+- Abbildung 10.10 zeigt einen Pfad, der zufällig zwischen λ = 10 und λ = 100 wechselt.
+- Unabhängige Variable sind die Ein-Tages-Renditen von GS, abhängige die künftigen Renditen über 1, 5, 10, 20, 40 und 60 Tage. Kauf- und Verkaufsschwellen sind −1 Prozent, −3 Prozent, 1 Prozent und 3 Prozent. Die Kursreihe beginnt um Dezember 2006 auf Tagesfrequenz.
+- Das beste Ergebnis nutzt ein Fenster von 50 Tagen: 37,93 Prozent Brutto-Gesamtrendite über sechs Monate, 89 Roundtrips, gegen Buy-and-hold 15,77 Prozent mit 14 Prozent Drawdown. Die einzelne 10-Tage-Haltedauer auf der 1-Prozent-Regel kam auf 18,55 Prozent brutto. Der Backtest ist kurz, und die Fenstrelänge selbst wurde nicht optimiert.
+- Für US-Aktien vom 1. Januar 1983 bis 1. Januar 2009 entsprechen die Abschwungphasen überwiegend dem dritten Regime.
+- Regime eins und drei sind am stabilsten, mit 60 bis 65 Prozent Wahrscheinlichkeit, im selben Regime zu bleiben; Regime zwei ist mit 35 Prozent am wenigsten stabil.
+- Tabelle 1 zählt 101 Perioden in Regime 1, 81 in Regime 2 und 158 in Regime 3.
+- Die Korrelation von Aktien und langlaufenden Staatsanleihen wechselt das Regime und wird in scharfen Abschwüngen in der Regel negativ; der Szenariogenerator muss das aufnehmen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -169,5 +251,16 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-016-p286-p305|S. 286–305]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 305–324 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-017-p305-p324|S. 305–324]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-037-p685-p704|S. 685–704]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 134–153 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-008-p134-p153|S. 134–153]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 153–172 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-009-p153-p172|S. 153–172]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-027-p495-p514|S. 495–514]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 31–50 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-003-p031-p050|S. 31–50]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 101–116 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-008-p101-p116|S. 101–116]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 137–156 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-010-p137-p156|S. 137–156]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 175–178 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-012-p175-p178|S. 175–178]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 179–198 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-013-p179-p198|S. 179–198]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-008-p134-p153|S. 134–153]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
 
 ## Verwandte Themen

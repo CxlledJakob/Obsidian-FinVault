@@ -10,7 +10,7 @@ isin:
 analyseart: []
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/amd-elliot-wave-174465623"
-vorgänger: ""
+vorgänger: "[[2026-11-04 - AMD - Analysten-Update]]"
 nachfolger: "[[2026-11-06 - AMD - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"

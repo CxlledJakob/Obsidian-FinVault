@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Balance
@@ -65,6 +65,56 @@ aktualisiert: 2026-10-30
 - Ein Bracket im Langfristprofil ist ein klar abgegrenzter Hochvolumenbereich, begrenzt durch langfristige Tails.
 - Was als Balance-Area gilt, hängt vom Timeframe ab: eine Ledge für den Daytrader, etwa fünf Tage überlappender Value für den Swingtrader, ein großes Bracket für den langfristigen Trader.
 - Kommt der Markt aus der Balance, beginnt eine neue Auktion.
+- In der Safeway-Spanne 37 bis 42 von Januar bis September 1935 neutralisierten sich kleine Änderungen von Angebot und Nachfrage über längere Zeit, bis das Angebot die Oberhand gewann und der Kurs jäh zusammenbrach.
+- Von 10 Uhr bis 13 Uhr sind Volumen und Aktivität auf den kleinen Wellen sehr gering. Einer kleinen Rally folgt prompt ein kleiner Rücksetzer; Bullen und Bären sind gleich stark, Angebot und Nachfrage im Gleichgewicht, die Position ist neutral.
+- Am Ende von Periode 6 steht der Markt völlig still und liegt auf dem Scharnier. Der Stillstand warnt vor einem Wechsel. Alles hängt davon ab, ob eine Seite eine Gefolgschaft weckt, durch Bruch der Unterstützung oder durch Stoß durch das Vormittagshoch.
+- Die fünf Führer schwingen nach dem Tief vom 21. Juli, auf dem Rebound nach der Distributionskampagne des Sommers 1933, zwischen 409 und 419, direkt unter den Julitops.
+- Vom 25. bis 28. August flacht die Preisbewegung ab oder läuft seitwärts, die Aktion ist fiebrig bei vergleichsweise hoher Aktivität, und auf relativ schwerem Volumen fehlt der Fortschritt.
+- Linien zeigen Preise, die sich zu einem Gleichgewichtspunkt aufwickeln, dem Apex.
+- Kakao trat im Jahr 2000 knapp unter dem Tief von 1992 und der langfristigen Aufwärtstrendlinie auf der Stelle und bildete die engste Jahresspanne seit 1971.
+- Neun Monate Pump-Aktion in den Bonds von August 2002 bis April 2003 markierten den Beginn einer fünfjährigen Trading Range.
+- Der Markt kann nur in einem von zwei Zuständen sein: in der Range, also im Gleichgewicht, oder im Trend.
+- In der Trading Range führen sehr ähnliche Bewertungen der meisten Teilnehmer zu Effizienz oder Gleichgewicht, sichtbar an den fortlaufenden Preisschwankungen.
+- Solange dieses Gleichgewicht hält, erreicht der Markt die Extreme der Range, und diese Niveaus gelten als unfair.
+- Die gierigsten Teilnehmer erscheinen dort, kaufen an der Unterstützung und verkaufen am Widerstand und suchen die Rückkehr zum Mittel.
+- Ein Zeichen, dass die Range erreicht ist, ist der Bruch des Referenz-Pivots im vorherigen Trend.
+- Ein anderes Zeichen sind Schwankungen, die mehrdeutige Hochs und Tiefs erzeugen, aber nicht nennenswert aus der Range laufen.
+- Eine horizontale Seitwärtslage mit wiederholten Wendungen an zwei Extremen belegt das Gleichgewicht zwischen Käufern und Verkäufern.
+- Der maßgebliche Kontext ist der Wechsel des Preises von einem Trendzustand in einen seitlichen Zustand, in dem eine Ursache aufgebaut wird, die eine Wirkung haben wird.
+- Ob eine Folge aus Anstieg, breitem Abwärtsmove und weiterem Anstieg über das vorige Hoch BC, AR und ST sein könnte, ist nicht das Relevante; relevant ist dieser Wechsel des Charakters.
+- Gleichgewicht heißt, dass Käufer und Verkäufer bequem verhandeln, keine Seite klare Kontrolle hat und ihre Bewertungen unter den aktuellen Bedingungen sehr ähnlich sind.
+- Visuell ist das Gleichgewicht eine fortlaufende Rotation in Preisspannen; diese Lateralisierung ist der Zustand, den der Markt stets sucht.
+- Der Markt verbringt den größten Teil seiner Zeit in Gleichgewichtsperioden, weil seine Natur die Verhandlung begünstigt.
+- Eine Gleichgewichtszone verbraucht mehr Zeit, eine Imbalance-Zone wenig Zeit.
+- Der Markt rotiert ständig zwischen horizontaler Entwicklung, dem Gleichgewicht, und vertikaler Entwicklung, der Imbalance.
+- Horizontale Entwicklung bedeutet Einigkeit unter den Teilnehmern; bewegt sich der Preis bequem in einer Trading Range, fallen Preis und Value zusammen.
+- In der Gleichgewichtsarea liegt der fairste Preis in der Mitte, und die Extreme darüber und darunter sind unfair oder nicht akzeptiert.
+- Eine Effizienz- oder Gleichgewichtszone verbraucht mehr Zeit als eine Zone der Ineffizienz.
+- Alle horizontalen Entwicklungen enden, wenn über den Wert keine Einigkeit mehr besteht.
+- Steidlmayers Lateralsphase ist die horizontale Entwicklung: Handel um den Stop-Preis innerhalb der Grenzen der neuen Gleichgewichtsrange.
+- Über dem VWAP liegt dasselbe gehandelte Volumen wie darunter; er ist ein wichtiges Gleichgewichtsniveau, und am VWAP ist die Wahrscheinlichkeit eines Anstiegs und eines Rückgangs gleich.
+- Der VWAP ist der Durchschnittspreis aller in einem Zeitraum gehandelten Kontrakte: Anzahl der Kontrakte mal Preis des Assets, geteilt durch die Gesamtzahl der Kontrakte.
+- Der breite Konsens am VPOC zieht viel Handel an und erzeugt Schwankungen um dieses Niveau, bis neue Information die Wahrnehmung der Teilnehmer aus dem Gleichgewicht bringt. In seiner Nähe ist Handeln allgemein zu meiden.
+- Eine oder zwei Standardabweichungen um den VWAP zeigen, ob zu hoch gekauft oder zu tief verkauft wird. Liegt der Preis auf einer Standardabweichung, kann er in dieser Richtung weiterlaufen; das Niveau ist ein zusätzlicher Fußabdruck der Analyse.
+- In der Normalverteilung liegen die Werte symmetrisch um den zentralen Punkt nach oben und unten. Die Daten stehen auf einer vertikalen Preisachse und einer horizontalen Volumenachse.
+- Im balancierten Markt gilt ein Preis unter dem VWAP als günstig und über ihm als teuer. Wird der Markt einseitig unbalanciert, stellt der VWAP keine Effizienz mehr dar, weil sich die Value-Wahrnehmung geändert hat.
+- Je nach Zeitrahmen werden verschiedene VWAP-Niveaus genutzt. Am gebräuchlichsten sind der Session-VWAP für Intraday-Händler und der Wochen- und Monats-VWAP für mittel- und langfristige Händler.
+- High Volume Nodes sind Zonen der Balance und hohen Interesses aller Teilnehmer; Käufer und Verkäufer waren dort mit dem Handel einverstanden. Sie erscheinen als Peaks im Profil, und mehrere können im selben Profil liegen.
+- Frühere Balancezonen wirken als Magneten, ziehen den Preis an und halten ihn dort, weil der frühere Konsens künftig wieder erwartet wird. Sie eignen sich zur Zielsetzung.
+- Ein dauerhaftes D-Profil würde unendliches Gleichgewicht bedeuten. Der Markt entwickelt diese Form nicht durchgehend.
+- Trifft die Trendbewegung auf Teilnehmer, die in die Gegenrichtung handeln wollen, beginnt eine Gleichgewichtsrange hoher Beteiligung und erzeugt die Profilglocke.
+- P- und b-Profile sind operativ nur interessant, wenn die letzte Preisaktion die Bildung neuen Values, also einer Range, ist. Von dort entsteht die nächste handelbare Imbalance.
+- Ein relativ nah beieinanderliegender VWAP und VPOC bestätigt die Gesamtbalance des Marktes. Der Preis liegt dann möglicherweise in einer extrem engen Range, und der einzige Ansatz ist die Umkehr an den Extremen.
+- Im Tagesbeispiel bleiben der sich entwickelnde VPOC und der VWAP relativ nah, bis eine letzte Imbalance nach unten entsteht. Die ständigen Schwankungen zwischen beiden erzeugen einen Range-Tag.
+- An einem High Volume Node kehrt der Preis ins Gleichgewicht zurück, und die folgende Richtung ist erst nach bestätigtem Ausbruch dieser Zone bestimmbar.
+- Trifft die Trendbewegung auf Gegenparteien, beginnt eine Gleichgewichtsrange hoher Beteiligung und erzeugt die Profilglocke.
+- Überlappende Value Areas zeigen eine Konsolidierung. Nach Wyckoff ist dann oft schon der Seitwärtsprozess erkennbar.
+- Ein Preis innerhalb der Value Area des Vortags legt Balance nahe. Solange sich die Stimmung der Teilnehmer nicht ändert, wartet jede operative Idee auf die Umkehr an den Extremen dieser Value Area.
+- Solange sich die Marktbedingung nicht ändert, erzeugt der Markt weiter Value um den Mittelpunkt, und der Preis wird an den Extremen am wahrscheinlichsten abgelehnt.
+- Balance und Imbalance sind die Begründung hinter Seitwärts- und Trendbewegungen, auch wenn Wyckoff diese Begriffe nicht verwendete.
+- Akkumulations- und Distributionsranges sind Balancezonen, in denen der Tausch der Kontrakte die Markteffizienz anzeigt. Trendbewegungen stellen Ineffizienz und Imbalance dar.
+- Handel innerhalb einer Value Area legt totale Balance zwischen Käufern und Verkäufern nahe. Keine Seite hat die Kontrolle, und der Preis soll in derselben Dynamik weiterlaufen.
+- Der Markt ist nur in Balance oder in Imbalance. Die Strategie folgt aus der Antwort, in welchem dieser Kontexte er gerade steht.
 
 ## Funktionsweise
 
@@ -86,6 +136,12 @@ aktualisiert: 2026-10-30
 - Ein Markt in Balance bietet meist zwei Gelegenheiten: eine Auktion faden, die ein Bracket-Extrem erreicht und nicht fortgesetzt wird, oder den Breakout aus der Balance mitnehmen.
 - Ein Bracket wird enger geführt als ein Trend: die äußeren Grenzen werden bestimmt und die Gewinne dort schnell mitgenommen.
 - Wer mindestens diese drei Verläufe vorbereitet hat, bleibt beweglicher. Die Bewegung kann von Short Covering, Long Liquidation, einem externen Ereignis oder längeren Zeitebenen kommen.
+- Das Mindestziel der Umkehr an den Extremen ist ein Test der Kontrollzone, des VPOC. Das ehrgeizigste Ziel ist ein Lauf, der die Value Area vollständig durchquert und das gegenüberliegende Extrem erreicht.
+- Das größte Vertrauen haben Trades, deren Trigger in Konfluenz auf mehr als einem operativen Niveau liegt. Im Beispiel der Umkehr am VAL testet der Preis zugleich den wöchentlichen VWAP und eine frühere Kontrollzone, den Developing VPOC.
+- Nach dem vollständigen Durchlauf der Value Area kehrt totale Balance zurück, sichtbar am fortlaufenden Abprall zwischen den Extremen der Value Area.
+- Der Handelskontext bei totaler Balance begünstigt Umkehren an den Extremen.
+- Innerhalb einer weiten Range wird die Position an den Extremen der Balancezone geführt, weil zunächst weiter gilt, dass keine Seite die totale Kontrolle hat, bis das endgültige Ungleichgewicht ausgelöst wird.
+- Stoppt die vorherige Trendbewegung und folgt Lateralisierung, liegt ein Range-Kontext in einer Gleichgewichtszone vor. Gehandelt wird die Umkehr an den Extremen: tief kaufen, hoch verkaufen.
 
 ## Regeln und Kriterien
 
@@ -189,6 +245,10 @@ aktualisiert: 2026-10-30
 - In der Balance ist die Chance deutlich höher, dass der Day-Timeframe den Handel dominiert.
 - Je näher die Eröffnung an der Mitte der Vortagesrange liegt, desto geringer ist der Anlass, früh zu handeln.
 - Je näher die Eröffnung an den Extremen des Vortags liegt, desto eher kann ein früher Einstieg nützen.
+- Bevor in diesem Gleichgewicht gehandelt wird, soll der Preis mindestens zwei Rückprallpunkte von der Unterstützung erzeugt haben.
+- Startet der Preis innerhalb der Value Area des Vortags und läuft seitwärts, legt das ein totales Gleichgewicht zwischen Käufern und Verkäufern nahe, weil die Bewertungen der gerade Handelnden sehr ähnlich sind.
+- Unter der Hypothese, dass dieser Gleichgewichtszustand anhält und keine neue Information die Bewertungen ändert, wird die Reversion an den Extremen gesucht: Käufe am Value Area Low und Verkäufe am Value Area High.
+- Dieser Plan ersetzt das reaktive Folgen des Preises per Momentum.
 
 ## Risiken und Grenzen
 
@@ -197,6 +257,7 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 besucht der Preis schließlich den Boden der Value Zone, testet sehr präzise und startet zum gegenüberliegenden Extrem.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -240,6 +301,19 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 317–336 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-021-p317-p336|S. 317–336]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-017-p305-p324|S. 305–324]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-018-p324-p343|S. 324–343]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 34–53 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-004-p034-p053|S. 34–53]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 248–267 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-014-p248-p267|S. 248–267]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 58–77 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-004-p058-p077|S. 58–77]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 115–134 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-007-p115-p134|S. 115–134]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 134–153 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-008-p134-p153|S. 134–153]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
 
 ## Verwandte Themen
 

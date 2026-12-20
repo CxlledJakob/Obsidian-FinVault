@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Profit Factor
@@ -30,6 +30,7 @@ aktualisiert: 2026-11-05
 - Es gibt keine eindeutige Kombination von Profit Factor und Trefferquote, die zu einer erfolgreichen Strategie führt; der Handelsstil ist deshalb frei wählbar.
 - Trendhandel bedeutet, eine relativ niedrige Trefferquote für einen relativ hohen Profit Factor zu akzeptieren.
 - Der Profit Factor kurzfristiger Trades ist im Allgemeinen kleiner, weil die spektrale Dilatation die Schwankungen kurzfristiger Marktbewegungen begrenzt.
+- Der Profit Factor ist der Gewinn je Risikoeinheit, also wie viel Gewinn auf jeden verlorenen Euro entfällt.
 
 ## Funktionsweise
 
@@ -44,9 +45,15 @@ aktualisiert: 2026-11-05
 
 - Ein Profit Factor von 1 zeigt an, dass die Regel break-even ist.
 - Eine überlegene Berechnung, die dem Profit Factor einen natürlichen Nullpunkt gibt, nimmt den Logarithmus des Verhältnisses.
+- Ein Profit Factor über 1,5 gilt als sehr positiv, alles über 2 als außergewöhnlich.
+- Ein Profit Factor von 1,5 heißt, dass 1,50 Euro je verlorenem Euro verdient wurden.
+- Für ein profitables System muss das Verhältnis größer als 1 sein, gleichbedeutend damit, dass der Gesamtgewinn größer ist als der Gesamtverlust; alles darüber ist ein Bonus.
 
 ## Risiken und Grenzen
 
+- Der Profit Factor ist ein gutes Performancemaß, reicht aber nicht, um die Vorzüge des Systems zu beurteilen.
+- Er unterscheidet nicht zwischen den einzelnen Trade-Ergebnissen: ein einzelner Trade kann einen großen Gewinn und einen hohen Profit Factor erzeugen, während alle übrigen Trades verlieren, und der Faktor bleibt durch diese Verzerrung positiv.
+- Erwünscht ist, dass die Profitabilität nicht nur von wenigen Trades stammt, sondern dass alle Gewinntrades einen stabilen Gewinn erzeugen.
 
 ## Beispiele
 
@@ -63,5 +70,6 @@ aktualisiert: 2026-11-05
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 191–210 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-011-p191-p210|S. 191–210]]
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 476–495 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-026-p476-p495|S. 476–495]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 216–235 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-016-p216-p235|S. 216–235]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 438–457 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-024-p438-p457|S. 438–457]]
 
 ## Verwandte Themen

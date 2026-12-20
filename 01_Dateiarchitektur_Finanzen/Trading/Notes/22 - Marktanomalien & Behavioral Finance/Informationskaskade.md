@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-15
 ---
 
 # Informationskaskade
@@ -49,9 +49,31 @@ aktualisiert: 2026-11-05
 - Kaskaden sind idiosynkratisch und stark pfadabhängig: Das Verhalten aus den Signalen nur der ersten wenigen Personen prägt die zahlreichen Folgenden drastisch.
 - Ist eine Meinung einmal geäußert, wird es zunehmend unwahrscheinlich, dass andere widersprechen, aus sozialem Druck und weil sie annehmen, der Sprecher habe mehr Information.
 - Kaskaden lassen sich im Labor leicht erzeugen (Anderson und Holt, 2004).
+- Bikhchandani, Hirshleifer und Welch beschrieben 1992 Informationskaskaden, die Trader auf den Bandwagon springen lassen, wobei sich der Herdeneffekt selbst speist.
+- Langsame Diffusion von Information steht auf der Liste der systematischen Verhaltensverzerrungen, die Momentum erklären.
+- Blasen funktionieren wie ein Kettenbrief. Ein Schreiber weist mehrere Personen an, den Brief mit derselben Anweisung weiterzuschicken. Die Briefe vermehren sich, und das Schema bricht zuletzt zusammen. Geht es um Geld, heißt das Schema Ponzi- oder Pyramidenschema. Wenige, die früh in der Kette stehen, verdienen erheblich, die meisten Teilnehmer bleiben mit nichts zurück.
+- In einer Blase verhalten sich Anleger, als träten sie einem Kettenbrief bei. Sie übernehmen spekulative Überzeugungen und geben sie weiter, in jüngerer Zeit begünstigt durch Medien, Blogger, Analysten und schlechte Finanzberichterstattung. Jeder glaubt, von weiteren Beitritten zu profitieren, weil deren Käufe den Kurs nach oben treiben. Die Blase platzt, wenn die spekulativen Überzeugungen nicht eintreten.
+- Momentum-Investing hat Züge eines Kettenbriefs. Seine Vertreter raten, Aktien zu kaufen, die gestiegen sind, weil sie Schwung hätten, weiter zu steigen. Was steigt, müsse weiter steigen. Das geschieht, wenn die Spekulation sich selbst nährt, während der Kettenbrief weitergereicht wird.
+- Im Verlagswesen gefährdet eine Meinung, die zu scharf von der Gruppe abweicht, den Job. Alleinstehen fühlt sich beängstigend an, und die meisten drängen sich zusammen. Das nennt Elder monkey see, monkey do.
+- Bis die Mehrheit bullisch wird, gibt es nicht mehr genug neue Käufer, um einen Bullenmarkt zu tragen. Preise werden von der Menge gesetzt. Das ist Neills Grund, warum die Mehrheit an den Wendepunkten falsch liegen muss.
+- Briefschreiber folgen Trends aus Angst, Abonnenten zu verlieren. Je länger der Trend läuft, desto lauter verkünden sie ihn, am lautesten an den Extremen.
+- Nur ein schon fest etablierter Aufwärtstrend bringt mehrere Brokerhäuser dazu, dieselbe Gelegenheit zu bewerben. Bis die Anzeigen stehen, ist der Trend sehr alt.
 
 ## Funktionsweise
 
+- Hong und Stein führten 1999 Momentum auf Marktunvollkommenheiten zurück: News Watcher sehen die graduelle Nachrichtendiffusion und erzeugen zunächst kurzfristige Unterreaktion, die später umgekehrt wird; Momentum-Trader springen auf, sobald es läuft, und aus der anfänglichen Unterreaktion wird verzögerte Überreaktion.
+- Duffie schrieb 2010 langsame Preisbewegung der Unaufmerksamkeit der Anleger zu, nicht der langsamen Nachrichtendiffusion.
+- Chan, Jegadeesh und Lokonishok sagten 2012, Relative Strength funktioniere über 6 bis 12 Monate am besten, weil Analysten so lange brauchen, um sich an neue Information anzupassen.
+- Mitchell, Pedersen und Pulvino sagten 2007, Marktfriktionen und langsam bewegliches Arbitragekapital behinderten die Preisfindung und führten zu einem Fall und dann einem Rebound der Preise.
+- Der scheinbare Wert von Sammlerstücken beruht auf zirkulärem Denken: Menschen kaufen, weil andere kürzlich gekauft haben. Das treibt die Preise, zieht Publizität an und erzeugt die Illusion attraktiver Renditen. Diese Logik kann jederzeit versagen.
+- Die allgemeine Tendenz ist, dass Kaufen weiteres Kaufen und Verkaufen weiteres Verkaufen auslöst.
+- Sieht man Mr. Market die Preise heben und kauft man seinem Beispiel, setzt man sein Urteil über das eigene, obwohl er nichts weiß und nur das gemeinsame Handeln vieler Käufer und Verkäufer ist.
+- Die Diffusion einer Mode, und analog einer Marktbewegung, wird getragen von Meinungsmachern, Werbung, Einzelhandel, Mundpropaganda, Imitation, Ansteckung, Konvergenz und Konformität.
+- Mundpropaganda unter Innovatoren und frühen Adoptern verstärkt die Konvergenz auf wenige akzeptierte Looks.
+- Je mehr die neue Mode schon getragen wird, desto größer der Druck zur Übernahme, auch ohne dass jemand die Nicht-Adopterin direkt anspricht.
+- Le Bon: Durch Suggestion und Ansteckung werden Gefühle und Ideen in eine identische Richtung gedreht und die suggerierten Ideen sofort in Handlungen verwandelt. Der Einzelne in der Menge wird zum Automaten, den nicht mehr sein Wille führt.
+- Die Ausbreitung startet in einem Zentrum und arbeitet in konzentrischen Kreisen nach außen, die Nächsten zuerst und die Fernsten zuletzt, bis die Käufer erschöpft sind und die Innovatoren schon zum Gegenteil übergegangen sind.
+- Ein steigender Preis ist nach Ridley ein Bandwagon.
 
 ## Voraussetzungen
 
@@ -73,6 +95,8 @@ aktualisiert: 2026-11-05
 - Ein anfängliches Zufallsereignis legt die Geschichte auf einen Pfad fest. Mit der Zeit steigt die Wahrscheinlichkeit, dass das eine Restaurant gedeiht, und die Wahrscheinlichkeit, dass das zweite scheitert.
 - Hätten viele Gäste unabhängig gewählt und beide Lokale probiert, hätten sie durch das Zusammenlegen ihrer Befunde das bessere Restaurant erkannt.
 - Bei Anderson und Holt enthält Topf A zwei rote und eine weiße Kugel, Topf B zwei weiße und eine rote. Gezogen wurde aus B. Spieler 1 und 2 hatten das private Signal a und wählten A; die Spieler 3 bis 6 hatten das Signal b und wählten trotzdem A, obwohl das private Signal in zwei von drei Fällen richtig gewesen wäre.
+- Der Spain Fund stand im Juni 1989 bei 92 Prozent des NAV. Drei Monate später lag er über 260 Prozent des NAV und bis Februar 1990 über dem Doppelten. Im Spätsommer 1990 war er wieder nahe dem NAV. Andere Länderfonds schwankten ähnlich. Nach dem Einmarsch in Kuwait warfen die Anleger die Fonds ab, die mit großen Aufschlägen gehandelt hatten, bis fast alle unter dem NAV lagen.
+- Eine Manie nährt sich, solange die Teilnehmer auf dem Papier verdienen. Sie erreicht einen Gipfel, wird erkannt, dreht und wird zur Verkaufspanik.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -86,5 +110,10 @@ aktualisiert: 2026-11-05
 - Evidence-based Technical Analysis_ Applying the Scientific Method and Statistical Inference to Trading Signals.pdf, S. 362–381 → [[Trading/Pilot/blocks/evidence-based-technical-analysis/evidence-based-technical-analysis-block-020-p362-p381|S. 362–381]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 229–248 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-013-p229-p248|S. 229–248]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 514–533 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-028-p514-p533|S. 514–533]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 39–58 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-003-p039-p058|S. 39–58]]
+- Financial Statement Analysis and Security Valuation 5e -- Stephen H_ Penman, Professor -- 5_ ed, New York, NY, 2012 -- McGraw-Hill School Education -- isbn13 9780071326407 -- 1bc02ca6faf08795dfa9eb150972f92a -- Anna.pdf, S. 20–39 → [[Trading/Pilot/blocks/financial-statement-analysis-and-security-valuation-5e-stephen-h/financial-statement-analysis-and-security-valuation-5e-stephen-h-block-002-p020-p039|S. 20–39]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 20–39 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen

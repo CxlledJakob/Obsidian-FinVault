@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Principal Component Analysis
@@ -24,6 +24,7 @@ aktualisiert: 2026-11-05
 - Die orthogonalen Hauptkomponenten, die einen vorgegebenen Anteil der Gesamtvarianz erklären, sind das Produkt P = Z W̃ aus der Datenmatrix Z und ausgewählten Eigenvektoren.
 - Die Hauptkomponentenanalyse wird als das vermutlich gebräuchlichste statistische Verfahren der Dimensionsreduktion eingeführt. Sie ist die Grundmethode der statistischen Faktorenanalyse und kann auch die Dimension in der multivariaten Analyse senken.
 - Für einen k-dimensionalen Zufallsvektor r mit Kovarianzmatrix Σr sucht die Hauptkomponentenanalyse wenige Linearkombinationen der Komponenten, die die Struktur von Σr erklären. Bei monatlichen Logrenditen von k Assets sind das die Hauptquellen der Variation. Das Stichwort ist wenige, damit die multivariate Analyse sich vereinfacht.
+- Die Hauptkomponentenanalyse sucht wenige unkorrelierte Linearkombinationen, die den größten Teil der Variabilität stark korrelierter Daten erklären; sie ist keine Modellklasse, sondern eine Drehung der Daten, und dient hier vor allem dazu, Faktoren zu konstruieren.
 
 ## Kernaussagen
 
@@ -52,6 +53,37 @@ aktualisiert: 2026-11-05
 - Die PCA der Kovarianz der Innovationen at aus dem bivariaten AR(3) der monatlichen prozentualen Logrenditen von IBM und dem S&P 500 hat die Eigenwerte 63,373 und 13,489. Die erste Komponente erklärt 82,2 Prozent der verallgemeinerten Varianz. Der gemeinsame Faktor ist xt gleich 0,797 a1t plus 0,604 a2t.
 - Weil die serielle Abhängigkeit der Renditen schwach ist, liefert die PCA direkt auf rt fast dieselben Eigenwerte 63,625 und 13,513. Die erste Komponente erklärt etwa 82,5 Prozent, xt gleich 0,796 r1t plus 0,605 r2t. Der Effekt der bedingten Mittelwertgleichungen auf die PCA ist vernachlässigbar.
 - Der eine Faktor erklärt nur etwa 82,5 Prozent der verallgemeinerten Varianz. Das danach gebaute Volatilitätsmodell behandelt die bedingte Heteroskedastizität vor allem bei höheren Lags nicht ausreichend.
+- Jede symmetrische Matrix A besitzt die Spektralzerlegung A = ΓΛΓ′ mit fallend geordneten Eigenwerten in der Diagonalmatrix Λ und einer orthogonalen Matrix Γ aus standardisierten Eigenvektoren der Länge eins.
+- Für eine Kovarianzmatrix sind alle Eigenwerte nichtnegativ. Die Transformation Y = Γ′(X − µ) zentriert und dreht X; die j-te Hauptkomponente ist Yj = γ′j(X − µ), und γj heißt j-ter Ladungsvektor.
+- Es gilt E(Y) = 0 und cov(Y) = Λ, die Hauptkomponenten sind also unkorreliert, und ihre Varianzen sind die Eigenwerte, von der größten zur kleinsten geordnet.
+- Die erste Hauptkomponente ist die standardisierte Linearkombination mit maximaler Varianz, var(γ′1 X) = max{var(a′X) : a′a = 1}; die j-te maximiert die Varianz unter allen standardisierten Linearkombinationen, die zu den ersten j − 1 orthogonal sind, und die letzte hat die minimale Varianz.
+- Der durch die ersten k Hauptkomponenten erklärte Anteil ist die Summe der ersten k Eigenwerte geteilt durch die Summe aller Eigenwerte; diese Summe ist die Spur von Σ und gleich der Summe der einzelnen Varianzen.
+- Die Stichproben-Hauptkomponenten entstehen aus der Spektralzerlegung der Stichprobenkovarianz Sx = (1/n) Summe (Xt − X̄)(Xt − X̄)′; die rotierten Vektoren sind unkorreliert und nach Stichprobenvarianz geordnet.
+- Bei sehr unterschiedlichen Stichprobenvarianzen dominiert die varianzstärkste Komponente den ersten Ladungsvektor; die Daten werden dann oft varianznormiert, sodass die Analyse auf der Stichprobenkorrelationsmatrix läuft. Auch robuste Korrelations- oder Dispersionsmatrizen können zugrunde gelegt werden.
+- Als Faktorkonstruktion schreibt man X = µ + Γ1 Y1 + ε mit ε = Γ2 Y2. Der Fehler hat keine diagonale Kovarianz. Üblich ist, die ersten k Hauptkomponenten als Faktoren und die zugehörigen Eigenvektoren als Ladungen zu nehmen und die Fehler zu ignorieren; Ft besteht aus γ′1 X bis γ′k X.
+- Ein PC-GARCH, auch orthogonales GARCH, liegt vor, wenn eine orthogonale Matrix Γ existiert, ΓΓ' = Γ'Γ gleich der Einheitsmatrix, sodass die gedrehte Reihe Γ'Xt einem rein diagonalen GARCH folgt.
+- Die gedrehte Reihe Yt = Γ'Xt erfüllt Yt = Δt Zt mit striktem weißem Rauschen der Einheitskovarianz und einer diagonalen Volatilitätsmatrix, deren Einträge univariat per GARCH aus den vergangenen Y-Komponenten fortgeschrieben werden. Weil Xt = Γ Δt Zt ist, gilt Σt = Γ Δ²_t Γ' und Σ = Γ E(Δ²_t) Γ'.
+- Das ist eine Spektralzerlegung der bedingten und der unbedingten Kovarianz. Die Eigenwerte der bedingten Kovarianz, die Diagonale von Δ²_t, erhalten die GARCH-Dynamik. Die Eigenvektoren sind die Spalten von Γ und erzeugen die Hauptkomponententransformation von Xt.
+- Trotz dieser einfachen Struktur ist die bedingte Korrelationsmatrix von Xt nicht konstant.
+- Die Schätzung erfolgt in Stufen. Zuerst die Spektralzerlegung der Stichproben-Kovarianz, die einen Schätzer G von Γ liefert. Die gedrehten Reihen G'Xt sollen zu einem rein diagonalen Modell passen und bei keinem Lag Kreuzkorrelation zeigen. Danach passt man jeder Hauptkomponentenreihe ein univariates GARCH an; die Residuen sollen striktes weißes Rauschen mit Einheitskovarianz sein.
+- Die Hauptmotivation ist Dimensionsreduktion. Eine Teilmenge der Hauptkomponenten soll den Großteil der Variabilität sowohl der bedingten als auch der unbedingten Kovarianz erklären. Die ersten k Ladungsvektoren, gesammelt in Γ1, definieren Faktoren Ft = Γ1' Xt der Dimension k kleiner als d.
+- Diese Faktoren folgen selbst einem rein diagonalen Modell der Dimension k. Das PC-GARCH wird dann als Faktormodell Xt = Γ1 Ft + εt gelesen, wobei der Fehler praktisch meist ignoriert wird und Σt durch Γ1 Δ̃²_t Γ1' angenähert wird. Zu schätzen sind nur die GARCH-Modelle der ersten k Stichproben-Hauptkomponenten.
+- Zuerst beschrieben wurde das Modell von Ding (1994). Alexander (2001) untersuchte es unter dem Namen orthogonales GARCH als Dimensionsreduktion für die bedingten Kovarianzen einer größeren Zahl von Assetrenditen.
+- Die Hauptkomponentenanalyse ist ein Faktormodell, das nur historische Renditen braucht. Historische ökonomische oder fundamentale Faktor-Exposures für ein großes Portfolio zu kaufen ist für einen unabhängigen Händler gewöhnlich teuer und wenig praktikabel.
+- Werden Faktor-Exposures und Faktorrenditen per PCA gebildet, müssen die Exposures über den Schätzzeitraum konstant sein. Das schließt Mean-Reversion- und Momentum-Faktoren aus, weil deren Exposures von der Vorperiodenrendite abhängen.
+- Zusätzlich werden die Faktorrenditen als unkorreliert angenommen. Mit den Eigenvektoren der Kovarianzmatrix der Renditen als Spalten von X ist die Kovarianz der Faktorrenditen diagonal, und die Eigenwerte sind die Varianzen der Faktorrenditen.
+- Sinnlos ist die Faktorenanalyse, wenn es so viele Faktoren wie Aktien gibt. Gewöhnlich nimmt man die Eigenvektoren zu den größten Eigenwerten. Die Anzahl ist ein Parameter, mit dem das Handelsmodell optimiert wird.
+- Die Beispielstrategie unterstellt Momentum der Faktorrenditen: sie bleiben von der laufenden Periode zur nächsten konstant. Gekauft werden die höchsten erwarteten Renditen, leerverkauft die niedrigsten.
+- Die annualisierte Durchschnittsrendite dieser Strategie ist minus 1,8099, ein sehr schlechtes Ergebnis. Die Momentum-Annahme kann ziemlich ungenau sein, oder die spezifischen Renditen sind zu groß.
+- Die Hauptkomponentenanalyse ist nicht modellbasiert: sie sucht in den Daten die Richtungen im Beobachtungsraum, in denen die Variation am größten ist.
+- Die Faktorenanalyse ist modellbasiert und schätzt Gewichte von Linearkombinationen so, dass die Abweichung zwischen Beobachtungen und angepassten Werten minimal wird; die Unterscheidung zur PCA bleibt bewusst unscharf.
+- Die Wahl der Faktorzahl m ist hoch subjektiv und ähnelt der Wahl der Komponentenzahl; die PCA liefert oft die erste Schätzung von m, die danach durch Likelihood-Ratio-Tests und Residuenanalyse des m-Faktor-Modells verfeinert wird.
+- Varimax-Rotation und Principal Factors, verwandt mit der Hauptkomponentenanalyse, wählen aus den unendlich vielen äquivalenten Faktormengen ein eindeutiges Mitglied.
+- Eine Parallelverschiebung des impliziten Volatilitäts-Smiles erklärt zwischen 65 und 80 Prozent der gesamten Variation der Volatilität. Eine Kippung der Kurve erklärt weitere 5 bis 15 Prozent, die Krümmungskomponente etwa weitere 5 Prozent. Am wichtigsten ist daher die Dynamik des Gesamtniveaus, danach die Steigung der Kurve. Das Niveau ist vielfach veränderlicher und wirtschaftlich bedeutsamer. Die Dynamik des Smiles kann verführen.
+- Die Hauptkomponentenanalyse ist hier das Werkzeug, um die relative Bedeutung verschiedener Bewegungsarten der Volatilitätsfläche zu bestimmen. Sie reduziert die Dimension von Datensätzen. Eine Einführung gibt Alexander (2001a).
+- Derman und Kamal (1997) wandten die Hauptkomponentenanalyse auf S&P-500- und Nikkei-Optionen an. Sie untersuchten die tägliche Änderung der Volatilitätsfläche, parametrisiert durch Delta und Restlaufzeit.
+- Skiadopoulos, Hodges und Clelow (2000) wandten sie auf Änderungen der impliziten Volatilitäten des S&P 500 in gegebenen Laufzeitgruppen an, mit Strike und mit Moneyness.
+- Alexander (2001b) wandte sie auf die täglichen Änderungen der Abweichungen der Strike-Volatilitäten von den am Geld liegenden Volatilitäten an. Ihre Arbeit ist hier am direktesten nützlich. Von ihr stammen die Anteile 65 bis 80 Prozent, 5 bis 15 Prozent und etwa 5 Prozent.
 
 ## Funktionsweise
 
@@ -129,6 +161,14 @@ aktualisiert: 2026-11-05
 - Dieselbe Zerlegung direkt auf den Renditen liefert die Eigenwerte 63,625 und 13,513, im Wesentlichen dieselben Werte. Der erste Faktor erklärt etwa 82,5 Prozent und lautet xt gleich 0,796 mal r1t plus 0,605 mal r2t. Weil die serielle Abhängigkeit der Renditen schwach ist, ist der Effekt der bedingten Mittelgleichungen auf die Hauptkomponentenanalyse vernachlässigbar. Für die weitere Modellierung wird der renditebasierte Faktor verwendet.
 - Die neun Blasen mit Gipfeljahr sind South Sea 1720, UK 1840er mini 1837, UK 1840er maxi 1845, US 1929, Silber 1980, Gold 1980, Japan 1990, Thailand 1996 und Chinese Red Chips 1997.
 - Die Regression des S&P 500 auf diese erste Hauptkomponente und die daraus erzeugten Prognosen stützen das frühere Blasenmodell.
+- In Beispiel 3.38 erklären die ersten zwei Hauptkomponenten von zehn Dow-Jones-30-Renditen fast 50 Prozent der Variation; die kumulierten Anteile der ersten acht Komponenten sind 0,352, 0,468, 0,56, 0,637, 0,712, 0,786, 0,848 und 0,907.
+- Der erste Ladungsvektor gewichtet alle zehn Titel positiv und beschreibt eine Art Indexportfolio; die Gewichte summieren sich nicht zu eins, lassen sich aber zu einem die Hauptkomponente nachbildenden Portfolio skalieren.
+- Der zweite Ladungsvektor gewichtet die Konsumtitel positiv und die Technologietitel negativ und entspricht als Portfolio einem Leerverkauf von Technologie gegen Käufe der Konsumtitel.
+- Diese zwei PCA-Faktoren erklären mehr Variation als der beobachtete Indexfaktor von Beispiel 3.36; Intel hat mit r² = 0,75 den höchsten Wert. Die Residuen bleiben unvollkommen und enthalten zusätzlich größere negative Korrelationen.
+- Das Beispiel nutzt S&P-600-Small-Caps aus der Datei IJR vom 14. Januar 2008, ein Schätzfenster von 252 Tagen, 5 Faktoren und je 50 Titel auf der Long- und der Short-Seite der erwarteten Rendite des nächsten Tages.
+- Titel mit einer nicht endlichen Rendite im Fenster fallen heraus. Vor der Kovarianz wird der Mittelwert abgezogen. smartcov ignoriert NaN und teilt durch N, nicht durch N minus 1.
+- Die Faktorrenditen b stammen aus der Regression der letzten Spalte der mittelwertbereinigten Renditematrix auf X. Die erwartete Rendite ist der Mittelwert plus X mal b.
+- Die Tagesrendite der Strategie multipliziert die um einen Tag verzögerten Positionen mit den Tagesrenditen. Die annualisierte Rendite ist der Mittelwert dieser Tagesrenditen mal 252.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -148,5 +188,10 @@ aktualisiert: 2026-11-05
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 552–571 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-030-p552-p571|S. 552–571]]
 - Analysis of Financial Time Series, Third Edition (Wiley -- Ruey S_ Tsay -- Wiley series in probability and statistics, 3rd ed_, -- John Wiley & Sons, -- isbn13 9780470414354 -- 9f99b80c7b2dedd477f463dc5323f3b6 -- An.pdf, S. 571–590 → [[Trading/Pilot/blocks/analysis-of-financial-time-series-third-edition-wiley-ruey-s/analysis-of-financial-time-series-third-edition-wiley-ruey-s-block-031-p571-p590|S. 571–590]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 533–552 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-029-p533-p552|S. 533–552]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 115–134 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-007-p115-p134|S. 115–134]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-011-p191-p210|S. 191–210]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 156–175 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-011-p156-p175|S. 156–175]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-005-p077-p096|S. 77–96]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 83–102 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-007-p083-p102|S. 83–102]]
 
 ## Verwandte Themen

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Multi-Timeframe-Trend
@@ -22,6 +22,9 @@ aktualisiert: 2026-10-30
 - Die Multiple-Time-Frame-Momentum-Strategie dieses Kapitels ist ein objektiver Filter, um Trade-Setups mit hoher Wahrscheinlichkeit zu identifizieren.
 - Die Multiple-Time-Frame-Momentum-Strategie eröffnet Trades nur, wenn mindestens zwei Zeitebenen des Momentums in dieselbe Richtung zeigen, etwa Woche und Tag oder Tag und 60 Minuten.
 - Gehandelt wird in Richtung der größeren Zeitebene, ausgeführt nach einer Momentumumkehr der kleineren Zeitebene in dieselbe Richtung; es können mehr als zwei Zeitebenen genutzt werden.
+- Elder entwickelte das Triple Screen, stellte es im April 1986 in Futures magazine erstmals öffentlich vor und nutzt es seit 1985. Er justiert Nebenmerkmale, der Grundsatz bleibt: Entscheidungen in einer Folge von Zeitrahmen und Indikatoren.
+- Das Triple Screen legt drei Tests oder Leinwände an jeden Trade. Viele auf den ersten Blick attraktive Trades scheitern an einer Leinwand. Trades, die bestehen, haben eine deutlich höhere Erfolgschance.
+- Es verbindet trendfolgende Indikatoren auf langfristigen Charts mit Gegentrend-Oszillatoren auf den Zwischencharts, dazu besondere Einstiegstechniken und enge Geldmanagement-Regeln. Es ist mehr als ein System, es ist eine Methode und ein Handelsstil.
 
 ## Kernaussagen
 
@@ -120,6 +123,132 @@ aktualisiert: 2026-10-30
 - Die meisten legendären Trader des vergangenen Jahrhunderts waren Positionstrader.
 - Der Einstieg folgt einer Momentum-Umkehr auf der kleineren Zeitebene in Richtung des Momentums der größeren Zeitebene.
 - Das Nachziehen des Einstiegs einen Tick über oder unter dem Hoch oder Tief des vorherigen Balkens wird auf allen Zeitebenen der Daten verwendet.
+- Dasselbe Grundmuster erscheint in Nebenwellen auf Stundenplots und in Supercycles und Grand Supercycles auf Jahresplots. Der Dow auf Stundenbasis vom 25. Juni bis 10. Juli 1962 und der S&P 500 jährlich von 1932 bis 1978 zeigen ähnliche Muster bei einem Zeitunterschied von über 1500 zu 1.
+- Im Aktienmarkt ist die Form kein Sklave des Zeitelements. Unter Elliotts Regeln spiegeln kurze und lange Plots dieselbe 5-3-Beziehung.
+- Folgebewegungen klären frühere Wellen fast immer, indem sie deren Lage im Muster des nächsthöheren Grades zeigen.
+- Auf dem Stundenchart warnt die fünfte der fünften der fünften Welle eines Primärtrends innerhalb von Stunden vor einem großen Richtungswechsel.
+- Welle V vom Tief 1974 hatte zum Stand des Textes ihren vollen Verlauf noch nicht abgeschlossen, lief aber bisher parallel zum Stundenchart.
+- Ein nützlicher Ansatz im Relative-Value-Trendmodell nutzt kurzfristige und längerfristige Trendindikatoren gemeinsam.
+- Ideal ist, long im kurzfristigen Trendindikator und short im längerfristigen zu sein, also die Umkehr des Trends zu timen.
+- Laufen kurzfristiger und längerfristiger Trend in dieselbe Richtung, ist es sinnvoll, long in diesem Trend zu sein.
+- Der Idealfall ist der Gegensatz: der kurze Trend läuft gegen den langen, Value und Trend werden zugleich attraktiv, weil der kurzfristige Trend günstig gewichtet wird, und die Positionsgröße soll steigen.
+- Der Grund ist, dass bei anhaltendem Momentum die Value-Komponente nicht attraktiv ist und Trend wie Carry negativ korreliert tendieren.
+- Zeigen beide Horizonte und Value dieselbe Seite, wird die Größe erhöht; liegt man falsch, steht der kurze Trend wieder im Vorzeichen des langen, und das Modell senkt die Größe.
+- Mit der Zeit wettet man nicht auf ein einzelnes Asset, sondern auf die Differenz eines Assets zu seinen Peers.
+- Der säkulare Trend ist der dominante Trend; er bestimmt die Eigenschaften des Primärtrends, und dieser bestimmt die Eigenschaften des Intermediate-Trends.
+- Kurzfristige Händler brauchen eine Meinung zur Richtung des Primärtrends, weil kurzfristige Contratrend-Bewegungen oft schwache Preisbewegungen und zahlreiche Whipsaws erzeugen.
+- Die Prinzipien der technischen Analyse und der Peak-and-Trough-Progression gelten in jedem Zeitrahmen und für jedes Wertpapier, auch auf einem 5-Minuten-Chart.
+- Längerfristige Trends sind leichter zu erkennen, weil mit der Länge weniger zufälliges Rauschen bleibt und sich die Erwartungen der Teilnehmer mit den Fundamentaldaten allmählicher entfalten.
+- Je länger die Zeitspanne, desto genauer ist der Indikator im Allgemeinen.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
+- Preise entstehen aus dem Zusammenwirken mehrerer Zeitzyklen.
+- Laufen mehrere Zyklen in dieselbe Richtung, ist eine stärkere Bewegung zu erwarten. Das ist das Prinzip der Commonality. Der gezeigte Chart bildet es nicht ab, weil sich dort jeder Indikator anders verhält.
+- Langfristige Trends sind unterschiedlich lang. Die Spanne von 9 Monaten bis 2 Jahren erfasst die Mehrheit dieser Bewegungen, ohne Ausreißer einzuschließen.
+- Der KST, Know Sure Thing, ist aus vier verschiedenen Zeitspannen gebaut, die verschiedene Zyklen abbilden, und gewichtet die längeren Zyklen stärker. Deshalb arbeitet er einigermaßen beständig.
+- Der Special K liefert die summierte Zyklik, indem der kurzfristige, der intermediäre und der langfristige KST zu einer umfassenden Reihe verbunden werden.
+- Wochen- und Tages-Special-K entstehen, indem der kurzfristige, der intermediäre und der langfristige KST zu einem Indikator addiert werden.
+- Ein säkularer Preistrend dauert über mehrere Konjunkturzyklen und ist wichtiger als der Primärtrend, weil er länger dauert. Er dauert nicht ein bis zwei Jahre.
+- Kehrt der säkulare Trend der Relative-Stärke-Linie um und der absolute Aufwärtstrend nicht, ist bei positivem Markt der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das bloße Halten.
+- Die Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST und ein Bruch des Preises über eine einjährige Abwärtstrendlinie sollen einen fein ausbalancierten langfristigen KST umkehren.
+- Viele Kurzfristhändler geraten in Probleme, wenn sie so auf die Muster der letzten Minuten starren, dass sie das größere Bild dessen verpassen, was der Markt von Stunde zu Stunde und von Tag zu Tag tut.
+- Muster in größeren Kontexten zu lesen erhöht die Chance, sich mit den Trends der längeren Zeitrahmen auszurichten.
+- Steenbarger nennt Brians Arbeit kontextuelles Denken: beobachtete Muster in größere Kontexte stellen, um ihre Bedeutung und ihr Gewicht zu beurteilen.
+- Brian Shannon bündelt die Prinzipien seiner täglichen Videos auf www.alphatrends.blogspot.com in dem Buch Technical Analysis Using Multiple Timeframes.
+- Er sichtet Hunderte von Aktien über mehrere Zeitrahmen, um die Trades mit dem niedrigsten Risiko und dem höchsten Potenzial nach seinen Ein- und Ausstiegsparametern zu finden.
+- Nach so viel Wiederholung hat er gelernt, wie eine gute Aktie aussieht, und setzt das Kapital möglichst effizient ein.
+- Corey Rosenbloom zählt zur begriffenen Schicht des Preisverhaltens die breitere Trendstruktur, Momentum, die Preisspanne aus Ausweitung und Kontraktion sowie die Teilnahme der Zeitrahmen, neben Trend Day und Bracketing.
+- Marktstrukturen sind fraktal. Ohne Zeitmarken ist nicht zu erkennen, ob ein Chart monatlich, wöchentlich, täglich oder ein 5-Minuten-Chart ist. Die Regeln für Wochen-, Tages- und Intraday-Charts sind bemerkenswert ähnlich.
+- Kauf- oder Verkaufssignale von zwei Zeitrahmen müssen sich bestätigen. Tun sie das nicht, ist der Markt zu chaotisch, und man bleibt draußen.
+- Unterstützung und Widerstand sind auf langfristigen Charts wichtiger als auf kurzfristigen. Wochencharts wiegen schwerer als Tagescharts.
+- Ist der Wochentrend stark, ist es weniger alarmierend, dass der Tagstrend auf Widerstand trifft. Nähert sich der Wochentrend einer großen Unterstützung oder einem großen Widerstand, ist der Ausstieg eher angezeigt.
+- Ein Aufwärtsausbruch auf dem Tageschart wird am besten gekauft, wenn die Wochenanalyse einen neuen Aufwärtstrend nahelegt.
+- Märkte laufen gleichzeitig auf mehreren Zeitrahmen und manchmal in entgegengesetzte Richtungen auf 10-Minuten-, Stunden-, Tages-, Wochen- und Monatscharts.
+- Sogar die Indikatorsignale verschiedener Zeitrahmen derselben Aktie können sich widersprechen.
+- Was auf dem Tageschart wie ein Trend aussieht, kann auf einem flachen Wochenchart nur ein Fleck sein. Was auf dem Tageschart wie eine flache Range aussieht, zeigt auf dem Stundenchart ausgeprägte Auf- und Abwärtstrends.
+- Die meisten Trader wählen einen Zeitrahmen, etwa Tag oder Stunde, und übersehen, dass Trends der anderen Zeitrahmen ihre Pläne zerschlagen.
+- Mit einem einzelnen Indikator oder einem EMA-Paar allein lässt sich nicht erfolgreich handeln; Märkte werden in mehr als einer Zeitebene analysiert.
+- Dieselben EMA-Werte, etwa 26/13 oder 22/11, lassen sich auf Woche, Tag und Intraday verwenden.
+- Das MACD-Histogramm arbeitet auf Wochen-, Tages- und Intraday-Charts. Signale längerer Zeitebenen führen zu größeren Preisbewegungen: das Wochen-Histogramm bewegt mehr als das Tages- oder Intraday-Histogramm. Das gilt für alle technischen Indikatoren.
+- Neigungswechsel des MACD-Histogramms sind auf Wochencharts viel bedeutsamer als auf Tagescharts; deshalb gehört das Histogramm zum Triple Screen in Kapitel 39.
+- Ein EMA zusammen mit dem MACD-Histogramm bildet das Impulse-System in Kapitel 40.
+- Wöchentliche Studien werden jeden Tag ausgeführt, nicht erst am Freitag. Ein Trend kann mitten in der Woche drehen; der Markt schaut nicht auf den Kalender.
+- Der Wochenchart läuft von Montag bis Freitag, der jüngste Wochenbar bildet aber die laufende Woche ab: nach Montagsschluss ist er identisch mit dem Tagesbar, am Dienstag umfasst er zwei Handelstage.
+- Der neue Wochenbar wird montags stark abgewertet und ab Donnerstag deutlich mehr vertraut.
+- 20 Balken einer Divergenz sind 20 Wochen auf dem Wochenchart und 20 Tage auf dem Tageschart.
+- Zu wissen, wann Oszillatoren und wann Trendfolgeindikatoren zu nutzen sind, zeichnet einen reifen Analysten aus.
+- Der Stochastic wird mit einem langfristigen Trendfolgeindikator kombiniert. Das Triple Screen nimmt Kaufsignale des täglichen Stochastic nur bei Aufwärtstrend der Woche und nur Verkaufssignale des täglichen Stochastic bei Abwärtstrend der Woche.
+- Ist auf dem Wochenchart ein Aufwärtstrend erkannt, wird gewartet, bis die täglichen Stochastic-Linien unter ihre untere Referenzlinie fallen. Ohne auf Kreuzung oder Aufwärtsdrehung zu warten, liegt eine Kauforder über dem Hoch des letzten Preisbalkens. Der Schutzstop liegt unter dem Tief des Handelstags oder des Vortags, je nachdem welches tiefer ist.
+- Ist auf dem Wochenchart ein Abwärtstrend erkannt, wird gewartet, bis die täglichen Stochastic-Linien über ihre obere Referenzlinie steigen. Ohne auf Kreuzung oder Abwärtsdrehung zu warten, liegt eine Short-Order unter dem Tief des letzten Preisbalkens. Bis die Linien kreuzen, ist der Markt oft im freien Fall. Der Schutzstop liegt über dem Hoch des Handelstags oder des Vortags, je nachdem welches höher ist.
+- Kaufsignale des täglichen RSI werden nur genommen, wenn der Wochentrend aufwärts ist; Short-Signale des täglichen RSI nur, wenn der Wochentrend abwärts ist.
+- Der Stochastic lässt sich auf jeder Zeitebene nutzen, Woche, Tag oder Intraday. Der Wochentrend-Stochastic dreht gewöhnlich eine Woche vor dem wöchentlichen MACD-Histogramm.
+- Als alleinstehender Oszillator ist ein längerer Stochastic vorzuziehen, weil längerfristige Oszillatoren nur an wichtigen Hochs und Tiefs drehen. Im System zusammen mit Trendfolgeindikatoren ist ein kürzerer Stochastic vorzuziehen, weil kürzere empfindlicher sind.
+- Besser ist eine kleine Zahl von Indikatoren mit strenger Hierarchie einschließlich mehrerer Zeitebenen. Der Anfängerfehler ist, Indikatoren zu shoppen: trotz fallender Durchschnitte von Dow und S&P überverkaufte Stochastic- oder RSI-Werte, die im Abwärtstrend normal sind, als Kauf zu nehmen.
+- Märkte leben gleichzeitig in verschiedenen Zeitebenen. Der sorgfältig gelesene Tageschart kann von einer Bewegung aus einer anderen Zeitebene umgeworfen werden.
+- ATR-Kanäle auf den Wochencharts des Force Index helfen, extreme Indikatorstände zu finden.
+- Der Markt lebt gleichzeitig in mehreren Zeitrahmen, auf Monats-, Wochen-, Tages- und Intraday-Charts, oft in entgegengesetzte Richtungen.
+- Der Trend kann auf den Tagescharts aufwärts und auf den Wochencharts abwärts laufen, und umgekehrt. Intraday-Charts können sowohl den Wochen- als auch den Tagescharts widersprechen.
+- Die meisten Trader ignorieren alle Zeitrahmen außer ihrem eigenen, bis eine plötzliche Bewegung von außerhalb ihres Zeitrahmens das Konto trifft.
+- Benachbarte Zeitrahmen hängen ungefähr mit dem Faktor fünf zusammen.
+- Märkte bewegen sich gleichzeitig in verschiedenen Zeitrahmen. Elders ursprüngliche NH-NL-Arbeit galt den Tagescharts mit einem Rückblick von einem Jahr, dem 52-Wochen-Fenster.
+- Der wöchentliche NH-NL hilft, große Aktienmarkttrends zu bestätigen und große Umkehren zu erkennen.
+- Der 20-Tage- und der 65-Tage-NH-NL sind empfindlicher als der Jahres-NH-NL und nützlich für das kurzfristige Timing. Der 20-Tage-Blick ist der Vormonat, der 65-Tage-Blick das Vorquartal.
+- Bevor eine Aktie ein neues Jahreshoch erreicht, muss sie zuerst ein Monatshoch und dann ein Quartalshoch machen.
+- Der Trend eines Vehikels kann je nach Chart gleichzeitig aufwärts und abwärts sein. Ein Tageschart kann einen Aufwärtstrend zeigen, während der Wochenchart einen Abwärtstrend zeigt, und umgekehrt.
+- Jeder Zeitrahmen verhält sich zum längeren und zum kürzeren ungefähr um den Faktor fünf.
+- Welcher Zeitrahmen der Lieblingszeitrahmen ist, den nennt das Triple Screen den Zwischenzeitrahmen. Der langfristige ist eine Größenordnung länger, der kurzfristige eine Größenordnung kürzer.
+- Den Zwischenchart darf man nicht ansehen, bevor der längere Zeitrahmen geprüft und dort die strategische Entscheidung gefallen ist.
+- Im hier vertretenen Handel sind zwei Trends zu beachten: der unmittelbare Trend für aktive Trader, die auf den kleinen Schwingungen ein- und aussteigen, und der Trend der Zwischenschwingungen von 5 bis 30 oder mehr Punkten, der die meisten gesteuerten Kampagnen umfasst.
+- Floor-Trader an der New York Stock Exchange zahlen keine Kommissionen und können auf dem unmittelbaren Trend manchmal mehrmals am Tag drehen.
+- Der Tages-Vertical-Chart wird am meisten benutzt, weil er empfindlicher ist und unmittelbaren historischen Wert hat.
+- Wochen- und Monats-Vertical-Charts halten die Perspektive der langen Bewegungen und die Lage im großen Bullen- oder Bärenzyklus. Für das Timing der Verpflichtungen und das Erkennen der Wendepunkte sind die Tagescharts wirksamer.
+- Der 1-Punkt-Figure-Chart zeigt die Ziele der unmittelbaren oder kürzeren Schwingungen. Der 3-Punkt-Chart führt zum allgemeinen Trend, gibt die weite Perspektive und die wahrscheinlichen Ziele der großen Schwingungen.
+- Die Ziele von 1-Punkt- und 3-Punkt-Chart bestätigen sich häufig gegenseitig, aber nicht in allen Fällen. Bei einem deutlichen Unterschied folgt man der konservativeren Anzeige.
+- Kleine Schwingungen bauen sich schließlich zu großen auf.
+- Den 3-Punkt-Chart vergleicht man mit dem 1-Punkt-Chart besonders bei den wichtigeren, also den langen Bewegungen.
+- Für sehr teure oder extrem volatile Aktien, die schnellen Läufer, kann der 5-Punkt-Chart befriedigender sein.
+- Ein Wave Chart erlaubt die detaillierte tägliche Analyse dessen, was die Trend-Charts zeigen.
+- Die Verdichtung der Figure-Chart-Bewegungen auf Umkehrungen von mindestens drei Punkten hilft, Richtung und wahrscheinliche Distanz der wichtigeren Bewegungen von Markt, Einzelaktien oder Gruppen zu schätzen.
+- Wyckoff ist am nützlichsten für die längere Frist und führt zur Gewohnheit, Charts auf Wochenbasis zu benutzen.
+- Mit Wochencharts wird der Markt wie ein General und seine Armee gelesen, mit Tagescharts folgt das feinere Detail über die Creek- und Ice-Geschichten.
+- Ein nur intraday auf schnelle Trades gerichteter Blick, der heute statt morgen und die folgenden Tage sieht, verpasst den Einfluss von Rohstoffpositionen auf die Währungspreise über die längere Zeitebene.
+- Die Marktanalyse scannt den längeren Zeithorizont auf Chancen und Bedrohungen und nimmt sie in den Plan auf; der Plan kann Zwischenschwungzyklen ausnutzen.
+- Die wichtigsten Gelegenheiten sind Zwischenschwungzyklen von etwa 5 Prozent oder mehr im DJIA, ungefähr sechs bis acht im Jahr.
+- Kleine Zyklen von 5 Prozent oder weniger im DJIA bringen ungefähr 15 bis 20 Gelegenheiten im Kalenderjahr.
+- Kleine Zyklen sind meist Oszillationen um einen Zwischentrend; entweder hat der Zwischentrend über Buy-and-hold Vorrang, oder der kleine Zyklus wird genutzt, um um eine Kernposition des Zwischentrends zu handeln.
+- Point-and-Figure-Chart und das Gesetz von Ursache und Wirkung geben die langfristige Orientierung, damit im Einklang mit dem Primärtrend gehandelt wird.
+- Der mögliche Gewinn eines Springs auf einem Fünf-Minuten- oder Monatschart ist eine Funktion des zugrunde liegenden Trends, der Marktvolatilität und der Point-and-Figure-Vorbereitung.
+- Die Dauer der Trading Range muss kein vorgeschriebenes Maß erfüllen. Vier Tage Anleihedaten sind auf dem Fünf-Minuten-Chart der Tagessitzung 320 Preisbars, und ein Washout dieser Spanne ist eine handelbare Lage.
+- Der Spring kann den Anstoß für einen kurzfristigen Pop geben, den Daytrader spielen, oder den Katalysator für langfristige Kapitalgewinne.
+- Zu lesen sind Preisspanne, Lage des Schlusses und Volumen, im Kontext der Linien und der größeren Zeitrahmen.
+- Monatscharts werden wie Tagescharts gelesen, mit Schwerpunkt auf Spanne, Lage des Schlusses und Volumen. Preisenge ist besonders bedeutsam, wenn sie auf Monatscharts erscheint.
+- Springs in einem Aufwärtstrend haben eine höhere Erfolgsquote. Scheitert ein potenzieller Spring in einem Abwärtstrend, gewinnen Short-Verkäufer nützliche Information.
+- Die Volatilität bestimmt oft die Größe der Aufwärtsumkehr eines Springs. Die Größe der Trading Range kann das Ausmaß des Aufwärtsmoves bestimmen.
+- Erscheint eine Schubverkürzung, wird das größere Bild geprüft; selten der Wochen- oder Monatschart, aber die Lage auf dem Tageschart.
+- Eine Rally über das Hoch einer Dreimonats-Trading-Range mit Umkehr nach unten macht den möglichen Upthrust zur übergeordneten Überlegung; ein Long aus einer späteren Verkürzung des Abwärtsschubs wird vermieden oder schnell geschlossen, wenn die Antwort schwächer wird.
+- Wellen aus beliebigen Zeitperioden zeigen Läufe über viele Tage, und ihr Volumen erzählt eine klarere Geschichte als der Stunden- oder Tageschart.
+- Intraday-Preisbars geben gemischte Botschaften; ihr Ausblenden erleichtert es, eine Position zu halten, die sonst vorzeitig geschlossen würde.
+- Zwei Wellenlinien verschiedener Größe, 7 Pip und 3 Pip im EURUSD oder 0,50 und 1,25 Punkte im S&P, liegen übereinander; die kleinere Welle gibt feinere Hinweise für einen Trade mit geringerem Risiko.
+- Am 5. September 2012 lagen zwischen Hoch und Tief neun 1,25-Punkt-Wellen in einem dreistündigen S&P-Rückgang; Pfeile auf den 0,50-Punkt-Wellen markierten Angebot oder schwache Nachfrage.
+- Weis filtert so viele Daten wie möglich und spezialisiert sich für das Intraday-Geschäft oft auf eine Aktie oder einen Markt; die Feinstruktur zeigt ein 100-Tick-Bar.
+- Die Enge des Pfunds auf dem Tages-Fortsetzungs-Chart von August 2012 bis September 2011 reicht auf dem Monatschart bis 2009.
+- Dieselbe Anlage zeigt je nach Zeitrahmen anderes Verhalten; die Mehrzeitrahmenanalyse nutzt mehrere Zeitrahmen dieses Assets für eine vollständigere Analyse.
+- Längere Zeitrahmen, die Haupttrends, haben größeren Einfluss auf die kürzeren Zeitrahmen, die Nebentrends.
+- Der längste Zeitrahmen hat stets Vorrang vor dem kürzesten, weil der Kontext vorrangig ist.
+- Der langfristige Zeitrahmen analysiert den allgemeinen Kontext und liefert Bezugspunkte für Makro-Entscheidungszonen.
+- Der Zwischenzeitrahmen dient den Entscheidungen, also Einstiegsauslöser, Ausstieg und Positionsführung; dort läuft die gründlichste technische Analyse, und er liefert die Handelssignale.
+- Der kurzfristige Zeitrahmen ist optional und verfeinert Ein- und Ausstieg, sobald das Signal auf dem Zwischenchart steht.
+- Es gibt keinen idealen Zeitrahmen; der gewählte Tradertyp bestimmt die Zeitrahmen.
+- Kurzfristig handeln Scalper und Daytrader, mittelfristig Swingtrader, langfristig Positionstrader oder Investoren, und die Typen schließen sich nicht aus.
+- Die Hauptbewegung sucht der Positionstrader oder Investor, das unmittelbar darunterliegende Fraktal der Swingtrader, das nächste der Daytrader.
+- Erfahrene Trader können dieselbe Transaktion verschiedenen Handelsarten zuordnen und am selben Asset gleichzeitig gekaufte und verkaufte Positionen halten, je nach gesuchter Progression.
+- Das Konzept mehrerer Zeitrahmen beruht auf der Fraktalität des Marktes.
+- Nach Dow gibt es drei Arten von Markttrends, primär, sekundär und minor; der Preis bewegt sich in Wellen verschiedener Größe, und kleinere Wellen sind Teil größerer.
+- Die Wellen sind fraktal: kleinere Wellen sind Teil mittlerer Wellen, und diese sind Teil größerer; jede Auf- und Abwärtsbewegung besteht aus zahlreichen kleineren Wellen.
+- Vollständige Zyklen aus Akkumulation, Aufwärtstrend, Distribution und Abwärtstrend erscheinen in allen Zeitebenen, und diese können jeweils in verschiedenen Stufen stehen.
+- Kleinere Chartstrukturen hängen immer von den größeren ab; der Markt ist aus dieser Sicht zu lesen, um den Kontext zu verstehen und ihn genau zu analysieren.
+- Trends werden nach der Dauer in langfristig, mittelfristig und kurzfristig geteilt; es gibt keine festen Regeln für die Zuordnung zum Zeitrahmen, sie werden danach eingeordnet, wie sie in den nächsthöheren passen.
+- Ein kurzfristiger Trend liegt innerhalb eines mittelfristigen, und dieser innerhalb eines langfristigen.
+- Der Preis zeigt immer dieselbe Information, die objektiven Niveaus der ausgeführten Transaktionen; die Zeitachse stellt sie je nach Minuten, Stunden, Tagen, Wochen oder Monaten anders dar.
 
 ## Funktionsweise
 
@@ -140,6 +269,33 @@ aktualisiert: 2026-10-30
 - Das S&P-Beispiel nutzt Wochen- und Tagesdaten für das Setup und 60-Minuten-Daten für Ausführung und Management. Der Einstieg beider Units ist der 60-Minuten-Trailing-One-Bar-High. Der Stop der kurzfristigen Unit folgt dem 60-Minuten-Ein-Bar-Tief, der langfristigen später dem täglichen Ein-Bar-Tief, sobald das Wochenmomentum überkauft ist.
 - Solange Momentum der höheren Zeitebene und fünf Abschnitte den Abschluss nicht anzeigen, gilt der Trend der größeren Zeitebene als fortgesetzt, auch wenn die kleinere Zeitebene schon umkehrt.
 - Der Index beschreibt eine Multiple Time Frame Momentum Strategy auf den Seiten 9–47, darunter die grundlegende Dual Time Frame Momentum Strategy auf den Seiten 12–14, die Handelsrichtung auf Seite 13, die Ausführung auf Seite 14, die Strategieregeln auf den Seiten 43–46 und einen Trade-Filter auf den Seiten 46–47.
+- Der kurzfristige und der langfristige gleitende Durchschnitt werden zusammen gelesen. Beide positiv heißt mit dem Trend, beide negativ heißt Countertrend.
+- Widersprechen sie sich, ist es entweder eine Trendwende, der kurze Durchschnitt dreht negativ bei noch positivem langem, oder ein neuer Trend, der kurze wird positiv bei noch negativem langem.
+- Gezählt wird von der Position des Traders aus. Long bei zwei negativen Durchschnitten ist counter-trend. Short bei zwei positiven Durchschnitten ist ebenfalls counter-trend. Short im Countertrend zählt als long den Trend.
+- In den langfristigen KST gehen vier Rates of Change ein. Die längste Zeitspanne wird mit einem längeren gleitenden Durchschnitt geglättet als die anderen drei, damit der zugrunde liegende Trend besser zum Ausdruck kommt.
+- Kürzere Zeitspannen drehen den KST an Hochs und Tiefs schneller. Das bleibt sinnvoll, solange die Whipsaws gering bleiben, auch wenn bereits ein 9-Monats-Durchschnitt eines 24-Monats-ROC den langfristigen Trend ziemlich beständig abbildet.
+- Der tägliche KST auf der Tagesvorlage des Special K zeigt, wann der kurzfristige Trend in einer Richtung überdehnt ist. Der Special K zeigt, ob dieser kurzfristige Trend aufwärts oder abwärts weist.
+- Vom Monats- zum Wochenchart liegen 4,5 Wochen in einem Monat. Vom Wochen- zum Tageschart liegen 5 Handelstage in einer Woche.
+- Ein Stundenchart hat ungefähr 5 bis 6 Stunden je Handelstag. Daytrader können vom 10-Minuten-Chart zum 2-Minuten-Chart weitergehen. Jeder ist mit seinen Nachbarzeitrahmen ungefähr um den Faktor fünf verbunden.
+- Jeder Markt ist auf mindestens zwei benachbarten Zeitrahmen zu prüfen. Immer zuerst der längere Zeitrahmen für die strategische Sicht, dann der kürzere für das taktische Timing.
+- Wer Tagescharts nutzt, muss zuerst die Wochencharts prüfen. Wer auf 10-Minuten-Charts daytraden will, muss zuerst die Stundencharts analysieren. Das ist ein Grundsatz des Triple Screen.
+- Wer einen Trade mehrere Tage oder Wochen halten will, hat als Zwischenzeitrahmen wahrscheinlich die Tagescharts, als langfristigen die Wochencharts und als kurzfristigen die Stundencharts.
+- Daytrader, die weniger als eine Stunde halten, können einen 5-Minuten-Chart als Zwischenzeitrahmen, einen 25-Minuten-Chart als langfristigen und einen 2-Minuten-Chart als kurzfristigen nehmen.
+- Zuerst der langfristige Chart. Gehandelt wird nur in Richtung der Gezeit. Die Wellen gegen die Gezeit dienen dem Einstieg. Wöchentlich aufwärts und täglich abwärts ist eine Kaufgelegenheit. Wöchentlich abwärts und täglich aufwärts ist eine Short-Gelegenheit.
+- Die meisten Trader sehen nur die Tagescharts und dieselben wenigen Monate. Wer mit den Wochencharts beginnt, hat eine fünfmal größere Perspektive als die Konkurrenz.
+- Die erste Leinwand bestimmt den Wochentrend mit einem trendfolgenden Indikator und erlaubt nur Trades in seiner Richtung. In großen Aufwärtstrends nur kaufen oder abseits stehen, in großen Abwärtstrends nur shorten oder abseits stehen.
+- Die zweite Leinwand legt einen Oszillator an den Tageschart und nimmt nur die Signale, die zum Wochentrend passen. Elder mag den Force Index. RSI, Elder-ray und der Stochastic arbeiten ebenfalls gut.
+- Die dritte Leinwand ist die Einstiegstechnik und lässt Spielraum. Mit Live-Daten kann man in einen noch kürzeren Zeitrahmen gehen, sonst im selben Zwischenzeitrahmen bleiben.
+- Das Impulse-System färbt jeden Balken grün, wenn es bullisch ist, rot, wenn es bärisch ist, und blau, wenn es neutral ist. Es sagt nicht, was zu tun ist. Es ist eine Zensur dessen, was verboten ist.
+- Ist das Impulse-System rot, verbietet es den Kauf. Ist es grün, verbietet es das Shorten. Blau erlaubt beide Richtungen. Wer kaufen will, wartet, bis der Wochenchart nicht mehr rot ist. Wer shorten will, stellt sicher, dass er nicht grün ist.
+- Deduktiv wird erst Position und Trend des Gesamtmarkts bestimmt, dann Position und Trend der Gruppendurchschnitte, zuletzt Position und Trend der Einzeltitel. Getrennt werden Titel, die schneller oder im Gleichklang mit dem Markt laufen sollen, von solchen, die gegen den Trend oder gar nicht laufen dürften.
+- Induktiv werden zuerst die Einzeltitel analysiert, unter die Gruppenüberschriften geordnet, daraus Position und Trend der Gruppen bestimmt und aus dem Übergewicht der Gruppen der Gesamtmarkt prognostiziert.
+- Beide Wege sind einzeln brauchbar; zusammen prüft einer den anderen. Der Weg vom Besonderen zum Allgemeinen braucht mehr Geschick, Urteil und etwas mehr Zeit.
+- Eine Aktie kann zugleich bullisch für einen kurzen Anstieg und bärisch für einen langen Abwärtsschwung sein: American Radiator in der vierten Spalte hat einen abwärts gerichteten Haupttrend und ist dennoch eine Rally schuldig.
+- Westinghouse steht in den Positionen 2 und 3: langer Move aufwärts, im Zeitpunkt des Eintrags aber eine Reaktion wert.
+- Vor dem Engagement muss die einzelne Aktie mit dem Trend des Gesamtmarkts harmonieren.
+- Die Anteile der Aktien über dem 3-, 5-, 10-, 20-, 50-, 100- und 200-Tage-Durchschnitt lassen sich als Momentumkurve lesen; Momentum auf den verschiedenen Zeitrahmen gibt ein breites Bild von Stärke und Schwäche, analog zur Form der Zinskurve.
+- Nicht nur die Form dieser Kurve, sondern ihre Bewegung von Tag zu Tag zeigt Stärke und Schwäche aus mehreren Zeitperspektiven.
 
 ## Voraussetzungen
 
@@ -168,6 +324,9 @@ aktualisiert: 2026-10-30
 - Ein Alert auf die 15-Minuten-Momentumumkehr genügt. Danach werden Swing-Hoch und Swing-Tief für Buy-Stop und Schutzstop bestimmt. Den ganzen Tag am Bildschirm zu sitzen ist nicht nötig.
 - Die kleinere Zeitebene dient dazu, den Swing Entry mit geringerem Anfangseinsatz zu machen als auf der höheren Zeitebene allein.
 - Währungs-ETFs dienen bei Wochen- und Tages-Setups mit minimalem bis keinem Hebel für mögliche langfristige Positionen.
+- Zur Deutung des KST dienen Kreuze gleitender Durchschnitte, Trendlinienanalyse und Divergenzen. Komplexe Crossover gibt es als Technik in diesem Text nicht.
+- Unter sonst gleichen Bedingungen folgt die größte Trendumkehr auf ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null. Das ist ein klassisches primäres Bullentrend-Signal.
+- Den Indikator Aktien über dem 50-Tage-MA sieht Elder auf dem Wochenchart, wo er Zwischenwenden fängt, deren Trends von mehreren Wochen bis mehreren Monaten dauern. Täglich muss man ihn nicht ansehen, er kann zur Wochenend-Hausaufgabe gehören.
 
 ## Regeln und Kriterien
 
@@ -259,12 +418,78 @@ aktualisiert: 2026-10-30
 - Dual-Timeframe-Momentum-Setups sind der beste objektive Filter, den der Autor in über 20 Jahren gefunden hat; sie sind logisch, objektiv und funktionieren.
 - Dieselbe Routine gilt für Daytrading auf 15- und 5-Minuten-Bars und für Positionstrading auf Wochen- und Tagesbars.
 - Ein Overbalance nach W. D. Gann liegt vor, wenn Zeit oder Preis einer Korrektur größer ist als bei den vorangehenden Korrekturen, und warnt, dass der Trend der größeren Zeitebene drehen kann, in eine höhere Korrektur oder in einen neuen Gegentrend.
+- Bevor der Trend auf dem bevorzugten Chart geprüft wird, wird ein Zeitrahmen untersucht, der eine Größenordnung darüber liegt. Das ist ein Grundsatz des Triple Screen.
+- Im Zweifel sehen Profis das große Bild. Amateure bleiben an den kurzfristigen Charts. Die längere Sicht arbeitet besser und zerrt weniger an den Nerven.
+- Die Regel lautet, den bevorzugten mittleren Chart mit einem langfristigen Chart zu paaren, der fünfmal länger ist.
+- Ist der Lieblingschart der Tageschart, wird zuerst der Wochenchart gelesen und dort die strategische Entscheidung Bulle oder Bär getroffen. Das Impulse-System entscheidet danach, wann Long oder Short erlaubt ist.
+- Zu viele Zeitebenen werden nicht vermischt. Beim Swing-Trading timt ein Intraday-Chart den Einstieg nur kurz, danach gilt wieder der Tageschart, weil weiteres Zuschauen vorzeitig aus dem Trade schüttelt.
+- Beim Daytrading ist der Wochenchart nicht wirklich relevant; ein kurzer Blick auf den Tageschart genügt.
+- Für das Daytrading ist der 5-Minuten-Chart die mittlere Zeitebene. Zuerst wird der 25- oder 30-Minuten-Chart als langfristige Zeitebene gelesen, dort die Richtung entschieden und erst dann auf 5 Minuten nach Einstieg und Stop gesucht.
+- Ein Satz für Aktien-Daytrading sind 39- und 8-Minuten-Charts. Der US-Aktienmarkt ist von 9:30 bis 16:00 Uhr geöffnet, sechseinhalb Stunden oder 390 Minuten, sodass der 39-Minuten-Chart den Tag in zehn Bars teilt. Der 8-Minuten-Chart ist fünfmal schneller und liefert die taktischen Ein- und Ausstiege.
+- Gewinnziele stehen auf dem langfristigen Chart, Stops auf der mittleren Zeitebene.
+- Ist Woche oder Tag rot, ist kein Kauf erlaubt. Ist Woche oder Tag grün, ist kein Shorten erlaubt.
+- Ein kurzfristiger Momentum-Trader kauft, sobald beide Zeitebenen grün sind, und nimmt Gewinne, sobald eine nach Blau verblasst.
+- Zeigt bei einem erwarteten Boden auch nur eine der Zeitebenen Woche oder Tag weiter Rot, ist Kaufen nicht erlaubt.
+- Je kürzer die Zeitebene, desto empfindlicher ihre Signale. Der Impuls des Tagescharts wechselt die Farbe fast immer vor dem Wochenchart. Im Daytrading wechselt der 5-Minuten-Chart vor dem 25-Minuten-Chart.
+- Bei einem Boden wird gewartet, bis der Tageschart aufhört rot zu sein und blau oder grün wird, und der noch rote Wochenchart von Rot nach Blau wechselt. Erst dann ist der Kauf erlaubt. Das verhindert zu frühe Käufe im noch fallenden Markt.
+- Bei einem Top wird der Wochenchart eng beobachtet, sobald der Tagesimpuls Grün verliert und blau oder rot wird. Sobald die Woche Grün verliert, ist der Short erlaubt.
+- Auf beiden Zeitebenen muss die Farbe verschwinden, die dem Plan entgegensteht. Das handelt mit dem Markt und nicht gegen ihn.
+- Käufe werden auf dem Tageschart gesucht, wenn die Woche steigt. Shorts werden auf dem Tageschart gesucht, wenn die Woche sinkt.
+- Ein kurzfristiger Momentum-Trader schließt, sobald die Farbe die Richtung auch nur auf einer Zeitebene nicht mehr stützt. Gewöhnlich dreht das tägliche MACD-Histogramm vor dem wöchentlichen.
+- Ein Swing-Trader darf bleiben, wenn eine Zeitebene blau wird, aber nie gegen die Farbe: Rot beendet einen Long, Grün beendet einen Short.
+- Die Lieblingszeitebene heißt mittlere Zeitebene und wird mit fünf multipliziert, um die langfristige Zeitebene zu definieren. Beim Tageschart wird zuerst der Wochenchart gelesen.
+- Wer einen starken Trend nicht hinterherlaufen will, geht eine Zeitebene tiefer. Ist der Wochenchart aufwärts, zeigt der Tageschart etwa alle paar Wochen einen Rücksetzer unter die Value Zone.
+- Die durchschnittliche Tiefe der jüngeren Durchstiche unter den langsamen EMA des tieferen Charts setzt die Kauforder für den nächsten Tag. Sie wird täglich nachgezogen.
+- Beim Swing aus Wochen- und Tageschart werden Kauf-, Verkaufs- und Tradenote auf dem Tageschart gelesen.
+- Das Impulse-System der höheren Zeitebene kann den Trade verbieten. Bei SLB durfte der Wochenchart nicht rot sein, weil Rot den Kauf untersagt. Es war rot gewesen und wurde blau, bevor der Tageschart den Einstieg gab.
+- Der halbautomatische Divergenz-Scan läuft über die Wochen- und die Tagescharts aller 500 S&P-Werte.
+- Elder analysiert Märkte immer in zwei Zeitebenen. Für einen Einstieg muss mindestens eine ein perfektes Muster der Strategie zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine Zeitebene perfekt aus, ist es kein A-Trade.
+- Die Perfection-Zeile des Trade Apgar gibt null Punkte, wenn keine Zeitebene perfekt aussieht, einen Punkt, wenn nur eine, und zwei Punkte, wenn beide perfekt aussehen.
+- Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts sind auf fünf bis sechs Monate Daten formatiert.
+- Weekly Impulse und Daily Impulse werden getrennt bewertet, jeder mit null für Rot, eins für Grün und zwei für Blau. Beim Long verbietet Rot den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren und eine gute Kaufzeit ist.
+- Für längere Zeitebenen, Wochen oder Monate, wird die logarithmische Skala empfohlen, für den kurzfristigen Handel inklusive Intraday jede der beiden Skalen, weil der Chart dann aus wenigen Kerzen besteht und der Unterschied gering ist.
+- Eine sehr steile Kurve, sehr überverkauft auf den kurzen Zeitrahmen und stark auf den langen, hat in der Vergangenheit im Allgemeinen zu einer Rally geführt, weil sie einen Dip in einem Aufwärtstrend fasst.
+- Überkauft auf kurzen Zeitrahmen und deutlich unter 50 Prozent auf den 100- und 200-Tage-Perioden ist die gegenläufige Kurve.
+- Die Analyse beginnt auf höheren Zeitebenen und geht von dort nach unten. Im Allgemeinen zeigt der Wochenchart schon die relevante Preisaktion, der Monatschart ist dafür nicht nötig.
+- Solange der Kontext des oberen Charts nicht klar ist, wird die Zeitebene nicht gesenkt. Kontext ist die Kombination aus Strukturen und Handelszonen.
+- Der obere Chart setzt die Richtung der künftigen Szenarien, long oder short.
+- Als Zwischenzeitebene können der 8-Stunden-, der 4-Stunden- oder der 2-Stunden-Chart geöffnet werden.
+- Kleine Strukturen werden in große eingepasst. Größere Strukturen werden gegenüber kleineren bevorzugt; wie weit nach unten gegangen wird, liegt im Ermessen, und je tiefer, desto mehr Rauschen.
+- Potenzieller Spring der höheren Zeitebene: Käufer-Spuren in einer kleinen Struktur sind ideal, und die bestätigte kleine Akkumulation wirkt als Funktion dieses Springs.
+- Potenzieller BUEC nach bullischem Ausbruch: eine kleine Reakkumulation dient als Test der gebrochenen Struktur, danach läuft der Trend aus der Range.
+- In Phase E eines Aufwärtstrends werden kleine Akkumulationsstrukturen gesucht, um den Longs beizutreten; die Dringlichkeit kann schnelle Strukturen erzeugen, deshalb wird die Zeitebene gesenkt.
+- Die Richtungsvoreingenommenheit hebt die Objektivität bei der kleinen Struktur nicht auf, weil die Schlüsselzone eine Liquiditätszone ist und großes Volumen eintreten kann.
+- Ein potenzieller Spring ist zugleich ein potenzieller wirksamer bärischer Ausbruch. Fehlen die Kaufspuren und erscheint starker Verkauf, wird das bärische Szenario geprüft.
+- Ein potenzieller bullischer Ausbruch ist zugleich ein potenzieller Upthrust. Entsteht eine kleine Distribution statt der kleinen Akkumulation, aktiviert das das Short-Szenario, und die kleine Struktur steht in der Funktion des Upthrust der großen.
+- Long- und Short-Szenario werden beide vorbereitet.
+- Operativ interessiert Phase B. Nichts Klares oder noch ein Trend nach einer Gleichgewichtsrange: warten auf den Change of Character, der Phase A anzeigt. Stoppereignisse plus Ursache plus potenzielle Ausbruch- oder Shakeout-Lage sind der ideale Kontext, um die Zeitebene zu senken.
+- Je sauberer der Chart, desto besser. Sobald eine Struktur voll entwickelt ist, wird alles Beschriftete gelöscht; höchstens bleiben die Niveaus, um zu sehen, woher der Preis kommt.
+- Das Volume Profile markiert die Handelszonen über und unter der aktuellen Gleichgewichtszone als mögliche Ziele und ergänzt die Wyckoff-Lesart dazu, wer wahrscheinlich die Kontrolle hat.
+- Bei der Kontextanalyse werden große Strukturen priorisiert und kleine eingepasst; bei der ersten Identifikation werden die niedrigeren Zeitebenen priorisiert und dann höhere, wenn der Preis es sagt.
+- Während der Wirkung einer vorherigen Ursache werden niedrigere Zeitebenen aus zwei Gründen betrachtet: kleine Strukturen, um der Bewegung beizutreten, und das Erkennen des Stopps dieses Trends.
+- Eine schnelle kleine Akkumulation im Fall kann die Automatic Rally auf der höheren Zeitebene erzeugen.
+- Ein distributives Muster im Anstieg der Phase E kann als Buying Climax wirken, dessen Wirkung die Automatic Reaction der höheren Zeitebene ist.
+- Kleine Strukturen können der Ursprung größerer, auf höheren Zeitebenen sichtbarer Ereignisse sein.
+- Die Zeitebene muss dafür nicht gesenkt werden; das hängt vom Handelstyp ab. Kleine Gegentrendstrukturen sind kurze Bewegungen, passend zur entwickelten Struktur.
+- Long- und Short-Szenario werden beide vorbereitet, und die Richtungsvoreingenommenheit bleibt nicht starr.
+- Ist der Kontext unklar, wird die Zeitebene erhöht und auf der klarsten Ebene geblieben. Ist H1 klar und M15 unwohl, wird auf H1 zurückgegangen.
+- Was auf Intraday-Charts chaotisch wirkt, kann auf höheren Zeitebenen Sinn ergeben.
+- Im Beispiel der Rotation wird die Automatic Rally der längeren Frist vom SC-Tief bis zum UA-Hoch der kleineren Struktur bestimmt, und der Jump Across the Creek wird zum einfachen Stärke-Test der größeren.
+- Der große BUEC liegt knapp über dem High Volume Node, der mit dem VPOC der gesamten Struktur zusammenfällt.
+- Die Hintergrundstärke zeigt sich an der Unfähigkeit, den Boden beider Strukturen zu besuchen.
+- Für einen Long auf 5 Minuten wird ein bullischer Trend auf der höheren Zeitebene verlangt, im Beispiel auf 1 Stunde; für einen Short wird dort ein bärischer Trend gesucht.
+- Ein Zeitrahmen-Filter kann Pivot Points auf 5 bis 30 Minuten beschränken oder eine Swing-Strategie nur im 4-Stunden-Rahmen zulassen.
+- Geteilte Gewinnziele staffeln eine lokale 4-Stunden-Widerstandslinie, danach den Wochenwiderstand und zuletzt einen starken Monatswiderstand.
+- Verschiedene Zeitrahmen bieten verschiedene Gelegenheiten, und die Volatilität des gewählten Rahmens wirkt auf die Stop-Loss-Orders.
+- Der Autor überfliegt etwa 10 bis 20 Tokens auf mehreren Zeitrahmen für seine drei wichtigsten Strategien und handelt nicht, wenn die Filter die ganze Liste ausschließen.
 
 ## Risiken und Grenzen
 
 - Große Verluste entstehen oft, wenn die Zeitebenen ineinander verschwimmen und das große Bild verloren geht.
 - Eine perfekte Übergangsregel lässt sich nicht festlegen. Der Übergang vom Bracket zum Trend ist ein Produkt des eigenen Timeframes.
 - Ein sehr langes Timeframe kann einen jahrelangen Trend als Teil eines größeren Brackets lesen.
+- Der neue Trend, kurzer Durchschnitt positiv und langer noch negativ, kann der Start eines neuen Trends oder ein False Breakout sein. Long in Richtung des kürzeren Durchschnitts nur mit Vorsicht.
+- Die meisten Anfänger wählen beiläufig einen Zeitrahmen, der ihnen gefällt, und ignorieren die anderen.
 
 ## Beispiele
 
@@ -296,6 +521,15 @@ aktualisiert: 2026-10-30
 - Bei Carolyn ist der 15-Minuten-Chart die hohe Zeitebene und der 3-Minuten-Chart die untere; sie handelt sehr kurze Index-Tagestrades.
 - Jaime schaut für Forex selten unter 60 Minuten; die hohe Zeitebene ist der Tageschart mit dem 13er-DTosc, die untere der 60-Minuten-Chart mit dem 34er-DTosc.
 - Der Index nennt Weekly-Daily-Setups für einen Positionstrade auf den Seiten 169–178 sowie Weekly-Daily-60-Minuten-Setups für einen Long-Trade auf den Seiten 178–185 und für einen kurzfristigen Positionstrade auf den Seiten 187–197.
+- Im Jahresbeispiel entstand der Gewinn vor allem, wenn beide Durchschnitte gemeinsam den Trend zeigten: 162 von 252 Tagen, 64 Prozent, plus 9,8 Prozent.
+- Die Phase, in der der kurze gegen den noch positiven langen Durchschnitt drehte, die Trendwende, brachte in der Tabelle minus 2,2 Prozent an 39 Tagen, 15 Prozent der Tage. Der Fließtext nennt minus 2,4 Prozent.
+- Steve Notis zeigte in einem Artikel in Futures magazine, wie er das Directional System als erste Leinwand des Triple Screen nutzte. Der Grundsatz ist derselbe: die meisten Trendfolger taugen, solange der Wochentrend zuerst gelesen wird und Tagestrades nur in dieser Richtung gesucht werden.
+- Steigt der 30-Minuten-Trend von AMZN, markiert ein Fall des 2-Bar-Force-Index unter null auf dem 5-Minuten-Chart eine Welle gegen den Strom und eine Gelegenheit, zu einem tieferen Preis zu kaufen.
+- Der scheinbar kleine Tages-Spring bei Union Pacific im März 2000 wusch auf dem Monatschart das Tief vom August 1998 aus und war damit ein Spring viel größeren Grades. Die sechsmonatige Range von April bis September 2000 war der sekundäre Test dieses größeren Springs.
+- Im September 2000 war die Preisspanne die kleinste in fünf Jahren, der Verkauf war erschöpft, und die Aktie stand auf dem Springboard für einen viel größeren Anstieg.
+- Viele Springs erzeugen schnelle Trades für Schwünge von 1 bis 10 Tagen, ohne größere Moves auszulösen. Mehrjährige Trading Ranges enthalten oft zahlreiche Springs mit hochprofitablen Zwischenanstiegen, ohne je einen großen Ausbruch zu erzeugen.
+- Käufer und Verkäufer waren völlig verschiedene Teilnehmer, sahen die Märkte verschieden und arbeiteten auf verschiedenen Zeitebenen.
+- Am dritten Prall zogen die tiefen Preise das Kaufinteresse der Teilnehmer längerer Zeitebenen nicht an.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -348,6 +582,36 @@ aktualisiert: 2026-10-30
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 234–250 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-017-p234-p250|S. 234–250]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 251–270 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-018-p251-p270|S. 251–270]]
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 270–289 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-019-p270-p289|S. 270–289]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 58–77 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 39–58 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-003-p039-p058|S. 39–58]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 96–115 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-006-p096-p115|S. 96–115]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 1–20 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-001-p001-p020|S. 1–20]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 96–115 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-006-p096-p115|S. 96–115]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 191–210 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-011-p191-p210|S. 191–210]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 281–300 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-019-p281-p300|S. 281–300]]
+- The New Trading For a Living.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-005-p077-p096|S. 77–96]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-007-p115-p134|S. 115–134]]
+- The New Trading For a Living.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-008-p134-p153|S. 134–153]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- The New Trading For a Living.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-014-p248-p267|S. 248–267]]
+- The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-002-p020-p039|S. 20–39]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 267–286 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-015-p267-p286|S. 267–286]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 79–98 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-007-p079-p098|S. 79–98]]
+- Trades About to Happen_ A Modern Adaptation of the Wyckoff Method.pdf, S. 168–187 → [[Trading/Pilot/blocks/trades-about-to-happen/trades-about-to-happen-block-014-p168-p187|S. 168–187]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 77–96 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-005-p077-p096|S. 77–96]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 96–115 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 172–191 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen
 

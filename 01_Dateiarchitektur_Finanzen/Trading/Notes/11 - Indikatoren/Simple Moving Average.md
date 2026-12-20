@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Simple Moving Average
@@ -21,6 +21,8 @@ aktualisiert: 2026-11-05
 - Ein Simple Moving Average ist der Durchschnittspreis eines handelbaren Instruments über einen festgelegten Zeitraum.
 - In den Simple Moving Average geht gewöhnlich der Schlusskurs der vergangenen x Bars ein.
 - Die Lookback-Periode ist die Zahl der Bars, aus denen dieser gleitende Durchschnitt berechnet wird.
+- Ein einfacher gleitender Durchschnitt behandelt alle Daten gleich. Ein gewichteter und ein exponentieller gewichten die Daten nach vorn.
+- Ein gleitender Durchschnitt glättet Preisschwankungen, um den zugrunde liegenden Richtungstrend zu zeigen.
 
 ## Kernaussagen
 
@@ -55,6 +57,64 @@ aktualisiert: 2026-11-05
 - Der fünfelementige modifizierte SMA behält die Nullstelle bei der Vier-Bar-Periode und erhöht die minimale Dämpfung zwischen den beiden Nullstellen auf −20 dB, also 10 Prozent der Input-Amplitude.
 - Diese bessere Filterung kostet nur einen halben Bar zusätzliche Verzögerung, weil der Filter von vier auf fünf Elemente wächst.
 - Ein fünf-Bar-SMA hat eine Cutoff-Periode von etwa 10 Bars und zwei Bars Lag; ein SuperSmoother mit 10 Bars Cutoff hat höchstens etwa 1,5 Bars Lag, und der Unterschied wächst bei längeren Cutoff-Perioden.
+- Gartley schrieb 1935 über gleitende Durchschnitte. William Gordon (1968) half, den 200-Tage-Durchschnitt zu popularisieren.
+- Auf Daten von 1897 bis 1967 erzeugte nach Gordon der Kauf von Aktien, wenn der DJIA über seinem 200-Tage-Durchschnitt lag, die siebenfache Rendite der Zeiten, in denen der DJIA darunter lag.
+- Seit 2002 stellt Jeremy Siegel den 200-Tage-Durchschnitt in Stocks for the Long Run als Filter zur Senkung der Volatilität vor.
+- Faber (2007) setzt den 200-Tage-Durchschnitt in einen äquivalenten Zehnmonatsdurchschnitt um: Long, solange der Preis darüber liegt, Ausstieg, wenn er darunter fällt. Das verringert die Zahl der Trades und die Whipsaw-Verluste eines täglichen Durchschnitts.
+- Brock et al. (1992), Siegel (2014) und Faber (2007) räumen ein, dass 10 Monate beziehungsweise 200 Tage historisch die populärste Länge unter Praktikern war. Vor den Studien wurden vermutlich viele Längen getestet, was Data-Mining-Bedenken weckt.
+- Fabers Aufsatz A Quantitative Approach to Tactical Asset Allocation hat in seiner Kategorie auf SSRN die meisten Downloads, regte weitere Arbeiten und das Buch von Faber und Richardson (2009) an, und eine Reihe von Praktikern übernahm den Zehnmonatsdurchschnitt.
+- Am S&P 500 von 1974 bis 2013, außerhalb der Aktien in US-Aggregate-Bonds, waren Zehnmonatsdurchschnitt, Zwölfmonatsdurchschnitt und zwölfmonatiges absolutes Momentum in den Ergebnissen sehr ähnlich.
+- Der Zehnmonatsdurchschnitt war 74 Prozent der Zeit in Aktien und hatte 49 Trades, also 1,2 pro Jahr. Absolutes Momentum war 70 Prozent der Zeit in Aktien, mit 31 Trades oder 0,83 pro Jahr, und hatte niedrigere Transaktionskosten. Tabelle 9.1 enthält diese Kosten nicht.
+- Gleitende Durchschnitte und absolutes Momentum versuchen beide, Trends durch Rauschreduktion zu erkennen. Durchschnitte glätten das Rauschen durch Mittelung, absolutes Momentum vergleicht zwei Zeitpunkte im Abstand von zwölf Monaten.
+- Ein Moving Average ist ein Durchschnitt vergangener Handelstage.
+- Ein 50-Tage-Simple-Moving-Average ist das arithmetische Mittel der vergangenen 50 Tage.
+- Gleitende Durchschnitte geben ein quantitativeres Bild des Trends und zeigen Einstiege an.
+- Ein Moving Average ist ein Durchschnitt vergangener Handelstage; ein 50-Tage-Simple-Moving-Average ist das arithmetische Mittel der vergangenen 50 Tage.
+- Gleitende Durchschnitte geben ein quantitativeres Bild des Trends und zeigen Ein- und Ausstiegspunkte; für einen Trendtrader sind sie ein wesentlicher Strategieteil.
+- Sie werden typischerweise in mindestens zwei Zeiträumen genutzt, einem kürzeren und einem längeren; die meisten verwenden zwei oder drei gleichzeitig.
+- Der kürzere Durchschnitt ändert sich schneller, weil er weniger Datenpunkte hat, sodass eine Trendänderung früher sichtbar wird.
+- Der längere Durchschnitt zeigt den allgemeinen Trend statt der kürzeren Änderungen.
+- Eine der häufigsten Kombinationen ist der 50- und der 200-Tage-Durchschnitt.
+- Kreuzt in einem Aufwärtstrend der kürzere Durchschnitt über den längeren, gilt der Markt typischerweise als bullisch; kreuzt der kürzere unter den längeren, gilt das Umgekehrte.
+- Eine weitere Methode liest die Richtung beider Durchschnitte: sind beide positiv, ist man long im Trend.
+- Viele Techniker nutzen exponentiell gewichtete Durchschnitte, die aktuelle Tage stärker gewichten, um den Trend schneller zu erfassen.
+- Weit verbreitete Prognosetechniken glätten die Datenreihe. Glätten nimmt die scheinbar zufälligen Schwankungen heraus, macht zugrunde liegende Trends besser quantifizierbar und erlaubt Prognosen über n Perioden.
+- Eindimensionale Glätter sind typischerweise einfache oder exponentielle gleitende Durchschnitte.
+- Eindimensionale Glätter sind typischerweise einfache oder exponentielle gleitende Durchschnitte. Glätten nimmt die scheinbar zufälligen Schwankungen heraus, macht Trends quantifizierbar und erlaubt Prognosen über n Perioden.
+- Der Moving Average mittelt ein festes Fenster mit gleichen Gewichten; seine Prognosefunktion für künftige Schritte ist eine Gerade, deren Wert der aktuell geschätzte lokale Mittelwert ist.
+- Dieser Mittelwert ist der Punktforecast für jede künftige Periode, nicht die Behauptung, der Spread treffe den Mittelwert; die Werte sollen um ihn zentriert liegen, und wie nah diese Zukunft ist, bleibt offen.
+- Auch der Moving Average lässt sich rekursiv schreiben und braucht dafür nur zwei gespeicherte Größen, nicht das ganze Fenster.
+- Für gutartige Reihen liegen MA(10), MA(30) und MA(60) nahe bei EWMA mit Diskontfaktor 0,20, 0,09 und 0,04; die beiden Prognosen trennen sich spürbar nur, wenn die Rohreihe dramatisch springt.
+- Bei starken Änderungen hinkt der Moving Average der EWMA-Anpassung hinterher: ein EWMA mit Diskontfaktor 0,09 entspricht sonst einem Durchschnitt von etwa 25 Tagen.
+- Prognoseüberwachung und Anpassung sind auch mit dem Moving Average möglich, praktisch aber umständlicher als der einmalige Eingriffs-Diskontfaktor des EWMA.
+- Liegen absolute Preisreihe und Relative-Stärke-Reihe unter ihren langfristigen gleitenden Durchschnitten, spricht das im Beispiel gegen den Kauf des Länder-ETF, zusammen mit einem bärischen langfristigen KST des absoluten Preises und fallender relativer Aktion.
+- Ein Schluss, der den Preis über seinen gleitenden Durchschnitt und über die Abwärtstrendlinie hebt, gibt eine vernünftige Chance auf steigende Preise. Im Beispiel lag die Marke bei 19,50 Dollar.
+- Gleitende-Durchschnitts-Strategien, wie sie die Handelspresse oft anpreist, sind nicht besonders robust.
+- Seit 1980 lag der durchschnittliche Gewinn der nächsten 200 Tage im S&P 500 bei 8,68 Prozent, wenn über dem 200-Tage-Durchschnitt gehandelt wurde, und bei 7,32 Prozent darunter.
+- Das ist kein großer Unterschied und kaum ein Grund, allein wegen eines Bruchs unter den 200-Tage-Durchschnitt die Strategie auf bärisch zu drehen.
+- Rennie Yang blendet den NYSE TICK aus und plottet nur seinen 20-Perioden-Durchschnitt; hält dieser Durchschnitt über null, überwiegt allgemein die Kaufkraft, unter null der Verkaufsdruck, und das sollte jeder Daytrader kennen.
+- Ein einfacher Mittelwert über die ersten zehn Perioden lässt sich zur gleitenden Form machen, indem die Formel zeilenweise nach unten kopiert wird und sich mit jedem neuen Wert aktualisiert.
+- Die Kontextvariable ist 1, wenn der aktuelle Schluss über dem einfachen 20-Tage-Durchschnitt liegt, und 0 sonst; die angegebene Formel prüft, ob E22 größer ist als der Mittelwert von E3 bis E21.
+- Ein gleitender Durchschnitt als interessierende Variable verkürzt die Stichprobe, weil die ersten Werte keinen Durchschnitt haben; das ist bei der gewünschten Stichprobengröße einzurechnen, im Beispiel entfallen die Zeilen, für die der 20-Tage-Durchschnitt noch nicht existiert.
+- Nach einem Aufwärtstag über diesem 20-Tage-Durchschnitt betrug die durchschnittliche Änderung des nächsten Tages im Cash-S&P 500 minus 0,04 Prozent, darunter minus 0,18 Prozent.
+- Der Unterschied ist suggestiv und kein alleiniger Grund für eine Handelshypothese, etwa Stärke in einem breiteren Abwärtstrend zu shorten.
+- Ob der Markt deutlich über oder unter einem gleitenden Durchschnitt liegt, gehört zu den Merkmalen, die den aktuellen Markt besonders machen und an denen nach einer Edge gesucht wird.
+- Eine weitere Codierung markiert mit 1, ob der aktuelle Tag der höchste Preis der letzten 20 Perioden ist, und mit 0 sonst, um die Folgerenditen in diesem Kontext zu prüfen.
+- Jeder Preis ist ein momentaner Wertekonsens der Teilnehmer. Ein gleitender Durchschnitt ist der durchschnittliche Wertekonsens während seines Zeitfensters.
+- Handelt eine Aktie über ihrem gleitenden Durchschnitt, liegt der aktuelle Konsens über dem Durchschnitt und ist bullisch. Handelt sie darunter, liegt er unter dem Durchschnitt und ist bärisch.
+- Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten. In einem breiten Abwärtstrend schrumpft diese Zahl.
+- Einfache gleitende Durchschnitte gelten wegen ihrer mathematischen Konstruktion als nachlaufender Indikator, obwohl Händler sie ausgiebig nutzen, um Trends zu erkennen. Diese Grenze beschäftigt technische Analysten seit Jahrzehnten. Die Forschung zur Lag-Verringerung hat einen stetigen Strom von Abwandlungen hervorgebracht, ausführlich in Kapitel 8.
+- An Wendepunkten reagieren sie langsam. Klassische Systeme steigen oft mehrere Tage nach der Richtungsänderung ein und aus, geben Gewinne zurück und können Gewinntrades in Verlierer drehen.
+- Von allen Abwandlungen kommt der verschobene Durchschnitt dem Gewünschten am nächsten, weil er versucht, den Durchschnitt in einen vorauseilenden Indikator zu verwandeln. Seine Schwäche ist die Annahme, der künftige Wert sei identisch mit dem heute berechneten Wert.
+- Durchschnitte tatsächlich vorherzusagen behält die Glättung und beseitigt den Lag vollständig.
+- VantagePoint prognostiziert Trends, indem es Durchschnitte bis zu 4 Tage im Voraus vorhersagt. Ein Netz sagt den 5-Tage-Durchschnitt der Schlüsse 2 Tage im Voraus, ein anderes den 10-Tage-Durchschnitt der Schlüsse 4 Tage im Voraus. Diese Prognosen bestimmen die Trendrichtung.
+- Der 200-Tage-Durchschnitt trennt große Aufwärtstrends von großen Abwärtstrends. Ein deutlicher Fall darunter warnt, dass ein großer Rückgang begonnen hat.
+- Dreht der 200-Tage-Durchschnitt selbst nach unten, warnt das gewöhnlich vor einem ernsthafteren Rückgang. Beim S&P 500 geschah das im vierten Quartal 2000, nachdem der Index in der zweiten Jahreshälfte tief darunter gefallen war.
+- Der CRB-Index stieg im April 2002 über seinen 200-Tage-Durchschnitt und zeigte damit, dass der Rohstofftrend nach oben drehte. Der gleichzeitige Dollarabbruch gab dem Signal mehr Gewicht.
+- Der 200-Tage-Durchschnitt ist der Durchschnitt der Schlusskurse der letzten 200 Tage und die Grenzlinie zwischen großen Aufwärts- und Abwärtstrends.
+- Eine Aktie unter dieser Linie gilt als in einem großen Abwärtstrend. Alle US-Aktienindizes fielen im vierten Quartal 2007 darunter, die meisten NYSE-Aktien schon früher.
+- Der Anteil der NYSE-Aktien über dem 200-Tage-Durchschnitt warnt über 80 Prozent vor einem gefährlich überdehnten Markt. Unter 40 Prozent ist ein Bärenmarktsignal. Die erste Hälfte 2007 lag über 80 Prozent, der August 2007 unter 40 Prozent.
+- Im Oktober 2007 machte der NYSE-Index ein neues Hoch, während nur zwei Drittel der Aktien noch über dem 200-Tage-Durchschnitt und damit in Aufwärtstrends waren.
 
 ## Funktionsweise
 
@@ -105,6 +165,39 @@ aktualisiert: 2026-11-05
 - Der sechselementige SMA [1 1 1 1 1 1] / 6 eliminiert Zwei-, Drei- und Fünf-Bar-Perioden vollständig; seine kritische Periode liegt bei 13,7 Bars.
 - Beim sechselementigen SMA ändert sich die Dämpfung zwischen den Nullstellen gegenüber dem vierelementigen nicht nach der Nummer der Nebenkeule und steigt von Keule zu Keule nur leicht.
 - Ein symmetrisch gewichteter Filter [1 2 2 1] / 6 eliminiert statt Zwei- und Vier-Bar- die Zwei- und Drei-Bar-Perioden und dämpft zwischen den Nullstellen mit mindestens −25 dB, hat aber eine kürzere kritische Periode von 7,4 Bars.
+- Je kürzer die Zeitspanne, desto empfindlicher der Durchschnitt. Je länger die Zeitspanne, desto bedeutsamer das Signal.
+- Ein zentrierter Durchschnitt bildet Trendwechsel genauer ab und löst Signale weniger rechtzeitig aus. Ein nicht zentrierter löst Kauf und Verkauf aus, wenn der Preis ihn kreuzt.
+- Richtungswechsel des Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
+- Der einfache Durchschnitt ist die Summe der Preise P1 bis PN geteilt durch N. P ist der gemittelte Preis, N die vom Trader gewählte Zahl der Tage.
+- Schlüsse von 19, 21 und 20 ergeben einen 3-Tage-Durchschnitt von 20. Schließt der vierte Tag bei 22, steigt der 3-Tage-Durchschnitt auf 21, den Durchschnitt der letzten drei Tage.
+- Er ändert sich zweimal je Preis: einmal, wenn der neue Preis hereinkommt, und noch einmal, wenn der alte Preis am Ende des Fensters herausfällt. Der zweite Sprung hat mit dem aktuellen Markt nichts zu tun.
+- Fällt ein hoher Altpreis aus einem 10-Tage-Fenster, taucht der Durchschnitt ab, auch wenn der Titel nur zwischen 80 und 90 pendelt und der alte Ausreißer bei 105 lag. Bei 10 Tagen ist jeder Tag 10 Prozent des Werts, bei 200 Tagen nur 0,5 Prozent, deshalb trifft der Ausfall kurze Durchschnitte härter.
+- Richtig gezeichnet liegt ein einfacher Durchschnitt um die halbe Länge zurück. Ein 10-Tage-Durchschnitt gehört in die Mitte der zehn Tage, unter den fünften oder sechsten Tag.
+- Der Indikator Aktien über dem 50-Tage-MA erfasst alle an der New York Stock Exchange, der American Exchange und der NASDAQ gehandelten Aktien und zeichnet den Prozentanteil als Linie zwischen 0 und 100 Prozent.
+- Theoretisch wäre der höchste Wert 100 Prozent und der niedrigste 0 Prozent. In der Praxis schwingen nur außergewöhnliche Bewegungen nahe 90 oder 10 Prozent. Normalerweise toppt er nahe 75 Prozent und bildet Böden nahe 25 Prozent.
+- Elder zeichnet Referenzlinien bei 75 und 25 Prozent und sucht die Marktwende, wenn der Indikator sich diesen Niveaus nähert.
+- Die Signale entstehen nicht durch das Erreichen bestimmter Niveaus, sondern durch die Umkehr in ihrer Nähe. Ein Top ist vollendet, wenn er auf oder über die obere Linie steigt und dann darunter sinkt. Ein Boden ist gebildet, wenn er unter oder nahe die untere Linie fällt und dann nach oben dreht.
+- Ein typisches System kreuzt zwei Durchschnitte oder Preis und Durchschnitt. Donchian nutzt 5 Tage gegen 20 Tage für Ein- und Ausstieg.
+- Die Länge lässt sich je Markt testen, um Wendungen zu erfassen und den Lag zu senken. Preisfilter, Sensitivitätsbänder und ein dritter Durchschnitt gehörten zu ProfitTaker. Weitere verbreitete Mittel sind Bollinger-Bänder und die Kombination aus 4, 9 und 18 Tagen.
+- Vorverarbeitete Eingaben können Differenzen, Verhältnisse und gleitende Durchschnitte von Eröffnung, Hoch, Tief, Schluss, Volumen und Open Interest sein.
+- Der gleitende Durchschnitt ersetzt die Kurse der letzten X Tage durch eine Zahl, die Summe dieser Kurse geteilt durch die Zahl der Tage. Am nächsten Tag fällt der Kurs von vor X Tagen heraus, der neue Kurs kommt dazu, und es wird wieder geteilt.
+- Viele Tage ergeben einen langsamen Durchschnitt, wenige Tage einen schnellen. Ein Markt muss nicht viele Tage steigen, damit der Kurs über seinem 5-Tage-Durchschnitt liegt.
+- Der einfache Durchschnitt gibt dem Tag, der herausfällt, dasselbe Gewicht wie dem jüngsten Tag. Gewichtete Durchschnitte geben jüngeren Daten mehr Gewicht, entweder dem letzten Tag extra oder jedem Tag ein eigenes Gewicht.
+- Ein Beispiel eines 10-Tage-gewichteten Durchschnitts multipliziert den entferntesten Tag mit 1, den nächsten mit 2, den dritten mit 3 und so weiter. Der Text hält das wahrscheinlich für Unsinn: Komplexe Rechnungen machen den Handel nicht leichter.
+- Weil ein gleitender Durchschnitt oft sehr nah an den Kursen liegt, kommen Signale zu schnell. Verschobene Durchschnitte werden um eine Zahl von Tagen in die Zukunft gerückt, damit ein Signal seltener zum Sägezahn wird.
+- Beim Kreuz zweier Durchschnitte ist der Ausstieg ein Umkehrsignal: Kreuzt der kurze den langen, während man in der Position ist, ist das zugleich der Stop aus der laufenden Position und der Einstieg in die Gegenrichtung. Das Problem solcher Systeme ist, dass man immer im Markt ist und oft sägezahnartig getroffen wird.
+- Bei R. C. Allens drei Durchschnitten kommt der Einstieg, wenn beide kürzeren den langen gekreuzt haben, der kürzeste also oben oder unten liegt. Der Stop kommt, wenn der kürzeste den mittleren kreuzt. Ein Umkehrsignal in den Short kommt erst, wenn kurzer und mittlerer Durchschnitt beide den langen kreuzen.
+- LeBeau und Lucas testeten jede Kombination von Kreuzungen gleitender Durchschnitte, die sie sich vorstellen konnten. Alle funktionierten in Trendmärkten recht gut, scheiterten in Seitwärtsmärkten, und keine war viel besser als ein Zufallseinstieg.
+- Bei drei Kerzen mit den Schlüssen 2, 4 und 6 ist der MA3 (2+4+6)/3 = 4.
+- Für die ersten zwei Kerzen lässt sich ein MA3 nicht berechnen, weil dafür drei Schlüsse fehlen.
+- Ist auf dem Vierstundenchart nach 30 Minuten der laufende Schluss 8, wird der MA3 (4+6+8)/3 = 6, und die Linie läuft vom Wert 4 an der dritten Kerze zum Wert 6 und mit jeder neuen Kerze weiter.
+- Fällt dieser Schluss zum Kerzenende auf 2, wird der MA3 auf (4+6+2)/3 = 4 umgezeichnet und liefert während der vier Stunden bei jedem Blick andere Werte.
+- Er heißt nachlaufend, weil er nur auf vergangenen Preisen beruht und auf den Schluss der aktuellen Kerze warten muss, um den richtigen Wert zu zeigen.
+- Ein längerer Durchschnitt, zum Beispiel MA250, hinkt stärker, weil er mehr Vergangenheit nutzt.
+- Dieser stärkere Nachlauf kann große Bewegungen hervorheben und kleinere übergehen, und er ist nicht unbedingt schlecht.
+- TradingView glättet die Linie zusätzlich, nimmt Rauschen heraus und vermeidet abrupte Sprünge von einem Wert zum nächsten.
+- Im Beispiel ist der kurze einfache gleitende Durchschnitt der Close über 9 Kerzen und der lange der Close über 21 Kerzen.
+- Der Indikator Private MA Cross liegt nicht als Overlay und setzt Kreuze auf den Schnitt von MA 9 und MA 21. Die Alert-Bedingung heißt Enter trade.
 
 ## Voraussetzungen
 
@@ -131,6 +224,19 @@ aktualisiert: 2026-11-05
 - Die Hedge Ratio im ungleichen Paar kommt nicht aus diesen 20 Tagen, sondern aus einem Johansen-Fenster von 250 Tagen. Die 20 Tage bleiben für Mittel und Standardabweichung.
 - Beim CL-Kalenderspread werden gleitender Durchschnitt und gleitende Standardabweichung der Rollrendite mit einem Lookback gleich der gerundeten Halbwertszeit berechnet, etwa 36 Tage.
 - Ehlers empfiehlt die Fensterberechnung, weil die schrittweise Berechnung fehlschlägt, wenn die Länge des Durchschnitts über den Datensatz variiert, etwa bei Anpassung an Volatilität oder an eine gemessene Zyklusperiode.
+- Eine Aufgabe verlangt, mit einem 20-Tage-Simple-Moving-Average den Aktienkurs drei Perioden im Voraus für drei frei gewählte börsennotierte Aktien zu prognostizieren.
+- Nach drei Tagen ist der tatsächliche Kurs festzuhalten und daraus MAE, RMSE und MAPE der Prognosen zu berechnen.
+- Erreicht der Indikator ein Extrem über 75 oder unter 25 Prozent und läuft dann von diesem Niveau weg, hat der Zwischenfristtrend einen wahrscheinlichen Wendepunkt erreicht. Dreht er nach oben, ist das ein Kauf für den ganzen Markt. Dreht er nach unten, ein Verkauf.
+- Auf dem Wochenchart hilft er, Zwischenwenden zu fangen, die mehrere Wochen bis mehrere Monate dauern. Täglich muss man ihn nicht ansehen. Er kann zur Wochenend-Hausaufgabe gehören.
+- Die Tops sind tendenziell breit, die Böden schärfer.
+- Ein langsamer gleitender Durchschnitt läuft hinter einem gerichteten Kurs her und kann als Trailing Stop dienen. Die Periodenzahl muss bestimmt werden. Ein 200-Tage-Durchschnitt hätte einen in den drei Jahren 1995 bis 1997 im Aktienmarkt gehalten und signifikante Gewinne erlaubt.
+- Als Trailing Stops kommen einfache, exponentielle, verschobene und adaptive Durchschnitte in Frage.
+- Ein Channel-Breakout-Stop kann der Ausstieg sein, wenn nach einem Einstieg auf einem neuen 40-Tage-Hoch ein neues Tief der letzten 10 Tage entsteht. Er gibt dem Kurs viel Raum und liegt gut jenseits des Rauschens, gibt aber viel Gewinn zurück, weil er zugleich Worst-Case-Schutzstop und Gewinnausstieg ist.
+- Pandas-Tests der besten Kreuzung auf BTCUSD über mehrere Zeitebenen fanden Zahlen, die auf keinem YouTube-Kanal stehen, weil die Tests die Börsengebühren einbezogen und nicht die visuelle Rundung des Charts.
+- Diese Zahlen waren korrekt und zeigten sich auf dem Chart nicht; beim Handel ist alles doppelt zu testen.
+- Eine Prognose bestätigt der Autor gewöhnlich aus mindestens drei Indikatorenkategorien, die einander wenig beeinflussen.
+- Für die Trendbestimmung werden unter anderem Kreuze und Lücken gleitender Durchschnitte genannt, neben ADX, Hidden Markov Models und dem Hurst-Exponenten.
+- Auf großen Tokens werden Strategien mit gleitenden Durchschnitten und Preisumkehr getestet, auf mittleren Tokens Unterstützung und Widerstand, auf kleinen Tokens Momentum und die Bull Flag.
 
 ## Regeln und Kriterien
 
@@ -160,6 +266,29 @@ aktualisiert: 2026-11-05
 - Die zwei Parameter sind die Look-back-Spannen des kurzfristigen und des langfristigen gleitenden Durchschnitts.
 - Ein einfacher gleitender Durchschnitt wird zentriert, indem der Durchschnittswert in die Mitte des Datenfensters eingetragen wird.
 - Ist N die Zahl der Perioden des Durchschnitts, wird der Durchschnitt so eingetragen, dass er einem um (n − 1)/2 Datenpunkte verzögerten Wert entspricht.
+- Die verlässlichste Kreuzung entsteht unter sonst gleichen Bedingungen, wenn der Durchschnitt relativ flach liegt.
+- Die 3-Prozent-Crossover-Regel passt eher zu einer Zeitspanne von 40 Wochen als zu 10 Tagen, 10 Wochen oder 120 Stunden.
+- Ein 10-Tage-SMA zusammen mit einem 25-Tage-SMA ist eine brauchbare Paarung. 10 und 11 Tage, 3 und 65 Wochen sowie 30 und 31 Stunden sind zu eng oder zu weit auseinander und praktisch nicht brauchbar.
+- Drei Durchschnitte deutlich verschiedener Zeitspannen, die zusammenlaufen, zeigen ein Gleichgewicht von Käufern und Verkäufern und einen Preis, der vor einer relativ großen Bewegung in eine der beiden Richtungen steht.
+- Einen Durchschnitt vorzuziehen, senkt die Zahl der Whipsaws, und ein Teil der Signale kommt weniger rechtzeitig. Sorgfältig gewählte Zeitspanne und Vorziehperiode machen das zu einem guten Ansatz.
+- Werden eine Trendlinie und der gleitende Durchschnitt ungefähr gleichzeitig durchstoßen, verstärken sich beide Ereignisse.
+- Ned Davis ergänzte den 200-Tage-Durchschnitt der großen Aktienindizes, um den Primärtrend kalt und nüchtern zu bestimmen.
+- Abbildung 1.6 setzt einen Bullenmarkt, wenn drei große Marktindizes über ihrem jeweiligen steigenden 200-Tage-Durchschnitt liegen, und einen Bärenmarkt, wenn drei große Indizes unter ihrem jeweiligen fallenden 200-Tage-Durchschnitt liegen.
+- Ned Davis trat für den 200-Tage-Durchschnitt als kaltes, nüchternes Urteil des Marktes ein.
+- Die von Harvey Krow geänderte Moving-Average-Regel des Primary Trend Projector: Bullenmarkt, wenn mindestens zwei der drei Dow-Durchschnitte, Industrie, Transport und Versorger, über ihren steigenden 200-Tage-Linien liegen, und umgekehrt für Bärenmärkte. Alles dazwischen ist ein Trading-Range-Signal. Dieselben Regeln gelten für NASDAQ, S&P 500 und Dow Industrials.
+- Weitere Bestätigung eines Bullenmarkts: NASDAQ und S&P 500 liegen beide über ihrem jeweiligen steigenden 200-Tage-Durchschnitt, zusätzlich zum gemeinsamen Aufwärtstanz.
+- Die Bullenbestätigung verlangt zusätzlich zum gemeinsamen Aufwärtszickzack von S&P 500 und NASDAQ, dass mindestens zwei von drei Standarddurchschnitten über ihren steigenden 200-Tage-Linien liegen. Die Bärenbestätigung verlangt mindestens zwei von drei unter ihren fallenden 200-Tage-Linien.
+- Das Entscheidungsformular erfasst für S&P 500, NASDAQ und DJIA, ob der Index über oder unter dem 200-Tage-Durchschnitt liegt und ob dieser steigt, flach ist oder fällt.
+- Viele Aktienmarktbeobachter nutzen Ein-Jahres-Durchschnitte für den Gesamttrend. Nach anhaltendem Anstieg soll der Kurs klar über dem Ein-Jahres-Durchschnitt liegen. Fällt er darunter, nehmen manche an, die Kursrichtung habe sich geändert.
+- Colby und Meyers fanden in ihrer Encyclopedia of Technical Market Indicators, dass Kaufen beim Kreuzen über den Ein-Jahres-Durchschnitt und Verkaufen beim Kreuzen darunter eine Buy-and-Hold-Strategie mit großem Abstand schlug.
+- Donchian ging long, wenn der 5-Tage-Durchschnitt über den 20-Tage-Durchschnitt kreuzte, und drehte auf short, wenn der 5-Tage-Durchschnitt unter den 20-Tage-Durchschnitt kreuzte. Das funktioniert in reinen Trendmärkten und wird in der Konsolidierung fortlaufend sägezahnartig getroffen, weil Märkte nur etwa 15 Prozent der Zeit trendeten und 85 Prozent konsolidieren.
+- R. C. Allen popularisierte Anfang der 1970er Jahre den 4-, 9- und 18-Tage-Durchschnitt. Eingestiegen wird, wenn 4- und 9-Tage-Durchschnitt beide den 18-Tage-Durchschnitt gekreuzt haben, long bei Aufwärtsbewegung und short bei Abwärtsbewegung. Der Ausstieg kommt, wenn der 4-Tage-Durchschnitt zurück über den 9-Tage-Durchschnitt kreuzt. Ein neuer Einstieg kommt erst, wenn 4 und 9 auf derselben Seite des 18-Tage-Durchschnitts liegen. Das ergibt eine neutrale Zone.
+- Long, wenn der kurze Durchschnitt den langen nach oben kreuzt, Short, wenn er nach unten kreuzt, jeweils nur innerhalb des gesetzten Datumsbereichs.
+- In Freqtrade ist das Standard-Timeframe der Tag, die Perioden sind 9 und 21, geplottet rot und gelb. Der Long prüft das Kreuzen der um eine Kerze verschobenen kurzen Reihe über die verschobene lange Reihe.
+- Mindestens 21 Kerzen müssen geladen sein, bevor eine Aktion erfolgt, und die Strategie kann nicht shorten.
+- Standard ist der Tages-Timeframe mit den einfachen gleitenden Durchschnitten 9 und 21. Mindestens 21 Kerzen müssen geladen sein, und die Strategie kann nicht shorten.
+- Der Long kommt, wenn der um eine Kerze verschobene SMA 9 den verschobenen SMA 21 nach oben kreuzt.
+- Verkauft wird, wenn SMA 21 den SMA 9 nach oben kreuzt, also wenn SMA 9 unter SMA 21 kreuzt. Dieser Ausstiegsvergleich ist nicht verschoben.
 
 ## Risiken und Grenzen
 
@@ -170,6 +299,13 @@ aktualisiert: 2026-11-05
 - Der Preis für die Glättung durch den SMA ist die Verzögerung (Lag) in der Transferfunktion.
 - Die Dämpfung im Sperrbereich des SMA ist nicht erheblich.
 - Ein Weighted Moving Average dämpft schlechter als der entsprechende SMA.
+- Diese Signale markieren nicht jede Umkehr. Kein Indikator tut das. Wenn er sein Signal gibt, ist besser darauf zu achten.
+- Manche Signale treffen Umkehren pünktlich, andere markieren nur vorübergehende Pausen in großen Trends. Nie sich auf einen einzelnen Indikator verlassen.
+- Im späteren 2013, als der Markt fast ohne Rücksetzer stieg, kamen Kaufsignale aus Aufwärtsumkehren auf Niveaus, die höher lagen als 25 Prozent.
+- In seitwärts oder nicht trendenden Märkten erzeugen Kreuzungen Fehlsignale und Sägezähne.
+- Die Behauptung, das Berühren bestimmter gleitender Durchschnitte erzeuge einen handelbaren Bounce, hält der Autor für falsch.
+- Solange die letzte Kerze einbezogen wird, ist der angezeigte Wert nicht der Endwert.
+- Der gezeichnete Durchschnitt enthält die Börsengebühren nicht; selbst wenn der Kurs ihn trifft und das Repainting bedacht wird, kann der Gewinn kleiner sein als der Chart nahelegt.
 
 ## Beispiele
 
@@ -182,9 +318,26 @@ aktualisiert: 2026-11-05
 - Solange der Testdatensatz nur dieses eine Mal benutzt wird, sind die 15 Prozent eine unverzerrte Schätzung der künftigen Leistung der Regel und nichts weiter als gewöhnliche Parameteroptimierung.
 - Die einfache Regel aus zwei gleitenden Durchschnitten verdiente 30 Prozent in den Trainingsdaten und 15 Prozent im Testset.
 - Die Vier-Parameter-Regel mit kurzer und langer Durchschnittsspanne sowie rsi_max und rsi_min verdiente 50 Prozent im Training und 20 Prozent im Test.
+- Die Umsätze von Solid Cyrogenics von Dezember 1988 bis Dezember 2010 werden mit einem dreijährigen Simple Moving Average der Umsätze überlagert. Der Durchschnitt glättet die Umsatzzahlen.
+- Wegen der Trendumkehren von 2000 bis 2005 und zurück ist eine Niveauprognose von 2,133 Milliarden Dollar auf Basis des geglätteten Durchschnitts als Zweijahresprognose am sinnvollsten.
+- Die SMA(3)-Prognose bleibt 2011 und 2012 bei 2,133 Milliarden Dollar. Gegen die Ist-Umsätze von 2,316 und 2,410 Milliarden Dollar ergeben sich MAE 230, RMSE 235 und MAPE 0,097.
+- Über 2011 bis 2014 bleibt die SMA(3)-Prognose bei 2,133 Milliarden Dollar. MAE ist 435, RMSE 507 und MAPE 0,161.
+- Über diesen Vierjahreszeitraum lagen die naiven und die SMA-Prognosen bei etwa 16 Prozent Prognosefehler, die stochastischen Fehler bei etwa 6 bis 7 Prozent.
+- Die Bänder des CAL–AMR-Tagesspreads sind Mittel plus oder minus eine Standardabweichung über 60 Tage; die frühere Regel nutzte über dasselbe Fenster die Grenzen Maximum minus 20 Prozent und Minimum plus 20 Prozent der Spanne.
+- Beim Stufensprung ist der Unterschied von MA und EWMA ohne Eingriff vernachlässigbar: die Long-Wette vom 7. September schloss am 11. Oktober mit 11 Dollar Verlust.
+- Abbildung 35.1 zeigt den S&P 500 weekly mit einem 26-Wochen-MA und den Indikator Aktien über dem 50-Tage-MA mit Referenzlinien bei 75 und 25 Prozent.
+- Mit dem Fenster vom 1. Januar 2022 bis 31. Dezember 2022 brachte die Long-und-Short-Fassung auf BTCBUSD minus 1 Prozent Nettogewinn im 4-Stunden-Chart und 0,02 bis 0,03 Prozent im Stundenchart.
+- Noch mit Long und Short lag der Nettogewinn vom 27. März 2020 bis 27. März 2021 auf dem Tageschart bei 2,61 Prozent. Nach dem Entfernen der Shorts und dem Ausstieg beim Kreuzen nach unten lag er auf dem 4-Stunden-Chart bei 3,74 Prozent in einem Jahr. Die Prozente können leicht abweichen.
+- Im Fenster vom 27. März 2020 00:00 bis 27. März 2021 23:59 auf BTCBUSD im Tageschart ist das der Kauf beim Kreuz nach oben und der Verkauf, wenn SMA 21 über SMA 9 kreuzt.
+- Der Bullenmarkt-Backtest vom 27. März 2020 bis 28. März 2021 lieferte 8 Einstiege, 62,5 Prozent Trefferquote, 25,36 Prozent Gewinn, 253,35 Prozent kumuliert und 0,39 Prozent Drawdown.
+- Der Bärenmarkt-Backtest vom 11. August 2021 bis 12. August 2022 lieferte 8 Einstiege, 25 Prozent Trefferquote, minus 1,49 Prozent und minus 14,93 Prozent kumuliert.
+- Mit --timeframe-detail 30m variieren diese Backtest-Ergebnisse.
 
 ## Unterschiedliche Quellenpositionen
 
+- Donchian und Hurst nutzten einfache Durchschnitte, weil sie vor dem Computer leicht zu rechnen waren. Donchians Signale kamen, wenn die Durchschnitte von 4, 9 und 18 Tagen alle in dieselbe Richtung drehten. Die Methode funktionierte wie andere mechanische Regeln nur in stark trendenden Märkten.
+- Ein moderner computergestützter Trader ist mit dem exponentiellen Durchschnitt besser bedient, weil der einfache zweimal anschlägt, einmal beim Kommen und einmal beim Gehen der Daten.
+- Die persönliche Neigung des Autors ist, dass Channel-Breakout- und Durchschnittsstops längst nicht so gut sind wie Stops auf Basis der Average True Range oder der Maximum Adverse Excursion. Sie sind zugleich Stops und Gewinnausstiege.
 
 ## Eigene Erkenntnisse
 
@@ -219,6 +372,28 @@ aktualisiert: 2026-11-05
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 12–25 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-002-p012-p025|S. 12–25]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 26–34 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-003-p026-p034|S. 26–34]]
 - Cycle Analytics for Traders (Advanced Technical Trading -- Ehlers, John F_ -- 10_1002_9781118728611, 2013 nov 18 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118728611 -- 1af2315757f5680b2f83029a006fd7ab -- Anna’s .pdf, S. 35–47 → [[Trading/Pilot/blocks/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f/cycle-analytics-for-traders-advanced-technical-trading-ehlers-john-f-block-004-p035-p047|S. 35–47]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 58–77 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-004-p058-p077|S. 58–77]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 77–96 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-005-p077-p096|S. 77–96]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 191–210 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-011-p191-p210|S. 191–210]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 210–229 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-012-p210-p229|S. 210–229]]
+- Statistical Arbitrage_ Algorithmic Trading Insights and -- Karen M_ Sowers; Andrew Pole -- Wiley Finance, 1, 2007 -- Wiley & Sons, Incorporated, John -- isbn13 9780470138441 -- 6b0138550172e24db7f13c932e054fb9 -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/statistical-arbitrage/statistical-arbitrage-block-004-p058-p077|S. 58–77]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 77–96 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-005-p077-p096|S. 77–96]]
+- Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 210–225 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-012-p210-p225|S. 210–225]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 319–338 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-021-p319-p338|S. 319–338]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 338–357 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-022-p338-p357|S. 338–357]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 20–39 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-002-p020-p039|S. 20–39]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 39–58 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-003-p039-p058|S. 39–58]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 112–126 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-010-p112-p126|S. 112–126]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 57–76 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-004-p057-p076|S. 57–76]]
+- Wiley Trading, Volume 586 _ Trading with Intermarket -- John J_ Murphy -- Wiley Trading, Volume 586, 1, 2012 -- Wiley -- 8f5cc292bf8b87bec24e9cbcb60bc608 -- Anna’s Archive.pdf, S. 95–106 → [[Trading/Pilot/blocks/wiley-trading-volume-586/wiley-trading-volume-586-block-006-p095-p106|S. 95–106]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 96–115 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-006-p096-p115|S. 96–115]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 210–229 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
 

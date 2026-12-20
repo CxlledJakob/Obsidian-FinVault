@@ -11,8 +11,8 @@ analyseart:
   - technisch
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nvda-174575397"
-vorgänger: ""
-nachfolger: ""
+vorgänger: "[[2026-10-30 - NVDA - Analysten-Update]]"
+nachfolger: "[[2026-11-09 - NVDA - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"

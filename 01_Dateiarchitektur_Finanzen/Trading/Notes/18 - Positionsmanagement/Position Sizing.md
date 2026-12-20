@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-18
 ---
 
 # Position Sizing
@@ -23,6 +23,12 @@ aktualisiert: 2026-11-01
 - Die maximale Positionsgröße ist das für das verfügbare Kontokapital erlaubte maximale Kapitalrisiko, geteilt durch das Kapitalrisiko je Einheit.
 - Die Positionsgröße ist die Zahl der gehandelten Einheiten, also Kontrakte, Aktien oder Lots.
 - Die Positionsgröße ist die Zahl der Handelseinheiten, also Kontrakte, Aktien oder Lots, für den Trade.
+- Tharp nennt Money Management im weiteren Buch Positionsgröße, damit der Begriff nicht mit seinen Ergebnissen verwechselt wird. Sie ist der Teil des Systems, der über den ganzen Trade die Frage beantwortet, wie viel.
+- Money Management, hier Position Sizing genannt, beantwortet während des ganzen Trades die Frage, wie viel: wie groß die Position zu jedem Zeitpunkt ist.
+- Es ist nicht der Systemteil, der festlegt, wie viel man in einem Trade verliert, nicht der Gewinnausstieg, nicht Diversifikation, nicht Risikokontrolle, nicht Risikovermeidung, nicht der Teil, der die Performance maximiert, und nicht der Teil, der sagt, worin investiert wird.
+- Beim Beantworten der Frage, wie viel, können diese Themen vorkommen, aber sie sind nicht der Position-Sizing-Algorithmus. Die Frage, wie viel, erklärt den größten Teil der Leistungsunterschiede professioneller Trader.
+- Position Sizing bestimmt, wie groß eine Position im Verlauf eines Trades wird. Die Algorithmen beruhen in den meisten Fällen auf dem aktuellen Eigenkapital.
+- Tharp benutzt Position Sizing statt Money Management, weil dieser Ausdruck auch fremdes Geld, Risikokontrolle, die privaten Finanzen, maximalen Gewinn und weiteres meint und keine gemeinsame Bedeutung mehr hat.
 
 ## Kernaussagen
 
@@ -63,6 +69,478 @@ aktualisiert: 2026-11-01
 - Die Kelly-Allokation nach dem Eigenkapital des Gesamtportfolios lässt gute Strategien schlechte kurzfristig subventionieren; Kelly auf jede Strategie einzeln senkt den Hebel der zuletzt schlechten schnell.
 - Mathematisch ist die erste Lösung optimal, sofern erwartete Renditen und Volatilitäten unverändert bleiben.
 - Die Erfahrung des Autors bevorzugt die zweite Lösung, damit eine underperformende Strategie schnell eingeht, besonders nach einem schweren Drawdown.
+- Die Positionsgröße wird von vielen Marktteilnehmern übersehen und ist wohl wichtiger als die Frage, was gekauft oder verkauft wird.
+- Position Sizing passt jede Position an die Volatilität an, damit Verluste vorhersagbarer werden und bei gleicher Volatilitätsgewichtung statistisch dieselbe Eintrittswahrscheinlichkeit haben.
+- Das erlaubt Positionen in einer breiten Spanne von Märkten und ein Maß, an dem das Risiko überwacht wird.
+- Das Konzept stammt von den Turtle Traders und hat viele Manager und CTAs beeinflusst. Die Positionsgrößenmethode der meisten CTAs kommt von dort und wird in diesem Buch genutzt.
+- Relative Value braucht größeren Hebel und größere Positionsgrößen als direkte Directional-Trades, ist aber über die Zeit wünschenswerter, um Faktoren einzufangen.
+- Wenn der kurzfristige Trend gegen den langfristigen läuft und Value wie Trend attraktiv sind, soll die Positionsgröße steigen.
+- Zeigen Trend und Value beide long oder beide short, ist das ein sehr attraktiver Punkt, die Positionsgröße zu erhöhen, um die Bewegung zu fangen.
+- Liegt man falsch, steht der kurzfristige Trend wieder im selben Vorzeichen wie der langfristige, das Modell justiert sich und senkt die Positionsgröße.
+- Der Erfolg hängt davon ab, die Bewegung genau bei ihrem Beginn zu erwischen.
+- Selbst wenn das Modell einen bestimmten Betrag handelt, wird die Größe über Risikofaktoren optimiert, etwa wenn eine Schwellenländerwährung sehr weit handelt.
+- Risk Parity rebalanciert die Portfoliogrößen anhand einer festen Risikoallokation, statt die Gewichte statisch zu lassen.
+- Wegen des Risikos, dass sich der Abschlag eines Closed-End-Fonds nach Aufbau der Arbitrage weitet, nehmen Arbitrageure nur begrenzte Positionen gegen die Noise Trader ein, und die Fehlbewertung kann fortbestehen.
+- Der theoretische Vorteil von 2,00 aus vier Calls gegen einen Basiswert wird bei 40 mal 10 zu 20,00 und bei 400 mal 100 zu 200,00. Dieselbe Vergrößerung macht aus dem Gewinn einen Verlust von 200,00, wenn die Volatilität 45 statt 35 Prozent wird und die zu 4,00 verkauften Calls dann 4,50 wert sind.
+- Die Größe richtet sich nach dem Fehlerspielraum, den der Händler überlebt. Hält er nur bis 40 Prozent Volatilität aus, 5 Prozentpunkte über der Schätzung von 35 Prozent, macht er den Spread vielleicht nur 40 mal 10. Kann er die Breakeven-Volatilität auf 45 Prozent heben, kann er 400 mal 100 vertreten.
+- Eine theoretisch profitable Strategie beliebig oft zu wiederholen ist auch dann nicht vernünftig, wenn der Markt die Größe aufnehmen kann. Potenzieller Gewinn und Risiko werden zusammen betrachtet.
+- Die gehandelte Größe eines erfahrenen Optionshändlers hängt von seinen Mitteln ab und davon, auf wie viele Arten er das Risiko über andere Optionen, Futures und Kassakontrakte verteilen kann.
+- Butterflies werden oft viel größer gehandelt als Straddles, weil 300 Butterflies im Verhältnis 300 mal 600 mal 300 weniger riskant sein können als der Verkauf von 100 Straddles. Stückzahl und Risiko gehen im Optionshandel nicht immer zusammen.
+- Das Verhältnis eines Butterfly ist immer 1 mal 2 mal 1 und ändert sich nie. Das Verhältnis eines Condor ist immer 1 mal 1 mal 1 mal 1.
+- Ratio-Spreads werden als einzelner Trade meist in einfachen Verhältnissen eingereicht, am häufigsten 2 zu 1, daneben 3 zu 1, 4 zu 1 oder 3 zu 2.
+- Kalenderspreads sind meist eins zu eins. Sie können im Verhältnis gestellt werden, um eine bullische, bärische oder neutrale Haltung abzubilden.
+- Für zehn Call-Kalender mit Deltas nahe 50 werden fünf Futures je Seite gehandelt: fünf der kürzeren Futures gekauft und fünf der längeren verkauft.
+- Die Delta-Grenze, ab der eine Anpassung erfolgt, hängt von der typischen Positionsgröße, der Kapitalisierung und der Erfahrung ab. Ein neuer unabhängiger Händler kann schon 200 Deltas long oder short als unangenehm empfinden. Eine große Handelsfirma kann mehrere tausend Deltas noch als näherungsweise delta-neutral behandeln. Eine im Text genannte selbst gesetzte Grenze sind 500 Deltas.
+- Fünf verkaufte Straddles können ein maximales Delta von plus oder minus 500 annehmen. Wer gar nicht anpasst, akzeptiert dieses Richtungsrisiko und spart die späteren Transaktionskosten.
+- Bei Gamma minus 200 wird eine vorher delta-neutrale Position nach einem Fall des Basiswerts von 50,00 auf 48,00 ungefähr 400 Deltas long. An dieser Schätzung wird die eigene Anpassungsgrenze geprüft.
+- Die Richtungswirkung einer Optionsposition hängt an zwei Größen: dem Delta des gewählten Spreads und der Stückzahl, in der er ausgeführt wird.
+- Fünfhundert Deltas long entstehen durch zehnmal einen Spread mit Delta 50 oder durch zwanzigmal einen Spread mit Delta 25.
+- Wer sehr sicher ist, nimmt eine große Richtungsposition, wer weniger sicher ist, nur eine begrenzte. Bevor die Stückzahl feststeht, bestimmt der Zeithorizont die Fälligkeit: ist im Mai ein Anstieg innerhalb von zwei Monaten unwahrscheinlich, passen Juni- oder Juli-Optionen schlecht; bei langfristiger Erwartung können September oder Dezember nötig sein, wobei die Liquidität mit der Laufzeit zum Problem werden kann.
+- Die Stückzahl soll von der Riskanz der Position abhängen, und die Riskanz davon, wie viel schiefgehen darf, bevor die Strategie gegen den Händler dreht.
+- Auch der Spread mit dem besten Chance-Risiko-Profil wird klein gehandelt, wenn die Fehlermarge klein ist. Ist die Fehlermarge sehr groß, darf er deutlich größer gehandelt werden. Größe ist relativ: für ein gut kapitalisiertes, erfahrenes Konto kann selbst 100 mal 50 ein kleiner Trade sein.
+- Spread 2 wird zum Vergleich von 10 mal 20 auf 35 mal 70 vergrößert, der Edge von 1,80 auf 6,30. Spread 3 wird auf 100 mal 200 mal 100 vergrößert, der Edge von 0,60 auf 6,00. Spread 1 bleibt bei minus 15 Mai-48-Calls und minus 20 Mai-48-Puts mit Edge 6,65.
+- Conversions und Reversals werden wegen ihres geringen Risikos oft in sehr großer Stückzahl gemacht. Wer beim Pin-Risiko falsch liegt, steht am Tag nach dem Verfall nicht mit einem oder zwei, sondern mit vielen ungedeckten Basiskontrakten long oder short.
+- Nähert sich der Verfall und liegt der Basiswert nahe 100, ist bei einer großen Zahl von Juni-100-Conversions oder Reversals der vernünftige Weg, das Pin-Risiko durch eine kleinere Position zu senken. Wer nicht verkleinert, gerät unter wachsenden Druck, viele riskante Kontrakte noch vor dem Verfall zu schließen.
+- Zwei Deltas long oder short beunruhigen unter normalen Umständen wenige Händler. 300 der Beispiel-Conversions haben ein Deltarisiko von 300 × +2 = +600, entsprechend sechs zusätzlichen Long-Futures. Das Risiko sind die Zinsen auf Gutschrift oder Belastung aus der Bewegung des Futures.
+- Eine der schwierigsten Fragen ist, wie viel Risiko man eingeht; dazu gehört, wie groß eine Position sein darf und was das für die Streuung bedeutet.
+- Value-Investoren sollen die Bestände in den besten Ideen konzentrieren.
+- Greenberg findet selten eine Aktie, die seinen Kriterien genügt; findet er eine, baut er eine große Position, nie weniger als 5 Prozent des Vermögens und oft bis zu 25 Prozent.
+- Sorgfältige Recherche ergibt selten einen klaren Fall, eine große Position zu kaufen.
+- Nach dem Fall von LabCorp von 34 auf bis zu 18 Dollar verdreifachte Chieftain die Position zu Preisen, die sich als Schnäppchen erwiesen.
+- Der Trader konnte die Bewegung des Marktes nicht kontrollieren, wohl aber seine Positionsgröße. Dieser Prozessfokus förderte die Selbstwirksamkeit und war wesentlich, um das Vertrauen zurückzugewinnen.
+- Die Positionsgröße kann die psychologische Resilienz vorgeben. Die Frage, wie es sich anfühlt, ausgestoppt zu werden, bestimmt die Größe, sodass der Zustand unabhängig vom Ausgang des Trades günstig bleibt.
+- Zu wenig Risiko bis zum ungesund risikoaversen Extrem kann die möglichen Erträge stark mindern. Maßgeblich sind die Grenzen der eigenen Resilienz.
+- Ein übermäßig großer Trade kann die Resilienz überfordern. Schon eine normale, erwartbare Gegenbewegung erzeugt dann Stress über die Dollarverluste und verhindert wirksames Trade-Management.
+- Erfahrene Trader begrenzen das Risiko eines Trades auf 25 Basispunkte, also 0,25 Prozent des Portfoliowerts, und kürzen das Risiko, wenn das Jahr 5 Prozent im Minus ist.
+- Kalibrierung in absoluten Dollar macht es schwer, die Handelsgröße mit wachsendem Portfolio zu erhöhen. In Prozent fühlt sich ein Verlust von 20.000 Dollar auf 2.000.000 Dollar nicht wesentlich anders an als 500 Dollar auf 50.000 Dollar.
+- Bei einer starken Idee, etwa einem Ausbruch in einen Trendmodus, wird wenigstens ein kleines Stück der maximalen Positionsgröße genommen. Läuft der Trend, kann später auf Gegenbewegungen aufgestockt werden; läuft er nicht, bleibt der Ausstieg ein bescheidener Verlust.
+- Wird der Großteil vor dem geplanten Ziel geschlossen, bleibt ein kleines Reststück bis zum Ziel oder bis zum Nullausstieg. Mit der Zeit kann dieses Stück größer werden.
+- Bei einer relativ ungetesteten Idee kann die kleinere Größe gewählt werden, weil ein größerer Trade die Wochenperformance einbeulen und frustrieren kann, während der kleine Trade die Folge für das Portfolio unerheblich macht.
+- Bei kleinen Trades entstanden größere Punktverluste als bei großen, weil die Stops dort weniger wachsam gesetzt und gehalten wurden. Der Dollarverlust je Trade war nicht riesig, summierte sich aber. Die Abhilfe war, das Chance-Risiko-Verhältnis jedes Trades vor der Order ausdrücklich aufzuschreiben.
+- Beim erfolgreichen Handel weniger Trades mit jeweils kleinerer Größe; weniger erfolgreich häufiger und mit maximaler Größe.
+- Im eigenen Mustervergleich liefen Anfangspositionen am besten, die weder zu groß noch zu klein waren.
+- Ein häufiges Muster ist, Trades überzudimensionieren, um frühere Verluste auszugleichen.
+- Angst kann Positionen zu konservativ bemessen. Ist sie gemeistert und läuft nicht mehr über selbstschädigendes Selbstgespräch, wird passendes Risiko genommen.
+- Der Blick auf den laufenden P/L kann bei einer kleinen Position übernormal große Verluste tolerieren, weil es nicht wehtut, und bei einer großen Position Gewinne zu schnell sichern.
+- Wenn negative Muster auftreten, wird das Risiko gekürzt. Das ist auch dann Fortschritt, wenn vorerst nicht mehr möglich ist.
+- Lösungsmärkte sind bestimmte Märkte und Marktbedingungen, die den erfolgreichsten Handel erleichtern. Sie zu kennen hilft, Risiko auf die Trade-Ideen zu verteilen, aus bestimmten Trades herauszubleiben und andere zu betonen.
+- Wer Bindung und Verlust meidet, handelt Märkte unter: Signale werden ignoriert, die Größe ist fast lächerlich klein, Chat und Webseiten lenken ab und werden als Vorbereitung gerechtfertigt, ernsthaft gehandelt wird nicht. Das Potenzial bleibt unerreicht.
+- Positions- und Verlustlimits zu überschreiten kann den Gewinn einer ganzen Woche durch den Verlust eines einzigen Tages auslöschen.
+- Eine Serie von Gewinntagen verlangt keine große Positionsgröße.
+- Wer sich über Tage, Wochen und Monate sagt, das eigene Trading sei nicht gut genug, untergräbt die Zuversicht, mit großer Größe zu handeln, und scheitert an der Stelle, das Risiko zu erhöhen und größere Gewinne zu verfolgen.
+- Bei Trading-Schwierigkeiten die Positionsgröße und das Risiko zu senken, gibt einen sicheren Rahmen, neue Ideen zu testen und Methoden anzupassen, statt mit Abwehr zu reagieren.
+- Die psychologisch hilfreiche Abweichung vom alten Muster setzt voraus, dass die Position richtig bemessen ist und Stops und Ziele ein angemessenes Chance-Risiko haben. Dann ist weder das Erreichen des Ziels noch der vorbestimmte Stop katastrophal.
+- Wer seinen Wert über die Gewinn- und Verlustrechnung sieht, wird überkonfident und ausgreifend, wenn er Geld verdient, und risikoavers und selbstzweifelnd in einer Flaute. Solange die Ergebnisse durch dieses Schema gefiltert werden, wird über die eigene Profitabilität verzerrt gedacht und auf sie verzerrt reagiert.
+- Der Zyklus zu enger Stops lässt sich als Positionsgröße neu rahmen. Dasselbe Geldrisiko mit weiteren Stops nimmt den Verlustzyklus in choppigen Märkten auseinander.
+- Die Positionsgröße zu verdoppeln, um einen verpassten Trade wettzumachen, folgt dem Gedanken, dieser Trade könne den Tag machen. Ein Wirtschaftsbericht, an den man sich nicht erinnerte, drehte den Markt dagegen. Der panische Verkauf kostete mehrere tausend Dollar und drehte einen guten Monatsanfang ins Minus.
+- Nachlegen bei Verlusttrades ist maladaptives Coping aus dem Schema, Geld zu verlieren sei gleich Versagen.
+- An neuen Equity-Gipfeln und neuen Tages-P/L-Hochs kürzte ein profitabler Trader die Größe und handelte seltener.
+- Nach einem Verlust durch eine überraschende Zinserhöhung nahm er in den nächsten Trades zu wenig Risiko, obwohl die Ideen Überzeugung trugen.
+- Vollständig in eine Sektoridee zu gehen setzte einen großen Kapitalanteil auf ein einziges Setup.
+- Die Wirkung der Positionsgröße auf die Renditen wird bewusst verfolgt, und jeder Trade wird auf Risiko und Ertrag kalibriert.
+- Eine sprunghafte Erhöhung auf volle Größe machte Gewinn und Verlust eines jungen Traders wild.
+- Ein einzelner Trade, den er davonlaufen ließ, blies ihn auf, und die Risikoerhöhung hätte abgestufter sein müssen.
+- Unterkapitalisierung zusammen mit dem Ziel, vom Handel zu leben, treibt die Größe so hoch, dass die Schwankungen einen großen Teil des Kontos ausmachen.
+- Je größer diese finanziellen Schwankungen im Schnitt, desto größer die emotionalen.
+- Mit umsichtigem Sizing können die eigenen Renditen stabil bleiben, obwohl die Märkte dicke Ränder haben.
+- Mit wenig auf dem Spiel ist Panik schwer, und die emotionalen Reaktionen bleiben beherrschbar.
+- Der durchschnittliche Gewinn je Trade variiert mit der Positionsgröße und mit der Marktvolatilität.
+- Wachsen durchschnittliche Gewinn- und Verlustgröße gleichzeitig, kann das größere Positionsgrößen bedeuten und nicht nur höhere Volatilität.
+- Steenbarger begann Ende 1977 mit 2.500 Dollar und 100-Aktien-Losen, klein genug, dass ein Totalverlust den Lebensstil der Familie nicht getroffen hätte.
+- Mike Bellafiore hat aus den Trading-Tapes eine Liste When to Add Size gebaut; an diesen Stellen bot das Aufstocken günstiges Chance-Risiko, und Größe nicht aufzustocken hält er dort für unverantwortlich.
+- Aufstocken war neben dem vorzeitigen Schließen von Gewinnern eine seiner zwei größten Schwächen, bis die Tapes ihm Regeln und das Vertrauen gaben, bei einer gelisteten Chance-Risiko-Gelegenheit Größe hinzuzufügen.
+- Ray Barros erhöht die Größe, wenn übernormale Gewinne daher kommen, dass die Marktbedingungen zu seinem Plan passen, und sichert vorher die Disziplin vor dem nächsten Trade.
+- Passen die Bedingungen nicht zum Plan, kürzt er die Größe oder pausiert; ist die Ausführung im Ebb, senkt er das Risiko, im Flow handelt er aggressiver.
+- Der größte Teil des Risikos soll auf das gelegt werden, was man am besten handelt; Trades außerhalb dieses Kerns bekommen weniger Risiko.
+- Thorp nutzte den Kelly-Ansatz, um Einsätze in günstigen Situationen zu bemessen. Das stellte er im Januar 1961 der American Mathematical Society vor, zusammen mit seiner Entdeckung der Blackjack-Kartenzählung; der Ausdruck stand in einem Abstract von 1960, aus dem später Fortune's Formula wurde.
+- Fractional Kelly und full Kelly werden über den Gegensatz von Risiko und Ertrag unterschieden. Hinzu kommt Kelly unter der Nebenbedingung, die Unterperformance gegenüber einem Benchmark oder einem gewünschten Vermögenspfad zu minimieren.
+- Bei Bernoulli-Versuchen ist die Positionsgröße der feste Vermögensanteil f. Nach M Gewinnen und N − M Verlusten beträgt das Vermögen (1+f) hoch M mal (1−f) hoch (N−M) mal das Anfangsvermögen.
+- Der optimale Anteil ist f* = p − q, sofern die Gewinnwahrscheinlichkeit p mindestens so groß ist wie die Verlustwahrscheinlichkeit q und q positiv ist. Ohne Edge ist die Position null.
+- Bei Gewinnauszahlung +B und Verlust 1 ist der optimale Anteil (Bp − q)/B, der Edge geteilt durch die Quote.
+- Breiman (1961): Die feste Anteilsstrategie, die den Erwartungswert von log des Vermögens maximiert, hängt bei festem Chancenraum nicht von der Periodenzahl ab.
+- Auf dem rauschfreien Kanal setzt der Spieler sein ganzes Kapital, weil er sicher gewinnt. Mit Fehlerwahrscheinlichkeit p und Trefferwahrscheinlichkeit q setzt er den Anteil f mit (1+f) = 2q und (1−f) = 2p.
+- Der optimale Anteil a(s|r) auf Ausgang s nach Empfang von r ist die bedingte Wahrscheinlichkeit q(s|r). Ohne Track Take behält er diese Anteile auch bei unfairen Quoten bei und ignoriert die ausgehängten Quoten.
+- Dieser wachstumsmaximale Anteil liegt im nicht endenden Spiel mit Wahrscheinlichkeit eins schließlich dauerhaft vor jedem anderen Anteil. Alles zu setzen maximiert den Erwartungswert und führt bei Dauer des verrauschten Spiels mit Wahrscheinlichkeit eins zum Ruin.
+- Im Münzwurf mit p größer als 1/2 setzt die wachstumsmaximale Strategie bei jedem Spiel den Bruchteil p minus q des aktuellen Vermögens auf Kopf.
+- Eine allgemeine Strategie legt nach jedem Spiel Bruchteile des dann verfügbaren Vermögens auf die Alternativen fest, und diese Bruchteile dürfen von der Geschichte der bisherigen Ergebnisse abhängen. A* verwendet in jedem Spiel denselben Bruchteilvektor.
+- Beim Track Take ist der optimale Einsatz a(s) das Maximum aus p(s) minus b/as und null, wobei b der kleinste positive Reservequotient (1 minus pt) geteilt durch (1 minus σt) ist.
+- Ohne Wiederanlage und mit nur einem Dollar je Woche wird der ganze Dollar auf das Ereignis mit der höchsten mathematischen Erwartung gesetzt.
+- Im Blackjack wird die Spreizung der bedingten Erwartung ausgenutzt, indem bei positiver Erwartung groß und bei negativer Erwartung klein gesetzt wird.
+- Beim Baccarat stieg der Einsatz mit der Erwartung; die beschriebenen Methoden verdoppelten das Anfangskapital in zwanzig Stunden. Fällt die Erwartung der Nebenwette unter einen bestimmten Wert, ist eine Wartewette auf eine der Hauptwetten vorzuziehen.
+- Am Roulette wurde auf eine von acht Fünfer-Nachbarschaften gesetzt, je 0,2 Einheiten auf fünf Zahlen. Die Auszahlung dieses Pakets ist minus 1 oder plus 6,2, bei Erfolgswahrscheinlichkeit 0,2 und Erwartung +44 Prozent.
+- Am Glücksrad wurde stets auf diejenige der beiden 40 gesetzt, die nach der Zeitmessung nicht ausgeschlossen war.
+- Im Warrant-Hedge werden je gekaufter Aktie im Allgemeinen ein bis drei Warrants leerverkauft. Das Verhältnis heißt Mischung m und ist der Kehrwert der Steigung der Nullgewinnlinie.
+- Bei Bernoulli-Versuchen mit p größer als 1/2 ist der eindeutige wachstumsmaximale Einsatz der feste Bruchteil f* gleich p minus q des aktuellen Vermögens. Bei p kleiner oder gleich 1/2 wird nichts gesetzt, wenn der erwartete Gewinn maximiert werden soll, und bei p gleich 1/2 ist der Einsatz für den Erwartungswert beliebig.
+- Ohne Kredit summieren sich die Anteile f1 bis fk zu höchstens 1 und sind nicht negativ. Der Margenfall wird analog behandelt.
+- Im Aktienbeispiel mit Gleichverteilung des künftigen Preises auf 15 bis 35 ist der optimale Bruchteil etwa 3,60, also mehr als das eigene Kapital, sofern Marge möglich ist; ist der zulässige Bruchteil höchstens 1, wird das ganze Kapital gesetzt. Für die Calls zu 2 Punkten ist der optimale Bruchteil 0,57.
+- Macht ein Ergebnisknoten 1 plus die Summe der Produkte aus Anteil und Auszahlung kleiner oder gleich 0, ist die Wahrscheinlichkeit, dass das Vermögen nicht positiv ist, ein ε größer als 0, und der Ruin tritt mit Wahrscheinlichkeit 1 ein.
+- In den Modellen I bis III ist die optimale Position in Titel i gleich (1 minus B) mal v tief i Stern mal (x plus Y), und die risikofreie Position ist (1 minus B) mal (1 minus v-Stern) mal (x plus Y) minus Y.
+- Bei logarithmischem Nutzen ist die Konsumquote 1 minus α und der in die riskanten Titel investierte Anteil von x plus Y gleich α, aufgeteilt nach v-Stern.
+- In Modell IV ist der riskante Betrag, Mix und Höhe, auf allen Vermögensstufen derselbe und unabhängig von Einkommen und Ungeduld. Die Kreditvergabe trägt die Anpassung an das Vermögen.
+- Der Mix selbst ist unabhängig vom Vermögen. Die Größe des gesamten Investitionsbetrags je Periode ist in den Modellen I bis III proportional zu x plus Y.
+- Im Beispiel ohne Kredit existiert für negatives Kapital keine innere Lösung. Zwischen null und d wird weniger als der myopische Anteil investiert, und erst ab d ist die Position proportional zu Kapital plus d. Die Schwelle, ab der das gilt, ist bei zehn Perioden Horizont 1,023 Millionen Dollar, wenn d gleich 1.000 ist, und eine Periode später noch 511.000 Dollar.
+- Mit einer Kreditgrenze von mindestens d geteilt durch 2 ist die riskante Position ein Halb mal (Kapital plus d) und die risikofreie ein Halb mal (Kapital minus d). Kredit fließt nur, wenn das Kapital unter d liegt.
+- Im Markov-Modell werden die Beträge als Anteile v des jeweils vorhandenen Kapitals gewählt, zustandsabhängig, und der verliehene Rest ist 1 minus der Summe der riskanten Anteile.
+- Am letzten Entscheidungspunkt eines endlichen Konsum-Investitions-Horizonts ist jede Investitionsposition null und die Konsumquote 1.
+- Die Growth-Optimum-Anteile maximieren den erwarteten Logarithmus des Portfoliowerts von einer Periode zur nächsten unter der Summe eins. Negative Anteile sind Leerverkäufe ohne Strafe, der risikofreie Titel nimmt den Rest auf, Transaktionskosten fehlen.
+- Die genauen Anteile liegen erst fest, wenn die gemeinsame Verteilung der Renditen festgelegt ist. Die Bedingungen erster Ordnung bestimmen sie als diejenigen X-Stern, für die der erwartete Quotient aus Überschussrendite und Portfoliowachstumsfaktor für jedes riskante Papier null ist.
+- Die optimale Einperiodenstrategie von Bell und Cover ist eine randomisierte Fassung des Kelly-Portfolios. Für jedes andere Portfolio ist die Wahrscheinlichkeit, nach einer Periode mindestens so viel Vermögen zu haben, höchstens ein Halb.
+- Das universelle Portfolio startet gleichgewichtet über alle Aktien. In Periode t ist es das erfolgsgewichtete Mittel aller konstant rebalancierten Portfolios, berechnet aus den Renditen bis t minus 1, und kommt asymptotisch an das beste dieser Portfolios heran, das die realisierte Folge im Voraus gekannt hätte.
+- MacLean, Ziemba und Li betrachten 2005 ein dynamisches Problem mit oberer und unterer Vermögensschranke. Umschichtet wird, wenn eine der Schranken erreicht wird, statt an festen oder variablen Zeitpunkten.
+- Ein Portfolio ist ein Vektor b mit nichtnegativen Gewichten der Summe 1. Die Komponente b_i ist der Kapitalanteil in Aktie i, die Periodenrendite je eingesetzter Einheit ist b′X.
+- Im Pferderennen ist der log-optimale Einsatz proportional zur Gewinnwahrscheinlichkeit, b*_i = p_i, unabhängig von den Quoten. Mit Seiteninformation ist er proportional zur bedingten Gewinnwahrscheinlichkeit.
+- Lv und Meister geben bei multivariaten Ornstein-Uhlenbeck-Renditen im vollständigen Markt die explizite optimale Investitionsquote des laufenden Vermögens an.
+- Im Pferderennen ist der eindeutige log-optimale Einsatzvektor gleich dem Vektor der Gewinnwahrscheinlichkeiten. Die Quoten werden ignoriert.
+- Unter allen Verteilungen mit demselben Schwerpunkt setzt die Punktmasse alles auf die Aktie mit dem kleinsten Informationsverlust −log q_j. Das maximal auf die Ecken verdünnte Maß erzwingt proportionale Einsätze und einen durchschnittlichen Verlust in Höhe der Shannon-Entropie.
+- Das universelle Portfolio startet gleichgewichtet über die Aktien. Danach ist jede Komponente von b_k das Integral von b_j S_{k−1}(b) über den Simplex, geteilt durch das Integral von S_{k−1}(b). Jedes konstante Rebalancing-Portfolio erhält anfangs dasselbe infinitesimale Gewicht.
+- Die Folgeposition des universellen Portfolios ist b_k = ∫ b S_{k−1}(b) db / ∫ S_{k−1}(b) db, integriert über alle nichtnegativen Gewichtsvektoren der Summe 1.
+- Für zwei Aktien wird b = (b, 1 − b) mit 0 ≤ b ≤ 1 gesetzt, und b_k ist das entsprechende Verhältnis der Integrale von 0 bis 1.
+- Auf dem Rechengitter der Iroquois-Kin-Ark-Historie ersetzt die Summe über b = i/20, i = 0, …, 20, das Integral. Das beste konstante Gewicht liegt bei 0,55 zu 0,45 und erzielt den Faktor 73,619; das universelle Portfolio erzielt 38,6727.
+- Ein Portfoliovektor b hat nichtnegative Einträge mit Summe 1. Die Komponente b_j ist der Anteil des Vermögens in Asset j, und eine Anlage nach b_i am Tag i multipliziert das Vermögen mit dem Skalarprodukt b_i · x_i.
+- Eine nichtantizipierende Strategie ist eine Folge von Abbildungen, die aus den bisherigen Marktausgängen das am Tag i verwendete Portfolio bestimmen.
+- Die Max-Min-Strategie für zwei Assets zerlegt das Anfangsvermögen in 2 hoch n Stapel, einen je Binärfolge, mit Anteil w(j^n). Jeder Stapel wird an Tag i vollständig in das Asset gelegt, das die Folge an dieser Stelle nennt.
+- Nach Typen gruppiert ist die Berechnung des Max-Min-Portfolios linear in der Zeit für zwei Assets und wächst für m Assets wie die Zeit hoch m minus 1. Für mäßiges m ist das Portfolio damit berechenbar.
+- In jeder Periode werden nichtnegative Brüche des unendlich teilbaren Kapitals auf endlich viele Situationen gesetzt, und die Summe der Brüche ist höchstens 1.
+- Die Brüche dürfen von Runde zu Runde wechseln und von der Vergangenheit abhängen. Eine Fixed-Fraction-Strategie hält sie konstant.
+- Im fairen Münzbeispiel gehen etwa 0,54 auf die Variable mit den Werten 100 und −1 und etwa 0,46 auf die Variable mit den Werten −10 und 1.
+- Auf die verschobene Exponentialvariable wird nur gesetzt, wenn ihre Erwartung positiv ist, und der optimale Bruch liegt dann strikt unter 1.
+- Für Risikotoleranz 50 legt das MV-Optimum auf den zehn DJIA-Titeln von Januar 1980 bis Dezember 1989 die Gewichte 0,0350 auf Alcoa, 0,0082 auf American Express, 0 auf Boeing, 0,1626 auf Chevron, 0,7940 auf Coca-Cola und 0 auf Du Pont, MMM, Procter & Gamble, Sears und United Technologies.
+- Die Monatsmittel in Prozent betragen 1,5617 für Alcoa, 1,9477 für American Express, 1,907 für Boeing, 1,5801 für Chevron, 2,1643 für Coca-Cola, 1,6010 für Du Pont, 1,4892 für MMM, 1,6248 für Procter & Gamble, 1,4075 für Sears und 1,1537 für United Technologies.
+- Die monatlichen Standardabweichungen in Prozent betragen 8,8308 für Alcoa, 8,4585 für American Express, 10,040 für Boeing, 8,6215 für Chevron, 5,988 für Coca-Cola, 6,8767 für Du Pont, 5,8162 für MMM, 5,6385 für Procter & Gamble, 8,0047 für Sears und 8,212 für United Technologies.
+- Der Großteil der Schätzressourcen soll auf die erwarteten Renditen der betrachteten Assetklassen gehen, danach auf die Varianzen. Kovarianzen beeinflussen das optimale Portfolio am wenigsten.
+- Wer auf dieselben Variablen setzt wie γ*, aber in beliebigen Anteilen, und wer voll investiert bleibt, falls γ* voll investiert ist, hat E(F_n/F*) = 1. Die Anteile bleiben trotzdem wesentlich, weil das Verhältnis für einen festen Bruch ungleich p − q fast sicher gegen 0 geht.
+- Eine Strategie ist der Prozess der Vermögensanteile im risikofreien Asset und in m riskanten Assets; die Summe ist eins, die riskanten Anteile sind über Leihen und Verleihen unbeschränkt.
+- Die bedingte CRRA-Lösung skaliert das Kelly-Portfolio mit 1/(1−β) und ignoriert aktuelles Vermögen und Horizont.
+- Die Growth-Security-Lösung skaliert dasselbe Kelly-Portfolio mit einem Bruch, der von Vermögen, Zielen und Sicherheitsniveau abhängt.
+- Zwischen zwei Rebalancing-Punkten bleibt die Mischung ein Fixed Mix.
+- Die evolutionäre Kelly-Regel setzt die Gewichte auf die Anteile der bedingten erwarteten abdiskontierten relativen Dividenden; bei iid Zuständen sind es die erwarteten relativen Dividenden, konstant und alle strikt positiv.
+- Im Ornstein-Uhlenbeck-Markt ist der optimale Anteilsvektor die inverse Kovarianz der Renditen mal den Vektor der Überschussdriften.
+- Ein einzelner Titel erhält den Anteil (zustandsabhängige Drift minus Zins) durch die Varianz.
+- Im genetischen Turnier wählen erfolgreiche Händler einen Fractional-Kelly-Anteil statt des reinen Kelly-Anteils, um die Renditevolatilität zu senken und nicht gelöscht zu werden.
+- Positive Korrelation verkleinert die Summe der Absolutbeträge der Anteile.
+- Bei der globalen Korrelationsstruktur können Anteile positiv und negativ sein; der vorzeichenbehaftete Gesamtanteil gleicht dem Ein-Asset-Anteil des ersten Titels.
+- Alle Händler investieren denselben festen Bruch des Budgets zwischen null und eins; der Rest wird als Steuer oder Konsum entnommen. Ohne gemeinsamen Bruch wäre der Langfristvergleich der Strategien nicht sinnvoll.
+- Die Überlebenspolitik investiert 2(c minus r x) geteilt durch (μ minus r). Das ist ein konstanter Anteil des Abstands zum sicheren Punkt c/r, unabhängig von Zwischenziel und Bankrottpunkt.
+- Die Wachstumspolitik investiert einen proportionalen Betrag des Abstands zur Gefahrenzone, analog zu CPPI.
+- Allgemein ist der optimale Aktienbetrag minus (μ minus r) durch Sigma zum Quadrat mal dem Quotienten der ersten und zweiten Ableitung der Wertfunktion.
+- Bei lognormalen Assets ist der Fractional-Kelly-Bruch die effiziente Größe zu einem gegebenen Sicherheitsniveau. Unter der diskreten VaR-Nebenbedingung an einen Vermögenspfad ist die Lösung nicht notwendig ein fester Bruch des vollen Kelly.
+- Gegen eine Benchmark mischen Davis und Lleo das volle Kelly-Portfolio mit einem Korrekturportfolio; die Gewichte hängen von der Risikoempfindlichkeit ab. Bei null wird nur Kelly gehalten, bei unendlich nur die Benchmark.
+- Eine Anlageentscheidung ist der Vektor der Vermögensanteile. Die Anteile summieren sich in jeder Periode auf eins. Die riskanten Anteile sind unbeschränkt, weil der risikofreie Anteil den Budgetausgleich durch Leihen oder Verleihen herstellt.
+- Der Anteil zur Zeit t darf von der bisherigen Datenhistorie abhängen, nicht von noch unbekannten künftigen Renditen. Er ist bezüglich der Informationsfiltration vorhersehbar.
+- Die optimale Wachstum-mit-Sicherheit-Strategie ist pfadunabhängig: der Anteil zur Zeit t hängt vom erreichten Vermögen ab, nicht vom Pfad, auf dem dieses Vermögen erreicht wurde.
+- Die Marktannahmen sind: keine Transaktionskosten, keine Steuern, unendliche Teilbarkeit, beschränkte Haftung der Assets, Leihen und Verleihen zum selben Satz, Leerverkäufe erlaubt.
+- Bei niedriger Risikokontrolle ist die reine Kelly-Aktienquote optimal. Werden die Anforderungen verschärft, wird die Mischung konservativer, besonders nahe am Planungshorizont, mit steigenden Anleihen- und Cash-Quoten.
+- Eine Anlagepolitik ist der Vektor der Vermögensanteile in den k riskanten Aktien; der Rest liegt in der risikolosen Anleihe. Die Summe der Anteile darf mindestens 1 sein, und einzelne Anteile dürfen negativ sein. Vorausgesetzt wird μ tief i größer als r für alle i, mit r mindestens 0.
+- Für das Ziel aus Shortfall-Wahrscheinlichkeit und erwarteter Zeit ist die optimale Politik f(z) gleich π* plus (π* minus η) mal (b geteilt durch z). Die riskanten Anteile werden also umgekehrt proportional zum Verhältnis aus eigenem Vermögen und Benchmark moduliert.
+- Die optimale Steuerung zerfällt in eine Nachbildungskomponente, den Benchmark η, und eine aktive Komponente. Weil die Wertfunktion steigt und konkav ist, ist die aktive Komponente von Asset i positiv, wenn π*(i) größer als η(i) ist, und negativ, wenn der Benchmark in i gegenüber π* überinvestiert ist.
+- Ist b positiv, investiert der aktive Manager stärker in die i-te Aktie als die wachstumsoptimale Mischung π*, solange der Benchmark in dieser Aktie gegenüber π* unterinvestiert ist.
+- Gesucht wird der m-dimensionale Vektor h(t), dessen Komponente h tief i(t) der Anteil des Portfolios in der riskanten Sicherheit i ist. Der Markt besteht in der Merton-Vergleichsrechnung aus m riskanten Assets, und es gibt keine Bewertungsfaktoren, also n gleich 0.
+- Der Kelly-Bruch f ist der Anteil des Vermögens im Kelly-Portfolio und gleich 1 geteilt durch (θ plus 1). Der ergänzende Anteil θ geteilt durch (θ plus 1) liegt im Korrekturfonds.
+- Derselbe Bruch f ist im Merton-Modell optimal bei der Risikoaversion γ gleich 1 minus 1 geteilt durch f und im risikosensitiven Modell bei θ gleich 1 geteilt durch f minus 1.
+- Die Höhe eines Alpha-Ziels ändert die Positionsgrößen nicht. Erst die Variabilität von Alpha geht in die Steuerung ein, über den Zusatz θ mal Σ mal (ξ plus w) in der optimalen Allokation.
+- Bei einem Constant-Proportion-Benchmark zerfällt die zweite Komponente in einen Indexfonds mit der riskanten Allokation v des Benchmarks und einen Long-Short-Hedgefonds mit Nettogewicht null. Die Gewichte von Kelly-Fonds und Korrekturfonds bleiben 1 geteilt durch (θ plus 1) und θ geteilt durch (θ plus 1).
+- Wer langfristig das höchstmögliche Vermögen anstrebt, muss das gesamte handelbare Vermögen in das Kelly-Portfolio investieren.
+- In einer Folge diversifizierter Portfolios ist jeder Anteil fast sicher beschränkt, mit Konstanten, die nicht von der Zahl der Bestandteile d abhängen, sobald d groß genug ist. Die Anteile müssen mit wachsendem d klein genug bleiben, damit die quadrierten Diffusionskoeffizienten in Wahrscheinlichkeit gegen null gehen.
+- Eine Fixed-Mix-Strategie ist selbstfinanzierend und hält die Anteile des Vermögens in den verschiedenen Assets konstant, indem sie übergewichtige Assets verkauft und untergewichtige kauft.
+- Bei Constant Proportions wird in jeder Periode der feste Vermögensanteil λk in Asset k angelegt. Die Strategie ist durch λ und das Anfangsportfolio eindeutig bestimmt.
+- Die Konstanz der Anteile ist wesentlich. Eine Regel, die jedes gestiegene Asset vollständig verkauft und das gesamte Vermögen nur in die gefallenen Assets legt, erzeugt daraus kein höheres Wachstum.
+- Im Beispiel ist der erste Preis immer 1, der zweite ein geometrischer Random Walk mit Bruttorendite 2 oder 1/2, je mit Wahrscheinlichkeit 1/2. Die Anteilsvektoren dieser Regel sind iid mit den Werten (0, 1) und (1, 0), und der Vorperiodenanteil ist unabhängig von der aktuellen Rendite.
+- Die Wachstumsrate dieser Regel ist ein Viertel der Summe aus ln 2, ln(1/2), ln 1 und ln 1, also null. Sie ist gleich der Wachstumsrate jedes der beiden Assets und strikt niedriger als die jeder vollständig gemischten Constant-Proportions-Strategie.
+- Leerverkäufe sind im Modell ausgeschlossen. Das Anfangsportfolio ändert die exponentielle Wachstumsgeschwindigkeit einer Constant-Proportions-Strategie mit gegebenem λ nicht.
+- Für isoelastische Periodennutzen ist die optimale Anlage ein fester Anteil des jeweiligen Vermögens, unabhängig vom Vermögensstand und von allen Konsum-Spar-Entscheidungen.
+- Logarithmischer Nutzen trennt die Sparentscheidung von der Portfolioentscheidung. Beide Teile sind unabhängig.
+- Die Einsatzgröße bestimmt den Tradeoff von Wachstum und Sicherheit. Der Mittelwert des Endvermögens ist bei vollem Kelly am höchsten und sinkt, wenn der Kelly-Bruchteil kleiner oder größer wird. Die Varianz steigt mit dem Bruchteil.
+- Um das Risiko zu senken, wird der Kelly-Bruchteil gesenkt. Voller Kelly dominiert Fractional Kelly nicht stochastisch. Half Kelly kann trotzdem große Verluste erzeugen.
+- Im Transaktionskostenbeispiel werden 50 Prozent des Vermögens im sicheren und 50 Prozent im riskanten Titel gehalten und jede Periode zurückgesetzt.
+- Experten können die Positionsgröße stark auf wenige Assets konzentrieren. Für Amateure wird die Streuung in Indexfonds nahegelegt, die etwa 75 Prozent der professionellen Manager in der Nettorendite schlagen.
+- Für λ = 1,4 und sichere Rendite 0,04 hält ein konkaver Nutzen das riskante Asset nur, wenn dessen Erwartungswert den sicheren übersteigt. Die Schwelle ist λ > 1 + r + √(2r + r²).
+- Die optimale Quote w* im riskanten Asset ist bei isoelastischem Grenznutzen U′(C) = C^{γ−1}, γ < 1, in jeder Stufe konstant und unabhängig vom Vermögen und vom Konsum. Der Rest liegt im sicheren Asset.
+- Dieses Portfolio ist identisch mit der Aufteilung eines Dollars, die den erwarteten Nutzen der Bruttorendite maximiert, wobei der momentane Konsumnutzen als Nutzen des Vermögens dient.
+- Der optimale Konsum ist ein bekannter Bruchteil des Periodenvermögens. Der Bruchteil hängt vom subjektiven Diskontfaktor, vom risikofreien Satz, von der Verteilung der riskanten Rendite und vom Index der relativen Risikoaversion ab.
+- Beim Logarithmus hängt die Konsumquote nur vom subjektiven Diskontfaktor ab. Im Abschnitt vor dem Ende ist sie (1+ρ)/(2+ρ), und die riskante Quote hängt nicht vom Vermögen ab.
+- Bei Hakansson wird ein fester Bruchteil von Anfangsvermögen plus kapitalisiertem künftigem Einkommen konsumiert, und feste Anteile dieser Basis werden in die riskanten Assets gelegt, unabhängig von Zeit, Vermögen, Einkommen und Ungeduld.
+- Ist (1+r*)^γ gleich 1+ρ, wird das laufende Vermögen gleichmäßig auf die Restlebensdauer verteilt. In jungen Jahren wird im Schnitt gespart, später entspart.
+- Ist (1+r*)^γ größer als 1+ρ, geht der Konsumanteil am Anfang eines sehr langen Lebens gegen null, und es entsteht Höckersparen. Für unendliche Lebenszeit divergiert das Problem. Für γ ≤ 0 und ρ > 0 tritt dieser Fall nicht ein.
+- Ist (1+r*)^γ kleiner als 1+ρ, fällt der Konsum in sehr jungen Jahren nur auf einen positiven Grenzanteil und nicht auf null. Ob anfangs im Schnitt Höckersparen entsteht, hängt von der Größe von r* ab.
+- Mehr Riskanz von Z bei gleichem Mittelwert senkt w*. Dieselbe Zunahme senkt oder hebt den Konsum, je nachdem, ob die Elastizität des Grenznutzens größer oder kleiner als eins ist.
+- Bei unabhängigen, aber nicht identisch verteilten Renditen bleiben die Assetanteile unabhängig von Vermögen und Konsum und hängen nur vom Kapitalmarkt der jeweiligen Periode ab. Die Konsumquote verlangt die Lösung aller künftigen Probleme.
+- Im multiplikativen Modell ist die Konsumneigung bei gegebener Ungeduld und Restlebensdauer für die ganze Familie gleich und unabhängig von den Anlagegelegenheiten. Im unendlichen Horizont bleibt der Konsumbruchteil konstant, die Portfolioquote muss in jeder Periode neu berechnet werden.
+- Bei mehreren riskanten Assets wird die Rendite ein Vektor und die Quote ein Vektor; die Optimalitätsbedingung ist dann ein Gleichungssystem mit einer Gleichung je Asset. Mehrere Konsumgüter werden analog als Vektor behandelt.
+- Das Kelly-Kriterium setzt in jeder Periode einen festen Bruchteil des aktuellen Vermögens so, dass der erwartete Logarithmus maximiert wird. Bei iid-Renditen ist die zugehörige Politik stationär.
+- Der Manager verteilt das Vermögen W hoch k minus 1 auf S Wertpapiere mit einem Gewichtsvektor, dessen Komponenten sich zu 1 summieren, und legt in Titel i den Betrag W hoch k minus 1 mal α hoch i k an.
+- Unter den Grundannahmen muss die Politik konstant sein, also αk = α für alle k, und α darf nur nichtnegative Werte annehmen, also keine Leerverkäufe.
+- Jedes α ist messbar und beschränkt; es gibt eine Konstante C > 0, sodass α(Zk) höchstens C ist.
+- Nichtlineare Abbildungen der Wertpapierrendite können Optionen abbilden, ohne zusätzliche Wertpapiere einzuführen.
+- Eine Entnahme des Bruchteils βk des Vermögens in Periode k wird erfasst, indem die Einperiodenrendite auf (1 minus βk) mal αk(Zk) gesetzt wird.
+- Das Anfangsvermögen W0 = 1 ist nur eine Normierung; nach der Anfangsausstattung werden im Grundmodell weder Mittel zugeführt noch entnommen.
+- Die Einperiodenrenditen Xk sind nach oben durch dieselbe Konstante C beschränkt, und das Vermögen folgt Wk = W hoch k minus 1 mal Xk.
+- Der Aktienanteil, der die Wahrscheinlichkeit maximiert, ein Wachstumsziel zu schlagen, ist von der konkreten Horizontlänge T unabhängig und maximiert (E[log Rp] minus log r) geteilt durch die Standardabweichung der Logrendite.
+- Bei m = 15 Prozent, v = 30 Prozent und i = 7 Prozent beträgt dieser Anteil 47 Prozent für das Ziel 8 Prozent, 5 Prozent für das Ziel 7,01 Prozent und 89 Prozent für das Ziel 10,6 Prozent; der wachstumsoptimale Anteil (m minus i) durch v² ist 89 Prozent.
+- In Tabelle 1 steigt der Decay-Rate-Aktienanteil mit dem Ziel: 5, 33, 47, 58, 67, 75, 82 und 89 Prozent bei den Zielen 7,01 bis 10,6 Prozent, während Kelly durchgängig 89 Prozent hält.
+- Bei Samuelsons intertemporalem CRRA-Potenznutzen und IID-Renditen sind die Portfoliogewichte von der Horizontlänge unabhängig, sodass ein längerer Horizont für sich genommen keinen höheren Aktienanteil begründet.
+- Die empirischen Portfolios auf den zehn Branchen werden mit konstanten, sich zu 1 summierenden Gewichten fortlaufend rebalanciert; die Gewichte und die endogene Risikoaversion werden gemeinsam durch Maximierung des geschätzten erwarteten Potenznutzens bestimmt.
+- Dieselbe Zielwachstumsrate kann zu verschiedenen Gewichten und verschiedenen Risikoaversionen führen, wenn sich die Opportunitätsmengen unterscheiden, etwa durch Leerverkäufe oder durch verschiedene Einschätzungen der Logrenditeparameter.
+- Zum Ziel 10 Prozent ist das Decay-Rate-Portfolio neben Nichtdauerhaften Konsumgütern, Öl und Telekommunikation zusätzlich deutlich in den positiv schiefen Branchen Dauerhafte Konsumgüter und Chemie long und in Other, Shops und Versorgern stark short.
+- Gegen das Ziel von 1 Prozent je Wette ist der Einsatz von 14,1 Prozent des Vermögens sicherer als der wachstumsoptimale Einsatz von 20 Prozent und sicherer als der zu kleine Einsatz von 8 Prozent.
+- Zulässig sind dabei nur Einsätze, deren erwartete Logrendite das Ziel übersteigt: näherungsweise 5,9 bis 33,6 Prozent beim Ziel 1 Prozent und 0,507 bis 38,5 Prozent beim Ziel 0,1 Prozent.
+- Ein niedrigeres Ziel verkleinert den optimalen Einsatz: 14,1 Prozent bei 1 Prozent Ziel, 10 Prozent bei 0,5 Prozent Ziel und 4,5 Prozent bei 0,1 Prozent Ziel, gegenüber 20 Prozent beim wachstumsoptimalen Ziel 2,01 Prozent.
+- Dieselbe Wette wird je nach Ziel mit einem anderen, vom Einsatz abhängigen Risikoaversionskoeffizienten bewertet; der Agent variiert Bruchteil und Krümmung gemeinsam.
+- Beim üblichen erwarteten CRRA-Potenznutzen hängt der optimale Bruchteil nicht von der Anzahl T der Wetten ab.
+- Rabin (2000), illustriert am Blackjack-Problem: Ein Agent mit exogener relativer Risikoaversion über 3,76 lehnt den Einsatz von 10,8 Prozent ab, egal wie groß T und das Anfangsvermögen sind, obwohl nach 10 000 Wetten das Verfehlen von 0,6 Prozent je Wette nahezu ausgeschlossen ist und das Vermögen um mindestens etwa 10 hoch 26 wächst.
+- Etwa zwei Drittel der von Barsky, Juster, Kimball und Shapiro (1997) Befragten hatten eine relative Risikoaversion über 3,76 und würden diesen Einsatz nach ihrer unterstellten Nutzenfunktion also selbst bei zehn Millionen Wiederholungen ablehnen.
+- Ein Anleger mit demselben Ziel von 0,6 Prozent nach dem Decay-Rate-Kriterium ist bereit, 10,8 Prozent zu setzen.
+- Die Politik darf ein beliebiger adaptierter Prozess sein, bei mehreren Anlagen also ein zeitveränderlicher Gewichtsvektor, und ist nicht auf einen konstanten Bruchteil des Kelly-Einsatzes beschränkt.
+- Die optimalen Place- und Show-Einsätze hängen vom Startvermögen und von der Poolgröße ab.
+- Die absolute Risikoaversion des Log-Nutzens ist 1 geteilt durch das Vermögen und bei etwa 10.000 Dollar praktisch null.
+- Linearer Nutzen setzt auf die höchste erwartete Rendite, bis der eigene Preiseinfluss sie unter die nächste Wette drückt, und nutzt das Wettvermögen so weit wie möglich; das erzeugt sehr große Einsätze.
+- Die Einsatzregression der operativen Näherung enthält den Logarithmus des Vermögens.
+- Die Kelly-Einsatzgröße hängt weitgehend von der Verlustwahrscheinlichkeit ab.
+- Beim Kartenzählen wird bei günstigerem Count höher gesetzt; Blackjack-Teams nutzen Brüche von 0,2 bis 0,8 des vollen Kelly-Einsatzes.
+- Die Näherung erzeugt 63 Wetten mehr als die exakte Log-Rechnung, 174 gegen 111, und die Größenverteilung der Einsätze bleibt bemerkenswert ähnlich.
+- Für Zwischenstufen von Vermögen und Poolgröße wird der Einsatz als konvexe Kombination der benachbarten Tabellenregressionen bestimmt.
+- Der an Q angepasste Einsatz addiert (Q minus 0,829) mal (3,16 mal dem kalibrierten Einsatz plus 0,0351 mal dem Vermögen).
+- Liegen Place und Show auf dasselbe Pferd zugleich an, ist der Place-Einsatz 1,59 mal dem Einzel-Place-Einsatz minus 0,639 mal dem Einzel-Show-Einsatz, und der Show-Einsatz ist 0,907 mal dem Einzel-Show-Einsatz minus 0,134 mal dem Einzel-Place-Einsatz.
+- Diese Mehrfachformeln ersetzen das getrennte Ablesen, das oft überwettet.
+- Breakage senkt das Vermögen und darüber die späteren Einsatzgrößen und die künftigen Gewinne.
+- Die Kosten der Breakage sind bei kurzen Quoten am höchsten.
+- Der optimale Kelly-Anteil des Wettvermögens ist (Platzierungswahrscheinlichkeit mal Place-Quote minus 1) geteilt durch (Place-Quote minus 1).
+- Für isoelastischen Nutzen ist der optimale Anlagebetrag proportional zum Vermögen, und die Gewichte hängen nur von der laufenden Renditestruktur ab.
+- Die Politik ist damit vollständig myopisch.
+- Eine Minute vor der Postzeit betragen die optimalen Systemeinsätze auf Sunny's Halo bei Wettvermögen von 200, 500, 1.000 und 2.000 Dollar jeweils 11, 31, 52 und 96 Dollar.
+- Kreditaufnahme und risikolose Anlage sind Anteile des eigenen Kapitals, und riskante Gewichte sind ebenfalls Bruchteile des eigenen Kapitals.
+- Beim logarithmischen Investor verdrängen Small Stocks in den 1930er Jahren vor allem Government Bonds und in geringerem Maß Common Stocks, in den 1940er und frühen 1950er sowie erneut in den 1960er und frühen 1970er Jahren vor allem Common Stocks.
+- In jeder Periode wird derselbe Bruch des dann aktuellen Vermögens gesetzt; der Bruch steigt mit dem Mittel und fällt mit dem Risiko.
+- Bei 98 Prozent Edge beträgt der optimale Einsatz 98 Prozent des Vermögens; längere Quoten senken den Bruch.
+- Fractional Kelly hält einen Teil des Vermögens in Cash, im Keynes-Beispiel 20 Prozent neben 80 Prozent Kelly.
+- Wirken die eigenen Einsätze auf die Quoten, ist die Einsatzhöhe gemeinsam über die abhängigen Wetten zu bestimmen und nicht je Wette isoliert.
+- Nachdem die positive Erwartung gefunden ist, besteht das Problem darin, welchen Teil des Kapitals man setzt.
+- Die Einsatzhöhe steigt und fällt proportional mit der Bankroll.
+- Auf ungünstigen Lagen werden kleine Wartwetten gesetzt, auf günstigen große; sind beide über einen festen Faktor gekoppelt, sinkt der optimale Bruch der günstigen Lage.
+- Mehrere gleichzeitige Wetten werden gemeinsam gelöst; die Standardverfahren liefern die Brüche.
+- Im Sporttest reichten die einzelnen Einsätze von wenigen Hundert bis zu mehreren Tausend Dollar und wuchsen mit der Bankroll, bei fünf bis fünfzehn Wetten am Tag.
+- Bei n Titeln sind x und f Vektoren, und der Zuwachs ist ihr Skalarprodukt; gesucht wird das f, das E ln(1 + f·x) maximiert.
+- Nebenbedingungen begrenzen einzelne Gewichte, verbieten Leerverkäufe oder deckeln die Summe der Beträge.
+- Reicht das verfügbare Investment nicht für f*, wird untersetzt; Wachstum und Risiko sinken etwas.
+- Der Bestand zur Politik f ist im stetigen Modell in winzigen Schritten nachzuführen, sobald sich V ein wenig ändert.
+- Ohne Kredit lautet die XYZ-Lösung 63 Prozent Berkshire und 37 Prozent BioTime. Bei 50 Prozent Margin sind es 150 Prozent Berkshire, 50 Prozent BioTime und −100 Prozent T-Bills.
+- Die Kelly-Fraction, der gesetzte Kapitalbruchteil, ist f* = p − q.
+- Bei f* hat die erwartete Anzahl der Versuche n(A, f) ein eindeutiges Minimum.
+- f* erreicht im stetigen Fall ein festes Ziel in der kürzesten erwarteten Zeit.
+- Im diskreten Fall liegt die erwartete Zeit bei dieser Fraction asymptotisch nahe an der kürzesten erwarteten Zeit.
+- Die Näherung des diskreten Falls wird im Sinne des zentralen Grenzwertsatzes und der Normalapproximation der Binomialverteilung zunehmend besser.
+- Die Versuche sind asymmetrisch: die positive und die negative Schrittweite sind ungleich.
+- Verlierer nehmen Risiken, die für ihre Kontogröße zu groß sind, gleich ob das Konto klein oder groß ist; eine Serie schlechter Trades wirft sie dann aus dem Geschäft.
+- Auf jeden einzelnen Trade darf nur ein winziger Bruchteil des Eigenkapitals riskiert werden.
+- Wer von einem Konto von 6.000 Dollar leben will, muss so große Positionen nehmen, dass die kleinste Marktbewegung ihn aus dem Geschäft wirft.
+- Schweine nehmen Positionen, die für ihr Konto zu groß sind, und werden von einer kleinen Gegenbewegung geschlachtet.
+- Das absolute Maximum je Trade sind zwei Prozent des Eigenkapitals, also höchstens 600 Dollar bei 30.000 Dollar Konto und höchstens 200 Dollar bei 10.000 Dollar.
+- Wäre bei einem verlockenden Trade der logische Stop so weit, dass mehr als zwei Prozent im Risiko lägen, wird der Trade ausgelassen oder die Stückzahl über weniger Aktien, billigere Futures oder Minikontrakte gesenkt.
+- Das erste Mittel nach einer Phase, in der der Markt einen gebeutelt hat, ist, die Größe der Trades zu reduzieren; klein handeln, solange man lernt oder unter Stress steht.
+- Ein kühler Berufsspieler am Rennplatz setzt nicht den Großteil seines Geldes auf ein einzelnes Rennen und nicht einmal an einem einzigen Tag.
+- Verlierer steigern die Größe immer weiter und überschreiten die Linie zwischen einem Geschäftsrisiko, das mehrere Fehler nacheinander übersteht, und einem Glücksspiel.
+- Die meisten Bücher sprechen über ein Ergebnis des Money Managements, also Risikokontrolle oder optimale Gewinne, nicht über die Positionsgröße selbst.
+- Jeder große Trader spricht über Money Management. Tharps drittes Modell ist, wie große Trader die Positionsgröße im Verlauf eines Trades bestimmen.
+- In der verbreiteten Gewichtung liegt die Positionsgröße bei etwa 30 Prozent, die Psychologie bei etwa 60 Prozent und die Systementwicklung bei etwa 10 Prozent.
+- Psychologische Verzerrungen bringen die meisten dazu, bei der Positionsgröße das Falsche zu tun.
+- Auf einer Reise durch acht asiatische Städte verstand das überwiegend institutionelle Publikum die Bedeutung der Positionsgröße nicht. Viele wussten nicht, wie viel Geld sie handeln, und viele nicht, wie viel sie verlieren können, ohne den Job zu verlieren, und konnten die Größe deshalb nicht bestimmen.
+- Niemand fragte, was er in der eigenen Lage bei der Positionsgröße tun solle, obwohl fast alle damit große Fortschritte machen könnten.
+- Eine Verzerrung, die angemessene Positionsgröße verhindert, ist zu wenig Geld, um auch nur eine einzelne Position als Idee mit geringem Risiko zu halten.
+- Ed Seykota zeigte Tharp früh die Bedeutung von Einfachheit und kreativem Money Management.
+- Webster Management erreichte seinen Erfolg, indem es Erwartungswert und Money Management als die nötigen Schlüssel verstand.
+- John Humphreys baute die Software Athena Money Management. An ihren Ergebnissen sah Tharp Millionen von Möglichkeiten und eine Bedeutung der Positionsgröße, die über alles hinausging, was er sich vorgestellt hatte.
+- Der Pitch zu Volatility Breakouts sagt nicht, wie viel bei einem Signal gekauft oder verkauft wird.
+- Money Management ist der Schlüsselfaktor für die Gewinne. Auf derselben Konferenz, auf der 600 Menschen Einstiege hörten, kamen zum Vortrag darüber 30, und etwa vier kauften ein Buch.
+- David Mobley nennt das Verstehen der Positionsgröße in Kapitel 12 als einen der Punkte, auf die besonders zu achten ist.
+- Sobald der innere Ort erreicht ist, gehört die Bedeutung der Positionsgröße für das Eigenkapital zu den drei Schlüsseln.
+- Lotto-Bias, Randomness Bias und der Bedarf zu verstehen blenden den Zufall aus. Gesucht wird Sicherheit, und die Positionsgröße wird nicht als Teil des Systems betrachtet.
+- Die Schutz-Verzerrung: Die meisten handeln nicht auf einem Risikoniveau, das vor dem schlimmsten kurzfristigen Fall schützt. Bei 50.000 Dollar und fünf oder mehr Rohstoffen zugleich ist das Risiko wahrscheinlich zu hoch. Es kann hohe Renditen bringen und das Konto am Ende ruinieren. Diese eine Verzerrung zu beachten, könnte einen großen Teil des vorhandenen Eigenkapitals erhalten.
+- Ralph Vince, Technical Traders' Bulletin, März 1992: 40 Promovierte spielten 100 Runden eines Spiels, das in 60 Prozent der Fälle gewinnt, mit 1.000 Dollar Spielgeld und freier Einsatzhöhe. Keiner kannte die Wirkung der Einsatzgröße. Nur 2 von 40, also 5 Prozent, hatten am Ende mehr als 1.000 Dollar.
+- Ein konstanter Einsatz von 10 Dollar hätte etwa 1.200 Dollar ergeben. Der Einsatz von 20 Prozent des jeweils neuen Eigenkapitals, den Tharp nicht empfiehlt, hätte im Schnitt etwa 7.490 Dollar ergeben.
+- Die Teilnehmer setzten nach einer Verlustserie mehr und nach einer Gewinnserie weniger. Drei Verluste zu je 100 Dollar lassen 700 Dollar. Der Glaube, nun sei ein Gewinn fällig, führt zu einem Einsatz von 400 Dollar. Ein weiterer Verlust lässt 300 Dollar, und die Chance, das zurückzuholen, ist fast null.
+- Professionelle Spieler setzen in einer Gewinnserie mehr und in einer Verlustserie weniger. Der Durchschnitt tut das Gegenteil.
+- Tom Basso handelt ein Portfolio zu festgesetzten Risiko- und Volatilitätsgrenzen als Prozentsatz des Eigenkapitals. Anfängliches Risiko und anfängliche Volatilität bleiben auf diesen Grenzen, laufendes Risiko und laufende Volatilität auf festen Prozentsätzen. So kennt er die mögliche Übernacht-Schwankung, und sie liegt innerhalb der Grenzen, bei denen er schlafen kann.
+- Mit wenig Geld lässt sich handeln, wenn der wahrscheinliche Ruin nicht garantiert wird. Die meisten kleinen Trader können das nicht.
+- Der Besucher aus Australien sollte mindestens so viel Zeit auf die Positionsgröße verwenden wie auf die Einstiege.
+- In der Zusammenfassung der Test-Verzerrungen: Positionsgröße und Ausstiege werden nicht als Schlüssel gesehen, und in einem einzelnen Trade wird zu viel Kapital riskiert.
+- Die Positionsgröße ist der wichtigste Teil jedes Systems. Bei einem guten System mit positivem Erwartungswert kommt der größte Teil von Gewinn oder Verlust aus der Positionsgröße.
+- Die Positionsgröße kann einen kleinen Gewinn, einen großen Gewinn oder den Bankrott bewirken, unabhängig davon, wie gut das System ist.
+- Wie viel auf eine einzelne Position kommt und ob überhaupt eine einzelne Einheit, eine Aktie oder ein Futurekontrakt, tragbar ist, entscheidet darüber, ob eine dreistellige Rendite oder ein sehr hohes Chance-Risiko-Verhältnis erreicht wird.
+- Ist der Algorithmus unpassend, geht man pleite, ob als Verlust von 50 Prozent oder des ganzen Kapitals. Ist er auf Kapital, System und Ziele abgestimmt, lassen sich die Ziele in der Regel erreichen.
+- Ausreichende Mittel sind nötig, um eine angemessene Positionsgröße zu praktizieren. Das ist wesentlich für ein erfolgreiches System, und die meisten ignorieren es. Ohne genug Geld lassen sich Positionen in einem Portfolio nicht angemessen bemessen.
+- Stops und Ausstiege müssen zuerst einen positiven Erwartungswert erzeugen, damit Psychologie und Positionsgröße sinnvoll werden.
+- Die meisten suchen einen Einstieg hoher Wahrscheinlichkeit und haben kein Konzept für eine angemessene Positionsgröße. Das führt gewöhnlich zu negativem Erwartungswert.
+- Die logische Verbindung von Fundamental- und technischer Analyse liefert mehrere Teile des Handelspuzzles. Die Positionsgröße, an anderer Stelle des Buches behandelt, ist das fehlende Stück.
+- Ist eine Spreadposition eröffnet, lassen sich Trendfolge- und Positionsgrößen-Modelle darauf anwenden wie auf jede andere Position.
+- Im Zweifel wird fundamental mit einer kleinen Position begonnen und später aufgestockt.
+- Der zweite Schlüssel, Ordnungskonzepte richtig zu handeln, ist, die Positionen so zu bemessen, dass die Handelsziele erreichbar sind.
+- Selbst wenn ein solches Konzept die Treffgenauigkeit nur um 1 Prozent erhöht, lässt es sich mit passender Positionsgröße und guten Ausstiegen profitabel handeln.
+- Wer die Vorhersage zurücknimmt und sich auf Ausstiege und Positionsgröße konzentriert, soll ganz gut fahren.
+- Nach dem Volatility-Breakout-Einstieg steuern passende Stops, Ausstiege und die Positionsgröße den Trade.
+- Tharp hält Ausstiege und Positionsgröße für weitgehend ungenutzte Felder, auf die neuronale Netze angewendet werden können, und für die Bereiche, die Geld verdienen.
+- Die sechste Schlüsselvariable ist das Positionsgrößenmodell, also wie viele Einheiten auf einmal gehandelt werden, von einer Aktie bis zu 10.000 Aktien. Gewinn oder Verlust je Aktie wird mit der Stückzahl multipliziert.
+- Kapitalgröße und Positionsgröße sind die wichtigsten Faktoren der Gesamtprofitabilität. Den Erwartungswert über die lange Frist gibt es nur, wenn die Positionen weise zum vorhandenen Eigenkapital bemessen werden.
+- Die Positionsgröße sagt, wie viel je Position riskiert wird. Sie muss auf dem einzelnen Trade niedrig genug sein, damit der langfristige Erwartungswert über viele Trades realisiert werden kann.
+- In die Positionsgrößenstrategie gehört mehr Aufwand als in jeden anderen Teil des Systems. Sie ist das Thema hinter jedem Holy-Grail-System und der Unterschied zwischen einer mittelmäßigen Methode und den besten Methoden. Die meisten Bücher zur Systementwicklung behandeln sie nicht.
+- Es gibt Positionsgrößenideen, die auf den Aktienmarkt selten oder nie angewendet werden und dort außergewöhnliche Renditen liefern, wenn man sie einsetzt.
+- Ein Setup ist etwa 10 Prozent oder weniger des Handelssystems. Die meisten Menschen legen 90 Prozent ihrer Aufmerksamkeit auf die Suche nach den richtigen Setups, obwohl Setups zu den unwichtigsten Teilen gehören.
+- Etwa 10 Prozent der Anstrengung sollen in die Auswahl und das Testen von Setups gehen. Auf Stops und Ausstiege gehört mindestens so viel Zeit wie auf Setups und Einstieg, und auf das Money Management mehr Zeit als auf den ganzen Rest des Systems zusammen.
+- Der Schlüssel zum Geldverdienen ist ein hoher positiver Erwartungswert und ein Positionsgrößenmodell, das diesen Erwartungswert ausnutzt und einen im Spiel bleiben lässt. Der Einstieg spielt nur eine kleine Rolle.
+- Was die meisten für O’Neils Handelssystem halten, besteht nur aus den CANSLIM-Setups. Über den Schutzstop, den Ausstieg und die Positionsgröße, den kritischsten Teil, sagt dieses Bild nichts.
+- Reich wird man über die Ausstiege und über das Beherrschen der Kunst des Position Sizing. Ein System ohne festgelegten Ausstieg und ohne durchdachtes Position Sizing ist nach dem Text unvollständig.
+- Ein weiter Stop ist kein großes Risiko, wenn die Positionsgröße klein oder minimal ist. Wirkt die kleinste Einheit mit diesem Risiko wie viel Geld, soll das Instrument nicht gehandelt werden.
+- Position Sizing ist der wichtigste Teil des Systems dafür, wie viel man mit dem System wahrscheinlich verdient. Ein Dollarstop, der so gelegt wird, dass 1.000 Dollar auf 100.000 Dollar Equity wie 1 Prozent aussehen, ist kein Ersatz dafür.
+- Portionsweises Aussteigen aus einer Mehrkontraktposition ist umgekehrtes Position Sizing: die größte Stückzahl bei den größten Verlusten und die kleinste Stückzahl bei den größten Gewinnen.
+- Money Management ist nach Psychologie der wichtigste Teil der Systementwicklung, und fast jedes Buch über Handel oder Systementwicklung übergeht ihn. Selbst Bücher über Money Management sagen wenig über Position Sizing.
+- Position Sizing fügt eine vierte Dimension hinzu: viele gleichzeitige Positionen. Aus der Schneeball-Metapher stammen die Größe des Anfangsschutzes, also das Starteigenkapital, und die Zahl der Schneebälle auf einmal, also wie viele Positionen gleichzeitig offen sind.
+- Der Zweck ist, zu sagen, wie viele Einheiten, Aktien oder Kontrakte, bei gegebener Kontogröße genommen werden. Die Entscheidung kann sein, dass das Risiko zu groß ist und gar keine Position eröffnet wird. Sie bestimmt Gewinn- und Risikoeigenschaften über die Zahl der Einheiten je Trade und im Portfolio, gleicht das Exposure aus, und bestimmte Modelle machen ein 1-R-Risiko über alle Märkte gleich.
+- Funktionierende Positionsgrößen sind Anti-Martingale: Die Größe steigt, wenn Geld verdient wird oder das Eigenkapital wächst. Das gilt für Glücksspiel, Handel und Investieren. Alle Modelle des Kapitels sind Anti-Martingale.
+- Martingale erhöht den Einsatz, wenn das Eigenkapital fällt. Die reinste Form verdoppelt nach einem Verlust. Kasinos mögen das. Nach zehn Verlusten ab 1 Dollar sind 2.047 Dollar weg, der nächste Einsatz ist 2.048 Dollar, das Verhältnis ist 1 zu 4.095, und Tischlimits, an einem 1-Dollar-Tisch wahrscheinlich höchstens 100 Dollar, stoppen die Reihe. Martingale funktioniert allgemein weder im Kasino noch im Markt.
+- Steigt das Risiko in einer Verlustserie weiter, kommt irgendwann eine Serie, die bankrott macht. Selbst bei unbegrenztem Kapital entstünden Verhältnisse von Risiko zu Gewinn, die kein Mensch psychisch aushält.
+- Ein Money-Management-Stop, der bei einem festen Dollarverlust von zum Beispiel 1.000 Dollar aussteigt, sagt nicht, wie viel oder wie viele, und hat nichts mit Position Sizing zu tun. Den Verlust bei Ausstoppung zu begrenzen ist nicht dasselbe wie ein Modell, das die Stückzahl oder die Frage bestimmt, ob überhaupt eine Position tragbar ist.
+- Positionsgröße ist nach Tharp das wichtigste der sechs Schlüsselelemente und erklärt den größten Teil der Leistungsunterschiede zwischen Money-Managern.
+- Sie ist die vierte Dimension neben Zuverlässigkeit, Chance-Risiko-Verhältnis und Gelegenheit. Erwartungswert und Gelegenheit bestimmen das Gewinnvolumen, die Positionsgröße bestimmt, wie viele solcher Einheiten gleichzeitig beitragen.
+- Antimartingale-Systeme, die den Einsatz mit steigendem Eigenkapital erhöhen, sind die Modelle, die primär funktionieren. Jede eigenkapitalbasierte Positionsgröße ist antimartingal. Die klassische Martingale verdoppelt den Einsatz nach jedem Verlust.
+- Weil das Ergebnis des nächsten Trades unbekannt ist, wird die optimale Positionsgröße so berechnet, dass genau der richtige Betrag riskiert wird, der mögliche Gewinn maximiert und das Risiko kontrolliert bleibt.
+- Der riskierte Betrag hängt nicht davon ab, ob der vorige Trade gewonnen oder verloren hat; jeder Trade ist unabhängig, und es zählt nur das in diesem Moment vorhandene Kapital.
+- Ein Weg legt zuerst die Größe in Aktien, Kontrakten oder Einheiten fest; der Stop liegt dann im Abstand, der zum vorher bestimmten Verlust passt, und dieser Abstand variiert mit dem Geldbetrag.
+- Je größer dabei die Position, desto enger der Stop am Einstieg; je kleiner die Position, desto weiter der Stop.
+- Der andere Weg legt zuerst das Preisniveau des Stop Loss fest; dann variiert die Positionsgröße, näher am Einstieg größer und weiter entfernt kleiner.
+- Aus Sicht der technischen Analyse ist der zweite Weg empfohlen, weil die Analyse die Zonen liefert, in die die Orders gelegt werden.
+- Die Grundelemente sind der Wert der Schwankungseinheiten des Marktes, der Abstand von Einstieg und Stop Loss und der riskierte Prozentsatz des Kontos.
+- Das Risiko als Prozentsatz des Kontokapitals zu definieren ist die einfachste und empfohlene Variante.
+- Online-Rechner erleichtern die Rechnung für Forex, Futures und Aktien, darunter der Positionsrechner von dailyforex, evilspeculator.com/futuresRcalc und chartyourtrade.com/position-size-calculator.
+- Beim Martingale wird die Positionsgröße nach jedem Verlusttrade verdoppelt, um die Verluste möglichst schnell zurückzuholen.
+- Selbst bei einem Startrisiko von 0,2 Prozent des Kontokapitals zwingt eine Verlustserie von 7 Trades dazu, im nächsten Trade mindestens 25,6 Prozent des gesamten Kapitals zu riskieren, und nach 10 Verlusten ist man draußen.
+- In diesem Beispiel verdoppelt sich das Risiko relativ zur Equity, also zum verfügbaren Kapital; eine aggressivere Variante rechnet absolut auf den verlorenen Betrag, ohne das verfügbare Kapital, und beschleunigt die Verluste weiter.
+- Weniger extreme Varianten verdoppeln das Risiko nicht, sondern erhöhen es progressiv mit einem festen Satz; ein Beispiel startet ebenfalls bei 0,2 Prozent.
+- Das Martingale konzentriert sich mehr auf Verlusttrades als auf Gewinntrades und kann eine Strategie ohne Vorteil und ohne Logik künstlich gut aussehen lassen.
+- Im Exponentialmodell sinkt die Positionsgröße nach jedem Verlust, weil das Risiko je Trade an die geringere Equity angepasst wird; es ist ein Anti-Martingale und maximiert Gewinne in einer Gewinnserie, während es Verluste in einer Verlustserie minimiert.
+- Im linearen Modell bleibt der riskierte Geldbetrag und damit die Positionsgröße konstant, und der Prozentsatz am Konto verändert sich.
+- Startet man die weichere Martingale-Variante mit 1 Prozent statt mit einem sehr kleinen Satz, bleibt der Fokus auf den Verlusttrades statt auf den Gewinntrades.
+- Nach jedem Gewinntrade wird das Risikoniveau zurückgesetzt und eine neue Serie beginnt.
+- In einer Gewinnserie nur 1 Prozent zu riskieren, obwohl vielleicht 2 Prozent des Kontos tragbar wären, lässt einen beträchtlichen Gewinn aus.
+- Ein Gewinntrade dieser weicheren Variante kompensiert die vorherigen Verluste nicht.
+- Die Aufgabe des Money Management ist die Optimierung des Risikos; ein anfangs sehr kleiner Betrag kann die Profitabilität senken, wenn danach Gewinntrades erscheinen.
+- Die Bedeutung der Positionsführung steigt, je kürzer der Zeitrahmen des Trades ist.
+- Es gibt nicht eine einzige Methode der Positionsführung und keine, die grundsätzlich besser ist als eine andere.
+- Nachdem Positionsgröße und Managementart festliegen, ist als weiterer Faktor zu klären, wie der dieser Position zugeteilte Betrag verteilt wird.
+- Die Führung der offenen Position wirkt indirekt auf das Endergebnis, auch wenn sie nicht selbst das Risikomanagement ist.
+- Bei All-or-nothing werden Einstieg, Stop-Loss und Take-Profit festgelegt, es wird mit der vollen Positionsgröße eingestiegen, und die Position läuft, bis Stop oder Take Profit erreicht ist.
+- Der Vorteil ist, dass die Position in keinem Fall angefasst werden muss und schlechte, von Angst oder Gier geleitete Entscheidungen vermieden werden.
+- Der Nachteil ist, dass fehlende Wahrnehmung des Marktgeschehens indirekt größeres Risiko bedeuten kann, weil auch dann nicht gehandelt wird, wenn die Analyse eine mögliche Änderung der Marktstimmung nahelegt.
+- All-or-nothing wird allgemein für roboterausgeführte automatische Strategien genutzt und wenn der Trader nicht vor dem Bildschirm sein kann.
+- Beim Averaging wird die Gesamtposition in Pakete geteilt und über verschiedene Einstiege vervollständigt, immer abhängig von Kontext und Strategie des Trades.
+- Liegen zwei Handelszonen vor, kann jeder 50 Prozent der Positionsgröße zugewiesen werden: ein Teil am ersten Niveau mit Einstiegstrigger, der Rest für die tiefere Zone bei einem neuen Signal.
+- Beim Pyramiding trifft ein Stop in der letzten Zone nur den zuerst eingesetzten Teil, nicht die ganze Position.
+- Läuft der Markt nach dem Einstieg ohne klare Richtung auf und ab, kann die Risikoexposition reduziert werden, bevor der Stop-Loss alles schließt; ein Prozentsatz kann geschlossen werden, und später kann bei weiteren Signalen wieder eingestiegen werden.
+- Bei einem Trendfolge-Trade, von dem ein langer Lauf erhofft wird, können 5 oder 10 Prozent als letzter Rest weiterlaufen, falls der Markt unerwartete Niveaus erreicht.
+- Trading-Stile handeln ebenso von der Emotionsführung wie vom Money Management.
+- Die Gewissenhaftigkeit des professionellen Spielers steuert, wann gespielt wird und wie viel gesetzt wird. Der Spieler auf Tilt macht überdimensionierte Wetten bei unterdimensionierten Odds.
+- Bei vielen Proprietary-Firmen läuft das Risikomanagement über einfache Heuristiken der Positionsgröße.
+- Große Trader hatten Grenzen der Positionsgröße, damit die Verluste nicht außer Kontrolle geraten.
+- Diese Grenzen je Trader verhinderten nicht, dass zeitweise überlappende oder identische Positionen das Gesamtportfolio mehr Risiko tragen ließen, als die Manager erkannten.
+- Fehlen Software oder Sachkenntnis im Risikomanagement, bleibt das Risiko bei informellen Größenrichtlinien und Verlustgrenzen.
+- Gute Handelsverhalten können je Einheit übernommenen Risikos mehr Geld aus den Märkten holen und damit die risikoadjustierte Rendite heben, auch wenn die absolute Profitabilität niedriger ausfällt.
+- Viele Proprietary-Firmen steuern das Risiko mit einfachen Heuristiken zur Positionsgröße. Einstellungsprozesse sind dort weder einheitlich noch durch die Verfolgung der Ergebnisse validiert.
+- Fehlen Risikomanagement-Software oder Expertise, bleibt das Risiko informellen Größenvorgaben und Verlustlimits überlassen.
+- Beim durchschnittlichen Einzeltrader ersetzen beiläufige Daumenregeln zur Positionsgröße rigorose Methoden des Risikomanagements.
+- In einer Proprietary-Firma hatten die großen Trader Positionsgrößenlimits, damit Verluste nicht aus dem Ruder liefen. Ohne Aufsicht über das Gesamtportfolio entstanden trotzdem überlappende Positionen und ein steiler Verlust.
+- Einer der häufigsten Fehler ist, die Positionsgröße nach dem Wunsch nach Gewinn zu wählen und nicht nach der eigenen Risikotoleranz.
+- X Kontrakte des ES werden dann gewählt, weil ein bestimmter Geldbetrag verdient werden soll, nicht danach, wie man auf ein Ausstoppen reagieren würde.
+- Die Größe muss das Überleben im Worst Case sichern. Bei Dutzenden Trades im Monat oder Quartal tritt ein Ereignis, das man für eines von zwanzig hält, garantiert ein.
+- Eine adverse Overnight-Bewegung von 1 Prozent im aktuellen Volatilitätsregime kann eine hoch gehebelte S&P-Futures-Position lähmen.
+- Ein Drawdown von 10 Prozent verlangt 11 Prozent Rendite auf das verbleibende Kapital, um zum Breakeven zurückzukehren.
+- Verliert man die Hälfte des Geldes, muss man das verbleibende Kapital verdoppeln, nur um zum Ausgangspunkt zurückzukommen.
+- Große Positionen mit zu engen Stops werden häufig auf Rauschen ausgestoppt, weil die zugrunde liegende Volatilität nicht berücksichtigt ist.
+- Ein Chance-Risiko-Verhältnis von 5:1 ist nicht attraktiv, wenn die Chance, vor dem Ziel ausgestoppt zu werden, 8:1 beträgt.
+- Die Zeitebene zu strecken ist gleichbedeutend mit dem Ausweiten der Positionsgröße. Eine langfristige Position mit X Kontrakten kann viel riskanter sein als eine kürzere mit einem Vielfachen von X.
+- All-in auf einen einzelnen Trade ist unklug. Ein überlegener Edge kann durch einen einzigen katastrophalen Verlust vollständig zunichtegemacht werden.
+- Ein probabilistischer Edge arbeitet über die Zeit, kann aber jederzeit Verlustserien erzeugen, die bei zu großer Größe das Konto ruinieren.
+- Der umgekehrte Fehler ist, die Chance zu klein zu bemessen. Weil kein Edge ewig hält, kann das Verpassen des Vorteils dem langfristigen Erfolg so schaden wie schlechtes Risikomanagement.
+- Für den neuen Trader ist bewusstes Unterbemessen richtig. Der Sprung von der Simulation zu bedeutsamem Risiko ist oft eine Brücke zu weit.
+- Ein häufiger früher Fehler ist, nach Gewinntrades größer und nach Verlusttrades kleiner zu handeln. Viele solcher Serien entstehen durch Zufall und spiegeln nicht die Erosion des längerfristigen Edge.
+- Wer so handelt, underperformt systematisch gegenüber dem eigenen Potenzial.
+- Fühlt man sich bei der Vorstellung geplanter Verluste unwohl, sind die Emotionen nicht am Plan ausgerichtet, und man läuft Stops und Zielen voraus.
+- Man will nie Verluste, die lähmen, und nie Größen, die so klein sind, dass ein Treffer des Ziels kein Gefühl der Leistung mehr lässt.
+- Das größte Risiko sollte den besten Gelegenheiten vorbehalten sein. Manche Trader sehen die Märkte objektiver, wenn der Blick nicht vom Leistungsdruck großer Größe getrübt ist.
+- Ist Überhandeln ein Thema, kann die Zahl der genommenen Trades invers mit der Profitabilität korrelieren.
+- Längerfristige Trades steigt Steenbarger mit einem Bruchteil seiner maximalen Positionsgröße ein.
+- Wenn er falsch liegt, liegt er gewöhnlich früh in diesem Trade falsch. Das bescheidene Anfangsrisiko verliert dann weniger beim schnellen Ausstoppen.
+- Läuft das Szenario wie geplant, erlaubt der kleinere Einstieg zuzukaufen.
+- Ist er maximal bemessen, werden Bewegungen gegen ihn zur Bedrohung. Ist er maßvoller bemessen, können sie weitere Gelegenheit sein.
+- In einem Positionstrade will er nie so groß sein, dass er normale und erwartbare Hitze gegen die Position nicht aushält.
+- Höchstens 1 Prozent des Kapitals je Trade lässt eine erwartbare Verlustserie Konto und Psyche wahrscheinlich nicht beeinträchtigen.
+- Zehn Prozent des Anfangskapitals je Trade führen wahrscheinlich dazu, dass man das verbleibende Geld verdoppeln muss.
+- Bei 50 Prozent Trefferquote und 50 Trades im Jahr sind Serien von vier und fünf Verlierern fast sicher. Die Chancen betragen 6,25 Prozent für vier und etwas über 3 Prozent für fünf aufeinanderfolgende Verlierer.
+- Vlad begrenzt den Verlust auf 1,0 Prozent je Tag, 2,5 Prozent je Woche und 10 Prozent je Monat.
+- An den meisten Orten, an denen Steenbarger gearbeitet hat, wäre ein Monatsverlust von 10 Prozent völlig unakzeptabel. Drei solche Monate verlangten über 40 Prozent auf dem Rest zum Breakeven.
+- Junior-Teammitglieder erhalten oft kleine Kapitalallokationen, sobald Research und Ideengenerierung ein solides Niveau erreichen, um die eigene Positionsführung zu üben.
+- Überkonfidenter Self-Talk nach einer Gewinnserie kann zu unklugem Risikomanagement und schludriger Größe führen.
+- Längerfristige Trades werden mit einem Bruchteil der maximalen Positionsgröße eröffnet, weil der Autor bei einem Fehler meist früh falsch liegt.
+- Bescheidenes Anfangsrisiko verliert weniger, wenn schnell ausgestoppt wird, und erlaubt zuzukaufen, wenn das Szenario wie geplant läuft.
+- Bei maximaler Größe wird Gegenbewegung zur Bedrohung, bei moderater Größe zur weiteren Gelegenheit.
+- Harte Regeln bestimmen das Risiko je Trade, je Trade-Idee, je Zeitraum und je Portfolio.
+- Keine Trade-Idee ist so gut, dass sie das Verspielen der Zukunft rechtfertigt.
+- Systeme enthalten spezifische, testbare Regeln für die Positionsgröße, die zu Persönlichkeit und Temperament passen können.
+- Norbert Beckstrom fragt im Tagesreview, ob die Conviction-Trades genug Größe hatten.
+- Rahul Rijhwani berechnet die Positionsgröße nach Marktschluss und notiert sie im Tagebuch, bevor am nächsten Tag nur noch ausgeführt wird.
+- Yvan Byeajee notiert abends von 14:00 bis 15:30 Uhr Pazifikzeit mögliche Entries, Exits, Positionsgrößen und Risikomanagement-Parameter, um Entscheidungen während der Handelszeit zu minimieren.
+- Gus Joury startet den ersten Trade mit kleiner Größe, ein bis zwei Kontrakten, um zu prüfen, ob er im Einklang mit dem Markt und dem Umfeld ist.
+- Nach einem Gewinntrade erhöht er die Größe im folgenden Trade und kauft mit Buy- oder Sell-Stops nach, wenn der Markt in seine Richtung läuft.
+- Er steigt am ersten und zweiten Ziel aus und zieht die letzte Position einen Tick unter das Tief oder über das Hoch des vorigen Bars nach.
+- Das senkt die Angst, Gewinne mitzunehmen, hilft länger zu halten und lässt Gewinner viel größer werden als Verlierer.
+- Bryan Lee integriert eigene Risikomanagement-Algorithmen in alle Produkte des Portfolios. Das Portfoliorisiko gehört zum Forschungs- und Entwicklungsteil.
+- Im PlayBook-Checkup wird gefragt, wo man im Trade größer hätte sein können, und festgehalten, wenn Geld liegen bleibt, weil die Größe fehlt.
+- Ryan Worch erfasst im Monatsreview den Prozentsatz des riskierten Eigenkapitals und den prozentualen Equity-Gewinn oder -Verlust.
+- Pier Luigi Pellegrino bestimmt die dem Trade zugeteilte Stückzahl und das Stop-Niveau.
+- Er handelt nur die besten Setups mit der größten Gelegenheit.
+- Steve Spencer notiert zu jeder Idee Entry, Stop, Ziel und Risikobetrag, bevor er die besten Ideen ins Journal einträgt.
+- Verpasste Entries direkt zur Eröffnung können die Risikobereitschaft für den Rest des Tages beeinträchtigen.
+- Skripte helfen, Setups in beschäftigten Eröffnungen nicht zu verpassen, auch wenn andere Pflichten vom Desk wegziehen.
+- Im Erfolg staffeln Trader Gewinne in immer größere Trades und sind finanziell unvorbereitet, wenn der Edge erodiert.
+- Einzelpositionen auf einen kleinen Anteil des Gesamtportfolios zu begrenzen hilft, Tail Risk zu begrenzen.
+- Beliebig kleine Größen sind praktisch nicht handelbar. Bruchteilaktien sind unmöglich, und Mindestgebühren können Blöcke unter 100 Aktien unwirtschaftlich machen. Größer zu handeln, als der Markt aufnimmt, bringt die Absicherung in Schwierigkeiten.
+- Ein gutes Money Management macht aus einer beliebigen Methode keinen Gewinnbringer. Schlechtes Money Management kann die besten Trades ruinieren.
+- Edge zu schätzen und zu vereinnahmen ist schwierig und subjektiv. Money Management und die Größe der Trades sind für den Erfolg genauso wesentlich.
+- Dieselben Trades, 550 Treffer von 1.000 Münzwürfen: 5 Prozent der Bankroll je Wette enden bei 5.207 Dollar, feste 5 Dollar bei 620 Dollar. Der Unterschied ist nur die Einsatzregel.
+- Dieselbe mathematische Edge von 55 Prozent auf eine ausgeglichene Wette, drei weitere Versuche in Abbildung 8.3: die Endvermögen streuen wild. Die Einsatzwahl macht einen großen Unterschied.
+- Die Größe nach Gefühl ist eine schlechte Idee und unterscheidet sich kaum davon, Trades nach Gefühl zu wählen. Die Sizing-Entscheidungen können die Trade-Auswahl dominieren und lassen Stimmungen und psychologische Verzerrungen hinein.
+- Neben fester Stückzahl und festem Kapitalbruch lassen sich Einsätze so wählen, dass jeder Gewinn derselbe Betrag ist, oder sie lassen sich nach einem Gewinn oder nach einem Verlust absolut oder relativ erhöhen. Stets sind Parameter zu wählen, etwa der Startprozentsatz. Solche Systeme lassen sich mathematisch ungeschulten Spielern leicht schmackhaft machen.
+- Kelly (1956) ist eine Antwort auf die Wahl zwischen diesen Plänen.
+- Oscars Progression zielt auf einen kleinen sicheren Sitzungsgewinn. Browns dynamische Strategie maximiert die Wahrscheinlichkeit, ein Vermögensziel in einer gesetzten Zeit zu erreichen. Beides ist ein anderes Ziel als maximales langfristiges Wachstum.
+- Auf dem Privatkonto, das niemand wegen eines Drawdowns schließt, passt eine andere Größe als institutionell oder mit fremdem Geld, wo die bessere Chance auf einen Gewinn vor dem langfristigen Optimum geht.
+- Die Positionsgröße kann aus einem Verlusttrade keinen Gewinntrade machen. Die Wahl wirkt aber erheblich auf Profitabilität, Varianz und Drawdowns.
+- Schema und Parameter der Größe stehen fest, bevor der Handel beginnt, und werden nur nach sehr sorgfältiger Prüfung geändert. Auf untypisch gute oder schlechte Serien überzureagieren ist leicht.
+- Bei mehr Vorteil wird größer gehandelt. Bei mehr Varianz oder Unsicherheit wird kleiner gehandelt.
+- Ein Trade soll groß genug sein, dass die Gewinne etwas bedeuten, und nicht so groß, dass die Verluste katastrophal sind. Lässt sich diese Größe nicht finden, hat der Trade wahrscheinlich von Anfang an zu wenig Vorteil.
+- Die Größe nach jüngsten Ergebnissen stark anzupassen ist suboptimal. Eine Kontogröße und ein Sizing-Schema werden gewählt und gehalten.
+- Bloß kleiner zu handeln ist fast nie eine gute Idee. Fehlt das Vertrauen in die Grundidee, wird der Trade gar nicht gemacht.
+- Kleiner zu handeln senkt das Handelsergebnis und erhöht anteilig die Last vieler fixer Kosten. Das kann Erfolg unmöglich machen.
+- Die diskretionäre Übersteuerung der Handelsgröße wird sonst, und zwar mit Abstand, der größte einzelne Bestimmungsfaktor der Profitabilität einer Strategie.
+- Glückliche Ausgänge dem eigenen Können zuzuschreiben führt zu anschließender Überkonfidenz, zu Overtrading und zu aggressivem Position Sizing.
+- Nach Erfolgsphasen ist zu prüfen, dass nicht mehr Risiko genommen wird, als die Kontogröße rechtfertigt.
+- Private Information zu übergewichten und öffentliche zu untergewichten wird in Kapitel 8 als Begründung für das Fractional-Kelly-Sizing genannt.
+- Einen Trade erst in kleiner Größe aufzusetzen, um zu sehen, ob er funktioniert, bevor mehr Kapital kommt, ist gefährlich, wenn die erwartete Verteilung von Gewinn- und Verlusttagen nicht vollständig verstanden ist.
+- Bei einem Trade mit 55 Prozent Gewinntagen, Erfolgswahrscheinlichkeit p gleich 0,55 und Lauflänge j gleich 8, ist über N gleich 100 Handelstage die Wahrscheinlichkeit, keinen solchen Lauf zu sehen, näherungsweise q(n) gleich 0,6936, bei x etwa 1,003896. In etwa 31 Prozent der Fälle ist also eine Serie von acht Gewinnen zu erwarten, und das rechtfertigt nicht, größer zu handeln.
+- Überkonfidenz führt zu Overtrading. Hat man einen Edge und kann lange genug spielen, macht das Gesetz der großen Zahlen auf Dauer reich. Nichts darf den künftigen Handel gefährden.
+- Eine ergänzende Sicht auf gehebelte ETFs ist die Einsatzgröße: die Fonds-Emittenten gehen eine gehebelte Wette auf den Basiswert ein.
+- Diese Wetten können zu groß sein, gehebelt bis zu dem Punkt, an dem das Wachstum negativ wird; das wurde in Kapitel 8 gezeigt.
+- Für den Zeitraum 2008 aus Tabelle 13.1, mit einer FXI-Rendite von 9 Prozent und einer realisierten annualisierten Volatilität von 146 Prozent, beträgt der kritische Hebel nach dem Kelly-Kriterium bei einem Zinssatz von 0 Prozent laut Gleichung 8.14 gleich 0,04.
+- Ein Hebel von 2 war gegenüber diesem kritischen Wert eindeutig ein Problem.
+- Der Trade wird in passender Größe ausgeführt.
+- Schlecht laufende Trades sollten nicht zu schmerzhaft sein, wenn sie klein genug gehalten werden.
+- Die anfängliche Trade-Größe gehört neben der Edge-Bewertung zu dem Plan, der an die Stelle eines rein auf Gewinn und Verlust gestützten Stops tritt.
+- Jeder Trade ist so zu bemessen, dass die Größe zum eigenen Ziel passt.
+- Korrektes Bemessen heißt, jeden Trade nach projizierter Rendite und Risiko im Gesamtzusammenhang der Ziele zu bewerten.
+- Derselbe Trade wird von verschiedenen Händlern unterschiedlich groß gesetzt, je nachdem ob sie Gewinne maximieren, ein bestimmtes Gewinnziel in einer gegebenen Frist erreichen oder einen anderen Portfolioteil absichern wollen.
+- Wie jeder einzelne Trade ausgeht, ist unbekannt; mit Erfahrung wächst die Sicherheit über die statistische Wahrscheinlichkeit, dass er gewinnt.
+- Ein durchdachtes Größenschema kann eine Folge hoch unsicherer Ereignisse, etwa einzelner Optionstrades, in ein beständig profitables Geschäft verwandeln.
+- Genannte Verfahren der Positionsgröße sind YOLO ohne Methode, emotionsgetriebenes Zocken, feste Größe wie 0,05 BTC je Trade, fester Wert wie 1.000 Dollar je Trade, ein fester Equity-Betrag, ein Prozentsatz des Equity, Prozent-Volatilität, die Kelly-Formel, die Max-Drawdown-Methode, Fixed Risk beziehungsweise Fixed Fractional, die Profit-Risk-Methode, ein Margin-Ziel, ein Leverage-Ziel und Optimal f.
+- Der Autor nutzt zu verschiedenen Zeiten zwei Methoden: Prozent des Equity, für Krypto über eine Max Heat von 15 bis 30 Prozent und drei feste Risiken von 2,5, 5 und 10 Prozent abgewandelt, und Fixed Fractional, das nur den Verlust bis zum Stop zählt.
+- Bei Prozent des Equity ist der Positionswert gleich dem gewählten Prozentsatz des Kontokapitals; das Risiko dieser Variante trifft die Anfangssumme, nicht die Differenz zum Stop plus Gebühren.
+- Fixed Fractional nimmt nur den Betrag, der am Stop-Loss verloren wäre, und begrenzt im klassischen Rahmen zusätzlich das Monatsrisiko auf etwa 6 Prozent, mit einem empfohlenen Start bei 1 Prozent statt bei 2 Prozent.
+- Ein genannter Rechner bestimmt die Größe aus Kontowert, riskierbarem Prozentsatz, Einstiegspreis und anfänglichem Schutzstop.
+- Die Profit-Risk-Methode startet wie Fixed Fractional und riskiert mehr, nachdem mehr gewonnen wurde.
 
 ## Funktionsweise
 
@@ -125,15 +603,101 @@ aktualisiert: 2026-11-01
 - Die Formel lautet: verfügbares Kapital mal 3 Prozent, geteilt durch das Kapitalrisiko je Einheit, gleich maximale Positionsgröße.
 - Wer diese Rechnung nicht versteht, soll sofort aufhören zu handeln. Erfolgreiches Trading verlangt, einfache Begriffe und Mathematik zu verstehen.
 - Der Autor benutzt seit Jahren ein einfaches Spreadsheet mit Einstiegspreis, Stoppreis, Wert je Tick und Kontosaldo. Eine MS-Excel-Fassung liegt unter www.highprobabilitytradingstrategies.com. In den meisten Fällen braucht man weder Spreadsheet noch Rechner.
+- Eine verbreitete Risk-Parity-Konstruktion setzt die Positionsgröße jedes Assets mit dem Kehrwert seiner Volatilität an und normalisiert so die Risikoexposition über die Assetklassen.
+- Ein Aktien-Anleihe-Portfolio bräuchte mindestens 70 Prozent des Kapitals in Anleihen, damit Anleihen und Aktien dieselbe Risikoexposition beitragen, weil mehr Kapital in die weniger volatilen Assets geht.
+- Die einfachere Variante gibt jeder Assetklasse dasselbe Gewicht: MSCI US, lange Treasuries, REITs, Credit Bonds und Gold. Gold stellt wegen der höchsten Volatilität nur 20 Prozent des Portfolios, Anleihen 40 Prozent, weil sie zweimal enthalten sind.
+- Credit Bonds erhöhen die Festzinsquote und liefern eine Kreditrisikoprämie bei geringerem Durationsrisiko als lange Treasuries. REITs verbinden reale Assets mit etwas Aktienrisiko. Gold ist ein reales Asset, verschieden von Immobilien.
+- Absolutes Momentum wird auf dieses Portfolio gelegt und senkt sowie egalisiert die Risikoexposition, sodass Risk Parity bei höchstens 40 Prozent Festzins erreicht wird, ohne die Positionsgrößen aus einer Volatilitätsschätzung abzuleiten.
+- Hakanssons optimale Anlageanteile sind unabhängig von Vermögen, Nichtkapitaleinkommen, Alter und Konsumgeduld. Sie hängen nur von der Renditeverteilung, dem Zinssatz und der Einperioden-Nutzenfunktion des Konsums ab.
+- Wegen der Myopie des Log-Nutzens genügt es, jede Periode allein aus dem aktuellen Kapital heraus zu maximieren.
+- In der Gefahrenzone ist die überlebensoptimale Anlage ein fester Anteil des Abstands zum sicheren Punkt c/r. Sie wird kleiner, je näher das Vermögen an einem Ziel unterhalb von c/r liegt, und sie ist unabhängig von diesem Ziel.
+- In der sicheren Region ist die wachstumsoptimale Anlage der Kelly-Anteil (μ − r)/σ² des Überschusses über c/r. Auch sie hängt nicht vom Zielvermögen ab.
+- Bei mehreren Aktien ist der Anlagevektor ein Vielfaches von A⁻¹(μ − r·1) mal dem Abstand zur oder dem Überschuss über die Grenze c/r.
+- Ohne Kreditaufnahme und bei r gleich 0 wird unterhalb des kritischen Vermögens 2c/μ das gesamte Kapital in die riskante Aktie gelegt und darüber der feste Betrag 2c/μ.
+- Im risikobeschränkten Problem, die erwartete Zeit zu minimieren bei Erfolgswahrscheinlichkeit mindestens p, hat die Politik dieselbe Form. b wird aus der Nebenbedingung am Start bestimmt: b gleich [p mal Z hoch 0 mal (u minus l) minus u mal (Z hoch 0 minus l)] geteilt durch [(Z hoch 0 minus l) minus p mal (u minus l)].
+- Bei den fünf Zielen von Browne (1999a) im unvollständigen Markt, darunter die maximale Wahrscheinlichkeit, das Ziel vor dem Shortfall zu erreichen, und die minimale erwartete Zeit bis zum Ziel, war die optimale Politik jeweils eine konstante Proportion, unabhängig vom Vermögensstand.
+- In jeder Periode werden die Einsätze als Anteile am Periodenanfangsvermögen gewählt. Das nächste Vermögen ist das aktuelle mal der Summe aus Anteil mal Rendite je Dollar, und die Summe der Anteile ist 1.
+- Eine vollständige Entscheidung legt für jede Periode t von 1 bis T den ganzen Anteilsvektor fest. Bei Ausschluss von Leerverkäufen und Bankrott sind die Anteile nichtnegativ.
+- Dieselbe Aufteilung in jeder Periode ist genau für Potenznutzen x hoch γ durch γ und für log x optimal, und sie ist die Lösung des Einperiodenproblems. Für alle anderen Nutzen ist in jeder Zwischenperiode ein anderer Anteilsvektor nötig.
+- Myopische Größe hängt nur von der Auszahlungsverteilung der laufenden Periode ab. In Glücksspielsystemen hängt der Bruch der Runde n von den bisherigen Ausgängen ab.
+- Eine Strategie ist die Aufteilung des Anfangskapitals auf die Papiere. Der Anteil jedes Papiers ist nichtnegativ, die Summe der Anteile ist 1, und das Vermögen ist unendlich teilbar. Die Auszahlung je eingesetzter Einheit hängt nicht von der Höhe des Einsatzes ab.
+- Für die zweiwertige Anlage mit den Ausgängen 1 plus a und 1 minus b, b zwischen 0 und 1, hat jeder Nutzen mit streng fallender positiver Ableitung einen eindeutigen optimalen Anteil zwischen 0 und 1.
+- Ist der Erwartungswert der riskanten Anlage kleiner oder gleich 0, ist der optimale Anteil 0 für jeden streng konkaven Nutzen.
+- Bei nur konkaven, nicht notwendig differenzierbaren Nutzen ist die Menge der optimalen Anteile ein abgeschlossenes Intervall in [0, 1]. Strenge Konkavität macht daraus einen einzelnen Punkt.
+- Im Beweis wird das Anfangskapital auf 1 gesetzt. Für beliebiges Anfangskapital größer als 0 übertragen sich die Sätze, indem der Nutzen am mit dem Anfangskapital vervielfachten Argument ausgewertet wird.
+- Tabelle 4 zerlegt Power 0 und Power −15 quartalsweise in die Anteile von Common Stocks, Government Bonds, Corporate Bonds, Small Stocks und risikofreiem Titel, dazu die Borrowing-Quote und die Quartalsrendite.
+- Die erwartete Anzahl der Versuche bis zum normalisierten Ziel A = C/X₀ ist n(A, f) = (ln A) / g(f).
+- g(f*) = p ln(2p) + q ln(2q) ist das eindeutige Maximum von g.
+- Die Einsatzgröße wird periodenweise so gewählt, dass der erwartete Nutzen des Vermögens bei logarithmischer Nutzenfunktion maximal ist.
+- Diese periodenweise Log-Nutzen-Wahl maximiert das langfristige Vermögen.
+- Fractional Kelly mischt den von Kelly vorgeschlagenen Einsatz mit Kasse.
+- Die Positionsgröße folgt dem Eisernen Dreieck, nicht einem Bauchgefühl und nicht einer runden Stückzahl wie 1.000 oder 200 Aktien, die nach dem letzten Gewinn oder Verlust willkürlich geändert wird.
+- Seite A ist das maximale Dollarrisiko des Trades, nie mehr als 2 Prozent des Kontos. Seite B ist der Dollarabstand vom geplanten Einstieg zum Stop, also das maximale Risiko je Stück. Geteilt ergibt das die maximale Stückzahl. Weniger ist erlaubt, mehr nicht.
+- Ist das Ergebnis kleiner als eins, ist kein Trade erlaubt, weil nicht einmal ein Kontrakt ins Risiko passt.
+- Bei einem kleinen Konto wird oft die maximale Stückzahl gehandelt. Wächst das Konto, kann ein Drittel des Maximums für normale Trades, zwei Drittel für sehr starke und das volle Maximum für außergewöhnliche Trades genommen werden.
+- Unterschiedliche Trades haben unterschiedliche R. Riskiert man konstant 1 Prozent des Eigenkapitals, wird jedes 1-R gleich: Bei 100.000 Dollar sind das 1.000 Dollar, also 1.000 Aktien, wenn 1 R ein Dollar ist, und 100 Aktien, wenn 1 R 10 Dollar ist.
+- Ein Algorithmus, der fortlaufend einen konstanten Prozentsatz des aktuellen Eigenkapitals riskiert, macht 1 R unabhängig von Zeitpunkt, Aktie und Markt gleich, weil die Stückzahl sich dem anfänglichen R anpasst.
+- Beim Messen des Erwartungswerts wird die Wirkung der Positionsgröße entfernt, indem nur eine Einheit oder Blöcke von 100 Aktien zählen. Ethels Gewinn von 5.110 Dollar aus 1.000 Aktien, ihr Gewinn von 680 Dollar aus 200 Aktien und ihr Verlust von 6.375 Dollar aus 300 Aktien werden dafür auf je 100 Aktien umgerechnet; die übrigen Trades waren schon Käufe von 100 Aktien.
+- Die Gelegenheiten sind nur dann maximal genutzt, wenn man bei vorhandenen Gelegenheiten den Positionsgrößenalgorithmus voll einsetzt, bei ausgelöster Ausstiegsstrategie aussteigt und freie Kasse für weitere Gelegenheiten verwendet.
+- Modell 1 handelt eine Einheit, 100 Aktien oder einen Kontrakt, je X Dollar Eigenkapital, zum Beispiel je 50.000 Dollar. Die meisten, die überhaupt Positionsgrößen nutzen, nutzen dieses Modell. Bei einem Kontrakt je 50.000 Dollar muss sich das Eigenkapital verdoppeln, bevor die Kontraktzahl steigt. Mit einer Million Dollar Minimum genügt ein Plus von 5 Prozent, um von 20 auf 21 Kontrakte zu gehen.
+- Modell 2, gleiche Werteinheiten, vor allem für Aktien und andere ungehebelte Instrumente, teilt das Kapital in fünf oder zehn gleiche Einheiten. Bei 50.000 Dollar sind das fünf Einheiten zu 10.000 Dollar: 100 Aktien einer 100-Dollar-Aktie, 200 einer 50-Dollar-Aktie, 500 einer 20-Dollar-Aktie, 1.000 einer 10-Dollar-Aktie und 1.428 einer 7-Dollar-Aktie, gerundet vielleicht 1.400. Der Kurs geht selten glatt in 10.000 Dollar oder in 100-Aktien-Einheiten auf.
+- Modell 3, Prozent-Risiko, teilt das zulässige Dollar-Risiko, einen Prozentsatz des Eigenkapitals, durch das Worst-Case-Risiko je Kontrakt. Gold mit 1.000 Dollar Risiko und 1.250 Dollar Budget ergibt einen Kontrakt, Mais mit 250 Dollar Risiko fünf Kontrakte.
+- Das Testsystem aller Tabellen ist der 55-Tage-Channel-Breakout mit 21-Tage-Trailing-Stop, eine Million Dollar, zehn Rohstoffe, 1981 bis 1991. Nur das Positionsmodell wechselt.
+- Vier Modelle stehen nebeneinander. Einheiten je festem Geldbetrag erlauben immer eine Position je soundsoviel Geld und behandeln alle Anlagen gleich. Equal Units gewichtet nach dem Basiswert und ist bei Investoren und Aktientradern üblich. Das Prozent-Risiko-Modell ist für langfristige Trendfolger empfohlen und gibt jedem Trade dasselbe Risiko. Das Prozent-Volatilitätsmodell ist bei engen Stops am besten.
+- Die meisten Nachteile hat das Einheitenmodell, das die meisten nutzen. Auf 30.000 Dollar können etwa drei Maiskontrakte, ein S&P und ein Bond im Modell bleiben, während Prozent-Risiko und Prozent-Volatilität S&P und Bond als zu riskant ablehnen können. Eine Einheit von jedem lässt die Aufmerksamkeit am S&P hängen. Fehlt bei einer Einheit je 30.000 Dollar ein Dollar, ist keine Position mehr möglich, und für die nächste Einheit muss sich das Konto fast verdoppeln.
+- Für den normierten Ornstein-Uhlenbeck-Prozess ist die Log-Vermögens-Position minus W mal σ durch 2. Bei 100 Dollar Risiko und 1,8 Standardabweichungen Abweichung beträgt die Short-Position 90, sodass die Rückkehr zum Mittel 90 Dollar bringen soll.
+- Vermögen und Attraktivität des Trades wiegen gleich. Die maximale Position liegt bei einer Abweichung gleich der Wurzel aus 2.
+- Im Spielzeugmodell mit unabhängigen normalen Abweichungen liegt der eine Einstiegspunkt, der den Gesamtgewinn 2 T S mal (1 minus N(S)) maximiert, bei 0,75 Standardabweichungen. Weitere Einstiegsregeln für Mean Reversion stehen bei Vidyamurthy (2004).
 
 ## Voraussetzungen
 
+- Das Beispiel, vor dem Stop aus Angst auszusteigen, setzt eine verantwortungsvoll bemessene Position und ein vernünftiges Stop-Loss-Niveau voraus. Fehlt beides, lösen schlechtes Trading und nicht Probleme aus der Vergangenheit die Angst und den Ausstiegswunsch vernünftigerweise aus.
+- Um Unterdeckung in einzelnen Perioden zu vermeiden, wird ein Steady State unterstellt, in dem der Dollarwert neu eintretender Arbeitnehmer oder Policen dem der ausscheidenden entspricht.
+- HARA umfasst den negativen Exponentialnutzen, wenn α gegen minus unendlich geht, η gleich 1 und p gleich 0 ist, den isoelastischen Power-Nutzen S hoch α durch α bei η gleich 0 und p gleich 0, und den Logarithmus als Grenzfall α gegen 0, weil (S hoch α minus 1) durch α nach der Regel von l'Hôpital gegen ln S geht.
+- Vor der Wahl des Schemas müssen monetäre Ziele, Zeitvorgaben und der maximal tragbare Drawdown vollständig festliegen.
+- Illiquidität, Transaktionskosten, nicht kontinuierlicher Handel, Positionslimits und Beschränkungen bei der Orderaufgabe machen die exakte Position aus Gleichung 8.44 in der Praxis schwer oder unmöglich. Die Gleichung dient dann als Leitfaden. Eine diskrete Regel hilft beim ersten Teil der Position.
 
 ## Anwendung im Trading
 
 - Ein Backtest ist unter anderem eine Plausibilitätsprüfung der Einsatzgröße.
 - Die Berechnung der maximalen Positionsgröße steht in Kapitel 6; der Index verweist die Berechnung auf Seite 160 und ein Beispiel der Long-Position in Google auf die Seiten 161–162.
 - Ein Plan mit mehreren Einheiten soll den Nettogewinn über die Zeit erhöhen.
+- Ein Position-Sizing-Sheet listet die gehandelten Produkte, die Basispunkte im Risiko und die Zahl der Futures-Kontrakte je Risikobetrag.
+- Wer am ES1, dem S&P E-Mini, zwei Units Risiko long gehen will, kauft die auf dem Sheet genannte Zahl E-Mini-Kontrakte. In schnellen Märkten vermeidet das Fehler, auch wenn ein Risikomanagementsystem dieselben Daten liefert.
+- Thematische Trades sollen gegenüber kürzerfristigen Trades kleiner dimensioniert werden, weil sie oft große Bewegungen einpreisen.
+- Auch bei einem thematischen Trade braucht es eine Vorstellung vom Downside und vom maximalen Schmerz, bevor die Position geschnitten wird. Solche Trades geraten leicht in Bias-Fallen.
+- Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher der Trade. Bei umgekehrt korrelierten Ausgleichspositionen können die Größen größer sein, und die gemeinsame N soll zusätzlich laufen.
+- Ein Nachkauf bleibt so klein, dass er Profitabilität und Risiko der Position nicht dramatisch verändert, kalibriert am Chance-Risiko des Zusatzes und der Gesamtposition zum neuen Durchschnittspreis. Der Schritt kann psychologisch eine wahrgenommene Bedrohung in eine Gelegenheit drehen.
+- Die Einsatztheorie wurde auf die Verwaltung von Anlageportfolios ausgedehnt, auf breite Verteilungsannahmen und auf die gleichzeitige Steuerung von Aktiva und Passiva.
+- Langfristig lässt sich mit einem ziemlich einfachen System viel Geld verdienen, wenn die Positionen angemessen bemessen werden.
+- Sobald Ziele und ein System mit hohem Erwartungswert stehen, werden die Positionsgrößen-Modelle aus Kapitel 12 angewendet und getestet, bis eines genau passt.
+- Unkorrelierte Systeme verbessern die Leistung gewöhnlich, wenn jedes sein eigenes Positionsgrößen-Modell hat.
+- Ein Teil von Ray Kellys Erfolg lag daran, zu wissen, wann er wirklich aufs Gas treten musste, neben besonderen Arbitragesituationen.
+- CFDs erlauben sehr kleine Positionen; manche Broker lassen Mikro-Lots mit Positionsgrößen aus sehr wenigen Einheiten zu.
+- CFDs haben bei manchen einen sehr schlechten Ruf; bei einem guten Broker sind sie für diese Lernumgebung eine sehr interessante Möglichkeit.
+- Ist die Session belebter als in der jüngeren Vergangenheit, sollten die Stops weiter sein, und diese weitere Distanz geht in die Positionsgröße ein.
+- Oren kürzte in der Durststrecke die Handelsgröße und vermied so Schaden am Konto, während Setups, die früher funktioniert hatten, ihn um die Null kämpfen ließen.
+- Ein Trader handelte den größten Teil des Jahres sehr vorsichtig und handelte die europäische Peripherie aggressiv, als dort politische Probleme aufkamen; er machte sein Jahr in wenigen Trades.
+- Ein Flussdiagramm enthielt Zweige für das Aufstocken von Positionen und für das Abbauen und machte das Positionsmanagement zu einem ausdrücklichen Teil des Vorsprungs.
+- Trader probieren etwas Neues oft in kleiner Größe und sehen über die Zeit, wie es funktioniert.
+- Mehrere Trader teilten ihre Bücher in Strategien, wobei die experimentelleren weniger Positionen mit weniger Risiko nahmen, um Ideen unbedrohlich zu testen.
+- Sind die Ideen gut, erzeugen sie die kleinen Siege, die ein späteres Hochskalieren der Strategie tragen können.
+- Larry handelte aus der Sorge, Geld zu verlieren, entweder sehr klein oder gar nicht, selbst wenn er die Ideen als solide erkannt hatte.
+- Zu enges Risikomanagement ließ die Oberseite der Ideen ungenutzt, obwohl kein Geld verloren wurde.
+- Die Positionsgröße lässt sich im Verlauf der Trades flexibler führen.
+- Ein Stück der Position kann dabei immer zu einem möglichen, relativ fernen Ziel laufen, damit die Idee eine Chance behält, zu gewinnen.
+- Die Positionsgröße wird im Positions- und Risikomanagement geführt, zusammen mit Stops, Gewinnzielen und dem schrittweisen Ein- oder Aussteigen; dieses Management ist eine der sieben Grundtätigkeiten auf dem Weg von Best Practices zu Best Processes.
+- Weil gehebelte ETFs als eigene Produkte existieren, lässt sich mit einer Position im Referenzfonds eine dauerhafte Position bilden, die nur von der realisierten Volatilität abhängt.
+- Man kauft einen Dollar von L und verkauft λ Dollar von S leer; ist λ kleiner als 0, bedeutet das, dass man L kauft.
+- Das Kontokapital ist zu jedem Zeitpunkt E = L/L_0 − λ S/S_0 − (1 − λ); der letzte Term ist die Bargutschrift oder Barbelastung für das Eingehen der Position (Gleichung 13.7).
+- Aus Gleichung 13.6 folgt E = (S/S_0)^λ exp(−1/2 λ(λ−1) σ² t) − λ S/S_0 − (1 − λ) (Gleichung 13.8).
+- Zur Konkretheit und Einfachheit wird λ gleich 2 gesetzt.
+- Für λ = 2 gilt E = (S/S_0)^2 exp(−σ² t) − 2 S/S_0 + 1 (Gleichung 13.9).
+- Gleichung 13.9 ist eine parabolische Funktion des skalierten Werts des Referenzfonds.
+- Das Portfolio verhält sich wie ein Long-Straddle: große Bewegungen bringen Geld, zugleich entsteht Zeitverfall.
+- Das Portfolio ist zusätzlich short realisierte Varianz.
+- Um Geld zu verdienen, braucht man stetige, anhaltende Bewegungen.
+- Die Breakeven-Niveaus sind S/S_0 = exp(σ² t) (1 ± √(1 − exp(−σ² t))) (Gleichung 13.10).
 
 ## Regeln und Kriterien
 
@@ -156,6 +720,231 @@ aktualisiert: 2026-11-01
 - Die Tagesrendite teilt den Gewinn durch den gesamten Bruttomarktwert am Ende des Vortags.
 - Beim Kalenderspread werden die Marktwerte beider Beine gleich gehalten, wenn der Spread die Differenz der Log-Preise ist. Die Tagesrendite ist der Tagesgewinn geteilt durch 2, weil zwei Kontrakte gehalten werden.
 - Ein positiver Z-Score der Rollrendite dreht die anfängliche Stückzahl, long der ferne und short der nahe Kontrakt, im Vorzeichen um.
+- Auf einem Portfolio von 100 Millionen Dollar sind 100 Basispunkte 1 Million Dollar und eine Unit 25 Basispunkte, also 250.000 Dollar Verlust, bevor der Stop greift.
+- Bei stärkerer Überzeugung können 75 Basispunkte riskiert werden, eine Unit Size von 3.
+- Die Turtles berechnen die Volatilität N als den 20-Tage-exponentiellen gleitenden Durchschnitt der True Range. Das Buch weicht bei der Unit Size der Einfachheit halber leicht von ihrer Methode ab.
+- Ist N und die Unit Size berechnet, ist die Art der Volatilitätsanpassung Geschmackssache. Aus dem 2N-Abstand wird der Dollarverlust zurückgerechnet, und daraus folgen Kontrakte oder Nominal.
+- Viele erfolgreiche diskretionäre Macro-Trader nutzen Stop-Orders, weil anders als in einem systematischen Fonds Menschen die Disziplin brauchen, Verluste zu nehmen.
+- Die Furcht, eine Arbitrageposition vor der Preiserholung mit Verlust schließen zu müssen, soll den ursprünglichen Einsatz begrenzen.
+- Ein Leerverkauf gegen bullische Noise Trader ist so zu bemessen, dass ein weiterer Kursanstieg bis zum Rückkauf verkraftet wird.
+- Weil Arbitrageure in kurzen Abständen nach Performance bezahlt werden und bei fallenden Sicherheiten liquidiert werden können, ist ihre Toleranz gegenüber Noise-Trader-Risiko und damit ihre Positionsgröße geringer, als ein langer eigener Horizont erlauben würde.
+- Die Arbitrageure als Gruppe haben eine endliche Risikotragfähigkeit; ihre aggregierte Fähigkeit, die Preise breiter Wertpapiergruppen auf Fundamentalwerte zu bringen, ist deshalb begrenzt.
+- Wäre der Preis der nächsten Periode sicher, würden Noise Trader und Arbitrageure unendliche Wetten gegeneinander eingehen und ein Gleichgewicht existierte nicht; das Noise-Trader-Risiko begrenzt alle Positionen und hindert die Arbitrageure, die Preise ganz zum Fundamentalwert zu treiben.
+- Die Nachfrage nach dem riskanten Asset ist proportional zur wahrgenommenen Überschussrendite und umgekehrt proportional zur wahrgenommenen Varianz, und diese Varianz stammt allein aus dem unsicheren Verkaufspreis an die nächste Generation.
+- Am Rand wird der Ertrag aus einer größeren Position in einem Asset, das alle für fehlbewertet halten, durch das zusätzliche Preisrisiko aufgewogen.
+- Je länger der Horizont, desto größer die Anfangsposition, weil Dividenden einen Teil des Wiederverkaufsrisikos versichern und mehrere Liquidationszeitpunkte das Risiko senken.
+- Hebel auf den Royal-Dutch-Trade gegen Shell hätte die etwa 7 Prozent pro Jahr heben können, musste aber die Kosten des Hebels und eine mögliche Zwangsliquidation einpreisen; die Ausweitung eines Abschlags von 10 auf fast 25 Prozent in sechs Monaten hat gehebelte Positionen vielleicht geschlossen.
+- Für eine vernünftige, nicht übertriebene Streuung kann ein Verwalter von 1 Milliarde Dollar 50 Millionen Dollar in jede von zwanzig Aktien legen.
+- Um illiquide Positionen zu vermeiden, wird eine Anlage auf höchstens 5 Prozent der ausstehenden Aktien begrenzt. Zusammen mit 50 Millionen Dollar je Titel folgt eine Mindestmarktkapitalisierung von 1 Milliarde Dollar. Anfang 1991 kamen nur 559 Firmen infrage.
+- Die meisten Geldverwalter werden nicht nach den Ergebnissen bezahlt, sondern mit einem Prozentsatz des verwalteten Vermögens. Der Anreiz ist, das Vermögen zu vergrößern. Gute Performance wird mit wachsendem Vermögen schwieriger, und der Konflikt wird typischerweise zugunsten des Verwalters gelöst.
+- Gebühren neuer Kunden sind fast reiner Gewinn. Verlorene Gebühren treffen den Gewinn fast Dollar für Dollar, weil es wenige variable Kosten gibt, die sich kürzen ließen.
+- Gute Ideen sind knapp, und die Rendite je investiertem Dollar sinkt mit der verwalteten Summe. Große Häuser schließen kleine und mittlere Firmen aus, weil dort nur bescheidene Beträge unterzubringen sind.
+- Wenige institutionelle Verwalter legen eigenes Geld parallel zu den Kunden an. Täten sie es, würden sie die relative Orientierung aufgeben und die Rendite unter vernünftigen Risikogrenzen maximieren. Gekauft würde nur bei einer zwingenden Gelegenheit.
+- Im Beispiel eines Portfolios von 1 Milliarde Dollar legt der Verwalter zur angemessenen, aber nicht übertriebenen Diversifikation 50 Millionen Dollar in jede von zwanzig Aktien.
+- Um illiquide Positionen zu vermeiden, werden Anlagen auf höchstens 5 Prozent der ausstehenden Aktien einer Firma begrenzt.
+- Zusammen ergeben diese Regeln eine Mindest-Marktkapitalisierung von 1 Milliarde Dollar. Die Portfoliogröße erzwingt diese Positionsgrenze.
+- Anleger sollten gewöhnlich davon absehen, eine volle Position, den maximal beabsichtigten Dollareinsatz in einem Wertpapier, auf einmal zu kaufen.
+- Wer das missachtet, muss einen folgenden Kursrückgang hilflos mitansehen und hat keine Kaufkraft in Reserve.
+- Eine Teilposition lässt Reserven, um bei fallenden Kursen nachzukaufen und so die durchschnittlichen Kosten je Aktie zu senken.
+- Eine volle Position ist so viel von einem Wertpapier, wie der Anleger zu halten bereit ist.
+- Einsatzgrenzen begrenzen, wie viel ein einzelner Spieler auf ein Ergebnis setzen darf, damit ein einzelner Gewinn den langfristigen Vorteil des Kasinos nicht auslöscht.
+- Ein Christmas Tree kauft oder verkauft eine Option und handelt je eine Option an zwei weiteren Ausübungspreisen. Alle Optionen sind vom selben Typ und verfallen gleichzeitig. Die Ausübungspreise werden meist so gewählt, dass die Position delta-neutral ist.
+- Beim Condor darf der Abstand der beiden inneren Ausübungspreise variieren. Der Abstand der beiden niedrigsten und der Abstand der beiden höchsten müssen gleich sein. Butterflies und Condors heißen gemeinsam Wingspreads.
+- Liegen alle Optionen nahe am Geld und verfallen gleichzeitig, ist das Spread-Delta umso größer, je weiter die Strikes auseinanderliegen. Bei sehr tief im Geld oder sehr weit aus dem Geld liegenden Spreads liegen beide Deltas nahe 100 oder 0, und der Strike-Abstand ändert das Gesamt-Delta kaum.
+- Sind die Deltas weit aus dem Geld oder tief im Geld sehr klein, entsteht die gewünschte Richtung erst durch viele Durchführungen. Der 115/120-Call-Spread bei Basispreis 100 ist deshalb billig und oft wiederholbar; über 120 erreicht er 5,00.
+- Die Stückzahl darf nicht allein den Theoretical Edge hochskalieren. Spread 2 von 10 mal 20 auf 50 mal 100 zu verfünffachen verfünffacht den Edge von 1,80 auf 9,00, ohne dass der Spread dadurch die bessere Strategie wäre.
+- Die Stückzahl einer Order wird an die Liquidität gebunden. Als Faustregel bleibt jede Order bei höchstens 1 Prozent des durchschnittlichen Tagesvolumens.
+- Zusätzlich wird die Größe mit der Marktkapitalisierung skaliert, nicht linear. Linear wäre das Gewicht der größten Large Cap etwa das 10.000-Fache der kleinsten Small Cap und nähme den Diversifikationsnutzen. Das Verhältnis soll bei erfüllter Volumengrenze nicht über etwa 10 liegen.
+- Ein Kapitalgewicht proportional zur vierten Wurzel der Marktkapitalisierung hält diese Grenze.
+- Institutionelle Händler handeln typischerweise keine Aktien unter 5 Dollar. Für festes Kapital sind mehr Stücke nötig, die Provision steigt, und der prozentuale Bid-Ask-Spread ist weiter.
+- Risikomanagement verlangt, die Positionsgröße bei jedem Verlust zu senken, auch wenn der Verlust damit realisiert wird. Optimaler Hebel verlangt zugleich, die Positionsgröße zu erhöhen, wenn die Strategie Gewinne erzeugt.
+- Bei SPY und Kelly-Hebel 2,528 werden aus 100.000 Dollar Cash 252.800 Dollar Position. Nach 10 Prozent Verlust, Eigenkapital 74.720 Dollar, ist die Position sofort auf 188.892 Dollar zu kürzen.
+- Half-Kelly verkleinert die Verkäufe, die das Risikomanagement bei Verlusten auslöst.
+- Wechselt die Zahl der Signale von Tag zu Tag, setzt Kelly die maximale Zahl der Positionen und das maximale Kapital. Darunter zu bleiben ist sicherer.
+- Der Hebel ist der kleinere aus Half-Kelly und der Grenze aus erträglichem Einperioden-Drawdown geteilt durch den größten historischen Einperiodenverlust. Am 19. Oktober 1987 verlor der S&P 500 etwa 20,47 Prozent an einem Tag. Bei 20 Prozent erträglichem Tages-Drawdown liegt die Grenze bei etwa 1, Half-Kelly bei 1,26.
+- Auf Retail-Konten deckelt der Gesamt-Hebel bei 2 über Nacht und bei 4 intraday die Summe der Positionshebel.
+- Psychologische Vorbereitung beginnt mit kleinem Portfolio und skaliert erst danach gemäß Kelly. Bis dahin bleiben Modell, Software, operative Abläufe sowie Geld- und Risikomanagement vollständig zu testen.
+- Die Portfoliogröße bleibt jederzeit unter Kontrolle. Gier schiebt nach ersten Erfolgen zu schnell Kapital nach, Verzweiflung schiebt frisches Kapital zur Verlustaufholung nach.
+- Wie viel man selbst von den attraktivsten Gelegenheiten bequem besitzt, wird von der Furcht begrenzt, Pech zu haben oder falsch zu liegen, obwohl man von guten Ideen voll profitieren will.
+- Wer gut von schlecht unterscheiden kann, kann auch großartig von gut unterscheiden.
+- Selbst wenn die Chancen stark günstig sind, ist es unklug, das ganze Geld auf einen einzigen Dreh zu setzen.
+- Bei einem Roulette von 19 zu 18 für den Kunden sind die Vorteile gering, wenn alles auf einer Zahl liegt.
+- Zum vollen errechneten Wert zu kaufen enthält eine spekulative Komponente, analog zum Überqueren einer Brücke mit Höchstlast.
+- Die Unit-Sizing-Regel erlaubt den Einstieg nur mit einer Einheit bei einem Maximum von drei Einheiten. Läuft die Position in die eigene Richtung und setzt dann normal zurück, wird eine zweite Einheit hinzugefügt. Läuft sie nicht, hält ein definierter Stop-Loss den Verlust klein, weil die Größe ein Drittel des Maximums ist.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und sich auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren.
+- Der Tag beginnt mit Positionsgrößen-Leitlinien, mit denen man leben kann.
+- Positionsgrößengrenzen gehören mit dem Tradingplan und den Stop-Loss-Niveaus zu den Mitteln, mit widrigen Bedingungen umzugehen. Ohne sie wird der Stress eines gegenläufigen Trades eher zu Distress.
+- Positionsgrößenregeln, die das Risiko je Position begrenzen, gehören zu den ersten Regeln, die zu verinnerlichen sind, zusammen mit Einstiegsregeln für gute Preise und Ausstiegsregeln für klare Gewinnziele und Stop-Loss-Niveaus.
+- Nicht zu viele Regeln auf einmal verinnerlichen. Der Anfang sind die Regeln, die einen im Spiel halten.
+- Stops, Ziele und Positionsgrößen werden an die Volatilität angepasst: kleinere Gewinne und Verluste in niedriger Volatilität, größere, wenn die Volatilität expandiert. Ohne diese Anpassung werden Trades zu schnell ausgestoppt, verfehlen die Ziele oder erzeugen überproportionale Gewinne und Verluste.
+- Bei expandierender Volatilität über die letzten 20 Tage wird die Größe angepasst, zusammen mit weiteren Stops und höheren Zielen.
+- A-Trades, klar im Sweet Spot, werden am größten verfolgt, C-Trades außerhalb des Bereichs mit dem geringsten Risiko. Die relative Positionsgröße wird mitverfolgt, um das zu prüfen.
+- In Slumps, und besonders wenn die A-Trades nicht laufen, wird die Größe gekürzt.
+- Persönlichkeitsforschung legt nahe, dass die finanzielle Risikotoleranz je nach Eigenschaften verschieden ist. Der Risikoappetit zeigt sich in der Positionsgröße und in den Märkten, die man handelt.
+- Nur ein kleiner Teil des Kontos auf einen Trade erhält den Fokus auf dem Gesamtplan, weil diese Position weder aufgehen muss noch ihr Scheitern eine akute Bedrohung ist.
+- Paralleles Paper Trading und ein separates kleines Konto für neue Ideen arbeiten mit sehr kleinen Beträgen im Risiko und mit ausdrücklichen Entscheidungen, aufzustocken oder zu reduzieren.
+- Zu den Regeln, die den besten Handel fassen und als tägliches oder wöchentliches Zeugnis getrackt werden, gehören Regeln der Positionsgröße, des Aufstockens bestehender Positionen, wann der Handel stoppt oder Größe und Risiko begrenzt werden, und wann Größe und Risiko je Trade und je Tag erhöht werden.
+- Beim Ändern der Gewinnzielkriterien, um bestimmte Trades länger zu halten, wurde die Handelsgröße halbiert, weil die längere Haltedauer unbequem war. Die Fehler liefen bei kleinerer Exposition. Mit dem Komfort wurde schrittweise zum vorherigen Risiko zurückgekehrt.
+- Ein großer Fehler ist, eine Änderung ein- oder zweimal zu machen und sofort in größeres Risiko zu springen. Die Entscheidungsfindung wird nicht bei vollem Risiko grundlegend geändert.
+- Kleinere Musterverschiebungen können im Live-Handel mit reduzierter Risikoexposition laufen. Große Wechsel riskieren erst Kapital nach ausgedehnter Chartprüfung und Simulation.
+- In den schlimmsten Drawdowns werden Handel und Risikoexposition minimiert.
+- Das Kapital wird in vier gleiche Segmente geteilt, und höchstens ein Segment geht zum normalen Hebel in eine Idee.
+- Mehrere Namen derselben Idee teilen sich dieses eine Viertel der normalen Kaufkraft.
+- Im Beispiel teilten sich fünf Goldminen dieses Viertel.
+- Ohne vier unabhängige Ideen bleibt Kaufkraft ungenutzt.
+- Solange Longs oder Shorts überdehnt sind und das hochvolumige Weglaufen noch nicht da ist, kann die Position auf Rücksetzern aufgestockt werden.
+- Weniger Hitze je Trade entstand, indem long nicht bei hohem NYSE-TICK und short nicht bei niedrigem NYSE-TICK eingestiegen wurde.
+- Mehr Variabilität der Renditen ist erwünscht, wenn viele solide Ideen da sind und man gut handelt.
+- Größe und Variabilität werden gekürzt, wenn Ideen knapp sind und der Markt schlecht gelesen wird.
+- Fühlt sich der Handel chaotisch an, wird die Größe vorübergehend gesenkt, bis das Gefühl für den Markt zurück ist.
+- Im positiven Journal ist Sizing eine eigene Kategorie: Ein- und Aussteigen nach geplanten Kriterien.
+- Zur Qualität der Einstiege gehört wenig Hitze je Trade.
+- Der Trade wird so bemessen, dass ein fester, kleiner Prozentsatz des Portfoliowerts auf die Idee riskiert wird.
+- Das Kursziel steht zu Beginn und liegt so, dass das Gewinnpotenzial diesen akzeptierten Verlust übersteigt.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Bei chaotischem Marktgefühl wird die Größe vorübergehend gesenkt, bis das Gefühl zurück ist.
+- Nach einem Trauma beginnt der Live-Handel klein und steigt erst bei Erfolg stufenweise zur normalen Risikogröße.
+- Erhöhungen von Handelsgröße und Risiko muss man sich verdienen, indem man mit kleinerer Größe und kleinerem Risiko gut und konsistent handelt, so wie ein Geschäft Erfolg mit einem Laden halten soll, bevor weitere Filialen öffnen.
+- Die Folge ist konsistenter Erfolg im Übungshandel, dann 100 Aktien oder ein Futures-Los, dann größere Größe.
+- Zur Planung gehört, wie groß der Handel für akzeptable Renditen sein müsste und wie viel Kapital diesen Handel trägt, ohne drastische Schwankungen.
+- Zeigt die Equity-Kurve überdimensionierte Verluste gegenüber der eigenen Historie, wird die Größe der Trades reduziert.
+- Wird sehr profitabel bei relativ geringer Schwankung der Portfoliogröße von Tag zu Tag gehandelt, kann das Risiko allmählich steigen, indem die Trade-Größe wächst.
+- Liegen die Verluste jenseits der eigenen Normen, wird die tägliche Variation gesenkt und das Risiko gekürzt.
+- Werden die Strategieergebnisse wegen Verschiebungen der Märkte korrelierter, wird die Größe jedes Trades reduziert, damit das konzentrierte Risiko kleiner wird.
+- Die Positionsgröße zu verdoppeln wirkt auf den Renditepfad wie eine Verdopplung der Marktvolatilität bei konstanter Größe.
+- Die Größe nicht erhöhen, nur weil höhere Volatilität als Gelegenheit gelesen wird.
+- Das Risiko an die Volatilität des Marktes anzupassen hält die Einsatzgröße so, dass wenige Verluste nicht die Gewinne vieler Tage und Wochen auslöschen.
+- Steenbarger teilt das Handelskapital je Trade-Idee in sechs Einheiten. Typisch steigt er mit einer oder zwei Einheiten ein; eine dritte oder vierte kommt nur, wenn die Idee Unterstützung findet.
+- Gehen Trades schief, dann meist früh, und die minimale Größe hält diese Drawdowns klein.
+- Zuzukaufen, während die Position Unterstützung findet, maximiert die Gewinne der guten Trades.
+- Jedes zugekaufte Stück braucht eine eigene Bewertung von Chance und Risiko. Im Aufwärtstrend wird nach dem Rücksetzer auf einem sukzessive höheren Preisniveau zugekauft.
+- Wenige Trader verstehen wirklich, was ihre Handelsgröße bei ihrem Grad an Kante bedeutet.
+- Chris Czirnich akzeptierte den Satz und folgt ihm bis heute: wenn man einen Futures-Kontrakt nicht erfolgreich handeln kann, warum sollte man glauben, zehn Kontrakte erfolgreich handeln zu können.
+- Der Notfallplan legt fest, wie und wann die Handelsgröße und das Risiko gekürzt werden, wenn schlecht gehandelt wird.
+- Die besten Trader ziehen die Hörner schnell ein, wenn sie nicht gut handeln, geben den Handel aber nicht schnell auf.
+- Zuerst und vor allem sind gute Trader gute Risikomanager.
+- Mehr zu setzen als die Kelly-Strategie ist nicht geometrisch mittelwert-varianz-effizient. Nach MacLean, Ziemba und Blazenko (1992) sinken dadurch langfristiges Wachstum und Sicherheit.
+- Bell und Cover (1980): Der Anteil am St.-Petersburg-Spiel ist bei jedem Preis positiv, wird mit steigendem Preis aber kleiner. Der Rest des Vermögens bleibt bar.
+- Thorp (1969) bestimmt den optimalen Betrag für die Absicherung fehlbewerteter Warrants mit dem Kelly-Ansatz, sobald der Erwartungswert positiv ist.
+- Ohne Track Take lässt sich nicht gesetztes Kapital durch sich aufhebende Wetten abbilden, und die Summe der Anteile darf als 1 gelten. Mit Track Take ist der zurückbehaltene Anteil br = 1 minus die Summe der gesetzten Anteile, und aufhebende Wetten sind kostspielig.
+- Bei Bernoulli ist der noch verlustfreie Einsatz bei zwei gleich wahrscheinlichen Ausgängen das Produkt aus Vermögen und möglichem Gewinn, geteilt durch ihre Summe, und stets kleiner als der Gewinn. Das ganze Vermögen einzusetzen bleibt unklug.
+- Im St.-Petersburg-Spiel ist der investierte Anteil für Einsatzgebühren 0 ≤ c ≤ 3 gleich 1 und fällt für größere c monoton gegen 0. Er hängt nicht vom Anfangskapital S0 ab.
+- Die kompetitiv optimale Politik tauscht zuerst die Kapitaleinheit in die faire Zufallsgröße U auf [0, 2] und verteilt U dann nach dem log-optimalen Portfolio. Bell und Cover raten in der Praxis von dieser zusätzlichen Zufallsmischung ab, weil sie das Kapital nicht erhöht.
+- Gegen einen Gegner, der jedes faire Spiel mit Erwartungswert 1 und nichtnegativem Ausgang wählen darf, muss das Einheitskapital randomisiert werden. Eine Konstruktion zerlegt es in Stapel der Größe 2^{−j} und setzt den j-ten Stapel auf den j-ten fairen Münzwurf; die Binärentwicklung ist gleichverteilt auf [0, 2].
+- Geborgt wird in der Gefahrenzone nur, solange das Vermögen unter 2c/(μ + r) liegt.
+- Bei zwei Ausgängen, deren Quote der Einsatz nicht verändert, ist der optimale feste Anteil die Edge geteilt durch die Quote. Der absolute Einsatz steigt monoton mit dem Vermögen.
+- Beim Blackjack ist der optimale Anteil 0,02. Professionelle Teams setzen typischerweise das 0,2- bis 0,8-Fache davon.
+- Im Pferdebeispiel ist der insgesamt gesetzte Bruch wichtiger als die Verteilung der Einsätze über die Pferde. Die Kelly-Anteile auf die fünf Pferde betragen 1,40, 2,10, 1,41, 7,00 und 2,80 Prozent, auf das erste Pferd ausdrücklich 1,4 Prozent des Vermögens, bei 85,29 Prozent ungesetzt.
+- Im Lotto 6/49 sind die optimalen Kelly-Einsätze winzig: 11 Ein-Dollar-Lose je Ziehung bei 10 Millionen Dollar Bankroll im mittleren Fall und 65 Lose im extremen Fall.
+- Für den Turn-of-the-Year-Spread wird trotz rechnerischer 74 Prozent ein deutlich kleinerer Bruch empfohlen. Bei höchstens 25 Prozent des vollen Kelly liegt die Verzehnfachungswahrscheinlichkeit vor dem Halbieren über 90 Prozent.
+- Bei nach oben beschränktem Nutzen, der bei Vermögen null endlich ist, ist das Optimum nichtuniform: bei niedrigem Vermögen riskanter und bei hohem Vermögen weniger riskant als der Maximierer des geometrischen Mittels.
+- Bei exponentiellem Nutzen ist der optimale riskante Betrag ein konstantes Z* und kein fester Anteil. Mit Haftungsgrenze wird in jedem Stand nur min(Vermögen, Z*) riskant angelegt.
+- Markowitz behandelt auf der Mittelwert-Varianz-Grenze den Kelly-Latané-Punkt, das näherungsweise Maximum von E log(1 plus r), als Obergrenze der konservativen Wahl der Portfoliogröße.
+- Nach jeder Wette wird der Bruch des Kapitals so gewählt, dass die erwartete Wachstumsrate maximal wird, gleichbedeutend mit maximalem Erwartungswert des Logarithmus des Vermögens. Die Regel Edge durch Quote gilt nur bei zweiwertiger Auszahlung.
+- Bei n gleichen unabhängigen günstigen Anlagen liegt jeder Einzelbruch unter 1/n. Bei zwei solchen Anlagen liegt jeder Bruch unter 0,50.
+- Voller Kelly ist vielen zu groß. Stattdessen ein Bruch c mal Kelly mit c zwischen 0 und 1. Brüche über 1/2 gehen mit großen Drawdowns einher.
+- Dieselbe feste Quote schlägt im erwarteten Wachstum jede schwankende Quote mit demselben Durchschnitt. Die effizienten Größen des Zinseszinswachstums sind im Zwei-Ausgänge-Fall und bei lognormaler Diffusion genau die konstanten Vielfachen c des Kelly-Bruchs für c von 0 bis 1. Ein c über 1 ist zu groß.
+- Eine einzelne Wette auf eine faire Münze bleibt bei höchstens der Hälfte des Kapitals, unabhängig von der Quote. Eine Kette von Quoten 2 hoch n zu 1 summiert sich mit den Einsätzen 3 hoch (n minus 1) durch 4 hoch n auf das ganze Kapital.
+- Der optimale Anteil für log x und der für den Potenznutzen x hoch γ durch γ können verschieden sein.
+- Nutzen, die ab einem Schwellenwert d kleiner oder gleich 1 flach null sind, sind genau bei den Aufteilungen optimal, die das Ergebnis mit Wahrscheinlichkeit 1 mindestens d halten.
+- Kleine Abweichungen vom optimalen Anteil ändern die Nutzenerwartung nur wenig, wenn der Nutzen stetig ist und die erreichbaren Nutzenwerte beschränkt sind. Unteilbarkeit und menschliche Fehler machen den exakten Anteil ohnehin unerreichbar.
+- Die Kelly-Einsätze der fünf Wetten sind 14,0, 7,0, 4,7, 3,5 und 2,8 Prozent des Anfangsvermögens und danach des jeweils aktuellen Vermögens, gleich dem Vorteil von 14 Prozent geteilt durch die Quote.
+- Bei diskretem Kapital werden die Einsätze abgerundet, damit nicht über das Kelly-Maß hinaus gesetzt wird. An jedem Entscheidungspunkt wird der Anteil des dann aktuellen Vermögens neu gesetzt.
+- Im Ein-Asset-Fall mit zwei Ausgängen ist der optimale Kelly-Einsatz der Edge geteilt durch die Quote.
+- Anteiliges Kelly investiert den Anteil Alpha in das Kelly-Portfolio und den Rest in Cash. Halbes Kelly gehört zu Delta gleich −1, Viertel-Kelly zu Delta gleich −3, mit Alpha gleich 1 geteilt durch (1 minus Delta) bei lognormalen Renditen.
+- Beim Münzwurf ist der Kelly-Einsatz p minus q. Der zur Potenznutzenfunktion gehörige Anteil ist nicht dieses Alpha mal dem Kelly-Einsatz, sondern der Quotient aus der Differenz und der Summe von p und q, jeweils hoch 1 minus Delta.
+- Der absolute gesetzte Betrag steigt monoton mit dem Vermögen. Bei identisch verteilten myopischen Log- oder negativen Potenzpolitiken ist der Einsatz ein fester Vermögensbruchteil.
+- Wegen fehlerhafter Mittelwertschätzungen ist die Einsatzgröße zu senken. Mehr als der Kelly-Einsatz zu setzen senkt das Wachstum. Beim doppelten Einsatz in stetiger Zeit bleibt nur der risikofreie Satz.
+- Beim super St. Petersburg sinkt der zu investierende Vermögensanteil, wenn die Kosten der Wette steigen. Der Kelly-Anteil maximiert den Erwartungswert des Logarithmus von 1 minus f plus f mal X geteilt durch die Kosten.
+- Die wachstumsoptimale Politik ist proportional zum Periodenanfangsvermögen. Bei isoelastischem Nutzen und unabhängigen Renditen ist der Betrag in jedem Titel eine konstante Quote mal dem Vermögen.
+- Bei Potenz-Konsumnutzen sind Konsum und Anlage proportional zum permanenten Einkommen, also zum Vermögen plus dem Barwert des Arbeitseinkommens. Beim logarithmischen Fall wird das investierte Kapital wachstumsoptimal angelegt.
+- Im HARA-Fall mit Verschiebung ist die optimale Anlage proportional zum Vermögen plus dem aufgezinsten Verschiebungsbetrag, global wenn dieser Betrag nicht positiv ist und lokal wenn er positiv ist.
+- Die Asset-Allocation-Umsetzung löst in jeder Periode die Maximierung des erwarteten Logarithmus unter den jeweils geltenden Kredit- und Leerverkaufsschranken.
+- Im empirischen Teil wird alle fünf Handelstage entschieden, also etwa fünfzig Asset-Allocation-Entscheidungen im Jahr und 500 im Jahrzehnt, um schnelle Änderungen des Vermögens zu erfassen.
+- Sinkt das Vermögen und steigt der Drawdown, wird das eingesetzte Kapital komplementär reduziert, an den Schwellen 12 und 16 Prozent.
+- Overlays erhalten rund 10 bis 15 Prozent der traditionellen Assets; die Risikoanteile sind 100 Prozent für PUI und 50 Prozent für DEO und werden monatlich auf das Fixed-Mix zurückgeführt.
+- Das Long-Portfolio der Schwellenländer setzt zehn Länder-ETFs mit je 10 Prozent an und rebalanciert alle fünf Tage auf das Gleichgewicht.
+- Ist das Momentum eines Rohstoffs über die vergangenen sechs bis zwölf Monate positiv, wird das Exposure in diesem Rohstoff erhöht; das Rohstoffportfolio wird zweimal im Monat rebalanciert.
+- Steigt die Aktienmarktvolatilität, erhöht dynamisches DEO seine Kapitalbindung.
+- Nur der Asset-Mix ist entscheidbar; Assets und Liabilities folgen Itô-Prozessen in Abhängigkeit von der Zustandsvariable.
+- Der Surplus ist S(t) gleich A(t) minus L(t), die Funding Ratio F(t) gleich A(t) geteilt durch L(t).
+- Bei Funding Ratio 100 Prozent entfällt die Anlage im riskanten Marktportfolio.
+- Unter Log-Nutzen bestimmt allein die Funding Ratio die Marktportfolio-Anlage, mit Koeffizient 1 minus 1/F plus η/(A K).
+- Die Summe aus riskanten und risikolosen Anlagen ist 1; der risikolose Anteil ist 1 minus der Summe der w_i, und w_i ist X_i(t) mal A_i(t) geteilt durch A(t).
+- Je höher die Funding Ratio, desto höher das Marktportfolio und desto niedriger Liability-Hedge, Zustandshidges und risikoloser Anteil.
+- Positionsgröße mal Abstand vom Einstieg zum Schutzstop darf nie mehr als 2 Prozent des Kontokapitals sein. Darüber wird der Trade ausgelassen, auch wenn er attraktiv wirkt.
+- Im Trend werden kleinere Positionen mit weiteren Stops genommen, damit Gegenschwünge nicht herausschütteln und das Risiko begrenzt bleibt.
+- In der Trading Range dürfen die Positionen größer sein, aber nur mit engeren Stops.
+- Sofortkauf im Trend vergrößert den Stop-Abstand und damit bei gleicher Positionsgröße das Risiko. Warten auf den Rücksetzer verkleinert diesen Abstand.
+- Nicht gierig zu sein und eine kleinere Positionsgröße zu handeln macht es leichter, die Position zu halten, während eine Umkehr Zeit braucht.
+- Wie viel Risiko man akzeptiert und wie groß der mögliche Gewinn ist, lässt sich über die Zahl der gehandelten Aktien kalibrieren. Das Iron Triangle der Risikokontrolle steht in Kapitel 50.
+- Vorher entscheiden, wie viele Dollar man auf diesen Trade zu riskieren bereit ist. Diesen Betrag durch das Risiko je Aktie teilen, den Abstand vom Einstieg zum Stop. Das ergibt die Zahl der Aktien, die man handeln darf.
+- Die Tage sind vorbei, in denen man an die Decke sah und sagte, man handle 500 Aktien oder tausend Aktien oder irgendeine andere willkürliche Zahl.
+- Später im Buch steht eine einfache Formel für die Trade-Größe, aus Konto und Risikotoleranz.
+- Zeigt das manuelle Testen positive Ergebnisse, mit kleinen echten Positionen beginnen. Bleiben die Ergebnisse positiv, die Größe in Schritten bis zur normalen Trade-Größe erhöhen.
+- Kommissionen von nur 1 Dollar für 100 Aktien erlauben, Systeme zu testen und dabei winzige Beträge zu riskieren.
+- Ein weiter Stop nach einem Tag mit weiter Range legt entweder viel Geld ins Risiko oder verkleinert die Positionsgröße.
+- Größe und Zahl nackter Optionspositionen werden strikt von den Money-Management-Regeln bestimmt.
+- Optionsschreiber scheitern, wenn sie überhandeln und Positionen aufbauen, die für ihre Konten zu groß sind. Zu viel Risiko macht nervös und unfähig, Positionen durch kleine Bewegungen zu halten.
+- Profis eröffnen in Futures kleine Anfangspositionen. Läuft der Trade in ihre Richtung, pyramidisieren sie und ziehen die Stops über den Breakeven.
+- Unerfahrene kaufen zu viele Kontrakte und werden vom ersten Wackler hinausgeworfen. Die Analyse kann stimmen, und Gold kann das Ziel erreichen, aber wer zu viel Eigenkapital bindet und kaum Reserven hat, ist verloren.
+- Mit 150.000 Dollar reicht die Margin für 20 Goldkontrakte zu je 7.500 Dollar auf je 100 Unzen im Wert von 150.000 Dollar. Ein Rücksetzer von 50 Dollar je Unze löscht diese vielfache Position aus, während 100 Unzen Kasse nur 5.000 Dollar Buchverlust zeigen.
+- Mit 40.000 Dollar lassen sich an den Futures-Märkten bei Margins von 3 bis 5 Prozent etwa eine Million Dollar Ware kontrollieren. In US-Aktien erlauben dieselben 40.000 Dollar höchstens 80.000 Dollar Aktien.
+- Schreiben von Optionen braucht mindestens Hunderttausende Dollar, die meisten erfolgreichen Schreiber arbeiten mit Millionen. Zu kleine Konten warten.
+- Vom Gewinn jedes geschlossenen profitablen nackten Writes werden 10 Prozent nicht wieder eingesetzt, sondern auf das Versicherungskonto gelegt.
+- Wer mehr als drei Positionen gleichzeitig will, setzt das Risiko je Trade unter 2 Prozent. Bei 1 Prozent des Kapitals sind bis zu sechs Positionen möglich, bevor die 6 Prozent voll sind.
+- In einem großen Konto gilt weiter die 6-Prozent-Regel, aber die 2-Prozent-Regel wird auf deutlich unter 1 Prozent je Trade angezogen.
+- Ein weiterer Stop verlangt über das Eiserne Dreieck eine kleinere Stückzahl. Bei IGOI ist der Boden nahe 2 Dollar und der Kurs knapp über 3 Dollar. Das Risiko je Aktie ist hoch, die Stückzahl muss sinken.
+- Jede Aufstockung ist ein eigener Trade. Sie ist nur zulässig, wenn der Stop der bestehenden Position über dem Einstand liegt, das Risiko der neuen Position höchstens 2 Prozent beträgt und das Gesamtrisiko des Kontos unter 6 Prozent bleibt.
+- Nach einer Verlustphase steigt die Größe langsam und fällt schnell. Der Trader mit Erlaubnis bis 700 Stück, der bei 500 verlor, ging auf 100 zurück. Nach zwei profitablen Wochen mit mehr Gewinn- als Verlusttagen 200 Stück, nach weiteren zwei profitablen Wochen 300. Eine Verlustwoche setzt eine Stufe zurück. Der Schritt beträgt 100 Stück.
+- Die Stückzahl an Aktien oder Futures-Kontrakten folgt aus dem erlaubten Dollarrisiko und dem Abstand vom Einstieg zum Stop. Das ist das Iron Triangle of risk control in Kapitel 50.
+- Das Dollarrisiko eines Trades darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen. Elder hält es gewöhnlich deutlich unter dieser Schwelle.
+- Ist der Trade-Apgar 7 oder höher und keine Zeile null, werden mit Einstieg, Ziel und Stop auch die Größe entschieden.
+- Beim Lernen werden kleine Größen gehandelt. Neue Trader kaufen dagegen so viele Aktien, wie sie sich leisten können, und verdoppeln auf Margin.
+- Das Ausfüllen der Risikomanagement-Zahlen gibt einen Griff auf die Trade-Größe.
+- Der Beginn mit wirklichem Geld erfolgt in Posten von zehn oder fünfzehn Stück, unabhängig von der Größe des Kapitals. Größere Posten warten, bis aus den ersten Gewinnen reichlich Kapital da ist und mehr Können vorliegt.
+- Überhandeln, sich zu dünn zu spreizen, ist finanzieller Selbstmord und der zweitgrößte Fehler des Publikums. Der Anfang bleibt bei kleinen Posten. Das Kapital wird aus Gewinnen aufgebaut.
+- Im aktiven Handel werden gleiche Stückzahlen gehandelt. Erfolg heißt eine Reihe von Geschäften in gleichen Beträgen, sodass nach Kommissionen, Zinsen und Steuern die Gewinne die Verluste übersteigen.
+- Ungleiche Posten, 25 oder 50 hier und 100 oder 500 dort, und das Volladen der billigsten und riskantesten Werte führen dazu, dass die Verluste in den großen Posten sitzen und die Gewinne in den kleinen. Mit wachsendem Können laufen die Gewinntrades, in Punkten und Bruchteilen gemessen, um ein Mehrfaches der Verlusttrades.
+- Für mittlere und große Schwünge kann statt gleicher Stückzahl ungefähr derselbe Dollarbetrag je Wert gesetzt werden, wenn es die bessere Klasse bleibt und kein übermäßig großer Anteil in billigen Aktien liegt.
+- Das Kapital wird über drei, fünf, zehn oder vielleicht zwanzig der besten Werte verteilt. Fünf als übliches Maximum heißt zwanzig Stück von jedem, nicht hundert von einem.
+- Nicht das ganze Kapital geht in die ersten ein oder zwei Werte. Der Rest bleibt Reserve, bis die anderen so weit sind. Missfällt die fünfte Wahl, bleibt dieser Teil liegen.
+- Fehlt das Kapital, den Weg durchzuhalten, wird es beschafft, bevor das erste Geschäft mit Bargeld kommt. Genug Kapital hält den Geist ruhig.
+- Von 10.000 Dollar werden nicht mehr als 1.000 Dollar in einer Reihe kleiner Posten gewagt. Die übrigen 9.000 Dollar bleiben liegen, bis die ersten 1.000 Dollar sich bewährt haben. Gehen sie verloren, kommen die nächsten 1.000 Dollar, nicht der Rest.
+- Erfolge sind kein Grund, im Verhältnis zum Kapital übermäßig große Beträge zu handeln. Nach der Fertigkeit auf dem Papier wird in kleinen Posten begonnen.
+- Die Linie wird nie vergrößert, wenn der Trade gegen einen läuft. Mehr zu kaufen oder zu verkaufen, um den Einstand zu mitteln, ist die schlechtere Praxis. Was bei 90 billig und bei 80 billiger scheint, kann auf 25 oder 10 gehen.
+- Zugelegt wird nur, wenn der Markt in die eigene Richtung läuft: entweder Beginn mit 300 Stück, oder 30, oder einem Vielfachen, und je Punkt 100 oder 10 Stück dazu, oder Beginn mit 100 Stück und je Punkt 10 Stück dazu.
+- Unter den hohen Margin-Anforderungen von 1937 ist das Aufstocken auf der Long-Seite nicht mehr praktikabel. Die Beschreibung illustriert den Grundsatz.
+- Gerechtfertigt ist das Aufstocken erst bei Hinweisen auf eine Bewegung von mindestens 10 bis 15 Punkten.
+- Ein Jahr mit drei Engagements brachte das Siebenfache des ursprünglich auf Margin eingesetzten Kapitals, ohne dass zusätzliche Margin verlangt wurde.
+- Erst wenn auf Papier das Urteil sich verbessert hat und ein guter Prozentsatz Gewinne über Verluste erreicht ist, wird in kleinen Lots echter Aktien gehandelt, bis die Handelseinheit, die Zahl der Aktien, aus Gewinnen erhöht werden kann.
+- Vor der Wahl von Positionsgröße und Hebel soll man mindestens zehnmal so viele Trades auswerten wie die Stichprobe von 60. Der Algorithmus muss lange Verlustserien aushalten und die großen Gewinntrades ausnutzen können.
+- Die Foolish-Four-Methode legt 40 Prozent des Kapitals in die Dow-Aktie mit der zweithöchsten Dividendenrendite und je 20 Prozent in die dritte, vierte und fünfte. Die Aktie mit der höchsten Rendite ist oft ein Problemwert, die zweitbeste bringt oft bis zu 30 Prozent im Jahr.
+- O’Higgins fand, dass die zehn Dow-Jones-Industrieaktien mit der höchsten Rendite, oder die fünf mit der höchsten Rendite und dem niedrigsten Preis, die Rendite eines reinen Indexinvestments fast verdoppeln können. Die Methode hat wenige Kommissionen und ein sehr niedriges Risiko.
+- Die Foolish-Four-Technik hat in dieser Darstellung kein Stop-Loss-Verfahren. Sie hat ein Gewinnmitnahmeverfahren und das genannte Aufteilungsverfahren. Der Einstieg ist der erste Handelstag im Januar oder der Tag, an dem man die Methode umsetzt; O’Higgins erwägt auch den Kauf am 1. November und den Verkauf am 1. Mai.
+- Die Basiszahl vor dem Prozent ist entscheidend. Fünf Prozent Risiko auf den Stop am 21-Tage-Extrem entsprechen etwa 1 Prozent Eigenkapital auf der 20-Tage-Average-True-Range.
+- Im 55/21-System über zehn Rohstoffe und elf Jahre liegt die Volatilitätsallokation je nach Ziel zwischen 0,5 und 1,0 Prozent je Position. Zwei Prozent bringen 67 bis 86 Prozent Gewinn und 69 bis 86 Prozent Drawdown je Jahr. Das beste Chance-Risiko-Verhältnis liegt bei 2,5 Prozent, bei 86 Prozent Drawdown.
+- In der ersten Stufe mit echtem Geld liegt das Risiko je Position sogar unter 1 oder 2 Prozent des Kontos.
+- Begonnen wird mit Positionen, bei denen ein Stop-Loss nur Cents oder höchstens wenige Euro oder Dollar verlieren würde.
+- In den folgenden Stufen wird mit mehreren Zehnern oder Hunderten Euro gehandelt, bis das im Tradingplan festgelegte Anfangsrisiko erreicht ist.
+- Manche ertragen 40 oder 50 Euro Verlust je Trade, andere fühlen sich schon bei 15 oder 20 Euro unwohl; die Stufe ist persönlich und hängt stark vom Trader ab.
+- Calvin und sein Assistent durften Positionen nur auf Rücksetzern aufstocken, und die Ersteinstiege mussten eine Schwellengröße haben, damit Gewinner sich wirklich wie Gewinner anfühlten.
+- Jeder Trade hatte eine konkrete Größe. Ziel, Stop und Größe durften nur geändert werden, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Weitergelaufen wird, wenn die Grundidee weiter gefällt, die Ergebnisse zur Vergangenheit passen, der Markt nicht offensichtlich und dramatisch anders ist und das Gesamtportfolio des Kapitalgebers sich nicht dramatisch geändert hat.
+- Eine geprüfte Methode, die Hunderte oder Tausende Trades im Jahr erzeugen kann, mit drei oder vier von außen kommenden Übersteuerungen zu mischen, stellt Sinclair als die eigentliche Frage.
+- Menschen dürfen ihre Meinung ändern, und sie nicht zu ändern, wenn neue Evidenz zwingend ist, ist sehr beunruhigend. Jedes Handelsergebnis lässt sich irgendeiner Erzählung zuschreiben. Tests und frühere Handelsergebnisse sind weit stärkere Evidenz als die unmittelbare Vergangenheit.
+- Die Frage an eine ähnliche Verlustserie lautet, wie oft es das früher gab und ob sie im Backtest erschien. Solange nicht offensichtlich ist, dass sich materiell etwas geändert hat, ist Spekulation darüber sehr gefährlich.
+- Trades mit niedrigem Risiko lassen sich immer stärker hebeln, um die Rendite zu erhöhen. Der verlangte Haircut ist dabei kein Risikomaß, sondern eine Finanzierungsanforderung.
+- Im Tab „Normal Noise simple“ wird beim Einstieg die Hälfte des verfügbaren Vermögens eingesetzt.
+- Dieser Einstieg liegt vor, wenn die Abweichung vom fairen Wert das in Zelle J3 gesetzte Niveau erreicht.
+- Der Wert 2 bedeutet zwei Standardabweichungen Abstand vom fairen Wert.
+- Der Tab „normal noise exact“ skaliert den Einstieg nach der optimalen Regel aus Gleichung 6.28.
+- Die Gewinn- und Verlustkurve im Tab „fat-tailed noise exact“ zeigt, dass dieses Skalierungsgesetz bei t-verteiltem Rauschen, das Exzess-Kurtosis einführt, zu aggressiv ist.
+- Im Tab „fat-tailed noise simple“ lassen sich durch Anpassen der Zelle Z3 einfache Regeln finden, die profitabel sind.
+- Live wird mit einem kleineren Einsatz begonnen, zum Beispiel 15 Dollar je Trade, und der Betrag steigt fortlaufend bis zum festen Risikoprozentsatz von 1,5 bis 2 Prozent des Kapitals.
+- Jeder Trade wird mit 880 Dollar eröffnet, mit wenigen Ausnahmen, in denen einem gegenläufigen Trade Kapital nachgelegt wird. Die feste Summe macht die Ergebnisse über verschiedene Zeiträume vergleichbar.
+- Beim höheren Risiko von DATA/BUSD wurde die Hälfte eingesetzt, 440 Dollar. Der Rest kann später kommen, wenn BTC einen unteren Docht bildet, den DATA spiegelt, und die Preisaktion das Vertrauen erhöht.
+- Identische Muster zur selben Zeit verdoppeln den Einsatz auf derselben Strategie. Stattdessen bestimmt das Risikomanagement die Stake-Größe, nachdem der Trade gründlicher geprüft wurde.
 
 ## Risiken und Grenzen
 
@@ -170,6 +959,51 @@ aktualisiert: 2026-11-01
 - Ein Backtest auf Trade- oder Quote-Preisen ist nur realistisch, wenn nur 100 Stück gehandelt werden oder erhebliche Transaktionskosten angesetzt sind; die NBBO-Größe von AAPL ist oft nur 100 Stück, die von EWC an einem typischen Tag etwa 5.000.
 - Werden nach dem Signal nicht beide Seiten als Market Order geschickt, bleiben bei Teilausführung kleiner Orderbruchteile zeitweise kleine ungehedgte Positionen.
 - Wer glaubt, den Markt zu kennen, die Risikosregeln bricht, das Konto mit weitem Stop bindet und gegen den Lauf nachkauft, verliert groß oder wird vom Broker aus der Margin genommen.
+- Für die Kehrwert-der-Volatilität-Gewichtung müssen Lookback-Intervall und Messfrequenz festgelegt werden. Das führt Data-Snooping-Bias ein. Weil Volatilität und Korrelation instabil und nichtstationär sind, kommt Schätzrisiko und mögliche Portfolioinstabilität hinzu.
+- Die Rendite je investiertem Dollar sinkt, wenn das verwaltete Vermögen steigt, vor allem weil gute Anlageideen knapp sind.
+- Für große Verwalter fallen dadurch Tausende kleinere Firmen unabhängig vom einzelnen Wert aus der Anlageprüfung.
+- Anpassungen, die nur den Theoretical Edge erhöhen, vergrößern die Position. Aus 20 verkauften 95/105-Strangles werden im Beispiel 48 Puts mal 31 Calls. Ein neues Konto soll solche vergrößernden Anpassungen vermeiden. Irgendwann muss die Größe sinken, auch wenn dabei Edge aufgegeben wird, oder die Anpassung erfolgt im Basiswert.
+- Politische Instabilität sowie Währungs-, Zins- und Konjunkturrisiken begrenzen die Kapitalbindung in einzelnen Ländern, auch bei starker Unterbewertung.
+- Pressing nimmt manchmal die Form an, zu groß zu handeln, manchmal zu oft.
+- Jede unveränderliche Positionsgrößenregel, die Volatilitätswechsel nicht berücksichtigt, erzeugt stark unterschiedliche Ergebnisse.
+- 1.000 Aktien einer Small-Cap-Tech-Firma und 1.000 Aktien eines Dow-Titels können denselben Preis haben und sich trotzdem stark unterscheiden. Das höhere Beta lässt Gewinne und Verluste des Tech-Trades die des Large-Cap-Trades überragen und macht die Ergebnisse und die Stimmung volatil.
+- Ein sehr großer Einzelgewinn ist oft die Folge, eine volatile Position zu aggressiv bemessen zu haben, und steht für schlecht gemanagtes Risiko.
+- Leistungsangst tritt auf, wenn jemand gut läuft und nun mehr Risiko nimmt, indem er größere Positionen handelt.
+- Der Wechsel von hoher zu niedriger Volatilität frustriert den aggressiven Trader. Der Wechsel von niedriger zu hoher Volatilität bedroht den risikoaversen.
+- Die Aversion gegen Langeweile lässt Positionen zu gewagt bemessen, um Aufregung und Interesse zu halten.
+- Eine gefälschte Zone durch große Wetten auf Ideen setzt übergroßen Verlusten aus. Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie eine höhere Dosis. Wer die Aufregung des Risikos braucht, muss irgendwann hochgehen.
+- Bei Erschöpfung wird Risiko nicht mehr kalibriert, und man jagt Hochs oder Tiefs oder wendet Regeln an, ohne den breiteren Kontext zu prüfen.
+- Kelly-Portfolios wie bei Anlegern vom Typ Warren Buffett können größere Positionen, weniger Diversifikation und mehr monatliche Verluste bedeuten (Ziemba 2005).
+- Ob eine feste Kreditgrenze den myopischen Anteil überhaupt zulässt, hängt von den Verteilungen bis zum Horizont ab. Die Entscheidung heute braucht deshalb die künftigen Verteilungen, nicht nur die laufende.
+- Ein aufgeteiltes Buy-and-hold mit je der Hälfte in zwei Assets wird bei den Preisrelativen (0, 2) und danach (2, 0) nach zwei Tagen zahlungsunfähig. Das beste konstant rebalancierte Portfolio ist dort (1/2, 1/2) und erzielt den Vermögensfaktor 1.
+- Tägliches Rebalancing auf (1/2, 1/2) erzielt auf der Folge lauter Preisrelative (2, 0) den Faktor 1, während das beste konstant rebalancierte Portfolio (1, 0) den Faktor 2 hoch n erzielt. Das Verhältnis fällt exponentiell, V_n nur polynomiell. Die Max-Min-Strategie erzielt auf dieser Folge mindestens 2 hoch n geteilt durch (2 mal Wurzel aus n plus 1).
+- Wer mit (1/2, 1/2) beginnt und danach das beste konstant rebalancierte Portfolio der beobachteten Vergangenheit nimmt, setzt nach dem Preisrelativ (1, 0) am nächsten Tag (1, 0) und wird bei (0, 1) zahlungsunfähig. Auch eine zeitlich veränderliche Mischung aus (1/2, 1/2) und diesem Vergangenheitsportfolio erreicht V_n nicht.
+- Konstante Proportionen schreiben auf jedem Vermögensniveau dieselbe Mischung vor. Manche professionellen Investoren lehnen das ab, weil ihre Einschätzung vom Vermögensstand abhängt.
+- Über kurze und mittlere Horizonte kann fast jedes strikt positive Portfolio höhere Renditen erzielen als das Kelly-Portfolio. Die Regel, das gesamte handelbare Vermögen in das Kelly-Portfolio zu legen, sichert das langfristige Maximum und den Ausschluss systematischen Unterliegens, nicht jeden kurzen Abschnitt.
+- Mit nur zwei von 1 verschiedenen Ausgängen gibt es ungleichwertige Nutzen, die für jede Wahl der Wahrscheinlichkeiten denselben optimalen Anteil haben. Mit mindestens drei von 1 verschiedenen Ausgängen trennen die Wahrscheinlichkeiten ungleichwertige streng steigende streng konkave Nutzen auf dem Intervall der möglichen Endvermögen.
+- Der volle Kelly-Einsatz kann in einem kleinen Prozentsatz der Fälle zu erheblichen Verlusten führen.
+- Die Mischung des Kelly-Einsatzes mit Kasse senkt dieses Verlustrisiko auf Kosten eines geringeren erwarteten Endvermögens.
+- Linda Raschke: Überkonfidenz führt dazu, zu groß zu handeln und weitere Fehler zu machen. Etwa 100 Wiederholungen desselben Fehlers waren bei ihr nötig, zweimal reichte nicht.
+- John R. Carter hatte das Options-Konto auf etwas über 150.000 Dollar gebracht, kaufte weitere 100 Puts und legte das ganze Konto in diesen einen Trade, weil zwei Punkte im Optionspreis 30.000 Dollar Anzahlung bringen sollten.
+- Nach vier Tagen mit Schluss auf den Tageshochs schloss er bei 75 Cent und behielt 15.000 Dollar. 135.000 Dollar waren weg, weil die Begeisterung die Geldmanagement-Prinzipien verdrängt hatte.
+- Tharp teilt nicht alle Schlüsse Chandes, besonders die aus Portfoliotests zur Positionsgröße.
+- Arbitrage ist gewöhnlich zeitkritisch. Sobald die Gelegenheit entdeckt ist, senkt Wettbewerb die Gewinne, und Regulierer schließen die übersehene Lücke. Dieses Zeitfenster heißt das Fenster. Solange es offen ist, wirkt die Gelegenheit wie kostenloses Geld. Irgendwann schließt es sich.
+- Viele sind an einem soliden System gescheitert, weil sie auf die Verteilung der Trades nicht vorbereitet waren, überhebelt oder unterkapitalisiert waren.
+- Turtle Soup und das 1-2-3-Muster von Ken Roberts sind nach Tharp nur dann handelbar, wenn Ausstiege, Gewinnmitnahme und ein Positionsgrößenalgorithmus dazukommen. Das 1-2-3-Muster allein erzeugt viele Fehltreffer.
+- Ein Elliott-Wave-Praktiker lag bei etwa 70 Prozent seiner Ideen richtig, aber nur 30 Prozent seiner Trades verdienten Geld, weil ein sehr enger Stop ihn oft hinauswarf. Nach drei oder vier solchen Ausstößen war er häufig zu nervös für einen neuen Einstieg und verpasste die Bewegung.
+- In Ralph Vinces Spiel mit positivem Erwartungswert verloren 95 Prozent von 40 Doktoren durch Psychologie und schlechtes Position Sizing. Drei Verluste zu 100 Dollar, dann 300 Dollar eingesetzt, lassen 400 Dollar übrig und verlangen 150 Prozent nur für den Ausgleich. Drei Verluste zu 250 Dollar lassen 250 Dollar übrig und verlangen 300 Prozent. Die Chance von vier Verlusten in Folge ist 0,0256 und in 100 Versuchen nahezu sicher mindestens einmal.
+- Ein Schneeball, der größer ist als die Mauer, zerstört sie unabhängig vom Verhältnis weißer zu schwarzer Schneebälle.
+- Ein Konto unter 50.000 Dollar ist klein, das durchschnittliche Konto aber nur 1.000 bis 10.000 Dollar. Viele betreiben schon deshalb schlechtes Money Management, weil das Konto zu klein ist. Die mathematischen Chancen des Scheiterns sind allein wegen der Kontogröße sehr hoch.
+- Das Modell eine Einheit je festem Betrag lehnt nie einen Trade ab, weil er zu riskant ist. Es ist begrenzt, weil nicht alle Anlagen gleich sind, weil das Exposure mit wenig Geld nicht schnell steigt und weil immer eine Position genommen wird, auch wenn das Risiko zu hoch ist. Bei einem kleinen Konto ist es minimales Position Sizing.
+- Nach Gewinnserien erhöhen Trader oft das Risiko, nach Verlustserien senken sie es. Diese Anpassungen kosten am Ende Geld.
+- Alles auf eine einzelne Wette zu setzen sucht den Ruin, weil die Zufälligkeit des Pfades aus dem Spiel nehmen kann. Mäßige Einsätze bei konstantem Edge lassen mehr Wetten den Zufall überwinden.
+- Spiegelt die Risikohöhe die Überzeugung, ist man immer dann am verwundbarsten und am wenigsten anpassungsfähig, wenn man am stärksten überkonfident ist. In großen Positionen mit Über-Überzeugung werden auch flexible Trader unflexibel und unterbrechen Gewinnphasen mit übergroßen Drawdowns.
+- Viele Trader und selbst Coaches verlangen, Überzeugungen zu handeln und das Risiko in Zeiten hoher Überzeugung zu erhöhen. Wer das befolgt, nimmt das meiste Risiko genau dann, wenn die Überkonfidenz am größten ist.
+- In jeder Tradergruppe sind die Spitzenreiter der absoluten Rendite fast sicher hohe Risikonehmer. Die schlechteste Kohorte enthält die hohen Risikonehmer ebenfalls. Wenige sprengen ihre Bücher mit kleinen Einsätzen und Trades niedriger Überzeugung.
+- In Phasen steigender Volatilität nahm ein Manager wegen der deutlich höheren Korrelationen zwischen den Positionen viel mehr Gesamtportfoliorisiko, als er erkannt hatte.
+- Das Hineinskalieren in Gewinntrades wurde zur Bedrohung, als die Momentum-Fortsetzung fehlte und die Märkte gerade nach dem Aufstocken drehten.
+- Calvin hatte beschlossen, sein Risikonehmen hochzufahren und wirklich signifikante Renditen zu verfolgen. Als die Trends, die ihn begünstigt hatten, in eine Konsolidierung gingen, flachte auch seine Profitabilität ab.
+- In den Mittagsstunden konnte das gehandelte Kontraktvolumen der Futures die Positionsgrößen der Daytrader oft nicht aufnehmen. Viele von ihnen machten im Schnitt 100 Trades pro Tag oder mehr.
 
 ## Beispiele
 
@@ -189,9 +1023,120 @@ aktualisiert: 2026-11-01
 - Auf dem ungehebelten SPY lag das anfängliche Kapitalrisiko unter 1,8 Prozent. Die erste Unit brachte ungefähr 2 Prozent in zwei Tagen, die zweite ungefähr 5,3 Prozent in weniger als zwei Wochen.
 - Der 15-Minuten-Tr-1BH bei 1422,50 mit Stop 1411,25 hat 11,25 Punkte Risiko je Kontrakt, gegen 24,25 Punkte auf 60 Minuten.
 - Beim EUR/USD wird in Pips gerechnet, weil ein Pip je nach gewählter Losgröße verschieden viel wert ist. Der zweite Einstieg hat 18 Pips Kapitalrisiko, der erste Versuch endete mit 21 Pips Verlust. Der wichtige Punkt ist, dass das anfängliche Kapitalrisiko sehr klein ist.
+- Ein thematischer Trade ist der Short in zehnjährigen japanischen Staatsanleihen. Die Schuldenquote Japans ist nicht nachhaltig, und die Demografie arbeitet dagegen. Die Trader bekamen zuletzt recht, verloren aber jahrelang, weil die Anleihen stiegen und die Shorts zusätzlich Short Carry waren.
+- Selbst nachdem Shinzō Abe gewählt wurde und ein höheres Inflationsziel ankündigte, stiegen die zehnjährigen JGBs zunächst noch.
+- Wer in den zehn Jahren davor Gold long war, hat deutlich besser abgeschnitten als der Markt.
+- Der delta-neutrale Call-Ratio kauft einen Juni-100-Call mit Delta 56 und verkauft zwei Juni-110-Calls mit Delta 28. Die bullische Größe kauft zwei und verkauft drei, Gesamtdelta plus 28. Der delta-neutrale Backspread kauft zwei Juni-110-Calls und verkauft einen Juni-100-Call. Die bullische Größe kauft drei und verkauft einen, ebenfalls Delta plus 28. Basis 101, zehn Wochen, Volatilität 30 Prozent, Zins 0.
+- Diagonale Spreads werden oft eins zu eins gehandelt, eine langfristige Option je kurzfristiger. Sie können mit ungleicher Zahl langer und kurzer Kontrakte im Verhältnis gestellt werden.
+- Bei einer Volatilitätsschätzung von 25 Prozent und einem 2-mal-1-Ratio-Spread mit impliziter Volatilität 23 Prozent, also nur zwei Prozentpunkten Fehlermarge, bleibt die Größe klein, etwa zehnmal, also 20 mal 10. Hat derselbe Spread eine implizite Volatilität von 18 Prozent, sieben Punkte Marge, und ist eine so niedrige Volatilität extrem selten, kann die Größe auf etwa 100 mal 50 steigen.
+- Der Butterfly braucht für einen vergleichbaren Edge die Größe 100 mal 200 mal 100. Tragen die Mai-46-, 48- und 50-Puts diese Größe nicht, ist das Gewinnziel so nicht erreichbar; mit der Größe werden die Preise ungünstiger, und beim Retail-Kunden steigen die Transaktionskosten.
+- LTCM riskierte weit mehr, als es sich leisten konnte zu verlieren, und wurde ausgelöscht.
+- Ein Trader fing die Richtung meist richtig, und seine durchschnittliche Gewinngröße überstieg den durchschnittlichen Verlierer, aber er hatte viel mehr Verlusttrades als Gewinner. Er wartete, bis der Markt sich in die erwartete Richtung bewegte, und stieg dann mit voller Größe ein.
+- Bis er ein Angebot hob oder ein Bid traf, hatte der Markt die Kurzfristbewegung schon gemacht und war reif für Gewinnmitnahmen der Scalper. Die volle Größe machte die kurzen Gegentrendbewegungen unerträglich, und die Risikoregeln ließen der Idee keine Ausdauer.
+- Ein anderer Trader verlor mehr, als er sollte und als sein Plan vorsah, weil er drei hoch korrelierte Positionen gleichzeitig mit voller Größe handelte. Die Prüfung der Unit-Größe je Trade-Idee statt nur je Position zeigte, dass er sich nicht sicher war, kleinere Einsätze machen zu wollen.
+- Ein Prop-Trader handelte auf relativ kleiner Größe sehr gut. Sharpe Ratio und Handelsergebnisse legten nahe, dass er deutlich mehr verdienen könnte, indem er mehr Risiko im Portfolio fährt und bei seinen Brot-und-Butter-Setups und -Märkten bleibt.
+- Nach einer Erhöhung der durchschnittlichen Handelsgröße je Position kam zunächst Nervosität, obwohl die Trades wie erwartet liefen. Die Ursache war Angst vor dem höheren Risiko je Trade, nicht ein Marktproblem. Das Erinnern an die Stop-Niveaus und den Gesamtplan machte es möglich, die Angst auszuhalten und vom höheren Risiko zu profitieren.
+- Eine einzelne Anlage unter 10 Prozent der Ersparnisse musste nicht tragen, weil der Rest diversifiziert weiterarbeitete.
+- Auf einem Konto von 20.000 Dollar entspricht ein ES-Kontrakt bei 100 Dollar durchschnittlichem Gewinntag und einem Trade pro Tag grob zwei S&P-500-E-Mini-Punkten Risiko und Gewinn und etwa 50 Basispunkten Tagesvariation.
+- Drei Kontrakte statt einem, ohne das Handelsverhalten zu ändern, heben die durchschnittliche Gewinngröße auf 300 Dollar, die Tagesvariation auf 1,5 Prozent und die Jahresrendite auf über 20 Prozent, die Drawdowns auf 12 Prozent.
+- Zehn Kontrakte ergeben eine mögliche Jahresrendite von 75 Prozent, Drawdowns von mehr als 40 Prozent und 5 Prozent Tagesvariation.
+- Chris gab sich ein Konto von 3.000 Dollar und handelte meist echt, weil er die Probleme seines Handels im Demo-Modus nie antraf.
+- Mindestens fünfmal fiel er unter 2.000 Dollar, die Grenze, um weiterzuhandeln.
+- Über sieben Jahre schoss er etwa 20.000 Dollar nach und holte alles innerhalb von drei Monaten zurück, als es stimmte. Inzwischen entnimmt er Geld für den Lebensunterhalt.
+- Trevor Harnetts Persönlichkeit lag daran, häufig zu handeln und die Verluste unter Kontrolle zu halten; selten entglitt ihm ein Tag.
+- Er blieb in dieser risikoscheuen Komfortzone. Als Introvertierter, der am Computer stark war, fand er den Pit-Handel nicht passend, zu dem man ihm 1998 nach dem College-Abschluss riet, und ging auf die entstehende elektronische Globex-Plattform.
+- Zwei Spieler mit je 100 Dukaten, die je die Hälfte setzen, erleiden je einen erwarteten Verlust von mehr als 13 Dukaten. Derselbe Einsatz von 50 Dukaten bei 200 Dukaten Ausgangsvermögen kostet erwartet wenig mehr als 6 Dukaten. Die Unklugheit wächst mit dem ausgesetzten Anteil.
+- Die Institution setzte bis zu 30 Prozent in einen einzelnen Hedge und einmal 150 Prozent in eine einzelne Arbitrage. Bei Kaufman and Broad wurden Stammaktien leerverkauft und Warrants im Verhältnis drei Aktien zu vier Warrants gekauft, Long-Marktwert etwa 14 Prozent und Short-Marktwert etwa 20 Prozent des Vermögens; die Abbildung nennt 15.000 Warrants long und 11.200 Aktien short.
+- Im Warrant-Geschäft wurden Common und Warrants im Verhältnis von drei Aktien zu vier Warrants gegeneinander gestellt, die Long-Seite mit etwa 14 Prozent und die Short-Seite mit etwa 20 Prozent der Assets. Ein früherer 3:2-Hedge hielt 15.000 Warrants long gegen 11.200 Common short.
+- Im Zahlenbeispiel zu Modell IV bleibt die riskante Position bei 79.502 Dollar, von einem Kapital von minus 22.986 Dollar bis 1.000.000 Dollar. Der maximale Periodenverlust daraus ist 3.180 Dollar.
+- Mit 1−β = 1,1 betont die Erwartungsnutzenstrategie auf der Beispielbahn die Aktien und rendiert über das Jahr 24 Prozent; die Prozesskontrolle auf denselben Preisen rendiert 42 Prozent.
+- Stewart Enterprises: Wahrscheinlichkeiten 0,80, 0,19 und 0,01, Renditen über 100 Prozent, über 0 und minus 100 Prozent in 24 Monaten. Die konservative Rechnung ergibt den Kelly-Bruch 0,975. Pabrai setzte 10 Prozent des Fonds.
+- Buffett: meist 5 Positionen. Bei 50 bis 200 Millionen 80 Prozent in fünf Positionen und 25 Prozent in der größten. American Express bis 40 Prozent, GEICO der Großteil des Nettovermögens, der Treasury-Spread bis 75 Prozent des Portfolios. Weil der Kelly-Bruch unter 1 liegt, sind 25 bis 40 Prozent des Nettovermögens mehr als 0,25 bis 0,40 des Kelly-Bruchs.
+- Proebsting: zuerst 25 Prozent bei Quote 2 zu 1, dann zusätzlich 0,225 bei Quote 5 zu 1, zusammen 0,475, mehr als die 0,40, die 5 zu 1 allein verlangen. Nach einem ersten Vermögenrelativ 1 plus u oder 1 minus d ist der Zusatzbruch bei 5 zu 1 gleich (4 minus u minus 5d) durch 10.
+- Bill Gross setzte die Blackjack-Einsätze proportional zum Vorteil nach Kelly und brachte 200 Dollar auf 10.000 Dollar. Bei PIMCO gelte dieselbe Bemessung für 200 Dollar wie für fast 1 Billion Dollar.
+- Der optimale Anteil kann bei winzigem Abstand der Nutzen fast um das ganze Kapital springen. Im Beispiel ist der eine Anteil 1 durch (a mal n) und der andere 1, sobald a mal p größer ist als q mal ε mal (2n minus 1) mal (n minus 1) durch (n plus 1). Der erwartete Nutzen jeder Aufteilung unterscheidet sich dabei nur um den Abstand der beiden Nutzen.
+- Für die Gelegenheit mit vollem Kelly-Einsatz 0,140 lauten die Vermögensanteile von 1,75-Kelly bis 0,25-Kelly: 0,245, 0,210, 0,175, 0,140, 0,105, 0,070 und 0,035. Für die Gelegenheit mit vollem Einsatz 0,070 sind es 0,1225, 0,105, 0,0875, 0,070, 0,0525, 0,035 und 0,0175.
+- Die übrigen vollen Kelly-Anteile sind 0,047, 0,035 und 0,028. Die simulierten Anteile sind die entsprechenden Bruchteile oder Vielfachen. Weil die Einsätze klein sind, ist der investierte Anteil des aktuellen Vermögens bei keinem Bruchteil hoch.
+- In Fall I ist der Anteil des Kapitals im riskanten Asset zwischen 0,4 und 2,4 gewählt. Der Kelly-optimale Anteil ist 2,8655, sodass ein Anteil von 2,4 etwa 0,84-Kelly entspricht. In Fall II ist der Kelly-Anteil an Aktien 1,5288.
+- Bei Blackjack mit 2 Prozent Vorteil, Erfolgswahrscheinlichkeit 0,51 und Verlustwahrscheinlichkeit 0,49, zeigt die Abbildung die Wahrscheinlichkeit von Verdoppeln und Vervierfachen vor dem Halbieren gegen den gesetzten Anteil.
+- Der optimale Einsatz kann sehr groß sein: 64 Prozent auf den 3-zu-5-Favoriten im Breeders Cup Classic 1984 und 74 Prozent auf den Januar-Effekt. Thorp und Ziemba verwendeten beim Rennen einen niedrigen anteiligen Einsatz.
+- Blackjack hat einen gewichteten Vorteil von etwa 2 Prozent und wird als Bernoulli-Versuch mit Erfolgswahrscheinlichkeit 0,51 angenähert. Der optimale Einsatz ist 2 Prozent des Vermögens. Professionelle Teams wählen den Bruchteil oft zwischen 0,2 und 0,8.
+- An einem durchschnittlichen Vollblut-Renntag finden sich etwa zwei bis vier profitable Wetten mit einem Vorteil von 10 Prozent oder mehr. Die optimale Einsatzgröße reicht über die vier Anwendungen von über der Hälfte bis zu weniger als einem Millionstel des Vermögens.
+- Bei Lotto liegen die erwarteten Auszahlungen typischerweise bei 40 bis 50 Prozent. Selbst wenn die Quoten durch Wetten auf unbeliebte Zahlen günstig werden, sind die Kelly-Einsätze extrem klein. Oft ist ein siebenstelliges Vermögen nötig, um ein einzelnes 1-Dollar-Ticket zu rechtfertigen.
+- Clark und Ziemba (1987) erhalten für den Januar-Trade, long kleine Aktien und short große Aktien über Index-Futures, einen wachstumsoptimalen Einsatz von 74 Prozent des Kapitals.
+- Bei Log-Nutzen und 10.000 Dollar sind die Summen in Santa Anita 11.932 Dollar auf 14 Place-Wetten und 104.142 Dollar auf 77 Show-Wetten, in Exhibition Park 4.954 Dollar auf 17 Place-Wetten und 33.507 Dollar auf 94 Show-Wetten.
+- In Santa Anita liegen bei Show 57,1 Prozent der Wetten und 85,3 Prozent des Betrags über 1.001 Dollar; in Exhibition Park sind es 9,7 Prozent der Show-Wetten und 39,5 Prozent des Show-Betrags.
+- Linearer Nutzen mit demselben Startvermögen endet bei 14.818 Dollar in Exhibition Park und bei 10.910 Dollar in Santa Anita.
+- Die Q-Korrektur hebt die Show-Wette auf Sunny's Halo bei 1.000 Dollar Vermögen von 48 auf 52 Dollar.
+- In Aqueduct 1981/82, Santa Anita, Exhibition Park und an den Derby-Tagen ist die häufigste Systemwette Show auf einen Favoriten; Show macht etwa 85 Prozent der Wetten aus und Place etwa 15 Prozent.
+- Bei Power −15 kommen Small Stocks erstmals im letzten Quartal 1939 ins Portfolio, steigen bis zum ersten Quartal 1950 auf 19 Prozent und verschwinden bis Mitte 1951, 47 Quartale später, vor allem zulasten der Common Stocks.
+- Nach einer fast vollständigen Pause im Rest der 1950er liegen Small Stocks bei Power −15 ab dem zweiten Quartal 1960 für 55 Quartale in Folge im Portfolio, mit einem Höchstanteil von 30 Prozent im zweiten Quartal 1962, wiederum im Wesentlichen zulasten der Common Stocks.
+- In der zweiten Hälfte 1973 ersetzen die Small Stocks bei Power −15 den risikofreien Titel; ab Anfang 1978 verdrängen sie zuerst vor allem den risikofreien Titel und ab dem letzten Quartal 1982 die Common Stocks.
+- 130/20 setzt den gleich gewichteten Index auf 130 Prozent long und den kapitalisierungsgewichteten Index auf 20 Prozent short.
+- Unter Log-Nutzen und 2 Prozent risikolosem Zins wiegt das Marktportfolio bei Funding Ratio 0,9 minus 11,5 Prozent, bei 1 genau 0 und bei 1,5 genau 24,6 Prozent; der risikolose Anteil fällt von 94,9 über 85,1 auf 65,6 Prozent, der Liability-Hedge von 14,8 über 13,3 auf 8,9 Prozent.
+- Im Tangency-Portfolio sind die großen Long-Positionen US-Aktien mit 83,9 Prozent und EMU-Anleihen mit 138,5 Prozent; substanzielle Shorts liegen in kanadischen Aktien mit −39,2 Prozent und Schweizer Anleihen mit −77,7 Prozent.
+- Mehr als 126 Prozent des Liability-Hedge liegen in US-Anleihen.
+- Ein Konto von über 200 Millionen Dollar wurde an einem Tag ausgelöscht; die Größe allein hat den Inhaber nicht gerettet, der danach immer noch ein größeres Konto vermisste.
+- Ein durch und durch mechanischer Freund nutzt in seinem Hedgefonds drei Systeme und schichtet das ihnen zugeteilte Kapital immer wieder um. Er verschiebt Millionen Dollar von System A nach B oder C und zurück.
+- 50.000 Dollar Konto, 2 Prozent gleich 1.000 Dollar. Kauf bei 40 Dollar, Stop bei 38 Dollar, Risiko 2 Dollar je Aktie, also höchstens 500 Stück.
+- E-Mini, konservativ 500 Dollar Risiko: Short 1810, Stop 1816, 6 Punkte mal 50 Dollar gleich 300 Dollar je Kontrakt. Bei 500 Dollar Maximum ein Kontrakt, bei 1.000 Dollar drei.
+- Silber: 0,815 Dollar je Unze mal 5.000 Unzen gleich 4.075 Dollar Risiko, über dem Limit von 1.000 Dollar, voller Kontrakt verboten. Der Mini über 1.000 Unzen riskiert 815 Dollar und ist zulässig. Weizen: 10 Cent mal 5.000 Bushel gleich 500 Dollar, ein Kontrakt, bei starker Überzeugung zwei.
+- Schulbeispiel: maximal 400 Dollar Risiko, Nokia 16 Dollar, Stop 14,50 Dollar, 1,50 Dollar je Aktie, also 250 Stück, mit etwas Spielraum für Kommissionen.
+- Am ersten Monatstag wird das Kapital neu gemessen, damit die erlaubte Stückzahl mit der Leistung steigt oder fällt.
+- Der Devisenhändler mit etwa gleich großen Gewinnen und Verlusten, 75 Prozent Treffern, 500.000 Dollar und 10 Millionen Dollar Kreditlinie hätte nach dem Positionsgrößen-Kapitel leicht 100 Millionen Dollar im Jahr verdienen können. Er konnte die Größe nicht handeln.
+- Webster Management war im September 1995 bei den Fonds über 10 Millionen Dollar die Nummer eins im Verhältnis von Risiko zu Ertrag. Ein Hauptgrund war das Wissen über die Positionsgröße und die Fähigkeit, darüber eine Methode mit sehr hohem Chance-Risiko-Verhältnis zu bauen.
+- Maricopa erreichte über fünf Jahre besser als 40 Prozent im Jahr und kaum einen Verlustmonat. Ein Teil des Geheimnisses war das Verständnis der Positionsgröße plus regelmäßige private Beratung.
+- Ray Kelly erreichte über acht Jahre 40 Prozent oder besser zusammengesetzt im Jahr und nur zwei Verlustmonate.
+- Long der nahe Eurodollar-Kontrakt und short ein Kontrakt ein Jahr weiter verhält sich wie eine Shortposition und braucht nur die Spread-Margin. Das ist ein Interkontrakt-Spread.
+- Die Margin für den Euromark-Spread betrug 600 D-Mark je Einheit, gegen 1.500 D-Mark für eine direkte Futureposition.
+- Butterflys sind für Off-Floor-Händler wegen der Kommissionen sehr teuer. Ein Floortrader in Eurodollars oder Euromarks kann sie wegen niedrigerer Kommissionen und seines Market-Maker-Vorteils nutzen.
+- Kelly legte einer großen Brokerfirma eine Strategie vor, die nach Abzug seiner Anteile 67 Prozent auf das Kapital netto brachte. Er brauchte drei Sparten, jede mit 30 Prozent Hurdle Rate. Keine nahm weniger, weil das das Bild der einzelnen Sparte schwächte, obwohl die Gesamtrendite der Firma stark stieg. In fast zwei Jahren Verhandlung fiel die Rendite von 67 auf 35 Prozent. Es standen mehrere zehn Millionen Dollar potenziellen Gewinns auf dem Spiel. Die Firma machte nie einen Trade.
+- Die Hurdle Rate ist die berechnete Mindestrendite, die der Spartenleiter akzeptiert, um einen Geschäftsvorschlag überhaupt zu prüfen.
+- Für die Dividenden-Reinvestitions-Arbitrage hatte Kelly selbst nicht genug Kapital.
+- Bei konstant 1,0 Prozent des aktuellen Eigenkapitals über 60 Versuche lag die Rendite bei 40,1 Prozent und der Peak-to-Trough-Drawdown bei 12,3 Prozent. Gegen den Erwartungswert verliert derselbe Satz 37 Prozent des Startkapitals, obwohl man in 64 Prozent der Fälle richtig liegt.
+- Ein Einsatz von 10.000 Aktien macht aus 1 Dollar Verlust je Aktie einen Verlust von 10.000 Dollar: 1 Prozent von 1.000.000 Dollar oder 50 Prozent von 20.000 Dollar.
+- Im 60-Prozent-Spiel mit 100 Dollar ist der Einsatz des gesamten Stake im ersten Zug zu groß. Drei Verluste bei jeweils 50 Prozent des Restes, etwa eine Chance von eins zu fünf, lassen 12,50 Dollar und einen nötigen Anstieg von 700 Prozent bis zum Breakeven.
+- Ein Zufallseinstieg per Münzwurf, ein nachgezogener Stop beim Dreifachen der Volatilität und ein 1-Prozent-Risikomodell liefen auf 10 Märkten, stets long oder short. Mit einem Kontrakt wurde in 80 Prozent der Läufe Geld verdient, mit dem 1-Prozent-Modell in 100 Prozent der Läufe, auch bei 100 Dollar je Kontrakt für Slippage und Kommissionen. Die Trefferquote lag bei 38 Prozent.
+- Tom Basso testete 1991 nach einem Seminarsatz, man könne mit Zufallseinstieg konsistent verdienen, wenn Ausstiege und Positionsgröße stimmen. Sein Test handelte vier Märkte, stets im Markt, und stieg nach jedem Ausstieg per Zufallssignal wieder ein. Die Ergebnisse wurden danach mit mehr Märkten nachgebaut.
+- In einem Seminar, das ohne Optimierung 100 Prozent je Jahr oder mehr suchte, erreichten die meisten das über ein System mit hohem Erwartungswert durch starke Ausstiege plus Money Management, das bis an die Grenze gestreckt wurde.
+- Der australische Systementwickler hatte nur Einstiege erforscht. Ihm wurde gesagt, er müsse mindestens so viel Zeit auf Gewinnausstiege verwenden wie auf den Einstieg und mindestens ebenso viel, eher mehr, auf das Position Sizing.
+- Zwei Trendfolger, Yen-Signal: Einer handelt einen Kontrakt je 50.000 Dollar und machte den größten Monatsgewinn der Firmengeschichte, 20 Prozent. Der andere begrenzt das Risiko auf 3 Prozent und ließ den Trade aus, weil das Exposure auf seinem Konto von 100.000 Dollar darüber lag. Er hatte keinen profitablen Monat. Wäre der Yen gegen den ersten gelaufen, hätte der zweite den großen Verlust vermieden.
+- Bei einem Kontrakt je 20.000 Dollar bricht das 55/21-System zusammen. Bei 30.000 Dollar liegt der Drawdown bei 80 Prozent, unter 50 Prozent Drawdown kommt man erst ab mindestens 70.000 Dollar.
+- Dieselben Dow-30-Signale, Long-only auf das Hoch der letzten 45 Tage, Ausstieg mit einem Trailing Stop von dreifacher Volatilität, Januar 1992 bis Juni 1997, eine Million Dollar und 0,5 Prozent Handelskosten, ergaben 595 Trades, 273 Gewinner und 322 Verlierer, also 45,9 Prozent Treffer. Nur die Positionsgröße unterscheidet die Ergebnisse.
+- Hundert Aktien je Signal brachten 32.567 Dollar, 0,58 Prozent jährliche zusammengesetzte Rendite und 0,75 Prozent maximalen Drawdown.
+- Hundert Aktien je 100.000 Dollar Equity brachten 237.457 Dollar und 7,13 Prozent maximalen Drawdown. Bei einer Million Dollar sind das 1.000 Aktien, bei zwei Millionen 2.000.
+- Equal Leverage mit willkürlich gewählten 3 Prozent je Position begrenzt jede Position auf 30.000 Dollar und brachte 231.121 Dollar, 3,86 Prozent jährlich und 3,72 Prozent maximalen Drawdown.
+- Ein Prozent Risiko, höchstens 10.000 Dollar anfängliche Risikoexposure je Aktie, brachte 1.840.493 Dollar, 20,92 Prozent jährliche zusammengesetzte Rendite und 14,14 Prozent maximalen Drawdown.
+- Ein halbes Prozent Volatilität über die Average True Range der letzten 10 Tage, höchstens 5.000 Dollar Exposure auf die laufende Volatilität je Position, brachte 2.109.266 Dollar, 22,93 Prozent jährlich und 16,61 Prozent maximalen Drawdown.
+- Dieselben Signale laufen damit von 32.567 Dollar bis 2.109.266 Dollar. Der gesamte Unterschied kommt von der Positionsgröße.
+- Joes früherer Coach riet, das Risiko an die Überzeugung zu knüpfen. Das scheiterte aus zwei Gründen. Erstens machte die größere Size in den hochüberzeugten Sichten ihn im Buch noch sichtbarer, und Trefferquote wie Gesamtprofitabilität lagen bei diesen Ideen niedriger als bei den randständigeren Trades. Zweitens war er am überzeugtesten in einer Serie, machte Geld mit kleinen Trades und vergrößerte dann erst, bis die Positionen herausgepickt wurden und die früheren Gewinne auslöschten.
+- Die historische Analyse zeigte: Erreichten Orders oder Positionen einen bestimmten Anteil des durchschnittlichen Ein-Minuten-Volumens, liefen die Chancen dramatisch gegen ihn. Bei hohem Volumen und hoher Buchliquidität waren auch größere Trades eher profitabel.
+- Eine Firma, die dem Portfoliomanager mit dem guten Jahr mehr Kapital zuteilt und dem Underperformer nicht, kann die Performance über die Zeit ebenso ausbluten wie die Hot-Hand-Anpassung des einzelnen Traders.
+- Kevin handelte in Zeiten maximaler Zuversicht die größte Größe, überzeugt, mit seiner Sicht recht zu haben, und ließ Trades weit gegen sich laufen, bevor er die Niederlage eingestand.
+- Bei normaler Größe war er gewissenhaft und hielt sich religiös an die Stops; am größten und damit am verwundbarsten für übergroße Drawdowns wurde er stur.
+- Der Eigentümer der Firma machte klar, dass dieses Verhalten aufhören müsse, sonst würde Kevin am Handel signifikanter Größe gehindert.
+- Eine Bestandsaufnahme zeigte Joe, dass das Hochskalieren der Positionen einen großen Teil seiner Verluste trug; ein Scalp in moderater Größe war viel wahrscheinlicher profitabel.
+- Dieses Muster war ihm vorher nicht aufgefallen, weil er die Muster hinter den erfolgreichen Trades nie aufgeschlüsselt hatte.
+- Charles begann in der neuen Firma mit nur bescheidenem Risiko und erhöhte es auch dann nicht deutlich, als er keine Zugkraft gewann. So blutete er langsam Kapital aus, statt tief in einem Loch zu stecken.
+- Je risikosensitiver Charles wurde und je länger er auf eine Bewegung in seine Richtung wartete, desto weiter sank die Trefferquote. Er verpasste gute Teile der Moves und setzte sich normalen, aber schmerzhaften Rücksetzern aus.
+- Die Makro-Traderin verkleinerte die Positionen, weitete die Stops und setzte Optionen ein, um längerfristige Sichten durchzuhalten. Anlass war, dass das Risiko nach Verlusten von nur einigen Prozent des Kapitals gekürzt werden konnte.
+- Tinas längerfristige Optionsstrukturen waren relativ risikoarm und brauchten nur minimale Zeit für Hedge oder Anpassung.
+- Steady Eddy ändert die Einsatzgröße kaum. Er sucht weder große Gewinne noch große Verluste, sondern moderate Einsätze mit möglichst viel Beständigkeit und eine positiv geneigte Gewinn-Verlust-Kurve. Das geht mit einer hohen Sharpe Ratio einher.
+- Emotional Edgar fadet die Herde mit großer Größe, wenn directionale Spekulanten offside sind. Er kann jederzeit einen guten Betrag verdienen und verlieren und erzielt überlegene absolute Renditen, während Eddy überlegene risikobereinigte Renditen erzielt.
+- Ein Trader schnitt deutlich schlechter ab, solange mehrere Trades gleichzeitig offen waren, als wenn er einen Trade fokussierte. Mehrere Positionen teilten die Aufmerksamkeit und nahmen ihn aus dem Flow.
+- Ein Scalper von Commodity-Future-Spreads mit sehr kurzem Gamma-Profil hatte 80 Prozent Gewinntage. Nach zwei Verlusttagen in Folge fragte das Management, ob er kleiner handeln solle. Bei 20 Prozent Verlusttagen sind zwei Verlusttage hintereinander nicht ungewöhnlich.
+- Der Manager schlug nicht eine Kelly-Kürzung vor, weil das Konto durch die Verluste kleiner geworden war, sondern eine willkürliche Kürzung der Größe um 50 Prozent. Kleiner zu handeln zeigte nur, dass er mit dem Trade nicht wirklich einverstanden war.
+- Zwischen einem Verlust von 200.000 Dollar und einem Gewinn von 400.000 Dollar wird die Größe eines neuen Betriebs zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Nach einem Quartal können Gewinne über 400.000 Dollar mehr Kapital für diesen Trade rechtfertigen. Gewinne zwischen 0 und 200.000 Dollar lassen die Zuteilung auf dem Anfangsniveau. Verluste über 250.000 Dollar sind Anlass, den Handel zu stoppen.
+- default_qty_value gleich 100000 in der Strategy-Funktion ließ dieselbe Kreuzungsstrategie 374.353,5 Prozent Nettogewinn anzeigen.
+- Bei POLS/BUSD wurden aus Versehen 850 statt 880 Dollar eingesetzt, und gehandelt wurde das USDT-Paar im Hauptkonto statt der vorgesehenen Paarung.
 
 ## Unterschiedliche Quellenpositionen
 
+- O'Neil behandelt nicht den Betrag je Position, sondern die Zahl der Aktien: sechs oder sieben selbst in einem Multimillionenportfolio, vier oder fünf bei 20.000 bis 160.000 Dollar, drei bei 5.000 bis 20.000 Dollar und wahrscheinlich zwei darunter.
+- Bei O'Neil haben sehr kleine Konten zwei Einheiten von vielleicht 1.500 Dollar oder weniger. Ab etwa 5.000 Dollar werden es drei Einheiten, jede soll gegen mindestens 4.000 Dollar wachsen, und fünf solche Einheiten sind 20.000 Dollar. Die Zahl der Einheiten bleibt, bis eine Einheit etwa 25.000 bis 50.000 Dollar erreicht. Bei 50.000 Dollar je Einheit kann man auf sechs oder sieben Einheiten gehen.
+- Buffett will nur wenige Unternehmen, die seine Ausnahmekriterien erfüllen, und davon so viel wie möglich, weil er nicht zu verkaufen plant. Weitere Unternehmen kommen hinzu, sobald sie die Kriterien erfüllen.
+- Die Foolish Four kaufen nur vier Aktien. Eine Einheit ist doppelt so groß wie die übrigen und kauft die Aktie mit der zweithöchsten Dividendenrendite im Dow 30. Die übrigen Einheiten sind gleich und halb so groß. Ohne Ausstiegspunkt lässt sich das über die Positionsgröße schwer verbessern.
 
 ## Eigene Erkenntnisse
 
@@ -217,5 +1162,147 @@ aktualisiert: 2026-11-01
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 76–95 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-006-p076-p095|S. 76–95]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 119–138 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-009-p119-p138|S. 119–138]]
 - Algorithmic Trading (Winning Strategies and Their Rationale) -- Chan, Ernest P_ -- 2013 may 22 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781118676998 -- e374e4354dcd660c7bc666e0297a580b -- Anna’s Archive.pdf, S. 199–214 → [[Trading/Pilot/blocks/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p/algorithmic-trading-winning-strategies-and-their-rationale-chan-ernest-p-block-015-p199-p214|S. 199–214]]
+- Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 153–172 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-009-p153-p172|S. 153–172]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-002-p020-p039|S. 20–39]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 96–115 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-006-p096-p115|S. 96–115]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 20–39 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-002-p020-p039|S. 20–39]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 39–58 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-003-p039-p058|S. 39–58]]
+- Inefficient Markets_ An Introduction to Behavioral Finance -- Andrei Shleifer -- Oxford University Press USA, Oxford, 2000 -- Oxford University Press, -- isbn13 9780191521928 -- d0878a2a107a74bb53d441ea1bcc5fbb -- A.pdf, S. 58–77 → [[Trading/Pilot/blocks/inefficient-markets/inefficient-markets-block-004-p058-p077|S. 58–77]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 39–58 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-003-p039-p058|S. 39–58]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 58–77 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-004-p058-p077|S. 58–77]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 229–248 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-013-p229-p248|S. 229–248]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-010-p172-p191|S. 172–191]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-011-p191-p210|S. 191–210]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 210–229 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-012-p210-p229|S. 210–229]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 229–248 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-013-p229-p248|S. 229–248]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 248–267 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-014-p248-p267|S. 248–267]]
+- Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 286–305 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-016-p286-p305|S. 286–305]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 101–116 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-008-p101-p116|S. 101–116]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 117–136 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-009-p117-p136|S. 117–136]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 39–58 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-003-p039-p058|S. 39–58]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 96–115 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-006-p096-p115|S. 96–115]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 115–134 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-007-p115-p134|S. 115–134]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 438–457 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-024-p438-p457|S. 438–457]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 42–52 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-004-p042-p052|S. 42–52]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 87–106 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-007-p087-p106|S. 87–106]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 106–118 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-008-p106-p118|S. 106–118]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 119–138 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-009-p119-p138|S. 119–138]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 138–150 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-010-p138-p150|S. 138–150]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 151–170 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-011-p151-p170|S. 151–170]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 170–182 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-012-p170-p182|S. 170–182]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 183–202 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-013-p183-p202|S. 183–202]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 202–214 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-014-p202-p214|S. 202–214]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 215–234 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-015-p215-p234|S. 215–234]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 247–266 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-017-p247-p266|S. 247–266]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 266–280 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-018-p266-p280|S. 266–280]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 281–300 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-019-p281-p300|S. 281–300]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-001-p001-p020|S. 1–20]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-002-p020-p039|S. 20–39]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-003-p039-p058|S. 39–58]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 58–77 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-004-p058-p077|S. 58–77]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 77–96 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-005-p077-p096|S. 77–96]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-006-p096-p115|S. 96–115]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 115–134 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-007-p115-p134|S. 115–134]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 134–153 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-008-p134-p153|S. 134–153]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 153–172 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-009-p153-p172|S. 153–172]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-010-p172-p191|S. 172–191]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-011-p191-p210|S. 191–210]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-012-p210-p229|S. 210–229]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-013-p229-p248|S. 229–248]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-014-p248-p267|S. 248–267]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-015-p267-p286|S. 267–286]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-016-p286-p305|S. 286–305]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-017-p305-p324|S. 305–324]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-018-p324-p343|S. 324–343]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-019-p343-p362|S. 343–362]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-020-p362-p381|S. 362–381]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-021-p381-p400|S. 381–400]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 400–419 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-022-p400-p419|S. 400–419]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 419–438 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-023-p419-p438|S. 419–438]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 438–457 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-024-p438-p457|S. 438–457]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 457–476 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-025-p457-p476|S. 457–476]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 476–495 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-026-p476-p495|S. 476–495]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 495–514 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-027-p495-p514|S. 495–514]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 514–533 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-028-p514-p533|S. 514–533]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 533–552 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-029-p533-p552|S. 533–552]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 552–571 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-030-p552-p571|S. 552–571]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 571–590 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-031-p571-p590|S. 571–590]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 590–609 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-032-p590-p609|S. 590–609]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 609–628 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-033-p609-p628|S. 609–628]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 628–647 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-034-p628-p647|S. 628–647]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 647–666 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-035-p647-p666|S. 647–666]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 666–685 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-036-p666-p685|S. 666–685]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 685–704 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-037-p685-p704|S. 685–704]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 704–723 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-038-p704-p723|S. 704–723]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 723–742 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-039-p723-p742|S. 723–742]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 742–761 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-040-p742-p761|S. 742–761]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 761–780 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-041-p761-p780|S. 761–780]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 780–799 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-042-p780-p799|S. 780–799]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 799–818 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-043-p799-p818|S. 799–818]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 818–837 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-044-p818-p837|S. 818–837]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 837–856 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-045-p837-p856|S. 837–856]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 856–875 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-046-p856-p875|S. 856–875]]
+- The Kelly capital growth investment criterion _ theory and -- Leonard C_ Maclean, Edward O_ Thorp, W_ T_ Ziemba, Leonard -- World Scientific Handbook -- isbn13 9781283148344 -- bec576e26410d0c695fd5b867d08ec4f -- An.pdf, S. 875–883 → [[Trading/Pilot/blocks/the-kelly-capital-growth-investment-criterion/the-kelly-capital-growth-investment-criterion-block-047-p875-p883|S. 875–883]]
+- The New Trading For a Living.pdf, S. 20–39 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-002-p020-p039|S. 20–39]]
+- The New Trading For a Living.pdf, S. 39–58 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-003-p039-p058|S. 39–58]]
+- The New Trading For a Living.pdf, S. 96–115 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-006-p096-p115|S. 96–115]]
+- The New Trading For a Living.pdf, S. 172–191 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-010-p172-p191|S. 172–191]]
+- The New Trading For a Living.pdf, S. 210–229 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-012-p210-p229|S. 210–229]]
+- The New Trading For a Living.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-015-p267-p286|S. 267–286]]
+- The New Trading For a Living.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-016-p286-p305|S. 286–305]]
+- The New Trading For a Living.pdf, S. 305–324 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-017-p305-p324|S. 305–324]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-021-p381-p400|S. 381–400]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 58–77 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-004-p058-p077|S. 58–77]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-001-p001-p020|S. 1–20]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-002-p020-p039|S. 20–39]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 41–50 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-004-p041-p050|S. 41–50]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 51–63 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-005-p051-p063|S. 51–63]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 64–74 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-006-p064-p074|S. 64–74]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 76–92 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-008-p076-p092|S. 76–92]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 127–146 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-011-p127-p146|S. 127–146]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 146–158 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-012-p146-p158|S. 146–158]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 343–362 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-019-p343-p362|S. 343–362]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 362–381 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-020-p362-p381|S. 362–381]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 381–400 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-021-p381-p400|S. 381–400]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 457–476 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-025-p457-p476|S. 457–476]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-007-p115-p134|S. 115–134]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 335–354 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-020-p335-p354|S. 335–354]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 354–373 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-021-p354-p373|S. 354–373]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 392–411 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-023-p392-p411|S. 392–411]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 430–449 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-025-p430-p449|S. 430–449]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 20–31 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-002-p020-p031|S. 20–31]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 163–175 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-013-p163-p175|S. 163–175]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 246 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-031-p246-p246|S. 246]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 285 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-049-p285-p285|S. 285]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 286 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-050-p286-p286|S. 286]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 153–172 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-009-p153-p172|S. 153–172]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 191–210 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-011-p191-p210|S. 191–210]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 229–248 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-013-p229-p248|S. 229–248]]
 
 ## Verwandte Themen

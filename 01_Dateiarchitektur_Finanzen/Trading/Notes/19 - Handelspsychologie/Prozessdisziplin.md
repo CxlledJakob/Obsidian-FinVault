@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-18
 ---
 
 # Prozessdisziplin
@@ -18,6 +18,8 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Ein System ist ein Satz Regeln, um Trades zu finden, einzusteigen und auszusteigen. Jeder ernsthafte Trader hat eines oder mehrere.
+- Streng definierte Systeme mit sehr wenig Raum für persönliches Urteil heißen mechanisch. Systeme mit viel Raum für persönliche Entscheidungen heißen diskretionär.
 
 ## Kernaussagen
 
@@ -92,17 +94,555 @@ aktualisiert: 2026-11-05
 - Ein Anlageprozess, der sagt, welche Aktien long zu gehen sind, sagt vermutlich auch, welche short zu gehen sind. Die Long-only-Beschränkung ist zu brechen, wenn die Short-Kosten unter dem zusätzlichen Prozent aus dem Short der sechs ertragsschwächsten Länder liegen.
 - Die Zukunft des Fondsmanagements ist teils rückwärtsgewandt, mit der Rückkehr zu Balanced Funds und weiten Mandaten, und teils umwälzend, mit dem Ende des passiven Investierens und der Benchmark. Das Ziel werden absolute Renditen sein.
 - Ein Value-Bias liefert eher eine vernünftige Sicherheitsmarge als der Versuch, den Stil zu rotieren. Stilrotation ist ohne perfekte Voraussicht, die allen Anlegern fehlt, nicht oft profitabel.
+- Ein strenger Handelsprozess, der das Risiko vollständig erfasst, ist entscheidend für den langfristigen Erfolg, ob diskretionär, systematisch oder hochfrequent.
+- Die größten Trader nutzten verschiedene Strategien. Gemeinsam war ein strenger Prozess und die Fähigkeit, Verluste zu nehmen und sich zu erholen.
+- Kein Prozess ist vollkommen. Jeder Trader sucht den Prozess, der ihm am besten liegt, und der Prozess soll sich weiterentwickeln, so wie Menschen sich ändern.
+- Es gibt keine richtige oder falsche Strategie. Man wählt die passende und hält den Prozess konsistent.
+- Vom Weg abzukommen ist leicht, diszipliniert zu bleiben verlangt eine dauernde Anstrengung. Zu meiden, wo andere falsch liegen, sichert den Anlageerfolg nahezu.
+- Value Investing verlangt viel harte Arbeit, ungewöhnlich strenge Disziplin und einen langfristigen Anlagehorizont. Dieses Buch allein macht niemanden zum erfolgreichen Value-Investor. Wenige sind willens und fähig, genug Zeit und Mühe aufzuwenden, und nur ein Bruchteil hat die passende Geisteshaltung.
+- Es gibt keine narrensichere Formel. Das Buch ist ein Bauplan, der bei sorgfältiger Befolgung eine gute Möglichkeit von Anlageerfolg bei begrenztem Risiko bietet.
+- Manche Anleger merken sich ein paar Formeln oder Regeln und wirken oberflächlich kompetent, verstehen aber nicht, was sie tun. Über viele Finanzmarkt- und Konjunkturzyklen genügt es nicht, ein paar Regeln zu beachten, weil sich zu viel zu schnell ändert. Nötig ist, die Begründung der Regeln zu verstehen, damit klar wird, warum sie wirken, wenn sie wirken, und warum nicht, wenn nicht.
+- Anlageerfolg lässt sich nicht in einer mathematischen Gleichung oder einem Computerprogramm einfangen.
+- Die größte Herausforderung ist, nur bei attraktiven Preisen zu kaufen und zu verkaufen, wenn sie es nicht mehr sind, und den kurzfristigen Performance-Rausch zu meiden.
+- Buffett hat oft beobachtet, dass Value Investing kein Begriff ist, den man allmählich lernen und anwenden kann. Entweder wird er auf einmal aufgenommen und übernommen, oder er wird nie wirklich gelernt.
+- Sobald man eine Value-Strategie übernimmt, beginnt jedes andere Anlageverhalten wie Glücksspiel zu wirken.
+- Die Value-Disziplin wirkt einfach genug, ist für die meisten Anleger aber schwer zu begreifen oder einzuhalten.
+- Viele verbreitete Ansätze sind keine kohärenten Anlageprogramme, sondern ähneln Spekulation oder Glücksspiel und bieten eine beträchtliche Chance auf erheblichen wirtschaftlichen Verlust.
+- Value Investing ist einfach zu verstehen und schwer umzusetzen. Value-Investoren sind keine hochkomplexen Analytiker, die mit komplizierten Computermodellen Gelegenheiten suchen oder den inneren Wert schätzen. Der schwierige Teil ist Disziplin, Geduld und Urteil.
+- Beim Investieren ist es nie falsch, die Meinung zu ändern. Falsch ist nur, die Meinung zu ändern und nichts daraus zu machen.
+- Bottom-up-Anleger erkennen einfach und genau, wann der ursprüngliche Grund einer Anlage nicht mehr gilt: wenn der innere Wert sich ändert, wenn das Management sich als unfähig oder korrupt erweist oder wenn der Kurs den Unternehmenswert voller abbildet. Ein disziplinierter Anleger bewertet dann neu und verkauft gegebenenfalls.
+- Top-down-Anleger tun sich schwer zu erkennen, wann ihre Wette nicht mehr gilt. Wer auf fallende Zinsen setzt und die Zinsen steigen, hat keine klaren Gründe für die Umkehr; die Wette kann sich noch als richtig erweisen oder auch nicht. Urteile über den Wert lassen sich dagegen leicht erneut bestätigen.
+- Value Pretenders verletzen die konservativen Vorgaben des Value Investing durch aufgeblähte Unternehmensbewertungen, Überzahlung und das Fehlen einer Sicherheitsmarge.
+- Der erste und vielleicht wichtigste Schritt ist zu wissen, wo man sucht. Wer Tausende Abschlüsse, die Berichte Hunderter Analysten und die Kurse vieler Aktien und Anleihen durcharbeitet, verbringt nahezu die ganze Zeit mit fair bepreisten Papieren ohne besonderes Interesse.
+- Gute Ideen sind selten und müssen beharrlich aufgestöbert werden. Sie kommen nicht mühelos aus den Empfehlungen von Wall-Street-Analysten oder aus noch so klug programmierten Computern, auch wenn beides manchmal zeigt, wo die Jagd lohnt.
+- Gelegentlich sind attraktive Gelegenheiten so zahlreich, dass nur die verfügbaren Mittel begrenzen. Typischerweise ist ihre Zahl viel kleiner. Wer vorher weiß, wo die besten Gelegenheiten wahrscheinlich entstehen, erspart sich die oft fruchtlose Musterung der gewöhnlichen Mehrheit.
+- Value Investing umfasst drei Nischen: Papiere mit Abschlag zum Breakup- oder Liquidationswert, Rate-of-Return-Situationen und Asset-Conversion-Gelegenheiten.
+- Computer-Screening kann Aktien mit Abschlag zum Liquidationswert finden. Datenbanken können veraltet oder ungenau sein, deshalb ist der Output zu prüfen.
+- Die Recherche endet nicht mit dem scheinbaren Schnäppchen. Zu klären ist, warum es verfügbar wurde. Es ist auf Fehler zu prüfen und erneut zu prüfen: Eventualverbindlichkeiten, anhängige Prozesse oder ein überlegenes Produkt eines Wettbewerbers. Ist der Grund der Unterbewertung klar benannt, wird die Anlage besser, weil der Ausgang prognostizierbarer ist.
+- Anleger müssen nicht auf jeden Wurf schlagen. Selektivität verbessert die Ergebnisse. Wer sich auf das beschränkt, was er versteht, hat einen erheblichen Vorteil gegenüber allen anderen.
+- Manche Anleger wollen vollständiges Wissen über eine bevorstehende Anlage; zwei Mängel bleiben: ein Teil der Information ist immer unerreichbar, und selbst die Kenntnis aller Fakten würde nicht notwendig Gewinn bringen.
+- Fundamentalanalyse ist nützlich, folgt aber der 80/20-Regel: die ersten 80 Prozent der verfügbaren Information werden in den ersten 20 Prozent der aufgewendeten Zeit gesammelt, und der Wert vertiefter Analyse unterliegt abnehmenden Grenzerträgen.
+- Geschäftsinformation verdirbt schnell, weil sich Konjunktur, Branchen und Ergebnisse ändern; die Suche nach aktueller, erst recht vollständiger Information endet nie, und andere Marktteilnehmer sammeln zugleich und schmälern den Informationsvorsprung.
+- Die meisten Anleger streben vergeblich nach Gewissheit und Präzision und meiden Lagen, in denen Information schwer zu beschaffen ist; hohe Unsicherheit geht häufig mit niedrigen Preisen einher, und bis die Unsicherheit gelöst ist, sind die Preise voraussichtlich gestiegen.
+- Anleger profitieren häufig von Entscheidungen bei unvollständigem Wissen und werden für das Tragen der Unsicherheit gut entlohnt; die Zeit für das letzte offene Detail kann die Chance kosten, zu Preisen zu kaufen, die trotz unvollständiger Information eine Sicherheitsmarge bieten.
+- Research reduziert große Informationshaufen auf handhabbare und trennt Weizen von Spreu; es gibt viel Spreu und sehr wenig Weizen.
+- Der Research-Prozess erzeugt selbst keine Gewinne; sie entstehen später, und oft ist die heutige Recherche nur Vorarbeit, weil keine sofortige Kaufgelegenheit besteht.
+- Ein Anlageprogramm hält nicht lange durch, wenn nicht fortlaufend hochwertige Research geleistet wird.
+- Jede Nebenbedingung eines Optimierungsproblems senkt den optimalen Zielfunktionswert.
+- Jeder institutionelle Zwang senkt tendenziell die Rendite einer Strategie, wenn nicht auch ihre Sharpe Ratio.
+- Long-only-Strategien sind oft leichter zu finden, einfacher, profitabler und in kleiner Größe nicht riskanter als marktneutrale, können in einem quantitativen Fonds aber verboten sein.
+- Weitere Zwänge können Futures verbieten, neben Marktneutralität auch Sektorneutralität verlangen oder eine Momentum-Strategie fordern, obwohl Mean Reversion funktionieren würde.
+- Manche Zwänge dienen dem Risikomanagement, viele andere sind Launen, Marotten und Vorurteile des Managements.
+- Manche vorgesetzten Manager quantitativer Fonds sind quantitativ wenig bewandert und entscheiden an quantitativen Theorien vorbei.
+- Nach ersten Gewinnen können sie enormen Druck ausüben, schnell zu skalieren. Bei Verlusten können sie die Liquidation und das sofortige Aufgeben der Strategie erzwingen. Keiner dieser Eingriffe ist mathematisch optimal.
+- Der Vorteil des unabhängigen Händlers gilt, wenn mit Disziplin und Sorgfalt gehandelt wird und er emotional fähig ist, die quantitative Disziplin zu halten.
+- Strategien verlieren mit der Zeit ihre Kraft, wenn mehr Händler sie aufgreifen. Es braucht fortlaufende Forschung für neue Strategien.
+- Umbrüche und große Regimewechsel, etwa einmal im Jahrzehnt, können einzelne Strategien plötzlich töten. Auf schnelles Wachstum folgen die stetigen, wenig spektakulären Renditen eines reifen Geschäfts.
+- Value Investing ist kein mechanisches Werkzeug zur Schnäppchensuche, sondern eine umfassende Philosophie aus gründlicher Fundamentalanalyse, langfristigen Ergebnissen, Risikobegrenzung und Widerstand gegen die Massenpsychologie.
+- In euphorischen Zeiten sind wenige diszipliniert genug, strenge Standards der Bewertung und der Risikoaversion zu halten.
+- Value Investing ist kein Malen nach Zahlen; Skepsis und Urteil bleiben nötig, auch wenn Formeln wie der Net-Working-Capital-Test die Analyse stützen.
+- Graham und Dodd wollten Grundsätze, die die Probe der stets rätselhaften Zukunft bestehen.
+- Weil sich nicht sicher sagen lässt, was der Markt tut, ist einer Value-Philosophie jederzeit zu folgen, auch wenn sie in einem steigenden Markt unnötig scheint.
+- Neue Unsicherheiten können den Gegenstand der Analyse verkomplizieren, sollen aber nach Graham und Dodd ihre Grundlagen und Methoden nicht ändern.
+- Der leichte Teil ist, einen Veränderungsprozess anzustoßen. Die eigentliche Herausforderung ist, die Veränderung aufrechtzuerhalten.
+- Der Fehler der meisten populären Schriften und Praktiken in Psychologie und Coaching ist, dass sie auf den Start der Veränderung angelegt sind und andere Anstrengungen für das Durchhalten nicht vorbereiten.
+- Der Schlüssel erfolgreichen Coachings ist, Veränderung zur Routine zu machen, sodass neue Verhaltensweisen zur zweiten Natur werden.
+- Ist das Ziel nur ein Wunsch, verfolgt man es, bis das Begehren nachlässt. Ist es ein brennendes Muss, wird es zum organisierenden Prinzip und zum Lebensfokus.
+- Es genügt nicht, Ziele zu setzen. Man muss sie fühlen, um sie zu leben.
+- Ohne einen klaren Weg von der Person, die man ist, zu der, die man werden will, kann man als Agent der eigenen Veränderung nicht erfolgreich sein.
+- Trading verlangt einen Geist, der frei ist, Daten zu verarbeiten und die passende Handlung zu wählen. Mechanisch alte Skripte wiederzuerleben heißt, keinen freien Willen mehr zu haben.
+- Menschen ändern sich am ehesten, wenn sie bereit sind, und sie sind bereit, wenn sie erkennen, dass sie sich ändern müssen. Prochaska und DiClemente zeigen, dass die Wahrscheinlichkeit der Änderung an dieser Bereitschaft hängt.
+- Emotionale Verbindung zu den Folgen des eigenen Verhaltens kultiviert das Bedürfnis, sich zu ändern.
+- Veränderung tritt nach der psychologischen Forschung am ehesten ein, wenn man sie aktiv verfolgt, also neue Muster tut, nicht nur über Veränderung redet oder nachdenkt.
+- Man ändert das Verhalten nicht, indem man den Geist ändert. Man beginnt anders zu denken, sobald man neue Verhaltensmuster ausführt.
+- Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten.
+- Erfolgreiches Coaching heißt, am Halten der Veränderung so hart zu arbeiten wie am Anstoßen. Der Feind der Veränderung ist der Rückfall.
+- Die richtigen Handelsverhalten beginnen als Regeln und werden zu Gewohnheiten.
+- Automatische Verhalten brauchen keine Anstrengung und keine Bindung mentaler Mittel. Muss man sich die Regel bei jeder Lage erst abringen, ist man belastet, und die volle Aufmerksamkeit liegt nicht auf der Lage.
+- Eine große Stärke des Geistes ist, Regeln zu automatisieren, damit mentale und körperliche Mittel ganz der Herausforderung gelten und man ihr unter Selbstkontrolle, also unter Regelsteuerung, begegnet.
+- Regeln werden durch Wiederholung zur Gewohnheit, wie das Zähneputzen, das keine Erinnerung und keine besondere Motivation mehr braucht. Dieselbe Automatik wird im Handel angestrebt: die Regeln brauchen keine besondere Aufmerksamkeit und keine besondere Mühe.
+- Einmal überlernte Verhaltensmuster bleiben unabhängig vom emotionalen Zustand. Das ist echte Selbstkontrolle.
+- Gutes Selbstcoaching korrigiert Handelsprobleme. Großes Selbstcoaching entwickelt Routinen, die Probleme gar nicht erst entstehen lassen. Das zeigt sich in der Stimmung und im starken Rückgang großer Verlusttrades, -tage und -wochen.
+- Schlechte Ausführung, schlechtes Risikomanagement und schlechtes Trade-Management sind für einen großen Teil emotionaler Belastung verantwortlich. Der Handel wirkt auf die Psychologie so sehr wie die Psychologie auf den Handel.
+- Jede unveränderliche Regelmenge für Stops, Ziele und Positionsgröße ohne Anpassung an die Volatilität erzeugt bei Volatilitätswechseln stark unterschiedliche Ergebnisse und damit emotionale Volatilität.
+- Positiv oder negativ über das Ergebnis einer laufenden Leistung zu denken stört den Vollzug. Der Experte ist ganz in der Ausführung absorbiert. Die Ergebnisse kümmern sich um sich selbst, wenn der Fokus auf dem Tun liegt.
+- Affirmationen, man werde Geld verdienen, und das Hineinreden in positive Erwartungen lassen den Fokus auf dem Ergebnis und stören die Ausführung weiter.
+- Was die Absorption trägt, ist das Wissen, Rückschläge handhaben zu können, nicht positives Denken.
+- Guter Handel ist reine Intentionalität, ein gerichteter Willensakt. Für den aktiven Trader ist vorher geplant, wo Gelegenheit gesucht, wo zurückgelehnt, wo Gewinn genommen und wo Verlust begrenzt wird.
+- Intentionalität ist die Fähigkeit, zweckhafte Tätigkeit über die Zeit aufrechtzuerhalten: Aufmerksamkeit und Konzentration zu halten, eine Folge von Tätigkeiten auf ein gewähltes Ende zu koordinieren und beharrlich verschiedene Ansätze zu versuchen, bis eine Lösung da ist.
+- Fehlt Energie, fehlt Fokus. Fehlt Fokus, fehlt Intentionalität. Fehlt Intentionalität, fehlt die Fähigkeit, Handelsplänen zu folgen.
+- Bei Erschöpfung wird man passiv, antwortet auf Ereignisse statt sie zu machen, vernachlässigt die Recherche, kalibriert Risiko und Belohnung nicht und fällt auf einfache Heuristiken zurück.
+- Passives Handeln ist der Mausklick ohne anstrengendes, gerichtetes Denken. Dabei werden die mentalen Muskeln nicht benutzt. Wer auf Autopilot lebt, lässt sie verkümmern.
+- Nach Elkonon Goldberg in The Executive Brain sind Aufmerksamkeit, Planung und Schlussfolgern Funktionen des frontalen Kortex. Das Gehirn ist plastisch: Nutzung übt diese Regionen und stärkt sie, wie das Gym Muskel und Ausdauer baut. Zu einem Zeitpunkt ist die Menge an Intentionalität relativ fest, man ermüdet und muss ruhen. Über die Zeit baut anstrengende, gerichtete Mühe die Kapazität für Absicht.
+- Eine Form von Intentionalität zu kultivieren hebt die Selbststeuerung in anderen nicht notwendig. Hochfrequente Daytrader halten erstaunliche Aufmerksamkeit für Bids, Offers, Upticks und Downticks und sind oft unfähig, die Mühe aufzubringen, sich über die Zeit zu beobachten oder Märkte systematisch auf Trends und Themen zu prüfen.
+- Talente führen zu Interessen, zu Vertiefung im Fertigkeitsaufbau, zu Kompetenz, zu weiterem Flow und schließlich zu Elite-Leistung. Ohne Flow haben Talente keinen Ort. Außerhalb der Nische aus Talent, Interesse und Fertigkeit gibt es selten Flow, wenig Wohlbefinden und keinen Antrieb, die Mühe durchzuhalten. Dann fehlt die Intentionalität, und man fragt sich, warum Pläne nicht gehalten werden oder impulsive Trades einen sabotieren.
+- Die Lernkurven der Elite kultivieren Intentionalität, während sie Fertigkeiten bauen. Über die Zeit können Elite-Performer mit ihren Fertigkeiten mehr tun als andere.
+- Csikszentmihalyi fand, dass Flow aus völliger Absorption kommt und bei kreativen Menschen selbst zur psychologischen Belohnung wird. Dean Keith Simonton fand, dass große Personen über Disziplinen hinweg ungewöhnlich produktiv sind, weil sie das Arbeiten in der Zone so beherrschen, dass anhaltende Mühe selbst zum gewünschten Ende wird. Die Produktivität ist das Nebenprodukt einer positiven Sucht nach dem Hoch der Zone.
+- Echte Resilienz ist das Befolgen grundlegender, erprobter Pläne und Strategien, nicht das impulsive Hin- oder Weglaufen vom Risiko.
+- Den eigenen Tradingplänen zu folgen bleibt nötig, auch wenn sie nicht perfekt sind und zeitweise schlecht funktionieren. Vertrauen in das eigene Urteil entsteht nicht, indem Überzeugungen aufgegeben und die eigenen Wahrnehmungen widersprochen werden.
+- Je klarer die Marktsicht ist und je genauer die Handlungen unter verschiedenen Szenarien samt den Begründungen der Trades kartiert sind, desto leichter wird nach dem eigenen Urteil gehandelt und der eigene Fortschritt in der Erfahrung sichtbar.
+- Wer nach Heiligen Gralen greift, statt sich auf eigene Planung und eigenes Urteil zu stützen, tauscht den Wunsch nach einem schnellen, leichten Treffer gegen den schwierigeren Aufbau von Können im Lesen und Umsetzen von Marktmustern.
+- Jeder große Trader, den der Autor kannte, hat eine Sicht und ein Bündel von Methoden, die unverwechselbar seine eigenen sind. Die Strategie wird der jeweiligen Lage angepasst, nicht ein einziges Verfahren in allen Märkten wiederholt.
+- Wirtschaftlicher Erfolg ist Wirkung, nicht Ursache. Erfahrene Trader bauen die Laufbahn darauf, die Märkte selbst zu durchdringen und ihren Ideen und der Evidenz ihrer Sinne treu zu bleiben. Mit nur geliehenen Ideen fehlt die Zuversicht, Widrigkeiten durchzustehen.
+- Wer eine Trade-Idee nicht bis zum geplanten Schluss umsetzt, untergräbt das Vertrauen, weil das Vertrauen in diese Idee nie entstehen kann.
+- Den Profi erkennt man am Schließen eines Verlusttrades: der Ausstieg ist automatisch und kein Anlass zur Bestürzung. Verlust ist akzeptierter Teil des Spiels. Gute Trader lernen daraus, revidieren die Marktsicht, und ein Verlusttrade kann den nächsten Gewinner vorbereiten.
+- Positionen sollen die Überzeugungen ausdrücken. Eine starke Idee wird wenigstens mit einem kleinen Stück der maximalen Größe genommen, statt auf den perfekten Einstieg zu warten.
+- Im schlechten Coping wird der erste Verlust nicht analysiert, sondern durch einen zweiten schlechten Trade ausgeglichen.
+- Selbstbeobachtung ist die Grundlage der anderen Selbstcoaching-Techniken, weil sie zeigt, was zu ändern ist. Ein Muster, das nicht bewusst ist, lässt sich nicht ändern. Ziele ohne Selbstbeobachtung bleiben gute Vorsätze.
+- Der beste Vorhersagewert für das Scheitern im Handelsberuf ist die Unfähigkeit, die Selbstbeobachtung durchzuhalten.
+- Keine Form von Coaching baut die Persönlichkeit um. Änderbar ist, wie sie ausgedrückt wird: Schwächen umgehen und Stärken ausbauen, sodass die Grundpersönlichkeit und die Fertigkeiten so konstruktiv wie möglich zum Zug kommen.
+- Alle großen Beratungsansätze scheinen wirksamer als gar keine Beratung, aber keiner ist über Personen und Probleme hinweg durchgehend besser. Sie scheinen aus vielen derselben Gründe zu wirken.
+- Gesucht werden Muster, nicht Einzelfälle. Je gutem Tag werden ein paar richtige Dinge notiert und geprüft, was sich wiederholt; bei schlechten Tagen die Fehler, die über die Zeit wiederkehren. Bearbeitet wird, was ins Auge springt, nicht die Spitzfindigkeit.
+- Vage Vorsätze wie disziplinierter werden scheitern. Gebraucht werden konkrete Verhaltensweisen.
+- Im eigenen Vergleich liefen Anfangspositionen am besten, die weder zu groß noch zu klein waren. Zu frühe Morgen- und spätere Nachmittagstrades liefen schlechter als solche nach den ersten Minuten, in denen der Markt sich sortiert. Besser waren kürzere Halte mit klaren Zielen und Stops, und ein klares längerfristiges Bild für die kurzfristigen Einstiege.
+- Der absolut schlechteste eigene Handel war, zu Tagesbeginn eine starke Sicht zu haben, sie im Verlauf nicht anzupassen und weiter gegen den Trend zu handeln.
+- Wirksame Ziele sind Prozessziele, nicht absolute Ergebnisse wie eine Million Dollar oder vom Handel leben zu können. Diese können motivieren, sagen aber nicht, was heute und morgen zu tun ist. Kontrollierbar ist der Prozess, nicht das Ergebnis, wenn der Markt anomal läuft.
+- Die besten Tagesziele betonen, gut zu handeln. Ziele dürfen nicht so eng sein, dass sie nur eine seltene Lage treffen, etwa Käufer zu sein, wenn Put/Call-Ratios 100-Tage-Hochs erreichen, und nicht so vage, dass sie keine Handlung leiten, etwa seltener zu handeln.
+- Ein Ziel, das nicht Tag für Tag über mindestens mehrere Wochen bearbeitet wird, wird kaum zur Gewohnheit. Höchstens etwa drei Ziele auf einmal mit gleichbleibender Intensität, oft weniger. Priorität haben die ein oder zwei Unterschiede, die den größten Unterschied machen.
+- Der Lösungsfokus fragt, was heute richtig gelaufen ist und was diese Woche besser war als die letzte, und tut mehr von dem, was wirkt. Fehler, die man nicht macht, sind die Ausnahmen, die zeigen, wie das Problemmuster konsistenter vermieden wird.
+- Nur Schwächen zu verbessern bringt sie höchstens auf Durchschnitt. Stärken auszureizen und Schwächen zu umgehen erzeugt die beste Performance. Paper- oder Simulationshandel und das Ausprobieren verschiedener Stile und Märkte machen die eigenen Stärken sichtbar.
+- Gut und schlecht werden am Prozess gemessen: Setups mit nachgewiesenem Edge, passende Größe, geführtes Risiko, auch wenn der Trade dagegenläuft. Ein Edge von 60 zu 40 lässt trotzdem Serien von Verlusttrades oder Verlusttagen zu.
+- Änderung beginnt, wenn man aufhört, das zu tun, was nicht wirkt. Fehlt die richtige Handlung, sind zwei Schritte nötig: das Problemmuster unterbrechen und Regeln für ein Lösungsmuster bauen. Vor allem keinen Schaden anzurichten hält zahlungsfähig, bis die Lösung da ist.
+- Die Frage nach dem gemeinsamen Nenner hinter den verschiedenen Fehlern sucht das Muster der Muster. Oft ist es ein Gefühlszustand. Sind die Auslöser bekannt, lassen sich Interventionen dafür bauen.
+- Das Maß des Selbstcoachings ist, wie hart am Handel gearbeitet wird, während Geld verdient wird. Die Haltung, nicht zu reparieren, was nicht kaputt ist, sorgt dafür, dass die Reparatur fehlt, wenn es bricht.
+- Motivation hält, wenn die Kosten der negativsten Muster und der Nutzen der besten aufgeschrieben und visualisiert werden, bis eine emotionale Verbindung da ist. Abstrakte Affirmationen wirken nicht. Ausnahmen, die alte Muster akzeptabel lassen, brechen die Änderung ab.
+- Lernen braucht viele Versuche und unmittelbares Feedback über eine konzentrierte Zeit. Wer jeden Tag das Ziel wechselt, betritt keine Lernkurve, weil sich nichts anhäuft.
+- Lösungsmärkte und die Bedingungen, die den besten Handel erleichtern, helfen, Risiko den Ideen zuzuordnen, bestimmte Trades zu meiden und andere zu betonen.
+- Eine Disziplin, die nie formuliert wurde, lässt sich nicht befolgen. Die meisten Trader haben viele lockere Leitlinien und wenige feste Regeln, weil die Muster hinter bestem und schlechtestem Handel nicht bis zum Rückgrat der Regeln heruntergebrochen sind.
+- Gute Regeln tragen die Folgen des Bruchs und den Nutzen des Einhaltens. Wer denkt, damit durchzukommen, entleert sie. Die besten fühlen sich an wie ein Muss. Beim Formulieren wird der eigene Bruch wiedererlebt und die Episoden, in denen die Regel galt.
+- Regeln sind die Brücke zu Gewohnheiten. Positive Verhaltensweisen sollen automatisch werden, damit die Konzentration auf feine Verschiebungen von Angebot und Nachfrage gehen kann, statt auf das Erzwingen des richtigen Tuns.
+- Der Änderungsprozess hat fünf Phasen: alte Muster laufen automatisch, und die Folgen werden möglichst vermieden; die Folgen häufen sich, das Änderungsbedürfnis wird bewusst, das Wie kann fehlen, die Gefühle sind ambivalent; die negativen Folgen sind nicht mehr akzeptabel, und es wird anders gedacht und gehandelt; bei nachlassendem Schwung wird periodisch zurückgeglitten; die neuen Muster werden oft genug automatisch, und der Rückfall geht stark zurück.
+- Rückfall in der Zwischenphase ist die Norm, weil das Neue noch bewusste Anstrengung braucht. Überwunden wird er durch Wiederholung in vielen Kontexten. Ein oder zwei Änderungen über Wochen und Monate schlagen viele Änderungen in kurzer Zeit.
+- Ziele werden so gefasst, dass an ihnen an jedem Handelstag gearbeitet werden muss. Viele Journale stoßen Änderung nur an und zementieren sie nicht durch wiederholte Erfahrung.
+- Übung verdichtet die Erfahrung, besonders wenn auf längerer Zeitebene Wochen oder Monate vergehen, bevor genug neue Erfahrung da ist. Die Probe schafft eine sichere Umgebung, in der ein Fehler das Spiel nicht ruiniert.
+- Lernen startet in sehr sicheren Umgebungen und erst später in riskanteren. Bei bedeutsamen Änderungen werden die Ergebnisse oft erst schlechter, bevor sie besser werden. Nicht nach ein oder zwei Versuchen in volles Risiko springen.
+- Der schlimmste psychologische Fehler ist, sich selbst zu traumatisieren, indem unvorbereitete Änderungen große Drawdowns erzeugen. Der Prozess soll häufige Erfolge und keine emotional schädigenden Verluste liefern.
+- Das Ziel ist, die richtigen Verhaltensweisen einzuprägen, nicht verlorenes Kapital auf einmal zurückzuholen. Nach Verlusten zurück in den Markt zu springen ist menschliche Natur und kappt die Wiederholungen.
+- In den schlimmsten Drawdowns wird der Handel minimiert und die Marktarbeit maximiert. Elite-Leister sind keine Stempeluhr-Arbeiter. Sie vervielfachen Erfahrung, weil sie in der Sache versunken sind.
+- Bildarbeit ruft konkrete stressende Szenarien hervor und probt die gewünschte Reaktion. Wirksam wird sie durch Spezifität, filmische Dynamik, Ausarbeitung von Anfang bis Ende bis keine Emotion mehr kommt, Varianten des gemeisterten Szenarios und tägliche Wiederholung. Zu kurze Bilder können das Fliehen vor Stress verstärken.
+- Die häufigsten und teuersten Abweichungen vom Tradingplan, samt den Gefühlen und Situationen dabei, zeigen die Muster, die künftiges Trading am ehesten stören. Dieselben Gefühle in anderen Lebensbereichen kristallisieren das Muster.
+- Bevor man das Richtige tut, hört man auf, das Falsche zu tun, etwa den Rachetrade oder den überaggressiven Trade. Das baut Meisterschaft und Selbstkontrolle auf.
+- Lautes Benennen und das Journal beseitigen überlernte Muster allein nicht, geben aber Optionen. Schon ein anderes Verhalten in kleinem Maß, etwa deutlich kleinere Rachetrades, schafft ein Stück Kontrolle.
+- Die Leitfrage lautet, ob man gerade so denkt und handelt, wie man es tut, wenn man Geld verdient, oder so, wie man es tut, wenn man Geld verliert.
+- Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle. Gesenktes Risiko erzeugt Erfahrungen von Sicherheit.
+- Ist das Muster Flucht, besteht die Aufgabe darin, sichere Wege zu finden, gemäß den Plänen im Trade zu bleiben.
+- Die neue Endung ist, die Abwehr zu verweigern und absichtlich im Trade sitzen zu bleiben, während die Angst bleiben darf. Die Angst wird so gelenkt, dass sie den Tradingplan nicht entgleist.
+- Wer die alte Abwehr nicht ausführt, sichert sich ein psychologisch hilfreiches Ergebnis, sofern Größe und Chance-Risiko von Stops und Zielen stimmen.
+- Liegt der Fokus stärker auf den inneren Forderungen, man müsse, solle und habe teilzunehmen oder Geld zu machen, als auf den Trading-Regeln, ist der Verlust am wahrscheinlichsten.
+- Werden diese Forderungen zu starren Absoluten, läuft man Bewegungen hinterher, verweigert kleine Verluste und verletzt sonst Grundsätze guten Tradings. Den Unterschied zeigt das innere Gefühl von Druck gegenüber dem Handeln aus Gelegenheit.
+- Eine Kardinalregel lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen.
+- Das Auftreten von Hoffnung bei einem Verlusttrade ist der Punkt, die automatischen Gedanken zu stoppen, statt die Position über den Stop hinaus zu halten oder nachzulegen.
+- Wer sich davon abhält, das Falsche zu tun, räumt das Feld für solide Handelspraktiken.
+- Trader fürchten oft negative Folgen des Regelgehorsams; das Experiment zeigt aus erster Hand, dass diese Folgen beherrschbar sind.
+- Als das negative Muster aufgegeben wurde, verbesserten sich Konzentration und Handelsprozess.
+- Deutlicher Fortschritt tritt erst ein, wenn die Zeit im Selbstcoaching die Zeit im negativen automatischen Denken übersteigt.
+- Negative Denkmuster sind gelernt, und neue Sichtweisen auf den Handel und auf sich selbst lassen sich erwerben.
+- Der junge Trader hatte gelernt, klein zu starten, auf gute Einstiege zu warten, Verlierer zu schneiden und Gewinner bis zum Ziel laufen zu lassen; mit der neuen vollen Größe gab er an einem Tag jede Disziplin auf.
+- Negative Verstärkung erzeugt hastiges, ungeplantes Verhalten, das im Rückblick sinnlos wirkt.
+- Bestrafung scheitert, weil sie das richtige Verhalten nicht vormacht und nicht verstärkt.
+- Shaping belohnt aufeinanderfolgende Annäherungen an das Zielverhalten, statt den Endpunkt sofort zu verlangen.
+- Das eigene Coaching bleibt beharrlich positiv und baut die erwünschten Handelsverhalten auf.
+- Viele halten die Arbeit am Handel nicht durch, weil sie wenig positive Verstärkung darin finden.
+- Häufiges Üben und Anwenden auf neue Situationen ist entscheidend, damit behaviorale Arbeit haften bleibt.
+- Behaviorales Coaching verstärkt die richtigen Verhaltensweisen und entzieht den falschen die Verstärkung.
+- Die Regeln unterscheiden sich nach Markt und Stil; entscheidend ist zu wissen, was man tut, wenn man am erfolgreichsten ist.
+- Das Richtige muss in dem Zustand geprobt werden, der sonst das Falsche auslöst; Üben außerhalb realistischer Situationen ist schwächer.
+- Stolz auf das Durchhalten der Idee verstärkte bei einem Trader die Disziplin und war das Gegenteil der Schuld.
+- Ein Szenario wird wiederholt, bis es keine Angst mehr auslöst, bevor das nächste drankommt.
+- Regeln fördern Disziplin. Disziplin ist flüchtig und schwer zu halten, und ohne sie gelingt der Handel nicht.
+- Disziplin heißt nicht, keine Fehler zu machen, sondern Fehler auf die richtige Art zu machen.
+- Sich aus einem Trade herauszuarbeiten und es erneut zu versuchen gehört dazu, besonders solange Kompetenz und Zuversicht aufgebaut werden.
+- Trevor Harnett: Disziplin macht Trader oder bricht sie. Ohne einen Risikomanager, der auf das eigene Geld schaut, ist es ohne Disziplin eine Frage der Zeit bis zum Blow-up, von dem keine Erholung möglich ist.
+- Diese Disziplin macht die Lernkurve erst möglich.
+- Das beste Handelssystem erzeugt Verluste in den Händen eines Traders, der nicht glaubt, dass es funktioniert.
+- Michael Seneadza: solange er am Geschäfts- und Tradingplan blieb und weiter gute Setups nahm, sollte über die Zeit Geld entstehen. Die Lücke lag zwischen dem, was er wusste, und dem, was er im Trade tat.
+- Henry Carstens: es geht nicht darum, ein perfektes System zu finden und es wie einen Geldautomaten zu leeren. Die Kante kam aus der Bereitschaft, alte Maschinen beiseitezulegen und neue zu bauen, und aus der Integrität anzuerkennen, wenn Ideen nicht mehr arbeiten.
+- Ray Barros: Disziplin heißt, die Handelsregeln aufzuschreiben und konsistent auszuführen, psychologische und Equity-Journals zu führen und Erfolge zu feiern sowie Zeit vom Markt zu nehmen, um aufzuladen.
+- Nach Linda Bradford Raschke ist Coaching nur wertvoll, wenn die Erkenntnisse in den drei R umgesetzt werden: Routinen, Research und Reviews.
+- Jeff Miller: Schlechte Disziplin kommt oft aus flacher Überzeugung; wer die eigene Edge nicht wirklich kennt, glaubt den Regeln nicht tief genug, um sie zu befolgen.
+- Dave Mabe hat seine Karriere darauf verwendet, so viel Diskretion wie möglich zu entfernen; viele Teile manueller Systeme lassen sich automatisieren, bis hin zu Systemen, die zu 100 Prozent automatisiert laufen.
+- Je mehr Automatisierung er in den Systemen hatte, desto besser waren die Ergebnisse: mehr Konsistenz, weniger Fleißarbeit, weniger Fehler.
+- Auch im diskretionären Handel kann die Ausführung automatisiert werden, damit die Entscheidungen strikt regelgebunden bleiben.
+- Jason Goepfert: Die Risikokontroll-Disziplin der erfolgreichen Trader weicht nicht ab; kein einzelner Trade darf sie oder ihre Karriere versenken.
+- Chris Perruna: Man kann nicht auf eine Weise leben und auf eine andere handeln; Verluste zu begrenzen gilt bei ihm auch außerhalb des Handels.
+- Nach Elders Erfahrung liefern mechanische Trader stetigere Ergebnisse, die erfolgreichsten Trader nutzen aber diskretionäre Methoden. Die Wahl hängt vom Temperament ab.
+- Am oberen Ende der Leistung beginnen die beiden Ansätze sich anzunähern. Fortgeschrittene Trader verbinden mechanische und diskretionäre Methoden.
+- Richard Weissman erörtert in Mechanical Trading Systems, den Persönlichkeitstyp zu den Handelsstilen zu passen.
+- Gute Aufzeichnungen sind das beste Werkzeug, Disziplin aufzubauen und zu halten. Sie verbinden Psychologie, Marktanalyse und Risikomanagement. Elder: Zeig mir einen Trader mit guten Aufzeichnungen, und ich zeige dir einen guten Trader.
+- Zufällige Verstärkung, bei der ein schlechter Plan gewinnen und ein guter verlieren kann, untergräbt die Disziplin. Aufzeichnungen halten vom impulsiven Trade ab und machen es unwahrscheinlich, geprüfte Fehler zu wiederholen.
+- Disziplin hat drei Teile: Hausaufgaben in einer Tabelle, aufgeschriebene Trade-Pläne für Long und Short, und die Ausführung samt abgeschlossener Trade-Aufzeichnung im Journal.
+- Ein Kapitel zu lesen macht nicht diszipliniert. Zuerst kommen Stunden Hausaufgaben und der Schmerz getroffener Stops, die Belohnung danach.
+- Die Morgenroutine wird auch an Tagen gemacht, an denen nicht gehandelt werden kann, etwa auf Reisen. Das entspricht dem Anziehen, auch wenn man nicht ins Büro geht.
+- Einem verlierenden Trade mehr Raum zu geben, lehrt, dass Regeln nicht gelten. Beim Stop stehen zu bleiben, bringt das bessere langfristige Ergebnis.
+- Eine Idee wird nicht gehandelt, wenn sie in keine geschriebene Strategie passt. Unter Stress ist der vorher geschriebene Plan die Insel der Nüchternheit.
+- Es gibt kein Aufzeichnungssystem für alle. Die Grundsätze stehen im Buch, die Umsetzung darf die eigene sein.
+- Elder erwischt sich weiterhin bei gelegentlichen Fehlern und muss sich auf seine Disziplin konzentrieren. Er behält sich vor, morgen klüger zu sein als heute.
+- Isolation trägt zu impulsivem Trading bei, weil ein privater Trader, der jede Regel bricht, unsichtbar bleibt und niemand ihn warnt.
+- Manche Autoren nennen 10.000 Stunden bis zur Expertise in großen Feldern wie Berufen oder Sport. Bei 40 Stunden pro Woche und 50 Wochen im Jahr sind das fünf Jahre, bei 20 Stunden pro Woche zehn Jahre.
+- Josh Kaufman schreibt in The First 20 Hours, dass Weltklasse Jahre dauert, eine grundlegende Kompetenz in den meisten Feldern aber viel schneller geht. Die frühen Übungsstunden sind die frustrierendsten. Nötig sind die Materialien der Experten, ein Aktionsplan und die Verpflichtung, ohne Ablenkung zu üben. 20 Stunden gezielte Übung bringen in vielen Feldern von nahe null zu einer brauchbaren Ausführung.
+- Selbst beim Fliegen schaffen 20 Stunden die Bodenschule und die ersten Stunden mit einem Lehrer, und 50 Flugstunden sollen die Privatpilotenlizenz bringen. Die Stundenzahl für grundlegende Trading-Fertigkeiten liegt noch höher, aber viel näher am Fliegen als an 10.000 Stunden.
+- Die intellektuellen Anforderungen des Tradings sind nicht hoch, weil nur Open, High, Low, Close und Volumen zählen. Die Hauptschwierigkeit sind die Emotionen.
+- Der Profi kümmert sich nach Lefèvre darum, das Richtige zu tun, statt Geld zu machen; der Gewinn stellt sich ein, wenn das andere beachtet wird.
+- Der Trader spielt wie der Profi-Billardspieler auf Position und blickt weit voraus statt nur auf den Stoß vor ihm.
+- Pat Herne sah in der Aktienspekulation ein Glücksspiel und hatte eine vergleichsweise solide Wettmethode, hielt sich aber nicht an sein eigenes erprobtes System; das sei das Problem der meisten.
+- Ein System passt, wenn es zur Bauart und zum Lauf des eigenen Geistes passt und das gesetzte Geld die geringste der Sorgen ist.
+- Erfolgreiche Trader analysieren den Markt auf verschiedene Arten. Die Art der Analyse ist nicht entscheidend, solange sie das eingegangene Risiko klein hält. Dieselbe Methode an andere weiterzugeben überträgt den Erfolg oft nicht, also ist die Methode als solche kein kritischer Teil des Erfolgs.
+- Was Top-Trader gemeinsam tun, ist eine Idee mit geringem Risiko zu entwickeln. Ein schriftlicher Spielplan dafür ist eine kritische Vorbereitung.
+- Mentaler Zustand und Vorbereitung entscheiden darüber, ob man im Schnitt gewinnt, noch bevor die Position eröffnet wird.
+- Das Risiko zu planen ist längst nicht so wichtig wie die Ausführung, mit der das Risiko tatsächlich kontrolliert wird.
+- Disziplin ist nötig, damit Trading profitabel wird, und sie ist nötig, um der eigene Chef zu sein und sich auf nur einen Kunden zu verpflichten.
+- Immer diszipliniert bleiben heißt, die Trades mit den Ten Tasks of Top Trading durchzuziehen.
+- Die Ten Tasks sind ein Modell der Trader-Psychologie und mentalen Disziplin mit Wurzeln in Behavioral Finance, das Van K. Tharp und der Autor gemeinsam entwickelt haben; Ed Seykota nannte es einen bedeutenden Beitrag zur Kunst und Wissenschaft des Tradings.
+- Das Modell wählt für Setup, Trigger und Follow-through die passende mentale Haltung, die passenden Überzeugungen und Emotionen, und das Durchziehen beginnt im Herzen und im Kopf, lange bevor der Trade steht.
+- Erfolg im systematischen wie im diskretionären Handel braucht ein Modell der Trader-Psychologie zur Kontrolle des mentalen Zustands; Disziplin ist der Schlüssel.
+- Die Wyckoff-Methode verlangt Urteil; Erfahrung in verschiedenen Fällen, geführt von genauen und intelligenten Prinzipien, ist vor der Meisterschaft nötig.
+- Es gibt wahrscheinlich Hunderttausende funktionierender Handelssysteme. Die meisten Menschen folgen einem gegebenen System nicht, weil es nicht zu ihnen passt.
+- Jack Schwager schloss nach zwei Büchern mit Market Wizards, dass das wichtigste Merkmal guter Trader ein System oder eine Methode ist, die zu ihnen passt.
+- Ein passendes System lässt sich nicht entwerfen, ohne etwas über sich selbst zu wissen.
+- Sobald der innere Ort erreicht ist, sind die drei Schlüssel die Ausstiege für Gewinne und Verluste, die Positionsgröße für das Eigenkapital und die Disziplin, damit alles funktioniert.
+- Zuerst suchen die meisten jemanden, der sagt, was zu kaufen und zu verkaufen ist, dann jemanden, der sagt, wie. Wenn beides scheitert, versetzen sich die wenigen Überlebenden in einen Zustand, in dem sie ein zu ihnen passendes System finden.
+- Chuck Branscomb glaubte zu Beginn, ein großartiges System zu haben, und hatte keines, nur einige Einstiegssignale. Aus solidem Systemhandel entstand bei ihm später solide Marktintuition.
+- Ed Seykota brauchte acht von zehn Kurswochen, um die Teilnehmer dazu zu bringen, das gelehrte System anzuwenden und dessen Verluste anzunehmen.
+- Je mehr therapeutische Arbeit jemand geleistet hat, desto leichter fällt nach Tharps Beobachtung die Entwicklung eines Systems.
+- Tharp kennt kaum jemanden, der dauerhaft Geld verdient, indem er dem Rat von Brokern oder Anlageberatern folgt.
+- Das Nachdenken über die Ziele ist etwa 50 Prozent der Aufgabe, ein Handelssystem zu entwickeln. Wer diesen Bereich nicht ernst nimmt, soll nicht an der Systementwicklung arbeiten.
+- Wer die Zielfragen nicht beantworten will und es aufschiebt, hat psychologische Themen.
+- Wer bei manchen Fragen wütend oder verstört wird, hat wahrscheinlich psychologische Themen.
+- Trotzdem soll man durcharbeiten, bis Antworten da sind, mit denen man leben kann.
+- Wer den Fragebogen nicht ausgefüllt hat oder nicht zu seiner Zufriedenheit, ist nicht bereit zu handeln. Tharp empfiehlt das nicht, bevor jede Frage und die eigene Antwort gründlich verstanden sind.
+- Auch danach muss noch ein Handelssystem entwickelt werden, das zu den selbst gesetzten Kriterien passt.
+- Die Fragen ziehen die Grenzen, innerhalb derer das System entworfen werden muss.
+- Die Fragen sollen beantwortet, das Buch gründlich gelesen und die Fragen danach erneut beantwortet werden. Dann ist klar, was für ein passendes System nötig ist.
+- Wer ein Geldmeister sein will, muss zuerst ein Selbstmeister sein. Man übernimmt die volle Verantwortung für das, was man tut und was einem geschieht.
+- Trading ist ein Spiel der Disziplin, des Kontakts mit dem Fluss der Märkte und der Fähigkeit, diesen Fluss zu nutzen. Ohne Verständnis von Disziplin und Handelsprozess ist die Erfolgschance gering.
+- Nach Interviews mit 50 Tradern lagen 50 verschiedene Methoden vor. Die Methode war für den Erfolg nicht entscheidend. Gemeinsam waren Low-Risk-Ideen.
+- Diese Low-Risk-Ideen heißen hier hohe positive Erwartung, viel Gelegenheit und Positionsgröße. Das umzusetzen verlangt viel Disziplin.
+- Man kann nicht die Märkte handeln, nur die eigenen Überzeugungen über den Markt. Überzeugungen über die eigene Fähigkeit, darüber ob Erfolg wichtig ist, und über die eigene Würdigkeit entscheiden mit.
+- Schwache Selbstüberzeugungen untergraben den Handel mit einem großen System.
+- Spiele spiegeln Verhalten. Wer das Spiel mit positiver Erwartung nicht schafft, hat im Markt keine Chance, und dieselben psychologischen Themen treten dort auf.
+- Der menschliche Faktor ist das schwächste Glied und der Hauptgrund, warum das System nicht immer unter denselben Bedingungen funktioniert.
+- Liegen alle Entscheidungen beim Trader, kommen Intuition und Bauchgefühl ins Spiel, und objektive Schlüsse aus subjektiven Faktoren sind unlogisch.
+- Ein quantitatives System aus einem vollständig objektiven Regelsatz braucht den Menschen höchstens beim Ausführen der Einstiegsorders.
+- Gut definierte Regeln erlauben die vollständige Automatisierung und damit mehr freie Zeit; manche Trader führen die Signale von Hand aus.
+- Systematischer Handel beruht auf vordefinierten Regeln und kann manuell oder automatisch erfolgen; der Entscheidungsprozess ist vollständig vorgegeben.
+- Diskretionärer Handel stützt sich auf nicht quantitativ messbare Elemente.
+- Kenntnis der negativen historischen Zahlen, darunter Drawdown, größte Zahl der Verlusttrades, ihre Verteilung und aufeinanderfolgende Verlustmonate, gibt Vertrauen und macht den Handel stressärmer.
+- Vergangene Ergebnisse garantieren keine künftigen; eine Strategie mit nachgewiesener guter Rendite ist dennoch der bessere Einstieg.
+- Richtig entwickelt hat die quantitative Analyse nach dem Text keine Nachteile; die Schwierigkeit liegt in der optimalen Entwicklung, bei der der kleinste Fehler die ganze Arbeit verderben kann.
+- Ist eine gute Strategie entwickelt, soll sie nur ausgeführt werden; die Vorbereitung dient einem Plan, der alle möglichen Situationen berücksichtigt.
+- Automatisierte Strategien schalten den menschlichen Faktor aus, das schwächste Element eines Handelssystems.
+- Disziplin bestimmt das Engagement, die Handelsregeln zu befolgen, Emotionen zu managen und die Regeln des Geldmanagements einzuhalten; der Markt zahlt Disziplin gut.
+- Nicht von der Methodik abweichen und die Methode immer wieder handeln, um den Edge auszunutzen.
+- Eine Serie von Gewinn- oder Verlusttrades darf nicht vom Plan abweichen lassen.
+- In dem Moment, in dem die Disziplin verloren geht, hört man auf, Trader zu sein, und wird zum Spieler; wer sein Geld verspielt, hält sich auf den Finanzmärkten nicht lange.
+- Angst darf die Entscheidungen nicht leiten; dem Plan wird gefolgt und nie davon abgewichen.
+- Eine Möglichkeit, sich emotional nicht in einen Trade zu verstricken, ist, die Orders zu platzieren und dann vom Computer wegzubleiben.
+- Nur der eigene Tradingplan dient als Leitfaden, und die volle Verantwortung für die Trades wird übernommen.
+- Gute Trader schließen Positionen, wenn sie glauben, unrecht zu haben; große Trader drehen ihre Positionen um, wenn sie glauben, unrecht zu haben.
+- Trading ist wie jedes andere Geschäft und verlangt Ressourcen, Planung und Überprüfung.
+- Der Tradingplan muss völlig objektiv sein, sodass nicht gedacht und improvisiert werden muss; das vermeidet Entscheidungen aus Emotionen.
+- Die Risikoregeln müssen solche sein, mit denen man sich wohlfühlt und die man immer wieder ohne Zögern ausführt.
+- Absolut alles muss im Plan stehen, und alle möglichen Szenarien werden erwogen.
+- Der Plan ist ein lebendes Dokument und wird mit Erfahrung und erlebten Situationen aktualisiert; unvollständige erste Entwürfe sind völlig normal.
+- Zuerst wird ein einziger Plan mit einer einzigen Strategie entwickelt; mit der Zeit lässt sich mit mehr als einem System handeln.
+- Die Verzerrungen in Schach zu halten und eine statistische Denkweise sichern, dass man vom korrekten Anwenden des Plans nicht abweicht.
+- Stimmen die Bedingungen nicht, ist Nichtstun besser; zweifelhafte Trades sind das Produkt der Ungeduld.
+- Loyalität zu einer Meinung oder Position kann desaströs sein; gute Trader schließen, wenn sie unrecht haben, große drehen um.
+- Öffentliche Szenario-Prognosen können an die Vorhersage binden; widerspricht der Markt, ändert man die Sicht weniger gern, und Vorsicht gilt für soziale Netzwerke.
+- Strikte disziplinierte Befolgung mittelmäßiger Pläne schreibt nur mittelmäßige Ergebnisse fest. Andernfalls gäbe es keine verlierenden automatisierten Handelssysteme.
+- Ein Edge in den Finanzmärkten zu finden genügt nicht. Wettbewerbsvorteile sind verderbliche Ware, und wer Erfolg hält, erneuert sich fortlaufend und deckt neue Quellen des Vorteils auf.
+- Das verlangt Prozesse, die die grundlegendsten Annahmen und Praktiken prüfen und infrage stellen. Ein guter Trader schafft Erfolg, ein großer erschafft ihn neu.
+- Man kann sich nicht auf einzelne Best Practices ausruhen. Gebraucht werden Best Processes, die immer bessere Praxis hervorbringen.
+- Metaprozesse sind robuste Routinen, um die eigenen Routinen zu ändern und den Handel an ständig wechselnde Marktbedingungen anzupassen.
+- Selten entwickeln Marktteilnehmer ausdrückliche Prozesse, um sich an wechselnde Märkte anzupassen.
+- Die Disziplin, beim Bewährten zu bleiben, ist zum Scheitern bestimmt, wenn ebenso strenge Prozesse der Anpassung fehlen.
+- Charles Darwin, wie das Kapitel ihn zitiert: Es überlebt nicht der Stärkste und nicht der Intelligenteste, sondern der am besten an Wandel Angepasste.
+- Man kann die Zukunft nur beherrschen, wenn man akzeptiert, dass die Gegenwart vorübergehend ist.
+- Brücken sind der Schlüssel zur flexiblen Verpflichtung. Die meisten geben ein geschätztes A nicht für ein unsicheres B auf. Eine Brücke zwischen A und B macht aus dem Bruch einen natürlichen Übergang.
+- Änderung gelingt am ehesten, wenn sie sich evolutionär anfühlt und nicht revolutionär.
+- Routine ist für Effizienz nötig. Routine zu brechen ist für Anpassung nötig. Die eigenen Routinen anzupassen ist für Wirksamkeit nötig.
+- Man wacht nicht eines Morgens auf und stellt fest, dass der Edge weg ist. Wie bei Kuhnschen Paradigmen häuft sich negative Evidenz allmählich, bis sie nicht mehr zu ignorieren ist.
+- Inkrementelle Änderungen innerhalb desselben Paradigmas wirken nicht, wenn qualitative Änderung nötig ist. Der Restaurantbesitzer änderte die Speisekarte häufiger, senkte Preise und fuhr Sonderangebote. Das waren Umstellungen der Decksitze auf einem sinkenden Schiff.
+- Wir sind darauf verdrahtet, Energie zu sparen. Ständige Änderung wäre störend, erschöpfend und ineffizient. Was das Überleben ermöglicht hat, wird zum Default und zum Status quo.
+- Solange das Paradigma arbeitet, ist der konstruktive Weg, es stetig zu verfeinern und kurzfristiges P/L nicht zu überdeuten. Wird aus der Evidenz über eine große Zahl von Trades klar, dass der Zufall den Edge überwältigt, hat sich etwas geändert.
+- Anpassung an wechselnde Märkte gelingt nur, indem man frische Wege findet, die Stärken auszudrücken, die einen überhaupt an die Märkte gebracht haben. Portfoliomanager sorgen sich um Style Drift. Gerade der Stil muss driften. Die Substanz, das Wesen der Kernmotive, muss intakt bleiben.
+- Was man aus Disziplin nicht tut, tut man aus Inspiration.
+- Beständigkeit zählt nur, wenn man das Falsche nicht beständig tut: Haben sich die Märkte geändert, zementiert größere Disziplin im selben Tun schlechte Renditen.
+- Disziplin ist dazu da, mehr von dem zu tun, was funktioniert; funktioniert der Status quo nicht mehr, wird Anpassungsfähigkeit die neue Disziplin.
+- Disziplin hilft, die Erfolgsleiter stetiger zu erklimmen, und stellt für sich nicht sicher, dass die Leiter am richtigen Bauwerk lehnt.
+- Ist der Markt, der einen verdienen ließ, inzwischen ein anderer, bringen weitere Disziplinbemühungen wahrscheinlich nur marginale Vorteile.
+- Wer zu ändern versucht, wer er ist, bekämpft sich auf dem ganzen Weg und wundert sich dann, warum die Disziplin fehlt; zu einem Ziel schieben muss sich nicht, wer zu seiner Berufung gezogen wird.
+- Positivität als Gewohnheit und Lebensstil macht die Frage der Disziplin gegenstandslos, wenn kleine Siege regelmäßig so angelegt werden, dass sie gelingen.
+- Sich jedes Mal per Motivation von der Kontemplation zur Handlung zu raffen ist zu erschöpfend; effizienter sind Handlungsmuster, die mit den richtigen Hinweisreizen automatisch anspringen.
+- Ist ein neues Verhaltensmuster zur Gewohnheit geworden, braucht das Durchhalten keine Willenskraft mehr.
+- Rückfall ist nach Prochaska, Norcross und DiClemente Teil des Veränderungsprozesses; der Weg ist selten eine Gerade und eher zwei Schritte vor und einer zurück.
+- Rückfälle treten auf, wenn Achtsamkeit verloren geht; Achtsamkeit heißt, sich als emotional neutraler Beobachter zu sehen und das eigene Reagieren zu beobachten.
+- Funktioniert ein solider Handelsansatz, ist das Festhalten an einer disziplinierten Routine sinnvoll; funktioniert er nicht mehr, hält dieselbe Routine von der Anpassung ab.
+- Tägliche Routinen allein holen niemanden aus dem Schwebezustand zwischen fehlender Angst und fehlender Inspiration.
+- Die Mehrheit erfahrener Trader scheitert nicht aus Mangel an Disziplin oder aus fehlender Emotionskontrolle; sie tun weiter, was sie erfolgreich gemacht hat, bis es nicht mehr funktioniert.
+- Es genügt nicht, den Vorsprung von heute zu handeln; der Vorsprung von morgen muss gefunden werden, und das verlangt Sorgfalt, Offenheit, Produktivität und Kreativität.
+- Die Annahme, Handelsprobleme seien emotionale Probleme, verhindert den harten Blick auf den Handel; ebenso häufig erzeugt schlechter Handel die emotionale Erschütterung, besonders bei erfahrenen Tradern.
+- Nicht alle Tradingprobleme entstehen aus verlorener Disziplin oder fehlender Emotionskontrolle.
+- Bei Buckingham und Clifton ist Discipline die Fähigkeit, das Handeln durch strukturierte Routinen zu führen. Das Cluster Deliberative und Discipline umfasst Planung und das Festhalten an Plänen. Focus und Activator umfassen Zielsetzung und das Nachfolgen.
+- Angst und Gier zu kontrollieren und an gelernten Plänen festzuhalten ersetzt keine Basis aus Wissen und Können. Einem Anfänger das mentale Spiel als Weg zur Weltklasse zu verkaufen, hält Steenbarger für Torheit.
+- Ein Hauptgrund, prozessgetrieben zu werden, ist, in den besten Praktiken verankert zu bleiben, die die eigenen Stärken einfangen.
+- McClusky, Faster, Higher, Stronger (2014): Kleine, fortlaufende Verbesserungen der Prozesse erzeugen große kumulative Wirkung. Der Schlüssel ist ständiges Messen der Ergebnisse, Rückmeldung, was sich verbessern lässt, und die Arbeit daran, die Deliberate Practice von Anders Ericsson (1996). Spitzenleister werden besser darin, besser zu werden.
+- Das Verhältnis von Vorbereitungs- und Verbesserungszeit zur Bildschirm- und Handelszeit misst das Engagement. Ebenso misst es die Arbeit am Trading bei geschlossenen Primärmärkten. Spitzenleister verbringen weit mehr Zeit mit der Arbeit an der Leistung als mit dem Auftreten.
+- Exzellenz einer Trading-Karriere verlangt einzelne exzellente Trades und eine Vielzahl exzellenter Tradingprozesse. Tag für Tag okaye bis gute Leistung summiert sich nicht dazu.
+- Duhigg (2012): Der Prozess trägt, wenn das anstrengende Üben selbst zur Gewohnheit wird. Ist eine Fertigkeit automatisch, verbessert sie sich nicht weiter, solange das Automatische nicht wieder gezielt aufgebrochen wird.
+- Duckworth und andere (2007): Zum Durchhalten von Deliberate Practice gehören Grit und Self-Control. Ohne emotionale Resilienz lässt sich echte Deliberate Practice nicht aufrechterhalten; ohne Self-Control bleibt man nicht absichtlich.
+- Ericsson: Elite-Leister verbringen gegenüber schwächeren Peers mehr Zeit mit den Tätigkeiten, die ihnen schwerfallen. Deliberate Practice ist oft sehr harte Arbeit und nicht nur leidenschaftlicher Spaß. Wer sich nicht selbst schiebt, bleibt vielleicht gut und wird nicht groß.
+- Der gewissenhafte Trader ist hoch diszipliniert und arbeitet nach klaren, expliziten Regeln und Prozessen, methodisch, manchmal mit Handelssystemen oder mit diskretionären Entscheidungen, die an rückgetestete Signale gekoppelt sind. Regeln und Routinen halten ihn fokussiert und relativ frei von emotionalen Impulsen und Verzerrungen.
+- Stagnation, also weiter so zu handeln, während die Märkte sich ändern, ist das sicherste Zeichen, dass die Stärken nicht multipliziert werden. Wer über das letzte Jahr oder die letzten zwei keine wichtigen positiven Änderungen von Stil, Märkten und Prozessen benennen kann, spielt mit dem Trading nicht auf die Stärken oder die Umgebung übt sie nicht.
+- Der Geldanreiz ist die extrinsische Motivation des Tradings. Die intrinsische kommt aus den Prozessen: Ideen erzeugen, Ausdrücke dafür finden, Risiken und Erträge führen, und vor allem Selbstbeherrschung und Verbesserung. Stockt das Trading über ein oder zwei Jahre, sind oft die intrinsischen Motive hinter die extrinsischen zurückgetreten.
+- Colvin, Talent Is Overrated (2008): Multiplikatoreffekte aus Talenten, gewählten Umgebungen und Deliberate Practice werden von intrinsischer Motivation getrieben. Deliberate Practice ist anstrengend, und doch erleben Vertiefte ein lustvolles Im-Fluss-Sein. Im Flow zu arbeiten kann aus dieser Motivation beim Ausüben der Stärken folgen.
+- Wachstum wird exponentiell, wenn die Umgebung die Stärken nutzt. Umgebungen, die das Lernen nur nicht behindern, aber nicht auf die Person zugeschnitten sind, erzeugen keine Multiplikatoreffekte. Dieselbe Umgebung für alle Trader einer Firma hilft den einen und ist für die anderen nur Lärm.
+- Schwager (2012): Jeder Wizard fand einen Ansatz, der zur Persönlichkeit passte. Es gab nicht einen Persönlichkeitstyp und nicht einen einheitlichen Satz von Eigenschaften.
+- Nicht jeder ist fürs Trading gemacht. Trading verlangt, große Informationsmengen zu verarbeiten, oft schnell. Manche Analysten recherchieren Unternehmen und Makrotrends ausgezeichnet und sind im schnellen Verarbeiten eingehender Information nicht gut. Zu viele Trader zieht das Geld an, nicht die eigentliche Arbeit.
+- Die besten Selbsthilfetechniken bleiben nutzlos, solange sie nicht aktiv eingesetzt werden, so wie Pillen in der Flasche nicht wirken. Viel vom Geheimnis der Verhaltensänderung ist Kreativität: die Methoden an Bedürfnisse, Werte und Persönlichkeit anzupassen.
+- Diszipliniertes Trading heißt, die Märkte gewissenhaft anzugehen. Eine gewissenhafte Person ist organisiert, verantwortungsvoll und hart arbeitend.
+- Gewissenhafte Menschen sind zielorientiert und selbstkontrolliert; sie sind organisiert, arbeiten hart und denken, bevor sie handeln (Jackson et al., 2010).
+- Mit Gewissenhaftigkeit negativ korreliert sind Arbeitsvermeidung, Impulsivität, antisoziales Verhalten und Faulheit. Positiv korreliert sind Organisieren, Sauberkeit, Fleiß, Erscheinung, Pünktlichkeit, Förmlichkeit und Verantwortung.
+- Weil gewissenhafte Menschen eher hart arbeiten, Impulsen widerstehen und Ziele organisiert verfolgen, erreichen sie bessere Schulnoten und eher Berufserfolg.
+- Kohn und Schooler (1982) fanden zwei Faktoren des Berufserfolgs: ideelle Flexibilität, also Offenheit, und eine selbstgesteuerte Orientierung, die zur Gewissenhaftigkeit gehört. Selbstgesteuerte Menschen brauchen weniger enge Aufsicht und gelangen eher in höher bezahlte, weniger körperlich fordernde Arbeit. Verantwortlichen wird tendenziell mehr Verantwortung gegeben.
+- Der Fleißanteil der Gewissenhaftigkeit ist Beharrlichkeit. Das bewusste Üben, das Ericsson als Kernprozess der Expertenleistung betont, setzt hohe Beharrlichkeit im Lernen voraus.
+- Posner (2012): Aufmerksamkeit und die exekutive Funktion des Frontalkortex sind wesentlich für Gewissenhaftigkeit, mit Selbstregulation als Bindeglied. Bei hoher Willenskraft verhält man sich eher organisiert und diszipliniert als bei niedrigem Stand.
+- Disziplin und Willenskraft fehlen, weil das Leben auf einem suboptimalen Energieniveau geführt wird. Die meiste Tageserfahrung liegt in der Routine, die kurzfristig effizient und langfristig entenergetisierend ist.
+- Es genügt nicht, negative Emotionen zu reduzieren. Wiederholung von Biofeedback, Meditation und Selbsthypnose über den Tag macht Positivität zur Gewohnheit und damit Disziplin haltbarer.
+- Nolans Aufschieben war ein Willenskraftproblem: Ihm fehlten die mentalen Ressourcen, Anstrengung zu lenken und zu halten. Wann immer er aufschob, fühlte er sich müde oder überwältigt. Ein häufiger Gedanke war „Not this, too!“.
+- Im energetisierten Zustand war Nolan kein Aufschieber mehr. Er musste weder die Persönlichkeit ändern noch eine tiefenpsychologische Therapie machen, sondern eine verlässliche Methode haben, die Batterien zu laden und kognitives, körperliches und emotionales Wohlbefinden zu erneuern.
+- Bewusstes Üben ist psychologisch Lernen, das vom Zusammenspiel von Stärken und Positivität aufgeladen ist. Man hält mit den Märkten am besten Schritt, wenn man die Stärken spielt und so konsistent wie möglich in körperlichem, emotionalem und kognitivem Wohlbefinden arbeitet.
+- Alles, was man tut, wissentlich oder nicht, trainiert einen und beeinflusst die Performance. Was man tut, um sich als Trader zu entwickeln, ist dasselbe, womit man sich insgesamt entwickelt.
+- Die Metafolge eines umfassenden Programms für Stärken und Wohlbefinden ist erweiterte Achtsamkeit. Man wird nicht nur ein besserer und glücklicherer Performer, sondern ein selbstbewussterer und selbstgesteuerter Mensch.
+- Wären die Märkte vollkommen statisch, genügte eine Kante für alle Märkte und Zeiten und die Treue dazu; der Händler einer statischen Welt wäre kaum mehr als ein Sachbearbeiter, und genau dieser Handel hat wegen sich ändernder Märkte eine begrenzte Haltbarkeit.
+- Die heutigen Märkte, geprägt von aktivistischen Notenbanken, Hochgeschwindigkeitsalgorithmen und engen Intermarket-Beziehungen, ähneln den Märkten von Bernard Baruch oder Jesse Livermore kaum; Erfolg verlangt aktive Anpassung.
+- Der langfristige Erfolg des Händlers hängt am unternehmerischen Können.
+- Händler scheitern nicht einfach, weil ihnen Disziplin oder Pläne fehlen, sondern weil sie schlecht ausgerüstet sind, ein Weltklasse-Geschäft zu führen.
+- Wenn sich Märkte ändern, hält starre Disziplin einen dabei fest, die falschen Dinge zu tun.
+- Erfahrung führt nicht notwendig zu Expertise; man handelt nicht notwendig besser, wenn man mehr handelt.
+- Die erfolgreichen Händler und Manager, die Steenbarger persönlich kannte, verbringen mehr Zeit mit dem Erzeugen guter Handelsideen als mit dem eigentlichen Handeln.
+- Barber, Lee, Liu und Odean untersuchten Daytrader über 15 Jahre und fanden, dass nur 13 Prozent der 360.000 untersuchten Händler nach Gebühren positive Renditen erzielten; über mehrere Jahre gerechnet verdienten nur 0,13 Prozent, weniger als 1.000 von 360.000, nach Kosten Geld.
+- Daytrading-Erfolg existiert, ist aber extrem selten; Steenbarger führt die erschreckend niedrige Quote anhaltenden Erfolgs auf ein Geschäftsmodell zurück, das das Handeln weit stärker belohnt als die kreative Ideenerzeugung.
+- Bei Csikszentmihalyi (2013) wurde die Künstlergruppe, die die meiste Zeit auf die Formulierung des Sujets verwendete, von Kunstprofessoren als deutlich kreativer bewertet; fünf Jahre später war diese Gruppe unter den 31 Künstlern deutlich wahrscheinlicher in erfolgreichen Kunstkarrieren als die, die ihre Zeit mit dem Zeichnen verbrachten.
+- Simonton zufolge muss man sich hohe Produktivität nicht abdisziplinieren; die gewaltige Ausbringung des Schöpfers ist eine Funktion der Leidenschaft für das Feld.
+- Torrance (1988) fasst den Kern der kreativen Person als Verliebtsein in das, was man tut, und daraus folgen Mut, Unabhängigkeit des Denkens und Urteilens, Ehrlichkeit, Ausdauer, Neugier und Risikobereitschaft.
+- Disziplin und Selbstkontrolle sind für den Handelserfolg nötig, aber nicht hinreichend.
+- In vollen, effizienten Märkten ist Kreativität die neue Disziplin.
+- Man besitzt nie eine einzelne, unveränderliche Edge.
+- Die Gelegenheiten ändern sich ständig.
+- Erfolgreiche Trader passen sich wie erfolgreiche Unternehmer dynamischen Märkten an.
+- Es genügt nicht, Best Practices zu besitzen.
+- Best Practices müssen in Best Processes überführt werden.
+- Prozess ist mehr, als jeden Tag dasselbe konsistent zu tun.
+- Prozess heißt, jeden Tag die richtigen Dinge, die besten Dinge, zu tun.
+- Die herkömmliche Handelspsychologie setzt voraus, dass nach dem Finden der Edge nur die Konsistenz des Tradings zu halten ist.
+- In dieser Sicht sind Disziplin und Selbstkontrolle die wesentlichen Bausteine des Erfolgs.
+- Um vor dem Feld zu bleiben, sind die Stärken zu maximieren und nicht nur die Schwachstellen zu verringern.
+- Disziplin und Prozessorientierung werden zu oft benutzt, um eine fließbandartige Gleichförmigkeit der Praxis zu rechtfertigen.
+- Manche Elemente des Tradings lohnt es, zur Routine zu machen und sogar zu automatisieren.
+- Die wesentliche Arbeit des Tradings ist, Gelegenheit zu finden, und diese Arbeit ist grundsätzlich kreativ.
+- Kreativität wird vom Befolgen von Regeln ebenso gefördert wie von Offenheit des Denkens.
+- Sobald die belasteten Trader die Marktaktivität über die für ihr Trading relevanten Zeiträume wirksamer verfolgten, ging das undisziplinierte Trading deutlich zurück.
+- Wechselnden Märkten passt man sich am besten an, indem man die eigenen Stärken spielt.
+- Kreative Marktanpassungen sind am wahrscheinlichsten, wenn man in dem gründet, was man am besten kann.
+- Die herkömmliche Handelspsychologie setzt voraus, dass nach dem Finden der Edge nur die Konsistenz des Tradings zu halten ist und Disziplin und Selbstkontrolle dann die Bausteine des Erfolgs sind.
+- Best Practices sind beobachtbare, messbare Handlungen, die erfolgreiche Leistung von durchschnittlicher und schlechter Leistung unterscheiden.
+- Best Practices werden als abgestimmter Satz von Tätigkeiten vermittelt und bilden so Best Processes.
+- Steenbarger zerlegt das Trading in fünf Bereiche: Märkte und marktrelevante Daten analysieren und Information und Recherche sammeln; Beobachtungen und Recherche zu Handelsideen verdichten; diese Ideen als Trades mit überlegenem Chance-Risiko ausdrücken und zu Portfolios mit überlegenem Chance-Risiko zusammenfügen; die Trades führen, einschließlich Gewinne und Verluste mitnehmen und Risiko steuern; Selbstmanagement, damit die Trader kognitiv, emotional und körperlich in Höchstform bleiben.
+- Drei Hürden stehen davor, Best Practices zu finden und zu Best Processes zu verbinden: fehlende Vergleichbarkeit, fehlende harte Ergebnisdaten und Widerstand gegen Vorgaben.
+- Am aufschlussreichsten ist, denselben Trader in erfolgreichen und in erfolglosen Zeiträumen zu untersuchen, weil die Märkte und Strategien von Tradern stark auseinanderlaufen können.
+- Die meisten Trader haben Gewinn- und Verlustdaten und wissen nicht, was bestimmte Arten von Trades, bestimmte Recherchepraktiken und bestimmte Praktiken des Positionsmanagements zur Profitabilität beitragen.
+- Jeder Handelsprozess braucht sein eigenes Journal, weil ein Eintrag nur am Ende des Tages oder der Woche die Praktiken der einzelnen Abschnitte nicht festhält.
+- Handelsverhalten und Handelsergebnisse sind über eine erhebliche Zahl von Trades zu verknüpfen, weil Profitabilität auf kurze Sicht aus zufälligen Glücks- oder Pechsträhnen kommen kann.
+- Handlungen, die mit Gewinnen oder Verlusten zusammenhängen, sind Kandidaten für Best oder Worst Practices, bis man sie isoliert und bewusst maximiert oder minimiert.
+- Der erfolgreiche Trader verbringt so viel Zeit mit dem Studium seines eigenen Tradings wie mit dem Studium der Märkte, und vieles, was zum Erfolg beiträgt, geschieht außerhalb der Handelszeit.
+- Einer Routine zu folgen macht nicht prozessgetrieben.
+- Ohne klares Bestimmen der Best Practices und ohne fortlaufende Prüfung der Leistung gibt es keine stetige Qualitätsverbesserung.
+- Bridgewater, AQR, Millennium Partners und QuantEdge gehen datenbasiert und evidenzbasiert an die Geldanlage heran.
+- Sie gewinnen, weil sie konsistenter darin sind, Handels-Edges zu erkennen und auszunutzen.
+- In der quantitativen Finanzwirtschaft sind große Teile der Handelsprozesse von der Signalerzeugung bis zur Trade-Ausführung automatisiert.
+- Eine prozessgetriebene Firma macht die Daten zum Chef.
+- Voll die Hälfte der Neueinstellungen hielt nicht über die ersten zwei Jahre hinaus.
+- Ein kleiner Teil der Neueinstellungen verlief so schlecht, dass es vor dem Ende des Zweijahresvertrags Disziplinarmaßnahmen und Entlassung gab.
+- Die Empfehlungen der Analysten wurden nicht auf ihre Performance verfolgt, deshalb fehlte ein objektiver Weg zu bestimmen, welches Team die besten Ideen lieferte und ob der Portfolio-Manager sie voll nutzte.
+- Viele Trader wehren sich gegen Best Practices und Prozesskontrolle, weil sie die Arbeit gewählt haben, um für sich selbst zu arbeiten, und die Vorgaben scheinen ihre Wahlfreiheit zu begrenzen.
+- Erfolg hängt davon ab, innerhalb der Reichweite der eigenen Qualitätskontrolle zu arbeiten.
+- Erfolg verlangt einen Prozess, mit dem die eigenen Prozesse verbessert werden.
+- Das Befolgen eines begrenzten Satzes von Handelsregeln genügt nicht, um ein dynamisches Handelsgeschäft aufzubauen und zu halten.
+- Wenn Trader sagen, sie folgten einem Prozess, meinen sie meist regelmäßige Routinen, die die Effizienz stützen können, über die Zeit aber nicht wirksamer machen.
+- Eine Checkliste oder ein Journal zu füllen hilft, Zustände und Handlungen bewusster zu halten, ist für sich aber keine Prozessorientierung.
+- Echte Prozess- und Qualitätskontrolle entsteht erst, wenn die Bewertung der Ergebnisse zu systematischen Anstrengungen führt, das eigene Vorgehen zu ändern.
+- Viele Handelsprobleme und die zugehörigen emotionalen Probleme entstehen, weil eine Person zu viele Aufgaben hat, um ein Handelsgeschäft gut zu führen. Es ist fehlende Bandbreite, nicht fehlender Wunsch oder Einsatz.
+- Lassen die Anforderungen des Handels keine Zeit, jede Facette des Geschäfts zu führen und zu verbessern, ist das Geschäftsmodell tödlich fehlerhaft.
+- Der Handel muss in einen Geschäftsplan passen. Geschäftliche Bedürfnisse lassen sich nicht ad hoc um den Handel herum erfüllen.
+- Neue Praktiken soll man nicht angehen, bevor die zuerst anvisierten vollständig assimiliert sind.
+- Weniger Ziele, an denen intensiv gearbeitet wird, sind besser als eine große Zahl von Zielen mit nur halbem Einsatz.
+- Die Leistung schwankt auch allein durch die Zufallsvariabilität der Märkte, sodass es dauert, bis feststeht, ob eine Prozessverbesserung trägt.
+- Mehrere Prozessverbesserungen zugleich erschweren es zu erkennen, welche die Leistung wirklich verbessert hat.
+- Beim Forschungsprozess kann es Monate dauern, bis klar ist, ob die Ideengenerierung die Handelsleistung hebt. Schritte zu emotionalem Ausblick oder Energieniveau zeigen sich eher schnell.
+- Anstrengungen zur Leistungsverbesserung sollen ein positives emotionales Erlebnis ergeben, nicht Frustration. Wer keine sofortigen Ergebnisse sieht, bricht weitere Anstrengungen oft ab.
+- Wer profitabel ist und trotzdem verbessern will, soll das nicht aufgeben, was bereits gut funktioniert. Ein gezielter, stetiger Wandel an den ertragreichsten Stellen hat die größte Aussicht auf Erfolg.
+- Die größte Herausforderung für Trader ist, sich neu zu formen, nachdem sie in der Vergangenheit erfolgreich waren.
+- Weil sich die Quellen von Edge immer ändern, sichert das bloße Reduzieren psychologischer Negative den Erfolg nicht. Nötig ist, Stärken und Best Practices so zu nutzen, dass man sich mit den Märkten weiterentwickelt.
+- Die erfolgreiche kleine Proprietary-Firma handelte nicht den ganzen Tag über viele Märkte, sondern nur selektive Nischen, darunter Event-Muster an Rollover, Ex-Dividende und Optionsverfall, sehr spezifische Volatilitätsausbrüche in wenigen Futures und Relative Value auf gestreckte Beziehungen, mit dem Ziel von mindestens einer neuen Strategie je Trader und Jahr.
+- Eine prozessgetriebene Firma macht die Daten zum Chef. Qualitätsfokus heißt, mit denen zu arbeiten, die einen besser machen und die auf die Urteile der objektiven Realität hören.
+- Disziplin heißt nicht, sich zum Richtigen zu zwingen, sondern das Richtige zur Gewohnheit zu machen, sodass keine Kraft mehr nötig ist, auf hohem Niveau zu arbeiten.
+- Der Trader kontrolliert weder Märkte noch Außenwelt, sondern nur die eigenen Reaktionen. Deshalb sollen Systeme angewendet werden, und die besten Systeme sind oft einfach.
+- Den Markt täglich oder wöchentlich ohne Regeln anzugehen wäre ein Fehler.
+- Viele der besten Trader entscheiden diskretionär, geleitet von expliziten und getesteten Regeln.
+- Wiederholung ist die Mutter der Gewohnheiten, und Gewohnheiten sind das Rückgrat der Disziplin.
+- Aus erfolgreichen Strategien Regeln zu machen, macht Best Practices zu robusten Prozessen.
+- Deliberate Practice nach Ericsson bewertet die Leistung fortlaufend und nutzt die Bewertung für gezielte Verbesserung.
+- Erst tun, dann reviewen, dann auf Basis des Gelernten neu tun. Jeder Trade ist Übung, und jedes Review drängt zu konkreten Verbesserungen.
+- Handelserfahrung, die nicht reviewed wird, ist verlorene Erfahrung.
+- Zwei Arten von Tradern scheitern: die sich nicht an Marktveränderungen anpassen, und die ihren möglichen Edge nicht fokussieren und ausnutzen.
+- Wer den Ansatz ständig wechselt, bleibt ohne kumulative Übung ein relativer Novize. Nach dem Erkunden kommt der Erfolg aus Vereinfachen und Fokussieren auf das Wesentliche.
+- David Blair wurde zum Prozessspezialisten mit einem Preisbox-Muster auf Wochen- und Tageschart und handelt nur die Watchlist.
+- Rahul Rijhwani analysiert Aktien nur nach Börsenschluss. Während der Handelszeit gilt nur die Ausführung, damit immer nur eine Aufgabe ansteht und die Entscheidung geplant bleibt.
+- Die Organisation der Zeit hält den Geist organisiert: anstrengende Detailarbeit zu Zeiten hoher Konzentration und Willenskraft, und ein Rhythmus zwischen energiezehrenden und energiespendenden Tätigkeiten.
+- Yvan Byeajee hält fest, dass ohne die nötige Arbeitsethik selbst das robusteste System zum Scheitern verurteilt ist.
+- Eine als Routine gesetzte Aufgabe soll im gesetzten Zeitrahmen erledigt werden. Der Fokus liegt auf dem Prozess, und die Ergebnisse kümmern sich um sich selbst.
+- Konsistenz der Tätigkeiten macht aus einer lohnenden Praxis ein bedeutsames Ritual. Jede Teilnahme an einem Ritual drückt Überzeugungen aus, verbal oder implizit.
+- Yogi Berra wird zitiert: in der Theorie gibt es keinen Unterschied zwischen Theorie und Praxis, in der Praxis schon. Die praktischen Schwierigkeiten werden erst sichtbar und damit lösbar, wenn genaue Aufzeichnungen geführt werden.
+- Sinclair sieht eine hohe Korrelation zwischen der Profitabilität eines Traders und der Zeit für Planung, Erklärung und Berichterstattung der Trades. Diese Leute passen sich neuen Umständen besser an als weniger detailorientierte.
+- Ergebnisse zu verfolgen ist weniger angenehm, als neue Trades zu finden, und genauso wesentlich. Dass die Gewinnquelle wegen vieler Wechselwirkungen schwer zu kennen sei, ist keine Entschuldigung, es nicht zu versuchen.
+- Ergebnisse sind alles, was zählt, verbessern lassen sie sich nur über den Prozess. Ein Leichtathletiktrainer sagt seinen Leuten nicht bloß, sie sollten schneller laufen; sie müssen wissen, wie. Der Gesamtgewinn sagt das Wie nicht.
+- Das Falsche ist, an dem zu arbeiten, was schwach war. Trading ist kein Sport. Im Golf lohnt das Üben der schwachen Teile, im Handel nicht: erlaubt ist, nur die Trade-Arten zu machen, die für einen selbst funktionieren.
+- Trader, die eine oder zwei Sachen gut können, fürchten, diese hörten auf zu funktionieren, und wollen diversifizieren, oder sie glauben, Erfolg in einer Sache bedeute Erfolg in fünf. Neue Dinge zu versuchen bleibt wichtig, weil eine endliche Lebensdauer des Trades einen wahren Kern hat. Wichtiger ist, das zu verstärken, was funktioniert.
+- Eine große Gefahr ist, aus einer laufenden Strategie nicht das meiste Geld zu holen. Die Angst, der Trade könne verfallen, führt genau dazu.
+- Konzentriert wird, was funktioniert, und beendet, was nicht funktioniert.
+- Große psychologische Kontrolle ist völlig irrelevant, solange kein Edge vorhanden ist und kein Money-Management-System, das diesen Edge einfängt. Viel mehr Trader haben keinen Edge oder keine vernünftige Idee, ihn zu nutzen, als dass psychologische Probleme sie wirklich begrenzen.
+- Psychologische Biases sind wahrscheinlich die Treiber hinter den meisten Edge-Quellen eines Volatilitätstraders. Außer bei klaren Arbitragegeschäften und sehr hoch korrelierten Spreads trägt wohl jede Handelsgelegenheit ein Element Behavioral Finance.
+- Einen Trade meiden, dessen Ursache der Fehlbewertung man nicht wenigstens zum Teil versteht, ob Arbitrage oder Psychologie, weil sonst unbekannt bleibt, wann er aufhört zu funktionieren. Nötig ist zu wissen, wie es in der Theorie funktioniert, nicht nur wie es sich in der Praxis zeigt.
+- Vor einem Experiment oder Backtest die Bewertungskriterien festlegen und danach aktiv nach falsifizierender Evidenz suchen. Bei der Suche nach Ideen und Strategien flexibel sein, beim Testen starr dogmatisch.
+- Mehr als 50 Verhaltensbiases sind identifiziert, ohne allgemein anerkannte Klassifikation und mit erheblicher Überlappung. Kognitive Biases entstehen aus fehlerhaftem Schlussfolgern und lassen sich oft durch Bildung und bessere Information mildern. Emotionale Biases entstehen durch Intuition, sind schwerer zu beseitigen und lassen sich nutzen, wenn man ihre Wirkung bei anderen erkennt.
+- Sinclair empfiehlt dringend, mit einem Partner zu handeln. Der Partner muss selbst kompetent handeln können, konstruktiv kritisch sein, vertrauenswürdig und relativ emotional stabil sein und mit Toleranz und gegenseitigem Respekt erträglich sein. Zwei Köpfe sind nicht immer besser als einer.
+- Behavioral Finance hilft, Gelegenheiten zu finden, für einen Effekt gibt es aber oft konkurrierende Erklärungen. Skeptiker wenden ein, in der experimentellen Psychologie lasse sich fast jede Hypothese stützen, die Biases widersprächen sich oft, und offen sei, ob sie systematische Preiseffekte haben.
+- Bevor ein schlecht verstandenes Marktphänomen der Psychologie zugeschrieben wird, muss das genaue psychologische Phänomen benannt sein. Eine prüfbare Zuschreibung unterscheidet sich von der Formel, alles sei Fear and Greed.
+- Jeden Trade strikt nach den eigenen Meriten bewerten. Das darf nicht begründen, Geschichte und Statistik von Handelsideen nie zu studieren: Situationen gleichen nie genau einem anderen Ereignis und sind nie völlig neu.
+- Alle Menschen haben diese Biases. Der Bias Blind Spot besagt, dass kognitive Fehler bei anderen sichtbar sind und im eigenen Denken nicht. West, Meserve und Stanovich (2012) fanden bei Fragen zu sieben kognitiven Biases, dass alle Teilnehmer signifikante blinde Flecken zeigten, dass diese Werte positiv mit Intelligenzmaßen korrelierten und dass Bewusstsein des blinden Flecks das Überwinden nicht wahrscheinlicher machte.
+- Wissen über die Biases hilft, die systematischen Fehler anderer als Gelegenheiten zu erkennen. Dass dieses Wissen das eigene Verhalten ändert, ist durch Evidenz nicht eindeutig gestützt und wahrscheinlich nicht einmal wahr.
+- Oechlesser, Roider und Schmitz (2008) zeigen, dass höhere Werte im Cognitive Reflection Test von Frederick (2005) mit seltenerem Konservatismus und seltenerer Überkonfidenz einhergehen. Auch bei höherer kognitiver Fähigkeit bleiben die Biases erheblich. Manche Menschen machen weit weniger dieser Fehler und lassen sich relativ leicht von den Anfälligeren trennen.
+- Die Abhilfe gegen Verlustaversion ist Kurzsichtigkeit im Risikomanagement: zählen soll, ob man die Position jetzt und zu den aktuellen Niveaus eingehen würde, nicht wie viel sie bisher gewonnen oder verloren hat.
+- Eine alte Handelsweisheit lautet: den Trade planen und dann den Plan handeln.
+- Ob noch Edge übrig ist, wird fortlaufend für alle Trades neu bewertet, anhand der neuen Prognosevolatilität, der neuen impliziten Volatilität und des noch verbleibenden Vegas.
+- Gefällt der Trade nach der Neubewertung von Prognosevolatilität, impliziter Volatilität und verbleibendem Vega noch, wird er behalten, und es kann sogar aufgestockt werden.
+- Ausgestiegen wird, wenn der Trade nicht mehr gefällt.
+- Geldverlust allein ist nie das einzige Ausstiegskriterium.
+- Das Risiko wird fortlaufend im Kontext des Gesamtportfolios bewertet.
+- Erfolgreiches Trading besteht darin, einen beständigen Prozess zu entwickeln.
+- Nötig sind ein Ziel, Trades mit Edge, das Einfangen dieses Edges und eine Trade-Größe, die zum Ziel passt.
+- Wissen ist eine Quelle von Edge; bei sonst gleichen Bedingungen ist der kenntnisreichere Händler erfolgreicher.
+- Das Ziel muss klar definiert, leicht ausdrückbar und genau eine Sache sein.
+- „Möglichst viel Geld bei minimalem Risiko und stetigem Einkommen“ ist kein Ziel, sondern drei Ziele.
+- Zunächst ist auf eine Sache zu fokussieren; neue Ziele kommen erst hinzu, wenn diese Sache klar erreicht ist.
+- Wer das Ziel nicht klar ausspricht, erreicht nichts.
+- Wer das Ziel nicht in einem Satz erklären kann, ist darüber wahrscheinlich nicht völlig im Klaren.
+- Beständig profitabel Optionen oder etwas anderes zu handeln ist nur möglich, wenn es als ernstes Geschäft behandelt wird.
+- Es gibt keine unteren Ligen zum Lernen; gelernt wird, während man in der obersten Liga spielt.
+- Weil vieles im Trading nie kontrollierbar ist, ist das Kontrollierbare so sorgfältig wie möglich zu steuern.
+- Ist nicht genau bekannt, worin der eigene Edge besteht, sollte nicht gehandelt werden.
+- Dieser Prozess ist notwendig, aber nicht hinreichend.
+- Weitere essenzielle Faktoren lassen sich nicht quantifizieren und können sogar wichtiger sein als Wissen.
+- In vielen Handelssituationen ist die Ausführungsfähigkeit die wichtigste einzelne Fertigkeit.
+- Viele Händler haben dieselbe grobe Wertvorstellung; Geld machen diejenigen, die die Trades am besten bekommen.
+- Der Execution-Edge kommt aus der Geschwindigkeit der Technik, dem Platz in der Pit, guten Brokerbeziehungen oder der deutlich weniger verlässlichen Methode, den Orderflow zu lesen.
+- Konzentration allein macht aus einem unfleißigen Händler keinen Gewinner.
+- Die Produktwahl ist wahrscheinlich der größte Einzelfaktor für den Erfolg einer einzelnen Person.
+- Der beste Händler hat es schwer mit einem Produkt mit wenig Endnutzerinteresse, während viele mittelmäßige Händler mit rege gehandelten Produkten Geld verdient haben.
 
 ## Funktionsweise
 
+- Der größte Vorteil systematischer und hochfrequenter Strategien ist, dass Emotion und Psychologie wegfallen, sobald Systeme und Algorithmen stehen.
+- Diskretionäres Macro braucht einen strengen Prozess, damit menschliche Impulse so weit wie möglich vermieden werden.
+- Bauchgefühl im diskretionären Handel ist eine Gabe. Objektive Verfahrensindikatoren stützen sich aber weit stärker auf den Prozess als auf den Instinkt.
+- Ein System wichtiger Indikatoren kann die Disziplin geben, beim Prozess zu bleiben. Hundert Trader würden auf die Frage, wie sie Indikatoren bauen, vielleicht hundert Antworten geben. Das Bauen ist kein wissenschaftlicher Prozess.
+- Notleidende und insolvente Papiere, Rekapitalisierungen und Umtauschangebote gehören zu den Asset Conversions, bei denen bestehende Bestände in ein oder mehrere neue Papiere getauscht werden. Information kommt aus der Finanzpresse, Spezialdiensten, Abschlüssen und bei Insolvenzen aus Gerichtsakten. Kurse oft nur vom Händler. SEC-Filings geben zu Rekapitalisierungen und Umtauschen umfangreiches Detail.
+- Unterbewertete Papiere außerhalb dieser Nischen findet man durch alte Arbeit. Die Listen der größten prozentualen Verlierer und der neuen Tiefs im Wall Street Journal bringen gelegentlich eine ungeliebte Idee. Die Streichung einer Dividende drückt die Aktie oft übermäßig. 10-K und 10-Q gibt es bei der SEC und oft bei der Firma.
+- Regeln zu Gewohnheit zu machen läuft in vier Schritten: die wichtigsten Regeln ausdrücklich listen, sie vor dem Handel mental proben, in der Mittagspause als Checkliste prüfen und am Tagesende als Zeugnis von A bis F benoten.
+- Wer sich beim Abweichen von den Regeln ertappt, unterbindet, dass Frustration in immer größere Verstöße eskaliert. Durch Wiederholung zementierte Regeln verhindern, dass Frustration den Handel überhaupt trifft.
+- Das Journal beginnt bei den einzelnen Trades, in denen die Haltung aus der richtigen Ausführung oder dem Management führte, also die Regeln nicht befolgt wurden, und nicht bei Ideen, die trotz befolgter Regeln falsch waren.
+- Chartlesen im R-Mode hat drei Stufen. Zuerst werden die Chartdaten vorbereitet, ideal in drei Dimensionen wie bei TEC MAN. Dann wird visuell im R-Mode gelesen. Zuletzt wird zur analytischen Werkzeugkiste zurückgewechselt, um R-Mode und L-Mode zu verbinden.
+- Zwischen R-Mode und L-Mode wird mehrmals hin- und hergewechselt. Der Ausstieg aus der Folge ist das Aha von Edwards. Es kann beim ersten Blick kommen oder Stunden, Tage oder Wochen später, als Wort wie Es ist ein Top, als Bild eines klaren Aufwärtstrends oder als Mischung aus Hören, Sehen und Fühlen.
+- Über Nacht zu inkubieren liefert gute Ergebnisse. Häufiger wird ein R-Mode-Einfall sofort mit einer L-Mode-Technik geprüft. Prudens bevorzugte L-Mode-Prüfung ist das Elliott-Wave-Prinzip, weil es auf der Proportion 3:5 ruht, die das Auge als stimmig empfindet.
+- Regeln werden nicht aus dem Moment geändert. Der Tag der periodischen Überprüfung, weg vom Markt und einen ganzen Tag lang, ist der Zeitpunkt für Regeländerungen. Zuerst die geschriebenen Nachbesprechungen, dann der Geschäftsplan Schritt für Schritt, dann das Tagebuch.
+- Behavioral Finance hilft, die Vielzahl der Indikatoren auf eine handhabbare Zahl zu begrenzen, mehr Information aus jedem Indikator und aus ihren Beziehungen zu ziehen und die entscheidenden Kombinationen zu erkennen.
+- Sie liefert eine wissenschaftliche Logik, wie und warum Märkte funktionieren, und damit den Leitfaden für Auswahl, Integration und Deutung der Indikatoren.
+- Systeme, die im Backtest gut aussehen, können in Echtzeit mit echtem Geld explodieren; Behavioral Finance gründet dauerhaftere Systeme auf bewährte Muster menschlichen Verhaltens.
+- Eine wissenschaftliche Begründung des Trades gibt mehr Vertrauen beim Einstieg, beim Ausstieg und beim Folgen des Trends.
+- Behavioral Finance ist der feste Grund, auf dem das Verständnis der Trader-Psychologie und der Kontrolle des mentalen Zustands aufgebaut wird.
+- Der Vorsprung gegenüber ungeleiteter Zahlenschinderei ist high concept und high touch: mit dem ganzen Geist handeln, Muster und Gelegenheiten erkennen, eine Erzählung bauen, scheinbar unverbundene Ideen verbinden und ein Gefühl für den Markt bekommen.
+- Abraham Maslow beschreibt vier Lernstufen, von der völligen Unkenntnis eines Begriffs bis zur meisterhaften Anwendung: unbewusste Inkompetenz, bewusste Inkompetenz, bewusste Kompetenz und unbewusste Kompetenz.
+- In der unbewussten Inkompetenz verstehen die meisten nicht, worauf sie sich einlassen, haben irrige Erwartungen und einen völlig falschen Ansatz, lernen autodidaktisch aus Büchern und freiem Internetmaterial und prüfen die Qualität von Kursen oft nicht.
+- In dieser Stufe fehlt das Risikomanagement: übermäßiger Hebel, Martingale und Averaging Down. Das beste Ergebnis ist, zu erkennen, dass der Ansatz falsch ist und viel härter gearbeitet werden muss.
+- In der bewussten Inkompetenz ist das Defizit bekannt, und Zeit, Geld und Aufwand gehen in das Lernen; häufige Fehler werden erkannt, Risikomanagement und Psychologie werden wichtig, und frühe Versionen des Tradingplans entstehen.
+- Auch dann bleiben Erwartungen oft irrig, und manches Konto geht bankrott, weil sofort real gehandelt wird, ohne die Möglichkeiten des gelernten Systems zu erkennen. Das Ziel ist ein informiertes Verständnis dessen, was Trading und Investieren bedeuten.
+- In der bewussten Kompetenz wird die Fertigkeit nur mit voller Konzentration ausgeführt, noch nicht unbewusst; das System ist nahezu definiert, weitere Planversionen und die ersten Backtests liegen vor, und nach guten Demo-Ergebnissen wird mit kleinem Einsatz real gehandelt, bis die Trades durchgehend profitabel sind.
+- Das Ziel dieser Stufe ist, die Strategie statistisch zu messen und die Emotionen zu erkennen und zu steuern.
+- In der unbewussten Kompetenz sind die Handlungen verinnerlicht und laufen ab, ohne dass man sich ihrer dabei notwendig bewusst ist; der Fokus liegt auf der Handlung, nicht auf dem Ergebnis, und die Ergebnisse sind durchgehend profitabel.
+- Das Ziel dieser Stufe ist, das im Tradingplan erlaubte maximale Risiko zu erreichen und das Geld auf dem Konto zu erhöhen.
+- Die vier Prozesse sind ABCD: dynamisch an wechselnde Marktbedingungen anpassen, die eigenen Handelsstärken erkennen und darauf aufbauen, kreative Prozesse pflegen und frische Marktperspektiven erzeugen, Best Practices entwickeln, die Produktivität und Wirksamkeit in den Arbeitsroutinen halten.
+- Best Practices werden zu Best Processes verwoben. Der Maßstab ist, Lernen, unabhängiges Denken und Produktivität zu optimieren, statt die Menge der Anstrengung an die Stelle der Qualität zu setzen.
+- John Wooden: Wenn man keine Zeit hat, es richtig zu machen, wann hat man Zeit, es noch einmal zu machen.
+- Karl Duncker stellte 1945 die Aufgabe, eine Kerze so an eine Korkwand zu heften, dass sie angezündet nicht auf den Tisch tropft. Die Lösung ist, die Reißnägel aus der Schachtel zu nehmen, die Kerze in die Schachtel zu stellen, die Schachtel an die Wand zu heften und dann die Kerze anzuzünden.
+- Er nannte das Hindernis funktionale Fixierung: Die Schachtel wurde nur als Behälter der Reißnägel gesehen. Sahen die Versuchspersonen die Reißnägel anfangs außerhalb der Schachtel, lösten sie dasselbe Problem viel leichter.
+- Emotionale Fixierung speist funktionale Fixierung. Wer sich mit einer Handelsweise oder einer Analyseart identifiziert, nimmt Alternativen nicht wahr und will sie typischerweise nicht sehen.
+- Nach Thomas Kuhn in The Structure of Scientific Revolutions ist wissenschaftlicher Fortschritt graduelle Änderung innerhalb eines Paradigmas, dann angehäufte Anomalien, dann Umbruch und Paradigmenwechsel. An diesen Stellen weicht inkrementelle Änderung einem qualitativen Richtungswechsel.
+- Änderung tritt erst ein, wenn die angehäuften Probleme den Griff nach neuen Lösungen erzwingen.
+- Lösungsfokussierte Arbeit sucht die Ausnahmen vom Problemmuster, weil dort der Kern der Lösung liegt. Man kann die eigene Funktion nicht verbessern, wenn man sich als dysfunktional erlebt.
+- Firmen, die gedeihen, pflegen eine Pipeline neuer Produkte und Dienste, während sie das Bestehende ausschöpfen. Ein Autobauer bereitet die nächste Generation elektrischer Fahrzeuge vor, während er noch Benzin- und Hybridfahrzeuge verkauft. Eine Pharmafirma forscht an den nächsten Blockbustern, weil Bestseller irgendwann aus dem Patent laufen.
+- Die Rückschau auf die besten Trades erinnert entmutigte Trader daran, dass sie nicht durchweg dysfunktional sind. Talente, Fertigkeiten und Erfahrung bleiben und müssen neu eingesetzt werden. Viel von der Rolle eines Trading-Coaches ist, die Beladenen zu trösten und die Bequemen zu belasten.
+- Man muss Märkte nicht vorhersagen, um erfolgreich zu sein. Maxwell war gut darin zu erkennen, was der Markt tut, während er es tut. Seine Aufgabe war, Kauf- und Verkaufsdruck zu identifizieren und nicht vorwegzunehmen. Eine ungewisse Zukunft vorherzusagen ist das, was Idioten tun.
+- Einbrüche folgen, wenn nach Rückschlägen der kognitive Modus gewechselt wird und der Trader weniger von dem wird, der er in seinem Besten ist.
+- Änderung ist unmöglich ohne die emotionalen Treiber. Menschen ändern sich in einem wichtigen Sinn nicht. Sie finden frische Ausdrücke der Kernmotive, die ihre Lebensthemen definieren.
+- Wissen ist oft nicht die Sperre. Man weiß, dass der Trade bis zum Ziel gehalten werden soll, und steigt beim ersten Wackler gegen einen aus.
+- Nach Duhigg hat jede Gewohnheit einen Auslöser und eine Auszahlung. Eine frische Routine, die beides verknüpft, kann das neue Muster werden. Die Hirnteile der Gewohnheit sind nicht die exekutiven Zentren von Schlussfolgern und Planen.
+- Der Schwerpunkt der Handelspsychologie auf Disziplin ist zu einem großen Teil fehl am Platz, weil Disziplin eine Selbstspaltung zwischen Sollen und Wollen voraussetzt und die Sollens die Kernverpflichtungen nicht treffen.
+- Leutner und Kollegen (2014) prüften vier Facetten, Gelegenheitserkennung, Gelegenheitsnutzung, Innovation und Wertschöpfung, benannt als unternehmerische Proaktivität, Kreativität, Opportunismus und Vision; die zugehörigen Persönlichkeitszüge wiegen für den unternehmerischen Erfolg schwerer als breite Züge wie Extraversion oder Gewissenhaftigkeit.
+- Händler haben nicht einen Prozess, sondern mehrere sich schneidende Prozesse; sie so zu koordinieren, dass sie zur leitenden Vision passen, macht den Unternehmer des eigenen Geschäfts.
+- Sind die nötigen Handlungen nicht als Prozesse organisiert, erscheinen und verschwinden sie zufällig, ohne stetige Leistung.
+- Sind die Prozesse nicht erfolgreich verflochten, kann die Ideenerzeugung laufen, während das Risikomanagement scheitert.
+- Sawyer beschreibt vier Stufen: Vorbereitung, das Sammeln von Rohmaterial und Beobachtungen; Inkubation, Ausarbeiten und Ordnen zwischen Vorbereitung und Einsicht; Einsicht, eine Idee, die eine frische Wahrnehmung bringt; Verifikation, die Einsicht prüfen und in eine neue Form bringen.
+- Kreativität findet über die Zeit statt, und das meiste entsteht beim Arbeiten; ohne reichliche Vorbereitung inkubiert nichts und es entsteht keine frische Einsicht (Sawyer 2006, S. 58).
+- Die acht Schritte der zweiten Auflage (Sawyer 2012) sind: das Problem finden, Wissen erwerben, zugehörige Information sammeln, inkubieren, Ideen erzeugen, Ideen kombinieren, Ideen auswählen, Ideen externalisieren.
+- Kreativität beginnt mit dem Finden vielversprechender Probleme; die richtige Frage geht der neuen Antwort voraus, und viele reale Probleme sind unscharf und brauchen Ausarbeitung.
+- Vom Vorbereiten direkt zum Handeln zu springen heißt analysieren ohne zu synthetisieren; nicht zu arbeiten ist ein wesentlicher Teil der Wirksamkeit kreativer Arbeit, weil die besten Einsichten oft kommen, wenn man nicht ausdrücklich auf das Problem fokussiert.
+- Mit dem Nichtumsetzen von Handelsplänen gingen diese Stimmungslagen einher: ängstlich und angespannt, frustriert, gelangweilt, eifrig und aufgeregt, zuversichtlich, gehetzt.
+- Dieselben Lücken traten in diesen Marktlagen auf: langsam und still, choppy, der Markt bewegt sich ohne einen, ein großer Breakout zu den eigenen Gunsten, der Markt dreht gegen einen, ein Range-Trade.
+- Auf der Vorbereitungsseite gehörten dazu gehetzte und unvollständige Vorbereitung, zu viel Detail, kein frisches Lesen, keine frischen Gespräche, Informationsüberflutung und die Beschränkung auf ein einziges Gebiet.
+- Auf der Denkseite gehörten dazu Angst vor Verlust, der Druck, Geld machen zu müssen, Ablenkung, das Verriegeln auf einen Trade, Selbstbeschimpfung und die Sorge, die Bewegung zu verpassen.
+- Mit Bar Replay lässt sich an den Zeitpunkt gehen, an dem ein Muster entsteht; die frühen Stadien sind dann leicht zu übersehen, und ein anderes Muster kann zu diesem Zeitpunkt genauso gültig sein.
+- Bar Replay zeigt, wie ein Chart zu einem vergangenen Zeitpunkt aussah, und simuliert, wie Markt und Indikatoren sich damals verhalten haben; es ist ein Werkzeug zum Backtesten einer Strategie und hat zugleich Schwächen, die später behandelt werden.
 
 ## Voraussetzungen
 
+- Gompers und Kollegen fanden 2008 an der Harvard Business School Beharrlichkeit der unternehmerischen Leistung: Unternehmer mit Erfolgsbilanz haben eine deutlich höhere Erfolgswahrscheinlichkeit als Erstgründer oder als jene, die beim ersten Versuch gescheitert sind.
+- Viele angehende Händler scheitern aus demselben Grund wie ein Unternehmer, der ein Geschäft nebenbei von null aufbauen will: Sie wollen Reichtum ohne Aufwand, nicht die Arbeit aus einer tragenden Vision, und die Vorstellung, ein paar Setups zu lernen, nur zu den Handelszeiten da zu sein und danach Muße zu haben, ist das Gegenteil unternehmerischer Vision.
 
 ## Anwendung im Trading
 
 - In einer Workshop-Übung wendet der Autor alles Gelehrte auf ein beliebiges Symbol an, Aktien, ETFs, Futures oder Forex, und kommt in weniger als drei Minuten zu der wahrscheinlichen Marktposition und den konkreten Handelsstrategien.
 - Die CD darf nicht angesehen werden, bevor das Buch von vorne bis hinten gelesen ist; ohne die Terminologie, Strategien und Beispiele des Buches geht man bei den Aufzeichnungen verloren, und die CD wiederholt den Buchstoff nicht.
+- Die Chartprüfung geht Balken für Balken und spricht Entscheidungen laut. Die Simulation handelt echte Daten in Echtzeit ohne Kapitaleinsatz und kann viele Tage in einem üben, konzentriert auf die schwierigsten Lagen. Die reduzierte Größe, im Beispiel die Hälfte bei längeren Halten durch neue Gewinnzielkriterien, fängt die Anpassung ab, bis der Komfort da ist und das vorherige Risiko schrittweise zurückkehrt.
+- Ein gutes Ziel ist, jeden Tag zwei Tageswerte Lernerfahrung zu erzeugen, indem neue Muster auch außerhalb der Handelszeit geprobt werden, per Video-Replay oder Simulations-Replay. Nach dem Close, an Wochenenden und Feiertagen wird sonst weniger Marktinformation gesammelt.
+- Ein tägliches Zeugnis benotet die Umsetzung. Die erste Tätigkeit des Tages ist ein zielorientiertes Muster. Körperliches Training hat Tradern geholfen, Handelsziele zu halten, weil der Tag zielorientiert begann.
+- Eine Bestandsaufnahme fragt, wie viele Regeln wirklich existieren, wie explizit sie sind, und ob sie passiv erinnert oder mit Überzeugung geprobt werden. Checklisten tracken Positionsgröße, Verlustgrenzen je Trade, Tag und Woche, Aufstocken, Begrenzen und Erhöhen von Größe und Risiko, Ein- und Ausstieg, Vorbereitung und Diversifikation.
+- An einem Handelsplan festzuhalten ist leichter, wenn der Nutzen konkret sichtbar wird.
+- Ein Prozess, der Fehler routinemäßig in Treibstoff verwandelt, macht den Übergang von der Kontemplation zur Handlung zur Gewohnheit.
+- Larry hielt die neue Sicht, indem er mehrere Tage die Vor- und Nachteile des Verrats aufschrieb und mental probte, sich selbst im Stich zu lassen.
+- Der gewissenhafte Trader sucht eher detailliertes Feedback zur Leistung und nutzt es für Verbesserungen. Gegenüber dem faulen oder abgelenkten Menschen führt er eher ein Journal, setzt Ziele, lernt systematisch aus Erfahrung, befolgt Risikomanagementregeln und meidet impulsive Verhaltensweisen, die das Trading oft untergraben.
+- Die erste Priorität von Calvin und seinem Assistenten war, während des Tages vom Desk und von den Bildschirmen wegzugehen, um Ideen und Positionen zu prüfen und Handlungen zu planen, statt auf Preisoszillationen zu reagieren. Die Teamverpflichtung hatte besondere Kraft, weil Calvin seinen Assistenten nicht enttäuschen wollte.
+- Sie durften Positionen nur auf Rücksetzern aufstocken. Ersteinstiege mussten eine Schwellengröße haben. Jeder Trade hatte ein konkretes Ziel, einen Stop und eine Größe, änderbar nur, wenn beide konkrete Entwicklungen benannten, die ihre Marktsicht änderten.
+- Abende, an denen er sich nicht leer fühlte, gingen meist mit einem kurzen Power-Nap von etwa 20 Minuten nach der Arbeit einher. Darauf folgte eine kurze, kräftige Übung mit Selbsthypnose, in der jede Wiederholung Energie und Willenskraft laden sollte. Seine Ergänzung: Je energetisierter er sich fühlte, desto schneller und anstrengender die Wiederholungen, um die Energie weiter zu bauen. Die Einheiten blieben relativ kurz, aber anstrengend, und die Anstrengung stieg über jede Einheit.
+- Danach fühlte sich der frühe Abend an wie sonst der frühe Morgen. Diese zweite Morgenzeit nutzte er für die drängendsten Pflichten, darunter sich den Optionshandel beizubringen.
+- Nach einem Quartal wird geprüft, ob sich materiell etwas geändert hat, das den Trade beeinträchtigen kann, zum Beispiel die Einführung von Penny-Quotierung bei Optionen. Solche Strukturänderungen lassen sich nicht ignorieren.
+- Gewinne über 400.000 Dollar sprechen dafür, dass der Trader so gut ist wie erwartet, und mehr Kapital für diesen Trade kommt in Frage. Zwischen 0 und 200.000 Dollar bleibt die Zuteilung auf dem Anfangsniveau, bei vorsichtigem Optimismus. Verluste über 250.000 Dollar stoppen den Handel und lösen eine Neubewertung aus.
+- Auch bei erwarteter Rendite von 100 Prozent auf den Haircut und einer Sharpe Ratio von 4 kann ein Vierteljahr 2.500.000 Dollar Gewinn auf 1.000.000 Dollar Haircut oder einen Verlust von 100.000 Dollar zeigen. Manager verlieren die Geduld und fragen, was schiefläuft oder ob es nicht mehr funktioniert. Märkte ändern sich, und ohne Verbesserungsstreben verfällt die Leistung; ebenso kann es Varianz und eine kleine Stichprobe sein.
+- Ein Scalper von Commodity-Future-Spreads mit 80 Prozent Gewinntagen und sehr kurzem Gamma soll nach zwei Verlusttagen nicht willkürlich 50 Prozent kleiner handeln. Bei 20 Prozent Verlusttagen ist diese Serie nicht ungewöhnlich, und das wäre keine Kelly-Anpassung an das kleinere Konto.
+- Weiter geht es, wenn die Prämisse weiter gefällt, die Ergebnisse zur Vergangenheit passen, der Markt nicht offensichtlich und dramatisch anders ist und das Gesamtportfolio des Kapitalgebers sich nicht dramatisch geändert hat. Sonst dominiert die Übersteuerung der Größe die Profitabilität.
+- Für jede Handelsidee wird eine Ergebnisliste geführt, auch für eine kleine Anpassung wie einen Hedge, der wegen einer Übernahmeangst zur Long-Seite verschoben wird.
+- Nach jedem Verfallszyklus werden die Trades in Long-Volatilität und Short-Volatilität und nach Sektor zerlegt. Manche Menschen brauchen die regelmäßigen Gewinne der Short-Volatilität, andere die langen Verlustphasen und großen Gewinne der Long-Volatilität.
+- Gleich gut von der Long- und der Short-Seite zu handeln gilt als Ideal und trifft kaum auf einen Trader zu. Gute Longs und gute Shorts verlangen verschiedene Denkprozesse. Über eine konkrete Zeit ist der Markt zu einer Richtung freundlicher, analog zu Phasen, in denen Value Growth schlägt. Der heißen Strategie wird nicht hinterhergelaufen; manchmal bleibt man beim Ansatz und wartet. Solange sich Wert finden lässt, kann beides funktionieren, für dieselbe Person aber kaum gleich gut.
 
 ## Regeln und Kriterien
 
@@ -164,16 +704,445 @@ aktualisiert: 2026-11-05
 - Eine Kombination beider Strategien ist wahrscheinlich optimal. Wer die Geltung eines Arguments wirklich prüfen will, meidet Ablenkung: Bildschirme aus, Telefon weitergeleitet, Lärmquellen abgeschnitten, auch Kollegen ignorieren. Droht Ablenkung, wartet man, bis Zeit und Aufwand da sind, oder man folgt der Ausschlussstrategie.
 - Beim Prüfen der Gültigkeit eines Arguments ist Ablenkung abzuschneiden: Bildschirme aus, Telefon umleiten, Lärmquellen weg. Ist Ablenkung wahrscheinlich, wird gewartet, bis Zeit und Aufwand da sind, oder es wird einer Ausschlussstrategie gefolgt.
 - Eine Kombination der Strategien ist voraussichtlich optimal. Die Strategie des Nicht-Glaubens leidet unter Überlastung, Druck und Zeitdruck.
+- Der Prozess soll sich immer weiter verbessern, weil die Handelswelt sich ständig ändert und kein System und keine Person vollkommen ist.
+- Die eigene Performance unvoreingenommen und numerisch auszuwerten treibt die Verbesserung. Verdienen manche Strategien und andere nicht, ist statistisch wahrscheinlich, dass der Prozess besser werden kann.
+- Eine der besten Arten, den Prozess konsistent zu halten, ist alle Trades mit These, Überzeugungsgrad und Ergebnis in einem Journal oder Spreadsheet zu loggen.
+- Ziele werden vor dem Trade gesetzt, damit irrationale Entscheidungen den Prozess nicht verschieben. Nach dem Einstieg bleibt man bei der Hypothese.
+- Fällt die ursprüngliche These, kann der Trade geschlossen werden. Das darf keine Ausrede sein, einen Trade früh vom Tisch zu nehmen.
+- Vorgegebene Regeln auf der Gewinn- und auf der Verlustseite sollen intelligentes Risiko anreizen. Viele Trader empfinden sie als gestutzte Flügel.
+- Wer auf das Jahr im Minus das Risiko kürzt, nimmt die Moral Hazard weg, willkürlich zu zocken. Der Text nennt das Punting.
+- Jedes neue Jahr startet bei 0 Prozent Rendite, auch nach einem starken Vorjahr.
+- Anlegen ist ernstes Geschäft und nicht Unterhaltung. Wer teilnimmt, muss es als Anleger tun und Investment von Spekulation unterscheiden.
+- Erfolgreiche Anleger stützen sich auf die eigene Analyse und antworten mit berechnetem Verstand.
+- Den Markt zu ignorieren wäre ein Fehler, weil er Gelegenheiten schafft. Man muss selbst denken und sich von ihm nicht lenken lassen. Der Wert im Verhältnis zum Preis, nicht der Preis allein, bestimmt die Entscheidung.
+- Sieht man Mr. Market als Schöpfer von Gelegenheiten, wo der Preis vom inneren Wert abweicht, hat man den Ansatz eines Value-Investors. Sieht man ihn als Anlageführung, sollte besser jemand anderes das Geld verwalten.
+- Anleger müssen Kurs und Geschäftswert immer vergleichen, weil Kurse sich aus vielen Gründen ändern und nie klar ist, welche Erwartungen in einem Kurs stecken.
+- Absolute-Performance-Anleger kaufen nur, wenn Anlagen absolute Wertmaßstäbe erfüllen. Relative Attraktivität als einziger Maßstab verdeckt das Kriterium des Anlagewerts.
+- Es gibt Zeiten, in denen das Beste ist, gar nichts zu tun. Unterdurchschnittliche Anlagen nur zu kaufen, um voll investiert zu bleiben, bringt bestenfalls mittelmäßige Renditen.
+- Als Antwort auf den Prudent-Man-Standard und ähnliche Akzeptanzregeln haben viele Institutionen Portfoliogrenzen gesetzt: Cash-Obergrenzen, Ausschluss von Aktien unter fünf Dollar, von nicht börsennotierten Papieren, von Not und Insolvenz und von Aktien ohne Dividende.
+- Value Investing verbindet die konservative Analyse des zugrunde liegenden Werts mit der Disziplin und Geduld, nur bei ausreichendem Abschlag zu kaufen. Die größte Herausforderung ist, diese Disziplin zu halten.
+- Alles, was ein Anleger tun kann, ist einem durchgehend disziplinierten und strengen Ansatz zu folgen. Über die Zeit kommen die Renditen. Anleger sollten das Risiko anvisieren, nicht eine gewünschte Rendite.
+- Eine Anlage muss mit einem Abschlag auf den zugrunde liegenden Wert gekauft werden. Das macht sie zu einem guten absoluten Wert. Das allein genügt nicht. Zu wählen sind nur die besten absoluten Werte unter den gerade verfügbaren.
+- Anleger sollten aktuelle Bestände nie scheuen neu zu prüfen, wenn neue Gelegenheiten auftauchen, selbst wenn das Verluste realisiert. Keine Anlage ist heilig, wenn eine bessere kommt.
+- Es ist entscheidend zu wissen, warum man eine Anlage eingegangen ist, und zu verkaufen, wenn der Grund für den Besitz nicht mehr gilt. Zu suchen sind Anlagen mit Katalysatoren, die direkt bei der Realisierung des Werts helfen.
+- Vorzug gebührt Firmen mit gutem Management, das einen persönlichen finanziellen Anteil am Geschäft hat. Die Bestände sind zu diversifizieren, und zu hedgen ist, wenn das finanziell attraktiv ist.
+- Zu verkaufen ist, wenn der Marktpreis einer Anlage ihren zugrunde liegenden Wert abbildet, und nötigenfalls ist Cash zu halten, bis andere attraktive Anlagen verfügbar werden. Immer mit deutlichem Abschlag auf den Unternehmenswert kaufen und materielle Assets gegenüber immateriellen bevorzugen.
+- Value-Anleger investieren nicht in Geschäfte, die sie nicht ohne Weiteres verstehen oder die sie für übermäßig riskant halten. Deshalb halten wenige Technologieaktien. Ergebnisse sind am besten, wenn der Anleger nicht gedrängt wird, verfrüht zu investieren.
+- Vor allem ist immer zu vermeiden, nach schlechten Würfen zu schlagen. Sind Gelegenheiten knapp, muss die Integrität des Bewertungsprozesses gewahrt und der gezahlte Preis begrenzt werden.
+- Thrifts, die hohe Risiken eingehen, etwa in exotische Kreditfelder expandieren oder weit von zu Hause tätig werden, oder die in Junk Bonds oder komplexen Hypothekenpapieren spekulieren, zum Beispiel nur Zins oder nur Tilgung, sind als unanalysierbar zu meiden.
+- Begreift ein Anleger nicht schnell, was eine Firma tut, begreift es das Management wahrscheinlich auch nicht; dieser erste Test begrenzt die Auswahl auf risikoarme Thrifts.
+- Die mögliche Rendite riskanter Institute ist gewöhnlich nicht durch das Risiko und die Unsicherheit gerechtfertigt.
+- Alle Geschäfte sind konservativ zu bewerten, bei hoch gehebelten Finanzinstituten noch mehr, weil die Kapitalstruktur die operativen Risiken vergrößert.
+- Thrift-Conversions sind kein Selbstläufer; jede ist einzeln nach ihren Meriten zu prüfen und nicht als Exemplar einer oft attraktiven Nische. Risiken sind Asset-Qualität, Zinsvolatilität, das Ermessen des Managements und das unvorhersehbare Verhalten der Wettbewerber.
+- Bei finanziell angeschlagenen Papieren sind neben dem Vergleich von Preis und Wert die Wirkung der Not auf die Ergebnisse, das verfügbare Cash für den kommenden Schuldendienst und die wahrscheinlichen Restrukturierungswege zu prüfen, einschließlich der Klassen von Papieren und Ansprüchen und ihrer Eigentümer.
+- Bei insolventen Papieren braucht es ein gründliches Verständnis des Reorganisationsverfahrens im Allgemeinen und der konkreten Lage.
+- Vor dem Kapitaleinsatz ist jedes der drei Szenarien zu prüfen: Zins und Tilgung weiter zahlen, ein Tauschangebot machen, oder ausfallen und Insolvenz anmelden.
+- Anleger müssen Dutzende Situationen prüfen, um eine einzige lohnende Gelegenheit in distressed Papieren zu finden.
+- Value-Investoren halten Ausschau nach Katalysatoren.
+- Die Anlage in angeschlagenen und insolventen Papieren verlangt Geduld auf die richtige Lage und Disziplin, an den Value-Kriterien festzuhalten.
+- Der Prozess konzentriert sich auf die Bilanz: erst die Assets bewerten, sie in fortgeführtes Geschäft und verteilbare Assets teilen, Verzerrungen durch Chapter 11 und außerbilanzielle Posten berücksichtigen, dann die Passivseite in absteigender Seniorität prüfen.
+- Jede der in Kapitel 8 beschriebenen Bewertungsmethoden ist zu nutzen; das Geschäft des Schuldners ist oft ein bewegliches Ziel.
+- Obwohl kein Anleger den Preis ignorieren kann, müssen Anleger in distressed oder insolventen Papieren den Preis zum primären Fokus machen.
+- Als Regel ist die Stammaktie insolventer Gesellschaften zu praktisch jedem Preis zu meiden.
+- Risikoaverse Anleger halten allgemein lieber vorrangige Papiere; die mögliche Rendite ist häufig geringer als bei nachrangigen Ansprüchen, das Risiko aber auch viel niedriger.
+- Handel um seiner selbst willen ist bestenfalls eine Ablenkung und schlimmstenfalls eine teure Abschweifung von einem intelligenten und disziplinierten Anlageprogramm.
+- Ein Value-Investor kennt morgens seine Orders nicht; sie ergeben sich aus den geltenden Preisen und der fortlaufenden Bewertung der inneren Werte.
+- Nie eine Portfolioentscheidung allein auf den Rat eines Brokers stützen, alles bestätigen, was er sagt, und sich frei fühlen, nein zu sagen.
+- Der für die Aktie gezahlte Preis, nicht nur das Geschäftsergebnis, bestimmt die Rendite des Anlegers.
+- Die Kelly-Formel trägt das Eigenkapital nur bis zur Kapazität exponentiell. Danach kommt Wachstum aus mehr Strategien.
+- Höhere Frequenz verlangt technische Aufrüstung und teure historische Hochfrequenzdaten.
+- Längere Haltedauern haben typischerweise niedrigere Sharpe Ratios, vergrößern die Kapazität aber enorm und brauchen oft teure historische Fundamentaldaten.
+- Futures oder Währungen haben typischerweise höhere Kapazitäten als Aktienmodelle. Fehlen Ideen oder Kenntnisse in einem neuen Markt, kann man mit gleichgesinnten Händlern zusammenarbeiten oder Berater engagieren.
+- Werden es zu viele Strategien für die manuelle Führung, kann die Automatisierung so weit gehen, dass man täglich nur bei Ausnahmen oder Problemen eingreift, oder ein Händler überwacht sie.
+- Übersteigt die Kapazität das umsichtig nach Kelly nutzbare Kapital, können Anleger zumindest die Infrastrukturkosten tragen. Alternativ gehen Strategie und Erfolgsbilanz an einen größeren Hedgefonds gegen Gewinnbeteiligung.
+- Gefundene Schnäppchen werden unabhängig vom Niveau und von der jüngsten Richtung des Marktes oder der Wirtschaft gekauft.
+- Standards zu senken, solange Schnäppchen knapp sind, ist eine schiefe Bahn ins Desaster.
+- Die erfolgreichsten verbinden Recherche und Bewertung mit Disziplin, Geduld, Sensitivitätsanalyse, intellektueller Ehrlichkeit und jahrelanger Erfahrung.
+- Verkaufsziele werden regelmäßig an alle aktuelle Information angepasst, und das Papier ist beim vollen Wert vollständig zu verlassen.
+- Der Verkauf beginnt typischerweise bei 10 bis 20 Prozent Abschlag auf den geschätzten Wert, abhängig von Liquidität, Katalysator, Management, Risiko, Hebel und Vertrauen in die Annahmen.
+- Festwertanlagen werden vom Standpunkt des Unglücks gewählt, und der Student ist vor der Überbetonung des Oberflächlichen und Vorübergehenden zu schützen.
+- Strenge Auswahl und danach vernünftig häufige Prüfung sollen den Anleger vor den meisten schweren Verlusten schützen; hellseherisch muss er nicht sein.
+- Eine Politik des Nichtinvestierens, die auf einen erheblichen Anleihekursverfall wartet, hat viele praktische Einwände; die logischste Reaktion auf die unsichere Lage Anfang 1940 sei eine Vorliebe für Laufzeiten von nicht länger als etwa fünfzehn Jahren ab Kauf.
+- Die Zeiten verlangen Vorsicht gegenüber jeder Theorie über die Zukunft und eine flexible, offene Anlagepolitik.
+- Die Schlüsse des Analysten müssen stets auf den Zahlen und auf feststehenden Prüfungen und Maßstäben ruhen.
+- Ein befriedigendes statistisches Bild ist eine notwendige, aber keineswegs hinreichende Bedingung. Hängt die Verpflichtung in erheblichem Maß von qualitativen Faktoren ab, ist der Preis also erheblich höher, als die Zahlen allein rechtfertigen, fehlt die analytische Grundlage der Zustimmung.
+- Zweifel an der Zukunft oder Misstrauen gegen das Management können trotz befriedigender Statistik zu Recht zur Ablehnung führen. Ungewöhnlich günstige qualitative Faktoren neben einem ausreichenden quantitativen Bild machen die Auswahl viel zuversichtlicher.
+- Das erste Ziel ist, sich gegen mögliche künftige Änderungen zu schützen, nicht aus ihnen Gewinn zu ziehen. Die geschäftliche Zukunft ist eine Gefahr, der die Schlüsse begegnen müssen.
+- Der qualitativen Stabilität gilt das größte Interesse, weil Schlüsse aus vergangenen Ergebnissen dann weniger leicht durch unerwartete Entwicklungen umgeworfen werden.
+- Zwischen reiner Anlage und eingestandener Spekulation gibt es keinen Mittelweg. Der Widerstand gegen den Kompromiss beruht vor allem auf subjektiven Gründen: Das Ergebnis ist gewöhnlich Verwirrung, getrübtes Denken und Selbsttäuschung.
+- Im typischen Fall wandelt der Anleger eine Wandelanleihe nicht. Er hält sie oder verkauft sie. Dieselben Einwände gelten gegen die Ausübung von Bezugsrechts-Warrants an Anleihen, die als Anlage gekauft wurden.
+- Verlässt der Kurs die Anlagespanne, wird verkauft. Der Anleger muss an der konservativen Sicht festhalten, auch wenn die Anleihe danach noch viel höher steigt.
+- Eine fortgesetzte Anlage in privilegierten Emissionen verlangt unter günstigen Bedingungen häufiges Gewinnmitnehmen und Ersetzen durch neue Titel ohne übermäßige Prämie. Eine bei 100 gekaufte Anleihe würde etwa bei 125 verkauft und durch eine andere gute Wandelanleihe um pari ersetzt.
+- Wandelpapiere, die vor allem als Engagement in der Stammaktie gekauft wurden, dürfen für einen größeren Gewinn gehalten werden. Entscheidend ist die Einschätzung, ob die Aktie weit genug gestiegen ist, nicht die Prämie für sich.
+- Befolgten Anleger den empfohlenen Weg allgemein, käme die Wandlung nur dadurch zustande, dass jemand die Anleihe eigens kauft, weil er sich unabhängig entschieden hat, die Aktien zur Spekulation oder zur vermeintlichen Anlage zu erwerben.
+- In der Praxis entstehen Wandlungen oft auch aus Arbitrage: Kauf der Anleihe und gleichzeitiger Verkauf der Aktie leicht über der Wandlungsparität.
+- Der Käufer braucht eine klare Vorstellung vom Zweck des Engagements und vom Risiko. Genau der Kompromiss aus vermeintlich sicherer Anleihe und attraktiven Wandlungsbedingungen ist abzulehnen.
+- Ein zweiter Schritt ist, das Ziel aufzuschreiben oder laut in ein Aufnahmegerät zu sprechen. Das zementiert die gewünschte Veränderung.
+- Vor dem Handel ein Ziel als lebhaften Film sehen, in dem man die konkreten Handlungen ausführt, und den Stolz spüren, einem Ideal zu entsprechen. Sich Unmengen Geld vorzustellen, ist als Tagesziel nicht realistisch.
+- Zu jedem Ziel ein Andernfalls-Szenario setzen: die Folgen des Nicht-Durchhaltens lebhaft vorstellen und konkrete Fehlschläge aus dem zu ändernden Verhalten im Detail wiedererleben.
+- Tradingziele sollen Tradingstärken spiegeln. Das Ziel des kommenden Tages positiv aus dem setzen, was man gestern am besten tat und heute fortsetzen will. Nur durch Wiederholung werden positive Verhaltensweisen zur Gewohnheit.
+- Zu viele Ziele sind negativ, man werde etwas nicht tun oder weniger davon tun.
+- Nie handeln, ohne bewusst an irgendeinem Aspekt des Tradings zu arbeiten. Jeden Tag ein Prozessziel, die konkreten Handlungen dazu und am Ende eine Selbsteinschätzung.
+- Es genügt nicht, Ziele zu setzen. Man braucht Wege, den Fortschritt zu diesen Zielen zu verfolgen und diese Information in die nächsten Ziele einzuspeisen.
+- Viele Trader setzen solche Ziele nur, wenn sie schlecht handeln oder Geld verlieren. Selbstcoaching und Selbstverbesserung sollen ein fortlaufender Teil der Handelskarriere sein.
+- Von einer Liste von fünf Änderungen die eine wählen, zu der man am meisten bereit und zur Handlung verpflichtet ist. Diese eine täglich und intensiv bearbeiten, bis erheblicher Fortschritt hält, dann die nächste. Der Schwung des ersten Erfolgs trägt die weiteren.
+- Ein Ziel, an dem man arbeiten sollte, dem man aber nicht voll verpflichtet ist, lässt die ganze Coaching-Anstrengung stocken. Die Arbeit machbar halten und stetig halten.
+- Wenn die gewünschte Änderung zuerst eintritt, nicht nachlassen, sondern verdoppeln und das Ziel auf das Durchhalten legen.
+- Jede verfolgenswerte Veränderung ist wert, 30-mal in 30 Tagen wiederholt zu werden. In den Anonymen Alkoholikern sind es 90 Meetings in 90 Tagen.
+- Jedes Ziel bekommt konkrete tägliche Tätigkeiten. Besseres Risikomanagement heißt, das Risiko jedes einzelnen Trades zu führen. Ein besseres Mindset heißt tägliche Übungen für Ruhe und Fokus.
+- Vorbereitung der Ideen für den Tag oder die Woche, einschließlich Was-wäre-wenn-Szenarien für verschiedene Marktmöglichkeiten, erzeugt ein Gefühl mentaler Meisterschaft. Die mentale Probe der Pläne unter diesen Eventualitäten ist eine Form von Erfahrung.
+- Der Auftrag ist, Pläne fürs Verlieren zu entwickeln und immer zu wissen und mental zu proben, was einen aus Trades und aus Märkten holt.
+- Die eine Veränderung, die man außerhalb des Tradings am meisten will, bekommt einen täglichen Handlungsplan, der die Trading-Anstrengung stärkt. An Finanzen, Beziehungen, körperlicher Kondition oder dem Schachspiel zu arbeiten, baut den Coach in einem auf.
+- Nicht zu viele Regeln auf einmal verinnerlichen. Zuerst die Regeln, die im Spiel halten: Einstieg zu guten Preisen, Positionsgröße als Risiko je Position, Ausstieg mit klarem Gewinnziel und Stop-Loss, plus die Grundlogik des Trades, aufgeschrieben oder laut als Trade-Plan.
+- Ein Verlust wird zum Auslöser einer Marktprüfung, nicht zum Anlass, das Pech zu beklagen, den Markt zu verfluchen und sich zu drängen, den Verlust im nächsten Trade auszugleichen. Diese Handlungen erzeugen Leistungsdruck und helfen dem Handel nicht.
+- Die Prüfung klärt, ob andere Aktien des Sektors verkaufen, ob der breite Markt fällt, ob Nachricht zu Aktie, Sektor oder Markt kam, ob das Setup in einem größeren Abwärtstrend lag, den man verpasst hat, und ob es zu spät ausgeführt und der Stärke hinterhergejagt wurde.
+- Während des Tages oder der Woche mindestens eine sehr solide Idee benennen, die kein Geld brachte, kurz pausieren, die Botschaft klären und den folgenden Handel anpassen.
+- Regeln aufstellen, die verschiedene Volatilitätsumgebungen ausdrücklich anpassen. Das ist eine Praxis, die Handel und Stimmung zugleich stützt.
+- Das größte Problem des Überhandelns ist, dass es aus der Nische und damit aus der Leistungszone führt.
+- Wird die Vorbereitung wie ein körperliches Trainingsprogramm strukturiert, wächst jeden Tag ein wenig die Kapazität, Absicht zu halten. Tägliche Vorbereitung konditioniert Extra-Mühe in Ermüdung und Entmutigung, zu einem Zeitpunkt, an dem die meisten eine Idee aufgeben würden.
+- Disziplinierte Handelsentscheidungen setzen persönliche Disziplin voraus. Schlaf, Essen, Geist, Körper und Pausen als tägliche Checkliste zeigen, wie schlecht viele abschneiden, die ihre Trades vorbereiten und sich selbst nicht.
+- Aufschieben tritt auf, wenn Veränderung nötig ist, aber kein anhaltendes Dringlichkeitsgefühl aufkommt. Das Aufschieben selbst wird dann zum Muster und raubt die Kraft zur Veränderung. Oft ist es eine Abwehr gegen die Ängste der erwarteten Veränderung.
+- Große Ziele und radikale Änderungen treffen oft auf Aufschieben. Kleine, nicht bedrohliche Änderungen an jedem einzelnen Tag bekämpfen es und bauen Kontrolle auf. Zwischenziele, die regelmäßig verfolgt werden, nehmen der Veränderung den Bedrohungswert.
+- Alle Trader coachen sich unvermeidlich selbst, sprechen über die Leistung, handeln, um sie zu verbessern, und verfolgen die Ergebnisse. Die Frage ist nur, wie absichtlich, geführt und konstruktiv dieses Selbstcoaching ist.
+- Eine Verpflichtung zur Veränderung gegenüber anderen fügt eine Motivationsschicht hinzu. Wer die andere Person schätzt und sie nicht enttäuschen will, hält sich eher an Vorbereitung, Disziplin und Ziele.
+- Trades nur ausführen, wenn das Chance-Risiko günstig ist, und die Setups auf klare, geprüfte Muster beschränken. So entstehen Erfahrungen, die dem Übertragungsskript nicht folgen.
+- Die korrigierenden Erfahrungen gehören in den täglichen Tradingplan, sodass sie an jedem einzelnen Tag entstehen.
+- Für einen Tag so zu handeln, wie man es von einem geachteten Mentor erwartet, zwingt dazu, die eigenen negativen Muster auszulassen, und unterläuft die alten Wiederholungen.
+- Wenigstens eine Person soll der Entwicklung als Trader Rechenschaft geben können und dafür P/L, Journale und die Verfolgung der persönlichen Ziele anvertraut bekommen. Rechenschaft lässt keinen Ort zum Verstecken und bekämpft die Abwehr.
+- Thought-Stopping unterbricht den Gedankenzug mit dem Befehl Stopp, beruhigt und wechselt den Fokus, bevor das Muster den Handel kontrolliert.
+- Gedanken mit ich oder mir werden unterbrochen. Die Erinnerung im Handel lautet, es gehe nicht um mich, sondern um die Märkte.
+- Wishin ist gewöhnlich ein ausgezeichneter Punkt, glatt zu werden und die Perspektive zurückzugewinnen.
+- Schilder am Bildschirm, etwa Stay Humble nach einem Muster überkonfidenten, arroganten Denkens, erinnern daran, das eigene Denken zu beobachten und aus den Mustern herauszutreten, die negative Gefühle und schlechte Entscheidungen auslösen.
+- Jede Handelsregel lässt sich in ein kognitives Experiment verwandeln: die Regel wird strikt befolgt, und beobachtet werden Handelsergebnisse, Stimmung und Entscheidungen.
+- In einem den ganzen Tag choppy Markt nimmt der Plan Gewinne schneller mit, auch gegen den Impuls, Gewinner unbedingt laufen zu lassen.
+- Bei den Ausführungsregeln zu bleiben, auch wenn ein Trade verpasst werden kann, hielt den Trader flexibel.
+- Der Autor handelt am schlechtesten, wenn die Vorbereitung ausbleibt.
+- Dehnen und Sport am frühen Morgen erzeugen einen energetischen Zustand, der mit dem Erledigen dieser Vorbereitung verknüpft wurde.
+- In einem Raum mit anderen Tradern wurde ein Trader vorsichtiger beim Risiko und emotional weniger volatil, weil ihm peinlich war, in Verhaltensweisen zu verfallen, die er allein zugelassen hätte.
+- Die besten Praktiken werden als konkrete Regeln formuliert und in der Konfrontationsübung detailliert geprobt.
+- Eine Regel ist, Themen zu handeln, die über Sektoren oder Assetklassen hinweg gelten.
+- Eine Regel ist, im Trend auf einen Rücksetzer zu warten, bevor eingestiegen wird.
+- Eine Regel ist, das Ziel zu Beginn so zu setzen, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Eine Regel ist, einen festen, kleinen Prozentsatz des Portfoliowerts je Idee zu riskieren.
+- Eine Regel ist, längerfristige Trades auf Rücksetzern aufzustocken, solange sie profitabel bleiben.
+- Eine Regel ist, am geplanten Stop oder am Gewinnziel auszusteigen.
+- Für jedes Was-wäre-wenn-Ergebnis des Tages wird eine konkrete Antwort geprobt, die gutes Handeln verkörpert.
+- Läuft der Markt in die richtige Richtung, lautet die Probe, nichts habe sich geändert und der Plan gelte weiter.
+- Chris Czirnich ist nicht durchgehend diszipliniert, hat aber gelernt, bestimmten Regeln zu folgen, sonst beschädigt er das Konto stark.
+- Sein größter Verlust kam vom Aufstocken einer Verlustposition. Die Regel seither: zweimal falsch, dann draußen. Wirkt der Zusatz nicht, ist er draußen.
+- Zwei Signale in Folge, die gegen ihn laufen, heißen zurückzutreten und zu prüfen, warum die Signale nicht richtig arbeiten.
+- Charles Kirk: Markt und Strategie wissenschaftlich und evidenzbasiert zu behandeln hielt ihn fokussiert, diszipliniert und auf der richtigen Spur und ließ ihn früh erkennen, wenn Strategien unter bestimmten Bedingungen aufhörten zu arbeiten.
+- Der entscheidende Vorteil ist, dass man das System entwirft, wenn die Märkte geschlossen sind und man ruhig ist. Es wird zum Anker rationalen Verhaltens in der Turbulenz.
+- Ein richtiges System ist aufgeschrieben, weil man unter Stress wesentliche Schritte leicht vergisst. Atul Gawande macht in The Checklist Manifesto den Fall für Checklisten, von der Chirurgie über das Bauen bis zum Trading.
+- Ein gutes diskretionäres System lässt viel Freiheit, enthält aber mehrere unverletzliche Regeln, besonders im Risikomanagement.
+- Ein mechanisches System ist ein Handlungsplan, doch selbst bei den besten und verlässlichsten Plänen ist immer ein Maß an Urteil nötig.
+- Ein Profi überwacht ein mechanisches System wie ein Habicht. Er kann es sich gerade deshalb leisten, weil er diskretionär handeln kann, und er legt es aufs Regal, wenn es aus dem Tritt gerät und nicht nur einen normalen Drawdown zeigt.
+- Nie sich auf einen einzelnen Indikator verlassen. Mehrere Werkzeuge nutzen. Bestätigen sie einander, verstärken sie sich.
+- Nur eine Handvoll allgemeiner Marktindikatoren hat den harten Test der Zeit bestanden. Verstehen, wie sie arbeiten und was genau sie messen, wenige auswählen und regelmäßig verfolgen, bis man ihren Signalen vertraut.
+- Vor dem Einstieg werden drei Zahlen aufgeschrieben: Einstieg, Ziel und Stop. Ein Trade ohne diese drei Zahlen ist Glücksspiel.
+- Ein disziplinierter Trader nimmt Gewinne an den Zielen und schneidet Verluste kurz. Er schlägt damit jene, die hoffen und an schlechten Trades festhalten.
+- Die Regel bei Triple Screen lautet, mit der Strömung zu gehen oder auszusteigen.
+- Handelspläne dürfen auf beliebigen Ideen, Signalen oder Indikatoren beruhen. Das Impulse-System erzwingt danach das Warten, bis es den Einstieg in der geplanten Richtung nicht mehr verbietet.
+- Eine objektive Methode gibt die Zuversicht, zu kaufen, sobald ein Rückgang quietschend zum Halt kommt, unmittelbar nach dem Verschwinden von Rot.
+- Nacktes Schreiben verlangt eiserne Disziplin. Größe und Zahl der Positionen folgen den Money-Management-Regeln. Läuft die Aktie gegen den nackten Verkäufer, darf er nicht sitzen bleiben und hoffen. Das Niveau des kleinen Verlusts steht vorher fest.
+- Mentale Stops verlangen eiserne Disziplin. Das ist ein Grund, warum Optionsschreiben kein Spiel für Anfänger ist.
+- Vorsichtige Schreiber schließen, ohne den Verfall abzuwarten. Ein zu 90 Cent geschriebener Call, der auf 10 Cent fällt, wird zurückgekauft.
+- Offene Optionspositionen werden nicht über Gewinnmeldungen gehalten. Vor dem Schreiben wird analysiert, ob Aktie, Future oder Index trendet, mit Wochen- und Tagescharts, trendfolgenden Indikatoren und Oszillatoren.
+- Bei flachen Märkten und niedrigen Prämien werden keine Optionen geschrieben, weil ein Ausbruch aus der Trading-Range schaden kann.
+- Das Versicherungskonto, gespeist mit 10 Prozent jedes Schreibgewinns, wird nicht für den Handel benutzt.
+- Futures verlangen eiskalte Disziplin und strenge Money-Management-Regeln. Leichte Margins werden nicht ausgereizt. Schlechtes Money Management, nicht die Futures selbst, tötet die Trader.
+- Neun von zehn Neuankömmlingen sollen in den ersten Monaten ausbrennen, wegen grob fehlender Risikosteuerung. Die Fertigkeiten der Kapitel 49 bis 51 stehen vor dem Future-Handel. Ein Anfänger bleibt bei langsameren Aktien.
+- Drei Wege, auf denen Schreiber verletzt werden: Positionen zu groß für das Konto, zu langsames Laufen, wenn die Option gegen sie läuft, und keine Reserve gegen eine große adverse Bewegung. Je länger gehandelt wird, desto größer das Risiko eines katastrophalen Ereignisses.
+- Eine Person kann jahrelang auf einer verlierenden Aktie sitzen und sich einreden, es sei nur ein Buchverlust. Bei Futures unterbricht der Liefertag diesen Tagtraum.
+- Der Kauf sehr billiger, weit aus dem Geld liegender Puts verlangt viel Geduld. Die Gelegenheiten sind sehr selten, und die meisten ertragen nicht, drei-, vier- oder fünfmal hintereinander falsch zu liegen.
+- Saisonale Trades werden durch den Filter der technischen Analyse geschickt, weil die Zyklen selten identisch sind. Ein kluger Trader wechselt das Werkzeug mit der Saison, wie er Sommer- und Winterreifen tauscht.
+- Risikoregeln müssen fest umgesetzt werden. Der Satz, diesmal sei es anders, und das Gewähren von etwas mehr Raum sind die Art, wie der Markt zum Regelbruch verführt.
+- Die Risikoregeln wirken nur, wenn wirklich Stops benutzt werden.
+- Ein Fondsmanager, der das Geld anderer nach einem erklärten System verwaltete, durfte nicht davon abweichen, weil das gegenüber den Gebern unvertretbar gewesen wäre. Die Bindung an das zugesagte System machte es handelbar.
+- Steht ein funktionierendes System, wird nicht mehr daran gebastelt. Wer basteln will, entwirft ein anderes. Prechter: Die meisten Trader zerstören ein gutes System, indem sie es perfekt machen wollen.
+- Erfolg steht auf langweiliger Arbeit: Hausaufgaben, Daten sichten, Risiken rechnen, Aufzeichnungen führen. Jeder Trade wird ernst und ohne Abkürzung ausgeführt.
+- Kein Plan übersteht den Kontakt mit dem Gegner. Deshalb ist Risikokontrolle ein notwendiger Teil jedes Systems, auch wenn die Analyse klar war.
+- Der Lehrer der Divergenz-Methode nahe den Kanalwänden ging trotz hoher Bildung wegen fehlender Disziplin pleite. Die Methode selbst blieb mit Risikoregeln handelbar.
+- Das Trading-Leben hängt davon ab, diese Regeln zu befolgen: beim Lernen kleine Größen handeln, während eines Trades kein Geld zählen, Risikomanagementregeln nutzen und dabei vor allem die 2-Prozent-Regel, die Pläne aufschreiben und besonders Einstieg, Stop und Ziel, ein Trading-Tagebuch führen und es mindestens einmal im Monat prüfen.
+- Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade.
+- Einstieg, Ziel und Stop vorher festzulegen und aufzuschreiben, lenkt zu diszipliniertem Trading. Ein impulsiver Kauf, das Überziehen eines Gewinntrades und ein Schneeball-Verlust ohne Stop werden unwahrscheinlicher.
+- Der vor dem Einstieg geschriebene Plan ist die Insel der Vernunft, wenn schwankendes Eigenkapital und Stress dazu führen, Aufgaben zu vergessen.
+- Nach dieser Methode wird nicht im Markt operiert, bevor man das Ganze gründlich gelernt hat. Jeder Absatz und jede Zeile ist lebenswichtig und steht aus einem bestimmten Zweck.
+- Im Zweifel tut man nichts.
+- Niemand kann immer recht haben. Das Ziel ist, in der Mehrheit der Fälle recht zu haben, und das verlangt genaues Studium und Selbsttraining.
+- Wer eine Aktie, einen Bond oder eine Ware mit intelligentem Vorausblick für Gewinn kauft oder verkauft, spekuliert. Tut er das nicht, spielt er.
+- Man macht keine Verpflichtung ohne solide Gründe und meidet unangemessene Risiken.
+- Gewählt werden die Aktien, die voraussichtlich am frühesten, am schnellsten und am weitesten laufen.
+- Kampagnen werden geplant, wie ein General seine Schlachten plant.
+- Der Studienplan beginnt mit einem flüchtigen Durchgang des ganzen Kurses ohne die Querverweise, nur um Umfang und Darstellung zu erfassen, dann mit einem zweiten Durchgang, der jeden Absatz abwägt, aber noch nicht länger als ein paar Minuten bei einem Teil verweilt, und nötigenfalls mit einem dritten Durchgang, bevor irgendein Teil intensiv studiert wird.
+- Alles im Kurs ist wichtig, nichts ist oberflächlich, und die kürzeren Abschnitte werden nicht vernachlässigt.
+- Danach werden die Abschnitte 4M und 6M studiert und Vertical-Line- sowie Figure-Charts geübt, bis die Konstruktion sitzt. Unklarheit bei 1-Punkt- oder 3-Punkt-Figure-Charts oder bei Vertical Charts wird geklärt, indem man Proben an den Coaching Staff schickt.
+- Die Abschnitte 5M bis 25M werden mit allen Querverweisen und Fußnoten studiert. Ein Querverweis hat die Form Section, Seite, Absatz, und Absatz eins beginnt auf einer Seite mit der ersten Einrückung.
+- Charts werden dabei nach Section 7M, Seite 2, Absatz 3, neben dem Lesestoff studiert.
+- Danach übt man das Position Sheet und das Technical Position Barometer nach den Abschnitten 18M und 19M und prüft die Anwendung an einer Serie von Paper Trades.
+- Entwickelt sich ein Paper Trade nicht wie erwartet, schickt man ihn ein mit Zeitpunkt und Preis von Kauf oder Verkauf, der Stop-Platzierung, der technischen Position, wie man sie beim Einstieg verstanden hat, und der Begründung der Entscheidung.
+- Kopien der Position Sheets und der Paper-Trade-Aufzeichnungen gehen auf den kurzen Formularen zur Kritik, jeweils mit der vollen Begründung.
+- Mit wachsender Erfahrung wird der Kurs zum Nachschlagewerk. Gelegentliche Wiederholung frischt die Grundsätze auf und zeigt Verfeinerungen, die früher entgangen sind.
+- Nach dem Lernen kann man eine halbe Stunde, eine Stunde, den ganzen Tag oder so viel Zeit, wie man will, auf Prognose, Auswahl der besten Aktien und den besten Zeitpunkt für Kauf und Verkauf verwenden.
+- Das unabhängige Urteil soll so weit gehen, dass man keine fremde Meinung fragen, keine Tips hören und keinen Rat annehmen muss.
+- Wyckoff bietet die Essenz aus vierzig Jahren aktiver Wall-Street-Erfahrung. Mit den erklärten Methoden hat er für sich und für Klienten und Abonnenten Geld gemacht, deren Zahl 200.000 überstieg.
+- Eine schlechte Lage ist in dem Augenblick zu kappen, in dem sichtbar wird, dass man falsch liegt, statt auf eine spätere Rechtfertigung zu hoffen.
+- Eine einzelne Anzeige, hier das Figure-Chart-Ziel 30, darf nicht unter Ausschluss kontrollierender, abwandelnder oder widersprechender Anzeigen festgehalten werden.
+- Der Ausstieg wird im Voraus festgelegt: rutscht der Preis unter 24, an den alten Hochs oder nach einem weiteren Lauf, wird die Long-Position unverzüglich verlassen.
+- Wird der Verkauf auf dem Upthrust vom 9. Januar verpasst, muss bei der nächsten Gelegenheit verkauft werden.
+- Nach einem Fall so schnell wie der Anstieg wird nicht sofort leerverkauft, weil die Lage vorübergehend überverkauft sein kann.
+- Das Short wird gedeckt, wenn der Abwärtsschwung vom 18. bis 30. Januar hinter der normalen Erwartung zurückbleibt und das Volumen auf den Dips zum Niveau 22 Anfang Februar wiederholt scharf schrumpft.
+- Die Positionen werden täglich auf das Sheet eingetragen, oder alle zwei bis drei Tage, mindestens einmal je Woche. Täglich ist am besten, weil sich die Position jederzeit ändern kann. Ein Wechsel ist immer zu erwarten.
+- Vor einem Engagement muss die Aktie mit dem vorherrschenden Markttrend harmonieren; sonst werden andere Titel gesucht.
+- Kurzer Schwunghandel wird erst gewagt, wenn lange Übung und reichlich Erfahrung da sind.
+- Bei einer Stunde oder mehr am Tag wird das Position Sheet neben den anderen Aufzeichnungen geführt; wenn die Zeit da ist, soll es geführt werden.
+- Das Fundament ist Studium und dann die Lehre auf dem Papier, bevor mit eigenen Dollar praktiziert wird.
+- Der ganze Lehrgang wird gelernt, nicht ein Stück auf Kosten der anderen. Ein fertiger Operator in wenigen Wochen oder Monaten wird nicht erwartet, weil ein Zyklus den Umgang mit dem anderen nicht lehrt. Das Urteil wird durch beständige Übung geschärft.
+- Niemand macht auf jedem Geschäft Gewinn. Ein Verlust ist die Strafe für falsches Urteil. Je genauer das Urteil, desto weniger Verluste.
+- Hundert Prozent Urteil heißt, dass der Kurs nach dem Trade nicht einmal ein Achtel gegen einen läuft. Das ist der Maßstab. Je näher man ihm kommt, desto größer der Nettogewinn am Jahresende.
+- In jeder Minute muss klar sein, warum ein Trade beginnt, warum er gehalten wird und warum er geschlossen werden soll. Fehler werden studiert und daraus genutzt.
+- Zu häufig getroffene Stops werden auf drei Ursachen geprüft: zu früher Einstieg, Handel gegen den Trend, falsch gesetzte und falsch nachgezogene Stops. Danach werden die Anweisungen wieder gelesen, damit derselbe Fehler sich nicht wiederholt.
+- Finanznachrichten und Klatschspalten werden nicht gelesen. Je weniger man davon weiß, desto besser. Vieles ist von den Meinungen der Schreiber gefärbt, deren Geschäft der Journalismus ist und nicht die Vorhersage. Man will vor den Erklärungen drin oder draußen sein, und nicht mit den Tausenden gehen, die dieselbe Meldung zugleich gleich beantworten.
+- Die besten Urteile entstanden bei einer Stunde am Tag. Jeder Stundenabschnitt wurde mit denen der Vortage verglichen. Relative Stärke oder Schwäche, die Antwort auf bullische oder bärische Einflüsse, die Art der Manipulation und die Absicht der Manipulateure wurden im Vergleich nebeneinanderliegender Stunden klarer.
+- Für den Mann im gewöhnlichen Beruf genügt eine Stunde am späten Nachmittag oder am Abend. Im Schnitt ist das erfolgreicher, als den ganzen Tag im Brokerbüro zu verbringen, und weniger erfolgreich, als die ganze Zeit Tape und Charts in der Abgeschiedenheit des eigenen Büros zu studieren.
+- Abends liefern die Kurs- und Umsatztabelle der Zeitung und ein Wave Chart die wenigen nötigen Tatsachen für die eigenen Aufzeichnungen. Die Feldzüge werden in der Stille geplant, die Aufträge gehen per Post, Telegramm oder Telefon hinaus, und bis zum nächsten Abend bleibt der Markt unbeachtet. Bestätigen die Ergebnisse das Urteil, widersprechen sie ihm oder machen sie es zweifelhaft. Im letzten Fall wird geschlossen und eine neutrale Lage eingenommen.
+- Der Kundenraum ist der schlechteste Arbeitsort. Stille hält das Urteil im Gleichgewicht. Dort wächst sonst die Neigung, zu oft und aus dem Impuls zu handeln.
+- Nichts darf zu hastigen Geschäften mit wirklichem Geld verleiten. Ist das Ergebnis mit Geld schlechter als auf dem Papier, geht es zurück aufs Papier. Gearbeitet wird in gleichen Stückzahlen, nicht in den größten Posten ausgerechnet bei den billigsten Werten.
+- Erfolg braucht die Kenntnis der Grundsätze und die Fähigkeit, sie anzuwenden. Gehandelt wird ohne Emotion, so nüchtern wie auf dem Papier, und die eigenen Schwächen werden studiert. Starre Selbstbeherrschung ist die halbe Schlacht.
+- Allein entschieden wird. Fremde Bestätigung wird nicht eingeholt, auch nicht bei gleich Kundigen, weil zwei richtige, aber entgegengesetzte Lagen sich gegenseitig verwirren. Die Schlüsse bleiben bei sich.
+- Der Broker wird nie gefragt, was er vom Markt hält, was er rät oder ob er den Plan billigt. Er nennt Kurse nur auf ausdrückliche Frage und tut nichts weiter, als Orders anzunehmen und die Ausführung zu bestätigen. Wer ihm oder jemand anderem folgt, schwächt das eigene Urteil. Neu Lernende fragen ihn nicht, was der Markt tut, weil schon das die eigene Sicht färbt.
+- Ist der Rat gut, wird sein Ursprung vergessen, und der Käufer freut sich der eigenen Klugheit. Ist er schlecht, wird der Geber gehasst. Broker geben Meinung ungern. Zu fragen, was zu kaufen oder zu verkaufen sei, ist eine Zumutung, die die kleine Kommission nicht deckt. Seine Hände sind mit der Ausführung und der Finanzierung der Konten voll.
+- Fundamentaldaten, Statistik, politische Schlagzeilen und Gespräche werden nicht in das technische Bild gemischt.
+- Ein Trade auf etwa fünf Punkte nach dem Tape wird nach dem Tape geschlossen. Eine Position auf mögliche 10 bis 15 Punkte nach dem Chart wird nach dem Chart geschlossen und nicht im Brokerbüro auf ein vermeintliches Tape-Zeichen geworfen. Die Kurzschwungtechnik gilt nicht strikt für den Zwischentrend. Wer beides mischt, springt auf Ausbeulungen hinein und auf Reaktionen hinaus und zahlt mehr Provision, als er selbst behält.
+- Methoden werden nicht gemischt, insbesondere nicht mit der Dow-Theorie und nicht mit geometrischen Mustern. Wer alles andere beiseitelegt und dem Lehrgang ganz folgt, kommt am schnellsten voran. Wer nichts zu verlernen hat, ist am schnellsten auf einer zahlenden Basis. Die Grundsätze vertragen keine Mischung mit einer anderen Methode.
+- Ein heute bullisches Zeichen kann morgen absolut falsch sein. Trend und technische Lage jeder Aktie können sich in jedem Moment ändern. Binnen vierundzwanzig Stunden kann Schließen und Umkehren richtig sein. Das eigene Urteil wird nicht gegen den Markt gestellt.
+- Im Zweifel heraus und neutral bleiben, bis der Geist klar ist. Ist der Trend zweifelhaft, wird Tage oder Wochen nichts getan. Das Ziel ist der Jahresgewinn nach Verlusten und Kosten.
+- Keine Position ohne gründliches Studium von Lage, Hintergrund und gegenwärtigem Verhalten. Fehlen die Charts, werden sie vorher gezeichnet. Nicht hineingegangen wird, weil ein Wert gut sein könnte, weil man Gutes oder Schlechtes hört, weil ein Freund einen Kauftipp bekam oder weil der Broker hörte, große Leute nähmen ihn auf oder verkauften ihn.
+- Fremde Dienste werden selbst geprüft, bevor gehandelt wird, und Widerspruch ist erlaubt. Eine im Unterricht geäußerte Meinung zu einer Aktie oder zum Markt gilt nur für den Papierhandel und ist nie ein Rat, wirklich Position zu nehmen. Urteil zeigt sich an einer langen Reihe, in der die Mehrheit Gewinne bringt, nicht an einem einzelnen Stück Rat.
+- Wirkliches Geld erst nach einer langen Reihe von Papiertrades mit mehr Nettogewinn als Verlusten. Die Frage an sich selbst lautet, ob diese Reihe vorliegt. Sonst reicht das Verständnis für wirkliche Trades noch nicht.
+- Die Ursachen der Verluste werden in einer Spalte des Geschäftsverzeichnisses festgehalten und studiert. Der Anfang mag klein sein, er biegt die Richtung.
+- Nicht jede Wendung wird gefangen. Ist der Abwärtstrend angezeigt, ist man short. Ist der Rückgang zu Ende, wird eingedeckt. Ist nur eine kleine Rally angezeigt, wird gewartet. Long in einem Wert und zugleich short in einem anderen ist schlechte Praxis, solange einen noch etwas aus der Fassung bringt.
+- Geschlossen wird auf positiven Tape- oder Chartzeichen. Es braucht gute Gründe zum Beginn, zum Bleiben und zum Schließen. Sagt der Markt neutral, wird geschlossen, ob Gewinn oder Verlust darin steckt. Wer auf den Anstiegen nicht herauskommt, hat kein Geld für die Paniken. Wer short ist und in der Schwäche nicht deckt, versäumt wahrscheinlich die beste Chance.
+- Die Abschnitte 24M und 25M und der Nachtrag sind so lebenswichtig wie die technischen Studien und werden gelesen, bis sie fast auswendig sitzen. Technische Fertigkeit ohne frische Marktpsychologie verdirbt gute Trades.
+- Nicht mit einem einzelnen Stück des Lehrgangs handeln, bevor er einmal ganz gelesen ist. Erst lesen, studieren und lernen, auf Papier üben bis zur Fertigkeit, dann kleine Posten. Wer die Anweisung nicht lernt und anwendet, verlässt den Markt besser.
+- Anfragen an den Unterricht nennen die eigene Auslegung. Jede Auslegung steht unter dem Vorbehalt, dass die folgende Marktaktion sie bestätigt oder widerlegt. Zum Coaching werden ein oder zwei typische Papiertrades vollständig geschickt, nicht ein Ratschlag für einen wirklichen Einstieg verlangt.
+- Die Hauptgründe der Schwierigkeiten lassen sich in einem Satz zusammenfassen: Die Methode wurde nicht so praktiziert, wie sie im Lehrgang dargelegt ist.
+- Vor dem Handel mit echtem Geld ist eine Phase erfolgreichen Papierhandels abzuschließen.
+- Der Neustart verlangt zuerst das erneute Studium des ganzen Kurses und danach Papierhandel, bei dem die Anweisungen buchstabengetreu befolgt werden.
+- Nötigenfalls werden hunderte Papiertrades gemacht, bis das Urteil sich verbessert und ein guter Prozentsatz Gewinne über Verluste erreicht ist.
+- Erst danach wird in kleinen Lots echter Aktien gehandelt, bis die Handelseinheit, die Zahl der Aktien, aus Gewinnen erhöht werden kann.
+- Das Institut gibt seine Schätzung der technischen Positionen nicht heraus. Der Abonnent sendet seine eigenen Berechnungen und erhält nur die Markierung richtig oder falsch, weil der Vorteil nur aus der eigenen Ausarbeitung entsteht.
+- Alle Trades sind im Einklang mit dem Trend des Marktes zu tätigen, den die Durchschnitte anzeigen.
+- Im geprüften Handelsverlauf stützten sich die Trades allein auf die Figure Charts einzelner Aktien.
+- Vertical Line Charts sind mindestens in den gehandelten Aktien zusammen mit den Figure Charts zu studieren.
+- Das Position Sheet ist zu führen, und die Aktien sind nach kalter Berechnung zu wählen, nicht nach Ahnungen.
+- Zu jeder Ableitung sind die Gründe anzugeben, sonst fehlt die Möglichkeit, Fehldeutung, Fehlrechnung oder falsches Urteil zu korrigieren.
+- Vor dem Trade ist die Distanz zu schätzen, die eine Aktie laufen sollte.
+- Zwei oder drei Trades am selben Tag bei unzureichendem Studium und unzureichender Übung erhöhen den Prozentsatz, der gegen den Händler arbeitet.
+- Der Papierhandel ist auch nach dem Einstieg in den Markt fortzusetzen, solange er noch gebraucht wird.
+- Zuerst werden Wave Chart und Trend Charts konsultiert, Composite Average und Group Averages, denn den Trend des Gesamtmarkts liefert nicht das Studium einer oder weniger Aktien.
+- Wave Chart und die Durchschnitte sollen anzeigen, ob der nächste Swing aufwärts oder abwärts geht und ob er weit genug läuft, um eine Position zu rechtfertigen.
+- Die vertikalen Charts der Durchschnitte mit Volumen und die Figure Charts derselben ergeben zusammen eine solide Grundlage für die Prognosen.
+- Beim täglichen Eintragen wird am Position Sheet notiert, ob jede Aktie in Position 1, 2, 3 oder 4 steht. Ein neues Blatt ist nicht jeden Tag nötig. Änderungen werden mit Bleistift radiert.
+- Nach den Chartänderungen werden die Spalten addiert. Die Summe soll die Trendanzeigen der Durchschnitte bestätigen.
+- Änderungen der Summen des Position Sheets warnen vor dem Nahen einer Trendänderung. Diese Änderungen zeigt am besten das Technical Position Barometer Chart. Eine Tabelle der Summen ist ebenfalls einfach und wirksam.
+- Je weiter man zum diskretionären Pol geht, desto höher der Bedarf an Selbstdisziplin: am niedrigsten bei Black Box und mechanischem System, am höchsten bei Wyckoff mit Regeln, Schemata und Checklisten.
+- Die Wyckoff-Methode ist ein Urteilssystem am diskretionären Ende; ihre Muster liefern Auslöser für Kauf oder Verkauf zusammen mit Geldmanagementregeln.
+- Ein Decision-Support-System darf die Gewichte von Preis, Volumen, Sentiment und Zeit je nach Marktlage verschieben; zu mechanische oder zu starre Regeln filtern den Vorteil dieser Flexibilität weg.
+- Zwischen Black Box und regellosem Improvisieren soll das System zur kognitiv-emotionalen Ausstattung, zu den Zielen und zur Handelsphilosophie passen.
+- Die Folge lautet Datenerhebung, dann Brainstorming, dann das Risiko jeder Idee. Wer Daten erhebt und gleichzeitig schließt, lässt die schon gebildete Meinung die weiteren Schritte bestimmen.
+- Ist die Handlung angebracht, sind Nachdenken, zweites Raten und Verzögern unangebracht. Die Folgen gehören in die Aufgaben davor.
+- Die Order wird vorher aufgeschrieben, mit klarer fester Stimme vorgelesen und vom Broker nach dem Vorlesen und bei der Bestätigung zurückgelesen.
+- Ein Langfristtrader, der nur gelegentlich Positionen eröffnet, beginnt das Stalking mit einem Papiergeschäft in der Gegenrichtung. Der beste Zeitpunkt, dieses Papiergeschäft zu schließen, ist zugleich der beste Zeitpunkt, die geplante Position zu eröffnen.
+- Drei Überzeugungen zum Abbruch: sofort heraus, wenn der Markt dagegenläuft und die besten Trades sonst sofort in die eigene Richtung gehen; heraus, wenn der ursprüngliche Grund entfällt oder Unsicherheit auftritt; heraus, wenn die Zeit gegen die Position läuft.
+- Ein Klient machte mit etwa 40 Prozent seiner Trades Geld und konnte sich an keinen Gewinn erinnern, solange er unsicher war. Unsicherheit wird dann nicht kontrolliert, sondern als Signal gelesen, auszusteigen.
+- Der Wyckoff-orientierte Trader, der die Haltung des Composite Man nicht leicht übernimmt, folgt dem Regime der Zehn Aufgaben, um den Trade nicht vorzeitig abzubrechen.
+- Die Action Sequence ist eine offene Übung am täglichen Vertikal-Linien-Chart über die Zwischenschwünge: nahe den Böden decken und long gehen, nahe den Spitzen verkaufen und shorten. Auf allen Trades liegen schützende Stops. Pyramidisieren mit dem Trend ist manchmal ratsam.
+- Preis und Volumen werden mit der eigenen Hand auf Transparentpapier nachgezeichnet, Angebot und Nachfrage gelesen, das Motiv des Composite Man beurteilt, und dann wird bestimmt gehandelt: kaufen, verkaufen oder neutral bleiben.
+- Jedes Feld des Formulars wird vollständig ausgefüllt und aufgeschrieben. Denken und Schreiben bauen die Fertigkeit und die richtigen Gewohnheiten einer urteilenden Methode. Einzelnes auszulassen untergräbt das.
+- Der Dialog der inneren Anteile, Analytiker, Trader und Buchhalter, ist eine tägliche Routine, morgens oder vor einem wichtigen Trade und am Tagesende in der Nachbesprechung. Negative Stimmen, Gefühle oder Bilder sind wahrscheinlich Warnungen.
+- Muster im Logbuch, die negativ oder positiv zur Handelsleistung passen, werden bei der periodischen Überprüfung benutzt, um den Tradingplan zu revidieren.
+- Am Follow-through halfen am meisten das Analysieren einer Idee mit niedrigem Risiko, Stalking, Action und Monitoring, zusammen mit täglichem Debriefing, täglicher Selbstanalyse und dem Proben des Trades.
+- Nach dem Markup ist der Zustand Monitoring, und die Gewinne laufen lassen; im klar überkauften Markt wird in die aggressive Gewinnmitnahme gewechselt.
+- Die periodische Review geht die Kampagne noch einmal durch, damit klares Denken und starkes Gefühl haften; Fehler werden so nachgespielt, wie der Composite Man sie zu Gewinnen geführt hätte.
+- Jede wichtige Entscheidung wird an der Vision des einen Kunden geprüft: führt die Handlung auf die Erfüllung zu, ist sie wirksam, führt sie davon weg, ist sie unwirksam.
+- Marktmeinung, Lieblingsmethode, Zeitrahmen, Handelsstil oder bullischer Bias werden geändert, wenn die Vision des gedeihenden Kunden das verlangt, und solche Fehler gelten als Lerngelegenheiten auf diesem Weg.
+- Man ist selbst der Kunde der eigenen Trading- und Technikprodukte; was den eigenen Standards nicht genügt und was man selbst nicht kaufen würde, wird geändert, und wer den Kunden betrügt, betrügt sich selbst.
+- Für das Market Timing wirkt das Life Cycle Model of Crowd Behavior als Entscheidungsunterstützung, um Trades aufzusetzen.
+- Schritt 1 ist, einen Tradingplan zu haben und ihn zu testen. Das Ziel ist Vertrauen und ein festes Verständnis des gehandelten Konzepts.
+- Schritt 2 ist, die volle Verantwortung für alles zu übernehmen, was geschieht, auch wenn jemand das Geld mitnimmt oder ein Broker betrügt. Wer dieselben Fehler nicht wiederholt, bekommt eine Chance auf Erfolg.
+- Schritt 3 ist, die eigenen Schwächen zu finden und daran zu arbeiten. Ein Tagebuch hält fest, was geschieht. Wiederkehrende emotionale Muster werden als die eigenen angenommen.
+- Schritt 4 ist globale Planung. Alles, was im Geschäft schiefgehen kann, wird aufgelistet, und zu jedem Fall werden mehrere Handlungswege festgelegt und geübt, bis sie zur zweiten Natur werden.
+- Schritt 5 ist, sich täglich selbst zu analysieren, weil man der wichtigste Faktor im eigenen Trading ist. Je bewusster Gefühl und Lebenslage sind, desto weniger Kontrolle haben sie.
+- Schritt 6 legt am Tagesbeginn fest, was im Trading schiefgehen kann und wie man reagiert. Jede Option wird mental geprobt, bis sie sitzt.
+- Schritt 7 ist die tägliche Nachbesprechung mit der Frage, ob man seine Regeln befolgt hat. Bei Ja gibt es Lob. Wer die Regeln befolgte und Geld verlor, lobt sich doppelt.
+- Ist die Antwort auf die Regelprüfung Nein, wird geklärt, warum, wie dieselbe Lage wieder entsteht, und die passende Reaktion erneut geprobt.
+- Die wichtigste Verbesserung ist, die volle Verantwortung für alles zu übernehmen, was im Markt und im Leben geschieht. Die aufmerksamsten Trader korrigieren Fehler an sich selbst.
+- Der Grundprozess quantitativer Strategien ist: Arbeitshypothese, Kodierung zu 100 Prozent objektiver Logik, Test an historischen In-Sample-Daten, Optimierung der Parameter, Validierung an Out-of-Sample-Daten, dann das endgültige Modell zuerst im Demomodus und danach live.
+- Nötig sind gute Daten, eine Hypothese mit echter zugrunde liegender Logik, Wissen zur Optimierung und Validierung, Kapital- und Risikosteuerung sowie ein Fundament in Statistik und Mathematik.
+- Was zunächst wie eine Gewinnstrategie aussieht, kann nach Berücksichtigung der Gebühren zu einer Verluststrategie werden; Gebühren gehören zu den zerstörerischsten Elementen, vor allem wenn ihre Bedeutung nicht beziffert wurde.
+- Empfohlen wird, längere Zeitrahmen zu handeln, weil der negative Effekt der Gebühren sinkt, je größer der Zeitrahmen wird.
+- Eine Transaktionsgebühr ist ein fester Betrag oder ein Prozentsatz bei jedem Ein- oder Ausstieg; eine Verwahrungsgebühr kostet das Liegen der Aktien beim Broker, und für den Empfang der Dividende, wenn die Gesellschaft den Gewinn an die Aktionäre ausschüttet, fällt ebenfalls eine Gebühr an.
+- Finanzierungskosten entstehen, wenn Trades über die Abrechnung hinaus über Nacht offen bleiben; sie hängen vom Wert der Position ab, werden täglich berechnet und unterscheiden sich je nach Markt.
+- Ein Swap ist eine Zinsbelastung im Devisenmarkt, die am Ende jeder Session gezahlt oder gutgeschrieben wird, wenn eine Position länger als einen Tag offen bleibt; an manchen Tagen, gewöhnlich mittwochs, wird sie verdreifacht, um das Wochenende auszugleichen.
+- Swaps hängen von der Richtung des Trades ab, deshalb ist das Swap-Volumen des Währungspaars zu prüfen; Strategien, die von dieser Zinsbelastung profitieren wollen, heißen Carry Trades.
+- Der Schlüssel des Dollar-Morgens ist nicht nur, den Trade zu planen, sondern ihn flexibel zu planen. Plan B wird aktiv gebaut und geprobt.
+- Unerschütterliche Überzeugung, der Dollar müsse wegen Momentum oder Zinsbewegung im Makromodell steigen, macht diese Flexibilität unmöglich.
+- Die herkömmliche Handelspsychologie behandelt Disziplin als Weg, Emotionen im Handelsprozess zu minimieren.
+- Flexibilität zur Routine zu machen, sodass Anpassungsfähigkeit selbst zur Gewohnheit wird, verbindet Disziplin und Flexibilität.
+- Probleme entstehen, wenn die Flexibilität des Marktes größer ist als die Flexibilität, die in den eigenen Prozessen steckt.
+- Eine lösungsorientierte Übung inventarisiert die besten Trades und entschlüsselt sie rückwärts: was in den besten Trades erfolgreich gemacht hat und was in den schlechtesten den Absturz verursacht hat.
+- Das gedachte Peak-Performance-Programm legt die Arbeitstage im Voraus an, damit Information so verarbeitet wird, wie man am stärksten ist, und gestaltet die physische und soziale Umgebung als Mischung aus Freiheit von Ablenkung und Anregung.
+- Positive Performance und Fehler werden regelmäßig bewertet; man baut auf das, was gut läuft, und korrigiert die Fehler. Mit Kollegen wird geplant und regelmäßig genetzwerkt, um Märkte und Strategien zu lernen.
+- Die Tage werden so geordnet, dass Zeit für die engsten Beziehungen entsteht. Jeden Tag wird die Fähigkeit zu Freude, Zufriedenheit und Dankbarkeit und zu Verbindungen geübt, dazu körperliche Bewegung und anregende, herausfordernde mentale Aktivität. Jede dieser Aktivitäten wird so ausgeführt, dass sie die Grenzen schiebt und erweitert.
+- Allens Erfolg hängt an der Treue zu seiner Grundvision: Passt eine Idee nicht in diesen Rahmen, kommt sie nicht ins Buch.
+- Steht im Tageskalender nicht alles, was zum Erfolg als Händler nötig ist, bleibt dieser Erfolg dem Zufall überlassen.
+- Best Practices müssen für die Qualitätskontrolle zu Best Processes verflochten werden.
+- Eine Konvention: die Durchsicht der Tabellen nicht beenden, bevor mindestens eine brauchbare Hypothese aus den jüngsten Beobachtungen benannt ist.
+- Wenn nur 1 Prozent der Kombinationen am Ende neue Information liefert, erzeugt der Händler, der 1.000 Kombinationen durchspielt, mehr eigene einsichtsvolle Ideen als der, der nur eine Handvoll Permutationen ansieht (Simonton).
+- Der Paarhandel des Beispielhändlers war quantitativer und stark durch Regeln strukturiert; direktional stieg er hastig aus gegenläufigen Positionen aus.
+- Der fluente Händler nahm alles ins Buch, was eine vernünftige Begründung hatte, eine fundamentale Geschichte und günstige Preisaktion, nicht nur wenige High-Conviction-Trades, und hielt jederzeit drei- bis fünfmal so viele Einzelpositionen wie die anderen.
+- Er dimensionierte moderat, setzte leidlich weite Stops und Kursziele und blieb länger bei Ideen als der durchschnittliche Geldmanager, damit die Zahl der Positionen hoch blieb.
+- Schlechte Ideen scheute er nicht: Machte die Idee Sinn, kam sie ins Buch, nicht notwendig in Größe, besonders wenn sie zu einem übergreifenden Thema passten, und die Preisaktion sortierte die guten von den noch nicht reifen.
+- Er erwartete von sich jede Woche frische Ideen.
+- Michalko nennt Edisons Quoten, eine kleine Erfindung alle 10 Tage und eine große alle 6 Monate; tägliche Produktivitätsquoten machen Kreativität zur Gewohnheit.
+- Eine eigene Quote verlangte jeden Tag genau eine gute Handelsidee aus den an dem Tag auf Abnormal Returns behandelten Artikeln.
+- Die Methode dieses Kapitels beruht darauf, den Handelsprozess systematisch anzugehen. Die Größe nach Gefühl zu setzen, läuft dem zuwider und lässt Stimmungen und psychologische Verzerrungen hinein, genau das, was vermieden werden soll.
+- Die Größe nach Gefühl unterscheidet sich kaum davon, die Trades selbst nach Gefühl zu wählen, und kann die Trade-Auswahl dominieren.
+- Das Kapitel beginnt mit dem Satz von Mike Tyson, jeder habe einen Plan, bis er getroffen werde. Die Einsatzregel muss vor dem Treffer feststehen.
+- Für Aktienoptionen ist der Montag nach dem Verfall ein guter fester Termin, alle Aspekte des Betriebs durchzugehen. Einmal im Monat wird jeder Teil aufgeschrieben und geprüft, ob er sich verbessern lässt. Im Allgemeinen kommt nichts heraus, die Welt ändert sich aber schnell.
+- Verbesserungen geschehen am Rand: Clearing-Arrangements, Courtagesätze, Software, Hardware, Datenfeeds. Im letzten Jahr wurden Ausführungssoftware, Datenfeeds und Hedging-Strategie geändert. Einzeln ist keine Änderung aufregend, der Prozess ist nötig, um wettbewerbsfähig zu bleiben.
+- Drei Stufen werden festgelegt. Erfolg ist die Rendite, die die Periode zum uneingeschränkten Erfolg macht. Respektabilität ist angemessen, aber unauffällig; der Betrieb wird nicht grundsätzlich bezweifelt, schrittweise Verbesserung und anhaltende Sorgfalt sind nötig. Scheitern ist das Niveau, auf dem der Betrieb gestoppt wird.
+- Beispiel im ersten Jahr: 1 Million Dollar Gewinn auf einem durchschnittlichen Haircut von 1 Million Dollar. Zwischen 400.000 und 1 Million Dollar wird weitergemacht. Zwischen einem Verlust von 200.000 und einem Gewinn von 400.000 Dollar wird die Größe zurückgenommen. Bei einem Verlust von 400.000 Dollar werden alle Positionen liquidiert und die Idee neu bewertet.
+- Ziele werden erst nach realistischer Einschätzung der eigenen Fähigkeit und der verfügbaren Gelegenheiten gesetzt. Für einen Long-only-Händler einer Aktie mit typischer Drift von 10 Prozent im Jahr und annualisierter Volatilität von 30 Prozent ist eine Rendite von 100 Prozent wild unrealistisch.
+- Benchmarks stehen fest, bevor der Handel beginnt. Das erschwert die Übersteuerung durch einen selbst oder die Kapitalgeber. Kontogröße und Sizing-Schema werden gewählt und gehalten.
+- Drei Möglichkeiten werden geprüft, wenn die Leistung nachlässt. Die Vorteilquelle ist verschwunden. Die Fähigkeit, den Trade auszuführen, hat nachgelassen. Die Gegenparteien haben sich geändert.
+- Sichtbar verschwindet der Vorteil, wenn die Tick-Größe in QQQQ-Optionen von einem Nickel auf einen Penny sinkt. Market-Maker müssen sich anpassen. Manchmal ist die Ursache subtiler.
+- Nachlassende Ausführung kann an geänderter Technologie liegen, die in die erste Kategorie gehört, wenn die technische Ausführung die ursprüngliche Vorteilquelle war, oder an steigendem Alter oder fehlendem Wunsch.
+- Die Gegenseite von Retail-Flow zu nehmen und mit anderen Profis zu handeln ist ein großer Unterschied.
+- Nach einer erkannten Leistungsänderung wird die aktuelle Methode mit dem Verhalten in der Gewinnphase verglichen. Abkürzungen aus Langeweile oder Übervertrautheit kommen vor. Findet sich kein Unterschied, holt man eine zweite Meinung ein.
+- Änderungen an einem selbst oder an den Märkten können so langsam kommen, dass sie unbemerkt bleiben. Die Frage lautet, ob man dieses Produkt wählen würde, wenn man heute anfinge, und warum. Flexibilität bei der Produktwahl ist ein großer Vorteil und institutionellen Tradern in der Regel verwehrt; die hypothetische Frage hilft trotzdem.
+- Es zählt, Geld zu verdienen, nicht die komplexesten oder glamourösesten Produkte zu handeln. Eine Million Dollar ist eine Million Dollar. Es gibt keine Minor Leagues.
+- Alle Trades haben vorher festgelegte Ziele, sodass Erfolg und Scheitern im Voraus definiert sind. Jede Übersteuerung eines Signals, durch Trader oder Manager, wird festgehalten, damit der Erfolg solcher Eingriffe bekannt ist.
+- Der leichteste Weg zur Verbesserung ist, genaue Aufzeichnungen zu führen und sie durchzusehen. Das allein zu tun garantiert die Verbesserung fast, weil es zwingt, Erfolge und Misserfolge als die eigenen anzunehmen. Bill Parcells sagte, man sei, was die eigene Bilanz sagt.
+- Vor jedem Trade steht eine Hypothese mit Gründen für den Einstieg und für den Ausstieg an den gewählten Niveaus; nach dem Trade wird die Hypothese mit dem Ergebnis aktualisiert.
+- Die Trades werden so gesetzt, dass sie zu einem bestimmten Preis einsteigen und zu konkreten Preisen aussteigen, mit Verlust oder mit Gewinn, ohne Micromanagement.
+- Beim Test ist zu klären, ob die Strategie klar definiert oder diskretionär ist, ob sie sich in klare Regeln codieren lässt und ob Risiko oder Drawdown genannt wird.
+- Bei manuellem Handel muss die Zeitverfügbarkeit genannt sein, die für die genannten Ergebnisse nötig ist.
+- Bevor einer Aussage über eine Handelstechnik geglaubt wird, ist zu verstehen, was dahintersteht, die Annahmen sind zu prüfen und die Ergebnisse selbst zu verifizieren.
+- Erstes Mustergebot: die Geschichte des Musters ist wichtiger als das Muster.
+- Zweites Mustergebot: die Geschichte ändert sich, während das Muster entsteht.
+- Drittes Mustergebot: jede einzelne Musterinstanz hat einen zufälligen Ausgang.
+- Viertes Mustergebot: gesucht wird Konfluenz, nicht Gewissheit.
+- Fünftes Mustergebot: es gibt immer ein Muster, das nicht bemerkt wurde.
+- Nicht nach einem einzelnen Kerzenmuster handeln; gehandelt wird eine Konfluenz aus Mustern und Indikatoren, damit die Erfolgschance steigt.
+- Gewöhnlich werden vier Konfluenzpunkte gesucht, und immer spricht ein Punkt gegen den Trade.
+- Gewissheit fällt aus dem Vokabular, weil jede Musterinstanz einen zufälligen Ausgang hat.
+- Mit einer profitablen Technik wird durch die Verluste gehandelt, im Wissen, dass man im Durchschnitt profitabel ist.
+- Alles wird getestet, bevor es berücksichtigt wird; ein Muster, das vor mehr als fünf Jahren in einem Aktienbuch als bullisch vorgestellt wurde, gilt im heutigen Kryptomarkt erst nach diesem Test.
+- Die Lage ist nicht fest; ihr Fortgang ist zu beobachten, und der Preis kann in die Gegenrichtung laufen.
+- Auf Information von Fremden wird nicht gehandelt; öffentliche Chats sind dafür zu zufällig und zu emotional.
+- Der Crypto Pairs Screener lässt sich auf konkrete Handelsszenarien stellen oder so filtern, dass Token ausgeschlossen werden, die man in den Strategien nicht handeln würde.
 
 ## Risiken und Grenzen
 
+- Keine Anlageformel hat sich als funktionierend erwiesen, weder technische Analyse vergangener Kurse noch Formeln aus KGV, Kurs-Buchwert, Wachstum, Dividendenrendite und Zinsniveau. Die Märkte sind dafür zu komplex, und eine funktionierende Formel würde ausgenutzt, bis der Wettbewerb die Überschussgewinne beseitigt. Die Zeit gehört in die Fundamentalanalyse konkreter Gelegenheiten.
+- Die Wall Street wird für das bezahlt, was sie tut, nicht dafür, wie wirksam sie es tut. Vorabgebühren und Provisionen entstehen vor dem Erfolg oder Misserfolg und erzeugen eine Neigung zu häufigen, nicht notwendig profitablen Transaktionen. Anleger brauchen vorsichtige Skepsis, denn was gut für die Wall Street ist, ist nicht notwendig gut für sie.
+- Die drei Haupttätigkeiten der Wall Street sind Handel, Investment Banking und Merchant Banking. Merchant Banking, das eigene Kapital als Prinzipal, wurde Ende der 1980er wichtig und kam 1990 und Anfang 1991 fast völlig zum Erliegen. Im Merchant Banking werden die Firmen zu direkten Wettbewerbern ihrer Emissions- und Brokerage-Kunden.
+- Starre Anlagekategorien vereinfachen die Entscheidung nur um den möglichen Preis niedrigerer Renditen.
+- Window Dressing ist unwirtschaftlich und für die Kunden intellektuell beleidigend. Manager verkaufen Positionen mit großen nicht realisierten Verlusten, damit die Kunden nicht Monat für Monat an große Fehler erinnert werden.
+- Eine Reihe professioneller Anleger hat die Fundamentalanalyse ganz aufgegeben. Statt die Probleme der professionellen Vermögensverwaltung zu überwinden, haben sie sie verschärft.
+- Enorme Summen gingen verloren, weil Anleger Papiere weiterhielten, nachdem der Grund des Haltens nicht mehr galt.
+- Information ist nicht immer leicht zu bekommen; manche Firmen behindern den Fluss, proprietäre Information bleibt vertraulich, und die Gleichbehandlung der Anleger begrenzt die Verbreitung, weil Information für wenige als Insiderinformation gelten kann.
+- Die Grenze zwischen öffentlich verfügbarer und Insiderinformation ist unscharf und nie klar definiert; gesetzestreue Anleger müssen sich zur Unwissenheit hin irren und mit weniger Information anlegen als weniger ethische.
+- Sind Anleger unsicher, ob sie die Grenze überschritten haben, sollen sie vor jedem Handel ihre Quellen und gegebenenfalls ihre Anwälte fragen.
+- Nicht alle komplexen Papiere und nicht alle Bezugsrechtsemissionen sind lohnend; viele sind voll bewertet oder überteuert, und die Hausaufgaben bleiben nötig.
+- In einem Markt, in dem die meisten Käufer hoch professionell sind, ist Vorsicht für den gewöhnlichen Anleger geboten; quotierte Preise können wenig mit den Handelsniveaus zu tun haben.
+- Auf lange Sicht ist Investieren allgemein ein Positivsummenspiel, von Tag zu Tag haben die meisten Transaktionen aber Nullsummenfolgen.
+- Portfoliomanagement geht endlos weiter; es gibt keinen Vorrat kommender Renditen. Heinz hat einen einigermaßen vorhersehbaren Absatz, Anleger in marktgängigen Papieren haben keine vorhersehbaren Jahresergebnisse, und attraktive Renditen der Firma müssen nicht mit den Renditen ihrer Aktionäre zusammenfallen.
+- Wer jedem Auf- und Abwärtstick verfällt, kurzfristig handelt oder mit der Herde geht, sollte den engen Kontakt zum Markt meiden.
+- Wer fremdes Geld handelt, hat fast unbegrenztes Upside und als Downside nur die Entlassung und ist deshalb getrieben, riskantere Strategien am Risikomanager vorbeizuschleusen.
+- Jérôme Kerviel zeigte, dass das nicht schwierig ist. Die Affäre kostete die Société Générale 7,1 Milliarden Dollar und hat möglicherweise indirekt zu einer Notzinssenkung der Fed geführt.
+- Die Kontrollen der Bank entdeckten die unerlaubten Trades drei Jahre lang nicht, weil Kerviel im Backoffice gearbeitet und die Verfahren gekannt hatte, nach Clark 2008.
+- In vertrauten Umgebungen und Routinen läuft man auf Autopilot und ist nicht mehr voll bewusst, was man tut und warum. Der Autopilot, Handeln ohne Denken und ohne volles Gewahrsein der Lage, ist eine der größten Bedrohungen des eigenen Trading-Coachings.
+- Ist die Umgebung bequem, ist sie der Veränderung wahrscheinlich nicht zuträglich.
+- Diskrepanz ist die Mutter aller Veränderung. In denselben Umgebungen greift man zu denselben routinierten Denk- und Verhaltensweisen. Dieselben Muster wiederholen sich, im Guten wie im Schlechten, weil sie Anpassungen an die aktuellen Settings sind.
+- Die Falle eifriger Trader beim Start des Coachings ist, viele Änderungen auf einmal zu wollen. Zu viele Ziele verwässern den Fokus, und keines wird ausreichend zu Ende geführt.
+- Trader, die rigoros vorbereiten, fühlen, dass sie verdienen zu gewinnen. Dieses Gefühl fehlt bei denen, die beiläufig Zeitungen, Charts oder Webseiten überfliegen und sich dann an die Station setzen, um Orders zu platzieren.
+- Ein Amateur fühlt sich erleichtert, wenn ein mechanisches System, eigenes oder gekauftes, ihn vom Entscheidungsstress befreit. Die Bedingungen ändern sich, und die Systeme kommen aus dem Tritt und verlieren Geld.
+- Der Markt folgt nicht der Physik, sondern der unvollkommenen Massenpsychologie. Mechanische Methoden können helfen, Entscheidungen müssen die Psychologie berücksichtigen.
+- Der Pluspunkt des mechanischen Tradings ist geringere emotionale Anspannung. Der Minuspunkt ist, dass die Märkte anders spielen als zu der Zeit, in der das System gebaut wurde.
+- Der Hauptpluspunkt des diskretionären Tradings ist die Offenheit für frische Gelegenheiten. Der größte Minuspunkt ist, dass das Urteil unter Stress nachlässt, bei Gier oder bei Schrecken durch scharfe Bewegungen.
+- Trading verlangt zugleich das Äußerste an Überzeugung und Risikobereitschaft und das Größte an Flexibilität und Umsicht, weil sich die Spielregeln fortlaufend ändern.
+- In der Anpassung an Wandel umarmt man den Wandel und wird selbst Wandel. Leistungsfelder werden nie vollständig beherrscht, und gerade Trading ist deshalb ein psychologischer Schmelztiegel der Selbstbeherrschung.
+- Bei mehreren Trades am Tag ist der Edge relativ leicht zu verfolgen. Bei einigen Trades je Woche oder Monat kann ein ganzes Jahr schwacher Performance Zufallspech sein. Bei einer rein diskretionären Strategie lässt sich über eine begrenzte Tradezahl nicht wirklich trennen, ob Glück oder Können vorliegt. Mauboussin, The Success Equation (2012), zeigt, dass das Nichterkennen von Glück die objektive Bewertung erschwert.
+- Lässt sich eine Strategie objektiv und ohne Overfitting backtesten, lassen sich Leistungserwartungen auch ohne jüngsten Echtzeithandel bilden.
+- Überzeugung, die sich auszahlt, wird zu Vertrauen und kann zu Überkonfidenz werden. Verpflichtung sieht aus wie bewundernswerte Disziplin, bis sie zur Zwangsjacke wird.
+- Trader arbeiten in einem Feld häufiger, radikaler Änderung: Trends, Volatilität, Korrelationen, Strategien der Teilnehmer, Weltereignisse, Notenbankpolitik und makroökonomische Bedingungen. Im Tagesfokus auf Märkte und Risikosteuerung wird der Änderungsprozess selten wirksam geführt.
+- Willenskraft ist nach Baumeister und Tierney (2011) kurzfristig endlich; nach einer anstrengenden Aufgabe widersteht man Versuchung schlechter.
+- 60 bis 70 Prozent der Rückfälle bei Drogen und Alkohol, Rauchen und Essen gehen emotionalem Distress voraus; unter Belastung handelt man auf Autopilot.
+- Negatives Selbstvorwerfen und Sorge zehren Energie und damit Willenskraft auf; wer sich elend macht, sucht leichter Trost in sofortiger Belohnung.
+- In der kurzfristigen Marktaktion gefangen gehen Trader Positionen ein, die sie bei achtsamer Planung nie erwogen hätten, weil die schnelle Belohnung den soliden Geschäftsplan vorübergehend überwältigt.
+- Ein solches Programm vollständig und ständig umzusetzen wäre anspruchsvoll. Wohlbefinden allein genügt nicht: In einer regelbasierten Aufgabe entschieden Menschen in fröhlicher Stimmung schlechter, weil sie sich von jüngsten Ergebnissen statt von den Regeln leiten ließen (DeVries und Kollegen, 2012).
+- Die härteste Lage ist ein langfristig gewinnender Trade, dessen Leistung nachlässt. Ob das Glück ist, wird mit derselben Sorgfalt von Zufall und Signal getrennt wie bei der Bewertung erfolgreicher Trades. Es ändern sich nicht nur die Trades. Der Akt des Handelns lässt den Vorteil am Ende verschwinden.
+- Sobald Trades als profitabel erkannt werden, steigen mehr Trader ein und die Gewinne sinken. Alle Geheimhaltung hält das nicht auf.
+- Auch eine gute Strategie kann schlechte Phasen durchlaufen. Aufgegeben wird nicht wegen schwacher Leistung über eine kleine Stichprobe, es sei denn, am Markt hat sich etwas eindeutig geändert.
+- Riskante Trades gegen den gesunden Menschenverstand entstehen hier daraus, für das Buch etwas beweisen zu wollen.
+- Das normale Handelsverhalten ist sehr langweilig und lässt sich schlecht beschreiben.
+- Ein Stop-Signal des Indikators um 8 Uhr UTC wurde verpasst, sodass der Trade bis zum Stop-Loss weiterlief.
+- Ein Verlust wird auf Statistik und wahrscheinlich fehlende gründliche Planung zurückgeführt.
+- Die Spikes der anderen Hochs hätten den Treffer des Stops erwarten lassen und wurden nicht beachtet.
+- Außer dem Widerstand wurde keine Bestätigung für einen Rücksetzer gesucht.
+- Stops in allen Beispieltrades sind Lernpraxis; im eigenen Handel werden sie nicht immer gesetzt, und die Praxis gilt nicht in jeder Lage.
 
 ## Beispiele
 
+- Techniker können ohne Charttechnik nicht leben, weil sie ihnen die Disziplin gibt, wann ein- und ausgestiegen wird. Viele andere sind gegenüber der technischen Analyse skeptisch.
+- Wer die 2s/10s-Zinskurve systematisch handelt, muss Flattener und Steepener anpassen, wenn in vielen Ländern eine Zero Lower Bound gilt und die Zweijährige nicht mehr so reagiert wie früher. Weiter außen auf der Kurve ist dann voraussichtlich wirksamer.
+- Louis Bacon, Stanley Druckenmiller, Bruce Kovner, Colm O’Shea und Julian Robertson wurden als diskretionäre Macro-Trader bekannt, die in Bullen- und in Bärenmärkten mit diszipliniertem Vorgehen, strengem Prozess und analytischer Einsicht verdienten.
+- Ein gewöhnliches Vier-Schlafzimmer-Kolonialhaus auf einem Viertel Morgen in den Vororten von Boston hätte 1990 mindestens 300.000 Dollar kosten sollen. Ein Angebot zu 150.000 Dollar wirft zuerst die Frage auf, was daran falsch ist.
+- David Dreman erzählt von einem Clorox-Analysten, der Bleichmittelanteile nach Marke in jeder Kleinstadt des Südwestens und die Produktion von Linie 2, Werk 3 aufsagen konnte, die massiven Probleme der Firma aber verpasste; die Aktie fiel von 53 auf 11.
+- Analysten stehen unter Druck, häufig statt klug zu empfehlen, und Branchenanalysten können ihre Aktien kaum gegen konkurrierende Anlagen bewerten: der Pharma-Analyst von Merrill Lynch kann alles über Merck und Pfizer wissen und praktisch nichts über General Motors, Treasury-Renditen und die erstrangigen Hypothekenanleihen von Jones & Laughlin Steel.
+- Graham war an der Spitze von 1929 besorgt und handelte nicht nach seiner bärischen Ahnung; er gab sich weniger die unterlassene Absicherung zur Last als den Abrutsch in einen aufwendigen Lebensstil.
+- Vor dem 1. Januar 1934 liefen 150.000 Aktien 6-prozentige kumulative Vorzugsaktien der United Aircraft and Transport. Je zwei Vorzugsaktien trugen einen nicht abtrennbaren Warrant auf eine Stammaktie zu 30 Dollar, laufend bis zum 1. November 1938. Wurde die Vorzugsaktie vorher gekündigt, war ein abgetrennter Warrant mit demselben Recht vorgesehen. Ein Teil wurde zum 1. Januar 1933 gekündigt und entsprechende Warrants ausgegeben; ein Jahr später folgte der Rest.
+- Ein Trader aus einem überbehütenden und kontrollierenden Elternhaus rebellierte als Teenager und empfand danach jeden Zwang als lästig. Der Bruch der Beziehungsregel der Monogamie und der Risikomanagementregeln der Firma führte zu einem Fehlschlag nach dem anderen. Er lebte ein Skript, das nur unglückliche Enden liefern konnte.
+- Ein Trader mit einer starken Idee wurde ausgestoppt, stieg auf einem frischen Signal wieder ein, wurde wieder ausgestoppt, stieg ein drittes Mal ein und ritt dann einen Trend zu einem sehr großen Gewinner. Die Resilienz war Beharrlichkeit, Zweck über die Zeit zu halten.
+- Im San-Francisco-Fall folgt auf das Stalking bei 35 Dollar die Handlung bei 32 Dollar ohne zweites Raten, danach das dissoziierte Überwachen, und am Selling Climax der Wechsel in die dringliche Gewinnmitnahme.
+- Der Value-Stockpicker lehnte einen Geldfluss-Filter ab, weil er sich als Stockpicker definierte und jede Analyse außerhalb der Unternehmensfundamente für verdächtig hielt. Aus Steenbargers Sicht suchte er Selbstbestätigung und nicht Gewinnmaximierung.
+- Ein enger Fokus auf Disziplin hätte bedeutet, die besten Muster härter anzusehen und fehlerfrei zu handeln; gebraucht wurde die Disziplin, zurückzutreten und den Marktvorsprung neu zu bewerten.
+- Die profitabelsten Stunden waren früher die Morgenstunden der US-Session; als diese Trades unstet wurden, lagen die erwarteten Bewegungen schon in den europäischen und asiatischen Stunden, und der Morgen begann um 3 Uhr EST mit der Londoner Eröffnung.
+- Oren plante jeden Tag diszipliniert und folgte seinen Plänen glaubwürdig, hackte aber nur in der Gewinn- und Verlustrechnung herum, weil die passende Strategie eine Kern-Long-Position über den Swing-Horizont hinaus war.
+- Der kreative Trader hatte keine Disziplinprobleme, weil ihm seine Ideen so viel bedeuteten, dass er sie nicht durch unüberlegte Entscheidungen gefährdete, und nicht weil er Affirmationen oder To-do-Listen benutzte.
+- Ein Coach schlug im Namen des Prozesses eine standardisierte Routine für das Platzieren und Verfolgen von Trades vor und verfehlte, dass der größere Teil des Prozesses für diesen Trader die Kreativität war, immer neue Gelegenheit zu finden.
+- Kevin hielt sich bei normaler Größe religiös an die Stops und wurde bei maximaler Größe und maximaler Zuversicht stur.
+- Rückfall braucht Gedankenlosigkeit; das Mantra chill und out hielt Kevin aus dem Autopiloten.
+- Kein Trade ging ins Buch ohne Zeit für die Synthese, und aller Handel musste große Ideen spiegeln.
+- Ein Trader war im übrigen Leben recht diszipliniert und hatte an den Märkten ein Disziplinproblem nach dem anderen. Sein Stil ist deliberativ: Mit genug Zeit denkt er sich kreative Wege für fast jede Lage aus. Schnelle chartbasierte Setups hetzten ihn, und die Entscheidungen wurden schlecht.
+- Coaches drängten ihn, die Plays besser zu befolgen. Genau diese Setups störten seine Leistung. Mit längerer Haltedauer und selektiveren Ein- und Ausstiegskriterien fühlte er sich nicht mehr gehetzt und hatte gute Disziplin.
+- Zeitlupe eines Baseball-Pitchers zeigte, dass er das Gewicht im Ansatz nicht voll vom hinteren auf den vorderen Fuß verlagerte. Ein längerer Follow-through hob die Geschwindigkeit, ohne die Genauigkeit zu kosten. Folgten ähnliche kleine Schritte bei Kraft, Griff und Wurfauswahl, wurde aus dem guten Pitcher ein großer.
+- Japanische Fertigung suchte Schwachstellen, indem sie die Bänder beschleunigte, bis etwas brach, und besserte dann mit den Arbeitern nach. Viele Trader arbeiten wie die früheren US-Hersteller: Sie wollen Verluste vermeiden und werden bei Drawdowns eher defensiv als aggressiv im Lernen aus Fehlern.
+- Junge Trader, die nach Drawdowns cool blieben und nicht emotional handelten, vermieden zugleich systematisches Lernen. Nötig gewesen wäre, die schwierigen Trades wieder aufzusuchen, Fehler zu benennen und korrigierende Schritte für künftiges Trading einzusetzen.
+- Oskar führte nach einer starken Gewinnphase dasselbe Verbesserungsgespräch wie in der Verlustzeit. Die Dringlichkeit, an einer ausgelassenen Idee zu arbeiten, war so groß, als wäre er im Drawdown.
+- Ein Trader nahm zu viele Trades auf zu viele Arten. Mit mehreren gleichzeitigen Positionen schnitt er deutlich schlechter ab als mit einem Trade, weil die Aufmerksamkeit zerriss und ihn aus dem Flow nahm. Als er das Trading fokussierte, das zu seinen Fähigkeiten passte, war er vertiefter, profitabler und energetisierter. Erfolg verlangte, mehr von dem zu sein, was er in guten Phasen schon war.
+- Ein sehr erfolgreicher Trader hatte zu Hause keine Bildschirme. Wollte er einen Kurs, ließ er ihn sich durchgeben; er müsse das Biest nicht füttern. Bewegte Märkte zu sehen verleitete ihn zum Handeln, und das war nicht sein Edge. Auf einem Handelsparkett wären daraus Teilungseffekte geworden, keine Multiplikatoren.
+- Ein Portfoliomanager verließ nach glanzloser Leistung die Firma und handelt eigenes Kapital mit erfahrenen Partnern, die nicht den ganzen Tag an den Bildschirmen kleben, kurzfristige Verwerfungen nutzen und frische Ideen erzeugen. In dieser Umgebung schossen Leistung und Entwicklung nach oben.
+- Calvin wurde gewissenhafter, nachdem er glücklicher wurde, nicht umgekehrt. Der erste Schritt war nicht das Arbeiten am Trading, sondern eine Pause von den Märkten und erfüllende Zeit mit dem Sohn. Danach kamen Verbindung zu Freundin und Freunden und erst daraus die Energie, Essen, Trinken und Bewegung umzubauen.
+- Beim Trading galt Nolan den Kollegen als Muster an Disziplin. Er arbeitete mit strengen Risikogrenzen, blies nie auf, blieb auf mehreren Märkten fokussiert und machte wenige Pausen. Er war für die Märkte immer pünktlich und kam früh zu Datenveröffentlichungen oder schnellen Märkten. Überall sonst schob er auf, bis zur letzten Minute oder über Fristen hinaus.
+- Er wusste, dass er sein Trading prüfen und nachverfolgen sollte, aber andere Prioritäten kamen dazwischen. Als die Korrelation stieg und er Änderungen brauchte, mied er genau die Schritte, die zur Anpassung nötig waren.
+- Aufschieben war am wahrscheinlichsten spät am Tag und am unwahrscheinlichsten am frühen Morgen, wenn es weniger Ablenkung gab und er ausgeruht war. Nach einem aktiven Handelstag fühlte er sich abends leer, und neue Anstrengung war das Letzte, was er wollte.
+- Die Kombination aus Langeweile, choppyem Markt, gehetzter Vorbereitung und dem Gedanken, Geld machen zu müssen, wurde als Versuch benannt, zu hart zu erzwingen, dass etwas geschieht, in einem Markt ohne viel Richtungsbewegung und ohne gute Vorbereitung.
+- Die Kombination aus Zuversicht, einem großen Breakout zu den eigenen Gunsten, fehlenden Gesprächen und dem Verriegeln auf den einen Trade wurde als Spielen mit Hausgeld benannt, weil im Gewinn die Wachsamkeit nachlässt; eine prozessbasierte Scorecard soll die breite Sicht auch dann sichern.
+- Ein Baseball-Wetter, mit dem der Autor befreundet ist, hatte 2003 mehr als 400 Prozent Rendite bei einer Sharpe Ratio von 4, auf Basis von Sabermetrik und Simulationen. Bis 2007 war die Rendite auf null geschrumpft. Er hatte mehr über Baseball gelernt, der Markt schneller. Er handelt inzwischen Aktienoptionen.
 
 ## Unterschiedliche Quellenpositionen
 
 - Manche Schulungen lehren getrennte Momentumregeln für weit schwingende Phasen mit mäßiger bullischer Neigung und für einen stärkeren Aufwärtstrend; das wird verworfen, weil die Trendart auf der rechten Chartseite unbekannt bleibt.
+- Der Kapiteltext sagt, die internen Kontrollen hätten Kerviels Trades drei Jahre lang nicht entdeckt. Der zitierte New-York-Times-Artikel von Nicola Clark vom 21. Februar 2008 trägt den Titel, die Kontrollen der französischen Bank seien zwei Jahre lang gescheitert.
+- Jedes Handelsbuch, so Chris, sagt, das Aufstocken einer Verlustposition sei falsch und führe in die Katastrophe. Auf einem Range-Tag ist es für ihn trotzdem die Art zu handeln, sonst stirbt man den Tod von tausend Stops; gebunden bleibt es an die Regel, nach zwei Fehlversuchen draußen zu sein.
+- Die alte Handelspsychologie betonte, Trades zu planen und die Pläne zu handeln, und sah den idealen Trader als disziplinierten Regelbefolger; Trading Psychology 2.0 verlangt frische Pläne für neue Lagen und den kreativen Unternehmer, der frische Muster und Regeln aufdeckt.
+- Die Händler schrieben die Verluste schlechter Disziplin zu; ein Teil stimmte, besonders bei den Randtrades nach den ersten Verlusten, die eigentliche Ursache war aber das Nichterkennen der veränderten Marktverfassung.
+- Sie waren in ihrem Handelsstil hoch diszipliniert und wiederholten wie Franchisenehmer eine frühere Erfolgsformel; es fehlte ein kreativer Prozess, den Stil an andere Marktbedingungen anzupassen.
+- Die übliche Weisheit schreibt Handelsversagen mangelnder Disziplin oder zu wenig Einsatz zu; Trading Psychology 2.0 sagt, dass das Ergebnis vor den Prozess zu spannen die Performance untergräbt und Märkte nur über Stärken, Expertise und kreative Anpassung zu meistern sind.
 
 ## Eigene Erkenntnisse
 
@@ -196,5 +1165,90 @@ aktualisiert: 2026-11-05
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 267–286 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-015-p267-p286|S. 267–286]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 286–305 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-016-p286-p305|S. 286–305]]
 - Behavioural Investing_ A Practitioners Guide to Applying -- James Montier -- Wiley finance series, Chichester, West Sussex, England, 2007 -- Wiley ; -- isbn13 9780470490297 -- 552a06a98fb1ad4320dc7c3128ea169b -- Ann.pdf, S. 324–343 → [[Trading/Pilot/blocks/behavioural-investing/behavioural-investing-block-018-p324-p343|S. 324–343]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 20–39 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-002-p020-p039|S. 20–39]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 1–20 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-001-p001-p020|S. 1–20]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 20–39 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-002-p020-p039|S. 20–39]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 58–77 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-004-p058-p077|S. 58–77]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 96–115 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-006-p096-p115|S. 96–115]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 115–134 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-007-p115-p134|S. 115–134]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 153–172 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-009-p153-p172|S. 153–172]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 172–191 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-010-p172-p191|S. 172–191]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 191–210 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-011-p191-p210|S. 191–210]]
+- Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 210–229 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-012-p210-p229|S. 210–229]]
+- Quantitative Trading_ How to Build Your Own Algorithmic -- Ernest P_ Chan -- Wiley Trading, 1, 2008 -- John Wiley & Sons, Ltd_ -- isbn13 9780470284889 -- e4d660df1c1a75e8676a28ff4f852fa7 -- Anna’s Archive.pdf, S. 179–198 → [[Trading/Pilot/blocks/quantitative-trading/quantitative-trading-block-013-p179-p198|S. 179–198]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 1–20 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-001-p001-p020|S. 1–20]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 20–39 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-002-p020-p039|S. 20–39]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 39–58 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-003-p039-p058|S. 39–58]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 58–77 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-004-p058-p077|S. 58–77]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 134–153 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-008-p134-p153|S. 134–153]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 343–362 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-019-p343-p362|S. 343–362]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 23–42 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-003-p023-p042|S. 23–42]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 42–52 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-004-p042-p052|S. 42–52]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 53–72 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-005-p053-p072|S. 53–72]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 72–86 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-006-p072-p086|S. 72–86]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 87–106 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-007-p087-p106|S. 87–106]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 106–118 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-008-p106-p118|S. 106–118]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 119–138 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-009-p119-p138|S. 119–138]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 138–150 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-010-p138-p150|S. 138–150]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 151–170 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-011-p151-p170|S. 151–170]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 170–182 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-012-p170-p182|S. 170–182]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 183–202 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-013-p183-p202|S. 183–202]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 202–214 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-014-p202-p214|S. 202–214]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 215–234 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-015-p215-p234|S. 215–234]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 281–300 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-019-p281-p300|S. 281–300]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 300–319 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-020-p300-p319|S. 300–319]]
+- The New Trading For a Living.pdf, S. 191–210 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-011-p191-p210|S. 191–210]]
+- The New Trading For a Living.pdf, S. 229–248 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-013-p229-p248|S. 229–248]]
+- The New Trading For a Living.pdf, S. 267–286 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-015-p267-p286|S. 267–286]]
+- The New Trading For a Living.pdf, S. 286–305 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-016-p286-p305|S. 286–305]]
+- The New Trading For a Living.pdf, S. 324–343 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-018-p324-p343|S. 324–343]]
+- The New Trading For a Living.pdf, S. 343–362 → [[Trading/Pilot/blocks/the-new-trading-for-a-living-pdf/the-new-trading-for-a-living-pdf-block-019-p343-p362|S. 343–362]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 1–20 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-001-p001-p020|S. 1–20]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 248–267 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-014-p248-p267|S. 248–267]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 362–381 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-020-p362-p381|S. 362–381]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 381–400 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-021-p381-p400|S. 381–400]]
+- The Richard D.Wyckoff Method of Trading and Investing in Stocks.pdf, S. 400–405 → [[Trading/Pilot/blocks/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf/the-richard-d-wyckoff-method-of-trading-and-investing-in-stocks-pdf-block-022-p400-p405|S. 400–405]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 20–39 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-002-p020-p039|S. 20–39]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 191–210 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-011-p191-p210|S. 191–210]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 210–229 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-012-p210-p229|S. 210–229]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 229–248 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-013-p229-p248|S. 229–248]]
+- The Three Skills of Top Trading_ Behavioral Systems Building, Pattern Recognition, and Mental State Management (Wiley Trading).pdf, S. 248–267 → [[Trading/Pilot/blocks/the-three-skills-of-top-trading/the-three-skills-of-top-trading-block-014-p248-p267|S. 248–267]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-001-p001-p020|S. 1–20]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 39–40 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-003-p039-p040|S. 39–40]]
+- Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 159–178 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-013-p159-p178|S. 159–178]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-008-p134-p153|S. 134–153]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-010-p172-p191|S. 172–191]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 400–419 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-022-p400-p419|S. 400–419]]
+- Trading and Investing for Beginners_ Stock Trading Basics, High level Technical Analysis, Risk Management and Trading Psychology.pdf, S. 419–438 → [[Trading/Pilot/blocks/trading-and-investing-for-beginners/trading-and-investing-for-beginners-block-023-p419-p438|S. 419–438]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 1–20 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-001-p001-p020|S. 1–20]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 21–40 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-002-p021-p040|S. 21–40]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 40–59 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-003-p040-p059|S. 40–59]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 59–78 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-004-p059-p078|S. 59–78]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 78–97 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-005-p078-p097|S. 78–97]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 97–114 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-006-p097-p114|S. 97–114]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 115–134 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-007-p115-p134|S. 115–134]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 134–153 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-008-p134-p153|S. 134–153]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 153–172 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-009-p153-p172|S. 153–172]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 172–191 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-010-p172-p191|S. 172–191]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 191–210 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-011-p191-p210|S. 191–210]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 210–218 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-012-p210-p218|S. 210–218]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 219–238 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-013-p219-p238|S. 219–238]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 238–257 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-014-p238-p257|S. 238–257]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 257–276 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-015-p257-p276|S. 257–276]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 276–295 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-016-p276-p295|S. 276–295]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 295–296 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-017-p295-p296|S. 295–296]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 297–316 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-018-p297-p316|S. 297–316]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 316–335 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-019-p316-p335|S. 316–335]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 373–392 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-022-p373-p392|S. 373–392]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 144–163 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-012-p144-p163|S. 144–163]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 176–195 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-014-p176-p195|S. 176–195]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 195–198 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-015-p195-p198|S. 195–198]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 199–218 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-016-p199-p218|S. 199–218]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 258 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-042-p258-p258|S. 258]]
+- Volatility Trading_ Sinclair_Volatility Trading -- Euan Sinclair(auth_) -- Wiley Trading, 1, 2013 -- John Wiley & Sons, Incorporated -- isbn13 9781118347133 -- 2634a86bfed8248fa7ba3fb72595bbbc -- Anna’s Archive.pdf, S. 259–262 → [[Trading/Pilot/blocks/volatility-trading/volatility-trading-block-043-p259-p262|S. 259–262]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 20–39 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-002-p020-p039|S. 20–39]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 58–77 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-004-p058-p077|S. 58–77]]
+- Zero to Hero in Cryptocurrency Trading.pdf, S. 286–305 → [[Trading/Pilot/blocks/zero-to-hero-in-cryptocurrency-trading-pdf/zero-to-hero-in-cryptocurrency-trading-pdf-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen

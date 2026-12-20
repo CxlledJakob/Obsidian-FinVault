@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-18
 ---
 
 # Value Area Low
@@ -25,6 +25,21 @@ aktualisiert: 2026-10-30
 - Unterhalb dieser Grenze liegt der Preis von der Value entfernt, innerhalb sind Preis und Value dasselbe. Preise unter der Value schrecken Verkäufer ab.
 - Die Grenze entsteht vom Point of Control aus: Die Summe der zwei Preise darunter wird mit den zwei darüber verglichen, die höhere Seite wird aufgenommen, bis 70 Prozent des Volumens erreicht sind.
 - Akzeptanz darunter sammelt TPOs auf dem neuen Niveau und verschiebt die Value Area. Ablehnung führt den Preis in die Area zurück, fast ohne Änderung der Volumenverteilung.
+- Chris Britton markiert vor dem Markt das Value Area Low des Vortags als Schlüsselniveau, zusammen mit Value Area High und VPOC.
+- Die Markttiefe stützt den Chart beim Erkennen entstehender Niveaus um dieses Tief der Value Area des Vortags.
+- Das Value Area Low begrenzt zusammen mit dem Value Area High die Value Area. Sie gehört zur ersten Standardabweichung und umfasst genau 68,2 Prozent des Gesamtvolumens des Profils, den meistgehandelten und damit akzeptierten Bereich.
+- Unterhalb der Value Area gehört das Volumen zu den übrigen 31,8 Prozent, dem am wenigsten gehandelten Bereich, der als Ablehnung gilt.
+- Das Value Area Low wirkt zusammen mit dem Value Area High als Unterstützungs- oder Widerstandsbereich, weil an diesen Niveaus eine Interaktion erwartet wird.
+- Eine enge Value Area zeigt geringe Aktivität, eine breite große Beteiligung, bei der alle zu den gewünschten Preisen kaufen und verkaufen.
+- Soll eine Gleichgewichtszone nach oben verlassen werden, ist am unteren Ende eine vollendete Auktion erwünscht. Eine unvollendete Auktion dort, oft an der Value-Area-Grenze, legt einen vorherigen Test dieser tiefen Zone nahe.
+- In einer Wyckoff-Seitwärtsstruktur ist das Value Area Low zusammen mit dem Value Area High ein Niveau, an dem der Test nach dem Ausbruch gesucht wird. Der VPOC bestimmt die Marktkontrolle.
+- Market-Profile-Händler setzen die Eröffnung des Tages zur Value Area des Vortags in Beziehung und lesen die Initial Balance, die erste Stunde oder bei manchen die erste halbe Stunde, um den wahrscheinlichen Tagestyp abzuleiten.
+- Zwei oder mehr TPOs auf einem Niveau beginnen im Market Profile, Akzeptanz darzustellen. Ein einzelner TPO zeigt Ablehnung.
+- Das erste Niveau für den LPSY nach dem Ausbruch ist das Value Area Low, weil der Markt es zuerst trifft. Im Beispiel wurde dieser Test gemacht, und die bärische Entwicklung setzte sich von dort fort.
+- Das nächste und letzte Niveau für einen möglichen LPSY ist der VPOC des Profils.
+- Schafft der Preis in einem möglichen Spring den Wiedereintritt nicht über das Extrem der Struktur, das Value Area Low des Profils und den Wochen-VWAP, ist das deutliche Schwäche, und das Muster wird als distributiv behandelt.
+- Creek und Ice fallen manchmal mit dem Value Area Low zusammen. Bei unsauberen Strukturenden wird diese Grenze zusammen mit dem Value Area High als die verursachende Range gelesen.
+- Immer tiefer liegende Value Areas der Sessions zeigen die Akzeptanz im Abwärtstrend.
 
 ## Funktionsweise
 
@@ -34,6 +49,20 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Bricht der Preis unter die Value Area, wird am Value Area Low auf den Einstiegstrigger gewartet.
+- Öffnet die Session unter der vorherigen Value Area, ist das VAL die erste Zone, an der die Bestätigung der Verkäuferkontrolle erwartet wird.
+- Hebt der Preis dieses Szenario auf und tritt wieder ein, wird der Reversal-Trade ausgelöst. Ein Kauf am VAL wird zwingend am VPOC der vorherigen Session geführt.
+- Drücken Verkäufer den Preis danach wieder aus der Area, folgt die gescheiterte Umkehr plus bärische Fortsetzung, und ein erfolgreicher Test über dem VAL startet die Abwärtsbewegung.
+- Im Range-Kontext wird die bullische Drehung über dem Value Area Low gesucht. Eine Ablehnung dort legt den Besuch des gegenüberliegenden Endes der Value Area nahe.
+- VAL gehört mit VAH, VPOC und VWAP zu den Handelsniveaus der Strategie.
+- Nach einem Shock und dem Wiedereintritt in die Value Area liegt die Wahrscheinlichkeit nach der angepassten 80-Prozent-Regel beim gegenüberliegenden Extrem.
+- An den Extremen der Range wird die Umkehr auch am Value Area Low gesucht. Es fällt manchmal mit dem Extrem der Struktur zusammen und gehört zum Range-Handel.
+- Nach dem Verlassen einer Value Area wartet der Trader, der nicht über Strukturen arbeitet, den Test der Extreme seiner Value Area ab, darunter das Value Area Low. Das ist Fortsetzungshandel.
+- Das Extrem der Value Area, auch das Value Area Low, ist das nahe Handelsniveau, das beim Warten auf den gebrochenen Creek oder das Ice mitbeobachtet wird.
+- Kehrt der Preis nach dem Ausbruch mit Tiefe in die Value Area zurück, weil der VPOC weit vom gebrochenen Ende liegt, wird die gescheiterte Umkehr aktiviert, die das Ende der Value Area zurückerobert.
+- Im Trend abseits der Value Area ist das Value Area Low der vorherigen Session eines der Extreme, die der Preis in der Regel zuerst trifft.
+- Im Spring-Einstieg mit SOSbar schützt das Value Area Low des Strukturprofils den Stop. Es ist im Wesen der Low Volume Node, zusammen mit den Ungleichgewichten der Trigger-Kerze und einem VWAP.
+- Im Short-Beispiel schützt das Value Area Low, das zugleich Low Volume Node und Ice der Struktur ist.
 
 ## Regeln und Kriterien
 
@@ -58,6 +87,7 @@ aktualisiert: 2026-10-30
 - Je näher die Eröffnung an der Area liegt, desto eher wird das Value Area Low von unten durchstoßen.
 - Eine schmale Value Area erhöht diese Wahrscheinlichkeit gegenüber einer breiten mit hohem Volumen.
 - Für die TPO-Value-Area werden alle TPOs einschließlich der Single Prints gezählt. 70 Prozent dieser Zahl nähern 70 Prozent des Tagesvolumens an.
+- Im Gleichgewicht werden Käufe gesucht, wenn der Preis mit dem unteren Teil des Value interagiert, dem Value Area Low.
 
 ## Risiken und Grenzen
 
@@ -65,6 +95,15 @@ aktualisiert: 2026-10-30
 ## Beispiele
 
 - Im Beispiel liegt das Value Area Low bei 99-21; nur dieser nächste Preis wurde gezählt, weil 70 Prozent oder mehr schon erfüllt waren. Die Area bis 99-28 umfasst 73 Prozent von 78 TPOs.
+- Die Umkehr am VAL im Range-Beispiel testet zugleich den wöchentlichen VWAP und eine frühere Kontrollzone, den Developing VPOC. Das größte Vertrauen haben Trigger in Konfluenz auf mehr als einem Niveau.
+- Mögliche Ziele der folgenden Abwärtsbewegung sind der wöchentliche VWAP und ein nackter VPOC darunter.
+- Im S&P 500 vom 17. Juli 2020 wäre zunächst der Short im möglichen Test des Value Area Low der vorherigen Session bevorzugt worden, solange der längerfristige Kontext nicht anders vorbelastet.
+- Der Preis tritt nach einem Ruck zu den Tiefs wieder ins Value Area Low ein und löst die bullische Bewegung aus.
+- Der Pullback testet die VWAP-Konvergenz leicht unter dem Value Area Low und hätte als Kauf nicht das volle Vertrauen gegeben. Die Gelegenheit erscheint, wenn der Preis die Value Area zurückerobert und den Test innerhalb hinterlässt.
+- Im Pfund/Dollar vom 3. August 2020 ist die erste interessante Zone für den Short-Trigger das Value Area Low des Profils der vorherigen Session.
+- Die Lateralisierung erzeugt dort neuen Value und signalisiert die Akzeptanz der vorherigen Distribution.
+- An diesem Value Area Low fallen der Test der alten gebrochenen Value Zone und ein möglicher Shakeout der neuen Struktur zusammen.
+- Im US-Dollar/Kanadischer Dollar vom 22. Juli 2020 besucht der Preis den Boden der Value Zone, testet sehr präzise und startet zum gegenüberliegenden Extrem.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -98,6 +137,15 @@ aktualisiert: 2026-10-30
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 269–288 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-017-p269-p288|S. 269–288]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 336–355 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-022-p336-p355|S. 336–355]]
 - Mind Over Markets_ Power Trading with Market Generated Information, Updated Edition.pdf, S. 355–370 → [[Trading/Pilot/blocks/mind-over-markets/mind-over-markets-block-023-p355-p370|S. 355–370]]
+- Trading Psychology 2_0 -- Brett N_ Steenbarger -- 2015 -- 80b6bbb23f92ae593b7e670d90b3bdf3 -- Anna’s Archive.pdf, S. 411–430 → [[Trading/Pilot/blocks/trading-psychology-2/trading-psychology-2-block-024-p411-p430|S. 411–430]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 172–191 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-010-p172-p191|S. 172–191]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 191–210 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-011-p191-p210|S. 191–210]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 210–229 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-012-p210-p229|S. 210–229]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 229–248 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-013-p229-p248|S. 229–248]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 267–286 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-015-p267-p286|S. 267–286]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 286–305 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-016-p286-p305|S. 286–305]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 305–324 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-017-p305-p324|S. 305–324]]
+- Wyckoff 2.0_ Structures, Volume Profile and Order Flow (Trading and Investing Course_ Advanced Te...{Rubén Villahermosa}{94095402} libgen.li.pdf, S. 324–342 → [[Trading/Pilot/blocks/wyckoff-2-0/wyckoff-2-0-block-018-p324-p342|S. 324–342]]
 
 ## Verwandte Themen
 
