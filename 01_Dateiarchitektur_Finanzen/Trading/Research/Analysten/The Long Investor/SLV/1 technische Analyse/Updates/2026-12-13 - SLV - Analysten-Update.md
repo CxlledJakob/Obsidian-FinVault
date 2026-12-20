@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/silver-top-20-178149222"
 vorgänger: "[[2026-12-09 - SLV - Analysten-Update (2)]]"
-nachfolger: ""
+nachfolger: "[[2026-12-20 - SLV - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20)"
