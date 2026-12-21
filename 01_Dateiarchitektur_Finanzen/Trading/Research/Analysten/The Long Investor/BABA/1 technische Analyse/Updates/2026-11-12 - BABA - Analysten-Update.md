@@ -20,8 +20,9 @@ einordnung_regel: "ticker_am_anfang (full thesis)"
 datum_status: aus_beitrag
 gmail_message_id: "1a1d006579ecec72"
 inhalt_vollständig: true
-pdf: ausstehend
+pdf: ausgewertet
 anhang: "BABA Full Thesis.pdf"
+pdf_ausgewertet_am: 2026-12-21T21:55:00Z
 erwaehnte_ticker: [BABA]
 konzepte:
   - "[[Trading/Notes/23 - Fundamentalanalyse/Marktkapitalisierung|Marktkapitalisierung]]"
@@ -32,6 +33,10 @@ konzepte:
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
 pruefhinweise:
+  - "PDF \"BABA Full Thesis.pdf\" am 21.12.2026 ausgewertet (Anweisung v1.4 §9.2); der Fließtext der PDF entspricht dem Mailtext"
+  - "Die PDF enthält 5 Grafiken, deren Werte mit dem Text übereinstimmen; Zusatzangaben daraus sind mit \"aus PDF-Grafik\" markiert und wurden zweimal gelesen"
+  - "Abstand zum 52-Wochen-Tief: Text \"15% above its 52-week low of $92\", PDF-Grafik \"14% above the $92 low\"; beides übernommen"
+  - "PDF-Grafik zur Technik rechnet Abstände gegenüber ~109,50 USD (186 USD = +70 %), der Text gegenüber 105 USD (+77 %)"
   - "Konsens-Kursziel ist eine Fremdeinschätzung, vom Analysten nur zitiert"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso 50/200 WMA (gleitende Durchschnitte) und RSI"
   - "Der Beitrag nennt zwei Kurse: 105 USD im fundamentalen Teil, 109,50 USD im technischen Teil (wohl aus dem Update vom 8. November übernommen)"
@@ -43,6 +48,10 @@ importiert_am: 2026-12-20T06:10:00Z
 verarbeitung:
   workflow: "Claude TLI-Import (BABA-Historie)"
   prompt_version: "anweisung-tli-import v1.4"
+  modell: "claude-opus-5-5"
+pdf_verarbeitung:
+  workflow: "Claude PDF-Einspielung (Thread PDFs vom Desktop)"
+  prompt_version: "anweisung-tli-import v1.4 §9.2"
   modell: "claude-opus-5-5"
 ---
 
@@ -86,6 +95,8 @@ Welle 3 nach Rollenwechsel bei 121,27 USD möglich.
 ## Fundamentale Aussagen
 Marktkapitalisierung 262 Mrd. USD, Cash etwa 70 Mrd. USD; Juni-Quartal Umsatz RMB269 Mrd. (+9 %), AI Cloud & Compute RMB48,4 Mrd. (+45 %, EBITA +133 %), China E-Commerce RMB110,9 Mrd. (−8 %), Quick Commerce RMB53,3 Mrd. (+45 %), International RMB27,8 Mrd., Global Wholesale RMB13,9 Mrd. (+7 %), Sonstige RMB28,8 Mrd.; E-Commerce-EBITA RMB39,7 Mrd.; Qwen3.8-Max mit 2,4 Billionen Parametern; Zhenwu-Chips bei 650+ Kunden in 20+ Branchen; Dividende etwa 1 %.
 
+Zusatz aus der PDF (Titelseite und „The Thesis at a Glance“): Kernzahlen 186 USD Durchschnittsziel, +77 % gegenüber 105 USD, ~70 Mrd. USD Cash und liquide Anlagen, 38,1 % Anteil und Nr. 1 im chinesischen KI-Cloud-Markt; Key Numbers 121,27 USD (Bull Case), 162 USD (Welle 3, 1.618 Fib), 202 USD (Welle 5). Laut PDF-Grafik liegt 105 USD 42 % unter dem 52-Wochen-Hoch und 14 % über dem Tief von 92 USD (aus PDF-Grafik). Abstände zu ~109,50 USD laut PDF-Grafik: 202 USD +84 %, 186 USD +70 %, 162 USD +48 %, 121,27 USD +11 %, 92 USD (52-Wochen-Tief) −16 % (aus PDF-Grafik).
+
 ## Änderungen gegenüber dem vorherigen Update
 Vergleich mit [[2026-11-08 - BABA - Analysten-Update|08.11.2026]]:
 - **Neu:** Full Thesis mit Bewertung (Durchschnittsziel 186 USD), Segmentzahlen des Juni-Quartals und Risiken (Section 1260H, NS-CMIC)
@@ -116,7 +127,9 @@ Now ask yourself: what are US AI labs being valued at today? Hundreds of billion
 The Bottom Line BABA gives us a profitable legacy e-commerce business, China's No.1 AI cloud, a frontier AI model family the market is largely ignoring, $70 billion of cash and a small dividend (~1%) while we wait. The risk is geopolitical, and it's real. But at $105, against a $186 price target, we think the market is overpricing that risk. BABA remains a Buy.
 Anhänge: BABA Full Thesis.pdf
 
-Abbildungen der Mail wurden nicht geladen. Anhang: „BABA Full Thesis.pdf“ (pdf: ausstehend, liegt hinter dem Patreon-Login).
+Abbildungen der Mail wurden nicht geladen. Anhang: „BABA Full Thesis.pdf“ (9 Seiten, am 21.12.2026 ausgewertet). Die PDF enthält denselben Text wie die Mail, dazu Titelseite, „The Thesis at a Glance“ (sechs Punkte, Key Numbers 121,27 USD, 162 USD, 202 USD) und fünf Grafiken (Marktwert ohne Cash, Bewertung, KI-Wertschöpfungskette, Segmentumsätze, technische Marken).
+
+PDF: ![[BABA Full Thesis.pdf]]
 
 ## Quellenangabe
 
@@ -125,6 +138,7 @@ Abbildungen der Mail wurden nicht geladen. Anhang: „BABA Full Thesis.pdf“ (p
 - **Veröffentlichungsdatum:** 2026-11-12
 - **Originalbeitrag:** https://www.patreon.com/thelonginvestor/posts/baba-full-thesis-175046884
 - **Importart:** E-Mail, Gmail (Nachtrag BABA-Historie)
+- **PDF:** [[BABA Full Thesis.pdf]] (abgelegt in Trading/Inbox/New/)
 
 ## Verknüpfungen
 - **Wertpapierverlauf:** [[Trading/Research/Analysten/The Long Investor/BABA/1 technische Analyse/Aktueller Stand/BABA - Aktueller Stand|Aktueller Stand]]
