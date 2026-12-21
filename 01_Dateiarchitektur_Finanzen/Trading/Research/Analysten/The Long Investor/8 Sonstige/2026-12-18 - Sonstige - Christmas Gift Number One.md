@@ -8,7 +8,7 @@ veröffentlicht: 2026-12-18
 thema: "Christmas Gifts (Aktienauswahl des Analysten): SE"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/christmas-gift-178672655"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-21 - Sonstige - Christmas Gift Number Two]]"
 einordnung_regel: "sonstige (kein Betreff-Treffer; Betreff ohne Ticker, Inhalt eindeutig SE)"
 datum_status: aus_beitrag
 gmail_message_id: "1a28a931018fcb3a"
