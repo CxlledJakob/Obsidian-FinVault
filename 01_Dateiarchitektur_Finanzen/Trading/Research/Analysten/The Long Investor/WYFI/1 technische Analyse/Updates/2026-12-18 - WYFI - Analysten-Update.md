@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/wyfi-178632946"
 vorgänger: "[[2026-09-04 - WYFI - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-21 - WYFI - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"
