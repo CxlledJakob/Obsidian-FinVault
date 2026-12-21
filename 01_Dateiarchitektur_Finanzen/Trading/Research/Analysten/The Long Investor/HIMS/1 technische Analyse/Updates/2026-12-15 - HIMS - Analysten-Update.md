@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/hims-top-10-178335048"
 vorgänger: "[[2026-12-14 - HIMS - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-21 - HIMS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"
