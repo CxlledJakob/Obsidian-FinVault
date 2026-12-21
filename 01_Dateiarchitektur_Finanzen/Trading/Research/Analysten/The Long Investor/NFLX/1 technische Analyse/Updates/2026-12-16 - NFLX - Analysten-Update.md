@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nflx-watchlist-178432647"
 vorgänger: "[[2026-12-11 - NFLX - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-21 - NFLX - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"
