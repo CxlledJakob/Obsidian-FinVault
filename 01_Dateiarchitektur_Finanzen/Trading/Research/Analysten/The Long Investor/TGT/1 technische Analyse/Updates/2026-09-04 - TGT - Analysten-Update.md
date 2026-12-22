@@ -15,7 +15,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/tgt-safe-haven-1685816
 gmail_message_id: "1a06be99a2896600"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-12-21 - TGT - Analysten-Update]]"
 importiert_am: 2026-09-04T17:53:07.482Z
 ---
 # 2026-09-04 - TGT - Analysten-Update
