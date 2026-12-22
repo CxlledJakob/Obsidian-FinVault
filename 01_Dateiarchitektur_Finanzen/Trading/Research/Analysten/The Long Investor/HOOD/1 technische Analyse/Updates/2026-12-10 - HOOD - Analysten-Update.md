@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/hood-watchlist-177823860"
 vorgänger: "[[2026-11-30 - HOOD - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-22 - HOOD - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"

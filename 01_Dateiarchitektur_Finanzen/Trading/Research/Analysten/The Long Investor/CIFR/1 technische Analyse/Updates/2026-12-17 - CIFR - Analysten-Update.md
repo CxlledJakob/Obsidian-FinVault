@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/cifr-watchlist-178541468"
 vorgänger: "[[2026-12-09 - CIFR - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-22 - CIFR - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"

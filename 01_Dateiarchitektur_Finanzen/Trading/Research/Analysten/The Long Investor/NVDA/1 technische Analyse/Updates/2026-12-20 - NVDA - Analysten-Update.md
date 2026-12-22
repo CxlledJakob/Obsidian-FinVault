@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nvda-top-20-178845761"
 vorgänger: "[[2026-12-18 - NVDA - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-22 - NVDA - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20, watchlist)"

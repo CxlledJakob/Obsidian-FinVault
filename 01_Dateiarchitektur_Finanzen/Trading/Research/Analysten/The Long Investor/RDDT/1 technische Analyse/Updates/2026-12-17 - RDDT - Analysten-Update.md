@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/rddt-178542061"
 vorgänger: "[[2026-12-01 - RDDT - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-22 - RDDT - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"
