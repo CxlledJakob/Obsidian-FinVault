@@ -5,11 +5,11 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Nebius"
 ticker: NBIS
-letztes_update: "[[2026-12-22 - NBIS - Analysten-Update]]"
+letztes_update: "[[2026-12-22 - NBIS - Analysten-Update (2)]]"
 zeiteinheit: ""
 stand: 2026-12-22
 erstes_update: "[[2026-10-26 - NBIS - Analysten-Update]]"
-anzahl_updates: 37
+anzahl_updates: 38
 theorie:
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
@@ -23,14 +23,14 @@ pruefhinweise:
   - "Ältere Marken, die nie ersetzt oder verworfen wurden, stehen mit ihrem Stand drin (Regel 7.4). Einige gehören evtl. zu einem älteren Wellenbild bzw. zum Wochenchart: 190,73 USD (0.382 Fib, 04.11.; am 06.11. hieß es, die vorige Zählung sei invalidiert), 164 USD 50 WMA, 157 USD 0.5 Fib, Bull-Case-Linie an den früheren Hochs (09.11.), Ziele 362 und 539 USD (1 Fib und 1.618 Fib, 27.11.), ältere Kaufmarken. Bitte prüfen"
   - "Ziel Welle 3: 149 USD (1.618 Extension, 17./18.12.). Das 1.618 Fib bei 539 USD vom 27.11. ist ein Ziel „nach bestätigter Umkehr“ ohne Wellenangabe; Zuordnung bitte prüfen"
   - "Gleitende Durchschnitte: 50 MA / 200 MA = 1-Stunden-Chart; 50 Day MA / 200 Day MA = Tageschart; 50 WMA / 200 WMA = Wochenchart"
-  - "Kauf 1, 3 und 4 sind ausgeführte Käufe des Analysten (BUY ALERTs), keine Empfehlung. Ein eigener BUY ALERT für Kauf 2 wurde im Postfach nicht gefunden; laut Texten kaufte er bei 86, 91 und 96 USD"
+  - "Kauf 1, 3, 4 und 5 sind ausgeführte Käufe des Analysten (BUY ALERTs), keine Empfehlung. Ein eigener BUY ALERT für Kauf 2 wurde im Postfach nicht gefunden; laut Texten kaufte er bei 86, 91 und 96 USD"
   - "Konsens-Kursziel und Baird-Ziel sind Fremdeinschätzungen, vom Analysten nur zitiert"
   - "Zuletzt genannter Kurs: 95,37 USD vorbörslich (22.12.2026)"
   - "Zwei 0.618-Fib-Marken: 123 USD (Bull-Case-Marke) und 92 USD (1-Stunden-Chart); vermutlich unterschiedliche Retracements, im Text nicht erklärt"
   - "Buy Zone: zuletzt mit Zahlen 84–91 USD (17.12.); am 22.12. „back inside our Buy Zone“ bei 95,37 USD ohne neue Grenzen. Bitte prüfen"
   - "200 MA (1-Stunden-Chart): Erholung „around $106“ abgewiesen, danach „flip the 200 MA to support around $102“; beide Zahlen stehen so im Beitrag vom 22.12."
   - "Tief von Welle 2 laut 22.12. bei 84 USD; das Tief von Subwelle 2 bei rund 85 USD (17.12.) und das 0.786 Fib bei 84 USD stehen mit ihrem Stand weiter drin. Bitte prüfen"
-aktualisiert_am: 2026-12-22T13:17:00Z
+aktualisiert_am: 2026-12-22T15:37:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.3"
@@ -39,7 +39,7 @@ verarbeitung:
 
 # NBIS – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]] · 37 Update(s) seit 26.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-22 - NBIS - Analysten-Update (2)|22.12.2026 (2)]] · 38 Update(s) seit 26.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
 Laut Analyst steht NBIS vorbörslich bei 95,37 USD (rund −4 %) und wieder in der Buy Zone. Der Rückgang um 6,4 % am Montag folgte auf eine Herabstufung auf Neutral durch Cantor Fitzgerald (Sorgen um Rechenzentrumskapazität); dazu kommt der KI- und Chip-Ausverkauf wegen des China-Exportgesetzes. Im 1-Stunden-Chart wurde die Erholung vom Tief von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] bei 84 USD am 200 MA um 106 USD abgewiesen; der Kurs liegt am 0.5 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 95 USD, zwischen dem 0.38 Fib bei 98 USD und dem 0.618 Fib bei 92 USD, knapp über dem steigenden 50 MA bei 93 USD. Solange der 50 MA hält, wirkt NBIS laut Analyst attraktiv.
@@ -86,6 +86,7 @@ Ein Bruch unter das Tief von Welle 2 bei 84 USD brächte das 0.78 Fib bei 75 USD
 - Bull-Case-Linie an den früheren Hochs (Lage nicht als Zahl genannt) · Stand [[2026-11-09 - NBIS - Analysten-Update|09.11.2026]]
 
 ## Kauf- oder Beobachtungszonen
+- **94 USD** – Kauf 5 des Analysten (insgesamt 100 % der Allokation) · Stand [[2026-12-22 - NBIS - Analysten-Update (2)|22.12.2026 (2)]]
 - **96 USD** – Kauf des Analysten (laut Text Käufe bei 91, 96 und 86 USD; eigener BUY ALERT nicht gefunden) · Stand [[2026-12-02 - NBIS - Analysten-Update|02.12.2026]]
 - **94 USD** – Kauf 4 des Analysten (insgesamt 80 % der Allokation) · Stand [[2026-12-10 - NBIS - Analysten-Update (2)|10.12.2026]]
 - **92 USD** – Nachkauf an der Konfluenz aus 50 MA und 0.5 Fib (1-Stunden-Chart) · Stand [[2026-12-02 - NBIS - Analysten-Update|02.12.2026]]
@@ -152,6 +153,7 @@ Rückgang um 6,4 % am Montag und vorbörslich rund −4 % auf 95,37 USD; Kurs wi
 - Bruch unter 84 USD bringt 75 USD in den Fokus, darunter Bear Case [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-22 - NBIS - Analysten-Update (2)|22.12.2026 (2)]]
 - [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
 - [[2026-12-18 - NBIS - Analysten-Update|18.12.2026]]
 - [[2026-12-17 - NBIS - Analysten-Update|17.12.2026]]
