@@ -1,133 +1,112 @@
 ---
-typ: analysten-wertpapierstatus
+typ: analysten-aktueller-stand
 status: review
 quelle: Patreon
 analyst: The Long Investor
-instrument: "DELL"
+instrument: ""
 ticker: DELL
-letztes_update: "[[2026-11-03 - DELL - Analysten-Update]]"
+letztes_update: "[[2026-12-23 - DELL - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-11-03
+stand: 2026-12-23
 erstes_update: "[[2026-11-03 - DELL - Analysten-Update]]"
-anzahl_updates: 1
+anzahl_updates: 2
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]"
-  - "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|Fundamentalanalyse]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|Unterstützungen & Widerstände]]"
-  - "[[Trading/Notes/25 - Unternehmenskennzahlen/Umsatzwachstum|Umsatzwachstum]]"
-  - "[[Trading/Notes/25 - Unternehmenskennzahlen/Gewinn je Aktie|Gewinn je Aktie]]"
-  - "[[Trading/Notes/25 - Unternehmenskennzahlen/Gewinnwachstum|Gewinnwachstum]]"
-pruefhinweise: []
-aktualisiert_am: 2026-11-04T20:14:15.613Z
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
+pruefhinweise:
+  - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
+  - "Alter Stand (Format des alten n8n-Flows) nach Regel 7.4 neu geschrieben"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
+  - "Zuletzt genannter Kurs: 346 USD vorbörslich (23.12.2026)"
+  - "Beiträge zwischen 03.11. und 23.12. fehlen im Vault"
+  - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
+  - "Hoch von Welle 5: 03.11. 592,82 USD (4.618 Fib), 23.12. 595 USD; hier nur der neue Wert"
+  - "03.11.: Linie bei 331 USD als steigender 200 WMA geführt; 23.12.: 50 WMA bei 330 USD, 200 WMA bei 160 USD. Stand folgt dem 23.12."
+  - "180 USD war am 03.11. (alter n8n-Flow) als Bull-Case-Ziel geführt; laut 23.12. liegt 180 USD im Bear Case. Hier nur nach dem 23.12. geführt, bitte prüfen"
+  - "393 USD (0.38 Fib) war am 03.11. Unterstützung und Beginn der Buy Zone; laut 23.12. Widerstand über dem Kurs"
+aktualisiert_am: 2026-12-23T11:43:00Z
 verarbeitung:
-  workflow: "FinVault Status fortschreiben v0.1"
-  prompt_version: "status-abgleich-v1"
-  modell: "claude-haiku-5-5"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
+  modell: "claude-opus-5-5"
 ---
 
-# DELL – Aktueller Analystenstand
+# DELL – Aktueller Stand
 
-> **Datei-Stand:** [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · 1 Update(s) seit 03.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
+> **Datei-Stand:** [[2026-12-23 - DELL - Analysten-Update|23.12.2026]] · 2 Update(s) seit 03.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Der Analyst sieht DELL nach einer Welle-5-Spitze am 4.618 Fib bei 592,82 USD in einer Korrektur. Den Bereich um 393 USD (0.382 Fib) betrachtet er als Beginn einer Kaufzone, die Unterstützung bei 331 USD (0.5 Fib und steigende 200 WMA) beobachtet er besonders genau. Die Kursrückgänge begründet er mit Speicherkostenthemen, Intel-Aussagen und hohen Lagerbeständen.
+Laut Analyst steht DELL vorbörslich bei 346 USD, mehr als 7 % höher auf Wochensicht, nach einem Abprall direkt vom steigenden 50 WMA bei 330 USD ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Unterstützung]]). Die [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]] vom Hoch von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] bei 595 USD führte den Kurs in die Buy Zone; Käufer stiegen an der Konfluenz aus dem 0.5 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 331 USD und dem 50 WMA ein. DELL-Bullen können laut Analyst beruhigt sein, solange die Buy Zone hält und der Kurs über 330 USD bleibt.
 
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+*Stand: [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]*
 
 ## Aktives Primärszenario
-Der Analyst erwartet nach der Welle 5 am 4.618 Fib eine ABC-Korrektur, in deren Verlauf der Kurs im Bereich 393 USD oder 331 USD einen Boden bildet. Als Ziel des Bull Case nennt er 180 USD.
+Über dem 50 WMA bei 330 USD halten und das 0.38 Fib bei 393 USD zur Unterstützung machen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]); Bruch und Halten über 393 USD bringen den Bull Case.
 
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+*Stand: [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]*
 
 ## Alternatives Szenario
-Ein Rückgang unter 331 USD mit Tests bei 269 USD wäre laut Analyst die tiefere Stufe. Ohne ABC-Korrektur sieht der Analyst keine Überschreitung von 592,82 USD.
+Bear Case: Verlust des 50 WMA und Bruch unter das 0.618 Fib bei 269 USD; das öffnet den Weg Richtung 180 USD und 200 WMA bei 160 USD.
 
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+*Stand: [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]*
 
 ## Entscheidende Trigger
-- Konsolidierung in der Buy Zone (ab 393 USD) abwarten, bevor nachgekauft wird
-- Bestätigung der Unterstützung bei 331 USD
-- Quartalszahlen am Dienstag, 24. November nach Börsenschluss
-
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+- Halten über dem 50 WMA bei 330 USD · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- Bruch und Halten über 393 USD: Bull Case · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- Verlust des 50 WMA und Bruch unter 269 USD: Bear Case Richtung 180 und 160 USD · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Unterstützungen
-- **393 USD** – 0.382 Fib, Beginn Buy Zone (Kurs zum Schlusskurs Montag) · gültig · erstmals [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · zuletzt bestätigt [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
-- **331 USD** – 0.5 Fib, steigende 200 WMA (Bereich, den der Analyst am engsten beobachtet) · gültig · erstmals [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · zuletzt bestätigt [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
-- **269 USD** – 0.618 Fib, tiefstes Level · gültig · erstmals [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · zuletzt bestätigt [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
+- **331 USD** – 0.5 Fib, Konfluenz mit dem 50 WMA · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- **330 USD** – steigender 50 WMA (halten) · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- **269 USD** – 0.618 Fib (Bruch darunter: Bear Case) · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- **180 USD** – Marke im Bear Case · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- **160 USD** – 200 WMA (Bear Case) · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Widerstände
-- **592,82 USD** – 4.618 Fib, Welle-5-Spitze (Dort lag das SELL-Label) · gültig · erstmals [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · zuletzt bestätigt [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
+- **393 USD** – 0.38 Fib (zur Unterstützung machen; darüber Bull Case) · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- **595 USD** – Hoch von Welle 5 · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- **393 USD** – Buy Zone ab 0.382 Fib · gültig · erstmals [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · zuletzt bestätigt [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
+- **330–331 USD** – Buy Zone an der Konfluenz 0.5 Fib und 50 WMA; beruhigt, solange der Kurs über 330 USD bleibt · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Kursziele
-- **180 USD** – Bull Case, große blaue Linie · gültig · erstmals [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] · zuletzt bestätigt [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
+- Nicht genannt.
 
 ## Invalidationsbedingungen
+- **330 USD** – Verlust des 50 WMA und Bruch unter 269 USD: Bear Case Richtung 180 und 160 USD · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Elliott-Wellen-Stand
-Welle 5 hat am 4.618 Fib bei 592,82 USD ihren Hochpunkt gebildet, anschließend läuft eine Korrektur als Welle A. Das Ende von Welle A sieht der Analyst laut Update bei 0.38 Fib.
+ABC-Korrektur vom Hoch von Welle 5 bei 595 USD bis in die Buy Zone am 0.5 Fib bei 331 USD.
 
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+*Stand: [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]*
 
 ## Trendstruktur
-Nach dem Welle-5-Hoch bei 592,82 USD befindet sich DELL in einer Abwärtskorrektur mit vier Verlusttagen in Folge. Der Kurs schloss am Montag bei 393 USD und testete dabei den 0.38 Fib, den der Analyst typischerweise als Ende von Welle A betrachtet.
+Abprall vom steigenden 50 WMA bei 330 USD; Kurs 346 USD vorbörslich, unter dem 0.38 Fib bei 393 USD.
 
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+*Stand: [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 200 WMA (steigend): nahe 331 USD, zusammen mit dem 0.5 Fib als Bereich, den der Analyst am engsten beobachtet
-
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+- 50 WMA bei 330 USD · Unterstützung, steigend · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- 200 WMA bei 160 USD · Bear Case · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Fibonacci-Niveaus
-- 0.382 Fib bei 393 USD: Beginn der Buy Zone
-- 0.5 Fib bei 331 USD: zusammen mit der steigenden 200 WMA wichtigste Unterstützung laut Analyst
-- 0.618 Fib bei 269 USD: tiefstes Level
-- 4.618 Fib bei 592,82 USD: Welle-5-Spitze, Widerstand
-- 0.38 Fib: Ende Welle A laut Analyst (Kurs testete diesen Bereich)
-
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
+- 0.38 Fib bei 393 USD · Widerstand, zur Unterstützung machen · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- 0.5 Fib bei 331 USD · Konfluenz mit dem 50 WMA · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- 0.618 Fib bei 269 USD · Bear Case · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Konsolidierung in der Buy Zone bei 393 USD
-- Bestätigung der Unterstützung bei 331 USD
-- Quartalszahlen am 24. November nach Börsenschluss
-
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
-
-## Änderungen durch das letzte Update
-Bezug: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
-
-### Neu
-- **393 USD** – 0.382 Fib, Beginn Buy Zone (Kurs zum Schlusskurs Montag) · Unterstützung
-- **331 USD** – 0.5 Fib, steigende 200 WMA (Bereich, den der Analyst am engsten beobachtet) · Unterstützung
-- **269 USD** – 0.618 Fib, tiefstes Level · Unterstützung
-- **592,82 USD** – 4.618 Fib, Welle-5-Spitze (Dort lag das SELL-Label) · Widerstand
-- **393 USD** – Buy Zone ab 0.382 Fib · Kauf-/Beobachtungszone
-- **180 USD** – Bull Case, große blaue Linie · Kursziel
-
-### Weiterhin gültig
-
-### Geändert
-- Aktualisierte Abschnitte: Kurzüberblick, Primärszenario, Alternatives Szenario, Trigger, [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]-Stand, Trendstruktur, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten und Risiken
-
-### Nicht mehr gültig
+- Halten über 330 USD · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- Bruch und Halten über 393 USD · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Speicherknappheit und Speicherpreise belasten den Umsatz; der CEO erwartet die Knappheit möglicherweise über etwa 4 Jahre
-- Hohe Lagerbestände von 21,3 Mrd. USD (gegenüber 7,2 Mrd. USD ein Jahr zuvor)
-- Quartalsguidance von 49 Mrd. USD Umsatz und 6,50 USD EPS liegt unter dem Vorquartal (7,04 USD EPS)
-- Downgrade wegen Enterprise-AI-Timing (Kurs -11 % am 14. Okt.)
-- Intel erwartet 12 % weniger PC-Auslieferungen wegen Speicherpreisen (30. Okt.)
-- Invalidierungsniveau nicht genannt
-- Zeithorizont nicht genannt
-- Begründung des Bull-Case-Ziels 180 USD nicht genannt
+- Verlust des 50 WMA und Bruch unter 269 USD: Weg Richtung 180 und 160 USD · Stand [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- Speicherknappheit und Speicherpreise belasten den Umsatz · Stand [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
+- Lagerbestände 21,3 Mrd. USD (ein Jahr zuvor 7,2 Mrd. USD) · Stand [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
+- Quartalsguidance 49 Mrd. USD Umsatz und 6,50 USD EPS unter dem Vorquartal (7,04 USD EPS) · Stand [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]
 
-*Stand: [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]*
-
-## Verwendete Analysten-Updates
-- [[2026-11-03 - DELL - Analysten-Update|03.11.2026]] – neu 6, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 10
+## Verknüpfte Analysten-Updates
+- [[2026-12-23 - DELL - Analysten-Update|23.12.2026]]
+- [[2026-11-03 - DELL - Analysten-Update|03.11.2026]]

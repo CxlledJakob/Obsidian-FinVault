@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: "Langfristig (Analyst: „I will hold and stake“)"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/eth-178646423"
 vorgänger: "[[2026-11-06 - ETH - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-23 - ETH - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"

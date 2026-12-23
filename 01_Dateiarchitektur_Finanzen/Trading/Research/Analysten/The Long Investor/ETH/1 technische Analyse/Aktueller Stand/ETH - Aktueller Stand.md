@@ -5,144 +5,110 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "ETH"
 ticker: ETH
-letztes_update: "[[2026-12-18 - ETH - Analysten-Update]]"
-zeiteinheit: "Woche"
-stand: 2026-12-18
+letztes_update: "[[2026-12-23 - ETH - Analysten-Update]]"
+zeiteinheit: ""
+stand: 2026-12-23
 erstes_update: "[[2026-11-06 - ETH - Analysten-Update]]"
-anzahl_updates: 2
+anzahl_updates: 3
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
+  - "[[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Support Cluster|Support Cluster]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Support-Zone|Support-Zone]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
 pruefhinweise:
-  - "Erster Aktueller Stand im neuen Format"
-  - "Die Unterstützungen vom 06.11. (2.158 USD, 2.000 USD) liegen über dem am 18.12. genannten Kurs von 1.462 USD und wurden nicht ausdrücklich widerrufen; sie bleiben stehen, sind aber vermutlich gebrochen. Bitte manuell prüfen"
+  - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
+  - "Alter Stand (Format vor Anweisung v1.3) nach Regel 7.4 neu geschrieben"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
+  - "Zuletzt genannter Kurs: 1.522 USD (23.12.2026)"
   - "Beiträge zwischen 06.11. und 18.12. fehlen im Vault"
-aktualisiert_am: 2026-12-18T18:30:00Z
+  - "Weggelassen, weil Unterstützung über dem zuletzt genannten Kurs (1.522 USD): 2.158 USD (0.5 Fib mit 200 Day MA, 06.11.), 2.000 USD (0.618 Fib, blaue Linie, 06.11.)"
+  - "200 WMA um 2.540 USD (23.12.) statt nahe 2.500 USD (18.12.); Obergrenze der Buy Zone 1.445 USD (23.12.) statt rund 1.500 USD (18.12.)"
+  - "0.786 Fib: laut 18.12. Konfluenz aus 2022er Marke 1.036 USD und neuerer Marke 1.030 USD; laut 23.12. 0.786 Fib bei 1.030 USD am Tief von Welle 2 aus 2022"
+  - "50 Day MA bei 2.500 USD stammt vom 06.11. und wurde seitdem nicht mehr genannt; nach Regel 7.4 stehen gelassen, bitte prüfen"
+aktualisiert_am: 2026-12-23T11:43:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (Automatik alle 3 Std.)"
-  prompt_version: "anweisung-tli-import v1.2"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 
 # ETH – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · 2 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung.
+> **Datei-Stand:** [[2026-12-23 - ETH - Analysten-Update|23.12.2026]] · 3 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst steht ETH bei 1.462 USD und ist in die Consolidated Buy Zone gefallen, denselben Bereich, aus dem der letzte große Zyklus ab dem Tief von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] im Jahr 2022 startete. Zwei 0.786 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibs]] überlagern sich hier (2022er Marke bei 1.036 USD, neuere bei 1.030 USD); das macht den Bereich laut Analyst zur stärksten Unterstützung im Chart ([[Trading/Notes/03 - Unterstützungen & Widerstände/Support Cluster|Support Cluster]]). Käufer müssen die Zone auf Wochenschlusskursen verteidigen und eine Basis bilden, bevor von [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] die Rede sein kann. Der Analyst schreibt, er werde halten und staken.
+Laut Analyst steht ETH bei 1.522 USD, nachdem es in die Obergrenze der Consolidated Buy Zone bei 1.445 USD eintauchte und über Nacht bis 1.582 USD sprang. Auslöser war das Thema Quantensicherheit (Forschungsnotizen zu quantenresistenten Bitcoin-Upgrades, Entwurf von Vitalik Buterin für private Ethereum-Konten mit quantensicheren Signaturen; mehr als 360 Mio. USD Bitcoin-Shorts in 12 Stunden liquidiert). Bullen sollen die Obergrenze der Buy Zone halten und eine Basis bilden. Laut Analyst können ETH-Bullen innerhalb der Consolidated Buy Zone schrittweise einsteigen ([[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]); er selbst hält weiter und staked.
 
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+*Stand: [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]*
 
 ## Aktives Primärszenario
-Die Zone ([[Trading/Notes/03 - Unterstützungen & Widerstände/Support-Zone|Support-Zone]]) hält auf Wochenschlusskursen und ETH bildet eine Basis. Erste Rückeroberung darüber: 0.618 Fib bei 1.855 USD, danach 50 WMA nahe 2.100 USD und 200 WMA nahe 2.500 USD. Ein Ausbruch über 4.865 USD würde Welle 3 bestätigen.
+Halten über 1.450 USD, Rückeroberung des 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 1.855 USD, dann 50 WMA bei 2.100 USD und 200 WMA um 2.540 USD herausfordern. Größeres Bild unverändert: Ein Ausbruch über 4.865 USD zielt auf [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] am 1.618 Fib bei 9.180 USD.
 
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+*Stand: [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]*
 
 ## Alternatives Szenario
-Wochenschluss unter 900 USD: Die Zone wäre gebrochen, die Korrektur hätte laut Analyst weiter Raum.
+Bear Case: Wochenschluss zurück unter 1.445 USD öffnet den Weg zum 0.786 Fib bei 1.030 USD, direkt am Tief von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] aus 2022.
 
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+*Stand: [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]*
 
 ## Entscheidende Trigger
-- Zone auf Wochenschlusskursen verteidigen und Basis bilden [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Rückeroberung des 0.618 Fib bei 1.855 USD [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Ausbruch über 4.865 USD (Bestätigung Welle 3) [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Wochenschluss unter 900 USD (Zone gebrochen) [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+- Halten über 1.450 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Rückeroberung des 0.618 Fib bei 1.855 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Herausfordern von 50 WMA bei 2.100 USD und 200 WMA um 2.540 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Ausbruch über 4.865 USD: Ziel Welle 3 bei 9.180 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Wochenschluss unter 1.445 USD: Bear Case Richtung 1.030 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
 
 ## Unterstützungen
-- **1.030–1.036 USD** – Konfluenz zweier 0.786 Fibs (2022er Marke 1.036 USD, neuere 1.030 USD), laut Analyst stärkste Unterstützung im Chart · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- **900 USD** – Unterkante der Consolidated Buy Zone (Invalidierungsmarke) · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- **2.158 USD** – Konfluenz 200 Day MA / 0.5 Fib (Stand 06.11.; am 18.12. nicht erwähnt, genannter Kurs 1.462 USD liegt darunter) · gültig · erstmals [[2026-11-06 - ETH - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
-- **2.000 USD** – Konfluenz 0.618 Fib, blaue Unterstützungslinie, psychologische Unterstützung (Stand 06.11.; am 18.12. nicht erwähnt, genannter Kurs liegt darunter) · gültig · erstmals [[2026-11-06 - ETH - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
-- 200 Day MA (Stand 06.11., Wert nicht genannt; am 18.12. nicht erwähnt) · gültig · erstmals [[2026-11-06 - ETH - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
-
+- **1.450 USD** – halten (Wunsch der Bullen) · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **1.445 USD** – Obergrenze der Consolidated Buy Zone · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **1.030 USD** – 0.786 Fib, am Tief von Welle 2 aus 2022 (Bear Case) · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **900 USD** – Unterkante der Consolidated Buy Zone · Stand [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
 ## Widerstände
-- **1.855 USD** – 0.618 Fib, erste Rückeroberung nach oben · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- **2.100 USD** – 50 WMA (nahe 2.100 USD) · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- **2.500 USD** – 200 WMA (nahe 2.500 USD) · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- **2.500 USD** – 50 Day MA (Stand 06.11.; am 18.12. nicht erwähnt) · gültig · erstmals [[2026-11-06 - ETH - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
-
+- **1.582 USD** – Hoch über Nacht · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **1.855 USD** – 0.618 Fib (zurückerobern) · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **2.100 USD** – 50 WMA · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **2.540 USD** – 200 WMA (um 2.540 USD) · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **4.865 USD** – Ausbruch darüber zielt auf Welle 3 · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **2.500 USD** – 50 Day MA · Stand [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
 ## Kauf- oder Beobachtungszonen
-- **900–1.500 USD** – Consolidated Buy Zone (rund), Kurs liegt darin · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Buy Zone ohne Spanne (Stand 06.11., Langfristinvestment laut Analyst) · gültig · erstmals [[2026-11-06 - ETH - Analysten-Update|06.11.2026]] · zuletzt bestätigt [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
+- **900–1.445 USD** – Consolidated Buy Zone (Obergrenze 1.445 USD laut 23.12., Untergrenze 900 USD laut 18.12.); laut Analyst innerhalb der Zone schrittweise einsteigen · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
 
 ## Kursziele
-- **4.865 USD** – Ausbruch darüber bestätigt laut Analyst Welle 3 · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
+- **9.180 USD** – 1.618 Fib, Ziel Welle 3 nach Ausbruch über 4.865 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
 
 ## Invalidationsbedingungen
-- **900 USD** – Wochenschluss darunter: Zone gebrochen, Korrektur läuft weiter · gültig · erstmals [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] · zuletzt bestätigt [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-
+- **1.445 USD** – Wochenschluss darunter: Bear Case Richtung 1.030 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- **900 USD** – Wochenschluss darunter: Zone gebrochen, Korrektur läuft weiter · Stand [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
 ## Elliott-Wellen-Stand
-Die Consolidated Buy Zone ist laut Analyst der Bereich, aus dem der letzte große Zyklus ab dem Welle-2-Tief 2022 startete. Welle 3 wäre erst mit einem Ausbruch über 4.865 USD bestätigt; vorher muss ETH die Zone halten.
+Größeres Bild unverändert: Ausbruch über 4.865 USD zielt auf Welle 3 am 1.618 Fib bei 9.180 USD. Das 0.786 Fib bei 1.030 USD liegt am Tief von Welle 2 aus 2022.
 
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+*Stand: [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]*
 
 ## Trendstruktur
-Korrektur bis in die Consolidated Buy Zone; Basisbildung steht laut Analyst noch aus.
+Eintauchen in die Obergrenze der Consolidated Buy Zone bei 1.445 USD, Sprung bis 1.582 USD; Kurs 1.522 USD. Basisbildung steht laut Analyst noch aus.
 
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+*Stand: [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 50 WMA nahe 2.100 USD (Widerstand) [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- 200 WMA nahe 2.500 USD (Widerstand) [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- 200 Day MA (ohne Wert, Unterstützung) laut [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]; am 18.12. nicht erwähnt
-- 50 Day MA bei 2.500 USD (Widerstand) laut [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]; am 18.12. nicht erwähnt
-
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
-
+- 50 WMA bei 2.100 USD · Widerstand · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- 200 WMA um 2.540 USD · Widerstand · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- 50 Day MA bei 2.500 USD · Widerstand · Stand [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]
 ## Fibonacci-Niveaus
-- 0.786 Fib 2022 bei 1.036 USD und neueres 0.786 Fib bei 1.030 USD (Konfluenz) [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- 0.618 Fib bei 1.855 USD [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- 0.5 Fib bei 2.158 USD und 0.618 Fib bei 2.000 USD laut [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]; am 18.12. nicht erwähnt
-
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
+- 0.618 Fib bei 1.855 USD · Widerstand · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- 0.786 Fib bei 1.030 USD · am Tief von Welle 2 aus 2022 · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- 1.618 Fib bei 9.180 USD · Ziel Welle 3 · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Zone auf Wochenschlusskursen verteidigen und Basis bilden
-- Rückeroberung des 0.618 Fib bei 1.855 USD
-- Ausbruch über 4.865 USD (Bestätigung Welle 3)
-- Wochenschluss unter 900 USD (Zone gebrochen)
-
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
-
-## Änderungen durch das letzte Update
-Bezug: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-
-### Neu
-- 1.030–1.036 USD – Konfluenz zweier 0.786 Fibs (2022er Marke 1.036 USD, neuere 1.030 USD), laut Analyst stärkste Unterstützung im Chart · Unterstützung
-- 900 USD – Unterkante der Consolidated Buy Zone (Invalidierungsmarke) · Unterstützung
-- 1.855 USD – 0.618 Fib, erste Rückeroberung nach oben · Widerstand
-- 2.100 USD – 50 WMA (nahe 2.100 USD) · Widerstand
-- 2.500 USD – 200 WMA (nahe 2.500 USD) · Widerstand
-- 900–1.500 USD – Consolidated Buy Zone (rund), Kurs liegt darin · Kauf-/Beobachtungszone
-- 4.865 USD – Ausbruch darüber bestätigt laut Analyst Welle 3 · Kursziel
-- 900 USD – Wochenschluss darunter: Zone gebrochen, Korrektur läuft weiter · Invalidation
-
-### Weiterhin gültig
-- **2.158 USD** – Konfluenz 200 Day MA / 0.5 Fib · Unterstützung · nicht erwähnt, gilt formal weiter
-- **2.000 USD** – Konfluenz 0.618 Fib · Unterstützung · nicht erwähnt, gilt formal weiter
-- 200 Day MA · Unterstützung · nicht erwähnt, gilt formal weiter
-- **2.500 USD** – 50 Day MA · Widerstand · nicht erwähnt, gilt formal weiter
-- Buy Zone (ohne Spanne) · Kauf-/Beobachtungszone · jetzt als Consolidated Buy Zone 900–1.500 USD genannt
-
-### Geändert
-- Aktueller Stand auf das neue Template umgestellt (vorher Format des alten n8n-Flows)
-
-### Nicht mehr gültig
+- Halten über 1.450 USD und Basisbildung · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Rückeroberung von 1.855 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Ausbruch über 4.865 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Wochenschluss unter 900 USD würde die Korrektur verlängern [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Sicherheitsbedrohungen für BTC und ETH laut Analyst ungelöst [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Nicht genannt: Zeithorizont für die Basisbildung, konkrete Kursziele außer der Bestätigungsmarke 4.865 USD [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
-- Abwärtsrisiko bis 2.000 USD laut [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]; der am 18.12. genannte Kurs liegt bereits darunter
+- Wochenschluss unter 1.445 USD: Bear Case Richtung 1.030 USD · Stand [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- Wochenschluss unter 900 USD würde die Korrektur verlängern · Stand [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
+- Sicherheitsbedrohungen für BTC und ETH laut Analyst ungelöst · Stand [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
 
-*Stand: [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]*
-
-## Verwendete Analysten-Updates
-- [[2026-12-18 - ETH - Analysten-Update|18.12.2026]] – neu 8, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 10
-- [[2026-11-06 - ETH - Analysten-Update|06.11.2026]] – neu 5, bestätigt 0, geändert 0, nicht mehr gültig 0, Abschnitte aktualisiert 8 (aus altem Format übernommen)
+## Verknüpfte Analysten-Updates
+- [[2026-12-23 - ETH - Analysten-Update|23.12.2026]]
+- [[2026-12-18 - ETH - Analysten-Update|18.12.2026]]
+- [[2026-11-06 - ETH - Analysten-Update|06.11.2026]]

@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/dell-174274997"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-23 - DELL - Analysten-Update]]"
 hauptkategorie: Technisch
 datum_status: aus_beitrag
 gmail_message_id: "1a1a1f5180574847"

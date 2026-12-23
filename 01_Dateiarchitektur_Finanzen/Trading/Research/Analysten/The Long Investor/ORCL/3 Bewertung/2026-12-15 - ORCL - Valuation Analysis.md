@@ -14,7 +14,7 @@ kursziel: "251 USD"
 potenzial: "+143,7 %"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/orcl-q227-178335819"
 vorgänger: "[[2026-11-19 - ORCL - Valuation Analysis]]"
-nachfolger: ""
+nachfolger: "[[2026-12-22 - ORCL - Equity Brief]]"
 einordnung_regel: "valuation_analysis"
 datum_status: aus_beitrag
 gmail_message_id: "1a27ab1327c87d6a"
