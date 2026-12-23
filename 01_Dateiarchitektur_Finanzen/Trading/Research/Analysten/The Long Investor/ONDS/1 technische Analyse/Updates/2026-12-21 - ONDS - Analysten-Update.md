@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/onds-watchlist-178924627"
 vorgänger: "[[2026-12-16 - ONDS - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-23 - ONDS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"

@@ -5,122 +5,121 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Oracle"
 ticker: ORCL
-letztes_update: "[[2026-12-16 - ORCL - Analysten-Update]]"
+letztes_update: "[[2026-12-23 - ORCL - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-16
+stand: 2026-12-23
 erstes_update: "[[2026-09-04 - ORCL - Analysten-Update]]"
-anzahl_updates: 6
+anzahl_updates: 7
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Breakout|Breakout]]"
   - "[[Trading/Notes/04 - Chartmuster/Fallender Keil|Fallender Keil]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Breakout|Breakout]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
 pruefhinweise:
   - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
-  - "Zuletzt genannter Kurs: 108 USD (16.12.). Nach der Kurs-Regel ist keine Marke weggefallen"
   - "213 USD (1.618 Fib, Welle-3-Ziel vom 28.10.) gehört zum Wellenbild vom 28.10.; seit 16.11. beschreibt der Analyst Welle C. Bleibt nach Regel 7.4 stehen, bitte prüfen"
   - "Kaufzone „unter dem 200 WMA als langfristige Position attraktiv“ (28.10.) steht neben der Aussage vom 02.12., ein Kauf habe für den Analysten nie Priorität gehabt; beides so in den Mails"
-  - "0.887 Fib (02.12.) und 0.88 Fib (16.12.) jeweils bei 73 USD als dieselbe Marke geführt"
   - "Durchschnittliches Kursziel fällt von 237 USD (10.12.) auf 208 USD (16.12.); so in den Mails genannt, Fremdeinschätzung"
   - "Unterstützungen 75 USD und 72,40 USD aus dem alten n8n-Import vom 04.09. nicht übernommen: Sie stehen nicht in dem dort zitierten Originaltext"
   - "Update vom 04.09. stammt aus dem alten n8n-Import (englisch, altes Format) und wurde nicht neu geschrieben"
-  - "Zwei Invalidationen stehen nebeneinander: Wochenschluss unter 104 USD (16.12.) und Fall unter den Keil ohne schnelle Rückeroberung (10.12.); vermutlich gleiche Zone"
   - "BUY ALERT zu ORCL im Postfach nicht gefunden; eine eigene Position des Analysten wird in den Mails nicht genannt"
-aktualisiert_am: 2026-12-19T20:15:00Z
+  - "Zuletzt genannter Kurs: 117 USD vorbörslich (23.12.2026)"
+  - "104 USD heißt am 16.12. 0.78 Fib, am 23.12. 0.786 Fib; 73 USD heißt am 02.12. 0.887 Fib, am 16.12. 0.88 Fib, am 23.12. 0.887 Fib"
+  - "Am 23.12. heißt es einmal „200 WMA at $155“, sonst 50 WMA und 200 WMA bei 152 bis 153 USD; so übernommen"
+  - "Hoch von Welle 5 laut 16.11. nahe 345 USD, laut 23.12. bei 346 USD"
+  - "Keilunterkante und obere Keillinie nicht als Zahl genannt"
+aktualisiert_am: 2026-12-23T14:37:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (ORCL-Historie)"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 
 # ORCL – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]] · 6 Update(s) seit 04.09.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]] · 7 Update(s) seit 04.09.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst schloss ORCL nach den Zahlen 9,8 % höher bei 108 USD, knapp über dem weißen 0.78 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 104 USD in [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]]. Kurzfristig beobachtet er die [[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]] bei 104 USD; der Kurs soll darüber halten. Darüber liegt eine sehr starke Konfluenz aus dem weißen 0.618 Fib bei 155 USD sowie 50 WMA und 200 WMA bei rund 152 USD, die wahrscheinlich als Magnet wirkt. Ein Wochenschluss unter 104 USD öffnet den Bear Case Richtung 73 USD. Der Analyst mag ORCL, solange 104 USD hält, sein Fokus liegt aber auf anderen Positionen.
+Laut Analyst steht ORCL vorbörslich bei 117 USD nach einem kräftigen Abprall vom Tief von [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]] an der Unterkante des [[Trading/Notes/04 - Chartmuster/Fallender Keil|fallenden Keils]] und am 0.786 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 104 USD. Trotz der Unruhe um das OpenAI-Engagement und die Mietverträge für Rechenzentren stiegen Käufer nach den besser als erwartet ausgefallenen Dezember-Zahlen genau dort ein, wo der Chart es vorgab. Entscheidend ist jetzt die Widerstandsballung um 152 bis 155 USD. Langfristige Anleger, die zwischen 104 USD und dem 200 WMA bei 155 USD zukaufen, würden ihn laut Analyst nicht überraschen.
 
-*Stand: [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]*
+*Stand: [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]*
 
 ## Aktives Primärszenario
-Der Kurs hält über 104 USD; die Konfluenz um 152 bis 155 USD wirkt wahrscheinlich als Magnet. Ein [[Trading/Notes/03 - Unterstützungen & Widerstände/Breakout|Ausbruch]] über den [[Trading/Notes/04 - Chartmuster/Fallender Keil|fallenden Keil]] und die Rückeroberung der WMA-Konfluenz würde den 200 WMA zur Unterstützung machen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]) und ORCL laut Analyst in den Bull Case bringen (laut [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]).
+104 USD bei jedem Retest halten und auf einen klaren Bruch über 155 USD achten. Ein sauberer [[Trading/Notes/03 - Unterstützungen & Widerstände/Breakout|Ausbruch]] über 155 USD macht 50 WMA und 200 WMA wieder zur Unterstützung ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]), bricht den fallenden Keil und öffnet den Weg zurück zum Hoch von Welle 5 bei 346 USD, ein klares Umkehrsignal.
 
-*Stand: [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]*
+*Stand: [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]*
 
 ## Alternatives Szenario
-Schließt ORCL die Woche wieder unter 104 USD, öffnet sich der Bear Case Richtung 0.88 Fib bei 73 USD.
+Bear Case: Verlust des 0.786 Fib bei 104 USD und Bruch unter die Keilunterkante; dann ist das 0.887 Fib bei 73 USD im Spiel.
 
-*Stand: [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]*
+*Stand: [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]*
 
 ## Entscheidende Trigger
-- Halten über 104 USD (0.78 Fib) · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- Wochenschluss unter 104 USD öffnet den Bear Case Richtung 73 USD · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- Nach bestätigter Unterstützung Test der Konfluenz der beiden WMAs bei 152 USD · Stand [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
-- Ausbruch über den Keil und Rückeroberung der WMA-Konfluenz: 200 WMA wird Unterstützung, Bull Case · Stand [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]
+- 104 USD bei jedem Retest halten · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- Sauberer Ausbruch über 155 USD: 50 WMA und 200 WMA wieder Unterstützung, Keil gebrochen, Weg zum Hoch bei 346 USD · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- Verlust von 104 USD und Bruch unter die Keilunterkante: Bear Case Richtung 73 USD · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Unterstützungen
-- **104 USD** – 0.78 Fib (weiß; kurzfristige Unterstützung, der Kurs soll darüber halten) · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- **73 USD** – 0.88 Fib (Ziel im Bear Case) · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
+- **104 USD** – 0.786 Fib, Tief von Welle C an der Keilunterkante (bei jedem Retest halten) · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 - **73 USD** – 200 Monthly MA (laut Analyst auf Höhe des 0.887 Fib; dort stark überverkauft) · Stand [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]
-- Untere gelbe Unterstützungslinie des fallenden Keils (Lage nicht als Zahl genannt; knapp unter dem 0.78 Fib bei 104 USD) · Stand [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
+- **73 USD** – 0.887 Fib (Bear Case) · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Widerstände
-- **155 USD** – 0.618 Fib (weiß; Teil einer sehr starken Konfluenz, wirkt wahrscheinlich als Magnet) · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- **152 USD** – 50 WMA (blau) und 200 WMA (gelb), beide bei rund 152 USD (Teil derselben Konfluenz; laut [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]] Magnet, aber auch wichtiger [[Trading/Notes/03 - Unterstützungen & Widerstände/Widerstand|Widerstand]]) · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
+- **155 USD** – 0.618 Fib; sauberer Ausbruch darüber: Bull Case · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- **152–153 USD** – 50 WMA und 200 WMA laufen zusammen (Teil der Ballung 152 bis 155 USD) · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- Obere Linie des fallenden Keils (Teil der Ballung 152 bis 155 USD) · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
+- **104–155 USD** – Zukauf langfristiger Anleger zwischen 104 USD und dem 200 WMA würde den Analysten nicht überraschen · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 - **Über 104 USD** – der Analyst mag ORCL, solange 104 USD hält, und versteht Anleger, die hier zukaufen oder neu einsteigen; sein eigener Fokus liegt auf anderen Positionen · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
 - **Unter 100 USD** – laut Analyst eine Chance für Anleger, die bullisch auf ORCL sind; Unterstützung erst bestätigen lassen · Stand [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
 - Unter dem 200 WMA – als langfristige Position laut Analyst attraktiv (Grenze ist der 200 WMA, aktueller Wert siehe Widerstände) · Stand [[2026-10-28 - ORCL - Analysten-Update|28.10.2026]]
 
 ## Kursziele
+- **346 USD** – Hoch von Welle 5 (Weg dorthin nach Ausbruch über 155 USD) · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 - **213 USD** – 1.618 Fib (Ziel von [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]], wenn der 200 WMA zur Unterstützung wird; [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Projektion]]) · Stand [[2026-10-28 - ORCL - Analysten-Update|28.10.2026]]
 - **208 USD** – durchschnittliches Kursziel der Analysten (Fremdeinschätzung) · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
 
 ## Invalidationsbedingungen
-- **104 USD** – Wochenschluss wieder unter 104 USD öffnet den Bear Case Richtung 73 USD · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- Fall unter den Keil ohne schnelle Rückeroberung (Lage nicht als Zahl genannt; laut Analyst bedenklich) · Stand [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
+- **104 USD** – Verlust und Bruch unter die Keilunterkante: Bear Case Richtung 73 USD · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Elliott-Wellen-Stand
-Laut Analyst läuft Welle C des Abbaus vom Hoch bei 345 USD: [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] erreichte ihr Hoch nahe 345 USD im September 2025, Welle A fand Anfang dieses Jahres ein Tief nahe 140 USD, Welle B erreichte im Juni rund 245 USD (laut [[2026-11-16 - ORCL - Analysten-Update|16.11.2026]]). Welle C ist noch nicht als abgeschlossen bestätigt; der Kurs liegt knapp über dem 0.78 Fib bei 104 USD.
+Laut [[2026-11-16 - ORCL - Analysten-Update|16.11.2026]]: Welle 5 mit Hoch nahe 345 USD im September 2025, Welle A Tief nahe 140 USD, Welle B rund 245 USD. Laut 23.12. endete Welle C an der Unterkante des fallenden Keils am 0.786 Fib bei 104 USD; Hoch von Welle 5 bei 346 USD.
 
-*Stand: [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]*
+*Stand: [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]*
 
 ## Trendstruktur
-Abwärtstrend in Welle C innerhalb eines fallenden Keils; laut [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]] kurz zuvor tiefster Stand seit über drei Jahren. Nach den Zahlen Erholung auf 108 USD über das 0.78 Fib; die Unterstützung ist noch nicht bestätigt.
+Kräftiger Abprall vom Tief von Welle C an der Keilunterkante; Kurs 117 USD vorbörslich, unter der Widerstandsballung 152 bis 155 USD.
 
-*Stand: [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]*
+*Stand: [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 50 WMA (blau) bei rund 152 USD · über dem Kurs, Teil der Konfluenz · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- 200 WMA (gelb) bei rund 152 USD · über dem Kurs, Teil der Konfluenz · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
 - 200 Monthly MA bei 73 USD · unter dem Kurs · Stand [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]
+- 50 WMA und 200 WMA bei 152 bis 153 USD · über dem Kurs, laufen zusammen; Ausbruch über 155 USD macht beide wieder zur Unterstützung · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Fibonacci-Niveaus
 - 1.618 Fib bei 213 USD · Welle-3-Ziel · Stand [[2026-10-28 - ORCL - Analysten-Update|28.10.2026]]
-- 0.618 Fib (weiß) bei 155 USD · Widerstand, Teil der Konfluenz · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- 0.78 Fib (weiß) bei 104 USD · kurzfristige Unterstützung · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- 0.88 Fib bei 73 USD · Ziel im Bear Case · Stand [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
+- 0.618 Fib bei 155 USD · Widerstand · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- 0.786 Fib bei 104 USD · Tief von Welle C · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- 0.887 Fib bei 73 USD · Bear Case · Stand [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Bestätigte Unterstützung bei 104 USD [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
-- Test der WMA-Konfluenz bei 152 USD nach bestätigter Unterstützung [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
-- Ausbruch über den Keil und Rückeroberung der WMA-Konfluenz (Bull Case) [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]
+- 104 USD hält bei einem Retest [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- Klarer Bruch über 155 USD bestätigt laut Analyst die Trendwende [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Wochenschluss unter 104 USD: Bear Case Richtung 73 USD [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
+- Verlust von 104 USD und Bruch unter die Keilunterkante: Bear Case Richtung 73 USD [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
+- Unruhe um das OpenAI-Engagement und die Mietverträge für Rechenzentren [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 - Schwaches Gesamtmarktumfeld; laut Analyst wäre die Reaktion auf die Zahlen in einem besseren Markt stärker ausgefallen [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
 - Abhängigkeit von OpenAI als Ankerkunde; WSJ-Bericht über verfehlte Umsatzziele bei OpenAI; Rekordkosten für die Absicherung von Oracles Schulden [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
 - Hohe KI-Investitionsausgaben machen Oracle laut Analyst verwundbar; ein Kauf hatte für ihn nie Priorität [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]
 - Hohe Verschuldung (125 Mrd. USD, Rating BBB minus), negativer freier Cashflow, weitere Kapitalaufnahme [[2026-11-16 - ORCL - Analysten-Update|16.11.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-23 - ORCL - Analysten-Update|23.12.2026]]
 - [[2026-12-16 - ORCL - Analysten-Update|16.12.2026]]
 - [[2026-12-10 - ORCL - Analysten-Update|10.12.2026]]
 - [[2026-12-02 - ORCL - Analysten-Update|02.12.2026]]

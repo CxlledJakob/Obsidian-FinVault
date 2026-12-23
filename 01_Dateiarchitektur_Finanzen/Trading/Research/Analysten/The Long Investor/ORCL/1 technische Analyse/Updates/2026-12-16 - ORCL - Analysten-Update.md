@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/orcl-178366037"
 vorgänger: "[[2026-12-10 - ORCL - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-23 - ORCL - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"
