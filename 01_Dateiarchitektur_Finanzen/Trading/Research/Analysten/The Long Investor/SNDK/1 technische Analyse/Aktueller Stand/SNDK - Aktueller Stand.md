@@ -5,11 +5,11 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Sandisk"
 ticker: SNDK
-letztes_update: "[[2026-12-24 - SNDK - Analysten-Update]]"
+letztes_update: "[[2026-12-24 - SNDK - Analysten-Update (2)]]"
 zeiteinheit: ""
 stand: 2026-12-24
 erstes_update: "[[2026-11-06 - SNDK - Analysten-Update]]"
-anzahl_updates: 28
+anzahl_updates: 29
 theorie:
   - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
@@ -32,13 +32,14 @@ pruefhinweise:
   - "Begriff \"Bear Case\" steht nicht im Register"
   - "Große Ziele 351 und 528 USD (27.11./30.11.) gehören zum großen Wellenbild; seit Dezember nennt der Analyst kleinere Welle-3-Ziele (zuletzt 146 USD am 22.12.). Bleiben nach Regel 7.4 stehen, bitte prüfen"
   - "Das Update vom 16.12. nannte das 0.78 Fib bei 75 USD; die Updates vom 17./18.12. nennen das 0.786 Fib bei 65 USD, das vom 23.12. das 0.78 Fib bei 65 USD. Stand folgt dem neuesten"
-  - "Zuletzt genannter Kurs: 87 USD vorbörslich (24.12.2026)"
   - "Gleitende Durchschnitte: 50 MA 89 USD und 200 MA 92 USD (24.12., Zeitebene nicht genannt), 50 Day MA um 120 USD (These 23.12.; im Update vom 23.12. noch 117 USD) und 200 Day MA 162 USD (23.12.). Bitte prüfen"
   - "Invalidierung: 24.12. Bruch unter 65 USD macht die Zählung ungültig; These 23.12.: nachhaltiger Bruch unter 82 USD führt zur Neubewertung des technischen Bildes. Beide geführt"
   - "Rücksetzer: 23.12. Unterwelle 2, These 23.12. ABC-Korrektur vom Hoch von Welle 1 bei 105 USD, 24.12. Welle C"
   - "These vom 23.12. (Full Thesis): PDF \"SNDK Full Thesis.pdf\" noch nicht ausgewertet; Werte aus dem Mailtext"
   - "0.5 Fib bei 87 USD entspricht dem zuletzt genannten Kurs; nur als Obergrenze der Buy Zone geführt"
-aktualisiert_am: 2026-12-24T11:39:00Z
+  - "Zuletzt genannter Kurs: 87 USD vorbörslich (24.12.2026)"
+  - "Kauf 5 bei 87 USD (24.12., 100 % der Zuteilung); der am 17.12. genannte letzte Zukauf „wenn 97 USD zur Unterstützung wird“ ist damit ausgeführt, aber zu einem anderen Kurs. Zeile entfernt, bitte prüfen"
+aktualisiert_am: 2026-12-24T15:36:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -47,7 +48,7 @@ verarbeitung:
 
 # SNDK – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]] · 28 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-24 - SNDK - Analysten-Update (2)|24.12.2026 (2)]] · 29 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
 Laut Analyst steht SNDK vorbörslich bei 87 USD, genau an der Obergrenze der Buy Zone, nach dem Rücksetzer in Welle C ([[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]). Bullen sollen die Buy Zone (0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] 82 USD bis 0.5 Fib 87 USD) verteidigen und den 50 MA bei 89 USD und den 200 MA bei 92 USD zurückerobern. SNDK sieht laut Analyst auf diesem Niveau sehr gut aus; er hat keine Bedenken. Am 23.12. begründete er in einer ausführlichen These, warum er die Aktie auf diesem Niveau für attraktiv hält (siehe Fundamentale Aussagen).
@@ -86,9 +87,8 @@ Bear Case: Ein Bruch unter 65 USD am 0.78 Fib macht diese Zählung ungültig und
 - **89 USD** – 50 MA (zurückerobern) · Stand [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- **Zukauf, wenn 97 USD zur Unterstützung wird** – letzter ausstehender Kauf, laut Analyst zur Senkung des Risikos; laut [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]] liegt der 200 MA bei 92 USD · Stand [[2026-12-17 - SNDK - Analysten-Update|17.12.2026]]
 - **82–87 USD** – Buy Zone (0.618 Fib bis 0.5 Fib), Kurs an der Obergrenze; laut Analyst keine Bedenken · Stand [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
-- Käufe des Analysten: 77,75 USD (Kauf 1, 20 %) [[2026-11-27 - SNDK - Analysten-Update (2)|27.11.2026 (2)]], 86 USD (Kauf 2, 40 %) [[2026-12-01 - SNDK - Analysten-Update (2)|01.12.2026 (2)]], 89 USD (Kauf 3, 60 %) [[2026-12-07 - SNDK - Analysten-Update (2)|07.12.2026 (2)]], 88 USD (Kauf 4, 80 %) [[2026-12-14 - SNDK - Analysten-Update|14.12.2026]]
+- Käufe des Analysten: 77,75 USD (Kauf 1, 20 %) [[2026-11-27 - SNDK - Analysten-Update (2)|27.11.2026 (2)]], 86 USD (Kauf 2, 40 %) [[2026-12-01 - SNDK - Analysten-Update (2)|01.12.2026 (2)]], 89 USD (Kauf 3, 60 %) [[2026-12-07 - SNDK - Analysten-Update (2)|07.12.2026 (2)]], 88 USD (Kauf 4, 80 %) [[2026-12-14 - SNDK - Analysten-Update|14.12.2026]], 87 USD (Kauf 5, 100 %) [[2026-12-24 - SNDK - Analysten-Update (2)|24.12.2026 (2)]]
 
 ## Kursziele
 - **528 USD** – 1.618 Fib des großen Wellenbilds (laut Analyst Ziel von Welle 3) · Stand [[2026-11-30 - SNDK - Analysten-Update|30.11.2026]]
@@ -160,6 +160,7 @@ Vorbörslich 87 USD an der Obergrenze der Buy Zone, unter dem 50 MA bei 89 USD u
 - NAND-Nachfrage laut Micron stärker unter Druck als DRAM [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-24 - SNDK - Analysten-Update (2)|24.12.2026]]
 - [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
 - [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026]]
 - [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
