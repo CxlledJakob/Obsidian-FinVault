@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/buy-alert-179049620"
 vorgänger: "[[2026-12-22 - NBIS - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-24 - NBIS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "buy_alert"
