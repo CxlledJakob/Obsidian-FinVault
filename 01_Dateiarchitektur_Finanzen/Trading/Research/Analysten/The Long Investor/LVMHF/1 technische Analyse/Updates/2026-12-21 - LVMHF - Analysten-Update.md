@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: "langfristig (Monatschart)"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/lvmhf-watchlist-178925932"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-24 - LVMHF - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"

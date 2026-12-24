@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/se-top-10-20-179240818"
 vorgänger: "[[2026-12-22 - SE - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-24 - SE - Analysten-Update (2)]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 10 & 20, christmas gift)"

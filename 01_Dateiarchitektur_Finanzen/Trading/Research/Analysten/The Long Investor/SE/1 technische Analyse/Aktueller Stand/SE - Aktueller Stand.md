@@ -5,14 +5,16 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Sea Limited"
 ticker: SE
-letztes_update: "[[2026-12-24 - SE - Analysten-Update]]"
+letztes_update: "[[2026-12-24 - SE - Analysten-Update (2)]]"
 zeiteinheit: ""
 stand: 2026-12-24
 erstes_update: "[[2026-10-28 - SE - Analysten-Update]]"
-anzahl_updates: 17
+anzahl_updates: 18
 theorie:
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
 pruefhinweise:
   - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
   - "Bull-Case-Grenze bei 148 USD (bis 15. November) und Bear-Case-Linie bei 34,68 bzw. 34 USD (1. und 15. November) nicht übernommen: Später nennt der Analyst 96 bis 98 USD als Schwelle zum Bull Case und 53 USD als Bear Case"
@@ -20,9 +22,10 @@ pruefhinweise:
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
   - "Buy Zone 70–88 USD (20.12.) bleibt mit Stand drin; am 22.12. „right in our Buy Zone“ ohne Grenzen"
   - "Laut Text „-20% under the 20 WMA“; ob 200 WMA gemeint ist, steht nicht im Text"
-  - "Zuletzt genannter Kurs: 76 USD vorbörslich (24.12.2026)"
   - "Bear Case: am 22.12. öffnete ein Bruch unter 70 USD den Bear Case Richtung 53 USD; am 24.12. zerstört erst ein Bruch unter 53 USD die Struktur. Stand folgt dem neuesten"
-aktualisiert_am: 2026-12-24T13:11:00Z
+  - "Zuletzt genannter Kurs: 76 USD vorbörslich (24.12.2026)"
+  - "Kursziel Welle 3: 328 USD laut Tweet vom 24.12.; am 22.12. 331 USD am 1.618 Fib. Stand folgt dem neuesten"
+aktualisiert_am: 2026-12-24T14:36:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -31,17 +34,17 @@ verarbeitung:
 
 # SE – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-24 - SE - Analysten-Update|24.12.2026]] · 17 Update(s) seit 28.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026 (2)]] · 18 Update(s) seit 28.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst steht SE vorbörslich bei 76 USD nach einem sauberen Abprall vom Tief von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] (0.786 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 70 USD laut 22.12.); der Betreff nennt SE erneut als Christmas Gift. Jetzt soll der Kurs darauf aufbauen, aus der Buy Zone herausprallen und Richtung 88 USD laufen. SE-Bullen haben laut Analyst ein starkes Chance-Risiko-Verhältnis, wenn sie in der Buy Zone über 70 USD zukaufen.
+Laut Analyst steht SE vorbörslich bei 76 USD nach einem sauberen Abprall vom Tief von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] (0.786 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 70 USD laut 22.12.); es sei ein Glücksfall, SE über 70 USD halten zu sehen, unter dem 200 WMA, nach abgeschlossener Welle 2 und einer klaren [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]. Als Nächstes soll [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] folgen, Kursziel 328 USD. Der Analyst nennt SE sein Christmas Gift für 2026, technisch und fundamental unterbewertet; SE-Bullen haben laut ihm ein starkes Chance-Risiko-Verhältnis beim Zukauf in der Buy Zone über 70 USD.
 
-*Stand: [[2026-12-24 - SE - Analysten-Update|24.12.2026]]*
+*Stand: [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026 (2)]]*
 
 ## Aktives Primärszenario
-Anstieg Richtung 88 USD; Bruch über die blaue Widerstandslinie bei 88 USD und danach über die beiden WMAs bei 94 USD bringt SE in den Bull Case; das 0.618 Fib bei 98 USD (22.12.) liegt darüber. Ziel Welle 3 am 1.618 Fib bei 331 USD (22.12.).
+Anstieg Richtung 88 USD; Bruch über die blaue Widerstandslinie bei 88 USD und danach über die beiden WMAs bei 94 USD bringt SE in den Bull Case; das 0.618 Fib bei 98 USD (22.12.) liegt darüber. Danach Welle 3 mit Kursziel 328 USD.
 
-*Stand: [[2026-12-24 - SE - Analysten-Update|24.12.2026]]*
+*Stand: [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026 (2)]]*
 
 ## Alternatives Szenario
 Bear Case: Ein Bruch unter 53 USD am 0.887 Fib zerstört die Struktur.
@@ -69,7 +72,7 @@ Bear Case: Ein Bruch unter 53 USD am 0.887 Fib zerstört die Struktur.
 
 ## Kursziele
 - **494 USD** – 2.618 Fib, Ziel Welle 5 · Stand [[2026-12-06 - SE - Analysten-Update|06.12.2026]]
-- **331 USD** – 1.618 Fib, Ziel Welle 3 · Stand [[2026-12-22 - SE - Analysten-Update|22.12.2026]]
+- **328 USD** – Kursziel Welle 3 · Stand [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026 (2)]]
 - **237 USD** – 0.38 Fib, Welle 4 · Stand [[2026-12-13 - SE - Analysten-Update|13.12.2026]]
 - **128 USD** – durchschnittliches Analystenziel (Fremdeinschätzung) · Stand [[2026-12-22 - SE - Analysten-Update|22.12.2026]]
 
@@ -77,9 +80,9 @@ Bear Case: Ein Bruch unter 53 USD am 0.887 Fib zerstört die Struktur.
 - **53 USD** – Bruch unter das 0.887 Fib zerstört die Struktur · Stand [[2026-12-24 - SE - Analysten-Update|24.12.2026]]
 
 ## Elliott-Wellen-Stand
-Sauberer Abprall vom Tief von Welle 2 am 0.786 Fib bei 70 USD (Wochenchart laut 22.12.). Ziel Welle 3 am 1.618 Fib bei 331 USD (22.12.).
+Welle 2 und ABC-Korrektur abgeschlossen; sauberer Abprall vom Tief von Welle 2 am 0.786 Fib bei 70 USD (Wochenchart laut 22.12.). Als Nächstes Welle 3 mit Kursziel 328 USD.
 
-*Stand: [[2026-12-24 - SE - Analysten-Update|24.12.2026]]*
+*Stand: [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026 (2)]]*
 
 ## Trendstruktur
 Vorbörslich 76 USD nach sauberem Abprall vom Tief von Welle 2, in der Buy Zone, unter 50 WMA und 200 WMA.
@@ -98,6 +101,7 @@ Vorbörslich 76 USD nach sauberem Abprall vom Tief von Welle 2, in der Buy Zone,
 - 0.887 Fib bei 53 USD · Bruch zerstört die Struktur · Stand [[2026-12-24 - SE - Analysten-Update|24.12.2026]]
 
 ## Fundamentale Aussagen
+- Umsatz wächst um 43 %; Fintech-, E-Commerce- und Gaming-Unternehmen in einem Schwellenmarkt; Druckenmiller akkumuliert mit Durchschnitt um 140 USD, laut Analyst 50 % Abschlag dazu [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026 (2)]]
 - Mehr als 60 % unter dem Hoch bei 199 USD; Q3-Umsatz +43 % auf 8,6 Mrd. USD, Shopee +41 %, Monee +64 %; zweites Rückkaufprogramm über 1 Mrd. USD genehmigt; Bewertung um das 16-Fache des erwarteten Gewinns [[2026-12-22 - SE - Analysten-Update|22.12.2026]]
 - +40 % Umsatzwachstum zum Vorjahr, starke Margen, Wachstumsmärkte, mehrere Umsatzquellen in großen Märkten, echter Wettbewerber zu AMZN [[2026-12-20 - SE - Analysten-Update|20.12.2026]]
 - Druckenmiller hat einen Durchschnitt um 140 USD und kauft weiter zu; Durchschnitt des Analysten zwischen 70 und 80 USD [[2026-12-20 - SE - Analysten-Update|20.12.2026]]
@@ -114,6 +118,7 @@ Vorbörslich 76 USD nach sauberem Abprall vom Tief von Welle 2, in der Buy Zone,
 - Bruch unter 53 USD zerstört die Struktur [[2026-12-24 - SE - Analysten-Update|24.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-24 - SE - Analysten-Update (2)|24.12.2026]]
 - [[2026-12-24 - SE - Analysten-Update|24.12.2026]]
 - [[2026-12-22 - SE - Analysten-Update|22.12.2026]]
 - [[2026-12-20 - SE - Analysten-Update|20.12.2026]]
