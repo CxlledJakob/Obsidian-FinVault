@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: "langfristig (laut Analyst: long term hold)"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/adur-178600525"
 vorgänger: "[[2026-12-10 - ADUR - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-24 - ADUR - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"

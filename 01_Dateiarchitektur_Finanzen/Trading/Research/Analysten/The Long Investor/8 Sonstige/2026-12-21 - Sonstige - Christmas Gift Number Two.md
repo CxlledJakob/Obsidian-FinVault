@@ -8,7 +8,7 @@ veröffentlicht: 2026-12-21
 thema: "Christmas Gifts (Aktienauswahl des Analysten): HIMS"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/christmas-gift-178932033"
 vorgänger: "[[2026-12-18 - Sonstige - Christmas Gift Number One]]"
-nachfolger: ""
+nachfolger: "[[2026-12-24 - Sonstige - Christmas Gifts 3 und 4]]"
 einordnung_regel: "sonstige (kein Betreff-Treffer; Betreff ohne Ticker, Inhalt eindeutig HIMS)"
 datum_status: aus_beitrag
 gmail_message_id: "1a298ca235090503"
