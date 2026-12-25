@@ -8,7 +8,7 @@ veröffentlicht: 2026-12-24
 thema: "Christmas Gifts (Aktienauswahl des Analysten): NBIS und SNDK"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/christmas-gifts-179242916"
 vorgänger: "[[2026-12-21 - Sonstige - Christmas Gift Number Two]]"
-nachfolger: ""
+nachfolger: "[[2026-12-25 - Sonstige - Your 2026 Christmas Gifts]]"
 einordnung_regel: "sonstige (kein Betreff-Treffer; Betreff ohne Ticker, Inhalt eindeutig Christmas Gifts)"
 datum_status: aus_beitrag
 gmail_message_id: "1a2a7e537490e2bb"
