@@ -9,7 +9,7 @@ zeitraum_von: 2026-12-21
 zeitraum_bis: 2026-12-25
 quell_url: "https://www.patreon.com/thelonginvestor/posts/earnings-for-of-178550352"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-26 - Prüfung - Earnings Calendar For The Week Of December 28th 2026]]"
 einordnung_regel: "earnings_calendar (Kategorie 4 ohne Ticker → 9 Manuelle Prüfung)"
 einordnung_grund: "Earnings-Kalender ohne Ticker im Betreff; laut Anweisung Abschnitt 4 Ablage in 9 Manuelle Prüfung"
 datum_status: aus_beitrag
