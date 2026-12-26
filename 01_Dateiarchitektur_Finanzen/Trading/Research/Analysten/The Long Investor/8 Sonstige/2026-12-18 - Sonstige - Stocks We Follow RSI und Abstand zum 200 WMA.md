@@ -8,7 +8,7 @@ veröffentlicht: 2026-12-18
 thema: "Watchlist: RSI und Abstand zum 200-Wochen-Durchschnitt"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/stocks-we-follow-178648844"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-25 - Sonstige - Stocks We Follow RSI und Abstand zum 200 WMA]]"
 einordnung_regel: "sonstige (kein Betreff-Treffer, Thema eindeutig: Watchlist-Kennzahlen)"
 datum_status: aus_beitrag
 gmail_message_id: "1a289eb68c665d8f"
