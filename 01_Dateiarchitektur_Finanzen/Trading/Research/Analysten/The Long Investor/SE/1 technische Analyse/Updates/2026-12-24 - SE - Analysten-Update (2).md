@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/tweet-se-gift-5-179254892"
 vorgänger: "[[2026-12-24 - SE - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-27 - SE - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_im_betreff (TWEET)"
