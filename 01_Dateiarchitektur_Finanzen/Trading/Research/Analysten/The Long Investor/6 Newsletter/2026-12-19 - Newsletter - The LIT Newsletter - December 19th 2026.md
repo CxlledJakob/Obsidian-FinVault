@@ -8,7 +8,7 @@ ausgabe: "The LIT Newsletter"
 veröffentlicht: 2026-12-19
 quell_url: "https://www.patreon.com/thelonginvestor/posts/lit-newsletter-178728456"
 vorgänger: "[[2026-12-12 - Newsletter - The LIT Newsletter - December 12th 2026]]"
-nachfolger: ""
+nachfolger: "[[2026-12-26 - Newsletter - The LIT Newsletter - December 26th 2026]]"
 Newsletter Art: The LIT Newsletter
 einordnung_regel: "newsletter"
 datum_status: aus_beitrag
