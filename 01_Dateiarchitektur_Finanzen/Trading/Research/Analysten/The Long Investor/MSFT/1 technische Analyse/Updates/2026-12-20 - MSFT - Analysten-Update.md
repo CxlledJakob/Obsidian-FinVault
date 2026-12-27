@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/msft-top-20-178845559"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-27 - MSFT - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20, watchlist)"

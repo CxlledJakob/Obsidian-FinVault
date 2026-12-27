@@ -5,23 +5,25 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Amazon"
 ticker: AMZN
-letztes_update: "[[2026-12-20 - AMZN - Analysten-Update]]"
+letztes_update: "[[2026-12-27 - AMZN - Analysten-Update]]"
 zeiteinheit: "Wochenchart"
-stand: 2026-12-20
+stand: 2026-12-27
 erstes_update: "[[2026-12-20 - AMZN - Analysten-Update]]"
-anzahl_updates: 1
+anzahl_updates: 2
 theorie:
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
-  - "[[Trading/Notes/02 - Trendanalyse/Trendkanal|Trendkanal]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
   - "[[Trading/Notes/02 - Trendanalyse/Kanalobergrenze|Kanalobergrenze]]"
+  - "[[Trading/Notes/19 - Handelspsychologie/Geduld|Geduld]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
-  - "[[Trading/Notes/02 - Trendanalyse/Kanaluntergrenze|Kanaluntergrenze]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere AMZN-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Zeiteinheit aus den WMA-Angaben abgeleitet (Wochenchart); im Beitrag nicht ausdrücklich genannt"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
-aktualisiert_am: 2026-12-20T17:40:00Z
+  - "Zuletzt genannter Kurs: 274 USD (27.12.2026)"
+  - "Marken am 27.12. leicht präzisiert: 249 statt 250 USD, 246 statt 245 USD, 289 statt 290 USD, Buy Zone ab 181 statt 180 USD"
+aktualisiert_am: 2026-12-27T14:40:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -30,70 +32,81 @@ verarbeitung:
 
 # AMZN – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]] · 1 Update(s) seit 20.12.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]] · 2 Update(s) seit 20.12.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst müssen AMZN-Käufer 250 USD und den 50 WMA um 245 USD halten ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]). Der Kurs pendelt seit Wochen über dem 2 Fib bei 250 USD in einem steigenden [[Trading/Notes/02 - Trendanalyse/Trendkanal|Trendkanal]] und schloss am Freitag bei 264 USD. Kaufen würde der Analyst hier nicht, egal ob [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] schon beendet ist.
+Laut Analyst legte AMZN eine starke Woche mit 5 % auf 274 USD hin, nachdem das 2 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 249 USD und der 50 WMA um 246 USD verteidigt wurden ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]). Der Kurs drückt zurück Richtung [[Trading/Notes/02 - Trendanalyse/Kanalobergrenze|Oberkante]] des steigenden Kanals, wo das Bull-Case-Ziel am 2.618 Fib bei 289 USD liegt. Kein Grund, bis nahe 289 USD hinterherzulaufen; [[Trading/Notes/19 - Handelspsychologie/Geduld|Geduld]] könne einen starken Einstieg bringen.
 
-*Stand: [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]*
 
 ## Aktives Primärszenario
-Solange der 50 WMA verteidigt wird, bleibt der Bull Case für einen letzten Anstieg zur [[Trading/Notes/02 - Trendanalyse/Kanalobergrenze|Kanaloberkante]] und zum 2.618 Fib bei 290 USD ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]) am Leben, um Welle (5) abzuschließen.
+Bullen räumen 289 USD und machen daraus eine Unterstützung; ein sauberer Bruch darüber öffnet den Weg zum 3.618 Fib bei 354 USD ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]), allerdings spät in [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]], das Chance-Risiko-Verhältnis wird enger.
 
-*Stand: [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]*
 
 ## Alternatives Szenario
-Verlust des 50 WMA und Bruch der [[Trading/Notes/02 - Trendanalyse/Kanaluntergrenze|Kanalunterkante]] um 230 USD: Wechsel in den Bear Case. Erste Station sind der 200 WMA um 196 USD und die blaue Linie bei 189 USD, direkt über der Buy Zone bei 180 USD.
+Scheitert 246 USD und bricht der Kurs unter die steigende untere Unterstützungslinie um 230 USD, übernimmt der Bear Case: 200 WMA um 196 USD und blaue Unterstützung bei 189 USD, Buy Zone ab dem 0.38 Fib bei 181 USD, tiefer 0.5 Fib bei 148 USD und 0.618 Fib bei 116 USD.
 
-*Stand: [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]*
 
 ## Entscheidende Trigger
-- Verteidigung des 50 WMA um 245 USD und von 250 USD · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- Bruch der Kanalunterkante um 230 USD · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- Bruch über 289 USD und Umwandlung in Unterstützung: Weg zum 3.618 Fib bei 354 USD · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- Halten von 246 USD (50 WMA) · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- Bruch unter die Linie um 230 USD: Bear Case · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Unterstützungen
-- **250 USD** – 2 Fib (halten) · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- **245 USD** – 50 WMA (um 245 USD; halten) · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- **230 USD** – Unterkante des steigenden Kanals (um 230 USD) · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- **196 USD** – 200 WMA (um 196 USD; erste Station im Bear Case) · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- **189 USD** – blaue Linie · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- **249 USD** – 2 Fib (verteidigt) · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **246 USD** – 50 WMA (um 246 USD, verteidigt) · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **230 USD** – steigende untere Unterstützungslinie (um 230 USD) · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **196 USD** – 200 WMA (um 196 USD) · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **189 USD** – blaue Unterstützung · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **181 USD** – 0.38 Fib, Beginn der Buy Zone · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **148 USD** – 0.5 Fib · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **116 USD** – 0.618 Fib · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Widerstände
-- **290 USD** – 2.618 Fib, Kanaloberkante · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- **289 USD** – 2.618 Fib, Kanaloberkante, Bull-Case-Ziel · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- **180 USD** – Buy Zone (Obergrenze nicht genannt); auf dem aktuellen Niveau würde der Analyst nicht kaufen · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- **181 USD** – Buy Zone ab dem 0.38 Fib; nicht nahe 289 USD hinterherlaufen · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Kursziele
-- **290 USD** – 2.618 Fib, Abschluss von Welle (5) · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- **354 USD** – 3.618 Fib nach sauberem Bruch über 289 USD · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- **289 USD** – 2.618 Fib, Bull-Case-Ziel · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Invalidationsbedingungen
-- **230 USD** – Verlust des 50 WMA und Bruch der Kanalunterkante: Bear Case · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- **230 USD** – Scheitern von 246 USD und Bruch der unteren Linie um 230 USD: Bear Case · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Elliott-Wellen-Stand
-Welle (5) läuft möglicherweise noch bis 290 USD; ob Welle 5 schon beendet ist, lässt der Analyst offen.
+Spät in Welle 5; Bull-Case-Ziel am 2.618 Fib bei 289 USD, darüber 3.618 Fib bei 354 USD.
 
-*Stand: [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]*
 
 ## Trendstruktur
-Steigender Kanal; Freitagsschluss 264 USD, seit Wochen über dem 2 Fib bei 250 USD.
+274 USD nach 5 % Wochenplus im steigenden Kanal, Richtung Kanaloberkante.
 
-*Stand: [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 50 WMA um 245 USD · Unterstützung · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- 200 WMA um 196 USD · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- 50 WMA um 246 USD · Unterstützung, verteidigt · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- 200 WMA um 196 USD · Bear Case · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Fibonacci-Niveaus
-- 2.618 Fib bei 290 USD · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- 2 Fib bei 250 USD · Stand [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- 3.618 Fib bei 354 USD · Ziel nach Bruch über 289 USD · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- 2.618 Fib bei 289 USD · Bull-Case-Ziel · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- 2 Fib bei 249 USD · verteidigt · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- 0.38 Fib bei 181 USD · Beginn der Buy Zone · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- 0.5 Fib bei 148 USD · tiefere Unterstützung · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- 0.618 Fib bei 116 USD · tiefere Unterstützung · Stand [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Abschluss von Welle (5) [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- Bruch über 289 USD und Umwandlung in Unterstützung [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- Abschluss von Welle 5 [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Ob Welle 5 schon abgeschlossen ist, bleibt offen [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
-- Nicht genannt: Obergrenze der Buy Zone, Zeithorizont [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
+- Spät in Welle 5, Chance-Risiko-Verhältnis enger [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
+- Bruch unter 230 USD öffnet den Bear Case bis zur Buy Zone ab 181 USD [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-27 - AMZN - Analysten-Update|27.12.2026]]
 - [[2026-12-20 - AMZN - Analysten-Update|20.12.2026]]
