@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/tsla-top-20-178847174"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-27 - TSLA - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 20)"

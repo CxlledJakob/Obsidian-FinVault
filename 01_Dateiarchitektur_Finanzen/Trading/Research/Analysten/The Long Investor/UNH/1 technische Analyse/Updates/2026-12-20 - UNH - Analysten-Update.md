@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/unh-top-10-top-178847281"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-27 - UNH - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (top 10, top 20)"
