@@ -16,7 +16,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/khc-safe-haven-6-16858
 gmail_message_id: "1a06c04f26aa34be"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-12-28 - KHC - Analysten-Update]]"
 importiert_am: 2026-09-04T17:51:00.693Z
 ---
 # 2026-09-04 - KHC - Analysten-Update
