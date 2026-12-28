@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/buy-alert-179255317"
 vorgänger: "[[2026-12-24 - SNDK - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-28 - SNDK - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "buy_alert"

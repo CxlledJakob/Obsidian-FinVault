@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/iren-watchlist-178319692"
 vorgänger: "[[2026-12-11 - IREN - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-28 - IREN - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"

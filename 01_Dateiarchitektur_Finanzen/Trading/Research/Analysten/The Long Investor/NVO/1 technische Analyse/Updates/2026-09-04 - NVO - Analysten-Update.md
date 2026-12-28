@@ -16,7 +16,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/nvo-top-10-168579367"
 gmail_message_id: "1a06bb41111a7c7c"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-12-28 - NVO - Analysten-Update]]"
 importiert_am: 2026-09-04T17:58:05.388Z
 ---
 # 2026-09-04 - NVO - Analysten-Update

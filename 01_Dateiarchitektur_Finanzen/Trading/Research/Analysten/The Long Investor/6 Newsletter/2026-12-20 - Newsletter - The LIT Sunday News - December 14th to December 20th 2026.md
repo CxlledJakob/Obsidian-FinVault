@@ -8,7 +8,7 @@ ausgabe: "The LIT Sunday News"
 veröffentlicht: 2026-12-20
 quell_url: "https://www.patreon.com/thelonginvestor/posts/lit-sunday-news-178729031"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-27 - Newsletter - The LIT Sunday News - December 21st to December 27th 2026]]"
 Newsletter Art: The LIT Sunday News
 einordnung_regel: "the lit sunday news"
 datum_status: aus_beitrag

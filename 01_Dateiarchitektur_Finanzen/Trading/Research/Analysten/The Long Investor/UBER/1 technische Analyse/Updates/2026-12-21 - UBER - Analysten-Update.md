@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/uber-watchlist-178925192"
 vorgänger: "[[2026-11-04 - UBER - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-28 - UBER - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"

@@ -5,31 +5,31 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Bitcoin"
 ticker: BTC
-letztes_update: "[[2026-12-20 - BTC - Analysten-Update]]"
+letztes_update: "[[2026-12-27 - BTC - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-20
+stand: 2026-12-27
 erstes_update: "[[2026-11-01 - BTC - Analysten-Update]]"
-anzahl_updates: 12
+anzahl_updates: 13
 theorie:
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Dynamischer Widerstand|Dynamischer Widerstand]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
-  - "[[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 4|Welle 4]]"
 pruefhinweise:
   - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
-  - "Zuletzt genannter Kurs: um 46k USD (20.12.)"
-  - "Bernsteinfarbenes 0.618 Fib: 48.4k USD (03.12.), 48.402 USD (06.12.), 48.950 USD (13.12.), 56.810 USD (15.12.), wieder 48.402 USD (20.12.); Sprünge nicht erklärt"
   - "„low of $40k exactly recently“; am 06.12. wurde das Tief mit 40.762 USD angegeben. Bitte prüfen"
   - "Welle-4-Marke 165.650 USD (22.11., am 29.11. 165.6k USD) stammt aus dem älteren Fib-Raster; das Welle-3-Ziel wurde am 13.12. auf 220.027 USD neu berechnet. Marke fraglich"
   - "Ältere Ziele 120k/150k USD (01.11.), 120.359/123.186 USD (08.11.) und 234k USD (22./29.11.) durch 220.027 USD (13.12.) überholt"
   - "Begriffe \"Buy Zone\", \"Bull Case\", \"Bear Case\" und \"Konfluenz\" stehen nicht im Register"
-aktualisiert_am: 2026-12-20T17:40:00Z
+  - "Zuletzt genannter Kurs: um 49,3k USD (27.12.2026)"
+  - "0.618 Fib am 27.12. bei 48,6k USD (vorher 48.4k, 48.402, 48.950, 56.810 USD); 0.786 Fib bei 38,7k USD (20.12.: 38.918 USD); 0.5 Fib bei 63.420 USD (15.12.: 69.944 USD). Ältere Werte entfernt, Sprünge nicht erklärt"
+  - "50 WMA und 200 WMA am 27.12. gemeinsam um 69k USD, zusammen mit der blauen Linie (15.12.: 69.356 USD); ältere Werte 72.000/68.800/69.356 USD entfernt"
+  - "Bear Case am 27.12.: unter 38,7k USD Richtung tieferes 0.786 Fib bei 27,5k USD. Ziel 15.222 USD (altes Tief Welle 2, 20.12.) damit entfernt"
+  - "Sorge um die Krypto-Verschlüsselung (LLMs) ist Einschätzung des Analysten"
+aktualisiert_am: 2026-12-28T11:52:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -38,89 +38,93 @@ verarbeitung:
 
 # BTC – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-20 - BTC - Analysten-Update|20.12.2026]] · 12 Update(s) seit 01.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-27 - BTC - Analysten-Update|27.12.2026]] · 13 Update(s) seit 01.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst sieht der BTC-Wochenchart unattraktiv aus; die Sicherheitsbedrohung besteht weiter und eine [[Trading/Notes/03 - Unterstützungen & Widerstände/Unterstützung|Unterstützung]] ist nicht bestätigt. Nach dem Hoch von [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] bei 126,6k USD und der gescheiterten Welle-B-Erholung hat [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]] 50 WMA, 200 WMA und 57.559 USD durchschlagen. Der Kurs steht um 46k USD knapp unter dem 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 48.402 USD. Der Analyst rät zu einem langsamen Einstieg zwischen 48.402 und 38.918 USD, versteht aber, dass Mitglieder erst einen Plan zu den Sicherheitsbedenken sehen wollen ([[2026-12-20 - BTC - Analysten-Update|20.12.2026]]).
+Laut Analyst handelt BTC um 49,3k USD direkt am 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 48,6k USD und damit mitten in der Buy Zone, nachdem der Kurs Anfang der Woche bis 44,4k USD abgetaucht war. Seit dem Verlust der Konfluenz aus 200 WMA und 50 WMA um 69k USD ist [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]] von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] schwer. Fokus der Bullen: 48,6k USD auf Wochenschluss halten und Richtung 0.5 Fib bei 63.420 USD laufen; die echte Rückkehr zum Bull Case kommt mit der Rückeroberung von 69k USD (50 WMA, 200 WMA und historische blaue Linie, [[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]). Unter 38,7k USD (0.786 Fib, Unterkante der Buy Zone) beginnt der Bear Case Richtung 27,5k USD. Offene Sorge laut Analyst: ob LLMs die Verschlüsselung von Krypto knacken können; werde sie beantwortet, könne BTC sehr schnell zurück auf 69k USD laufen.
 
-*Stand: [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]*
 
 ## Aktives Primärszenario
-Welle (C) kann am 0.786 Fib bei 38.918 USD enden. Um den Chart zu reparieren, müssen später 57.559 USD und der 200 WMA um 68.800 USD zurückerobert werden ([[Trading/Notes/03 - Unterstützungen & Widerstände/Dynamischer Widerstand|Dynamischer Widerstand]]) ([[2026-12-20 - BTC - Analysten-Update|20.12.2026]]). Danach zielt [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] laut [[2026-12-13 - BTC - Analysten-Update|13.12.2026]] auf das 1.618 Fib bei 220.027 USD in 12 bis 24 Monaten.
+Halten von 48,6k USD auf Wochenschluss und Anstieg Richtung 0.5 Fib bei 63.420 USD; Rückkehr zum Bull Case mit Rückeroberung von 69k USD ([[2026-12-27 - BTC - Analysten-Update|27.12.2026]]). Danach zielt [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] laut [[2026-12-13 - BTC - Analysten-Update|13.12.2026]] auf das 1.618 Fib bei 220.027 USD in 12 bis 24 Monaten.
 
-*Stand: [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]*
 
 ## Alternatives Szenario
-Ein Wochenschluss unter 38.918 USD öffnet den Weg deutlich tiefer Richtung altes Tief von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] bei 15.222 USD. Umgekehrt wäre eine starke Rückeroberung von 48.402 USD auf Wochenbasis der erste Hinweis, dass den Verkäufern die Kraft ausgeht ([[2026-12-20 - BTC - Analysten-Update|20.12.2026]]).
+Wochenschluss unter 48,6k USD: 0.786 Fib bei 38,7k USD als Unterkante der Buy Zone; darunter Bear Case Richtung tieferes 0.786 Fib bei 27,5k USD ([[2026-12-27 - BTC - Analysten-Update|27.12.2026]]).
 
-*Stand: [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]*
 
 ## Entscheidende Trigger
-- Starke Rückeroberung von 48.402 USD auf Wochenbasis · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- Wochenschluss unter 38.918 USD · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- Rückeroberung von 57.559 USD und dem 200 WMA um 68.800 USD · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- Plan zu den Sicherheitsbedenken (laut [[2026-12-09 - BTC - Analysten-Update|09.12.2026]] Post-Quanten-Kryptografie) · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- Wochenschluss über 48,6k USD halten · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- Rückeroberung von 69k USD (50 WMA, 200 WMA, blaue Linie): Bull Case · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- Wochenschluss unter 48,6k USD: Weg zu 38,7k USD · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- Bruch unter 38,7k USD: Bear Case Richtung 27,5k USD · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- Antwort auf die Sorge um die Verschlüsselungssicherheit (LLMs) · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Unterstützungen
-- **42.456 USD** – Docht-Tief dieser Woche · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- **48,6k USD** – 0.618 Fib, in der Buy Zone; auf Wochenschluss halten · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- **44,4k USD** – Tief dieser Woche · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- **42.456 USD** – Docht-Tief der Woche bis 20.12. · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
 - **40k USD** – jüngstes Tief („$40k exactly“) · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- **38.918 USD** – 0.786 Fib, nächster großer Bereich für das Ende von Welle (C) · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- **15.222 USD** – altes Tief von Welle 2 (Ziel bei Wochenschluss unter 38.918 USD) · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- **38,7k USD** – 0.786 Fib, Unterkante der Buy Zone · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- **27,5k USD** – tieferes 0.786 Fib, Ziel im Bear Case · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Widerstände
-- **72.000 USD** – 50 WMA (um 72.000 USD; durchbrochen) · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- **69.944 USD** – 0.5 Fib · Stand [[2026-12-15 - BTC - Analysten-Update|15.12.2026]]
-- **69.356 USD** – blaue Horizontale · Stand [[2026-12-15 - BTC - Analysten-Update|15.12.2026]]
-- **68.800 USD** – 200 WMA (um 68.800 USD; zurückerobern) · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- **69k USD** – 50 WMA und 200 WMA zusammen mit der historischen blauen Linie; Rückeroberung bringt den Bull Case zurück · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- **63.420 USD** – 0.5 Fib · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 - **57.559 USD** – durchbrochene Marke, zurückerobern · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- **48.402 USD** – 0.618 Fib, Kurs kämpft knapp darunter · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- **38.918–48.402 USD** – langsam zwischen 0.618 Fib und 0.786 Fib einsteigen ([[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]) und Bitcoin beweisen lassen, dass es einen Boden gefunden hat; Mitglieder wollen laut Analyst erst einen Plan zu den Sicherheitsbedenken sehen · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- **38,7k–48,6k USD** – Buy Zone zwischen 0.786 Fib und 0.618 Fib; Kurs mitten darin · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Kursziele
 - **220.027 USD** – 1.618 Fib, Ziel Welle 3 in 12 bis 24 Monaten ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]) · Stand [[2026-12-13 - BTC - Analysten-Update|13.12.2026]]
 - **165.650 USD** – 1 Fib, [[Trading/Notes/10 - Elliott-Wellen/Welle 4|Welle 4]] · Stand [[2026-11-22 - BTC - Analysten-Update|22.11.2026]]
+- **69k USD** – schneller Lauf zurück möglich, falls die Verschlüsselungs-Sorgen beantwortet werden · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- **63.420 USD** – 0.5 Fib, nächstes Ziel bei Halten von 48,6k USD · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Invalidationsbedingungen
-- **38.918 USD** – Wochenschluss darunter öffnet den Weg Richtung 15.222 USD · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- **38,7k USD** – Bruch darunter: Bear Case Richtung 27,5k USD · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Elliott-Wellen-Stand
-Hoch von Welle 5 bei 126,6k USD, Welle-B-Erholung gescheitert, Welle C läuft; das 0.786 Fib bei 38.918 USD ist der nächste große Bereich für das Ende von Welle (C) ([[2026-12-20 - BTC - Analysten-Update|20.12.2026]]). Laut [[2026-12-15 - BTC - Analysten-Update|15.12.2026]] handelt es sich um die Korrektur der Zyklus-Welle 2.
+Welle C von Welle 2 läuft und testet das Herz der Rücksetzerzone (Buy Zone 38,7k bis 48,6k USD).
 
-*Stand: [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]*
 
 ## Trendstruktur
-BTC steht um 46k USD nach einem Docht bis 42.456 USD diese Woche, unter 50 WMA und 200 WMA; jüngstes Tief genau 40k USD ([[2026-12-20 - BTC - Analysten-Update|20.12.2026]]).
+BTC um 49,3k USD am 0.618 Fib nach einem Tief bei 44,4k USD diese Woche; unter 50 WMA und 200 WMA (um 69k USD).
 
-*Stand: [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]*
+*Stand: [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]*
 
 ## Gleitende Durchschnitte
-- 50 WMA um 72.000 USD · durchbrochen, Widerstand · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- 200 WMA um 68.800 USD · durchbrochen, zurückerobern · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- 50 WMA und 200 WMA um 69k USD · Konfluenz verloren, zurückerobern · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Fibonacci-Niveaus
 - 1.618 Fib bei 220.027 USD · Stand [[2026-12-13 - BTC - Analysten-Update|13.12.2026]]
 - 1 Fib bei 165.650 USD · Stand [[2026-11-22 - BTC - Analysten-Update|22.11.2026]]
-- 0.5 Fib bei 69.944 USD · Stand [[2026-12-15 - BTC - Analysten-Update|15.12.2026]]
-- 0.618 Fib bei 48.402 USD · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- 0.786 Fib bei 38.918 USD · Stand [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- 0.5 Fib bei 63.420 USD · Widerstand · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- 0.618 Fib bei 48,6k USD · Kurs direkt daran · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- 0.786 Fib bei 38,7k USD · Unterkante der Buy Zone · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- tieferes 0.786 Fib bei 27,5k USD · Ziel im Bear Case · Stand [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Fundamentale Aussagen
+- Sorge, ob LLMs die Krypto-Verschlüsselung knacken können; laut Analyst berechtigt, wird vermutlich bereits angegangen; bei einer Antwort schneller Lauf zurück auf 69k USD möglich [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 - Sicherheitsbedrohung besteht laut Analyst weiter; Mitglieder wollen erst einen Plan zu den berechtigten Bedenken sehen [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
 - Fed-Leitzins 4,00 % bis 4,25 %, weitere Erhöhung im Januar eingepreist; Dollar-Index nahe dem 21-Monats-Hoch dämpft die Risikofreude [[2026-12-15 - BTC - Analysten-Update|15.12.2026]]
 - Analyst hat keine BTC-Position, hält ETH und kauft erst bei Stärke nach [[2026-12-13 - BTC - Analysten-Update|13.12.2026]]
 - Sicherheitsbedenken (Post-Quanten-Kryptografie) müssen laut Analyst ausgeräumt werden [[2026-12-09 - BTC - Analysten-Update|09.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Bestätigte Unterstützung; starke Rückeroberung von 48.402 USD auf Wochenbasis [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
+- Wochenschluss über 48,6k USD [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- Rückeroberung von 69k USD [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Sicherheitsbedrohung besteht weiter, Unterstützung nicht bestätigt [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- Wochenschluss unter 38.918 USD öffnet den Weg Richtung 15.222 USD [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
-- Zinsen und starker Dollar als Gegenwind [[2026-12-15 - BTC - Analysten-Update|15.12.2026]]
+- Sorge, ob LLMs die Krypto-Verschlüsselung knacken können; laut Analyst berechtigt und noch unbeantwortet [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
+- Wochenschluss unter 48,6k USD öffnet 38,7k USD, darunter Bear Case Richtung 27,5k USD [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-27 - BTC - Analysten-Update|27.12.2026]]
 - [[2026-12-20 - BTC - Analysten-Update|20.12.2026]]
 - [[2026-12-15 - BTC - Analysten-Update|15.12.2026]]
 - [[2026-12-13 - BTC - Analysten-Update|13.12.2026]]
