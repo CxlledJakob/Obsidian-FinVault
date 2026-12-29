@@ -31,8 +31,8 @@ pruefhinweise:
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
 importiert_am: 2026-12-27T17:08:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (Automatik alle 3 Std.)"
-  prompt_version: "anweisung-tli-import v1.2"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 
