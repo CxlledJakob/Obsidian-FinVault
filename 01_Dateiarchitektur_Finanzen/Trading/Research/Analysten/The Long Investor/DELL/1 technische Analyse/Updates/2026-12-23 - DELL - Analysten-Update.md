@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/dell-watchlist-179130365"
 vorgänger: "[[2026-11-03 - DELL - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-29 - DELL - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"
