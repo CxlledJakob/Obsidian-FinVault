@@ -8,7 +8,7 @@ veröffentlicht: 2026-12-18
 thema: "Angebot / Wettbewerb für Portfolio-Review-Mitglieder"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/333-challenge-178620558"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-29 - Sonstige - The 333 Challenge - Only 2 days left to enter]]"
 einordnung_regel: "sonstige (kein Betreff-Treffer, Thema eindeutig: Aktion/Werbung)"
 datum_status: aus_beitrag
 gmail_message_id: "1a28a8cbc52dab7e"
