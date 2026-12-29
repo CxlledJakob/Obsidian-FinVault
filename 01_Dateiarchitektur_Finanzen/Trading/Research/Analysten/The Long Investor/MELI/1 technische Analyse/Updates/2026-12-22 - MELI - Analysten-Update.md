@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/meli-watchlist-179051576"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-28 - MELI - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (watchlist)"
@@ -37,8 +37,8 @@ pruefhinweise:
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (MA/WMA)"
 importiert_am: 2026-12-22T15:37:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (Automatik alle 3 Std.)"
-  prompt_version: "anweisung-tli-import v1.2"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 

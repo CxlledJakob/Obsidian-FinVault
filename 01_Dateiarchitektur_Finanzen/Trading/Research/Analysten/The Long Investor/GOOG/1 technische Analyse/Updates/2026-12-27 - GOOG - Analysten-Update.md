@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/goog-top-20-179451541"
 vorgänger: "[[2026-12-20 - GOOG - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-28 - GOOG - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (TOP 20)"
@@ -33,8 +33,8 @@ pruefhinweise:
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
 importiert_am: 2026-12-27T15:39:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (Automatik alle 3 Std.)"
-  prompt_version: "anweisung-tli-import v1.2"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 

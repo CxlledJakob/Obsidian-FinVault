@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/sndk-watchlist-179608588"
 vorgänger: "[[2026-12-24 - SNDK - Analysten-Update (2)]]"
-nachfolger: ""
+nachfolger: "[[2026-12-29 - SNDK - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (WATCHLIST)"
@@ -34,8 +34,8 @@ pruefhinweise:
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
 importiert_am: 2026-12-28T11:52:00Z
 verarbeitung:
-  workflow: "Claude TLI-Import (Automatik alle 3 Std.)"
-  prompt_version: "anweisung-tli-import v1.2"
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
   modell: "claude-opus-5-5"
 ---
 

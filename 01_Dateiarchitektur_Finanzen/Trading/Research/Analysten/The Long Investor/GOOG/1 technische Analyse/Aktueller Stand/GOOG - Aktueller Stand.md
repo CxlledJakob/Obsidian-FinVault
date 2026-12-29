@@ -5,17 +5,17 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Alphabet"
 ticker: GOOG
-letztes_update: "[[2026-12-27 - GOOG - Analysten-Update]]"
+letztes_update: "[[2026-12-28 - GOOG - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-27
+stand: 2026-12-28
 erstes_update: "[[2026-10-29 - GOOG - Analysten-Update]]"
-anzahl_updates: 17
+anzahl_updates: 18
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
   - "[[Trading/Notes/02 - Trendanalyse/Trendkanal|Trendkanal]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
-  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
   - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
@@ -32,11 +32,13 @@ pruefhinweise:
   - "Konsens zuletzt 392 USD (13. Dezember); früher 408, 410, 400, 389 und 394 USD"
   - "Betreffe teils GOOGL (Earnings, Valuation, Equity Brief, Full Thesis); alles unter GOOG abgelegt"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
-  - "Zuletzt genannter Kurs: 290 USD (27.12.2026)"
   - "0.618 Fib am 27.12. bei 185 USD; 184 USD (13.12.) entfernt"
   - "Gleitende Durchschnitte am 27.12. im Tageschart (50 Day MA 290 USD, 200 Day MA 331 USD), daneben 50 WMA 330 USD und 200 WMA um 210 USD (Wochenchart, 20.12.)"
   - "Konsolidierung über 269 USD und Keil-Ausbruch (20.12.) aus Triggern und offenen Bestätigungen entfernt: Kurs laut 27.12. von 269 auf 290 USD gestiegen; am 27.12. ist vom fallenden gelben Kanal die Rede, nicht vom Keil"
-aktualisiert_am: 2026-12-27T15:39:00Z
+  - "Zuletzt genannter Kurs: keiner; Beitrag vom 28.12. nennt keinen Kurs („a -10% drop from here“ bis 250 USD), am 27.12. 290 USD"
+  - "0.38 Fib am 28.12. bei 268 USD (269 USD vom 27.12. entfernt)"
+  - "„Golden Cross intersection“ bei SPY: Begriff steht nicht im Register"
+aktualisiert_am: 2026-12-29T11:45:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -45,12 +47,12 @@ verarbeitung:
 
 # GOOG – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]] · 17 Update(s) seit 29.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]] · 18 Update(s) seit 29.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst hat GOOG die Oberkante der Buy Zone knapp unter dem 0.38 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 269 USD angetestet und ist direkt auf 290 USD zurückgeprallt. Dort läuft der Kurs gleichzeitig in die obere Linie des fallenden gelben [[Trading/Notes/02 - Trendanalyse/Trendkanal|Kanals]] und den 50 Day MA, beide bei 290 USD. Ein bestätigter Bruch über 290 USD mit [[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]] zur Unterstützung ist laut Analyst der Einstieg mit geringerem Risiko; sonst kann man auf ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]] warten.
+Laut Analyst ist GOOG weiter im fallenden [[Trading/Notes/02 - Trendanalyse/Trendkanal|Kanal]] und traf am 50 Day MA (27.12.: 290 USD) auf klaren Widerstand, der mit der Kanaloberkante zusammenfällt; das passt zum Retest des 50 Day MA bei SPY. Bei anhaltender Marktschwäche könnte GOOG zu einem erneuten Test des 0.38 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 268 USD zurücksetzen und wieder in die Buy Zone eintreten, besonders wenn SPY an seiner Golden-Cross-Kreuzung abweist. Ideale Nachkaufmarke 250 USD oder darunter; der Analyst hält dafür noch Cash zurück. Ein bestätigter Bruch über 290 USD mit [[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]] bleibt laut [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]] der Einstieg mit geringerem Risiko.
 
-*Stand: [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]*
+*Stand: [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]*
 
 ## Aktives Primärszenario
 Ausbruch aus dem Kanal und Rollenwechsel des 50 Day MA bei 290 USD; danach Anstieg Richtung 200 Day MA bei 331 USD, dessen Rückeroberung zurück in den Bull Case führt. Langfristiges Ziel ist das 1 Fib bei 582 USD ([[2026-12-06 - GOOG - Analysten-Update|06.12.2026]]).
@@ -58,21 +60,21 @@ Ausbruch aus dem Kanal und Rollenwechsel des 50 Day MA bei 290 USD; danach Ansti
 *Stand: [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]*
 
 ## Alternatives Szenario
-Abprall bei 290 USD und Rückfall unter 269 USD: Der Bear Case bleibt in Kontrolle und öffnet einen tieferen Weg in die Buy Zone Richtung 0.5 Fib bei 227 USD und 0.618 Fib bei 185 USD. Bleibt der Markt schwach, liegt der 200 WMA um 210 USD darunter ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]) ([[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]). Ein Capex-Ausblick 2027 deutlich über den Erwartungen bei den Zahlen am 2. Februar 2027 könnte einen letzten Ausverkauf und einen absoluten Boden bringen ([[2026-12-02 - GOOG - Analysten-Update|02.12.2026]]).
+Abweisung bei SPY an der Golden-Cross-Kreuzung: GOOG fällt mit, Test des 0.38 Fib bei 268 USD und Rücksetzer in die Buy Zone; ideale Nachkaufmarke 250 USD oder darunter. Laut [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]] liegen darunter das 0.5 Fib bei 227 USD und das 0.618 Fib bei 185 USD, laut [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]] der 200 WMA um 210 USD ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]). Ein Capex-Ausblick 2027 deutlich über den Erwartungen bei den Zahlen am 2. Februar 2027 könnte einen letzten Ausverkauf und einen absoluten Boden bringen ([[2026-12-02 - GOOG - Analysten-Update|02.12.2026]]).
 
-*Stand: [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]*
+*Stand: [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]*
 
 ## Entscheidende Trigger
+- Abweisung von SPY an der Golden-Cross-Kreuzung: GOOG fällt laut Analyst mit, Test des 0.38 Fib bei 268 USD und Rücksetzer in die Buy Zone · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
+- Nachkäufe idealerweise bei 250 USD oder darunter · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 - Bestätigter Bruch über 290 USD und Rollenwechsel des 50 Day MA zur Unterstützung · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - Rückeroberung des 200 Day MA bei 331 USD: zurück in den Bull Case · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
-- Abprall bei 290 USD und Rückfall unter 269 USD: tiefer in die Buy Zone (227 und 185 USD) · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
-- Käufe idealerweise unter 250 USD · Stand [[2026-12-17 - GOOG - Analysten-Update|17.12.2026]]
 - [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]] und [[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]] als Bestätigung des Korrekturendes · Stand [[2026-12-02 - GOOG - Analysten-Update|02.12.2026]]
 - Capex-Ausblick 2027 bei den Zahlen am 2. Februar 2027 · Stand [[2026-12-02 - GOOG - Analysten-Update|02.12.2026]]
 
 ## Unterstützungen
-- **269 USD** – 0.38 Fib, Oberkante der Buy Zone (angetestet); Rückfall darunter öffnet 227 und 185 USD · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
-- **250 USD** – idealer Kaufbereich darunter · Stand [[2026-12-17 - GOOG - Analysten-Update|17.12.2026]]
+- **268 USD** – 0.38 Fib, Oberkante der Buy Zone; möglicher erneuter Test · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
+- **250 USD** – ideale Nachkaufmarke (250 USD oder darunter) · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 - **227 USD** – 0.5 Fib (Buy Zone) · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - **210 USD** – 200 WMA (um 210 USD) · Stand [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]
 - **185 USD** – 0.618 Fib (Buy Zone) · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
@@ -87,7 +89,7 @@ Abprall bei 290 USD und Rückfall unter 269 USD: Der Bear Case bleibt in Kontrol
 ## Kauf- oder Beobachtungszonen
 - **290 USD** – bestätigter Bruch darüber und Rollenwechsel zur Unterstützung: Einstieg mit geringerem Risiko; sonst Higher Low abwarten · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - **227–269 USD** – eingekreiste Zone, dort sollen Käufer einsteigen; schrittweise hier oder in der Zone einsteigen, Kauf am 200 WMA wäre laut Analyst ideal · Stand [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]
-- Idealerweise Käufe unter 250 USD für einen guten Durchschnitt; sonst stattdessen NVDA oder SE · Stand [[2026-12-17 - GOOG - Analysten-Update|17.12.2026]]
+- **250 USD** – ideale Nachkaufmarke bei 250 USD oder darunter; Analyst hält dafür Cash zurück · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 
 ## Kursziele
 - **801 USD** – 1.618 Fib · Stand [[2026-11-01 - GOOG - Analysten-Update|01.11.2026]]
@@ -97,7 +99,7 @@ Abprall bei 290 USD und Rückfall unter 269 USD: Der Bear Case bleibt in Kontrol
 - **331 USD** – 200 Day MA nach Rollenwechsel bei 290 USD · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 
 ## Invalidationsbedingungen
-- **269 USD** – Abprall bei 290 USD und Rückfall darunter: Bear Case bleibt in Kontrolle, Richtung 227 und 185 USD · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
+- **268 USD** – Rückfall darunter: Bear Case bleibt in Kontrolle, Weg tiefer in die Buy Zone (laut 27.12. Richtung 227 und 185 USD) · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 - Bear Case seit dem Kanalbruch unter 300 USD · Stand [[2026-11-15 - GOOG - Analysten-Update|15.11.2026]]
 - Bear Case nach Verlust des 50 WMA bestätigt · Stand [[2026-11-29 - GOOG - Analysten-Update|29.11.2026]]
 
@@ -107,9 +109,9 @@ Abprall bei 290 USD und Rückfall unter 269 USD: Der Bear Case bleibt in Kontrol
 *Stand: [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]*
 
 ## Trendstruktur
-Abprall vom 0.38 Fib bei 269 USD auf 290 USD; Kurs an der oberen Linie des fallenden gelben Kanals und am 50 Day MA (Tageschart). Abwärtstrend mit tieferen Hochs und tieferen Tiefs ([[2026-12-17 - GOOG - Analysten-Update|17.12.2026]]).
+Weiter im fallenden Kanal; Widerstand am 50 Day MA an der Kanaloberkante ([[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]).
 
-*Stand: [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]*
+*Stand: [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]*
 
 ## Gleitende Durchschnitte
 - 50 WMA bei 330 USD · verloren, Widerstand · Stand [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]
@@ -120,9 +122,9 @@ Abprall vom 0.38 Fib bei 269 USD auf 290 USD; Kurs an der oberen Linie des falle
 ## Fibonacci-Niveaus
 - 1.618 Fib bei 801 USD (Ziel) · Stand [[2026-11-01 - GOOG - Analysten-Update|01.11.2026]]
 - 1 Fib bei 582 USD (Ziel) · Stand [[2026-12-06 - GOOG - Analysten-Update|06.12.2026]]
-- 0.38 Fib bei 269 USD · Oberkante der Buy Zone · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - 0.5 Fib bei 227 USD · Buy Zone · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - 0.618 Fib bei 185 USD · Buy Zone · Stand [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
+- 0.38 Fib bei 268 USD · Oberkante der Buy Zone · Stand [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 
 ## Fundamentale Aussagen
 - Laut Analyst einer der besten Werte am Markt mit echtem Abschlag [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]
@@ -133,6 +135,7 @@ Abprall vom 0.38 Fib bei 269 USD auf 290 USD; Kurs an der oberen Linie des falle
 - Nächste Zahlen um den 2./3. Februar 2027 [[2026-12-13 - GOOG - Analysten-Update|13.12.2026]]
 
 ## Noch ausstehende Bestätigungen
+- Reaktion am 50 Day MA und an der Kanaloberkante bzw. Rücksetzer zum 0.38 Fib bei 268 USD [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 - Bestätigter Bruch über 290 USD und Rollenwechsel zur Unterstützung; sonst Higher Low [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - Rückeroberung des 200 Day MA bei 331 USD [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - Rückeroberung des 50 WMA [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]
@@ -143,6 +146,7 @@ Abprall vom 0.38 Fib bei 269 USD auf 290 USD; Kurs an der oberen Linie des falle
 - Steigende Capex, Capex-Ausblick 2027 [[2026-12-02 - GOOG - Analysten-Update|02.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-28 - GOOG - Analysten-Update|28.12.2026]]
 - [[2026-12-27 - GOOG - Analysten-Update|27.12.2026]]
 - [[2026-12-20 - GOOG - Analysten-Update|20.12.2026]]
 - [[2026-12-17 - GOOG - Analysten-Update|17.12.2026]]

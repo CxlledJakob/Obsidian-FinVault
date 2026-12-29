@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/asml-178924317"
 vorgänger: "[[2026-12-17 - ASML - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-29 - ASML - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"
