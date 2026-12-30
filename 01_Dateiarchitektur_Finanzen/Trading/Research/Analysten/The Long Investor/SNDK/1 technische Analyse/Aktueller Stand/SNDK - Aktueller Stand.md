@@ -5,17 +5,19 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Sandisk"
 ticker: SNDK
-letztes_update: "[[2026-12-29 - SNDK - Analysten-Update]]"
+letztes_update: "[[2026-12-30 - SNDK - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-29
+stand: 2026-12-30
 erstes_update: "[[2026-11-06 - SNDK - Analysten-Update]]"
-anzahl_updates: 31
+anzahl_updates: 32
 theorie:
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 1|Welle 1]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
-  - "[[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
   - "[[Trading/Notes/25 - Unternehmenskennzahlen/Bruttomarge|Bruttomarge]]"
   - "[[Trading/Notes/25 - Unternehmenskennzahlen/Auftragsbestand|Auftragsbestand]]"
@@ -37,12 +39,14 @@ pruefhinweise:
   - "Kauf 5 bei 87 USD (24.12., 100 % der Zuteilung); der am 17.12. genannte letzte Zukauf „wenn 97 USD zur Unterstützung wird“ ist damit ausgeführt, aber zu einem anderen Kurs. Zeile entfernt, bitte prüfen"
   - "Zwei Marken: 0.786 Fib bei 76 USD (Buy Zone, 28.12.) und 0.78 Fib bei 65 USD (Tief Welle 2, Retest im Bear Case); vermutlich unterschiedliche Retracements"
   - "„US bombing Cuba“ als Ursache ist Aussage des Analysten, nicht geprüft"
-  - "Zuletzt genannter Kurs: 87 USD vorbörslich (29.12.2026)"
   - "Buy Zone 65 bis 104 USD (30.11.), 84 bis 77 USD (02.12.) und 87 bis 76 USD (28.12.) entfernt; am 29.12. Buy Zone 87 bis 82 USD"
-  - "0.5 Fib am 29.12. bei 86 USD (87 USD vom 28.12. entfernt)"
   - "Gleitende Durchschnitte: 50 MA, 200 MA (1h-Chart) und fallende Trendlinie am 29.12. zwischen 89 und 91 USD (88/91 USD vom 28.12. entfernt), 50 Day MA um 120 USD (These 23.12.; im Update vom 23.12. noch 117 USD) und 200 Day MA 162 USD (23.12.). Bitte prüfen"
   - "0.786 Fib bei 76 USD (28.12.) steht weiter; am 29.12. ist 76 USD nur Bear-Case-Marke, die Buy Zone endet bei 82 USD"
-aktualisiert_am: 2026-12-29T11:45:00Z
+  - "Zuletzt genannter Kurs: 87,80 USD vorbörslich (30.12.2026)"
+  - "0.5 Fib am 30.12. bei 87 USD (86 USD vom 29.12. entfernt)"
+  - "76 USD am 30.12. als 0.78 Fib bezeichnet (28.12.: 0.786 Fib)"
+  - "Werte von 50 MA und 200 MA am 30.12. nicht genannt; 89 bis 91 USD (29.12.) bleibt"
+aktualisiert_am: 2026-12-30T11:42:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -51,48 +55,50 @@ verarbeitung:
 
 # SNDK – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]] · 31 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]] · 32 Update(s) seit 06.11.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst steht SNDK vorbörslich bei 87 USD und läuft seit einem Monat seitwärts auf dem 0.5 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 86 USD. Welle 1 war eine saubere Fünf-Wellen-Bewegung vom Novembertief, Welle 2 endete bei 82 USD am 0.618 Fib. Der Kurs zieht sich unter dem Deckel aus 50 MA, 200 MA (1h-Chart) und fallender Trendlinie zwischen 89 und 91 USD zusammen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]); bricht er, sollte [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] starten. Buy Zone 87 bis 82 USD; Bull Case mit Rückkehr über 105 USD (Welle 3 Richtung 146 USD), Ziel [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] 185 USD; Bear Case unter 76 USD, dann ist das Tief bei 65 USD wieder im Spiel. Laut Analyst Nachlegen in der Buy Zone mit 82 USD als Linie im Sand ([[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]).
+Laut Analyst steht SNDK vorbörslich bei 87,80 USD; Käufer versuchen, den Kurs zurück über das 0.5 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 87 USD zu heben. [[Trading/Notes/10 - Elliott-Wellen/Welle 1|Welle 1]] erreichte ihr Hoch nahe 105 USD, die [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]] danach schloss [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] am 0.618 Fib bei 82 USD ab. 50 MA und 200 MA laufen darüber zusammen, knapp unter der fallenden Trendlinie vom Hoch von Welle 1. Fokus: Buy Zone 82 bis 87 USD halten und über Trendlinie und 200 MA ausbrechen. Bull Case über 105 USD für [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] Richtung 146 USD, [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] bei 185 USD; Bear Case unter dem 0.78 Fib bei 76 USD, Weg zum November-Tief bei 65 USD. Laut Analyst in der Buy Zone mit dem Aufbau beginnen und zuversichtlicher nachlegen, sobald der 200 MA Unterstützung wird ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]).
 
-*Stand: [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]*
 
 ## Aktives Primärszenario
-Tief bei 82 USD halten; Bruch des Deckels zwischen 89 und 91 USD startet Welle 3, Rückkehr über 105 USD bestätigt sie Richtung 146 USD, Ziel Welle 5 185 USD ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]). Laut [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]] danach Herausforderung des 50 Day MA um 120 USD.
+Buy Zone 82 bis 87 USD halten, Ausbruch über die fallende Trendlinie und den 200 MA; Bull Case über 105 USD, Welle 3 Richtung 146 USD ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]), Welle 5 185 USD.
 
-*Stand: [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]*
 
 ## Alternatives Szenario
-Bear Case unter 76 USD: Tief bei 65 USD wieder im Spiel. Laut [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]] macht ein Bruch unter 65 USD die Zählung ungültig.
+Bear Case: Verlust des 0.78 Fib bei 76 USD öffnet den Weg zum November-Tief von Welle C bei 65 USD.
 
-*Stand: [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]*
 
 ## Entscheidende Trigger
-- Halten des Tiefs bei 82 USD (Linie im Sand) · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- Bruch des Deckels zwischen 89 und 91 USD: Welle 3 startet · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- Rückkehr über 105 USD bestätigt Welle 3 Richtung 146 USD · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- Bruch unter 76 USD: Bear Case, Tief bei 65 USD wieder im Spiel · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- Halten der Buy Zone 82 bis 87 USD · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- Ausbruch über die fallende Trendlinie vom Hoch von Welle 1 und den 200 MA · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- 200 MA wird Unterstützung · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- Über 105 USD: Bull Case, Welle 3 Richtung 146 USD · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- Verlust von 76 USD (0.78 Fib): Bear Case, Weg zu 65 USD · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 - Bruch unter 65 USD (0.78 Fib): Zählung ungültig · Stand [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
 - Rückeroberung von 105 USD, danach Herausforderung des 50 Day MA um 120 USD · Stand [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
 - Nachhaltiger Bruch unter 82 USD: Neubewertung des technischen Bildes · Stand [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
 - 200 Day MA bei 162 USD als großer Test · Stand [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
 
 ## Unterstützungen
-- **86 USD** – 0.5 Fib, seit einem Monat seitwärts darauf · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- **82 USD** – Tief von Welle 2 am 0.618 Fib, Unterkante der Buy Zone; Linie im Sand · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- **76 USD** – darunter Bear Case · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- **65 USD** – Tief; im Bear Case wieder im Spiel · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- **87 USD** – 0.5 Fib, Oberkante der Buy Zone · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- **82 USD** – 0.618 Fib, Ende von Welle 2, Unterkante der Buy Zone · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- **76 USD** – 0.78 Fib; Verlust: Bear Case · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- **65 USD** – November-Tief von Welle C; Ziel im Bear Case · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 
 ## Widerstände
 - **162 USD** – 200 Day MA, großer Test · Stand [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
 - **120 USD** – 50 Day MA (um 120 USD; nach Rückeroberung von 105 USD herausfordern) · Stand [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
 - **114 USD** – 0.618 Fib des größeren Rücksetzers · Stand [[2026-12-07 - SNDK - Analysten-Update|07.12.2026]]
-- **105 USD** – Rückkehr darüber bestätigt Welle 3 Richtung 146 USD · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- **105 USD** – Hoch von Welle 1; darüber Bull Case, Welle 3 Richtung 146 USD · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 - **89–91 USD** – 50 MA, 200 MA (1h-Chart) und fallende Trendlinie; Deckel · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- fallende Trendlinie vom Hoch von Welle 1 mit 50 MA und 200 MA knapp darunter; Ausbruch gesucht (Wert nicht genannt) · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- **82–87 USD** – Buy Zone; laut Analyst Nachlegen mit 82 USD als Linie im Sand · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- **82–87 USD** – Buy Zone; laut Analyst Aufbau beginnen, zuversichtlicher nachlegen, wenn der 200 MA Unterstützung wird · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 - Käufe des Analysten: 77,75 USD (Kauf 1, 20 %) [[2026-11-27 - SNDK - Analysten-Update (2)|27.11.2026 (2)]], 86 USD (Kauf 2, 40 %) [[2026-12-01 - SNDK - Analysten-Update (2)|01.12.2026 (2)]], 89 USD (Kauf 3, 60 %) [[2026-12-07 - SNDK - Analysten-Update (2)|07.12.2026 (2)]], 88 USD (Kauf 4, 80 %) [[2026-12-14 - SNDK - Analysten-Update|14.12.2026]], 87 USD (Kauf 5, 100 %) [[2026-12-24 - SNDK - Analysten-Update (2)|24.12.2026 (2)]]
 
 ## Kursziele
@@ -100,8 +106,8 @@ Bear Case unter 76 USD: Tief bei 65 USD wieder im Spiel. Laut [[2026-12-24 - SND
 - **351 USD** – 1 Fib des großen Wellenbilds · Stand [[2026-11-27 - SNDK - Analysten-Update|27.11.2026]]
 - **281 USD** – Kursziel JPMorgan, Overweight (Fremdeinschätzung) · Stand [[2026-12-09 - SNDK - Analysten-Update|09.12.2026]]
 - **220 USD** – Konsens-Kursziel (Fremdeinschätzung) · Stand [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
-- **185 USD** – 2.618 Fib, Ziel Welle 5 · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- **146 USD** – 1.618 Fib, Ziel Welle 3 nach Rückkehr über 105 USD · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- **185 USD** – 2.618 Fib, Ziel Welle 5 · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- **146 USD** – 1.618 Fib, Ziel Welle 3 nach Bull Case über 105 USD · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 - **108 USD** – 1 Fib (Stundenchart) · Stand [[2026-12-02 - SNDK - Analysten-Update|02.12.2026]]
 - **105 USD** – erstes Ziel nach klarem Bruch über 91 USD · Stand [[2026-12-28 - SNDK - Analysten-Update|28.12.2026]]
 - **100 USD** – erwarteter schneller Abprall · Stand [[2026-12-15 - SNDK - Analysten-Update|15.12.2026]]
@@ -109,18 +115,18 @@ Bear Case unter 76 USD: Tief bei 65 USD wieder im Spiel. Laut [[2026-12-24 - SND
 
 ## Invalidationsbedingungen
 - **82 USD** – nachhaltiger Bruch darunter: Neubewertung des technischen Bildes · Stand [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
-- **76 USD** – Bear Case darunter: Tief bei 65 USD wieder im Spiel · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- **76 USD** – Verlust des 0.78 Fib: Bear Case, Weg zu 65 USD · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 - **65 USD** – Bruch unter das 0.78 Fib macht die Zählung ungültig, Verkäufer wieder in Kontrolle · Stand [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
 
 ## Elliott-Wellen-Stand
-Welle 1 als saubere Fünf-Wellen-Bewegung vom Novembertief, Welle 2 endete bei 82 USD am 0.618 Fib; Muster zieht sich vor Welle 3 zusammen. Ziel Welle 3 146 USD, Welle 5 185 USD.
+Welle 1 mit Hoch nahe 105 USD; ABC-Korrektur schloss Welle 2 am 0.618 Fib bei 82 USD ab. Ziel Welle 3 146 USD, Welle 5 185 USD.
 
-*Stand: [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]*
 
 ## Trendstruktur
-Vorbörslich 87 USD, seit einem Monat seitwärts auf dem 0.5 Fib (86 USD), unter 50 MA, 200 MA (1h-Chart) und fallender Trendlinie zwischen 89 und 91 USD.
+Vorbörslich 87,80 USD am 0.5 Fib (87 USD); 50 MA und 200 MA laufen darüber zusammen, knapp unter der fallenden Trendlinie vom Hoch von Welle 1.
 
-*Stand: [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]*
 
 ## Gleitende Durchschnitte
 - 200 Day MA bei 162 USD · großer Test · Stand [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
@@ -132,11 +138,11 @@ Vorbörslich 87 USD, seit einem Monat seitwärts auf dem 0.5 Fib (86 USD), unter
 - 1 Fib bei 108 USD · Stundenchart · Stand [[2026-12-02 - SNDK - Analysten-Update|02.12.2026]]
 - 0.78 Fib bei 65 USD · Tief von Welle 2; Bruch macht die Zählung ungültig · Stand [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
 - 0.65 Fib bei 105 USD · Ende des Anstiegs in 5 Wellen (laut These vom 23.12. Hoch von Welle 1) · Stand [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
-- 0.786 Fib bei 76 USD · Unterkante der Buy Zone · Stand [[2026-12-28 - SNDK - Analysten-Update|28.12.2026]]
-- 0.5 Fib bei 86 USD · seit einem Monat seitwärts darauf · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- 0.618 Fib bei 82 USD · Ende von Welle 2 · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- 1.618 Fib bei 146 USD · Ziel Welle 3 · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- 2.618 Fib bei 185 USD · Ziel Welle 5 · Stand [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- 0.5 Fib bei 87 USD · Oberkante der Buy Zone · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- 0.618 Fib bei 82 USD · Ende von Welle 2 · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- 0.78 Fib bei 76 USD · Verlust: Bear Case · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- 1.618 Fib bei 146 USD · Ziel Welle 3 · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- 2.618 Fib bei 185 USD · Ziel Welle 5 · Stand [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 
 ## Fundamentale Aussagen
 - These: Der Markt unterschätze, wie strukturell anders dieser Speicherzyklus sein könnte und wie viel Verschlechterung schon im Kurs steckt [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
@@ -152,19 +158,16 @@ Vorbörslich 87 USD, seit einem Monat seitwärts auf dem 0.5 Fib (86 USD), unter
 - Aktiensplit 8 für 1 seit 20. November [[2026-11-20 - SNDK - Analysten-Update|20.11.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Halten von 82 USD [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- Bruch des Deckels zwischen 89 und 91 USD [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
-- Rückkehr über 105 USD [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
+- Halten der Buy Zone 82 bis 87 USD [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- Ausbruch über Trendlinie und 200 MA [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- 200 MA als Unterstützung [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
+- Bull Case über 105 USD [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Bruch unter 65 USD: Verkäufer wieder in Kontrolle [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
-- Kurs unter 50 MA und 200 MA [[2026-12-24 - SNDK - Analysten-Update|24.12.2026]]
-- Fallende NAND-Preise, Sorge um Spitzenmargen und Spitzengewinne; Speicher ist historisch zyklisch, der Analyst rechnet nicht mit dauerhaft 85 % Bruttomarge [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
-- Analysten senken ihre Erwartungen [[2026-12-23 - SNDK - Analysten-Update (2)|23.12.2026 (2)]]
-- Ausverkauf um Chip-Exporte nach China [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
-- NAND-Nachfrage laut Micron stärker unter Druck als DRAM [[2026-12-23 - SNDK - Analysten-Update|23.12.2026]]
+- Verlust von 76 USD: Bear Case Richtung 65 USD [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-30 - SNDK - Analysten-Update|30.12.2026]]
 - [[2026-12-29 - SNDK - Analysten-Update|29.12.2026]]
 - [[2026-12-28 - SNDK - Analysten-Update|28.12.2026]]
 - [[2026-12-24 - SNDK - Analysten-Update (2)|24.12.2026]]

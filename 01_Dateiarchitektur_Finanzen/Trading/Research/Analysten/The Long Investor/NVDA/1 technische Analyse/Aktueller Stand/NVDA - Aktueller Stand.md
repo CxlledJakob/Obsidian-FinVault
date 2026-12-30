@@ -5,17 +5,16 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "NVIDIA"
 ticker: NVDA
-letztes_update: "[[2026-12-28 - NVDA - Analysten-Update]]"
+letztes_update: "[[2026-12-30 - NVDA - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-28
+stand: 2026-12-30
 erstes_update: "[[2026-10-27 - NVDA - Analysten-Update]]"
-anzahl_updates: 41
+anzahl_updates: 42
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Retest|Retest]]"
 pruefhinweise:
   - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.4). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
@@ -31,10 +30,13 @@ pruefhinweise:
   - "Tief laut 27.12. am 15. bei 122 USD (0.5 Fib); laut 23.12. lag das Tief von Welle C nahe 118 USD. Bitte prüfen"
   - "50 Day MA am 27.12. um 168 USD (171 USD vom 23.12. entfernt), 200 Day MA nahe 198 USD (199 USD vom 23.12. entfernt)"
   - "93 USD (sehr aggressive Käufe, 16.12.) bleibt stehen; laut 27.12. sei es töricht, nur auf 93 USD zu warten, und eine tiefere Unterstützung unter dem 200 WMA sei nicht zu erwarten"
-  - "Zuletzt genannter Kurs: 138 USD vorbörslich (28.12.2026)"
   - "200 MA (1-Stunden-Chart) am 28.12. bei 142 USD (145 USD vom 22.12. entfernt); 50 MA (1-Stunden-Chart) bei 135 USD (130 USD vom 22.12. entfernt)"
   - "„Bombing of Cuba“ als Ursache ist Aussage des Analysten, nicht geprüft"
-aktualisiert_am: 2026-12-28T11:52:00Z
+  - "Zuletzt genannter Kurs: 140 USD vorbörslich (30.12.2026)"
+  - "Werte von 50 MA und 200 MA (1-Stunden-Chart) am 30.12. nicht genannt; Werte 135 und 142 USD vom 28.12. bleiben"
+  - "„Deeper area“ am 30.12. ohne Zahl; DCA-Bereich 122 bis 129 USD (28.12.) bleibt"
+  - "Analyst nennt NVDA für sich „a no brainer“; keine Empfehlung für Leser"
+aktualisiert_am: 2026-12-30T11:42:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -43,32 +45,34 @@ verarbeitung:
 
 # NVDA – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]] · 41 Update(s) seit 27.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]] · 42 Update(s) seit 27.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst handelt NVDA vorbörslich bei 138 USD nach einer Abweisung am 200 MA (1-Stunden-Chart) bei 142 USD; laut Analyst nicht unternehmensspezifisch, sondern weitgehend eine Folge der Bombardierung Kubas. Im 1-Stunden-Chart ist ein tieferer Rücksetzer als [[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|Welle C]] von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] möglich; der Kurs läuft auf die Buy Zone zu: 0.38 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 135 USD am 50 MA, 0.5 Fib bei 132 USD, 0.618 Fib bei 129 USD. Käufer sollen dort den Rücksetzer beenden und den 200 MA bei 142 USD zur Unterstützung drehen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]); dann öffnet sich der Bull Case Richtung 151 bis 153 USD, Ziele von [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] bei 177 USD. Unter der Buy Zone liegt der DCA-Bereich bis 122 USD; ein Verlust von 122 USD bringt den Bear Case. Laut Analyst keine Bedenken, bei einem Test der Buy Zone nachzulegen. Ziel Welle 5 laut [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]: 204 USD.
+Laut Analyst steht NVDA im 1-Stunden-Chart vorbörslich bei 140 USD zwischen dem steigenden 50 MA (darunter) und dem abflachenden 200 MA (darüber). Hält der Kurs nicht über dem 50 MA, folgt ein weiterer Rücksetzer zum Abschluss von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]. Käufer müssen ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]] über 129 USD zeigen; danach den 200 MA zur Unterstützung drehen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]) und ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]] über 146 USD bilden, das würde den Abschluss von Welle 2 bestätigen. In der Buy Zone sei eine DCA-Strategie klug, mit Reserve für einen tieferen Bereich.
 
-*Stand: [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]*
+*Stand: [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]*
 
 ## Aktives Primärszenario
-Tieferer Rücksetzer als Welle C von Welle 2 in die Buy Zone 135 bis 129 USD, Käufer beenden ihn dort; danach Rückeroberung von 142 USD als Unterstützung, Bull Case zunächst Richtung 151 bis 153 USD, Ziel Welle 3 bei 177 USD. Laut [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]] bestätigt die Rückeroberung von 151 bis 153 USD Welle 3, Ziel Welle 5 bei 204 USD knapp über dem 200 Day MA nahe 198 USD.
+Higher Low über 129 USD, 200 MA (1-Stunden-Chart) zur Unterstützung drehen und Higher High über 146 USD: Abschluss von Welle 2 bestätigt. Laut [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]] danach Richtung 151 bis 153 USD, laut [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]] Ziel Welle 3 bei 177 USD.
 
-*Stand: [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]*
+*Stand: [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]*
 
 ## Alternatives Szenario
-Unter der Buy Zone DCA-Bereich bis 122 USD; Verlust von 122 USD bringt den Bear Case zurück.
+Hält der Kurs nicht über dem 50 MA: ein weiterer Rücksetzer zum Abschluss von Welle 2 (laut [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]] Buy Zone 135 bis 129 USD, DCA-Bereich bis 122 USD); Verlust von 122 USD: Bear Case.
 
-*Stand: [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]*
+*Stand: [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]*
 
 ## Entscheidende Trigger
-- Käufer steigen zwischen 135 und 129 USD ein und beenden den Rücksetzer · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
+- Higher Low über 129 USD · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- 200 MA (1-Stunden-Chart) wird Unterstützung · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- Higher High über 146 USD bestätigt den Abschluss von Welle 2 · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 - Rückeroberung des 200 MA (1-Stunden-Chart) bei 142 USD als Unterstützung: Bull Case Richtung 151 bis 153 USD · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 - Verlust von 122 USD: Bear Case · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 
 ## Unterstützungen
 - **135 USD** – 0.38 Fib direkt am 50 MA (1-Stunden-Chart), Oberkante der Buy Zone · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 - **132 USD** – 0.5 Fib in der Buy Zone · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
-- **129 USD** – 0.618 Fib, Unterkante der Buy Zone · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
+- **129 USD** – Higher Low darüber gesucht; 0.618 Fib, Unterkante der Buy Zone · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 - **126 USD** – 200 WMA (muss halten; Tief bei 118 USD lag laut [[2026-12-18 - NVDA - Analysten-Update|18.12.2026]] darunter) · Stand [[2026-12-17 - NVDA - Analysten-Update|17.12.2026]]
 - **125 USD** – Tiefs ([[Trading/Notes/03 - Unterstützungen & Widerstände/Retest|Retest]] nicht ausgeschlossen) · Stand [[2026-12-03 - NVDA - Analysten-Update|03.12.2026]]
 - **122 USD** – 0.5 Fib, Tief vom 15.; Verlust bringt den Bear Case · Stand [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]
@@ -84,6 +88,7 @@ Unter der Buy Zone DCA-Bereich bis 122 USD; Verlust von 122 USD bringt den Bear 
 - **157 USD** – Widerstand („$157 is now resistance“) · Stand [[2026-12-13 - NVDA - Analysten-Update|13.12.2026]]
 - **151–153 USD** – Ausbruchsmarke; Rückeroberung bestätigt Welle 3 · Stand [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]
 - **150 USD** – 0.38 Fib (Ziel zum Abschluss von Welle 1) · Stand [[2026-12-20 - NVDA - Analysten-Update|20.12.2026]]
+- **146 USD** – Higher High darüber bestätigt den Abschluss von Welle 2 · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 - **142 USD** – 200 MA (1-Stunden-Chart), Abweisung; zur Unterstützung drehen öffnet den Bull Case · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
@@ -122,14 +127,14 @@ Unter der Buy Zone DCA-Bereich bis 122 USD; Verlust von 122 USD bringt den Bear 
 - **122 USD** – Verlust: Tief von Welle C hält nicht, Bear Case · Stand [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]
 
 ## Elliott-Wellen-Stand
-Möglicher tieferer Rücksetzer als Welle C von Welle 2 (1-Stunden-Chart) in die Buy Zone 135 bis 129 USD; danach Welle 3 mit Zielen bei 177 USD. Laut [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]] ist im Tageschart keine Welle b erkennbar; Ziel Welle 5 bei 204 USD. Laut 22.12. endete Welle 1 knapp unter 145 USD, laut 18.12. Ziel Welle 5 am 2.618 Fib bei 219 USD.
+Welle 2 möglicherweise noch nicht abgeschlossen; Bestätigung durch Higher Low über 129 USD und Higher High über 146 USD. Laut [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]] danach Welle 3 mit Ziel 177 USD; laut [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]] Ziel Welle 5 bei 204 USD. Laut 22.12. endete Welle 1 knapp unter 145 USD, laut 18.12. Ziel Welle 5 am 2.618 Fib bei 219 USD.
 
-*Stand: [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]*
+*Stand: [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]*
 
 ## Trendstruktur
-Vorbörslich 138 USD nach Abweisung am 200 MA (1-Stunden-Chart) bei 142 USD; Kurs läuft auf die Buy Zone 135 bis 129 USD zu.
+Vorbörslich 140 USD zwischen dem steigenden 50 MA (darunter) und dem abflachenden 200 MA (darüber) im 1-Stunden-Chart.
 
-*Stand: [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]*
+*Stand: [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]*
 
 ## Gleitende Durchschnitte
 - 200 WMA bei 126 USD · Unterstützung · Stand [[2026-12-17 - NVDA - Analysten-Update|17.12.2026]] (Tief bei 118 USD lag laut [[2026-12-18 - NVDA - Analysten-Update|18.12.2026]] darunter)
@@ -137,6 +142,8 @@ Vorbörslich 138 USD nach Abweisung am 200 MA (1-Stunden-Chart) bei 142 USD; Kur
 - 200 Day MA nahe 198 USD · Widerstand, Ziel Welle 5 knapp darüber · Stand [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]
 - 50 MA (1-Stunden-Chart) bei 135 USD · Unterstützung, am 0.38 Fib · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 - 200 MA (1-Stunden-Chart) bei 142 USD · Widerstand, Abweisung · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
+- 50 MA (1-Stunden-Chart), steigend · Unterstützung unter dem Kurs, Wert am 30.12. nicht genannt · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- 200 MA (1-Stunden-Chart), flacht ab · Widerstand direkt über dem Kurs, Wert am 30.12. nicht genannt · Stand [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 
 ## Fibonacci-Niveaus
 - 2.618 Fib bei 219 USD · Ziel Welle 5 · Stand [[2026-12-18 - NVDA - Analysten-Update|18.12.2026]]
@@ -151,16 +158,17 @@ Vorbörslich 138 USD nach Abweisung am 200 MA (1-Stunden-Chart) bei 142 USD; Kur
 - 0.38 / 0.5 / 0.618 Fib bei 135 / 132 / 129 USD · Buy Zone · Stand [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Käufer steigen in der Buy Zone 135 bis 129 USD ein [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
-- Rückeroberung von 142 USD als Unterstützung [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
-- Anstieg Richtung 151 bis 153 USD [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
+- Higher Low über 129 USD [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- 200 MA (1-Stunden-Chart) als Unterstützung [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- Higher High über 146 USD [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Tieferer Rücksetzer als Welle C von Welle 2 möglich [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
-- Marktumfeld (laut Analyst Bombardierung Kubas) [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
-- Verlust von 122 USD: Bear Case [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
+- Kein Halt über dem 50 MA: weiterer Rücksetzer zum Abschluss von Welle 2 [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- Verlust von 122 USD: Bear Case (laut [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]) [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
+- Marktumfeld (laut [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]] Bombardierung Kubas) [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 - [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 - [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]
 - [[2026-12-23 - NVDA - Analysten-Update|23.12.2026]]

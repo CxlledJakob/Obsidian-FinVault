@@ -5,18 +5,22 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "Nebius"
 ticker: NBIS
-letztes_update: "[[2026-12-29 - NBIS - Analysten-Update]]"
+letztes_update: "[[2026-12-30 - NBIS - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-29
+stand: 2026-12-30
 erstes_update: "[[2026-10-26 - NBIS - Analysten-Update]]"
-anzahl_updates: 41
+anzahl_updates: 42
 theorie:
-  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
-  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 1|Welle 1]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fünf-Wellen-Impuls|Fünf-Wellen-Impuls]]"
+  - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]]"
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]]"
   - "[[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]"
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Retest|Retest]]"
 pruefhinweise:
   - "Nur aktuelle Werte (Regel 7.4, Anweisung v1.3). Ersetzte und verworfene Marken stehen nur in den einzelnen Updates und in der Git-Historie"
@@ -31,12 +35,15 @@ pruefhinweise:
   - "Buy Zone am 28.12. 88 bis 92 USD (0.618 bis 0.78 Fib, 1h-Chart); 92 bis 98 USD (24.12.) entfernt. 0.38/0.5 Fib bei 98/95 USD (24.12.) stehen weiter"
   - "Zwei 0.78-Fib-Marken: 88 USD (1h-Chart, 28.12.) und 75 USD (24.12., Bruch der bullischen Struktur); im Text nicht erklärt"
   - "„US bombing Cuba“ als Ursache ist Aussage des Analysten, nicht geprüft"
-  - "Zuletzt genannter Kurs: 94 USD vorbörslich (29.12.2026)"
-  - "Tief von Welle 2 am 29.12. bei 85 USD „knapp über dem 0.78 Fib“ (84 USD vom 22.12. und Subwelle-2-Tief rund 85 USD vom 17.12. entfernt); die Buy Zone endet unten bei 88 USD, am 28.12. als 0.78 Fib (1h-Chart) bezeichnet. Bitte prüfen"
   - "0.786 Fib bei 84 USD (17.12.) und 84 USD Ausbruchsniveau des Keils (11.12.) stehen weiter"
-  - "50 MA und 200 MA (1h-Chart) am 29.12. um 96 bis 97 USD (95/97 USD vom 28.12. entfernt)"
   - "Erstes Ziel 123 USD (24.12.) am 29.12. als Bruchmarke für Welle 3 geführt"
-aktualisiert_am: 2026-12-29T11:45:00Z
+  - "Zuletzt genannter Kurs: 91,82 USD vorbörslich (30.12.2026)"
+  - "Weggelassen, weil Unterstützung über bzw. Widerstand unter dem zuletzt genannten Kurs (91,82 USD vorbörslich (30.12.2026)): Unterstützung 92 USD (29.12.)"
+  - "Tief von Welle 2 am 30.12. „near $84“ (85 USD vom 29.12. entfernt)"
+  - "Hoch von Welle 1 am 30.12. bei 117 USD; laut 29.12. Rally bis 106 USD als erster Schub nach Welle 2 (106 USD bleibt stehen). Bitte prüfen"
+  - "Fallende Trendlinie vom Hoch von Welle 1 deckelt am 30.12. um 101 USD (100 USD vom 29.12. entfernt)"
+  - "92 USD am 30.12. als Widerstand geführt, weil der Kurs knapp darunter steht („get back above $92“)"
+aktualisiert_am: 2026-12-30T11:42:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.3"
@@ -45,40 +52,40 @@ verarbeitung:
 
 # NBIS – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]] · 41 Update(s) seit 26.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]] · 42 Update(s) seit 26.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
-Laut Analyst steht NBIS vorbörslich bei 94 USD mitten in der Buy Zone (1-Stunden-Chart). [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] ging bis 85 USD zurück, knapp über dem 0.78 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]]; die Rally bis 106 USD war der erste Schub. Der Rücksetzer hält das 0.618 Fib bei 92 USD und die steigende Trendlinie vom Novembertief im Keil. Fokus: 50 MA und 200 MA um 96 bis 97 USD und die fallende Trendlinie bei 100 USD zurückerobern ([[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]), damit [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] in Gang kommt. Buy Zone 92 bis 88 USD; Bull Case mit Bruch über 123 USD (Weg zu Welle 3 bei 149 USD), Ziel [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] 190 USD; Bear Case unter 75 USD, Zählung ungültig. Laut Analyst können sich Bullen beim Nachlegen in der Buy Zone wohlfühlen ([[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]).
+Laut Analyst steht NBIS vorbörslich bei 91,82 USD, etwas unter dem 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 92 USD, und testet die steigende Trendlinie vom November-Tief von Welle C nahe 75 USD. Der Kurs steckt in einem sich verengenden Keil; die Trendlinie vom Hoch von [[Trading/Notes/10 - Elliott-Wellen/Welle 1|Welle 1]] bei 117 USD deckelt ihn um 101 USD. [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]] bildete ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]] nahe 84 USD, die Impulszählung ([[Trading/Notes/10 - Elliott-Wellen/Fünf-Wellen-Impuls|Fünf-Wellen-Impuls]]) steht. Aufgabe der Bullen: zurück über 92 USD, dann 200 MA und 50 MA um 96 bis 97 USD zur Unterstützung machen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]); ein Ausbruch aus dem Keil würde zeigen, dass [[Trading/Notes/10 - Elliott-Wellen/Welle 3|Welle 3]] läuft. Buy Zone 92 bis 88 USD; Bull Case über dem weißen 0.618 Fib bei 123 USD, Ziel Welle 3 149 USD, [[Trading/Notes/10 - Elliott-Wellen/Welle 5|Welle 5]] 190 USD; Bear Case unter 75 USD hebt den Impuls auf. Laut Analyst attraktiver Einstieg in der Buy Zone, Einstieg immer in 5 Käufen ([[Trading/Notes/18 - Positionsmanagement/Scaling In|Scaling In]]).
 
-*Stand: [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]*
 
 ## Aktives Primärszenario
-88 USD halten, 50 MA und 200 MA (um 96 bis 97 USD) und die fallende Trendlinie bei 100 USD zurückerobern; Bruch über 123 USD öffnet Welle 3 bei 149 USD, Ziel Welle 5 190 USD.
+Zurück über 92 USD, 200 MA und 50 MA um 96 bis 97 USD zur Unterstützung machen, dann Ausbruch aus dem Keil: Welle 3 läuft. Bull Case über 123 USD, Ziel Welle 3 149 USD ([[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Projektion|Fibonacci-Projektion]]), Welle 5 190 USD.
 
-*Stand: [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]*
 
 ## Alternatives Szenario
-Bear Case unter 75 USD: Zählung ungültig.
+Bear Case: Verlust des 0.78 Fib bei 75 USD bricht das November-Tief und hebt den Impuls auf.
 
-*Stand: [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]*
 
 ## Entscheidende Trigger
-- Halten von 88 USD · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- Rückeroberung von 50 MA, 200 MA (um 96 bis 97 USD) und fallender Trendlinie bei 100 USD: Welle 3 kommt in Gang · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- Bruch über 123 USD: Weg zu Welle 3 bei 149 USD · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- Bruch unter 75 USD: Zählung ungültig · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- Zurück über 92 USD · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- 200 MA und 50 MA (1h-Chart) um 96 bis 97 USD als Unterstützung · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Ausbruch aus dem Keil: Welle 3 läuft · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Über 123 USD: Bull Case, Welle 3 Richtung 149 USD · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Verlust von 75 USD: Bear Case, Impuls aufgehoben · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 - Halten der steigenden gelben Linie um 89 USD · Stand [[2026-12-28 - NBIS - Analysten-Update|28.12.2026]]
 
 ## Unterstützungen
-- **92 USD** – 0.618 Fib (1h-Chart), Oberkante der Buy Zone; hält · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
 - **89 USD** – steigende gelbe Unterstützungslinie; halten · Stand [[2026-12-28 - NBIS - Analysten-Update|28.12.2026]]
-- **88 USD** – Unterkante der Buy Zone; halten · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **88 USD** – 0.78 Fib (1h-Chart), Unterkante der Buy Zone · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 - **87 USD** – 200 WMA („the level that matters“) · Stand [[2026-12-09 - NBIS - Analysten-Update|09.12.2026]]
-- **85 USD** – Tief von Welle 2, knapp über dem 0.78 Fib · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
 - **84 USD** – 0.786 Fib (1-Stunden-Chart; Untergrenze der Buy Zone; Bruch legt 75 USD frei) · Stand [[2026-12-17 - NBIS - Analysten-Update|17.12.2026]]
 - **84 USD** – fallende gelbe Unterstützungslinie / Ausbruchsniveau des Keils (Konfluenz mit dem 0.78 Fib) · Stand [[2026-12-11 - NBIS - Analysten-Update|11.12.2026]]
-- **75 USD** – darunter Bear Case, Zählung ungültig · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- steigende Trendlinie vom Novembertief im Keil, hält (Wert nicht genannt) · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **84 USD** – Higher Low von Welle 2 (nahe 84 USD) · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- **75 USD** – 0.78 Fib, November-Tief von Welle C; Verlust hebt den Impuls auf · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- steigende Trendlinie vom November-Tief (Welle C nahe 75 USD), im Test; Wert nicht genannt · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Widerstände
 - **190,73 USD** – 0.382 Fib (erste Marke zum Zurückerobern) · Stand [[2026-11-04 - NBIS - Analysten-Update|04.11.2026]]
@@ -86,10 +93,12 @@ Bear Case unter 75 USD: Zählung ungültig.
 - **164 USD** – 50 WMA (von unten herausfordern) · Stand [[2026-11-25 - NBIS - Analysten-Update|25.11.2026]]
 - **157 USD** – 0.5 Fib (Rückeroberung = Bull Case) · Stand [[2026-12-02 - NBIS - Analysten-Update|02.12.2026]]
 - **133 USD** – 50 Day MA (rund 133 USD, von oben drückend) · Stand [[2026-12-18 - NBIS - Analysten-Update|18.12.2026]]
-- **123 USD** – Bruch darüber öffnet Welle 3 bei 149 USD · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **123 USD** – weißes 0.618 Fib; darüber Bull Case, Welle 3 Richtung 149 USD · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- **117 USD** – Hoch von Welle 1 · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 - **106 USD** – Hoch des ersten Schubs nach Welle 2 · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- **100 USD** – fallende Trendlinie und psychologischer Widerstand; zurückerobern · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- **96–97 USD** – 50 MA und 200 MA (1h-Chart); zurückerobern · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **101 USD** – fallende Trendlinie vom Hoch von Welle 1, Deckel des Keils (um 101 USD) · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- **96–97 USD** – 200 MA und 50 MA (1h-Chart); zur Unterstützung machen · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- **92 USD** – 0.618 Fib (1h-Chart), Oberkante der Buy Zone; zurück darüber · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 - Bull-Case-Linie an den früheren Hochs (Lage nicht als Zahl genannt) · Stand [[2026-11-09 - NBIS - Analysten-Update|09.11.2026]]
 
 ## Kauf- oder Beobachtungszonen
@@ -97,7 +106,7 @@ Bear Case unter 75 USD: Zählung ungültig.
 - **94 USD** – Kauf 5 des Analysten (insgesamt 100 % der Allokation) · Stand [[2026-12-22 - NBIS - Analysten-Update (2)|22.12.2026 (2)]]
 - **94 USD** – Kauf 4 des Analysten (insgesamt 80 % der Allokation) · Stand [[2026-12-10 - NBIS - Analysten-Update (2)|10.12.2026]]
 - **92 USD** – Nachkauf an der Konfluenz aus 50 MA und 0.5 Fib (1-Stunden-Chart) · Stand [[2026-12-02 - NBIS - Analysten-Update|02.12.2026]]
-- **88–92 USD** – Buy Zone (1h-Chart); laut Analyst Nachlegen · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **88–92 USD** – Buy Zone; laut Analyst attraktiver Einstieg, Einstieg in 5 Käufen · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 - **91,75 USD** – Kauf 1 des Analysten (20 % der Allokation) · Stand [[2026-11-20 - NBIS - Analysten-Update|20.11.2026]]
 - **91 USD** – Durchschnittskurs des Analysten aus drei Käufen (86, 91 und 96 USD) · Stand [[2026-12-02 - NBIS - Analysten-Update|02.12.2026]]
 - **91 USD** – [[Trading/Notes/03 - Unterstützungen & Widerstände/Retest|Retest]] der Unterstützung (91 USD / 50 MA) wäre eine sinnvolle Stelle zum Nachkaufen · Stand [[2026-12-17 - NBIS - Analysten-Update|17.12.2026]]
@@ -110,29 +119,29 @@ Bear Case unter 75 USD: Zählung ungültig.
 - **539 USD** – 1.618 Fib (nach bestätigter Umkehr) · Stand [[2026-11-27 - NBIS - Analysten-Update|27.11.2026]]
 - **362 USD** – 1 Fib (nach bestätigter Umkehr) · Stand [[2026-11-27 - NBIS - Analysten-Update|27.11.2026]]
 - **220 USD** – durchschnittliches Kursziel von 24 Analysten (Fremdeinschätzung; Baird: Neutral, Ziel 110 USD) · Stand [[2026-12-17 - NBIS - Analysten-Update|17.12.2026]]
-- **190 USD** – Ziel Welle 5 · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- **149 USD** – Ziel Welle 3 nach Bruch über 123 USD · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **190 USD** – 2.618 Fib, Ziel Welle 5 · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- **149 USD** – 1.618 Fib, Ziel Welle 3 nach Bull Case über 123 USD · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Invalidationsbedingungen
 - **84 USD** – Bruch des Welle-2-Tiefs bringt das 0.78 Fib bei 75 USD zurück, darunter roter Bear Case · Stand [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
-- **75 USD** – Bear Case darunter, Zählung ungültig · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- **75 USD** – Verlust des 0.78 Fib bricht das November-Tief und hebt den Impuls auf (Bear Case) · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Elliott-Wellen-Stand
-Welle 2 endete bei 85 USD knapp über dem 0.78 Fib; Rally bis 106 USD als erster Schub, Rücksetzer hält das 0.618 Fib bei 92 USD. Ziel Welle 3 149 USD (nach Bruch über 123 USD), Welle 5 190 USD; unter 75 USD Zählung ungültig.
+Welle C endete im November nahe 75 USD; Welle 1 bis 117 USD, Welle 2 als Higher Low nahe 84 USD, die Impulszählung steht. Ziel Welle 3 149 USD (nach Bull Case über 123 USD), Welle 5 190 USD; unter 75 USD ist der Impuls aufgehoben.
 
-*Stand: [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]*
 
 ## Trendstruktur
-Vorbörslich 94 USD in der Buy Zone (1h-Chart), über dem 0.618 Fib (92 USD) und der steigenden Trendlinie vom Novembertief im Keil; unter 50 MA und 200 MA (um 96 bis 97 USD) und der fallenden Trendlinie bei 100 USD.
+Vorbörslich 91,82 USD knapp unter dem 0.618 Fib (92 USD), Test der steigenden Trendlinie vom November-Tief; im sich verengenden Keil unter 200 MA und 50 MA (um 96 bis 97 USD) und der fallenden Trendlinie um 101 USD.
 
-*Stand: [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]*
+*Stand: [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]*
 
 ## Gleitende Durchschnitte
 - 200 Day MA bei 180 USD · Widerstand · Stand [[2026-12-18 - NBIS - Analysten-Update|18.12.2026]]
 - 50 WMA bei 164 USD · Widerstand · Stand [[2026-11-25 - NBIS - Analysten-Update|25.11.2026]]
 - 50 Day MA bei rund 133 USD · Widerstand · Stand [[2026-12-18 - NBIS - Analysten-Update|18.12.2026]]
 - 200 WMA bei 87 USD · Unterstützung · Stand [[2026-12-09 - NBIS - Analysten-Update|09.12.2026]]
-- 50 MA und 200 MA (1h-Chart) um 96 bis 97 USD · Widerstand, zurückerobern · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- 50 MA und 200 MA (1h-Chart) um 96 bis 97 USD · Widerstand, zur Unterstützung machen · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Fibonacci-Niveaus
 - 1.618 Fib bei 539 USD · Kursziel nach bestätigter Umkehr · Stand [[2026-11-27 - NBIS - Analysten-Update|27.11.2026]]
@@ -140,26 +149,27 @@ Vorbörslich 94 USD in der Buy Zone (1h-Chart), über dem 0.618 Fib (92 USD) und
 - 0.382 Fib bei 190,73 USD · Widerstand · Stand [[2026-11-04 - NBIS - Analysten-Update|04.11.2026]]
 - 0.5 Fib bei 157 USD · Widerstand (Bull Case) · Stand [[2026-12-02 - NBIS - Analysten-Update|02.12.2026]]
 - 0.786 Fib (1-Stunden-Chart) bei 84 USD · Unterstützung, Untergrenze der Buy Zone · Stand [[2026-12-17 - NBIS - Analysten-Update|17.12.2026]]
-- 0.618 Fib bei 123 USD · Bull-Case-Marke · Stand [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
-- 0.78 Fib bei 75 USD · Verlust bricht die bullische Struktur · Stand [[2026-12-24 - NBIS - Analysten-Update|24.12.2026]]
-- 0.78 Fib (1h-Chart) bei 88 USD · Unterkante der Buy Zone · Stand [[2026-12-28 - NBIS - Analysten-Update|28.12.2026]]
 - 0.38 / 0.5 Fib bei 98 / 95 USD (1h-Chart) · Stand [[2026-12-24 - NBIS - Analysten-Update|24.12.2026]]
-- 0.618 Fib (1h-Chart) bei 92 USD · hält, Oberkante der Buy Zone · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- 1.618 bei 149 USD · Ziel Welle 3 · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- 2.618 bei 190 USD · Ziel Welle 5 · Stand [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- 0.618 Fib (1h-Chart) bei 92 USD · Oberkante der Buy Zone; Kurs knapp darunter · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- 0.78 Fib (1h-Chart) bei 88 USD · Unterkante der Buy Zone · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Weißes 0.618 Fib bei 123 USD · Bull-Case-Marke · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- 0.78 Fib bei 75 USD · Verlust hebt den Impuls auf · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- 1.618 Fib bei 149 USD · Ziel Welle 3 · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- 2.618 Fib bei 190 USD · Ziel Welle 5 · Stand [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Noch ausstehende Bestätigungen
-- Halten von 88 USD [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- Rückeroberung von 50 MA, 200 MA und der fallenden Trendlinie bei 100 USD [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
-- Bruch über 123 USD [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
+- Zurück über 92 USD [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- 200 MA und 50 MA als Unterstützung [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Ausbruch aus dem Keil [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Bull Case über 123 USD [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Unsicherheiten und Risiken
-- Verlust von 75 USD bricht die bullische Struktur [[2026-12-24 - NBIS - Analysten-Update|24.12.2026]]
-- Herabstufung auf Neutral durch Cantor Fitzgerald (Sorgen um Rechenzentrumskapazität) [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
-- KI- und Chip-Ausverkauf wegen des China-Exportgesetzes [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
-- Bruch unter 84 USD bringt 75 USD in den Fokus, darunter Bear Case [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]]
+- Verlust von 75 USD hebt den Impuls auf (Bear Case) [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- Herabstufung auf Neutral durch Cantor Fitzgerald (Sorgen um Rechenzentrumskapazität), laut [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]] [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
+- KI- und Chip-Ausverkauf wegen des China-Exportgesetzes, laut [[2026-12-22 - NBIS - Analysten-Update|22.12.2026]] [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-30 - NBIS - Analysten-Update|30.12.2026]]
 - [[2026-12-29 - NBIS - Analysten-Update|29.12.2026]]
 - [[2026-12-28 - NBIS - Analysten-Update|28.12.2026]]
 - [[2026-12-24 - NBIS - Analysten-Update|24.12.2026]]
