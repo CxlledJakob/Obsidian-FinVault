@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/asts-top-20-179451155"
 vorgänger: "[[2026-12-21 - ASTS - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-30 - ASTS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (TOP 20)"
