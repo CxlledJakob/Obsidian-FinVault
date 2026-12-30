@@ -20,7 +20,7 @@ theorie:
 pruefhinweise:
   - "Erster Aktueller Stand; Ordnerstruktur neu angelegt. Frühere HPE-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: vorbörslich über 50 USD (29.12.2026), kein genauer Wert"
   - "Wert des 50 WMA nicht genannt (knapp über dem 0.5 Fib bei 41 USD)"
 aktualisiert_am: 2026-12-29T11:45:00Z

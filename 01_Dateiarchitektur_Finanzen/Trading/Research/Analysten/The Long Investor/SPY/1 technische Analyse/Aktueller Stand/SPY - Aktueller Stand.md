@@ -19,7 +19,7 @@ pruefhinweise:
   - "Instrumentname steht nicht im Beitrag"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
   - "„ATH high level“ ohne Zahl genannt"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 738 USD (27.12.2026)"
   - "Weggelassen, weil Unterstützung über bzw. Widerstand unter dem zuletzt genannten Kurs (738 USD (27.12.2026)): Widerstand 726 USD (20.12.)"
   - "Zwei Fib-Raster: 0.5/0.618 Fib bei 733/744 USD und 0.5/0.618 Fib bei 491/422 USD (27.12.); im Text nicht erklärt"

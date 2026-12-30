@@ -1,118 +1,107 @@
 ---
-typ: aktueller-analystenstand
-status: aktiv
+typ: analysten-aktueller-stand
+status: review
 quelle: Patreon
-analyst: "The Long Investor"
-hauptkategorie: Technisch
-instrument: "LULU"
+analyst: The Long Investor
+instrument: ""
 ticker: LULU
-stand: 2026-09-04
-letztes_update: "[[2026-09-04 - LULU - Analysten-Update]]"
-anzahl_beruecksichtigter_updates: 1
-aktualisiert_am: 2026-09-05T11:54:52.855Z
+letztes_update: "[[2026-12-30 - LULU - Analysten-Update]]"
+zeiteinheit: "Woche"
+stand: 2026-12-30
+erstes_update: "[[2026-09-04 - LULU - Analysten-Update]]"
+anzahl_updates: 2
+theorie:
+  - "[[Trading/Notes/04 - Chartmuster/Fallender Keil|Fallender Keil]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]"
+  - "[[Trading/Notes/12 - Momentum/Bullische Divergenz|Bullische Divergenz]]"
+  - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
+  - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
+pruefhinweise:
+  - "Stand neu aufgebaut (Format v1.4); das Update vom 04.09. stammt aus dem alten n8n-Import (englisch, altes Format) und wurde nicht neu geschrieben"
+  - "Marken vom 04.09. (Unterstützung 100 USD, Akkumulationszone unter 80 USD) nicht übernommen: am 30.12. ist 100 USD Widerstand, die Akkumulationszone beginnt nahe 78 USD"
+  - "Beiträge zwischen 04.09. und 17.12. (Altbestand) sind noch nicht im Vault"
+  - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Zuletzt genannter Kurs: 97,50 USD vorbörslich (30.12.2026)"
+aktualisiert_am: 2026-12-30T13:10:00Z
+verarbeitung:
+  workflow: "Claude TLI-Import v1.4 (Automatik)"
+  prompt_version: "anweisung-tli-import v1.4"
+  modell: "claude-opus-5-5"
 ---
 
-# LULU - Aktueller Analystenstand
+# LULU – Aktueller Stand
 
-# 2026-09-05 - LULU - Analysten-Update
+> **Datei-Stand:** [[2026-12-30 - LULU - Analysten-Update|30.12.2026]] · 2 Update(s) seit 04.09.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
-## Zusammenfassung
-The market has shown a negative reaction to $LULU's earnings, with the stock price dropping 18% in the afternoon. The focus is on whether the price can hold above the bottom of the wedge and the psychological support level of $100. If the price fails to hold above this level, it is expected to drop into the accumulation zone below $80. The management of $LULU needs to demonstrate their ability to turn the company around, which will be challenging until they can provide evidence of their turnaround potential.
+## Kurzüberblick
+Laut Analyst steht LULU vorbörslich bei 97,50 USD; Welle 5 von C scheint nach der Berührung der unteren Trendlinie des großen [[Trading/Notes/04 - Chartmuster/Fallender Keil|fallenden Keils]] zu enden, die lange Korrektur ([[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]]) sei hoffentlich fast abgeschlossen. Welle C zog vom Hoch von Welle B nahe 420 USD fünf Wellen, der Wochen-RSI bildet seit Oktober ein höheres Tief ([[Trading/Notes/12 - Momentum/Bullische Divergenz|bullische Divergenz]]). Bullen brauchen einen Wochenschluss über der oberen Keillinie um 100 USD, dann ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]. Akkumulationszone ab nahe 78 USD bis zum 0.887 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fib]] bei 59 USD; Widerstände 100 USD, 0.78 Fib bei 111 USD, 50 WMA um 130 USD. Bull Case über dem 0.618 Fib bei 198 USD und Rückeroberung der blauen Linie bei 224 USD, Ziel 200 WMA nahe 275 USD; Bear Case bei Wochenschluss unter 59 USD. Eine Position sei laut Analyst nachvollziehbar, risikoärmer nach einem Higher Low.
 
-## Marktstand zum Veroeffentlichungszeitpunkt
-bearish
+*Stand: [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]*
 
-## Technisches Szenario
-### Primaerszenario
-The price will likely drop into the accumulation zone below $80 if the price fails to hold above the bottom of the wedge.
+## Aktives Primärszenario
+Wochenschluss über der oberen Keillinie um 100 USD, dann Higher Low; weiter über 111 USD und 130 USD; Bull Case über 198 USD und Rückeroberung von 224 USD, Ziel 200 WMA nahe 275 USD.
 
-### Alternatives Szenario
-The price will continue to hold above the bottom of the wedge and the psychological support of $100, potentially leading to a recovery.
+*Stand: [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]*
 
-## Unterstuetzungen
-- 100 USD
+## Alternatives Szenario
+Bear Case: Wochenschluss unter dem 0.887 Fib bei 59 USD, Welle C verlängert sich.
 
-## Widerstaende
-- 100 USD
+*Stand: [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]*
+
+## Entscheidende Trigger
+- Wochenschluss über der oberen Keillinie um 100 USD · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- Higher Low · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- Über 198 USD und Rückeroberung von 224 USD: Bull Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- Wochenschluss unter 59 USD: Bear Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+
+## Unterstützungen
+- **78 USD** – Beginn der Akkumulationszone (nahe 78 USD) · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- **59 USD** – 0.887 Fib, Unterkante der Akkumulationszone; Wochenschluss darunter: Bear Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+
+## Widerstände
+- **275 USD** – 200 WMA (nahe 275 USD), Ziel im Bull Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- **224 USD** – blaue Linie; zurückerobern · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- **198 USD** – 0.618 Fib; darüber Bull Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- **130 USD** – 50 WMA (um 130 USD) · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- **111 USD** – 0.78 Fib · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- **100 USD** – obere Keillinie und psychologischer Widerstand; Wochenschluss darüber gesucht · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
 
 ## Kauf- oder Beobachtungszonen
-- below $80
-
-## Invalidationsmarken
-- above the bottom of the wedge and the psychological support of $100
+- **59–78 USD** – Akkumulationszone; laut Analyst Position nachvollziehbar, risikoärmer nach Higher Low · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
 
 ## Kursziele
-- Nicht genannt
+- **275 USD** – 200 WMA, Ziel im Bull Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
 
-## Elliott-Wellen-Struktur
+## Invalidationsbedingungen
+- **59 USD** – Wochenschluss darunter: Welle C verlängert sich (Bear Case) · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
 
-## Fundamentale Aussagen
-$LULU management have to prove to investors that they have what it takes to produce a turnaround
+## Elliott-Wellen-Stand
+Welle C mit fünf Wellen vom Hoch von Welle B nahe 420 USD; Welle 5 von C scheint an der unteren Keillinie zu enden. Wochen-RSI mit höherem Tief seit Oktober (bullische Divergenz).
 
-## Aenderungen gegenueber dem vorherigen Update
-- Weiterhin gueltig
+*Stand: [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]*
 
-## Bedingungen fuer eine Neubewertung
-- Nicht genannt
+## Trendstruktur
+Vorbörslich 97,50 USD an der unteren Linie des großen fallenden Keils; obere Keillinie um 100 USD direkt darüber.
+
+*Stand: [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]*
+
+## Gleitende Durchschnitte
+- 50 WMA um 130 USD · Widerstand · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- 200 WMA nahe 275 USD · Ziel im Bull Case · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+
+## Fibonacci-Niveaus
+- 0.618 Fib bei 198 USD · Bull Case darüber · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- 0.78 Fib bei 111 USD · Widerstand · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- 0.887 Fib bei 59 USD · Unterkante der Akkumulationszone, Bear Case darunter · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+
+## Noch ausstehende Bestätigungen
+- Wochenschluss über 100 USD · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- Higher Low · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
 
 ## Unsicherheiten und Risiken
-- The market's negative reaction to the earnings report
+- Wochenschluss unter 59 USD: Welle C verlängert sich · Stand [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
 
-## Quellenfakten
-- $LULU reported earnings yesterday, with the price down 18% in the afternoon
-- The price is looking to hold above the bottom of the wedge and the psychological support of $100
-- If the price fails to hold above the bottom of the wedge, it will likely drop into the accumulation zone below $80
-- $LULU management need to demonstrate their ability to turn the company around
-
-## Fehlende Informationen
-- Nicht genannt
-
-## Originalinhalt
-> $LULU reported earnings yesterday, and clearly the market is not impressed with what they have seen, with the price down 18% PM.
-> Now we are looking to see if the price can hold above the bottom of the wedge and the psychological support of $100.
-> Failing to hold above this, and the price will likely drop into our accumulation zone below $80.
-> For now, $LULU management have to prove to investors that they have what it takes to produce a turnaround, and until then, finding support will be difficult.
-> Earnings recap https://www.patreon.com/thelonginvestor/posts/lulu-q226-168536717?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share
-
-## Quellenangabe
-- Plattform: Patreon
-- Analyst: The Long Investor
-- Gmail Message ID: 1a06bd154b34dff4
-- Originalbeitrag: https://www.patreon.com/thelonginvestor/posts/lulu-168580288
-- Importart: Gmail-Automation
-
-## Verknuepfungen
-- Analysten-Updates:
-  - [[Trading/Research/Analysten/The Long Investor/LULU/1 technische Analyse/Updates/2026-09-04 - LULU - Analysten-Update|2026-09-04]]
-
-## Offene Bestaetigungen
-
-Nicht genannt.
-
-## Offene Widersprueche
-
-Nicht genannt.
-
-## Aenderungen durch das neueste Update
-
-Nicht genannt.
-
-### Neu
-
-Nicht genannt.
-
-### Weiterhin gueltig
-
-Nicht genannt.
-
-### Geaendert
-
-Nicht genannt.
-
-### Nicht mehr gueltig
-
-Nicht genannt.
-
-## Verwendete Einzelupdates
-
-- [[Trading/Research/Analysten/The Long Investor/LULU/1 technische Analyse/Updates/2026-09-04 - LULU - Analysten-Update|2026-09-04]]
+## Verknüpfte Analysten-Updates
+- [[2026-12-30 - LULU - Analysten-Update|30.12.2026]]
+- [[2026-09-04 - LULU - Analysten-Update|04.09.2026]]

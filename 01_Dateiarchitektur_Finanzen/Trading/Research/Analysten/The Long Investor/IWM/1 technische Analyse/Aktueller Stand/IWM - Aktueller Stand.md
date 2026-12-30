@@ -17,7 +17,7 @@ theorie:
   - "[[Trading/Notes/02 - Trendanalyse/Aufwärtstrendlinie|Aufwärtstrendlinie]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere IWM-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 268 USD (24.12.2026)"
   - "Small-Caps-ETF laut Betreff; Name des ETF steht nicht im Beitrag, Feld instrument bleibt leer"
 aktualisiert_am: 2026-12-24T15:36:00Z

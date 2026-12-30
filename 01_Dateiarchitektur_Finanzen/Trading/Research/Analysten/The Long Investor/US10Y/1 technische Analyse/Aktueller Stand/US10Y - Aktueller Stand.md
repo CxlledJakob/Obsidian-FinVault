@@ -21,7 +21,7 @@ pruefhinweise:
   - "Erster Aktueller Stand; Ordner US10Y neu angelegt (Betreff „$US10Y“, Analyse nach Abschnitt 4). Zum selben Instrument gibt es den Makro-Beitrag „US 10 YR“ vom 23.12. unter 5 Markt & Makro (dort Bear Case der Rendite unter 4,9 %)"
   - "Instrument ist die Rendite 10-jähriger US-Staatsanleihen; Marken in Prozent"
   - "Zuletzt genannter Wert: 5,02 % (28.12.2026)"
-  - "Begriffe \\"Danger Zone\\", \\"Bull Case\\" und \\"Bear Case\\" sowie gleitende Durchschnitte (WMA) stehen nicht im Register"
+  - "Begriffe \"Danger Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA) stehen nicht im Register"
 aktualisiert_am: 2026-12-28T11:52:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"

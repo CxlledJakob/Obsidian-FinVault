@@ -19,7 +19,7 @@ theorie:
   - "[[Trading/Notes/03 - Unterstützungen & Widerstände/Gleitender-Durchschnitt-Support|Gleitender-Durchschnitt-Support]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere EBAY-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 99 USD (23.12.2026)"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
   - "Wert des 50 WMA nicht genannt"

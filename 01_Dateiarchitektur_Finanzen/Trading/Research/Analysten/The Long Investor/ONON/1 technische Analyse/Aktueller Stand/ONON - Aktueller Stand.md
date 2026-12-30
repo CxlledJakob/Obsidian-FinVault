@@ -20,7 +20,7 @@ theorie:
 pruefhinweise:
   - "Erster Aktueller Stand; Ordnerstruktur neu angelegt. Frühere ONON-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 28 USD (29.12.2026)"
   - "Keine Buy Zone genannt; laut Analyst erst nachlegen, wenn der Kurs das 0.78 Fib hält"
   - "Bezeichnung „A-B-C-D-E correction“ übernommen; der Begriff steht nicht im Register"

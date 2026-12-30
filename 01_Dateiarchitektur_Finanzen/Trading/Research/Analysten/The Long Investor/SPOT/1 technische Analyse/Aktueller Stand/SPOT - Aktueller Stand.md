@@ -20,7 +20,7 @@ pruefhinweise:
   - "Erster Aktueller Stand; frühere SPOT-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Instrumentname steht nicht im Beitrag"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 621 USD (Wochenschluss, 27.12.2026)"
   - "1.618 Fib am 27.12. bei 679 USD; 680 USD (20.12.) entfernt"
   - "Welle-4-Marke am 27.12. 0.38 Fib bei 577 USD; erste Unterstützung 564 USD (20.12.) entfernt"

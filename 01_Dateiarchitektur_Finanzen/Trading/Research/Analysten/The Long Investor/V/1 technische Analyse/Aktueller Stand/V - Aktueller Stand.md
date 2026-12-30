@@ -19,7 +19,7 @@ pruefhinweise:
   - "Erster Aktueller Stand; frühere V-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Instrumentname steht nicht im Beitrag"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 447 USD (Wochenschluss, 27.12.2026)"
   - "2.618 Fib am 27.12. bei 484 USD; 485 USD (20.12.) entfernt"
   - "Beitrag vom 27.12. nennt den 50 WMA bei „$155“; am 20.12. lag er bei 355 USD. Abweichung ungeklärt, 155 USD nicht übernommen"

@@ -19,7 +19,7 @@ pruefhinweise:
   - "Erster Aktueller Stand; frühere UNH-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Instrumentname steht nicht im Beitrag"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 350 USD (Wochenschluss, 27.12.2026)"
   - "0.5 Fib bei 358 USD (Obergrenze der Buy Zone) nicht unter Unterstützungen geführt, weil über dem zuletzt genannten Kurs von 350 USD (Kurs-Regel); steht weiter in Buy Zone und Fibonacci-Niveaus"
   - "50 WMA am 27.12. bei 362 USD (20.12.: 360 USD); 360 USD am 27.12. erstes Zeichen der Momentum-Wende"

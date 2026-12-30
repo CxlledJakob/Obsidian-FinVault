@@ -15,7 +15,7 @@ theorie:
   - "[[Trading/Notes/15 - Intermarket-Analyse/Risk-on|Risk-on]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere VIX-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 15,55 Punkte (24.12.2026)"
   - "Volatilitätsindex; Werte in Indexpunkten"
   - "Name des Instruments steht nicht ausgeschrieben im Beitrag, Feld instrument bleibt leer"

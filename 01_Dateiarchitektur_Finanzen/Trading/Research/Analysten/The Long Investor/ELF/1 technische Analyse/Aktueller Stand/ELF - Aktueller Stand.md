@@ -21,7 +21,7 @@ theorie:
 pruefhinweise:
   - "Erster Aktueller Stand; Ordnerstruktur neu angelegt. Frühere ELF-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 96 USD laut Text („back into the Buy Zone at $96“, 29.12.2026); Widerspruch zur genannten Buy Zone 88 bis 79 USD, bitte prüfen"
 aktualisiert_am: 2026-12-29T11:45:00Z
 verarbeitung:

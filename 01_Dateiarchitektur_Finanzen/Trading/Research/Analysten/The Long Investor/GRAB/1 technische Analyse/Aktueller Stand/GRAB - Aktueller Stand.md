@@ -17,7 +17,7 @@ theorie:
   - "[[Trading/Notes/01 - Marktstruktur & Price Action/Konsolidierung|Konsolidierung]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere GRAB-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 2,68 USD (24.12.2026)"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
   - "Weggelassen, weil Unterstützung über dem zuletzt genannten Kurs (2,68 USD): 2,70 USD (0.887 Fib, Boden der Buy Zone); nur als Untergrenze der Buy Zone und unter Fibonacci geführt"

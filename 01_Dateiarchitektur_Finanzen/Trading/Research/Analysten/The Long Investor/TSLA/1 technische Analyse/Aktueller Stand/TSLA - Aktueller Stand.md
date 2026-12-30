@@ -21,7 +21,7 @@ pruefhinweise:
   - "Instrumentname steht nicht im Beitrag"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
   - "Untere Unterstützungslinie und 200 WMA ohne Zahl genannt"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 393 USD (27.12.2026)"
   - "50 WMA am 27.12. mit 385 USD und 390 USD genannt; 386 USD (20.12.) entfernt"
   - "Ausbruchsmarke am 27.12. mit 487 USD und 488 USD genannt"

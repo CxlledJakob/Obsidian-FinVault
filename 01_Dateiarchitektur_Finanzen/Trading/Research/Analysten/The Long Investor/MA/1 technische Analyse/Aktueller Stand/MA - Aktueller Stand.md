@@ -21,7 +21,7 @@ theorie:
 pruefhinweise:
   - "Erster Aktueller Stand; Ordnerstruktur neu angelegt. Frühere MA-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 682 USD (29.12.2026)"
   - "Buy Zone, Bear Case und Invalidierung nicht genannt"
 aktualisiert_am: 2026-12-29T11:45:00Z

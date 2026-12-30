@@ -17,7 +17,7 @@ theorie:
   - "[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere TOST-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 34 USD (24.12.2026)"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
   - "Art des Dreiecks (tight triangle) nicht genannt, daher nicht verlinkt"

@@ -18,11 +18,11 @@ theorie:
   - "[[Trading/Notes/01 - Marktstruktur & Price Action/Konsolidierung|Konsolidierung]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere ONTO-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 166 USD (23.12.2026)"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
   - "Weggelassen, weil Unterstützung über dem zuletzt genannten Kurs (166 USD): 200 WMA bei 171 USD steht im Beitrag als Teil der Unterstützungszone; hier unter Widerstände geführt"
-  - "Bear Case nennt \\"0.78 Fib at $151\\", die Buy Zone \\"0.786 Fib at $151\\"; gleiche Marke"
+  - "Bear Case nennt \"0.78 Fib at $151\", die Buy Zone \"0.786 Fib at $151\"; gleiche Marke"
 aktualisiert_am: 2026-12-24T11:39:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"

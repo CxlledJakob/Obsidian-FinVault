@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/mp-179610419"
 vorgänger: "[[2026-12-23 - MP - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-30 - MP - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"

@@ -16,7 +16,7 @@ quell_url: "https://www.patreon.com/thelonginvestor/posts/lulu-168580288"
 gmail_message_id: "1a06bd154b34dff4"
 inhalt_vollstaendig: true
 vorgaenger:
-nachfolger:
+nachfolger: "[[2026-12-30 - LULU - Analysten-Update]]"
 importiert_am: 2026-09-04T17:57:40.342Z
 ---
 # 2026-09-04 - LULU - Analysten-Update

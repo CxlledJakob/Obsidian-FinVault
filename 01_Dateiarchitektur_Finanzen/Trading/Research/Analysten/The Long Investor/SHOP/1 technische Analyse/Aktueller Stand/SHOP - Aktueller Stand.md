@@ -21,7 +21,7 @@ pruefhinweise:
   - "Instrumentname steht nicht im Beitrag"
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
   - "„0.38 at $121“ ohne das Wort Fib; als 0.38 Fib gelesen"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 180 USD (27.12.2026)"
   - "Widerstände 176 bis 185 USD und Allzeithoch 176 USD (20.12.) entfernt: Kurs am 27.12. bei 180 USD darüber, 176 USD soll laut 27.12. zur Unterstützung werden; 185 USD bleibt mit Stand 20.12."
   - "50 WMA im Beitrag vom 27.12. zweimal mit verschiedenen Werten: „around $133“ (erste Unterstützung) und „$154“ (Bear Case); beide übernommen"

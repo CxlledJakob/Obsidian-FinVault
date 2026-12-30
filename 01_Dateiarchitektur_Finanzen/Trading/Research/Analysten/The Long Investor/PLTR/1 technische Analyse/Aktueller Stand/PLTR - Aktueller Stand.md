@@ -20,7 +20,7 @@ pruefhinweise:
   - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" sowie gleitende Durchschnitte (WMA/Day MA) stehen nicht im Register"
   - "„No changes“ bezieht sich auf frühere PLTR-Beiträge, die noch nicht im Vault sind"
   - "Einzelpreise des 0.5 und 0.618 Fib nicht genannt; nur Buy Zone 147–160 USD und 50 WMA um 157 USD"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 208 USD (Wochenschluss, 27.12.2026)"
   - "Widerstand 204 bis 205 USD (20.12.) entfernt: Wochenschluss am 27.12. bei 208 USD darüber, 205 USD soll jetzt zur Unterstützung werden"
   - "Kaufzonen-Hinweis vom 20.12. (nicht beim dritten Test kaufen, Ausbruch über 205 USD oder Rücksetzer abwarten) entfernt, weil der Ausbruch über 205 USD laut 27.12. erfolgt ist; Buy Zone 147 bis 160 USD bleibt mit Stand 20.12."

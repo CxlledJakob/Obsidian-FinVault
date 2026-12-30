@@ -16,7 +16,7 @@ theorie:
   - "[[Trading/Notes/02 - Trendanalyse/Abwärtstrendlinie|Abwärtstrendlinie]]"
 pruefhinweise:
   - "Erster Aktueller Stand; frühere ETOR-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA)"
   - "Zuletzt genannter Kurs: 18 USD (24.12.2026)"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
   - "Lage der fallenden Trendlinie nicht als Zahl genannt"

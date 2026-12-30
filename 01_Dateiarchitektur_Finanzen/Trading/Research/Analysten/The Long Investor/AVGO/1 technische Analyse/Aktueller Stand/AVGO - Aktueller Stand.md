@@ -18,7 +18,7 @@ theorie:
 pruefhinweise:
   - "Erster Aktueller Stand; Ordnerstruktur neu angelegt. Frühere AVGO-Beiträge (Altbestand bis 17.12.) sind noch nicht im Vault"
   - "Unternehmensname steht nicht im Beitrag, Feld instrument bleibt leer"
-  - "Begriffe \\"Buy Zone\\", \\"Bull Case\\" und \\"Bear Case\\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
+  - "Begriffe \"Buy Zone\", \"Bull Case\" und \"Bear Case\" stehen nicht im Register; ebenso gleitende Durchschnitte (WMA/Day MA)"
   - "Zuletzt genannter Kurs: 404 USD (29.12.2026)"
   - "Kein Bear Case und keine Invalidierung genannt; Begriff „Nackenlinie“ steht nicht im Register"
   - "Wert des 200 WMA nicht genannt"
