@@ -14,7 +14,7 @@ kursziel:
 potenzial:
 quell_url: "https://www.patreon.com/thelonginvestor/posts/sndk-q127-equity-178550648"
 vorgänger: "[[2026-12-07 - SNDK - Valuation Analysis]]"
-nachfolger: ""
+nachfolger: "[[2026-12-30 - SNDK - Deep Dive]]"
 einordnung_regel: "equity_brief (als Bewertung eingeordnet)"
 datum_status: aus_beitrag
 gmail_message_id: "1a28530a41bbe6e8"

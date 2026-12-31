@@ -11,7 +11,7 @@ analyseart: []
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/zvra-174594085"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-31 - ZVRA - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"

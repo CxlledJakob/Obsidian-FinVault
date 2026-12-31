@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/unh-top-20-safe-179454211"
 vorgänger: "[[2026-12-20 - UNH - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-30 - UNH - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (TOP 20, SAFE HAVEN)"
