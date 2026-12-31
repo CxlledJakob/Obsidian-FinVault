@@ -13,7 +13,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/mstr-178235159"
 vorgänger: "[[2026-11-24 - MSTR - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-31 - MSTR - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang"

@@ -5,11 +5,11 @@ quelle: Patreon
 analyst: The Long Investor
 instrument: "NVIDIA"
 ticker: NVDA
-letztes_update: "[[2026-12-30 - NVDA - Analysten-Update]]"
+letztes_update: "[[2026-12-31 - NVDA - Analysten-Update]]"
 zeiteinheit: ""
-stand: 2026-12-30
+stand: 2026-12-31
 erstes_update: "[[2026-10-27 - NVDA - Analysten-Update]]"
-anzahl_updates: 42
+anzahl_updates: 43
 theorie:
   - "[[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]"
   - "[[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]]"
@@ -32,11 +32,12 @@ pruefhinweise:
   - "93 USD (sehr aggressive Käufe, 16.12.) bleibt stehen; laut 27.12. sei es töricht, nur auf 93 USD zu warten, und eine tiefere Unterstützung unter dem 200 WMA sei nicht zu erwarten"
   - "200 MA (1-Stunden-Chart) am 28.12. bei 142 USD (145 USD vom 22.12. entfernt); 50 MA (1-Stunden-Chart) bei 135 USD (130 USD vom 22.12. entfernt)"
   - "„Bombing of Cuba“ als Ursache ist Aussage des Analysten, nicht geprüft"
-  - "Zuletzt genannter Kurs: 140 USD vorbörslich (30.12.2026)"
   - "Werte von 50 MA und 200 MA (1-Stunden-Chart) am 30.12. nicht genannt; Werte 135 und 142 USD vom 28.12. bleiben"
   - "„Deeper area“ am 30.12. ohne Zahl; DCA-Bereich 122 bis 129 USD (28.12.) bleibt"
   - "Analyst nennt NVDA für sich „a no brainer“; keine Empfehlung für Leser"
-aktualisiert_am: 2026-12-30T11:42:00Z
+  - "Zuletzt genannter Kurs: 140 USD vorbörslich (30.12.2026)"
+  - "Tweet vom 31.12. ohne Kurs und ohne Wert des 200 WMA: erneuter Test des 200 WMA in diesem Monat; Marken unverändert, Kurzüberblick und Szenarien stammen weiter vom 30.12."
+aktualisiert_am: 2026-12-31T13:10:00Z
 verarbeitung:
   workflow: "Claude TLI-Import v1.4 (Automatik)"
   prompt_version: "anweisung-tli-import v1.4"
@@ -45,7 +46,7 @@ verarbeitung:
 
 # NVDA – Aktueller Stand
 
-> **Datei-Stand:** [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]] · 42 Update(s) seit 27.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
+> **Datei-Stand:** [[2026-12-31 - NVDA - Analysten-Update|31.12.2026]] · 43 Update(s) seit 27.10.2026 · Einschätzungen des Analysten, keine Anlageempfehlung. Verlauf: siehe Updates.
 
 ## Kurzüberblick
 Laut Analyst steht NVDA im 1-Stunden-Chart vorbörslich bei 140 USD zwischen dem steigenden 50 MA (darunter) und dem abflachenden 200 MA (darüber). Hält der Kurs nicht über dem 50 MA, folgt ein weiterer Rücksetzer zum Abschluss von [[Trading/Notes/10 - Elliott-Wellen/Welle 2|Welle 2]]. Käufer müssen ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher Low|Higher Low]] über 129 USD zeigen; danach den 200 MA zur Unterstützung drehen ([[Trading/Notes/03 - Unterstützungen & Widerstände/Rollenwechsel|Rollenwechsel]]) und ein [[Trading/Notes/01 - Marktstruktur & Price Action/Higher High|Higher High]] über 146 USD bilden, das würde den Abschluss von Welle 2 bestätigen. In der Buy Zone sei eine DCA-Strategie klug, mit Reserve für einen tieferen Bereich.
@@ -168,6 +169,7 @@ Vorbörslich 140 USD zwischen dem steigenden 50 MA (darunter) und dem abflachend
 - Marktumfeld (laut [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]] Bombardierung Kubas) [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 
 ## Verknüpfte Analysten-Updates
+- [[2026-12-31 - NVDA - Analysten-Update|31.12.2026]]
 - [[2026-12-30 - NVDA - Analysten-Update|30.12.2026]]
 - [[2026-12-28 - NVDA - Analysten-Update|28.12.2026]]
 - [[2026-12-27 - NVDA - Analysten-Update|27.12.2026]]
