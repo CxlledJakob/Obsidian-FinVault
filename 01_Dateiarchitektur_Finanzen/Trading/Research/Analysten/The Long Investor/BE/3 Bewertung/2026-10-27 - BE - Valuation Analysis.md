@@ -14,7 +14,7 @@ kursziel: "230 USD"
 potenzial: "+4,5 %"
 quell_url: "https://www.patreon.com/thelonginvestor/posts/be-q326-analysis-173573821"
 vorgänger: ""
-nachfolger: ""
+nachfolger: "[[2026-12-31 - BE - Equity Brief]]"
 einordnung_regel: "valuation_analysis"
 datum_status: aus_beitrag
 gmail_message_id: "1a17e6547b565c60"

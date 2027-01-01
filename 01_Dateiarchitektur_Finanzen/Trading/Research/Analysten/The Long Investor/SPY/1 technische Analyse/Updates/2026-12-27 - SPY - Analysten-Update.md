@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/spy-top-20-179454487"
 vorgänger: "[[2026-12-20 - SPY - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-31 - SPY - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "ticker_am_anfang (TOP 20)"
